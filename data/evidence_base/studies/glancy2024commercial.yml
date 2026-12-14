@@ -1,0 +1,162 @@
+study:
+  study_id: glancy2024commercial
+  title: "On Commercial Construction Activity's Long and Variable Lags"
+  authors: ["Glancy, David", "Kurtzman, Robert J.", "Loewenstein, Lara"]
+  year: 2024
+  journal_or_publisher: "Finance and Economics Discussion Series, Board of Governors of the Federal Reserve System"
+  doi: "10.17016/FEDS.2024.016"
+  working_paper_id: "FEDS 2024-016"
+  url: "https://www.federalreserve.gov/econres/feds/files/2024016pap.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "2025 revision retitled 'Shovel Ready Projects...' (not read)", url: "", relation: later_revision}
+  summary: "Federal Reserve economists follow about 260,000 US commercial construction projects through their phases from 2000 to 2022. The data come from CBRE-EA SupplyTrack, built on Dodge Data and Analytics, and cover multifamily, hotel, office, retail and warehouse projects. Value-weighted, projects that start construction spend about 17 months in planning, and planning times vary widely. About 37 percent of projects that reach an outcome are abandoned, nearly always before ground-breaking. Once construction starts, over 99 percent finish. Abandonment falls when local property prices rise early in planning. A time-to-plan model and city-level local projections show construction responds more to price shocks where more projects are already in planning. A DSGE extension shows that stimulus works poorly in weak markets because few projects are near shovel-ready. The paper covers no manufacturing, power or subsidised projects, but it warns against counting announced projects as investment."
+  research_designs: [descriptive_statistics, observational_regression, structural_model, general_equilibrium_model]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [sequencing]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "2000-2022"
+  funding_conflicts: "Federal Reserve staff working paper; views of the authors only. No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works/doi:10.17016/feds.2024.016", "https://www.federalreserve.gov/econres/feds/files/2024016pap.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex; read the FEDS 2024-016 PDF (March 2024): abstract, introduction, Section 2 data and facts, Tables 1-3, conclusion. Model and local-projection sections skimmed only. The 2025 revision ('Shovel Ready Projects...') was not read. Included as context: no policy is evaluated."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Descriptive facts are well measured; the price-abandonment relation is a fixed-effects regression, not a causal design."}
+    identification_strategy: {rating: low, note: "Associational LPM and local projections with fixed effects."}
+    measurement_quality: {rating: high, note: "Dodge-based project-phase microdata used by Census for construction spending; abandonment observed directly."}
+    counterfactual_credibility: {rating: not_applicable, note: "No policy counterfactual."}
+    sample_coverage: {rating: moderate, note: "Large national sample but only commercial property types; excludes manufacturing and power structures."}
+    statistical_uncertainty: {rating: high, note: "Clustered SEs; very large N."}
+    robustness: {rating: moderate, note: "Weighted and unweighted statistics; results by property type."}
+    external_validity: {rating: low, note: "Transfer to subsidised manufacturing or energy projects is by analogy only."}
+    transparency_reproducibility: {rating: low, note: "Proprietary CBRE, CoStar and RCA data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: low, note: "Context for reading announced-investment trackers, not policy evidence."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Dodge coverage of small projects may be incomplete."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: some_concerns, note: "Local price growth and project viability share drivers."}
+    omitted_variables: {level: some_concerns, note: "Fixed effects absorb market and time effects but not project-level shocks."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No policy."}
+    treatment_heterogeneity: {level: some_concerns, note: "Abandonment ranges 30-50 percent across property types."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Abandoned projects are retained in the data."}
+    publication_bias: {level: low, note: "Descriptive staff paper."}
+    model_dependence: {level: some_concerns, note: "Aggregate dynamics come from a calibrated DSGE model."}
+  us_applicability: {rating: moderate, note: "US data, but commercial real estate rather than the CHIPS/IRA manufacturing and energy projects it is used to contextualise."}
+
+policy_cases: []
+
+findings:
+  - finding_id: glancy2024commercial-f1
+    policy_case_id: ""
+    research_question: "How far can announced or planned projects be read as realised investment?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "About 37 percent of US commercial projects that conclude are abandoned (value-weighted; 31 percent unweighted), from 30 percent for warehouses to 50 percent for hotels. Nearly all abandonments occur in planning, while over 99 percent of projects that start construction are completed."
+    mechanism: "Planning is an option that developers exercise only if conditions remain favourable."
+    conditions: "Commercial property types, 2000-2022; no subsidies or manufacturing plants. Assessed adverse relative to reading announced or planned projects as realised investment."
+    limitations: "Descriptive; transfer to subsidised industrial projects is by analogy."
+    design_features_tested: []
+    source_location: "Section 2.2, Fig. 2, p. 8; summary of facts Section 2.5, p. 10"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: glancy2024commercial-f2
+    policy_case_id: ""
+    research_question: "How long are planning lags before construction?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Value-weighted, projects that reach construction spend on average 16.7 months in planning (s.d. 15.9), similar to build time. Abandoned projects linger in planning for more than two years."
+    mechanism: "Option value of delay for marginal projects."
+    conditions: "Larger projects have longer lags. Assessed adverse relative to the speed at which announced projects add capacity."
+    limitations: "Descriptive."
+    design_features_tested: []
+    source_location: "Section 2.2, p. 7; Table 1, p. 27 (printed page numbers)"
+    strategic_choices: [watch]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: glancy2024commercial-f3
+    policy_case_id: ""
+    research_question: "Do market conditions during planning determine whether projects proceed?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Higher local commercial property price growth in the year after planning starts raises the probability that a project advances to construction. Construction then responds more to price shocks in cities with larger stocks of projects in planning."
+    mechanism: "Shovel-ready pipeline determines short-run supply elasticity; weak markets have thin pipelines, so stimulus works poorly there."
+    conditions: "MSA-level price variation; fixed effects for MSA, property type and quarter."
+    limitations: "Associational; prices and viability share unobserved drivers."
+    design_features_tested: []
+    source_location: "Section 2.4, Table 3, pp. 9-10 and p. 29; Table 4, p. 30"
+    strategic_choices: [watch]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: glancy2024commercial-e1
+    finding_id: glancy2024commercial-f1
+    outcome_measure: "Share of concluded commercial construction projects abandoned before construction"
+    treatment_measure: "None (descriptive)"
+    estimate: 37
+    unit: "percent of concluded projects, weighted by real project value"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "about 260,000 projects"
+    estimation_method: "Descriptive"
+    specification: "31 percent unweighted"
+    time_horizon: "Planning start to outcome, 2000-2022"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "Commercial real estate; indicative only for announced manufacturing projects."
+    source_location: "Section 2.2, p. 8 (text on Fig. 2)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Section 2.2, p. 8 (37 percent abandoned, 31 percent unweighted); Figure 2 note confirms weights are real project construction value"
+  - estimate_id: glancy2024commercial-e2
+    finding_id: glancy2024commercial-f3
+    outcome_measure: "Indicator that a project ever moves to construction"
+    treatment_measure: "Cumulative local commercial property price growth in the year after plan start"
+    estimate: 1.18
+    unit: "linear probability coefficient on cumulative local commercial price growth in the year after plan start (authors: 10 pp price growth raises the probability by about 11.8 percent)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.10
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "246,263 projects"
+    estimation_method: "Linear probability model; SEs clustered by MSA"
+    specification: "Table 3 col. 3: MSA, property type, quarter FE plus project cost and size controls"
+    time_horizon: "Life of project"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "Commercial real estate only."
+    source_location: "Table 3, col. 3, p. 29; text p. 10"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-12: values confirmed at Table 3, col. 3, p. 29 (1.18**, SE 0.10, N 246,263) and text p. 10 (11.8 percent per 10 pp). Corrected unit: regressor is cumulative price growth over the year after plan start, not log price growth"

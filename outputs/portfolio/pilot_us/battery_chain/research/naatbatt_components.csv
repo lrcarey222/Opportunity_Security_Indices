@@ -1,0 +1,56 @@
+"naat_id","stage","company","city","state","country","status","capacity","units","capacity_model","hq_country","qc_year","notes"
+"3050","electrolyte","Enchem America LLC","Windsor","ON","Canada","planned",250000,"MT/yr",250,"Republic of Korea",2026,"SOP 2027"
+"3100","electrolyte","Tinci Materials Texas","Baytown","TX","US","construction",2e+05,"MT/yr",200,"China",2026,
+"3039","electrolyte","Dongwha Electrolyte","Clarksville","TN","US","construction",86000,"MT/yr",86,"South Korea",2023,"$70M investment; can support ~5MM vehicles; construction scheduled for completion end of summer 2024"
+"3009","electrolyte","Anthro Energy","Louisville","KY","US","construction",12000,"MT/yr",12,"US",2026,"Construction started August 2026; SOP late 2027; planned capacity approximately 12,000 MT/yr."
+"3092","electrolyte","Solid Power","Thornton","CO","US","construction",30,"KT/yr",,"US",2025,"Facility will also include Cell Testing, R&D; 250 employees total - divided between facilities; Planning to reach 75 ktons by 2026 and 140 ktons by 2028"
+"3041","electrolyte","Duksan Electera America Inc.","Shelbyville","TN","US","operating",60000,"MT/yr",60,"South Korea",2025,"$95M investment; completed construction in 2024 and began mass production in early 2025. Maximum Planned Capacity is 120,000 MT/Yr in the future investment."
+"3094","electrolyte","Soulbrain MI","Kokomo","IN","US","operating",40000,"MT/yr",40,"Republic of Korea",2027,"Facility will also include Cell Testing, R&D; 250 employees total - divided between facilities; Planning to reach 75 ktons by 2026 and 140 ktons by 2030"
+"3093","electrolyte","Soulbrain MI","Northville","MI","US","operating",30000,"MT/yr",30,"Republic of Korea",2026,"Facility will also include Cell Testing, R&D; 250 employees total - divided between facilities; Planning to reach 75 ktons by 2026 and 140 ktons by 2029"
+"3045","electrolyte","Enchem America LLC","Commerce","GA","US","operating",20000,"MT/yr",20,"Republic of Korea",2023,"Initial facility; expansions planned"
+"3076","electrolyte","MU Ionic Solutions","Memphis","TN","US","operating",17000,"MT/yr",17,"Japan",2026,"Sol-RiteTM electrolytes"
+"3016","electrolyte","Automat Solutions, Inc","San Leandro","CA","US","operating",,,,"US",2025,
+"3033","electrolyte","Current Chemicals","Cleveland","OH","US","operating",,,,"US",2022,"Current is a specialty materials manufacturer that performs contract chemical manufacturing, piloting, and development work for customers' materials and formulations in diverse markets, including liquid and solid electrolytes and related battery materials"
+"3060","electrolyte","Honeywell International","Buffalo","NY","US","operating",,,,"US",2022,"Electrolyte salts and fluorinated compounds.  R&D center.  Pilot plant was developed here for LiPF6 production that DOE funded, but plant was slated for Illinois"
+"3061","electrolyte","Honeywell International","Charlotte","NC","US","operating",,,,"US",2024,
+"3082","electrolyte","Orbia","Madison","WI","US","operating",,,,"US",2026,"300% expansion completed (Dec 2025)"
+"3028","electrolyte","Capchem","Geismar","LA","US","planned",2e+05,"MT/yr",200,"China",2026,"SOP 2028"
+"3044","electrolyte","Enchem America LLC","Commerce","GA","US","planned",150000,"MT/yr",150,"Republic of Korea",2026,"Facility will expand to 200,000 MT/yr by 2026"
+"3027","electrolyte","Capchem","Lawrence County","OH","US","planned",1e+05,"MT/yr",100,"China",2026,"SOP 2026"
+"3046","electrolyte","Enchem America LLC",,"MI","US","planned",60000,"MT/yr",60,"Republic of Korea",2023,"Expected online in 2024; joint investment with LGES and GM"
+"3048","electrolyte","Enchem America LLC",,"KY","US","planned",40000,"MT/yr",40,"Republic of Korea",2023,"Expected online in 2024; joint investment with SK On and Ford Motor Co"
+"3049","electrolyte","Enchem America LLC",,"OH","US","planned",20000,"MT/yr",20,"Republic of Korea",2023,"Expected online in 2024; joint investment with LGES and GM"
+"3066","electrolyte","Koura – Orbia","St. Gabriel","LA","US","planned",10000,"MT LiFP6/yr",10,"US",2026,"Recipient of $100M from DE-FOA-2678 for the 1st large scale LiPF6 in the U.S.; Will be located on the same location as its existing fluorochemical production site and its LiPF6 pilot plant; DOE final environmental assessment issued June 2026 for the St. Gabriel LiPF6 unit; design capacity at least 10,000 MT/yr."
+"3008","electrolyte","Ampcera Inc.","Tucson","AZ","US","planned",20,"MT/yr",0.02,"US",2026,"sulfide solid-state electrolytes (powder, membranes, slurries);
+oxide solid-state electrolytes (powder, membranes, slurries);
+Also conducts prototyping and testing of solid-state battery coin cells and small pouch cells prototyping and testing"
+"3010","electrolyte","Aqualith Advanced Materials","College Park","MD","US","planned",,,,"US",2022,"Develops and licenses lithium-ion battery technology and is looking to expand lab to make sample products"
+"3024","electrolyte","BrightVolt","Newberry","IN","US","planned",,,,"US",2022,"Brightvolt has a commercialized primary battery as well as developing the advanced electrolyte for rechargeable LIBs"
+"3062","electrolyte","Honeywell International Inc","Geismar","LA","US","planned",,,,,2024,
+"3095","electrolyte","South 8 Technologies","San Diego","CA","US","planned",,,,"US",2028,"Facility will also include Cell Testing, R&D; 250 employees total - divided between facilities; Planning to reach 75 ktons by 2026 and 140 ktons by 2031"
+"3105","foil","Volta Energy Solutions","Granby","QC","Canada","planned",25000,"MT/yr",25,"Republic of Korea",2026,"2027 SOP target for initial 25,000 MT/yr; planned expansion to 63,000 MT/yr copper foil."
+"3038","foil","Denkai America","Augusta","GA","US","construction",6700,"MT/yr",6.7,"US",2024,"Should complete construction on 12/24"
+"3086","foil","Redwood Materials","Carson City","NV","US","operating",72000,"MT/yr",72,"US",2024,
+"3032","foil","Chang Chun Petrochemical Co., Ltd.","Wexford","PA","US","operating",50000,"MT/yr",50,"Taiwan",2024,
+"3071","foil","Lotte Aluminum Materials USA LLC","Elizabethtown","KY","US","operating",36000,"MT/yr",36,"Republic of Korea",2024,
+"3056","foil","Gränges","Newport","AR","US","operating",20000,"MT/yr",20,"Sweden",2026,
+"3005","foil","Addionics","Cupertino","CA","US","operating",13400,"MT/yr",13.4,"UK",2024,
+"3037","foil","Denkai America","Camden","SC","US","operating",4000,"MT/yr",4,"US",2022,
+"3014","foil","Armor Battery Films","Hebron","KY","US","operating",,,,"France",2025,
+"3043","separator","E-Materials Canada Corp.oration (JV of Asahi Kasei Celgard and Honda)","Port Colborne","ON","Canada","planned",,,,"Japan",2026,"Previously called E-Materials Canada Corp); 2 year postponement by Honda; will re-evaluate at that time"
+"3072","separator","Microporous","Piney Flats","TN","US","construction",,"sq m/yr",,"US",2025,
+"3073","separator","Microporous","Danville","VA","US","construction",600,"mm^2/yr",,"US",2026,"projected to reach 1.25 Bm^2/yr (Total Site); Construction began May 2026."
+"3051","separator","ENTEK","Lebanon","OR","US","operating",50,"MT/yr",0.05,"US",2023,"Wet processing; 727, but 167 are in manufacturing (equipment)"
+"3006","separator","Alkegen","Summerville","SC","US","operating",1.5,"mm^2/yr",,"US",2026,
+"3015","separator","Asahi Kasei Honda Battery Separator Corp.","Charlotte","NC","US","operating",,"mm^2/yr",,"Japan",2026,
+"3030","separator","Celgard LLC","Charlotte","NC","US","operating",150,"million sq m/yr",,"US",2026,"Hipore wet-process separator coating line opened August 2026; commercial production targeted for H2 FY2026."
+"3031","separator","Celgard LLC","Concord","NC","US","operating",60,"million sq m/yr",,"US",2026,
+"3054","separator","ENTEK","Henderson","NV","US","operating",50,"mm^2/yr",,"US",2026,"specializes in applying advanced ceramic coatings"
+"3057","separator","Green New Energy Materials","Denver","NC","US","operating",2000,"million sq m/yr",,"China",2026,"$140 million investment; Lincoln County facility opened; full production targeted for Q4 2026. Questionnaire June 2026 reports 2 billion sq m/yr at full capacity, not current output. 545 jobs is the announced project target."
+"3078","separator","Natrion","Cheektowaga","NY","US","operating",0.25,"mm^2/yr",,"US",2026,"500 MWh/year potential"
+"3023","separator","Braskem America Inc.","La Porte","TX","US","planned",,,,,2024,
+"3052","separator","ENTEK","Terre Haute","IN","US","planned",7e+08,"m²/yr",,"US",2026,"Phase I targets 700 million m²/yr separator capacity and Q4 2026 SOP. Full-build Terre Haute site capacity is 1.4 billion m²/yr, not capacity for each phase. Recipient of $200M DOE BIL funding."
+"3053","separator","ENTEK","Terre Haute","IN","US","planned",,"m²/yr",,"US",2026,"Later-phase expansion at Terre Haute. Full-build site target is 1.4 billion m²/yr including 700 million m²/yr Phase I; separate Phase II capacity and SOP are unconfirmed. Do not count the site total again."
+"3074","separator","Microvast","Clarksville","TN","US","planned",10,"million sq m/yr",,"US",2023,"DOE withdrew funding for a separator plant; Company said it would still invest in a pilot line for 10 M sq m; it is not clear where this facility will be and so it was assumed to be in Clarksville"
+"3089","separator","SEMCorp.","Sidney","OH","US","planned",100,"mm^2/yr",,"China",2026,"202x SOP"
+"3090","separator","Sepion Technologies Inc.","Alameda","CA","US","planned",5e+05,"m2/yr",,"US",2024,

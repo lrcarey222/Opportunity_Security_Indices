@@ -1,0 +1,43 @@
+{
+  "id": "02B_ai_small_multiples",
+  "family": "02_ai",
+  "title": "Three economies of AI: markets and investment have outrun electricity",
+  "subtitle": "Index 2022 = 100, quarterly; the same linear scale in every panel",
+  "notes": [
+    "Note: Same eight series as Chart 2A. Investment and electricity series are trailing four quarters / 12 months (construction: quarterly average of seasonally adjusted annual rates). Equity indices are price returns."
+  ],
+  "source": "Sources: Nasdaq Global Indexes (SOX); S&P Dow Jones Indices via FRED; SEC EDGAR 10-Q/10-K (cash capex); US Census Bureau (construction put in place); SEMI/SEAJ (equipment billings); EIA-861M, EIA-860M.",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02B_ai_small_multiples.png",
+      "svg": "figures/02_ai/white/02B_ai_small_multiples.svg",
+      "pdf": "figures/02_ai/white/02B_ai_small_multiples.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02B_ai_small_multiples.png",
+      "svg": "figures/02_ai/blue/02B_ai_small_multiples.svg"
+    },
+    "data": "figures/02_ai/data/02B_ai_small_multiples.csv"
+  },
+  "height_in": {
+    "white": 9.1201,
+    "blue": 9.1201
+  },
+  "rendered": "2026-12-02 18:58",
+  "measures": "Chart 2A split into financial, investment and electricity panels.",
+  "finding": "Electricity indicators rose 6-30% since 2022 vs 37-611% for investment and 86-310% for equities (latest quarter).",
+  "coverage": "United States except world chip-equipment sales; 2022Q1-2026Q3",
+  "vintage": "Retrieved 02 Dec 2026; equities to 2026-12-02; SEC 10-Q filings to Sep 2026 quarter; Census VIP to Oct 2026 (p); SEMI to 2026Q2; EIA-861M to Sep 2026; EIA-860M Oct 2026.",
+  "caveats": [
+    "Index levels are not comparable as magnitudes: they measure growth of very different things (prices, spending flows, physical stocks).",
+    "Equity indices are price returns (no dividends). Capex is company-wide cash capex (not AI-specific), worldwide.",
+    "2022 was an equity bear market: indexing to 2022 average flatters later equity gains less than a Q1-2022 base does (see sensitivity).",
+    "Construction and capex are nominal USD; electricity and capacity are physical units."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": "02A_ai_common_index",
+  "data_quality": "high",
+  "originality": "medium",
+  "suitability": "high"
+}

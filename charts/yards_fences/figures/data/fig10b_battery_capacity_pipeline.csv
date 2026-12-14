@@ -1,0 +1,38 @@
+"panel","who","status","value","n_projects"
+"cells_gwh","CHN","operating",3006.659985089,
+"cells_gwh","CHN","ramping",662.859194851,
+"cells_gwh","CHN","construction",2169.2727247,
+"cells_gwh","CHN","announced",858.336787,
+"cells_gwh","coercive","operating",0,
+"cells_gwh","coercive","ramping",0,
+"cells_gwh","coercive","construction",0,
+"cells_gwh","coercive","announced",0,
+"cells_gwh","nonaligned","operating",0,
+"cells_gwh","nonaligned","ramping",0,
+"cells_gwh","nonaligned","construction",0,
+"cells_gwh","nonaligned","announced",0,
+"cells_gwh","trusted","operating",336.810339123,
+"cells_gwh","trusted","ramping",98.361590372,
+"cells_gwh","trusted","construction",677.354347241,
+"cells_gwh","trusted","announced",520.354697778,
+"cells_gwh","USA","operating",227.543368619,
+"cells_gwh","USA","ramping",259.122513691,
+"cells_gwh","USA","construction",537.5392467,
+"cells_gwh","USA","announced",118.274999405,
+"fdi_usd_bn","Canada","announced",2.0961,2
+"fdi_usd_bn","China","announced",1.85,2
+"fdi_usd_bn","Japan","announced",0.1894,2
+"fdi_usd_bn","Korea","announced",1.8455,3
+"fdi_usd_bn","Other trusted","announced",1,1
+"fdi_usd_bn","Canada","built",0.4266,1
+"fdi_usd_bn","China","built",1.92,3
+"fdi_usd_bn","Japan","built",19.8462,8
+"fdi_usd_bn","Korea","built",8.05385,15
+"fdi_usd_bn","Netherlands","built",1.323,2
+"fdi_usd_bn","Other trusted","built",2.8568,12
+"fdi_usd_bn","Canada","construction",0.7608,3
+"fdi_usd_bn","China","construction",5.805,8
+"fdi_usd_bn","Japan","construction",3.4,3
+"fdi_usd_bn","Korea","construction",13.5035,7
+"fdi_usd_bn","Netherlands","construction",1.6,1
+"fdi_usd_bn","Other trusted","construction",2.65058,7

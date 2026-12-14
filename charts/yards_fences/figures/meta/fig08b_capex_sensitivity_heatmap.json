@@ -1,0 +1,45 @@
+{
+  "id": "fig08b_capex_sensitivity_heatmap",
+  "figure": "fig08",
+  "title": "At the world module spot price, doubling the module price would add about a tenth to US solar capex; at higher module shares, two to four times that",
+  "subtitle": "Change in total installed capital cost of a US utility-scale solar project, by assumed module price premium and module share of capex. Orange outline: reference share from measured 2024 prices (fixed-axis)",
+  "notes": [
+    "Note: capex change = module share x module premium (balance of system, soft costs and financing unchanged). Reference share = world module spot price ($0.102/W) / BNEF US fixed-axis utility PV capex ($965/kW, 2025 real $), 2024; other rows and all premia are assumptions. Not an estimate of any policy's price effect, tariff pass-through or deployment losses."
+  ],
+  "source": "Source: NEIS Center analysis. Measured reference: BloombergNEF LCOE Data Viewer (Aug 2026) and Energy Transition Supply Chains 2025 (BNEF, PV Infolink). All other values are assumptions.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig08b_capex_sensitivity_heatmap.png",
+      "svg": "figures/svg/fig08b_capex_sensitivity_heatmap.svg"
+    },
+    "blue": {
+      "png": "figures/png/fig08b_capex_sensitivity_heatmap_blue.png",
+      "svg": "figures/svg/fig08b_capex_sensitivity_heatmap_blue.svg"
+    },
+    "data": "figures/data/fig08b_capex_sensitivity_heatmap.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 5.9644,
+    "blue": 5.9644
+  },
+  "rendered": "2026-12-09 14:40",
+  "headline": "At the world module spot price, doubling the module price would add about a tenth to US solar capex; at higher module shares, two to four times that",
+  "caption": "Two-way sensitivity of US utility-scale solar capex to assumed module price premium and module share of capex.",
+  "finding": "Same arithmetic as 8a in tabular form: the capex effect is the product of the premium and the module share; at the measured open-market reference share a +100% premium adds about a tenth to capex.",
+  "caveats": [
+    "Sensitivity, not an estimate: shares and premia are assumptions; only the reference share is derived from measured data.",
+    "Reference share mixes a world module spot price with US capex; the US delivered module price and the US module share of capex are not in the repository.",
+    "Assumes the premium applies to modules only and is fully paid by the project; no change to balance of system, soft costs, financing or tax credits.",
+    "IEA gaps are manufacturing production costs relative to China (2023), not prices, and not a forecast of any policy's price effect.",
+    "No tariff pass-through is inferred and no deployment effect is estimated (no elasticity in the repository).",
+    "Capex only: financing scales with capex, so the LCOE effect is the capex change times the capital-recovery share of LCOE (smaller only by the O&M share); the extract has no capacity factor or WACC to compute it.",
+    "Reference share divides a nominal 2024 module price by capex in 2025 real dollars; the deflator gap (a few percent of the share) is not corrected.",
+    "The module price is per watt DC; the BNEF capex unit is '$ per kilowatt' with no stated DC/AC basis. If capex is per kW AC, the reference share is understated by the DC/AC ratio (typically about 1.2-1.35 for US utility PV, i.e. roughly 12-14% rather than 10-11%).",
+    "The reference share is a hybrid: a world spot price over a US capex that already embeds US (above-world) module prices, so it is a lower bound on the module share at open-market prices."
+  ],
+  "vintage": "BNEF LCOE Data Viewer 2026-08-11 release (2025 real $; US utility PV capex 2024); BNEF Energy Transition Supply Chains 2025 (Apr 2025; module spot price 2024, nominal); IEA relative production costs (2023) via Relative_Costs_IEA.csv",
+  "status": "Exploratory or follow-up research",
+  "placement": "Appendix (methods) if 8a is used; otherwise omit.",
+  "version": "B"
+}

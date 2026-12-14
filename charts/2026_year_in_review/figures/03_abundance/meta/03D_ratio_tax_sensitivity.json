@@ -1,0 +1,40 @@
+{
+  "id": "03D_ratio_tax_sensitivity",
+  "family": "03_abundance",
+  "title": "Taxes and levies tilt the ratio against electricity in several member states",
+  "subtitle": "Industrial electricity-to-gas price ratio under three tax bases, EU and selected member states, 2015-2025",
+  "notes": [
+    "Note: Eurostat bands ID (electricity) and I3 (gas). Grey line = heat-pump break-even ratio (~3.3). EU members shown individually as a sensitivity, not added to the EU."
+  ],
+  "source": "Source: Eurostat nrg_pc_205, nrg_pc_203.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03D_ratio_tax_sensitivity.png",
+      "svg": "figures/03_abundance/white/03D_ratio_tax_sensitivity.svg",
+      "pdf": "figures/03_abundance/white/03D_ratio_tax_sensitivity.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03D_ratio_tax_sensitivity.png",
+      "svg": "figures/03_abundance/blue/03D_ratio_tax_sensitivity.svg"
+    },
+    "data": "figures/03_abundance/data/03D_ratio_tax_sensitivity.csv"
+  },
+  "height_in": {
+    "white": 7.1131,
+    "blue": 7.1131
+  },
+  "rendered": "2026-12-02 19:12",
+  "measures": "Sensitivity of the electricity/gas ratio to tax treatment.",
+  "finding": "Germany 2025: Excl. VAT (headline) 2.7, Excl. all taxes 2.9, All taxes incl. 2.8; Spain 2025: Excl. VAT (headline) 2.4, Excl. all taxes 2.3, All taxes incl. 2.4; EU 2025: Excl. VAT (headline) 2.6, Excl. all taxes 2.6, All taxes incl. 2.6; France 2025: Excl. VAT (headline) 1.9, Excl. all taxes 2.0, All taxes incl. 1.9; Italy 2025: Excl. VAT (headline) 3.5, Excl. all taxes 3.0, All taxes incl. 3.5; Netherlands 2025: Excl. VAT (headline) 2.4, Excl. all taxes 3.5, All taxes incl. 2.4; Poland 2025: Excl. VAT (headline) 2.6, Excl. all taxes 1.7, All taxes incl. 2.6; Sweden 2025: Excl. VAT (headline) 0.8, Excl. all taxes 1.2, All taxes incl. 0.8",
+  "coverage": "EU and 7 members, 2015-2025",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "03D_elec_gas_ratio",
+  "caveats": [
+    "Excl.-tax prices still include network charges."
+  ],
+  "data_quality": "high",
+  "originality": "medium",
+  "suitability": "analytical"
+}

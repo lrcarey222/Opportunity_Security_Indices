@@ -1,0 +1,5 @@
+"iso","year","gw","gwh","basis","bound","source_url"
+"USA",2021,4.6705,,"EIA-860M operating utility-scale batteries (nameplate), December inventory","point","https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2021.xlsx"
+"USA",2025,42.7403,116.0681,"EIA-860M operating utility-scale batteries (nameplate), December inventory","point","https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2025.xlsx"
+"CHN",2021,4,,"NEA: new-type energy storage cumulative installed capacity at end-2021 'more than 4 million kW' (interpretation of the 14th FYP new-type storage implementation plan)","lower","https://www.rmzxw.com.cn/c/2022-03-22/3078599.shtml"
+"CHN",2025,136,351,"NEA China New-Type Energy Storage Development Report (2026): cumulative new-type storage at end-2025 136 GW / 351 GWh (CNESA industry count 144.7 GW)","point","https://en.sxcoal.com/news/detail/2085644681991487489"

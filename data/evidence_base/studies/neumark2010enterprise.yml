@@ -1,0 +1,214 @@
+study:
+  study_id: neumark2010enterprise
+  title: "Do enterprise zones create jobs? Evidence from California's enterprise zone program"
+  authors: ["Neumark, David", "Kolko, Jed"]
+  year: 2010
+  journal_or_publisher: "Journal of Urban Economics 68(1): 1-19"
+  doi: "10.1016/j.jue.2010.01.002"
+  working_paper_id: "NBER w14530"
+  url: "https://www.nber.org/papers/w14530"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 14530 (December 2008, revised January 2010)", url: "https://www.nber.org/system/files/working_papers/w14530/w14530.pdf", relation: earlier_working_paper}
+  summary: "Evaluates California's state enterprise zone programme, whose main incentive is a hiring tax credit for disadvantaged workers plus investment and other tax benefits in designated areas. The authors digitise the actual zone boundaries and later expansions and geocode nearly all California establishments (NETS, 1992-2004), then compare employment in zone areas with areas that later joined zones and with thin rings just outside zone borders. Across level, growth and trend specifications, they find no effect of designation on employment, with a 95 percent interval of roughly -8 to +6 percent in the preferred level model. There is weak evidence of fewer establishments, no shift toward low-wage industries targeted by the credit, and weak evidence of a shift toward manufacturing. Results are not explained by spillovers to control areas or overlapping federal zones. The authors judge the programme ineffective at its main goals."
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [economy_wide, manufacturing_general]
+  study_period: "1992-2004"
+  funding_conflicts: "Neumark acknowledges Kauffman Foundation support and a Bren Fellowship at the Public Policy Institute of California, where Kolko worked; no conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.nber.org/system/files/working_papers/w14530/w14530.pdf", "https://api.crossref.org/works/10.1016/j.jue.2010.01.002"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Verified via Crossref. Read NBER w14530 as revised January 2010 (contemporaneous with the JUE version, which is paywalled): abstract, Sections 5.3.2-5.3.4, Table 6, Figure 4 discussion, conclusions. Locations refer to the working paper."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Precise boundary mapping and nearby controls (future expansion areas, border rings); leads show no pre-designation divergence."}
+    identification_strategy: {rating: moderate, note: "Timing of designation and expansions with geographically close controls; designation is not random."}
+    measurement_quality: {rating: moderate, note: "NETS establishment data can impute employment for small establishments."}
+    counterfactual_credibility: {rating: high, note: "Future expansion areas and adjacent rings are close comparisons; results similar across them."}
+    sample_coverage: {rating: moderate, note: "26 zones with 74 designations and expansions; Los Angeles zones harder to map."}
+    statistical_uncertainty: {rating: moderate, note: "Cluster and wild-bootstrap inference with few clusters; intervals wide enough not to exclude moderate effects."}
+    robustness: {rating: high, note: "Levels, growth, subzone trends, larger rings, controls for redevelopment areas and federal zones."}
+    external_validity: {rating: moderate, note: "One state's zone design centred on hiring credits; federal Empowerment Zones with grants found larger effects elsewhere."}
+    transparency_reproducibility: {rating: moderate, note: "NETS is proprietary; digitised zone maps constructed by authors."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Null result for a US place-based tax incentive programme."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Areas apply and are selected for designation."}
+    policy_endogeneity: {level: some_concerns, note: "Designation may follow local downturns; leads show no such pattern."}
+    reverse_causality: {level: low, note: "Leads near zero."}
+    omitted_variables: {level: some_concerns, note: "Overlapping local redevelopment and federal zones controlled for."}
+    pre_trend_violation: {level: low, note: "Event-time leads show no pre-trend (Figure 4)."}
+    anticipation_effects: {level: low, note: "No leading effects found."}
+    treatment_heterogeneity: {level: some_concerns, note: "Some Los Angeles specifications show positive effects."}
+    spillovers_to_controls: {level: some_concerns, note: "Close controls could gain or lose jobs; similar results with farther rings."}
+    survivorship_bias: {level: low, note: "Establishment universe including entries and exits."}
+    publication_bias: {level: low, note: "Null result."}
+    model_dependence: {level: low, note: "Simple fixed-effects models; robust across specifications."}
+  us_applicability: {rating: high, note: "US state place-based tax incentive; directly relevant to targeting incentives such as IRA energy-community bonuses, though those target investment rather than hiring."}
+
+policy_cases:
+  - policy_case_id: neumark2010enterprise-pc1
+    program: "California Enterprise Zone Program"
+    legislation: ["California Enterprise Zone Act"]
+    instrument_ids: [place_based_incentive]
+    objective: "Increase employment in distressed areas, particularly for disadvantaged and lower-wage workers."
+    rationales: [distributional_regional]
+    rationale_evidence: "Distributional objective assumed; the study does not test a market-failure rationale."
+    barriers: [operating_cost_disadvantage]
+    country: USA
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Zones designated from 1986; sample 1992-2004"
+    policy_intensity: "Hiring credit up to 50 percent of qualified wages in year 1, declining over five years; about USD 330 million of hiring credits claimed in 2005 (authors' figure)"
+    eligibility: "Businesses inside designated zone boundaries; hiring credit for disadvantaged workers or residents of targeted employment areas (from 1997)"
+    conditionality: "Credit tied to hiring of eligible workers."
+    design_features: [geographic_restriction, eligibility, administrative_burden]
+    complementary_policies: "Overlaps with local redevelopment areas and federal Empowerment Zones/Enterprise Communities, controlled for in the analysis."
+    institutional_arrangements: "State Department of Housing and Community Development designates zones on local application."
+
+findings:
+  - finding_id: neumark2010enterprise-f1
+    policy_case_id: neumark2010enterprise-pc1
+    research_question: "Does enterprise zone designation increase employment in the zone?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Designation has no statistically significant effect on employment in level, growth or trend specifications, with or without border-ring controls; the 95 percent interval in the preferred level model spans about -8.1 to +5.7 percent."
+    mechanism: "Hiring credit may induce substitution among workers rather than net hiring; administrative burden deters small firms."
+    conditions: "California state zones, 1992-2004."
+    limitations: "Wide intervals do not exclude moderate positive effects; few clusters."
+    design_features_tested: [{feature: geographic_restriction, result: "Zone-restricted tax incentives did not raise local employment."}]
+    source_location: "Table 6, Panels A-F; text p. 24; Figure 4"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: neumark2010enterprise-f2
+    policy_case_id: neumark2010enterprise-pc1
+    research_question: "Does enterprise zone designation change the number of establishments?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "There is weak evidence that zones reduce the number of establishments, implying larger average establishment size; the authors link this to fixed costs of claiming benefits that favour large firms."
+    mechanism: "Administrative burden of claiming credits makes benefits worthwhile mainly for large establishments."
+    conditions: "Significant only at 10 percent in some specifications."
+    limitations: "Weak statistical evidence."
+    design_features_tested: [{feature: administrative_burden, result: "Fixed claiming costs may tilt benefits to large firms and away from small-business creation."}]
+    source_location: "Table 6, cols 2 and 4; text pp. 24-25 and p. 30"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: neumark2010enterprise-f3
+    policy_case_id: neumark2010enterprise-pc1
+    research_question: "Do enterprise zones shift employment toward targeted low-wage industries or manufacturing?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Zones do not shift employment toward low-wage industries targeted by the hiring credit; there is weak evidence of a faster-growing manufacturing share when border rings are excluded, not robust to bootstrap inference or levels."
+    mechanism: "Investment and property incentives may favour manufacturing establishments."
+    conditions: "Compositional outcomes by industry."
+    limitations: "Industry composition is a coarse proxy for who is hired."
+    design_features_tested: []
+    source_location: "Section 5.3.4 text describing Table 9, p. 26"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: neumark2010enterprise-e1
+    finding_id: neumark2010enterprise-f1
+    outcome_measure: "Log employment in subzone"
+    treatment_measure: "Enterprise zone designation (shift in level)"
+    estimate: -0.012
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.035
+    ci_lower: -0.081
+    ci_upper: 0.057
+    ci_level: 0.95
+    significance: not_significant
+    sample_size: "962 subzone-years (74 subzones x 13 years)"
+    estimation_method: "Panel regression with subzone and year effects, cluster-robust SEs by zone, weighted by 1992 employment"
+    specification: "Table 6 Panel A column 3 (no control rings); CI in percent as stated in the text"
+    time_horizon: "1992-2004"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "US state hiring-credit zones."
+    source_location: "Table 6, Panel A, col. 3; CI from text p. 24"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 6, Panel A, col. 3 (-0.012, SE 0.035; N 962 = 74 x 13) and 95 percent CI -8.1 to 5.7 percent in text p. 24"
+  - estimate_id: neumark2010enterprise-e2
+    finding_id: neumark2010enterprise-f1
+    outcome_measure: "Log employment in subzone"
+    treatment_measure: "Enterprise zone designation (shift in level)"
+    estimate: -0.017
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.047
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1,300 subzone-years including control rings"
+    estimation_method: "Panel regression with control rings, cluster-robust SEs"
+    specification: "Table 6 Panel A column 1"
+    time_horizon: "1992-2004"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "US state hiring-credit zones."
+    source_location: "Table 6, Panel A, col. 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 6, Panel A, col. 1 (-0.017, SE 0.047; N 1,300)"
+  - estimate_id: neumark2010enterprise-e3
+    finding_id: neumark2010enterprise-f2
+    outcome_measure: "Log number of establishments"
+    treatment_measure: "Enterprise zone designation (shift in level)"
+    estimate: -0.042
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.021
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "962 subzone-years"
+    estimation_method: "Panel regression, cluster-robust SEs, weighted by 1992 establishments"
+    specification: "Table 6 Panel A column 4 (no control rings)"
+    time_horizon: "1992-2004"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "US state hiring-credit zones."
+    source_location: "Table 6, Panel A, col. 4"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 6, Panel A, col. 4 (-0.042, SE 0.021, significant at 10 percent)"

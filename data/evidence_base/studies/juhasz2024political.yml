@@ -1,0 +1,121 @@
+study:
+  study_id: juhasz2024political
+  title: "The Political Economy of Industrial Policy"
+  authors: ["Juhász, Réka", "Lane, Nathan"]
+  year: 2024
+  journal_or_publisher: "Journal of Economic Perspectives"
+  doi: "10.1257/jep.38.4.27"
+  working_paper_id: "NBER w32507"
+  url: "https://www.aeaweb.org/articles?id=10.1257/jep.38.4.27"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 32507 (May 2024)", url: "https://doi.org/10.3386/w32507", relation: earlier_working_paper}
+    - {label: "CESifo Working Paper 11143 (2024)", url: "https://www.ifo.de/DocDL/cesifo1_wp11143.pdf", relation: earlier_working_paper}
+  summary: "A review essay applying modern political economy to industrial policy. It organises the problem around two governance constraints: the political forces that determine which industrial policies get chosen (lobbying, capture, electoral incentives) and the state capacity that determines whether chosen policies can be implemented. Its central claim, per the abstract, is that government failure is not an inherent feature of industrial policy but becomes more likely when countries attempt policies beyond their governance capacity, so policy ambition should be matched to institutional capability rather than abandoned. The essay is a synthesis and framework, not new evidence. The full text is free from the publisher but automated download was blocked, so only the abstract was read and no evidence from the body is recorded here."
+  research_designs: [literature_review, theoretical]
+  primary_design: literature_review
+  pillars: [institutions]
+  themes: [political_economy]
+  countries: [WLD]
+  technologies: [manufacturing_general]
+  study_period: ""
+  funding_conflicts: "Not checked (full text not read)."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.crossref.org/works/10.1257/jep.38.4.27", "https://api.openalex.org/works/doi:10.1257/jep.38.4.27", "https://www.aeaweb.org/articles?id=10.1257/jep.38.4.27"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref (published JEP 38(4):27-54, Nov 2024) and OpenAlex (diamond open access). The publisher PDF returned 403 to automated fetch, NBER was offline and the CESifo copy did not load; only the abstract was read. Read the free JEP PDF before verification."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Review essay; no empirical design of its own."}
+    identification_strategy: {rating: not_applicable, note: "Review essay."}
+    measurement_quality: {rating: not_applicable, note: "Review essay."}
+    counterfactual_credibility: {rating: not_applicable, note: "Review essay."}
+    sample_coverage: {rating: unclear, note: "Scope of literature reviewed not read."}
+    statistical_uncertainty: {rating: not_applicable, note: "Review essay."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "Framework intended to apply across countries."}
+    transparency_reproducibility: {rating: moderate, note: "Published open access."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly addresses NEIS Pillar III claim that institutional capacity constrains feasible policy design."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Selection of reviewed studies not read."}
+    policy_endogeneity: {level: not_applicable, note: "Review essay."}
+    reverse_causality: {level: not_applicable, note: "Review essay."}
+    omitted_variables: {level: not_applicable, note: "Review essay."}
+    pre_trend_violation: {level: not_applicable, note: "Review essay."}
+    anticipation_effects: {level: not_applicable, note: "Review essay."}
+    treatment_heterogeneity: {level: not_applicable, note: "Review essay."}
+    spillovers_to_controls: {level: not_applicable, note: "Review essay."}
+    survivorship_bias: {level: some_concerns, note: "Historical industrial-policy literature over-represents prominent successes and failures."}
+    publication_bias: {level: some_concerns, note: "The new empirical industrial-policy literature it draws on may favour significant findings."}
+    model_dependence: {level: not_applicable, note: "Review essay."}
+  us_applicability: {rating: moderate, note: "Framework is general; applying it to the US requires judging US agency capacity for each instrument, which the abstract does not do."}
+
+policy_cases:
+  - policy_case_id: juhasz2024political-pc1
+    program: "Industrial policy in general (review framework)"
+    instrument_ids: [sectoral_policy_package]
+    objective: "Not a single programme; framework for when industrial policy can succeed given political and capacity constraints."
+    rationales: [none_identified]
+    rationale_evidence: "The essay concerns government failure rather than market-failure rationales."
+    barriers: [coordination_failure]
+    country: WLD
+    geographic_scale: global
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: ""
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: juhasz2024political-f1
+    policy_case_id: juhasz2024political-pc1
+    research_question: "Is government failure inherent to industrial policy, or contingent on governance capacity?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: synthesis
+    principal_result: "The authors argue that government failure is not a necessary feature of industrial policy; failure becomes more likely when a country pursues policies that exceed its governance capacity."
+    mechanism: "Mismatch between policy complexity and the state's implementation capacity."
+    conditions: "Applies to the choice of instrument ambition relative to capacity."
+    limitations: "Abstract-level extraction; the supporting evidence reviewed in the body was not read."
+    design_features_tested: []
+    source_location: "Abstract, p. 27"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: wording matches the published abstract (OpenAlex); could not check the body: the aeaweb.org open PDF returns 403 to automated download. Status left at abstract_reviewed."
+  - finding_id: juhasz2024political-f2
+    policy_case_id: juhasz2024political-pc1
+    research_question: "How do political forces shape which industrial policies are chosen?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The essay separates two governance constraints on industrial policy: the political forces that shape which policies are chosen, and the state capacity that shapes how they are implemented."
+    mechanism: "Political selection of policies (interest-group pressure, electoral incentives) versus implementation capacity."
+    conditions: "General framework."
+    limitations: "Abstract-level extraction; the specific political-economy mechanisms and cases discussed were not read."
+    design_features_tested: []
+    source_location: "Abstract, p. 27"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: softened. The earlier wording (politics can choose the wrong policy even when the state could implement a good one) went beyond the abstract; could not check the body (aeaweb.org PDF returns 403). Status left at abstract_reviewed."
+
+effect_estimates: []

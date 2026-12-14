@@ -1,0 +1,48 @@
+{
+  "id": "02A_ai_common_index",
+  "family": "02_ai",
+  "title": "AI spending and valuations have grown many times faster than US electricity use",
+  "subtitle": "Eight indicators of the AI economy, quarterly, index 2022 = 100 (financial: quarterly average price; investment: trailing four quarters or annual rate; electricity: trailing 12 months or quarter-end stock)",
+  "notes": [
+    "Note: Different units indexed to a common base; levels show relative growth only and do not imply an electricity shortage. Capex = company-wide cash purchases of property and equipment (not AI-only). Equity indices are price returns. Chip-equipment sales to 2026Q2."
+  ],
+  "source": "Sources: Nasdaq Global Indexes (SOX); S&P Dow Jones Indices via FRED; SEC EDGAR 10-Q/10-K (cash capex); US Census Bureau (construction put in place); SEMI/SEAJ (equipment billings); EIA-861M, EIA-860M.",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02A_ai_common_index.png",
+      "svg": "figures/02_ai/white/02A_ai_common_index.svg",
+      "pdf": "figures/02_ai/white/02A_ai_common_index.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02A_ai_common_index.png",
+      "svg": "figures/02_ai/blue/02A_ai_common_index.svg"
+    },
+    "data": "figures/02_ai/data/02A_ai_common_index.csv"
+  },
+  "height_in": {
+    "white": 7.7698,
+    "blue": 7.7698
+  },
+  "rendered": "2026-12-02 18:55",
+  "measures": "Growth since 2022 of financial, investment and electricity indicators linked to AI, on a common 2022 = 100 index.",
+  "finding": "Since 2022, US data-centre construction spending rose to 711 (2022 = 100; 2026Q3), hyperscaler capex to 407 and semiconductor stocks to 410, while US electricity sales reached 106 and generating capacity 114.",
+  "coverage": "United States (except world chip-equipment sales); 2022Q1-2026Q3",
+  "vintage": "Retrieved 02 Dec 2026; equities to 2026-12-02; SEC 10-Q filings to Sep 2026 quarter; Census VIP to Oct 2026 (p); SEMI to 2026Q2; EIA-861M to Sep 2026; EIA-860M Oct 2026.",
+  "caveats": [
+    "Index levels are not comparable as magnitudes: they measure growth of very different things (prices, spending flows, physical stocks).",
+    "Equity indices are price returns (no dividends). Capex is company-wide cash capex (not AI-specific), worldwide.",
+    "2022 was an equity bear market: indexing to 2022 average flatters later equity gains less than a Q1-2022 base does (see sensitivity).",
+    "Construction and capex are nominal USD; electricity and capacity are physical units."
+  ],
+  "publication": true,
+  "recommended": true,
+  "variant_of": null,
+  "why_it_matters": "Shows the order-of-magnitude gap between the growth of AI finance and investment and the growth of the electricity system that must serve it.",
+  "event_link": "Jensen Huang's 'five-layer cake' (Davos, 21 Jan 2026; NVIDIA blog 10 Mar 2026) put energy at the base of the AI stack.",
+  "question_2027": "Does US electricity demand growth accelerate into 2027 as the data-centre construction wave of 2025-26 is energised?",
+  "data_quality": "high: official statistics and SEC filings; SEMI hand-entered from SEAJ tables",
+  "originality": "medium-high: combines financial, investment and physical series on one base",
+  "suitability": "high: legible with 8 series, direct labels",
+  "headline": "AI spending and valuations have grown many times faster than US electricity use",
+  "subhead": "Index 2022 = 100"
+}

@@ -1,0 +1,35 @@
+"key","status","n","total","n_implementing","share_implementing"
+"Critical minerals","announced",10,50,9,0.18
+"Critical minerals","negotiation",1,50,9,0.18
+"Critical minerals","signed",30,50,9,0.18
+"Critical minerals","implementation",5,50,9,0.18
+"Critical minerals","operational",4,50,9,0.18
+"Economy-wide and other industry","announced",4,25,9,0.36
+"Economy-wide and other industry","negotiation",1,25,9,0.36
+"Economy-wide and other industry","signed",11,25,9,0.36
+"Economy-wide and other industry","implementation",7,25,9,0.36
+"Economy-wide and other industry","operational",2,25,9,0.36
+"Nuclear","announced",1,10,5,0.5
+"Nuclear","signed",4,10,5,0.5
+"Nuclear","implementation",4,10,5,0.5
+"Nuclear","operational",1,10,5,0.5
+"Batteries and EVs","announced",1,8,3,0.375
+"Batteries and EVs","signed",4,8,3,0.375
+"Batteries and EVs","implementation",2,8,3,0.375
+"Batteries and EVs","operational",1,8,3,0.375
+"Chips and AI","announced",3,8,2,0.25
+"Chips and AI","negotiation",1,8,2,0.25
+"Chips and AI","signed",2,8,2,0.25
+"Chips and AI","implementation",1,8,2,0.25
+"Chips and AI","operational",1,8,2,0.25
+"Oil, gas and coal","announced",1,6,3,0.5
+"Oil, gas and coal","negotiation",1,6,3,0.5
+"Oil, gas and coal","signed",1,6,3,0.5
+"Oil, gas and coal","implementation",2,6,3,0.5
+"Oil, gas and coal","operational",1,6,3,0.5
+"Other clean energy","announced",2,6,2,0.333333333333333
+"Other clean energy","signed",2,6,2,0.333333333333333
+"Other clean energy","implementation",1,6,2,0.333333333333333
+"Other clean energy","operational",1,6,2,0.333333333333333
+"Grid","implementation",1,2,2,1
+"Grid","operational",1,2,2,1

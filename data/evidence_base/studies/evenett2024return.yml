@@ -1,0 +1,319 @@
+study:
+  study_id: evenett2024return
+  title: "The return of industrial policy in data"
+  authors: ["Evenett, Simon J.", "Jakubik, Adam", "Martín, Fernando", "Ruta, Michele"]
+  year: 2024
+  journal_or_publisher: "The World Economy 47(7), 2762-2788"
+  doi: "10.1111/twec.13608"
+  working_paper_id: "IMF WP/24/1"
+  url: "https://www.imf.org/en/publications/wp/issues/2023/12/23/the-return-of-industrial-policy-in-data-542828"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IMF Working Paper WP/24/1 (January 2024), DOI 10.5089/9798400260964.001", url: "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024001-print-pdf.pdf", relation: earlier_working_paper}
+  summary: >-
+    Introduces the New Industrial Policy Observatory (NIPO), built by the Global Trade Alert (GTA) team from official
+    announcements, and describes its first year (2023, 75 jurisdictions). Of about 2,500 new measures, roughly 71% are classed as
+    trade distorting; advanced economies account for most of them, China, the EU and the US for almost half, and domestic
+    subsidies are the commonest instrument. Officially stated motives are mainly strategic competitiveness, then climate,
+    resilience and security. A descriptive table on 2021-2023 GTA data shows that a subsidy by one of China, the EU or the US is
+    usually followed within a year by a same-product subsidy from another. Exploratory PPML regressions find new measures
+    correlate with prior measures by others in the same product, with existing comparative advantage, and with elections,
+    exchange-rate appreciation and other country factors. The authors say it is too early to assess whether any measure works;
+    the paper documents who intervenes, how and why, not effects.
+  research_designs: [descriptive_statistics, observational_regression]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [interoperability, political_economy]
+  countries: [WLD, CHN, EUU, USA]
+  technologies: [manufacturing_general, semiconductors, critical_minerals, clean_energy_general, aerospace_defence, steel, aluminium, pharmaceuticals_vaccines]
+  study_period: "2021-2023 (Table 1, GTA records); 2023 (NIPO records)"
+  funding_conflicts: "IMF Working Paper; views are the authors'. Evenett is at the University of St. Gallen and Martín leads the GTA Analytics Unit; NIPO data collection is the sole responsibility of the GTA team (title-page footnote). No funding or competing-interest statement in the WP version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.1111/twec.13608"
+    - "https://www.imf.org/en/publications/wp/issues/2023/12/23/the-return-of-industrial-policy-in-data-542828/index.md"
+    - "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024001-print-pdf.pdf"
+    - "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024001-print-pdf.pdf.md"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "The World Economy PDF (Wiley pdfdirect, CC BY per OpenAlex) returned HTTP 403, so the IMF WP/24/1 version (January 2024 NIPO snapshot) was read in full via pdftotext; page numbers refer to the WP. The published World Economy version may use updated data and different numbers; a reviewer should reconcile. Tables 7 and 8 (PPML coefficients) are images that did not extract, so no regression coefficients are recorded; regression findings rest on the text of Section 4 (pp. 21-24). CIRCULARITY: NIPO also feeds the NEIS Industrial Policy Strength (IPS) module. Descriptive shares here are properties of the same database (an earlier snapshot), so agreement between IPS and these patterns is not independent corroboration. COVERAGE: GTA/NIPO record only unilateral interventions; bi-, pluri- and multilaterally agreed measures are out of scope by construction (Annex I, condition 1), so the data cannot observe coordinated industrial strategies as an alternative."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Descriptive co-occurrence and cross-sectional PPML correlations; the authors call the regressions exploratory and purely suggestive."}
+    identification_strategy: {rating: very_low, note: "No source of exogenous variation; prior measures by others and RCA are correlated with common sectoral shocks (COVID, semiconductors, clean tech) that drive all governments at once."}
+    measurement_quality: {rating: moderate, note: "Manually vetted official announcements with two-stage review, but measures are counted, not valued; motives are as stated by governments; EMDE reporting lags (fn. 5)."}
+    counterfactual_credibility: {rating: very_low, note: "Table 1 reports conditional matching probabilities without the unconditional base rate, so a matching response cannot be separated from common targeting of the same products."}
+    sample_coverage: {rating: high, note: "75 jurisdictions covering 94% of world GDP (p. 9); trade coverage computed for 882 of 1,576 inward measures."}
+    statistical_uncertainty: {rating: unclear, note: "Coefficient tables are images not extracted; text reports significance only qualitatively."}
+    robustness: {rating: low, note: "Only check reported is OLS instead of PPML (fn. 27); one year of data."}
+    external_validity: {rating: moderate, note: "Global coverage, but 2023 is one unusual year (post-IRA, post-CHIPS, EU response)."}
+    transparency_reproducibility: {rating: high, note: "NIPO is public; methodology and taxonomy documented."}
+    conflicts_of_interest: {rating: moderate, note: "Two authors build the dataset being described (GTA); no financial conflict identified, but data-producer authorship of the first analysis."}
+    neis_relevance: {rating: high, note: "Same data source as IPS; first systematic evidence on matching subsidies among the three largest economies, relevant to coordinated vs unilateral strategy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Only measures with identified HS codes enter product-level analysis and trade coverage."}
+    policy_endogeneity: {level: high, note: "Governments respond to the same global shocks and to each other; the regressions cannot separate these."}
+    reverse_causality: {level: some_concerns, note: "Prior-year measures by others reduce but do not remove simultaneity; RCA may reflect earlier support."}
+    omitted_variables: {level: high, note: "Market-failure intensity is not measured (the authors say it is hard to measure), so attributing correlates to non-efficiency motives is inference by elimination."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after design."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimated."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pooling across 75 jurisdictions and all sectors; AE and EMDE patterns differ sharply."}
+    spillovers_to_controls: {level: not_applicable, note: "No treatment-control design."}
+    survivorship_bias: {level: low, note: "Measures recorded at announcement or implementation."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Signs of some country variables flip between columns (sovereign rating, GDP growth), p. 24."}
+  us_applicability: {rating: moderate, note: "The US is one of the three major economies in Table 1; findings speak to how partners and rivals respond to US subsidies, not to whether US subsidies work."}
+
+policy_cases:
+  - policy_case_id: evenett2024return-pc1
+    program: "New subsidies and import curbs implemented by China, the EU-27 and the United States, January 2021 to December 2023 (GTA records)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, output_subsidy, capital_grant, concessional_loan, tariff, antidumping_cvd]
+    primary_instrument: sectoral_policy_package
+    objective: "Not stated per measure; the table tracks whether a measure by one economy is followed by a same-product measure by another"
+    rationales: [none_identified]
+    rationale_evidence: "The study does not assess rationales for these measures."
+    barriers: [foreign_trade_distortion]
+    country: WLD
+    geographic_scale: global
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2021-2023"
+    policy_intensity: "Incidence only (a new measure on the product); values not used"
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "GTA 'subsidy' pools grants, loans, tax relief and other state aid; 'import curb' pools tariffs, trade remedies and other import measures."
+    institutional_arrangements: "Unilateral measures only; agreed bi-, pluri- or multilateral measures are excluded from GTA by construction."
+  - policy_case_id: evenett2024return-pc2
+    program: "New industrial policy measures recorded in NIPO, 75 jurisdictions, 2023 (about 2,500 measures, about 1,800 trade distorting)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, capital_grant, concessional_loan, investment_tax_credit, public_equity, export_credit, tariff, export_control, local_content_requirement, public_procurement, investment_screening]
+    primary_instrument: sectoral_policy_package
+    objective: "Government-stated motives: strategic competitiveness, climate change, supply-chain resilience, national security, geopolitics"
+    rationales: [supply_chain_resilience, environmental_externalities, coercion_exposure]
+    rationale_evidence: "Motives are recorded as stated in official sources; the paper does not test whether the measures address a market failure and notes it cannot measure market failures."
+    barriers: [foreign_trade_distortion, concentrated_upstream_supply]
+    country: WLD
+    geographic_scale: global
+    technologies: [manufacturing_general, semiconductors, critical_minerals, clean_energy_general, aerospace_defence, steel, aluminium, pharmaceuticals_vaccines]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2023"
+    policy_intensity: "Counts of measures by jurisdiction and HS6 product; values not recorded"
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "NIPO distinguishes strategic plans, policies/regulations and firm-specific interventions (Table 2); analysis focuses on trade-distorting measures."
+    institutional_arrangements: "Data collected by the GTA team from official statements with two-stage review; unilateral measures only."
+
+findings:
+  - finding_id: evenett2024return-f1
+    policy_case_id: evenett2024return-pc1
+    instrument_attribution: package
+    research_question: "Do unilateral subsidies by major economies provoke matching subsidies by rivals, dissipating the expected advantage?"
+    pillar: tools
+    outcome_id: retaliation
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "Among China, the EU and the US in 2021-2023, a new subsidy on a product by one economy was followed by a same-product subsidy from another in most cases; averaged over the six pairs, the probability within 12 months is 73.8%. Matching is weaker for import curbs, and China matches EU and US subsidies less often than they match China's."
+    mechanism: "Consistent with tit-for-tat subsidy matching, which would erode the relative advantage a unilateral subsidy seeks."
+    conditions: "Three largest economies, product-level incidence, 2021-2023, a period of common shocks (COVID, chips, clean-tech push)."
+    limitations: "Descriptive conditional probabilities with no base rate or timing test: high co-occurrence is also what common targeting of the same strategic products would produce, so this does not show that one subsidy caused the other. Counts, not values, so it says nothing about how much of a subsidy's additionality is offset. Unilateral measures only; coordinated alternatives are not observed. WP version; check the published table."
+    design_features_tested: []
+    source_location: "Introduction p. 5 and footnote 1; Table 1, p. 6"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: evenett2024return-f2
+    policy_case_id: evenett2024return-pc2
+    instrument_attribution: package
+    research_question: "Is new industrial policy use correlated with prior use by other governments in the same product?"
+    pillar: tools
+    outcome_id: retaliation
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "In PPML regressions on 2023 NIPO counts by jurisdiction and HS6 product, the number of new measures is positively correlated with the number of measures other governments took on the same product in 2022, controlling for revealed comparative advantage and country and sector fixed effects. The authors read this as a possible tit-for-tat dynamic that wastes resources globally when measures only neutralise others'."
+    mechanism: "Retaliation or defensive matching; alternatively common response to the same sectoral shocks or priorities."
+    conditions: "One cross-section (2023); the others' measures variable varies mainly across products, so HS6 fixed effects cannot be used (fn. 23)."
+    limitations: "Exploratory correlation; cannot distinguish retaliation from common shocks or shared strategic priorities. Coefficients in Table 7 are an image not extracted. Welfare cost of matching is asserted, not measured."
+    design_features_tested: []
+    source_location: "Section 4 text and Table 7, pp. 21-22; footnote 23"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: evenett2024return-f3
+    policy_case_id: evenett2024return-pc2
+    instrument_attribution: package
+    research_question: "Do governments target sectors where they are already competitive?"
+    pillar: sectors
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "New industrial policy measures in 2023 are more frequent in products where the implementing country already has higher revealed comparative advantage, including within HS2 industries, matching Juhász et al. for 2009-2020."
+    mechanism: "The authors offer risk aversion in picking winners or the lobbying power of established interests; the data cannot tell these apart."
+    conditions: "2023 NIPO counts; extensive and intensive margins."
+    limitations: "Associational. Targeting established sectors is also consistent with comparative-advantage-following or defending existing capability, so it is not by itself evidence of capture or inefficiency. Market-failure intensity is not measured."
+    design_features_tested: []
+    source_location: "Section 4 text and Table 7, pp. 21-22; Introduction p. 7"
+    strategic_choices: [preserve, catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: evenett2024return-f4
+    policy_case_id: evenett2024return-pc2
+    instrument_attribution: package
+    research_question: "Which country conditions are associated with more industrial policy use?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "With all controls, more measures are associated with elections in the year or the next, right-leaning governments, higher government effectiveness, higher export concentration, poorer sovereign ratings, shallower private credit, higher GDP and real exchange-rate appreciation. Some correlates point to political-economy or short-term motives (elections, appreciation, weak fiscal position); others fit development or capacity rationales (diversification, thin credit markets, administrative capacity)."
+    mechanism: "Mixed: electoral and competitiveness pressures alongside substitution for missing market finance and diversification goals."
+    conditions: "2023 cross-section with HS6 fixed effects; individual economies only, EU excluded from most columns."
+    limitations: "Exploratory; signs of sovereign rating and GDP growth change across specifications; coefficients not extracted (Table 8 is an image). The authors' conclusion that IP is associated with factors not clearly related to market failures is inference by elimination, since market failures are not measured."
+    design_features_tested: []
+    source_location: "Section 4 text and Table 8, pp. 22-24; footnotes 25-27"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: evenett2024return-f5
+    policy_case_id: evenett2024return-pc2
+    instrument_attribution: package
+    research_question: "Who uses new industrial policy, with which instruments, for which stated motives, and how much trade do the measures touch?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "Advanced economies account for 70.9% of trade-distorting new measures in 2023 and China, the EU and the US for 47.7%; domestic subsidies are the main tool in advanced economies, while emerging economies rely more on import and export restrictions. Stated motives are strategic competitiveness (37.0%), climate (28.1%), resilience (15.2%) and geopolitics or security (19.7%). Inward measures with identified products cover at least 21.6% of global imports."
+    mechanism: "Scale and composition of potential cross-border spillovers from new industrial policy."
+    conditions: "First NIPO snapshot (January 2024); measure counts with equal weights across sectors and motives."
+    limitations: "Counts, not budgets; stated motives only; EMDE reporting lags; trade coverage is a lower bound (882 of 1,576 inward measures) and measures exposure, not trade distortion. Same database as IPS, so not independent evidence for IPS patterns."
+    design_features_tested: []
+    source_location: "Section 3, p. 16 (Figure 2, Table 4), p. 18 (Figure 4), p. 19 (Figure 5 text); Table 6, p. 20"
+    strategic_choices: [partner, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: evenett2024return-e1
+    finding_id: evenett2024return-f1
+    outcome_measure: "Probability that a new subsidy on a product by one of China, EU-27, US is followed by a same-product subsidy by another of the three"
+    treatment_measure: "New subsidy introduced by the initial jurisdiction"
+    estimate: 73.8
+    unit: "percent, average over the six implementing-responding pairs, within 12 months"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Measures implemented January 2021 to December 2023"
+    estimation_method: "Conditional frequency from GTA records"
+    specification: "Average of the six subsidy-response cells at 12 months, computed before rounding (fn. 1)"
+    time_horizon: "12 months"
+    baseline: "No unconditional base rate reported"
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Not a response rate: co-occurrence also reflects common targeting. Do not use as a retaliation or offset parameter without a base-rate comparison."
+    source_location: "Introduction p. 5, footnote 1; Table 1, p. 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in IMF WP/24/1, p. 5 text and footnote 1 (73.8 percent, average of six implementing-responding pairs at 12 months, computed before rounding) and Table 1, p. 6 (January 2021 to December 2023). The rounded Table 1 cells average 0.737."
+  - estimate_id: evenett2024return-e2
+    finding_id: evenett2024return-f1
+    outcome_measure: "Probability that the EU-27 introduces a same-product subsidy after a new US subsidy"
+    treatment_measure: "New US subsidy"
+    estimate: 0.74
+    unit: "probability within 12 months"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Measures implemented January 2021 to December 2023"
+    estimation_method: "Conditional frequency from GTA records"
+    specification: "Row USA / Introduce new subsidy, column EU-27 within 12 months (0.70 within 6, 0.79 within 24)"
+    time_horizon: "12 months"
+    baseline: "No unconditional base rate reported"
+    geography: EUU
+    technology: manufacturing_general
+    transferability: "Allied matching of US subsidies; descriptive only."
+    source_location: "Table 1, row 'USA, Introduce new subsidy', column 'EU-27, Within 12 months', p. 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in IMF WP/24/1 Table 1, p. 6: USA / Introduce new subsidy -> EU-27 0.70 (6 months), 0.74 (12), 0.79 (24)."
+  - estimate_id: evenett2024return-e3
+    finding_id: evenett2024return-f1
+    outcome_measure: "Probability that China introduces a same-product subsidy after a new US subsidy"
+    treatment_measure: "New US subsidy"
+    estimate: 0.55
+    unit: "probability within 12 months"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Measures implemented January 2021 to December 2023"
+    estimation_method: "Conditional frequency from GTA records"
+    specification: "Row USA / Introduce new subsidy, column China within 12 months (0.37 within 6, 0.60 within 24)"
+    time_horizon: "12 months"
+    baseline: "No unconditional base rate reported; Chinese subsidies may be under-recorded relative to EU and US ones"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Rival matching of US subsidies; descriptive only."
+    source_location: "Table 1, row 'USA, Introduce new subsidy', column 'China, Within 12 months', p. 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in IMF WP/24/1 Table 1, p. 6: USA / Introduce new subsidy -> China 0.37 (6 months), 0.55 (12), 0.60 (24)."
+  - estimate_id: evenett2024return-e4
+    finding_id: evenett2024return-f5
+    outcome_measure: "Share of global imports covered by trade-distorting inward new industrial policy measures (2023)"
+    treatment_measure: "NIPO inward measures with identified HS6 products (882 of 1,576)"
+    estimate: 21.6
+    unit: "percent of global imports (2019 Comtrade values; USD 3,789.8 bn)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "882 measures"
+    estimation_method: "Matching HS6 products covered by measures to 2019 UN Comtrade imports"
+    specification: "Inward measures only (import policies, domestic subsidies, procurement, localization)"
+    time_horizon: "2023 measures"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Exposure, not distortion; lower bound."
+    source_location: "Table 6, row 'Total Inward Measures in NIPO', p. 20; text p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in IMF WP/24/1 Table 6, p. 20 (882 entries, USD 3,789.8 bn, 21.6%) and text p. 19 (lower bound; 882 of 1,576 import-related measures); table note on p. 20 states 2019 HS6 UN Comtrade imports and inward measures only."

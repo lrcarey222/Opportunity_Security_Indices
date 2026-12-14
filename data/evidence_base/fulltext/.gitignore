@@ -1,0 +1,4 @@
+# Licensed full texts (e.g. from RMI Newsroom) used for extraction. Never commit them.
+*
+!.gitignore
+!README.md

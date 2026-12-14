@@ -1,0 +1,25 @@
+"estimand","label","r2","kind","sub","n_dyads","n_partners","n_units","n_cells","share_composition_within_cells"
+"change_total","Which product it is (technology x stage)",0.577886145286122,"identity",FALSE,622,29,21,35,0.858217951499424
+"change_total","Which supplier it is",0.0930115093670469,"identity",FALSE,622,29,21,35,0.858217951499424
+"change_total","Both together",0.625554552651744,"identity",FALSE,622,29,21,35,0.858217951499424
+"change_total","All six explanations, with controls",0.360752509510817,"motive",FALSE,622,29,21,35,0.858217951499424
+"change_total","Controls and stage alone",0.156490290928581,"control",FALSE,622,29,21,35,0.858217951499424
+"change_total","of which Geopolitical conflict",0.00638282990760883,"motive",TRUE,622,29,21,35,0.858217951499424
+"change_total","of which Supply-chain vulnerability",0.0453718279912288,"motive",TRUE,622,29,21,35,0.858217951499424
+"change_total","of which Industrial competition",0.115263330344347,"motive",TRUE,622,29,21,35,0.858217951499424
+"change_total","of which Market access (reciprocity)",0.0022994993210831,"motive",TRUE,622,29,21,35,0.858217951499424
+"change_total","of which Deployment need",0.0105492565655229,"motive",TRUE,622,29,21,35,0.858217951499424
+"change_total","of which Balance of trade",0.0099003855926816,"motive",TRUE,622,29,21,35,0.858217951499424
+"change_total","of which Investment leverage",0.0144950888597644,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","Which product it is (technology x stage)",0.530834371729836,"identity",FALSE,622,29,21,35,0.858217951499424
+"level","Which supplier it is",0.147488951674941,"identity",FALSE,622,29,21,35,0.858217951499424
+"level","Both together",0.647640717287618,"identity",FALSE,622,29,21,35,0.858217951499424
+"level","All six explanations, with controls",0.41983109061977,"motive",FALSE,622,29,21,35,0.858217951499424
+"level","Controls and stage alone",0.175852733797791,"control",FALSE,622,29,21,35,0.858217951499424
+"level","of which Geopolitical conflict",0.0186324188679997,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","of which Supply-chain vulnerability",0.0414598952086527,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","of which Industrial competition",0.0981823512473562,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","of which Market access (reciprocity)",0.0348148241510161,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","of which Deployment need",0.00892732916049783,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","of which Balance of trade",0.0242968816519206,"motive",TRUE,622,29,21,35,0.858217951499424
+"level","of which Investment leverage",0.0176646565345359,"motive",TRUE,622,29,21,35,0.858217951499424

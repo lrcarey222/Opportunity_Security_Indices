@@ -1,0 +1,42 @@
+{
+  "id": "fig04c_siv_decomposition",
+  "figure": "fig04",
+  "title": "Market growth lifts every node; the curated industrial-commons score decides which can clear the prize bar",
+  "subtitle": "Strategic Industrial Value score of the selected US nodes, split into its three equal-weight families; label = strategic choice",
+  "notes": [
+    "Note: Market = IEA WEO 2025 world demand growth to 2035 (with Clean Investment Monitor capex momentum and US home-market growth). Industrial commons (process knowledge, workforce and suppliers, adjacent innovation) and future option (four leap-ahead tests, only for curated leap candidates) are curated node attributes scored yes 1 / partly 0.5 / no 0, Unknown 0: proxies for learning and spillover potential, not measured knowledge spillovers.",
+    "A node clears the prize bar at a score of 0.366 unless neither commons nor option reaches 0.5, when the value is capped at 0.59 (market only). Commons and option describe the node, not the US: they are the same for every country."
+  ],
+  "source": "Source: NEIS Center analysis of the Opportunity & Security Indices strategic position run (Dec 2026): Competitive Position, Strategic Industrial Value (IEA WEO 2025, Clean Investment Monitor, curated node attributes) and UN Comtrade 2022-24 benchmark exports.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig04c_siv_decomposition.png",
+      "svg": "figures/svg/fig04c_siv_decomposition.svg",
+      "pdf": "figures/pdf/fig04c_siv_decomposition.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig04c_siv_decomposition_blue.png",
+      "svg": "figures/svg/fig04c_siv_decomposition_blue.svg",
+      "pdf": "figures/pdf/fig04c_siv_decomposition_blue.pdf"
+    },
+    "data": "figures/data/fig04c_siv_decomposition.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 8.5745,
+    "blue": 8.5745
+  },
+  "rendered": "2026-12-09 15:08",
+  "headline": "Market growth lifts every node; the curated industrial-commons score decides which can clear the prize bar",
+  "version": "Companion (decomposition)",
+  "caption": "The three families of Strategic Industrial Value for the curated nodes: the market family is material everywhere; the commons family (with the 0.5 gate) separates the nodes that clear the bar.",
+  "finding": "The market family is 0.44-0.94 across the selected nodes and cannot clear the bar alone (the market-only cap). Every selected node that clears the bar has commons >= 0.5; the future option is non-zero only for battery assembly (0.50), nuclear assembly (0.375) and solar components (0.375), and in no selected node does it change the outcome. Enrichment and grid components clear the bar on commons despite small market scores; solar components and battery/EV minerals score above the bar but are capped because commons is below 0.5 (Unknown counted 0 for solar components).",
+  "caveats": [
+    "Commons and option are curated ordinal attributes averaged as numbers; equal weights are a calibration choice, not an estimate.",
+    "Unknown attributes count 0, so thinly documented nodes (solar components) score low for lack of evidence, not for assessed low value.",
+    "Never read commons or option as measured knowledge spillovers."
+  ],
+  "vintage": "OSI canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 trade, 2022-24 trade benchmark, IEA WEO 2025 STEPS demand growth, curated node attributes (data/reference/posture_node_attributes.csv)",
+  "status": "Requires targeted validation",
+  "placement": "Medium yard (companion to Figure 4B)"
+}

@@ -1,0 +1,264 @@
+study:
+  study_id: cakirmelek2026investment
+  title: "Has the Investment Boom Expanded U.S. Productive Capacity?"
+  authors: ["Cakir Melek, Nida"]
+  year: 2026
+  journal_or_publisher: "Federal Reserve Bank of Kansas City, Economic Bulletin"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.kansascityfed.org/documents/19767/EconomicBulletin26CakirMelek1013.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A Kansas City Fed bulletin (13 October 2026) that checks the post-pandemic investment boom against outcome data:
+    Federal Reserve capacity, production and utilisation indexes, Census construction spending and BLS prices. Real
+    manufacturing construction peaked in November 2024 and has since fallen by over a third, while data-centre
+    construction kept rising. Capacity growth is concentrated in computers, communications equipment and semiconductors,
+    a segment that was already growing before the boom and is too small to lift total manufacturing capacity much; the
+    rest of manufacturing has not expanded. In electrical equipment, utilisation is at multi-year highs, transformer and
+    switchgear prices have nearly doubled and imports filled the gap while domestic output fell. The bulletin does not
+    name or evaluate CHIPS or the IRA; it is an outcome-side descriptive check on the boom those laws are credited with.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [additionality, resilience]
+  countries: [USA]
+  technologies: [semiconductors, electronics, electric_grid, manufacturing_general]
+  study_period: "2015-2026"
+  funding_conflicts: "Federal Reserve Bank of Kansas City staff; no external funding or conflicts stated."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.kansascityfed.org/documents/19767/EconomicBulletin26CakirMelek1013.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Batch B7 (wave 3b). URL from the batch list (no DOI); read the full 4-page open PDF via pdftotext including endnotes. Charts are images; only numbers stated in text and endnotes are recorded. The bulletin does not mention CHIPS or the IRA by name; the policy case is framed as the boom period, not a programme evaluation."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive; no causal claim about policy."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy."}
+    measurement_quality: {rating: high, note: "Official Fed capacity and utilisation indexes, Census construction and BLS prices; high-tech capacity partly reflects quality adjustment, and NAICS 335 mixes appliances with grid equipment."}
+    counterfactual_credibility: {rating: low, note: "Pre-boom trends offer an informal benchmark only."}
+    sample_coverage: {rating: high, note: "Economy-wide manufacturing indexes."}
+    statistical_uncertainty: {rating: not_applicable, note: "Index levels without uncertainty."}
+    robustness: {rating: moderate, note: "Import volume reported with two deflators (about 80 vs 50 percent)."}
+    external_validity: {rating: moderate, note: "US only; capacity from fabs under construction may still arrive."}
+    transparency_reproducibility: {rating: high, note: "Public series (FRED, Fed G.17, Census, BLS) with stated transformations."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Outcome-side test of whether the incentive-era boom broadened capacity, plus grid-equipment bottleneck evidence."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No policy effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: high, note: "Tariffs, pandemic disruptions, commodity costs and AI demand all move grid-equipment prices; the author acknowledges this."}
+    pre_trend_violation: {level: some_concerns, note: "High-tech capacity was already rising about 7 percent a year before the boom."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: high, note: "Utilisation and capacity differ sharply within high tech and across manufacturing."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Aggregate indexes."}
+    publication_bias: {level: low, note: "Staff bulletin reporting mostly unfavourable patterns."}
+    model_dependence: {level: some_concerns, note: "Capacity indexes are estimated from survey data and quality-adjusted deflators."}
+  us_applicability: {rating: high, note: "US manufacturing capacity in the CHIPS/IRA and AI build-out period."}
+
+policy_cases:
+  - policy_case_id: cakirmelek2026investment-pc1
+    program: "Post-2021 US manufacturing and data-centre investment boom (the period in which CHIPS Act and IRA incentives operated; the bulletin does not attribute it to them)"
+    legislation: []
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Expand US productive capacity (outcome check on the boom)"
+    rationales: [none_identified]
+    rationale_evidence: "No rationale assessed; the bulletin cites Goolsbee (1998) that investment incentives can raise capital-goods prices when supply is slow to respond."
+    barriers: [insufficient_scale, infrastructure_constraint]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors, electronics, electric_grid, manufacturing_general]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Domestic transformer and switchgear supply did not scale; imports filled demand."
+    implementation_period: "2021-2026"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: cakirmelek2026investment-f1
+    policy_case_id: cakirmelek2026investment-pc1
+    research_question: "Has the factory-construction boom translated into broader manufacturing capacity?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Capacity in computers, communications equipment and semiconductors rose 72 percent from December 2019, growing about 13 percent a year from 2022, but because these industries are about 3 percent of manufacturing output total manufacturing capacity rose only about 2 percent."
+    mechanism: "Gains are concentrated in a small high-tech segment; capacity indexes count only capital already in place."
+    conditions: "Through mid-2026; some capacity from fabs under construction is still to come."
+    limitations: "High-tech capacity partly reflects quality-adjusted deflation, not only new plants; no attribution to policy."
+    design_features_tested: []
+    source_location: "Page 2, Chart 2 and text; endnote 2"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: cakirmelek2026investment-f2
+    policy_case_id: cakirmelek2026investment-pc1
+    research_question: "Did the boom change the pre-existing capacity trend outside high tech?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "Outside the high-tech segment (and motor vehicles), manufacturing capacity and production were declining before the pandemic and have changed little since 2022, and high-tech capacity was already growing about 6.6 percent a year in 2015-19; the author concludes the boom intensified an existing trend rather than broadening capacity."
+    mechanism: ""
+    conditions: "Capacity indexes through mid-2026."
+    limitations: "Informal trend comparison; capacity from plants still under construction is not yet counted."
+    design_features_tested: []
+    source_location: "Page 2, Chart 2 and text; endnote 2"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: cakirmelek2026investment-f3
+    policy_case_id: cakirmelek2026investment-pc1
+    research_question: "Is the manufacturing construction boom persisting?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Real manufacturing construction spending averaged about 70 percent more in 2022-25 than in 2015-19, but peaked in November 2024 and has since fallen 37 percent; data-centre construction overtook computer, electronic and electrical plant construction in April 2026."
+    mechanism: "Completion of the first wave of plants and a shift of investment toward AI data centres."
+    conditions: "Census construction put in place deflated by BLS building PPIs."
+    limitations: "A post-peak decline can reflect completions rather than failure; no attribution."
+    design_features_tested: []
+    source_location: "Page 1, Chart 1 and text; endnote 1"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: cakirmelek2026investment-f4
+    policy_case_id: cakirmelek2026investment-pc1
+    research_question: "Are grid-equipment supply constraints emerging as investment demand rises?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Producer prices for transformers and switchgear have nearly doubled since 2019 while domestic production of this equipment is lower; utilisation in electrical equipment reached 87 percent with capacity about 9 percent below 2019, and imports rose to roughly 80 percent above their 2019 volume."
+    mechanism: "Demand from data centres and grid build-out meets slow-responding domestic supply, so adjustment comes through prices and imports; consistent with Goolsbee (1998) incidence of investment incentives on capital-goods prices."
+    conditions: "Through July 2026; import volume about 50 percent higher using a narrower import price deflator."
+    limitations: "Tariffs, pandemic disruptions, commodities and grid modernisation also drive prices; no decomposition."
+    design_features_tested: []
+    source_location: "Pages 2-4, Charts 3-4 and text; endnotes 3-4"
+    strategic_choices: [secure, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: cakirmelek2026investment-e1
+    finding_id: cakirmelek2026investment-f1
+    outcome_measure: "Federal Reserve capacity index, selected high tech (NAICS 3341, 3342, 3344)"
+    treatment_measure: "Not applicable (change since December 2019)"
+    estimate: 72
+    unit: "percent increase since December 2019"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "National index"
+    estimation_method: "Index change"
+    specification: ""
+    time_horizon: "December 2019 to 2026"
+    baseline: "December 2019"
+    geography: USA
+    technology: semiconductors
+    transferability: ""
+    source_location: "Page 2, text on Chart 2 panel A"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at page 2, text on Chart 2 panel A (high-tech capacity up 72 percent since December 2019)"
+  - estimate_id: cakirmelek2026investment-e2
+    finding_id: cakirmelek2026investment-f1
+    outcome_measure: "Federal Reserve capacity index, total manufacturing"
+    treatment_measure: "Not applicable (change since December 2019)"
+    estimate: 2
+    unit: "percent increase since December 2019"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "National index"
+    estimation_method: "Index change"
+    specification: ""
+    time_horizon: "December 2019 to 2026"
+    baseline: "December 2019"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Page 2, text on Chart 2 panel A"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at page 2, text on Chart 2 panel A (72 percent rise translates into a 2 percent gain in total manufacturing capacity)"
+  - estimate_id: cakirmelek2026investment-e3
+    finding_id: cakirmelek2026investment-f3
+    outcome_measure: "Real private manufacturing construction put in place"
+    treatment_measure: "Not applicable (change from November 2024 peak)"
+    estimate: -37
+    unit: "percent change from November 2024 peak, real terms"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "National series"
+    estimation_method: "Deflated Census construction spending"
+    specification: ""
+    time_horizon: "November 2024 to 2026"
+    baseline: "November 2024 peak"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Page 1, text on Chart 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at page 1, text on Chart 1 (peak November 2024, since fallen 37 percent in real terms)"
+  - estimate_id: cakirmelek2026investment-e4
+    finding_id: cakirmelek2026investment-f4
+    outcome_measure: "Real import volume of transformers and switchgear (HS 8504, 8535-8537), 12-month sum"
+    treatment_measure: "Not applicable (change since 2019)"
+    estimate: 80
+    unit: "percent above 2019 level (about; 50 percent with narrower deflator)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "National customs data"
+    estimation_method: "Customs value deflated by BLS import price index for electrical equipment"
+    specification: "Broad deflator; endnote 4 gives the narrower-deflator alternative"
+    time_horizon: "2019 to July 2026"
+    baseline: "2019"
+    geography: USA
+    technology: electric_grid
+    transferability: ""
+    source_location: "Page 3, text on Chart 4; endnote 4"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at page 3, text on Chart 4 (roughly 80 percent above 2019) and endnote 4 (about 50 percent with the narrower deflator)"

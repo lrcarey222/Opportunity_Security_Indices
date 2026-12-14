@@ -1,0 +1,48 @@
+{
+  "id": "01B_hormuz_country_acceleration",
+  "family": "01_hormuz",
+  "title": "EV adoption sped up in Australia, Vietnam, Brazil and Korea after Hormuz, but barely moved globally",
+  "subtitle": "Change in EV share of new car sales vs the same months a year earlier (pp): Sep 2025-Feb 2026 (circle) and Mar-Aug 2026 (arrow head)",
+  "notes": [
+    "Note: comparing each window with the same months a year earlier removes seasonality; both windows contain whole Lunar New Year periods. The right-hand number is after minus before (pp). World excl. China derived from Ember's World estimate. Malaysia and Vietnam count plug-in hybrids within hybrids.",
+    "* Policy confounders: US federal EV credits ended for vehicles acquired after 30 Sep 2025; China's NEV purchase-tax exemption was halved from 1 Jan 2026 (pull-forward into late 2025)."
+  ],
+  "source": "Source: NEIS analysis of Ember Monthly EV Sales (CC BY 4.0).",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01B_hormuz_country_acceleration.png",
+      "svg": "figures/01_hormuz/white/01B_hormuz_country_acceleration.svg",
+      "pdf": "figures/01_hormuz/white/01B_hormuz_country_acceleration.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01B_hormuz_country_acceleration.png",
+      "svg": "figures/01_hormuz/blue/01B_hormuz_country_acceleration.svg"
+    },
+    "data": "figures/01_hormuz/data/01B_hormuz_country_acceleration.csv"
+  },
+  "height_in": {
+    "white": 7.9149,
+    "blue": 7.9149
+  },
+  "rendered": "2026-12-02 18:50",
+  "measures": "Year-on-year change in EV share of new car sales before vs after 28 Feb 2026, and the difference (acceleration).",
+  "finding": "World: +2.0 pp YoY before vs +2.3 pp after (acceleration +0.3 pp); World excl. China +0.8 pp. Largest accelerations: Australia +12.0, Vietnam +8.1, Brazil +5.9, Korea +4.4. Reversals: Türkiye -7.9, Thailand -6.6, Indonesia -5.4, Malaysia -0.4.",
+  "coverage": "16 markets/aggregates; Sep 2025-Feb 2026 vs Mar-Aug 2026",
+  "vintage": "Ember EV sales retrieved 2026-12-02",
+  "caveats": [
+    "A positive value is consistent with, not proof of, a Hormuz effect: model launches, subsidies and price cuts (e.g. Chinese brands expanding in Australia and Brazil) coincide.",
+    "Türkiye, Thailand and Indonesia had large EV-share gains in late 2025 that the post window is compared against; domestic incentive changes there were not reviewed.",
+    "China's share rose while its EV sales fell (combustion sales fell faster)."
+  ],
+  "publication": true,
+  "recommended": true,
+  "variant_of": null,
+  "why_it_matters": "Tests the core hypothesis country by country with a seasonality-robust measure.",
+  "event_link": "Before/after split at the 28 Feb 2026 onset.",
+  "question_2027": "Do the markets that accelerated (Australia, Korea, Vietnam, Japan) keep gaining share once oil prices normalise?",
+  "data_quality": "High (registrations); definitions differ by country but each country is compared with itself.",
+  "originality": "High: difference-in-differences over time with YoY windows, not a raw before/after.",
+  "suitability": "High: one row per market, direct labels.",
+  "headline": "EV adoption sped up in some oil importers after Hormuz, but barely moved globally",
+  "subhead": "Change in EV share of new car sales vs a year earlier, six months before and after 28 Feb 2026"
+}

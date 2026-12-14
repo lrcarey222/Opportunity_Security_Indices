@@ -1,0 +1,40 @@
+{
+  "id": "03B_abundance_sensitivities",
+  "family": "03_abundance",
+  "title": "Alternative specifications: the US stays among the cheapest; the abundance-price link stays weak",
+  "subtitle": "EU members (grey) with the EU, US, Japan and Korea, 2024; lower price / ratio plotted higher",
+  "notes": [
+    "Note: Spearman rank correlations: Base: generation per person vs USD price -0.28 (n=31); Supply growth vs price 0.03 (n=31); Supply relative to industry vs price -0.34 (n=30); Electricity-to-gas price ratio -0.15 (n=26); Price at purchasing-power parity -0.42 (n=30). Ratio = industrial electricity price / industrial gas price (US and Eurostat only)."
+  ],
+  "source": "Sources: as Chart 3B and 3D.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03B_abundance_sensitivities.png",
+      "svg": "figures/03_abundance/white/03B_abundance_sensitivities.svg",
+      "pdf": "figures/03_abundance/white/03B_abundance_sensitivities.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03B_abundance_sensitivities.png",
+      "svg": "figures/03_abundance/blue/03B_abundance_sensitivities.svg"
+    },
+    "data": "figures/03_abundance/data/03B_abundance_sensitivities.csv"
+  },
+  "height_in": {
+    "white": 13.4255,
+    "blue": 13.4255
+  },
+  "rendered": "2026-12-02 19:11",
+  "measures": "Four alternative specifications of the 3B scatter.",
+  "finding": "Base: generation per person vs USD price: rho -0.28, US price rank 2 of 31; A. Supply growth vs price: rho 0.03, US price rank 2 of 31; B. Supply relative to industry vs price: rho -0.34, US price rank 2 of 30; C. Electricity-to-gas price ratio: rho -0.15, US price rank 26 of 26; D. Price at purchasing-power parity: rho -0.42, US price rank 1 of 30",
+  "coverage": "As 03B_abundance_eu_members",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "03B_abundance_geography",
+  "caveats": [
+    "Correlations are descriptive, small-n and dominated by European members."
+  ],
+  "data_quality": "medium",
+  "originality": "medium",
+  "suitability": "analytical"
+}

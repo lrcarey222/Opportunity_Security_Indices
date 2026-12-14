@@ -1,0 +1,43 @@
+{
+  "id": "fig04b_value_vs_position_curated",
+  "figure": "fig04",
+  "title": "Value and position do not settle the choice alone: need, a credible base and security also decide",
+  "subtitle": "Selected US clean-energy nodes: Strategic Industrial Value (the prize) against Competitive Position among each node's contenders (17 of 24 assessed nodes)",
+  "notes": [
+    "Note: Selected US technology x supply-chain-stage nodes; the full set is in the comprehensive version. Dashed lines are two of the rule's thresholds, not quadrant boundaries: the choice also reads supply-chain need (0.67), a credible-pathway test, the large-yard case, a market-only cap on the value (0.59), contender status and a capability floor. Secure is a security override decided before value and position.",
+    "Bubble area: world exports of the node's HS6 basket, 2022-24 average (a trade proxy for market size; baskets are broad and overlap across technologies). Orange ring: the stage itself is not Secure but contains a Secure component layer (small yard inside a larger one)."
+  ],
+  "source": "Source: NEIS Center analysis of the Opportunity & Security Indices strategic position run (Dec 2026): Competitive Position, Strategic Industrial Value (IEA WEO 2025, Clean Investment Monitor, curated node attributes) and UN Comtrade 2022-24 benchmark exports.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig04b_value_vs_position_curated.png",
+      "svg": "figures/svg/fig04b_value_vs_position_curated.svg",
+      "pdf": "figures/pdf/fig04b_value_vs_position_curated.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig04b_value_vs_position_curated_blue.png",
+      "svg": "figures/svg/fig04b_value_vs_position_curated_blue.svg",
+      "pdf": "figures/pdf/fig04b_value_vs_position_curated_blue.pdf"
+    },
+    "data": "figures/data/fig04b_value_vs_position_curated.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 8.0362,
+    "blue": 8.0362
+  },
+  "rendered": "2026-12-09 15:08",
+  "headline": "Value and position do not settle the choice alone: need, a credible base and security also decide",
+  "version": "B (curated, 17 observations)",
+  "caption": "Seventeen US nodes chosen to show each choice and the conditions behind it: Preserve where value and position are both high; Catch Up, Partner and Secure upstream; Watch where the value is capped or the node is a commodity.",
+  "finding": "High value with a strong position gives Preserve; high value with a weaker position gives Catch Up only where a credible industrial base exists (enrichment, battery recycling). High need with a capped value gives Partner (battery and EV minerals, rare earths). A top-quarter position does not make solar components a priority because its value is capped as market-only; commodity refining is a large yard. Secure overrides both axes.",
+  "caveats": [
+    "Curated for illustration: the comprehensive version shows every node; most US manufacturing nodes are Preserve.",
+    "Thresholds shown as reference lines only.",
+    "Solar Components is capped because its stage-row learning attributes are Unknown (counted 0), not because they were assessed low.",
+    "Bubble size is world exports of an overlapping HS6 basket."
+  ],
+  "vintage": "OSI canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 trade, 2022-24 trade benchmark, IEA WEO 2025 STEPS demand growth, curated node attributes (data/reference/posture_node_attributes.csv)",
+  "status": "Requires targeted validation",
+  "placement": "Medium yard (main text)"
+}

@@ -30,27 +30,18 @@
 </defs>
 <g clip-path='url(#cpMTYuNTZ8NDUyLjA2fDg4LjYyfDI1NC4zNA==)'>
 <rect x='16.56' y='88.62' width='435.50' height='165.72' style='stroke-width: 1.02; stroke: none; fill: #FFFFFF;' />
-<polyline points='16.56,238.92 452.06,238.92 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='16.56,200.38 452.06,200.38 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='16.56,161.84 452.06,161.84 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='16.56,123.30 452.06,123.30 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='16.56,254.34 16.56,88.62 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='125.11,254.34 125.11,88.62 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='233.66,254.34 233.66,88.62 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='342.21,254.34 342.21,88.62 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<polyline points='450.76,254.34 450.76,88.62 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
-<rect x='16.56' y='112.70' width='260.52' height='21.20' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0E8A3A;' />
-<rect x='16.56' y='151.24' width='369.07' height='21.20' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #7B4FBF;' />
-<rect x='16.56' y='189.78' width='347.36' height='21.20' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C98500;' />
-<rect x='16.56' y='228.32' width='21.71' height='21.20' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #D03B3B;' />
+<rect x='16.56' y='113.67' width='260.52' height='19.27' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0E8A3A;' />
+<rect x='16.56' y='152.21' width='369.07' height='19.27' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #7B4FBF;' />
+<rect x='16.56' y='190.75' width='347.36' height='19.27' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C98500;' />
+<rect x='16.56' y='229.29' width='21.71' height='19.27' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #D03B3B;' />
 <text x='283.02' y='128.56' style='font-size: 14.80px; font-weight: bold;fill: #111827; font-family: "Roboto";' textLength='16.96px' lengthAdjust='spacingAndGlyphs'>12</text>
 <text x='391.57' y='167.10' style='font-size: 14.80px; font-weight: bold;fill: #111827; font-family: "Roboto";' textLength='16.96px' lengthAdjust='spacingAndGlyphs'>17</text>
 <text x='369.86' y='205.64' style='font-size: 14.80px; font-weight: bold;fill: #111827; font-family: "Roboto";' textLength='16.96px' lengthAdjust='spacingAndGlyphs'>16</text>
 <text x='41.24' y='244.18' style='font-size: 14.80px; font-weight: bold;fill: #111827; font-family: "Roboto";' textLength='8.48px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='16.56' y='111.84' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='48.01px' lengthAdjust='spacingAndGlyphs'>✓  Aligned</text>
-<text x='16.56' y='150.38' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='113.24px' lengthAdjust='spacingAndGlyphs'>◆  Taxes trusted partners</text>
-<text x='16.56' y='188.92' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='150.85px' lengthAdjust='spacingAndGlyphs'>▲  Fence above recommendation</text>
-<text x='16.56' y='227.46' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='194.53px' lengthAdjust='spacingAndGlyphs'>▽  Fence below recommendation / missing</text>
+<text x='16.56' y='109.43' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='48.01px' lengthAdjust='spacingAndGlyphs'>✓  Aligned</text>
+<text x='16.56' y='147.97' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='113.24px' lengthAdjust='spacingAndGlyphs'>◆  Taxes trusted partners</text>
+<text x='16.56' y='186.51' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='150.85px' lengthAdjust='spacingAndGlyphs'>▲  Fence above recommendation</text>
+<text x='16.56' y='225.05' style='font-size: 10.24px;fill: #111827; font-family: "Segoe UI Symbol";' textLength='194.53px' lengthAdjust='spacingAndGlyphs'>▽  Fence below recommendation / missing</text>
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHwzMDkuNjA=)'>
 <text x='13.95' y='60.95' style='font-size: 10.71px;fill: #374151; font-family: "Roboto";' textLength='311.78px' lengthAdjust='spacingAndGlyphs'>Technology x supply-chain stage cells by verdict: US tariffs (Trade</text>

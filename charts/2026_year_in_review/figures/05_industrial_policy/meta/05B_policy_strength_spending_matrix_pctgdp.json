@@ -1,0 +1,47 @@
+{
+  "id": "05B_policy_strength_spending_matrix_pctgdp",
+  "family": "05_industrial_policy",
+  "title": "Relative to GDP, smaller economies' budgets come into view",
+  "subtitle": "Industrial policy strength (colour) and central-government spending as a share of GDP (area), 2021-25",
+  "notes": [
+    "Note: Strength = need-weighted coverage of each cell's binding constraints (IPS 0.9.0), mean of the six supply-chain stages; spending does not enter it. Spending = central-government subsidy value, 2021-25 annual average, all stages and RD&D. China is central government only (provincial support excluded). Critical minerals re-cuts battery, EV and wind mineral stages (not additive). Germany, France and Italy scores include EU-wide instruments; the EU row is EU-level spending only. Record depth differs: US 123 records, others 10-55. Italy's Superbonus is counted as buildings efficiency, not solar."
+  ],
+  "source": "Sources: NEIS Industrial Policy Strength module (methodology 0.9.0, records to Nov 30 2026, GTA NIPO Dec 2026 extract, IEA PAMS, statute); NEIS subsidy-value ledgers and US federal spending tracker (CEEPR subsidy-value method); IEA RD&D; IMF WEO; BEA; AIB Explorer.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_pctgdp.png",
+      "svg": "figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_pctgdp.svg",
+      "pdf": "figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_pctgdp.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05B_policy_strength_spending_matrix_pctgdp.png",
+      "svg": "figures/05_industrial_policy/blue/05B_policy_strength_spending_matrix_pctgdp.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05B_policy_strength_spending_matrix_pctgdp.csv"
+  },
+  "height_in": {
+    "white": 9.8159,
+    "blue": 9.8159
+  },
+  "rendered": "2026-12-02 19:01",
+  "coverage": "19 IPS country sets (G20 ex-EU, all 11 IPS technologies x 6 stages) + EU-level fiscal row; spending 2021-25",
+  "vintage": "IPS methodology 0.9.0 (ipstrength 38bc8312, outputs 2026-11-30); ledgers ausub 7f9aeca6; US tracker fedspend; IMF WEO NGDPD as cached 2026-11",
+  "caveats": [
+    "Strength is need-coverage, not support volume: China scores low by design (leader/mature cells need little).",
+    "Record depth differs by country (US 123 records vs 10-55 elsewhere): cross-country strength is not like-for-like.",
+    "Spending is central government only; China's provincial and local support (the bulk of its manufacturing support) is excluded.",
+    "Spending window (2021-25) predates the strength snapshot (Dec 2026); US 2025 includes credits since curtailed by OBBBA.",
+    "Critical minerals is a derived column (battery, EV and wind Extraction/Refining) and overlaps those technologies."
+  ],
+  "event_link": "Moment 5: Japan's Growth Strategy, the EU Industrial Accelerator Act and national strategies - most 2026 announcements are strategies or proposals that the index caps or has not yet scored.",
+  "question_2027": "Will 2026 strategies (Japan Growth Strategy, K-GX, EU IAA) acquire operational, funded instruments that move strength in 2027?",
+  "data_quality": "medium: validated NEIS datasets, but draft unreviewed IPS judgements outside the US pilot and uneven record depth",
+  "originality": "high: first joint view of NEIS policy-design strength and CEEPR-basis subsidy value at technology level",
+  "suitability": "medium-high: dense but legible; the glyph key is needed",
+  "measures": "As 05B with spending divided by the country's average 2021-25 GDP (2024 USD).",
+  "finding": "Largest shares of GDP: China EVs, South Africa Grid,   Italy Wind,   Germany Wind,   Germany Solar.",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "05B_policy_strength_spending_matrix",
+  "headline": "Relative to GDP, smaller economies' budgets come into view"
+}

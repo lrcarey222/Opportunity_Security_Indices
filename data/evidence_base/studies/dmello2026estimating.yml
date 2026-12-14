@@ -1,0 +1,199 @@
+study:
+  study_id: dmello2026estimating
+  title: "Estimating the Impact of Intergovernmental Transfers on Employment: Evidence from the American Rescue Plan Act"
+  authors: ["DMello, Maya", "Ramnath, Shanthi", "Werquin, Nicolas"]
+  year: 2026
+  journal_or_publisher: "Chicago Fed Letter No. 532, Federal Reserve Bank of Chicago"
+  doi: ""
+  working_paper_id: "Chicago Fed Letter 532"
+  url: "https://www.chicagofed.org/-/media/publications/chicago-fed-letter/2026/cfl532.pdf?sc_lang=en"
+  publication_status: report
+  peer_review_status: editor_reviewed
+  related_versions: []
+  summary: >-
+    A short Chicago Fed policy note estimating the state-level employment effect of the $350 billion State and Local
+    Fiscal Recovery Funds. Using 50 states, local projections relate log nonfarm employment to each state's SLFRF
+    allocation relative to 2019 spending, with lagged employment, GDP, spending, other Covid aid, Covid deaths and the
+    unemployment ratio in the allocation formula as controls. The 2022 coefficient is significant only at 10 percent and
+    later years are insignificant; scaling it nationally yields about 3.6 million jobs and $97,000 per job. A second step
+    instruments infrastructure obligations with 2019 state debt per capita: higher-debt states spent more on revenue
+    replacement and less on infrastructure; the IV infrastructure effect is positive but not statistically different from
+    zero. The evidence is suggestive, low-powered and not peer reviewed.
+  research_designs: [observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "2019-2024 (SLFRF allocations 2021; outcomes 2021-2024)"
+  funding_conflicts: "Federal Reserve Bank of Chicago staff note; no external funding or conflicts reported."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.chicagofed.org/-/media/publications/chicago-fed-letter/2026/cfl532.pdf?sc_lang=en"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-2 batch list; read the full 8-page November 2026 letter via pdftotext (Figures 2, 3, 7 and text). Note: the batch description says the headline uses a debt-per-capita IV; in the letter the 3.6m-jobs headline comes from the non-IV local projection (Figure 2), and the IV is used only for the infrastructure component (Figure 7)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cross-state regression on 50 observations; residual variation in allocation size after controls is not shown to be exogenous."}
+    identification_strategy: {rating: low, note: "Main estimate relies on formula-driven allocation differences plus controls; IV exclusion (debt affects employment only via SLFRF use) is strong and untested."}
+    measurement_quality: {rating: moderate, note: "Treasury allocation and obligation data and BLS employment are reliable; obligations are not outlays."}
+    counterfactual_credibility: {rating: low, note: "No untreated states; the counterfactual is states receiving relatively less."}
+    sample_coverage: {rating: high, note: "All 50 states."}
+    statistical_uncertainty: {rating: low, note: "Headline coefficient significant only at 10 percent; IV estimates insignificant."}
+    robustness: {rating: low, note: "Few robustness checks in a policy-letter format."}
+    external_validity: {rating: low, note: "Pandemic-recovery transfers to governments with deep slack; little bearing on targeted industrial subsidies."}
+    transparency_reproducibility: {rating: moderate, note: "Public data and specifications described; no code."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; central-bank staff research."}
+    neis_relevance: {rating: low, note: "Benchmark for cost per job of flexible fiscal transfers; not industrial policy per se."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Allocation share is larger for low-spending states, which may differ in recovery dynamics."}
+    policy_endogeneity: {level: some_concerns, note: "Formula used late-2020 unemployment; controlled for, but correlated recovery paths remain."}
+    reverse_causality: {level: low, note: "Allocations fixed in 2021 before outcomes."}
+    omitted_variables: {level: high, note: "50-state cross-section with differences in reopening timing, industry mix and other aid."}
+    pre_trend_violation: {level: unclear, note: "2021 coefficient insignificant, but no formal pre-trend test."}
+    anticipation_effects: {level: not_applicable, note: "Unanticipated emergency legislation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Uses differed widely across states (revenue replacement vs infrastructure)."}
+    spillovers_to_controls: {level: some_concerns, note: "Cross-state demand spillovers bias relative estimates."}
+    survivorship_bias: {level: not_applicable, note: "State aggregates."}
+    publication_bias: {level: unclear, note: "Policy note highlights a 10 percent-significant result."}
+    model_dependence: {level: high, note: "National jobs and cost-per-job figures scale a single relative coefficient to the whole programme (missing intercept)."}
+  us_applicability: {rating: moderate, note: "US programme, but a counter-cyclical general transfer, not an industrial-policy instrument."}
+
+policy_cases:
+  - policy_case_id: dmello2026estimating-pc1
+    program: "ARPA Coronavirus State and Local Fiscal Recovery Funds (SLFRF)"
+    legislation: ["ARP SLFRF"]
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Prevent pandemic-driven state and local fiscal contraction and support employment."
+    rationales: [none_identified]
+    rationale_evidence: "Macroeconomic stabilisation rationale; no market-failure rationale in the NEIS list is established."
+    barriers: []
+    country: USA
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2021-2026 (obligate by end-2024, spend by end-2026)"
+    policy_intensity: "$350 billion; allocations about 6-14 percent of 2019 state expenditure (Figure 1)"
+    eligibility: "States, localities, tribes and territories by formula."
+    conditionality: "Broad eligible uses; revenue replacement allowed up to measured revenue loss."
+    design_features: [eligibility, targeting_precision]
+    complementary_policies: "Other ARPA and CARES Act aid (controlled for)."
+    institutional_arrangements: "Treasury disburses by formula; recipients choose uses."
+
+findings:
+  - finding_id: dmello2026estimating-f1
+    policy_case_id: dmello2026estimating-pc1
+    research_question: "Did flexible federal transfers to states raise employment, and at what cost per job?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "A one-point larger allocation relative to the 2019 budget is associated with 0.26 percent higher 2022 employment (10 percent significance), implying about 3.6 million jobs and $97,000 per job nationally; 2023-2024 effects are insignificant."
+    mechanism: "Transfers prevented state and local spending cuts during recovery."
+    conditions: "Pandemic recovery with labour-market slack and few use restrictions."
+    limitations: "50 observations, weak significance, national scaling of a relative estimate; effect fades after 2022."
+    design_features_tested: []
+    source_location: "Figure 2 and text, p. 3; Figure 3, p. 4"
+    strategic_choices: []
+    relevance: low
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Figure 2 and text, p. 3 (0.26 percent in 2022 at 10 percent; 2023-2024 insignificant; 3.6 million jobs; $97,000 per job) and Figure 3"
+  - finding_id: dmello2026estimating-f2
+    policy_case_id: dmello2026estimating-pc1
+    research_question: "Did the infrastructure share of flexible transfers raise employment more than other uses?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Instrumenting infrastructure obligations with 2019 debt per capita gives positive point estimates larger than OLS, but they are not statistically different from zero; the authors' claim that infrastructure drove a third of jobs rests on these imprecise estimates."
+    mechanism: "Infrastructure spending as a higher-multiplier use."
+    conditions: "About 10 percent of SLFRF obligations went to infrastructure on average."
+    limitations: "Weakly powered IV with a contestable exclusion restriction (debt may affect employment through other fiscal channels)."
+    design_features_tested: []
+    source_location: "Figure 7 and text, pp. 7-8"
+    strategic_choices: []
+    relevance: low
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Figure 7 and text, pp. 7-8 (IV estimates positive, larger than OLS, not statistically different from zero; infrastructure about 10 percent of obligations but almost a third of the employment effect; authors call the estimates noisy)"
+  - finding_id: dmello2026estimating-f3
+    policy_case_id: dmello2026estimating-pc1
+    research_question: "How does pre-existing fiscal position shape how governments use flexible transfers?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "States with higher 2019 debt per capita obligated less of their SLFRF funds to infrastructure and more to revenue replacement; health spending was unrelated to debt."
+    mechanism: "Fiscally stressed governments use flexible money to backfill budgets rather than invest."
+    conditions: "Unrestricted transfers allowing revenue replacement."
+    limitations: "First-stage correlation across 50 states."
+    design_features_tested: [{feature: targeting_precision, result: "Untargeted transfers were channelled to budget backfill by fiscally stressed states rather than investment."}]
+    source_location: "Figures 5-6 and text, pp. 5-7"
+    strategic_choices: []
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: dmello2026estimating-e1
+    finding_id: dmello2026estimating-f1
+    outcome_measure: "Log state nonfarm employment, 2022"
+    treatment_measure: "SLFRF allocation as percent of 2019 state expenditure"
+    estimate: 0.00258
+    unit: "change in log employment per percentage point of budget increase"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.00147
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "50 states"
+    estimation_method: "Local projection (Jorda 2005), OLS with controls"
+    specification: "Horizon 2022; 2023 coefficient 0.00182 (SE 0.00193), 2024 0.000514 (SE 0.00231)"
+    time_horizon: "One year after allocation"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "Counter-cyclical general transfers in a recovery."
+    source_location: "Figure 2 (table), p. 3"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Figure 2 table, p. 3: 2022 coefficient 0.00258* (0.00147), N 50; 2023 0.00182 (0.00193); 2024 0.000514 (0.00231)"
+  - estimate_id: dmello2026estimating-e2
+    finding_id: dmello2026estimating-f2
+    outcome_measure: "Log state nonfarm employment, 2023"
+    treatment_measure: "Cumulative SLFRF infrastructure obligations to 2023, $100 per capita, instrumented by 2019 debt per capita"
+    estimate: 0.00849
+    unit: "change in log employment per $100 per capita"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.00630
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "50 states"
+    estimation_method: "Two-stage least squares"
+    specification: "Column 2; OLS counterpart 0.00624 (SE 0.00221)"
+    time_horizon: "2023"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "Water, sewer and broadband projects funded by flexible transfers."
+    source_location: "Figure 7, col. 2, p. 8"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Figure 7 col. 2, p. 8: IV 0.00849 (0.00630), not significant, N 50; OLS col. 1 0.00624*** (0.00221)"

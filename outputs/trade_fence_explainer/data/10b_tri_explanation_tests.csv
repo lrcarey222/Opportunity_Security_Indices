@@ -1,0 +1,8 @@
+"group","label","p.primary","verdict.primary","p.change_total","verdict.change_total","p.level","verdict.level"
+"geopolitics","1 Geopolitical conflict",0.50462,"Not detected",0.7626,"Not detected",0.8104,"Not detected"
+"vulnerability","2 Supply-chain vulnerability",0.70586,"Not detected",0.7072,"Not detected",0.6788,"Not detected"
+"competition","3 Industrial competition",0.00648,"Suggestive (opposite sign)",0.0066,"Suggestive (opposite sign)",0.0056,"Suggestive (opposite sign)"
+"market_access","4a Market access (reciprocity)",0.04082,"Suggestive, also in 2024",0.2781,"Not detected",0.0086,"Suggestive, also in 2024"
+"deployment","4b Deployment need",0.9807,"Not detected",0.9807,"Not detected",0.9896,"Not detected"
+"balance","5 Balance of trade",0.92458,"Not detected",0.6056,"Not detected",0.1089,"Not detected"
+"leverage","6 Investment leverage",0.87897,"Not detected",0.2595,"Not detected",0.7104,"Not detected"
