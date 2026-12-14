@@ -9,7 +9,7 @@ mem <- c("AAA", "BBB", "DDD")
 
 test_that("priorities name only other members as partners, and Deployment cells are deployment priorities", {
   sp <- data.frame(iso3 = c("AAA", "AAA", "BBB", "DDD", "CCC"), tech = "T1", supply_chain = c("Refining", "Deployment", "Refining", "Assembly", "Refining"),
-                   strategic_choice = c("secure", "accelerate", "partner", "catch_up", "secure"), supply_chain_need = c(0.9, NA, 0.8, 0.7, 0.9),
+                   strategic_choice = c("secure", "deploy_high", "partner", "catch_up", "secure"), supply_chain_need = c(0.9, NA, 0.8, 0.7, 0.9),
                    deployment_need = c(NA, 0.85, NA, NA, NA), competitive_position_percentile = 0.5, strategic_industrial_value = 0.6,
                    recommended_partner_1 = c("BBB", NA, "AAA", "CCC", "AAA"), recommended_partner_2 = c("CCC", NA, "BBB", "AAA", NA),
                    recommended_partner_3 = c("AAA", NA, NA, NA, NA), stringsAsFactors = FALSE)
