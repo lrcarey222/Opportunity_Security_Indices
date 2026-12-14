@@ -176,7 +176,7 @@ words:
     partner_autarkic: "protection or localization in the top third"
     fence_without_build: "heavy protection with little support (a fence without a build)"
     watch_protection: "heavy protection or localization"
-    watch_localisation_deployment: "heavy local-content protection on the equipment of a Watch deployment"
+    watch_localisation_deployment: "heavy local-content protection on the equipment of a Low-priority deployment"
     watch_attention: "heavy total policy attention where the choice is Watch (protection not measured)"
     weak_deployment_policy: "deployment policy below the middle"
     sources_disagree: "the policy sources (industrial-policy measures and IEA records) disagree"
