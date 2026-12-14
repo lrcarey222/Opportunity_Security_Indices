@@ -360,10 +360,10 @@
 "S03_min_fiscal_for_floors","SYN_RD",2035,0,0,0,0,0
 "S03_min_fiscal_for_floors","SYN_RD",2036,0,0,0,0,0
 "S04_max_resilience","SYN_MAG",2027,0,5,15,80,100
-"S04_max_resilience","SYN_MAG",2028,20,5,15,80,100
+"S04_max_resilience","SYN_MAG",2028,0,5,15,80,100
 "S04_max_resilience","SYN_MAG",2029,20,5,15,80,100
-"S04_max_resilience","SYN_MAG",2030,34,5,15,80,100
-"S04_max_resilience","SYN_MAG",2031,48,5,15,80,100
+"S04_max_resilience","SYN_MAG",2030,20,5,15,80,100
+"S04_max_resilience","SYN_MAG",2031,34,5,15,80,100
 "S04_max_resilience","SYN_MAG",2032,52.5,5,15,80,100
 "S04_max_resilience","SYN_MAG",2033,57,5,15,80,100
 "S04_max_resilience","SYN_MAG",2034,57,5,15,80,100

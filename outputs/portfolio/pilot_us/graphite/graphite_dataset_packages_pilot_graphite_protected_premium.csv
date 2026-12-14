@@ -1,0 +1,8 @@
+"intervention_id","label","p_invest","p_invest_counterfactual","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","resource_cost_pv","n_tranches","tranche_cost_mult"
+"GRA_SYN_LPO","US synthetic graphite anode plant (Novonix Enterprise South scale) - DOE loan + 45X",0.00179910965264101,0.000447276058424296,,0.0453375632465536,1.2443700234141,0,0.0178516655283305,1.89475219860827,15,""
+"GRA_SYN_GRANT","US synthetic graphite anode plant (Novonix Enterprise South scale) - 30% grant + 45X",0.00318397775475512,0.000447276058424296,,0.080236239419829,0,0,0.0315930192715577,3.83580610678811,15,""
+"GRA_SYN_CFD","US synthetic graphite anode plant (Novonix Enterprise South scale) - DOE loan + 15-yr CfD at $12,361/t + 45X; plant 15 strike $12,361/t",0.900000663957495,0.000447276058424296,12361.3712726282,22.6800167317289,622.493379232044,144.276006899946,8.93025658811824,1260.82882299938,15,""
+"GRA_NAT_LPO","US natural-graphite AAM expansion (Syrah Vidalia Phase 3 scale) - DOE loan + 45X",0.0286223953927574,0.00726244084461166,,0.77280467560445,9.331999998022,0,0.291443963287328,15.754488536114,15,""
+"GRA_NAT_GRANT","US natural-graphite AAM expansion (Syrah Vidalia Phase 3 scale) - 30% grant + 45X",0.0496280090650096,0.00726244084461166,,1.33995624475526,0,0,0.505330998803327,31.2476254268132,15,""
+"GRA_NAT_CFD","US natural-graphite AAM expansion (Syrah Vidalia Phase 3 scale) - DOE loan + 15-yr CfD at $7,773/t + 45X; plant 4 strike $7,773/t",0.900026296886295,0.00726244084461166,7772.79727150281,24.30071001593,293.443133794733,43.0802324118217,9.16440526475759,658.476959946837,4,""
+"GRA_ALLY_OFFTAKE","Allied anode offtake (existing JPN/KOR/EU output), up to 80 kt at $1,500/t premium",1,0,,10,0,15,0,120,8,""

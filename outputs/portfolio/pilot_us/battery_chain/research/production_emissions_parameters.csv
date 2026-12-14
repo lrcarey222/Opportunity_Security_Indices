@@ -1,0 +1,81 @@
+parameter,value,low,high,unit,tag,source
+delta_kg_per_kwh_cells_lfp,1.6,0.2,4.5,kg CO2e per kWh cell (2030 grids),[D],"14 kWh elec x (CN 0.41 - US 0.33) + 22 MJ heat x 0.02; low = 8 kWh and zero grid gap; high = 25 kWh and CN 0.45 vs US 0.28; 2035 central 1.0; 2025 2.4"
+delta_kg_per_kwh_cells_nmc,1.2,0.2,3.5,kg CO2e per kWh cell (2030 grids),[D],"11 kWh elec x 0.08 + 18 MJ heat x 0.02; 2035 central 0.8; 2025 1.9"
+delta_t_per_t_cam_lfp,0.44,-0.40,1.2,t CO2e per t LFP CAM (2030; US-average grid),[D],"incl. FePO4 synthesis, excl. lithium; 3000 kWh x 0.08 + 10 GJ heat x 0.02; low = plant on Missouri grid (ICL St Louis site, 0.61 in 2030); 2035 central 0.32"
+delta_t_per_t_cam_lfp_missouri,-0.40,-0.8,0.0,t CO2e per t LFP CAM (2030),[D],"same intensities, US plant on Missouri grid (eGRID2023 1454.6 lb/MWh, scaled); US output dirtier than China-average unless clean power is contracted"
+delta_t_per_t_cam_nmc,0.48,0.15,1.0,t CO2e per t NMC CAM (2030),[D],"calcination step only (excl. pCAM, LiOH): 6000 kWh x 0.08; Dai et al. 2019 measured 25.2 MJ (7.0 kWh) elec per kg NMC111; 2035 central 0.24"
+delta_t_per_t_pcam,0.95,0.2,2.0,t CO2e per t pCAM (2030),[D/J],"co-precipitation incl. NaOH/NH3 reagent energy, EXCLUDES Ni/Co/Mn mining, refining and sulphate production; heat 30 GJ x 0.02 (CN coal-heavy steam vs US gas) + 2.5 MWh x 0.08 + NH3 0.1 t x 1.5; 2035 central 0.85"
+delta_t_per_t_lce,5.1,-4,10,t CO2e per t LCE (2030),[D/J],"cradle-to-gate: China route (Australian spodumene mined + converted in China) ~15.1 minus US DLE SW Arkansas ~10 (gas self-generation, DOE EA-2304); 2035 central 4.3"
+delta_t_per_t_graphite_natural,1.6,0.5,3.5,t CO2e per t natural-graphite AAM (2030),[D],"spheroidisation + purification + coating only (excl. mining/flotation): 8 kWh/kg x (CN graphite-region grid 0.52 - Louisiana 0.32); 2035 central 1.2"
+delta_t_per_t_graphite_synthetic,4.4,1.5,9,t CO2e per t synthetic-graphite AAM (2030),[D],"whole synthetic route (feedstock calcination, graphitisation, milling, coating): 18 kWh/kg x (CN 0.52 - Tennessee 0.28); 2035 central 3.3"
+delta_kg_per_kwh_cells_lfp_2035,1.0,0.1,3.5,kg CO2e per kWh cell,[D],2035 grids (CN 0.32 vs US 0.28)
+delta_kg_per_kwh_cells_nmc_2035,0.8,0.1,2.8,kg CO2e per kWh cell,[D],2035 grids
+delta_t_per_t_cam_lfp_2035,0.32,-0.39,1.0,t CO2e per t,[D],2035 grids; low = Missouri
+delta_t_per_t_cam_nmc_2035,0.24,0.05,0.8,t CO2e per t,[D],2035 grids
+delta_t_per_t_pcam_2035,0.85,0.2,1.8,t CO2e per t,[D/J],2035 grids
+delta_t_per_t_lce_2035,4.3,-5,9,t CO2e per t LCE,[D/J],2035 China grid; US DLE unchanged (off-grid gas)
+delta_t_per_t_graphite_natural_2035,1.2,0.3,3.0,t CO2e per t,[D],2035 grids
+delta_t_per_t_graphite_synthetic_2035,3.3,1.0,8,t CO2e per t,[D],2035 grids
+grid_cn_2025,0.525,,,kg CO2e/kWh,[S],Ember via Our World in Data carbon-intensity-electricity (lifecycle basis) 2025 value 525.34 g
+grid_us_2025,0.384,,,kg CO2e/kWh,[S],Ember via OWID 2025 value 384.4 g
+grid_kor_2025,0.417,,,kg CO2e/kWh,[S],Ember via OWID 2025 value 417.06 g
+grid_jpn_2025,0.477,,,kg CO2e/kWh,[S],Ember via OWID 2025 value 477.26 g
+grid_cn_2030,0.41,0.36,0.45,kg CO2e/kWh,[D],Ember 2025 x IEA Electricity 2026 China decline 530 -> 415 g (2025->2030; search snippet; page 403)
+grid_us_2030,0.33,0.30,0.37,kg CO2e/kWh,[D],Ember 2025 x IEA Electricity 2026 US -3.2%/yr (snippet); high = flat demand-growth case [J]
+grid_kor_2030,0.36,0.32,0.40,kg CO2e/kWh,[J],no projection source checked
+grid_jpn_2030,0.40,0.35,0.45,kg CO2e/kWh,[J],no projection source checked
+grid_cn_2035,0.32,0.27,0.40,kg CO2e/kWh,[J],IEA 2025-30 rate (-4.8%/yr) extended
+grid_us_2035,0.28,0.22,0.34,kg CO2e/kWh,[J],IEA 2025-30 rate (-3.2%/yr) extended
+grid_kor_2035,0.30,0.25,0.36,kg CO2e/kWh,[J],
+grid_jpn_2035,0.33,0.28,0.40,kg CO2e/kWh,[J],
+grid_cn_graphite_region_2030,0.52,0.35,0.80,kg CO2e/kWh,[J],"production-weighted: Inner Mongolia/Northeast coal grids vs Sichuan/Yunnan/Guizhou hydro; 2025 0.65, 2035 0.42"
+grid_state_2023_MO,0.726,,,kg CO2e/kWh,[D],eGRID2023 rev2 state total output CO2e 1454.6 lb/MWh x 1.10 lifecycle uplift; 2030 0.61; 2035 0.52
+grid_state_2023_AR,0.498,,,kg CO2e/kWh,[D],eGRID2023 998.4 lb/MWh x 1.10; 2030 0.42; 2035 0.36
+grid_state_2023_LA,0.381,,,kg CO2e/kWh,[D],eGRID2023 763.1 lb/MWh x 1.10; 2030 0.32; 2035 0.27
+grid_state_2023_TN,0.330,,,kg CO2e/kWh,[D],eGRID2023 661.2 lb/MWh x 1.10; 2030 0.28; 2035 0.24
+grid_state_2023_GA,0.358,,,kg CO2e/kWh,[D],eGRID2023 717.4 lb/MWh x 1.10; 2030 0.30; 2035 0.26
+grid_state_2023_MI,0.398,,,kg CO2e/kWh,[D],eGRID2023 797.4 lb/MWh x 1.10; 2030 0.33; 2035 0.28
+grid_state_2023_KY,0.872,,,kg CO2e/kWh,[D],eGRID2023 1747.0 lb/MWh x 1.10; 2030 0.73; 2035 0.62
+grid_state_2023_NC,0.313,,,kg CO2e/kWh,[D],eGRID2023 626.4 lb/MWh x 1.10; 2030 0.26; 2035 0.22
+grid_state_2023_AZ,0.344,,,kg CO2e/kWh,[D],eGRID2023 689.1 lb/MWh x 1.10; 2030 0.29; 2035 0.25
+grid_state_2023_SC,0.280,,,kg CO2e/kWh,[D],eGRID2023 560.4 lb/MWh x 1.10; 2030 0.24; 2035 0.20
+grid_state_2023_US,0.385,,,kg CO2e/kWh,[D],eGRID2023 770.9 lb/MWh x 1.10 (matches Ember 2023 0.393)
+lifecycle_uplift_egrid,1.10,1.05,1.15,ratio,[D],Ember US 2023 lifecycle 392.9 g / eGRID2023 direct CO2e 350 g = 1.12
+state_scaling_rule,US ratio,,,text,[J],state factor in year y = 2023 state factor x (US year y / US 2023); ignores state-specific coal retirements
+heat_ef_us,0.06,0.055,0.07,kg CO2e/MJ,[D],"natural gas combustion 53.06 kg CO2/MMBtu (EPA) = 0.050/MJ HHV, + upstream ~15% [J]"
+heat_ef_cn,0.08,0.06,0.10,kg CO2e/MJ,[J],"industrial-park steam, mix of coal (~0.095/MJ) and gas"
+cell_elec_kwh_per_kwh_lfp,14,8,25,kWh elec per kWh cell (2030-35),[J],"Degen et al. 2023: LFP 37.5 kWh total energy/kWh today, 12.9 (8.2-20.1) in 2040; CATL ~25-28 kWh total/kWh 2022-23 (aggregator snippet); ~70% electricity"
+cell_heat_mj_per_kwh_lfp,22,10,40,MJ per kWh cell,[J],Degen 2023 NMC 35-60 MJ heat today (via Chordia 2025); Knehr 2024 25 MJ
+cell_elec_kwh_per_kwh_nmc,11,6,20,kWh elec per kWh cell,[J],"Degen 2023: NMC 20-29 kWh total today, 9-15 kWh elec + 35-60 MJ heat; Knehr 2024 (ANL BatPaC 5.1) ~35 kWh elec + 25 MJ"
+cell_heat_mj_per_kwh_nmc,18,10,35,MJ per kWh cell,[J],as above
+cam_lfp_elec_kwh_per_t,3000,2000,4500,kWh per t LFP CAM,[J],"Energy Reports 2021 inventory ~4.91 kWh elec per kWh-cell of LFP cathode (~2.5 kWh/kg; search snippet) + FePO4 synthesis"
+cam_lfp_heat_mj_per_t,10000,5000,20000,MJ per t,[J],FePO4 drying/dehydration and spray drying
+cam_nmc_elec_kwh_per_t,6000,3500,8000,kWh per t NMC CAM,[S/J],Dai et al. 2019 (Batteries 5:48): calcination 25.2 MJ (7.0 kWh) electricity per kg NMC111 (industrial data; oversized kiln); high-Ni O2 supply included
+pcam_heat_mj_per_t,30000,15000,45000,MJ per t pCAM,[S/J],Dai et al. 2019: co-precipitation 42.6 MJ heat per kg NMC111 hydroxide (45% wastewater treatment)
+pcam_elec_kwh_per_t,2500,1500,4000,kWh per t pCAM,[J],process 1.5 MWh + NaOH chlor-alkali electricity allocated ~1.0 MWh
+lce_cn_route_t_per_t,15.1,10,20,t CO2e per t LCE (2030),[D/J],"2025 ~16 (Keliber LCA: China-converted Australian spodumene ~40% above 9.2 kg/kg LiOH.H2O -> ~15.3 kg/kg = ~17.4/t LCE; Roskill ~9.6 t/t LCE; both snippets); 27% from China grid (Benchmark 2023) scaled to 2030 grid"
+lce_cn_conversion_share,0.75,0.70,0.80,share,[S],Roskill via S&P Global: refining 70-80% of mineral-route emissions (snippet)
+lce_us_dle_swa_t_per_t,10,8,14,t CO2e per t LCE,[D/J],"DOE/EA-2304 (May 2026): 3000 MMscf/yr gas self-generation -> 7.3 t CO2/t; permit PTE 290000 short tons CO2e = 11.7 t/t; + upstream gas ~1.5 + reagents ~1 [J]"
+graphite_nat_cn_total_t_per_t,9.6,,,t CO2e per t AAM (cradle-to-gate),[S],"Engels et al. 2022 (J Clean Prod 336:130474) Chinese producer 2019 primary data, ~11 kWh/kg, coating hotspot 4.5 kWh/kg (via Pushpendra et al. 2026)"
+graphite_nat_syrah_total_t_per_t,7.3,,,t CO2e per t AAM (Balama to customer),[S],Syrah Resources spherical-graphite-project page (Scope 1-3)
+graphite_nat_elec_kwh_per_kg_step,8,6,11,kWh per kg AAM,[J],step-only share of Engels ~11 kWh/kg total
+graphite_nat_nonelec_t_per_t,2.5,1.5,3.5,t CO2e per t,[J],"purification reagents (HF/H2SO4/HCl or caustic), coating pitch, direct; assumed equal in both countries"
+graphite_syn_elec_kwh_per_kg,18,12,25,kWh per kg AAM,[S/J],"graphitisation 8-16 kWh/kg (Wang et al.; Carrere et al. 16; Epsilon 13) + milling/micronising/coating"
+graphite_syn_nonelec_t_per_t,4,3,6,t CO2e per t,[J],"coke/pitch feedstock, crucibles, direct process CO2; equal in both"
+graphite_syn_cn_literature_t_per_t,13.8,6.8,42.2,t CO2e per t AAM,[S],"Surovtseva 2022 13.8; Wang et al. China plants 6.8-12.9; Carrere et al. 42.2 (via Pushpendra 2026)"
+graphite_syn_epsilon_us_t_per_t,8.7,,,t CO2e per t AAM,[S],Epsilon Advanced Materials planned US plant (Minviro) via Pushpendra et al. 2026
+shipping_cn_us_t_per_t,0.12,0.08,0.20,t CO2e per t cargo,[J],"~10,500 km ocean x ~0.01 kg/t-km + port/inland; NOT included in deltas; cells ~6 kg/kWh -> ~0.7 kg CO2e/kWh"
+avoided_kt_per_yr_cells_lfp_10gwh,13,,,kt CO2e/yr (2030 delta),[D],8.5 GWh output x 1.56 kg/kWh
+avoided_kt_per_yr_cam_lfp_30kt,11,-10,,kt CO2e/yr,[D],24 kt x 0.44 (negative on Missouri grid)
+avoided_kt_per_yr_cam_nmc_30kt,12,,,kt CO2e/yr,[D],24 kt x 0.48
+avoided_kt_per_yr_pcam_30kt,23,,,kt CO2e/yr,[D],24 kt x 0.95
+avoided_kt_per_yr_lithium_22_5kt,98,,,kt CO2e/yr,[D],19.1 kt LCE x 5.1
+avoided_kt_per_yr_graphite_nat_33_75kt,43,,,kt CO2e/yr,[D],27 kt x 1.6
+avoided_kt_per_yr_graphite_syn_31_5kt,110,,,kt CO2e/yr,[D],25.2 kt x 4.37
+efficiency_mt_per_bn_cells_lfp,0.27,,,Mt CO2e per $bn capex (20 yr at 2030 delta),[D],capex $1.0bn (config); upper-ish because delta falls after 2030
+efficiency_mt_per_bn_cam_lfp,0.43,,,Mt per $bn,[D],capex $494m
+efficiency_mt_per_bn_cam_nmc,0.32,,,Mt per $bn,[D],capex $720m
+efficiency_mt_per_bn_pcam,0.95,,,Mt per $bn,[D],capex $480m
+efficiency_mt_per_bn_lithium,1.35,,,Mt per $bn,[D],capex $1.45bn
+efficiency_mt_per_bn_graphite_nat,1.95,,,Mt per $bn,[D],capex $444.8m
+efficiency_mt_per_bn_graphite_syn,2.34,,,Mt per $bn,[D],capex $943.6m
