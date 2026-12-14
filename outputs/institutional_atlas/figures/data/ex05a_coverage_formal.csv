@@ -1,0 +1,69 @@
+"tech","stage","n"
+"Batteries","All",5
+"Batteries","Assembly",9
+"Batteries","Components",13
+"Batteries","Deployment",8
+"Batteries","Extraction",4
+"Batteries","Recovery",5
+"Batteries","Refining",8
+"Coal","All",1
+"Coal","Deployment",5
+"Coal","Extraction",5
+"Coal","Recovery",1
+"Coal","Refining",1
+"Electric Grid","All",1
+"Electric Grid","Assembly",6
+"Electric Grid","Components",10
+"Electric Grid","Deployment",13
+"Electric Grid","Extraction",2
+"Electric Grid","Recovery",1
+"Electric Grid","Refining",7
+"Electric Vehicles","All",1
+"Electric Vehicles","Assembly",9
+"Electric Vehicles","Components",11
+"Electric Vehicles","Deployment",7
+"Electric Vehicles","Extraction",2
+"Electric Vehicles","Recovery",1
+"Electric Vehicles","Refining",5
+"Gas","All",2
+"Gas","Assembly",6
+"Gas","Components",1
+"Gas","Deployment",10
+"Gas","Extraction",7
+"Gas","Refining",8
+"Geothermal","All",2
+"Geothermal","Components",1
+"Geothermal","Deployment",8
+"Geothermal","Extraction",2
+"Green Hydrogen","All",2
+"Green Hydrogen","Assembly",4
+"Green Hydrogen","Components",3
+"Green Hydrogen","Deployment",10
+"Green Hydrogen","Extraction",1
+"Green Hydrogen","Recovery",1
+"Nuclear","All",2
+"Nuclear","Assembly",1
+"Nuclear","Components",3
+"Nuclear","Deployment",9
+"Nuclear","Extraction",2
+"Nuclear","Recovery",1
+"Nuclear","Refining",5
+"Oil","All",1
+"Oil","Assembly",2
+"Oil","Components",1
+"Oil","Deployment",1
+"Oil","Extraction",9
+"Oil","Refining",4
+"Solar","All",5
+"Solar","Assembly",11
+"Solar","Components",13
+"Solar","Deployment",11
+"Solar","Recovery",2
+"Solar","Refining",8
+"Wind","All",3
+"Wind","Assembly",3
+"Wind","Components",8
+"Wind","Deployment",10
+"Wind","Extraction",1
+"Wind","Recovery",1
+"Wind","Refining",4

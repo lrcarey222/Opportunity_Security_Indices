@@ -25,17 +25,21 @@ $env:AIZ_DATA_ROOT = "C:/path/to/AIZ-Landscape-Assessment"; $env:EIG_ROOT = "C:/
 `scripts/assess.py` writes its tables back into the db under `AIZ_DATA_ROOT`, so point it at a copy if you
 want to keep the original untouched.
 
-## Technology x stage fit (batteries first)
+## Technology x stage fit (batteries, solar, electric grid)
 
-`scripts/sector_fit.py --tech batteries` links the OSI technology x stage nodes to US candidates. For each of
-the six battery stages, every candidate is labelled Established, Emerging, Ready, Partial, Site only or Weak.
+`scripts/sector_fit.py --tech batteries|solar|electric_grid` links the OSI technology x stage nodes to US
+candidates, joins the US choice for each node from the OSI posture bundle, and lists the best-placed hosts
+(`<tech>_node_homes.csv`). For each stage, every candidate is labelled Established, Emerging, Ready, Partial, Site only or Weak.
 The labels rest on four kinds of evidence: plants (Clean Investment Monitor, by status), industry
 specialisation (QCEW), neighbouring-stage plants and site size. The plant rules follow Bruegel's European Clean
 Tech Tracker.
 
 Results are in `outputs/sector_fit/` (`batteries_summary.md` to start). The method, findings and gaps are in
 [docs/sector_fit.md](docs/sector_fit.md). Run it after `assess.py`, because it reads the shortlist and tiers.
-Extraction is not covered yet (no mine data).
+Extraction uses USGS mines and deposits (`scripts/fetch/usgs_minerals.py`, run before `sector_fit.py`). Battery
+cell capacity (GWh/yr) comes from the NAATBatt database. Someone has to register to download it; then run
+`scripts/fetch/plant_capacity.py --file <workbook>`. Plant rows stay local; outputs carry candidate totals,
+credited to DOE/NLR/Alliance/NAATBatt.
 
 ## US national pilot
 

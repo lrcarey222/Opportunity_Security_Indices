@@ -1,0 +1,40 @@
+{
+  "id": "01A_hormuz_electrification_response_ev",
+  "family": "01_hormuz",
+  "title": "Outside China, EV sales grew faster after Hormuz; in China, combustion sales collapsed",
+  "subtitle": "Oil prices, plug-in share of new car sales and growth of electric vs other car sales, Jan 2024 to Oct 2026",
+  "notes": [
+    "Note: EV = battery electric + plug-in hybrid. Panel C compares 3-month sums with the same months a year earlier. China's NEV purchase-tax exemption was halved from 1 Jan 2026 and US federal EV credits ended for vehicles acquired after 30 Sep 2025. Dashed line: 28 Feb 2026."
+  ],
+  "source": "Sources: U.S. EIA via FRED; Ember Monthly EV Sales (CC BY 4.0). Event dates: Wikipedia timeline corroborated by Bloomberg Law, Al Jazeera, IEA (see source register).",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01A_hormuz_electrification_response_ev.png",
+      "svg": "figures/01_hormuz/white/01A_hormuz_electrification_response_ev.svg",
+      "pdf": "figures/01_hormuz/white/01A_hormuz_electrification_response_ev.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01A_hormuz_electrification_response_ev.png",
+      "svg": "figures/01_hormuz/blue/01A_hormuz_electrification_response_ev.svg"
+    },
+    "data": "figures/01_hormuz/data/01A_hormuz_electrification_response_ev.csv"
+  },
+  "height_in": {
+    "white": 10.5121,
+    "blue": 10.5121
+  },
+  "rendered": "2026-12-02 18:50",
+  "measures": "EV-only version of 1A: price shock, EV shares and EV vs non-EV sales growth.",
+  "finding": "EV sales Mar-Aug 2026 vs a year earlier: World excl. China +28% (Sep 2025-Feb 2026: +23%); China -9% (before: -0%).",
+  "coverage": "Jan 2024 to latest month",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Fallback design in case panel C of 1A (export proxy) is judged too indirect."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": "01A_hormuz_electrification_response",
+  "data_quality": "High",
+  "originality": "Medium-high (separates EV growth from combustion collapse)",
+  "suitability": "High"
+}

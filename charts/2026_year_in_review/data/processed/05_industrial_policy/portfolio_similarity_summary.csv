@@ -1,0 +1,4 @@
+"measure","mean_offdiag","median_offdiag"
+"centred cosine, 7 technologies (primary)",0.465682736279585,0.553599085777509
+"uncentred cosine, 7 technologies",0.860087037619041,0.890213762297095
+"centred cosine, 42 technology-stage cells",0.374153928461238,0.388936807916341

@@ -1,0 +1,39 @@
+{
+  "id": "05G_concentration_vs_strength",
+  "family": "05_industrial_policy",
+  "title": "Countries spread policy design widely but concentrate their money",
+  "subtitle": "Herfindahl concentration of each country's policy strength (A) and spending (B) across seven clean technologies, vs mean strength",
+  "notes": [
+    "Note: HHI of shares across batteries, solar, grid, nuclear, wind, EVs and hydrogen; 1/7 = 0.14 is perfectly even, 1 = one technology. Strength = IPS 0.9.0 mean over six stages; spending = central-government subsidy value 2021-25 (Russia: no ledger).",
+    "Strength shares are compressed because every technology has some recorded policy; HHI of spending reflects a few large deployment programmes."
+  ],
+  "source": "Sources: NEIS Industrial Policy Strength module (0.9.0); NEIS subsidy-value ledgers and US federal spending tracker.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05G_concentration_vs_strength.png",
+      "svg": "figures/05_industrial_policy/white/05G_concentration_vs_strength.svg"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05G_concentration_vs_strength.png",
+      "svg": "figures/05_industrial_policy/blue/05G_concentration_vs_strength.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05G_concentration_vs_strength.csv"
+  },
+  "height_in": {
+    "white": 9.715,
+    "blue": 9.715
+  },
+  "rendered": "2026-12-02 18:51",
+  "measures": "Portfolio concentration (HHI) of strength and of spending vs mean strength.",
+  "finding": "Strength HHI ranges 0.15-0.28 (effective number of technologies 3.6-6.5); spending HHI ranges 0.19-0.62. Spearman r between strength HHI and mean strength = -0.72.",
+  "coverage": "19 countries x 7 technologies",
+  "vintage": "IPS 0.9.0; ledgers 2021-25",
+  "caveats": [
+    "HHI on 7 categories; a zero in a category lowers concentration only through the other shares.",
+    "Spending window precedes strength snapshot."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "05G_portfolio_similarity",
+  "headline": "Countries spread policy design widely but concentrate their money"
+}

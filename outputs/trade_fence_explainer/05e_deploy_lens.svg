@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='468.00pt' height='482.40pt' viewBox='0 0 468.00 482.40'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw0NjguMDB8MC4wMHw0ODIuNDA='>
+    <rect x='0.00' y='0.00' width='468.00' height='482.40' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0ODIuNDA=)'>
+<rect x='0.00' y='0.00' width='468.00' height='482.40' style='stroke-width: 0.92; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpNDIuNzN8NDUyLjA2fDkyLjg3fDI4NC4xMQ=='>
+    <rect x='42.73' y='92.87' width='409.33' height='191.24' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNDIuNzN8NDUyLjA2fDkyLjg3fDI4NC4xMQ==)'>
+<rect x='42.73' y='92.87' width='409.33' height='191.24' style='stroke-width: 0.92; stroke: none; fill: #FFFFFF;' />
+<polyline points='42.73,269.13 452.06,269.13 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='42.73,233.24 452.06,233.24 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='42.73,197.34 452.06,197.34 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='42.73,161.45 452.06,161.45 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='42.73,125.56 452.06,125.56 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='50.61,284.11 50.61,92.87 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='149.00,284.11 149.00,92.87 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='247.40,284.11 247.40,92.87 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='345.79,284.11 345.79,92.87 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<polyline points='444.19,284.11 444.19,92.87 ' style='stroke-width: 0.64; stroke: #E5E7EB; stroke-linecap: butt;' />
+<rect x='286.76' y='92.87' width='157.43' height='122.42' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #FDF1E7;' />
+<line x1='42.73' y1='269.13' x2='452.06' y2='269.13' style='stroke-width: 0.64; stroke: #6B7280; stroke-linecap: butt;' />
+<line x1='286.76' y1='284.11' x2='286.76' y2='92.87' style='stroke-width: 0.75; stroke: #6B7280; stroke-dasharray: 2.00,2.00; stroke-linecap: butt;' />
+<line x1='42.73' y1='215.29' x2='452.06' y2='215.29' style='stroke-width: 0.75; stroke: #6B7280; stroke-dasharray: 2.00,2.00; stroke-linecap: butt;' />
+<text x='444.19' y='98.12' text-anchor='end' style='font-size: 7.40px; font-weight: bold; font-style: italic;fill: #111827; font-family: "Roboto";' textLength='68.46px' lengthAdjust='spacingAndGlyphs'>Demanded but taxed</text>
+<text x='444.19' y='281.64' text-anchor='end' style='font-size: 7.40px; font-style: italic;fill: #9CA3AF; font-family: "Roboto";' textLength='66.41px' lengthAdjust='spacingAndGlyphs'>Demanded and open</text>
+<text x='50.61' y='98.12' style='font-size: 7.40px; font-style: italic;fill: #9CA3AF; font-family: "Roboto";' textLength='71.99px' lengthAdjust='spacingAndGlyphs'>Taxed, less demanded</text>
+<text x='50.61' y='281.64' style='font-size: 7.40px; font-style: italic;fill: #9CA3AF; font-family: "Roboto";' textLength='23.39px' lengthAdjust='spacingAndGlyphs'>Neither</text>
+<circle cx='372.52' cy='228.09' r='2.08' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='314.21' cy='168.22' r='8.38' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='304.49' cy='129.72' r='4.90' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='299.63' cy='164.11' r='6.31' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='297.20' cy='122.25' r='10.60' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='231.61' cy='197.89' r='9.21' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='222.49' cy='136.39' r='5.15' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='178.16' cy='227.34' r='1.96' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<circle cx='54.18' cy='205.29' r='11.98' style='stroke-width: 0.50; stroke: #1F2937; stroke-opacity: 0.92; fill: #1889B0; fill-opacity: 0.92;' />
+<line x1='367.11' y1='235.53' x2='371.34' y2='229.71' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='328.00' y1='178.10' x2='321.08' y2='173.15' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='320.69' y1='134.09' x2='311.13' y2='131.51' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='291.07' y1='153.76' x2='296.15' y2='159.90' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='281.38' y1='111.08' x2='288.52' y2='116.12' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='223.24' y1='210.65' x2='227.58' y2='204.03' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='238.07' y1='132.80' x2='229.68' y2='134.73' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='166.85' y1='230.23' x2='175.09' y2='228.12' style='stroke-width: 0.53; stroke: #6B7280;' />
+<line x1='74.65' y1='205.30' x2='71.86' y2='205.30' style='stroke-width: 0.53; stroke: #6B7280;' />
+<text x='352.94' y='239.90' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.80' y='239.69' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.59' y='239.55' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.35' y='239.50' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.10' y='239.55' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='351.89' y='239.69' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='351.75' y='239.90' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='351.70' y='240.15' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='351.75' y='240.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='351.89' y='240.60' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.10' y='240.74' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.35' y='240.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.59' y='240.74' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.80' y='240.60' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.94' y='240.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.99' y='240.15' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='352.35' y='240.15' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='25.93px' lengthAdjust='spacingAndGlyphs'>Nuclear</text>
+<text x='338.86' y='181.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.72' y='181.58' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.51' y='181.44' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.26' y='181.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.02' y='181.44' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='337.81' y='181.58' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='337.67' y='181.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='337.62' y='182.04' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='337.67' y='182.28' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='337.81' y='182.49' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.02' y='182.63' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.26' y='182.68' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.51' y='182.63' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.72' y='182.49' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.86' y='182.28' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.90' y='182.04' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='338.26' y='182.04' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='16.91px' lengthAdjust='spacingAndGlyphs'>Wind</text>
+<text x='324.05' y='141.00' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.91' y='140.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.70' y='140.65' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.46' y='140.60' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.21' y='140.65' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.00' y='140.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='322.86' y='141.00' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='322.81' y='141.24' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='322.86' y='141.49' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.00' y='141.70' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.21' y='141.84' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.46' y='141.89' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.70' y='141.84' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.91' y='141.70' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='324.05' y='141.49' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='324.10' y='141.24' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='323.46' y='141.24' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='13.10px' lengthAdjust='spacingAndGlyphs'>Gas</text>
+<text x='274.89' y='154.71' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.75' y='154.50' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.54' y='154.37' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.30' y='154.32' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.05' y='154.37' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='273.84' y='154.50' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='273.70' y='154.71' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='273.65' y='154.96' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='273.70' y='155.20' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='273.84' y='155.41' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.05' y='155.55' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.30' y='155.60' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.54' y='155.55' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.75' y='155.41' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.89' y='155.20' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.94' y='154.96' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='274.30' y='154.96' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='29.94px' lengthAdjust='spacingAndGlyphs'>Batteries</text>
+<text x='271.56' y='112.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='271.42' y='112.18' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='271.21' y='112.04' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.96' y='111.99' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.72' y='112.04' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.51' y='112.18' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.37' y='112.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.32' y='112.64' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.37' y='112.88' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.51' y='113.09' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.72' y='113.23' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.96' y='113.28' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='271.21' y='113.23' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='271.42' y='113.09' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='271.56' y='112.88' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='271.60' y='112.64' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='270.96' y='112.64' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='17.24px' lengthAdjust='spacingAndGlyphs'>Solar</text>
+<text x='202.26' y='214.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='202.12' y='214.18' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.91' y='214.04' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.67' y='213.99' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.42' y='214.04' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.21' y='214.18' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.07' y='214.39' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.02' y='214.63' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.07' y='214.88' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.21' y='215.09' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.42' y='215.23' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.67' y='215.28' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.91' y='215.23' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='202.12' y='215.09' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='202.26' y='214.88' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='202.31' y='214.63' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='201.67' y='214.63' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='39.55px' lengthAdjust='spacingAndGlyphs'>Electric grid</text>
+<text x='240.45' y='130.75' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='240.31' y='130.54' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='240.10' y='130.40' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.85' y='130.36' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.61' y='130.40' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.40' y='130.54' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.26' y='130.75' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.21' y='131.00' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.26' y='131.24' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.40' y='131.45' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.61' y='131.59' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.85' y='131.64' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='240.10' y='131.59' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='240.31' y='131.45' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='240.45' y='131.24' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='240.50' y='131.00' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='239.85' y='131.00' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='8.83px' lengthAdjust='spacingAndGlyphs'>Oil</text>
+<text x='162.99' y='237.14' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.85' y='236.93' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.65' y='236.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.40' y='236.74' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.15' y='236.79' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='161.95' y='236.93' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='161.81' y='237.14' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='161.76' y='237.38' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='161.81' y='237.63' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='161.95' y='237.84' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.15' y='237.98' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.40' y='238.02' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.65' y='237.98' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.85' y='237.84' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.99' y='237.63' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='163.04' y='237.38' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='162.40' y='237.38' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='15.13px' lengthAdjust='spacingAndGlyphs'>Coal</text>
+<text x='104.02' y='207.73' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.88' y='207.52' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.68' y='207.38' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.43' y='207.33' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.18' y='207.38' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='102.98' y='207.52' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='102.84' y='207.73' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='102.79' y='207.98' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='102.84' y='208.22' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='102.98' y='208.43' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.18' y='208.57' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.43' y='208.62' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.68' y='208.57' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.88' y='208.43' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='104.02' y='208.22' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='104.07' y='207.98' text-anchor='middle' style='font-size: 7.54px;fill: #FFFFFF; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+<text x='103.43' y='207.98' text-anchor='middle' style='font-size: 7.54px;fill: #111827; font-family: "Roboto";' textLength='53.96px' lengthAdjust='spacingAndGlyphs'>Electric vehicles</text>
+</g>
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0ODIuNDA=)'>
+<text x='38.48' y='271.83' text-anchor='end' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='9.83px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='38.48' y='235.94' text-anchor='end' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.09px' lengthAdjust='spacingAndGlyphs'>10%</text>
+<text x='38.48' y='200.04' text-anchor='end' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.09px' lengthAdjust='spacingAndGlyphs'>20%</text>
+<text x='38.48' y='164.15' text-anchor='end' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.09px' lengthAdjust='spacingAndGlyphs'>30%</text>
+<text x='38.48' y='128.26' text-anchor='end' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.09px' lengthAdjust='spacingAndGlyphs'>40%</text>
+<text x='50.61' y='293.77' text-anchor='middle' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.79px' lengthAdjust='spacingAndGlyphs'>0.00</text>
+<text x='149.00' y='293.77' text-anchor='middle' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.79px' lengthAdjust='spacingAndGlyphs'>0.25</text>
+<text x='247.40' y='293.77' text-anchor='middle' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.79px' lengthAdjust='spacingAndGlyphs'>0.50</text>
+<text x='345.79' y='293.77' text-anchor='middle' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.79px' lengthAdjust='spacingAndGlyphs'>0.75</text>
+<text x='444.19' y='293.77' text-anchor='middle' style='font-size: 7.60px;fill: #374151; font-family: "Roboto";' textLength='14.79px' lengthAdjust='spacingAndGlyphs'>1.00</text>
+<text x='247.40' y='303.96' text-anchor='middle' style='font-size: 8.74px;fill: #374151; font-family: "Roboto";' textLength='347.64px' lengthAdjust='spacingAndGlyphs'>US demand adequacy: growth in demand for the technology, percentile among economies</text>
+<text transform='translate(20.15,188.49) rotate(-90)' text-anchor='middle' style='font-size: 8.74px;fill: #374151; font-family: "Roboto";' textLength='177.23px' lengthAdjust='spacingAndGlyphs'>Fence on deployment equipment, all suppliers</text>
+<text x='13.95' y='38.98' style='font-size: 9.69px;fill: #374151; font-family: "Roboto";' textLength='397.74px' lengthAdjust='spacingAndGlyphs'>On demand adequacy alone, the US ranks in the top 40% of economies for nuclear, wind, gas,</text>
+<text x='13.95' y='52.93' style='font-size: 9.69px;fill: #374151; font-family: "Roboto";' textLength='375.11px' lengthAdjust='spacingAndGlyphs'>batteries and solar, and the equipment to deploy all but nuclear faces fences of 28-41%.</text>
+<text x='13.95' y='66.89' style='font-size: 9.69px;fill: #374151; font-family: "Roboto";' textLength='389.53px' lengthAdjust='spacingAndGlyphs'>Only nuclear, with 11%, combines strong demand with a low fence. Solar equipment carries</text>
+<text x='13.95' y='80.84' style='font-size: 9.69px;fill: #374151; font-family: "Roboto";' textLength='103.80px' lengthAdjust='spacingAndGlyphs'>the highest fence (41%).</text>
+<text x='13.95' y='24.08' style='font-size: 14.25px; font-weight: bold;fill: #111827; font-family: "Roboto";' textLength='362.35px' lengthAdjust='spacingAndGlyphs'>Is the US encouraging deployment where it's demanded?</text>
+<text x='13.95' y='322.92' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='395.14px' lengthAdjust='spacingAndGlyphs'>Demand adequacy: one of the three families of the posture engine's deployment need, the percentile within each technology</text>
+<text x='13.95' y='333.49' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='403.70px' lengthAdjust='spacingAndGlyphs'>across economies of the mean of its measure percentiles. For the US (current policies): growth in electricity demand (IEA WEO</text>
+<text x='13.95' y='344.06' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='409.43px' lengthAdjust='spacingAndGlyphs'>2025 Current Policies, 1.7% a year to 2035) and the technology's own generation growth (solar 279 to 761 TWh, wind 459 to 661,</text>
+<text x='13.95' y='354.63' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='393.88px' lengthAdjust='spacingAndGlyphs'>gas 1,929 to 2,268, nuclear 815 to 834, coal 717 to 567; batteries read solar plus wind; grid reads demand growth alone), EV</text>
+<text x='13.95' y='365.20' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='410.54px' lengthAdjust='spacingAndGlyphs'>sales-share growth (10% in 2025 to 8% in 2035 under current policies, the lowest of 55 economies) and oil-use growth (2020-25).</text>
+<text x='13.95' y='375.77' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='372.51px' lengthAdjust='spacingAndGlyphs'>Dashed line at 0.6, the line the engine uses for deployment need as a whole (Accelerate). Deployment equipment: the</text>
+<text x='13.95' y='386.34' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='344.71px' lengthAdjust='spacingAndGlyphs'>technology's Assembly basket (modules, turbines, batteries, vehicles, transformers, gas turbines and so on).</text>
+<text x='13.95' y='396.91' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='425.46px' lengthAdjust='spacingAndGlyphs'>Fence: Trade Restrictiveness Index (Waugh) on the 4 December 2026 regime: observed August 2026 duty plus the modelled statutory</text>
+<text x='13.95' y='407.48' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='402.13px' lengthAdjust='spacingAndGlyphs'>changes to 4 December and AD/CVD deposits in force. Dashed lines: the posture engine's threshold and the audit's high fence</text>
+<text x='13.95' y='418.05' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='174.19px' lengthAdjust='spacingAndGlyphs'>(15%). Bubble size: 2024 US imports of the equipment.</text>
+<text x='13.95' y='428.62' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='405.80px' lengthAdjust='spacingAndGlyphs'>The index covers tariffs and AD/CVD only: bans, quotas, export controls and minimum import prices are not in it (chart 4 shows</text>
+<text x='13.95' y='439.19' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='40.27px' lengthAdjust='spacingAndGlyphs'>those tools).</text>
+<text x='13.95' y='449.76' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='410.45px' lengthAdjust='spacingAndGlyphs'>Sources: NEIS posture engine (Yards &amp; Fences method; demand from IEA WEO 2025, IEA Global EV Outlook 2026 and the Energy</text>
+<text x='13.95' y='460.33' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='414.37px' lengthAdjust='spacingAndGlyphs'>Institute Statistical Review 2026); US Census Bureau imports and calculated duty (via the Trade War Tracker); Commerce AD/CVD</text>
+<text x='13.95' y='470.90' style='font-size: 7.22px;fill: #6B7280; font-family: "Roboto";' textLength='25.44px' lengthAdjust='spacingAndGlyphs'>notices.</text>
+</g>
+</svg>

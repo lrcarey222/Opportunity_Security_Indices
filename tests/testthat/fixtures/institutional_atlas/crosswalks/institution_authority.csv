@@ -1,0 +1,4 @@
+institution_id,authority_id,relation,delegation_citation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+treasury,irc_45x,decision_maker,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+doe_lpo,epact05_t17_1706,administrator,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+exim,exim_act_1945,administrator,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,

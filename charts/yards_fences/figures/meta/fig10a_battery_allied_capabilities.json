@@ -1,0 +1,45 @@
+{
+  "id": "fig10a_battery_allied_capabilities",
+  "figure": "fig10",
+  "title": "Trusted partners mine most battery lithium and cobalt, but China refines most of both and holds 84% of cell capacity",
+  "subtitle": "Share of world supply by battery-chain node (%), latest year: the US, trusted partners with 10% or more of a node, and supplier groups; OSI's strategic choice for the US at each stage",
+  "notes": [
+    "Note: One measure per column (bottom row): IEA 2025 mine or refinery output; 2025 operating cell capacity (CIM); or 2024 world export share where no output data exist (cathode exports understate China's plant share). n/l = not in the IEA listing (at most the 'not attributed' share), not zero. Trusted network = the 64 economies of the AIB coalition, incl. the US; potentially coercive = OSI rule (Russia and the China-leaning UN-voting bloc), China shown separately; non-aligned is neither. ‡ Trusted-network member that the OSI bloc rule would class as potentially coercive. Gap = share of the network's 2024 imports of the node not restored by re-routing all other existing trade if China's exports stop (AIB headline scenario; n/a = too little data). Top row: OSI's choice for the US in the Batteries technology x stage cell (Secure = small yard, others medium yard), a different layer from the AIB nodes. Snapshot of existing supply, not a capacity forecast."
+  ],
+  "source": "Source: NEIS Center analysis (OSI Allied Industrial Base model and strategic position) of UN Comtrade, IEA critical-minerals and Rhodium Group/MIT CEEPR Clean Investment Monitor data.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig10a_battery_allied_capabilities.png",
+      "svg": "figures/svg/fig10a_battery_allied_capabilities.svg",
+      "pdf": "figures/pdf/fig10a_battery_allied_capabilities.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig10a_battery_allied_capabilities_blue.png",
+      "svg": "figures/svg/fig10a_battery_allied_capabilities_blue.svg",
+      "pdf": "figures/pdf/fig10a_battery_allied_capabilities_blue.pdf"
+    },
+    "data": "figures/data/fig10a_battery_allied_capabilities.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 9.0788,
+    "blue": 9.0788
+  },
+  "rendered": "2026-12-09 15:06",
+  "headline": "Trusted partners mine most battery lithium and cobalt, but China refines most of both and holds 84% of cell capacity",
+  "caption": "Share of world supply by battery-chain node (%), latest year: the US, trusted partners with 10% or more of a node, and supplier groups; OSI's strategic choice for the US at each stage",
+  "finding": "Trusted partners hold 60% of lithium ore and 82% of cobalt ore, but China refines 74% of lithium chemicals and 76% of cobalt chemicals, makes 94% of anode graphite and holds 84% of operating cell capacity. The US itself holds 6% or less of every node; Korea, Japan, Taiwan and Malaysia hold the network's mid-chain strengths (cathode, foil and separator exports). Re-routing existing trade leaves 51-62% gaps in natural and anode graphite, lithium chemicals and cells if China's exports stop.",
+  "caveats": [
+    "Mixed measures: physical output (IEA mine/refinery 2025), operating capacity (CIM 2025) and 2024 world export share; each column reads one measure so groups add up, but columns are not comparable with each other.",
+    "Cathode materials, foil/electrolyte and separators are export shares: trade understates China where its output is consumed at home (most cathode capacity is in China).",
+    "IEA listings name the main producers only: n/l is unknown (bounded by 'not attributed'), not zero.",
+    "Indonesia supplies 45% of world nickel intermediates and is in the trusted network but would be potentially coercive under OSI's bloc rule; the trusted-network nickel share depends on that classification.",
+    "DR Congo (66% of cobalt ore) is in the 64-economy trusted network, while China holds 76% of cobalt refining.",
+    "The gap row is a trade re-routing scenario on 2024 trade (no new capacity), not a forecast.",
+    "The OSI choice row is the technology x stage strategic-choice layer (basket codes); the heatmap columns are AIB dictionary nodes. They are not interchangeable."
+  ],
+  "vintage": "AIB inputs of the canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 Comtrade trade, IEA critical-minerals 2025 mine and refinery output, CIM Global 2026 release (Q4 2025 data) operating cell capacity; 64-economy trusted network; OSI strategic choices of the same run; CIM Global capacity pipeline to 2030; CM-FDI project table of the same run",
+  "status": "Exploratory or follow-up research",
+  "placement": "Medium-yard section (partner, not duplicate) or a box on the allied industrial base",
+  "version": "A"
+}

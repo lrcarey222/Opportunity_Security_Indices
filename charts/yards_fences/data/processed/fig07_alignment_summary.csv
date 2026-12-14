@@ -1,0 +1,5 @@
+"verdict","label","cells_current","share_current","cells_audit_posture","cells_dec4_current","imports_share_dedup_all","imports_share_dedup_trusted"
+"Aligned","Aligned",12,0.260869565217391,12,12,0.459712766714394,0.534983635801646
+"Taxes trusted partners","Taxes trusted partners",17,0.369565217391304,17,17,0.464736790996408,0.387548303347447
+"Fence above recommendation","Tariff fence above recommendation",15,0.326086956521739,16,15,0.0650208325233824,0.0660116690494278
+"Fence below recommendation / missing","Tariff fence below recommendation or missing",2,0.0434782608695652,1,2,0.0105296097658155,0.0114563918014795

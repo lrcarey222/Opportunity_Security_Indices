@@ -1,0 +1,49 @@
+{
+  "id": "01A_hormuz_electrification_response",
+  "family": "01_hormuz",
+  "title": "Fuel prices spiked after Hormuz; EV shares kept climbing in most markets and China's EV and battery exports hit records",
+  "subtitle": "Energy prices, plug-in car sales shares and Chinese clean-tech exports, January 2024 to Nov 2026",
+  "notes": [
+    "Note: Panel A uses monthly averages (Brent daily, US gasoline weekly; European gas and Japan LNG are IMF monthly prices; Japan LNG is a largely oil-indexed import price, not spot JKM). Panel B: battery-electric plus plug-in hybrid share of new car registrations; EV data to Oct 2026; US covers all light-duty vehicles; Southeast Asia (5) = Thailand, Indonesia, Malaysia, Vietnam, Singapore (Malaysia and Vietnam report plug-in hybrids within hybrids). Panel C: export values in nominal US dollars from Chinese customs; China ended VAT export rebates on solar products on 1 Apr 2026, pulling shipments into March. Dashed line: 28 Feb 2026."
+  ],
+  "source": "Sources: U.S. EIA and IMF via FRED; Ember Monthly EV Sales (CC BY 4.0); Ember China Cleantech Exports (Chinese customs). Event dates: Wikipedia timeline corroborated by Bloomberg Law, Al Jazeera, IEA (see source register).",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01A_hormuz_electrification_response.png",
+      "svg": "figures/01_hormuz/white/01A_hormuz_electrification_response.svg",
+      "pdf": "figures/01_hormuz/white/01A_hormuz_electrification_response.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01A_hormuz_electrification_response.png",
+      "svg": "figures/01_hormuz/blue/01A_hormuz_electrification_response.svg"
+    },
+    "data": "figures/01_hormuz/data/01A_hormuz_electrification_response.csv"
+  },
+  "height_in": {
+    "white": 10.6849,
+    "blue": 10.6849
+  },
+  "rendered": "2026-12-02 19:19",
+  "measures": "Energy price shock (indexed), BEV/PHEV share of new car sales in eight markets, and the value of China's exports of EVs, lithium-ion batteries and solar PV, monthly, 2024-2026.",
+  "finding": "Brent averaged $67/bbl in Dec 2025-Feb 2026 and peaked at a monthly average of $124; European gas rose from $10.9 to $28.6/MMBtu. EV shares in Oct 2026: China 44.9% (Feb 2026) -> 67.6%, EU 27.9% -> 40.4%, Japan 3.2% -> 6.2%, Korea 30.2% -> 26.4%, India 4.2% -> 7.5%, US 5.9% -> 7.6%. China's exports Mar-Oct 2026 vs a year earlier: EVs +81%, Li-ion batteries +43%, solar +17%.",
+  "coverage": "Prices to Nov 2026; EV sales to Oct 2026 (8 markets shown, 59 in dataset); China exports to Oct 2026.",
+  "vintage": "FRED, Ember EV (methodology Oct 2026) and Ember exports (updated 20 Nov 2026) retrieved 2026-12-02.",
+  "caveats": [
+    "February is the onset month in every comparison; January-February shares are depressed by Lunar New Year in China and by China's 2026 purchase-tax change (effective 5% rate from 1 Jan 2026).",
+    "US share is falling for a policy reason unrelated to Hormuz: federal EV credits ended for vehicles acquired after 30 Sep 2025.",
+    "China's EV share rose mainly because combustion-car sales fell faster than EV sales (EV sales were below 2025 levels in most months after March).",
+    "Export values are shipments by value, not deployment; solar values fall with module prices and were pulled into March by the 1 Apr 2026 rebate removal.",
+    "Japan LNG is a contract import price that lags spot LNG; spot JKM/TTF daily data are not free."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "why_it_matters": "Shows the price shock and the electrification indicators on one time axis, so readers can see what moved and what was already moving.",
+  "event_link": "The 28 Feb 2026 war and Hormuz closure is the onset; ceasefire (8 Apr) and truce collapse (8 Jul) explain the double-peaked price path.",
+  "question_2027": "Will EV shares in import-dependent Asian markets hold their 2026 gains if oil falls back below $80?",
+  "data_quality": "High for prices and EV registrations (official/industry sources compiled by Ember); medium for panel C (export value proxy).",
+  "originality": "Medium-high: combines a shock timeline with BEV/PHEV split by market and Chinese supply response.",
+  "suitability": "Medium-high: tall three-panel card; legible at 800 px but dense for mobile.",
+  "headline": "Fuel prices spiked after Hormuz; EV shares kept climbing in most markets and China's EV and battery exports hit records",
+  "subhead": "Energy prices, plug-in shares of new car sales and China's clean-tech exports, Jan 2024 to latest month"
+}

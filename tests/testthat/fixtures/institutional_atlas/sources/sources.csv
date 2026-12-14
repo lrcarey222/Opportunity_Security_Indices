@@ -1,0 +1,4 @@
+source_id,title,publisher,source_type,url,date_published,date_accessed,licence,note
+fx_statute,Fixture statute,fixture,statute,https://example.org,,2026-12-13,,
+neis_ips_us_pilot,IPS US records,NEIS,repository,,,2026-12-13,,
+neis_federal_spending_tracker,Federal spending tracker,NEIS,repository,,,2026-12-13,,

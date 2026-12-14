@@ -1,0 +1,41 @@
+{
+  "id": "fig05a_component_yards_concept",
+  "figure": "fig05",
+  "title": "Strategic priorities differ within technologies, not just between them",
+  "subtitle": "The paper's placement of components of four technologies. The OSI engine's yard for the United States is shown where it differs: on 8 of 16 placed components.",
+  "notes": [
+    "Note: The paper places battery storage components in all three yards and nuclear components only in the small yard. The OSI engine's yards come from its own tests (an acute vulnerability, strategic industrial value, competitive position, need) for the United States; a component with no square gets the same yard from both. Cells, wafers and large power transformers were not placed in the paper (transformers: a capacity problem rather than coercive leverage). An outlined square marks a borderline engine choice."
+  ],
+  "source": "Source: NEIS Center, Three Yards for Three Different Problems (discussion draft, Oct 2026), as curated in OSI yards_fences_assessments.csv; OSI strategic-position engine (layer units and stage rows), canonical run of Dec 5 2026.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig05a_component_yards_concept.png",
+      "svg": "figures/svg/fig05a_component_yards_concept.svg",
+      "pdf": "figures/pdf/fig05a_component_yards_concept.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig05a_component_yards_concept_blue.png",
+      "svg": "figures/svg/fig05a_component_yards_concept_blue.svg",
+      "pdf": "figures/pdf/fig05a_component_yards_concept_blue.pdf"
+    },
+    "data": "figures/data/fig05a_component_yards_concept.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 7.9126,
+    "blue": 7.9126
+  },
+  "rendered": "2026-12-09 14:46",
+  "version": "A",
+  "headline": "Strategic priorities differ within technologies, not just between them",
+  "caption": "Components of battery storage, grid equipment, solar PV and nuclear placed in the three yards by the paper, with the OSI engine's US yard where it differs.",
+  "finding": "Within each technology the paper's components fall in more than one yard (battery storage spans all three), except nuclear, which it places wholly in the small yard. The OSI engine reproduces the within-technology spread but disagrees with the paper on 8 of 16 placed components, most visibly on grid and nuclear control software (engine: large yard for the US) and on enrichment (engine: medium).",
+  "caveats": [
+    "Paper placements are expert judgement curated from a discussion draft; several carry low confidence in the curated table (cathode, anode, HALEU, LEU, next-gen PV).",
+    "The engine's large yard for US control layers is its Watch residual (low need and value, no positive large-yard case), not a finding that the layers are commodities; it rests on the stage basket's coercive import share (US grid equipment 17%, below the 25% line).",
+    "The engine yard is for the United States only; Japan and India get the small yard for all three of these control layers, Australia for the two grid layers (reactor I&C large) and Germany for none."
+  ],
+  "vintage": "Paper placements: NEIS discussion draft (Oct 2026) via data/reference/yards_fences_assessments.csv (main f300635d). Engine: canonical posture run c1bbb369 (PR #385, 2026-12-05; 2024 trade, 64-economy trusted network).",
+  "status": "Requires targeted validation",
+  "placement": "Technology scope section (battery storage and solar examples)"
+}

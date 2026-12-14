@@ -1,0 +1,50 @@
+{
+  "id": "fig02a_concentration_vs_consequence",
+  "figure": "fig02",
+  "title": "Six of 14 physical components have a potentially coercive supplier with half or more of world supply; only three also carry high or severe consequences",
+  "subtitle": "Largest potentially coercive supplier's share of world supply, by component, grouped by the curated consequence of losing it (ordinal). Filled: production or refining; hollow: world exports, 2024. Colour: the paper's provisional yard.",
+  "notes": [
+    "Note: Qualify / rebuild = time to qualify alternative supply / to rebuild capacity (curated; 'unknown' where not established). Squares: S, M, L = small, medium, large yard in the paper and in the OSI engine for the United States; dash = not placed. Magnets' filled mark is rare-earth refining, the input the OSI engine judges them on; OSI glyph = wind magnets (EV-motor magnets: small). HALEU's 90% is an assessment, not data. Potentially coercive suppliers follow the OSI rule for the United States: the largest here are China, Russia, Myanmar and Indonesia.",
+    "Not shown for lack of a component-level measure: battery enclosures and next-generation PV."
+  ],
+  "source": "Source: NEIS Center, Three Yards for Three Different Problems (discussion draft, Oct 2026), as curated in OSI yards_fences_assessments.csv; IEA Critical Minerals Dataset 2026 and Energy Technology Perspectives (production); UN Comtrade via the OSI Sector bundle, 2024 (exports); OSI strategic-position engine, canonical run of Dec 5 2026 (OSI yard for the United States).",
+  "files": {
+    "white": {
+      "png": "figures/png/fig02a_concentration_vs_consequence.png",
+      "svg": "figures/svg/fig02a_concentration_vs_consequence.svg",
+      "pdf": "figures/pdf/fig02a_concentration_vs_consequence.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig02a_concentration_vs_consequence_blue.png",
+      "svg": "figures/svg/fig02a_concentration_vs_consequence_blue.svg"
+    },
+    "data": "figures/data/fig02a_concentration_vs_consequence.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 10.5268,
+    "blue": 10.5268
+  },
+  "rendered": "2026-12-09 14:46",
+  "headline": "Six of 14 physical components have a potentially coercive supplier with half or more of world supply; only three also carry high or severe consequences",
+  "caption": "Exposure to potentially coercive suppliers against the ordinal consequence of disruption for 14 physical components, with production and export measures shown separately, and five digitally active control layers listed apart.",
+  "finding": "Concentration and consequence rarely coincide. 6 of 14 components have a potentially coercive supplier above 50% of world supply, but only Rare-earth separation, NdFeB permanent magnets, HALEU enrichment pair that with high or severe consequences (HALEU on assessment, not data). Battery cells, graphite anode and conventional modules are concentrated but moderate in consequence; large power transformers and LEU are high-consequence but their largest coercive supplier holds only about a quarter of world exports (all potentially coercive exporters together about 30% and 33%).",
+  "caveats": [
+    "Consequence, substitutability and qualification/reconstitution times are curated ordinal judgements (confidence low to moderate), not measurements.",
+    "Production and export shares are different measures: China's dominance of processing is often invisible in export data (rare-earth compound exports are led by Myanmar, whose output is processed in China).",
+    "Magnets are judged on rare-earth refining (the input), as in the OSI engine; magnet trade (HS 8505.11/.19/.90) includes ferrite and electromagnets.",
+    "HALEU's 90% is a curated assessment (Russia the only commercial-scale supplier), not data; HS 2844.20 does not separate HALEU from LEU.",
+    "Transformer exports cover HS 8504.21-.34 (all sizes); large units alone (HS 8504.23, reporter data) give a similar China share (27%).",
+    "Racking trade (HS 7308.90, 7610.90) is generic steel and aluminium structures: it overstates any racking-specific concentration.",
+    "Potentially coercive = OSI rule for the United States (China, Hong Kong, Macao, Russia, plus the opposite UN-voting bloc, which includes Myanmar and Indonesia). Non-aligned suppliers are not counted.",
+    "World supply shares measure leverage, not U.S. dependence: the OSI engine's coercion test also requires U.S. own exposure (the coercive share of U.S. imports of the node, or of its embedded downstream use where larger) to reach 25%. U.S. import shares of 14-20% are why it places rare-earth separation, wind magnets, HALEU and LEU in the medium yard; graphite anode passes on embedded use, not on direct imports (15%).",
+    "Magnets appear twice in the OSI layer table for the United States: the wind-generator layer (plotted; medium yard, coercive share of U.S. imports 14%) and the EV drive-motor layer (small yard, 32%). The OSI glyph shows the wind layer, matching the curated component.",
+    "The 50% line is the engine's default coercion threshold (config/strategic_position.yml coercion: 0.5); where the largest coercive supplier already applies export controls to the node, the engine passes the world leg at the 40% marginal line instead. No plotted component falls between 40% and 50% on its banded measure, so no band changes.",
+    "The x-axis is the largest single potentially coercive supplier, as in the engine; all potentially coercive suppliers together hold more (e.g. rare-earth compound exports: Myanmar 35%, all coercive 64%; PV module exports: China 57%, all coercive 75%). The U.S. coercive set has 51 economies, including Vietnam and Kazakhstan.",
+    "Five components sit within two points of the 25% band edge (cathode 24.9%, transformers 25.4%, drive units 25.9%, LEU 26.5%, cables 26.7%); their matrix column is not robust to the choice of trade measure (see Discrepancies)."
+  ],
+  "vintage": "Consequence, times and paper placements: yards_fences_assessments.csv (main f300635d). Production shares and OSI yards: canonical posture run c1bbb369 (Dec 5 2026; IEA Critical Minerals 2026, IEA ETP capacity). Export shares: published Sector bundle, HS6 sub-components, 2024.",
+  "status": "Requires targeted validation",
+  "placement": "Small yard",
+  "version": "A (scatter / dot plot)"
+}

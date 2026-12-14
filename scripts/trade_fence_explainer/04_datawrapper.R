@@ -18,7 +18,9 @@ registry_path <- abs_path(dwc$registry)
 
 if (!nzchar(Sys.getenv("DATAWRAPPER_KEY")) && nzchar(Sys.getenv("OPSI_RENVIRON"))) readRenviron(Sys.getenv("OPSI_RENVIRON"))
 key <- Sys.getenv("DATAWRAPPER_KEY")
-if (!nzchar(key)) stop("Set DATAWRAPPER_KEY (or OPSI_RENVIRON to the .Renviron that holds it).")
+# OPSI_DW_DRY_RUN=true builds and lists the specs without calling the API (no token needed).
+dry_run <- tolower(Sys.getenv("OPSI_DW_DRY_RUN", "false")) %in% c("1", "true", "yes")
+if (!nzchar(key) && !dry_run) stop("Set DATAWRAPPER_KEY (or OPSI_RENVIRON to the .Renviron that holds it).")
 
 api <- function(path, method = "GET", json = NULL, file = NULL) {
   r <- httr2::request(paste0("https://api.datawrapper.de/v3", path)) |> httr2::req_auth_bearer_token(key) |>
@@ -53,12 +55,45 @@ d <- list(tech = rd("00a_trade_by_technology.csv"), stage = rd("00a_trade_by_sta
           summary = rd("05b_verdict_summary.csv"), threshold = rd("05_threshold_sensitivity.csv"), dollars = rd("06_dollar_weighted_misalignment.csv"),
           allies = rd("07_why_allies_pay.csv"), solar = rd("08a_solar_trade_response.csv"), capacity = cap,
           battery = rd("08b_battery_trade_response.csv"), ownership = rd("08b_battery_ownership.csv"), fence = rd("fence_change_vs_diversification.csv"))
+if (file.exists(file.path(data_dir, "00d_world_exports_index.csv"))) d$world <- rd("00d_world_exports_index.csv")
+if (file.exists(file.path(data_dir, "05c_secure_lens.csv"))) {
+  d$lens_secure <- rd("05c_secure_lens.csv"); d$lens_compete <- rd("05d_compete_lens.csv"); d$lens_deploy <- rd("05e_deploy_lens.csv")
+}
+if (file.exists(file.path(data_dir, "09_chart_matrix.csv"))) {
+  d$obj_matrix <- rd("09_chart_matrix.csv"); d$obj_posture <- rd("09_posture_text.csv"); d$obj_measures <- rd("09_intervention_objectives.csv")
+}
+if (file.exists(file.path(data_dir, "00e_distortive_policies_by_family.csv"))) {
+  d$nipo_family <- rd("00e_distortive_policies_by_family.csv"); d$nipo_jurisdiction <- rd("00e_distortive_policies_by_jurisdiction.csv")
+  d$nipo_sensitivity <- rd("00e_distortive_policies_sensitivity.csv"); d$nipo_lag <- rd("00e_reporting_lag.csv")
+  d$nipo_window <- rd("00e_same_window_comparison.csv"); d$nipo_scope <- rd("00e_distortive_policies_scope_summary.csv")
+  d$nipo_meta <- rd("00e_meta.csv")
+  d$nipo_cfg <- cfg$nipo
+}
+# the 25 November 2026 USTR Section 301 proposals (proposed, not in force; 01b_ustr_proposal.R): charts 02b, 03b, 05f, 06b
+if (file.exists(file.path(data_dir, "16_ustr_proposal_cells.csv"))) d$ustr_cells <- rd("16_ustr_proposal_cells.csv")
+if (file.exists(file.path(data_dir, "16_ustr_proposal_partners.csv"))) d$ustr_partners <- rd("16_ustr_proposal_partners.csv")
+if (file.exists(file.path(data_dir, "05_ustr_proposal_verdict_counts.csv"))) d$ustr_verdicts <- rd("05_ustr_proposal_verdict_counts.csv")
+if (file.exists(file.path(data_dir, "06_ustr_proposal_dollar_weighted.csv"))) d$ustr_dollars <- rd("06_ustr_proposal_dollar_weighted.csv")
+if (file.exists(file.path(data_dir, "10a_tri_variance_explained.csv"))) {
+  d$reg_a <- rd("10a_tri_variance_explained.csv"); d$reg_b <- rd("10b_tri_explanation_tests.csv"); d$reg_c <- rd("10c_tri_effects.csv")
+  tt <- rd("10_titles.csv"); d$reg_titles <- stats::setNames(as.list(tt$title), tt$chart)
+  if (file.exists(file.path(data_dir, "10d_instrument_decomposition.csv"))) d$reg_d <- rd("10d_instrument_decomposition.csv")
+}
 data_month <- format(as.Date(paste0(I[["data_month"]], "-01")), "%B %Y")
 snapshot <- sub("^0", "", format(as.Date(I[["snapshot_date"]]), "%d %B %Y"))
 specs <- tfe_dw_specs(d, period = "January-August", data_month = data_month, snapshot = snapshot)
+if (dry_run) {
+  for (s in specs) message(sprintf("%-45s %-22s %3d x %-2d  %s", s$key, s$type, nrow(s$data), ncol(s$data), s$title))
+  message(length(specs), " specs built (dry run; nothing sent).")
+  quit(save = "no")
+}
 
-reg <- if (file.exists(registry_path)) utils::read.csv(registry_path, colClasses = "character") else
+# When the registry was locked on the last run, its newer copy (.new.csv) holds the latest IDs: read whichever is newer.
+alt <- sub("[.]csv$", ".new.csv", registry_path)
+reg_in <- if (file.exists(alt) && (!file.exists(registry_path) || file.mtime(alt) > file.mtime(registry_path))) alt else registry_path
+reg <- if (file.exists(reg_in)) utils::read.csv(reg_in, colClasses = "character") else
   data.frame(key = character(), id = character(), title = character(), type = character(), edit_url = character(), status = character())
+if (reg_in == alt) message("reading the newer registry copy ", alt)
 publish <- tolower(Sys.getenv("OPSI_DW_PUBLISH", "false")) %in% c("1", "true", "yes")
 for (s in specs) {
   id <- reg$id[match(s$key, reg$key)]
@@ -77,5 +112,10 @@ for (s in specs) {
   reg <- rbind(reg[reg$key != s$key, ], row)
 }
 reg <- reg[match(vapply(specs, function(s) s$key, character(1)), reg$key), ]
-utils::write.csv(reg, registry_path, row.names = FALSE)
+ok <- tryCatch({ utils::write.csv(reg, registry_path, row.names = FALSE); TRUE }, error = function(e) FALSE)
+if (ok && file.exists(alt)) invisible(file.remove(alt))
+if (!ok) {
+  utils::write.csv(reg, alt, row.names = FALSE)
+  warning(registry_path, " is locked (open in another program?); wrote ", alt, ". The next run reads it; replace the registry with it when the file is closed.")
+}
 message("Datawrapper: ", nrow(reg), " charts in folder ", dwc$folder_id, " (", dwc$folder_name, "); registry ", registry_path)

@@ -1,0 +1,47 @@
+{
+  "id": "02D_ai_datacentres_vs_supply",
+  "family": "02_ai",
+  "title": "So far, new US supply has outpaced data-centre demand growth",
+  "subtitle": "United States. Energy (TWh) and capacity (GW) shown separately: change 2023-2025 and annual additions 2018-2026",
+  "notes": [
+    "Note: Data-centre consumption is an IEA modelled estimate (154 TWh in 2023, 224 in 2025). Generation and demand from Ember (demand = generation + net imports). Capacity = net summer MW entering operation (EIA-860M, incl. units since retired); 2026 = Jan-Oct (faded). A GW of solar or batteries yields far fewer TWh, and less firm supply, than a GW of gas or nuclear."
+  ],
+  "source": "Sources: IEA, Key Questions on Energy and AI (2026), Table A.4; Ember monthly electricity data; EIA-860M (Oct 2026 inventory).",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02D_ai_datacentres_vs_supply.png",
+      "svg": "figures/02_ai/white/02D_ai_datacentres_vs_supply.svg",
+      "pdf": "figures/02_ai/white/02D_ai_datacentres_vs_supply.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02D_ai_datacentres_vs_supply.png",
+      "svg": "figures/02_ai/blue/02D_ai_datacentres_vs_supply.svg"
+    },
+    "data": "figures/02_ai/data/02D_ai_datacentres_vs_supply.csv"
+  },
+  "height_in": {
+    "white": 8.09,
+    "blue": 8.09
+  },
+  "rendered": "2026-12-02 19:00",
+  "measures": "US data-centre electricity growth against total demand and generation growth (TWh), and annual capacity additions (GW).",
+  "finding": "2023-2025: US data-centre use rose about 70 TWh (IEA estimate) while total demand rose 259 TWh and solar plus wind generation 193 TWh (dispatchable sources +73 TWh). Capacity entering service: 43.4 GW in 2023, 50.5 GW in 2024, 56.7 GW in 2025, mostly solar and batteries.",
+  "coverage": "United States; 2023-2025 (energy), 2018-Oct 2026 (capacity)",
+  "vintage": "Retrieved 02 Dec 2026; Ember monthly to Oct 2026; EIA-860M Oct 2026; EIA-930 to Nov 2026; EIA-861M to Sep 2026.",
+  "caveats": [
+    "Data-centre TWh are modelled estimates (IEA); LBNL differs (147 TWh in 2022 -> 192 TWh in 2024).",
+    "The national balance hides regional constraints (see 02D_ai_regional_balance).",
+    "GW of solar/batteries and GW of firm capacity are not equivalent in energy or reliability terms."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "why_it_matters": "Tests directly whether physical supply has kept up with AI-driven demand, comparing like with like units.",
+  "event_link": "Huang placed energy at the base of the AI stack; this is the base layer's recent record.",
+  "question_2027": "Can firm additions (gas turbines, nuclear uprates, geothermal) and batteries keep pace if data-centre demand follows LBNL's reference path?",
+  "data_quality": "medium-high: official generation and inventory data; data-centre TWh modelled",
+  "originality": "medium",
+  "suitability": "high",
+  "headline": "So far, new US supply has outpaced data-centre demand growth",
+  "subhead": "TWh and GW shown separately"
+}

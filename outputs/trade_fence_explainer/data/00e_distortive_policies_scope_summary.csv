@@ -1,0 +1,12 @@
+"reason","Freq","label","included_by_review"
+"no electro-industrial product",12488,"",
+"in scope",5339,"",13
+"excluded: china_listed_company",2430,"Chinese listed-company firm-year subsidy disclosures (documented only to 2024)",
+"international financial institution",1575,"",
+"excluded: buy_america_steel",970,"Buy America iron-and-steel conditions on transport, water and other grants",
+"no product codes",789,"",
+"excluded: general_vehicles",622,"support for vehicles in general (no electric-vehicle reference)",
+"economy-wide (over 500 HS6 codes)",602,"",
+"excluded: semiconductors",125,"chip programmes matched through generic semiconductor codes",
+"excluded: broadband",122,"broadband grants (ReConnect and similar)",
+"excluded: aircraft_engines",89,"aircraft engines matched through gas-turbine codes",

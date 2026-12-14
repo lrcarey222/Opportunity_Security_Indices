@@ -1,0 +1,190 @@
+# Merge report
+
+Batches: accounts, auth_fin, auth_tax, auth_trade, cmte_house, cmte_senate, evidence, inst_a, inst_b, inst_c, inst_d, intl, leg_major, leg_other, prog_doe, prog_fin, prog_reg, prog_tax
+
+## Record counts
+- institutions: 82
+- authorities: 86
+- programs: 151
+- committees: 91
+- legislation: 38
+- provisions: 259
+- accounts: 98
+- arrangements: 44
+- sources: 561
+
+## Log
+- auth_fin/institution_authority.csv: 74 rows
+- auth_tax/institution_authority.csv: 59 rows
+- auth_trade/institution_authority.csv: 82 rows
+- inst_a/institution_authority.csv: 41 rows
+- inst_b/institution_authority.csv: 38 rows
+- inst_c/institution_authority.csv: 57 rows
+- inst_d/institution_authority.csv: 8 rows
+- inst_c/institution_program_role.csv: 77 rows
+- inst_d/institution_program_role.csv: 10 rows
+- prog_doe/institution_program_role.csv: 116 rows
+- prog_fin/institution_program_role.csv: 107 rows
+- prog_reg/institution_program_role.csv: 138 rows
+- prog_tax/institution_program_role.csv: 72 rows
+- prog_doe/program_authority.csv: 38 rows
+- prog_fin/program_authority.csv: 56 rows
+- prog_reg/program_authority.csv: 41 rows
+- prog_tax/program_authority.csv: 36 rows
+- prog_doe/program_instrument.csv: 62 rows
+- prog_fin/program_instrument.csv: 44 rows
+- prog_reg/program_instrument.csv: 61 rows
+- prog_tax/program_instrument.csv: 28 rows
+- prog_doe/program_sector_node.csv: 12 rows
+- prog_fin/program_sector_node.csv: 94 rows
+- prog_reg/program_sector_node.csv: 111 rows
+- prog_tax/program_sector_node.csv: 8 rows
+- accounts/program_budget_account.csv: 14 rows
+- prog_doe/program_budget_account.csv: 77 rows
+- prog_fin/program_budget_account.csv: 8 rows
+- prog_reg/program_budget_account.csv: 8 rows
+- prog_tax/program_budget_account.csv: 21 rows
+- cmte_house/authority_committee.csv: 143 rows
+- cmte_senate/authority_committee.csv: 101 rows
+- cmte_house/committee_institution.csv: 148 rows
+- cmte_senate/committee_institution.csv: 156 rows
+- inst_c/committee_institution.csv: 68 rows
+- inst_d/committee_institution.csv: 68 rows
+- leg_major/legislation_committee.csv: 99 rows
+- leg_other/legislation_committee.csv: 81 rows
+- leg_major/provision_authority.csv: 117 rows
+- leg_other/provision_authority.csv: 104 rows
+- accounts/program_appropriations.csv: 28 rows
+- prog_doe/program_appropriations.csv: 81 rows
+- prog_fin/program_appropriations.csv: 32 rows
+- prog_reg/program_appropriations.csv: 2 rows
+- prog_tax/program_appropriations.csv: 2 rows
+- evidence/program_evidence.csv: 209 rows
+- evidence/institution_evidence.csv: 206 rows
+- intl/arrangement_institution.csv: 63 rows
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in auth_fin)
+- source pl_117_167: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ167.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ167/html/PLAW-117publ167.htm in auth_fin)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in auth_fin)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in auth_fin)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in auth_fin)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm in auth_fin)
+- source pl_119_103: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ103.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm in auth_fin)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in auth_tax)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in auth_tax)
+- source pl_117_167: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ167.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ167/html/PLAW-117publ167.htm in auth_tax)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in auth_trade)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in auth_trade)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in auth_trade)
+- source pl_119_103: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ103.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm in auth_trade)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm in auth_trade)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in auth_trade)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in cmte_senate)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in cmte_senate)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in cmte_senate)
+- source uscode_42_7131: url differs (https://www.govinfo.gov/link/uscode/42/7131?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/42/7131?link-type=html in inst_a)
+- source uscode_42_16538: url differs (https://www.govinfo.gov/link/uscode/42/16538?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/42/16538?link-type=html in inst_a)
+- source uscode_42_3121: url differs (https://www.govinfo.gov/link/uscode/42/3121?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/42/3121?link-type=html in inst_a)
+- source uscode_15_278k: url differs (https://www.govinfo.gov/link/uscode/15/278k?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/15/278k?link-type=html in inst_a)
+- source uscode_15_278s: url differs (https://www.govinfo.gov/link/uscode/15/278s?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/15/278s?link-type=html in inst_a)
+- source uscode_15_4652: url differs (https://www.govinfo.gov/link/uscode/15/4652?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/15/4652?link-type=html in inst_a)
+- source uscode_15_4656: url differs (https://www.govinfo.gov/link/uscode/15/4656?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/15/4656?link-type=html in inst_a)
+- source uscode_15_3722a: url differs (https://www.govinfo.gov/link/uscode/15/3722a?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/15/3722a?link-type=html in inst_a)
+- source uscode_50_4565: url differs (https://www.govinfo.gov/link/uscode/50/4565?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/50/4565?link-type=html in inst_a)
+- source uscode_19_1862: url differs (https://www.govinfo.gov/link/uscode/19/1862?type=usc&year=mostrecent&link-type=html vs https://www.govinfo.gov/link/uscode/19/1862?link-type=html in inst_a)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in inst_a)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in inst_a)
+- source eo_14255: url differs (https://www.federalregister.gov/documents/2025/04/03/2025-05908 vs https://www.federalregister.gov/d/2025-05908 in inst_a)
+- source agency_doe_org_chart_2026_08_03: url differs (https://www.energy.gov/organization-chart vs https://www.energy.gov/documents/department-energy-organization-chart in inst_a)
+- source uscode_10_149: url differs (https://www.govinfo.gov/link/uscode/10/149?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section149&num=0&edition=prelim in inst_b)
+- source uscode_50_98h: url differs (https://www.govinfo.gov/link/uscode/50/98h?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title50-section98h&num=0&edition=prelim in inst_b)
+- source uscode_50_4533: url differs (https://www.govinfo.gov/link/uscode/50/4533?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title50-section4533&num=0&edition=prelim in inst_b)
+- source uscode_50_4534: url differs (https://www.govinfo.gov/link/uscode/50/4534?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title50-section4534&num=0&edition=prelim in inst_b)
+- source uscode_50_4564: url differs (https://www.govinfo.gov/link/uscode/50/4564?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title50-section4564&num=0&edition=prelim in inst_b)
+- source uscode_50_4565: url differs (https://www.govinfo.gov/link/uscode/50/4565?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title50-section4565&num=0&edition=prelim in inst_b)
+- source uscode_19_1862: url differs (https://www.govinfo.gov/link/uscode/19/1862?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section1862&num=0&edition=prelim in inst_b)
+- source uscode_19_1673: url differs (https://www.govinfo.gov/link/uscode/19/1673?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section1673&num=0&edition=prelim in inst_b)
+- source uscode_19_1307: url differs (https://www.govinfo.gov/link/uscode/19/1307?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section1307&num=0&edition=prelim in inst_b)
+- source uscode_19_2411: url differs (https://www.govinfo.gov/link/uscode/19/2411?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section2411&num=0&edition=prelim in inst_b)
+- source uscode_19_2251: url differs (https://www.govinfo.gov/link/uscode/19/2251?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section2251&num=0&edition=prelim in inst_b)
+- source uscode_30_1606: url differs (https://www.govinfo.gov/link/uscode/30/1606?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title30-section1606&num=0&edition=prelim in inst_b)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in inst_b)
+- source pl_119_103: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ103.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm in inst_b)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/app/collection/plaw/119 in inst_b)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/app/collection/plaw/119 in inst_b)
+- source eo_14241: url differs (https://www.federalregister.gov/documents/2025/03/25/2025-05212 vs https://www.federalregister.gov/d/2025-05212 in inst_b)
+- source house_rule_x_119: url differs (https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf vs https://www.govinfo.gov/app/collection/hman in inst_b)
+- source scotus_24_1287: url differs (https://www.supremecourt.gov/opinions/25pdf/24-1287diff_3d9g.pdf vs https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf in inst_b)
+- source uscode_12_635e: url differs (https://www.govinfo.gov/link/uscode/12/635e?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_12_635f: url differs (https://www.govinfo.gov/link/uscode/12/635f?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_12_2285: url differs (https://www.govinfo.gov/link/uscode/12/2285?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_12_2288: url differs (https://www.govinfo.gov/link/uscode/12/2288?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_22_9624: url differs (https://www.govinfo.gov/link/uscode/22/9624?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_22_9633: url differs (https://www.govinfo.gov/link/uscode/22/9633?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_22_2421: url differs (https://www.govinfo.gov/link/uscode/22/2421?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_31_301: url differs (https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title31-section301&num=0&edition=prelim vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_42_4370m_12: url differs (https://www.govinfo.gov/link/uscode/42/4370m-12?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source uscode_23_151: url differs (https://www.govinfo.gov/link/uscode/23/151?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/download/download.shtml in inst_c)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.congress.gov/ in inst_c)
+- source eo_14241: url differs (https://www.federalregister.gov/documents/2025/03/25/2025-05212 vs https://www.federalregister.gov/d/2025-05212 in inst_c)
+- source house_rule_x_119: url differs (https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf vs https://rules.house.gov/ in inst_c)
+- source senate_rule_xxv: url differs (https://www.rules.senate.gov/download/the-rules-of-the-senate-117th vs https://www.rules.senate.gov/ in inst_c)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm in inst_c)
+- source uscode_26_8001: url differs (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleG.htm vs https://www.govinfo.gov/link/uscode/26/8001?type=usc&year=mostrecent&link-type=html in inst_d)
+- source uscode_26_8002: url differs (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleG.htm vs https://www.govinfo.gov/link/uscode/26/8002?type=usc&year=mostrecent&link-type=html in inst_d)
+- source uscode_26_8021: url differs (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleG.htm vs https://www.govinfo.gov/link/uscode/26/8021?type=usc&year=mostrecent&link-type=html in inst_d)
+- source uscode_26_8022: url differs (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleG.htm vs https://www.govinfo.gov/link/uscode/26/8022?type=usc&year=mostrecent&link-type=html in inst_d)
+- source pl_119_37: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ37.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm in inst_d)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in inst_d)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm in inst_d)
+- source pl_117_58: url differs (https://www.govinfo.gov/content/pkg/PLAW-117publ58/html/PLAW-117publ58.htm vs https://www.congress.gov/117/plaws/publ58/PLAW-117publ58.pdf in inst_d)
+- source eo_14347: url differs (https://www.federalregister.gov/d/2025-17508 vs https://www.federalregister.gov/documents/2025/09/10/2025-17508/restoring-the-united-states-department-of-war in inst_d)
+- source house_rule_x_119: url differs (https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf vs https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg463.htm in inst_d)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in intl)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in leg_major)
+- source pl_117_167: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ167.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ167/html/PLAW-117publ167.htm in leg_major)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in leg_major)
+- source uscode_22_9624: url differs (https://www.govinfo.gov/link/uscode/22/9624?type=usc&year=mostrecent&link-type=html vs https://www.law.cornell.edu/uscode/text/22/9624 in leg_major)
+- source uscode_12_635f: url differs (https://www.govinfo.gov/link/uscode/12/635f?type=usc&year=mostrecent&link-type=html vs https://www.law.cornell.edu/uscode/text/12/635f in leg_major)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in leg_other)
+- source pl_119_37: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ37.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm in leg_other)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in leg_other)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm in leg_other)
+- source pl_119_103: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ103.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm in leg_other)
+- source billstatus_hr1520-119: url differs (https://www.govinfo.gov/app/details/BILLS-119hr1520eah vs https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml in leg_other)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in prog_doe)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in prog_doe)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in prog_doe)
+- source uscode_42_16517: url differs (https://www.govinfo.gov/link/uscode/42/16517?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=(title:42%20section:16517%20edition:prelim) in prog_doe)
+- source agency_doe_org_chart_2026_08_03: url differs (https://www.energy.gov/organization-chart vs https://www.energy.gov/documents/department-energy-organization-chart in prog_doe)
+- source uscode_2_661c: url differs (https://www.govinfo.gov/link/uscode/2/661c?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title2-section661c&edition=prelim in prog_doe)
+- source pl_117_167: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ167.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ167/html/PLAW-117publ167.htm in prog_fin)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in prog_fin)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in prog_fin)
+- source pl_119_37: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ37.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm in prog_fin)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in prog_fin)
+- source pl_119_74: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ74.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm in prog_fin)
+- source pl_119_75: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ75.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm in prog_fin)
+- source pl_119_103: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ103.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm in prog_fin)
+- source uscode_50_4812: url differs (https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title50-section4812&num=0&edition=prelim vs https://www.govinfo.gov/link/uscode/50/4812?type=usc&year=mostrecent&link-type=html in prog_fin)
+- source uscode_12_635: url differs (https://uscode.house.gov/download/download.shtml vs https://www.govinfo.gov/link/uscode/12/635?type=usc&year=mostrecent&link-type=html in prog_fin)
+- source uscode_22_9621: url differs (https://uscode.house.gov/download/download.shtml vs https://www.govinfo.gov/link/uscode/22/9621?type=usc&year=mostrecent&link-type=html in prog_fin)
+- source eo_14255: url differs (https://www.federalregister.gov/documents/2025/04/03/2025-05908 vs https://www.federalregister.gov/d/2025-05908 in prog_fin)
+- source house_rule_x_119: url differs (https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf vs https://rules.house.gov/ in prog_fin)
+- source senate_rule_xxv: url differs (https://www.rules.senate.gov/download/the-rules-of-the-senate-117th vs https://www.rules.senate.gov/ in prog_fin)
+- source eo_14241: url differs (https://www.federalregister.gov/documents/2025/03/25/2025-05212 vs https://www.federalregister.gov/d/2025-05212 in prog_reg)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in prog_reg)
+- source pl_117_58: url differs (https://www.govinfo.gov/content/pkg/PLAW-117publ58/html/PLAW-117publ58.htm vs https://www.govinfo.gov/app/details/PLAW-117publ58 in prog_reg)
+- source pl_118_67: url differs (https://www.govinfo.gov/content/pkg/PLAW-118publ67/html/PLAW-118publ67.htm vs https://www.govinfo.gov/app/details/PLAW-118publ67 in prog_reg)
+- source pl_118_5: url differs (https://www.govinfo.gov/content/pkg/PLAW-118publ5/html/PLAW-118publ5.htm vs https://www.govinfo.gov/app/details/PLAW-118publ5 in prog_reg)
+- source uscode_19_1862: url differs (https://www.govinfo.gov/link/uscode/19/1862?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section1862 in prog_reg)
+- source uscode_16_824a_3: url differs (https://www.govinfo.gov/link/uscode/16/824a-3?type=usc&year=mostrecent&link-type=html vs https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title16-section824a-3 in prog_reg)
+- source house_rule_x_119: url differs (https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf vs https://rules.house.gov/ in prog_reg)
+- source senate_rule_xxv: url differs (https://www.rules.senate.gov/download/the-rules-of-the-senate-117th vs https://www.rules.senate.gov/ in prog_reg)
+- source pl_117_169: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ169.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm in prog_tax)
+- source pl_117_167: url differs (https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117publ167.xml vs https://www.govinfo.gov/content/pkg/PLAW-117publ167/html/PLAW-117publ167.htm in prog_tax)
+- source pl_119_21: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ21.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm in prog_tax)
+- source pl_119_60: url differs (https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ60.xml vs https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm in prog_tax)
+- source eo_14315: url differs (https://www.federalregister.gov/d/2025-12961 vs https://www.federalregister.gov/documents/2025/07/10/2025-12961 in prog_tax)
+- source procl_11045: url differs (https://www.federalregister.gov/d/2026-14990 vs https://www.federalregister.gov/documents/2026/07/23/2026-14990/further-strengthening-actions-taken-to-adjust-imports-of-aluminum-into-the-united-states in prog_tax)
+- source procl_11052: url differs (https://www.federalregister.gov/d/2026-16400 vs https://www.federalregister.gov/documents/2026/08/11/2026-16400 in prog_tax)
+- source house_rule_x_119: url differs (https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf vs https://rules.house.gov/ in prog_tax)

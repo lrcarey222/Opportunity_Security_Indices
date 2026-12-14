@@ -37,6 +37,8 @@ outputs/*
 !outputs/federal_spending/
 # Portfolio allocation model outputs are versioned (docs/portfolio/README.md); synthetic ones are illustrative only.
 !outputs/portfolio/
+# Institutional Atlas outputs are versioned (Handbook Part III exhibits; docs/institutional_atlas/README.md).
+!outputs/institutional_atlas/
 !data/raw/2026-01-10/
 !data/raw/2026-01-10/GTA NIPO - February 2026.xlsx
 

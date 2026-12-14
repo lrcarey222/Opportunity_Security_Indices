@@ -1,0 +1,11 @@
+"series_id","label","category","latest_quarter","base_2022avg","base_2022q1","real_cpi","rank_2022avg","rank_2022q1","rank_real"
+"eq_SOX","Chip stocks (SOX)","Financial","2026Q3",410.394720642252,344.328624288945,358.242644589156,2,3,3
+"eq_SPX","S&P 500","Financial","2026Q3",185.796508562271,170.671180356927,162.372500190711,4,4,4
+"capex_big4","Hyperscaler capex","Investment","2026Q3",407.293293796828,453.463865409982,361.509059646391,3,2,2
+"vip_data_center","Data-centre construction","Investment","2026Q3",711.03029498623,815.881815412735,622.927416104032,1,1,1
+"semi_world","Chip-equipment sales","Investment","2026Q2",136.562935438922,141.682729375482,122.477482733676,5,6,6
+"elec_us_sales","US electricity sales","Electricity","2026Q3",105.782471751228,108.235798694801,,8,8,8
+"elec_va_commercial","Virginia commercial sales","Electricity","2026Q3",129.898644149472,145.739922793474,,6,5,5
+"cap_us_total","US generating capacity","Electricity","2026Q3",114.368892972234,114.885559151755,,7,7,7
+"capex_msft_amzn","MSFT+AMZN cash capex","Investment (capex definition check)","2026Q3",397.128250370421,401.781688770898,,,,
+"capex_msft_amzn_incl_fl","MSFT+AMZN cash + finance-lease assets","Investment (capex definition check)","2026Q3",408.334689714292,390.893226272216,,,,

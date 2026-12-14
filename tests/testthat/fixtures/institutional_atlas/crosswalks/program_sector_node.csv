@@ -1,0 +1,3 @@
+program_id,tech,stage,sector_id,node_id,coverage_type,basis,reach,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+US-DOE-LPO-1706,Batteries,Refining,,lithium-chemicals,horizontal,formal_eligibility,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+US-EXIM-GENERAL,,,capital_mobilization,,horizontal,formal_eligibility,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,

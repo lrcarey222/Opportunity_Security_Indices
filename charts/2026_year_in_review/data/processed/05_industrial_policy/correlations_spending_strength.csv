@@ -1,0 +1,781 @@
+"group","x","y","r","n"
+"All pairs","fiscal_usd2024","strength",0.616818720261664,126
+"Batteries","fiscal_usd2024","strength",0.673217572270217,18
+"Solar","fiscal_usd2024","strength",0.618163054695562,18
+"Electric Grid","fiscal_usd2024","strength",0.506707946336429,18
+"Nuclear","fiscal_usd2024","strength",0.741216252883669,18
+"Wind","fiscal_usd2024","strength",0.365513729659514,18
+"Electric Vehicles","fiscal_usd2024","strength",0.706246867477705,18
+"Green Hydrogen","fiscal_usd2024","strength",0.843337013739652,18
+"USA","fiscal_usd2024","strength",0.857142857142857,7
+"CHN","fiscal_usd2024","strength",0.285714285714286,7
+"DEU","fiscal_usd2024","strength",0.535714285714286,7
+"FRA","fiscal_usd2024","strength",0.214285714285714,7
+"ITA","fiscal_usd2024","strength",0.178571428571429,7
+"JPN","fiscal_usd2024","strength",0.678571428571428,7
+"KOR","fiscal_usd2024","strength",-0.285714285714286,7
+"IND","fiscal_usd2024","strength",0.142857142857143,7
+"AUS","fiscal_usd2024","strength",0.571428571428571,7
+"CAN","fiscal_usd2024","strength",0.75,7
+"GBR","fiscal_usd2024","strength",0.357142857142857,7
+"BRA","fiscal_usd2024","strength",0,7
+"MEX","fiscal_usd2024","strength",0.522543728363424,7
+"IDN","fiscal_usd2024","strength",0.710559712406427,7
+"TUR","fiscal_usd2024","strength",0.630656223886891,7
+"ZAF","fiscal_usd2024","strength",-0.0373978796003383,7
+"ARG","fiscal_usd2024","strength",0,7
+"SAU","fiscal_usd2024","strength",0.197027601559775,7
+"All pairs","fiscal_usd2024","strength_needw",0.574006770583865,126
+"Batteries","fiscal_usd2024","strength_needw",0.654603261516201,18
+"Solar","fiscal_usd2024","strength_needw",0.479876160990712,18
+"Electric Grid","fiscal_usd2024","strength_needw",0.543859649122807,18
+"Nuclear","fiscal_usd2024","strength_needw",0.72325377776033,18
+"Wind","fiscal_usd2024","strength_needw",0.421270061302491,18
+"Electric Vehicles","fiscal_usd2024","strength_needw",0.710376966117926,18
+"Green Hydrogen","fiscal_usd2024","strength_needw",0.858377419080231,18
+"USA","fiscal_usd2024","strength_needw",0.321428571428571,7
+"CHN","fiscal_usd2024","strength_needw",0.428571428571428,7
+"DEU","fiscal_usd2024","strength_needw",0.428571428571428,7
+"FRA","fiscal_usd2024","strength_needw",-0.178571428571429,7
+"ITA","fiscal_usd2024","strength_needw",0.285714285714286,7
+"JPN","fiscal_usd2024","strength_needw",0.0714285714285714,7
+"KOR","fiscal_usd2024","strength_needw",-0.0714285714285714,7
+"IND","fiscal_usd2024","strength_needw",0.0714285714285714,7
+"AUS","fiscal_usd2024","strength_needw",0.357142857142857,7
+"CAN","fiscal_usd2024","strength_needw",0.75,7
+"GBR","fiscal_usd2024","strength_needw",0.0714285714285714,7
+"BRA","fiscal_usd2024","strength_needw",-0.178571428571429,7
+"MEX","fiscal_usd2024","strength_needw",0.738768719410358,7
+"IDN","fiscal_usd2024","strength_needw",0.710559712406427,7
+"TUR","fiscal_usd2024","strength_needw",0.522543728363424,7
+"ZAF","fiscal_usd2024","strength_needw",-0.22438727760203,7
+"ARG","fiscal_usd2024","strength_needw",-0.198206241793023,7
+"SAU","fiscal_usd2024","strength_needw",0.47286624374346,7
+"All pairs","fiscal_usd2024","strength_max",0.601223618587598,126
+"Batteries","fiscal_usd2024","strength_max",0.720787477530478,18
+"Solar","fiscal_usd2024","strength_max",0.583075335397317,18
+"Electric Grid","fiscal_usd2024","strength_max",0.409700722394221,18
+"Nuclear","fiscal_usd2024","strength_max",0.720083929209152,18
+"Wind","fiscal_usd2024","strength_max",0.16520394560882,18
+"Electric Vehicles","fiscal_usd2024","strength_max",0.536157024793388,18
+"Green Hydrogen","fiscal_usd2024","strength_max",0.843337013739652,18
+"USA","fiscal_usd2024","strength_max",0.857142857142857,7
+"CHN","fiscal_usd2024","strength_max",0.5,7
+"DEU","fiscal_usd2024","strength_max",0.642857142857143,7
+"FRA","fiscal_usd2024","strength_max",-0.178571428571429,7
+"ITA","fiscal_usd2024","strength_max",0.535714285714286,7
+"JPN","fiscal_usd2024","strength_max",0.321428571428571,7
+"KOR","fiscal_usd2024","strength_max",-0.428571428571428,7
+"IND","fiscal_usd2024","strength_max",0.5,7
+"AUS","fiscal_usd2024","strength_max",0.357142857142857,7
+"CAN","fiscal_usd2024","strength_max",0.91895621194947,7
+"GBR","fiscal_usd2024","strength_max",0.857142857142857,7
+"BRA","fiscal_usd2024","strength_max",0.392857142857143,7
+"MEX","fiscal_usd2024","strength_max",0.810843716426003,7
+"IDN","fiscal_usd2024","strength_max",0.560968194005074,7
+"TUR","fiscal_usd2024","strength_max",0.432449982093868,7
+"ZAF","fiscal_usd2024","strength_max",0.112193638801015,7
+"ARG","fiscal_usd2024","strength_max",0.126131244777378,7
+"SAU","fiscal_usd2024","strength_max",0.197027601559775,7
+"All pairs","fiscal_usd2024","strength_money_free",0.61668646667176,126
+"Batteries","fiscal_usd2024","strength_money_free",0.66080803176754,18
+"Solar","fiscal_usd2024","strength_money_free",0.620227038183695,18
+"Electric Grid","fiscal_usd2024","strength_money_free",0.506707946336429,18
+"Nuclear","fiscal_usd2024","strength_money_free",0.741216252883669,18
+"Wind","fiscal_usd2024","strength_money_free",0.365513729659514,18
+"Electric Vehicles","fiscal_usd2024","strength_money_free",0.704181818157595,18
+"Green Hydrogen","fiscal_usd2024","strength_money_free",0.843337013739652,18
+"USA","fiscal_usd2024","strength_money_free",0.857142857142857,7
+"CHN","fiscal_usd2024","strength_money_free",0.285714285714286,7
+"DEU","fiscal_usd2024","strength_money_free",0.535714285714286,7
+"FRA","fiscal_usd2024","strength_money_free",0.214285714285714,7
+"ITA","fiscal_usd2024","strength_money_free",0.178571428571429,7
+"JPN","fiscal_usd2024","strength_money_free",0.678571428571428,7
+"KOR","fiscal_usd2024","strength_money_free",-0.285714285714286,7
+"IND","fiscal_usd2024","strength_money_free",0.142857142857143,7
+"AUS","fiscal_usd2024","strength_money_free",0.571428571428571,7
+"CAN","fiscal_usd2024","strength_money_free",0.714285714285714,7
+"GBR","fiscal_usd2024","strength_money_free",0.357142857142857,7
+"BRA","fiscal_usd2024","strength_money_free",0,7
+"MEX","fiscal_usd2024","strength_money_free",0.522543728363424,7
+"IDN","fiscal_usd2024","strength_money_free",0.710559712406427,7
+"TUR","fiscal_usd2024","strength_money_free",0.630656223886891,7
+"ZAF","fiscal_usd2024","strength_money_free",-0.0373978796003383,7
+"ARG","fiscal_usd2024","strength_money_free",0,7
+"SAU","fiscal_usd2024","strength_money_free",0.197027601559775,7
+"All pairs","fiscal_usd2024","intensity",0.687416062233851,126
+"Batteries","fiscal_usd2024","intensity",0.733197018033154,18
+"Solar","fiscal_usd2024","intensity",0.690402476780186,18
+"Electric Grid","fiscal_usd2024","intensity",0.636738906088751,18
+"Nuclear","fiscal_usd2024","intensity",0.80561722296143,18
+"Wind","fiscal_usd2024","intensity",0.485286590225908,18
+"Electric Vehicles","fiscal_usd2024","intensity",0.869385763766415,18
+"Green Hydrogen","fiscal_usd2024","intensity",0.858377419080231,18
+"USA","fiscal_usd2024","intensity",0.857142857142857,7
+"CHN","fiscal_usd2024","intensity",0.392857142857143,7
+"DEU","fiscal_usd2024","intensity",0.535714285714286,7
+"FRA","fiscal_usd2024","intensity",0.464285714285714,7
+"ITA","fiscal_usd2024","intensity",0.0714285714285714,7
+"JPN","fiscal_usd2024","intensity",0.571428571428571,7
+"KOR","fiscal_usd2024","intensity",-0.142857142857143,7
+"IND","fiscal_usd2024","intensity",0.357142857142857,7
+"AUS","fiscal_usd2024","intensity",0.714285714285714,7
+"CAN","fiscal_usd2024","intensity",0.571428571428571,7
+"GBR","fiscal_usd2024","intensity",0.285714285714286,7
+"BRA","fiscal_usd2024","intensity",0.178571428571429,7
+"MEX","fiscal_usd2024","intensity",0.738768719410358,7
+"IDN","fiscal_usd2024","intensity",0.934946990008457,7
+"TUR","fiscal_usd2024","intensity",0.702731220902536,7
+"ZAF","fiscal_usd2024","intensity",-0.0370624658330551,7
+"ARG","fiscal_usd2024","intensity",0.270281238808668,7
+"SAU","fiscal_usd2024","intensity",0.374352442963573,7
+"All pairs","fiscal_pct_gdp","strength",0.502064684912124,126
+"Batteries","fiscal_pct_gdp","strength",0.547053910493002,18
+"Solar","fiscal_pct_gdp","strength",0.541795665634675,18
+"Electric Grid","fiscal_pct_gdp","strength",0.199174406604747,18
+"Nuclear","fiscal_pct_gdp","strength",0.495024682075551,18
+"Wind","fiscal_pct_gdp","strength",0.115642761926174,18
+"Electric Vehicles","fiscal_pct_gdp","strength",0.576148760310759,18
+"Green Hydrogen","fiscal_pct_gdp","strength",0.776729504374227,18
+"USA","fiscal_pct_gdp","strength",0.857142857142857,7
+"CHN","fiscal_pct_gdp","strength",0.285714285714286,7
+"DEU","fiscal_pct_gdp","strength",0.535714285714286,7
+"FRA","fiscal_pct_gdp","strength",0.214285714285714,7
+"ITA","fiscal_pct_gdp","strength",0.178571428571429,7
+"JPN","fiscal_pct_gdp","strength",0.678571428571428,7
+"KOR","fiscal_pct_gdp","strength",-0.285714285714286,7
+"IND","fiscal_pct_gdp","strength",0.142857142857143,7
+"AUS","fiscal_pct_gdp","strength",0.571428571428571,7
+"CAN","fiscal_pct_gdp","strength",0.75,7
+"GBR","fiscal_pct_gdp","strength",0.357142857142857,7
+"BRA","fiscal_pct_gdp","strength",0,7
+"MEX","fiscal_pct_gdp","strength",0.522543728363424,7
+"IDN","fiscal_pct_gdp","strength",0.710559712406427,7
+"TUR","fiscal_pct_gdp","strength",0.630656223886891,7
+"ZAF","fiscal_pct_gdp","strength",-0.0373978796003383,7
+"ARG","fiscal_pct_gdp","strength",0,7
+"SAU","fiscal_pct_gdp","strength",0.197027601559775,7
+"All pairs","fiscal_pct_gdp","strength_needw",0.440905755157305,126
+"Batteries","fiscal_pct_gdp","strength_needw",0.54291739699211,18
+"Solar","fiscal_pct_gdp","strength_needw",0.370485036119711,18
+"Electric Grid","fiscal_pct_gdp","strength_needw",0.223942208462332,18
+"Nuclear","fiscal_pct_gdp","strength_needw",0.506647460096535,18
+"Wind","fiscal_pct_gdp","strength_needw",0.187919488130033,18
+"Electric Vehicles","fiscal_pct_gdp","strength_needw",0.569953612350429,18
+"Green Hydrogen","fiscal_pct_gdp","strength_needw",0.862674677748968,18
+"USA","fiscal_pct_gdp","strength_needw",0.321428571428571,7
+"CHN","fiscal_pct_gdp","strength_needw",0.428571428571428,7
+"DEU","fiscal_pct_gdp","strength_needw",0.428571428571428,7
+"FRA","fiscal_pct_gdp","strength_needw",-0.178571428571429,7
+"ITA","fiscal_pct_gdp","strength_needw",0.285714285714286,7
+"JPN","fiscal_pct_gdp","strength_needw",0.0714285714285714,7
+"KOR","fiscal_pct_gdp","strength_needw",-0.0714285714285714,7
+"IND","fiscal_pct_gdp","strength_needw",0.0714285714285714,7
+"AUS","fiscal_pct_gdp","strength_needw",0.357142857142857,7
+"CAN","fiscal_pct_gdp","strength_needw",0.75,7
+"GBR","fiscal_pct_gdp","strength_needw",0.0714285714285714,7
+"BRA","fiscal_pct_gdp","strength_needw",-0.178571428571429,7
+"MEX","fiscal_pct_gdp","strength_needw",0.738768719410358,7
+"IDN","fiscal_pct_gdp","strength_needw",0.710559712406427,7
+"TUR","fiscal_pct_gdp","strength_needw",0.522543728363424,7
+"ZAF","fiscal_pct_gdp","strength_needw",-0.22438727760203,7
+"ARG","fiscal_pct_gdp","strength_needw",-0.198206241793023,7
+"SAU","fiscal_pct_gdp","strength_needw",0.47286624374346,7
+"All pairs","fiscal_pct_gdp","strength_max",0.516863609592235,126
+"Batteries","fiscal_pct_gdp","strength_max",0.677354085771109,18
+"Solar","fiscal_pct_gdp","strength_max",0.659442724458204,18
+"Electric Grid","fiscal_pct_gdp","strength_max",0.166150670794634,18
+"Nuclear","fiscal_pct_gdp","strength_max",0.476005590768486,18
+"Wind","fiscal_pct_gdp","strength_max",0.0123902959206615,18
+"Electric Vehicles","fiscal_pct_gdp","strength_max",0.385330578512397,18
+"Green Hydrogen","fiscal_pct_gdp","strength_max",0.843337013739652,18
+"USA","fiscal_pct_gdp","strength_max",0.857142857142857,7
+"CHN","fiscal_pct_gdp","strength_max",0.5,7
+"DEU","fiscal_pct_gdp","strength_max",0.642857142857143,7
+"FRA","fiscal_pct_gdp","strength_max",-0.178571428571429,7
+"ITA","fiscal_pct_gdp","strength_max",0.535714285714286,7
+"JPN","fiscal_pct_gdp","strength_max",0.321428571428571,7
+"KOR","fiscal_pct_gdp","strength_max",-0.428571428571428,7
+"IND","fiscal_pct_gdp","strength_max",0.5,7
+"AUS","fiscal_pct_gdp","strength_max",0.357142857142857,7
+"CAN","fiscal_pct_gdp","strength_max",0.91895621194947,7
+"GBR","fiscal_pct_gdp","strength_max",0.857142857142857,7
+"BRA","fiscal_pct_gdp","strength_max",0.392857142857143,7
+"MEX","fiscal_pct_gdp","strength_max",0.810843716426003,7
+"IDN","fiscal_pct_gdp","strength_max",0.560968194005074,7
+"TUR","fiscal_pct_gdp","strength_max",0.432449982093868,7
+"ZAF","fiscal_pct_gdp","strength_max",0.112193638801015,7
+"ARG","fiscal_pct_gdp","strength_max",0.126131244777378,7
+"SAU","fiscal_pct_gdp","strength_max",0.197027601559775,7
+"All pairs","fiscal_pct_gdp","strength_money_free",0.501782143151873,126
+"Batteries","fiscal_pct_gdp","strength_money_free",0.540849140241664,18
+"Solar","fiscal_pct_gdp","strength_money_free",0.543859649122807,18
+"Electric Grid","fiscal_pct_gdp","strength_money_free",0.199174406604747,18
+"Nuclear","fiscal_pct_gdp","strength_money_free",0.495024682075551,18
+"Wind","fiscal_pct_gdp","strength_money_free",0.115642761926174,18
+"Electric Vehicles","fiscal_pct_gdp","strength_money_free",0.58027885895098,18
+"Green Hydrogen","fiscal_pct_gdp","strength_money_free",0.776729504374227,18
+"USA","fiscal_pct_gdp","strength_money_free",0.857142857142857,7
+"CHN","fiscal_pct_gdp","strength_money_free",0.285714285714286,7
+"DEU","fiscal_pct_gdp","strength_money_free",0.535714285714286,7
+"FRA","fiscal_pct_gdp","strength_money_free",0.214285714285714,7
+"ITA","fiscal_pct_gdp","strength_money_free",0.178571428571429,7
+"JPN","fiscal_pct_gdp","strength_money_free",0.678571428571428,7
+"KOR","fiscal_pct_gdp","strength_money_free",-0.285714285714286,7
+"IND","fiscal_pct_gdp","strength_money_free",0.142857142857143,7
+"AUS","fiscal_pct_gdp","strength_money_free",0.571428571428571,7
+"CAN","fiscal_pct_gdp","strength_money_free",0.714285714285714,7
+"GBR","fiscal_pct_gdp","strength_money_free",0.357142857142857,7
+"BRA","fiscal_pct_gdp","strength_money_free",0,7
+"MEX","fiscal_pct_gdp","strength_money_free",0.522543728363424,7
+"IDN","fiscal_pct_gdp","strength_money_free",0.710559712406427,7
+"TUR","fiscal_pct_gdp","strength_money_free",0.630656223886891,7
+"ZAF","fiscal_pct_gdp","strength_money_free",-0.0373978796003383,7
+"ARG","fiscal_pct_gdp","strength_money_free",0,7
+"SAU","fiscal_pct_gdp","strength_money_free",0.197027601559775,7
+"All pairs","fiscal_pct_gdp","intensity",0.603431132699566,126
+"Batteries","fiscal_pct_gdp","intensity",0.609101613006386,18
+"Solar","fiscal_pct_gdp","intensity",0.597523219814242,18
+"Electric Grid","fiscal_pct_gdp","intensity",0.33952528379773,18
+"Nuclear","fiscal_pct_gdp","intensity",0.591478967567811,18
+"Wind","fiscal_pct_gdp","intensity",0.307692348696427,18
+"Electric Vehicles","fiscal_pct_gdp","intensity",0.788848840282115,18
+"Green Hydrogen","fiscal_pct_gdp","intensity",0.802513056386649,18
+"USA","fiscal_pct_gdp","intensity",0.857142857142857,7
+"CHN","fiscal_pct_gdp","intensity",0.392857142857143,7
+"DEU","fiscal_pct_gdp","intensity",0.535714285714286,7
+"FRA","fiscal_pct_gdp","intensity",0.464285714285714,7
+"ITA","fiscal_pct_gdp","intensity",0.0714285714285714,7
+"JPN","fiscal_pct_gdp","intensity",0.571428571428571,7
+"KOR","fiscal_pct_gdp","intensity",-0.142857142857143,7
+"IND","fiscal_pct_gdp","intensity",0.357142857142857,7
+"AUS","fiscal_pct_gdp","intensity",0.714285714285714,7
+"CAN","fiscal_pct_gdp","intensity",0.571428571428571,7
+"GBR","fiscal_pct_gdp","intensity",0.285714285714286,7
+"BRA","fiscal_pct_gdp","intensity",0.178571428571429,7
+"MEX","fiscal_pct_gdp","intensity",0.738768719410358,7
+"IDN","fiscal_pct_gdp","intensity",0.934946990008457,7
+"TUR","fiscal_pct_gdp","intensity",0.702731220902536,7
+"ZAF","fiscal_pct_gdp","intensity",-0.0370624658330551,7
+"ARG","fiscal_pct_gdp","intensity",0.270281238808668,7
+"SAU","fiscal_pct_gdp","intensity",0.374352442963573,7
+"All pairs","fiscal_manuf_per_100_trade","strength",0.471535595973723,108
+"Batteries","fiscal_manuf_per_100_trade","strength",0.389866397459096,18
+"Solar","fiscal_manuf_per_100_trade","strength",0.31467897360044,18
+"Electric Grid","fiscal_manuf_per_100_trade","strength",0.275344101900385,18
+"Nuclear","fiscal_manuf_per_100_trade","strength",0.464273934014498,18
+"Wind","fiscal_manuf_per_100_trade","strength",0.698193972675975,18
+"Electric Vehicles","fiscal_manuf_per_100_trade","strength",0.186053540882136,18
+"Green Hydrogen","fiscal_manuf_per_100_trade","strength",,0
+"USA","fiscal_manuf_per_100_trade","strength",-0.0857142857142857,6
+"CHN","fiscal_manuf_per_100_trade","strength",0.654653670707977,6
+"DEU","fiscal_manuf_per_100_trade","strength",0.654653670707977,6
+"FRA","fiscal_manuf_per_100_trade","strength",0.927633657043918,6
+"ITA","fiscal_manuf_per_100_trade","strength",0.777541914350235,6
+"JPN","fiscal_manuf_per_100_trade","strength",0.142857142857143,6
+"KOR","fiscal_manuf_per_100_trade","strength",0.880406274042429,6
+"IND","fiscal_manuf_per_100_trade","strength",0.845154254728517,6
+"AUS","fiscal_manuf_per_100_trade","strength",0.6,6
+"CAN","fiscal_manuf_per_100_trade","strength",0.542857142857143,6
+"GBR","fiscal_manuf_per_100_trade","strength",0.985610760609162,6
+"BRA","fiscal_manuf_per_100_trade","strength",0.637535577754862,6
+"MEX","fiscal_manuf_per_100_trade","strength",-0.130930734141595,6
+"IDN","fiscal_manuf_per_100_trade","strength",0.845154254728517,6
+"TUR","fiscal_manuf_per_100_trade","strength",0.654653670707977,6
+"ZAF","fiscal_manuf_per_100_trade","strength",,6
+"ARG","fiscal_manuf_per_100_trade","strength",-0.0303588370359458,6
+"SAU","fiscal_manuf_per_100_trade","strength",0.130930734141595,6
+"All pairs","fiscal_manuf_per_100_trade","strength_needw",0.409560303075653,108
+"Batteries","fiscal_manuf_per_100_trade","strength_needw",0.369183829954635,18
+"Solar","fiscal_manuf_per_100_trade","strength_needw",0.286407034566025,18
+"Electric Grid","fiscal_manuf_per_100_trade","strength_needw",0.419162226553711,18
+"Nuclear","fiscal_manuf_per_100_trade","strength_needw",0.381795470092152,18
+"Wind","fiscal_manuf_per_100_trade","strength_needw",0.575272498613304,18
+"Electric Vehicles","fiscal_manuf_per_100_trade","strength_needw",0.270145536761068,18
+"Green Hydrogen","fiscal_manuf_per_100_trade","strength_needw",,0
+"USA","fiscal_manuf_per_100_trade","strength_needw",-0.714285714285714,6
+"CHN","fiscal_manuf_per_100_trade","strength_needw",0.392792202424786,6
+"DEU","fiscal_manuf_per_100_trade","strength_needw",0.392792202424786,6
+"FRA","fiscal_manuf_per_100_trade","strength_needw",0.985610760609162,6
+"ITA","fiscal_manuf_per_100_trade","strength_needw",0.439480212458829,6
+"JPN","fiscal_manuf_per_100_trade","strength_needw",-0.371428571428571,6
+"KOR","fiscal_manuf_per_100_trade","strength_needw",0.698253251826754,6
+"IND","fiscal_manuf_per_100_trade","strength_needw",-0.0338061701891407,6
+"AUS","fiscal_manuf_per_100_trade","strength_needw",0.657142857142857,6
+"CAN","fiscal_manuf_per_100_trade","strength_needw",0.542857142857143,6
+"GBR","fiscal_manuf_per_100_trade","strength_needw",0.637748139217693,6
+"BRA","fiscal_manuf_per_100_trade","strength_needw",0.0910765111078374,6
+"MEX","fiscal_manuf_per_100_trade","strength_needw",-0.392792202424786,6
+"IDN","fiscal_manuf_per_100_trade","strength_needw",0.845154254728517,6
+"TUR","fiscal_manuf_per_100_trade","strength_needw",-0.392792202424786,6
+"ZAF","fiscal_manuf_per_100_trade","strength_needw",,6
+"ARG","fiscal_manuf_per_100_trade","strength_needw",-0.516100229611079,6
+"SAU","fiscal_manuf_per_100_trade","strength_needw",0.130930734141595,6
+"All pairs","fiscal_manuf_per_100_trade","strength_max",0.349983297383776,108
+"Batteries","fiscal_manuf_per_100_trade","strength_max",0.427095018967127,18
+"Solar","fiscal_manuf_per_100_trade","strength_max",0.0872742465844969,18
+"Electric Grid","fiscal_manuf_per_100_trade","strength_max",0.401953220184937,18
+"Nuclear","fiscal_manuf_per_100_trade","strength_max",0.490879890118481,18
+"Wind","fiscal_manuf_per_100_trade","strength_max",0.542083700616382,18
+"Electric Vehicles","fiscal_manuf_per_100_trade","strength_max",0.16038314554743,18
+"Green Hydrogen","fiscal_manuf_per_100_trade","strength_max",,0
+"USA","fiscal_manuf_per_100_trade","strength_max",0.257142857142857,6
+"CHN","fiscal_manuf_per_100_trade","strength_max",0.130930734141595,6
+"DEU","fiscal_manuf_per_100_trade","strength_max",0.130930734141595,6
+"FRA","fiscal_manuf_per_100_trade","strength_max",0.637748139217693,6
+"ITA","fiscal_manuf_per_100_trade","strength_max",0.135224680756563,6
+"JPN","fiscal_manuf_per_100_trade","strength_max",0.542857142857143,6
+"KOR","fiscal_manuf_per_100_trade","strength_max",0.57681790368297,6
+"IND","fiscal_manuf_per_100_trade","strength_max",0.270449361513125,6
+"AUS","fiscal_manuf_per_100_trade","strength_max",0.314285714285714,6
+"CAN","fiscal_manuf_per_100_trade","strength_max",0.463816828521959,6
+"GBR","fiscal_manuf_per_100_trade","strength_max",0.0869656553478673,6
+"BRA","fiscal_manuf_per_100_trade","strength_max",-0.0303588370359458,6
+"MEX","fiscal_manuf_per_100_trade","strength_max",-0.392792202424786,6
+"IDN","fiscal_manuf_per_100_trade","strength_max",0.439480212458829,6
+"TUR","fiscal_manuf_per_100_trade","strength_max",0.654653670707977,6
+"ZAF","fiscal_manuf_per_100_trade","strength_max",,6
+"ARG","fiscal_manuf_per_100_trade","strength_max",-0.516100229611079,6
+"SAU","fiscal_manuf_per_100_trade","strength_max",0.130930734141595,6
+"All pairs","fiscal_manuf_per_100_trade","strength_money_free",0.473116069580238,108
+"Batteries","fiscal_manuf_per_100_trade","strength_money_free",0.383661627207758,18
+"Solar","fiscal_manuf_per_100_trade","strength_money_free",0.319595832562947,18
+"Electric Grid","fiscal_manuf_per_100_trade","strength_money_free",0.275344101900385,18
+"Nuclear","fiscal_manuf_per_100_trade","strength_money_free",0.464273934014498,18
+"Wind","fiscal_manuf_per_100_trade","strength_money_free",0.698193972675975,18
+"Electric Vehicles","fiscal_manuf_per_100_trade","strength_money_free",0.171337441603323,18
+"Green Hydrogen","fiscal_manuf_per_100_trade","strength_money_free",,0
+"USA","fiscal_manuf_per_100_trade","strength_money_free",-0.0857142857142857,6
+"CHN","fiscal_manuf_per_100_trade","strength_money_free",0.654653670707977,6
+"DEU","fiscal_manuf_per_100_trade","strength_money_free",0.654653670707977,6
+"FRA","fiscal_manuf_per_100_trade","strength_money_free",0.927633657043918,6
+"ITA","fiscal_manuf_per_100_trade","strength_money_free",0.777541914350235,6
+"JPN","fiscal_manuf_per_100_trade","strength_money_free",0.142857142857143,6
+"KOR","fiscal_manuf_per_100_trade","strength_money_free",0.880406274042429,6
+"IND","fiscal_manuf_per_100_trade","strength_money_free",0.845154254728517,6
+"AUS","fiscal_manuf_per_100_trade","strength_money_free",0.6,6
+"CAN","fiscal_manuf_per_100_trade","strength_money_free",0.6,6
+"GBR","fiscal_manuf_per_100_trade","strength_money_free",0.985610760609162,6
+"BRA","fiscal_manuf_per_100_trade","strength_money_free",0.637535577754862,6
+"MEX","fiscal_manuf_per_100_trade","strength_money_free",-0.130930734141595,6
+"IDN","fiscal_manuf_per_100_trade","strength_money_free",0.845154254728517,6
+"TUR","fiscal_manuf_per_100_trade","strength_money_free",0.654653670707977,6
+"ZAF","fiscal_manuf_per_100_trade","strength_money_free",,6
+"ARG","fiscal_manuf_per_100_trade","strength_money_free",-0.0303588370359458,6
+"SAU","fiscal_manuf_per_100_trade","strength_money_free",0.130930734141595,6
+"All pairs","fiscal_manuf_per_100_trade","intensity",0.473574506426393,108
+"Batteries","fiscal_manuf_per_100_trade","intensity",0.499484005232741,18
+"Solar","fiscal_manuf_per_100_trade","intensity",0.424079085516217,18
+"Electric Grid","fiscal_manuf_per_100_trade","intensity",0.306074470416053,18
+"Nuclear","fiscal_manuf_per_100_trade","intensity",0.556221261942173,18
+"Wind","fiscal_manuf_per_100_trade","intensity",0.538396056394502,18
+"Electric Vehicles","fiscal_manuf_per_100_trade","intensity",0.0693758966001186,18
+"Green Hydrogen","fiscal_manuf_per_100_trade","intensity",,0
+"USA","fiscal_manuf_per_100_trade","intensity",0.257142857142857,6
+"CHN","fiscal_manuf_per_100_trade","intensity",0.654653670707977,6
+"DEU","fiscal_manuf_per_100_trade","intensity",0.654653670707977,6
+"FRA","fiscal_manuf_per_100_trade","intensity",0.753702346348183,6
+"ITA","fiscal_manuf_per_100_trade","intensity",0.845154254728517,6
+"JPN","fiscal_manuf_per_100_trade","intensity",-0.142857142857143,6
+"KOR","fiscal_manuf_per_100_trade","intensity",0.880406274042429,6
+"IND","fiscal_manuf_per_100_trade","intensity",0.439480212458829,6
+"AUS","fiscal_manuf_per_100_trade","intensity",0.714285714285714,6
+"CAN","fiscal_manuf_per_100_trade","intensity",0.942857142857143,6
+"GBR","fiscal_manuf_per_100_trade","intensity",0.11595420713049,6
+"BRA","fiscal_manuf_per_100_trade","intensity",0.0303588370359458,6
+"MEX","fiscal_manuf_per_100_trade","intensity",-0.392792202424786,6
+"IDN","fiscal_manuf_per_100_trade","intensity",0.845154254728517,6
+"TUR","fiscal_manuf_per_100_trade","intensity",0.130930734141595,6
+"ZAF","fiscal_manuf_per_100_trade","intensity",,6
+"ARG","fiscal_manuf_per_100_trade","intensity",0.516100229611079,6
+"SAU","fiscal_manuf_per_100_trade","intensity",0.392792202424786,6
+"All pairs","fiscal_deploy_usd2024","strength",0.433795838266263,126
+"Batteries","fiscal_deploy_usd2024","strength",0.374836885664293,18
+"Solar","fiscal_deploy_usd2024","strength",0.614035087719298,18
+"Electric Grid","fiscal_deploy_usd2024","strength",0.413101929755252,18
+"Nuclear","fiscal_deploy_usd2024","strength",0.443705571060769,18
+"Wind","fiscal_deploy_usd2024","strength",0.135470817154222,18
+"Electric Vehicles","fiscal_deploy_usd2024","strength",0.760084355788954,18
+"Green Hydrogen","fiscal_deploy_usd2024","strength",0.611285045627849,18
+"USA","fiscal_deploy_usd2024","strength",0.857142857142857,7
+"CHN","fiscal_deploy_usd2024","strength",0.180187492539112,7
+"DEU","fiscal_deploy_usd2024","strength",0.333562192497496,7
+"FRA","fiscal_deploy_usd2024","strength",0.0741249316661101,7
+"ITA","fiscal_deploy_usd2024","strength",0.0900937462695559,7
+"JPN","fiscal_deploy_usd2024","strength",0.481812055829716,7
+"KOR","fiscal_deploy_usd2024","strength",-0.259437260831385,7
+"IND","fiscal_deploy_usd2024","strength",0.142857142857143,7
+"AUS","fiscal_deploy_usd2024","strength",0.428571428571428,7
+"CAN","fiscal_deploy_usd2024","strength",0.0357142857142857,7
+"GBR","fiscal_deploy_usd2024","strength",0.285714285714286,7
+"BRA","fiscal_deploy_usd2024","strength",-0.108112495523467,7
+"MEX","fiscal_deploy_usd2024","strength",0.334946922651618,7
+"IDN","fiscal_deploy_usd2024","strength",0.337978178307206,7
+"TUR","fiscal_deploy_usd2024","strength",0.788110406239101,7
+"ZAF","fiscal_deploy_usd2024","strength",-0.0373978796003383,7
+"ARG","fiscal_deploy_usd2024","strength",-0.22237479499833,7
+"SAU","fiscal_deploy_usd2024","strength",0.0445435403187374,7
+"All pairs","fiscal_deploy_usd2024","strength_needw",0.434416784359311,126
+"Batteries","fiscal_deploy_usd2024","strength_needw",0.377448989397145,18
+"Solar","fiscal_deploy_usd2024","strength_needw",0.465428276573787,18
+"Electric Grid","fiscal_deploy_usd2024","strength_needw",0.381567431300652,18
+"Nuclear","fiscal_deploy_usd2024","strength_needw",0.529100141303934,18
+"Wind","fiscal_deploy_usd2024","strength_needw",0.222337600672959,18
+"Electric Vehicles","fiscal_deploy_usd2024","strength_needw",0.749743072036723,18
+"Green Hydrogen","fiscal_deploy_usd2024","strength_needw",0.692932960333854,18
+"USA","fiscal_deploy_usd2024","strength_needw",0.321428571428571,7
+"CHN","fiscal_deploy_usd2024","strength_needw",0.342356235824312,7
+"DEU","fiscal_deploy_usd2024","strength_needw",0.29649972666444,7
+"FRA","fiscal_deploy_usd2024","strength_needw",0,7
+"ITA","fiscal_deploy_usd2024","strength_needw",0.216224991046934,7
+"JPN","fiscal_deploy_usd2024","strength_needw",0.0741249316661101,7
+"KOR","fiscal_deploy_usd2024","strength_needw",0.0741249316661101,7
+"IND","fiscal_deploy_usd2024","strength_needw",0.0714285714285714,7
+"AUS","fiscal_deploy_usd2024","strength_needw",0.214285714285714,7
+"CAN","fiscal_deploy_usd2024","strength_needw",0.214285714285714,7
+"GBR","fiscal_deploy_usd2024","strength_needw",0.142857142857143,7
+"BRA","fiscal_deploy_usd2024","strength_needw",-0.162168743285201,7
+"MEX","fiscal_deploy_usd2024","strength_needw",0.650191085147258,7
+"IDN","fiscal_deploy_usd2024","strength_needw",0.337978178307206,7
+"TUR","fiscal_deploy_usd2024","strength_needw",0.512271764055415,7
+"ZAF","fiscal_deploy_usd2024","strength_needw",-0.22438727760203,7
+"ARG","fiscal_deploy_usd2024","strength_needw",-0.111187397499165,7
+"SAU","fiscal_deploy_usd2024","strength_needw",0.400891862868637,7
+"All pairs","fiscal_deploy_usd2024","strength_max",0.498728305911574,126
+"Batteries","fiscal_deploy_usd2024","strength_max",0.664780400010889,18
+"Solar","fiscal_deploy_usd2024","strength_max",0.667698658410733,18
+"Electric Grid","fiscal_deploy_usd2024","strength_max",0.294321985576261,18
+"Nuclear","fiscal_deploy_usd2024","strength_max",0.449475474455577,18
+"Wind","fiscal_deploy_usd2024","strength_max",0.0361944931328073,18
+"Electric Vehicles","fiscal_deploy_usd2024","strength_max",0.618728111946317,18
+"Green Hydrogen","fiscal_deploy_usd2024","strength_max",0.671446666990168,18
+"USA","fiscal_deploy_usd2024","strength_max",0.857142857142857,7
+"CHN","fiscal_deploy_usd2024","strength_max",0.432449982093868,7
+"DEU","fiscal_deploy_usd2024","strength_max",0.555936987495826,7
+"FRA","fiscal_deploy_usd2024","strength_max",0.0370624658330551,7
+"ITA","fiscal_deploy_usd2024","strength_max",0.504524979109513,7
+"JPN","fiscal_deploy_usd2024","strength_max",-0.111187397499165,7
+"KOR","fiscal_deploy_usd2024","strength_max",-0.185312329165275,7
+"IND","fiscal_deploy_usd2024","strength_max",0.5,7
+"AUS","fiscal_deploy_usd2024","strength_max",0.285714285714286,7
+"CAN","fiscal_deploy_usd2024","strength_max",0.108112495523467,7
+"GBR","fiscal_deploy_usd2024","strength_max",0.571428571428571,7
+"BRA","fiscal_deploy_usd2024","strength_max",0.414431232839957,7
+"MEX","fiscal_deploy_usd2024","strength_max",0.729002125771168,7
+"IDN","fiscal_deploy_usd2024","strength_max",0.397621386243772,7
+"TUR","fiscal_deploy_usd2024","strength_max",0.610785564835303,7
+"ZAF","fiscal_deploy_usd2024","strength_max",0.112193638801015,7
+"ARG","fiscal_deploy_usd2024","strength_max",0.185312329165275,7
+"SAU","fiscal_deploy_usd2024","strength_max",0.0445435403187374,7
+"All pairs","fiscal_deploy_usd2024","strength_money_free",0.433728472958346,126
+"Batteries","fiscal_deploy_usd2024","strength_money_free",0.374836885664293,18
+"Solar","fiscal_deploy_usd2024","strength_money_free",0.61609907120743,18
+"Electric Grid","fiscal_deploy_usd2024","strength_money_free",0.413101929755252,18
+"Nuclear","fiscal_deploy_usd2024","strength_money_free",0.443705571060769,18
+"Wind","fiscal_deploy_usd2024","strength_money_free",0.135470817154222,18
+"Electric Vehicles","fiscal_deploy_usd2024","strength_money_free",0.758016099038508,18
+"Green Hydrogen","fiscal_deploy_usd2024","strength_money_free",0.611285045627849,18
+"USA","fiscal_deploy_usd2024","strength_money_free",0.857142857142857,7
+"CHN","fiscal_deploy_usd2024","strength_money_free",0.180187492539112,7
+"DEU","fiscal_deploy_usd2024","strength_money_free",0.333562192497496,7
+"FRA","fiscal_deploy_usd2024","strength_money_free",0.0741249316661101,7
+"ITA","fiscal_deploy_usd2024","strength_money_free",0.0900937462695559,7
+"JPN","fiscal_deploy_usd2024","strength_money_free",0.481812055829716,7
+"KOR","fiscal_deploy_usd2024","strength_money_free",-0.259437260831385,7
+"IND","fiscal_deploy_usd2024","strength_money_free",0.142857142857143,7
+"AUS","fiscal_deploy_usd2024","strength_money_free",0.428571428571428,7
+"CAN","fiscal_deploy_usd2024","strength_money_free",-0.178571428571429,7
+"GBR","fiscal_deploy_usd2024","strength_money_free",0.285714285714286,7
+"BRA","fiscal_deploy_usd2024","strength_money_free",-0.108112495523467,7
+"MEX","fiscal_deploy_usd2024","strength_money_free",0.334946922651618,7
+"IDN","fiscal_deploy_usd2024","strength_money_free",0.337978178307206,7
+"TUR","fiscal_deploy_usd2024","strength_money_free",0.788110406239101,7
+"ZAF","fiscal_deploy_usd2024","strength_money_free",-0.0373978796003383,7
+"ARG","fiscal_deploy_usd2024","strength_money_free",-0.22237479499833,7
+"SAU","fiscal_deploy_usd2024","strength_money_free",0.0445435403187374,7
+"All pairs","fiscal_deploy_usd2024","intensity",0.471020088839972,126
+"Batteries","fiscal_deploy_usd2024","intensity",0.278189047548761,18
+"Solar","fiscal_deploy_usd2024","intensity",0.65531475748194,18
+"Electric Grid","fiscal_deploy_usd2024","intensity",0.361595582279406,18
+"Nuclear","fiscal_deploy_usd2024","intensity",0.331505829931435,18
+"Wind","fiscal_deploy_usd2024","intensity",0.348501262450173,18
+"Electric Vehicles","fiscal_deploy_usd2024","intensity",0.877974990564384,18
+"Green Hydrogen","fiscal_deploy_usd2024","intensity",0.712270624343171,18
+"USA","fiscal_deploy_usd2024","intensity",0.857142857142857,7
+"CHN","fiscal_deploy_usd2024","intensity",0.288299988062579,7
+"DEU","fiscal_deploy_usd2024","intensity",0.333562192497496,7
+"FRA","fiscal_deploy_usd2024","intensity",0.333562192497496,7
+"ITA","fiscal_deploy_usd2024","intensity",-0.0360374985078224,7
+"JPN","fiscal_deploy_usd2024","intensity",0.370624658330551,7
+"KOR","fiscal_deploy_usd2024","intensity",-0.111187397499165,7
+"IND","fiscal_deploy_usd2024","intensity",0.357142857142857,7
+"AUS","fiscal_deploy_usd2024","intensity",0.642857142857143,7
+"CAN","fiscal_deploy_usd2024","intensity",-0.0714285714285714,7
+"GBR","fiscal_deploy_usd2024","intensity",0.5,7
+"BRA","fiscal_deploy_usd2024","intensity",0.198206241793023,7
+"MEX","fiscal_deploy_usd2024","intensity",0.650191085147258,7
+"IDN","fiscal_deploy_usd2024","intensity",0.596432079365658,7
+"TUR","fiscal_deploy_usd2024","intensity",0.866921446863011,7
+"ZAF","fiscal_deploy_usd2024","intensity",-0.0370624658330551,7
+"ARG","fiscal_deploy_usd2024","intensity",0.0370624658330551,7
+"SAU","fiscal_deploy_usd2024","intensity",0.0445435403187374,7
+"All pairs","fiscal_manuf_usd2024","strength",0.569187683774138,126
+"Batteries","fiscal_manuf_usd2024","strength",0.623579410259509,18
+"Solar","fiscal_manuf_usd2024","strength",0.339263268412974,18
+"Electric Grid","fiscal_manuf_usd2024","strength",0.299928396712919,18
+"Nuclear","fiscal_manuf_usd2024","strength",0.536110015495251,18
+"Wind","fiscal_manuf_usd2024","strength",0.700652402157229,18
+"Electric Vehicles","fiscal_manuf_usd2024","strength",0.364749032124866,18
+"Green Hydrogen","fiscal_manuf_usd2024","strength",0.799912363463016,18
+"USA","fiscal_manuf_usd2024","strength",0.785714285714285,7
+"CHN","fiscal_manuf_usd2024","strength",0.612372435695794,7
+"DEU","fiscal_manuf_usd2024","strength",0.222717701593687,7
+"FRA","fiscal_manuf_usd2024","strength",0.774806217918181,7
+"ITA","fiscal_manuf_usd2024","strength",0.512271764055415,7
+"JPN","fiscal_manuf_usd2024","strength",0.0357142857142857,7
+"KOR","fiscal_manuf_usd2024","strength",0.866921446863011,7
+"IND","fiscal_manuf_usd2024","strength",0.801783725737273,7
+"AUS","fiscal_manuf_usd2024","strength",0.892857142857143,7
+"CAN","fiscal_manuf_usd2024","strength",0.648674973140802,7
+"GBR","fiscal_manuf_usd2024","strength",0.926561645826376,7
+"BRA","fiscal_manuf_usd2024","strength",0.669893845303235,7
+"MEX","fiscal_manuf_usd2024","strength",0,7
+"IDN","fiscal_manuf_usd2024","strength",0.809039834955891,7
+"TUR","fiscal_manuf_usd2024","strength",0.612372435695794,7
+"ZAF","fiscal_manuf_usd2024","strength",,7
+"ARG","fiscal_manuf_usd2024","strength",0.197027601559775,7
+"SAU","fiscal_manuf_usd2024","strength",0.204124145231932,7
+"All pairs","fiscal_manuf_usd2024","strength_needw",0.540990464039662,126
+"Batteries","fiscal_manuf_usd2024","strength_needw",0.594623815753263,18
+"Solar","fiscal_manuf_usd2024","strength_needw",0.293782323009785,18
+"Electric Grid","fiscal_manuf_usd2024","strength_needw",0.468330816178779,18
+"Nuclear","fiscal_manuf_usd2024","strength_needw",0.435007382300117,18
+"Wind","fiscal_manuf_usd2024","strength_needw",0.577730928094557,18
+"Electric Vehicles","fiscal_manuf_usd2024","strength_needw",0.455147927694717,18
+"Green Hydrogen","fiscal_manuf_usd2024","strength_needw",0.812333362895671,18
+"USA","fiscal_manuf_usd2024","strength_needw",0.178571428571429,7
+"CHN","fiscal_manuf_usd2024","strength_needw",0.408248290463863,7
+"DEU","fiscal_manuf_usd2024","strength_needw",0.668153104781061,7
+"FRA","fiscal_manuf_usd2024","strength_needw",0.91895621194947,7
+"ITA","fiscal_manuf_usd2024","strength_needw",0.591082804679325,7
+"JPN","fiscal_manuf_usd2024","strength_needw",-0.0357142857142857,7
+"KOR","fiscal_manuf_usd2024","strength_needw",0.31524416249564,7
+"IND","fiscal_manuf_usd2024","strength_needw",0.133630620956212,7
+"AUS","fiscal_manuf_usd2024","strength_needw",0.25,7
+"CAN","fiscal_manuf_usd2024","strength_needw",0.378393734332135,7
+"GBR","fiscal_manuf_usd2024","strength_needw",0.704186850828046,7
+"BRA","fiscal_manuf_usd2024","strength_needw",0.0197027601559775,7
+"MEX","fiscal_manuf_usd2024","strength_needw",-0.204124145231932,7
+"IDN","fiscal_manuf_usd2024","strength_needw",0.809039834955891,7
+"TUR","fiscal_manuf_usd2024","strength_needw",-0.204124145231932,7
+"ZAF","fiscal_manuf_usd2024","strength_needw",,7
+"ARG","fiscal_manuf_usd2024","strength_needw",-0.15762208124782,7
+"SAU","fiscal_manuf_usd2024","strength_needw",0.204124145231932,7
+"All pairs","fiscal_manuf_usd2024","strength_max",0.510698194070792,126
+"Batteries","fiscal_manuf_usd2024","strength_max",0.621511153509063,18
+"Solar","fiscal_manuf_usd2024","strength_max",0.138901265690819,18
+"Electric Grid","fiscal_manuf_usd2024","strength_max",0.49045668151006,18
+"Nuclear","fiscal_manuf_usd2024","strength_max",0.568037162820031,18
+"Wind","fiscal_manuf_usd2024","strength_max",0.532249982691369,18
+"Electric Vehicles","fiscal_manuf_usd2024","strength_max",0.288689661985373,18
+"Green Hydrogen","fiscal_manuf_usd2024","strength_max",0.812333362895671,18
+"USA","fiscal_manuf_usd2024","strength_max",0.928571428571428,7
+"CHN","fiscal_manuf_usd2024","strength_max",0.204124145231932,7
+"DEU","fiscal_manuf_usd2024","strength_max",0.534522483824849,7
+"FRA","fiscal_manuf_usd2024","strength_max",0.522543728363424,7
+"ITA","fiscal_manuf_usd2024","strength_max",0.197027601559775,7
+"JPN","fiscal_manuf_usd2024","strength_max",0.285714285714286,7
+"KOR","fiscal_manuf_usd2024","strength_max",0.39405520311955,7
+"IND","fiscal_manuf_usd2024","strength_max",0.356348322549899,7
+"AUS","fiscal_manuf_usd2024","strength_max",0.214285714285714,7
+"CAN","fiscal_manuf_usd2024","strength_max",0.509090909090909,7
+"GBR","fiscal_manuf_usd2024","strength_max",0.22237479499833,7
+"BRA","fiscal_manuf_usd2024","strength_max",0.177324841403798,7
+"MEX","fiscal_manuf_usd2024","strength_max",-0.204124145231932,7
+"IDN","fiscal_manuf_usd2024","strength_max",0.494413232473044,7
+"TUR","fiscal_manuf_usd2024","strength_max",0.612372435695794,7
+"ZAF","fiscal_manuf_usd2024","strength_max",,7
+"ARG","fiscal_manuf_usd2024","strength_max",-0.15762208124782,7
+"SAU","fiscal_manuf_usd2024","strength_max",0.204124145231932,7
+"All pairs","fiscal_manuf_usd2024","strength_money_free",0.569830496602039,126
+"Batteries","fiscal_manuf_usd2024","strength_money_free",0.613238126507279,18
+"Solar","fiscal_manuf_usd2024","strength_money_free",0.344180127375481,18
+"Electric Grid","fiscal_manuf_usd2024","strength_money_free",0.299928396712919,18
+"Nuclear","fiscal_manuf_usd2024","strength_money_free",0.536110015495251,18
+"Wind","fiscal_manuf_usd2024","strength_money_free",0.700652402157229,18
+"Electric Vehicles","fiscal_manuf_usd2024","strength_money_free",0.345828333052106,18
+"Green Hydrogen","fiscal_manuf_usd2024","strength_money_free",0.799912363463016,18
+"USA","fiscal_manuf_usd2024","strength_money_free",0.785714285714285,7
+"CHN","fiscal_manuf_usd2024","strength_money_free",0.612372435695794,7
+"DEU","fiscal_manuf_usd2024","strength_money_free",0.222717701593687,7
+"FRA","fiscal_manuf_usd2024","strength_money_free",0.774806217918181,7
+"ITA","fiscal_manuf_usd2024","strength_money_free",0.512271764055415,7
+"JPN","fiscal_manuf_usd2024","strength_money_free",0.0357142857142857,7
+"KOR","fiscal_manuf_usd2024","strength_money_free",0.866921446863011,7
+"IND","fiscal_manuf_usd2024","strength_money_free",0.801783725737273,7
+"AUS","fiscal_manuf_usd2024","strength_money_free",0.892857142857143,7
+"CAN","fiscal_manuf_usd2024","strength_money_free",0.684712471648625,7
+"GBR","fiscal_manuf_usd2024","strength_money_free",0.926561645826376,7
+"BRA","fiscal_manuf_usd2024","strength_money_free",0.669893845303235,7
+"MEX","fiscal_manuf_usd2024","strength_money_free",0,7
+"IDN","fiscal_manuf_usd2024","strength_money_free",0.809039834955891,7
+"TUR","fiscal_manuf_usd2024","strength_money_free",0.612372435695794,7
+"ZAF","fiscal_manuf_usd2024","strength_money_free",,7
+"ARG","fiscal_manuf_usd2024","strength_money_free",0.197027601559775,7
+"SAU","fiscal_manuf_usd2024","strength_money_free",0.204124145231932,7
+"All pairs","fiscal_manuf_usd2024","intensity",0.587460477629649,126
+"Batteries","fiscal_manuf_usd2024","intensity",0.743538301785385,18
+"Solar","fiscal_manuf_usd2024","intensity",0.453580239291259,18
+"Electric Grid","fiscal_manuf_usd2024","intensity",0.394577931741176,18
+"Nuclear","fiscal_manuf_usd2024","intensity",0.60857149836026,18
+"Wind","fiscal_manuf_usd2024","intensity",0.540854485875756,18
+"Electric Vehicles","fiscal_manuf_usd2024","intensity",0.279605886297448,18
+"Green Hydrogen","fiscal_manuf_usd2024","intensity",0.838417461704248,18
+"USA","fiscal_manuf_usd2024","intensity",0.928571428571428,7
+"CHN","fiscal_manuf_usd2024","intensity",0.612372435695794,7
+"DEU","fiscal_manuf_usd2024","intensity",0.222717701593687,7
+"FRA","fiscal_manuf_usd2024","intensity",0.666693722394714,7
+"ITA","fiscal_manuf_usd2024","intensity",0.591082804679325,7
+"JPN","fiscal_manuf_usd2024","intensity",-0.321428571428571,7
+"KOR","fiscal_manuf_usd2024","intensity",0.866921446863011,7
+"IND","fiscal_manuf_usd2024","intensity",0.489978943506111,7
+"AUS","fiscal_manuf_usd2024","intensity",0.892857142857143,7
+"CAN","fiscal_manuf_usd2024","intensity",0.954993710457292,7
+"GBR","fiscal_manuf_usd2024","intensity",0.555936987495826,7
+"BRA","fiscal_manuf_usd2024","intensity",0.216730361715753,7
+"MEX","fiscal_manuf_usd2024","intensity",-0.204124145231932,7
+"IDN","fiscal_manuf_usd2024","intensity",0.809039834955891,7
+"TUR","fiscal_manuf_usd2024","intensity",0.204124145231932,7
+"ZAF","fiscal_manuf_usd2024","intensity",,7
+"ARG","fiscal_manuf_usd2024","intensity",0.492569003899438,7
+"SAU","fiscal_manuf_usd2024","intensity",0.408248290463863,7
+"All pairs","fiscal_nonrdd_usd2024","strength",0.577190467389939,126
+"Batteries","fiscal_nonrdd_usd2024","strength",0.642193721013524,18
+"Solar","fiscal_nonrdd_usd2024","strength",0.614035087719298,18
+"Electric Grid","fiscal_nonrdd_usd2024","strength",0.391053586200918,18
+"Nuclear","fiscal_nonrdd_usd2024","strength",0.598897928088881,18
+"Wind","fiscal_nonrdd_usd2024","strength",0.243675819773009,18
+"Electric Vehicles","fiscal_nonrdd_usd2024","strength",0.718637163398366,18
+"Green Hydrogen","fiscal_nonrdd_usd2024","strength",0.798215797717912,18
+"USA","fiscal_nonrdd_usd2024","strength",0.857142857142857,7
+"CHN","fiscal_nonrdd_usd2024","strength",0.285714285714286,7
+"DEU","fiscal_nonrdd_usd2024","strength",0.522543728363424,7
+"FRA","fiscal_nonrdd_usd2024","strength",0.414431232839957,7
+"ITA","fiscal_nonrdd_usd2024","strength",0.178571428571429,7
+"JPN","fiscal_nonrdd_usd2024","strength",0.464285714285714,7
+"KOR","fiscal_nonrdd_usd2024","strength",0,7
+"IND","fiscal_nonrdd_usd2024","strength",0.25,7
+"AUS","fiscal_nonrdd_usd2024","strength",0.571428571428571,7
+"CAN","fiscal_nonrdd_usd2024","strength",0.464285714285714,7
+"GBR","fiscal_nonrdd_usd2024","strength",0.285714285714286,7
+"BRA","fiscal_nonrdd_usd2024","strength",0.178571428571429,7
+"MEX","fiscal_nonrdd_usd2024","strength",0.370624658330551,7
+"IDN","fiscal_nonrdd_usd2024","strength",0.710559712406427,7
+"TUR","fiscal_nonrdd_usd2024","strength",0.788110406239101,7
+"ZAF","fiscal_nonrdd_usd2024","strength",-0.0373978796003383,7
+"ARG","fiscal_nonrdd_usd2024","strength",0.432449982093868,7
+"SAU","fiscal_nonrdd_usd2024","strength",0.197027601559775,7
+"All pairs","fiscal_nonrdd_usd2024","strength_needw",0.557276107321404,126
+"Batteries","fiscal_nonrdd_usd2024","strength_needw",0.627715923760401,18
+"Solar","fiscal_nonrdd_usd2024","strength_needw",0.463364293085655,18
+"Electric Grid","fiscal_nonrdd_usd2024","strength_needw",0.413995396591371,18
+"Nuclear","fiscal_nonrdd_usd2024","strength_needw",0.638494485317898,18
+"Wind","fiscal_nonrdd_usd2024","strength_needw",0.307692348696427,18
+"Electric Vehicles","fiscal_nonrdd_usd2024","strength_needw",0.720702212718477,18
+"Green Hydrogen","fiscal_nonrdd_usd2024","strength_needw",0.849782901742757,18
+"USA","fiscal_nonrdd_usd2024","strength_needw",0.321428571428571,7
+"CHN","fiscal_nonrdd_usd2024","strength_needw",0.428571428571428,7
+"DEU","fiscal_nonrdd_usd2024","strength_needw",0.396412483586046,7
+"FRA","fiscal_nonrdd_usd2024","strength_needw",0.126131244777378,7
+"ITA","fiscal_nonrdd_usd2024","strength_needw",0.285714285714286,7
+"JPN","fiscal_nonrdd_usd2024","strength_needw",0.0714285714285714,7
+"KOR","fiscal_nonrdd_usd2024","strength_needw",0.285714285714286,7
+"IND","fiscal_nonrdd_usd2024","strength_needw",0.107142857142857,7
+"AUS","fiscal_nonrdd_usd2024","strength_needw",0.357142857142857,7
+"CAN","fiscal_nonrdd_usd2024","strength_needw",0.607142857142857,7
+"GBR","fiscal_nonrdd_usd2024","strength_needw",0.142857142857143,7
+"BRA","fiscal_nonrdd_usd2024","strength_needw",0,7
+"MEX","fiscal_nonrdd_usd2024","strength_needw",0.630061919161936,7
+"IDN","fiscal_nonrdd_usd2024","strength_needw",0.710559712406427,7
+"TUR","fiscal_nonrdd_usd2024","strength_needw",0.512271764055415,7
+"ZAF","fiscal_nonrdd_usd2024","strength_needw",-0.22438727760203,7
+"ARG","fiscal_nonrdd_usd2024","strength_needw",0.198206241793023,7
+"SAU","fiscal_nonrdd_usd2024","strength_needw",0.47286624374346,7
+"All pairs","fiscal_nonrdd_usd2024","strength_max",0.594821755698525,126
+"Batteries","fiscal_nonrdd_usd2024","strength_max",0.72492399103137,18
+"Solar","fiscal_nonrdd_usd2024","strength_max",0.640866873065016,18
+"Electric Grid","fiscal_nonrdd_usd2024","strength_max",0.359769299304844,18
+"Nuclear","fiscal_nonrdd_usd2024","strength_max",0.615396493600971,18
+"Wind","fiscal_nonrdd_usd2024","strength_max",0.0681466275636382,18
+"Electric Vehicles","fiscal_nonrdd_usd2024","strength_max",0.552685950413223,18
+"Green Hydrogen","fiscal_nonrdd_usd2024","strength_max",0.834742496402177,18
+"USA","fiscal_nonrdd_usd2024","strength_max",0.857142857142857,7
+"CHN","fiscal_nonrdd_usd2024","strength_max",0.5,7
+"DEU","fiscal_nonrdd_usd2024","strength_max",0.630656223886891,7
+"FRA","fiscal_nonrdd_usd2024","strength_max",-0.0180187492539112,7
+"ITA","fiscal_nonrdd_usd2024","strength_max",0.535714285714286,7
+"JPN","fiscal_nonrdd_usd2024","strength_max",0.0357142857142857,7
+"KOR","fiscal_nonrdd_usd2024","strength_max",0.0357142857142857,7
+"IND","fiscal_nonrdd_usd2024","strength_max",0.571428571428571,7
+"AUS","fiscal_nonrdd_usd2024","strength_max",0.357142857142857,7
+"CAN","fiscal_nonrdd_usd2024","strength_max",0.648674973140802,7
+"GBR","fiscal_nonrdd_usd2024","strength_max",0.571428571428571,7
+"BRA","fiscal_nonrdd_usd2024","strength_max",0.5,7
+"MEX","fiscal_nonrdd_usd2024","strength_max",0.704186850828046,7
+"IDN","fiscal_nonrdd_usd2024","strength_max",0.560968194005074,7
+"TUR","fiscal_nonrdd_usd2024","strength_max",0.610785564835303,7
+"ZAF","fiscal_nonrdd_usd2024","strength_max",0.112193638801015,7
+"ARG","fiscal_nonrdd_usd2024","strength_max",0.594618725379069,7
+"SAU","fiscal_nonrdd_usd2024","strength_max",0.197027601559775,7
+"All pairs","fiscal_nonrdd_usd2024","strength_money_free",0.577235725398359,126
+"Batteries","fiscal_nonrdd_usd2024","strength_money_free",0.631852437261294,18
+"Solar","fiscal_nonrdd_usd2024","strength_money_free",0.61609907120743,18
+"Electric Grid","fiscal_nonrdd_usd2024","strength_money_free",0.391053586200918,18
+"Nuclear","fiscal_nonrdd_usd2024","strength_money_free",0.598897928088881,18
+"Wind","fiscal_nonrdd_usd2024","strength_money_free",0.243675819773009,18
+"Electric Vehicles","fiscal_nonrdd_usd2024","strength_money_free",0.716572114078256,18
+"Green Hydrogen","fiscal_nonrdd_usd2024","strength_money_free",0.798215797717912,18
+"USA","fiscal_nonrdd_usd2024","strength_money_free",0.857142857142857,7
+"CHN","fiscal_nonrdd_usd2024","strength_money_free",0.285714285714286,7
+"DEU","fiscal_nonrdd_usd2024","strength_money_free",0.522543728363424,7
+"FRA","fiscal_nonrdd_usd2024","strength_money_free",0.414431232839957,7
+"ITA","fiscal_nonrdd_usd2024","strength_money_free",0.178571428571429,7
+"JPN","fiscal_nonrdd_usd2024","strength_money_free",0.464285714285714,7
+"KOR","fiscal_nonrdd_usd2024","strength_money_free",0,7
+"IND","fiscal_nonrdd_usd2024","strength_money_free",0.25,7
+"AUS","fiscal_nonrdd_usd2024","strength_money_free",0.571428571428571,7
+"CAN","fiscal_nonrdd_usd2024","strength_money_free",0.392857142857143,7
+"GBR","fiscal_nonrdd_usd2024","strength_money_free",0.285714285714286,7
+"BRA","fiscal_nonrdd_usd2024","strength_money_free",0.178571428571429,7
+"MEX","fiscal_nonrdd_usd2024","strength_money_free",0.370624658330551,7
+"IDN","fiscal_nonrdd_usd2024","strength_money_free",0.710559712406427,7
+"TUR","fiscal_nonrdd_usd2024","strength_money_free",0.788110406239101,7
+"ZAF","fiscal_nonrdd_usd2024","strength_money_free",-0.0373978796003383,7
+"ARG","fiscal_nonrdd_usd2024","strength_money_free",0.432449982093868,7
+"SAU","fiscal_nonrdd_usd2024","strength_money_free",0.197027601559775,7
+"All pairs","fiscal_nonrdd_usd2024","intensity",0.657490322022783,126
+"Batteries","fiscal_nonrdd_usd2024","intensity",0.714582707279139,18
+"Solar","fiscal_nonrdd_usd2024","intensity",0.669762641898865,18
+"Electric Grid","fiscal_nonrdd_usd2024","intensity",0.441108445234635,18
+"Nuclear","fiscal_nonrdd_usd2024","intensity",0.509665944247371,18
+"Wind","fiscal_nonrdd_usd2024","intensity",0.41920501198238,18
+"Electric Vehicles","fiscal_nonrdd_usd2024","intensity",0.875580911726745,18
+"Green Hydrogen","fiscal_nonrdd_usd2024","intensity",0.864823307083337,18
+"USA","fiscal_nonrdd_usd2024","intensity",0.857142857142857,7
+"CHN","fiscal_nonrdd_usd2024","intensity",0.392857142857143,7
+"DEU","fiscal_nonrdd_usd2024","intensity",0.522543728363424,7
+"FRA","fiscal_nonrdd_usd2024","intensity",0.666693722394714,7
+"ITA","fiscal_nonrdd_usd2024","intensity",0.0714285714285714,7
+"JPN","fiscal_nonrdd_usd2024","intensity",0.285714285714286,7
+"KOR","fiscal_nonrdd_usd2024","intensity",0.178571428571429,7
+"IND","fiscal_nonrdd_usd2024","intensity",0.535714285714286,7
+"AUS","fiscal_nonrdd_usd2024","intensity",0.714285714285714,7
+"CAN","fiscal_nonrdd_usd2024","intensity",0.535714285714286,7
+"GBR","fiscal_nonrdd_usd2024","intensity",0.5,7
+"BRA","fiscal_nonrdd_usd2024","intensity",0.357142857142857,7
+"MEX","fiscal_nonrdd_usd2024","intensity",0.630061919161936,7
+"IDN","fiscal_nonrdd_usd2024","intensity",0.934946990008457,7
+"TUR","fiscal_nonrdd_usd2024","intensity",0.866921446863011,7
+"ZAF","fiscal_nonrdd_usd2024","intensity",-0.0370624658330551,7
+"ARG","fiscal_nonrdd_usd2024","intensity",0.198206241793023,7
+"SAU","fiscal_nonrdd_usd2024","intensity",0.374352442963573,7

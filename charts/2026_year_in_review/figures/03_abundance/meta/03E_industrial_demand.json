@@ -1,0 +1,44 @@
+{
+  "id": "03E_industrial_demand",
+  "family": "03_abundance",
+  "title": "Industrial output and industrial electricity use have decoupled outside Asia's emerging economies",
+  "subtitle": "Manufacturing value added and industrial electricity consumption, index 2010 = 100, 2005-2024",
+  "notes": [
+    "Note: Free y-axis per panel; starts 2005 to avoid early IEA reclassification breaks (US, Australia). Industrial electricity = IEA industry sector final consumption (excludes energy-industry own use and data centres, which sit in commercial services). Rising electricity use is not a goal in itself: efficiency gains lower it. US MVA: BEA real value added (FRED RVAMA) spliced to the WDI 2015 level; China: WDI industry value-added growth used as a proxy (flagged)."
+  ],
+  "source": "Sources: IEA World Energy Balances Highlights 2026 (free data, via IEA data browser); World Bank WDI (NV.IND.MANF.KD); BEA via FRED (RVAMA).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03E_industrial_demand.png",
+      "svg": "figures/03_abundance/white/03E_industrial_demand.svg",
+      "pdf": "figures/03_abundance/white/03E_industrial_demand.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03E_industrial_demand.png",
+      "svg": "figures/03_abundance/blue/03E_industrial_demand.svg"
+    },
+    "data": "figures/03_abundance/data/03E_industrial_demand.csv"
+  },
+  "height_in": {
+    "white": 7.5359,
+    "blue": 7.5359
+  },
+  "rendered": "2026-12-02 19:12",
+  "measures": "Growth of manufacturing output vs industrial electricity use by economy.",
+  "finding": "US MVA +1.6%/yr vs industrial electricity +0.5%/yr; China MVA +4.9%/yr vs industrial electricity +5.0%/yr; EU MVA +1.5%/yr vs industrial electricity -1.0%/yr; Japan MVA +0.3%/yr vs industrial electricity -0.9%/yr; Korea MVA +2.5%/yr vs industrial electricity +0.8%/yr; India MVA +5.6%/yr vs industrial electricity +5.1%/yr; Australia MVA +0.1%/yr vs industrial electricity +0.1%/yr; Canada MVA +0.1%/yr vs industrial electricity +0.3%/yr",
+  "coverage": "8 economies, 2005-2024",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "caveats": [
+    "MVA in constant 2015 USD; China MVA series from WDI.",
+    "IEA industry electricity excludes self-generation reporting differences across countries."
+  ],
+  "why_it_matters": "Shows whether industrial expansion is pulling electricity demand.",
+  "event_link": "BAAJA and reshoring policies assume new US industry needs new power.",
+  "question_2027": "Does US industrial electricity use finally turn up with the 2022-25 factory build-out?",
+  "data_quality": "high",
+  "originality": "medium",
+  "suitability": "medium-high"
+}

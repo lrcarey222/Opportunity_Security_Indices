@@ -1,0 +1,16 @@
+"tech","stage","n"
+"Batteries","All",1
+"Batteries","Assembly",1
+"Batteries","Components",2
+"Electric Grid","All",1
+"Electric Vehicles","Assembly",2
+"Electric Vehicles","Components",2
+"Electric Vehicles","Deployment",2
+"Electric Vehicles","Extraction",1
+"Nuclear","Deployment",2
+"Solar","Assembly",1
+"Solar","Components",1
+"Solar","Deployment",1
+"Wind","Assembly",1
+"Wind","Components",2
+"Wind","Deployment",1

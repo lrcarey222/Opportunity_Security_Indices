@@ -33,7 +33,8 @@ source(local({
 
 library(dplyr)
 for (f in c("R/utils/supply_chain_stages.R", "R/strategic_position/supply_structure.R",
-            "R/strategic_position/trade_restrictiveness.R", "R/trade_fence_explainer/explainer_data.R")) {
+            "R/strategic_position/trade_restrictiveness.R", "R/trade_fence_explainer/explainer_data.R",
+            "R/trade_fence_explainer/tri_regression.R")) {
   source(file.path(repo_root, f))
 }
 config <- getOption("opportunity_security.config")
@@ -165,6 +166,18 @@ read_stat <- function(d, v) {
   s <- utils::read.csv(stat_file(d, v), colClasses = c(date = "character", variant = "character", cty_code = "character", hs10 = "character"))
   s[s$imports > 0, , drop = FALSE]
 }
+# Statutory rate of a line on date `d` under engine variant `v`: the 2024 rate plus the engine's added duty, with the TRI
+# regression's three corrections (tfe_statutory_fix(), tfe_china_fyr(); outputs/trade_fence_explainer/regression,
+# ANALYSIS_PLAN.md R2): the 2018-24 Section 232 metals duty in the 2024 rate is not counted again under the engine's
+# current Section 232 rate, the Section 201 solar safeguard (ended 6 February 2026) is taken out, and China's Section
+# 301 four-year-review steps, which the engine omits, are added. As in the regression, the variant without Section 301
+# has no four-year-review steps, and by default (`metals`) the variant without Section 232 keeps the 2018-24 duty.
+fyr_tbl <- read_ref(file.path(cfg$tri_regression$reference_dir, "china_301_four_year_review.csv"))
+s232_of <- tapply(goods$s232, goods$hs10, function(x) x[1])                # Section 232 product set of each HS10 line
+stat_rate <- function(tau_2024, added, s232, hs6, hs10, iso3, d, v, metals = v != "no232") {
+  tfe_statutory_fix(tau_2024, added, s232, hs6, fyr = if (v == "no301") 0 else tfe_china_fyr(hs10, iso3, fyr_tbl, d),
+                    metals = metals)
+}
 tag_stat <- function(s, ord = orders_dec4) {
   s$iso3 <- unname(iso_of[s$cty_code])
   if (any(is.na(s$iso3))) stop("Engine partner code(s) without ISO3: ", paste(unique(s$cty_code[is.na(s$iso3)]), collapse = ", "))
@@ -172,8 +185,9 @@ tag_stat <- function(s, ord = orders_dec4) {
   s$hs6 <- substr(s$hs10, 1, 6)
   s$w <- s$imports
   s$tau_2024 <- 100 * s$duty / s$imports
-  s$tau_stat <- s$tau_2024 + s$tariff
-  s$s232 <- "none"
+  s$s232 <- unname(s232_of[s$hs10])
+  s$s232[is.na(s$s232)] <- "none"
+  s$tau_stat <- stat_rate(s$tau_2024, s$tariff, s$s232, s$hs6, s$hs10, s$iso3, s$date[1], s$variant[1])
   ad <- tri_adcvd_rates(s$hs10, s$iso3, ord)
   s$adcvd <- ad$adcvd
   s$covered <- s$adcvd > 0
@@ -186,23 +200,31 @@ if (have_stat) {
   e_base <- read_stat(base_date, "full")
   k <- function(s) paste(s$cty_code, s$hs10)
   base_rate <- stats::setNames(e_base$tariff, k(e_base))
-  # Observed + statutory change: each goods line takes its engine partner's change in added duty from the base
-  # date to the snapshot under a variant (EU members take the EU bloc's line; lines the engine does not price,
-  # such as the rest-of-world residual, take none).
+  # Observed + statutory change: each goods line takes its engine partner's change in corrected statutory rate
+  # (stat_rate()) from the base date to the snapshot under a variant (EU members take the EU bloc's line; lines
+  # the engine does not price, such as the rest-of-world residual, take none). The 2018-24 Section 232 duty is taken
+  # out of both rates, so it cancels: without Section 232 a line keeps that duty through the floor at its 2024 rate
+  # (tfe_scenario_tau()), not by stacking on it the duties the engine brings in once Section 232 is removed, which
+  # spare goods subject to Section 232.
   eng_key <- paste(ifelse(goods$iso3 %in% eu27, "0003", goods$cty_code), goods$hs10)
+  stat_goods <- function(added, d, v) stat_rate(goods$tau_base, added, goods$s232, goods$hs6, goods$hs10, goods$iso3, d, v, metals = TRUE)
+  base_stat <- stat_goods(unname(base_rate[eng_key]), base_date, "full")
   line_delta <- function(v) {
     e <- read_stat(snap, v)
-    dl <- unname(stats::setNames(e$tariff, k(e))[eng_key] - base_rate[eng_key])
+    dl <- stat_goods(unname(stats::setNames(e$tariff, k(e))[eng_key]), snap, v) - base_stat
     dl[is.na(dl)] <- 0
     dl
   }
+  # The 2024 rate a scenario falls back on (no trade in the data month) and is floored at, without the Section 201
+  # safeguard, which no longer applies on the snapshot date.
+  goods$tau_base_snap <- tfe_statutory_fix(goods$tau_base, 0, goods$s232, goods$hs6, metals = FALSE)
   goods$engine_priced <- eng_key %in% names(base_rate)
   goods$delta_dec4 <- line_delta("full")
   # AD/CVD in force on the snapshot date (adcvd_orders_dec4.csv: orders published or provisional deposits
   # started after the audit's 3 November file).
   goods$adcvd_aug <- goods$adcvd
   goods$adcvd_dec4 <- tri_adcvd_rates(goods$hs10, goods$iso3, orders_dec4)$adcvd
-  goods$tau_dec4 <- tfe_scenario_tau(goods$tau_collected, goods$tau_base, goods$delta_dec4, goods$adcvd_dec4)
+  goods$tau_dec4 <- tfe_scenario_tau(goods$tau_collected, goods$tau_base_snap, goods$delta_dec4, goods$adcvd_dec4)
   goods$tau_dec4_duty_only <- ifelse(is.na(goods$tau_collected), NA_real_, goods$tau_collected + goods$delta_dec4)
   goods$matched_dec4 <- goods$matched | goods$adcvd_dec4 > 0
   g4 <- goods
@@ -225,10 +247,24 @@ if (have_stat) {
     "Observed Census month %s; statutory snapshot %s = observed + engine change %s -> %s on %d of %d lines (%.1f%% of 2024 weight); %.1f%% of 2024 weight is priced by the engine",
     data_month, snap, base_date, snap, sum(moved), nrow(goods), 100 * sum(goods$w[moved]) / sum(goods$w),
     100 * sum(goods$w[goods$engine_priced]) / sum(goods$w)))
+  e_full <- read_stat(snap, "full")
+  raw_dl <- unname(stats::setNames(e_full$tariff, k(e_full))[eng_key] - base_rate[eng_key])
+  raw_dl[is.na(raw_dl)] <- 0
+  fix232 <- tfe_statutory_fix(goods$tau_base, 0, goods$s232, goods$hs6, drop201 = FALSE) < goods$tau_base
+  fix201 <- goods$tau_base_snap < goods$tau_base
+  fixfyr <- tfe_china_fyr(goods$hs10, goods$iso3, fyr_tbl, snap) != 0
+  sh <- function(x) sprintf("%d lines, %.2f%% of 2024 weight", sum(x), 100 * sum(goods$w[x]) / sum(goods$w))
+  add_qc("7c. Statutory rates corrected", max(abs(goods$delta_dec4 - raw_dl)) < 1e-9, sprintf(
+    "As in the TRI regression: 2018-24 Section 232 metals duty in the 2024 rate (%s); Section 201 safeguard (%s); China's four-year-review steps (%s). The Dec 4 change on the full regime equals the engine's raw change on every line (the corrections cancel between %s and %s); they enter through the scenario without Section 301 (China's steps taken out), the 2024 floor and fallback (no safeguard) and the pure-engine columns of chart 7",
+    sh(fix232), sh(fix201), sh(fixfyr), base_date, snap))
+  rm(e_full, raw_dl)
+  # The 25 November 2026 USTR Section 301 structural-excess-capacity proposals (proposed, not in force) as extra
+  # scenarios on this Dec 4 regime: goods$tau_pb / tau_ph / tau_pd and the u_* tables (01b_ustr_proposal.R).
+  if (!is.null(cfg$ustr_proposal)) source(file.path(repo_root, "scripts", "trade_fence_explainer", "01b_ustr_proposal.R"), local = TRUE)
 
   # Counterfactual TRI (chart 7), anchored to observed rates: each scenario adds the engine's change from the
   # base date to the snapshot with one authority switched off, floored at the lower of the observed and 2024
-  # rates, so the "all measures" scenario is the Dec 4 measure of chart 5.
+  # rates (less the expired Section 201 safeguard), so the "all measures" scenario is the Dec 4 measure of chart 5.
   keep_cells <- unlist(cfg$decompose_cells)
   ccells <- cells[paste(cells$tech, cells$stage, sep = "|") %in% keep_cells, ]
   in_c <- goods$hs6 %in% ccells$hs6
@@ -238,11 +274,12 @@ if (have_stat) {
   vs <- vs[file.exists(stat_file(snap, vs))]
   for (v in vs) gb[[paste0("delta_", v)]] <- line_delta(v)[in_c]
   sc_tau <- list(
-    `Dec 4 statutory (all measures)` = tfe_scenario_tau(gb$tau_collected, gb$tau_base, gb$delta_dec4, gb$adcvd_dec4),
-    `Without Section 232` = if ("no232" %in% vs) tfe_scenario_tau(gb$tau_collected, gb$tau_base, gb$delta_no232, gb$adcvd_dec4),
-    `Without Section 301` = if ("no301" %in% vs) tfe_scenario_tau(gb$tau_collected, gb$tau_base, gb$delta_no301, gb$adcvd_dec4),
-    `Without Section 338` = if ("no338" %in% vs) tfe_scenario_tau(gb$tau_collected, gb$tau_base, gb$delta_no338, gb$adcvd_dec4),
-    `Without AD/CVD` = tfe_scenario_tau(gb$tau_collected, gb$tau_base, gb$delta_dec4, 0),
+    `Dec 4 statutory (all measures)` = tfe_scenario_tau(gb$tau_collected, gb$tau_base_snap, gb$delta_dec4, gb$adcvd_dec4),
+    `Without Section 232` = if ("no232" %in% vs) tfe_scenario_tau(gb$tau_collected, gb$tau_base_snap, gb$delta_no232, gb$adcvd_dec4),
+    `Nov 25 USTR proposal` = if ("ustr_added_base" %in% names(gb)) pmin(tfe_scenario_tau(gb$tau_collected, gb$tau_base_snap, gb$delta_dec4, gb$adcvd_dec4) + gb$ustr_added_base, 100),
+    `Without Section 301` = if ("no301" %in% vs) tfe_scenario_tau(gb$tau_collected, gb$tau_base_snap, gb$delta_no301, gb$adcvd_dec4),
+    `Without Section 338` = if ("no338" %in% vs) tfe_scenario_tau(gb$tau_collected, gb$tau_base_snap, gb$delta_no338, gb$adcvd_dec4),
+    `Without AD/CVD` = tfe_scenario_tau(gb$tau_collected, gb$tau_base_snap, gb$delta_dec4, 0),
     `2024 rates (pre-2025 baseline)` = tfe_scenario_tau(gb$tau_base, gb$tau_base, 0, 0))
   sc_tau <- sc_tau[!vapply(sc_tau, is.null, logical(1))]
   c7 <- do.call(rbind, lapply(names(sc_tau), function(sc) {
@@ -267,8 +304,8 @@ if (have_stat) {
   c7$change_vs_full <- c7$tri - full$tri[match(c7$key, full$key)]
   add_qc("7b. Chart 7 reconciles to chart 5", isTRUE(all.equal(full$tri, unname(cmp$tri_trusted_dec4[match(full$key, cmp$key)]), tolerance = 1e-9)),
          "The all-measures scenario equals the Dec 4 trusted-partner TRI of chart 5 in every decomposed cell")
-  # Sensitivity: the same scenarios on the engine's statutory rates alone (2024 duty + added duty), not
-  # anchored to observed collection.
+  # Sensitivity: the same scenarios on the engine's statutory rates alone (2024 duty + added duty, corrected by
+  # stat_rate()), not anchored to observed collection.
   st <- do.call(rbind, lapply(c("full", vs), function(v) {
     s <- tag_stat(read_stat(snap, v))
     s[s$hs6 %in% ccells$hs6, , drop = FALSE]
@@ -316,7 +353,8 @@ c5 <- c5[order(match(c5$tech, techs), match(c5$stage, stages)), ]
 keep5 <- c("tech", "stage", "strategic_posture", "strategic_choice", "choice_label", "fence_level", "yard", "imports_usd", "thin",
            "tri_all", "tri_trusted", "tri_coercive", "tri_china", "tri_nonaligned", "verdict", "verdict4", "verdict_reason",
            "verdict_duty_only", intersect(c("tri_all_dec4", "tri_trusted_dec4", "tri_coercive_dec4", "verdict_dec4", "verdict4_dec4",
-                                            "verdict_changed_dec4"), names(c5)), "dec4_price_floor_share", "in_basket")
+                                            "verdict_changed_dec4", "tri_all_pb", "tri_trusted_pb", "tri_coercive_pb", "verdict4_pb",
+                                            "verdict4_ph"), names(c5)), "dec4_price_floor_share", "in_basket")
 c5 <- c5[keep5]
 c5b <- data.frame(verdict = TFE_VERDICTS, cells_observed = as.integer(table(factor(c5$verdict4, TFE_VERDICTS))))
 if ("verdict4_dec4" %in% names(c5)) {
@@ -343,6 +381,23 @@ c6c <- tfe_dollar_weighted(goods, cells[cells$tech %in% clean, ], vv[vv$tech %in
 c6c$suppliers <- paste0(c6c$suppliers, " (excl. oil, gas, coal)")
 c6c$verdict_basis <- paste0("observed ", data_month, " + AD/CVD")
 c6 <- rbind(c6, c6c)
+# The same under the 25 November USTR proposals (proposed, not in force), against the Dec 4 regime.
+u_dw <- NULL
+if ("verdict4_pb" %in% names(cmp)) {
+  dw <- function(vcol, basis, cl = techs) {
+    v <- cmp[cmp$tech %in% cl, c("tech", "stage", vcol)]; names(v)[3] <- "verdict4"
+    x <- tfe_dollar_weighted(goods, cells[cells$tech %in% cl, ], v)
+    x$verdict_basis <- basis
+    if (!identical(cl, techs)) x$suppliers <- paste0(x$suppliers, " (excl. oil, gas, coal)")
+    x
+  }
+  u_dw <- do.call(rbind, lapply(list(techs, clean), function(cl) rbind(dw("verdict4_dec4", paste0("statutory ", snap), cl),
+                                                                       dw("verdict4_pb", "USTR Nov 25 proposal (base)", cl),
+                                                                       dw("verdict4_ph", "USTR Nov 25 proposal (high)", cl))))
+  tot <- tapply(u_dw$imports_usd, paste(u_dw$suppliers, u_dw$basis, u_dw$verdict_basis), sum)
+  add_qc("U10. Dollar-weighted totals unchanged across scenarios", all(abs(tapply(tot, sub(" (statutory|USTR).*$", "", names(tot)), function(x) diff(range(x)))) < 1),
+         "Same import base (dedup basis avoids the Deployment/HS overlap) under Dec 4 and both proposal scenarios; only the verdicts move")
+}
 c6_cov <- tfe_dedup_coverage(goods, cells, vv)
 c6_tech <- tfe_dollar_weighted_by_tech(goods, cells, vv)
 gross <- sum(c6$imports_usd[c6$basis == "gross" & c6$suppliers == "All suppliers" & grepl("^observed", c6$verdict_basis)])
@@ -359,7 +414,7 @@ entity_file <- function(code) need(file.path(tri_dir, "data", "imports-hs10", pa
 prefixes <- unique(c(unlist(cfg$modules_hs10), unlist(cfg$batteries_hs10), unlist(cfg$response_groups)))
 mon <- do.call(rbind, lapply(c(named_codes, "TOTAL"), function(code) {
   t <- as.data.frame(arrow::read_parquet(entity_file(code), col_select = c("CON_VAL_MO", "CAL_DUT_MO", "I_COMMODITY", "time")))
-  t <- t[t$time >= "2023-01" & Reduce(`|`, lapply(prefixes, function(p) startsWith(t$I_COMMODITY, p))), , drop = FALSE]
+  t <- t[t$time >= paste0(min(unlist(cfg$battery_compare_years), 2023), "-01") & Reduce(`|`, lapply(prefixes, function(p) startsWith(t$I_COMMODITY, p))), , drop = FALSE]
   data.frame(cty_code = code, hs10 = t$I_COMMODITY, time = t$time, value = suppressWarnings(as.numeric(t$CON_VAL_MO)),
              duty = suppressWarnings(as.numeric(t$CAL_DUT_MO)), stringsAsFactors = FALSE)
 }))
@@ -434,15 +489,18 @@ add_qc("8b. Chart 8A sums to Census total", gap8 < 1e-9 && !anyNA(ref8),
                gap8, nrow(tot8), length(unique(ctm$time))))
 c8b_m <- by_origin(unlist(cfg$batteries_hs10), unlist(cfg$battery_origins), "Lithium-ion batteries (HTS 8507.60)")
 c8a <- c8a[c8a$time >= "2024-01", ]
-c8b_m <- c8b_m[c8b_m$time >= "2024-01", ]
+c8b_m <- c8b_m[c8b_m$time >= paste0(min(unlist(cfg$battery_compare_years)), "-01"), ]
 latest <- max(mon$time[mon$cty_code == "TOTAL"])
 ytd <- function(y) paste0(y, "-", unlist(cfg$response_months))
 per <- function(d, months) stats::aggregate(value ~ origin, data = d[d$time %in% months, ], FUN = sum)
-b24 <- per(c8b_m, ytd(2024)); b26 <- per(c8b_m, ytd(2026))
-c8b <- merge(b24, b26, by = "origin", all = TRUE, suffixes = c("_jan_aug_2024", "_jan_aug_2026"))
-c8b$share_2024 <- c8b$value_jan_aug_2024 / sum(c8b$value_jan_aug_2024, na.rm = TRUE)
-c8b$share_2026 <- c8b$value_jan_aug_2026 / sum(c8b$value_jan_aug_2026, na.rm = TRUE)
-c8b$change_pct <- 100 * (c8b$value_jan_aug_2026 / c8b$value_jan_aug_2024 - 1)
+by_yrs <- unlist(cfg$battery_compare_years)
+b_base <- per(c8b_m, ytd(by_yrs[1])); b_last <- per(c8b_m, ytd(by_yrs[2]))
+c8b <- merge(b_base, b_last, by = "origin", all = TRUE, suffixes = c("_base", "_latest"))
+c8b$base_period <- sprintf("January-%s %s", month.name[as.integer(max(unlist(cfg$response_months)))], by_yrs[1])
+c8b$latest_period <- sprintf("January-%s %s", month.name[as.integer(max(unlist(cfg$response_months)))], by_yrs[2])
+c8b$share_base <- c8b$value_base / sum(c8b$value_base, na.rm = TRUE)
+c8b$share_latest <- c8b$value_latest / sum(c8b$value_latest, na.rm = TRUE)
+c8b$change_pct <- 100 * (c8b$value_latest / c8b$value_base - 1)
 # Ownership of battery manufacturing FDI (CM-FDI project table): Chinese-parent share by destination.
 fdi_path <- file.path(processed_dir, cfg$cm_fdi_projects)
 own <- NULL
@@ -466,6 +524,22 @@ if (file.exists(fdi_path)) {
   own <- own[order(own$destination_iso3, own$status_group), ]
   wcsv(p[c("project_id", "parent", "home_iso3", "destination_iso3", "operational", "year_announced", "capital_usd_m",
            "attribution_weight", "china_parent", "stages")], "08b_battery_fdi_projects.csv")
+  # The ownership question for each origin in chart 8B: Chinese parents among battery-manufacturing FDI projects in
+  # that country (count and disclosed capital).
+  o_iso <- c(China = "CHN", Korea = "KOR", Japan = "JPN", Malaysia = "MYS", Thailand = "THA", Vietnam = "VNM")
+  oa <- own[own$status_group == "All projects", ]
+  m <- oa[match(o_iso[c8b$origin], oa$destination_iso3), ]
+  c8b$fdi_projects <- m$n_projects
+  c8b$fdi_chinese_parent <- m$n_chinese_parent
+  c8b$fdi_chinese_parent_share_capital <- m$chinese_parent_share_capital
+  fdi_txt <- sprintf("%d of %d battery-manufacturing FDI projects have a Chinese parent%s", m$n_chinese_parent, m$n_projects,
+                     ifelse(is.na(m$chinese_parent_share_capital), "", sprintf(" (%s%% of disclosed capital)", round(100 * m$chinese_parent_share_capital))))
+  dom <- o_iso[c8b$origin] %in% unlist(cfg$ownership_domestic_led)
+  c8b$chinese_ownership <- ifelse(c8b$origin == "China", "Made in China by Chinese producers",
+    ifelse(is.na(m$n_projects), "No project data",
+      ifelse(dom, paste0("Mainly domestic (non-Chinese) producers; of inbound investment, ", sub(" battery-manufacturing FDI projects have", " projects have", fdi_txt)),
+             fdi_txt)))
+  c8b$chinese_ownership <- gsub("\\b1 of 1 (battery-manufacturing FDI )?projects have", "1 of 1 \\1project has", c8b$chinese_ownership, perl = TRUE)
 }
 # Table C: product groups.
 grp <- cfg$response_groups
@@ -532,6 +606,23 @@ wcsv(c6, "06_dollar_weighted_misalignment.csv")
 wcsv(c6_cov, "06_dedup_coverage.csv")
 wcsv(c6_tech, "06_dollar_weighted_by_tech.csv")
 if (!is.null(c7)) wcsv(c7, "07_why_allies_pay.csv")
+if (exists("u_cells")) {                                       # 25 November USTR proposals (proposed, not in force)
+  wcsv(u_bench, "16_ustr_proposal_benchmarks.csv")
+  wcsv(u_exp_bloc, "16_ustr_proposal_exposure_by_bloc.csv")
+  wcsv(u_cells, "16_ustr_proposal_cells.csv")
+  wcsv(u_tech, "16_ustr_proposal_tech.csv")
+  wcsv(u_partners, "16_ustr_proposal_partners.csv")
+  wcsv(u_hs6, "16_ustr_proposal_hs6.csv")
+  wcsv(u_verdicts, "05_ustr_proposal_verdict_counts.csv")
+  wcsv(u_changes, "05_ustr_proposal_verdict_changes.csv")
+  wcsv(u_changes_high, "05_ustr_proposal_verdict_changes_high.csv")
+  if (!is.null(u_dw)) wcsv(u_dw, "06_ustr_proposal_dollar_weighted.csv")
+  keepg <- c("hs10", "hs6", "iso3", "cty_code", "group", "w", "s232", "tau_base", "tau_collected", "tau_dec4", "tau_dec4_duty_only", "adcvd_dec4",
+             "matched_dec4", "ex301_dec4", "fl301_dec4", "mfn_proxy", "ustr_economy", "ustr_status", "ustr_exempt", "ustr_china_annex_a",
+             "ustr_added_base", "ustr_added_high", "ustr_added_deal", "tau_pb", "tau_ph", "tau_pd")
+  dir.create(file.path(processed_dir, "trade_fence_explainer"), showWarnings = FALSE, recursive = TRUE)
+  saveRDS(goods[intersect(keepg, names(goods))], file.path(processed_dir, "trade_fence_explainer", "goods_ustr_scenarios.rds"))
+}
 wcsv(c8a, "08a_solar_trade_response.csv")
 wcsv(c8b_m, "08b_battery_monthly_by_origin.csv")
 wcsv(c8b, "08b_battery_trade_response.csv")

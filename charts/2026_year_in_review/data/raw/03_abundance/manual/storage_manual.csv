@@ -1,0 +1,3 @@
+iso,year,gw,gwh,basis,bound,source_url,page_or_table,retrieved
+CHN,2021,4.0,,"NEA: new-type energy storage cumulative installed capacity at end-2021 'more than 4 million kW' (interpretation of the 14th FYP new-type storage implementation plan)",lower,https://www.rmzxw.com.cn/c/2022-03-22/3078599.shtml,"NEA interpretation article, para. 2",2026-12-02
+CHN,2025,136,351,"NEA China New-Type Energy Storage Development Report (2026): cumulative new-type storage at end-2025 136 GW / 351 GWh (CNESA industry count 144.7 GW)",point,https://en.sxcoal.com/news/detail/2085644681991487489,"Report summary; cross-check https://www.energy-storage.news/at-nearly-200gwh-chinas-new-energy-storage-deployment-rate-hit-record-high-in-2025/",2026-12-02

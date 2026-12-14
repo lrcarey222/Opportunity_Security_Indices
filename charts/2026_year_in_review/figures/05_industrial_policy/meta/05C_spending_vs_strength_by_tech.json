@@ -1,0 +1,45 @@
+{
+  "id": "05C_spending_vs_strength_by_tech",
+  "family": "05_industrial_policy",
+  "title": "The spending-strength link differs by technology",
+  "subtitle": "Strength vs annual spending by technology, with Spearman r per panel",
+  "notes": [
+    "Note: Each point is a country-technology pair (18 countries x 7 technologies; EU-level and Russia excluded). Spending = central-government subsidy value, 2021-25 annual average; pairs with no measurable spending sit in the grey strip at 0. Strength excludes spending by construction. Neither axis measures outcomes, so the ratio is not cost-effectiveness.",
+    "Colours: US blue, China orange, EU members green, Japan rose, Korea teal, India purple, Australia gold; other countries grey."
+  ],
+  "source": "Sources: NEIS Industrial Policy Strength module (0.9.0); NEIS subsidy-value ledgers and US federal spending tracker; IEA RD&D; IMF WEO; BEA.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.png",
+      "svg": "figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.svg",
+      "pdf": "figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05C_spending_vs_strength_by_tech.png",
+      "svg": "figures/05_industrial_policy/blue/05C_spending_vs_strength_by_tech.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05C_spending_vs_strength_by_tech.csv"
+  },
+  "height_in": {
+    "white": 7.7509,
+    "blue": 7.7509
+  },
+  "rendered": "2026-12-02 19:03",
+  "coverage": "18 countries x 7 technologies (Batteries, Solar, Grid, Nuclear, Wind, EVs, Hydrogen); spending 2021-25",
+  "vintage": "IPS 0.9.0 (2026-11-30); ledgers ausub 7f9aeca6; fedspend tracker",
+  "caveats": [
+    "Correlation is descriptive; neither variable is an outcome, and the strength:spending ratio is not cost-effectiveness.",
+    "Spending timing (2021-25) precedes the strength snapshot (Dec 2026).",
+    "China central government only.",
+    "Strength depends on record depth, which is greatest for the US."
+  ],
+  "event_link": "Moment 5: large 2026 announcements (K-GX KRW 1,000tn, Japan's JPY 370tn+ roadmap) are targets, not appropriations; they are not in this spending.",
+  "question_2027": "Do the countries with high design scores but small budgets (trade and regulatory tools) deliver investment without fiscal firepower?",
+  "data_quality": "medium",
+  "originality": "high: design-quality vs money on a common CEEPR basis",
+  "measures": "05C split by technology.",
+  "finding": "Batteries r = 0.67; Solar r = 0.62; Grid r = 0.51; Nuclear r = 0.74; Wind r = 0.37; EVs r = 0.71; Hydrogen r = 0.84",
+  "publication": false,
+  "variant_of": "05C_spending_vs_strength",
+  "headline": "The spending-strength link differs by technology"
+}

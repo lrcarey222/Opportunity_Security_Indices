@@ -1,0 +1,20 @@
+"component_id","name","consequence","exposure_band","tag","primary_share","paper_yard","osi_yard_usa","engine_coercive_top_share","engine_band"
+"ree-separation","Rare-earth separation","severe","ge50","84% production",0.839394380876601,"small","medium",0.839394380876601,"ge50"
+"ree-magnets","NdFeB magnets","severe","ge50","84% production",0.839394380876601,"small","medium",0.839394380876601,"ge50"
+"nuc-haleu","HALEU enrichment","high","ge50","90% assessment",0.9,"small","medium",0.9,"ge50"
+"nuc-leu","LEU enrichment","high","b25_50","27% exports",0.265076446792545,"small","medium",0.218337818716403,"lt25"
+"grid-transformers","Large power transformers","high","b25_50","25.4% exports",0.254364278655805,"none","medium",0.232719237413604,"lt25"
+"bess-cells","Battery cells","moderate","ge50","60% exports",0.602699687811585,"medium","medium",0.570742901253719,"ge50"
+"bess-anode","Graphite anode","moderate","ge50","94% production",0.944041592557121,"medium","small",0.944041592557121,"ge50"
+"bess-cathode","Cathode materials","moderate","lt25","24.9% exports",0.248796360984404,"medium","medium",0.244416333805768,"lt25"
+"bess-pcs","Power conversion (inverters)","moderate","b25_50","38% exports",0.376190958067262,"medium","medium",0.232719237413604,"lt25"
+"grid-cables","Cables and conductors","moderate","b25_50","27% exports",0.266575377157216,"large","large",0.232719237413604,"lt25"
+"ev-motors","Electric drive units","moderate","b25_50","25.9% exports",0.259367270559734,"none","medium",0.212432983723325,"lt25"
+"pv-modules","Conventional PV modules","moderate","ge50","80% production",0.797979797979798,"large","medium",0.797979797979798,"ge50"
+"pv-cells-wafers","PV cells and wafers","moderate","b25_50","44% exports",0.442361962855265,"none","medium",0.259461652156663,"b25_50"
+"pv-racking","Passive racking","low","b25_50","30% exports",0.299753164634627,"large","large",0.290393268778684,"b25_50"
+"grid-inverter-firmware","Utility inverter firmware","severe","control","remote command",,"small","large",,
+"grid-scada","Grid control (SCADA, EMS)","severe","control","remote command",,"small","large",,
+"bess-control","BMS firmware","high","control","remote command",,"small","small",,
+"bess-comms","Storage gateways, fleet cloud","high","control","remote command",,"small","small",,
+"nuc-reactor-controls","Reactor control and safety I&C","severe","control","limited remote access",,"small","large",,
