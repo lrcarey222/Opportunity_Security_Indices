@@ -16,16 +16,16 @@
     },
     "iso3": "IND",
     "as_of_label": {
-      "v": "11 December 2026",
-      "d": "11 December 2026",
+      "v": "14 December 2026",
+      "d": "14 December 2026",
       "src": ["neis_strategy"],
       "m": "the date of the data release"
     },
-    "posture_created": "2026-12-11T16:32:51Z",
+    "posture_created": "2026-12-14T13:10:45Z",
     "aib_created": "2026-12-11T15:10:53Z",
-    "git_commit": "5ea6f5b1-dirty",
+    "git_commit": "6c6316e8",
     "editions": {
-      "posture_edition": "dashboard data of 11 December 2026",
+      "posture_edition": "dashboard data of 14 December 2026",
       "aib_edition": "run of 11 December 2026",
       "ips_edition": "methodology 0.9.0; records screened from the GTA NIPO, December 2026 extract (as of 23 November 2026)"
     },
@@ -55,12 +55,6 @@
         "d": "75",
         "src": ["neis_strategy"],
         "m": "the bar of a top-quarter Competitive Position (0-100)"
-      },
-      "deployment": {
-        "v": 0.6,
-        "d": "60",
-        "src": ["neis_strategy"],
-        "m": "the bar of Accelerate on deployment need (0-100)"
       }
     }
   },
@@ -111,18 +105,38 @@
       "m": "Partner steps",
       "k": ["batteries-extraction", "batteries-components", "electric-vehicles-extraction", "oil-recovery"]
     },
-    "accelerate": {
-      "v": 9,
-      "d": "9",
+    "deploy_high": {
+      "v": 7,
+      "d": "7",
       "src": ["neis_strategy"],
-      "m": "Accelerate steps",
-      "k": ["batteries-deployment", "coal-deployment", "electric-grid-deployment", "gas-deployment", "geothermal-deployment", "nuclear-deployment", "oil-deployment", "solar-deployment", "wind-deployment"]
+      "m": "deployment steps with a High deployment priority",
+      "k": ["batteries-deployment", "electric-grid-deployment", "geothermal-deployment", "green-hydrogen-deployment", "nuclear-deployment", "solar-deployment", "wind-deployment"]
+    },
+    "deploy_medium": {
+      "v": 4,
+      "d": "4",
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a Medium deployment priority",
+      "k": ["coal-deployment", "electric-vehicles-deployment", "gas-deployment", "oil-deployment"]
+    },
+    "deploy_low": {
+      "v": 0,
+      "d": "0",
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a Low deployment priority"
+    },
+    "deploy_priority": {
+      "v": 11,
+      "d": "11",
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a High or Medium deployment priority",
+      "k": ["batteries-deployment", "coal-deployment", "electric-grid-deployment", "electric-vehicles-deployment", "gas-deployment", "geothermal-deployment", "green-hydrogen-deployment", "nuclear-deployment", "oil-deployment", "solar-deployment", "wind-deployment"]
     },
     "watch": {
-      "v": 17,
-      "d": "17",
+      "v": 15,
+      "d": "15",
       "src": ["neis_strategy"],
-      "m": "Watch steps"
+      "m": "Watch steps (producing stages)"
     },
     "mixed": {
       "v": 11,
@@ -137,8 +151,8 @@
       "m": "named layers (capabilities inside a step) with a choice of their own or not assessed"
     },
     "layers_assessed": {
-      "v": 34,
-      "d": "34",
+      "v": 33,
+      "d": "33",
       "src": ["neis_strategy"],
       "m": "named layers with a choice of their own"
     },
@@ -161,14 +175,14 @@
       "m": "High-fence capabilities (Secure steps and layers grouped by the answer they need)"
     },
     "medium": {
-      "v": 30,
-      "d": "30",
+      "v": 32,
+      "d": "32",
       "src": ["neis_strategy"],
       "m": "steps whose own choice sits behind a medium fence"
     },
     "low": {
-      "v": 17,
-      "d": "17",
+      "v": 15,
+      "d": "15",
       "src": ["neis_strategy"],
       "m": "steps whose own choice sits behind a low fence"
     },
@@ -1376,8 +1390,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for battery storage"
       },
@@ -1391,7 +1405,37 @@
         "v": 0.8,
         "d": "80",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of battery storage (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of battery storage (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "na",
+        "d": "not assessed",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of battery storage (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of battery storage (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of battery storage (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "enabling",
+        "d": "enabling the strongest of solar and wind",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of battery storage rests on"
+      },
+      "strong_cases": {
+        "v": "demand+climate",
+        "d": "demand and climate",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of battery storage"
       },
       "dn_demand": {
         "v": 0.966,
@@ -1496,31 +1540,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for battery storage (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for battery storage (deploy_high|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for battery storage (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for battery storage (deploy_high|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for battery storage (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for battery storage (deploy_high|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for battery storage (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for battery storage (deploy_high|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for battery storage (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for battery storage (deploy_high|diversified_global)"
         }
       },
       "dn_driver": {
@@ -2744,8 +2788,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_medium",
+        "d": "Medium deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for coal power and use"
       },
@@ -2759,7 +2803,37 @@
         "v": 0.728,
         "d": "73",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of coal power and use (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of coal power and use (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of coal power and use (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of coal power and use (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of coal power and use (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "phase_down",
+        "d": "a fossil technology (never strong)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of coal power and use rests on"
+      },
+      "strong_cases": {
+        "v": "demand",
+        "d": "demand",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of coal power and use"
       },
       "dn_demand": {
         "v": 0.935,
@@ -2844,31 +2918,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for coal power and use (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for coal power and use (deploy_medium|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for coal power and use (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for coal power and use (deploy_medium|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for coal power and use (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for coal power and use (deploy_medium|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for coal power and use (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for coal power and use (deploy_medium|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for coal power and use (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for coal power and use (deploy_medium|diversified_global)"
         }
       },
       "dn_driver": {
@@ -4167,8 +4241,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for grid networks"
       },
@@ -4182,7 +4256,37 @@
         "v": 0.748,
         "d": "75",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of grid networks (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of grid networks (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "na",
+        "d": "not assessed",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of grid networks (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of grid networks (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of grid networks (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "enabling",
+        "d": "enabling the strongest of solar and wind",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of grid networks rests on"
+      },
+      "strong_cases": {
+        "v": "demand+climate",
+        "d": "demand and climate",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of grid networks"
       },
       "dn_demand": {
         "v": 0.824,
@@ -4281,31 +4385,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for grid networks (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for grid networks (deploy_high|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for grid networks (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for grid networks (deploy_high|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for grid networks (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for grid networks (deploy_high|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for grid networks (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for grid networks (deploy_high|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for grid networks (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for grid networks (deploy_high|diversified_global)"
         }
       },
       "dn_driver": {
@@ -5527,14 +5631,14 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "watch",
-        "d": "Watch",
+        "v": "deploy_medium",
+        "d": "Medium deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for EV adoption and charging"
       },
       "fence": {
-        "v": "low",
-        "d": "Low",
+        "v": "medium",
+        "d": "Medium",
         "src": ["neis_strategy"],
         "m": "the fence of EV adoption and charging's own choice"
       },
@@ -5542,7 +5646,37 @@
         "v": 0.299,
         "d": "30",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of EV adoption and charging (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of EV adoption and charging (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of EV adoption and charging (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of EV adoption and charging (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of EV adoption and charging (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "bnef_national_share",
+        "d": "the national clean-energy outlook (share)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of EV adoption and charging rests on"
+      },
+      "strong_cases": {
+        "v": "security",
+        "d": "security",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of EV adoption and charging"
       },
       "dn_demand": {
         "v": 0.0273,
@@ -5625,50 +5759,45 @@
             "m": "the layer's name"
           },
           "choice": {
-            "v": "watch",
-            "d": "Watch",
+            "v": "not_assessed",
+            "d": "Not assessed",
             "src": ["neis_strategy"],
             "m": "the strategic choice for the layer Charging-network management software (charge-point back ends) of EV adoption and charging"
           },
-          "fence": {
-            "v": "low",
-            "d": "Low",
-            "src": ["neis_strategy"],
-            "m": "the fence of the layer Charging-network management software (charge-point back ends)"
-          },
+          "fence": null,
           "variant": null
         }
       },
       "design": {
         "fence": {
-          "v": "A low fence: cross-cutting safeguards only (genuine trade remedies, forced-labour restrictions, basic security and safety standards).",
-          "d": "A low fence: cross-cutting safeguards only (genuine trade remedies, forced-labour restrictions, basic security and safety standards).",
+          "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
+          "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for EV adoption and charging (deploy|diversified_global)"
+          "m": "the configured fence of the policy design for EV adoption and charging (deploy_medium|diversified_global)"
         },
         "gate": {
-          "v": "Wide open: diversified imports, broad supplier access and competition keep the good cheap and fast to deploy. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
-          "d": "Wide open: diversified imports, broad supplier access and competition keep the good cheap and fast to deploy. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
+          "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
+          "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for EV adoption and charging (deploy|diversified_global)"
+          "m": "the configured gate of the policy design for EV adoption and charging (deploy_medium|diversified_global)"
         },
         "build": {
-          "v": "Build what enables deployment (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
-          "d": "Build what enables deployment (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
+          "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
+          "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for EV adoption and charging (deploy|diversified_global)"
+          "m": "the configured build of the policy design for EV adoption and charging (deploy_medium|diversified_global)"
         },
         "benchmark": {
-          "v": "Delivered cost and deployment pace match or beat peers, with diversified supply and adequate resilience. Domestic production share is not a benchmark.",
-          "d": "Delivered cost and deployment pace match or beat peers, with diversified supply and adequate resilience. Domestic production share is not a benchmark.",
+          "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
+          "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for EV adoption and charging (deploy|diversified_global)"
+          "m": "the configured benchmark of the policy design for EV adoption and charging (deploy_medium|diversified_global)"
         },
         "exit": {
-          "v": "Re-test if concentration rises (the largest coercive supplier or the import HHI crosses its watch line), a control layer or physical chokepoint is identified, or a credible capability case emerges.",
-          "d": "Re-test if concentration rises (the largest coercive supplier or the import HHI crosses its watch line), a control layer or physical chokepoint is identified, or a credible capability case emerges.",
+          "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for EV adoption and charging (deploy|diversified_global)"
+          "m": "the configured exit of the policy design for EV adoption and charging (deploy_medium|diversified_global)"
         }
       },
       "dn_driver": {
@@ -5700,12 +5829,6 @@
         "d": "3",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the demand growth case for deploying EV adoption and charging (0-100)"
-      },
-      "watch_kind": {
-        "v": "strong_momentum",
-        "d": "already growing fast",
-        "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "the kind of Watch of EV adoption and charging"
       }
     },
     "electric-vehicles-recovery": {
@@ -6761,8 +6884,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_medium",
+        "d": "Medium deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for gas networks and use"
       },
@@ -6776,7 +6899,37 @@
         "v": 0.766,
         "d": "77",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of gas networks and use (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of gas networks and use (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of gas networks and use (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of gas networks and use (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of gas networks and use (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "phase_down",
+        "d": "a fossil technology (never strong)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of gas networks and use rests on"
+      },
+      "strong_cases": {
+        "v": "demand",
+        "d": "demand",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of gas networks and use"
       },
       "dn_demand": {
         "v": 0.849,
@@ -6861,31 +7014,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for gas networks and use (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for gas networks and use (deploy_medium|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for gas networks and use (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for gas networks and use (deploy_medium|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for gas networks and use (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for gas networks and use (deploy_medium|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for gas networks and use (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for gas networks and use (deploy_medium|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for gas networks and use (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for gas networks and use (deploy_medium|diversified_global)"
         }
       },
       "policy_flag": {
@@ -7363,8 +7516,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for geothermal power and heat"
       },
@@ -7378,7 +7531,37 @@
         "v": 0.8,
         "d": "80",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of geothermal power and heat (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of geothermal power and heat (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of geothermal power and heat (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of geothermal power and heat (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "na",
+        "d": "not assessed",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of geothermal power and heat (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "iea_world_context",
+        "d": "the world transition share (context only)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of geothermal power and heat rests on"
+      },
+      "strong_cases": {
+        "v": "security+demand",
+        "d": "security and demand",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of geothermal power and heat"
       },
       "dn_demand": {
         "v": 0.824,
@@ -7439,31 +7622,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for geothermal power and heat (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for geothermal power and heat (deploy_high|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for geothermal power and heat (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for geothermal power and heat (deploy_high|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for geothermal power and heat (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for geothermal power and heat (deploy_high|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for geothermal power and heat (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for geothermal power and heat (deploy_high|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for geothermal power and heat (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for geothermal power and heat (deploy_high|diversified_global)"
         }
       },
       "policy_flag": {
@@ -8038,14 +8221,14 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "watch",
-        "d": "Watch",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for clean hydrogen production and use"
       },
       "fence": {
-        "v": "low",
-        "d": "Low",
+        "v": "medium",
+        "d": "Medium",
         "src": ["neis_strategy"],
         "m": "the fence of clean hydrogen production and use's own choice"
       },
@@ -8053,7 +8236,37 @@
         "v": 0.555,
         "d": "56",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of clean hydrogen production and use (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of clean hydrogen production and use (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of clean hydrogen production and use (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "na",
+        "d": "not assessed",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of clean hydrogen production and use (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of clean hydrogen production and use (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "bnef_national_share",
+        "d": "the national clean-energy outlook (share)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of clean hydrogen production and use rests on"
+      },
+      "strong_cases": {
+        "v": "security+climate",
+        "d": "security and climate",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of clean hydrogen production and use"
       },
       "dn_system": {
         "v": 0.555,
@@ -8080,8 +8293,8 @@
         "m": "how the choice for clean hydrogen production and use is delivered"
       },
       "confidence": {
-        "v": "moderate",
-        "d": "moderate",
+        "v": "high",
+        "d": "high",
         "src": ["neis_strategy"],
         "m": "confidence in the choice for clean hydrogen production and use"
       },
@@ -8099,34 +8312,34 @@
       },
       "design": {
         "fence": {
-          "v": "A low fence: cross-cutting safeguards only (genuine trade remedies, forced-labour restrictions, basic security and safety standards).",
-          "d": "A low fence: cross-cutting safeguards only (genuine trade remedies, forced-labour restrictions, basic security and safety standards).",
+          "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
+          "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for clean hydrogen production and use (deploy|diversified_global)"
+          "m": "the configured fence of the policy design for clean hydrogen production and use (deploy_high|diversified_global)"
         },
         "gate": {
-          "v": "Wide open: diversified imports, broad supplier access and competition keep the good cheap and fast to deploy. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
-          "d": "Wide open: diversified imports, broad supplier access and competition keep the good cheap and fast to deploy. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
+          "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
+          "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for clean hydrogen production and use (deploy|diversified_global)"
+          "m": "the configured gate of the policy design for clean hydrogen production and use (deploy_high|diversified_global)"
         },
         "build": {
-          "v": "Build what enables deployment (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
-          "d": "Build what enables deployment (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
+          "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
+          "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for clean hydrogen production and use (deploy|diversified_global)"
+          "m": "the configured build of the policy design for clean hydrogen production and use (deploy_high|diversified_global)"
         },
         "benchmark": {
-          "v": "Delivered cost and deployment pace match or beat peers, with diversified supply and adequate resilience. Domestic production share is not a benchmark.",
-          "d": "Delivered cost and deployment pace match or beat peers, with diversified supply and adequate resilience. Domestic production share is not a benchmark.",
+          "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
+          "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for clean hydrogen production and use (deploy|diversified_global)"
+          "m": "the configured benchmark of the policy design for clean hydrogen production and use (deploy_high|diversified_global)"
         },
         "exit": {
-          "v": "Re-test if concentration rises (the largest coercive supplier or the import HHI crosses its watch line), a control layer or physical chokepoint is identified, or a credible capability case emerges.",
-          "d": "Re-test if concentration rises (the largest coercive supplier or the import HHI crosses its watch line), a control layer or physical chokepoint is identified, or a credible capability case emerges.",
+          "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for clean hydrogen production and use (deploy|diversified_global)"
+          "m": "the configured exit of the policy design for clean hydrogen production and use (deploy_high|diversified_global)"
         }
       },
       "dn_driver": {
@@ -8152,12 +8365,6 @@
         "d": "0",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the climate case for deploying clean hydrogen production and use (0-100)"
-      },
-      "watch_kind": {
-        "v": "low_need",
-        "d": "low need",
-        "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "the kind of Watch of clean hydrogen production and use"
       },
       "review": {
         "v": "single_indicator",
@@ -9284,8 +9491,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for nuclear power"
       },
@@ -9299,7 +9506,37 @@
         "v": 0.813,
         "d": "81",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of nuclear power (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of nuclear power (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of nuclear power (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of nuclear power (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of nuclear power (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "bnef_national",
+        "d": "the national clean-energy outlook (share and value)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of nuclear power rests on"
+      },
+      "strong_cases": {
+        "v": "security+demand+climate",
+        "d": "security, demand and climate",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of nuclear power"
       },
       "dn_demand": {
         "v": 0.972,
@@ -9384,31 +9621,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for nuclear power (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for nuclear power (deploy_high|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for nuclear power (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for nuclear power (deploy_high|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for nuclear power (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for nuclear power (deploy_high|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for nuclear power (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for nuclear power (deploy_high|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for nuclear power (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for nuclear power (deploy_high|diversified_global)"
         }
       },
       "dn_driver": {
@@ -10555,8 +10792,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_medium",
+        "d": "Medium deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for oil use"
       },
@@ -10570,7 +10807,37 @@
         "v": 0.665,
         "d": "67",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of oil use (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of oil use (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "na",
+        "d": "not assessed",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of oil use (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of oil use (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "weak",
+        "d": "weak",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of oil use (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "phase_down",
+        "d": "a fossil technology (never strong)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of oil use rests on"
+      },
+      "strong_cases": {
+        "v": "demand",
+        "d": "demand",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of oil use"
       },
       "dn_demand": {
         "v": 0.665,
@@ -10643,31 +10910,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for oil use (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for oil use (deploy_medium|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for oil use (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for oil use (deploy_medium|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for oil use (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for oil use (deploy_medium|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for oil use (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for oil use (deploy_medium|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for oil use (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for oil use (deploy_medium|diversified_global)"
         }
       },
       "policy_flag": {
@@ -12064,8 +12331,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for solar power"
       },
@@ -12079,7 +12346,37 @@
         "v": 0.786,
         "d": "79",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of solar power (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of solar power (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of solar power (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of solar power (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of solar power (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "bnef_national",
+        "d": "the national clean-energy outlook (share and value)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of solar power rests on"
+      },
+      "strong_cases": {
+        "v": "security+demand+climate",
+        "d": "security, demand and climate",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of solar power"
       },
       "dn_demand": {
         "v": 0.966,
@@ -12196,31 +12493,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for solar power (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for solar power (deploy_high|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for solar power (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for solar power (deploy_high|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for solar power (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for solar power (deploy_high|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for solar power (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for solar power (deploy_high|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for solar power (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for solar power (deploy_high|diversified_global)"
         }
       },
       "dn_driver": {
@@ -13332,8 +13629,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "accelerate",
-        "d": "Accelerate",
+        "v": "deploy_high",
+        "d": "High deployment priority",
         "src": ["neis_strategy"],
         "m": "the strategic choice for wind power"
       },
@@ -13347,7 +13644,37 @@
         "v": 0.754,
         "d": "75",
         "src": ["neis_strategy", "ember", "iea_weo"],
-        "m": "deployment need of wind power (0-100; Accelerate at 60 or above)"
+        "m": "deployment need of wind power (0-100; context for the deployment priority)"
+      },
+      "lens_security": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the security case for deploying more of wind power (deployment priority lens)"
+      },
+      "lens_demand": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy"],
+        "m": "the demand case for deploying more of wind power (deployment priority lens)"
+      },
+      "lens_climate": {
+        "v": "strong",
+        "d": "strong",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "the climate case for deploying more of wind power (deployment priority lens)"
+      },
+      "climate_basis": {
+        "v": "bnef_national",
+        "d": "the national clean-energy outlook (share and value)",
+        "src": ["neis_strategy", "iea_weo"],
+        "m": "what the climate case of wind power rests on"
+      },
+      "strong_cases": {
+        "v": "security+demand+climate",
+        "d": "security, demand and climate",
+        "src": ["neis_strategy"],
+        "m": "the strong cases for deploying more of wind power"
       },
       "dn_demand": {
         "v": 0.941,
@@ -13464,31 +13791,31 @@
           "v": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "d": "A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for wind power (deploy_accelerate|diversified_global)"
+          "m": "the configured fence of the policy design for wind power (deploy_high|diversified_global)"
         },
         "gate": {
           "v": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "d": "Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for wind power (deploy_accelerate|diversified_global)"
+          "m": "the configured gate of the policy design for wind power (deploy_high|diversified_global)"
         },
         "build": {
           "v": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "d": "Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for wind power (deploy_accelerate|diversified_global)"
+          "m": "the configured build of the policy design for wind power (deploy_high|diversified_global)"
         },
         "benchmark": {
           "v": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "d": "Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for wind power (deploy_accelerate|diversified_global)"
+          "m": "the configured benchmark of the policy design for wind power (deploy_high|diversified_global)"
         },
         "exit": {
           "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for wind power (deploy_accelerate|diversified_global)"
+          "m": "the configured exit of the policy design for wind power (deploy_high|diversified_global)"
         }
       },
       "dn_driver": {
@@ -13993,13 +14320,52 @@
       "m": "Partner steps where allied supply falls short",
       "k": ["oil-recovery"]
     },
-    "accelerate": {
-      "v": ["nuclear power", "battery storage", "geothermal power and heat", "solar power", "gas networks and use", "wind power", "grid networks", "coal power and use", "oil use"],
-      "d": "nuclear power; battery storage; geothermal power and heat; solar power; gas networks and use; wind power; grid networks; coal power and use; and oil use",
+    "deploy_high": {
+      "v": ["nuclear power", "battery storage", "geothermal power and heat", "solar power", "wind power", "grid networks", "clean hydrogen production and use"],
+      "d": "nuclear power; battery storage; geothermal power and heat; solar power; wind power; grid networks; and clean hydrogen production and use",
+      "n": 7,
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a High deployment priority (two or more strong cases), by deployment need",
+      "k": ["nuclear-deployment", "batteries-deployment", "geothermal-deployment", "solar-deployment", "wind-deployment", "electric-grid-deployment", "green-hydrogen-deployment"]
+    },
+    "deploy_medium": {
+      "v": ["gas networks and use", "coal power and use", "oil use", "EV adoption and charging"],
+      "d": "gas networks and use; coal power and use; oil use; and EV adoption and charging",
+      "n": 4,
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a Medium deployment priority (one strong case), by deployment need",
+      "k": ["gas-deployment", "coal-deployment", "oil-deployment", "electric-vehicles-deployment"]
+    },
+    "deploy_low": {
+      "v": [],
+      "d": "",
+      "n": 0,
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a Low deployment priority (no strong case), by deployment need"
+    },
+    "deploy_security": {
+      "v": ["nuclear power", "geothermal power and heat", "solar power", "wind power", "clean hydrogen production and use", "EV adoption and charging"],
+      "d": "nuclear power; geothermal power and heat; solar power; wind power; clean hydrogen production and use; and EV adoption and charging",
+      "n": 6,
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a strong security case",
+      "k": ["nuclear-deployment", "geothermal-deployment", "solar-deployment", "wind-deployment", "green-hydrogen-deployment", "electric-vehicles-deployment"]
+    },
+    "deploy_demand": {
+      "v": ["nuclear power", "battery storage", "geothermal power and heat", "solar power", "wind power", "grid networks", "gas networks and use", "coal power and use", "oil use"],
+      "d": "nuclear power; battery storage; geothermal power and heat; solar power; wind power; grid networks; gas networks and use; coal power and use; and oil use",
       "n": 9,
       "src": ["neis_strategy"],
-      "m": "Accelerate steps, by deployment need",
-      "k": ["nuclear-deployment", "batteries-deployment", "geothermal-deployment", "solar-deployment", "gas-deployment", "wind-deployment", "electric-grid-deployment", "coal-deployment", "oil-deployment"]
+      "m": "deployment steps with a strong demand case",
+      "k": ["nuclear-deployment", "batteries-deployment", "geothermal-deployment", "solar-deployment", "wind-deployment", "electric-grid-deployment", "gas-deployment", "coal-deployment", "oil-deployment"]
+    },
+    "deploy_climate": {
+      "v": ["nuclear power", "battery storage", "solar power", "wind power", "grid networks", "clean hydrogen production and use"],
+      "d": "nuclear power; battery storage; solar power; wind power; grid networks; and clean hydrogen production and use",
+      "n": 6,
+      "src": ["neis_strategy"],
+      "m": "deployment steps with a strong climate case",
+      "k": ["nuclear-deployment", "batteries-deployment", "solar-deployment", "wind-deployment", "electric-grid-deployment", "green-hydrogen-deployment"]
     },
     "watch_top": {
       "v": ["uranium conversion and enrichment", "polysilicon refining", "oil refining", "grid metals refining", "uranium mining", "gas-turbine and drilling components"],
@@ -14008,44 +14374,6 @@
       "src": ["neis_strategy"],
       "m": "the most valuable producing steps left open (Watch), by Strategic Industrial Value",
       "k": ["nuclear-refining", "solar-refining", "oil-refining", "electric-grid-refining", "nuclear-extraction", "gas-components"]
-    },
-    "watch_deploy": {
-      "v": ["clean hydrogen production and use", "EV adoption and charging"],
-      "d": "clean hydrogen production and use and EV adoption and charging",
-      "n": 2,
-      "src": ["neis_strategy"],
-      "m": "deployment steps below the Accelerate bar, by deployment need",
-      "k": ["green-hydrogen-deployment", "electric-vehicles-deployment"]
-    },
-    "watch_phase_down": {
-      "v": [],
-      "d": "",
-      "n": 0,
-      "src": ["neis_strategy"],
-      "m": "deployment Watch steps to plan a phase-down of (a climate-aligned pathway deploys substantially less by 2035)"
-    },
-    "watch_momentum": {
-      "v": ["EV adoption and charging"],
-      "d": "EV adoption and charging",
-      "n": 1,
-      "src": ["neis_strategy"],
-      "m": "deployment Watch steps already growing fast (or meeting their national target)",
-      "k": ["electric-vehicles-deployment"]
-    },
-    "watch_strong_case": {
-      "v": [],
-      "d": "",
-      "n": 0,
-      "src": ["neis_strategy"],
-      "m": "deployment Watch steps with a strong case on one ground, though overall need is below the bar"
-    },
-    "watch_low_need": {
-      "v": ["clean hydrogen production and use"],
-      "d": "clean hydrogen production and use",
-      "n": 1,
-      "src": ["neis_strategy"],
-      "m": "deployment Watch steps with low need and no strong case",
-      "k": ["green-hydrogen-deployment"]
     },
     "not_assessed": {
       "v": ["coal recovery", "grid-equipment recycling", "EV recycling", "gas recovery", "geothermal resource development", "geothermal refining", "geothermal plant components", "geothermal power-plant equipment", "geothermal recovery", "electrolyser mineral mining", "PGM and catalyst refining", "electrolyser stacks", "electrolyser systems", "stack and catalyst recycling", "spent-fuel reprocessing", "PV module recycling", "wind mineral mining", "wind-turbine recycling"],
@@ -14083,7 +14411,7 @@
       "d": "gas networks and use; geothermal power and heat; and oil use",
       "n": 3,
       "src": ["neis_strategy", "gta_nipo", "iea_pams"],
-      "m": "Accelerate steps where deployment policy lags",
+      "m": "deployment-priority steps where deployment policy lags",
       "k": ["gas-deployment", "geothermal-deployment", "oil-deployment"]
     },
     "aligned": {
@@ -14109,11 +14437,11 @@
       "m": "producing steps left open (Watch) with a high value or a recorded policy priority, most valuable first"
     },
     "deploy_rank": {
-      "v": ["nuclear power", "battery storage", "geothermal power and heat", "solar power", "gas networks and use", "wind power", "grid networks", "coal power and use", "oil use", "clean hydrogen production and use", "EV adoption and charging"],
-      "d": "nuclear power; battery storage; geothermal power and heat; solar power; gas networks and use; wind power; grid networks; coal power and use; oil use; clean hydrogen production and use; and EV adoption and charging",
+      "v": ["nuclear power", "battery storage", "geothermal power and heat", "solar power", "wind power", "grid networks", "clean hydrogen production and use", "gas networks and use", "coal power and use", "oil use", "EV adoption and charging"],
+      "d": "nuclear power; battery storage; geothermal power and heat; solar power; wind power; grid networks; clean hydrogen production and use; gas networks and use; coal power and use; oil use; and EV adoption and charging",
       "n": 11,
       "src": ["neis_strategy"],
-      "m": "deployment steps by deployment need, highest first"
+      "m": "deployment steps by deployment priority (High first), then by deployment need"
     },
     "review_cases": {
       "v": ["grid components", "transformers, switchgear and cables", "clean hydrogen production and use", "drilling rigs, tankers and oil equipment", "oil use", "waste-oil recovery", "wafers and PV cells"],
@@ -14125,7 +14453,7 @@
   },
   "policy_gaps_order": ["electric-vehicles-refining", "nuclear-assembly", "nuclear-components", "coal-components", "geothermal-deployment", "gas-deployment", "electric-grid-extraction", "coal-extraction"],
   "low_cases_order": ["nuclear-refining", "solar-refining", "electric-grid-refining", "gas-components", "gas-assembly"],
-  "deploy_order": ["nuclear-deployment", "batteries-deployment", "geothermal-deployment", "solar-deployment", "gas-deployment", "wind-deployment", "electric-grid-deployment", "coal-deployment", "oil-deployment", "green-hydrogen-deployment", "electric-vehicles-deployment"],
+  "deploy_order": ["nuclear-deployment", "batteries-deployment", "geothermal-deployment", "solar-deployment", "wind-deployment", "electric-grid-deployment", "green-hydrogen-deployment", "gas-deployment", "coal-deployment", "oil-deployment", "electric-vehicles-deployment"],
   "review_order": ["electric-grid-components", "electric-grid-assembly", "green-hydrogen-deployment", "oil-assembly", "oil-deployment", "oil-recovery", "solar-components"],
   "shared": {
     "ac-generators": {
@@ -17196,28 +17524,22 @@
           "m": "support intensity in EV adoption and charging (0-100)"
         },
         "required": {
-          "v": 15,
-          "d": "15",
+          "v": 45,
+          "d": "45",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "the policy strength the brief's choice for EV adoption and charging asks for (policy module, country-choice lens)"
         },
         "reading": {
-          "v": "little_required",
-          "d": "goal asks little",
+          "v": "partial_gap",
+          "d": "partial gap",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "measured policy against the level the choice asks for, EV adoption and charging"
         },
         "gap": {
-          "v": 0,
-          "d": "0",
+          "v": 14.2,
+          "d": "14",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength short of the level the choice asks for, EV adoption and charging"
-        },
-        "excess": {
-          "v": 15.8,
-          "d": "16",
-          "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
-          "m": "points of policy strength above the level the choice asks for, EV adoption and charging"
         },
         "n_records": {
           "v": 2,
@@ -17995,8 +18317,8 @@
           "m": "support intensity in gas networks and use (0-100)"
         },
         "required": {
-          "v": 70,
-          "d": "70",
+          "v": 45,
+          "d": "45",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "the policy strength the brief's choice for gas networks and use asks for (policy module, country-choice lens)"
         },
@@ -18007,8 +18329,8 @@
           "m": "measured policy against the level the choice asks for, gas networks and use"
         },
         "gap": {
-          "v": 70,
-          "d": "70",
+          "v": 45,
+          "d": "45",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength short of the level the choice asks for, gas networks and use"
         },
@@ -18250,8 +18572,8 @@
           "m": "support intensity in oil use (0-100)"
         },
         "required": {
-          "v": 70,
-          "d": "70",
+          "v": 45,
+          "d": "45",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "the policy strength the brief's choice for oil use asks for (policy module, country-choice lens)"
         },
@@ -18262,8 +18584,8 @@
           "m": "measured policy against the level the choice asks for, oil use"
         },
         "gap": {
-          "v": 64.6,
-          "d": "65",
+          "v": 39.6,
+          "d": "40",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength short of the level the choice asks for, oil use"
         },
@@ -18529,8 +18851,8 @@
           "m": "support intensity in coal power and use (0-100)"
         },
         "required": {
-          "v": 70,
-          "d": "70",
+          "v": 45,
+          "d": "45",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "the policy strength the brief's choice for coal power and use asks for (policy module, country-choice lens)"
         },
@@ -18541,8 +18863,8 @@
           "m": "measured policy against the level the choice asks for, coal power and use"
         },
         "gap": {
-          "v": 70,
-          "d": "70",
+          "v": 45,
+          "d": "45",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength short of the level the choice asks for, coal power and use"
         },
@@ -18879,28 +19201,22 @@
           "m": "support intensity in clean hydrogen production and use (0-100)"
         },
         "required": {
-          "v": 15,
-          "d": "15",
+          "v": 70,
+          "d": "70",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "the policy strength the brief's choice for clean hydrogen production and use asks for (policy module, country-choice lens)"
         },
         "reading": {
-          "v": "little_required",
-          "d": "goal asks little",
+          "v": "large_gap",
+          "d": "large gap",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "measured policy against the level the choice asks for, clean hydrogen production and use"
         },
         "gap": {
-          "v": 0,
-          "d": "0",
+          "v": 43.7,
+          "d": "44",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength short of the level the choice asks for, clean hydrogen production and use"
-        },
-        "excess": {
-          "v": 11.3,
-          "d": "11",
-          "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
-          "m": "points of policy strength above the level the choice asks for, clean hydrogen production and use"
         },
         "n_records": {
           "v": 3,
@@ -19737,11 +20053,11 @@
         "m": "Watch deployment steps with more policy than the choice asks"
       },
       "gaps": {
-        "v": 20,
-        "d": "20",
+        "v": 21,
+        "d": "21",
         "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
         "m": "steps short of the policy their choice asks for (review cases left out)",
-        "k": ["gas-deployment", "coal-deployment", "geothermal-deployment", "electric-grid-deployment", "nuclear-components", "wind-refining", "coal-components", "coal-assembly", "electric-vehicles-refining", "wind-assembly", "wind-deployment", "nuclear-assembly", "batteries-recovery", "batteries-deployment", "batteries-refining", "nuclear-deployment", "solar-deployment", "batteries-assembly", "batteries-components", "electric-vehicles-assembly"]
+        "k": ["geothermal-deployment", "electric-grid-deployment", "nuclear-components", "wind-refining", "gas-deployment", "coal-components", "coal-assembly", "coal-deployment", "electric-vehicles-refining", "wind-assembly", "wind-deployment", "nuclear-assembly", "batteries-recovery", "batteries-deployment", "batteries-refining", "nuclear-deployment", "solar-deployment", "batteries-assembly", "batteries-components", "electric-vehicles-deployment", "electric-vehicles-assembly"]
       },
       "comp": {
         "v": 9,
@@ -19800,12 +20116,12 @@
         "m": "Watch deployment steps with more policy than the choice asks, largest excess first"
       },
       "gaps": {
-        "v": ["gas networks and use", "coal power and use", "geothermal power and heat", "grid networks", "nuclear fuel and reactor parts", "rare-earth and wind materials refining", "coal-plant components", "coal-plant equipment", "rare-earth and battery-metal refining", "wind turbines", "wind power", "reactors and steam generators", "battery recycling", "battery storage", "battery materials refining", "nuclear power", "solar power", "battery cells and packs", "battery components", "EV and charger manufacturing"],
-        "d": "gas networks and use; coal power and use; geothermal power and heat; grid networks; nuclear fuel and reactor parts; rare-earth and wind materials refining; coal-plant components; coal-plant equipment; rare-earth and battery-metal refining; wind turbines; wind power; reactors and steam generators; battery recycling; battery storage; battery materials refining; nuclear power; solar power; battery cells and packs; battery components; and EV and charger manufacturing",
-        "n": 20,
+        "v": ["geothermal power and heat", "grid networks", "nuclear fuel and reactor parts", "rare-earth and wind materials refining", "gas networks and use", "coal-plant components", "coal-plant equipment", "coal power and use", "rare-earth and battery-metal refining", "wind turbines", "wind power", "reactors and steam generators", "battery recycling", "battery storage", "battery materials refining", "nuclear power", "solar power", "battery cells and packs", "battery components", "EV adoption and charging", "EV and charger manufacturing"],
+        "d": "geothermal power and heat; grid networks; nuclear fuel and reactor parts; rare-earth and wind materials refining; gas networks and use; coal-plant components; coal-plant equipment; coal power and use; rare-earth and battery-metal refining; wind turbines; wind power; reactors and steam generators; battery recycling; battery storage; battery materials refining; nuclear power; solar power; battery cells and packs; battery components; EV adoption and charging; and EV and charger manufacturing",
+        "n": 21,
         "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
         "m": "steps short of the policy their choice asks for, largest gap first (review cases left out)",
-        "k": ["gas-deployment", "coal-deployment", "geothermal-deployment", "electric-grid-deployment", "nuclear-components", "wind-refining", "coal-components", "coal-assembly", "electric-vehicles-refining", "wind-assembly", "wind-deployment", "nuclear-assembly", "batteries-recovery", "batteries-deployment", "batteries-refining", "nuclear-deployment", "solar-deployment", "batteries-assembly", "batteries-components", "electric-vehicles-assembly"]
+        "k": ["geothermal-deployment", "electric-grid-deployment", "nuclear-components", "wind-refining", "gas-deployment", "coal-components", "coal-assembly", "coal-deployment", "electric-vehicles-refining", "wind-assembly", "wind-deployment", "nuclear-assembly", "batteries-recovery", "batteries-deployment", "batteries-refining", "nuclear-deployment", "solar-deployment", "batteries-assembly", "batteries-components", "electric-vehicles-deployment", "electric-vehicles-assembly"]
       },
       "comp": {
         "v": ["coal-plant components", "coal-plant equipment", "nuclear fuel and reactor parts", "battery materials refining", "rare-earth and wind materials refining", "wind turbines", "reactors and steam generators", "battery cells and packs", "EV drivetrain components"],
@@ -19863,5 +20179,5 @@
       "m": "the policy-strength methodology version"
     }
   },
-  "pol_order": ["solar-components", "electric-grid-refining", "gas-deployment", "coal-deployment", "geothermal-deployment"]
+  "pol_order": ["solar-components", "electric-grid-refining", "geothermal-deployment", "electric-grid-deployment", "nuclear-components"]
 }

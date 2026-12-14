@@ -38,7 +38,8 @@ sp_yard_of_choice <- function(verb, stage) {
   dplyr::case_when(
     verb %in% "secure" ~ "small",
     verb %in% c("preserve", "catch_up", "partner") ~ "medium",
-    verb %in% "accelerate" & stage %in% "Deployment" ~ "medium",
+    verb %in% c("deploy_high", "deploy_medium") & stage %in% "Deployment" ~ "medium",
+    verb %in% "deploy_low" ~ "large",
     verb %in% "watch" ~ "large",
     TRUE ~ NA_character_
   )
@@ -184,7 +185,7 @@ sp_yard_layer_counts <- function(layers) {
   if (!nrow(x)) return(data.frame())
   key <- paste(x$tech, x$supply_chain, x$layer_id, sep = "|")
   out <- do.call(rbind, lapply(split(seq_len(nrow(x)), key), function(i) {
-    ch <- table(factor(x$strategic_choice[i], c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed")))
+    ch <- table(factor(x$strategic_choice[i], SP_CHOICES))
     yd <- table(factor(dplyr::coalesce(x$yard[i], "none"), c(SP_YARDS, "none")))
     data.frame(tech = x$tech[i[1]], supply_chain = x$supply_chain[i[1]], layer_id = x$layer_id[i[1]],
                layer_type = if ("layer_type" %in% names(x)) x$layer_type[i[1]] else NA_character_, n_countries = length(i),

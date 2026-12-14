@@ -37,7 +37,7 @@ describe('Need (spec XII)', () => {
 
   it('B: technologies by deployment need, with the three families, their basis and scenario', () => {
     const rows = deploymentNeedRanking(aaa, detail);
-    expect(rows.map((r) => [r.tech, r.need, r.verb])).toEqual([['Batteries', 0.85, 'accelerate'], ['Solar', 0.4, 'watch']]);
+    expect(rows.map((r) => [r.tech, r.need, r.verb])).toEqual([['Batteries', 0.85, 'deploy_high'], ['Solar', 0.4, 'deploy_low']]);
     expect(rows[0].families?.demand).toMatchObject({ value: 0.9, scenario: 'current_policy', basis: 'national' });
     expect(rows[0].families?.policyGap.scenario).toBe('national_commitments');
     expect(rows[0].families?.system.value).toBeNull();
@@ -83,8 +83,9 @@ describe('Strategic Choices (spec XIV)', () => {
     expect(keys(g.preserve)).toEqual(['Batteries|Assembly', 'Solar|Assembly']);
     expect(keys(g.catch_up)).toEqual(['Batteries|Components']);
     expect(keys(g.partner)).toEqual(['Batteries|Extraction']);
-    expect(keys(g.accelerate)).toEqual(['Batteries|Deployment']);
-    expect(keys(g.watch)).toEqual(['Solar|Extraction', 'Solar|Deployment', 'Solar|Recovery']);
+    expect(keys(g.deploy_high)).toEqual(['Batteries|Deployment']);
+    expect(keys(g.deploy_low)).toEqual(['Solar|Deployment']);
+    expect(keys(g.watch)).toEqual(['Solar|Extraction', 'Solar|Recovery']);
     expect(keys(g.review)).toEqual(['Solar|Assembly']);
     expect(keys(g.notAssessed)).toEqual(['Batteries|Recovery']);
   });
@@ -93,7 +94,7 @@ describe('Strategic Choices (spec XIV)', () => {
     // the engine's codes (R sp_watch_reasons), never re-derived: a weak domestic case needs a high prize, so these low-prize nodes have none
     expect(watchReasons(cell('Solar|Extraction'), t, dk.get('Solar|Extraction')!)).toEqual(['Low need', 'Low prize', 'Ample diversified supply']);
     expect(watchReasons(cell('Solar|Recovery'), t, dk.get('Solar|Recovery')!)).toEqual(['Low need', 'Low prize', 'Emerging technology, research and option value']);
-    expect(watchReasons(cell('Solar|Deployment'), t, dk.get('Solar|Deployment')!)).toEqual(['Deployment need below the acceleration bar']);
+    expect(watchReasons(cell('Solar|Deployment'), t, dk.get('Solar|Deployment')!)).toEqual(['No strong security, demand or climate case (Low deployment priority)']);
     // a high-prize Watch: the engine's weak domestic case (no top-quarter position, no credible pathway)
     const highPrize = { ...cell('Solar|Extraction'), prize: 0.8 };
     expect(watchReasons(highPrize, t, { ...dk.get('Solar|Extraction')!, watchReasons: ['low_need', 'weak_domestic_case'] })).toEqual(['Low need', 'Weak domestic case (no strong position or credible pathway)']);
@@ -104,7 +105,7 @@ describe('Strategic Choices (spec XIV)', () => {
 
   it('while the detail loads, Watch gives only what the core says for sure: never ample supply or a weak domestic case', () => {
     expect(watchReasons(cell('Solar|Extraction'), t, null)).toEqual(['Low need', 'Low prize']);
-    expect(watchReasons(cell('Solar|Deployment'), t, null)).toEqual(['Deployment need below the acceleration bar']);
+    expect(watchReasons(cell('Solar|Deployment'), t, null)).toEqual(['No strong security, demand or climate case (Low deployment priority)']);
     // a high prize without a strong position or a pathway: the engine's weak domestic case, but the core alone does not say it
     expect(watchReasons({ ...cell('Solar|Extraction'), prize: 0.8, cp: 0.3, pathway: 'no' }, t, null)).toEqual(['Low need']);
     // a loaded detail that writes no reasons falls back to the same core facts
@@ -126,7 +127,7 @@ describe('Strategic Choices (spec XIV)', () => {
     // Bland accelerates battery deployment while catching up in battery cells; a technology can be low manufacturing priority and still Accelerate
     const lowMfg = bland.map((c) => (c.tech === 'Batteries' && c.stage === 'Components' ? { ...c, posture: 'D' as const, mode: null, deployMode: 'watch' as const } : c));
     expect(manufacturingPriority('Batteries', lowMfg).low).toBe(true);
-    expect(cell('Batteries|Deployment', lowMfg).deployMode).toBe('accelerate');
+    expect(cell('Batteries|Deployment', lowMfg).deployMode).toBe('deploy_high');
   });
 
   it('the Secure fields: main risk and recommended treatment from the detail, never invented', () => {
@@ -173,8 +174,8 @@ describe('Policy Alignment (spec XV)', () => {
       'misaligned', 'under_prioritized', 'deployment_gap', 'over_prioritized', 'mixed', 'aligned', 'aligned', 'aligned', 'aligned', 'aligned', 'insufficient_data',
     ]);
     expect(rows[0]).toMatchObject({ key: 'Batteries|Extraction', recommendation: 'Partner', intensity: 0.85, support: 0.2, protection: 0.9, momentum: 'rising', sources: ['NIPO', 'IEA PAMS'] });
-    expect(rows[2]).toMatchObject({ key: 'Batteries|Deployment', recommendation: 'Accelerate', alignmentConfidence: 'low' });
-    expect(rows[3]).toMatchObject({ key: 'Solar|Deployment', recommendation: 'Watch', protection: 0.85 });
+    expect(rows[2]).toMatchObject({ key: 'Batteries|Deployment', recommendation: 'High deployment priority', alignmentConfidence: 'low' });
+    expect(rows[3]).toMatchObject({ key: 'Solar|Deployment', recommendation: 'Low deployment priority', protection: 0.85 });
     // policy momentum only where the time series supports it
     expect(rows.find((r) => r.key === 'Solar|Extraction')?.momentum).toBeNull();
     expect(policyRows(aaa, null)[0]).toMatchObject({ intensity: null, support: null, sources: [] });

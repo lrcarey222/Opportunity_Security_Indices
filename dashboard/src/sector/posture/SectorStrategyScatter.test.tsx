@@ -77,13 +77,13 @@ describe('the Sector strategy chart', () => {
     expect(screen.queryByTestId('scatter-tip-mixed')).toBeNull();
   });
 
-  it('Deployment & Use: Accelerate (green) and Watch (ink) dots on deployment need, no Preserve bar', () => {
+  it('Deployment & Use: dots coloured by deployment priority on deployment need, no Preserve bar and no region labels', () => {
     const { chart } = draw('Batteries', 'Deployment');
     expect(chart.getAttribute('data-stage')).toBe('Deployment');
-    expect(new Set([...chart.querySelectorAll('[data-verb]')].map((m) => m.getAttribute('data-verb')))).toEqual(new Set(['accelerate', 'watch']));
-    expect(new Set([...chart.querySelectorAll('circle[data-mark="dot"]')].map((c) => c.getAttribute('fill')))).toEqual(new Set([VERB_COLOR.accelerate, VERB_COLOR.watch]));
+    expect(new Set([...chart.querySelectorAll('[data-verb]')].map((m) => m.getAttribute('data-verb')))).toEqual(new Set(['deploy_high', 'deploy_low']));
+    expect(new Set([...chart.querySelectorAll('circle[data-mark="dot"]')].map((c) => c.getAttribute('fill')))).toEqual(new Set([VERB_COLOR.deploy_high, VERB_COLOR.deploy_low]));
     expect(chart.querySelector('[data-testid="line-cp"]')).toBeNull();
-    expect([...chart.querySelectorAll('[data-testid="region-label"]')].map((t) => t.textContent)).toEqual(['ACCELERATE', 'WATCH']);
+    expect([...chart.querySelectorAll('[data-testid="region-label"]')].map((t) => t.textContent)).toEqual([]);
     expect(screen.getByRole('group').getAttribute('aria-label')).toBe('Deployment need against Competitive Position for 3 economies');
   });
 
@@ -109,9 +109,9 @@ describe('the Sector strategy chart', () => {
     expect(legend.textContent).toContain('High fence:SecureMedium fence:Preserve,Catch Up,PartnerLow fence:Watch');
     expect(legend.textContent).toContain('Colour is the choice, grouped by fence.');
     cleanup();
-    // Deployment & Use: Accelerate (medium fence) and Watch (low fence) only; no high fence
-    render(<VerbMarkLegend verbs={['accelerate', 'watch']} />);
-    expect([...screen.getByTestId('sector-strategy-legend').querySelectorAll('[data-fence]')].map((e) => e.textContent)).toEqual(['Medium fence:Accelerate', 'Low fence:Watch']);
+    // Deployment & Use: High and Medium (medium fence) and Low (low fence) deployment priority; no high fence
+    render(<VerbMarkLegend verbs={['deploy_high', 'deploy_medium', 'deploy_low']} />);
+    expect([...screen.getByTestId('sector-strategy-legend').querySelectorAll('[data-fence]')].map((e) => e.textContent)).toEqual(['Medium fence:High deployment priority,Medium deployment priority', 'Low fence:Low deployment priority']);
     expect(legend.textContent).toContain('2 not assessed or without a measured need');
   });
 });

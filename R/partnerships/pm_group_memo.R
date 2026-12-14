@@ -53,14 +53,16 @@ pm_group_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl, i
   rs <- roles$strategic
   pcount <- function(iso, ch) sum(pri$iso3 == iso & !pri$deployment & pri$choice %in% ch)
   top_cells <- function(iso, ch, n = 3) { x <- pri[pri$iso3 == iso & !pri$deployment & pri$choice %in% ch, , drop = FALSE]
-    if (any(ch %in% c("accelerate", "catch_up", "preserve"))) x <- x[order(-ifelse(is.na(x$value), 0, x$value)), , drop = FALSE]
+    if (any(ch %in% c("catch_up", "preserve"))) x <- x[order(-ifelse(is.na(x$value), 0, x$value)), , drop = FALSE]
     if (!nrow(x)) "none" else pm_join(utils::head(x$cell, n), n) }
   # the group's latest record: group-wide items dated within 30 days of the evidence vintage, newest first
   recent <- gev[all4 & gev$verification != "unverified" & nzchar(gev$publication_date) &
                   as.Date(ifelse(nzchar(gev$publication_date), gev$publication_date, "1900-01-01")) >= as.Date(ev_vintage) - 30, , drop = FALSE]
   recent <- utils::head(recent[order(recent$publication_date, decreasing = TRUE), , drop = FALSE], 3)
   fr_txt <- function(id) { z <- friction[[id]]; if (is.null(z) || !length(z)) "-" else paste(z, collapse = ", ") }
-  deploy_of <- function(iso, n = 4) { x <- pri[pri$iso3 == iso & pri$deployment & pri$choice == "accelerate", , drop = FALSE]; x <- x[order(-x$need), , drop = FALSE]; if (!nrow(x)) "none" else pm_join(tolower(utils::head(x$tech, n)), n) }
+  deploy_of <- function(iso, n = 4) { x <- pri[pri$iso3 == iso & pri$deployment & pri$choice %in% c("deploy_high", "deploy_medium"), , drop = FALSE]
+    x <- x[order(x$choice != "deploy_high", -ifelse(is.na(x$need), 0, x$need)), , drop = FALSE]
+    if (!nrow(x)) "none" else pm_join(sprintf("%s (%s)", tolower(utils::head(x$tech, n)), ifelse(utils::head(x$choice, n) == "deploy_high", "high", "medium")), n) }
   add("## Executive Decision Summary", "",
       sprintf("**Why the %s matters.**", G),
       sprintf("- [Data] Of %d electro-industrial nodes across the AIB compacts, %d show an active %s relation (a member supplying another member's need, a capacity-constrained trusted supplier, or a chokepoint at least two members share with no member supplier), %d member competition and %d no %s case.",
@@ -70,9 +72,9 @@ pm_group_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl, i
       sprintf("- [Inference] What each member brings (AIB strategic roles): %s.", paste(sprintf("%s %s", nm1(rs$iso3), rs$brings), collapse = "; ")),
       if (nrow(recent)) c("", sprintf("**The %s now** (the latest group-wide record, Section 1):", G), sprintf("- %s %s", pm_ev_tag(recent), pm_claim_clean(recent$claim))) else character(),
       "", "**What each member wants** (its own strategy engine, Section 2):",
-      sprintf("- [Data] %s: Secure %d (%s); Compete %d (%s); Partner %d; deploys %s.", nm1(mem),
+      sprintf("- [Data] %s: Secure %d (%s); Compete %d (%s); Partner %d; deployment priority %s.", nm1(mem),
               vapply(mem, pcount, integer(1), ch = "secure"), vapply(mem, top_cells, character(1), ch = "secure"),
-              vapply(mem, pcount, integer(1), ch = c("accelerate", "catch_up", "preserve")), vapply(mem, top_cells, character(1), ch = c("accelerate", "catch_up", "preserve")),
+              vapply(mem, pcount, integer(1), ch = c("catch_up", "preserve")), vapply(mem, top_cells, character(1), ch = c("catch_up", "preserve")),
               vapply(mem, pcount, integer(1), ch = "partner"), vapply(mem, deploy_of, character(1))),
       "", sprintf("**The central %s bargain.**", G),
       if (nrow(lp)) sprintf("- [Inference] The largest supply lanes inside the %s (2024 trade at the active nodes, supplier to buyer): %s.", G,
@@ -147,7 +149,7 @@ pm_group_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl, i
 
   # ---- 2. Country priorities ---------------------------------------------------------------------------------
   add("## 2. Country Priorities", "",
-      "[Data] Each member's own strategy engine (six-stage strategic position, scripts/26): **Secure** where a cutoff cannot be survived, **Compete** where the member should build or hold a position (accelerate, catch up or preserve), **Partner** where it should source from trusted partners, and Deployment cells where deployment need is high. The engine's recommended partners for each cell are named where they are other members. Strong at / needs are the member's electro-industrial node positions and needs (AIB division of labour).", "")
+      "[Data] Each member's own strategy engine (six-stage strategic position, scripts/26): **Secure** where a cutoff cannot be survived, **Compete** where the member should build or hold a position (catch up or preserve), **Partner** where it should source from trusted partners, and a High or Medium **deployment priority** where the security, demand and climate cases for deploying more are strong (two or more: High; one: Medium). The engine's recommended partners for each cell are named where they are other members. Strong at / needs are the member's electro-industrial node positions and needs (AIB division of labour).", "")
   lst <- function(x, n = 6, with_partner = FALSE) {
     if (!nrow(x)) return("none")
     more <- nrow(x) - n
@@ -157,7 +159,7 @@ pm_group_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl, i
   }
   for (iso in mem) {
     p <- pri[pri$iso3 == iso & !pri$deployment, , drop = FALSE]
-    sec <- p[p$choice == "secure", , drop = FALSE]; cmp <- p[p$choice %in% c("accelerate", "catch_up", "preserve"), , drop = FALSE]; par <- p[p$choice == "partner", , drop = FALSE]
+    sec <- p[p$choice == "secure", , drop = FALSE]; cmp <- p[p$choice %in% c("catch_up", "preserve"), , drop = FALSE]; par <- p[p$choice == "partner", , drop = FALSE]
     cmp <- cmp[order(-ifelse(is.na(cmp$value), 0, cmp$value)), , drop = FALSE]
     np <- prof[prof$iso3 == iso, , drop = FALSE]
     strong <- np[np$position_band %in% "strong", , drop = FALSE]; strong <- strong[order(-strong$world_share), , drop = FALSE]
@@ -165,10 +167,10 @@ pm_group_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl, i
     add(sprintf("### %s", ucf(unname(ifelse(is.na(full_names[iso]), nm1(iso), full_names[iso])))),
         if (!is.null(briefs[[iso]]) && nzchar(briefs[[iso]])) sprintf("- [Data] Country strategy brief: %s", briefs[[iso]]) else character(),
         sprintf("- [Data] **Secure** (%d): %s.", nrow(sec), lst(sec, 6, TRUE)),
-        sprintf("- [Data] **Compete** (%d: accelerate %d, catch up %d, preserve %d): %s.", nrow(cmp), sum(cmp$choice == "accelerate"), sum(cmp$choice == "catch_up"), sum(cmp$choice == "preserve"),
+        sprintf("- [Data] **Compete** (%d: catch up %d, preserve %d): %s.", nrow(cmp), sum(cmp$choice == "catch_up"), sum(cmp$choice == "preserve"),
                 lst(transform(cmp, cell = sprintf("%s (%s)", cmp$cell, sub("^Compete \\((.*)\\)$", "\\1", cmp$choice_label))), 6)),
         sprintf("- [Data] **Partner** (%d): %s.", nrow(par), lst(par, 8, TRUE)),
-        sprintf("- [Data] **Deploy** (high deployment need): %s.", deploy_of(iso, 6)),
+        sprintf("- [Data] **Deployment priority** (High or Medium): %s.", deploy_of(iso, 6)),
         sprintf("- [Data] Strong at (share of world exports or production, the larger; a coercive supplier's share elsewhere in this memo is its production share): %s.", if (nrow(strong)) paste(sprintf("%s %s", dag(strong$node_id, pm_lc(strong$node_label)), pm_pct(strong$world_share)), collapse = ", ") else "no node above the strong line"),
         sprintf("- [Data] Needs (high need or material demand): %s.", if (nrow(needs)) paste(sprintf("%s (%s)", pm_lc(utils::head(needs$node_label, 8)), utils::head(needs$need_band, 8)), collapse = ", ") else "none"), "")
   }

@@ -20,7 +20,7 @@ const SPEC_IDS = [
   'posture', 'strategic_need', 'supply_chain_need', 'deployment_need', 'need_type', 'strategic_industrial_value', 'industrial_opportunity', 'competitive_position', 'pathway',
   'deploy_mode', 'security_rationale', 'delivery_mode', 'consistency_flag', 'policy_alignment', 'partner_gap', 'trade_momentum', 'aib_gap', 'partner_demand',
   // the six choices as actions, then Yards & Fences (2026-10-30)
-  'choice_secure', 'choice_preserve', 'choice_catch_up', 'choice_partner', 'choice_accelerate', 'choice_watch',
+  'choice_secure', 'choice_preserve', 'choice_catch_up', 'choice_partner', 'choice_deploy_priority', 'choice_watch',
   'yard', 'high_fence', 'medium_fence', 'low_fence', 'large_yard_case',
   // the Allied Industrial Base (the NEIS copy refresh, 2026-10-30)
   'allied_industrial_base', 'managed_interdependence', 'aib_scenario', 'aib_treatment', 'sectoral_compact', 'strategic_compact', 'allied_coverage',
@@ -147,7 +147,7 @@ describe('glossary content (C3.2)', () => {
     expect(glossaryById.get('industrial_opportunity')?.short).toMatch(/^The market prize/);
     expect(glossaryById.get('industrial_opportunity')?.more).toContain('One of the three families of the Strategic Industrial Value');
     // the yards in the user's mapping, and the large-yard case
-    expect(glossaryById.get('yard')?.short).toContain('Small yard, High fence (Secure); Medium yard, permeable fence (Preserve, Catch Up, Partner, Accelerate); Large yard, Low fence (Watch)');
+    expect(glossaryById.get('yard')?.short).toContain('Small yard, High fence (Secure); Medium yard, permeable fence (Preserve, Catch Up, Partner, high or medium deployment priority); Large yard, Low fence (Watch, low deployment priority)');
     expect(glossaryById.get('large_yard_case')?.more).toContain('Market size is never a signal');
     expect(glossaryById.get('policy_alignment')?.more).toContain('Not the same as UN-vote alignment');
     expect(glossaryById.get('strategic_need')?.more).toContain("Not the same as the Strategic Index's security need");
@@ -158,9 +158,9 @@ describe('glossary content (C3.2)', () => {
     const g = (id: string) => glossaryById.get(id) as { term: string; short: string; more?: string };
     // the choice in plain words first (the six names as actions); the R families only in `more`
     expect(g('posture').term).toBe('Strategic choice');
-    expect(g('posture').short).toContain('Secure, Preserve, Catch Up, Partner, Accelerate or Watch');
+    expect(g('posture').short).toContain('Secure, Preserve, Catch Up, Partner or Watch; at Deployment & Use a Deploy priority (High, Medium, Low)');
     expect(g('posture').short).not.toMatch(/Compete|Deploy \(/);
-    expect(g('posture').more).toContain('Secure, Compete (Preserve, Catch Up or Partner) and Deploy (Accelerate or Watch)');
+    expect(g('posture').more).toContain('Secure, Compete (Preserve, Catch Up or Partner) and Deploy (Watch, or at Deployment & Use the Deploy priority: High, Medium or Low)');
     // the retired need x opportunity rule is gone
     for (const id of ['posture', 'strategic_need', 'industrial_opportunity', 'competitive_position']) {
       const text = `${g(id).short} ${g(id).more ?? ''}`;
@@ -182,9 +182,9 @@ describe('glossary content (C3.2)', () => {
     // the need floor (2026-10-30)
     expect(g('supply_chain_need').more).toContain('only where the need score itself reaches 0.10');
     for (const v of ['broadly aligned', 'needs more attention', 'too much intervention', 'wrong tool for the problem', 'mixed signals']) expect(g('policy_alignment').short).toContain(v);
-    expect(g('policy_alignment').more).toContain('Accelerate with weak deployment policy (deployment policy lags)');
+    expect(g('policy_alignment').more).toContain('a High or Medium Deploy priority with weak deployment policy (deployment policy lags)');
     expect(g('policy_alignment').more).toContain('not enough policy evidence or low confidence, never a guess');
-    expect(g('partner_demand').short).toContain('Accelerate is a deployment priority and is not counted');
+    expect(g('partner_demand').short).toContain('the Deploy priority is about deployment and is not counted');
     // the index model is the security and opportunity scores, a descriptive view, with the mapping and why the results differ
     expect(g('legacy_osi').term).toBe('Security and opportunity scores');
     expect(g('legacy_osi').short).toContain('They describe relative security and opportunity; the strategic choices are the recommendation.');
@@ -200,7 +200,7 @@ describe('glossary content (C3.2)', () => {
 
   it("the six choices are actions, the yards use the user's words, and the Allied Industrial Base terms are the vocabulary's (2026-10-30)", () => {
     const g = (id: string) => glossaryById.get(id) as { term: string; short: string; more?: string; modules: string[] };
-    for (const v of ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch'] as const) {
+    for (const v of ['secure', 'preserve', 'catch_up', 'partner', 'watch'] as const) {
       expect(g(`choice_${v}`).short, v).toBe(CHOICE_DEFINITION[v]);
       expect(g(`choice_${v}`).modules, v).toContain('aib');
     }

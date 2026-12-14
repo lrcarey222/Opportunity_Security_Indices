@@ -146,7 +146,7 @@ export function CountryPostureCard({
             <p>
               Need and the prize (<Term id={prizeTermId}>{prizeLabel(c.meta)}</Term>) decide whether a supply-chain step matters;{' '}
               <Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term> decides the response; the Secure tests come first. At Deployment &amp; Use the question is{' '}
-              <Term id={POSTURE_TERMS.deploymentNeed}>deployment need</Term>: Accelerate (medium fence) or Watch (low fence), never Partner. Color alone shows the choice; hover or
+              <Term id={POSTURE_TERMS.deploymentNeed}>deployment need</Term>: a Deploy priority, High or Medium (medium fence) or Low (low fence), never Partner. Color alone shows the choice; hover or
               focus a cell for its name, choice and fence and, where the step has layers, the choice and fence of each part; select it, or a row of the table, for the five
               questions behind the choice: need, prize, position, choice and policy alignment.
             </p>

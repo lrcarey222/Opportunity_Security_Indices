@@ -151,7 +151,16 @@ words:
     low_confidence: "low confidence"
     single_indicator: "a single indicator of low confidence"
     thin_anchor: "a thin capability anchor (corroborated by context signals only)"
-  choice: {secure: "Secure", preserve: "Preserve", catch_up: "Catch Up", partner: "Partner", accelerate: "Accelerate", watch: "Watch", not_assessed: "Not assessed"}
+  choice: {secure: "Secure", preserve: "Preserve", catch_up: "Catch Up", partner: "Partner", deploy_high: "High deployment priority",
+           deploy_medium: "Medium deployment priority", deploy_low: "Low deployment priority", watch: "Watch", not_assessed: "Not assessed"}
+  # the Deployment priority lenses (deploy_priority.R; the Explorer's detail.ts parseDeployLenses) and their readings
+  deploy_lens: {security: "security", demand: "demand", climate: "climate"}
+  lens_reading: {strong: "strong", weak: "weak", na: "not assessed"}
+  # the basis of the climate lens (deploy_priority.R dp_climate_lens)
+  climate_basis: {bnef_national: "the national clean-energy outlook (share and value)", bnef_national_share: "the national clean-energy outlook (share)",
+                  iea_world_fossil_share: "the world transition share and the fossil share of generation", iea_world_context: "the world transition share (context only)",
+                  iea_world_no_grid_data: "the world transition share (no generation data)", enabling: "enabling the strongest of solar and wind",
+                  phase_down: "a fossil technology (never strong)"}
   fence: {high: "High", medium: "Medium", low: "Low"}
   mixed: {mixed_high_medium: "Mixed High/Medium", mixed_medium_low: "Mixed Medium/Low", mixed_high_low: "Mixed High/Low", mixed_high_medium_low: "Mixed High/Medium/Low"}
   rationale: {operational_control: "control-system risk", coercive_chokepoint: "chokepoint risk", systemic_resilience: "system resilience"}
@@ -167,7 +176,7 @@ words:
     partner_autarkic: "protection or localization in the top third"
     fence_without_build: "heavy protection with little support (a fence without a build)"
     watch_protection: "heavy protection or localization"
-    watch_localisation_deployment: "heavy local-content protection on the equipment of a Watch deployment"
+    watch_localisation_deployment: "heavy local-content protection on the equipment of a Low-priority deployment"
     watch_attention: "heavy total policy attention where the choice is Watch (protection not measured)"
     weak_deployment_policy: "deployment policy below the middle"
     sources_disagree: "the policy sources (industrial-policy measures and IEA records) disagree"
@@ -213,8 +222,10 @@ words:
 # Chart colours: the dashboard's NEIS choice colours (dashboard/src/posture/grammar.ts VERB_COLOR). Print
 # shows Watch in a mid grey (the dashboard's Watch outline) so dark text stays legible on white paper.
 charts:
-  colors: {secure: "#f58229", preserve: "#1889b0", catch_up: "#b4e7fe", partner: "#55c4c5", accelerate: "#a3b63b", watch: "#c5cad3", not_assessed: "#ffffff"}
-  text_on: {secure: "#111827", preserve: "#ffffff", catch_up: "#111827", partner: "#111827", accelerate: "#111827", watch: "#111827", not_assessed: "#4b5563"}
+  colors: {secure: "#f58229", preserve: "#1889b0", catch_up: "#b4e7fe", partner: "#55c4c5", deploy_high: "#a3b63b", deploy_medium: "#8b9d17",
+           deploy_low: "#c5cad3", watch: "#c5cad3", not_assessed: "#ffffff"}
+  text_on: {secure: "#111827", preserve: "#ffffff", catch_up: "#111827", partner: "#111827", deploy_high: "#111827", deploy_medium: "#111827",
+            deploy_low: "#111827", watch: "#111827", not_assessed: "#4b5563"}
   # the corner flags of mixed steps carry fence colours that no choice uses for its fill (2026-11-02 review:
   # the Preserve blue read as Preserve): High orange, Medium violet, Low grey
   yard_colors: {small: "#f58229", medium: "#7c6fd6", large: "#9ca3af"}

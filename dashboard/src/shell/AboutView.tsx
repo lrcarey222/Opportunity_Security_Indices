@@ -175,7 +175,7 @@ export default function AboutView() {
         <p className="mt-3 text-sm leading-relaxed text-paper-dim">
           <strong className="text-paper">The evidence</strong> (trade flows, production, concentration, and what the stress tests show allies can and cannot
           replace) is the same for every reader. <strong className="text-paper">The strategic choices</strong> on the Country, Sector and Allied Industrial Base
-          pages (Secure, Preserve, Catch Up, Partner, Accelerate or Watch) are set at fixed thresholds and do not move with any reader&rsquo;s preferences.
+          pages (Secure, Preserve, Catch Up, Partner or Watch, and at Deployment & Use a Deploy priority (High, Medium or Low)) are set at fixed thresholds and do not move with any reader&rsquo;s preferences.
         </p>
         <p className="mt-2 text-sm leading-relaxed text-paper-mute">
           Only the security and opportunity scores (the Strategic Index and the partner scores) have perspective dials: how much weight to give security,

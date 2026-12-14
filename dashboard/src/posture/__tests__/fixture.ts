@@ -34,7 +34,7 @@ interface Row {
 }
 
 /** The yard code of a fixture row's own choice (S Secure, L Watch, M the others; null not assessed). */
-const ownYard = (r: Row): string | null => (r.p === 'S' ? 'S' : r.p === 'N' ? null : r.p === 'D' && r.dm === 'watch' ? 'L' : 'M');
+const ownYard = (r: Row): string | null => (r.p === 'S' ? 'S' : r.p === 'N' ? null : r.p === 'D' && (r.dm === 'watch' || r.dm === 'deploy_low') ? 'L' : 'M');
 
 export function fixtureRows(): Row[] {
   const rows: Row[] = [];
@@ -43,7 +43,7 @@ export function fixtureRows(): Row[] {
       for (let s = 0; s < 6; s++) {
         rows.push(
           s === DEP
-            ? { c, t, s, p: 'D', v: 'deploy_watch', m: null, dm: 'watch', need: 0.3, prize: null, cp: 0.3, al: 'aligned', alc: 'medium', ev: 'high', conf: 'high', mq: 'ok' }
+            ? { c, t, s, p: 'D', v: 'deploy', m: null, dm: 'deploy_low', need: 0.3, prize: null, cp: 0.3, al: 'aligned', alc: 'medium', ev: 'high', conf: 'high', mq: 'ok' }
             : { c, t, s, p: 'D', v: 'deploy_watch', m: null, dm: 'watch', need: 0.2, prize: 0.2, cp: 0.3, al: 'aligned', alc: 'medium', ev: 'high', conf: 'high', pw: 'no', mq: 'ok' },
         );
       }
@@ -53,7 +53,7 @@ export function fixtureRows(): Row[] {
   set(0, 0, 1, { p: 'S', v: 'secure_input', dm: null, sec: 'coercive_chokepoint', need: 0.95, prize: 0.4, cp: 0.1, share: 0.002, pw: null, al: 'under_prioritized' });
   set(0, 0, 2, { p: 'C', v: 'compete_catch_up', m: 'catch_up', dm: null, need: 0.5, prize: 0.8, cp: 0.4, share: 0.03, pw: 'yes', mom: 'flat' });
   set(0, 0, 3, { p: 'C', v: 'compete_preserve', m: 'preserve', dm: null, need: 0.4, prize: 0.9, cp: 0.95, share: 0.12, pw: null, ev: 'low', bd: 'need' });
-  set(0, 0, 4, { v: 'deploy_accelerate', dm: 'accelerate', need: 0.85, cp: 0.5, al: 'deployment_gap', alc: 'low' });
+  set(0, 0, 4, { v: 'deploy_high', dm: 'deploy_high', need: 0.85, cp: 0.5, al: 'deployment_gap', alc: 'low' });
   set(0, 0, 5, { p: 'N', v: null, dm: null, need: null, prize: 0.3, cp: null, pw: null, al: null, alc: null, ev: null, conf: 'low' });
   set(0, 1, 1, { p: 'S', v: 'secure_resilience', dm: null, sec: 'systemic_resilience', need: 0.9, prize: 0.5, cp: 0.2, pw: null });
   set(0, 1, 2, { p: 'S', v: 'secure_control', dm: null, sec: 'operational_control', need: 0.7, prize: 0.65, cp: 0.3, pw: null, al: 'mixed', alf: 'sources_disagree', conf: 'moderate' });
@@ -62,7 +62,7 @@ export function fixtureRows(): Row[] {
   set(0, 1, 5, { need: 0.1, prize: 0.15, cp: 0.05, ev: 'none', al: 'insufficient_data', alc: null });
   // Bland: Batteries Components Catch Up, Batteries Deployment Accelerate; Cland: Batteries Components Partner with a gap, Solar Refining not assessed
   set(1, 0, 2, { p: 'C', v: 'compete_catch_up', m: 'catch_up', dm: null, need: 0.9, prize: 0.9, cp: 0.6, pw: 'yes' });
-  set(1, 0, 4, { v: 'deploy_accelerate', dm: 'accelerate', need: 0.9 });
+  set(1, 0, 4, { v: 'deploy_high', dm: 'deploy_high', need: 0.9 });
   set(2, 0, 2, { p: 'C', v: 'compete_partner', m: 'partner', dm: null, need: 0.85, prize: 0.1, cp: 0.2, gap: true, pw: 'no' });
   set(2, 1, 1, { p: 'N', v: null, dm: null, prize: null, pw: null, al: null });
   // the market prize where it differs from the Strategic Industrial Value (Aland's Batteries Components and Assembly)
@@ -127,7 +127,7 @@ export function fixtureCore(momentum = true, opts: { yards?: boolean; legacy?: b
         yf_nodes: fixtureYfNodes(),
       };
   return {
-    schema: 'osi-posture', schema_version: 2, created: '2026-10-29T00:00:00Z', git_commit: 'abc1234',
+    schema: 'osi-posture', schema_version: 3, created: '2026-10-29T00:00:00Z', git_commit: 'abc1234',
     meta: {
       ...yf,
       techs: TECHS, stages: STAGES, benchmark_period: '2022-2024',
@@ -213,7 +213,7 @@ export function fixtureDetail(opts: { yards?: boolean } = {}): Record<string, un
 function fixtureDetailBase(): Record<string, unknown> {
   const trade = { benchmark_period: '2022-2024', benchmark_share: 0.05, benchmark_rca: 1.4, benchmark_exports: 2.5e9, momentum_raw: 0.3, momentum_quality: 'ok' };
   return {
-    schema: 'osi-posture', schema_version: 2, created: '2026-10-29T00:00:00Z', iso3: 'AAA', country: 'Aland',
+    schema: 'osi-posture', schema_version: 3, created: '2026-10-29T00:00:00Z', iso3: 'AAA', country: 'Aland',
     cells: [
       {
         tech: 'Batteries', stage: 'Extraction', posture: 'compete', variant: 'compete_partner', mode: 'partner', delivery: 'allied', confidence: 'high',
@@ -259,7 +259,7 @@ function fixtureDetailBase(): Record<string, unknown> {
         trade,
       },
       {
-        tech: 'Batteries', stage: 'Deployment', posture: 'deploy', variant: 'deploy_accelerate', deploy_mode: 'accelerate', delivery: 'diversified_global',
+        tech: 'Batteries', stage: 'Deployment', posture: 'deploy', variant: 'deploy_high', deploy_mode: 'deploy_high', delivery: 'diversified_global',
         need_type: 'deployment', need: 0.85,
         dn_demand: { value: 0.9, basis: 'national', scenario: 'current_policy' },
         dn_policy_gap: 0.8, dn_policy_gap_basis: 'national', dn_policy_gap_scenario: 'national_commitments',
@@ -271,7 +271,7 @@ function fixtureDetailBase(): Record<string, unknown> {
         deploy_case: 'climate+demand', dn_case_basis: 'multi_case',
         dn_cases: { security: { status: 'not_measured' }, climate: { value: 0.82, material: true, status: 'assessed' }, demand: { value: 0.78, material: true, status: 'assessed' }, integration: { value: 0.66, material: false, status: 'assessed' } },
         cp: 0.5, cp_deployment_scale: 0.5,
-        trace: trace(['2', 'Deployment need', 0.85, 0.67, 'high'], ['2', 'Choice', null, null, 'accelerate']),
+        trace: trace(['2', 'Deploy priority', null, null, 'high'], ['2', 'Choice', null, null, 'deploy_high']),
         policy: { priority: 0.2, alignment: 'deployment_gap', alignment_confidence: 'low', sources: ['IEA PAMS'], n_sources: 1 },
       },
       { tech: 'Batteries', stage: 'Recovery', posture: 'not_assessed', not_assessed_reason: 'Supply-chain need is not measured for this node.', industrial_opportunity: 0.3 },
@@ -304,9 +304,9 @@ function fixtureDetailBase(): Record<string, unknown> {
         policy: { priority: 0.6, support: 0.6, alignment: 'aligned', alignment_confidence: 'medium' },
       },
       {
-        tech: 'Solar', stage: 'Deployment', posture: 'deploy', variant: 'deploy_watch', deploy_mode: 'watch', need_type: 'deployment', need: 0.4,
+        tech: 'Solar', stage: 'Deployment', posture: 'deploy', variant: 'deploy', deploy_mode: 'deploy_low', need_type: 'deployment', need: 0.4,
         dn_demand: 0.4, dn_demand_basis: 'observed_trend', dn_demand_scenario: 'current_policy', dn_policy_gap: 0.3, dn_policy_gap_basis: 'national', dn_policy_gap_scenario: 'national_commitments',
-        dn_system: 0.5, dn_system_basis: 'national', deployment_trend: 0.08, watch_reasons: 'low_deployment_need',
+        dn_system: 0.5, dn_system_basis: 'national', deployment_trend: 0.08, deploy_lenses: 'w;w;na:iea_world_context',
         policy: { priority: 0.9, protection: 0.85, alignment: 'over_prioritized', alignment_confidence: 'low' },
       },
       {
@@ -343,7 +343,7 @@ export function fixtureStore(opts: { momentum?: boolean; core?: Record<string, u
   const ren = <T,>(d: T): T => (opts.economies ? renameEconomies(d, opts.economies) : d);
   const aaa = opts.economies?.AAA?.iso3 ?? 'AAA';
   const files: Record<string, unknown> = {
-    'manifest.json': { schema: 'osi-posture', schema_version: 2, created: 'x', core: 'posture-core.1.json', details: { [aaa]: 'posture-detail-AAA.1.json' }, counts: {} },
+    'manifest.json': { schema: 'osi-posture', schema_version: 3, created: 'x', core: 'posture-core.1.json', details: { [aaa]: 'posture-detail-AAA.1.json' }, counts: {} },
     'posture-core.1.json': ren(opts.core ?? fixtureCore(opts.momentum ?? true, { yards: opts.yards })),
     'posture-detail-AAA.1.json': ren(fixtureDetail({ yards: opts.yards })),
   };

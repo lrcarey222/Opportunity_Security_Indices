@@ -32,9 +32,10 @@ lenses:
     bands: [{min: 0.67, required: 60}, {min: 0.40, required: 35}, {min: 0, required: 15}]
   - id: choice
     label: "Country choice"
-    source: "Country module: the node's choice (Secure; Compete as Preserve, Catch Up or Partner; Deploy as Accelerate or Watch)"
+    source: "Country module: the node's choice (Secure; Compete as Preserve, Catch Up or Partner; Watch; at Deployment & Use a High, Medium or Low deployment priority)"
     question: "Does policy match what the country's strategy asks of this node?"
-    required: {secure: 70, catch_up: 70, accelerate: 70, preserve: 45, partner: 30, watch: 15}
+    # a High deployment priority asks what Accelerate asked (70); Medium what Preserve asks; Low what Watch asks (2026-12-13)
+    required: {secure: 70, catch_up: 70, deploy_high: 70, preserve: 45, deploy_medium: 45, partner: 30, watch: 15, deploy_low: 15}
   - id: competitiveness
     label: "Competitiveness"
     source: "Policy strength module: required strength by competitive position x the intent of the AIB choice (producing stages only)"

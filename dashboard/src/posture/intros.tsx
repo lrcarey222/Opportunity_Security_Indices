@@ -16,7 +16,7 @@ export function CountryPostureIntro({ name }: { name: string }) {
       For every technology at each of the six supply-chain stages, the analysis asks three questions: what problem {name} has to solve (
       <Term id={POSTURE_TERMS.supplyChainNeed}>supply-chain vulnerability</Term>, or <Term id={POSTURE_TERMS.deploymentNeed}>deployment need</Term> at Deployment &amp; Use),
       whether productive capability there is worth having (<Term id={POSTURE_TERMS.strategicValue}>Strategic Industrial Value</Term>) and how strong {name} already is (
-      <Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>), then recommends one choice: Secure, Preserve, Catch Up, Partner, Accelerate or Watch.
+      <Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>), then recommends one choice: Secure, Preserve, Catch Up, Partner or Watch, and at Deployment & Use a Deploy priority (High, Medium or Low).
       Its thresholds are fixed, not a weighting of preferences; current policy is compared with the result afterwards and never feeds it.
     </>
   );
@@ -28,7 +28,7 @@ export function SectorPostureIntro() {
     <>
       Unlike the measured values on the rest of these pages, this is a recommendation: for one technology at one stage, the strategic position framework places every economy
       by <Term id={POSTURE_TERMS.strategicValue}>Strategic Industrial Value</Term> and <Term id={POSTURE_TERMS.supplyChainNeed}>supply-chain need</Term> and recommends one
-      choice: Secure, Preserve, Catch Up, Partner or Watch (at Deployment &amp; Use, Accelerate or Watch on <Term id={POSTURE_TERMS.deploymentNeed}>deployment need</Term>). Its
+      choice: Secure, Preserve, Catch Up, Partner or Watch (at Deployment &amp; Use, the Deploy priority (High, Medium or Low) on <Term id={POSTURE_TERMS.deploymentNeed}>deployment need</Term>). Its
       thresholds are fixed.
     </>
   );

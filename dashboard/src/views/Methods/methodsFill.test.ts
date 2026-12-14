@@ -116,9 +116,9 @@ describe('Methods placeholders', () => {
     expect(md).toContain('*Strategic Industrial Value*, from three families. The market prize, *Industrial Opportunity*');
     expect(md).toContain('so market size alone never makes a prize high');
     expect(md).toContain('A *large-yard case* weighs against it');
-    expect(md).toContain('a Small yard behind a High fence (Secure); a Medium yard behind a medium, permeable fence (Preserve, Catch Up, Partner, and Accelerate at Deployment & Use); a Large yard behind a Low fence (Watch)');
+    expect(md).toContain('a Small yard behind a High fence (Secure); a Medium yard behind a medium, permeable fence (Preserve, Catch Up, Partner, and a High or Medium Deploy priority at Deployment & Use); a Large yard behind a Low fence (Watch)');
     expect(md).toContain('Two separate measures, never combined into one score');
-    expect(md).toContain('high deployment need is **Accelerate**');
+    expect(md).toContain('At Deployment & Use the choice is the **Deploy priority**');
     expect(md).toContain('a deployment step is never Partner');
     // the strategic meaning leads (the NEIS copy refresh, 2026-10-30): the canonical explainer before any step
     expect(md.indexOf('The strategy starts with evidence, not policy.')).toBeLessThan(at('**Need: what problem'));

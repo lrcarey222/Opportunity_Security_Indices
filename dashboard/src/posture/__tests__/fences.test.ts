@@ -34,9 +34,9 @@ describe('fenceGroups: the nodes behind each fence, in ranking order', () => {
     for (const n of [...g.watchSupply, ...g.watchDeploy]) expect(nodeFence(n.verb, n.stage)).toBe('low');
     expect(new Set(g.secure.map((n) => n.verb))).toEqual(new Set(FENCE_VERBS.high));
     expect(new Set(g.compete.map((n) => n.verb))).toEqual(new Set(['preserve', 'catch_up', 'partner']));
-    expect(new Set(g.accelerate.map((n) => n.verb))).toEqual(new Set(['accelerate']));
+    expect(new Set(g.accelerate.map((n) => n.verb))).toEqual(new Set(['deploy_high']));
     expect(g.watchSupply.every((n) => n.verb === 'watch' && n.stage !== 'Deployment')).toBe(true);
-    expect(g.watchDeploy.every((n) => n.verb === 'watch' && n.stage === 'Deployment')).toBe(true);
+    expect(g.watchDeploy.every((n) => n.verb === 'deploy_low' && n.stage === 'Deployment')).toBe(true);
   });
 
   it('High fence: Secure by supply-chain need, highest first', () => {
@@ -63,11 +63,11 @@ describe('fenceGroups: the nodes behind each fence, in ranking order', () => {
     expect(keys(byPositionOrder(fenceGroups(tie, detail).compete))).toEqual(['Batteries|Assembly', 'Batteries|Components', 'Solar|Assembly', 'Batteries|Extraction']);
   });
 
-  it('Low fence: producing-stage Watch by the prize (the biggest prizes not chased); Deployment & Use Watch by deployment need', () => {
+  it('Low fence: producing-stage Watch by the prize (the biggest prizes not chased); a Low deployment priority by deployment need', () => {
     expect(keys(g.watchSupply)).toEqual(['Solar|Extraction', 'Solar|Recovery']);
     expect(keys(g.watchDeploy)).toEqual(['Solar|Deployment']);
-    // two deployment Watch nodes: the higher need (closest to Accelerate) first
-    const two = countryCells(decodeCore(withCell(fixtureCore(), 0, 0, 4, { v: 'deploy_watch', dm: 'watch', need: 0.6 })), 'AAA');
+    // two Low deployment priority nodes: the higher deployment need first
+    const two = countryCells(decodeCore(withCell(fixtureCore(), 0, 0, 4, { v: 'deploy', dm: 'deploy_low', need: 0.6 })), 'AAA');
     expect(keys(fenceGroups(two, detail).watchDeploy)).toEqual(['Batteries|Deployment', 'Solar|Deployment']);
   });
 
@@ -142,7 +142,7 @@ describe('the variables: the drawer accessors, never invented', () => {
     expect(fenceReason(by('Batteries|Extraction'), core, names)).toBe('Best-placed partner: Bland');
     expect(fenceReason(by('Batteries|Deployment'), core, names)).toBe('Top need: Demand adequacy 90 · Current policy · national data');
     expect(fenceReason(by('Solar|Extraction'), core, names)).toBe('Low need; Low prize; Ample diversified supply');
-    expect(fenceReason(by('Solar|Deployment'), core, names)).toBe('Deployment need below the acceleration bar');
+    expect(fenceReason(by('Solar|Deployment'), core, names)).toBe('No strong case; climate additionality not assessed');
     // a Partner node with the economy's partner gap: no credible allied solution yet (Cland's Batteries Components)
     const cland = fenceGroups(countryCells(core, 'CCC'), null).compete.find((n) => n.key === 'Batteries|Components')!;
     expect(fenceReason(cland, core, names)).toBe('No credible allied solution yet');
@@ -259,7 +259,7 @@ describe('the kind of deployment Watch (cells.wk)', () => {
     const ti = ((d.meta as Record<string, unknown>).techs as string[]).indexOf(tech);
     return k.c.findIndex((_, j) => k.c[j] === 0 && k.t[j] === ti && k.s[j] === stage);
   };
-  it('reads the kind on a Deployment Watch, leaves it undefined on an older core, and refuses it elsewhere', () => {
+  it('reads the kind on a Low deployment priority, leaves it undefined on an older core, and refuses it elsewhere', () => {
     const d = doc();
     const k = d.cells as Record<string, unknown[]>;
     const i = at(d, 'Solar', 4);
@@ -269,7 +269,7 @@ describe('the kind of deployment Watch (cells.wk)', () => {
     expect(decodeCore(fixtureCore()).cells[0].watchKind).toBeUndefined();
     const bad = doc();
     (bad.cells as Record<string, unknown[]>).wk = (bad.cells as Record<string, unknown[]>).p.map((_, j) => (j === at(bad, 'Batteries', 4) ? 'phase_down' : null));
-    expect(() => decodeCore(bad)).toThrow(/a watch kind outside Watch at Deployment/);
+    expect(() => decodeCore(bad)).toThrow(/a watch kind outside a Low Deploy priority/);
     const odd = doc();
     (odd.cells as Record<string, unknown[]>).wk = (odd.cells as Record<string, unknown[]>).p.map((_, j) => (j === at(odd, 'Solar', 4) ? 'fading' : null));
     expect(() => decodeCore(odd)).toThrow(/an unknown watch kind/);

@@ -235,7 +235,7 @@ describe.skipIf(!haveFixture())('Country page helpers (derive/strategyPage.ts, d
       ['medium-prize', 'Prize: is productive capability here worth having?'],
       ['medium-position', 'Position: how strong is the country today?'],
       ['medium-partner', 'Partner: where should this country rely on allies?'],
-      ['medium-accelerate', 'Accelerate: where should deployment speed up?'],
+      ['medium-accelerate', 'High or medium deployment priority: where should deployment be pushed?'],
     ]);
     const alias = (id: string) =>
       [...STRATEGY_SECTIONS, ...MEDIUM_SUBSECTIONS].find((s) => s.aliases.includes(id))?.id ?? (LEGACY_SECTION.aliases.includes(id) ? LEGACY_SECTION.id : null);

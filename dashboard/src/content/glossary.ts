@@ -375,7 +375,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     id: 'paper_baseline',
     term: 'Baseline',
     short: "Every dial at 50 and the default settings: the pipeline's own six-stage weights. Every index starts from it; only a custom perspective on a country moves priorities and partner rankings away from it.",
-    more: 'The dials re-weight only the security and opportunity scores (the Strategic Index and the partner scores); the strategic choices (Secure, Preserve, Catch Up, Partner, Accelerate, Watch) do not move with them.',
+    more: 'The dials re-weight only the security and opportunity scores (the Strategic Index and the partner scores); the strategic choices (Secure, Preserve, Catch Up, Partner, Watch, and the Deploy priority (High, Medium, Low)) do not move with them.',
     modules: SC,
     related: ['scenario', 'dials'],
   },
@@ -537,11 +537,11 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
   {
     id: 'posture',
     term: 'Strategic choice',
-    short: 'What a country should do at one technology and supply-chain stage: Secure, Preserve, Catch Up, Partner, Accelerate or Watch. Set from need, prize and position at fixed thresholds; current policy is compared afterwards.',
+    short: 'What a country should do at one technology and stage: Secure, Preserve, Catch Up, Partner or Watch; at Deployment & Use a Deploy priority (High, Medium, Low). Current policy is compared afterwards.',
     more:
-      'Secure comes first and overrides the rest. At Deployment & Use, high deployment need means Accelerate, otherwise Watch; at the producing stages need and prize triage the step and Competitive Position decides the response (see each choice). In the data the six choices sit in three families: Secure, Compete (Preserve, Catch Up or Partner) and Deploy (Accelerate or Watch). Observed policy never feeds the choice, and the Perspective dials do not change it.',
+      'Secure comes first and overrides the rest. At Deployment & Use the choice is the Deploy priority: High where at least two of the security, demand and climate cases for deploying more are strong, Medium where one is, Low where none is; at the producing stages need and prize triage the step and Competitive Position decides the response (see each choice). In the data the six choices sit in three families: Secure, Compete (Preserve, Catch Up or Partner) and Deploy (Watch, or at Deployment & Use the Deploy priority: High, Medium or Low). Observed policy never feeds the choice, and the Perspective dials do not change it.',
     modules: EVERY,
-    related: ['choice_secure', 'choice_preserve', 'choice_catch_up', 'choice_partner', 'choice_accelerate', 'choice_watch', 'strategic_need', 'strategic_industrial_value', 'competitive_position', 'policy_alignment', 'yard', 'legacy_osi'],
+    related: ['choice_secure', 'choice_preserve', 'choice_catch_up', 'choice_partner', 'choice_deploy_priority', 'choice_watch', 'strategic_need', 'strategic_industrial_value', 'competitive_position', 'policy_alignment', 'yard', 'legacy_osi'],
   },
   {
     id: 'strategic_need',
@@ -567,7 +567,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     more:
       "Demand adequacy reads current policy and the target gap national commitments (Ember's 2030 targets); a climate-aligned value is shown only as a labelled alternative. Each part says whether it rests on national data, a regional proxy, an observed trend or global context; a missing part is not assessed, never zero. It is not supply-chain vulnerability: high deployment need means Accelerate, never Partner.",
     modules: EVERY,
-    related: ['strategic_need', 'supply_chain_need', 'deploy_mode', 'choice_accelerate', 'posture'],
+    related: ['strategic_need', 'supply_chain_need', 'deploy_mode', 'choice_deploy_priority', 'posture'],
   },
   {
     id: 'need_type',
@@ -615,12 +615,12 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
   },
   {
     id: 'deploy_mode',
-    term: 'Accelerate or Watch',
-    short: 'Whether a country should push to deploy a technology faster at home. At Deployment & Use, Accelerate where deployment need is high, Watch where it is not; at producing stages Watch means low domestic priority.',
+    term: 'Deployment priority or Watch',
+    short: 'At Deployment & Use, how hard to push deployment: High with two or more strong security, demand or climate cases, Medium with one, Low with none. At producing stages Watch means low domestic priority.',
     more:
-      'Accelerate says nothing about making the equipment at home: a technology can be a low manufacturing priority and a high deployment priority. Watch is a positive conclusion, not a failure: no major domestic industrial intervention is needed (low need, a low prize, ample diversified supply or a weak domestic case).',
+      'The Deploy priority says nothing about making the equipment at home: a technology can be a low manufacturing priority and a high deployment priority. Watch is a positive conclusion, not a failure: no major domestic industrial intervention is needed (low need, a low prize, ample diversified supply or a weak domestic case).',
     modules: EVERY,
-    related: ['choice_accelerate', 'choice_watch', 'deployment_need'],
+    related: ['choice_deploy_priority', 'choice_watch', 'deployment_need'],
   },
   {
     id: 'security_rationale',
@@ -650,7 +650,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     term: 'Policy alignment',
     short: 'Whether government action matches the recommended choice: broadly aligned, needs more attention, too much intervention, wrong tool for the problem or mixed signals, with a confidence. Policy never feeds the choice.',
     more:
-      'Secure, Preserve or Catch Up with weak policy needs more attention, as does Accelerate with weak deployment policy (deployment policy lags); Partner met with heavy localization is the wrong tool for the problem; Watch under heavy protection is too much intervention. Where policy records are thin it says not enough policy evidence or low confidence, never a guess. Not the same as UN-vote alignment.',
+      'Secure, Preserve or Catch Up with weak policy needs more attention, as does a High or Medium Deploy priority with weak deployment policy (deployment policy lags); Partner met with heavy localization is the wrong tool for the problem; Watch under heavy protection is too much intervention. Where policy records are thin it says not enough policy evidence or low confidence, never a guess. Not the same as UN-vote alignment.',
     modules: EVERY,
     related: ['posture', 'policy_index'],
   },
@@ -683,7 +683,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
   {
     id: 'partner_demand',
     term: 'Partner demand',
-    short: "How many countries' choice for a step is Partner: they look to trusted partners for it. Secure demand counts Secure choices; Accelerate is a deployment priority and is not counted.",
+    short: "How many countries' choice for a step is Partner: they look to trusted partners for it. Secure demand counts Secure choices; the Deploy priority is about deployment and is not counted.",
     more: 'Shown beside the allied gap, so a gap many countries rely on stands out.',
     modules: EVERY,
     related: ['aib_gap', 'choice_partner'],
@@ -724,10 +724,10 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     related: ['partner_gap', 'partner_demand', 'medium_fence', 'posture'],
   },
   {
-    id: 'choice_accelerate',
-    term: 'Accelerate',
-    short: CHOICE_DEFINITION.accelerate,
-    more: 'Deployment & Use only: high deployment need. A technology can be a low manufacturing priority and a high deployment priority.',
+    id: 'choice_deploy_priority',
+    term: 'Deployment priority',
+    short: 'The choice at Deployment & Use: High where at least two of the security, demand and climate cases for deploying more of the technology are strong, Medium where one is, Low where none is.',
+    more: 'The climate case reads transition additionality: how much of a climate-aligned build is beyond what current policy delivers, and how much CO2 an extra unit avoids in that power system. Coal, gas and oil are never above Medium, and a technology can be a low manufacturing priority and a high deployment priority. It replaced Accelerate / Watch at Deployment & Use on 2026-12-11.',
     modules: EVERY,
     related: ['deployment_need', 'deploy_mode', 'medium_fence', 'posture'],
   },
@@ -736,7 +736,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     term: 'Watch (keep open)',
     short: CHOICE_DEFINITION.watch,
     more:
-      'A positive conclusion, not a failure: low need, a low prize, ample diversified supply, a weak domestic case or the large-yard case. At Deployment & Use it means deployment need is below the bar for acceleration. Missing data is never Watch: such a step is not assessed.',
+      'A positive conclusion, not a failure: low need, a low prize, ample diversified supply, a weak domestic case or the large-yard case. Watch is a producing-stage choice; at Deployment & Use the equivalent is a Low Deploy priority (no strong case for a push). Missing data is never Watch: such a step is not assessed.',
     modules: EVERY,
     related: ['deploy_mode', 'large_yard_case', 'low_fence', 'posture'],
   },
@@ -744,7 +744,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
   {
     id: 'yard',
     term: 'Yards & Fences',
-    short: 'How much protection a capability deserves, as three different policy problems: Small yard, High fence (Secure); Medium yard, permeable fence (Preserve, Catch Up, Partner, Accelerate); Large yard, Low fence (Watch).',
+    short: 'How much protection a capability deserves: Small yard, High fence (Secure); Medium yard, permeable fence (Preserve, Catch Up, Partner, high or medium deployment priority); Large yard, Low fence (Watch, low deployment priority).',
     more:
       'The yards are different problems, not low, medium and high scores on one scale. A technology can sit in more than one yard: capability layers, such as grid-control software or battery-management firmware, take their own choice, and a step whose layers differ is mixed (the Strategy Map splits its cell diagonally). A control layer is in the Small yard only where the data show coercive foreign control for that country.',
     modules: EVERY,
@@ -761,10 +761,10 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
   {
     id: 'medium_fence',
     term: 'Medium fence (Medium yard)',
-    short: `Medium yard: ${lc(YARD_DEFINITION.medium)} Its choices are Preserve, Catch Up, Partner, and Accelerate at Deployment & Use.`,
+    short: `Medium yard: ${lc(YARD_DEFINITION.medium)} Its choices are Preserve, Catch Up, Partner, and a High or Medium Deploy priority at Deployment & Use.`,
     more: 'A medium, permeable fence: build industrial capability, learning and competitiveness without needlessly cutting off useful foreign technology or partners. Where specialization is the better answer, the choice is Partner.',
     modules: EVERY,
-    related: ['yard', 'choice_preserve', 'choice_catch_up', 'choice_partner', 'choice_accelerate'],
+    related: ['yard', 'choice_preserve', 'choice_catch_up', 'choice_partner', 'choice_deploy_priority'],
   },
   {
     id: 'low_fence',

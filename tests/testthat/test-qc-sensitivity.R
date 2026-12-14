@@ -16,7 +16,8 @@ qs_cell <- function(id, ...) {
   base <- list(Country = id, iso3 = id, tech = "Solar", supply_chain = "Components", engine_posture = "deploy",
                posture_exclusion = NA_character_, supply_chain_need = 0.9, supply_chain_need_uncapped = 0.9,
                supply_chain_need_score = 0.5, supply_chain_need_cap = NA_character_, strategic_industrial_value = 0.3,
-               industrial_opportunity = 0.3, siv_cap = NA_character_, deployment_need = NA_real_, dn_families_observed = NA_integer_,
+               industrial_opportunity = 0.3, siv_cap = NA_character_, deployment_need = NA_real_, deploy_priority = NA_character_,
+               dn_families_observed = NA_integer_,
                cp_contender_pct = 0.2, cp_contender_basis = "contenders", cp_is_contender = TRUE, t3_capability_lo = "moderate",
                pathway_credible = "no", large_yard_case = FALSE, large_yard_near = FALSE, strategic_choice = NA_character_)
   a <- list(...)
@@ -43,9 +44,10 @@ qs_fixture <- function() qs_tbl(
   qs_cell("EDG", supply_chain_need = 0.2, supply_chain_need_uncapped = 0.2, strategic_industrial_value = 0.8, cp_contender_pct = 0.75),
   # prize 0.62 with a top-quarter position: Preserve; at prize 0.65 (local + band, and the structural 0.65) Watch
   qs_cell("PRZ", supply_chain_need = 0.2, supply_chain_need_uncapped = 0.2, strategic_industrial_value = 0.62, cp_contender_pct = 0.9),
-  # Deployment, deployment need 0.9 on one family: Accelerate; Watch when Accelerate needs 2 families -> sensitive
+  # Deployment, a High Deploy priority on one deployment-need family: High; Low when a High needs 2 families -> sensitive
   qs_cell("DEP", supply_chain = "Deployment", supply_chain_need = NA_real_, supply_chain_need_uncapped = NA_real_,
-          supply_chain_need_score = NA_real_, strategic_industrial_value = NA_real_, deployment_need = 0.9, dn_families_observed = 1L),
+          supply_chain_need_score = NA_real_, strategic_industrial_value = NA_real_, deployment_need = 0.9, deploy_priority = "high",
+          dn_families_observed = 1L),
   qs_cell("SEC", engine_posture = "secure", supply_chain_need = 0.70, supply_chain_need_uncapped = 0.70),
   qs_cell("NAS", supply_chain_need = NA_real_, supply_chain_need_uncapped = NA_real_, supply_chain_need_score = NA_real_),
   qs_cell("EXC", posture_exclusion = "entrepot"),
@@ -57,7 +59,7 @@ test_that("the fixture's stored choices are the canonical rule's", {
   x <- qs_fixture()
   ch <- setNames(x$strategic_choice, x$iso3)
   expect_equal(unname(ch[c("FRG", "SNS", "STB", "CAP", "EDG", "DEP", "SEC", "NAS")]),
-               c("partner", "watch", "partner", "watch", "watch", "accelerate", "secure", "not_assessed"))
+               c("partner", "watch", "partner", "watch", "watch", "deploy_high", "secure", "not_assessed"))
   expect_true(is.na(ch[["EXC"]]))
 })
 
@@ -85,7 +87,7 @@ test_that("cells are classed fragile, sensitive, stable and not testable as desi
   expect_match(cl$local_flips[cl$iso3 == "EDG"], "cp_strict:preserve")
   expect_match(cl$structural_flips[cl$iso3 == "SNS"], "need_060:partner")
   expect_true(is.na(cl$local_flips[cl$iso3 == "SNS"]))
-  expect_match(cl$structural_flips[cl$iso3 == "DEP"], "dn_min_families_2:watch")
+  expect_match(cl$structural_flips[cl$iso3 == "DEP"], "dn_min_families_2:deploy_low")
   # fence: Partner (medium) -> Watch (large) is a fence change; so is Preserve -> Watch
   expect_true(cl$fence_change[cl$iso3 == "FRG"])
   expect_true(cl$fence_change[cl$iso3 == "EDG"])

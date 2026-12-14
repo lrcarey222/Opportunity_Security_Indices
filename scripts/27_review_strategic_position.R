@@ -213,8 +213,9 @@ corner_md <- if (!is.null(corner_cmp)) {
   c("(No Country fact sheets found: the OSI corner comparison was skipped.)", "")
 }
 dep_line <- if (nrow(dn_dist)) {
-  paste0("deployment_need over Deployment cells (min / q1 / median / q3 / max): ", q5(dn_dist$deployment_need), "; Accelerate ",
-         sum(tbl$strategic_choice %in% "accelerate"), ", Watch ", sum(tbl$strategic_choice %in% "watch" & tbl$supply_chain == "Deployment"),
+  paste0("deployment_need over Deployment cells (min / q1 / median / q3 / max): ", q5(dn_dist$deployment_need), "; Deploy priority High ",
+         sum(tbl$strategic_choice %in% "deploy_high"), ", Medium ", sum(tbl$strategic_choice %in% "deploy_medium"), ", Low ",
+         sum(tbl$strategic_choice %in% "deploy_low"),
          ", not assessed ", sum(tbl$strategic_choice %in% "not_assessed" & tbl$supply_chain == "Deployment"), ".")
 } else {
   "deployment_need is not available (data/processed/deployment_need_tbl.rds, scripts/95): every Deployment & Use cell is not assessed."
@@ -251,7 +252,7 @@ md <- c(
   "## 4. Deployment review", "", dep_line, "",
   sp_md_table(dep_show), "",
   "Deployment priority vs domestic manufacturing priority, all countries (Components / Assembly choice of the same technology):", "",
-  sp_md_table(mvd %>% dplyr::filter(.data$deployment_choice == "accelerate") %>% dplyr::arrange(.data$tech, dplyr::desc(.data$n_countries))), "",
+  sp_md_table(mvd %>% dplyr::filter(.data$deployment_choice %in% c("deploy_high", "deploy_medium")) %>% dplyr::arrange(.data$tech, dplyr::desc(.data$n_countries))), "",
   "## 5. Secure selectivity", "", sp_md_table(sel$summary, 3), "", sp_md_table(sel$by_rationale), "",
   "## 6. Watch nodes with high observed policy intensity", "",
   paste0(nrow(watch_pol), " Watch cells carry policy priority, protection or deployment localisation in the top third (watch_high_policy_intensity.csv). Review countries:"), "",
