@@ -84,16 +84,21 @@ ia_roadmap_export <- function(comp, views, as_of) {
 }
 
 # Single JSON bundle for the offline explorer (scripts/72).
-ia_explorer_bundle <- function(comp, views, queries, coverage, as_of) {
+ia_explorer_bundle <- function(comp, views, queries, coverage, as_of, raw = NULL) {
   df_rows <- function(d) if (is.null(d) || !nrow(d)) list() else d
+  # `raw`: the registries as read from YAML (nested fields intact), so the page can render enacting laws,
+  # funding lines and histories as text instead of flattened strings. Falls back to the flat tables.
+  pick <- function(n) if (!is.null(raw[[n]]) && length(raw[[n]])) raw[[n]] else df_rows(comp$registries[[n]])
   list(
     meta = list(schema = "neis-institutional-atlas-explorer/0.1.0", as_of = as_of,
                 status = "AI-provisional: not researcher-verified", baseline_congress = comp$vocab$baseline_congress),
-    institutions = df_rows(comp$registries$institutions), authorities = df_rows(comp$registries$authorities),
-    programs = df_rows(comp$registries$programs), committees = df_rows(comp$registries$committees),
-    legislation = df_rows(comp$registries$legislation), provisions = df_rows(comp$registries$provisions),
-    accounts = df_rows(comp$registries$accounts), arrangements = df_rows(comp$registries$arrangements),
+    institutions = pick("institutions"), authorities = pick("authorities"), programs = pick("programs"),
+    committees = pick("committees"), legislation = pick("legislation"), provisions = pick("provisions"),
+    accounts = pick("accounts"), arrangements = pick("arrangements"),
+    sources = df_rows(comp$sources[c("source_id", "title", "publisher", "url")]),
     roles = df_rows(comp$xw$institution_program_role), program_instrument = df_rows(comp$xw$program_instrument),
+    institution_authority = df_rows(comp$xw$institution_authority), committee_institution = df_rows(comp$xw$committee_institution),
+    program_evidence = df_rows(comp$xw$program_evidence), institution_evidence = df_rows(comp$xw$institution_evidence),
     program_authority = df_rows(comp$xw$program_authority), authority_committee = df_rows(comp$xw$authority_committee),
     sector_cells = df_rows(comp$program_sector_all[c("program_id", "tech", "stage", "sector_id", "coverage_type", "basis")]),
     sectors = comp$sectors, instruments = comp$instruments[c("instrument_id", "name")],

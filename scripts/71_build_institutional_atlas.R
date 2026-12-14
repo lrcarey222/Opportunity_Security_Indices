@@ -128,7 +128,10 @@ jsonlite::write_json(ia_pam_export(comp, fiscal, as_of), file.path(out, "exports
                      auto_unbox = TRUE, pretty = TRUE, na = "null", null = "null")
 jsonlite::write_json(ia_roadmap_export(comp, views, as_of), file.path(out, "exports", "sector_roadmap_export.json"),
                      auto_unbox = TRUE, pretty = TRUE, na = "null", null = "null")
-bundle <- ia_explorer_bundle(comp, views, queries, coverage, as_of)
+raw <- lapply(c(institutions = "institutions", authorities = "authorities", programs = "programs", committees = "committees",
+                legislation = "legislation", provisions = "provisions", accounts = "accounts", arrangements = "arrangements"),
+              function(n) inp[[n]])
+bundle <- ia_explorer_bundle(comp, views, queries, coverage, as_of, raw = raw)
 jsonlite::write_json(bundle, file.path(out, "atlas_bundle.json"), auto_unbox = TRUE, na = "null", null = "null", digits = NA)
 cat(sprintf("Review queue: %d items (%d priority 1). Wrote %s in %.0f s\n", nrow(rq), sum(rq$priority == 1), out,
             as.numeric(difftime(Sys.time(), t0, units = "secs"))))
