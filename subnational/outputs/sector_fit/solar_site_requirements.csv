@@ -1,0 +1,4 @@
+stage,site_layer,plants_operating_or_building,plants_in_mapped_cluster,cluster_acres_p25,cluster_acres_median,site_bar_acres,bar_basis
+refining,all,1,1,488.0,488.0,200,fewer than 5 matched plants: 200 ac (config)
+components,all,18,11,70.0,91.0,91,p50 of 11 plant sites
+assembly,modules,57,39,70.0,144.0,144,p50 of 39 plant sites
