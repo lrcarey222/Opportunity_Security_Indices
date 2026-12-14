@@ -1,0 +1,253 @@
+study:
+  study_id: guerzoni2015demandside
+  title: "Demand-side vs. supply-side technology policies: Hidden treatment and new empirical evidence on the policy mix"
+  authors: ["Guerzoni, Marco", "Raiteri, Emilio"]
+  year: 2015
+  journal_or_publisher: "Research Policy 44(3): 726-747"
+  doi: "10.1016/j.respol.2014.10.009"
+  working_paper_id: ""
+  url: "https://iris.unito.it/bitstream/2318/150007/1/manuscript_WITH_authors%20%282%29_4aperto_1404994.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Accepted author manuscript, University of Turin AperTO (the version read)", url: "https://iris.unito.it/bitstream/2318/150007/1/manuscript_WITH_authors%20%282%29_4aperto_1404994.pdf", relation: accepted_manuscript}
+  summary: "Uses the 2009 Innobarometer survey of 5,238 firms (20+ employees) in the EU-27, Norway and Switzerland to ask whether evaluations of one innovation instrument are confounded by other instruments the same firms receive ('hidden treatment'). Generalised propensity-score matching compares firms on ten treatment definitions: each of R&D subsidies, R&D tax credits and innovative public procurement without controlling for the others; each alone; and each combination. The outcome is a self-reported binary for whether total innovation spending rose between 2006 and 2008. Naive estimates replicate the usual positive subsidy effect, but subsidies received alone have no significant effect and tax credits alone a halved, weakly significant one, while procurement alone stays positive. Combinations show the largest differences. The authors state that combinations cannot be compared statistically with single instruments because each uses a different matched control group, so the claimed superadditivity is suggestive, not identified. Selection on observables only; input additionality, not innovation output or competitiveness."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity, additionality]
+  countries: [EUU, NOR, CHE]
+  technologies: [economy_wide]
+  study_period: "2006-2008 (survey fielded April 2009)"
+  funding_conflicts: "Not reported in the sections read; data provided by Anthony Arundel (fn. 3)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://iris.unito.it/bitstream/2318/150007/1/manuscript_WITH_authors%20%282%29_4aperto_1404994.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 6 targeted discovery (policy complementarities; package-vs-instrument attribution). Read the accepted author manuscript (CC BY-NC-ND) via pdftotext: abstract, introduction, Sections 3.1-3.4 (treatments, data, outcome), Section 4 results, conclusion, Table A.9. Page numbers are manuscript pages, not journal pages. Key check requested by the workflow: the procurement-plus-subsidy interaction is NOT formally identified; each combination is matched to its own control group of firms receiving none of the three policies, and the authors say the combined effects cannot be statistically compared with single-policy effects (p. 17). The superadditivity claim rests on comparing point estimates across separately matched samples."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Selection on observables; firms receiving several policies may simply be better (authors' caveat, p. 18)."}
+    identification_strategy: {rating: low, note: "Generalised propensity-score matching under conditional independence; no exogenous variation."}
+    measurement_quality: {rating: low, note: "Self-reported binary 'innovation spending increased'; subsidy indicator is a proxy checked against CIS distributions."}
+    counterfactual_credibility: {rating: moderate, note: "Control group for 'only' and combination treatments excludes firms receiving any of the three policies, which removes hidden treatment but not selection."}
+    sample_coverage: {rating: moderate, note: "5,238 firms across 29 European countries; small treated cells for combinations."}
+    statistical_uncertainty: {rating: moderate, note: "SEs reported; combination estimates imprecise (SE about 0.07)."}
+    robustness: {rating: moderate, note: "Signs and significance stable across one-neighbour and kernel matching (Tables A.10-A.11)."}
+    external_validity: {rating: low, note: "European firms during 2006-2008; general innovation policy, not clean-energy industrial programmes."}
+    transparency_reproducibility: {rating: moderate, note: "Survey microdata from the Commission; matching procedure described."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Methodological warning about attributing package effects to single instruments; weak direct evidence on demand-pull plus push."}
+  bias_risks:
+    selection_bias: {level: high, note: "Governments pick winners and capable firms self-select into multiple programmes."}
+    policy_endogeneity: {level: some_concerns, note: "Programme receipt follows firm innovativeness."}
+    reverse_causality: {level: some_concerns, note: "Firms planning to raise innovation spending may seek support."}
+    omitted_variables: {level: high, note: "Unobserved capability drives both multi-policy receipt and spending."}
+    pre_trend_violation: {level: unclear, note: "Cross-section; pre-trends not testable."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Policy design varies across 29 countries."}
+    spillovers_to_controls: {level: unclear, note: "Not discussed."}
+    survivorship_bias: {level: some_concerns, note: "Survey of surviving firms in 2009."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Propensity specification and common-support choices."}
+  us_applicability: {rating: low, note: "European general innovation programmes; the methodological point transfers, the magnitudes do not."}
+
+policy_cases:
+  - policy_case_id: guerzoni2015demandside-pc1
+    program: "National and EU innovation support received by European firms 2006-2008: R&D/innovation subsidies, R&D tax credits and innovative public procurement contracts, alone and in combination"
+    legislation: []
+    instrument_ids: [applied_rd_grant, rd_tax_incentive, public_procurement]
+    objective: "Raise private investment in innovation activities."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Assumes the innovation-market-failure rationale; tests input additionality only."
+    barriers: [demand_uncertainty, limited_access_to_finance]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2006-2008"
+    policy_intensity: "Not measured; treatments are binary receipt indicators."
+    eligibility: "Varies across countries; firms with 20+ employees surveyed."
+    conditionality: ""
+    design_features: []
+    complementary_policies: "The study's point: the three instruments overlap within firms, so single-instrument estimates can absorb the others' effects."
+    institutional_arrangements: "Many national programmes; not distinguished."
+
+findings:
+  - finding_id: guerzoni2015demandside-f1
+    policy_case_id: guerzoni2015demandside-pc1
+    instrument_attribution: single
+    research_question: "Do R&D subsidies raise private innovation spending once other instruments received by the same firm are controlled for?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The naive subsidy estimate (about 7.8 points more firms raising innovation spending) falls to about 2.9 points and loses significance when only firms receiving subsidies alone are compared with firms receiving none of the three policies."
+    mechanism: "Hidden treatment: subsidised firms often also hold tax credits or procurement contracts, which the naive estimate credits to subsidies."
+    conditions: "Binary self-reported input outcome; European firms 2006-2008."
+    limitations: "Selection on observables; the 'subsidy-only' group may be weaker firms, so the null is not proof that subsidies are ineffective."
+    design_features_tested: []
+    source_location: "Section 4, pp. 16-17; Table A.9, p. 43 (manuscript)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: guerzoni2015demandside-f2
+    policy_case_id: guerzoni2015demandside-pc1
+    instrument_attribution: single
+    research_question: "Does innovative public procurement raise private innovation spending on its own?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Firms winning innovative procurement contracts are more likely to raise innovation spending, both without controls for other policies (about 11.3 points) and when receiving procurement alone (about 8.5 points, 5% level)."
+    mechanism: "Demand-pull: a public buyer lowers market uncertainty for new products."
+    conditions: "Innovative procurement as self-reported by firms."
+    limitations: "Selection on observables; magnitude comparisons with subsidies are hard because the outcome is binary (authors' caveat)."
+    design_features_tested: []
+    source_location: "Section 4, pp. 16-17; Table A.9, p. 43"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: guerzoni2015demandside-f3
+    policy_case_id: guerzoni2015demandside-pc1
+    instrument_attribution: single
+    research_question: "Do R&D tax credits raise private innovation spending once other instruments are controlled for?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Tax credits alone remain positive but the effect roughly halves (from about 10.1 to 5.4 points) and is significant only at the 10% level."
+    mechanism: "Part of the naive tax-credit effect reflects co-received policies."
+    conditions: "As above."
+    limitations: "Weak significance; selection on observables."
+    design_features_tested: []
+    source_location: "Section 4, p. 17; Table A.9, p. 43"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: guerzoni2015demandside-f4
+    policy_case_id: guerzoni2015demandside-pc1
+    instrument_attribution: package
+    research_question: "Are combinations of demand-pull and supply-push instruments associated with larger additionality than single instruments?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Every combination shows a larger difference than any single instrument (subsidy plus procurement about 22 points; all three about 30 points); the authors read this as complementarity but state that combinations cannot be compared statistically with single policies because each uses a different matched control group, and that multi-policy firms may simply be better."
+    mechanism: "Proposed complementarity between demand-pull and technology-push instruments (Geroski hypothesis)."
+    conditions: "Small treated cells; binary outcome."
+    limitations: "Superadditivity is not identified: it is an informal comparison of point estimates across separately matched samples, exposed to selection into the number of policies received. Treat as a hypothesis-generating association, not evidence of a policy complementarity."
+    design_features_tested: []
+    source_location: "Section 4, pp. 17-18; Conclusion p. 19; Table A.9, p. 43"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: guerzoni2015demandside-f5
+    policy_case_id: guerzoni2015demandside-pc1
+    instrument_attribution: package
+    research_question: "Are single-instrument evaluations biased when firms receive several instruments at once?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Single-instrument estimates that ignore co-received policies overstate subsidy and tax-credit effects in this sample; the authors conclude evaluations should model the policy mix rather than instruments in isolation."
+    mechanism: "Procedural confounding from simultaneous programmes with the same objective."
+    conditions: "Applies wherever recipients of one programme disproportionately receive others."
+    limitations: "Demonstrated in one cross-sectional survey under selection on observables."
+    design_features_tested: []
+    source_location: "Introduction pp. 1-2; Section 3.1 p. 6; Conclusion pp. 18-19"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: guerzoni2015demandside-e1
+    finding_id: guerzoni2015demandside-f1
+    outcome_measure: "Share of firms reporting increased total innovation expenditure 2006-2008"
+    treatment_measure: "Received innovation subsidies only (no tax credit, no innovative procurement) vs none of the three"
+    estimate: 0.0293
+    unit: "difference in proportions (ATT)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0292
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "5,238 firms surveyed"
+    estimation_method: "Generalised propensity-score matching, nearest neighbour (up to three)"
+    specification: "Policy_Subsidies_only, matched; naive Policy_Subsidies ATT 0.0780 (SE 0.0201)"
+    time_horizon: "2006-2008"
+    baseline: "Matched control mean 0.3715"
+    geography: EUU
+    technology: economy_wide
+    transferability: "Binary input-additionality outcome; not a monetary additionality ratio."
+    source_location: "Table A.9, p. 43 (author manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in Table A.9, p. 43 of the author manuscript: Policy_Subsidies_only matched difference .0293 (SE .0292, t 1.00, no star), matched control .3715; Policy_Subsidies (any subsidy, other policies not excluded, the 'naive' hidden-treatment estimate in the paper's framing) matched .0780*** (SE .0201). Outcome is binary INNO_increase (Section 3.4); nearest neighbour with up to three neighbours (pp. 18-19)."
+  - estimate_id: guerzoni2015demandside-e2
+    finding_id: guerzoni2015demandside-f2
+    outcome_measure: "Share of firms reporting increased total innovation expenditure 2006-2008"
+    treatment_measure: "Won innovative public procurement contract only vs none of the three"
+    estimate: 0.0848
+    unit: "difference in proportions (ATT)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0377
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "5,238 firms surveyed"
+    estimation_method: "Generalised propensity-score matching, nearest neighbour (up to three)"
+    specification: "Policy_Procurement_only, matched"
+    time_horizon: "2006-2008"
+    baseline: "Matched control mean 0.3645"
+    geography: EUU
+    technology: economy_wide
+    transferability: "Binary input-additionality outcome."
+    source_location: "Table A.9, p. 43 (author manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in Table A.9, p. 43 of the author manuscript: Policy_Procurement_only matched difference .0848** (SE .0377, t 2.25), matched control .3645."
+  - estimate_id: guerzoni2015demandside-e3
+    finding_id: guerzoni2015demandside-f4
+    outcome_measure: "Share of firms reporting increased total innovation expenditure 2006-2008"
+    treatment_measure: "Received subsidies and won innovative procurement (no tax credit) vs none of the three"
+    estimate: 0.2194
+    unit: "difference in proportions (ATT)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0668
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "5,238 firms surveyed; small treated cell"
+    estimation_method: "Generalised propensity-score matching, nearest neighbour (up to three)"
+    specification: "Policy_Sub_IPP, matched; not statistically comparable with single-policy estimates (separate control groups)"
+    time_horizon: "2006-2008"
+    baseline: "Matched control mean 0.3881"
+    geography: EUU
+    technology: economy_wide
+    transferability: "Package association; must not be decomposed into instrument effects."
+    source_location: "Table A.9, p. 43 (author manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in Table A.9, p. 43 of the author manuscript: Policy_Sub_IPP matched difference .21940*** (SE .06679, t 3.28), matched control .3881. Each combination has its own control group, so not an interaction test."

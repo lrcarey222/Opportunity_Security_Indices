@@ -1,0 +1,14 @@
+rationale_id,label,class,ips_constraint_id,description
+knowledge_spillovers,Knowledge spillovers,market_failure,rd_underinvestment,"Firms cannot appropriate the knowledge they create, so private R&D or production experience is below the social optimum."
+learning_externalities,Learning externalities,market_failure,learning_curve_cost,"Cost reductions from cumulative output spill over to other producers, so early producers under-invest."
+environmental_externalities,Environmental externalities,market_failure,pricing_externalities,Unpriced emissions or pollution.
+network_externalities,Network externalities,market_failure,network_coordination,"The value of adoption rises with the number of adopters or the density of complementary infrastructure."
+coordination_failure,Coordination failure,market_failure,first_mover_coordination,"Several investments are profitable only together and no single actor will move first."
+public_goods_infrastructure,Public goods and shared infrastructure,market_failure,network_coordination,"Non-rival assets (testbeds, data, shared networks) that private actors under-provide."
+financial_market_failure,Financial market failure,market_failure,high_capital_cost,"Credit rationing or missing markets caused by information or contracting problems; not merely a high price of risk."
+information_asymmetry,Information asymmetry,market_failure,information_quality,Buyers or lenders cannot verify quality or performance.
+supply_chain_resilience,Strategic supply-chain resilience,strategic,import_dependence,"Private actors under-insure against disruption because the costs of a shortfall fall partly on others (downstream, national security)."
+coercion_exposure,Economic coercion exposure,strategic,external_constraints,A foreign state can use concentrated supply as leverage.
+technological_option_value,Technological option value,strategic,,"Keeping a capability alive preserves the option to scale it later; value depends on uncertainty and irreversibility."
+distributional_regional,Distributional and regional objectives,distributional,just_transition,"Equity, regional development or transition objectives; not an efficiency rationale."
+none_identified,No public rationale identified,none,,"The study shows a private barrier (or that a subsidy induced activity) but establishes no market failure or strategic rationale."

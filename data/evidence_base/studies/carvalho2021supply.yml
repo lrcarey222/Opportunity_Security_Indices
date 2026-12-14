@@ -1,0 +1,224 @@
+study:
+  study_id: carvalho2021supply
+  title: "Supply Chain Disruptions: Evidence from the Great East Japan Earthquake"
+  authors: ["Carvalho, Vasco M.", "Nirei, Makoto", "Saito, Yukiko U.", "Tahbaz-Salehi, Alireza"]
+  year: 2021
+  journal_or_publisher: "Quarterly Journal of Economics 136(2): 1255-1321"
+  doi: "10.1093/qje/qjaa044"
+  working_paper_id: "Cambridge Working Papers in Economics 1670 (updated June 2020)"
+  url: "https://www.econ.cam.ac.uk/sites/default/files/publication-cwpe-pdfs/cwpe1670.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Cambridge Working Paper in Economics 1670 / Cambridge-INET 2016/25, updated June 2020 (the version read)", url: "https://www.econ.cam.ac.uk/sites/default/files/publication-cwpe-pdfs/cwpe1670.pdf", relation: earlier_working_paper}
+    - {label: "RIETI Discussion Paper 14-E-035 (2014)", url: "https://www.rieti.go.jp/jp/publications/dp/14e035.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 2893221", url: "https://doi.org/10.2139/ssrn.2893221", relation: earlier_working_paper}
+  summary: >-
+    Uses the 2011 Great East Japan Earthquake, which directly hit prefectures producing under five percent of Japanese
+    output, and a credit-bureau network covering about half of Japanese firms to trace how the shock moved along supply
+    chains. Firms with a direct supplier in the disaster area grew about 3.6 points more slowly the following year than
+    comparable firms; direct suppliers of disaster-area firms grew about 2.9 points more slowly, and effects faded with
+    network distance but remained visible several links away. Pre-shock coefficients are flat. An estimated general
+    equilibrium network model attributes a 0.47 point fall in Japanese GDP growth to the disaster, more than twice what a
+    model without cross-regional links implies and well above a value-added share calculation. Estimated one-year
+    substitutability among intermediates is modest (above one), less extreme than short-run estimates elsewhere. No policy
+    is evaluated.
+  research_designs: [natural_experiment, difference_in_differences, structural_model, general_equilibrium_model]
+  primary_design: natural_experiment
+  pillars: [sectors]
+  themes: [resilience]
+  countries: [JPN]
+  technologies: [economy_wide, manufacturing_general]
+  study_period: "2010-2012 (annual firm data around March 2011)"
+  funding_conflicts: "European Research Council grant and Keynes Fellowship (Carvalho), JSPS grants (Saito); conducted as part of a RIETI project; Nirei was at the Japanese Ministry of Finance. No conflicts disclosed (title-page footnote)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.econ.cam.ac.uk/sites/default/files/publication-cwpe-pdfs/cwpe1670.pdf", "https://api.crossref.org/works/10.1093/qje/qjaa044", "https://api.openalex.org/works/doi:10.1093/qje/qjaa044"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/Crossref (QJE DOI, volume and abstract verified; Crossref issue date Dec 2020, volume 2021; reuses bib key carvalho2021supply). Read the open CWPE 1670 June 2020 version (post-referee, close to published): abstract, introduction, Section 4.2, Table 3, Section 6.2, Table A.1. Published page numbers differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Exogenous, geographically confined shock; prefecture-industry-year FE; insignificant pre-shock coefficients (Figure 5)."}
+    identification_strategy: {rating: high, note: "Treatment by pre-existing network distance to disaster-area firms; robust to flooded-area definition, single-plant firms and placebo network."}
+    measurement_quality: {rating: moderate, note: "Links from a credit agency (up to 24 partners each); firm location by headquarters; annual sales only."}
+    counterfactual_credibility: {rating: high, note: "Control firms more distant in the network within the same prefecture-industry cells."}
+    sample_coverage: {rating: high, note: "About half of Japanese firms including private ones, almost all with more than five employees."}
+    statistical_uncertainty: {rating: high, note: "Two-way clustered SEs; post-shock coefficients precise (Table A.1)."}
+    robustness: {rating: high, note: "Placebo network gives zeros; alternative disaster definitions give similar estimates."}
+    external_validity: {rating: moderate, note: "One country, one natural disaster with fast recovery; deliberate export restrictions may differ."}
+    transparency_reproducibility: {rating: low, note: "Proprietary Tokyo Shoko Research data accessed through RIETI."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic and government research funding."}
+    neis_relevance: {rating: high, note: "Quantifies how far and how strongly supply disruptions propagate and their macro cost."}
+  bias_risks:
+    selection_bias: {level: low, note: "Network position predates the earthquake."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: low, note: "Earthquake exogenous to firm growth."}
+    omitted_variables: {level: some_concerns, note: "Nuclear-related power shortages and demand shifts could correlate with network position; 60Hz-region check addresses part of this."}
+    pre_trend_violation: {level: low, note: "2010 coefficients statistically insignificant."}
+    anticipation_effects: {level: low, note: "Unanticipated shock."}
+    treatment_heterogeneity: {level: some_concerns, note: "Averages over industries; propagation strength likely varies with input specificity."}
+    spillovers_to_controls: {level: some_concerns, note: "Control firms are in the same economy and may be indirectly linked beyond distance 4."}
+    survivorship_bias: {level: some_concerns, note: "Firms must be observed in 2012; exits after the shock may bias growth comparisons."}
+    publication_bias: {level: unclear, note: "Consistent with Barrot-Sauvagnat and Boehm et al.; no meta-analysis."}
+    model_dependence: {level: some_concerns, note: "GDP aggregate depends on nested CES, assumed capital destruction rate (21.9-43.2%) and intermediate share; authors report sensitivity."}
+  us_applicability: {rating: moderate, note: "Japanese domestic network; mechanism general, but magnitudes depend on Japan's dense keiretsu-style sourcing."}
+
+policy_cases: []
+
+findings:
+  - finding_id: carvalho2021supply-f1
+    policy_case_id: ""
+    research_question: "How strongly do supply disruptions propagate downstream to direct and indirect customers?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Firms whose direct suppliers were in the disaster area grew about 3.6 percentage points more slowly in the year after the earthquake; customers' customers grew about 2.7 points more slowly and the effect was still about 2 points at four links."
+    mechanism: "Loss of disaster-area inputs that could not be replaced within a year."
+    conditions: "Large regional shock to a small share of output; one-year horizon."
+    limitations: "Annual sales only; headquarters location; working-paper version read."
+    design_features_tested: []
+    source_location: "Section 4.2, p. 15; Figure 5, p. 16; Table A.1 col. 1, p. 36 (CWPE 1670, June 2020)"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 15 (3.6, 2.7 and 2.0 points at downstream distances 1, 2, 4) and Figure 5, p. 16; Table A.1 col. 1, p. 36"
+  - finding_id: carvalho2021supply-f2
+    policy_case_id: ""
+    research_question: "Do disruptions also propagate upstream, and how fast do they decay with network distance?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Direct suppliers to disaster-area firms grew about 2.9 points more slowly, falling to about 0.9 points at four links upstream; pre-earthquake coefficients for all groups are insignificant."
+    mechanism: "Lost demand from disrupted customers that suppliers could not redirect quickly."
+    conditions: "Domestic network; one-year horizon."
+    limitations: "Upstream effect could partly reflect reduced demand rather than network frictions; not separated."
+    design_features_tested: []
+    source_location: "Section 4.2, p. 15; Figure 5, p. 16 (CWPE 1670, June 2020)"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected effect_sign from increase to decrease (upstream firms' sales growth fell 2.9 to 0.9 points, Section 4.2, p. 15); text otherwise confirmed."
+  - finding_id: carvalho2021supply-f3
+    policy_case_id: ""
+    research_question: "How substitutable are intermediate inputs over a one-year horizon?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: mixed
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Estimated elasticity among firm-level intermediates is about 1.18 (weak gross substitutes), while intermediates and primary inputs are complements (about 0.59); both differ from Cobb-Douglas."
+    mechanism: "Modest one-year substitutability means firms partly but not fully reroute sourcing; this sits between near-Leontief quarterly estimates and higher long-run estimates."
+    conditions: "One-year horizon; baseline intermediate share 0.5 and capital destruction 32.5%."
+    limitations: "Identified within the model; results depend on assumed capital destruction rate and network weighting."
+    design_features_tested: []
+    source_location: "Section 6.1 and Table 3 col. 1, p. 28 (CWPE 1670, June 2020)"
+    strategic_choices: [secure, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.1 text and Table 3 col. 1, p. 28 (sigma 1.183, SE 0.034; epsilon 0.593, SE 0.062; both differ from 1)"
+  - finding_id: carvalho2021supply-f4
+    policy_case_id: ""
+    research_question: "What is the aggregate cost of a regional supply shock once network propagation is included?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "The model attributes a 0.47 point decline in Japan's real GDP growth to the disaster, versus 0.21 points in a counterfactual with no links between disaster-area firms and the rest of the economy and about 0.1 points from a value-added share calculation."
+    mechanism: "Cross-regional input-output links more than double the aggregate impact of a localized shock."
+    conditions: "Regional shock hitting about 4.6% of output; estimated elasticities."
+    limitations: "Counterfactual is model-based; no standard error reported for the aggregate figure; the impact is real but modest relative to the 2.4 point standard deviation of Japanese growth."
+    design_features_tested: []
+    source_location: "Introduction, p. 3; Section 6.2, p. 30 (CWPE 1670, June 2020)"
+    strategic_choices: [secure, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.2, p. 30 (0.47 pp baseline, 0.21 without cross-area links, 0.1 value-added accounting); causal_structural matches the model-based counterfactual"
+
+effect_estimates:
+  - estimate_id: carvalho2021supply-e1
+    finding_id: carvalho2021supply-f1
+    outcome_measure: "Log annual firm sales, 2012 relative to 2011 base"
+    treatment_measure: "Downstream distance 1 to disaster-area firms x 2012"
+    estimate: -0.036
+    unit: "log points (about -3.6 percentage points of sales growth)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.007
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Firms in the TSR network outside the disaster area (about half of Japanese firms)"
+    estimation_method: "Panel regression with firm and prefecture-industry-year FE; two-way clustered SEs (prefecture, industry)"
+    specification: "Baseline, Table A.1 col. 1 (Figure 5 marks it ***)"
+    time_horizon: "One year after the March 2011 earthquake"
+    baseline: "Control firms at network distance greater than 4 in the same prefecture-industry"
+    geography: JPN
+    technology: economy_wide
+    transferability: "Domestic Japanese supply network; working-paper version."
+    source_location: "Table A.1, col. 1, first row, p. 36; Figure 5, p. 16 (CWPE 1670, June 2020)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table A.1 col. 1, p. 36 (Downstream(1) x 2012 = -0.036, SE 0.007); dependent variable is log annual sales with firm and prefecture-industry-year FE (Figure 5 note)"
+  - estimate_id: carvalho2021supply-e2
+    finding_id: carvalho2021supply-f3
+    outcome_measure: "Elasticity of substitution among firm-level intermediate inputs"
+    treatment_measure: "Earthquake-induced capital destruction in disaster-area firms"
+    estimate: 1.183
+    unit: "elasticity of substitution"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.034
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: ""
+    estimation_method: "Model-implied regression (7) on firm sales and network data"
+    specification: "Baseline: intermediate share 0.5, capital destruction 32.5%. Text states it is statistically different from 1."
+    time_horizon: "One year"
+    baseline: "Cobb-Douglas (elasticity 1)"
+    geography: JPN
+    technology: economy_wide
+    transferability: "One-year horizon; Boehm et al. (2019) find quarterly elasticities of 0.2-0.6."
+    source_location: "Section 6.1, p. 28; Table 3, col. 1, p. 28 (CWPE 1670, June 2020)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3 col. 1, p. 28 (1.183, SE 0.034); significance refers to the test against 1 per table notes"
+  - estimate_id: carvalho2021supply-e3
+    finding_id: carvalho2021supply-f4
+    outcome_measure: "Decline in Japan real GDP growth in the year after the disaster"
+    treatment_measure: "Great East Japan Earthquake with network propagation"
+    estimate: 0.47
+    unit: "percentage points of real GDP growth (decline)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Estimated general equilibrium production-network model, equation (8)"
+    specification: "Baseline elasticities from Table 3; counterfactual without cross-area links gives 0.21"
+    time_horizon: "Fiscal year after March 2011"
+    baseline: "Value-added share accounting implies about 0.1 percentage point"
+    geography: JPN
+    technology: economy_wide
+    transferability: "Model-based aggregate for one regional shock."
+    source_location: "Section 6.2, p. 30 (CWPE 1670, June 2020)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.2, p. 30 (0.47 pp decline; 0.21 counterfactual; 0.1 value-added accounting)"

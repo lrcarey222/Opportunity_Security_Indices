@@ -1,0 +1,272 @@
+study:
+  study_id: bombardini2024increasing
+  title: "The Increasing Cost of Buying American"
+  authors: ["Bombardini, Matilde", "Gonzalez-Lira, Andres", "Li, Bingjing", "Motta, Chiara"]
+  year: 2024
+  journal_or_publisher: "National Bureau of Economic Research"
+  doi: "10.3386/w32953"
+  working_paper_id: "NBER w32953"
+  url: "https://www.econstor.eu/bitstream/10419/305581/1/cesifo1_wp11339.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "CESifo Working Paper 11339 (September 2024) - the copy read", url: "https://hdl.handle.net/10419/305581", relation: same_working_paper_other_series}
+  summary: >-
+    Evaluates the long-standing Buy American Act (BAA) rules on US federal procurement, which require end products to
+    be US-made and at least 50 percent of component cost to be domestic. Using 32 million contract-year records from
+    the federal procurement database, the authors first estimate, with an instrumented shift-share design, that
+    procurement shocks raise local manufacturing employment and income. They then infer BAA import wedges by sector
+    and feed them into a multi-region quantitative trade model with a government sector, non-employment and external
+    economies of scale. Removing the final-goods wedges would cost roughly 100,000 manufacturing jobs, so the rule
+    preserves jobs, but at a welfare cost of about USD 130,000 per job. The scheduled rise of the component threshold
+    to 75 percent adds about 41,000 manufacturing jobs at a much higher cost per job, and the wedges are not aligned
+    with sectors that have scale economies, so the rules show little sign of working as industrial policy.
+  research_designs: [general_equilibrium_model, calibrated_model, instrumental_variables, descriptive_statistics]
+  primary_design: general_equilibrium_model
+  pillars: [tools]
+  themes: [political_economy, place_based]
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "2001-2016 reduced form; 2014 model baseline"
+  funding_conflicts: "No funding source stated in the CESifo version; academic authors (UC Berkeley, PUC Chile, HKU). No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.econstor.eu/bitstream/10419/305581/1/cesifo1_wp11339.pdf"
+    - "https://api.openalex.org/works/doi:10.3386/w32953"
+    - "https://api.crossref.org/works?query.bibliographic=The+Increasing+Cost+of+Buying+American"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex; Crossref shows no journal version as of 2026-12-12. NBER PDF returned 403, so read the identical-title CESifo WP 11339 copy on EconStor: abstract, introduction (pp. 2-5), Table 1 (p. 29), Section 7.2-7.4 and Tables 2 and 4 (pp. 30-39), conclusion (p. 42). Page numbers are the paper's printed pagination (PDF page = printed + 4)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Job and cost figures are model counterfactuals; the reduced-form IV only validates the model's employment response."}
+    identification_strategy: {rating: moderate, note: "BAA wedges inferred from government vs private import shares; shift-share IV for procurement shocks with F about 28."}
+    measurement_quality: {rating: moderate, note: "Contract-level FPDS data reveal government import shares far below aggregate proxies; wedges still inferred, broad and narrow measures."}
+    counterfactual_credibility: {rating: moderate, note: "Model reproduces reduced-form employment responses (Fig. 6), but counterfactual welfare depends on public-good and labour-supply assumptions."}
+    sample_coverage: {rating: high, note: "Universe of federal contracts, all states and manufacturing sectors."}
+    statistical_uncertainty: {rating: low, note: "Counterfactuals reported as point values without confidence intervals; ranges come from alternative assumptions."}
+    robustness: {rating: moderate, note: "Results shown with and without scale economies, two labour-supply elasticities, national vs local public goods and a national-security exclusion."}
+    external_validity: {rating: moderate, note: "Federal procurement only; newer BABA, IRA bonus and grant-linked domestic-content rules may behave differently."}
+    transparency_reproducibility: {rating: moderate, note: "Public FPDS and BEA data; model detailed in appendices; no replication package seen."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly prices domestic-content conditions on public demand, a live US instrument."}
+  bias_risks:
+    selection_bias: {level: low, note: "Universe of contracts."}
+    policy_endogeneity: {level: some_concerns, note: "BAA wedges may reflect sector supply conditions or waiver practice rather than the rule alone."}
+    reverse_causality: {level: low, note: "Shift-share IV for procurement shocks."}
+    omitted_variables: {level: some_concerns, note: "Government vs private import-share gaps could reflect product-mix differences, not BAA."}
+    pre_trend_violation: {level: unclear, note: "Long-difference IV; pre-trends not assessed in pages read."}
+    anticipation_effects: {level: not_applicable, note: "Counterfactual simulations."}
+    treatment_heterogeneity: {level: some_concerns, note: "Large state-level differences in welfare and jobs (Figs 7-8)."}
+    spillovers_to_controls: {level: some_concerns, note: "Regional spillovers are modelled, not identified."}
+    survivorship_bias: {level: low, note: "Not a firm-panel design."}
+    publication_bias: {level: unclear, note: "Single working paper."}
+    model_dependence: {level: high, note: "Cost per job varies roughly two-fold with public-good and labour-supply assumptions (Table 2 rows a-d)."}
+  us_applicability: {rating: high, note: "US federal procurement and the scheduled 75 percent domestic-content step-up; directly relevant to Buy American and BABA debates."}
+
+policy_cases:
+  - policy_case_id: bombardini2024increasing-pc1
+    program: "Buy American Act restrictions on federal procurement of final goods (US end-product requirement)"
+    legislation: ["Buy American Act of 1933", "FAR Part 25"]
+    instrument_ids: [public_procurement, local_content_requirement]
+    primary_instrument: local_content_requirement
+    objective: "Support US manufacturing jobs by directing federal purchases to domestic products."
+    rationales: [none_identified]
+    rationale_evidence: "The stated aim is job creation; the paper finds the wedges are not aligned with sectors with external economies of scale, so no market-failure rationale is supported (Section 7.4)."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [Assembly, cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1933 onward; evaluated at 2014 baseline"
+    policy_intensity: "Sector-specific import wedges inferred from federal vs private import shares"
+    eligibility: "Federal agency purchases of manufactured end products above thresholds, subject to waivers (non-availability, cost, public interest, trade agreements)."
+    conditionality: "End product manufactured in the US; waivers available."
+    design_features: [domestic_content, eligibility]
+    complementary_policies: "Trade Agreements Act waivers; DoD-specific rules."
+    institutional_arrangements: "Procuring agencies grant waivers; Made in America Office monitors waivers since 2021."
+  - policy_case_id: bombardini2024increasing-pc2
+    program: "Scheduled tightening of BAA component domestic-content threshold from 50 to 75 percent by 2029"
+    legislation: ["Buy American Act of 1933", "Executive Order 14005"]
+    instrument_ids: [local_content_requirement, public_procurement]
+    primary_instrument: local_content_requirement
+    objective: "Create additional domestic jobs by raising the US share of components in federally purchased goods."
+    rationales: [none_identified]
+    rationale_evidence: "Job creation stated; no market failure established."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general, electronics, machinery, chemicals]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Phased 2022-2029 (simulated)"
+    policy_intensity: "Domestic component share requirement from 50 to 75 percent"
+    eligibility: "Federal procurement of manufactured goods."
+    conditionality: "Component cost share threshold."
+    design_features: [domestic_content]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: bombardini2024increasing-f1
+    policy_case_id: ""
+    research_question: "Do federal procurement demand shocks raise local manufacturing employment?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Commuting zones receiving larger instrumented increases in federal procurement per worker saw faster growth in manufacturing and total employment-to-population ratios and in personal income per capita."
+    mechanism: "Government demand for locally produced goods raises local labour demand, including through input-output links."
+    conditions: "Commuting zones, stacked 5-year differences 2001-2016; shift-share instrument with first-stage F about 28."
+    limitations: "Evaluates procurement spending in general, not the BAA rule; used to discipline the model."
+    design_features_tested: []
+    source_location: "Section 6, Table 1, pp. 28-29"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bombardini2024increasing-f2
+    policy_case_id: bombardini2024increasing-pc1
+    instrument_attribution: primary
+    research_question: "How many jobs do current Buy American restrictions on final goods sustain, and at what cost?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Removing the BAA final-goods wedges in the model costs about 100,000 manufacturing jobs while raising US welfare slightly, implying the rules preserve jobs at a welfare cost of roughly USD 132,000 per manufacturing job in the baseline; narrower wedges give about half the jobs."
+    mechanism: "Import restrictions shift government demand to costlier domestic suppliers; taxpayers bear the higher prices."
+    conditions: "2014 baseline with scale economies, labour-supply elasticity 1.5, nationwide public goods; results vary with public-good and labour-supply assumptions."
+    limitations: "Model counterfactual without confidence intervals; job counts are jobs sustained, not net national job creation in a full-employment sense; welfare costs halve under some alternative assumptions."
+    design_features_tested: [{feature: domestic_content, result: "End-product preferences sustain jobs at a cost per job comparable to other place-based and procurement programmes reviewed (Section 7.5)."}]
+    source_location: "Section 7.2.1, Table 2 Panel A row (a), pp. 30-32"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bombardini2024increasing-f3
+    policy_case_id: bombardini2024increasing-pc2
+    instrument_attribution: primary
+    research_question: "What does tightening domestic-content requirements on components achieve, and at what cost?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Raising the required domestic component share from 50 to 75 percent adds about 41,000 manufacturing jobs but lowers US welfare, at a cost of about USD 238,000 per manufacturing job under nationwide public goods (about USD 154,000 with local public goods), well above the cost of the existing end-product rule."
+    mechanism: "The tighter threshold becomes binding in several more sectors, forcing suboptimal input bundles; it protects less labour-intensive upstream industries and raises costs for procurement-heavy regions."
+    conditions: "At the 2014 baseline the component rule binds only in computers and electronics; the step-up makes it bind in chemicals, machinery, electrical equipment, transport equipment and furniture."
+    limitations: "Simulation; ignores possible supply-chain investment responses beyond the model's scale economies; no uncertainty bands."
+    design_features_tested: [{feature: domestic_content, result: "Stricter component thresholds raise the cost per job substantially relative to end-product preferences."}]
+    source_location: "Section 7.3, Table 4 rows (a)-(b), pp. 35-38"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bombardini2024increasing-f4
+    policy_case_id: bombardini2024increasing-pc1
+    instrument_attribution: primary
+    research_question: "Are Buy American preferences targeted at sectors where industrial policy could raise productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: modelled
+    principal_result: "BAA wedges show no positive rank correlation with sectoral external economies of scale, and even perfectly realigning them towards high-scale-economy sectors would raise welfare only trivially, so the rules show scant evidence of functioning as industrial policy."
+    mechanism: "Protection is spread by procurement patterns, not by where scale or learning externalities are strongest; government purchases are a small share of demand."
+    conditions: "Scale elasticities taken from the literature; government consumption share small."
+    limitations: "Depends on borrowed scale elasticities and model structure; dynamic learning not modelled."
+    design_features_tested: [{feature: targeting_precision, result: "Untargeted sectoral wedges forgo scale-economy gains; better targeting would add little because procurement is small."}]
+    source_location: "Section 7.4, Fig. 12 and Table 5, pp. 38-39; abstract"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bombardini2024increasing-e1
+    finding_id: bombardini2024increasing-f1
+    outcome_measure: "Change in manufacturing employment to working-age population ratio"
+    treatment_measure: "Federal procurement per worker (USD 1,000s), FPDS"
+    estimate: 0.0016
+    unit: "change in ratio per USD 1,000 procurement per worker"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0005
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "2,166 CZ-period observations (722 CZs x 3 periods)"
+    estimation_method: "2SLS with shift-share instrument, CZ and division-by-year fixed effects, SEs clustered by state"
+    specification: "Table 1, col. 1"
+    time_horizon: "Stacked 5-year differences: 2001-2006, 2006-2011, 2011-2016"
+    baseline: "Commuting zones with smaller procurement shocks"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Procurement spending in general, not BAA specifically."
+    source_location: "Table 1, col. 1, p. 29"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 1, col. 1, p. 29 (0.0016, SE 0.0005; 2,166 obs.)"
+  - estimate_id: bombardini2024increasing-e2
+    finding_id: bombardini2024increasing-f2
+    outcome_measure: "Welfare cost per manufacturing job preserved by BAA final-goods wedges (equivalent variation)"
+    treatment_measure: "Removal of broad BAA wedges on federal final-goods imports"
+    estimate: 132142
+    unit: "USD per manufacturing job"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "US states x sectors, 2014 baseline"
+    estimation_method: "Quantitative multi-region trade model with government sector and scale economies"
+    specification: "Table 2, Panel A (with EES), row (a) nationwide public goods, labour-supply elasticity 1.5, col. 7; job loss 99,901 (col. 6)"
+    time_horizon: "Long-run equilibrium"
+    baseline: "Current BAA wedges (2014)"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Model-dependent; local-public-goods and higher labour-supply elasticity rows give lower costs."
+    source_location: "Table 2, Panel A, row (a), col. 7, p. 32"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 2, Panel A, row (a), col. 7, p. 32 (132,142; jobs -99,901; matches text p. 31)"
+  - estimate_id: bombardini2024increasing-e3
+    finding_id: bombardini2024increasing-f3
+    outcome_measure: "Welfare cost per manufacturing job created"
+    treatment_measure: "Raising BAA required domestic component share from 50 to 75 percent"
+    estimate: 237788
+    unit: "USD per manufacturing job"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "US states x sectors, 2014 baseline"
+    estimation_method: "Quantitative multi-region trade model with government sector and scale economies"
+    specification: "Table 4, Panel A, row (a) nationwide public goods; +41,295 manufacturing jobs; US welfare -0.068 percent"
+    time_horizon: "Long-run equilibrium"
+    baseline: "50 percent component requirement (2014)"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Row (b) with local public goods gives USD 153,967 per manufacturing job."
+    source_location: "Section 7.3 text, p. 36; Table 4, Panel A, row (a), p. 39"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-12: corrected source_location pages. Values (237,788 USD per mfg job; +41,295 jobs; welfare -0.068 percent) confirmed, but the Section 7.3 text is on printed p. 36 and Table 4 on printed p. 39 (PDF p. 40 and 43), not pp. 37-38."

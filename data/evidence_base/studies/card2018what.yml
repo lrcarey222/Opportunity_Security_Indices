@@ -1,0 +1,219 @@
+study:
+  study_id: card2018what
+  title: "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations"
+  authors: ["Card, David", "Kluve, Jochen", "Weber, Andrea"]
+  year: 2018
+  journal_or_publisher: "Journal of the European Economic Association 16(3), 894-931"
+  doi: "10.1093/jeea/jvx028"
+  working_paper_id: "NBER w21431; IZA DP 9236"
+  url: "https://docs.iza.org/dp9236.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IZA Discussion Paper 9236 (July 2015), version read", url: "https://docs.iza.org/dp9236.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 21431 (2015)", url: "https://doi.org/10.3386/w21431", relation: same_working_paper_other_series}
+  summary: >-
+    Pools more than 200 econometric evaluations of active labour market programmes from around the world (857
+    programme-by-group-by-horizon estimates in the version read), coding each by programme type, participant group
+    and time since programme completion. It summarises the evidence two ways: standardised employment effect sizes
+    where available, and sign-and-significance for all estimates. Average effects are small and statistically
+    indistinguishable from zero in the first year after a programme ends, and become clearly positive two or more
+    years out. Human-capital programmes such as training have small short-run but larger long-run gains; job search
+    assistance pays off sooner; subsidised public-sector jobs do poorly at every horizon. Gains are larger for women
+    and the long-term unemployed, smaller for youth and older workers, and larger in slack labour markets.
+    Experimental and non-experimental estimates look similar. For NEIS, it tempers expectations that workforce
+    programmes quickly deliver a skilled labour pool for new plants.
+  research_designs: [meta_analysis]
+  primary_design: meta_analysis
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [WLD]
+  technologies: [economy_wide]
+  study_period: "Evaluations published roughly 1995-2014"
+  funding_conflicts: "Fritz Thyssen Foundation and Leibniz Association (as acknowledged in the IZA version). No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://docs.iza.org/dp9236.pdf"
+    - "https://api.crossref.org/works/10.1093/jeea/jvx028"
+    - "https://api.openalex.org/works/doi:10.1093/jeea/jvx028"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 5 batch D5 (NR2-047). Details verified via Crossref and OpenAlex (published JEEA 2018, 16(3) 894-931). NBER w21431 blocked from this network (HTTP 403), so the identical-title IZA DP 9236 (July 2015) was read via pdftotext: abstract, introduction summary (pp. 1-3), Table 2, summary and conclusions. Locations refer to the IZA version; the published version may differ slightly in sample and coefficients."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Meta-regression of heterogeneous studies; underlying designs mixed (about a fifth RCTs)."}
+    identification_strategy: {rating: moderate, note: "Relies on the identification of the pooled studies; meta-regression associations among study features are not causal."}
+    measurement_quality: {rating: moderate, note: "Effect sizes only for employment-probability studies; sign-and-significance coding for the rest."}
+    counterfactual_credibility: {rating: moderate, note: "Each pooled estimate has its own comparison group; RCT and non-RCT estimates similar."}
+    sample_coverage: {rating: high, note: "Over 200 evaluations across many countries and programme types."}
+    statistical_uncertainty: {rating: high, note: "Study-clustered standard errors reported."}
+    robustness: {rating: high, note: "Effect-size and sign-and-significance models agree; checks for publication status and citations."}
+    external_validity: {rating: moderate, note: "Mostly European unemployed-worker programmes, not employer-linked training for new industries."}
+    transparency_reproducibility: {rating: moderate, note: "Study list published; coding done by authors."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Bears on workforce complements to industrial policy, indirectly."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Programme participants selected differently across studies; handled within each study."}
+    policy_endogeneity: {level: some_concerns, note: "Programmes expand in recessions, confounding the cyclical result."}
+    reverse_causality: {level: not_applicable, note: "Synthesis of programme evaluations."}
+    omitted_variables: {level: some_concerns, note: "Meta-regression controls limited to coded study features."}
+    pre_trend_violation: {level: not_applicable, note: "Synthesis."}
+    anticipation_effects: {level: not_applicable, note: "Synthesis."}
+    treatment_heterogeneity: {level: high, note: "Average hides large differences by programme type, group and horizon (which the paper documents)."}
+    spillovers_to_controls: {level: some_concerns, note: "Displacement of non-participants not captured by partial-equilibrium evaluations."}
+    survivorship_bias: {level: low, note: "Includes unpublished studies."}
+    publication_bias: {level: low, note: "Authors find no significant difference between published and unpublished or highly and less cited studies."}
+    model_dependence: {level: some_concerns, note: "Effect-size standardisation requires comparison-group employment rates."}
+  us_applicability: {rating: moderate, note: "Few US studies relative to Europe and programmes target the unemployed; transfer to sector-linked training for new manufacturing is uncertain."}
+
+policy_cases:
+  - policy_case_id: card2018what-pc1
+    program: "Active labour market programmes (classroom and on-the-job training, job search assistance and sanctions, private-sector employment subsidies, public-sector employment) evaluated 1995-2014"
+    legislation: []
+    instrument_ids: [workforce_development]
+    objective: "Raise employment of unemployed and disadvantaged workers"
+    rationales: [information_asymmetry]
+    rationale_evidence: "Assumed; the meta-analysis evaluates effects, not market-failure rationales."
+    barriers: [workforce_capability_gap]
+    country: WLD
+    geographic_scale: global
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Programmes evaluated in studies from roughly 1995-2014"
+    policy_intensity: ""
+    eligibility: "Mostly registered unemployed; some youth and disadvantaged-worker programmes"
+    conditionality: "Some programmes impose participation requirements or benefit sanctions"
+    design_features: [eligibility, duration]
+    complementary_policies: ""
+    institutional_arrangements: "Public employment services in mostly OECD countries"
+
+findings:
+  - finding_id: card2018what-f1
+    policy_case_id: card2018what-pc1
+    research_question: "Do workforce programmes quickly deliver employment gains that industrial policy can rely on?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "Across programmes, the average employment effect within a year of programme completion is small and not statistically different from zero; only 40 percent of short-term estimates are significantly positive and 18 percent are significantly negative."
+    mechanism: "Lock-in: participants search less while in training, delaying re-employment."
+    conditions: "Short-run horizon (under one year after programme end)."
+    limitations: "Pooled across diverse programmes; partial-equilibrium estimates omit displacement."
+    design_features_tested: []
+    source_location: "IZA DP 9236, Introduction pp. 1-2; Section II.b and Table 2"
+    strategic_choices: [catch_up, accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: card2018what-f2
+    policy_case_id: card2018what-pc1
+    research_question: "Do workforce programmes build lasting capability over longer horizons?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: synthesis
+    principal_result: "Average effects grow over time: medium-run (1-2 years) and longer-run (2+ years) effect sizes are positive and highly significant, and a majority of longer-run estimates are significantly positive."
+    mechanism: "Human-capital accumulation pays off after the lock-in period."
+    conditions: "Horizons beyond one year; fewer studies report long-run effects."
+    limitations: "Long-run estimates come from a smaller, possibly selected subset of studies."
+    design_features_tested: [{feature: duration, result: "Benefits appear only 2-3 years after completion; short evaluation windows understate training gains."}]
+    source_location: "IZA DP 9236, Introduction p. 2; Table 2"
+    strategic_choices: [catch_up, accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: card2018what-f3
+    policy_case_id: card2018what-pc1
+    research_question: "Which workforce instrument types work, and which do not?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Training and private-sector employment subsidies have small short-run but larger medium- and long-run effects; job search assistance and sanctions work sooner; subsidised public-sector employment has negligible or even negative effects at all horizons."
+    mechanism: "Employers appear to place little value on experience gained in public-sector job programmes."
+    conditions: "Programme-type comparisons within the pooled sample."
+    limitations: "Programme type correlates with participant group and country."
+    design_features_tested: [{feature: targeting_precision, result: "Programme type matters more than spending: public job creation fails while human-capital programmes pay off later."}]
+    source_location: "IZA DP 9236, Introduction p. 2; Table 3a; Section III"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: card2018what-f4
+    policy_case_id: card2018what-pc1
+    research_question: "Does workforce-programme effectiveness depend on who participates and on labour-market conditions?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Effects are larger for women and the long-term unemployed and smaller for youth and older workers, and programmes show larger impacts in periods of slow growth and higher unemployment."
+    mechanism: "Programmes add more when outside job-finding rates are low; long-term unemployed benefit most from training."
+    conditions: "Cross-study variation in participant group and cyclical conditions."
+    limitations: "Cyclical evidence is suggestive; programme expansion in recessions may change composition."
+    design_features_tested: [{feature: eligibility, result: "Targeting the long-term unemployed and women yields larger effects than youth programmes."}]
+    source_location: "IZA DP 9236, Introduction pp. 2-3; Section III results on unemployment; Section IV conclusions"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: card2018what-e1
+    finding_id: card2018what-f1
+    outcome_measure: "Employment probability"
+    treatment_measure: "ALMP participation, short term (under 1 year after programme end)"
+    estimate: 0.04
+    unit: "mean effect size in standard deviation units"
+    estimate_type: pooled_estimate
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "Short-term estimates from studies modelling employment probability"
+    estimation_method: "Mean of standardised effect sizes, study-clustered SE"
+    specification: "All programme types pooled"
+    time_horizon: "Under 1 year after programme completion"
+    baseline: ""
+    geography: WLD
+    technology: economy_wide
+    transferability: "Mostly European programmes for the unemployed"
+    source_location: "IZA DP 9236, Introduction, p. 2 (first main conclusion)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at IZA DP 9236, p. 2 (0.04 sd, not significant; Table col. 4 text p. 13 gives t=1.65, marginal)"
+  - estimate_id: card2018what-e2
+    finding_id: card2018what-f2
+    outcome_measure: "Employment probability"
+    treatment_measure: "ALMP participation, longer term (2+ years after programme end)"
+    estimate: 0.19
+    unit: "mean effect size in standard deviation units"
+    estimate_type: pooled_estimate
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Long-term estimates from studies modelling employment probability"
+    estimation_method: "Mean of standardised effect sizes, study-clustered SE (authors report t > 3)"
+    specification: "All programme types pooled"
+    time_horizon: "2 or more years after programme completion"
+    baseline: ""
+    geography: WLD
+    technology: economy_wide
+    transferability: "Mostly European programmes for the unemployed"
+    source_location: "IZA DP 9236, Introduction, p. 2 (first main conclusion)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at IZA DP 9236, p. 2 (0.19 sd, t>3)"

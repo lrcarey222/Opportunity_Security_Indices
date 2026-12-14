@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEIS Industrial Policy Evidence Base</title>
+<style>
+  :root { --blue:#1889b0; --teal:#016787; --orange:#f58229; --green:#8b9d17; --ink:#1f2937; --muted:#6b7280;
+          --line:#e5e7eb; --bg:#f9fafb; --red:#b42318; --amber:#b7791f; --grey:#9ca3af; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:#fff; font-size:14px; }
+  header { padding:16px 24px 8px; border-bottom:1px solid var(--line); }
+  h1 { font-size:20px; margin:0 0 4px; color:var(--teal); }
+  .banner { background:#fff7ed; border:1px solid #fed7aa; color:#7c2d12; padding:8px 12px; border-radius:6px; margin:8px 0; font-size:13px; }
+  nav { display:flex; flex-wrap:wrap; gap:4px; padding:8px 24px; border-bottom:1px solid var(--line); background:var(--bg); position:sticky; top:0; z-index:5; }
+  nav button { border:1px solid var(--line); background:#fff; padding:6px 10px; border-radius:6px; cursor:pointer; font-size:13px; }
+  nav button.on { background:var(--teal); color:#fff; border-color:var(--teal); }
+  main { padding:16px 24px 48px; }
+  .row { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+  .card { border:1px solid var(--line); border-radius:8px; padding:12px; background:#fff; }
+  .muted { color:var(--muted); }
+  .small { font-size:12px; }
+  table { border-collapse:collapse; width:100%; }
+  th, td { border-bottom:1px solid var(--line); padding:5px 6px; text-align:left; vertical-align:top; font-size:12.5px; }
+  th { background:var(--bg); position:sticky; top:42px; }
+  select, input { font-size:13px; padding:4px 6px; border:1px solid var(--line); border-radius:4px; }
+  .pill { display:inline-block; padding:1px 7px; border-radius:10px; font-size:11px; border:1px solid var(--line); margin:1px; white-space:nowrap; }
+  .cat-supported { background:#e6f4ea; border-color:#8b9d17; }
+  .cat-conditional { background:#eef6fb; border-color:#1889b0; }
+  .cat-mixed { background:#fff4e5; border-color:#f58229; }
+  .cat-null { background:#f3f4f6; border-color:#9ca3af; }
+  .cat-adverse { background:#fdecea; border-color:#b42318; }
+  .cat-theoretical_only, .cat-theoretical_or_modelled { background:#fff; border-style:dashed; border-color:#6b7280; }
+  .cat-evidence_gap { background:#fff; color:#9ca3af; }
+  .a-favourable { color:#4d5b0a; } .a-adverse { color:var(--red); } .a-null { color:#4b5563; } .a-mixed { color:var(--amber); } .a-mechanism_only { color:#6b7280; font-style:italic; }
+  .matrix td.cell { text-align:center; cursor:pointer; min-width:34px; }
+  .matrix td.cell:hover { outline:2px solid var(--teal); }
+  .matrix th.rot { writing-mode: vertical-rl; transform: rotate(180deg); white-space:nowrap; height:160px; font-weight:normal; }
+  .legend span { margin-right:6px; }
+  .finding { border-left:3px solid var(--line); padding:6px 10px; margin:6px 0; }
+  .finding.favourable { border-color:var(--green); } .finding.adverse { border-color:var(--red); } .finding.null { border-color:var(--grey); } .finding.mixed { border-color:var(--orange); } .finding.mechanism_only { border-color:#d1d5db; border-left-style:dashed; }
+  .tag { font-size:11px; color:var(--muted); }
+  .status-draft_extraction, .status-abstract_reviewed { color:#92400e; } .status-source_checked { color:#1d4ed8; } .status-researcher_verified { color:#166534; }
+  svg text { font-size:11px; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>NEIS Industrial Policy Evidence Base <span class="muted small" id="ver"></span></h1>
+  <div class="muted small">Which instruments work, against which barriers, under which conditions, in which combinations, with what consequences. Findings, not papers, are the unit of evidence.</div>
+  <div class="banner" id="banner"></div>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<script id="data" type="application/json">__EVIDENCE_JSON__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content; };
+const esc = (s) => s == null ? '' : String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const split = (s) => (s == null || s === '') ? [] : String(s).split('|');
+const by = (arr, k) => Object.fromEntries((arr||[]).map(r => [r[k], r]));
+const INST = by(D.vocab.instruments, 'eb_instrument_id'), FAM = by(D.vocab.families, 'family_id'), BAR = by(D.vocab.barriers, 'barrier_id');
+const OUT = by(D.vocab.outcomes, 'outcome_id'), STUDY = by(D.studies, 'study_id'), PC = by(D.policy_cases, 'policy_case_id');
+const FIND = by(D.findings, 'finding_id');
+const CLASS = {causal_experimental:'causal', causal_quasi_experimental:'causal', causal_structural:'structural', associational:'associational', descriptive:'descriptive', modelled:'modelled', theoretical_mechanism:'theory', qualitative_mechanism:'qualitative', synthesis:'review'};
+const EMPIRICAL = new Set(['causal','structural','associational','descriptive','qualitative']);
+const instLabel = id => INST[id] ? INST[id].label : id;
+const barLabel = id => BAR[id] ? BAR[id].label : id;
+const studyCite = id => { const s = STUDY[id]; if (!s) return id; const a = split(s.authors); const first = (a[0]||'').split(',')[0]; return `${first}${a.length>2?' et al.':a.length===2?' & '+(a[1]||'').split(',')[0]:''} (${s.year})`; };
+const nChecked = D.findings.filter(f => ['source_checked','researcher_verified','approved_for_model_calibration'].includes(f.verification_status)).length;
+const nHuman = D.findings.filter(f => ['researcher_verified','approved_for_model_calibration'].includes(f.verification_status)).length;
+document.getElementById('ver').textContent = D.schema_version ? 'schema ' + D.schema_version : '';
+document.getElementById('banner').innerHTML = `<b>Provisional research tool.</b> ${D.counts.studies} studies, ${D.counts.findings} findings, ${D.counts.estimates} effect estimates. ${nChecked} findings source-checked by an independent AI pass; <b>${nHuman} researcher-verified</b>. Quality ratings are AI-provisional. Categories describe this corpus, not instruments in general; there is no ranking of instruments. Dashed = theory or model, not observed evidence.`;
+
+function findingCard(f) {
+  const s = STUDY[f.study_id] || {}, pc = PC[f.policy_case_id] || {};
+  const cls = CLASS[f.causal_designation] || f.causal_designation;
+  const ests = (D.estimates||[]).filter(e => e.finding_id === f.finding_id);
+  return `<div class="finding ${esc(f.assessment)}">
+    <div><b class="a-${esc(f.assessment)}">${esc(f.assessment)}</b> · ${esc(OUT[f.outcome_id] ? OUT[f.outcome_id].label : f.outcome_id)} · <span class="pill">${esc(cls)}</span>
+      <span class="tag status-${esc(f.verification_status)}">${esc(f.verification_status)}${f.verified_by ? ' ('+esc(f.verified_by)+')' : ''}</span></div>
+    <div>${esc(f.principal_result)}</div>
+    ${f.conditions ? `<div class="small"><b>Conditions:</b> ${esc(f.conditions)}</div>` : ''}
+    ${f.limitations ? `<div class="small muted"><b>Limitations:</b> ${esc(f.limitations)}</div>` : ''}
+    ${ests.map(e => `<div class="small">Estimate: <b>${esc(e.estimate)}</b> ${esc(e.unit)} (${esc(e.estimate_type)}${e.ci_lower!=null?`, CI ${esc(e.ci_lower)} to ${esc(e.ci_upper)}`:''}${e.standard_error!=null?`, SE ${esc(e.standard_error)}`:''}) · ${esc(e.outcome_measure)} · <span class="muted">${esc(e.source_location)}</span></div>`).join('')}
+    <div class="tag">${esc(studyCite(f.study_id))} — <i>${esc(s.title)}</i> · ${esc(pc.program || '')} · ${esc(pc.country || '')} · ${esc(f.source_location)} · ${esc(f.finding_id)}</div>
+  </div>`;
+}
+
+function categorize(fs) {
+  if (!fs.length) return 'evidence_gap';
+  const emp = fs.filter(f => EMPIRICAL.has(CLASS[f.causal_designation]) && f.assessment !== 'mechanism_only');
+  if (!emp.length) return 'theoretical_only';
+  const a = emp.map(f => f.assessment);
+  if (a.every(x => x === 'adverse')) return 'adverse';
+  if (a.every(x => x === 'null')) return 'null';
+  if (a.includes('mixed') || (a.includes('favourable') && (a.includes('null') || a.includes('adverse'))) || (a.includes('null') && a.includes('adverse'))) return 'mixed';
+  const strong = new Set(emp.filter(f => f.assessment === 'favourable' && ['causal','structural'].includes(CLASS[f.causal_designation])).map(f => f.study_id));
+  return strong.size >= 2 ? 'supported' : 'conditional';
+}
+
+function findingsFor({instrument, barrier, family, outcome_category, technology, maturity, choice, country} = {}) {
+  return D.findings.filter(f => {
+    const pc = PC[f.policy_case_id];
+    const inst = pc ? split(pc.instrument_ids) : [];
+    if (instrument && !inst.includes(instrument)) return false;
+    if (family && !inst.some(i => INST[i] && INST[i].family_id === family)) return false;
+    if (barrier && !(pc && split(pc.barriers).includes(barrier))) return false;
+    if (outcome_category && !(OUT[f.outcome_id] && OUT[f.outcome_id].category === outcome_category)) return false;
+    if (technology && !(pc && split(pc.technologies).includes(technology)) && !split((STUDY[f.study_id]||{}).technologies).includes(technology)) return false;
+    if (maturity && !(pc && [pc.technical_maturity, pc.commercial_maturity, pc.industrial_maturity].includes(maturity))) return false;
+    if (choice && !split(f.strategic_choices).includes(choice)) return false;
+    if (country && !(pc && pc.country === country) && !split((STUDY[f.study_id]||{}).countries).includes(country)) return false;
+    return true;
+  });
+}
+
+function grouped(fs) {
+  const order = ['supported','conditional','mixed','null','adverse','theoretical_or_modelled'];
+  const g = {};
+  fs.forEach(f => {
+    const cls = CLASS[f.causal_designation];
+    const k = ['theory','modelled','review'].includes(cls) ? 'theoretical_or_modelled' : f.assessment === 'favourable' ? (f.conditions ? 'conditional' : 'supported') : f.assessment === 'mechanism_only' ? 'theoretical_or_modelled' : f.assessment;
+    (g[k] = g[k] || []).push(f);
+  });
+  const names = {supported:'Favourable', conditional:'Favourable under stated conditions', mixed:'Mixed', null:'Null', adverse:'Adverse', theoretical_or_modelled:'Theoretical or modelled mechanisms (not observed effects)'};
+  return order.filter(k => g[k]).map(k => `<h4>${names[k]} <span class="muted small">(${g[k].length})</span></h4>${g[k].map(findingCard).join('')}`).join('') || '<p class="muted">No findings in the corpus: an evidence gap.</p>';
+}
+
+const VIEWS = {};
+VIEWS['Evidence map'] = (el) => {
+  const insts = [...new Set(D.evidence_map.map(r => r.eb_instrument_id))].filter(i => i !== 'none');
+  const bars = [...new Set(D.evidence_map.map(r => r.barrier_id))].filter(b => b !== 'unspecified').concat(['unspecified']);
+  insts.sort((a,b) => ((INST[a]||{}).family_id||'').localeCompare((INST[b]||{}).family_id||'') || a.localeCompare(b));
+  const cell = (i,b) => D.evidence_map.find(r => r.eb_instrument_id === i && r.barrier_id === b);
+  let h = `<p class="muted small">Rows: instruments with evidence. Columns: the investment barrier the evaluated policy addressed. Cell = number of studies; colour = synthesis category; <b>c</b> = findings with causal or structural identification. Click a cell for its findings.</p>
+  <div class="legend small">${['supported','conditional','mixed','null','adverse','theoretical_only'].map(c => `<span class="pill cat-${c}">${c.replace('_',' ')}</span>`).join('')}</div>
+  <div style="overflow:auto"><table class="matrix"><tr><th>Family</th><th>Instrument</th>${bars.map(b => `<th class="rot">${esc(barLabel(b))}</th>`).join('')}</tr>`;
+  insts.forEach(i => {
+    h += `<tr><td class="small muted">${esc((FAM[(INST[i]||{}).family_id]||{}).label)}</td><td>${esc(instLabel(i))}</td>` + bars.map(b => {
+      const c = cell(i,b); if (!c) return '<td class="cell"></td>';
+      return `<td class="cell"><span class="pill cat-${c.category}" data-i="${i}" data-b="${b}">${c.n_studies}${c.n_causal_findings>0?'c':''}</span></td>`;
+    }).join('') + '</tr>';
+  });
+  h += '</table></div><div id="mapdetail"></div>';
+  el.innerHTML = h;
+  el.querySelectorAll('[data-i]').forEach(p => p.onclick = () => {
+    const fs = findingsFor({instrument: p.dataset.i, barrier: p.dataset.b === 'unspecified' ? null : p.dataset.b});
+    document.getElementById('mapdetail').innerHTML = `<h3>${esc(instLabel(p.dataset.i))} × ${esc(barLabel(p.dataset.b))}</h3>` + grouped(fs);
+  });
+};
+
+VIEWS['Instrument profiles'] = (el) => {
+  const insts = [...new Set(D.policy_cases.flatMap(pc => split(pc.instrument_ids)))].sort();
+  el.innerHTML = `<label>Instrument <select id="isel">${insts.map(i => `<option value="${i}">${esc(instLabel(i))}</option>`).join('')}</select></label><div id="iprof"></div>`;
+  const draw = () => {
+    const i = document.getElementById('isel').value, meta = INST[i] || {};
+    const fs = findingsFor({instrument: i});
+    const pcs = D.policy_cases.filter(pc => split(pc.instrument_ids).includes(i));
+    const mats = [...new Set(pcs.flatMap(pc => [pc.commercial_maturity, pc.industrial_maturity]).filter(Boolean))];
+    const rats = [...new Set(pcs.flatMap(pc => split(pc.rationales)))];
+    const inter = (D.interactions||[]).filter(r => r.intervention_a === i || r.intervention_b === i || split(r.additional_interventions).includes(i));
+    const design = fs.filter(f => f.design_features_tested).map(f => `<li>${esc(f.design_features_tested)} <span class="tag">${esc(f.finding_id)}</span></li>`).join('');
+    const intl = fs.filter(f => OUT[f.outcome_id] && OUT[f.outcome_id].category === 'international');
+    document.getElementById('iprof').innerHTML = `<div class="grid2"><div class="card">
+      <h3>${esc(meta.label || i)}</h3><div class="small muted">Family: ${esc((FAM[meta.family_id]||{}).label)} · IPS archetype: ${esc(meta.ips_instrument_id || 'none (proposed: ' + (meta.proposed_ips_extension||'') + ')')} (${esc(meta.mapping_quality)})</div>
+      <p><b>Rationales recorded in evaluated cases:</b> ${rats.map(r => `<span class="pill">${esc(r)}</span>`).join('') || '—'}</p>
+      <p><b>Maturity of evaluated cases:</b> ${mats.map(m => `<span class="pill">${esc(m)}</span>`).join('') || '—'}</p>
+      <p><b>Overall corpus category:</b> <span class="pill cat-${categorize(fs)}">${categorize(fs)}</span> from ${new Set(fs.map(f=>f.study_id)).size} studies</p>
+      <p><b>Design conditions tested:</b></p><ul class="small">${design || '<li class="muted">none recorded</li>'}</ul>
+      <p><b>Interactions:</b></p><ul class="small">${inter.map(r => `<li>${esc(r.interaction_type)} with ${esc(instLabel(r.intervention_a === i ? r.intervention_b : r.intervention_a))} — ${esc(r.evidence_basis)}</li>`).join('') || '<li class="muted">none recorded</li>'}</ul>
+      <p><b>International implications:</b> ${intl.length ? intl.length + ' findings' : '<span class="muted">none in corpus</span>'}</p>
+      <p><b>Source studies:</b> ${[...new Set(fs.map(f => f.study_id))].map(s => `<span class="pill">${esc(studyCite(s))}</span>`).join('')}</p>
+      </div><div>${grouped(fs)}</div></div>`;
+  };
+  document.getElementById('isel').onchange = draw; draw();
+};
+
+VIEWS['Query'] = (el) => {
+  const opt = (arr, lab) => `<option value="">(any)</option>` + arr.map(([v,l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+  const instOpts = [...new Set(D.policy_cases.flatMap(pc => split(pc.instrument_ids)))].sort().map(i => [i, instLabel(i)]);
+  const barOpts = D.vocab.barriers.map(b => [b.barrier_id, b.label]);
+  const ocs = [...new Set(D.vocab.outcomes.map(o => o.category))].map(c => [c,c]);
+  const techs = [...new Set(D.policy_cases.flatMap(pc => split(pc.technologies)))].sort().map(t => [t,t]);
+  const mats = ['discovery','prototype','demonstration','first_commercial','early_replication','industrial_scaling','mature_competition','transition_retooling'].map(m => [m,m]);
+  const choices = ['secure','preserve','catch_up','partner','accelerate','watch'].map(c => [c,c]);
+  el.innerHTML = `<p class="muted small">Answer questions such as “which instruments have evidence against demand uncertainty in early commercial manufacturing?”. Results are grouped by direction and evidence type; contradictory evidence is always shown.</p>
+  <div class="row small">
+   <label>Instrument <select id="q_i">${opt(instOpts)}</select></label>
+   <label>Family <select id="q_f">${opt(D.vocab.families.map(f => [f.family_id, f.label]))}</select></label>
+   <label>Barrier <select id="q_b">${opt(barOpts)}</select></label>
+   <label>Outcome category <select id="q_o">${opt(ocs)}</select></label>
+   <label>Technology <select id="q_t">${opt(techs)}</select></label>
+   <label>Maturity <select id="q_m">${opt(mats)}</select></label>
+   <label>Strategic choice <select id="q_c">${opt(choices)}</select></label>
+  </div><div id="qres"></div>`;
+  const run = () => {
+    const g = id => document.getElementById(id).value || null;
+    const fs = findingsFor({instrument:g('q_i'), family:g('q_f'), barrier:g('q_b'), outcome_category:g('q_o'), technology:g('q_t'), maturity:g('q_m'), choice:g('q_c')});
+    document.getElementById('qres').innerHTML = `<p>Corpus category: <span class="pill cat-${categorize(fs)}">${categorize(fs)}</span> · ${fs.length} findings from ${new Set(fs.map(f=>f.study_id)).size} studies</p>` + grouped(fs);
+  };
+  el.querySelectorAll('select').forEach(s => s.onchange = run); run();
+};
+
+VIEWS['Interactions'] = (el) => {
+  const R = D.interactions || [];
+  if (!R.length) { el.innerHTML = '<p class="muted">No interactions recorded.</p>'; return; }
+  const nodes = [...new Set(R.flatMap(r => [r.intervention_a, r.intervention_b]))];
+  const W = 760, H = 560, cx = W/2, cy = H/2, rad = 220;
+  const pos = Object.fromEntries(nodes.map((n,k) => [n, [cx + rad*Math.cos(2*Math.PI*k/nodes.length), cy + rad*Math.sin(2*Math.PI*k/nodes.length)]]));
+  const col = {necessary_prerequisite:'#016787', positive_complementarity:'#8b9d17', substitution:'#1889b0', overlapping_support:'#b7791f', negative_interaction:'#b42318', shared_enabling_investment:'#6b7280', dynamic_interaction:'#7c3aed'};
+  const dash = b => b === 'empirically_established' ? '' : b === 'plausible_mechanism_with_evidence' ? '6,3' : '2,4';
+  let svg = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">` + R.map(r => { const a = pos[r.intervention_a], b = pos[r.intervention_b]; return `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col[r.interaction_type]||'#999'}" stroke-width="2.5" stroke-dasharray="${dash(r.evidence_basis)}"><title>${esc(r.interaction_id)}: ${esc(r.interaction_type)} (${esc(r.evidence_basis)})</title></line>`; }).join('')
+    + nodes.map(n => { const p = pos[n]; const lx = p[0] > cx ? 6 : -6; return `<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#1f2937"/><text x="${p[0]+lx}" y="${p[1]+4}" text-anchor="${p[0] > cx ? 'start':'end'}">${esc(instLabel(n))}</text>`; }).join('') + '</svg>';
+  el.innerHTML = `<div class="legend small">${Object.entries(col).map(([k,c]) => `<span style="color:${c}">━ ${k.replace(/_/g,' ')}</span>`).join('')}<br>solid = empirically established · dashed = plausible mechanism with evidence · dotted = theoretical, expert judgement or unverified</div>${svg}
+  <table><tr><th>ID</th><th>A</th><th>B</th><th>Type</th><th>Basis</th><th>Outcome</th><th>Description</th><th>Conditions</th><th>Sources</th></tr>${R.map(r => `<tr><td>${esc(r.interaction_id)}</td><td>${esc(instLabel(r.intervention_a))}</td><td>${esc(instLabel(r.intervention_b))}</td><td>${esc(r.interaction_type)}</td><td>${esc(r.evidence_basis)}</td><td>${esc(r.outcome_affected)}</td><td>${esc(r.description)}</td><td>${esc(r.necessary_conditions)}</td><td class="small">${esc(r.source_finding_ids || r.source_study_ids)}</td></tr>`).join('')}</table>`;
+};
+
+const simpleTable = (rows, cols, empty) => !rows || !rows.length ? `<p class="muted">${empty}</p>` : `<table><tr>${cols.map(c => `<th>${esc(c[1])}</th>`).join('')}</tr>${rows.map(r => `<tr>${cols.map(c => `<td>${esc(r[c[0]])}</td>`).join('')}</tr>`).join('')}</table>`;
+
+VIEWS['Sequencing'] = (el) => {
+  el.innerHTML = `<p class="muted small">Conditional sequencing rules and gateway conditions. No universal optimal sequence is assumed; the evidence basis of each rule is shown.</p>` +
+    simpleTable(D.sequencing, [['sequence_id','ID'],['sequencing_type','Type'],['earlier','First'],['later','Then'],['gateway_condition','Gateway condition'],['evidence_basis','Evidence basis'],['finding','What the evidence shows'],['counter_evidence','Counter-evidence / limits'],['source_finding_ids','Sources']], 'No sequencing cases recorded.');
+};
+VIEWS['Sector profiles'] = (el) => {
+  const techs = [...new Set(D.policy_cases.flatMap(pc => split(pc.technologies)))].sort();
+  el.innerHTML = `<label>Technology <select id="tsel">${techs.map(t => `<option>${esc(t)}</option>`).join('')}</select></label> <label>Stage <select id="ssel"><option value="">(any)</option>${['Extraction','Refining','Components','Assembly','Deployment','Recovery','cross_stage'].map(s => `<option>${s}</option>`).join('')}</select></label><div id="tres"></div>`;
+  const draw = () => {
+    const t = document.getElementById('tsel').value, s = document.getElementById('ssel').value;
+    let fs = findingsFor({technology: t});
+    if (s) fs = fs.filter(f => PC[f.policy_case_id] && split(PC[f.policy_case_id].supply_chain_nodes).includes(s));
+    const insts = [...new Set(fs.flatMap(f => PC[f.policy_case_id] ? split(PC[f.policy_case_id].instrument_ids) : []))];
+    document.getElementById('tres').innerHTML = `<p>${fs.length} findings · instruments: ${insts.map(i => `<span class="pill cat-${categorize(fs.filter(f => PC[f.policy_case_id] && split(PC[f.policy_case_id].instrument_ids).includes(i)))}">${esc(instLabel(i))}</span>`).join('')}</p>` + grouped(fs);
+  };
+  el.querySelectorAll('select').forEach(x => x.onchange = draw); draw();
+};
+VIEWS['Context & transferability'] = (el) => {
+  const q = by((D.quality||[]).filter(r => r.dimension === 'us_applicability'), 'study_id');
+  const ev = by((D.quality||[]).filter(r => r.dimension === 'external_validity'), 'study_id');
+  const iv = by((D.quality||[]).filter(r => r.dimension === 'internal_validity'), 'study_id');
+  const rows = D.studies.map(s => ({cite: studyCite(s.study_id), title: s.title, countries: s.countries, period: s.study_period, design: s.primary_design, iv: (iv[s.study_id]||{}).rating, ev: (ev[s.study_id]||{}).rating, us: (q[s.study_id]||{}).rating, usnote: (q[s.study_id]||{}).note, status: s.review_status}));
+  el.innerHTML = `<p class="muted small">Methodological credibility and US applicability are separate judgements (both AI-provisional). A credible study can transfer poorly.</p>` + simpleTable(rows, [['cite','Study'],['title','Title'],['countries','Countries'],['period','Period'],['design','Primary design'],['iv','Internal validity'],['ev','External validity'],['us','US applicability'],['usnote','Why'],['status','Status']], '');
+};
+VIEWS['Institutions'] = (el) => { el.innerHTML = simpleTable(D.institutional, [['case_id','ID'],['arrangement','Institutional arrangement'],['country','Country'],['governance_structure','Governance'],['capacity_requirements','Capacity requirements'],['outcomes','Implementation outcomes'],['successes_failures','Successes and failures'],['us_transferability','Transferability to the US'],['evidence_type','Evidence type'],['source_study_ids','Sources']], 'No institutional cases recorded.'); };
+VIEWS['Interoperability'] = (el) => { el.innerHTML = `<p class="muted small">Evidence on trade integration is kept apart from evidence on active coordination of industrial policies; the first does not establish the second.</p>` + simpleTable(D.interoperability, [['case_id','ID'],['countries','Countries'],['sector','Sector'],['mechanism','Coordination mechanism'],['evidence_kind','Integration vs coordination'],['benefits','Collective benefits'],['distribution','Distribution of benefits'],['costs_barriers','Costs and barriers'],['evidence_quality','Evidence quality'],['source_study_ids','Sources']], 'No interoperability cases recorded.'); };
+VIEWS['Claim tracker'] = (el) => {
+  const CE = D.claim_evidence || [], CS = by(D.claim_summary || [], 'claim_id');
+  el.innerHTML = (D.claims||[]).map(c => {
+    const ev = CE.filter(e => e.claim_id === c.claim_id);
+    const sec = st => ev.filter(e => e.stance === st).map(e => FIND[e.finding_id] ? `<div class="small">• ${esc(e.note)} <span class="tag">${esc(studyCite(FIND[e.finding_id].study_id))}, ${esc(e.finding_id)}, ${esc(CLASS[FIND[e.finding_id].causal_designation])}</span></div>` : '').join('');
+    const s = CS[c.claim_id] || {};
+    return `<div class="card" style="margin:8px 0"><b>${esc(c.claim_id)}</b> ${esc(c.statement)} <span class="pill">confidence: ${esc(c.confidence)}</span>
+    <div class="small muted">${s.n_supports||0} supporting · ${s.n_contradicts||0} contradicting · ${s.n_qualifies||0} qualifying findings</div>
+    ${ev.some(e=>e.stance==='contradicts') ? '<div><b class="a-adverse">Contradicting</b>' + sec('contradicts') + '</div>' : ''}
+    ${ev.some(e=>e.stance==='qualifies') ? '<div><b class="a-mixed">Qualifying</b>' + sec('qualifies') + '</div>' : ''}
+    ${ev.some(e=>e.stance==='supports') ? '<div><b class="a-favourable">Supporting</b>' + sec('supports') + '</div>' : ''}
+    <div class="small"><b>Recommended formulation:</b> ${esc(c.revised_formulation)}</div>
+    <div class="small muted"><b>Evidence gaps:</b> ${esc(c.evidence_gaps)}</div></div>`;
+  }).join('') || '<p class="muted">No claims recorded.</p>';
+};
+VIEWS['Research gaps'] = (el) => {
+  const rows = (D.gap_map||[]).filter(r => r.gap_status !== 'covered');
+  el.innerHTML = `<p class="muted small">Instrument × barrier pairs rated as a match (fit ≥ 2) in the IPS ontology, or seen in the corpus, without adequate evidence. <b>no_evidence</b>: nothing in the corpus; <b>no_causal_evidence</b>: only theory, models or descriptive work; <b>single_study</b>: one study.</p>` +
+    simpleTable(rows.map(r => ({...r, inst: instLabel(r.eb_instrument_id), bar: barLabel(r.barrier_id)})), [['gap_status','Gap'],['family_id','Family'],['inst','Instrument'],['bar','Barrier'],['neis_fit_rated','Rated a match in IPS'],['n_studies','Studies'],['n_causal_findings','Causal findings'],['category','Category']], 'No gaps computed.');
+};
+VIEWS['Parameters'] = (el) => {
+  el.innerHTML = `<p class="muted small">Portfolio Allocation Model parameters. Values reach the model only when a named researcher has approved them and their sources; otherwise they are exported as blocked or data-gap flags.</p>` + simpleTable(D.parameters, [['parameter_id','Parameter'],['mechanism','Mechanism'],['calibration_status','Calibration status'],['human_approval_status','Approval'],['export_status','Export status'],['model_units','Units'],['source_estimate_ids','Source estimates']], 'No parameters.');
+};
+VIEWS['Studies'] = (el) => {
+  el.innerHTML = simpleTable(D.studies.map(s => ({...s, cite: studyCite(s.study_id)})), [['cite','Study'],['title','Title'],['journal_or_publisher','Venue'],['primary_design','Design'],['pillars','Pillars'],['technologies','Technologies'],['full_text_availability','Full text'],['review_status','Status'],['study_id','ID']], '');
+};
+
+const nav = document.getElementById('nav'), main = document.getElementById('main');
+Object.keys(VIEWS).forEach((k, n) => {
+  const b = document.createElement('button'); b.textContent = k;
+  b.onclick = () => { nav.querySelectorAll('button').forEach(x => x.classList.remove('on')); b.classList.add('on'); main.innerHTML = ''; VIEWS[k](main); };
+  nav.appendChild(b); if (n === 0) b.click();
+});
+</script>
+</body>
+</html>
