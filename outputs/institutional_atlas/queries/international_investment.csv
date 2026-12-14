@@ -1,0 +1,23 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"cbp","U.S. Customs and Border Protection","trusted_sourcing","active","US-201-SOLAR-SAFEGUARD; US-232-ALUMINIUM; US-232-ALUMINIUM-ONSHORING; US-232-COPPER; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-232-PROGRAM; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-ADCVD-AL-WIRE-CABLE; US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD; US-ADCVD-FOUNDRY-COKE; US-ADCVD-LPT-KOREA; US-ADCVD-OCTG-PIPE; US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR; US-ADCVD-WIND-TOWERS; US-AUTO-232; US-FORCED-LABOUR-EXCLUSIONS; US-IEEPA-TARIFFS"
+"cfius","Committee on Foreign Investment in the United States","investment_screening","active",
+"dfc","United States International Development Finance Corporation","development_finance; critical_minerals_agreement; trusted_sourcing","active","US-DFC-FINANCE; US-EXIM-DFC-LNG"
+"dla_sm","Defense Logistics Agency Strategic Materials",,"active","US-NDS-ACQUISITIONS"
+"doc","Department of Commerce","export_controls; investment_screening; trade_negotiation; standards_cooperation","active","US-232-ALUMINIUM-ONSHORING; US-232-POLY-ONSHORING"
+"doc_bis","Bureau of Industry and Security","export_controls","active","US-232-ALUMINIUM; US-232-COPPER; US-232-POLYSILICON; US-232-PROGRAM; US-AUTO-232; US-BIS-BLACKMASS-EXPORTS; US-BIS-EAR-CONTROLS"
+"doc_ita","International Trade Administration","trade_negotiation","active","US-ADCVD-AL-WIRE-CABLE; US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD; US-ADCVD-FOUNDRY-COKE; US-ADCVD-LPT-KOREA; US-ADCVD-OCTG-PIPE; US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR; US-ADCVD-WIND-TOWERS; US-RUSSIA-URANIUM-BAN"
+"dod","Department of Defense","investment_screening; export_controls; trusted_sourcing","active","US-DOW-SERRA-VERDE-OFFTAKE; US-NDAA-FY26-BATTERY-FEOC; US-NDS-ACQUISITIONS"
+"dod_osc","Office of Strategic Capital",,"active","US-DOD-OSC-LOANS"
+"doe","Department of Energy","technology_partnership; research_collaboration; critical_minerals_agreement; investment_screening","active_restructured","US-RUSSIA-URANIUM-BAN"
+"doe_ia","Office of International Affairs","technology_partnership; research_collaboration; investment_screening; critical_minerals_agreement","active",
+"dos","Department of State","critical_minerals_agreement; export_controls; investment_screening; trusted_sourcing","active_restructured","US-DFC-FINANCE"
+"exim","Export-Import Bank of the United States","export_finance; critical_minerals_agreement","active","US-EXIM-CTEP; US-EXIM-DFC-LNG; US-EXIM-GENERAL; US-EXIM-NUCLEAR; US-EXIM-SCRI"
+"nsc","National Security Council","export_controls; investment_screening; critical_minerals_agreement","active",
+"sba","U.S. Small Business Administration","export_finance","active_restructured",
+"treasury","Department of the Treasury","investment_screening","active","US-EXIM-CTEP; US-OUTBOUND-INVESTMENT"
+"treasury_irs","Internal Revenue Service",,"active_restructured","US-FEOC-45X-BATT; US-FEOC-SOLAR"
+"treasury_oia","Office of International Affairs (Department of the Treasury)","investment_screening","active",
+"treasury_otp","Office of Tax Policy, Department of the Treasury",,"active","US-FEOC-45X-BATT; US-FEOC-SOLAR"
+"usitc","United States International Trade Commission",,"active","US-ADCVD-AL-WIRE-CABLE; US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD; US-ADCVD-FOUNDRY-COKE; US-ADCVD-LPT-KOREA; US-ADCVD-OCTG-PIPE; US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR; US-ADCVD-WIND-TOWERS"
+"ustda","United States Trade and Development Agency","development_finance; export_finance","active","US-USTDA-GRANTS"
+"ustr","Office of the United States Trade Representative","trade_negotiation; investment_screening","active","US-201-SOLAR-SAFEGUARD; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-IEEPA-TARIFFS"

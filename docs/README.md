@@ -37,6 +37,7 @@ The repository overview is the [top-level README](../README.md). The Explorer's 
 | [us_trade_restrictiveness.md](us_trade_restrictiveness.md) | US trade restrictiveness by technology x stage (`scripts/28`) |
 | [comtrade_ingestion_and_timeseries.md](comtrade_ingestion_and_timeseries.md) | Comtrade year selection and time series |
 | [electro_industrial_dictionary/README.md](electro_industrial_dictionary/README.md) | The electro-industrial HS6 dictionary behind the AIB nodes |
+| [institutional_atlas/README.md](institutional_atlas/README.md) | US Industrial Policy Institutional Atlas: institutions, authorities, programs, Congress (`scripts/70`-`74`) |
 | [../subnational/README.md](../subnational/README.md) | Sub-national module: AIZ Landscape Assessment, US national pilot and Europe Phase 1 prototype (Python; method in `subnational/docs/methodology.md`) |
 
 Pilot records: [country_briefs_pilot_report.md](country_briefs_pilot_report.md),

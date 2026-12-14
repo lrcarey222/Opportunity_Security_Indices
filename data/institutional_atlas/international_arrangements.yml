@@ -1,0 +1,1876 @@
+# US Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: CBAT-M1
+  name: Lobito Corridor partnership (MOU among the US, EU, Angola, DRC and Zambia)
+  arrangement_type: plurilateral
+  partners:
+  - EUU
+  - AGO
+  - COD
+  - ZMB
+  international_functions:
+  - development_finance
+  - critical_minerals_agreement
+  us_institution_ids:
+  - dfc
+  - dos
+  - ustda
+  foreign_counterparts:
+  - European Commission (Global Gateway)
+  - Governments of Angola, DRC and Zambia
+  authority_ids:
+  - build_act_2018
+  legal_form: mou
+  status: operating
+  signed_date: 2023-10
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CBAT-M1
+  description: Rail and logistics corridor from the DRC and Zambia Copperbelt to the Atlantic port of Lobito, financed by
+    US (DFC) and EU Global Gateway sources.
+  status_note: Status of US financing after 2025 not verified.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CBAT-M1
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Repository source for this row is secondary; not checked against DFC/State.
+  as_of: '2026-12-13'
+- arrangement_id: CBAT-M4
+  name: US bilateral critical minerals frameworks and MOUs signed at the February 2026 Critical Minerals Ministerial
+  arrangement_type: bilateral
+  partners:
+  - ARG
+  - MAR
+  - GBR
+  - PHL
+  - PER
+  - ECU
+  - GIN
+  - PRY
+  - ARE
+  - UZB
+  - COK
+  international_functions:
+  - critical_minerals_agreement
+  - export_finance
+  - trusted_sourcing
+  us_institution_ids:
+  - dos
+  - exim
+  foreign_counterparts:
+  - Partner governments (11 signatories, 4 Feb 2026)
+  authority_ids:
+  - exim_act_1945
+  legal_form: framework
+  status: signed
+  signed_date: '2026-02-04'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CBAT-M4
+  description: Batch of parallel bilateral frameworks covering pricing cooperation, project development and access to US finance;
+    repository reports US$14.8 billion of EXIM letters of interest alongside the Project Vault reserve.
+  status_note: 'State Department release could not be fetched (HTTP 403); partner list and amounts unverified. Verification
+    (2026-12-13): a CRS EXIM overview (updated 7 May 2026) and P.L. 116-94 give a 31 Dec 2026 charter sunset; a House Financial
+    Services minority release (9 Dec 2026) reports a five-year EXIM reauthorization in the FY2027 NDAA agreement, not yet
+    enacted. Charter status after 31 Dec 2026 is open.'
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CBAT-M4
+    - source_id: dos_critical_minerals_ministerial_2026
+      location: release (not fetched)
+    - source_id: pl_116_94
+      location: Div. I, Title IV (charter to 31 Dec 2026)
+    - source_id: hfsc_dem_exim_ndaa27_release
+      location: press release, 9 Dec 2026
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: One record covers several separate instruments; per-partner terms not recorded.
+  as_of: '2026-12-13'
+- arrangement_id: CBAT-M7
+  name: Framework for a United States-Indonesia Agreement on Reciprocal Trade
+  arrangement_type: bilateral
+  partners:
+  - IDN
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Government of Indonesia
+  authority_ids:
+  - ieepa_tariffs
+  legal_form: joint_statement
+  status: announced
+  signed_date: '2025-07-22'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CBAT-M7
+  description: Joint statement on a reciprocal trade framework in which Indonesia committed to remove restrictions on exports
+    of industrial commodities, including critical minerals, to the United States.
+  status_note: 'The 19% tariff rested on IEEPA; status of a concluded agreement and relation to Indonesia''s nickel ore export
+    ban unknown. Verification: Learning Resources, Inc. v. Trump (No. 24-1287, 20 Feb 2026) held that IEEPA does not authorize
+    tariffs; Proclamation 11012 (20 Feb 2026) imposed a 10% Section 122 surcharge for 150 days (both checked 2026-12-13).
+    The later 12.5% Section 301 replacement is from the repository and not checked.'
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CBAT-M7
+    - source_id: repo_partnership_policy_evidence
+      location: row CBAT-11
+    - source_id: scotus_24_1287
+      location: Syllabus
+    - source_id: procl_11012
+      location: Clause 1
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: White House joint statement not fetched in this session.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership (MSP)
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - KOR
+  - AUS
+  - CAN
+  - DEU
+  - FRA
+  - GBR
+  - IND
+  - EUU
+  - other MSP members
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  us_institution_ids:
+  - dos
+  - dos_enr
+  foreign_counterparts:
+  - Partner foreign and resources ministries
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: '2022-06-14'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: The State Department-led MSP (launched June 2022) was relaunched as FORGE at the 4 Feb 2026 Washington Critical
+    Minerals Ministerial; it coordinates member support for critical minerals projects. Repository reports Korea chaired to
+    June 2026.
+  status_note: Name change and membership carry-over not confirmed from a primary source (state.gov blocked).
+  history:
+  - date: '2026-02-04'
+    change: MSP relaunched as FORGE (reported)
+    source_id: repo_partnership_plurilateral_mechanisms
+    location: row CCRM-M1
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M1
+    - source_id: dos_critical_minerals_ministerial_2026
+      location: release (not fetched)
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Secondary-led; needs State Department confirmation.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M2
+  name: Minerals Security Partnership Finance Network
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - JPN
+  - KOR
+  - NOR
+  - other MSP members
+  international_functions:
+  - development_finance
+  - export_finance
+  - critical_minerals_agreement
+  us_institution_ids:
+  - dfc
+  - exim
+  foreign_counterparts:
+  - Export Development Canada (EDC)
+  - JBIC
+  - JICA
+  - KEXIM
+  - Eksfin (Norway)
+  authority_ids:
+  - build_act_2018
+  - exim_act_1945
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2024-09-23'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: CCRM-M2
+  description: Information-sharing and co-financing network of export credit agencies, development finance institutions and
+    state funds set up by joint statement; finance remains with each institution.
+  status_note: Membership and post-FORGE status unconfirmed.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M2
+    - source_id: repo_partnership_policy_evidence
+      location: row CCRM-17
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Not checked against DFC/State joint statement text.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M3
+  name: Agreement on Trade in Critical Minerals (ATCM) negotiations under Proclamation 11001
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - MEX
+  - EUU
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  - trusted_sourcing
+  us_institution_ids:
+  - ustr
+  - doc
+  foreign_counterparts:
+  - Government of Japan
+  - Government of Mexico
+  - European Commission
+  authority_ids:
+  - tea1962_232
+  legal_form: statutory_program
+  status: under_negotiation
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M3
+  description: Proclamation 11001 (14 Jan 2026, Section 232) orders the Secretary of Commerce and USTR to jointly negotiate
+    agreements on imports of processed critical minerals and derivative products and to promote price floors, with a 180-day
+    window before other action may be taken. USTR describes the Japan and EU action plans as foundations for a binding plurilateral
+    agreement supported by price floors.
+  status_note: Name 'ATCM', participant list and Mexico action plan from repository; no agreement text public.
+  provenance:
+    sources:
+    - source_id: whitehouse_fs_procl_11001_2026
+      location: Fact sheet
+    - source_id: procl_11001
+      location: Proclamation 11001
+    - source_id: agency_ustr_japan_cm_action_plan_2026
+      location: release
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M3
+    effective_date: '2026-01-14'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Mandate checked in the White House fact sheet and in the FR text of Proclamation 11001 (clause 1: joint
+      Commerce-USTR negotiation, price floors, update within 180 days). Negotiation status, the ATCM name and participants
+      unverified.'
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (and Critical Minerals Production Alliance)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  us_institution_ids:
+  - dos
+  foreign_counterparts:
+  - G7 governments; endorsed by Australia, India and Korea
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: G7 leaders' plan (Kananaskis) to develop a roadmap for standards-based markets with traceability, encourage
+    ECA/DFI collaboration and MDB capital, and close R&D gaps; it backs the MSP and the World Bank RISE partnership. Repository
+    reports a Canada-led Production Alliance announcing investment and offtake rounds from Oct 2025.
+  status_note: Production Alliance not mentioned in the action plan text; US participation in Alliance rounds unverified.
+  provenance:
+    sources:
+    - source_id: pm_ca_g7_cm_action_plan_2025
+      location: G7 statement, 17 Jun 2025
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M4
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Action plan text checked on the Prime Minister of Canada site; Alliance details and US lead agency not checked.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M5
+  name: IEA Critical Minerals Security Programme
+  arrangement_type: multilateral
+  partners:
+  - IEA members
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  us_institution_ids:
+  - doe
+  foreign_counterparts:
+  - International Energy Agency Secretariat
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M5
+  description: IEA programme for market monitoring, emergency-response exercises and technical support for national stockpiles;
+    ministers elevated it in Feb 2026. It coordinates rather than funds.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M5
+    - source_id: repo_partnership_policy_evidence
+      location: row CCRM-22
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: IEA release not fetched in this session; US role (DOE as IEA delegate) inferred.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M6
+  name: US-Malaysia MOU concerning Cooperation to Diversify Global Critical Minerals Supply Chains and Promote Investment
+  arrangement_type: bilateral
+  partners:
+  - MYS
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - investment_screening
+  us_institution_ids: []
+  foreign_counterparts:
+  - Government of Malaysia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2025-10-26'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M6
+  description: Signed in Kuala Lumpur by President Trump and Prime Minister Anwar. Commits good-faith priority for US investment
+    in critical minerals assets offered for sale, quarterly working-level meetings to review projects, strengthened review
+    of asset sales, and coordination on a pricing framework with price floors or similar measures.
+  status_note: Not legally binding; subject to availability of funds; either side may discontinue by diplomatic note. The
+    MOU names no implementing US agency.
+  provenance:
+    sources:
+    - source_id: whitehouse_us_malaysia_cm_mou_2025
+      location: MOU text
+    effective_date: '2025-10-26'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Does not establish whether quarterly meetings have occurred.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M7
+  name: US-Thailand MOU concerning Cooperation to Diversify Global Critical Minerals Supply Chains and Promote Investments
+  arrangement_type: bilateral
+  partners:
+  - THA
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - investment_screening
+  us_institution_ids: []
+  foreign_counterparts:
+  - Government of the Kingdom of Thailand
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2025-10-26'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M7
+  description: Signed in Kuala Lumpur by President Trump and Prime Minister Anutin. Provides a first opportunity to invest
+    in Thai critical minerals assets offered for sale, early sharing of tender information, technology transfer, prioritisation
+    of domestic processing, asset-sale review authorities and coordination on price floors or similar measures.
+  status_note: Not legally binding under international law; subject to availability of funds; discontinuable by diplomatic
+    note. Names no implementing US agency.
+  provenance:
+    sources:
+    - source_id: whitehouse_us_thailand_cm_mou_2025
+      location: MOU text
+    effective_date: '2025-10-26'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Implementation since signing not established.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M8
+  name: US-Ukraine Reconstruction Investment Fund agreement
+  arrangement_type: bilateral
+  partners:
+  - UKR
+  international_functions:
+  - development_finance
+  - critical_minerals_agreement
+  us_institution_ids:
+  - dfc
+  - treasury
+  foreign_counterparts:
+  - Government of Ukraine
+  - Ukraine's State Organization Agency on PPP Development (reported)
+  authority_ids:
+  - build_act_2018
+  legal_form: executive_agreement
+  status: operating
+  signed_date: '2025-04-30'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: CCRM-M8
+  description: 'Fund jointly governed by DFC and Ukraine with equal seed capital (repository: US$75 million each); critical
+    minerals is one of several target sectors.'
+  status_note: 'Treasury release (30 Apr 2025) confirms the US and Ukraine signed the agreement establishing the fund and
+    that DFC works with Treasury and Ukraine on fund governance. legal_form corrected from treaty (verification 2026-12-13):
+    it was not sent to the US Senate, so in US practice it is an executive agreement; Ukraine ratified it in its parliament
+    as an international treaty. Seed-capital amounts (US$75 million each) are from the repository and not checked.'
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M8
+    - source_id: repo_partnership_policy_evidence
+      location: row CCRM-34
+    - source_id: agency_treasury_ukraine_fund_2025
+      location: Treasury press release, 30 Apr 2025
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Signing date and DFC/Treasury roles checked in the Treasury release; seed capital, governance bodies and
+      investments not checked against DFC sources.
+  as_of: '2026-12-13'
+- arrangement_id: CCRM-M9
+  name: US-DRC Strategic Partnership Agreement (Strategic Asset Reserve)
+  arrangement_type: bilateral
+  partners:
+  - COD
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - development_finance
+  us_institution_ids:
+  - dos
+  - dfc
+  foreign_counterparts:
+  - Government of the Democratic Republic of the Congo
+  authority_ids: []
+  legal_form: executive_agreement
+  status: signed
+  signed_date: 2025-12
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M9
+  description: Agreement reported to give US firms preferential access to a Strategic Asset Reserve list of DRC mineral assets;
+    a steering committee reportedly met in Feb and Nov 2026.
+  status_note: Primary text not located; signing date and legal form unconfirmed.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M9
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Based on repository notes citing secondary sources only.
+  as_of: '2026-12-13'
+- arrangement_id: CSOL-M1
+  name: Quad Clean Energy Supply Chains Initiative and Diversification Program
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - IND
+  - AUS
+  international_functions:
+  - trusted_sourcing
+  - development_finance
+  us_institution_ids:
+  - dos
+  foreign_counterparts:
+  - Australian Government (Diversification Program funder)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-05-20'
+  sectors:
+  - solar
+  - batteries
+  - hydrogen
+  bilateral_mechanism_id: CSOL-M1
+  description: Leaders' initiative (Hiroshima, May 2023) with Clean Energy Supply Chain Principles; Australia's A$50 million
+    Diversification Program awarded A$24.3 million to 12 projects in Oct 2025. No US funding line recorded.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CSOL-M1
+    - source_id: repo_partnership_policy_evidence
+      location: row CSOL-34
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Not checked against primary sources in this session.
+  as_of: '2026-12-13'
+- arrangement_id: CSOL-M2
+  name: 'Section 232 polysilicon action: partner caps and substantially equivalent minimum import price arrangements (Proclamation
+    11052)'
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - KOR
+  - TWN
+  - CHE
+  - LIE
+  - EUU
+  - GBR
+  international_functions:
+  - trusted_sourcing
+  - trade_negotiation
+  us_institution_ids:
+  - doc
+  - ustr
+  - cbp
+  foreign_counterparts:
+  - Trade-agreement partner governments
+  authority_ids:
+  - tea1962_232
+  legal_form: statutory_program
+  status: in_force
+  signed_date: '2026-08-06'
+  sectors:
+  - solar
+  - semiconductors
+  bilateral_mechanism_id: CSOL-M2
+  description: From 4 Dec 2026, Section 232 duties on polysilicon derivatives are capped at 15% all-in for Japan, Korea, Taiwan,
+    Switzerland, Liechtenstein and EU member states and set at 10% for the UK; minimum import prices apply. The Secretary
+    of Commerce, in consultation with USTR and the Senior Counselor for Trade and Manufacturing, may alter treatment for partners
+    adopting a substantially equivalent minimum import price regime.
+  provenance:
+    sources:
+    - source_id: whitehouse_procl_polysilicon_2026
+      location: clauses 1, 4, 5, 8(b), 10
+    - source_id: procl_11052
+      location: 91 FR 51975
+    effective_date: '2026-12-04'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Unilateral US measure with partner-specific terms; no equivalence determinations recorded. Clause 8(b) also
+      names Mexico, Canada and any future trade-and-security partner as Trade Agreement Partners for drawback, which is not
+      the cap list recorded in partners. FR text checked 2026-12-13.
+  as_of: '2026-12-13'
+- arrangement_id: IA-IPEF-SUPPLY-CHAIN
+  name: Indo-Pacific Economic Framework for Prosperity Agreement Relating to Supply Chain Resilience
+  arrangement_type: plurilateral
+  partners:
+  - AUS
+  - BRN
+  - FJI
+  - IND
+  - IDN
+  - JPN
+  - KOR
+  - MYS
+  - NZL
+  - PHL
+  - SGP
+  - THA
+  - VNM
+  international_functions:
+  - trusted_sourcing
+  - trade_negotiation
+  us_institution_ids:
+  - doc
+  - doc_ita
+  foreign_counterparts:
+  - IPEF partner trade and economy ministries
+  authority_ids: []
+  legal_form: executive_agreement
+  status: unknown
+  signed_date: '2023-11-14'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - advanced_manufacturing
+  description: Establishes an IPEF Supply Chain Council, a Supply Chain Crisis Response Network and a Labor Rights Advisory
+    Board. Signed 14 Nov 2023; entered into force on 24 Feb 2024 after the fifth deposit (Japan, the United States, Singapore,
+    Fiji, India, then Korea by 6 May 2024). Commerce, through ITA, is the US representative to the Supply Chain Council.
+  status_note: Current US participation and activity of the bodies in 2025-2026 not confirmed (Commerce site returned HTTP
+    403). Treated as status unknown.
+  provenance:
+    sources:
+    - source_id: agency_doc_ipef_scra_eif_2024
+      location: Commerce press release (not fetched)
+    - source_id: fr_2024_12240_ita_ipef
+      location: 89 FR 47537 (2024-12240), Background
+    effective_date: '2024-02-24'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signing, entry into force, bodies and the Commerce/ITA role checked in an ITA Federal Register notice (Jun
+      2024); 2025-2026 US participation and activity of the bodies not checked.
+  as_of: '2026-12-13'
+- arrangement_id: IA-PAX-SILICA
+  name: Pax Silica declaration on trusted AI, semiconductor and critical mineral supply chains
+  arrangement_type: plurilateral
+  partners:
+  - IND
+  - other signatories (about 27 reported)
+  international_functions:
+  - trusted_sourcing
+  - technology_partnership
+  - critical_minerals_agreement
+  us_institution_ids:
+  - dos
+  foreign_counterparts:
+  - Signatory governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  sectors:
+  - semiconductors
+  - critical_minerals
+  bilateral_mechanism_id: USIN-M7
+  description: State Department-led declaration on trusted AI, semiconductor and critical-mineral supply chains; India joined
+    on 20 Feb 2026 (repository row USIN-M7 records India's accession).
+  status_note: Existence as a US international engagement confirmed by EO 14413 (22 Jun 2026), Sec. 9(c), which tasks the
+    Secretary of State with aligning engagements "including Pax Silica". Launch date, text, signatory count (about 27) and
+    India accession date (20 Feb 2026) are from repository notes and not verified.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USIN-M7
+    - source_id: repo_partnership_policy_evidence
+      location: rows E37, USIN-21
+    - source_id: eo_14413
+      location: Sec. 9(c)
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Secondary-led; verify against State Department text.
+  as_of: '2026-12-13'
+- arrangement_id: IA-SEMI-EXPORT-CONTROLS-NLD-JPN
+  name: US-Netherlands-Japan coordination on semiconductor manufacturing equipment export controls
+  arrangement_type: plurilateral
+  partners:
+  - NLD
+  - JPN
+  international_functions:
+  - export_controls
+  us_institution_ids:
+  - doc_bis
+  - nsc
+  foreign_counterparts:
+  - Government of the Netherlands
+  - Ministry of Economy, Trade and Industry (METI), Japan
+  authority_ids:
+  - ecra_2018
+  status: unknown
+  signed_date: 2023-01
+  sectors:
+  - semiconductors
+  description: Reported January 2023 understanding under which the Netherlands and Japan adopted national controls on advanced
+    semiconductor manufacturing equipment broadly aligned with the US rules of October 2022. No text has been published.
+  status_note: No published instrument; existence, form and status rest on official national rule-makings and press reporting.
+    Not checked in this session.
+  provenance:
+    sources:
+    - source_id: secondary_semi_equipment_controls_2023
+      location: press reporting (lead only)
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: No primary source for the arrangement itself; legal_form left blank.
+  as_of: '2026-12-13'
+- arrangement_id: JPKR-M6
+  name: US-Japan-ROK trilateral supply chain early warning and critical minerals dialogue
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - KOR
+  international_functions:
+  - trusted_sourcing
+  - critical_minerals_agreement
+  us_institution_ids:
+  - nsc
+  - doc
+  - dos
+  foreign_counterparts:
+  - Governments of Japan and the Republic of Korea
+  authority_ids: []
+  legal_form: joint_statement
+  status: announced
+  signed_date: '2023-08-18'
+  sectors:
+  - critical_minerals
+  - batteries
+  - semiconductors
+  bilateral_mechanism_id: JPKR-M6
+  description: Camp David (Aug 2023) commitment to pilot supply-chain early-warning systems, with a Sept 2025 senior-officials
+    commitment to deepen critical-minerals dialogue.
+  status_note: No 2026 trilateral economic-security statement found.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPKR-M6
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Not checked against primary sources.
+  as_of: '2026-12-13'
+- arrangement_id: QUAD-M3
+  name: Quad export credit agencies Memorandum of Cooperation (EXIM, EFA, ECGC, NEXI)
+  arrangement_type: institutional_mou
+  partners:
+  - AUS
+  - IND
+  - JPN
+  international_functions:
+  - export_finance
+  us_institution_ids:
+  - exim
+  foreign_counterparts:
+  - Export Finance Australia (EFA)
+  - ECGC Limited (India)
+  - Nippon Export and Investment Insurance (NEXI)
+  authority_ids:
+  - exim_act_1945
+  legal_form: mou
+  status: operating
+  signed_date: '2024-04-23'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: QUAD-M3
+  description: Signed at the Berne Union meeting in Oslo; the four ECAs commit to engage on supply chain resilience and critical
+    and emerging technologies, support infrastructure including renewable energy and critical minerals, and hold an annual
+    meeting of ECA heads.
+  status_note: 'Repository reports an ECA meeting in Tokyo on 18 Nov 2026 (not checked). Verification (2026-12-13): a CRS
+    EXIM overview (updated 7 May 2026) and P.L. 116-94 give a 31 Dec 2026 charter sunset; a House Financial Services minority
+    release (9 Dec 2026) reports a five-year EXIM reauthorization in the FY2027 NDAA agreement, not yet enacted. Charter status
+    after 31 Dec 2026 is open.'
+  provenance:
+    sources:
+    - source_id: agency_exim_quad_eca_moc_2024
+      location: EXIM press release, 23 Apr 2024
+    - source_id: pl_116_94
+      location: Div. I, Title IV (charter to 31 Dec 2026)
+    - source_id: hfsc_dem_exim_ndaa27_release
+      location: press release, 9 Dec 2026
+    effective_date: '2024-04-23'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No joint transaction recorded.
+  as_of: '2026-12-13'
+- arrangement_id: QUAD-M6
+  name: Quad Semiconductor Supply Chains Contingency Network Memorandum of Cooperation
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - IND
+  - AUS
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  us_institution_ids:
+  - doc
+  foreign_counterparts:
+  - Quad partner governments
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-09-21'
+  sectors:
+  - semiconductors
+  bilateral_mechanism_id: QUAD-M6
+  description: Memorandum of Cooperation establishing an information-sharing contingency network on semiconductor supply-chain
+    risks; in Oct 2026 the partners agreed to identify chip and AI-hardware chokepoints (repository).
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row QUAD-M6
+    - source_id: repo_partnership_policy_evidence
+      location: rows QUAD-19, QUAD-20
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: US signatory agency inferred; sources not fetched.
+  as_of: '2026-12-13'
+- arrangement_id: QUAD-M7
+  name: Quad Critical Minerals Initiative (Jul 2025) and Quad Critical Minerals Initiative Framework (May 2026)
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - IND
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - investment_screening
+  - development_finance
+  us_institution_ids:
+  - dos
+  foreign_counterparts:
+  - Foreign ministries of Japan, India and Australia
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2026-05-26'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: QUAD-M7
+  description: 'Framework with three pillars: investment and project development (projects with a ''Quad nexus''), regulatory
+    alignment (permitting, review of transactions threatening national security, geological mapping, responses to non-market
+    practices), and recycling and recovery; partners intend to mobilise up to $20 billion of government and private support.'
+  status_note: Initiative launched at the 1 Jul 2025 foreign ministers' meeting. Framework text read in a reproduction of
+    the Japanese MOFA text (World and Japan database), not on an official site.
+  provenance:
+    sources:
+    - source_id: mofa_jp_quad_cm_framework_2026
+      location: Framework text (reproduction)
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row QUAD-M7
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Aspirational text; does not record actual financing.
+  as_of: '2026-12-13'
+- arrangement_id: USAU-M2
+  name: United States-Australia Framework for Securing of Supply in the Mining and Processing of Critical Minerals and Rare
+    Earths
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - export_finance
+  us_institution_ids:
+  - doe
+  - exim
+  - dod
+  - dod_osc
+  foreign_counterparts:
+  - Australian Minister for Resources
+  - Export Finance Australia (EFA)
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2025-10-21'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  bilateral_mechanism_id: USAU-M2
+  description: Signed at the White House; each country is to provide at least US$1 billion toward a US$8.5 billion pipeline
+    of priority projects within six months, including equity with offtake in the Alcoa-Sojitz gallium project. Establishes
+    a Critical Minerals Supply Security Response Group led by the US Secretary of Energy and the Australian Minister for Resources.
+  status_note: Australian release names only the US Secretary of Energy; delivery through EXIM, DoD (Department of War) and
+    OSC is from repository research and not checked here.
+  provenance:
+    sources:
+    - source_id: pm_au_us_aus_cm_framework_2025
+      location: Prime Minister of Australia media release, 21 Oct 2025
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USAU-M2
+    effective_date: '2025-10-21'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked against the Australian Government release, not the framework text; US financing instruments not confirmed.
+  as_of: '2026-12-13'
+- arrangement_id: USAU-M3
+  name: Australia-United States Climate, Critical Minerals and Clean Energy Transformation Compact
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  us_institution_ids:
+  - dos
+  - doe
+  foreign_counterparts:
+  - Government of Australia
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2023-05-20'
+  sectors:
+  - critical_minerals
+  - batteries
+  - hydrogen
+  bilateral_mechanism_id: USAU-M3
+  description: Leaders' compact establishing a clean energy industrial transformation forum and a ministerial critical-minerals
+    taskforce, with no amounts.
+  status_note: Largely superseded in practice by the Oct 2025 framework (repository); no formal termination found.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USAU-M3
+    - source_id: repo_partnership_policy_evidence
+      location: row USAU-02
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Not checked against primary text in this session.
+  as_of: '2026-12-13'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - ARG
+  - AUS
+  - CAN
+  - EUU
+  - FRA
+  - DEU
+  - IND
+  - ITA
+  - JPN
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Trade ministers of the 14 signatory economies
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: Signed on the margins of the OECD Trade Committee; signatories commit to work in new dedicated sectoral platforms
+    to examine and take actions on structural excess capacity, and USTR convened senior officials to begin the work.
+  status_note: Sector list (autos/EVs, batteries, chemicals, foundational semiconductors, solar) is from the repository; the
+    USTR release names no sectors.
+  provenance:
+    sources:
+    - source_id: agency_ustr_excess_capacity_jms_2026
+      location: USTR press release, 7 Oct 2026
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USAU-M7
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Statement of intent; no finance or binding commitments.
+  as_of: '2026-12-13'
+- arrangement_id: USCA-M1
+  name: United States-Mexico-Canada Agreement (USMCA) and its joint review
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - MEX
+  international_functions:
+  - trade_negotiation
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Global Affairs Canada
+  - Secretaria de Economia (Mexico)
+  authority_ids: []
+  legal_form: executive_agreement
+  status: in_force
+  signed_date: '2018-11-30'
+  sectors:
+  - evs
+  - batteries
+  - advanced_manufacturing
+  bilateral_mechanism_id: USCA-M1
+  description: Trade agreement in force 1 Jul 2020 with automotive rules of origin; the 2026 joint review is reported to have
+    ended without a 16-year extension, triggering annual reviews.
+  status_note: Approved and implemented by the USMCA Implementation Act (P.L. 116-113, 29 Jan 2020), whose sec. 3(9) defines
+    the agreement as done at Buenos Aires on 30 Nov 2018 and amended by the Protocol of Amendment of 10 Dec 2019; sec. 611
+    governs US participation in joint reviews. No authority id in the master list. The 2026 joint-review outcome (no 16-year
+    extension, annual reviews) is from the repository and not checked.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USCA-M1
+    - source_id: pl_116_113
+      location: Sec. 3(9), sec. 611
+    effective_date: '2020-07-01'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Signing date and implementing act checked; entry into force and 2026 joint-review outcome not checked.
+  as_of: '2026-12-13'
+- arrangement_id: USCA-M3
+  name: Canada-US Joint Action Plan on Critical Minerals Collaboration
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  us_institution_ids:
+  - doi
+  - usgs
+  - doe
+  - dos
+  - dod
+  foreign_counterparts:
+  - Natural Resources Canada
+  authority_ids:
+  - dpa_title_iii
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2020-01-09'
+  sectors:
+  - critical_minerals
+  - batteries
+  bilateral_mechanism_id: USCA-M3
+  description: 2020 plan on information sharing, R&D and supply-chain modelling without funding or targets. DPA Title III
+    eligibility of Canadian projects (Canada as part of the national technology and industrial base) is the channel for US
+    funding of Canadian projects.
+  status_note: Current activity under the plan unknown.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USCA-M3
+    - source_id: repo_partnership_policy_evidence
+      location: row USCA-14
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: US participating agencies not checked; Natural Resources Canada release not fetched.
+  as_of: '2026-12-13'
+- arrangement_id: USEU-M1
+  name: Joint Statement on a United States-European Union Framework Agreement on Reciprocal, Fair and Balanced Trade
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  - export_controls
+  - investment_screening
+  us_institution_ids:
+  - ustr
+  - doc
+  foreign_counterparts:
+  - European Commission (DG Trade)
+  authority_ids:
+  - ieepa_tariffs
+  - tea1962_232
+  legal_form: framework
+  status: in_force
+  signed_date: '2025-08-21'
+  sectors:
+  - fossil
+  - nuclear
+  - semiconductors
+  - evs
+  - capital_mobilization
+  bilateral_mechanism_id: USEU-M1
+  description: Framework under which the EU intends to purchase US LNG, oil and nuclear energy products with expected offtake
+    of $750 billion through 2028 and at least $40 billion of US AI chips, EU companies are expected to invest $600 billion
+    in US strategic sectors through 2028, and both sides commit to cooperate on inbound and outbound investment reviews and
+    export controls (para. 19) and on third-country export restrictions on critical minerals (para. 14). Steel and aluminium
+    tariff-rate quota solutions are under consideration (para. 3).
+  status_note: 'Repository reports EU implementing regulations (2026/1455 and 2026/1461) and that the US legal basis moved
+    from IEEPA to Section 122 then Section 301 in 2026. Verification: Learning Resources, Inc. v. Trump (No. 24-1287, 20 Feb
+    2026) held that IEEPA does not authorize tariffs; Proclamation 11012 (20 Feb 2026) imposed a 10% Section 122 surcharge
+    for 150 days (both checked 2026-12-13). The later 12.5% Section 301 replacement is from the repository and not checked.'
+  provenance:
+    sources:
+    - source_id: ec_us_eu_joint_statement_2025
+      location: Joint Statement paras 3, 5, 6, 14, 19
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USEU-M1
+    - source_id: scotus_24_1287
+      location: Syllabus
+    - source_id: procl_11012
+      location: Clause 1
+    effective_date: '2025-08-21'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Purchase and investment figures are statements of intent, not obligations. Checked on the European Commission
+      copy of the statement.
+  as_of: '2026-12-13'
+- arrangement_id: USEU-M2
+  name: US-EU steel, aluminium and overcapacity track (Section 232 metals, tariff-rate quota talks)
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - trade_negotiation
+  us_institution_ids:
+  - ustr
+  - doc
+  foreign_counterparts:
+  - European Commission
+  authority_ids:
+  - tea1962_232
+  legal_form: joint_statement
+  status: under_negotiation
+  signed_date: '2025-08-21'
+  sectors:
+  - grid_equipment
+  - advanced_manufacturing
+  bilateral_mechanism_id: USEU-M2
+  description: Para. 3 of the Aug 2025 Joint Statement says the parties will consider ring-fencing against overcapacity including
+    through tariff-rate quota solutions; repository found no quota announced by Nov 2026.
+  provenance:
+    sources:
+    - source_id: ec_us_eu_joint_statement_2025
+      location: para. 3
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USEU-M2
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Current negotiation status from repository only.
+  as_of: '2026-12-13'
+- arrangement_id: USEU-M3
+  name: 'US-EU critical minerals cooperation: United States-European Union Action Plan for Critical Minerals Supply Chain
+    Resilience (and April 2026 MOU)'
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - trade_negotiation
+  - export_controls
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - European Commission (Trade Commissioner)
+  authority_ids:
+  - tea1962_232
+  legal_form: framework
+  status: signed
+  signed_date: '2026-04-24'
+  sectors:
+  - critical_minerals
+  - batteries
+  bilateral_mechanism_id: USEU-M3
+  description: 'USTR announced the Action Plan as the primary US-EU mechanism to coordinate trade policies and measures on
+    critical minerals supply chains, with the parties to explore border-adjusted price floors toward a binding plurilateral
+    agreement. Earlier tracks: targeted critical minerals agreement talks launched March 2023 (not concluded) and para. 14
+    of the Aug 2025 Joint Statement.'
+  status_note: A separate non-binding April 2026 MOU on diversification and third-country export-control coordination is reported
+    in the repository; not checked here.
+  provenance:
+    sources:
+    - source_id: agency_ustr_eu_cm_action_plan_2026
+      location: USTR press release, 24 Apr 2026
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USEU-M3
+    effective_date: '2026-04-24'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: USTR release does not mention export controls or Section 232; those links are from repository and Proclamation
+      11001.
+  as_of: '2026-12-13'
+- arrangement_id: USEU-M7
+  name: EU-US Trade and Technology Council (TTC)
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - technology_partnership
+  - standards_cooperation
+  - export_controls
+  - investment_screening
+  us_institution_ids:
+  - dos
+  - doc
+  - ustr
+  - doc_nist
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: joint_statement
+  status: dormant
+  signed_date: '2021-06-15'
+  sectors:
+  - semiconductors
+  bilateral_mechanism_id: USEU-M7
+  description: Launched 15 Jun 2021 with working groups including technology standards, export controls, investment screening
+    and secure supply chains; co-chaired on the US side by the Secretary of State, Secretary of Commerce and USTR.
+  status_note: Latest ministerial found is Leuven, 4-5 Apr 2024; no meeting since. 'Dormant' reflects absence of meetings,
+    not a formal termination.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USEU-M7
+    - source_id: repo_partnership_policy_evidence
+      location: rows USDE-10, USEU-09
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Not checked against a primary source in this session.
+  as_of: '2026-12-13'
+- arrangement_id: USIN-M1
+  name: United States-India Joint Statement on a framework for an Interim Agreement on reciprocal trade
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - trade_negotiation
+  - export_controls
+  - investment_screening
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Government of India
+  authority_ids: []
+  legal_form: joint_statement
+  status: under_negotiation
+  signed_date: '2026-02-06'
+  sectors:
+  - semiconductors
+  - fossil
+  - capital_mobilization
+  bilateral_mechanism_id: USIN-M1
+  description: Records a framework for an Interim Agreement within continuing Bilateral Trade Agreement negotiations; India
+    intends to purchase $500 billion of US energy, aircraft, technology and other goods over five years, and both sides commit
+    to economic-security alignment including cooperation on inbound and outbound investment reviews and export controls.
+  status_note: Repository reports the Interim Agreement still unconcluded in Oct 2026.
+  provenance:
+    sources:
+    - source_id: whitehouse_us_india_joint_statement_2026
+      location: Joint statement, 6 Feb 2026
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USIN-M1
+    effective_date: '2026-02-06'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Statement does not mention critical minerals or TRUST.
+  as_of: '2026-12-13'
+- arrangement_id: USIN-M3
+  name: US-India COMPACT and TRUST initiative (successor to the Initiative on Critical and Emerging Technology, iCET)
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - technology_partnership
+  - critical_minerals_agreement
+  us_institution_ids:
+  - nsc
+  - dos
+  - doc
+  foreign_counterparts:
+  - Government of India (National Security Council Secretariat)
+  authority_ids: []
+  legal_form: joint_statement
+  status: announced
+  signed_date: '2025-02-13'
+  sectors:
+  - semiconductors
+  - critical_minerals
+  - batteries
+  bilateral_mechanism_id: USIN-M3
+  description: Leader-level umbrella announced 13 Feb 2025; TRUST (Transforming the Relationship Utilizing Strategic Technology)
+    succeeds iCET and includes a Strategic Mineral Recovery initiative for lithium, cobalt and rare earths.
+  status_note: No 2026 TRUST meeting documented in repository research.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USIN-M3
+    - source_id: repo_partnership_policy_evidence
+      location: row USIN-15
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Leaders' statement not fetched in this session; institution roles inferred.
+  as_of: '2026-12-13'
+- arrangement_id: USIN-M8
+  name: US-India Investment Incentive Agreement (DFC operations in India)
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - development_finance
+  us_institution_ids:
+  - dfc
+  foreign_counterparts:
+  - Government of India
+  authority_ids:
+  - build_act_2018
+  legal_form: executive_agreement
+  status: in_force
+  signed_date: '2022-05-23'
+  sectors:
+  - solar
+  - capital_mobilization
+  bilateral_mechanism_id: USIN-M8
+  description: Government-to-government agreement providing the legal basis for DFC finance in India; repository links it
+    to 2023 solar manufacturing loans (First Solar, Tata Power) whose amounts are unconfirmed.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USIN-M8
+    - source_id: repo_partnership_policy_evidence
+      location: row USIN-38
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Signature date and status not checked against a primary source.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-CMA
+  name: Agreement between the United States and Japan on Strengthening Critical Minerals Supply Chains (US-Japan Critical
+    Minerals Agreement)
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - critical_minerals_agreement
+  - trade_negotiation
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Government of Japan (signed by the Ambassador of Japan to the United States)
+  authority_ids:
+  - irc_30d
+  legal_form: executive_agreement
+  status: in_force
+  signed_date: '2023-03-28'
+  sectors:
+  - critical_minerals
+  - batteries
+  - evs
+  bilateral_mechanism_id: USJ-CMA
+  description: Signed by USTR Katherine Tai and Ambassador Tomita Koji; builds on the 2019 US-Japan Trade Agreement and covers
+    EV battery critical minerals supply chains. Its use for the 30D critical-mineral requirement lost practical effect when
+    P.L. 119-21 ended the 30D credit for vehicles acquired after 30 Sep 2025.
+  status_note: Agreement itself not reported terminated. The 30D link (authority irc_30d) is from the repository record and
+    IRS notice, not the USTR release, which mentions only the IRA in general.
+  provenance:
+    sources:
+    - source_id: agency_ustr_japan_cma_2023
+      location: USTR press release, 28 Mar 2023
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-CMA
+    - source_id: repo_partnership_policy_evidence
+      location: rows E03, E04
+    effective_date: '2023-03-28'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Release confirms date, signatories and EV-battery scope; it names no minerals (repository lists cobalt, graphite,
+      lithium, manganese, nickel from CRS IN12152). 30D termination not re-checked here.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-CMAP
+  name: US-Japan Action Plan on Critical Minerals
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Government of Japan
+  authority_ids:
+  - tea1962_232
+  legal_form: framework
+  status: signed
+  signed_date: '2026-03-19'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: USJ-CMAP
+  description: Announced by USTR; commits the two countries to develop strategic trade policies and border mechanisms for
+    critical minerals and is described as laying the foundation for a binding plurilateral agreement supported by price floors.
+  status_note: The USTR release does not cite Section 232; the authority link is via Proclamation 11001 (14 Jan 2026), which
+    directs Commerce and USTR to negotiate agreements on processed critical minerals. Plan text not published on the page.
+  provenance:
+    sources:
+    - source_id: agency_ustr_japan_cm_action_plan_2026
+      location: USTR press release, 19 Mar 2026
+    - source_id: whitehouse_fs_procl_11001_2026
+      location: Fact sheet, 14 Jan 2026
+    effective_date: '2026-03-19'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Binding character of the plan itself is not stated in the release.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-CMF
+  name: United States-Japan Framework for Securing the Supply of Critical Minerals and Rare Earths through Mining and Processing
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - investment_screening
+  us_institution_ids:
+  - doe
+  foreign_counterparts:
+  - Ministry of Economy, Trade and Industry (METI), Japan
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2025-10-28'
+  sectors:
+  - critical_minerals
+  - batteries
+  - evs
+  - semiconductors
+  bilateral_mechanism_id: USJ-CMF
+  description: Signed in Tokyo by President Trump and Prime Minister Takaichi. Participants intend to mobilise grants, loans,
+    equity and offtake for jointly selected projects (financing measures within six months), convene a minerals investment
+    ministerial within 180 days, cooperate on permitting, pricing, asset-sale review, recycling and a complementary stockpiling
+    arrangement. Establishes a Critical Minerals Supply Security Rapid Response Group led by the US Secretary of Energy and
+    Japan's METI Minister.
+  status_note: 'Section II.4: creates no legally binding obligations; either side may withdraw on 30 days'' written notice.
+    White House page is dated 27 Oct 2025; signature block says 28 Oct 2025. Meetings of the Rapid Response Group not verified.'
+  provenance:
+    sources:
+    - source_id: whitehouse_us_japan_cm_framework_2025
+      location: Sections I-II and signature block
+    effective_date: '2025-10-28'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Does not establish that any project financing has been provided under the framework.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-DFCJBIC
+  name: DFC-JBIC Memorandum of Understanding on cooperation (renewed)
+  arrangement_type: institutional_mou
+  partners:
+  - JPN
+  international_functions:
+  - development_finance
+  us_institution_ids:
+  - dfc
+  foreign_counterparts:
+  - Japan Bank for International Cooperation (JBIC)
+  authority_ids:
+  - build_act_2018
+  legal_form: mou
+  status: signed
+  signed_date: '2024-04-11'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: USJ-DFCJBIC
+  description: Renews a January 2021 DFC-JBIC MOU; focus areas are quality infrastructure, energy transition and supply chains
+    with emphasis on critical minerals.
+  status_note: Term and any post-2024 renewal or joint transactions not found. DFC was reauthorised by the FY2026 NDAA (P.L.
+    119-60); effect on this MOU not stated.
+  provenance:
+    sources:
+    - source_id: agency_dfc_jbic_mou_2024
+      location: DFC press release, 11 Apr 2024
+    - source_id: pl_119_60
+      location: Title LXXXVII (DFC Modernization and Reauthorization Act of 2025)
+    effective_date: '2024-04-11'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Release does not give MOU duration or legal character beyond 'memorandum of understanding'.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-EPC
+  name: US-Japan Economic Policy Consultative Committee (Economic 2+2)
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - export_controls
+  - technology_partnership
+  - trusted_sourcing
+  us_institution_ids:
+  - dos
+  - doc
+  foreign_counterparts:
+  - Ministry of Foreign Affairs of Japan
+  - Ministry of Economy, Trade and Industry (METI)
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: 2022-01
+  sectors:
+  - semiconductors
+  - critical_minerals
+  bilateral_mechanism_id: USJ-EPC
+  description: Ministerial economic-security dialogue of the Secretaries of State and Commerce with Japan's foreign and trade
+    ministers, launched in 2022; the 2024 meeting agreed to meet periodically.
+  status_note: No 2025-2026 meeting found in repository research; current status unknown.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-EPC
+    - source_id: repo_partnership_policy_evidence
+      location: row E39
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Launch date and participants from repository notes; not checked against State/Commerce sources.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-SII
+  name: Memorandum of Understanding on US-Japan Strategic Investment (Japan-US Strategic Investment Initiative)
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - export_finance
+  - trusted_sourcing
+  us_institution_ids:
+  - doc
+  - doc_usia
+  foreign_counterparts:
+  - Government of Japan
+  - Japan Bank for International Cooperation (JBIC)
+  - Nippon Export and Investment Insurance (NEXI)
+  authority_ids: []
+  legal_form: mou
+  status: in_force
+  signed_date: '2025-09-04'
+  sectors:
+  - nuclear
+  - fossil
+  - capital_mobilization
+  - advanced_manufacturing
+  bilateral_mechanism_id: USJ-SII
+  description: 'Operationalises Japan''s $550 billion investment commitment: a US investment committee proposes projects and
+    Japan funds selected projects through project vehicles with JBIC loans and NEXI insurance. Repository records two project
+    batches in 2026 (gas power, crude export, synthetic diamonds, SMRs).'
+  status_note: MOU text not fetched in this session; the $550 billion commitment is confirmed by EO 14345 Sec. 1. US lead
+    institution (Commerce / US Investment Accelerator) from repository notes.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-SII
+    - source_id: repo_partnership_policy_evidence
+      location: rows E07, E42
+    - source_id: eo_14345
+      location: Sec. 1
+    effective_date: '2025-09-04'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: MOU terms, governance and project batches not checked against the MOU text.
+  as_of: '2026-12-13'
+- arrangement_id: USJ-TRADE
+  name: US-Japan framework agreement on trade (22 Jul 2025) implemented by EO 14345, with the 2019 US-Japan Trade Agreement
+    and Digital Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  us_institution_ids:
+  - ustr
+  - doc
+  - cbp
+  - usitc
+  foreign_counterparts:
+  - Government of Japan
+  authority_ids:
+  - ieepa_tariffs
+  - tea1962_232
+  legal_form: framework
+  status: in_force
+  signed_date: '2025-07-22'
+  sectors:
+  - evs
+  - semiconductors
+  - advanced_manufacturing
+  bilateral_mechanism_id: USJ-TRADE
+  description: EO 14345 (4 Sep 2025) implements a 15% all-in tariff on most Japanese goods (replacing EO 14257 rates) and
+    a 15% Section 232 structure for autos and parts, citing IEEPA, Section 232 and Trade Act s.604; Sec. 1 records Japan's
+    agreement to invest $550 billion in US projects 'selected by the United States Government'. The Secretary of Commerce
+    leads implementation in consultation with USTR, DHS/CBP and the USITC Chair.
+  status_note: 'The IEEPA-based reciprocal element lost its legal basis after the Feb 2026 Supreme Court ruling; the repository
+    reports a replacement Section 122 then 12.5% Section 301 rate. Verification: Learning Resources, Inc. v. Trump (No. 24-1287,
+    20 Feb 2026) held that IEEPA does not authorize tariffs; Proclamation 11012 (20 Feb 2026) imposed a 10% Section 122 surcharge
+    for 150 days (both checked 2026-12-13). The later 12.5% Section 301 replacement is from the repository and not checked.'
+  provenance:
+    sources:
+    - source_id: eo_14345
+      location: Secs. 1-7
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-TRADE
+    - source_id: scotus_24_1287
+      location: Syllabus
+    - source_id: procl_11012
+      location: Clause 1
+    effective_date: '2025-08-07'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: EO text checked for authorities, terms and implementing officials; post-Feb-2026 legal basis is from repository
+      notes only.
+  as_of: '2026-12-13'
+- arrangement_id: USKR-M1
+  name: United States-Korea Free Trade Agreement (KORUS)
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - trade_negotiation
+  us_institution_ids:
+  - ustr
+  foreign_counterparts:
+  - Ministry of Trade, Industry and Resources (MOTIR), Korea
+  authority_ids: []
+  legal_form: executive_agreement
+  status: in_force
+  signed_date: '2007-06-30'
+  sectors:
+  - evs
+  - advanced_manufacturing
+  bilateral_mechanism_id: USKR-M1
+  description: Comprehensive FTA in force since 15 Mar 2012, amended in 2018; it is the base rate under the 2025 tariff arrangement.
+  status_note: Congressional-executive agreement approved by the KORUS implementation act (P.L. 112-41); no authority id exists
+    in the master list, so authority_ids is empty.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USKR-M1
+    - source_id: pl_112_41
+      location: Sec. 101(a)(1)
+    effective_date: '2012-03-15'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signing date (30 Jun 2007) and the implementing act (P.L. 112-41, approved 21 Oct 2011) checked in the enrolled
+      act; entry into force (15 Mar 2012) and the 2018 amendments not checked.
+  as_of: '2026-12-13'
+- arrangement_id: USKR-M2
+  name: US-Korea Memorandum of Understanding on Strategic Investment ($350 billion package)
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - trusted_sourcing
+  - export_finance
+  us_institution_ids:
+  - doc
+  - doc_usia
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  - Korea-US Strategic Investment Corporation (reported)
+  - Export-Import Bank of Korea (KEXIM)
+  authority_ids: []
+  legal_form: mou
+  status: in_force
+  sectors:
+  - semiconductors
+  - critical_minerals
+  - nuclear
+  - capital_mobilization
+  - advanced_manufacturing
+  bilateral_mechanism_id: USKR-M2
+  description: The 13 Nov 2025 joint fact sheet records $150 billion of US-approved Korean shipbuilding investment and $200
+    billion under an MOU on Strategic Investments, with Korea not required to fund more than $20 billion a year; named sectors
+    include energy, semiconductors, critical minerals and AI/quantum.
+  status_note: Fact sheet says the MOU 'is expected to be signed'; repository reports it signed and in force with three projects
+    named in Oct 2026. Signing date not confirmed here.
+  provenance:
+    sources:
+    - source_id: whitehouse_us_korea_joint_fact_sheet_2025
+      location: Investment and FX sections
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USKR-M2
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Amounts checked in the fact sheet; MOU signature, status and project selection not checked.
+  as_of: '2026-12-13'
+- arrangement_id: USKR-M3
+  name: US-Korea tariff arrangement (joint fact sheet of 13 Nov 2025) and its legal basis
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - trade_negotiation
+  - investment_screening
+  us_institution_ids:
+  - ustr
+  - doc
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  authority_ids:
+  - ieepa_tariffs
+  - tea1962_232
+  legal_form: joint_statement
+  status: in_force
+  signed_date: '2025-11-13'
+  sectors:
+  - evs
+  - semiconductors
+  - solar
+  - advanced_manufacturing
+  bilateral_mechanism_id: USKR-M3
+  description: Reciprocal tariff on Korean goods set at the higher of KORUS/MFN or 15%; Section 232 autos, parts and wood
+    products at 15%; semiconductors terms no less favourable than comparable future deals. The fact sheet also commits the
+    two countries to address inbound and outbound investment regulations.
+  status_note: 'IEEPA basis lost after the Feb 2026 Supreme Court ruling; repository reports Section 122 then 12.5% Section
+    301 replacement. Verification: Learning Resources, Inc. v. Trump (No. 24-1287, 20 Feb 2026) held that IEEPA does not authorize
+    tariffs; Proclamation 11012 (20 Feb 2026) imposed a 10% Section 122 surcharge for 150 days (both checked 2026-12-13).
+    The later 12.5% Section 301 replacement is from the repository and not checked.'
+  provenance:
+    sources:
+    - source_id: whitehouse_us_korea_joint_fact_sheet_2025
+      location: Tariff and economic security sections
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USKR-M3
+    - source_id: scotus_24_1287
+      location: Syllabus
+    - source_id: procl_11012
+      location: Clause 1
+    effective_date: '2025-11-13'
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Fact sheet checked; post-2026 legal-basis changes from repository only.
+  as_of: '2026-12-13'
+- arrangement_id: USKR-M7
+  name: Korea-US Shipbuilding Partnership Initiative (KUSPI) and Shipbuilding Partnership Center
+  arrangement_type: institutional_mou
+  partners:
+  - KOR
+  international_functions:
+  - trusted_sourcing
+  - technology_partnership
+  us_institution_ids:
+  - doc
+  foreign_counterparts:
+  - Ministry of Trade, Industry and Resources (MOTIR), Korea
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2026-05-08'
+  sectors:
+  - advanced_manufacturing
+  - workforce
+  bilateral_mechanism_id: USKR-M7
+  description: Commerce-MOTIR MOU with a joint centre in Washington (reported opened Jul 2026) matching Korean yards, suppliers
+    and investors with US shipbuilding work; the $150 billion shipbuilding finance sits on the Korean side.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USKR-M7
+    - source_id: repo_partnership_policy_evidence
+      location: row USKR-36
+    date_accessed: '2026-12-13'
+    geography: United States and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Not checked against Commerce or MOTIR primary text in this session.
+  as_of: '2026-12-13'

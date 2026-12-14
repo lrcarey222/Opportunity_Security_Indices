@@ -1,0 +1,3878 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-13",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "All|All",
+      "tech": "All",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-IDP-GRID-MATERIALS",
+          "name": "DOE Industrial Demonstrations Program awards to grid-material plants",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BIS-EAR-CONTROLS",
+          "name": "Export Administration Regulations controls administered by BIS",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-CFIUS-REVIEW",
+          "name": "CFIUS review of foreign investment in the United States",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DFC-FINANCE",
+          "name": "U.S. International Development Finance Corporation financing (loans, guarantees, equity, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity", "insurance", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EDA-TECH-HUBS",
+          "name": "Regional Technology and Innovation Hubs (Tech Hubs)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-NIST-MEP",
+          "name": "Hollings Manufacturing Extension Partnership",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-NIST-MFG-USA",
+          "name": "Manufacturing USA (NIST-coordinated network of manufacturing innovation institutes)",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-NSF-ENGINES",
+          "name": "NSF Regional Innovation Engines",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-SBA-CAPITAL",
+          "name": "SBA Small Business Investment Company (SBIC) program",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-USTDA-GRANTS",
+          "name": "U.S. Trade and Development Agency project preparation grants",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ARC-POWER",
+          "name": "POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-6417-6418",
+          "name": "Elective payment (IRC 6417) and transfer (IRC 6418) of energy credits",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BABA",
+          "name": "Build America, Buy America Act domestic preference for federally assisted infrastructure",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BUY-AMERICAN-PV",
+          "name": "Federal Buy American procurement rules for photovoltaic devices",
+          "status": "active",
+          "financial_forms": ["domestic_preference", "procurement"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IEEPA-TARIFFS",
+          "name": "Tariffs imposed under the International Emergency Economic Powers Act (2025-2026)",
+          "status": "terminated",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["arc", "cbp", "ceq", "cfius", "dfc", "doc_bis", "doc_eda", "doc_mfg_usa", "doc_nist", "doc_nist_mep", "dod_dpa_t3", "doe", "doe_lpo", "doe_oced", "doe_oig", "dos", "dot_fhwa", "exim", "ferc", "nsf_tip", "omb", "permitting_council", "sba", "treasury", "treasury_irs", "treasury_otp", "ustda", "ustr"],
+      "authorities": ["baba_iija", "build_act_2018", "buy_american_act", "dpa_721_cfius", "dpa_title_iii", "ecra_2018", "eda_tech_hubs_15usc3722a", "energy_dominance_financing_obbba", "epact05_t17_1706", "exim_act_1945", "fcra_1990", "ieepa_tariffs", "irc_6417", "irc_6418", "nepa_1969", "nist_mep_15usc278k", "nist_mfg_usa_15usc278s", "nsf_tip_chips_science", "small_business_act_capital", "tariff_act_1930_307", "tea1962_232", "uflpa_2021", "ustda_faa_661"],
+      "committees": ["hsap00", "hsap02", "hsap04", "hsap19", "hsap23", "hsba00", "hsbu00", "hsfa00", "hsgo00", "hsif00", "hsii00", "hsju00", "hspw00", "hssm00", "hssy00", "hssy15", "hswm00", "hswm04", "jstx00", "ssbk00", "ssbu00", "sscm00", "sseg00", "ssev00", "ssfi00", "ssfr00", "ssga00", "sssb00"],
+      "instruments": ["concessional_loan", "demonstration_funding", "domestic_content_rule", "export_finance_promotion", "export_investment_controls", "foak_commercial_support", "government_procurement", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "permitting_reform", "production_incentive", "public_equity", "rd_grant_mission", "strategy_or_announcement", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "All|Deployment",
+      "tech": "All",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-FERC-1920",
+          "name": "FERC Order No. 1920: long-term regional transmission planning and cost allocation",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-FERC-INTERCONNECTION",
+          "name": "FERC small generator interconnection procedures and agreement (up to 20 MW)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FUEL-ECONOMY-LABEL",
+          "name": "EPA/DOT fuel economy and environment label and Green Vehicle Guide",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-RGGI",
+          "name": "Regional Greenhouse Gas Initiative",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-OBBBA-AUTO-LOAN-INTEREST",
+          "name": "Deduction for qualified passenger vehicle loan interest (IRC 163(h)(4))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-202C-COAL-ORDERS",
+          "name": "DOE Federal Power Act 202(c) emergency orders for retiring generating units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-RURAL-TRIBAL-ENERGY-FINANCE",
+          "name": "Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_ceser", "doe_lpo", "dot", "epa", "ferc", "treasury_irs", "treasury_otp", "usda_rus"],
+      "authorities": ["fpa_202c_emergency", "fpa_rates_205_206", "irc_45y", "irc_48e", "irc_6417", "irc_6418", "irc_tribal_energy_loan_guarantee"],
+      "committees": ["hsif00", "hsif03", "hswm00", "jstx00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "domestic_content_rule", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "market_design_reform", "production_incentive", "public_data_information"]
+    },
+    {
+      "cell": "Batteries|All",
+      "tech": "Batteries",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-BIL-BATTERY-GRANTS",
+          "name": "DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-OFFICE-CRITICAL-MINERALS",
+          "name": "DOE Office of Critical Minerals and Energy Innovation: Office of Critical Minerals, Materials, and Manufacturing (CM3) portfolio",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-BATTERY-WORKFORCE",
+          "name": "DOE lithium-battery workforce initiative",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-CTEP",
+          "name": "EXIM Program on China and Transformational Exports",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-NSF-ENGINES",
+          "name": "NSF Regional Innovation Engines",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["dod_osc", "doe", "doe_eere", "doe_mesc", "exim", "nsf_tip", "treasury", "treasury_irs", "treasury_otp"],
+      "authorities": ["energy_act_2020_critical_minerals", "exim_act_1945", "fcra_1990", "iija_40207_battery", "iija_40209_adv_mfg", "irc_48c", "irc_6417", "irc_6418", "nsf_tip_chips_science", "osc_10usc149"],
+      "committees": ["hsap00", "hsap02", "hsap04", "hsap10", "hsap19", "hsas00", "hsba00", "hsbu00", "hsif00", "hsii00", "hssy00", "hssy15", "hswm00", "jstx00", "ssas00", "ssbk00", "ssbu00", "sscm00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "export_finance_promotion", "investment_tax_credit", "loan_guarantee", "public_data_information", "rd_grant_mission", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-BIL-BATTERY-GRANTS",
+          "name": "DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-2026-BATTERY-MATERIALS-GRANTS",
+          "name": "DOE 2026 battery materials grants (third round, IIJA battery programs)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EXIM-SCRI",
+          "name": "EXIM Supply Chain Resiliency Initiative (critical minerals)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-AUTO-232",
+          "name": "Section 232 tariffs on automobiles, light trucks, parts and medium/heavy trucks",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-45X-BATT",
+          "name": "Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-NDAA-FY26-BATTERY-FEOC",
+          "name": "DoD prohibition on acquiring advanced batteries from foreign entities of concern (10 U.S.C. 4865)",
+          "status": "unknown",
+          "financial_forms": ["domestic_preference", "procurement"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-ATVM",
+          "name": "Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-LOANS-BATT",
+          "name": "DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-301-CHINA-BATT",
+          "name": "Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_bis", "dod", "doe", "doe_eere", "doe_lpo", "exim", "treasury_irs", "treasury_otp", "ustr"],
+      "authorities": ["eisa07_136_atvm", "epact05_t17_1703", "exim_act_1945", "fcra_1990", "iija_40207_battery", "irc_45x", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "ndaa26_battery_feoc_10usc4865", "ta1974_301", "tea1962_232"],
+      "committees": ["hsap00", "hsap04", "hsap10", "hsas00", "hsba00", "hsbu00", "hsif00", "hswm00", "hswm04", "jstx00", "ssas00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "government_procurement", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "production_incentive"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-BIL-BATTERY-GRANTS",
+          "name": "DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-2026-BATTERY-MATERIALS-GRANTS",
+          "name": "DOE 2026 battery materials grants (third round, IIJA battery programs)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-VTO-RDD",
+          "name": "DOE Vehicle Technologies Office RD&D and Clean Cities",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-STORAGE-RDD",
+          "name": "DOE and ARPA-E battery and storage RD&D and demonstrations",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-ARC-POWER",
+          "name": "POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-BATTERY-INCENTIVES",
+          "name": "State incentive packages for battery plants",
+          "status": "unknown",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-45X-BATT",
+          "name": "Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-30D",
+          "name": "Clean vehicle credit (IRC 30D)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-NDAA-FY26-BATTERY-FEOC",
+          "name": "DoD prohibition on acquiring advanced batteries from foreign entities of concern (10 U.S.C. 4865)",
+          "status": "unknown",
+          "financial_forms": ["domestic_preference", "procurement"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-ATVM",
+          "name": "Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LOANS-BATT",
+          "name": "DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-232-ALUMINIUM",
+          "name": "Section 232 aluminium tariffs and aluminium import licensing",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-301-CHINA-BATT",
+          "name": "Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ADCVD-ALUMINIUM-FOIL",
+          "name": "Anti-dumping and countervailing duty orders on aluminium foil",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["arc", "cbp", "doc_bis", "doc_ita", "dod", "doe", "doe_eere", "doe_lpo", "doe_oe", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "usitc", "ustr"],
+      "authorities": ["eisa07_136_atvm", "epact05_t17_1703", "fcra_1990", "iija_40207_battery", "irc_30d", "irc_45x", "irc_45y", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "ndaa26_battery_feoc_10usc4865", "ta1974_301", "tariff_act_1930_307", "tariff_act_1930_adcvd", "tea1962_232", "uflpa_2021"],
+      "committees": ["hsap00", "hsap10", "hsas00", "hsba00", "hsbu00", "hsfa00", "hsif00", "hsju00", "hswm00", "hswm04", "jstx00", "ssas00", "ssbk00", "ssbu00", "sseg00", "ssfi00", "ssfr00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "government_procurement", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "production_incentive", "rd_grant_mission", "trade_remedy", "workforce_skills"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-STORAGE-RDD",
+          "name": "DOE and ARPA-E battery and storage RD&D and demonstrations",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-RUS-NEW-ERA",
+          "name": "USDA Empowering Rural America (New ERA) program",
+          "status": "unknown",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-CA-SGIP",
+          "name": "California Self-Generation Incentive Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FERC-INTERCONNECTION",
+          "name": "FERC small generator interconnection procedures and agreement (up to 20 MW)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-45X-BATT",
+          "name": "Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RURAL-TRIBAL-ENERGY-FINANCE",
+          "name": "Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-BPS-EQUIPMENT-EO",
+          "name": "Executive order declaring a national emergency to secure the bulk-power system",
+          "status": "unknown",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe", "doe_ceser", "doe_lpo", "doe_oe", "doe_oig", "ferc", "omb", "state_utility_commissions", "treasury_irs", "treasury_otp", "usda_rus"],
+      "authorities": ["energy_dominance_financing_obbba", "epact05_t17_1706", "fcra_1990", "fpa_rates_205_206", "irc_45x", "irc_45y", "irc_48e", "irc_6417", "irc_6418", "irc_tribal_energy_loan_guarantee"],
+      "committees": ["hsap00", "hsbu00", "hsif00", "hsif03", "hswm00", "jstx00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "import_tariff_or_restriction", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "production_incentive", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DPA-T3-MATERIALS",
+          "name": "Defense Production Act Title III awards for battery and grid materials",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-IRA-DPA-30001",
+          "name": "IRA sec. 30001 appropriation for enhanced use of the Defense Production Act",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-USG-EQUITY-MINERALS",
+          "name": "US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter)",
+          "status": "active",
+          "financial_forms": ["equity", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-IRC-30D",
+          "name": "Clean vehicle credit (IRC 30D)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LOANS-BATT",
+          "name": "DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-301-CHINA-BATT",
+          "name": "Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-301-CHINA-EV-MAGNETS",
+          "name": "Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_chips", "dod", "dod_dpa_t3", "dod_ibp", "doe", "doe_lpo", "treasury_irs", "treasury_otp", "ustr"],
+      "authorities": ["chips_incentives_15usc4652", "dpa_title_iii", "eisa07_136_atvm", "epact05_t17_1703", "fcra_1990", "ira_30001_dpa", "irc_30d", "ta1974_301"],
+      "committees": ["hsap00", "hsap02", "hsap10", "hsba00", "hsbu00", "hsif00", "hssy00", "hswm00", "hswm04", "jstx00", "ssbk00", "ssbu00", "sscm00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-BIL-BATTERY-GRANTS",
+          "name": "DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-2026-BATTERY-MATERIALS-GRANTS",
+          "name": "DOE 2026 battery materials grants (third round, IIJA battery programs)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-BIS-BLACKMASS-EXPORTS",
+          "name": "DPAS directive allocation order on black mass and tungsten waste and scrap",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-30D",
+          "name": "Clean vehicle credit (IRC 30D)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doc_bis", "doe", "doe_eere", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_i", "iija_40207_battery", "irc_30d", "irc_48c", "irc_6417", "irc_6418"],
+      "committees": ["hsap10", "hsba00", "hsif00", "hswm00", "jstx00", "ssbk00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "demonstration_funding", "domestic_content_rule", "export_investment_controls", "investment_tax_credit"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-BIL-BATTERY-GRANTS",
+          "name": "DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-2026-BATTERY-MATERIALS-GRANTS",
+          "name": "DOE 2026 battery materials grants (third round, IIJA battery programs)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-OFFICE-CRITICAL-MINERALS",
+          "name": "DOE Office of Critical Minerals and Energy Innovation: Office of Critical Minerals, Materials, and Manufacturing (CM3) portfolio",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DPA-T3-MATERIALS",
+          "name": "Defense Production Act Title III awards for battery and grid materials",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-FEOC-45X-BATT",
+          "name": "Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-30D",
+          "name": "Clean vehicle credit (IRC 30D)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LOANS-BATT",
+          "name": "DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-ADCVD-EMD",
+          "name": "Anti-dumping order on electrolytic manganese dioxide from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "dod", "dod_dpa_t3", "dod_ibp", "doe", "doe_eere", "doe_lpo", "treasury_irs", "treasury_otp", "usitc"],
+      "authorities": ["dpa_title_iii", "eisa07_136_atvm", "energy_act_2020_critical_minerals", "epact05_t17_1703", "fcra_1990", "iija_40207_battery", "irc_30d", "irc_45x", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "tariff_act_1930_307", "tariff_act_1930_adcvd", "uflpa_2021"],
+      "committees": ["hsap00", "hsap02", "hsap10", "hsba00", "hsbu00", "hsfa00", "hsif00", "hsii00", "hsju00", "hssy00", "hswm00", "hswm04", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssfi00", "ssfr00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "production_incentive", "public_data_information", "rd_grant_mission", "trade_remedy"]
+    },
+    {
+      "cell": "Coal|All",
+      "tech": "Coal",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-ARC-POWER",
+          "name": "POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["arc"],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["workforce_skills"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-COAL-PLANT-FUNDING",
+          "name": "DOE $625m coal plant recommissioning and retrofit funding (Sep 2025)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RGGI",
+          "name": "Regional Greenhouse Gas Initiative",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-45Q",
+          "name": "Carbon oxide sequestration credit (IRC 45Q)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-202C-COAL-ORDERS",
+          "name": "DOE Federal Power Act 202(c) emergency orders for retiring generating units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["dod_dpa_t3", "doe", "doe_ceser", "doe_lpo", "doe_oig", "omb", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "energy_dominance_financing_obbba", "epact05_t17_1706", "fcra_1990", "fpa_202c_emergency", "irc_45q", "irc_6417", "irc_6418"],
+      "committees": ["hsap00", "hsap02", "hsba00", "hsbu00", "hsif00", "hsif03", "hswm00", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "carbon_pricing", "loan_guarantee", "market_design_reform", "production_incentive", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Coal|Extraction",
+      "tech": "Coal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-FOSSIL-LEASING-ROYALTY",
+          "name": "Federal oil, gas and coal leasing mandates and royalty changes (P.L. 119-21 Title V)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-METHANE-RULES",
+          "name": "State methane and venting rules for oil and gas",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ceq", "dod_dpa_t3", "doe", "doi", "ferc", "permitting_council", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "irc_45x", "irc_6417", "irc_6418", "mineral_leasing_act", "nepa_1969"],
+      "committees": ["hsap02", "hsba00", "hsii00", "hsii06", "hswm00", "jstx00", "ssbk00", "sseg00", "ssev00", "ssfi00"],
+      "instruments": ["performance_standard", "permitting_reform", "production_incentive", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Coal|Recovery",
+      "tech": "Coal",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-DOE-COAL-BYPRODUCT-MINERALS",
+          "name": "DOE programs to recover critical minerals from coal, coal ash and mine waste",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-IIJA-AML",
+          "name": "Abandoned Mine Land reclamation grants (IIJA sec. 40701)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["doe_fecm", "doi"],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission"]
+    },
+    {
+      "cell": "Coal|Refining",
+      "tech": "Coal",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-ADCVD-FOUNDRY-COKE",
+          "name": "Anti-dumping order on foundry coke from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "usitc"],
+      "authorities": ["tariff_act_1930_adcvd"],
+      "committees": ["hswm00", "hswm04", "ssfi00"],
+      "instruments": ["trade_remedy"]
+    },
+    {
+      "cell": "Electric Grid|All",
+      "tech": "Electric Grid",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-VAULT",
+          "name": "EXIM Project Vault: direct loan of up to USD 10bn for a US strategic critical-minerals reserve",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["doe_mesc", "exim"],
+      "authorities": ["exim_act_1945", "fcra_1990", "iija_40207_battery", "iija_40209_adv_mfg"],
+      "committees": ["hsap00", "hsap04", "hsap10", "hsba00", "hsbu00", "hsif00", "ssbk00", "ssbu00", "sseg00"],
+      "instruments": ["capital_grant", "strategic_stockpile"]
+    },
+    {
+      "cell": "Electric Grid|Assembly",
+      "tech": "Electric Grid",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-IRA-DPA-30001",
+          "name": "IRA sec. 30001 appropriation for enhanced use of the Defense Production Act",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-ADCVD-AL-WIRE-CABLE",
+          "name": "Anti-dumping and countervailing duty orders on aluminium wire and cable",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ADCVD-LPT-KOREA",
+          "name": "Anti-dumping order on large power transformers from Korea",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BPS-EQUIPMENT-EO",
+          "name": "Executive order declaring a national emergency to secure the bulk-power system",
+          "status": "unknown",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "dod_dpa_t3", "doe", "doe_ceser", "treasury_irs", "treasury_otp", "usitc"],
+      "authorities": ["dpa_title_iii", "ira_30001_dpa", "irc_48c", "irc_6417", "irc_6418", "tariff_act_1930_adcvd"],
+      "committees": ["hsap02", "hsba00", "hswm00", "hswm04", "jstx00", "ssbk00", "ssfi00"],
+      "instruments": ["capital_grant", "import_tariff_or_restriction", "investment_tax_credit", "strategy_or_announcement", "trade_remedy"]
+    },
+    {
+      "cell": "Electric Grid|Components",
+      "tech": "Electric Grid",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-ARPAE-HVDC",
+          "name": "ARPA-E HVDC technology funding",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-GRID-RDD",
+          "name": "DOE grid technology demonstration and testing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "formal_eligibility"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-IRA-DPA-30001",
+          "name": "IRA sec. 30001 appropriation for enhanced use of the Defense Production Act",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-ALUMINIUM",
+          "name": "Section 232 aluminium tariffs and aluminium import licensing",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-COPPER",
+          "name": "Section 232 copper tariffs",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BPS-EQUIPMENT-EO",
+          "name": "Executive order declaring a national emergency to secure the bulk-power system",
+          "status": "unknown",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FCC-COVERED-INVERTERS",
+          "name": "FCC Covered List addition of foreign-produced power inverters",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_bis", "dod_dpa_t3", "doe", "doe_arpa_e", "doe_ceser", "doe_oe", "treasury_irs", "treasury_otp"],
+      "authorities": ["arpa_e_42usc16538", "dpa_title_iii", "ira_30001_dpa", "irc_48c", "irc_6417", "irc_6418", "tea1962_232"],
+      "committees": ["hsap02", "hsap10", "hsba00", "hssy00", "hssy20", "hswm00", "hswm04", "jstx00", "ssbk00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "demonstration_funding", "import_tariff_or_restriction", "investment_tax_credit", "rd_grant_mission", "standards_certification_testing", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-GRID-RDD",
+          "name": "DOE grid technology demonstration and testing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-NSF-ENGINES",
+          "name": "NSF Regional Innovation Engines",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-RUS-NEW-ERA",
+          "name": "USDA Empowering Rural America (New ERA) program",
+          "status": "unknown",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-FED-ENERGY-PERMITTING",
+          "name": "Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FERC-1920",
+          "name": "FERC Order No. 1920: long-term regional transmission planning and cost allocation",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-FED-TRANSMISSION-LOANS",
+          "name": "Federal transmission loans (IRA sec. 50151 Transmission Facility Financing; WAPA Transmission Infrastructure Program)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-FED-TRANSMISSION-SITING",
+          "name": "Federal transmission siting support (IRA sec. 50152 grants; DOE permitting assistance)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRA-TRANSMISSION-PLANNING",
+          "name": "Interregional and offshore wind transmission planning, modeling and analysis (IRA sec. 50153)",
+          "status": "active_legacy_only",
+          "financial_forms": ["coordination", "technical_assistance"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-TFP",
+          "name": "Transmission Facilitation Program (IIJA sec. 40106)",
+          "status": "active_legacy_only",
+          "financial_forms": ["capacity_contract", "direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-GRIP",
+          "name": "Grid Resilience and Innovation Partnerships (GRIP) and grid resilience grants (IIJA secs. 40101, 40103(b), 40107)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-RURAL-TRIBAL-ENERGY-FINANCE",
+          "name": "Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-BABA",
+          "name": "Build America, Buy America Act domestic preference for federally assisted infrastructure",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BPS-EQUIPMENT-EO",
+          "name": "Executive order declaring a national emergency to secure the bulk-power system",
+          "status": "unknown",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ceq", "dod_dpa_t3", "doe", "doe_ceser", "doe_gdo", "doe_lpo", "doe_oe", "doe_oig", "doi", "dot_fhwa", "ferc", "nsf_tip", "omb", "permitting_council", "usda_rus"],
+      "authorities": ["baba_iija", "dpa_title_iii", "energy_dominance_financing_obbba", "epact05_t17_1706", "fast41", "fcra_1990", "fpa_216_siting", "fpa_rates_205_206", "iija_40101_grid_resilience", "iija_40103_grid_innovation", "iija_40106_tfp", "ira_50151_transmission_facilitation", "irc_tribal_energy_loan_guarantee", "nepa_1969", "nsf_tip_chips_science"],
+      "committees": ["hsap00", "hsap02", "hsap10", "hsap19", "hsba00", "hsbu00", "hsgo00", "hsif00", "hsif03", "hsii00", "hspw00", "hssy00", "hssy15", "ssbk00", "ssbu00", "sscm00", "sseg00", "ssev00", "ssga00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "enabling_infrastructure", "import_tariff_or_restriction", "loan_guarantee", "long_term_offtake", "market_design_reform", "permitting_reform", "public_data_information", "rd_grant_mission", "standards_certification_testing", "strategy_or_announcement", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Grid|Extraction",
+      "tech": "Electric Grid",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-USG-EQUITY-MINERALS",
+          "name": "US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter)",
+          "status": "active",
+          "financial_forms": ["equity", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-MINERALS-PERMITTING",
+          "name": "Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group)",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-COPPER-MINE",
+          "name": "Michigan funding for the Copperwood copper mine",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-301-CHINA-EV-MAGNETS",
+          "name": "Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["cbp", "doc_chips", "dod", "doi", "exim", "nedc", "permitting_council", "state_economic_development_agencies", "ustr"],
+      "authorities": ["chips_incentives_15usc4652", "exim_act_1945", "fast41", "fcra_1990", "nepa_1969", "ta1974_301", "tariff_act_1930_307", "uflpa_2021"],
+      "committees": ["hsap00", "hsap04", "hsba00", "hsbu00", "hsfa00", "hsif00", "hsii00", "hsju00", "hssy00", "hswm00", "hswm04", "ssbk00", "ssbu00", "sscm00", "ssev00", "ssfi00", "ssfr00", "ssga00"],
+      "instruments": ["capital_grant", "export_finance_promotion", "import_tariff_or_restriction", "loan_guarantee", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Electric Grid|Recovery",
+      "tech": "Electric Grid",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-DOE-IDP-GRID-MATERIALS",
+          "name": "DOE Industrial Demonstrations Program awards to grid-material plants",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-GRID-RDD",
+          "name": "DOE grid technology demonstration and testing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["doe", "doe_oced", "doe_oe", "treasury_irs", "treasury_otp"],
+      "authorities": ["irc_48c", "irc_6417", "irc_6418"],
+      "committees": ["hswm00", "jstx00", "ssfi00"],
+      "instruments": ["demonstration_funding", "foak_commercial_support", "investment_tax_credit", "standards_certification_testing"]
+    },
+    {
+      "cell": "Electric Grid|Refining",
+      "tech": "Electric Grid",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-DOE-IDP-GRID-MATERIALS",
+          "name": "DOE Industrial Demonstrations Program awards to grid-material plants",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-GRID-RDD",
+          "name": "DOE grid technology demonstration and testing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DLA-GOES-CONTRACT",
+          "name": "DLA five-year grain-oriented electrical steel (GOES) supply contract with Cleveland-Cliffs (USD 400m)",
+          "status": "active",
+          "financial_forms": ["procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-USG-EQUITY-MINERALS",
+          "name": "US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter)",
+          "status": "active",
+          "financial_forms": ["equity", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-ALUMINIUM",
+          "name": "Section 232 aluminium tariffs and aluminium import licensing",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-ALUMINIUM-ONSHORING",
+          "name": "Section 232 primary aluminum onshoring program (Proclamation 11045)",
+          "status": "unknown",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["cbp", "dla_sm", "doc", "doc_bis", "doc_chips", "dod", "dod_dpa_t3", "doe", "doe_oced", "doe_oe", "treasury_irs", "treasury_otp"],
+      "authorities": ["chips_incentives_15usc4652", "dpa_title_iii", "irc_45x", "irc_48c", "irc_6417", "irc_6418", "stockpiling_act", "tariff_act_1930_307", "tea1962_232", "uflpa_2021"],
+      "committees": ["hsap02", "hsas00", "hsba00", "hsfa00", "hsif00", "hsju00", "hssy00", "hswm00", "hswm04", "jstx00", "ssas00", "ssbk00", "sscm00", "ssfi00", "ssfr00"],
+      "instruments": ["demonstration_funding", "foak_commercial_support", "government_procurement", "import_tariff_or_restriction", "investment_tax_credit", "production_incentive", "public_equity", "standards_certification_testing", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Electric Vehicles|All",
+      "tech": "Electric Vehicles",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_mesc"],
+      "authorities": ["iija_40207_battery", "iija_40209_adv_mfg"],
+      "committees": ["hsap10", "hsif00", "sseg00"],
+      "instruments": ["capital_grant"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-DOE-MESC-IRA-50143",
+          "name": "Domestic Manufacturing Conversion Grants (IRA sec. 50143)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-EV-MFG-GRANTS",
+          "name": "DOE Domestic Manufacturing Conversion Grants (IRA sec. 50143) - IPS intervention record",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-SUPERTRUCK3",
+          "name": "DOE SuperTruck 3 medium- and heavy-duty truck demonstrations",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-AUTO-232",
+          "name": "Section 232 tariffs on automobiles, light trucks, parts and medium/heavy trucks",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-FTA-LOW-NO",
+          "name": "FTA Low or No Emission Vehicle Program (49 U.S.C. 5339(c))",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-STATE-EV-INCENTIVES",
+          "name": "State incentive packages for EV plants",
+          "status": "unknown",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-30D",
+          "name": "Clean vehicle credit (IRC 30D)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-OBBBA-AUTO-LOAN-INTEREST",
+          "name": "Deduction for qualified passenger vehicle loan interest (IRC 163(h)(4))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "US-DOE-ATVM",
+          "name": "Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-DOE-LOANS-EV",
+          "name": "DOE ATVM loans to EV makers (Rivian Georgia, CelLink)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-301-CHINA-EV-MAGNETS",
+          "name": "Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_bis", "doe", "doe_eere", "doe_lpo", "doe_mesc", "dot_fta", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "ustr"],
+      "authorities": ["eisa07_136_atvm", "fcra_1990", "fta_low_no_49usc5339c", "ira_50143_mfg_conversion", "irc_30d", "irc_48c", "irc_6417", "irc_6418", "ta1974_301", "tea1962_232"],
+      "committees": ["hsap00", "hsap10", "hsap20", "hsbu00", "hsif00", "hspw00", "hspw12", "hswm00", "hswm04", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "government_procurement", "import_tariff_or_restriction", "investment_tax_credit"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-BIL-BATTERY-GRANTS",
+          "name": "DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DOE-MESC-IRA-50143",
+          "name": "Domestic Manufacturing Conversion Grants (IRA sec. 50143)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-EV-MFG-GRANTS",
+          "name": "DOE Domestic Manufacturing Conversion Grants (IRA sec. 50143) - IPS intervention record",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-VTO-RDD",
+          "name": "DOE Vehicle Technologies Office RD&D and Clean Cities",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-REE-GRANTS",
+          "name": "DOE rare-earth and critical-material grants (Energy Act 2020 sec. 7001 as amended by IIJA sec. 40205)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DFARS-MAGNET-RESTRICTION",
+          "name": "Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872)",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOD-MP-PRICE-FLOOR",
+          "name": "DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-REE-MAGNETS",
+          "name": "DoD DPA Title III and Industrial Base Analysis and Sustainment awards for rare-earth separation and magnets",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-REE-MAGNET-FINANCE",
+          "name": "Federal and state finance for magnet and rare-earth plants (Vulcan Elements, ReElement, USA Rare Earth, state grants)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-AUTO-232",
+          "name": "Section 232 tariffs on automobiles, light trucks, parts and medium/heavy trucks",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-BATTERY-INCENTIVES",
+          "name": "State incentive packages for battery plants",
+          "status": "unknown",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-STATE-EV-INCENTIVES",
+          "name": "State incentive packages for EV plants",
+          "status": "unknown",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-DOE-ATVM",
+          "name": "Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LOANS-EV",
+          "name": "DOE ATVM loans to EV makers (Rivian Georgia, CelLink)",
+          "status": "active_legacy_only",
+          "financial_forms": ["direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-301-CHINA-BATT",
+          "name": "Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-301-CHINA-EV-MAGNETS",
+          "name": "Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc", "doc_bis", "dod", "dod_dpa_t3", "dod_ibp", "dod_osc", "doe", "doe_eere", "doe_fecm", "doe_lpo", "doe_mesc", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "ustr"],
+      "authorities": ["dpa_title_iii", "eisa07_136_atvm", "energy_act_2020_critical_minerals", "fcra_1990", "iija_40207_battery", "ira_50143_mfg_conversion", "irc_48c", "irc_6417", "irc_6418", "magnets_10usc4872", "osc_10usc149", "ta1974_301", "tea1962_232"],
+      "committees": ["hsap00", "hsap02", "hsap10", "hsas00", "hsba00", "hsbu00", "hsif00", "hsii00", "hssy00", "hswm00", "hswm04", "jstx00", "ssas00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "price_floor_cfd", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-VTO-RDD",
+          "name": "DOE Vehicle Technologies Office RD&D and Clean Cities",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DOE-SUPERTRUCK3",
+          "name": "DOE SuperTruck 3 medium- and heavy-duty truck demonstrations",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-FTA-LOW-NO",
+          "name": "FTA Low or No Emission Vehicle Program (49 U.S.C. 5339(c))",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-FUEL-ECONOMY-LABEL",
+          "name": "EPA/DOT fuel economy and environment label and Green Vehicle Guide",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-NEVI-CFI",
+          "name": "NEVI Formula Program and Charging and Fueling Infrastructure grants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-30C",
+          "name": "Alternative fuel vehicle refueling property credit (IRC 30C)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-30D",
+          "name": "Clean vehicle credit (IRC 30D)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-45W",
+          "name": "Qualified commercial clean vehicles credit (IRC 45W)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-OBBBA-AUTO-LOAN-INTEREST",
+          "name": "Deduction for qualified passenger vehicle loan interest (IRC 163(h)(4))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "US-BABA",
+          "name": "Build America, Buy America Act domestic preference for federally assisted infrastructure",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_eere", "dot", "dot_fhwa", "dot_fta", "epa", "joint_office", "omb", "treasury_irs", "treasury_otp"],
+      "authorities": ["baba_iija", "cfi_23usc151", "fta_low_no_49usc5339c", "iija_nevi_formula", "irc_30c", "irc_30d", "irc_45w", "irc_6417", "irc_6418"],
+      "committees": ["hsap20", "hsgo00", "hspw00", "hspw12", "hswm00", "jstx00", "ssbk00", "ssev00", "ssfi00", "ssga00"],
+      "instruments": ["capital_grant", "demonstration_funding", "domestic_content_rule", "enabling_infrastructure", "government_procurement", "investment_tax_credit", "public_data_information", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Extraction",
+      "tech": "Electric Vehicles",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DFARS-MAGNET-RESTRICTION",
+          "name": "Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872)",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOD-MP-PRICE-FLOOR",
+          "name": "DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DPA-T3-MATERIALS",
+          "name": "Defense Production Act Title III awards for battery and grid materials",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["dod", "dod_dpa_t3", "dod_ibp", "dod_osc"],
+      "authorities": ["dpa_title_iii", "magnets_10usc4872", "osc_10usc149"],
+      "committees": ["hsap02", "hsas00", "hsba00", "ssas00", "ssbk00"],
+      "instruments": ["capital_grant", "domestic_content_rule", "price_floor_cfd"]
+    },
+    {
+      "cell": "Electric Vehicles|Recovery",
+      "tech": "Electric Vehicles",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-BIS-BLACKMASS-EXPORTS",
+          "name": "DPAS directive allocation order on black mass and tungsten waste and scrap",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doc_bis"],
+      "authorities": ["dpa_title_i"],
+      "committees": ["hsba00", "ssbk00"],
+      "instruments": ["export_investment_controls"]
+    },
+    {
+      "cell": "Electric Vehicles|Refining",
+      "tech": "Electric Vehicles",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-DFARS-MAGNET-RESTRICTION",
+          "name": "Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872)",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOD-MP-PRICE-FLOOR",
+          "name": "DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-REE-MAGNETS",
+          "name": "DoD DPA Title III and Industrial Base Analysis and Sustainment awards for rare-earth separation and magnets",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-DOW-SERRA-VERDE-OFFTAKE",
+          "name": "Department of War commitment of USD 1.1bn for rare-earth offtake from Serra Verde (Brazil)",
+          "status": "active",
+          "financial_forms": ["procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DPA-T3-MATERIALS",
+          "name": "Defense Production Act Title III awards for battery and grid materials",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["dod", "dod_dpa_t3", "dod_ibp", "dod_osc", "doe", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "fcra_1990", "irc_45x", "irc_48c", "irc_6417", "irc_6418", "magnets_10usc4872", "osc_10usc149"],
+      "committees": ["hsap00", "hsap02", "hsas00", "hsba00", "hsbu00", "hswm00", "jstx00", "ssas00", "ssbk00", "ssbu00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "domestic_content_rule", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "price_floor_cfd", "production_incentive"]
+    },
+    {
+      "cell": "Gas|All",
+      "tech": "Gas",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-USTDA-GRANTS",
+          "name": "U.S. Trade and Development Agency project preparation grants",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-IRA-METHANE",
+          "name": "Methane Emissions Reduction Program (Clean Air Act sec. 136) and waste emissions charge",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_fecm", "epa", "ustda"],
+      "authorities": ["ustda_faa_661"],
+      "committees": ["hsap04", "hsfa00", "ssfr00"],
+      "instruments": ["capital_grant", "carbon_pricing", "export_finance_promotion"]
+    },
+    {
+      "cell": "Gas|Assembly",
+      "tech": "Gas",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-ALASKA-LNG-SUPPORT",
+          "name": "Alaska LNG support: Alaska Natural Gas Pipeline Act loan-guarantee authority and 2025 executive priority",
+          "status": "unknown",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EPA-OOOOB-METHANE",
+          "name": "EPA methane standards for oil and gas (NSPS OOOOb / EG OOOOc)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FERC-PIPELINE-CERTIFICATES",
+          "name": "Natural Gas Act section 7 pipeline certificates",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-ADCVD-OCTG-PIPE",
+          "name": "Anti-dumping and countervailing duty orders on oil country tubular goods and line, seamless and large-diameter pipe",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "ceq", "doc_ita", "dod_dpa_t3", "doe", "epa", "ferc", "permitting_council", "usitc"],
+      "authorities": ["caa_111_methane", "dpa_title_iii", "nepa_1969", "tariff_act_1930_adcvd"],
+      "committees": ["hsap02", "hsba00", "hsif00", "hsif18", "hsii00", "hswm00", "hswm04", "ssbk00", "ssev00", "ssfi00"],
+      "instruments": ["enabling_infrastructure", "loan_guarantee", "performance_standard", "permitting_reform", "strategy_or_announcement", "trade_remedy"]
+    },
+    {
+      "cell": "Gas|Components",
+      "tech": "Gas",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-ADCVD-OCTG-PIPE",
+          "name": "Anti-dumping and countervailing duty orders on oil country tubular goods and line, seamless and large-diameter pipe",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "usitc"],
+      "authorities": ["tariff_act_1930_adcvd"],
+      "committees": ["hswm00", "hswm04", "ssfi00"],
+      "instruments": ["trade_remedy"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-COAL-PLANT-FUNDING",
+          "name": "DOE $625m coal plant recommissioning and retrofit funding (Sep 2025)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-H2HUBS",
+          "name": "Regional Clean Hydrogen Hubs (IIJA sec. 40314; EPAct 2005 sec. 813)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-CA-SGIP",
+          "name": "California Self-Generation Incentive Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FERC-PIPELINE-CERTIFICATES",
+          "name": "Natural Gas Act section 7 pipeline certificates",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FTA-LOW-NO",
+          "name": "FTA Low or No Emission Vehicle Program (49 U.S.C. 5339(c))",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-NEVI-CFI",
+          "name": "NEVI Formula Program and Charging and Fueling Infrastructure grants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PURPA",
+          "name": "PURPA section 210: utility purchase obligation from qualifying facilities at avoided cost",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-RGGI",
+          "name": "Regional Greenhouse Gas Initiative",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-45Q",
+          "name": "Carbon oxide sequestration credit (IRC 45Q)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RURAL-TRIBAL-ENERGY-FINANCE",
+          "name": "Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["doe", "doe_lpo", "doe_oced", "doe_oig", "dot_fhwa", "dot_fta", "ferc", "joint_office", "omb", "state_utility_commissions", "treasury_irs", "treasury_otp", "usda_rus"],
+      "authorities": ["baba_iija", "cfi_23usc151", "energy_dominance_financing_obbba", "epact05_t17_1706", "fcra_1990", "fta_low_no_49usc5339c", "iija_40314_h2hubs", "iija_nevi_formula", "irc_45q", "irc_6417", "irc_6418", "irc_tribal_energy_loan_guarantee", "purpa_210"],
+      "committees": ["hsap00", "hsap10", "hsap20", "hsbu00", "hsgo00", "hsif00", "hsif03", "hspw00", "hspw12", "hssy00", "hswm00", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssev00", "ssfi00", "ssga00"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "demand_mandate", "demonstration_funding", "domestic_content_rule", "enabling_infrastructure", "government_procurement", "loan_guarantee", "long_term_offtake", "production_incentive"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-EPA-OOOOB-METHANE",
+          "name": "EPA methane standards for oil and gas (NSPS OOOOb / EG OOOOc)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-LEASING-ROYALTY",
+          "name": "Federal oil, gas and coal leasing mandates and royalty changes (P.L. 119-21 Title V)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-IRA-METHANE",
+          "name": "Methane Emissions Reduction Program (Clean Air Act sec. 136) and waste emissions charge",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-METHANE-RULES",
+          "name": "State methane and venting rules for oil and gas",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-45Q",
+          "name": "Carbon oxide sequestration credit (IRC 45Q)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ceq", "doe_fecm", "doi", "epa", "ferc", "permitting_council", "treasury_irs", "treasury_otp"],
+      "authorities": ["caa_111_methane", "irc_45q", "irc_6417", "irc_6418", "mineral_leasing_act", "nepa_1969"],
+      "committees": ["hsif00", "hsif18", "hsii00", "hsii06", "hswm00", "jstx00", "sseg00", "ssev00", "ssfi00"],
+      "instruments": ["capital_grant", "carbon_pricing", "investment_tax_credit", "performance_standard", "permitting_reform", "production_incentive"]
+    },
+    {
+      "cell": "Gas|Refining",
+      "tech": "Gas",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-ALASKA-LNG-SUPPORT",
+          "name": "Alaska LNG support: Alaska Natural Gas Pipeline Act loan-guarantee authority and 2025 executive priority",
+          "status": "unknown",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EXIM-DFC-LNG",
+          "name": "EXIM and DFC finance for overseas LNG and upstream projects using US goods and services",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-TRADE-DEAL-ENERGY-PURCHASES",
+          "name": "Energy purchase pledges in the 2025 trade frameworks (EU, Japan, Korea)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EPA-OOOOB-METHANE",
+          "name": "EPA methane standards for oil and gas (NSPS OOOOb / EG OOOOc)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-LNG-INCENTIVES",
+          "name": "State tax relief for LNG and gas-processing plants (Louisiana, Texas)",
+          "status": "active_legacy_only",
+          "financial_forms": ["tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-STATE-METHANE-RULES",
+          "name": "State methane and venting rules for oil and gas",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LNG-EXPORT-APPROVALS",
+          "name": "DOE LNG export authorisations to non-FTA countries",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["ceq", "dfc", "dod_dpa_t3", "doe", "doe_fecm", "epa", "exim", "ferc", "permitting_council", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "ustr"],
+      "authorities": ["build_act_2018", "caa_111_methane", "dpa_title_iii", "exim_act_1945", "fcra_1990", "nepa_1969"],
+      "committees": ["hsap00", "hsap02", "hsap04", "hsba00", "hsbu00", "hsfa00", "hsif00", "hsif18", "hsii00", "ssbk00", "ssbu00", "ssev00", "ssfr00"],
+      "instruments": ["export_finance_promotion", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "performance_standard", "permitting_reform", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Geothermal|All",
+      "tech": "Geothermal",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-CTEP",
+          "name": "EXIM Program on China and Transformational Exports",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_mesc", "exim", "treasury"],
+      "authorities": ["exim_act_1945", "fcra_1990", "iija_40207_battery", "iija_40209_adv_mfg"],
+      "committees": ["hsap00", "hsap04", "hsap10", "hsba00", "hsbu00", "hsif00", "ssbk00", "ssbu00", "sseg00"],
+      "instruments": ["capital_grant", "export_finance_promotion"]
+    },
+    {
+      "cell": "Geothermal|Components",
+      "tech": "Geothermal",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe", "treasury_irs", "treasury_otp"],
+      "authorities": ["irc_48c", "irc_6417", "irc_6418"],
+      "committees": ["hswm00", "jstx00", "ssfi00"],
+      "instruments": ["investment_tax_credit"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-GTO-RDD",
+          "name": "DOE Geothermal Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-FED-ENERGY-PERMITTING",
+          "name": "Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-PURPA",
+          "name": "PURPA section 210: utility purchase obligation from qualifying facilities at avoided cost",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-STATE-RPS",
+          "name": "State renewable portfolio standards",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ceq", "doe_fecm", "doe_lpo", "doe_oig", "doi", "ferc", "omb", "permitting_council", "state_utility_commissions", "treasury_irs", "treasury_otp"],
+      "authorities": ["energy_dominance_financing_obbba", "epact05_t17_1706", "fast41", "fcra_1990", "irc_45y", "irc_48e", "irc_6417", "irc_6418", "nepa_1969", "purpa_210"],
+      "committees": ["hsap00", "hsbu00", "hsif00", "hsif03", "hsii00", "hswm00", "jstx00", "ssbu00", "sseg00", "ssev00", "ssfi00", "ssga00"],
+      "instruments": ["demand_mandate", "domestic_content_rule", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "permitting_reform", "production_incentive", "rd_grant_mission"]
+    },
+    {
+      "cell": "Geothermal|Extraction",
+      "tech": "Geothermal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DOE-GTO-RDD",
+          "name": "DOE Geothermal Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-FOSSIL-LEASING-ROYALTY",
+          "name": "Federal oil, gas and coal leasing mandates and royalty changes (P.L. 119-21 Title V)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["doe_fecm", "doi"],
+      "authorities": ["mineral_leasing_act"],
+      "committees": ["hsii00", "hsii06", "sseg00"],
+      "instruments": ["permitting_reform", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|All",
+      "tech": "Green Hydrogen",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["dod_osc", "doe_mesc"],
+      "authorities": ["fcra_1990", "iija_40207_battery", "iija_40209_adv_mfg", "osc_10usc149"],
+      "committees": ["hsap00", "hsap02", "hsap10", "hsas00", "hsbu00", "hsif00", "ssas00", "ssbu00", "sseg00"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee"]
+    },
+    {
+      "cell": "Green Hydrogen|Assembly",
+      "tech": "Green Hydrogen",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-DOE-H2-ELECTROLYSIS",
+          "name": "DOE Clean Hydrogen Electrolysis and Manufacturing and Recycling programs (EPAct 2005 secs. 815-816)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-IRA-DPA-30001",
+          "name": "IRA sec. 30001 appropriation for enhanced use of the Defense Production Act",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["dod_dpa_t3", "doe", "doe_eere", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "iija_40314_h2hubs", "ira_30001_dpa", "irc_48c", "irc_6417", "irc_6418"],
+      "committees": ["hsap02", "hsap10", "hsba00", "hsif00", "hssy00", "hswm00", "jstx00", "ssbk00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "demonstration_funding", "investment_tax_credit", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-DOE-H2-RDD",
+          "name": "DOE Hydrogen Program RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-H2-ELECTROLYSIS",
+          "name": "DOE Clean Hydrogen Electrolysis and Manufacturing and Recycling programs (EPAct 2005 secs. 815-816)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["doe", "doe_eere", "treasury_irs", "treasury_otp"],
+      "authorities": ["iija_40314_h2hubs", "irc_48c", "irc_6417", "irc_6418"],
+      "committees": ["hsap10", "hsif00", "hssy00", "hswm00", "jstx00", "sseg00", "ssfi00"],
+      "instruments": ["demonstration_funding", "investment_tax_credit", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-H2HUBS",
+          "name": "Regional Clean Hydrogen Hubs (IIJA sec. 40314; EPAct 2005 sec. 813)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-CA-SGIP",
+          "name": "California Self-Generation Incentive Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FTA-LOW-NO",
+          "name": "FTA Low or No Emission Vehicle Program (49 U.S.C. 5339(c))",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-NEVI-CFI",
+          "name": "NEVI Formula Program and Charging and Fueling Infrastructure grants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-STATE-H2",
+          "name": "State hydrogen measures (Colorado tax credits; California and other state programmes)",
+          "status": "unknown",
+          "financial_forms": ["tax_credit", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-45V",
+          "name": "Clean hydrogen production credit (IRC 45V)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-30C",
+          "name": "Alternative fuel vehicle refueling property credit (IRC 30C)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45W",
+          "name": "Qualified commercial clean vehicles credit (IRC 45W)",
+          "status": "terminated",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-H2",
+          "name": "DOE loan guarantee for ACES Delta hydrogen and storage project",
+          "status": "active_legacy_only",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["doe_lpo", "doe_oced", "dot_fhwa", "dot_fta", "joint_office", "state_utility_commissions", "treasury_irs", "treasury_otp"],
+      "authorities": ["baba_iija", "cfi_23usc151", "epact05_t17_1703", "fcra_1990", "fta_low_no_49usc5339c", "iija_40314_h2hubs", "iija_nevi_formula", "irc_30c", "irc_45v", "irc_45w", "irc_6417", "irc_6418"],
+      "committees": ["hsap00", "hsap10", "hsap20", "hsba00", "hsbu00", "hsgo00", "hsif00", "hspw00", "hspw12", "hssy00", "hswm00", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssev00", "ssfi00", "ssga00"],
+      "instruments": ["capital_grant", "demonstration_funding", "domestic_content_rule", "enabling_infrastructure", "government_procurement", "investment_tax_credit", "loan_guarantee", "production_incentive"]
+    },
+    {
+      "cell": "Green Hydrogen|Extraction",
+      "tech": "Green Hydrogen",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["dod_dpa_t3", "doe"],
+      "authorities": ["dpa_title_iii"],
+      "committees": ["hsap02", "hsba00", "ssbk00"],
+      "instruments": ["strategy_or_announcement"]
+    },
+    {
+      "cell": "Green Hydrogen|Recovery",
+      "tech": "Green Hydrogen",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-DOE-H2-ELECTROLYSIS",
+          "name": "DOE Clean Hydrogen Electrolysis and Manufacturing and Recycling programs (EPAct 2005 secs. 815-816)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_eere"],
+      "authorities": ["iija_40314_h2hubs"],
+      "committees": ["hsap10", "hsif00", "hssy00", "sseg00"],
+      "instruments": ["demonstration_funding", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|All",
+      "tech": "Nuclear",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EDA-TECH-HUBS",
+          "name": "Regional Technology and Innovation Hubs (Tech Hubs)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-TRADE-DEAL-ENERGY-PURCHASES",
+          "name": "Energy purchase pledges in the 2025 trade frameworks (EU, Japan, Korea)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["doc_eda", "dod_osc", "doe", "treasury_irs", "treasury_otp", "ustr"],
+      "authorities": ["eda_tech_hubs_15usc3722a", "fcra_1990", "irc_48c", "irc_6417", "irc_6418", "osc_10usc149"],
+      "committees": ["hsap00", "hsap02", "hsap19", "hsas00", "hsbu00", "hspw00", "hssy00", "hswm00", "jstx00", "ssas00", "ssbu00", "sscm00", "ssev00", "ssfi00"],
+      "instruments": ["concessional_loan", "export_finance_promotion", "investment_tax_credit", "loan_guarantee", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Nuclear|Assembly",
+      "tech": "Nuclear",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-DOE-GEN3-SMR",
+          "name": "DOE Generation III+ SMR Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-EXIM-NUCLEAR",
+          "name": "Export-Import Bank financing for US nuclear exports",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["doe_ne", "exim"],
+      "authorities": ["exim_act_1945"],
+      "committees": ["hsap04", "hsba00", "ssbk00"],
+      "instruments": ["export_finance_promotion", "foak_commercial_support"]
+    },
+    {
+      "cell": "Nuclear|Components",
+      "tech": "Nuclear",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-DOE-GEN3-SMR",
+          "name": "DOE Generation III+ SMR Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-NUCLEAR-RDD",
+          "name": "DOE and ARPA-E nuclear RD&D",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EXIM-NUCLEAR",
+          "name": "Export-Import Bank financing for US nuclear exports",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-WESTINGHOUSE-AP1000",
+          "name": "US government partnership with Westinghouse, Brookfield and Cameco for USD 80bn of AP1000 reactors",
+          "status": "proposed",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-LPO-NUCLEAR",
+          "name": "DOE loan programs nuclear lending (Vogtle 3-4; Palisades)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["doc", "doe_lpo", "doe_ne", "exim", "omb"],
+      "authorities": ["epact05_t17_1703", "exim_act_1945", "fcra_1990"],
+      "committees": ["hsap00", "hsap04", "hsap10", "hsba00", "hsbu00", "hsif00", "ssbk00", "ssbu00", "sseg00"],
+      "instruments": ["concessional_loan", "export_finance_promotion", "foak_commercial_support", "loan_guarantee", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-ARDP",
+          "name": "DOE Advanced Reactor Demonstration Program (EPAct 2005 sec. 959A)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-DOE-GEN3-SMR",
+          "name": "DOE Generation III+ SMR Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOE-LEU-HALEU",
+          "name": "DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173)",
+          "status": "active",
+          "financial_forms": ["procurement", "grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-RUS-NEW-ERA",
+          "name": "USDA Empowering Rural America (New ERA) program",
+          "status": "unknown",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "US-USTDA-GRANTS",
+          "name": "U.S. Trade and Development Agency project preparation grants",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-WESTINGHOUSE-AP1000",
+          "name": "US government partnership with Westinghouse, Brookfield and Cameco for USD 80bn of AP1000 reactors",
+          "status": "proposed",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-NRC-LICENSING-REFORM",
+          "name": "Nuclear licensing reform: ADVANCE Act and 2025 nuclear executive orders",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-45U-NUCLEAR",
+          "name": "Zero-emission nuclear power production credit (IRC 45U) and Civil Nuclear Credit program",
+          "status": "active",
+          "financial_forms": ["tax_credit", "procurement"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-LPO-NUCLEAR",
+          "name": "DOE loan programs nuclear lending (Vogtle 3-4; Palisades)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan"],
+          "basis": ["explicit_targeting", "formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["doc", "doe", "doe_lpo", "doe_ne", "doe_oig", "nrc", "omb", "treasury_irs", "treasury_otp", "usda_rus", "ustda"],
+      "authorities": ["advance_act_2024", "aea_1954_licensing", "energy_dominance_financing_obbba", "epact05_t17_1703", "epact05_t17_1706", "fcra_1990", "ira_50173_haleu", "irc_45u", "irc_45y", "irc_48e", "irc_6417", "irc_6418", "ustda_faa_661"],
+      "committees": ["hsap00", "hsap04", "hsap10", "hsba00", "hsbu00", "hsfa00", "hsif00", "hsif03", "hssy00", "hswm00", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssev00", "ssfi00", "ssfr00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "export_finance_promotion", "foak_commercial_support", "government_procurement", "investment_tax_credit", "loan_guarantee", "permitting_reform", "production_incentive", "strategic_stockpile", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Nuclear|Extraction",
+      "tech": "Nuclear",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-MINERALS-PERMITTING",
+          "name": "Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group)",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ceq", "doi", "ferc", "nedc", "permitting_council"],
+      "authorities": ["fast41", "nepa_1969"],
+      "committees": ["hsii00", "ssev00", "ssga00"],
+      "instruments": ["permitting_reform"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-DOE-NUCLEAR-RDD",
+          "name": "DOE and ARPA-E nuclear RD&D",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["doe_ne"],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-DOE-LEU-HALEU",
+          "name": "DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173)",
+          "status": "active",
+          "financial_forms": ["procurement", "grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-DOE-NUCLEAR-RDD",
+          "name": "DOE and ARPA-E nuclear RD&D",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RUSSIA-URANIUM-BAN",
+          "name": "Prohibiting Russian Uranium Imports Act",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-NRC-LICENSING-REFORM",
+          "name": "Nuclear licensing reform: ADVANCE Act and 2025 nuclear executive orders",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-301-CHINA-EV-MAGNETS",
+          "name": "Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "doe", "doe_ne", "dos", "nrc", "ustr"],
+      "authorities": ["advance_act_2024", "aea_1954_licensing", "ira_50173_haleu", "russian_uranium_ban_act", "ta1974_301"],
+      "committees": ["hsif00", "hsif03", "hssy00", "hswm00", "hswm04", "sseg00", "ssev00", "ssfi00"],
+      "instruments": ["government_procurement", "import_tariff_or_restriction", "permitting_reform", "rd_grant_mission", "strategic_stockpile"]
+    },
+    {
+      "cell": "Oil|All",
+      "tech": "Oil",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-TRADE-DEAL-ENERGY-PURCHASES",
+          "name": "Energy purchase pledges in the 2025 trade frameworks (EU, Japan, Korea)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ustr"],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["export_finance_promotion"]
+    },
+    {
+      "cell": "Oil|Assembly",
+      "tech": "Oil",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-ADCVD-OCTG-PIPE",
+          "name": "Anti-dumping and countervailing duty orders on oil country tubular goods and line, seamless and large-diameter pipe",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "dod_dpa_t3", "usitc"],
+      "authorities": ["dpa_title_iii", "tariff_act_1930_adcvd"],
+      "committees": ["hsap02", "hsba00", "hswm00", "hswm04", "ssbk00", "ssfi00"],
+      "instruments": ["strategy_or_announcement", "trade_remedy"]
+    },
+    {
+      "cell": "Oil|Components",
+      "tech": "Oil",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-ADCVD-OCTG-PIPE",
+          "name": "Anti-dumping and countervailing duty orders on oil country tubular goods and line, seamless and large-diameter pipe",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_ita", "usitc"],
+      "authorities": ["tariff_act_1930_adcvd"],
+      "committees": ["hswm00", "hswm04", "ssfi00"],
+      "instruments": ["trade_remedy"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-RGGI",
+          "name": "Regional Greenhouse Gas Initiative",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": [],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["carbon_pricing"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EPA-OOOOB-METHANE",
+          "name": "EPA methane standards for oil and gas (NSPS OOOOb / EG OOOOc)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-LEASING-ROYALTY",
+          "name": "Federal oil, gas and coal leasing mandates and royalty changes (P.L. 119-21 Title V)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-IRA-METHANE",
+          "name": "Methane Emissions Reduction Program (Clean Air Act sec. 136) and waste emissions charge",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-METHANE-RULES",
+          "name": "State methane and venting rules for oil and gas",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-45Q",
+          "name": "Carbon oxide sequestration credit (IRC 45Q)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-SPR-REFILL",
+          "name": "Strategic Petroleum Reserve refill purchases and maintenance",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["ceq", "dod_dpa_t3", "doe_fecm", "doi", "epa", "ferc", "permitting_council", "treasury_irs", "treasury_otp"],
+      "authorities": ["caa_111_methane", "dpa_title_iii", "irc_45q", "irc_6417", "irc_6418", "mineral_leasing_act", "nepa_1969"],
+      "committees": ["hsap02", "hsba00", "hsif00", "hsif18", "hsii00", "hsii06", "hswm00", "jstx00", "ssbk00", "sseg00", "ssev00", "ssfi00"],
+      "instruments": ["capital_grant", "carbon_pricing", "investment_tax_credit", "performance_standard", "permitting_reform", "production_incentive", "strategic_stockpile", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Oil|Refining",
+      "tech": "Oil",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-DPA-FOSSIL-2026",
+          "name": "April 2026 Defense Production Act determinations for coal, petroleum and natural-gas capacity",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-PIPELINE-PERMITTING-2023-25",
+          "name": "Pipeline and energy permitting changes 2023-25",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-FOSSIL-TAX-PREFERENCES",
+          "name": "Oil and gas tax preferences (IRC 263(c), 613A, 7704(d))",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-1706",
+          "name": "Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ceq", "dod_dpa_t3", "doe_lpo", "doe_oig", "exim", "ferc", "omb", "permitting_council", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "energy_dominance_financing_obbba", "epact05_t17_1706", "exim_act_1945", "fcra_1990", "nepa_1969"],
+      "committees": ["hsap00", "hsap02", "hsap04", "hsba00", "hsbu00", "hsif00", "hsii00", "ssbk00", "ssbu00", "sseg00", "ssev00"],
+      "instruments": ["export_finance_promotion", "investment_tax_credit", "loan_guarantee", "permitting_reform", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Solar|All",
+      "tech": "Solar",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-CTEP",
+          "name": "EXIM Program on China and Transformational Exports",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-IRA-DPA-30001",
+          "name": "IRA sec. 30001 appropriation for enhanced use of the Defense Production Act",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["dod_osc", "doe", "doe_mesc", "exim", "treasury", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "exim_act_1945", "fcra_1990", "iija_40207_battery", "iija_40209_adv_mfg", "ira_30001_dpa", "irc_48c", "irc_6417", "irc_6418", "osc_10usc149"],
+      "committees": ["hsap00", "hsap02", "hsap04", "hsap10", "hsas00", "hsba00", "hsbu00", "hsif00", "hswm00", "jstx00", "ssas00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "export_finance_promotion", "investment_tax_credit", "loan_guarantee"]
+    },
+    {
+      "cell": "Solar|Assembly",
+      "tech": "Solar",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-DOE-SETO-RDD",
+          "name": "DOE Solar Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-SOLAR-INCENTIVES",
+          "name": "State incentives for solar manufacturing",
+          "status": "unknown",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-SOLAR",
+          "name": "Prohibited-foreign-entity rules for solar components (45X) and solar facilities (45Y/48E)",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DOE-LPO-SOLAR",
+          "name": "DOE loan guarantees for solar (Qcells, Sunnova)",
+          "status": "active_legacy_only",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-201-SOLAR-SAFEGUARD",
+          "name": "Section 201 safeguard on crystalline silicon photovoltaic cells and modules",
+          "status": "expired",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-POLYSILICON",
+          "name": "Section 232 polysilicon action: minimum import prices and duty on derivatives",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ADCVD-SOLAR",
+          "name": "Anti-dumping and countervailing duty orders on crystalline silicon photovoltaic cells and modules",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BUY-AMERICAN-PV",
+          "name": "Federal Buy American procurement rules for photovoltaic devices",
+          "status": "active",
+          "financial_forms": ["domestic_preference", "procurement"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc_bis", "doc_ita", "dod_dpa_t3", "doe", "doe_eere", "doe_lpo", "omb", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "usitc", "ustr"],
+      "authorities": ["buy_american_act", "dpa_title_iii", "epact05_t17_1703", "epact05_t17_1706", "irc_45x", "irc_45y", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "ta1974_201", "tariff_act_1930_307", "tariff_act_1930_adcvd", "tea1962_232", "uflpa_2021"],
+      "committees": ["hsap02", "hsap10", "hsba00", "hsfa00", "hsgo00", "hsif00", "hsju00", "hswm00", "hswm04", "jstx00", "ssbk00", "sseg00", "ssfi00", "ssfr00", "ssga00"],
+      "instruments": ["capital_grant", "domestic_content_rule", "government_procurement", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "production_incentive", "rd_grant_mission", "strategy_or_announcement", "trade_remedy"]
+    },
+    {
+      "cell": "Solar|Components",
+      "tech": "Solar",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-DOE-SETO-RDD",
+          "name": "DOE Solar Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DPA-DETERMINATIONS",
+          "name": "Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)",
+          "status": "active",
+          "financial_forms": ["none"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-STATE-SOLAR-INCENTIVES",
+          "name": "State incentives for solar manufacturing",
+          "status": "unknown",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-SOLAR",
+          "name": "Prohibited-foreign-entity rules for solar components (45X) and solar facilities (45Y/48E)",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DOE-LPO-SOLAR",
+          "name": "DOE loan guarantees for solar (Qcells, Sunnova)",
+          "status": "active_legacy_only",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-201-SOLAR-SAFEGUARD",
+          "name": "Section 201 safeguard on crystalline silicon photovoltaic cells and modules",
+          "status": "expired",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-POLY-ONSHORING",
+          "name": "Section 232 polysilicon onshoring program (Proclamation 11052)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-232-POLYSILICON",
+          "name": "Section 232 polysilicon action: minimum import prices and duty on derivatives",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ADCVD-SOLAR",
+          "name": "Anti-dumping and countervailing duty orders on crystalline silicon photovoltaic cells and modules",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-BPS-EQUIPMENT-EO",
+          "name": "Executive order declaring a national emergency to secure the bulk-power system",
+          "status": "unknown",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FCC-COVERED-INVERTERS",
+          "name": "FCC Covered List addition of foreign-produced power inverters",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc", "doc_bis", "doc_ita", "dod_dpa_t3", "doe", "doe_ceser", "doe_eere", "doe_lpo", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "usitc", "ustr"],
+      "authorities": ["dpa_title_iii", "epact05_t17_1703", "epact05_t17_1706", "irc_45x", "irc_45y", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "ta1974_201", "tariff_act_1930_307", "tariff_act_1930_adcvd", "tea1962_232", "uflpa_2021"],
+      "committees": ["hsap02", "hsap10", "hsba00", "hsfa00", "hsif00", "hsju00", "hswm00", "hswm04", "jstx00", "ssbk00", "sseg00", "ssfi00", "ssfr00"],
+      "instruments": ["capital_grant", "domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "production_incentive", "rd_grant_mission", "strategy_or_announcement", "trade_remedy"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-SETO-RDD",
+          "name": "DOE Solar Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RUS-NEW-ERA",
+          "name": "USDA Empowering Rural America (New ERA) program",
+          "status": "unknown",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-CA-SGIP",
+          "name": "California Self-Generation Incentive Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FED-ENERGY-PERMITTING",
+          "name": "Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FERC-INTERCONNECTION",
+          "name": "FERC small generator interconnection procedures and agreement (up to 20 MW)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "US-PURPA",
+          "name": "PURPA section 210: utility purchase obligation from qualifying facilities at avoided cost",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-SOLSMART",
+          "name": "DOE SolSmart and Solar Energy Innovation Network technical assistance",
+          "status": "active",
+          "financial_forms": ["technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-STATE-RPS",
+          "name": "State renewable portfolio standards",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-SOLAR",
+          "name": "Prohibited-foreign-entity rules for solar components (45X) and solar facilities (45Y/48E)",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-DOE-LPO-SOLAR",
+          "name": "DOE loan guarantees for solar (Qcells, Sunnova)",
+          "status": "active_legacy_only",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-RURAL-TRIBAL-ENERGY-FINANCE",
+          "name": "Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-BUY-AMERICAN-PV",
+          "name": "Federal Buy American procurement rules for photovoltaic devices",
+          "status": "active",
+          "financial_forms": ["domestic_preference", "procurement"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ceq", "doe_eere", "doe_lpo", "doi", "ferc", "omb", "permitting_council", "state_utility_commissions", "treasury_irs", "treasury_otp", "usda_rus"],
+      "authorities": ["buy_american_act", "epact05_t17_1703", "epact05_t17_1706", "fast41", "fcra_1990", "fpa_rates_205_206", "irc_45x", "irc_45y", "irc_48e", "irc_6417", "irc_6418", "irc_tribal_energy_loan_guarantee", "nepa_1969", "purpa_210"],
+      "committees": ["hsap00", "hsap10", "hsba00", "hsbu00", "hsgo00", "hsif00", "hsif03", "hsii00", "hswm00", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssev00", "ssfi00", "ssga00"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "domestic_content_rule", "government_procurement", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "permitting_reform", "production_incentive", "rd_grant_mission"]
+    },
+    {
+      "cell": "Solar|Recovery",
+      "tech": "Solar",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-DOE-SETO-RDD",
+          "name": "DOE Solar Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-NJ-SOLAR-DECOMMISSIONING",
+          "name": "New Jersey solar decommissioning and recycling law and Solar Panel Recycling Commission",
+          "status": "unknown",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["doe_eere", "state_utility_commissions"],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["circularity_mandate", "rd_grant_mission"]
+    },
+    {
+      "cell": "Solar|Refining",
+      "tech": "Solar",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FEOC-SOLAR",
+          "name": "Prohibited-foreign-entity rules for solar components (45X) and solar facilities (45Y/48E)",
+          "status": "active",
+          "financial_forms": ["tax_credit", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-POLY-ONSHORING",
+          "name": "Section 232 polysilicon onshoring program (Proclamation 11052)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-232-POLYSILICON",
+          "name": "Section 232 polysilicon action: minimum import prices and duty on derivatives",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ADCVD-SILICON-METAL",
+          "name": "Anti-dumping and countervailing duty orders on silicon metal",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FORCED-LABOUR-EXCLUSIONS",
+          "name": "Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting", "observed_use"]
+        }
+      ],
+      "institutions": ["cbp", "doc", "doc_bis", "doc_ita", "doe", "treasury_irs", "treasury_otp", "usitc"],
+      "authorities": ["irc_45x", "irc_45y", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "tariff_act_1930_307", "tariff_act_1930_adcvd", "tea1962_232", "uflpa_2021"],
+      "committees": ["hsfa00", "hsju00", "hswm00", "hswm04", "jstx00", "ssfi00", "ssfr00"],
+      "instruments": ["domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "production_incentive", "trade_remedy"]
+    },
+    {
+      "cell": "Wind|All",
+      "tech": "Wind",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "US-DOE-MFG-GRANTS-OTHER",
+          "name": "Other DOE manufacturing grants (IIJA sec. 40207/40209 and related)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-CTEP",
+          "name": "EXIM Program on China and Transformational Exports",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-EXIM-GENERAL",
+          "name": "Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["doe", "doe_mesc", "exim", "treasury", "treasury_irs", "treasury_otp"],
+      "authorities": ["exim_act_1945", "fcra_1990", "iija_40207_battery", "iija_40209_adv_mfg", "irc_48c", "irc_6417", "irc_6418"],
+      "committees": ["hsap00", "hsap04", "hsap10", "hsba00", "hsbu00", "hsif00", "hswm00", "jstx00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "export_finance_promotion", "investment_tax_credit", "loan_guarantee"]
+    },
+    {
+      "cell": "Wind|Assembly",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["cbp", "doc_bis", "doe", "treasury_irs", "treasury_otp"],
+      "authorities": ["irc_45x", "irc_45y", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "tea1962_232"],
+      "committees": ["hswm00", "hswm04", "jstx00", "ssfi00"],
+      "instruments": ["domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "production_incentive"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "US-DOE-WIND-RDD",
+          "name": "DOE Wind Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOE-REE-GRANTS",
+          "name": "DOE rare-earth and critical-material grants (Energy Act 2020 sec. 7001 as amended by IIJA sec. 40205)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-DFARS-MAGNET-RESTRICTION",
+          "name": "Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872)",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOD-MP-PRICE-FLOOR",
+          "name": "DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-REE-MAGNETS",
+          "name": "DoD DPA Title III and Industrial Base Analysis and Sustainment awards for rare-earth separation and magnets",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-REE-MAGNET-FINANCE",
+          "name": "Federal and state finance for magnet and rare-earth plants (Vulcan Elements, ReElement, USA Rare Earth, state grants)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "US-232-PROGRAM",
+          "name": "Section 232 national-security import adjustment program (Commerce investigations and Presidential actions)",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-301-CHINA-EV-MAGNETS",
+          "name": "Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-ADCVD-WIND-TOWERS",
+          "name": "Anti-dumping and countervailing duty orders on utility-scale wind towers",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["cbp", "doc", "doc_bis", "doc_ita", "dod", "dod_dpa_t3", "dod_ibp", "dod_osc", "doe", "doe_eere", "doe_fecm", "state_economic_development_agencies", "treasury_irs", "treasury_otp", "usitc", "ustr"],
+      "authorities": ["dpa_title_iii", "energy_act_2020_critical_minerals", "fcra_1990", "irc_45x", "irc_45y", "irc_48c", "irc_48e", "irc_6417", "irc_6418", "magnets_10usc4872", "osc_10usc149", "ta1974_301", "tariff_act_1930_adcvd", "tea1962_232"],
+      "committees": ["hsap00", "hsap02", "hsas00", "hsba00", "hsbu00", "hsif00", "hsii00", "hssy00", "hswm00", "hswm04", "jstx00", "ssas00", "ssbk00", "ssbu00", "sseg00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "price_floor_cfd", "production_incentive", "rd_grant_mission", "trade_remedy"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "US-DOE-WIND-RDD",
+          "name": "DOE Wind Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RUS-NEW-ERA",
+          "name": "USDA Empowering Rural America (New ERA) program",
+          "status": "unknown",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-CA-SGIP",
+          "name": "California Self-Generation Incentive Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-FED-ENERGY-PERMITTING",
+          "name": "Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-PURPA",
+          "name": "PURPA section 210: utility purchase obligation from qualifying facilities at avoided cost",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-STATE-RPS",
+          "name": "State renewable portfolio standards",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-WIND-FEDERAL-RESTRICTIONS",
+          "name": "2025 federal restrictions on wind leasing and permitting",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRC-48E",
+          "name": "Clean electricity investment and production credits (IRC 48E / 45Y)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "US-IRA-TRANSMISSION-PLANNING",
+          "name": "Interregional and offshore wind transmission planning, modeling and analysis (IRA sec. 50153)",
+          "status": "active_legacy_only",
+          "financial_forms": ["coordination", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-RURAL-TRIBAL-ENERGY-FINANCE",
+          "name": "Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "grant"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["ceq", "doe", "doe_eere", "doe_gdo", "doe_lpo", "doi", "ferc", "permitting_council", "state_utility_commissions", "treasury_irs", "treasury_otp", "usda_rus"],
+      "authorities": ["fast41", "fcra_1990", "irc_45x", "irc_45y", "irc_48e", "irc_6417", "irc_6418", "irc_tribal_energy_loan_guarantee", "nepa_1969", "purpa_210"],
+      "committees": ["hsap00", "hsbu00", "hsif00", "hsif03", "hsii00", "hswm00", "jstx00", "ssbu00", "sseg00", "ssev00", "ssfi00", "ssga00"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "domestic_content_rule", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "permitting_reform", "production_incentive", "public_data_information", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Wind|Extraction",
+      "tech": "Wind",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "US-DFARS-MAGNET-RESTRICTION",
+          "name": "Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872)",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["dod"],
+      "authorities": ["magnets_10usc4872"],
+      "committees": ["hsas00", "ssas00"],
+      "instruments": ["domestic_content_rule"]
+    },
+    {
+      "cell": "Wind|Recovery",
+      "tech": "Wind",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "US-DOE-WIND-RDD",
+          "name": "DOE Wind Energy Technologies Office RD&D",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["doe_eere"],
+      "authorities": [],
+      "committees": [],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Wind|Refining",
+      "tech": "Wind",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "US-DFARS-MAGNET-RESTRICTION",
+          "name": "Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872)",
+          "status": "active",
+          "financial_forms": ["domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "US-DOD-MP-PRICE-FLOOR",
+          "name": "DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-OSC-LOANS",
+          "name": "Office of Strategic Capital capital assistance program (loans and loan guarantees)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-DOD-REE-MAGNETS",
+          "name": "DoD DPA Title III and Industrial Base Analysis and Sustainment awards for rare-earth separation and magnets",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "US-DOW-SERRA-VERDE-OFFTAKE",
+          "name": "Department of War commitment of USD 1.1bn for rare-earth offtake from Serra Verde (Brazil)",
+          "status": "active",
+          "financial_forms": ["procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "US-48C-ALLOCATIONS",
+          "name": "Qualifying advanced energy project credit (IRC 48C(e)) allocation program",
+          "status": "funding_exhausted",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "US-IRC-45X",
+          "name": "Advanced manufacturing production credit (IRC 45X)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["dod", "dod_dpa_t3", "dod_ibp", "dod_osc", "doe", "treasury_irs", "treasury_otp"],
+      "authorities": ["dpa_title_iii", "fcra_1990", "irc_45x", "irc_48c", "irc_6417", "irc_6418", "magnets_10usc4872", "osc_10usc149"],
+      "committees": ["hsap00", "hsap02", "hsas00", "hsba00", "hsbu00", "hswm00", "jstx00", "ssas00", "ssbk00", "ssbu00", "ssfi00"],
+      "instruments": ["capital_grant", "concessional_loan", "domestic_content_rule", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "price_floor_cfd", "production_incentive"]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Industrial Policy Institutional Atlas</title>
+<style>
+/* NEIS / AIB Explorer design tokens on a white ground: Roboto, square corners, orange for chrome only
+   (rule, active tab, hover and selection), NEIS blue for data, hairline borders, uppercase eyebrows. */
+:root{--ink:#111827;--ink2:#374151;--ink3:#4b5563;--muted:#6b7280;--line:#e5e7eb;--line2:#d1d5db;--faint:#f9fafb;--faint2:#f3f4f6;
+  --signal:#f58229;--blue:#1889b0;--dblue:#016787;--navy:#001f3e;--green:#7f9a1f;--teal:#2a9d9e;--grey:#9ca3af;
+  --font:"Roboto Variable",Roboto,ui-sans-serif,system-ui,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5}
+a{color:var(--dblue)} a:hover{color:var(--signal)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:20}
+.topbar{height:4px;background:var(--signal)}
+.brand{display:flex;align-items:center;gap:18px;padding:14px 0 10px}
+.logo{height:34px;width:auto;color:var(--ink)}
+.brand .divider{width:1px;height:30px;background:var(--line2)}
+.brand .t1{font-size:17px;font-weight:500;letter-spacing:.01em}
+.brand .t2{font-size:12.5px;color:var(--muted)}
+nav.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-top:2px}
+nav.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px 9px;font:inherit;font-size:12px;
+  font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);cursor:pointer}
+nav.tabs button:hover{color:var(--ink)}
+nav.tabs button[aria-current=true]{color:var(--ink);border-bottom-color:var(--signal)}
+main{padding:28px 0 60px}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.rule::before{content:"";display:block;width:56px;height:4px;background:var(--signal);margin-bottom:14px}
+.rule-sm::before{content:"";display:block;width:42px;height:3px;background:var(--signal);margin-bottom:10px}
+h1{font-size:30px;font-weight:500;line-height:1.2;margin:6px 0 10px;letter-spacing:-.005em}
+h2{font-size:21px;font-weight:500;line-height:1.25;margin:4px 0 8px}
+h3{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:26px 0 8px}
+.lead{font-size:16.5px;color:var(--ink2);max-width:860px}
+.note{font-size:13px;color:var(--muted)}
+.block-interp{border-left:2px solid var(--signal);padding:2px 0 2px 16px;color:var(--ink2);max-width:900px;margin:18px 0}
+.grid{display:grid;gap:14px}
+.cards{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));margin:20px 0}
+.card{border:1px solid var(--line);background:#fff;padding:16px 18px;position:relative;transition:border-color .3s}
+.card::before{content:"";position:absolute;left:-1px;top:18px;width:4px;height:22px;background:var(--signal);opacity:0;transition:opacity .2s;
+  border-top-right-radius:9999px;border-bottom-right-radius:9999px}
+.card:hover{border-color:var(--signal)} .card:hover::before{opacity:1}
+.card .big{font-size:30px;font-weight:500;color:var(--dblue);line-height:1.1}
+.card .lbl{font-size:14px;color:var(--ink2);margin:2px 0 10px}
+.bar{display:flex;height:6px;background:var(--faint2)} .bar span{display:block;height:6px}
+.tag{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;font-size:12px;font-weight:500;color:var(--ink2);background:var(--faint);
+  border:1px solid var(--line);white-space:nowrap;margin:0 4px 4px 0}
+.tag.blue{color:var(--dblue);border-color:#b9dbe8;background:#eef7fb}
+.tag.orange{color:#b4560f;border-color:#f9c79f;background:#fff4eb}
+.tag.green{color:#566a10;border-color:#d4dfa3;background:#f6f9e9}
+.tag.grey{color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:9999px;margin-right:6px;vertical-align:1px}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start}
+.filters{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+input[type=search],select{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:0}
+input[type=search]{flex:1;min-width:180px} input:focus,select:focus{outline:2px solid var(--signal);outline-offset:-1px}
+.list{border:1px solid var(--line);max-height:calc(100vh - 230px);overflow:auto}
+.row{padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer;border-left:3px solid transparent}
+.row:hover{background:var(--faint)} .row[aria-selected=true]{border-left-color:var(--signal);background:#fffaf5}
+.row .nm{font-size:14.5px;color:var(--ink)} .row .sub{font-size:12.5px;color:var(--muted);margin-top:1px}
+.count{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.detail{border:1px solid var(--line);padding:22px 26px;position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto}
+dl.facts{display:grid;grid-template-columns:200px 1fr;gap:9px 20px;margin:14px 0 0;font-size:14px}
+dl.facts dt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+dl.facts dd{margin:0;color:var(--ink2)}
+dd ul,.cell ul{margin:0;padding-left:18px} dd li{margin-bottom:3px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line2);
+  padding:8px 10px;background:#fff;position:sticky;top:0;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top;color:var(--ink2)}
+tr.click{cursor:pointer} tr.click:hover td{background:var(--faint)}
+.tablewrap{border:1px solid var(--line);overflow:auto;max-height:560px}
+.heatwrap{overflow:auto;border:1px solid var(--line);max-height:640px}
+table.heat{width:auto;font-size:12.5px}
+table.heat th.col{height:260px;white-space:nowrap;vertical-align:bottom;padding:0 2px 6px;border-bottom:1px solid var(--line2)}
+table.heat th.col div{writing-mode:vertical-rl;transform:rotate(180deg);font-size:11.5px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink2);
+  max-height:250px;overflow:hidden;text-overflow:ellipsis}
+table.heat th.rowh{position:sticky;left:0;background:#fff;z-index:2;font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink);
+  min-width:260px;max-width:320px;white-space:normal;border-right:1px solid var(--line);vertical-align:middle}
+table.heat td.c{min-width:30px;height:30px;text-align:center;padding:0;border:2px solid #fff;cursor:pointer;font-variant-numeric:tabular-nums}
+table.heat td.c.sel{outline:3px solid var(--signal);outline-offset:-3px}
+.legend{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin:10px 0}
+.legend span.sw{display:inline-block;width:22px;height:12px}
+.pill-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 16px}
+.pill{font:inherit;font-size:12.5px;padding:6px 12px;border:1px solid var(--line2);background:#fff;color:var(--ink2);cursor:pointer}
+.pill:hover{border-color:var(--signal)} .pill[aria-pressed=true]{border-color:var(--signal);color:var(--ink);background:#fff7f0}
+.q{border:1px solid var(--line);padding:18px 22px;margin-bottom:18px}
+.q h2{font-size:18px}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;font-size:12.5px;color:var(--muted)}
+.empty{color:var(--muted);font-style:italic;font-size:13.5px}
+@media (max-width:900px){.split{grid-template-columns:1fr}.detail{position:static;max-height:none}dl.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="topbar"></div>
+  <div class="wrap">
+    <div class="brand">
+      <svg class="logo" viewBox="44 306.8 524 164.4" role="img" aria-label="NEIS Center"><path fill="#f58229" d="M344.3,369.7c-4.3,41.8-73.7,67.5-138.2-1.8-18-19.3-61.7-81-119.3-52.6-18.5,9.1-37.7,50.2,13.6,67.5-11.5-19.4-6.6-35.3,6.1-39.9,24.8-9,49.6,6.7,90.5,44.1,68.5,62.4,147.3,32.1,147.3-17.2"/><path fill="#1889b0" d="M47.2,331.8c0,49.4,76.4,100.5,76.4,27,0,0,28.8,19.1,23.2,44-13.1,57.9-122.8,47.9-99.6-71"/><path fill="#a3b63b" d="M141.6,361.1c44,25.1,40.9,67.6,35.3,78.8-8.3,16.7-28.8,8.1-21.7-7.5,5.7-14.2,13.8-42-13.6-71.2"/><path fill="#55c4c5" d="M186.4,387.1c14.1,58.1,70,75.1,84.5,72.4,21.6-3.9,18.6-30-1.5-27-17.9,1.9-58.8-4.8-83-45.3"/><path fill="currentColor" d="M265,378.6c0,3.9,0,19.8.4,22.8-1,1.4-2.8,1.9-4.4,1.8-2.1-2.7-5.8-7.1-15.1-17.7l-30.3-34.5c-8.3-9.6-12.6-14.4-14.8-16.3-.4,0-.4,1.4-.4,8.3v25.2c0,9.7.1,21.6,2.3,25.5,1.2,1.9,3.4,2.8,6.6,3.2l2.8.4c1.2.9,1,3.4-.3,3.8-4.8-.3-9.8-.4-14.8-.4s-8.9.1-13.5.4c-1-.6-1.3-2.8-.3-3.8l2.8-.6c2.5-.5,4.8-.9,5.7-3,1.7-4,1.7-15.3,1.7-25.5v-30.7c0-10.1.1-12.2-4.3-15.9-1.4-1.2-5-2.2-6.9-2.6l-1.9-.4c-.9-.8-.8-3.4.5-3.8,4.9.5,12,.4,15.3.4s5.8-.1,8.9-.4c2.2,5.6,16.3,21.9,20.8,26.8l12.9,14c5.4,6,17.5,19.7,18.8,20.4.4-.4.4-1,.4-3.1v-25.2c0-9.7-.1-21.6-2.5-25.5-1.2-1.9-3.2-2.8-6.5-3.2l-3-.4c-1.2-.9-1-3.4.3-3.8,5,.3,9.8.4,14.9.4s8.9-.1,13.6-.4c1,.6,1.3,2.8.3,3.8l-3,.6c-2.5.5-4.7.9-5.6,3-1.8,4-1.8,15.3-1.8,25.5v30.9Z"/><path fill="currentColor" d="M291.4,333.8c0-13.7-1.2-14.2-7.2-15l-2.1-.3c-.9-.9-.8-3.2.3-3.8,4.9.3,11,.4,16.7.4h24.7c8.3,0,15.8-.1,17.5-.4.5,2.2,1.3,12.4,2.1,18-.5,1-3.1,1.3-4.1.5-2.1-7.5-4-10.6-8.2-11.8-3-.8-6.9-1.2-10.4-1.2h-8.7c-5.6,0-5.6.3-5.6,7.6v21.9c0,3.4.1,3.5,3.1,3.5h6.2c11.3,0,13.2-.1,14.4-5.7l.9-4.4c1-.9,3.5-.9,4.1.1-.1,3.5-.4,8.2-.4,12.9s.3,9.4.4,13.6c-.6.9-3.1.9-4.1.1l-.9-5.2c-.9-5.4-3.1-5.7-14.4-5.7h-6.2c-3,0-3.1.3-3.1,3.5v16.4c0,6.6.3,11.3,2.2,13.5,1.6,1.8,3.8,2.7,14.6,2.8,16.4.1,19.3-3.5,23.8-14,1.2-.9,3.4-.5,4.1.8-.8,5.4-3.6,15.3-5.4,18.8-5.7-.3-16.8-.4-32-.4h-14.8c-5.7,0-13.6.1-19.4.4-1-.5-1.2-2.8-.3-3.8l4.8-.5c6.1-.6,7.2-1,7.2-14.8v-48.1Z"/><path fill="currentColor" d="M381.2,382c0,13.7,1.2,14.1,7.2,14.9l2.8.4c.9.9.8,3.2-.3,3.8-5.7-.3-11.5-.4-17.2-.4s-11.8.1-17.5.4c-1-.5-1.2-2.8-.3-3.8l2.8-.4c6.1-.8,7.2-1.2,7.2-14.9v-48.1c0-13.7-1.2-14.1-7.2-14.9l-2.8-.4c-.9-.9-.8-3.2.3-3.8,5.7.3,11.5.4,17.5.4s11.5-.1,17.2-.4c1,.5,1.2,2.8.3,3.8l-2.8.4c-6.1.8-7.2,1.2-7.2,14.9v48.1Z"/><path fill="currentColor" d="M402.5,397.2c-2.3-2.7-4-11.6-3.9-19.7.8-1.3,3-1.4,4-.5,2.3,6.6,9.3,20.4,22,20.4s15.4-6,15.4-13.8-3.5-13.3-13.2-18.8l-5.6-3.1c-9.7-5.4-18.2-13.3-18.2-25s9.6-23.7,28.5-23.7,11.6,1.6,17.7,2.7c1.4,2.8,2.7,11.4,2.7,17.5-.6,1.2-3,1.3-4.1.4-1.9-6.7-6.5-15.4-17.5-15.4s-14.6,6.7-14.6,13.6,3.8,11.3,12.3,15.8l8,4.3c8.4,4.4,17.7,12.4,17.7,25.5s-11.3,25.2-30,25.2-18.6-3.9-21.2-5.4Z"/><path fill="currentColor" d="M347.8,429.7c-.5.5-1.6.6-2.1.1-1.1-4.1-4-9.4-12.6-9.4s-16.5,5.8-16.5,19.1,8.6,20.5,17,20.5,11.7-5.4,13.5-9.6c.6-.6,1.6-.3,1.9.3-.5,4.3-2.2,8.6-3.1,9.8-.8.1-1.6.4-2.3.6-1.4.5-5.9,1.6-10.1,1.6-6.4,0-11.9-1.3-16.6-4.3-5.2-3.4-9.2-9.3-9.2-17.8s3.4-13.5,8.2-17.1c4.8-3.6,11.3-5.5,17.9-5.5s8.2.6,11.2,1.4c.8.2,1.2.3,1.8.4.1,1.5.3,5.3.9,10.1Z"/><path fill="currentColor" d="M358.6,428.1c0-6.9-.6-7.1-3.6-7.5h-1c-.5-.6-.4-1.7.1-2,2.5.1,5.5.2,8.3.2h12.4c4.1,0,7.9,0,8.7-.2.3,1.1.6,6.2,1,9-.3.5-1.6.6-2.1.3-1-3.8-2-5.3-4.1-5.9-1.5-.4-3.4-.6-5.2-.6h-4.3c-2.8,0-2.8.1-2.8,3.8v10.9c0,1.7,0,1.7,1.6,1.7h3.1c5.6,0,6.6,0,7.2-2.8l.5-2.2c.5-.5,1.7-.5,2.1,0,0,1.7-.2,4.1-.2,6.5s.1,4.7.2,6.8c-.3.5-1.6.5-2.1,0l-.5-2.6c-.5-2.7-1.6-2.8-7.2-2.8h-3.1c-1.5,0-1.6.1-1.6,1.7v8.2c0,3.3.1,5.6,1.1,6.7.8.9,1.9,1.4,7.3,1.4,8.2,0,9.6-1.7,11.9-7,.6-.5,1.7-.3,2.1.4-.4,2.7-1.8,7.6-2.7,9.4-2.8-.1-8.4-.2-16-.2h-7.4c-2.8,0-6.8,0-9.7.2-.5-.3-.6-1.4-.1-1.9l2.4-.3c3-.3,3.6-.5,3.6-7.4v-24.1Z"/><path fill="currentColor" d="M432.8,450.5c0,1.9,0,9.9.2,11.4-.5.7-1.4,1-2.2.9-1-1.4-2.9-3.6-7.6-8.9l-15.1-17.3c-4.1-4.8-6.3-7.2-7.4-8.2-.2,0-.2.7-.2,4.1v12.6c0,4.9,0,10.8,1.2,12.7.6,1,1.7,1.4,3.3,1.6l1.4.2c.6.5.5,1.7-.1,1.9-2.4-.1-4.9-.2-7.4-.2s-4.5,0-6.7.2c-.5-.3-.6-1.4-.1-1.9l1.4-.3c1.2-.3,2.4-.5,2.8-1.5.8-2,.8-7.6.8-12.7v-15.3c0-5,0-6.1-2.1-8-.7-.6-2.5-1.1-3.4-1.3l-1-.2c-.5-.4-.4-1.7.3-1.9,2.5.3,6,.2,7.6.2s2.9,0,4.5-.2c1.1,2.8,8.2,10.9,10.4,13.4l6.5,7c2.7,3,8.7,9.8,9.4,10.2.2-.2.2-.5.2-1.6v-12.6c0-4.9,0-10.8-1.2-12.7-.6-1-1.6-1.4-3.2-1.6l-1.5-.2c-.6-.5-.5-1.7.1-1.9,2.5.1,4.9.2,7.4.2s4.5,0,6.8-.2c.5.3.6,1.4.1,1.9l-1.5.3c-1.2.3-2.3.5-2.8,1.5-.9,2-.9,7.6-.9,12.7v15.5Z"/><path fill="currentColor" d="M459.5,424.2c0-2.7,0-2.8-1.7-2.8h-3.6c-6,0-7.7.7-10.1,6-.5.4-1.8.2-2.1-.5,1.1-3.5,2.1-7.5,2.5-9.8.1-.2.4-.3.7-.3s.5,0,.6.3c.3,1.6,1.2,1.7,5.6,1.7h26.4c3.2,0,4.1-.2,4.9-1.7.3-.1.5-.3.8-.3.4,0,.7.1.8.3-.6,2.7-1.2,8.2-1,10.3-.3.5-1.4.6-2,.2-.8-5-2.1-6.3-9-6.3h-3.7c-1.7,0-1.7.1-1.7,2.8v27.9c0,6.9.6,7.1,3.6,7.4l2.3.3c.5.5.4,1.6-.1,1.9-3.8-.1-6.7-.2-9.5-.2s-5.9,0-10,.2c-.5-.3-.6-1.6-.1-1.9l2.7-.3c3-.4,3.6-.5,3.6-7.3v-27.9Z"/><path fill="currentColor" d="M494,428.1c0-6.9-.6-7.1-3.6-7.5h-1c-.5-.6-.4-1.7.1-2,2.5.1,5.5.2,8.3.2h12.4c4.1,0,7.9,0,8.7-.2.3,1.1.6,6.2,1,9-.3.5-1.6.6-2.1.3-1-3.8-2-5.3-4.1-5.9-1.5-.4-3.4-.6-5.2-.6h-4.3c-2.8,0-2.8.1-2.8,3.8v10.9c0,1.7,0,1.7,1.6,1.7h3.1c5.6,0,6.6,0,7.2-2.8l.5-2.2c.5-.5,1.7-.5,2.1,0,0,1.7-.2,4.1-.2,6.5s.1,4.7.2,6.8c-.3.5-1.6.5-2.1,0l-.5-2.6c-.5-2.7-1.6-2.8-7.2-2.8h-3.1c-1.5,0-1.6.1-1.6,1.7v8.2c0,3.3.1,5.6,1.1,6.7.8.9,1.9,1.4,7.3,1.4,8.2,0,9.6-1.7,11.9-7,.6-.5,1.7-.3,2.1.4-.4,2.7-1.8,7.6-2.7,9.4-2.8-.1-8.4-.2-16-.2h-7.4c-2.8,0-6.8,0-9.7.2-.5-.3-.6-1.4-.1-1.9l2.4-.3c3-.3,3.6-.5,3.6-7.4v-24.1Z"/><path fill="currentColor" d="M532.7,428.5c0-6.2,0-7-3.1-7.3l-1.7-.2c-.5-.5-.5-1.5,0-1.8,4.1-.4,9.6-.6,14.9-.6s9.4.6,12.3,2.2c3.3,1.7,5.7,4.8,5.7,9.4s-4.6,8.9-7.8,10.2c-.4.2-.3.7,0,1.1,5.2,8.7,8.4,14.2,11.5,16.8,1.8,1.6,3.7,1.9,4.5,2,.3.3.3,1,.1,1.3-.8.2-2,.4-4.3.4-6.2,0-9.6-2.5-13.5-8.5-1.7-2.7-3.6-6.3-5.1-8.8-1.2-1.9-1.9-2.2-4-2.2s-2,0-2,1.4v8.3c0,6.9.6,7.1,3.6,7.4l1.4.2c.5.5.4,1.6-.1,1.9-2.8-.1-5.8-.2-8.6-.2s-5.8,0-8.7.2c-.5-.3-.7-1.4-.1-1.9l1.4-.2c3-.4,3.6-.6,3.6-7.4v-23.7ZM540.2,437.8c0,2.1,0,2.2,3.1,2.2,6.3,0,9.3-3.1,9.3-9.3s-3.3-9.6-8.9-9.6-3.4.2-3.4,3.2v13.5Z"/></svg>
+      <span class="divider"></span>
+      <div><div class="t1">US Industrial Policy Institutional Atlas</div><div class="t2" id="meta"></div></div>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+  </div>
+</header>
+<main><div class="wrap" id="main"></div></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script id="data" type="application/json">__ATLAS_JSON__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => (s === null || s === undefined) ? '' : String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const arr = v => v === null || v === undefined || v === '' ? [] : Array.isArray(v) ? v : [v];
+const by = (a, k) => Object.fromEntries(arr(a).map(r => [r[k], r]));
+
+// ---------------------------------------------------------------- readable labels
+// Acronyms spelled out wherever the page writes a label (record text is shown as written).
+const ACRONYMS = [
+  [/\bFOAK\b/g, 'first-of-a-kind'], [/\bRD&D\b/g, 'research, development and demonstration'], [/\bR&D\b/g, 'research and development'],
+  [/\bCfD\b/g, 'contract for difference'], [/\bFEOC\b/g, 'foreign entity of concern'], [/\bAD\/CVD\b/g, 'anti-dumping and countervailing duty'],
+  [/\bLCR\b/g, 'local content requirement'], [/\bIPS\b/g, 'NEIS Industrial Policy Strength'], [/\bEVs\b/g, 'electric vehicles'], [/\bEV\b/g, 'electric vehicle'],
+  [/\bPV\b/g, 'photovoltaic']];
+const expand = s => { let t = String(s); for (const [re, r] of ACRONYMS) t = t.replace(re, r); return t; };
+const sentence = s => { const t = String(s).replace(/_/g, ' ').replace(/\s+/g, ' ').trim(); return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; };
+
+const VALUE = {
+  executive_coordination: 'Executive coordination', industrial_energy_policy: 'Industrial and energy policy', economic_national_security: 'Economic and national security',
+  trade: 'Trade', public_finance: 'Public finance', infrastructure_regulation_deployment: 'Infrastructure, regulation and deployment',
+  innovation_workforce_regional: 'Innovation, workforce and regional development', evaluation_oversight: 'Evaluation and oversight', subnational: 'State institutions',
+  ai_extracted: 'Extracted by AI, not yet checked', source_checked: 'Checked against the source', researcher_verified: 'Verified by a researcher',
+  conflict_flagged: 'Sources conflict', none: 'None',
+  in_force: 'In force', in_force_amended: 'In force, as amended', in_force_phasing_out: 'In force, phasing out', enjoined_or_litigated: 'Subject to litigation',
+  active_restructured: 'Active, restructured', active_legacy_only: 'Administering past awards only', closed_to_new_awards: 'Closed to new awards',
+  authorized_not_funded: 'Authorized, not funded', funded_not_launched: 'Funded, not yet launched',
+  ips_record: 'NEIS Industrial Policy Strength record', ips_package: 'Group of NEIS Industrial Policy Strength records', atlas: 'Added by the Atlas',
+  formal_eligibility: 'Formal eligibility', stated_targeting: 'Stated targeting', ips_mapping: 'NEIS Industrial Policy Strength mapping',
+  observed_use: 'Observed use in spending data', statutory_permission: 'Permitted by statute', program_use: 'Used by a program',
+  formal_rule: 'Formal rule', rule_interpretation: 'Rule interpretation', inferred: 'Inferred, needs review', appropriations_allocation: 'Appropriations allocation',
+  reported_or_markup: 'Reported or marked up', referral: 'Referral',
+  loan_principal: 'Loan principal', loan_subsidy_cost: 'Loan subsidy cost', loan_authority: 'Loan authority', score_estimate: 'Cost estimate at enactment',
+  tax_expenditure_revenue_loss: 'Tax expenditure, revenue loss', tax_expenditure_outlays: 'Tax expenditure, outlays', guarantee_exposure: 'Guarantee exposure',
+  equity_exposure: 'Equity exposure', tax_credit: 'Tax credit', tax_other: 'Other tax provision', direct_loan: 'Direct loan',
+  domestic_only: 'Domestic only', domestic_and_foreign: 'Domestic and foreign', foreign_only: 'Foreign only', federal_state: 'Federal and state',
+  executive_office_component: 'Executive Office of the President', executive_department: 'Cabinet department', sub_agency_office: 'Office or bureau within an agency',
+  independent_regulatory_commission: 'Independent regulatory commission', government_corporation: 'Government corporation',
+  legislative_branch_agency: 'Legislative branch agency', federal_regional_commission: 'Federal regional commission', subnational_category: 'State institutions (general category)',
+  oversight_body: 'Oversight body', export_finance: 'Export finance', development_finance: 'Development finance', critical_minerals_agreement: 'Critical minerals agreement',
+  appropriations_subcommittee: 'Appropriations subcommittee', signed_awaiting_public_law: 'Signed, awaiting public law number',
+  passed_one_chamber: 'Passed one chamber', passed_both_chambers: 'Passed both chambers', descriptive_audit: 'Descriptive or audit evidence',
+  causal_research: 'Causal research', modelled_result: 'Modelled result', qualitative_institutional: 'Qualitative institutional evidence'
+};
+const FIELD = {
+  name: 'Name', title: 'Title', acronym: 'Short form', institution_type: 'Type of institution', functional_group: 'Function', parent_id: 'Part of',
+  statutory_mandate: 'Statutory mandate', operational_functions: 'Current functions', organizational_structure: 'Organization', decision_authority: 'Who decides',
+  governance_independence: 'Governance and independence', budget_resources: 'Budget resources', financial_authorities: 'Financial authorities', staffing: 'Staffing',
+  international_functions: 'International functions', international_responsibilities: 'International responsibilities', reporting_requirements: 'Reporting requirements',
+  operational_status: 'Operational status', status_note: 'Status note', history: 'History', former_names: 'Former names',
+  usc_citation: 'United States Code citation', citation_other: 'Other legal citation', authority_type: 'Type of authority', enacting_law: 'Enacted by',
+  amendments: 'Amendments', statutory_purpose: 'Statutory purpose', permitted_instruments: 'Instruments the statute permits', financial_forms: 'Forms of support',
+  authorized_activities: 'Authorized activities', decision_maker: 'Decision maker named in statute', eligibility: 'Eligibility', geographic_scope: 'Geographic scope',
+  geographic_restrictions: 'Geographic restrictions', funding_requirements: 'Funding requirements', authorization_limits: 'Limits', expiration: 'Expiry',
+  reauthorization_required: 'Reauthorization required', implementing_regulations: 'Implementing regulations', reporting_oversight: 'Reporting and oversight',
+  legal_status: 'Legal status', interpretation_flags: 'Open legal questions', authorization_of_appropriations_through: 'Appropriations authorized through',
+  authorization_note: 'Authorization note', objective: 'Objective', program_origin: 'Origin of the record', jurisdiction_level: 'Level of government',
+  funding_type: 'Funding type', funding: 'Funding recorded', financial_exposure: 'Financial exposure', implementation_status: 'Implementation status',
+  effective_date: 'In effect from', expiration_date: 'Expires', award_information: 'Awards', chamber: 'Chamber', committee_kind: 'Kind of committee',
+  formal_jurisdiction: 'Formal jurisdiction', rule_citation: 'Rule', congress: 'Congress', relevant_policy_functions: 'Relevant policy functions',
+  public_law: 'Public law', section: 'Section', date: 'Date', summary: 'Summary', legislation_id: 'Bill', rule: 'Rule', fiscal_measure: 'Measure',
+  amount_usd: 'Amount', period: 'Period', law: 'Law', account_id: 'Account', note: 'Note', source_id: 'Source', location: 'Location', change: 'Change',
+  valid_to: 'Until', count: 'Count', as_of: 'As of', basis: 'Basis', institution_id: 'Institution', institution_name: 'Institution', committee_id: 'Committee',
+  committee: 'Committee', program_id: 'Program', program_ids: 'Programs', programs: 'Programs', authority_id: 'Authority', authorities: 'Authorities',
+  instruments: 'Instruments', bases: 'Basis', roles: 'Roles', n_programs: 'Number of programs', n_stages: 'Number of stages', stages: 'Stages',
+  usc: 'Citation', foreign_eligible_programs: 'Programs open to foreign projects', appropriated_registry_usd: 'Appropriated (recorded)',
+  'amount_usd.obligated': 'Obligated (spending data)', 'amount_usd.outlaid': 'Outlaid (spending data)', outlay_to_appropriation: 'Outlays as a share of appropriations',
+  jurisdiction_basis: 'Basis of jurisdiction', relation: 'Relation', role: 'Role', actor_type: 'Type', primacy: 'Primary or secondary', financial_form: 'Form of support'
+};
+const fieldLabel = k => FIELD[k] || sentence(k);
+
+const INST = by(D.institutions, 'institution_id'), AUTH = by(D.authorities, 'authority_id'), PROG = by(D.programs, 'program_id');
+const CMTE = by(D.committees, 'committee_id'), INSTR = by(D.instruments, 'instrument_id'), SECT = by(D.sectors, 'sector_id'), SRC = by(D.sources, 'source_id');
+const CHAMBER = id => id && id[0] === 'h' ? 'House' : id && id[0] === 's' ? 'Senate' : id && id[0] === 'j' ? 'Joint' : '';
+function cmteName(id) {
+  const c = CMTE[id]; if (!c) return id;
+  let nm = String(c.name || id).replace(/ Committee$/, '');
+  const p = c.parent_id && CMTE[c.parent_id];
+  if (p) nm = `${String(p.name).replace(/ Committee$/, '')}: ${nm.replace(/^Subcommittee on /, '')}`;
+  return `${CHAMBER(id)} ${nm}`.trim();
+}
+function nameOf(id) {
+  if (id === null || id === undefined || id === '') return '';
+  const s = String(id);
+  if (INST[s]) return INST[s].name;
+  if (PROG[s]) return PROG[s].name;
+  if (AUTH[s]) return AUTH[s].title;
+  if (CMTE[s]) return cmteName(s);
+  if (INSTR[s]) return sentence(expand(INSTR[s].name));
+  if (SECT[s]) return SECT[s].label;
+  if (/\|/.test(s)) { const [t, st] = s.split('|'); return `${t}: ${st.toLowerCase()}`; }
+  const m = s.match(/^(.+?) \[(\w+)\]$/); if (m) return `${nameOf(m[1])} (${valLabel(m[2]).toLowerCase()})`;
+  return valLabel(s);
+}
+function valLabel(v) {
+  if (v === null || v === undefined) return '';
+  const s = String(v);
+  if (VALUE[s]) return VALUE[s];
+  if (/^[a-z0-9]+(_[a-z0-9]+)+$/.test(s) || /^[a-z]+$/.test(s)) return sentence(expand(s));
+  return s.replace(/_/g, ' ');
+}
+const names = v => arr(v).flatMap(x => String(x).split(/;\s*/)).filter(Boolean).map(nameOf);
+const fmtDate = s => { const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return s;
+  return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'}); };
+const fmtUsd = x => { const n = +x; if (!isFinite(n)) return x; const a = Math.abs(n);
+  return a >= 1e9 ? `$${(n / 1e9).toFixed(a >= 1e10 ? 0 : 1)} billion` : a >= 1e6 ? `$${(n / 1e6).toFixed(0)} million` : `$${n.toLocaleString('en-US')}`; };
+
+// any record value -> readable HTML (objects become "Label: value" lines, lists become bullet points)
+function show(v, key) {
+  if (v === null || v === undefined || v === '') return '';
+  if (Array.isArray(v)) {
+    if (!v.length) return '';
+    if (v.every(x => typeof x !== 'object' || x === null)) {
+      const items = v.map(x => esc(scalar(x, key)));
+      return items.length > 3 || items.some(t => t.length > 60) ? `<ul>${items.map(t => `<li>${t}</li>`).join('')}</ul>` : items.join('; ');
+    }
+    return `<ul>${v.map(x => `<li>${show(x, key)}</li>`).join('')}</ul>`;
+  }
+  if (typeof v === 'object') {
+    return Object.entries(v).filter(([, x]) => x !== null && x !== '' && !(Array.isArray(x) && !x.length))
+      .map(([k, x]) => `<span class="note">${esc(fieldLabel(k))}:</span> ${typeof x === 'object' ? show(x, k) : esc(scalar(x, k))}`).join('; ');
+  }
+  return esc(scalar(v, key));
+}
+function scalar(x, key) {
+  if (typeof x === 'boolean') return x ? 'Yes' : 'No';
+  if (key === 'amount_usd' || /_usd$/.test(key || '')) return fmtUsd(x);
+  const s = String(x);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return fmtDate(s);
+  if (key === 'source_id' && SRC[s]) return clean(SRC[s].title || s);
+  if (key === 'legislation_id' || key === 'law') { const L = arr(D.legislation).find(l => l.legislation_id === s); if (L) return L.short_title || L.title || s; }
+  if (key === 'parent_id' || /_ids?$/.test(key || '') || key === 'permitted_instruments') return nameOf(s);
+  if (/^[a-z0-9]+(_[a-z0-9]+)+$/.test(s) || VALUE[s]) return nameOf(s);
+  return clean(s);
+}
+// free text written by researchers: known ids become names, file names become descriptions, other underscores spaces
+const FILES = {'legislation_provisions.csv': 'the RMI legislation provisions table', 'committees_api.csv': 'the Congress.gov committee list',
+  'records.yml': 'the NEIS Industrial Policy Strength records', 'program_map.csv': 'the federal spending tracker program map',
+  'bill_status.csv': 'the GovInfo bill status table', 'bill_committees.csv': 'the GovInfo committee activity table'};
+function clean(t) {
+  return String(t)
+    .replace(/\b[\w.-]+\.(csv|yml|yaml|json|R|py)\b/g, m => FILES[m] || `the ${m.replace(/\.[a-zA-Z]+$/, '').replace(/[_-]+/g, ' ')} file`)
+    .replace(/\b(hs|ss|js|hl|sl|jc|hz)[a-z]{2}\d{2}\b/g, m => CMTE[m] ? cmteName(m) : m)
+    .replace(/\b[A-Za-z][A-Za-z0-9]*(_[A-Za-z0-9]+)+\b/g, m => (INST[m] || AUTH[m] || INSTR[m] || SECT[m] || VALUE[m]) ? nameOf(m) : m.replace(/_/g, ' '))
+    .replace(/_/g, ' ');
+}
+
+function statusTag(v) {
+  const s = String(v || 'unknown');
+  const cls = /^(active|in_force|enacted)$/.test(s) ? 'blue' : /restructured|amended|phasing|legacy|closed|signed/.test(s) ? 'orange'
+    : /terminated|expired|repealed|unknown|litigated/.test(s) ? 'grey' : '';
+  return `<span class="tag ${cls}">${esc(valLabel(s))}</span>`;
+}
+function verifTag(p) {
+  const vs = p && (p.verification_status || p.provenance && p.provenance.verification_status);
+  const cf = p && ((p.provenance && p.provenance.conflict) || p.conflict);
+  return `<span class="tag ${vs === 'source_checked' ? 'blue' : vs === 'researcher_verified' ? 'green' : 'grey'}">${esc(valLabel(vs || 'ai_extracted'))}</span>` +
+    (cf === 'conflict_flagged' ? '<span class="tag orange">Sources conflict</span>' : '');
+}
+function facts(rec, keys) {
+  const rows = keys.filter(k => rec[k] !== undefined && rec[k] !== null && rec[k] !== '' && !(Array.isArray(rec[k]) && !rec[k].length));
+  if (!rows.length) return '';
+  return `<dl class="facts">${rows.map(k => `<dt>${esc(fieldLabel(k))}</dt><dd>${show(rec[k], k)}</dd>`).join('')}</dl>`;
+}
+function sourcesBlock(rec) {
+  const p = rec.provenance || {};
+  const srcs = arr(p.sources).map(s => { const S = SRC[s.source_id]; const t = S ? (S.title || s.source_id) : s.source_id;
+    const u = S && S.url ? `<a href="${esc(S.url)}" target="_blank" rel="noopener">${esc(clean(t))}</a>` : esc(clean(t));
+    return `<li>${u}${s.location ? `<span class="note">, ${esc(clean(s.location))}</span>` : ''}</li>`; }).join('');
+  return `<h3>Sources and verification</h3>${verifTag(rec)}${srcs ? `<ul class="note" style="margin-top:6px">${srcs}</ul>` : ''}` +
+    (p.limitations ? `<p class="note">${esc(clean(p.limitations))}</p>` : '') + (p.date_accessed ? `<p class="note">Accessed ${esc(fmtDate(p.date_accessed))}.</p>` : '');
+}
+function table(rows, cols, opts = {}) {
+  if (!rows || !rows.length) return '<p class="empty">No records.</p>';
+  const head = cols.map(c => `<th>${esc(c[1])}</th>`).join('');
+  const body = rows.map((r, i) => `<tr class="${opts.click ? 'click' : ''}" data-i="${i}">${cols.map(c => `<td>${c[2] ? c[2](r) : esc(nameOf(r[c[0]]))}</td>`).join('')}</tr>`).join('');
+  return `<div class="tablewrap"${opts.h ? ` style="max-height:${opts.h}px"` : ''}><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+
+// ---------------------------------------------------------------- list + detail pages
+function listDetail(cfg) {
+  const m = $('#main');
+  const groups = cfg.group ? [...new Set(cfg.rows.map(cfg.group))].filter(Boolean).sort() : [];
+  m.innerHTML = `<div class="eyebrow">${esc(cfg.eyebrow)}</div><h1 class="rule">${esc(cfg.title)}</h1><p class="lead">${esc(cfg.lead)}</p>
+    <div class="split" style="margin-top:20px"><div><div class="filters"><input type="search" id="q" placeholder="Search by name">
+    ${groups.length ? `<select id="g"><option value="">${esc(cfg.groupLabel)}: all</option>${groups.map(g => `<option>${esc(g)}</option>`).join('')}</select>` : ''}</div>
+    <p class="count" id="cnt"></p><div class="list" id="lst" role="listbox"></div></div><div class="detail" id="det"><p class="empty">Select an entry to see its record.</p></div></div>`;
+  let cur = null;
+  const draw = () => {
+    const q = $('#q').value.toLowerCase(), g = $('#g') ? $('#g').value : '';
+    const f = cfg.rows.filter(r => (!q || cfg.search(r).toLowerCase().includes(q)) && (!g || cfg.group(r) === g));
+    $('#cnt').textContent = `${f.length} of ${cfg.rows.length}`;
+    $('#lst').innerHTML = f.map((r, i) => `<div class="row" role="option" data-i="${i}" aria-selected="${r === cur}"><div class="nm">${esc(cfg.label(r))}</div><div class="sub">${cfg.sub(r)}</div></div>`).join('');
+    $('#lst').querySelectorAll('.row').forEach(el => el.onclick = () => { cur = f[+el.dataset.i]; $('#det').innerHTML = cfg.render(cur); $('#det').scrollTop = 0; draw(); });
+  };
+  $('#q').oninput = draw; if ($('#g')) $('#g').onchange = draw; draw();
+}
+const roleRows = (field, id) => arr(D.roles).filter(r => r[field] === id);
+
+const PAGES = {
+  Overview() {
+    const c = D.coverage || {}, reg = arr(c.registries);
+    const NAME = {institutions: 'Institutions', authorities: 'Statutory authorities', programs: 'Programs', committees: 'Committees and subcommittees',
+      legislation: 'Bills', provisions: 'Legislative provisions', accounts: 'Appropriations accounts', arrangements: 'International arrangements'};
+    const cards = reg.map(r => { const n = +r.n || 1;
+      return `<div class="card"><div class="big">${r.n}</div><div class="lbl">${esc(NAME[r.record_type] || sentence(r.record_type))}</div>
+      <div class="bar"><span style="width:${100 * r.source_checked / n}%;background:var(--blue)"></span><span style="width:${100 * r.researcher_verified / n}%;background:var(--green)"></span></div>
+      <div class="note" style="margin-top:6px">${r.source_checked} checked against sources</div></div>`; }).join('');
+    $('#main').innerHTML = `<div class="eyebrow">US Industrial Policy Handbook 2027 · Part III</div>
+      <h1 class="rule">How US industrial policy is organized, authorized, funded and overseen</h1>
+      <p class="lead">The Atlas links federal institutions, the statutes that empower them, the programs they run, the money behind those programs and the congressional committees that oversee them, across the electro-industrial economy.</p>
+      <div class="block-interp">It is a descriptive reference. It records what institutions are legally permitted to do and what is documented about their programs. It does not score, rank or recommend. Several institutions on one program reflect distinct roles, not duplication; formal eligibility is not evidence of use; and missing evidence is not evidence of absence.</div>
+      <div class="grid cards">${cards}</div>
+      <div class="legend"><span class="sw" style="background:var(--blue)"></span>Checked against the source <span class="sw" style="background:var(--green)"></span>Verified by a researcher <span class="sw" style="background:var(--faint2)"></span>Extracted by AI, not yet checked</div>
+      <h3>Programs by sector</h3>
+      ${table(arr(c.sector_coverage).filter(r => r.programs > 0), [['sector', 'Sector', r => esc(nameOf(r.sector))], ['programs', 'Programs', r => r.programs],
+        ['f', 'From statute or program documents', r => r.programs_formal_or_stated], ['i', 'From NEIS Industrial Policy Strength mappings', r => r.programs_ips_mapping]], {h: 460})}
+      <p class="note">Sector coverage for programs that come from the NEIS Industrial Policy Strength database relies on its analyst mappings; programs added by the Atlas were researched from statute and program documents.</p>
+      <h3>How to use this page</h3>
+      <p class="note">Institutions, Authorities, Programs and Congress list every record with its sources. Matrices cross institutions, instruments, sectors and committees; select any cell to see the programs and authorities behind it. Questions answers eight standing questions from the brief.</p>`;
+  },
+  Institutions() {
+    listDetail({ eyebrow: 'Registry', title: 'Institutions', lead: 'Federal departments, offices, independent agencies, government corporations, legislative-branch agencies and general categories of state institutions.',
+      rows: arr(D.institutions).slice().sort((a, b) => a.name.localeCompare(b.name)), label: r => r.name, search: r => `${r.name} ${r.acronym || ''}`,
+      group: r => valLabel(r.functional_group), groupLabel: 'Function', sub: r => `${esc(valLabel(r.institution_type))} · ${esc(valLabel(r.operational_status))}`,
+      render: r => {
+        const roles = roleRows('actor_id', r.institution_id);
+        const auth = arr(D.institution_authority).filter(x => x.institution_id === r.institution_id);
+        const cm = arr(D.committee_institution).filter(x => x.institution_id === r.institution_id);
+        return `<div class="eyebrow">${esc(valLabel(r.functional_group))}</div><h2 class="rule-sm">${esc(r.name)}</h2>
+          ${statusTag(r.operational_status)}${r.acronym ? `<span class="tag">${esc(r.acronym)}</span>` : ''}
+          ${facts(r, ['institution_type', 'parent_id', 'status_note', 'statutory_mandate', 'operational_functions', 'organizational_structure', 'decision_authority',
+            'governance_independence', 'budget_resources', 'financial_authorities', 'staffing', 'international_functions', 'international_responsibilities', 'history'])}
+          <h3>Programs and roles</h3>${table(roles, [['program_id', 'Program'], ['role', 'Role', x => esc(valLabel(x.role))]], {h: 320})}
+          <h3>Statutory authorities</h3>${table(auth, [['authority_id', 'Authority'], ['relation', 'Relation', x => esc(valLabel(x.relation))]], {h: 280})}
+          <h3>Congressional committees</h3>${table(cm, [['committee_id', 'Committee'], ['relationship', 'Relationship', x => esc(valLabel(x.relationship))]], {h: 260})}
+          ${sourcesBlock(r)}`;
+      } });
+  },
+  Authorities() {
+    listDetail({ eyebrow: 'Registry', title: 'Statutory authorities', lead: 'The laws, executive instruments and regulations that permit federal industrial policy action, with their current legal status.',
+      rows: arr(D.authorities).slice().sort((a, b) => String(a.title).localeCompare(String(b.title))), label: r => r.title, search: r => `${r.title} ${r.usc_citation || ''}`,
+      group: r => valLabel(r.authority_type), groupLabel: 'Type', sub: r => `${esc(r.usc_citation || r.citation_other || '')} · ${esc(valLabel(r.legal_status))}`,
+      render: r => {
+        const progs = arr(D.program_authority).filter(x => x.authority_id === r.authority_id);
+        const inst = arr(D.institution_authority).filter(x => x.authority_id === r.authority_id);
+        const cm = arr(D.authority_committee).filter(x => x.authority_id === r.authority_id);
+        return `<div class="eyebrow">${esc(valLabel(r.authority_type))}</div><h2 class="rule-sm">${esc(r.title)}</h2>${statusTag(r.legal_status)}
+          ${facts(r, ['usc_citation', 'citation_other', 'enacting_law', 'amendments', 'status_note', 'statutory_purpose', 'permitted_instruments', 'financial_forms',
+            'authorized_activities', 'decision_maker', 'eligibility', 'geographic_scope', 'geographic_restrictions', 'funding_requirements', 'authorization_limits',
+            'expiration', 'authorization_of_appropriations_through', 'reauthorization_required', 'implementing_regulations', 'reporting_oversight', 'interpretation_flags'])}
+          <h3>Institutions</h3>${table(inst, [['institution_id', 'Institution'], ['relation', 'Relation', x => esc(valLabel(x.relation))]], {h: 260})}
+          <h3>Programs</h3>${table(progs, [['program_id', 'Program'], ['relation', 'Relation', x => esc(valLabel(x.relation))]], {h: 260})}
+          <h3>Congressional jurisdiction</h3>${table(cm, [['committee_id', 'Committee'], ['jurisdiction_basis', 'Basis', x => esc(valLabel(x.jurisdiction_basis))], ['rule_citation', 'Rule', x => esc(clean(x.rule_citation || ''))]], {h: 260})}
+          ${sourcesBlock(r)}`;
+      } });
+  },
+  Programs() {
+    listDetail({ eyebrow: 'Registry', title: 'Programs', lead: 'Programs, interventions and standing statutory measures: the Atlas’s unit of analysis.',
+      rows: arr(D.programs).slice().sort((a, b) => String(a.name).localeCompare(String(b.name))), label: r => r.name, search: r => `${r.name} ${r.program_id}`,
+      group: r => valLabel(r.implementation_status), groupLabel: 'Status', sub: r => `${esc(names(r.financial_forms).join(', '))} · ${esc(valLabel(r.implementation_status))}`,
+      render: r => {
+        const roles = roleRows('program_id', r.program_id);
+        const cells = arr(D.sector_cells).filter(x => x.program_id === r.program_id);
+        const ins = arr(D.program_instrument).filter(x => x.program_id === r.program_id);
+        const au = arr(D.program_authority).filter(x => x.program_id === r.program_id);
+        return `<div class="eyebrow">Program</div><h2 class="rule-sm">${esc(r.name)}</h2>${statusTag(r.implementation_status)}${verifTag(r)}
+          ${facts(r, ['status_note', 'objective', 'eligibility', 'financial_forms', 'funding_type', 'geographic_scope', 'jurisdiction_level', 'funding', 'financial_exposure',
+            'award_information', 'effective_date', 'expiration_date', 'program_origin', 'history'])}
+          <h3>Institutions and roles</h3>${table(roles, [['actor_id', 'Institution or committee'], ['role', 'Role', x => esc(valLabel(x.role))]], {h: 280})}
+          <h3>Statutory authorities</h3>${table(au, [['authority_id', 'Authority'], ['relation', 'Relation', x => esc(valLabel(x.relation))]], {h: 240})}
+          <h3>Policy instruments</h3>${table(ins, [['instrument_id', 'Instrument'], ['financial_form', 'Form of support', x => esc(valLabel(x.financial_form))]], {h: 220})}
+          <h3>Sectors and supply-chain stages</h3>${table(cells, [['tech', 'Technology', x => esc(x.tech || '')], ['stage', 'Stage', x => esc(x.stage || '')],
+            ['sector_id', 'Sector', x => esc(nameOf(x.sector_id))], ['basis', 'Basis', x => esc(valLabel(x.basis))]], {h: 300})}
+          ${sourcesBlock(r)}`;
+      } });
+  },
+  Congress() {
+    listDetail({ eyebrow: '119th Congress', title: 'Congressional committees', lead: 'Formal jurisdiction from House Rule X and Senate Rule XXV, with the statutory authorities each committee oversees. Referral of a bill does not establish exclusive jurisdiction.',
+      rows: arr(D.committees).slice().sort((a, b) => cmteName(a.committee_id).localeCompare(cmteName(b.committee_id))), label: r => cmteName(r.committee_id),
+      search: r => cmteName(r.committee_id), group: r => r.chamber, groupLabel: 'Chamber', sub: r => esc(valLabel(r.committee_kind)),
+      render: r => {
+        const au = arr(D.authority_committee).filter(x => x.committee_id === r.committee_id);
+        const ci = arr(D.committee_institution).filter(x => x.committee_id === r.committee_id);
+        return `<div class="eyebrow">${esc(r.chamber)} · ${esc(valLabel(r.committee_kind))}</div><h2 class="rule-sm">${esc(cmteName(r.committee_id))}</h2>
+          ${facts(r, ['formal_jurisdiction', 'rule_citation', 'relevant_policy_functions', 'parent_id'])}
+          <h3>Statutory authorities</h3>${table(au, [['authority_id', 'Authority'], ['jurisdiction_basis', 'Basis', x => esc(valLabel(x.jurisdiction_basis))]], {h: 320})}
+          <h3>Institutions</h3>${table(ci, [['institution_id', 'Institution'], ['relationship', 'Relationship', x => esc(valLabel(x.relationship))]], {h: 300})}
+          ${sourcesBlock(r)}`;
+      } });
+  },
+  Matrices() {
+    const V = [
+      ['institution_x_instrument', 'Institutions by policy instrument', 'institution_id', 'instrument_id'],
+      ['institution_x_sector', 'Institutions by sector', 'institution_id', 'sector'],
+      ['instrument_x_node', 'Policy instruments by technology and stage', 'instrument_id', 'cell'],
+      ['authority_x_sector', 'Statutory authorities by sector', 'authority_id', 'sector'],
+      ['committee_x_instrument', 'Congressional committees by policy instrument', 'committee_id', 'instrument_id'],
+      ['committee_x_sector', 'Congressional committees by sector', 'committee_id', 'sector']].filter(v => arr(D.views[v[0]]).length);
+    $('#main').innerHTML = `<div class="eyebrow">Cross-cutting views</div><h1 class="rule">Matrices</h1>
+      <p class="lead">Each cell counts the programs that link a row to a column. Counts are numbers of programs, not money or strength. Select a cell to see the programs, authorities and sources behind it.</p>
+      <div class="pill-row" id="vp">${V.map((v, i) => `<button class="pill" data-i="${i}" aria-pressed="${i === 0}">${esc(v[1])}</button>`).join('')}</div>
+      <div class="legend">Fewer programs <span class="sw" style="background:#c6e3ef"></span><span class="sw" style="background:#7cc0db"></span><span class="sw" style="background:#1889b0"></span><span class="sw" style="background:#016787"></span><span class="sw" style="background:#001f3e"></span> More programs</div>
+      <div class="split" style="grid-template-columns:minmax(0,8fr) minmax(0,4fr)"><div class="heatwrap" id="heat"></div><div class="detail" id="cell"><p class="empty">Select a cell.</p></div></div>`;
+    const SEQ = ['#c6e3ef', '#7cc0db', '#1889b0', '#016787', '#001f3e'];
+    const draw = i => {
+      const [key, , rk, ck] = V[i]; const v = arr(D.views[key]);
+      const rows = [...new Set(v.map(x => x[rk]))].sort((a, b) => nameOf(a).localeCompare(nameOf(b)));
+      const cols = [...new Set(v.map(x => x[ck]))].sort((a, b) => nameOf(a).localeCompare(nameOf(b)));
+      const cell = Object.fromEntries(v.map(x => [x[rk] + '\u001f' + x[ck], x]));
+      const max = Math.max(...v.map(x => +x.n_programs));
+      const col = n => SEQ[Math.min(SEQ.length - 1, Math.floor((n - 1) / Math.max(1, max) * SEQ.length))];
+      $('#heat').innerHTML = `<table class="heat"><thead><tr><th class="rowh" style="vertical-align:bottom"></th>${cols.map(c => `<th class="col"><div title="${esc(nameOf(c))}">${esc(nameOf(c))}</div></th>`).join('')}</tr></thead><tbody>` +
+        rows.map(r => `<tr><th class="rowh">${esc(nameOf(r))}</th>${cols.map(c => { const x = cell[r + '\u001f' + c]; const n = x ? +x.n_programs : 0;
+          return n ? `<td class="c" data-k="${esc(r + '\u001f' + c)}" style="background:${col(n)};color:${n / max > .45 ? '#fff' : 'var(--ink)'}" title="${n} program${n > 1 ? 's' : ''}">${n}</td>` : '<td class="c" style="cursor:default"></td>'; }).join('')}</tr>`).join('') + '</tbody></table>';
+      $('#heat').querySelectorAll('td.c[data-k]').forEach(td => td.onclick = () => {
+        $('#heat').querySelectorAll('td.sel').forEach(t => t.classList.remove('sel')); td.classList.add('sel');
+        const x = cell[td.dataset.k];
+        const list = (lbl, v) => names(v).length ? `<h3>${lbl}</h3><ul>${names(v).map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
+        $('#cell').innerHTML = `<div class="eyebrow">${esc(V[i][1])}</div><h2 class="rule-sm" style="font-size:17px">${esc(nameOf(x[rk]))}</h2><p>${esc(nameOf(x[ck]))}</p>
+          <p class="note">${x.n_programs} program${x.n_programs > 1 ? 's' : ''}</p>${list('Programs', x.program_ids)}${list('Statutory authorities', x.authority_ids)}${list('Basis', x.bases)}${list('Sources', arr(x.source_ids).flatMap(s => String(s).split(/;\s*/)).map(s => clean(SRC[s] ? SRC[s].title : s)))}`;
+      });
+    };
+    $('#vp').querySelectorAll('.pill').forEach(b => b.onclick = () => { $('#vp').querySelectorAll('.pill').forEach(p => p.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true');
+      $('#cell').innerHTML = '<p class="empty">Select a cell.</p>'; draw(+b.dataset.i); });
+    draw(0);
+  },
+  Questions() {
+    const HIDE = new Set(['basis', 'note']);
+    const qs = Object.entries(D.queries || {});
+    $('#main').innerHTML = `<div class="eyebrow">Standing questions</div><h1 class="rule">Questions the Atlas answers</h1>
+      <p class="lead">Each answer describes formal authority and documented use. It is not an assessment of adequacy.</p>` +
+      qs.map(([k, q]) => { const rows = arr(q.rows); const r0 = rows[0] || {}; const cols = rows.length ? Object.keys(r0).filter(c => { if (c.startsWith('_')) return false; if (!/_id$/.test(c)) return true; const b = c.replace(/_id$/, ''); return !(r0[b + '_name'] || r0[b] || r0.name || r0.title); }) : [];
+        const fmt = (r, c) => { const v = r[c]; if (v === null || v === undefined) return '';
+          if (typeof v === 'number') return /usd/.test(c) ? esc(fmtUsd(v)) : c === 'outlay_to_appropriation' ? `${Math.round(v * 100)}%` : String(v);
+          const parts = names(v); return parts.length > 2 ? `<ul>${parts.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : esc(parts.join('; ')); };
+        return `<section class="q"><div class="eyebrow">${rows.length} answer${rows.length === 1 ? '' : 's'}</div><h2>${esc(q.question)}</h2>
+          ${rows.length ? `<div class="tablewrap" style="max-height:420px"><table><thead><tr>${cols.map(c => `<th>${esc(fieldLabel(c))}</th>`).join('')}</tr></thead><tbody>${rows.slice(0, 60).map(r => `<tr>${cols.map(c => `<td>${fmt(r, c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="empty">No answers recorded.</p>'}</section>`; }).join('');
+  }
+};
+
+const LABELS = {Overview: 'Overview', Institutions: 'Institutions', Authorities: 'Authorities', Programs: 'Programs', Congress: 'Congress', Matrices: 'Matrices', Questions: 'Questions'};
+const tabs = $('#tabs');
+Object.keys(PAGES).forEach((k, i) => { const b = document.createElement('button'); b.textContent = LABELS[k]; b.setAttribute('aria-current', 'false');
+  b.onclick = () => { tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-current', 'false')); b.setAttribute('aria-current', 'true'); PAGES[k](); window.scrollTo(0, 0); };
+  tabs.appendChild(b); if (!i) b.click(); });
+$('#meta').textContent = `As of ${fmtDate(D.meta.as_of)} · 119th Congress baseline · Extracted by AI; nothing yet verified by a researcher`;
+$('#foot').innerHTML = `NEIS Center · US Industrial Policy Institutional Atlas, version 0.1 · As of ${esc(fmtDate(D.meta.as_of))}. A descriptive reference: no scores, rankings or recommendations. Records are extracted by AI and checked against primary sources where marked; none is yet verified by a researcher.`;
+</script>
+</body>
+</html>

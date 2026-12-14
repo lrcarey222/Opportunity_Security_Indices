@@ -1,0 +1,52 @@
+committees:
+- committee_id: ssfi00
+  congress: 119
+  chamber: Senate
+  name: Finance Committee
+  committee_kind: tax
+  formal_jurisdiction: Revenue measures
+  rule_citation: Senate Rule XXV 1(i)
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- committee_id: hswm00
+  congress: 119
+  chamber: House
+  name: Ways and Means Committee
+  committee_kind: tax
+  formal_jurisdiction: Revenue measures
+  rule_citation: House Rule X 1(t)
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- committee_id: hsba00
+  congress: 119
+  chamber: House
+  name: Financial Services Committee
+  committee_kind: authorizing
+  formal_jurisdiction: Banking; Export-Import Bank
+  rule_citation: House Rule X 1(h)
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
