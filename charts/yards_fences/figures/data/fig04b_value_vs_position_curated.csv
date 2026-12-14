@@ -1,0 +1,19 @@
+"node","tech","supply_chain","role","strategic_choice","cp_contender_pct","cp_high","strategic_industrial_value","siv_cap","prize_high","supply_chain_need","need_high","pathway_credible","large_yard_case","world_exports_usd","label","note"
+"Batteries | Extraction","Batteries","Extraction","plotted","partner",0.0909090909090909,FALSE,0.59,"market_only",FALSE,0.806372549019608,TRUE,"yes",FALSE,17493547080.648,"Battery extraction","high need, value capped: Partner"
+"Batteries | Refining","Batteries","Refining","plotted","secure",0.3125,FALSE,0.67358975164084,,TRUE,0.433823529411765,FALSE,"yes",FALSE,82954343955.4365,"Battery refining","coercive chokepoint: Secure"
+"Batteries | Assembly","Batteries","Assembly","plotted","preserve",0.921052631578947,TRUE,0.87112645580006,,TRUE,0.723039215686274,TRUE,"yes",FALSE,109846031578.021,"Battery assembly","Secure layer: battery software"
+"Batteries | Recovery","Batteries","Recovery","no_position","catch_up",,FALSE,0.671263247422188,,TRUE,0.889705882352941,TRUE,"yes",FALSE,2998652770.40403,"Battery recycling","credible base: Catch Up"
+"Electric Grid | Refining","Electric Grid","Refining","plotted","watch",0,FALSE,0.551717282171082,,FALSE,0.846341463414634,TRUE,"yes",TRUE,193796032972.679,"Grid refining","large-yard case: Watch;
+Secure layer: electrical steel"
+"Electric Grid | Components","Electric Grid","Components","plotted","preserve",0.913793103448276,TRUE,0.641957257851298,,TRUE,0.295121951219512,FALSE,"yes",FALSE,52568518660.8762,"Grid components",
+"Electric Vehicles | Extraction","Electric Vehicles","Extraction","plotted","partner",0.595238095238095,FALSE,0.59,"market_only",FALSE,0.821078431372549,TRUE,"yes",FALSE,17524326554.1275,"EV extraction",
+"Electric Vehicles | Refining","Electric Vehicles","Refining","plotted","secure",0.681818181818182,FALSE,0.699316604375773,,TRUE,0.894088669950739,TRUE,"yes",FALSE,2237966110.8421,"EV refining",
+"Electric Vehicles | Components","Electric Vehicles","Components","plotted","preserve",0.986111111111111,TRUE,0.735431458371421,,TRUE,0.582926829268293,FALSE,"yes",FALSE,267391471647.51,"EV components","Secure layer: NdFeB magnets"
+"Nuclear | Extraction","Nuclear","Extraction","plotted","watch",0.3,FALSE,0.436409141187492,"market_only",FALSE,0.992610837438424,TRUE,"yes",TRUE,8734092628.68775,"Nuclear extraction",
+"Nuclear | Refining","Nuclear","Refining","plotted","catch_up",0.5,FALSE,0.64221430026951,,TRUE,0.987684729064039,TRUE,"yes",FALSE,4520758934.66806,"Nuclear refining","credible base: Catch Up"
+"Nuclear | Assembly","Nuclear","Assembly","plotted","preserve",0.903846153846154,TRUE,0.751315402748096,,TRUE,0.451219512195122,FALSE,"yes",FALSE,3276394437.52446,"Nuclear assembly",
+"Solar | Refining","Solar","Refining","plotted","watch",0.666666666666667,FALSE,0.562192211987317,,FALSE,0.721674876847291,TRUE,"yes",TRUE,30659899362.4808,"Solar refining",
+"Solar | Components","Solar","Components","plotted","watch",0.913793103448276,TRUE,0.59,"market_only",FALSE,0.207317073170732,FALSE,"yes",FALSE,151408285112.532,"Solar components","top quarter, value capped: Watch"
+"Solar | Assembly","Solar","Assembly","plotted","preserve",0.955882352941177,TRUE,0.65378945773674,,TRUE,0.173170731707317,FALSE,"yes",FALSE,496160786103.209,"Solar assembly",
+"Wind | Refining","Wind","Refining","plotted","partner",0.5,FALSE,0.591874045250342,,FALSE,0.938423645320197,TRUE,"yes",FALSE,24004691252.682,"Wind refining","high need (rare earths): Partner"
+"Wind | Components","Wind","Components","plotted","preserve",0.921875,TRUE,0.69944631906689,,TRUE,0.236585365853659,FALSE,"yes",FALSE,89264294967.0818,"Wind components",

@@ -1,0 +1,7 @@
+BNEF LCOE release header reads 'Key cost metrics (2025 real)'; US PV capex 2024 identical across Low/Mid/High scenarios (checked): fixed-axis $965.4/kW, tracking $1056.8/kW.
+Module spot price 2024 = $0.1018/W from ETSC 2025 Figure 17 (cross-check: the sheet's own index column gives 40.4 vs 2019 = 100; recomputed 40.4).
+Reference share = 0.1018*1000/965.4 = 0.1055 (fixed-axis), 0.1018*1000/1056.8 = 0.0964 (tracking).
+IEA relative PV production cost (2023): China 100.0; United States 114.3; European Union 140.8; Korea 126.5; India 123.2; Other Southeast Asia 114.1.
+US LCOE (BNEF, 2025 real, Mid) 2024: fixed-axis $63.6/MWh, tracking $56.7/MWh - context only, not modelled (no capacity factor / WACC in the extract to split capex from O&M in LCOE).
+8a: every plotted point is share x premium (exact arithmetic); line-end values at +100% premium equal the share (checked).
+8b: cell labels = premium x share; reference row uses the fixed-axis share 0.1055 (e.g. +100% -> 0.1055).

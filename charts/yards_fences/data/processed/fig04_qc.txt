@@ -1,0 +1,4 @@
+Stored strategic_choice reproduced by the canonical rule (decision_engine.R sp_choice_rule) from the stored need_high, prize_high, cp_high, pathway_credible and large_yard_case on all 35 assessed non-Secure US producing nodes.
+Config thresholds (prize 0.60, Competitive Position 0.75 among contenders, score bar 0.3658, cap 0.59) reproduce the stored prize_high on every assessed node and the capped value on every capped node above the score bar.
+siv_score equals the weighted mean of siv_market, siv_commons and siv_option (weights from config) on every US producing node to 1e-9, so the fig04c segments sum exactly to the plotted score.
+Bubble size (US benchmark exports / US benchmark world share) checked against the sum of trade_benchmark_exports over every economy in the node: median ratio 0.999, range 0.85-1.16 over the plotted clean-technology nodes (the benchmark excludes re-export hubs from the denominator; the table keeps them, hence small gaps).
