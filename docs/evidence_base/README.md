@@ -12,6 +12,7 @@ categories, quality ratings and claim confidences as provisional.
 
 | Document | Contents |
 |---|---|
+| [NEIS_DECISION_SHEET_2026-12.md](NEIS_DECISION_SHEET_2026-12.md) | 17 decisions for NEIS on product changes proposed by the Evidence Base (answer sheet: https://claude.ai/artifact/KNvUrkhRM8RL4iycUetBDf) |
 | [POLICY_IMPLICATIONS_REPORT.md](POLICY_IMPLICATIONS_REPORT.md) | Where the evidence changes NEIS recommendations, reinforces methodology, and remains uncertain (start here) |
 | [REVIEW_QUEUE.md](REVIEW_QUEUE.md) | Ranked researcher-review queue (100 records) with source locations |
 | [EVIDENCE_BASE_ARCHITECTURE.md](EVIDENCE_BASE_ARCHITECTURE.md) | Purpose, repository audit, place among NEIS products, data model, code layout, verification, integration contracts |
