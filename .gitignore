@@ -84,3 +84,4 @@ qc/private/
 **/review_submissions/
 # change layer input store (content-addressed engine inputs for bridge runs; large)
 data/vintages/inputs/
+outputs/portfolio/pilot_us/battery_chain/research/_work/

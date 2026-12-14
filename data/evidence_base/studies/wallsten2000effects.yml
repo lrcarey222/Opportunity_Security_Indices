@@ -1,0 +1,138 @@
+study:
+  study_id: wallsten2000effects
+  title: "The Effects of Government-Industry R&D Programs on Private R&D: The Case of the Small Business Innovation Research Program"
+  authors: ["Wallsten, Scott J."]
+  year: 2000
+  journal_or_publisher: "RAND Journal of Economics"
+  doi: "10.2307/2601030"
+  working_paper_id: ""
+  url: "https://doi.org/10.2307/2601030"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper 203380", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=203380", relation: earlier_working_paper}
+  summary: "Wallsten asks whether SBIR grants raise private R&D or simply flow to firms that would have done the research anyway. He argues that a regression of innovation on subsidies cannot separate the two and estimates a multi-equation model on a dataset of SBIR participants. Larger firms that appear more research-intensive win more grants, but the grants have no effect on employment, and the estimates indicate that grants displace firm-financed R&D roughly one for one. This is one of the main pieces of crowding-out evidence for US small-business R&D grants and contrasts with later regression-discontinuity evidence of crowding in. Only the abstract was read for this record, so instrument choice, sample size and magnitudes are not recorded."
+  research_designs: [structural_model]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "Not read (1990s SBIR participants)"
+  funding_conflicts: "Not reported (full text not read)"
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.2307/2601030"
+    - "https://ideas.repec.org/a/rje/randje/v31y2000ispringp82-100.html"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search. Journal version paywalled; RePEc lists no download and no open preprint was found (SSRN download blocked; the author's Cato Regulation summary returned 403). Abstract only; no effect estimates. Design recorded as a multi-equation (simultaneous equations) model from the abstract; whether identification rests on credible exclusion restrictions was not verified."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Multi-equation model addresses reverse causality in principle; exclusion restrictions not read."}
+    identification_strategy: {rating: unclear, note: "Source of exogenous variation not read."}
+    measurement_quality: {rating: unclear, note: "Firm-financed R&D measure not read; small-firm R&D data are typically noisy."}
+    counterfactual_credibility: {rating: unclear, note: "Not read."}
+    sample_coverage: {rating: unclear, note: "SBIR participant dataset; coverage not read."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "US multi-agency SBIR in the 1990s."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Direct test of the additionality of a US R&D grant program; key adverse evidence."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "The paper's own result is that agencies pick research-intensive firms, so identification of crowd-out hinges on the model's exclusion restrictions."}
+    policy_endogeneity: {level: unclear, note: "Not read."}
+    reverse_causality: {level: some_concerns, note: "Central concern the model is built to address; success not verifiable from abstract."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: unclear, note: "Not read."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "No assessment possible."}
+    model_dependence: {level: some_concerns, note: "Multi-equation systems are sensitive to functional form and exclusion choices."}
+  us_applicability: {rating: moderate, note: "Same US program still operating; 1990s cohort. Credibility unknown pending full-text read."}
+
+policy_cases:
+  - policy_case_id: wallsten2000effects-pc1
+    program: "Small Business Innovation Research (SBIR) program, multi-agency"
+    instrument_ids: [applied_rd_grant]
+    objective: "Increase R&D and commercialisation by small high-technology firms."
+    rationales: [financial_market_failure, knowledge_spillovers]
+    rationale_evidence: "Assumed by the program; the study's crowd-out finding implies the financing constraint was not binding for the firms funded."
+    barriers: [limited_access_to_finance, technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: prototype
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1990s (not read)"
+    policy_intensity: ""
+    eligibility: "US small businesses"
+    conditionality: ""
+    design_features: [competitive_allocation, firm_size]
+    complementary_policies: ""
+    institutional_arrangements: "Set-aside of federal agency extramural R&D budgets"
+
+findings:
+  - finding_id: wallsten2000effects-f1
+    policy_case_id: wallsten2000effects-pc1
+    research_question: "Do public R&D grants add to or displace private R&D?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "The author reports evidence that SBIR grants crowd out firm-financed R&D roughly dollar for dollar."
+    mechanism: "Grants flow to firms already doing the research, which substitute public for private funds."
+    conditions: "1990s SBIR participants; causal only within the estimated multi-equation model."
+    limitations: "Abstract-only reading; identification and precision not verified; contrasts with RD evidence of crowding in (howell2017financing-f1)."
+    design_features_tested: []
+    source_location: "Journal abstract, p. 82"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: full text paywalled. AI second-pass 2026-12-09 against the OpenAlex abstract: removed 'leaving total R&D unchanged', which the abstract does not state (it reports dollar-for-dollar crowding out of firm-financed R&D)"
+  - finding_id: wallsten2000effects-f2
+    policy_case_id: wallsten2000effects-pc1
+    research_question: "Do public R&D grants raise employment at recipient firms?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_structural
+    principal_result: "SBIR grants are not found to affect recipient employment once selection of larger firms into awards is modelled."
+    mechanism: ""
+    conditions: "Same as f1."
+    limitations: "Abstract-only reading."
+    design_features_tested: []
+    source_location: "Journal abstract, p. 82"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "could not check: full text paywalled; AI second-pass 2026-12-09 found the wording consistent with the OpenAlex abstract"
+  - finding_id: wallsten2000effects-f3
+    policy_case_id: wallsten2000effects-pc1
+    research_question: "Which firms do R&D grant programs select?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Firms with more employees and apparently more research activity win more SBIR grants, so a naive correlation between grants and R&D overstates the program's effect."
+    mechanism: "Agencies pick firms with established research capacity, which are less likely to be financially constrained."
+    conditions: ""
+    limitations: "Abstract-only reading."
+    design_features_tested: [{feature: competitive_allocation, result: "Merit-based selection favours research-intensive incumbents, which undermines additionality."}]
+    source_location: "Journal abstract, p. 82"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: full text paywalled; AI second-pass 2026-12-09 found the wording consistent with the OpenAlex abstract"

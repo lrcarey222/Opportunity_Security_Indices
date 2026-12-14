@@ -1,0 +1,127 @@
+study:
+  study_id: gholz2021market
+  title: "Market structure and economic sanctions: the 2010 rare earth elements episode as a pathway case of market adjustment"
+  authors: ["Gholz, Eugene", "Hughes, Llewelyn"]
+  year: 2021
+  journal_or_publisher: "Review of International Political Economy 28(3): 611-634 (online 25 November 2019)"
+  doi: "10.1080/09692290.2019.1693411"
+  working_paper_id: ""
+  url: "https://doi.org/10.1080/09692290.2019.1693411"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Gholz, Rare Earth Elements and National Security, CFR Energy Report (2014), related but separate work", url: "https://www.cfr.org/report/rare-earth-elements-and-national-security", relation: related_work}
+  summary: >-
+    A process-tracing case study of China's 2010 restriction of rare earth exports to Japan, chosen as a best case for
+    effective economic coercion given Chinese dominance of supply and Japan's role as a large downstream user. The
+    authors trace the path by which sanctions are supposed to change target behaviour and argue that market
+    adjustments (by firms and through market structure) let Japan avoid most of the intended cost. They conclude that
+    cost estimates ignoring market structure overstate coercive leverage, and that the ability to impose costs through
+    concentrated mineral supply is limited. Only the abstract was available; the specific adjustment channels and any
+    evidence on Japanese government measures were not read.
+  research_designs: [institutional_case_study, qualitative]
+  primary_design: institutional_case_study
+  pillars: [sectors]
+  themes: [resilience, political_economy]
+  countries: [CHN, JPN]
+  technologies: [rare_earths, critical_minerals]
+  study_period: "2010-2011 (episode) and subsequent market adjustment"
+  funding_conflicts: "Not reported (abstract only)."
+  full_text_availability: paywalled_not_read
+  sources_consulted: ["https://api.crossref.org/works/10.1080/09692290.2019.1693411", "https://api.openalex.org/works/doi:10.1080/09692290.2019.1693411"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref (print issue 2021, vol 28(3); online 2019). No open full text found via OpenAlex or web search (ANU portal 403). Abstract only from OpenAlex; no effect estimates recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Process tracing of one episode; evidence not read."}
+    identification_strategy: {rating: low, note: "Single-case pathway design; no counterfactual comparison."}
+    measurement_quality: {rating: unclear, note: "Data sources not read."}
+    counterfactual_credibility: {rating: low, note: "No explicit counterfactual for Japan absent adjustment."}
+    sample_coverage: {rating: low, note: "One sanctions episode, one target."}
+    statistical_uncertainty: {rating: not_applicable, note: "Qualitative."}
+    robustness: {rating: unclear, note: "Not assessable from the abstract."}
+    external_validity: {rating: low, note: "2010 restriction was partial and short; China's later and broader export-control regime (2023-2025) may differ."}
+    transparency_reproducibility: {rating: unclear, note: "Not assessable from the abstract."}
+    conflicts_of_interest: {rating: unclear, note: "Not reported in abstract."}
+    neis_relevance: {rating: high, note: "Core evidence on whether supply concentration in rare earths translates into coercive leverage."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Case chosen as best case for sanctions; inference to other cases rests on that logic."}
+    policy_endogeneity: {level: unclear, note: "Not assessable from abstract."}
+    reverse_causality: {level: unclear, note: "Not assessable from abstract."}
+    omitted_variables: {level: some_concerns, note: "Concurrent demand fall, smuggling and Japanese state support may confound attribution to market adjustment."}
+    pre_trend_violation: {level: not_applicable, note: "No quantitative comparison."}
+    anticipation_effects: {level: unclear, note: "Not assessable."}
+    treatment_heterogeneity: {level: unclear, note: "Not assessable."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: unclear, note: "Not assessable."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Relevant to US rare-earth exposure, but Japan's 2010 adjustment options may not exist under today's broader Chinese export controls on processing technology and magnets."}
+
+policy_cases:
+  - policy_case_id: gholz2021market-pc1
+    program: "China's 2010 informal embargo / export restriction of rare earth elements to Japan"
+    instrument_ids: [export_control]
+    objective: "Coerce Japan by denying rare earth supply (from the sanctioning state's perspective)"
+    rationales: [none_identified]
+    rationale_evidence: "The study evaluates coercive leverage, not an industrial-policy rationale; it bears on the coercion_exposure rationale used by importing states."
+    barriers: [concentrated_upstream_supply]
+    country: CHN
+    geographic_scale: national
+    technologies: [rare_earths]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China dominant in mining and separation in 2010; Japan a major downstream user."
+    implementation_period: "2010"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: gholz2021market-f1
+    policy_case_id: gholz2021market-pc1
+    research_question: "Does dominant control of a critical mineral translate into effective coercive leverage?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Despite the dominance of Chinese producers and Japan's apparent vulnerability as a downstream rare earth user, Japan adjusted and avoided most of the bite of China's 2010 embargo; the authors conclude that the ability to impose economic costs on the target was limited."
+    mechanism: "Market adjustment by downstream users and suppliers (abstract does not list the specific channels) blunted the supply cut."
+    conditions: "The 2010 Chinese rare earth embargo on Japan, which the authors treat as a best-case scenario for effective sanctions; downstream target with adjustment options."
+    limitations: "Abstract only; single case; Japanese government measures and demand conditions not read."
+    design_features_tested: []
+    source_location: "Abstract"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: checked against the OpenAlex abstract only (no open full text; status kept at abstract_reviewed). Softened 'coercive attempt largely failed relative to its objective' to the abstract's claim (Japan avoided the sanction's bite; ability to impose costs limited) and removed 'partial, short-lived', which the abstract does not say (it calls the episode an embargo and a best-case scenario for sanctions)."
+  - finding_id: gholz2021market-f2
+    policy_case_id: ""
+    research_question: "Is supply concentration a valid measure of vulnerability?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors argue that measures of the economic cost of sanctions that omit key components of market structure are not valid guides to sanction effectiveness. Reading this as evidence that supply-concentration metrics overstate exposure is an inference, not the authors' stated claim."
+    mechanism: "Market structure conditions how much of a supply cut reaches the target."
+    conditions: "Applies to markets where substitutes, inventories or alternative suppliers can respond."
+    limitations: "Abstract only; argument generalised from one pathway case."
+    design_features_tested: []
+    source_location: "Abstract"
+    strategic_choices: [secure, watch]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: checked against the OpenAlex abstract only (status kept at abstract_reviewed). The abstract says cost measures that omit market structure are not valid for assessing sanctions effectiveness; the extracted 'concentration metrics overstate exposure' was stronger than the authors' claim and is now labelled as an inference."
+
+effect_estimates: []

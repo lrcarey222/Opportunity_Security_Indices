@@ -1,0 +1,77 @@
+parameter,value,unit,tag,source
+driver_scope_iea_gevo2026_us_cell_production,includes stationary storage and cells for Mexico-assembled EVs,text,[D/J],"IEA GEVO 2026 pp.230-231 (MaT model; Annex C p.271: battery capacity/deployment = EVs + stationary storage); local PDF C:/Users/LCarey/Downloads/GlobalEVOutlook2026.pdf; US EV demand alone (~10% of 1.2 TWh in 2025; <5% of ~3 TWh in 2030 under CPS) cannot fill 340 GWh"
+driver_ev_gwh_2030_central,220,GWh/yr,[D],IEA US cell production 340 GWh minus storage 120 GWh (incl. cells for Mexico-assembled EVs)
+driver_ev_gwh_2030_low,160,GWh/yr,[J],demand-only basis: US EV battery demand ~5% of IEA ~3 TWh global EV deployment 2030
+driver_ev_gwh_2030_high,300,GWh/yr,[J],
+driver_ev_gwh_2035_central,270,GWh/yr,[D],IEA 410 GWh minus storage 140 GWh
+driver_ev_gwh_2035_low,200,GWh/yr,[J],
+driver_ev_gwh_2035_high,380,GWh/yr,[J],
+driver_storage_gwh_2025_actual,51,GWh/yr,[S],Wood Mackenzie Energy Storage Monitor via pv magazine 2026-03-25 (18.9 GW / 51 GWh); IEA GEVO 2026 p.97: storage = one-third of US battery deployment 2025
+driver_storage_gwh_2030_central,120,GWh/yr,[D],"SEIA/Benchmark ESMO Q3 2026: >129 GWh installed in 2030 [S, summary-page snippet only]; Wood Mackenzie Q1 2026: ~500 GWh over 2026-31 (avg ~83 GWh/yr) [S]; BNEF Oct 2026: 213.9 GW cumulative by 2030 [S]"
+driver_storage_gwh_2030_low,90,GWh/yr,[J],
+driver_storage_gwh_2030_high,150,GWh/yr,[J],
+driver_storage_gwh_2035_central,140,GWh/yr,[D/J],"BNEF Oct 2026: 434.4 GW cumulative by 2036 => ~37 GW/yr 2031-36; x ~3.8 h average duration [J]"
+driver_storage_gwh_2035_low,100,GWh/yr,[J],
+driver_storage_gwh_2035_high,200,GWh/yr,[J],
+lfp_share_ev_2025_actual,0.05,share,[D],IEA GEVO 2026 p.96: US LFP share of EV batteries 'almost halved in 2025' from <10% in 2024
+lfp_share_ev_2030,0.20,share,[J],"range 0.10-0.35; Ford Marshall LFP (CATL licence), GM Spring Hill LFP conversion; S&P: NA NCM output share 69% in 2030"
+lfp_share_ev_2035,0.30,share,[J],range 0.15-0.45
+lfp_share_storage_2030,0.95,share,[S/J],IEA GEVO 2026 fn.21: LFP >90% of global stationary installations 2025; US ESS lines being built are LFP
+lfp_share_storage_2035,0.95,share,[J],sodium-ion could take part of this; not modelled
+lfp_share_all_cells_2030,0.46,share,[D],(0.20 x 220 + 0.95 x 120) / 340 = 158 GWh LFP / 182 GWh NMC-NCA
+lfp_share_all_cells_2035,0.52,share,[D],(0.30 x 270 + 0.95 x 140) / 410 = 214 GWh LFP / 196 GWh NMC-NCA
+pcam_per_t_cam_stoichiometric_nmc811,0.9494,t/t,[D],molar masses Ni0.8Mn0.1Co0.1(OH)2 92.36 / LiNi0.8Mn0.1Co0.1O2 97.28; NMC622 0.9492; NCA 0.9487 (pl_stoich.R)
+pcam_to_cam_yield,0.98,share,[J],calcination/classification losses 1-3%; secondary source claiming 0.85-0.90 t pCAM per t CAM violates mass balance
+pcam_per_t_cam,0.969,t/t,[D],0.9494 / 0.98
+cam_nmc811_t_per_gwh,1408,t/GWh,[D],BatPaC NMC811 CAM 1.258 kg/kWh x 1.119 yield factor (as battery_chain.yml)
+cam_nmc622_t_per_gwh,1582,t/GWh,[D/J],1408 x 200/178 mAh/g specific-capacity ratio
+pcam_nmc811_t_per_gwh,1364,t/GWh,[D],1408 x 0.969
+pcam_nmc622_t_per_gwh,1532,t/GWh,[D],1582 x 0.969
+cam_lfp_t_per_gwh,2148,t/GWh,[D],LFP ~1.92 kg/kWh x 1.119 (as battery_chain.yml)
+cam_lfp_t_per_gwh_crosscheck,2000-2500,t/GWh,[S],DOE draft EA-2229 (Dec 2024): ICL 30 kt/yr LFP CAM enables 12-15 GWh/yr
+fepo4_t_per_t_lfp,0.956,t/t,[D],FePO4 150.81 / LiFePO4 157.76
+fepo4_t_per_gwh,2096,t/GWh,[D],2148 x 0.956 / 0.98 (LFP precursor; not a proposed stage)
+lce_t_per_t_lfp,0.234,t/t,[D],Li 4.40% x 5.323
+demand_nmc_cam_kt_2030,256,kt/yr,[D],182 GWh x 1408 t/GWh
+demand_lfp_cam_kt_2030,340,kt/yr,[D],158 GWh x 2148 t/GWh
+demand_pcam_kt_2030,248,kt/yr,[D],182 GWh x 1364 t/GWh
+demand_cam_total_kt_2030,596,kt/yr,[D],vs 529 kt in current config (80/20 mix)
+demand_nmc_cam_kt_2035,276,kt/yr,[D],196 GWh x 1408
+demand_lfp_cam_kt_2035,460,kt/yr,[D],214 GWh x 2148
+demand_pcam_kt_2035,267,kt/yr,[D],196 GWh x 1364
+baseline_pcam_domestic_kt_2030,2.5,kt/yr,[J],Ascend Apex 1 12.5 kt phase 1 x p 0.2 (bankrupt Apr 2026; sold to contractor JV Jun 2026); low 0
+baseline_pcam_domestic_kt_2035,10,kt/yr,[J],Apex 1 ~50 kt full build x p 0.2; low 0
+baseline_pcam_partner_kt_2030,85,kt/yr,[J],"non-China-owned pCAM embedded in US-bound CAM: KOR ~40 (KPC 20 kt, POSCO Gwangyang -> Ultium CAM, LLBS 40 kt half to NA) + JPN ~45 (SMM NCA for Panasonic US); low 50, high 120"
+baseline_pcam_partner_kt_2035,110,kt/yr,[J],low 65; high 160
+pcam_untrusted_share_2030,0.65,share,[D],1 - (2.5 + 85) / 248
+baseline_lfp_cam_domestic_kt_2030,4,kt/yr,[J],Mitra Chem/L&F 15 kt x p 0.3 x util 0.7 + unidentified GCIM rows (pipeline.md cam_lfp trusted 4.6 kt central); low 0
+baseline_lfp_cam_domestic_kt_2035,8,kt/yr,[J],low 1
+baseline_lfp_cam_partner_kt_2030,65,kt/yr,[J],"Korea ex-China LFP CAM ~130 kt output 2030 (L&F 60->120 kt, POSCO Future M 50 kt, LG Chem later) x ~50% to US cell plants; Canada Nano One 0.8 kt; low 30, high 100"
+baseline_lfp_cam_partner_kt_2035,100,kt/yr,[J],low 50; high 160
+lfp_cam_untrusted_share_2030,0.80,share,[D],1 - (4 + 65) / 340
+china_lfp_exports_to_us_oct2026,5806,t/month,[S],SMM 2026-11-30: China LFP exports Oct 2026 ~24 kt; US 5.8 kt (24%)
+us_imports_hs284290_2025,"18.5 kt total; CHN 7.7, DEU 5.9, CAN 2.2",kt,[S],UN Comtrade (USA reporter; pcam_lfp_comtrade_imports.csv); HS 2842.90 is broad and misses LFP booked elsewhere
+korea_imports_hs282590_pcam_2025,141,kt,[S],UN Comtrade via china_content.md (84% from China)
+price_pcam_ncm8_china_usd_t,12000,US$/t,[D],SMM 2026-11-27 8-series power-grade NCM precursor CNY 96300/t VAT-incl -> /1.13 /7.1
+price_pcam_ex_china_usd_t,13000,US$/t,[D/J],Korea 2825.90 import unit value US$13-14k/t 2024-25 (Comtrade) and China price + freight/premium
+pcam_metal_cost_usd_t,10700,US$/t,[D],NiSO4 CNY27200 / CoSO4 CNY70500 / MnSO4 CNY7480 (SMM 2026-11-27) at 0.508 t Ni / 0.064 t Co / 0.059 t Mn per t pCAM; implied China processing fee ~US$1.3k/t
+price_lfp_cam_china_usd_t,7600,US$/t,[D],SMM: LFP CAM June 2026 average CNY 61113/t VAT-incl -> /1.13 /7.1
+price_lfp_cam_delivered_us_usd_t,8000,US$/t,[J],China + freight; excludes Section 301/AD-CVD duties
+fx_cny_per_usd,7.1,CNY/US$,[J],assumed
+plant_pcam_us_capacity,30000,t/yr,[J],"benchmarks: Ascend Apex 1 12.5->50 kt; KPC 20 kt; LLBS 40 kt; Ultium CAM ph.2 45 kt"
+plant_pcam_us_capex,480000000,US$,[D],"~US$16k per t/yr: Korea KPC KRW200bn/20 kt (~$7.3k), LG-Huayou KRW1.2tn/100 kt (~$8.8k), GEM JV KRW1.21tn/50 kt (~$17.7k); Ascend pCAM DOE project $632m (316 federal + 316 cost share) for 12.5 kt ph.1 / ~50 kt; US ~2x Korea [J]"
+plant_pcam_us_build_years,3,years,[J],Ascend 2022 groundbreak -> 2026 target (paused); KPC 2022 -> 2025
+plant_pcam_us_var_cost,13300,US$/t,[J],metals 10.7k + ex-China sulphate premium 0.5k + US conversion 2.1k (NaOH/NH3/energy/labour/wastewater ~1.6x China fee)
+plant_pcam_us_fixed_opex,12000000,US$/yr,[J],
+plant_pcam_us_price,13000,US$/t,[D/J],see price_pcam_ex_china_usd_t
+plant_pcam_us_price_cv,0.3,cv,[J],Ni/Co driven (cobalt sulphate +34% in one week Nov 2026)
+plant_lfp_cam_us_capacity,30000,t/yr,[S],ICL St Louis design (2 x 15 kt)
+plant_lfp_cam_us_capex,450000000,US$,[D],ICL $400m (2022) escalated ~12%; ~US$15k per t/yr
+plant_lfp_cam_us_build_years,3,years,[S/J],ICL announced 2022 with full output planned 2025
+plant_lfp_cam_us_var_cost,8500,US$/t,[J],0.24 t LCE x $15k = 3.6k + 0.97 t FePO4 x ~$2.5k ex-China = 2.4k + US conversion 2.5k
+plant_lfp_cam_us_fixed_opex,12000000,US$/yr,[J],
+plant_lfp_cam_us_price,8000,US$/t,[D/J],see price_lfp_cam_delivered_us_usd_t
+plant_lfp_cam_us_price_cv,0.35,cv,[J],lithium-driven
+us_cell_imports_2025_value,20.1,US$bn,[S],UN Comtrade USA 8507.60 2025 (CHN $11.9bn = 59%)
+us_cell_imports_2025_gwh,120-200,GWh,[D],value / ~US$100-160 per kWh import unit value [J]; includes packs and some non-EV/ESS batteries
+us_cell_demand_2025_gwh,170-180,GWh,[D],EV ~120 (10% of 1.2 TWh global EV deployment; IEA) + storage 51-60

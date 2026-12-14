@@ -32,11 +32,18 @@ chemistry:
   # The intensity range above comes from the GLOBAL mix (China-heavy, LFP-rich). US cells are mostly nickel-based:
   # IEA GEVO 2026 p.149 - outside China, "almost 80% of batteries used nickel-containing chemistries, such as NMC";
   # p.96 - the US LFP share of EV batteries "almost halved in 2025", while >50 GWh of US capacity moved to LFP for storage.
-  # Per-chemistry graphite intensity (t/GWh) is a GAP: Argonne BatPaC/GREET composition tables could not be read
-  # automatically. Fill nmc_t_per_gwh / lfp_t_per_gwh from a sourced table to switch the model to the chemistry mix.
+  # Per-chemistry graphite FEEDSTOCK intensity from Argonne BatPaC 6.0 (2026-04-02 release; workbook read, no macros run):
+  #   NMC811-G (Energy), default 100 kWh EV pack: "Graphite/Carbon" 83.73 kg of all cells in pack (Materials Inventory r158)
+  #     = 0.837 kg/kWh, less positive-electrode carbon black (2% of 314.5 g cathode AM per 250 Wh cell = 0.026) -> anode
+  #     graphite 0.811 kg/kWh of pack content.
+  #   LFP-G (Energy): same anode (G, 360.4 mAh/g) and N:P (1.05) in the Chem sheet; average OCV 3.32 V vs 3.76 V for NMC811
+  #     (Chem rows 101-109) -> anode graphite scales by 3.722 / 3.284 (nominal-under-load ratio carried over) -> 0.919 kg/kWh.
+  #   Feedstock = content / (negative-electrode material yield 0.941 x cell yield 0.95) (Cost Input rows 9, 13) -> x1.119.
+  # The low/high cases scale around the mix-weighted value by the intensity_t_per_gwh low/high ratios (silicon blending,
+  # cell design). Silicon-containing anodes would lower these values.
   us_nickel_share_2025: 0.8
-  nmc_t_per_gwh: null
-  lfp_t_per_gwh: null
+  nmc_t_per_gwh: 907
+  lfp_t_per_gwh: 1028
 
 pipeline_completion:    # judgement: share of each GCIM status online by the given year
   "2030":

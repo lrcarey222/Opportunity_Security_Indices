@@ -1,0 +1,215 @@
+study:
+  study_id: best2023individuals
+  title: "Individuals and Organizations as Sources of State Effectiveness"
+  authors: ["Best, Michael Carlos", "Hjort, Jonas", "Szakonyi, David"]
+  year: 2023
+  journal_or_publisher: "American Economic Review 113(8): 2121-2167"
+  doi: "10.1257/aer.20191598"
+  working_paper_id: "NBER w23350"
+  url: "https://discovery.ucl.ac.uk/id/eprint/10169814/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 23350 (2017)", url: "https://doi.org/10.3386/w23350", relation: earlier_working_paper}
+    - {label: "SSRN 2957507", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2957507", relation: earlier_working_paper}
+  summary: "Uses about 16 million Russian public purchases of off-the-shelf goods (2011-2016) and text-based classification of near-identical items to measure how much of the variation in prices paid is due to the procurement officers and the public organisations that buy. With a two-way fixed-effects decomposition identified from officers moving between organisations, bureaucrats and organisations together explain 39 percent of quality-adjusted price variation, roughly equally split. The paper then evaluates Russia's bid-preference rule for domestically made goods with a generalised difference-in-differences design. On average the preference shifts contracts toward domestic producers with no detectable change in prices. The average hides opposing effects: prices fall and competition rises for purchases run by ineffective bureaucrats, while effective bureaucrats see little gain or worse performance. The core lesson for industrial policy is that the same domestic-preference rule has different costs depending on implementing capacity."
+  research_designs: [difference_in_differences, event_study, observational_regression, theoretical]
+  primary_design: difference_in_differences
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [RUS]
+  technologies: [manufacturing_general, pharmaceuticals_vaccines]
+  study_period: "2011-2016"
+  funding_conflicts: "Funded within the Basic Research Program at the Higher School of Economics (Moscow) and the Russian Academic Excellence Project 5-100; no other conflicts disclosed in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://discovery.ucl.ac.uk/id/eprint/10169814/1/18543.pdf", "https://api.crossref.org/works/10.1257/aer.20191598", "https://api.openalex.org/works?search=Individuals%20and%20Organizations%20as%20Sources%20of%20State%20Effectiveness"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via OpenAlex and verified with Crossref; SSRN and NBER links failed, read the author accepted manuscript of the AER article from UCL Discovery (abstract, introduction, Section V.B, Tables 2, 5 and 6). Page numbers refer to the manuscript."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Bid-preference effects use goods-by-period variation with fixed effects; heterogeneity relies on estimated bureaucrat effects that may proxy for other buyer traits."}
+    identification_strategy: {rating: moderate, note: "Policy applies to an evolving list of goods for part of each year, giving generalised DiD variation; decomposition relies on exogenous mobility of officers, supported by event studies."}
+    measurement_quality: {rating: high, note: "Universe of procurement records; text-based item classification; barcode-level pharmaceuticals subsample confirms."}
+    counterfactual_credibility: {rating: moderate, note: "Non-preferenced goods and off-policy months are the comparison; goods on the list were chosen by government."}
+    sample_coverage: {rating: high, note: "About 16 million purchases across the Russian state."}
+    statistical_uncertainty: {rating: high, note: "SEs clustered by month and good; very large samples."}
+    robustness: {rating: high, note: "Fixed-effect, split-sample and shrinkage estimators; pharmaceuticals subsample replicates."}
+    external_validity: {rating: low, note: "Russian procurement with low average state capacity and corruption concerns; authors note similar preferences in higher-capacity states show costs."}
+    transparency_reproducibility: {rating: moderate, note: "Public procurement website data; method fully described; replication package with AER."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; HSE research funding noted."}
+    neis_relevance: {rating: high, note: "Direct evidence that implementation capacity changes the effect and cost of a domestic-content procurement preference."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Goods placed on the preference list were selected by government."}
+    policy_endogeneity: {level: some_concerns, note: "List composition could respond to domestic supply conditions."}
+    reverse_causality: {level: low, note: "Purchase-level outcomes cannot plausibly drive the annual policy list."}
+    omitted_variables: {level: some_concerns, note: "Bureaucrat effectiveness estimated from pre-policy periods may correlate with other buyer characteristics."}
+    pre_trend_violation: {level: low, note: "Event studies reported in the paper; not inspected in detail here."}
+    anticipation_effects: {level: low, note: "Policy switched on within the year on known dates; limited scope for anticipation in spot purchases."}
+    treatment_heterogeneity: {level: high, note: "Central result is that the average hides opposite-signed effects by bureaucrat type."}
+    spillovers_to_controls: {level: some_concerns, note: "Suppliers may shift effort between preferenced and non-preferenced goods."}
+    survivorship_bias: {level: low, note: "Administrative universe of purchases."}
+    publication_bias: {level: low, note: "Pre-specified model predictions; null average price effect reported."}
+    model_dependence: {level: some_concerns, note: "Heterogeneity uses shrunk fixed-effect estimates whose construction affects magnitudes."}
+  us_applicability: {rating: low, note: "Buy-national preferences exist in US procurement (Buy American), but US procurement capacity and competition differ sharply from Russia; the heterogeneity result implies preferences may raise costs where buyers are already effective."}
+
+policy_cases:
+  - policy_case_id: best2023individuals-pc1
+    program: "Russian public procurement bid preference for domestically manufactured goods (foreign-good winners paid 85 percent of their bid)"
+    legislation: []
+    instrument_ids: [public_procurement]
+    objective: "Channel public demand to domestic manufacturers."
+    rationales: [none_identified]
+    rationale_evidence: "The paper takes the policy objective as given and does not establish a market-failure rationale for the preference."
+    barriers: [demand_uncertainty]
+    country: RUS
+    geographic_scale: national
+    technologies: [manufacturing_general, pharmaceuticals_vaccines]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Foreign suppliers assumed more efficient than local ones in the model."
+    implementation_period: "2011-2016 (in 2011-2014 preferences took effect from May each year)"
+    policy_intensity: "15 percent bid penalty on foreign-manufactured goods"
+    eligibility: "Goods categories on an annual government list; pharmaceuticals made both in Russia and abroad"
+    conditionality: ""
+    design_features: [domestic_content, eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "Decentralised procurement by tens of thousands of officers and organisations through a central electronic auction platform (zakupki.gov.ru)."
+
+findings:
+  - finding_id: best2023individuals-f1
+    policy_case_id: best2023individuals-pc1
+    research_question: "How much does implementing capacity of the bureaucracy matter for the cost of public purchasing?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Procurement officers and buying organisations jointly explain 39 percent of variation in quality-adjusted prices for identical items, about half each; moving the worst quartile to 75th-percentile effectiveness would cut spending by about 12 percent."
+    mechanism: "Ineffective buyers impose participation and fulfilment costs on suppliers, attracting fewer bidders and paying more."
+    conditions: "Off-the-shelf goods procured through electronic auctions in Russia."
+    limitations: "Two-way fixed-effects decomposition relies on exogenous mobility of officers; the 12 percent saving is a counterfactual computed from estimated effects."
+    design_features_tested: []
+    source_location: "Introduction p. 4; Table 2, p. 53"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: best2023individuals-f2
+    policy_case_id: best2023individuals-pc1
+    research_question: "Did domestic bid preferences shift public purchases to domestic producers, and at what cost?"
+    pillar: tools
+    outcome_id: domestic_foreign_distribution
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "On average the preference raised the probability that a pharmaceuticals auction was won by a supplier of locally made goods, with no detectable change in prices paid in the full sample."
+    mechanism: "Penalty on foreign bids makes entry more attractive to local suppliers."
+    conditions: "Average across all implementing bureaucrats."
+    limitations: "Domestic-winner outcome observed only in pharmaceuticals; activity outcome, not domestic capability."
+    design_features_tested: [{feature: domestic_content, result: "Average shift to domestic winners without an average price increase."}]
+    source_location: "Table 5, cols 1 and 7, p. 56; introduction p. 4"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: best2023individuals-f3
+    policy_case_id: best2023individuals-pc1
+    research_question: "Does the effect of a domestic procurement preference depend on implementing capacity?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Prices fell and bidder participation rose under preferences mainly for purchases run by ineffective (high-price) bureaucrats; effective bureaucrats saw little improvement or worse performance, and the rise in domestic winners was also concentrated among the least effective. No such heterogeneity appears by organisation effectiveness."
+    mechanism: "Where baseline participation is low, the preference raises local entry enough to offset the bid penalty; where it is high, it mainly deters efficient foreign bidders."
+    conditions: "Heterogeneity by estimated bureaucrat effectiveness, not organisation effectiveness."
+    limitations: "Bureaucrat effectiveness is an estimated regressor; triple-difference relies on stable buyer types."
+    design_features_tested: [{feature: domestic_content, result: "Cost of a domestic preference depends on bureaucratic capacity: beneficial where capacity is low, neutral or harmful where high."}]
+    source_location: "Table 6, cols 1, 2 and 7, p. 57; Section V.B, pp. 30-31"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: best2023individuals-e1
+    finding_id: best2023individuals-f2
+    outcome_measure: "Indicator that the auction winner supplies a domestically manufactured drug"
+    treatment_measure: "Preferenced x Policy Active"
+    estimate: 0.042
+    unit: "change in probability"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.005
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "460,533 purchases"
+    estimation_method: "Generalised DiD with good, month and year-product-size-region fixed effects; SEs clustered by month and good"
+    specification: "Table 5 column 7, pharmaceuticals sample; outcome mean 0.385"
+    time_horizon: "2011-2016"
+    baseline: "0.385"
+    geography: RUS
+    technology: pharmaceuticals_vaccines
+    transferability: "Low-capacity procurement system."
+    source_location: "Table 5, col. 7, row Preferenced x Policy Active, p. 56"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 5, col. 7, row Preferenced x Policy Active, p. 56 (0.042, SE 0.005; 460,533 obs; outcome mean 0.385)"
+  - estimate_id: best2023individuals-e2
+    finding_id: best2023individuals-f2
+    outcome_measure: "Log unit price"
+    treatment_measure: "Preferenced x Policy Active"
+    estimate: -0.004
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.010
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "16,348,331 purchases"
+    estimation_method: "Generalised DiD with good, month and year-product-size-region fixed effects"
+    specification: "Table 5 column 1, all products"
+    time_horizon: "2011-2016"
+    baseline: ""
+    geography: RUS
+    technology: manufacturing_general
+    transferability: "Average effect masks heterogeneity by bureaucrat type."
+    source_location: "Table 5, col. 1, row Preferenced x Policy Active, p. 56"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 5, col. 1, row Preferenced x Policy Active, p. 56 (-0.004, SE 0.010; 16,348,331 obs)"
+  - estimate_id: best2023individuals-e3
+    finding_id: best2023individuals-f3
+    outcome_measure: "Log unit price"
+    treatment_measure: "Bureaucrat FE x Preferenced x Policy Active (shrunk bureaucrat price effect)"
+    estimate: -0.090
+    unit: "log points per unit of bureaucrat fixed effect"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.018
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "16,348,331 purchases"
+    estimation_method: "Triple difference interacting the policy with estimated bureaucrat and organisation effects"
+    specification: "Table 6 column 1, all products"
+    time_horizon: "2011-2016"
+    baseline: ""
+    geography: RUS
+    technology: manufacturing_general
+    transferability: "Mechanism likely general; magnitudes specific to Russia."
+    source_location: "Table 6, col. 1, row Bureaucrat FE x Preferenced x Policy Active, p. 57"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 6, col. 1, row Bureaucrat FE x Preferenced x Policy Active, p. 57 (-0.090, SE 0.018)"

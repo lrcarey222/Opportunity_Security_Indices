@@ -1,0 +1,132 @@
+study:
+  study_id: beason1996growth
+  title: "Growth, Economies of Scale, and Targeting in Japan (1955-1990)"
+  authors: ["Beason, Richard", "Weinstein, David E."]
+  year: 1996
+  journal_or_publisher: "The Review of Economics and Statistics"
+  doi: "10.2307/2109930"
+  working_paper_id: "Harvard Institute of Economic Research Discussion Paper 1644 (1993)"
+  url: "https://doi.org/10.2307/2109930"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Harvard Institute of Economic Research Discussion Paper 1644 (1993)", url: "https://ideas.repec.org/p/fth/harver/1644.html", relation: earlier_working_paper}
+  summary: >-
+    Recorded from the abstract only. The paper examines how Japan's main industrial policy tools were distributed
+    across sectors between 1955 and 1990 and whether they raised productivity. Contrary to the view that MITI-era
+    targeting picked high-growth, increasing-returns industries, the abstract reports that a disproportionate share
+    of support went to low-growth sectors and sectors with decreasing returns to scale, and that the authors find no
+    evidence that the measures enhanced productivity. Secondary accounts in this corpus (Pack and Saggi 2006) describe
+    the method as cross-sector regressions of productivity on policy measures, which do not address the
+    endogeneity of targeting. Because the full text was not read, no estimates, instruments or design details are
+    taken as verified.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [sectors, tools]
+  themes: [political_economy]
+  countries: [JPN]
+  technologies: [manufacturing_general]
+  study_period: "1955-1990"
+  funding_conflicts: "Not assessed (full text not read)."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://ideas.repec.org/p/fth/harver/1644.html"
+    - "https://ideas.repec.org/a/tpr/restat/v78y1996i2p286-95.html"
+    - "https://api.crossref.org/works?query.bibliographic=Growth+Economies+of+Scale+Targeting+Japan+1955-1990&rows=3"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details from Crossref (REStat 78(2), May 1996, p. 286). The batch's free SSRN link returned a bot-protection page (HTTP 403) and no other legal free copy was found (IDEAS lists no download for the 1993 HIER paper; Columbia Academic Commons holds only a later replication). Recorded from the IDEAS/RePEc abstract only: abstract_reviewed, no effect estimates. Design label taken from the abstract wording plus the description in pack2006case (cross-sector TFP regressions)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; secondary accounts describe sector-level regressions without a remedy for endogenous targeting."}
+    identification_strategy: {rating: unclear, note: "Not verified; likely cross-sector panel variation in policy measures."}
+    measurement_quality: {rating: unclear, note: "Sector-level policy measures; detail not read."}
+    counterfactual_credibility: {rating: unclear, note: "Not assessable from the abstract."}
+    sample_coverage: {rating: unclear, note: "Japanese sectors 1955-1990 per title; sector count not verified."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: low, note: "High-growth catch-up Japan 1955-1990."}
+    transparency_reproducibility: {rating: moderate, note: "A later independent replication for 1992-1998 exists (Pinkovskiy, Columbia Academic Commons)."}
+    conflicts_of_interest: {rating: unclear, note: "Not assessed."}
+    neis_relevance: {rating: high, note: "Primary null study behind the survey view that Japanese targeting did not raise productivity."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not assessable from the abstract."}
+    policy_endogeneity: {level: high, note: "Support plausibly flowed to declining sectors because they were declining, so negative or null associations may reflect targeting of losers rather than policy harm."}
+    reverse_causality: {level: high, note: "Low growth can attract support."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: not_applicable, note: "No event design known."}
+    anticipation_effects: {level: not_applicable, note: "No event design known."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pooling different instruments and sectors could hide effects in specific targeted industries."}
+    spillovers_to_controls: {level: unclear, note: "Cross-sector spillovers not known to be modelled."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "Returns-to-scale estimates depend on production-function specification; not read."}
+  us_applicability: {rating: low, note: "Japanese postwar sector support; useful mainly as a caution that support tends to flow to declining sectors."}
+
+policy_cases:
+  - policy_case_id: beason1996growth-pc1
+    program: "Japanese sectoral industrial policy tools, 1955-1990 (specific instruments not verified from full text)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package]
+    objective: "Promote growth and productivity in targeted Japanese industries."
+    rationales: [learning_externalities]
+    rationale_evidence: "The abstract tests the increasing-returns/growth rationale and reports targeting did not match it."
+    barriers: [insufficient_scale]
+    country: JPN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1955-1990"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: beason1996growth-f1
+    policy_case_id: beason1996growth-pc1
+    research_question: "Did Japanese targeting go to high-growth, increasing-returns sectors?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Per the abstract, a disproportionate share of Japanese targeting went to low-growth sectors and to sectors with decreasing returns to scale, contrary to the conventional view of Japanese industrial policy."
+    mechanism: "Not described in the abstract; political support for declining sectors is one candidate explanation."
+    conditions: "Japan 1955-1990."
+    limitations: "Abstract only; distribution of support is not a causal estimate; returns-to-scale estimates are model-dependent."
+    design_features_tested: [{feature: targeting_precision, result: "Support did not concentrate on sectors with the scale economies used to justify it (per abstract)."}]
+    source_location: "Abstract (IDEAS/RePEc listing of REStat 78(2):286)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: full text not freely accessible (SSRN 403, no other legal copy); AI second-pass 2026-12-10 confirmed the wording matches the IDEAS/RePEc abstract (disproportionate targeting of low-growth and decreasing-returns sectors)"
+  - finding_id: beason1996growth-f2
+    policy_case_id: beason1996growth-pc1
+    research_question: "Did Japanese industrial policy raise productivity in targeted sectors?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Per the abstract, the authors find no evidence that productivity was enhanced by industrial policy measures."
+    mechanism: ""
+    conditions: "Japan 1955-1990, sector-level data."
+    limitations: "Abstract only; sector-level association that cannot separate the policy effect from support flowing to weak sectors."
+    design_features_tested: []
+    source_location: "Abstract (IDEAS/RePEc listing of REStat 78(2):286)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: full text not freely accessible (SSRN 403, no other legal copy); AI second-pass 2026-12-10 confirmed the wording matches the IDEAS/RePEc abstract (no evidence productivity was enhanced by industrial policy measures)"
+
+effect_estimates: []

@@ -1,0 +1,141 @@
+study:
+  study_id: cerqua2014subsidies
+  title: "Do subsidies to private capital boost firms' growth? A multiple regression discontinuity design approach"
+  authors: ["Cerqua, Augusto", "Pellegrini, Guido"]
+  year: 2014
+  journal_or_publisher: "Journal of Public Economics 109: 114-126"
+  doi: "10.1016/j.jpubeco.2013.11.005"
+  working_paper_id: "Sapienza Doctoral School of Economics WP 12 (2011)"
+  url: "https://econpapers.repec.org/RePEc:eee:pubeco:v:109:y:2014:i:c:p:114-126"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Are the subsidies to private capital useful? A Multiple Regression Discontinuity Design Approach, Sapienza Doctoral School of Economics WP 12 (2011)", url: "http://phdschool-economics.dse.uniroma1.it/website/workingpapers/cerqua_pellegriniWP12.pdf", relation: earlier_working_paper}
+    - {label: "SSRN version", url: "https://doi.org/10.2139/ssrn.2272685", relation: earlier_working_paper}
+  summary: "Evaluates Italy's Law 488/92, the main Italian regional policy for lagging areas, which awards capital subsidies to manufacturing and other firms by ranking applications on several criteria within separate regional rankings. The authors extend regression discontinuity to multiple rankings with different cutoffs and compare funded firms just above with unfunded firms just below the thresholds. According to the abstract, subsidies raise employment, investment and turnover, but have a mostly negligible effect on productivity; subsidised capital adds to, rather than complements, owner-financed investment, and the gains are not explained by firms shifting investment forward in time. This is the activity-versus-competitiveness distinction for manufacturing capital grants. Only the abstract was read, so no magnitudes, locations or quality detail are recorded."
+  research_designs: [regression_discontinuity]
+  primary_design: regression_discontinuity
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [ITA]
+  technologies: [manufacturing_general]
+  study_period: "Not read (abstract only)"
+  funding_conflicts: "Not read (abstract only)."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://econpapers.repec.org/RePEc:eee:pubeco:v:109:y:2014:i:c:p:114-126", "https://api.openalex.org/works/doi:10.1016/j.jpubeco.2013.11.005"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 6 targeted discovery (manufacturing additionality); screened in 2026-12-10 (candidates.csv, Q05). SSRN returned 403, the Sapienza working-paper server refused connections, CORE served bot checks, and the ERSA 2011 copy failed a certificate check, so only the abstract (RePEc/EconPapers record) was read. No effect estimates recorded; re-extract from the full text. Lead: Siegloch et al. (ECONtribute DP 210, p. 26) cite this paper and Pellegrini and Muccigrosso (2017) for a Law 488 cost per job of $40,000-70,000; that secondary figure is not recorded here."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "RDD around ranking cutoffs is a strong design in principle; not assessed beyond the abstract."}
+    identification_strategy: {rating: unclear, note: "Multiple-ranking RDD; bandwidth, manipulation and balance tests not read."}
+    measurement_quality: {rating: unclear, note: "Not read."}
+    counterfactual_credibility: {rating: unclear, note: "Not read."}
+    sample_coverage: {rating: unclear, note: "Not read."}
+    statistical_uncertainty: {rating: unclear, note: "Abstract reports significance only."}
+    robustness: {rating: unclear, note: "Abstract claims robustness to specifications and to intertemporal substitution; not checked."}
+    external_validity: {rating: moderate, note: "Regional capital grants in southern Italy; the local effect at the cutoff may not hold for inframarginal recipients."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Activity versus productivity effects of manufacturing capital grants."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "RDD should limit it; not checked."}
+    policy_endogeneity: {level: unclear, note: "Not read."}
+    reverse_causality: {level: unclear, note: "Not read."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: not_applicable, note: "RDD."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Local effect at the cutoffs."}
+    spillovers_to_controls: {level: unclear, note: "Not read."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: unclear, note: "Nonparametric RDD per abstract."}
+  us_applicability: {rating: moderate, note: "Competitively ranked capital grants resemble US discretionary manufacturing grants (e.g. 48C allocation rounds), but in a lagging-region context."}
+
+policy_cases:
+  - policy_case_id: cerqua2014subsidies-pc1
+    program: "Italian Law 488/92 capital subsidies to firms in lagging regions, allocated by multiple regional rankings"
+    legislation: []
+    instrument_ids: [capital_grant, place_based_incentive]
+    primary_instrument: capital_grant
+    objective: "Raise investment, employment and growth of firms in lagging Italian regions."
+    rationales: [distributional_regional]
+    rationale_evidence: "Not read; the abstract does not state a market-failure rationale."
+    barriers: [high_upfront_capital, limited_access_to_finance]
+    country: ITA
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not read"
+    policy_intensity: "Not read"
+    eligibility: "Firms in eligible regions applying in competitive rounds."
+    conditionality: "Not read"
+    design_features: [competitive_allocation, geographic_restriction]
+    complementary_policies: ""
+    institutional_arrangements: "National ranking-based allocation with region-specific rankings."
+
+findings:
+  - finding_id: cerqua2014subsidies-f1
+    policy_case_id: cerqua2014subsidies-pc1
+    instrument_attribution: primary
+    research_question: "Do competitively allocated capital subsidies raise firm investment, employment and turnover?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Subsidies have a positive and significant effect on employment, investment and turnover of funded firms relative to firms just below the ranking cutoffs."
+    mechanism: "Lower cost of capital raises investment and scale."
+    conditions: "Firms near the ranking cutoffs in lagging Italian regions."
+    limitations: "Abstract only; magnitudes and horizon unknown."
+    design_features_tested: [{feature: competitive_allocation, result: "Ranking-based allocation is the source of identification, not an object of evaluation."}]
+    source_location: "Abstract (RePEc/EconPapers record of J. Public Econ. 109)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: cerqua2014subsidies-f2
+    policy_case_id: cerqua2014subsidies-pc1
+    instrument_attribution: primary
+    research_question: "Do capital subsidies raise firm productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "The effect of the subsidies on productivity is mostly negligible, so the activity gains do not translate into productivity gains."
+    mechanism: "Subsidised capital expands scale without improving efficiency."
+    conditions: "As above."
+    limitations: "Abstract only; productivity measure and precision unknown; a null at the cutoff is not evidence of zero effect elsewhere."
+    design_features_tested: []
+    source_location: "Abstract (RePEc/EconPapers record of J. Public Econ. 109)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: cerqua2014subsidies-f3
+    policy_case_id: cerqua2014subsidies-pc1
+    instrument_attribution: primary
+    research_question: "Is subsidised capital additional to private investment or does it crowd it out or merely pull it forward?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Subsidised capital appears additional to owner-financed investment but not complementary with it, and the results are not driven by intertemporal substitution of investment."
+    mechanism: "Grant-financed investment adds to rather than replaces or leverages private capital."
+    conditions: "As above."
+    limitations: "Abstract only; robustness claims not checked."
+    design_features_tested: []
+    source_location: "Abstract (RePEc/EconPapers record of J. Public Econ. 109)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

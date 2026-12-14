@@ -1,0 +1,149 @@
+study:
+  study_id: barwick2024attributebased
+  title: "Attribute-based Subsidies and Market Power: an Application to Electric Vehicles"
+  authors: ["Barwick, Panle Jia", "Kwon, Hyuk-Soo", "Li, Shanjun"]
+  year: 2024
+  journal_or_publisher: "NBER Working Paper 32264"
+  doi: "10.3386/w32264"
+  working_paper_id: "NBER w32264"
+  url: "https://ideas.repec.org/p/nbr/nberwo/32264.html"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "CEPR Discussion Paper 18932 (March 2024)", url: "https://ideas.repec.org/p/cpr/ceprdp/18932.html", relation: earlier_working_paper}
+    - {label: "SSRN 4771240", url: "https://doi.org/10.2139/ssrn.4771240", relation: earlier_working_paper}
+    - {label: "Preliminary NBER conference draft (July 2022)", url: "https://conference.nber.org/conf_papers/f165800/f165800.pdf", relation: earlier_working_paper}
+  summary: >-
+    Abstract-level record. The paper builds a theory of optimal attribute-based subsidies when products' attributes
+    are chosen by firms with market power and products carry environmental externalities, then estimates an
+    equilibrium model of China's car market and simulates alternative EV subsidy designs. According to the abstract,
+    subsidies scaled to product attributes beat flat per-vehicle subsidies because they improve product quality and
+    partly offset the output restriction caused by market power, at a small environmental cost. China's actual design,
+    with discrete subsidy steps by driving range, pushed firms toward smaller vehicles and eroded these gains, while
+    subsidies scaled to battery capacity performed best among the designs compared. The full text could not be
+    retrieved, so magnitudes, data period and robustness were not checked.
+  research_designs: [structural_model, theoretical]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: []
+  countries: [CHN]
+  technologies: [electric_vehicles, automotive]
+  study_period: "Not verified (abstract only)"
+  funding_conflicts: "Not reported in the abstract."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://ideas.repec.org/p/nbr/nberwo/32264.html"
+    - "https://api.crossref.org/works?query.bibliographic=Attribute-based+Subsidies+and+Market+Power+Electric+Vehicles+Barwick"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via Crossref and web search. The free link (NBER) was in an outage, the NBER conference server refused connections, and CEPR and SSRN returned 403, so only the abstract (RePEc/IDEAS record of NBER w32264) was read. No effect estimates recorded; re-extract from the full text when available."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read."}
+    identification_strategy: {rating: unclear, note: "Structural equilibrium model; demand and cost identification not checked."}
+    measurement_quality: {rating: unclear, note: "Data not checked."}
+    counterfactual_credibility: {rating: unclear, note: "Counterfactual subsidy designs are model simulations; assumptions not checked."}
+    sample_coverage: {rating: unclear, note: "China's vehicle market; period not verified."}
+    statistical_uncertainty: {rating: unclear, note: "Not checked."}
+    robustness: {rating: unclear, note: "Not checked."}
+    external_validity: {rating: moderate, note: "Mechanism (attribute-based design interacting with market power) is general, but calibrated to China's market."}
+    transparency_reproducibility: {rating: unclear, note: "Not checked."}
+    conflicts_of_interest: {rating: unclear, note: "Not reported in abstract."}
+    neis_relevance: {rating: high, note: "Qualifies the China EV subsidy success story with design-specific distortions."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not assessable from abstract."}
+    policy_endogeneity: {level: unclear, note: "Not assessable from abstract."}
+    reverse_causality: {level: unclear, note: "Not assessable from abstract."}
+    omitted_variables: {level: unclear, note: "Not assessable from abstract."}
+    pre_trend_violation: {level: not_applicable, note: "Structural model, no event design."}
+    anticipation_effects: {level: unclear, note: "Not assessable from abstract."}
+    treatment_heterogeneity: {level: unclear, note: "Not assessable from abstract."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: unclear, note: "Not assessable from abstract."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "All design comparisons are counterfactual simulations from an estimated structural model."}
+  us_applicability: {rating: moderate, note: "US credits were partly battery-capacity based before the IRA; the market-power mechanism applies to concentrated US auto markets."}
+
+policy_cases:
+  - policy_case_id: barwick2024attributebased-pc1
+    program: "China's central-government purchase subsidies for new energy vehicles, tiered by driving range"
+    legislation: []
+    instrument_ids: [consumer_subsidy]
+    objective: "Promote EV diffusion and reduce emissions."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Environmental externalities are part of the model; whether learning or industrial rationales are addressed is not known from the abstract."
+    barriers: [demand_uncertainty]
+    country: CHN
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not verified (abstract only)"
+    policy_intensity: ""
+    eligibility: "Vehicles meeting attribute thresholds (driving range)."
+    conditionality: "Subsidy steps by driving range."
+    design_features: [targeting_precision, market_concentration, generosity]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: barwick2024attributebased-f1
+    policy_case_id: barwick2024attributebased-pc1
+    research_question: "Do attribute-based EV subsidies outperform flat subsidies when producers have market power?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Per the abstract, attribute-based subsidies yield higher product quality and do more to offset market-power output distortions than uniform subsidies, with a modest environmental cost; letting subsidies vary by product raises gains further."
+    mechanism: "Subsidies tied to attributes change firms' product design and pricing incentives."
+    conditions: "Oligopolistic vehicle market with endogenous attributes."
+    limitations: "Abstract only; magnitudes and robustness not checked."
+    design_features_tested: [{feature: targeting_precision, result: "Attribute-linked subsidies outperform flat ones in the model."}]
+    source_location: "Abstract (RePEc/IDEAS record of NBER w32264)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: barwick2024attributebased-f2
+    policy_case_id: barwick2024attributebased-pc1
+    research_question: "Did China's driving-range notched EV subsidy distort product design?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Per the abstract, China's notched subsidy based on driving range led firms to downsize vehicles, undermining the welfare benefits of attribute-based support."
+    mechanism: "Discrete thresholds reward hitting range cut-offs cheaply rather than delivering valued attributes."
+    conditions: "China's actual subsidy schedule."
+    limitations: "Abstract only."
+    design_features_tested: [{feature: targeting_precision, result: "Notched range thresholds induced downsizing, an unintended design response."}]
+    source_location: "Abstract (RePEc/IDEAS record of NBER w32264)"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: full text not accessible on 2026-12-10 (NBER w32264 PDF returns an HTML block page; conference draft server refused). Wording matches the IDEAS abstract ('notched subsidy design based on driving range leads to vehicle downsizing that undermines welfare benefits'); status left abstract_reviewed."
+  - finding_id: barwick2024attributebased-f3
+    policy_case_id: barwick2024attributebased-pc1
+    research_question: "Which attribute basis for EV subsidies performs best?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Per the abstract, subsidies scaled to battery capacity, as in the pre-IRA US credit, achieve the highest welfare gains among designs compared by balancing market-power and environmental effects."
+    mechanism: "Continuous battery-capacity scaling avoids notches and rewards valued attributes."
+    conditions: "Model of China's vehicle market."
+    limitations: "Abstract only; transfer to US market structure untested."
+    design_features_tested: [{feature: targeting_precision, result: "Continuous battery-capacity basis ranked best."}]
+    source_location: "Abstract (RePEc/IDEAS record of NBER w32264)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

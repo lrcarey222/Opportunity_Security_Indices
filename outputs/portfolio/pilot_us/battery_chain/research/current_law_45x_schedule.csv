@@ -1,0 +1,29 @@
+stage,45x_category,credit_basis,rate,year,phase_factor,effective_rate,macr_threshold_pct,tag,citation
+cells,battery cell (45X(b)(1)(K)(i)),per kWh capacity,35,2026,1.00,35.00,60,[S],26 USC 45X(b)(1)(K) and (b)(3)(A); 7701(a)(52)(C)(i)(IV) as added by P.L. 119-21 sec. 70512(c)
+cells,battery cell,per kWh capacity,35,2027,1.00,35.00,65,[S],same
+cells,battery cell,per kWh capacity,35,2028,1.00,35.00,70,[S],same
+cells,battery cell,per kWh capacity,35,2029,1.00,35.00,80,[S],same
+cells,battery cell,per kWh capacity,35,2030,0.75,26.25,85,[S],same
+cells,battery cell,per kWh capacity,35,2031,0.50,17.50,85,[S],same
+cells,battery cell,per kWh capacity,35,2032,0.25,8.75,85,[S],same
+cells,battery cell,per kWh capacity,35,2033,0.00,0.00,85,[S],same
+modules,battery module (45X(b)(1)(K)(ii)),per kWh capacity,10,2026-2033,same as cells,10/7.5/5/2.5/0,same as cells,[S],26 USC 45X(b)(1)(K)(ii); $45/kWh if module made without cells; not in model
+CAM,electrode active material (45X(b)(1)(J)),share of production costs,0.10,2026,1.00,0.100,60,[S],26 USC 45X(b)(1)(J) and (b)(3)(A); EAM is a qualifying battery component so battery MACR thresholds apply
+CAM,electrode active material,share of production costs,0.10,2027,1.00,0.100,65,[S],same
+CAM,electrode active material,share of production costs,0.10,2028,1.00,0.100,70,[S],same
+CAM,electrode active material,share of production costs,0.10,2029,1.00,0.100,80,[S],same
+CAM,electrode active material,share of production costs,0.10,2030,0.75,0.075,85,[S],same
+CAM,electrode active material,share of production costs,0.10,2031,0.50,0.050,85,[S],same
+CAM,electrode active material,share of production costs,0.10,2032,0.25,0.025,85,[S],same
+CAM,electrode active material,share of production costs,0.10,2033,0.00,0.000,85,[S],same
+AAM_graphite,electrode active material (anode active material),share of production costs,0.10,2026-2033,same as CAM,same as CAM,same as CAM,[S],same as CAM (coated spherical / synthetic anode graphite is an EAM)
+lithium_chem,applicable critical mineral (45X(c)(6) lithium carbonate/hydroxide),share of production costs,0.10,2026,1.00,0.100,0,[S],26 USC 45X(b)(1)(M) and (b)(3)(C) as amended by P.L. 119-21 sec. 70514(b); 7701(a)(52)(C)(i)(V)
+lithium_chem,applicable critical mineral,share of production costs,0.10,2027,1.00,0.100,0,[S],same
+lithium_chem,applicable critical mineral,share of production costs,0.10,2028,1.00,0.100,0,[S],same
+lithium_chem,applicable critical mineral,share of production costs,0.10,2029,1.00,0.100,0,[S],same
+lithium_chem,applicable critical mineral,share of production costs,0.10,2030,1.00,0.100,25,[S],same (Treasury may set higher mineral-specific thresholds by 31 Dec 2027)
+lithium_chem,applicable critical mineral,share of production costs,0.10,2031,0.75,0.075,30,[S],same
+lithium_chem,applicable critical mineral,share of production costs,0.10,2032,0.50,0.050,40,[S],same
+lithium_chem,applicable critical mineral,share of production costs,0.10,2033,0.25,0.025,50,[S],same
+lithium_chem,applicable critical mineral,share of production costs,0.10,2034,0.00,0.000,50,[S],same
+graphite_purified,applicable critical mineral (graphite purified to 99.9% C),share of production costs,0.10,2026-2034,same as lithium_chem,same as lithium_chem,same as lithium_chem,[S],same as lithium_chem; only if the model's graphite stage is purification rather than anode material
