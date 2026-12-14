@@ -1,0 +1,178 @@
+study:
+  study_id: fontagne2013cluster
+  title: "Cluster policies and firm selection: evidence from France"
+  authors: ["Fontagne, Lionel", "Koenig, Pamina", "Mayneris, Florian", "Poncet, Sandra"]
+  year: 2013
+  journal_or_publisher: "Journal of Regional Science"
+  doi: "10.1111/jors.12050"
+  working_paper_id: "CEPII WP 2010-18"
+  url: "http://www.cepii.fr/PDF_PUB/wp/2010/wp2010-18.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEPII Working Paper 2010-18, 'Clustering the Winners: The French Policy of Competitiveness Clusters' (September 2010) - the version read", url: "http://www.cepii.fr/PDF_PUB/wp/2010/wp2010-18.pdf", relation: earlier_working_paper}
+    - {label: "HAL open archive copy of the published article (hal-00975554; not accessible to automated download)", url: "https://hal.science/hal-00975554/document", relation: accepted_manuscript}
+  summary: >-
+    An ex-ante look at who was selected into France's 2005 competitiveness-cluster policy (poles de competitivite),
+    which funds collaborative innovation projects at a cost of about EUR 1.5 billion per three-year phase. Using 2004
+    customs and firm-survey data, it asks whether the two-step selection (the state choosing sector-location pairs,
+    then firms opting in) picked winners or losers. The chosen locations did host firms that exported more and were
+    more productive than the same sector elsewhere, and member firms were larger, more productive exporters. But once
+    firm size and productivity are controlled, the export premium of members disappears for the 'Worldwide' and
+    'Potentially worldwide' clusters, and survives only in the heterogeneous 'National' clusters. The paper measures
+    selection before any subsidy flowed; it does not estimate policy effects, and it implies that naive member versus
+    non-member comparisons would credit the policy with pre-existing advantages.
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: [place_based, additionality]
+  countries: [FRA]
+  technologies: [manufacturing_general]
+  study_period: "2001-2004 (pre-policy data); policy launched 2005"
+  funding_conflicts: "EU Seventh Framework Programme project EFIGE (contract 225551), per the CEPII WP title page. No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "http://www.cepii.fr/PDF_PUB/wp/2010/wp2010-18.pdf"
+    - "https://api.openalex.org/works/doi:10.1111/jors.12050"
+    - "https://cadmus.eui.eu/server/api/pid/find?id=1814/39736"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex (published JRS 53(5), 897-922, 2013). The batch's HAL link served a bot challenge, so read the earlier CEPII WP 2010-18 ('Clustering the Winners'): non-technical summary (pp. 3-4), Table 3 (p. 14), Section 5 and Table 6 (pp. 17-20), conclusion (p. 22). Journal-version tables may differ; page and table references are to the WP."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cross-sectional comparison of pre-policy performance; answers a selection question, not a causal policy-effect question."}
+    identification_strategy: {rating: very_low, note: "No source of exogenous variation; conditioning on observables only."}
+    measurement_quality: {rating: moderate, note: "Exhaustive customs data and EAE survey; TFP from GMM production functions; cluster membership lists matched to firms."}
+    counterfactual_credibility: {rating: low, note: "Non-member firms in the same sector or department are a comparison for selection, not a counterfactual for treatment."}
+    sample_coverage: {rating: moderate, note: "All manufacturing exporters in customs data (111,960 firms) but firm controls restrict to about 13,500 EAE exporters."}
+    statistical_uncertainty: {rating: moderate, note: "SEs clustered by sector or department-sector; category-specific coefficients imprecise."}
+    robustness: {rating: moderate, note: "Results similar for export growth 2001-2004 and excluding multi-plant firms (fn. 13, p. 18)."}
+    external_validity: {rating: moderate, note: "French cluster programme with self-selection; selection pattern plausibly generic to opt-in cluster schemes."}
+    transparency_reproducibility: {rating: moderate, note: "Confidential French firm data; specifications clearly stated."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; EU research funding."}
+    neis_relevance: {rating: moderate, note: "Bears on place-based and cluster coordination claims by showing selection, not impact."}
+  bias_risks:
+    selection_bias: {level: high, note: "The paper's subject: members self-selected and are larger and more productive (fn. 13, p. 18)."}
+    policy_endogeneity: {level: high, note: "Cluster locations were chosen where strong firms already were."}
+    reverse_causality: {level: not_applicable, note: "Pre-policy outcomes cannot be caused by membership."}
+    omitted_variables: {level: some_concerns, note: "Unobserved firm quality could drive both membership and the residual National-cluster premium."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after design."}
+    anticipation_effects: {level: some_concerns, note: "Firms anticipating the 2005 call could have adjusted in 2004, though unlikely to drive export levels."}
+    treatment_heterogeneity: {level: some_concerns, note: "Premium differs sharply by cluster category."}
+    spillovers_to_controls: {level: not_applicable, note: "No treatment effect estimated."}
+    survivorship_bias: {level: low, note: "Single pre-policy cross-section."}
+    publication_bias: {level: unclear, note: "No obvious selective reporting."}
+    model_dependence: {level: some_concerns, note: "TFP depends on production-function estimation choices."}
+  us_applicability: {rating: moderate, note: "Directly relevant to opt-in US hub and cluster competitions (e.g. EDA Tech Hubs, Build Back Better Regional Challenge), where applicants are likely already strong; it is a French pre-policy cross-section."}
+
+policy_cases:
+  - policy_case_id: fontagne2013cluster-pc1
+    program: "French competitiveness clusters policy (poles de competitivite), selection round of 2005"
+    legislation: []
+    instrument_ids: [cluster_coordination, collaborative_research_program, place_based_incentive]
+    objective: "Raise innovation and international competitiveness by subsidising collaborative projects of firms, research centres and universities in selected sector-location clusters."
+    rationales: [knowledge_spillovers, coordination_failure]
+    rationale_evidence: "Assumed from agglomeration and localized-spillover literature (non-technical summary, p. 3); not tested."
+    barriers: [coordination_failure, technical_uncertainty]
+    country: FRA
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2005 onward (three-year phases)"
+    policy_intensity: "About EUR 1.5 billion per three-year phase (non-technical summary, p. 3)"
+    eligibility: "Two-stage: government selects sector-location proposals into three tiers (Worldwide, Potentially worldwide, National); firms and research centres then opt in to be eligible for project subsidies."
+    conditionality: "Project-based funding for collaborative innovation."
+    design_features: [competitive_allocation, geographic_restriction, eligibility, targeting_precision]
+    complementary_policies: "Follows the 1998 Systemes Productifs Locaux cluster policy."
+    institutional_arrangements: "National selection with local governance of clusters."
+
+findings:
+  - finding_id: fontagne2013cluster-f1
+    policy_case_id: fontagne2013cluster-pc1
+    instrument_attribution: package
+    research_question: "Did the state select locations where firms were already stronger within their sector?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Before the policy began, firms in the selected sector-location pairs exported more, sold more products to more and more distant markets, and were more productive than firms in the same sector in other departments, for all three cluster tiers."
+    mechanism: "Selection followed existing strength: authorities and local actors proposed places where competitive firms were already concentrated."
+    conditions: "2004 data, 3,635 sector-department pairs with positive exports."
+    limitations: "Describes selection only; says nothing about subsequent effects. Strong pre-existing performance implies a high risk that later member outcomes reflect selection, not policy."
+    design_features_tested: [{feature: targeting_precision, result: "Selection targeted already-strong places, which helps if the aim is to back winners but lowers the scope for additional impact."}]
+    source_location: "Section 3, Table 3, pp. 13-14 (CEPII WP 2010-18)"
+    strategic_choices: [preserve, accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: fontagne2013cluster-f2
+    policy_case_id: fontagne2013cluster-pc1
+    instrument_attribution: package
+    research_question: "Does cluster membership carry an export premium beyond firm size and productivity?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The export advantage of member firms largely disappears once firm size, productivity and sector are controlled: no premium remains for firms in Worldwide or Potentially worldwide clusters."
+    mechanism: "Bigger, more productive firms self-selected into clusters, possibly because application costs are sunk and information is easier for large firms."
+    conditions: "Pre-policy cross-section of about 13,500 exporters with balance-sheet data."
+    limitations: "Not a policy-effect estimate; WP version read; category coefficients imprecise."
+    design_features_tested: [{feature: eligibility, result: "Opt-in eligibility drew in larger, more productive firms and firms belonging to domestic groups (fn. 13, p. 18)."}]
+    source_location: "Section 5, Table 6, cols 1-7, pp. 17-20; conclusion p. 22 (CEPII WP 2010-18)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: fontagne2013cluster-f3
+    policy_case_id: fontagne2013cluster-pc1
+    instrument_attribution: package
+    research_question: "Did selection pick winners in any cluster tier?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Only in the heterogeneous National clusters did member firms show an export and productivity premium over firms in the same sector and department after firm controls, suggesting self-selection revealed information there."
+    mechanism: "Where clusters were mixed, firms' own decision to join sorted stronger firms in."
+    conditions: "National-tier clusters, the least ambitious tier."
+    limitations: "Pre-policy association; a premium at entry is not a policy effect and could reflect unobserved firm quality."
+    design_features_tested: []
+    source_location: "Section 5, Tables 6-7, pp. 18-21 (CEPII WP 2010-18)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: fontagne2013cluster-e1
+    finding_id: fontagne2013cluster-f2
+    outcome_measure: "Log firm export value, 2004"
+    treatment_measure: "Competitiveness-cluster member dummy, controlling for log employment and log TFP"
+    estimate: 0.509
+    unit: "log points (OLS coefficient)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.116
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "13,510 exporting firms"
+    estimation_method: "Cross-sectional OLS, SEs clustered at NAF3 level"
+    specification: "Table 6, col. 1 (no sector fixed effects); the premium shrinks with sector and department-sector fixed effects in cols 2-7"
+    time_horizon: "Pre-policy (2004)"
+    baseline: "Non-member exporters"
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "Pre-policy selection premium, not a treatment effect; WP version."
+    source_location: "Table 6, col. 1, p. 20 (CEPII WP 2010-18)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 6, col. 1, p. 20 of CEPII WP 2010-18 (0.509, SE 0.116; 13,510 firms). Note: this is the premium controlling for size and productivity only; per the text (p. 19) it shrinks once sector FE are added and survives only for National clusters, which is what the parent null finding refers to"

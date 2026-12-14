@@ -1,0 +1,120 @@
+study:
+  study_id: pinkovskiy2009growth
+  title: "Growth, Productivity, and Policy Instruments During the Lost Decade: A Replication of Beason and Weinstein (1996) for the Period 1992-1998"
+  authors: ["Pinkovskiy, Maxim L."]
+  year: 2009
+  journal_or_publisher: "Consilience: The Journal of Sustainable Development (Columbia University)"
+  doi: "10.7916/d8cc10b3"
+  working_paper_id: ""
+  url: "https://doi.org/10.7916/d8cc10b3"
+  publication_status: journal_article
+  peer_review_status: unclear
+  related_versions:
+    - {label: "Columbia Academic Commons record", url: "https://academiccommons.columbia.edu/doi/10.7916/D8CC10B3", relation: same_working_paper_other_series}
+    - {label: "Original study replicated: Beason and Weinstein (1996), corpus record beason1996growth", url: "", relation: related_work}
+  summary: "A replication of Beason and Weinstein's (1996) sector-level test of Japanese industrial policy, extended to national-accounts data for the 1990s. The abstract says 1992-1999, the title 1992-1998. The original found that targeting in 1955-1990 went disproportionately to slow-growing, declining sectors and did not raise productivity. Industrial-policy tools include subsidies, tax relief, concessional loans and trade protection. On the abstract's account, some tools show positive raw correlations with sector growth, but there is no robust link between growth and industrial policy in the 1990s. Instruments still went disproportionately to politically influential industries and were applied inconsistently across sectors. The author concludes that the pattern fits political economy better than a growth-promotion rationale. Only the abstract could be read, and the venue appears to be a student-edited journal, so the record carries no estimates and limited weight."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [JPN]
+  technologies: [manufacturing_general]
+  study_period: "1992-1999"
+  funding_conflicts: "Not reported (abstract only)."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.openalex.org/works/doi:10.7916/d8cc10b3", "https://doi.org/10.7916/d8cc10b3", "https://core.ac.uk/download/161452698.pdf", "https://journals.library.columbia.edu/index.php/consilience/article/view/4461"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Metadata and abstract from OpenAlex (abstract inverted index); DOI registered with Columbia Academic Commons, year 2009. Every free copy sat behind bot protection (Anubis on Columbia Academic Commons and the Consilience journal site, Cloudflare/403 on CORE), which was not bypassed. So the full text was not read, and no effect estimates or table locations are recorded. Policy instruments are described from the replicated Beason-Weinstein design, not confirmed in this paper."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; the replicated design is a sector-level growth regression on policy instruments, which is associational."}
+    identification_strategy: {rating: low, note: "Cross-sector associations; no source of exogenous variation, per the replicated design."}
+    measurement_quality: {rating: unclear, note: "National accounts sector data; instrument measures not verified."}
+    counterfactual_credibility: {rating: low, note: "Untargeted sectors as implicit comparison."}
+    sample_coverage: {rating: unclear, note: "Sector coverage not verified."}
+    statistical_uncertainty: {rating: unclear, note: "Not read; short panel of about seven years."}
+    robustness: {rating: unclear, note: "Abstract says raw positive correlations are not robust; checks not read."}
+    external_validity: {rating: low, note: "Japan in a stagnation decade with mature industries."}
+    transparency_reproducibility: {rating: moderate, note: "Replication of a published design on public national accounts data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Tests whether a well-known null on targeted industrial policy recurs; low weight given access and venue."}
+  bias_risks:
+    selection_bias: {level: high, note: "Instruments allocated to politically influential (often declining) sectors, per the abstract."}
+    policy_endogeneity: {level: high, note: "Allocation responds to sector distress and lobbying."}
+    reverse_causality: {level: high, note: "Slow growth may attract support."}
+    omitted_variables: {level: some_concerns, note: "Sector shocks of the 1990s banking crisis."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant."}
+    treatment_heterogeneity: {level: some_concerns, note: "Instruments applied inconsistently across industries."}
+    spillovers_to_controls: {level: some_concerns, note: "Input-output linkages across sectors."}
+    survivorship_bias: {level: unclear, note: "Not assessable."}
+    publication_bias: {level: low, note: "A null replication."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: low, note: "1990s Japanese sectoral subsidies and protection in mature industries; weak analogue for contemporary US clean-tech and semiconductor support."}
+
+policy_cases:
+  - policy_case_id: pinkovskiy2009growth-pc1
+    program: "Japanese sectoral industrial policy in the 1990s (subsidies, tax relief, government lending and trade protection by sector, as in Beason and Weinstein 1996)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package]
+    objective: "Raise growth and productivity of targeted sectors."
+    rationales: [none_identified]
+    rationale_evidence: "Abstract finds allocation consistent with political influence rather than growth or productivity rationales."
+    barriers: [high_cost_of_capital, foreign_trade_distortion]
+    country: JPN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1992-1999"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "Allocated by ministries including MITI and through government lending institutions (as in original design; not verified here)."
+
+findings:
+  - finding_id: pinkovskiy2009growth-f1
+    policy_case_id: pinkovskiy2009growth-pc1
+    research_question: "Did targeted industrial policy raise sector growth or productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "According to the abstract, despite some positive raw correlations, there is no robust association between sector growth and industrial-policy tools in 1990s Japan. This matches the original null for the high-growth era."
+    mechanism: "Support allocated by political influence rather than growth potential."
+    conditions: "Japan's stagnation decade; mature manufacturing sectors."
+    limitations: "Abstract only; associational sector regressions; student-journal venue; period length inconsistent between title and abstract."
+    design_features_tested: []
+    source_location: "Abstract (via OpenAlex); full text not read"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: pinkovskiy2009growth-f2
+    policy_case_id: pinkovskiy2009growth-pc1
+    research_question: "Who receives industrial-policy support?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "The abstract reports that instruments remained skewed toward politically influential industries and were applied inconsistently across instruments. The author reads this as industrial policy driven by political economy rather than growth."
+    mechanism: "Political influence over allocation."
+    conditions: "1990s Japan."
+    limitations: "Abstract only; influence measure unknown."
+    design_features_tested: []
+    source_location: "Abstract (via OpenAlex); full text not read"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

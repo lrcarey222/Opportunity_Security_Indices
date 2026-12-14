@@ -39,11 +39,11 @@
 "S03_min_fiscal_for_floors",2034,63,0,600
 "S03_min_fiscal_for_floors",2035,63,0,600
 "S03_min_fiscal_for_floors",2036,63,0,600
-"S04_max_resilience",2027,190,0,200
-"S04_max_resilience",2028,68,0,200
+"S04_max_resilience",2027,42,0,200
+"S04_max_resilience",2028,190,0,200
 "S04_max_resilience",2029,101.166666666667,0,200
-"S04_max_resilience",2030,106.666666666667,0,200
-"S04_max_resilience",2031,121.166666666667,0,200
+"S04_max_resilience",2030,118.166666666667,0,200
+"S04_max_resilience",2031,108.666666666667,0,200
 "S04_max_resilience",2032,101.5,0,200
 "S04_max_resilience",2033,63,0,200
 "S04_max_resilience",2034,63,0,200

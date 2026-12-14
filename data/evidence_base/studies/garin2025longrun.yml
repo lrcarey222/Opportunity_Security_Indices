@@ -1,0 +1,202 @@
+study:
+  study_id: garin2025longrun
+  title: "The Long-Run Impacts of Public Industrial Investment on Local Development and Economic Mobility: Evidence from World War II"
+  authors: ["Garin, Andrew", "Rothbaum, Jonathan"]
+  year: 2025
+  journal_or_publisher: "The Quarterly Journal of Economics 140(1): 459-520"
+  doi: "10.1093/qje/qjae031"
+  working_paper_id: "NBER w32265"
+  url: "https://academic.oup.com/qje/article/140/1/459/7729588"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 32265 (March 2024)", url: "https://doi.org/10.3386/w32265", relation: earlier_working_paper}
+    - {label: "Upjohn Institute Working Paper 399", url: "https://research.upjohn.org/up_workingpapers/399/", relation: same_working_paper_other_series}
+  summary: "Studies the roughly 350 large government-financed manufacturing plants built during the WWII mobilisation, many sited outside established industrial centres for security reasons and on idiosyncratic grounds. Counties receiving plants costing over $10 million are compared with about 1,400 untreated counties (excluding the largest prewar manufacturing counties and neighbours of treated counties), with balance on prewar characteristics; individual outcomes come from 1969-1984 tax returns linked to the 1940 census. Plants raised manufacturing employment, population and family income for decades, and most kept operating privately after the war. Men born before the war in treated counties earned more as adults, especially children of low-earning parents, via access to higher-wage jobs rather than childhood development. The manufacturing-share advantage eventually faded while the population gain persisted. Outcomes are local activity, earnings and mobility, not plant productivity or competitiveness; wartime demand limits transfer to 45X/48C."
+  research_designs: [natural_experiment, event_study, observational_regression]
+  primary_design: natural_experiment
+  pillars: [tools]
+  themes: [place_based, additionality, political_economy]
+  countries: [USA]
+  technologies: [manufacturing_general, aerospace_defence]
+  study_period: "Plants built 1940-1945; county outcomes to about 2000; individual earnings 1969-1984"
+  funding_conflicts: "Not checked in the text read. Rothbaum is a US Census Bureau economist; the work uses restricted Census-linked IRS data under disclosure review."
+  full_text_availability: open_access
+  sources_consulted: ["https://academic.oup.com/qje/article/140/1/459/7729588", "https://api.openalex.org/works/doi:10.1093/qje/qjae031", "https://econpapers.repec.org/RePEc:oup:qjecon:v:140:y:2025:i:1:p:459-520."]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 6 targeted discovery (manufacturing additionality, persistence after support ends). The NBER PDF returned 403 and the OUP and Upjohn PDFs served bot checks; the open OUP HTML full text was read through a web-fetch tool that returns model-summarised excerpts with short quotations, not raw text. Locations are therefore section, figure and table labels only, with no page numbers, and every number must be re-checked against the article PDF before any status upgrade. Sections covered: abstract, I-V (background, data, strategy, county results), VI (individual earnings, Table I, Figure VI), VII (mechanisms), VIII (policy implications, persistence), IX (conclusion, partially)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Siting driven by security and idiosyncratic factors with prewar balance (joint p about 0.30), but not random."}
+    identification_strategy: {rating: moderate, note: "Natural experiment from wartime siting; comparison to untreated counties with 1940 controls; robustness to market-access and infrastructure controls."}
+    measurement_quality: {rating: high, note: "War Production Board plant-cost data; IRS 1040 returns linked to the 1940 census."}
+    counterfactual_credibility: {rating: moderate, note: "Large pool of untreated counties; excludes the top 100 prewar manufacturing counties and neighbours of treated counties."}
+    sample_coverage: {rating: high, note: "All large WWII plants (over $10 million, 353 plants; 90 fully treated counties plus 57 partially treated)."}
+    statistical_uncertainty: {rating: moderate, note: "Individual earnings effect about 2.5 SEs from zero in the main specification."}
+    robustness: {rating: moderate, note: "Additional geographic and infrastructure controls; 1910 mobility placebo; not checked in detail."}
+    external_validity: {rating: low, note: "Wartime emergency demand, public ownership, mid-century labour markets; the authors themselves caution that modern place-based policy may not replicate the effects."}
+    transparency_reproducibility: {rating: low, note: "Restricted Census-IRS linked data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Long-run persistence of publicly financed manufacturing capacity."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Political connections and parcel availability influenced siting."}
+    policy_endogeneity: {level: some_concerns, note: "Sites chosen partly for labour and infrastructure, mitigated by controls and balance tests."}
+    reverse_causality: {level: low, note: "Plants built in a short wartime window."}
+    omitted_variables: {level: some_concerns, note: "Unobserved site suitability could drive later growth."}
+    pre_trend_violation: {level: low, note: "Balance and prewar mobility comparisons reported."}
+    anticipation_effects: {level: low, note: "Rapid wartime build."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects concentrated among children of low-earning parents; none for the highest."}
+    spillovers_to_controls: {level: low, note: "Adjacent counties excluded."}
+    survivorship_bias: {level: some_concerns, note: "Individual outcomes observed for men filing returns 1969-1984."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: low, note: "Reduced-form comparisons."}
+  us_applicability: {rating: moderate, note: "US case on publicly financed capacity, but wartime procurement guaranteed demand and the government owned the plants; 45X/48C support private plants selling into competitive markets."}
+
+policy_cases:
+  - policy_case_id: garin2025longrun-pc1
+    program: "WWII federally financed industrial plant construction (government-financed, largely government-owned plants operated by contractors, later sold or leased), 1940-1945"
+    legislation: []
+    instrument_ids: [public_equity, public_procurement, place_based_incentive]
+    primary_instrument: public_equity
+    objective: "Wartime production capacity, dispersed away from established centres for security."
+    rationales: [supply_chain_resilience, public_goods_infrastructure]
+    rationale_evidence: "Rationale was national defence, not local development; the local-development effects are by-products, so the study tests persistence rather than a stated development rationale."
+    barriers: [high_upfront_capital, insufficient_scale]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general, aerospace_defence]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "New capacity in places with little prior manufacturing."
+    implementation_period: "1940-1945; postwar sales from 1945"
+    policy_intensity: "About $60 billion initial government investment (Section VIII.A; price basis to verify); plants over $10 million in contemporary dollars define treatment."
+    eligibility: "Sites chosen by federal war agencies."
+    conditionality: ""
+    design_features: [geographic_restriction, generosity]
+    complementary_policies: "Wartime procurement contracts provided guaranteed demand; postwar sales of plants at about 40% of construction cost (fn. 12)."
+    institutional_arrangements: "War Production Board and federal plant-financing agencies; contractor operation."
+
+findings:
+  - finding_id: garin2025longrun-f1
+    policy_case_id: garin2025longrun-pc1
+    instrument_attribution: package
+    research_question: "Does publicly financed manufacturing capacity raise local manufacturing activity and does it last after the support ends?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "By 1970 treated counties had roughly 30% more manufacturing employment, about 20% larger populations and 7-8% higher median family income than comparison counties; many plants kept operating through 1980 and beyond, and treated regions saw persistently higher private manufacturing investment."
+    mechanism: "Path dependence: plants converted to private use anchored a local industrial base and higher-wage jobs."
+    conditions: "Large plants in previously less industrialised counties; postwar boom in manufacturing demand."
+    limitations: "Package of public capital plus wartime contracts; magnitudes read from figures via summarised text; to be verified."
+    design_features_tested: []
+    source_location: "Section V, Figures III-IV; Section VIII.B"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: garin2025longrun-f2
+    policy_case_id: garin2025longrun-pc1
+    instrument_attribution: package
+    research_question: "Did the manufacturing advantage created by public plants persist indefinitely?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "The manufacturing-employment share in treated counties eventually fell back to parity with comparison counties (by around 1990 in the county series), while the population gain persisted; the 1950 association between manufacturing density and upward mobility had vanished by the end of the twentieth century."
+    mechanism: "National deindustrialisation eroded the manufacturing edge; population and agglomeration persisted."
+    conditions: "Long horizon (decades after support ended)."
+    limitations: "Convergence date read from summarised text; verify against Figure IV and Section VIII.B. Not a test of plant competitiveness."
+    design_features_tested: []
+    source_location: "Section V (Figure IV); Section VIII.A-B"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: garin2025longrun-f3
+    policy_case_id: garin2025longrun-pc1
+    instrument_attribution: package
+    research_question: "Does public industrial investment raise long-run earnings and mobility of local residents?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Men born before WWII in treated counties earned about $1,200 (2020 dollars), or about 2.5%, more per year as adults; gains were about $2,000 (about 4%) for children of the lowest-earning parents and absent for children of the highest-earning parents."
+    mechanism: "Access to higher-wage manufacturing jobs in adulthood."
+    conditions: "Cohorts born before the war; earnings observed 1969-1984."
+    limitations: "Earnings, not productivity; men only; verify numbers against Table I and Figure VI."
+    design_features_tested: []
+    source_location: "Abstract; Section VI, Table I col. 3; Figure VI"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: garin2025longrun-f4
+    policy_case_id: garin2025longrun-pc1
+    instrument_attribution: package
+    research_question: "Through what channel did public industrial investment raise earnings, and what does it imply for modern place-based policy?"
+    pillar: tools
+    outcome_id: job_quality
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_quasi_experimental
+    principal_result: "Gains came mainly from the local expansion of higher-wage jobs: no cohort heterogeneity consistent with childhood-exposure effects, education gains too small to explain earnings, no difference between treated and control movers; the authors caution that modern place-based industrial interventions may do little for upward mobility unless they create paths to higher-wage employment."
+    mechanism: "Adult labour-market access rather than human-capital development or migration."
+    conditions: "Mid-century manufacturing wage premium."
+    limitations: "Mechanism tests are indirect; policy caveat is the authors' interpretation."
+    design_features_tested: []
+    source_location: "Section VII.A-B; Section VIII.A"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: garin2025longrun-f5
+    policy_case_id: garin2025longrun-pc1
+    instrument_attribution: package
+    research_question: "How do the earnings gains compare with the public cost of the plants?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The authors set an initial public investment of about $60 billion, part recovered through postwar plant sales (large plants typically sold for about 40% of construction cost), against an estimated aggregate earnings gain for affected men of roughly $29 billion over 20 years (about $24,000 per man)."
+    mechanism: ""
+    conditions: "Back-of-envelope; counts only earnings of pre-war-born men, not wartime output or other residents."
+    limitations: "Partial accounting; not a benefit-cost ratio and the plants' primary purpose was war production; numbers from summarised text, verify."
+    design_features_tested: []
+    source_location: "Section VIII.A; footnote 12"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: garin2025longrun-e1
+    finding_id: garin2025longrun-f3
+    outcome_measure: "Tax-unit wage earnings on IRS Form 1040, averaged over 1969, 1974, 1979 and 1984 (missing years coded zero), men born 1922-1940 (NUMIDENT sample)"
+    treatment_measure: "Born in a county receiving a WWII plant costing over $10 million vs untreated comparison county"
+    estimate: 1172
+    unit: "2020 US dollars per year"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 459
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "7,848,000 men (rounded for disclosure)"
+    estimation_method: "OLS of equation (2) comparing men born in treated vs comparison counties (natural experiment from wartime siting); controls for baseline county size, county geography/infrastructure and extended county covariates; SEs clustered by county"
+    specification: "Table I, column 3 (full sample)"
+    time_horizon: "Adult earnings 25-45 years after plant construction"
+    baseline: "Dependent-variable mean $49,580; about 2.4% (log specification 0.023); authors describe 2.5-3%"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Wartime public capital with guaranteed demand; not a parameter for 45X/48C without adjustment. Read via summarised HTML excerpt; significance as starred in Table I (**); verify against the PDF."
+    source_location: "Section VI, Table I, column 3"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-12 via the OUP HTML full text (web-fetch excerpt, no PDF): Table I column 3 confirmed as 1,172** (SE 459), N 7,848,000 (rounded), dependent-variable mean 49,580 (so about 2.4%; log specification 0.023***). Corrected: estimation_method (column 3 adds geography/infrastructure and extended county covariates to baseline county size, not just population and farm-share controls), sample_size, baseline, outcome definition (tax-unit 1040 wages averaged over 1969, 1974, 1979, 1984, missing years as zero), and significance is reported by stars, not inferred. Left as draft_extraction because fields were changed and the check used a summarised HTML excerpt; re-check against the article PDF."

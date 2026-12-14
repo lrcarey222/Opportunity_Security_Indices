@@ -747,6 +747,7 @@ qc_audit_s9_classification <- function(ctx) {
   df <- ctx$cfg$decision_framework %||% list()
   th <- sp_choice_thresholds(df)
   inp <- sp_choice_inputs(r, df)
+  if (exists("sp_choice_apply_stored_leeway", mode = "function")) inp <- sp_choice_apply_stored_leeway(r, inp, th)
   ch <- sp_choice_high_cp_tbl(r, th)
   rerun <- sp_choice_rule(r$supply_chain, r$engine_posture %in% "secure", inp$need, inp$prize, ch, r$pathway_credible, inp$dn, th,
                           inp$large, inp$capped)

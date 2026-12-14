@@ -2,8 +2,8 @@
   "schema": "osi-country-brief-lint",
   "iso3": "GBR",
   "src_sha256": "07a7bef08e006edc158470d5648fc40cd9d622354960105fdd483a0a90b9e860",
-  "facts_sha256": "dcb46073a57a1bbf25128f7d70b1138799f7ee65f80f1396defdd0a09998fd5e",
-  "claims_sha256": "9221ea3ae7cf81aeeb22390010dcb7bf88fe12d7c345aca4c003553475bb0800",
+  "facts_sha256": "5b94eb712ed69013f49f664fd3851429375a7bbedbf9675ba040fa2b8afe76f4",
+  "claims_sha256": "2b9c73c1dab135bcac77db2fbfc095c57c5bf9a81cc996ee6f54e204f5326d1c",
   "words": 2543,
   "words_tables": 1936,
   "words_sections": {
@@ -15,8 +15,8 @@
     "6": 169,
     "7": 385
   },
-  "n_claims": 1168,
-  "n_sentences": 1244,
+  "n_claims": 1171,
+  "n_sentences": 1247,
   "n_errors": 0,
   "n_warnings": 0,
   "items": []

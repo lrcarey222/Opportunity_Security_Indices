@@ -1,0 +1,252 @@
+study:
+  study_id: ccomptes2025filiere
+  title: "La filière EPR : une dynamique nouvelle, des risques persistants"
+  authors: ["Cour des comptes"]
+  year: 2025
+  journal_or_publisher: "Cour des comptes (France), Rapport public thématique (follow-up), January 2025"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.vie-publique.fr/files/rapport/pdf/296839.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "La filière EPR (July 2020), corpus record ccomptes2020filiere", url: "https://www.vie-publique.fr/rapport/275117-la-filiere-epr-cour-des-comptes", relation: related_report}
+  summary: "The French audit court's January 2025 follow-up to its 2020 EPR report checks how its nine recommendations were applied after the 2022 decision to build six EPR2 reactors, possibly eight more. Most were applied at least in part, and governance changed: EDF was fully renationalised, a new interministerial delegation (DINN) was set up, and nuclear permitting was accelerated by law. The key recommendation was not applied: to calculate and track the expected return on Flamanville 3 and EPR2. The court puts Flamanville 3's total cost at about 23.7 billion euros (2023), including financing. It started 12 years late, and its return falls below EDF's cost of capital. The overnight estimate for three EPR2 pairs rose about 30 percent in real terms during 2023, design maturity lagged, and financing was undecided. The court warns that these accumulated risks could make EPR2 fail. It recommends delaying the investment decision until financing and detailed design are secured."
+  research_designs: [government_audit_evaluation, institutional_case_study, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions, sectors]
+  themes: [political_economy, sequencing]
+  countries: [FRA, GBR, FIN, CHN]
+  technologies: [nuclear]
+  study_period: "2006-2024"
+  funding_conflicts: "Statutory audit by an independent court; no external funding. EDF is fully state-owned; cost data supplied by EDF and audited by state-mandated consultants."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.vie-publique.fr/files/rapport/pdf/296839.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "No DOI; URL given in the batch list. The full 97-page PDF downloaded directly from vie-publique.fr. Read the Synthèse (pp. 7-11), recommendations, and Chapter II sections on Flamanville 3 cost and profitability and EPR2 cost revisions (pp. 25-33). Chapters on international projects and the supply chain were only scanned. Page numbers are the report's printed pages. Translated from French by the extractor."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Ex post audit; no causal estimate."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "EDF cost data adjusted by the court for omitted provisions and uncapitalised financing; the profitability calculation is the court's own on stated load-factor and return assumptions."}
+    counterfactual_credibility: {rating: low, note: "Benchmarks are initial estimates and required prices, not a modelled alternative."}
+    sample_coverage: {rating: high, note: "All EPR projects: Flamanville, Olkiluoto, Taishan, Hinkley Point C, Sizewell C, EPR2."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: moderate, note: "Required prices shown for several load factors and return rates."}
+    external_validity: {rating: moderate, note: "One reactor design and state-owned model, but FOAK and early-series cost growth lessons generalise."}
+    transparency_reproducibility: {rating: moderate, note: "Sources and adjustments explained; EDF refused to provide its own profitability figures."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent auditor."}
+    neis_relevance: {rating: high, note: "Audited follow-up on FOAK nuclear costs, programme governance and institutional capacity."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Covers all EPR projects."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Projects differ widely (Taishan vs Hinkley); not modelled."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "All projects covered."}
+    publication_bias: {level: low, note: "Mandated follow-up audit."}
+    model_dependence: {level: some_concerns, note: "Profitability depends on the court's assumptions on load factor, 60-year life and OPEX."}
+  us_applicability: {rating: moderate, note: "Parallels Vogtle and US support for new large reactors (DOE loans, 45Y/48E credits); France's state-owned, vertically integrated model differs from US utility structures."}
+
+policy_cases:
+  - policy_case_id: ccomptes2025filiere-pc1
+    program: "Flamanville 3 EPR first-of-a-kind build by state-owned EDF (completed 2024)"
+    legislation: []
+    instrument_ids: [foak_project_support, public_equity]
+    objective: "Build the French EPR head of series, preserve nuclear industrial skills and prepare EPR deployment in France and abroad."
+    rationales: [learning_externalities, supply_chain_resilience, environmental_externalities]
+    rationale_evidence: "EDF states skills preservation was the main aim; never quantified or appraised against socio-economic return."
+    barriers: [construction_risk, limited_production_experience, workforce_capability_gap]
+    country: FRA
+    geographic_scale: project
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Loss of nuclear construction skills before Flamanville 3 documented in the 2020 report."
+    implementation_period: "2006-2024"
+    policy_intensity: "Total cost to completion about EUR 23.7 bn (2023 euros) per the court; construction cost 13.2 bn (2015 euros) vs initial 3.2-3.3 bn."
+    eligibility: ""
+    conditionality: ""
+    design_features: [risk_sharing, review_mechanism]
+    complementary_policies: ""
+    institutional_arrangements: "State shareholder; EDF as owner and architect-engineer."
+  - policy_case_id: ccomptes2025filiere-pc2
+    program: "EPR2 new-build programme (three pairs at Penly, Gravelines, Bugey; option for four more pairs), announced February 2022, with nuclear acceleration law (2023) and DINN coordination"
+    legislation: ["Loi n° 2023-491 (accélération du nucléaire)"]
+    instrument_ids: [sectoral_policy_package, public_equity, permitting_reform, workforce_development]
+    objective: "Relaunch French nuclear construction with a series of standardised reactors for decarbonisation."
+    rationales: [environmental_externalities, learning_externalities, supply_chain_resilience]
+    rationale_evidence: "Based on long-term energy-mix studies; expected return unknown because EDF did not compute it."
+    barriers: [construction_risk, high_cost_of_capital, technical_uncertainty, workforce_capability_gap, regulatory_uncertainty]
+    country: FRA
+    geographic_scale: national
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment, Components]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2022-2044 (planned)"
+    policy_intensity: "Overnight construction estimate for three pairs EUR 67.4 bn (2020 euros) at end-2023, up from 51.7 bn."
+    eligibility: ""
+    conditionality: ""
+    design_features: [review_mechanism, risk_sharing]
+    complementary_policies: "Skills and recruitment programmes; permitting acceleration law; governance reform."
+    institutional_arrangements: "Conseil de politique nucléaire, DINN, merged nuclear safety authority (ASN-IRSN), EDF reorganisation."
+
+findings:
+  - finding_id: ccomptes2025filiere-f1
+    instrument_attribution: package
+    policy_case_id: ccomptes2025filiere-pc1
+    research_question: "What did first-of-a-kind nuclear construction cost relative to plan?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Flamanville 3 came online 12 years late. Its construction cost estimate rose in ten steps from about 3.3 to 13.2 billion euros (2015). The court puts total cost to completion, with financing, at 20.4 billion (2015), or 23.7 billion (2023)."
+    mechanism: "Launch on immature design, eroded skills, weak project governance (findings of the 2020 report)."
+    conditions: "First-of-a-kind build after a long hiatus."
+    limitations: "Descriptive; depends on EDF cost data plus court adjustments."
+    design_features_tested: []
+    source_location: "Chapter II.A, Tableau 1, p. 27; pp. 26-28"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2025filiere-f2
+    instrument_attribution: package
+    policy_case_id: ccomptes2025filiere-pc1
+    research_question: "Does first-of-a-kind state-backed nuclear earn a return?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "On the court's calculation, at an 85 percent load factor Flamanville 3 needs over 122 euros per MWh (2023) to earn a 4 percent real return. Below 90 euros per MWh, even 2 percent looks hard. EDF declined to provide its own figures."
+    mechanism: "Cost overrun and financing cost over a 60-year life."
+    conditions: "Assumed load factor 85 or 75 percent and EDF OPEX/CAPEX inputs."
+    limitations: "Court's own model; sensitive to load-factor and life assumptions."
+    design_features_tested: []
+    source_location: "Chapter II.A, pp. 28-29"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2025filiere-f3
+    instrument_attribution: package
+    policy_case_id: ccomptes2025filiere-pc2
+    research_question: "Are learning and standardisation lowering estimated costs in the follow-on series?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "During 2023 the overnight estimate for three EPR2 pairs rose from 51.7 to 67.4 billion euros (2020), about 30 percent at constant prices. First nuclear concrete slipped to 2028 and first operation to 2038. The court says EPR2 design maturity was still insufficient at end-2023."
+    mechanism: "Incomplete detailed design and difficulty estimating costs; frequent changes in technical and regulatory standards."
+    conditions: "Pre-final investment decision estimates."
+    limitations: "Estimates still under revision; later pairs' schedule judged ambitious by DINN."
+    design_features_tested: []
+    source_location: "Chapter II.B, pp. 30-32"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2025filiere-f4
+    instrument_attribution: package
+    policy_case_id: ccomptes2025filiere-pc2
+    research_question: "Has institutional reform built the capacity needed for a nuclear programme?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Most 2020 recommendations were applied at least in part: governance reform, experience feedback, cost audits, EDF reorganisation. But the key profitability recommendation was not applied. EDF's contracting strategy still lacks performance incentives, and supply-chain upskilling, against about 100,000 hires needed by 2033, is judged insufficient."
+    mechanism: "Programme governance and incentive contracting determine cost control."
+    conditions: "Reorganisation effective since April 2024, not yet tested in construction."
+    limitations: "Qualitative audit judgement."
+    design_features_tested: [{feature: review_mechanism, result: "A mandated return calculation was ignored by the state-owned firm; review without enforcement did not bind."}]
+    source_location: "Synthèse, pp. 7-11"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2025filiere-f5
+    instrument_attribution: package
+    policy_case_id: ccomptes2025filiere-pc2
+    research_question: "Should large state-backed programmes commit before design and financing are secured?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "With no settled cost estimate or financing plan, EU state-aid approval still to come, and a heavily indebted EDF, the court warns that accumulated risks could make EPR2 fail. It recommends withholding the investment decision until financing and detailed design are secured, to avoid repeating Olkiluoto, Hinkley Point and Flamanville."
+    mechanism: "Sequencing: committing before design maturity drives overruns; risks fall on the state shareholder."
+    conditions: "Pre-FID programme."
+    limitations: "Forward-looking judgement, not an observed outcome."
+    design_features_tested: [{feature: milestone_disbursement, result: "Court recommends gating FID on design-maturity and financing milestones."}]
+    source_location: "Synthèse, pp. 9-10; Récapitulatif des recommandations, p. 13"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: ccomptes2025filiere-e1
+    finding_id: ccomptes2025filiere-f1
+    outcome_measure: "Flamanville 3 total investment cost to completion, including financing"
+    treatment_measure: "None (audit figure)"
+    estimate: 23.7
+    unit: "billion euros (2023 euros); 20.4 billion in 2015 euros"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "1 reactor"
+    estimation_method: "Court adjustment of EDF estimate (adds first operating phase costs, provisions, uncapitalised borrowing costs)"
+    specification: "EDF's own estimate is 22.6 billion (2023 euros)"
+    time_horizon: "2006-2024"
+    baseline: "Initial construction cost target 3.2-3.3 billion (2015 euros), May 2006"
+    geography: FRA
+    technology: nuclear
+    transferability: "Single FOAK project."
+    source_location: "Chapter II.A, p. 28; Tableau 1, p. 27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Chapter II.A, p. 28 (20.4 Md EUR2015 = 23.7 Md EUR2023; EDF 22.6 Md EUR2023 in Tableau 2, p. 27) and Tableau 1, p. 27 (May 2006 target 3.2-3.3 Md EUR2015)"
+  - estimate_id: ccomptes2025filiere-e2
+    finding_id: ccomptes2025filiere-f3
+    outcome_measure: "EPR2 overnight construction cost estimate, three pairs"
+    treatment_measure: "None (estimate revision during 2023)"
+    estimate: 67.4
+    unit: "billion euros (2020 euros), end-2023 estimate; up from 51.7 billion (about +30 percent real)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "6 reactors (planned)"
+    estimation_method: "EDF estimate reviewed by state-mandated auditors"
+    specification: "79.9 billion in 2023 euros"
+    time_horizon: "Pre-FID"
+    baseline: "51.7 billion (2020 euros), 2022 estimate"
+    geography: FRA
+    technology: nuclear
+    transferability: "Ex ante estimate."
+    source_location: "Chapter II.B, p. 32"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Chapter II.B, p. 32 (51.7 to 67.4 Md EUR2020, 79.9 Md EUR2023, +30% real); 51.7 figure from Feb 2022 government report, p. 31"

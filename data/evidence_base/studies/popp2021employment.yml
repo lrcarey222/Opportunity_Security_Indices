@@ -1,0 +1,245 @@
+study:
+  study_id: popp2021employment
+  title: "The Employment Impact of a Green Fiscal Push: Evidence from the American Recovery and Reinvestment Act"
+  authors: ["Popp, David", "Marin, Giovanni", "Vona, Francesco", "Chen, Ziqiao"]
+  year: 2021
+  journal_or_publisher: "Brookings Papers on Economic Activity 2021(2), 1-69 (Fall 2021 issue)"
+  doi: "10.1353/eca.2022.0000"
+  working_paper_id: ""
+  url: "https://www.brookings.edu/wp-content/uploads/2021/09/15985-BPEA-BPEA-FA21_WEB_Popp-et-al.pdf"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 27321 (2020), 'The Employment Impact of Green Fiscal Push: Evidence from the American Recovery Act'", url: "https://doi.org/10.3386/w27321", relation: earlier_working_paper}
+    - {label: "BPEA conference draft (September 2021)", url: "https://www.brookings.edu/wp-content/uploads/2021/09/Employment-Impact-of-a-Green-Fiscal-Push_Conf-Draft.pdf", relation: conference_draft}
+  summary: >-
+    Estimates the local employment effect of the green portion of ARRA (about a fifth of its direct spending) across
+    587 US commuting zones, using year-by-period panel regressions with dummies for non-green ARRA spending and a long
+    list of pre-recession controls. Places that received more green ARRA were already growing faster and proved more
+    resilient to the recession, so the authors report bounds rather than a point estimate: gross long-run job creation
+    of about 22-25 jobs per year per USD 1 million, but a net effect after subtracting pre-trends that is
+    indistinguishable from zero. Effects arrive mostly after 2012, not during the stimulus window. Gains are larger in
+    commuting zones with more pre-existing green-skilled workers; new jobs are mostly manual, below-median-wage
+    positions, and manual wages did not rise. The paper is cautious on aggregate additionality and frames green ARRA
+    as having picked already-advantaged places.
+  research_designs: [event_study, observational_regression, descriptive_statistics]
+  primary_design: event_study
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [clean_energy_general, electric_grid, solar, wind]
+  study_period: "2000-2017"
+  funding_conflicts: "Supported in part by the Smart Prosperity Institute Research Network / Greening Growth Partnership (SSHRC Canada grant 895-2017-1018) and Environment and Climate Change Canada's EEPRN; authors declare no other financial interest (Conflict of Interest Disclosure, p. 1)."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.brookings.edu/wp-content/uploads/2021/09/15985-BPEA-BPEA-FA21_WEB_Popp-et-al.pdf", "https://api.crossref.org/works/10.1353/eca.2022.0000", "https://api.openalex.org/works?search=employment%20impact%20of%20green%20fiscal%20push"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex and web search; Crossref gives BPEA 2021(2) pp. 1-69 (issued 2022), so the published version is used and the 2020 NBER WP listed as related. Read the free published BPEA PDF on brookings.edu (NBER and Sciences Po copies were blocked): abstract, intro, sections IV-V, Tables 2-4, conclusion. Page numbers are BPEA pages."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Allocation of green ARRA is correlated with pre-recession growth and resilience; authors acknowledge the pre-trend and bound the effect rather than claim identification."}
+    identification_strategy: {rating: low, note: "Selection on observables with period-by-region FE and non-green ARRA vigintile dummies; no instrument; pre-trends visible for total and manual employment."}
+    measurement_quality: {rating: moderate, note: "Green ARRA hand-classified from Recovery.gov award data; occupational splits imputed from ACS shares applied to QCEW totals."}
+    counterfactual_credibility: {rating: low, note: "Lower bound assumes the pre-2004 employment gap persists; net effect is not distinguishable from zero."}
+    sample_coverage: {rating: high, note: "587 commuting zones with at least 25,000 residents, covering most of the US population."}
+    statistical_uncertainty: {rating: moderate, note: "State-clustered SEs reported; net effects and green-employment effects imprecise."}
+    robustness: {rating: moderate, note: "State vs census-division FE, falsification with income interaction, alternative skill measures; the pre-trend problem persists across specifications."}
+    external_validity: {rating: moderate, note: "Recession-era stimulus with slack labour markets; IRA-era tight labour markets differ."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources public and documented in online appendix; replication files not checked."}
+    conflicts_of_interest: {rating: high, note: "Academic and Canadian public research funding; no concern identified."}
+    neis_relevance: {rating: high, note: "Causal-leaning evidence on whether green public spending creates local jobs and where, relevant to place-based claims."}
+  bias_risks:
+    selection_bias: {level: high, note: "Green ARRA went to places with green skills, federal labs and stronger pre-recession growth."}
+    policy_endogeneity: {level: high, note: "ARRA allocation was designed around recession exposure; green components followed structural local features."}
+    reverse_causality: {level: some_concerns, note: "Places with growing green sectors could attract more green awards."}
+    omitted_variables: {level: some_concerns, note: "Extensive controls, but unobserved resilience drivers remain."}
+    pre_trend_violation: {level: high, note: "Positive pre-ARRA coefficients for total and manual employment (Table 2, Figure 4)."}
+    anticipation_effects: {level: low, note: "Spending unanticipated before 2009."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects concentrated in high green-skill CZs; average masks this."}
+    spillovers_to_controls: {level: some_concerns, note: "Cross-CZ demand spillovers mean local estimates may understate aggregate effects (authors' argument for the upper bound)."}
+    survivorship_bias: {level: low, note: "Fixed CZ panel."}
+    publication_bias: {level: low, note: "Reports a wide, partly null range."}
+    model_dependence: {level: some_concerns, note: "Bounds depend on which pre-period is assumed to represent the steady-state gap."}
+  us_applicability: {rating: high, note: "US federal green spending programme; directly informs IRA/IIJA place-based expectations, though labour-market conditions differ."}
+
+policy_cases:
+  - policy_case_id: popp2021employment-pc1
+    program: "Green portion of the American Recovery and Reinvestment Act of 2009 (energy efficiency, renewables, grid, green transport, environmental protection awards)"
+    legislation: ["ARRA"]
+    instrument_ids: [sectoral_policy_package, capital_grant, electricity_infrastructure, applied_rd_grant]
+    objective: "Fiscal stimulus and job creation while advancing the green economy."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Rationale assumed (stimulus plus environmental goals); the study does not establish a market failure."
+    barriers: [high_upfront_capital, workforce_capability_gap]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, electric_grid, solar, wind]
+    supply_chain_nodes: [Deployment, cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2012 disbursement; effects tracked to 2017"
+    policy_intensity: "About 19 percent of ARRA direct spending was green (p. 4; online appendix figure A1)"
+    eligibility: "Federal awards to states, localities, firms and nonprofits"
+    conditionality: "Davis-Bacon prevailing-wage requirements"
+    design_features: [geographic_restriction, eligibility]
+    complementary_policies: "Non-green ARRA spending controlled for with vigintile dummies."
+    institutional_arrangements: "Awards through multiple federal agencies (DOE, EPA, DOT, HUD)."
+
+findings:
+  - finding_id: popp2021employment-f1
+    policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
+    research_question: "Did green ARRA spending create net new local jobs?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Gross long-run job creation is about 22-25 jobs per year per USD 1 million (significant), but because recipient areas were already growing faster before the recession, the net effect after subtracting pre-trends is statistically indistinguishable from zero. The authors set a plausible range of zero to about 25 jobs."
+    mechanism: "Green spending flowed to places that were more resilient to the recession; part of the measured gain is a return to their pre-crisis advantage."
+    conditions: "Commuting zones with 25,000+ residents; recession and recovery period."
+    limitations: "Pre-trends undermine identification; bounds rest on assumptions about the persistence of the pre-recession gap."
+    design_features_tested: []
+    source_location: "Table 2, p. 25; text pp. 26-27"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: popp2021employment-f2
+    policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
+    research_question: "Did green spending provide short-run stimulus?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Net of pre-trends there is no evidence of short-run (2009-2012) employment gains; job effects emerge mainly after 2012, so green ARRA worked more slowly than other ARRA spending."
+    mechanism: "Long lead times for infrastructure and energy investments; administrative delays."
+    conditions: "Stimulus window during a deep recession."
+    limitations: "Same pre-trend problem as the long-run estimate."
+    design_features_tested: []
+    source_location: "Table 2, p. 25; p. 26; Conclusion, p. 42"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: popp2021employment-f3
+    policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
+    research_question: "Does the local skill base condition the employment effect of green spending?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Job creation rises with the pre-existing share of green-skilled workers: commuting zones at the 75th percentile of green skills gain 40-70 percent more jobs than the median, and gross effects become significant only above roughly the 20th (short run) and 32nd (long run) percentiles of green skills."
+    mechanism: "A workforce already able to perform green tasks lets spending translate into hiring; places without it gain little, which may widen regional gaps."
+    conditions: "Interaction of green ARRA with 2006 green-skill share; falsification with income interaction does not reproduce the pattern."
+    limitations: "Green skills are correlated with allocation, so the interaction partly reflects selection; pre-trends weaker but present."
+    design_features_tested: [{feature: geographic_restriction, result: "Spending is more effective where complementary skills already exist; placing it in low-skill areas yields smaller effects."}]
+    source_location: "Section V.A, pp. 27-28; Figure 3; online appendix table B3"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: popp2021employment-f4
+    policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
+    research_question: "What kinds of jobs were created, and did wages rise?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Over half of gross job creation was manual labour (about 13 jobs per year per USD 1 million in the long run), mostly in below-median-wage manual jobs, but green ARRA did not raise the average hourly wage of manual workers."
+    mechanism: "Weak bargaining power of manual workers; prevailing-wage compliance may have capped pay at the prevailing rate."
+    conditions: "Long run 2013-2017."
+    limitations: "Occupational employment imputed from ACS shares; manual-labour series shows a slight pre-trend."
+    design_features_tested: []
+    source_location: "Table 3, p. 33; text p. 34; Table 4 col. 1 and text, pp. 36-37"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: popp2021employment-e1
+    finding_id: popp2021employment-f1
+    outcome_measure: "Jobs per year created (gross), long run 2013-2016"
+    treatment_measure: "USD 1 million of green ARRA spending"
+    estimate: 25.52
+    unit: "jobs per year per USD 1 million"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 9.41
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "9,979 CZ-year observations; 587 commuting zones"
+    estimation_method: "Population-weighted panel regression of change in log employment per capita vs 2008 on log green ARRA per capita x period, state x period FE"
+    specification: "Table 2, state FE column; census-division FE gives 22.26 (SE 11.49)"
+    time_horizon: "2013-2016"
+    baseline: "Upper bound per the authors"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Recession-era stimulus with slack labour markets"
+    source_location: "Table 2, row 'Long run (2013-2016)', state FE column, p. 25"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 2, state FE column, p. 25 (25.52, SE 9.41; text layout shifts row labels, value is the Long run row)"
+  - estimate_id: popp2021employment-e2
+    finding_id: popp2021employment-f1
+    outcome_measure: "Jobs per year created, long run minus pre-ARRA (2000-2003) gap (net lower bound)"
+    treatment_measure: "USD 1 million of green ARRA spending"
+    estimate: -3.31
+    unit: "jobs per year per USD 1 million"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 7.43
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "9,979 CZ-year observations; 587 commuting zones"
+    estimation_method: "As above; difference between long-run and 2000-2003 coefficients"
+    specification: "Table 2, state FE column; census-division FE gives -7.1 (SE 9.84)"
+    time_horizon: "2013-2016 vs 2000-2003"
+    baseline: "Lower bound per the authors"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 2, row 'Long (2009-2012) to Pre (2000-2003)' [sic], state FE column, p. 25"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 2, state FE column, p. 25 (-3.31, SE 7.43; census-division -7.1, SE 9.84)"
+  - estimate_id: popp2021employment-e3
+    finding_id: popp2021employment-f4
+    outcome_measure: "Change in log average hourly wage of manual workers vs 2008"
+    treatment_measure: "Log green ARRA per capita x D2013-2017"
+    estimate: -0.0010
+    unit: "elasticity (log wage change per log green ARRA per capita)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0052
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "587 commuting zones"
+    estimation_method: "Panel regression with state x period FE, SE clustered by state"
+    specification: "Table 4, col. 1"
+    time_horizon: "2013-2017"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 4, col. 1, row D2013-2017, pp. 36-37"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 4, col. 1, row D2013-2017, p. 37 (-0.0010, SE 0.0052; 7,044 obs.)"

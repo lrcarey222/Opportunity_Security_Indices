@@ -64,7 +64,6 @@
 "Philippines","Oil","Extraction",0.962121212121212,0.935897435897436,0.935897435897436,,"over_prioritized","watch_protection","high","large_yard_case",0.736453201970443,0.403049482163406,0.311490513302391,TRUE,,0
 "South Africa","Oil","Assembly",0.962121212121212,0.333333333333333,0.935897435897436,,"over_prioritized","watch_protection","high","low_need;low_prize;ample_diversified_supply",0.14390243902439,0.118239355581128,0.429144900080806,FALSE,,0.147058823529412
 "Serbia","Oil","Refining",0.935897435897436,,0.935897435897436,,"over_prioritized","watch_protection","medium","large_yard_case;ample_diversified_supply",0.0219512195121951,0.0909090909090909,0.323077687757841,TRUE,,0.0303030303030303
-"China","Solar","Refining",0.931818181818182,0.705128205128205,0.935897435897436,,"insufficient_data","watch_protection","low","low_need;low_prize",0.110837438423645,0.578547854785479,0.589692648871229,TRUE,,0.916666666666667
 "Canada","Oil","Deployment",0.886363636363636,,,0.935897435897436,"over_prioritized","watch_localisation_deployment","medium","low_deployment_need;phase_down",,,,,0.373417721518987,0.893939393939394
 "South Africa","Oil","Deployment",0.856060606060606,,,0.935897435897436,"over_prioritized","watch_localisation_deployment","medium","low_deployment_need;phase_down",,,,,0.183544303797468,0.782828282828283
 "Qatar","Wind","Assembly",0.825757575757576,,0.935897435897436,,"over_prioritized","watch_protection","high","low_need;ample_diversified_supply;weak_domestic_case",0.251219512195122,0.636363636363636,0.678271201450009,FALSE,,0
@@ -146,7 +145,7 @@
 "Argentina","Solar","Deployment",0.75,,,0.833333333333333,"over_prioritized","watch_localisation_deployment","medium","low_deployment_need;strong_momentum",,,,,0.412224642943597,0.928899082568807
 "Pakistan","Gas","Extraction",0.674242424242424,0.461538461538462,0.833333333333333,,"over_prioritized","watch_protection","high","large_yard_case",0.647783251231527,0.343888896353425,0.279144648999503,TRUE,,0.185185185185185
 "Colombia","Oil","Assembly",0.628787878787879,,0.833333333333333,,"over_prioritized","watch_protection","high","low_need;low_prize",0.334146341463415,0.384062140391254,0.574482671983554,FALSE,,0.117647058823529
-"China","Oil","Refining",0.507575757575758,0.141025641025641,0.833333333333333,,"over_prioritized","watch_protection","high","large_yard_case;ample_diversified_supply",0.485365853658537,0.54228998849252,0.569868774462832,TRUE,,0.53030303030303
+"China","Oil","Refining",0.507575757575758,0.141025641025641,0.833333333333333,,"insufficient_data","watch_protection","low","large_yard_case;ample_diversified_supply",0.485365853658537,0.54228998849252,0.569868774462832,TRUE,,0.53030303030303
 "Argentina","Solar","Assembly",0.477272727272727,0.384615384615385,0.833333333333333,,"over_prioritized","watch_protection","high","low_need;weak_domestic_case",0.368292682926829,0.85,0.653106275622832,FALSE,,0
 "United States","Oil","Deployment",0.25,,,0.833333333333333,"over_prioritized","watch_localisation_deployment","medium","low_deployment_need;phase_down",,,,,0.436708860759494,0.954545454545455
 "South Korea","Gas","Refining",0.189393939393939,0.217948717948718,0.833333333333333,,"over_prioritized","watch_protection","high","large_yard_case",0.836585365853659,0.61094106898127,0.425154584826647,TRUE,,0.12
@@ -359,7 +358,6 @@
 "Saudi Arabia","Gas","Refining",0.825757575757576,0.756410256410256,0.384615384615385,,"aligned",,"high","large_yard_case",0.45609756097561,0.615966194609411,0.42790205646587,TRUE,,0.58
 "Saudi Arabia","Electric Grid","Extraction",0.795454545454545,0.987179487179487,0.384615384615385,,"mixed","sources_disagree","high","large_yard_case",0.697044334975369,0.509090909090909,0.460592806136819,TRUE,,0
 "Saudi Arabia","Gas","Extraction",0.78030303030303,0.705128205128205,0.384615384615385,,"aligned",,"high","large_yard_case;ample_diversified_supply",0.4064039408867,0.615966194609411,0.42790205646587,TRUE,,0.62962962962963
-"Saudi Arabia","Oil","Refining",0.765151515151515,0.653846153846154,0.384615384615385,,"aligned",,"high","low_need;low_prize",0.0365853658536585,0.523302646720368,0.559487505041207,TRUE,,0.893939393939394
 "South Korea","Gas","Deployment",0.75,,,0.384615384615385,"aligned",,"medium","low_deployment_need;phase_down",,,,,0.552132991076886,0.863636363636364
 "Thailand","Wind","Deployment",0.871212121212121,,,0.371794871794872,"aligned",,"medium","low_deployment_need",,,,,0.550744371822803,0.520642201834862
 "Thailand","Batteries","Deployment",0.75,,,0.371794871794872,"aligned",,"medium","low_deployment_need",,,,,0.454996624001024,0.454128440366972

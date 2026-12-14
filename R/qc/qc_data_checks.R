@@ -558,6 +558,7 @@ qc_choice_recompute <- function(tbl, cfg = list()) {
   eng <- qc_col(tbl, "engine_posture", NA_character_)
   excluded <- !is.na(qc_col(tbl, "posture_exclusion", NA_character_)) | is.na(eng)
   inp <- sp_choice_inputs(tbl, cfg)
+  if (exists("sp_choice_apply_stored_leeway", mode = "function")) inp <- sp_choice_apply_stored_leeway(tbl, inp, th)
   cp_high <- sp_choice_high_cp(qc_col(tbl, "cp_contender_pct", NA_real_), qc_col(tbl, "cp_contender_basis", NA_character_),
                                qc_col(tbl, "cp_is_contender", NA), sp_choice_floor_capability(tbl, th), th$cp, th$floor,
                                strict = isTRUE(th$cp_strict))

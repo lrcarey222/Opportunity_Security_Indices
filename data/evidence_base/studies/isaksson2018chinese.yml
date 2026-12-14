@@ -1,0 +1,270 @@
+study:
+  study_id: isaksson2018chinese
+  title: "Chinese aid and local corruption"
+  authors: ["Isaksson, Ann-Sofie", "Kotsadam, Andreas"]
+  year: 2018
+  journal_or_publisher: "Journal of Public Economics 159, 146-159"
+  doi: "10.1016/j.jpubeco.2018.01.002"
+  working_paper_id: "AidData Working Paper 33"
+  url: "https://docs.aiddata.org/ad4/pdfs/wps33_chinese_aid_and_local_corruption.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "AidData Working Paper 33 (December 2016), version read", url: "https://docs.aiddata.org/ad4/pdfs/wps33_chinese_aid_and_local_corruption.pdf", relation: earlier_working_paper}
+    - {label: "University of Gothenburg Working Papers in Economics 667", url: "http://hdl.handle.net/2077/44647", relation: same_working_paper_other_series}
+  summary: >-
+    Matches geocoded Chinese official development finance projects in Africa (2000-2012) to about 98,000
+    Afrobarometer respondents in 29 countries and compares people living near Chinese project sites that were
+    active at interview with people near sites where a project was planned but not yet started. That
+    active-versus-not-yet-active contrast is meant to absorb the non-random placement of projects. People near
+    active Chinese sites report paying bribes to police and for permits more often; the effect fades with distance
+    and partly persists after projects end. Night-light data show no detectable local economic boost from the
+    Chinese projects, whereas World Bank projects analysed the same way raise night lights without raising
+    reported bribery. The authors read the pattern as norm transmission rather than a resource-windfall effect.
+    For statecraft, the paper documents a local governance cost of a lightly conditioned development-finance
+    model.
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [BEN, BWA, BFA, BDI, CMR, CPV, CIV, GHA, GIN, KEN, LSO, LBR, MDG, MWI, MLI, MUS, MAR, MOZ, NAM, NER, NGA, SEN, SLE, ZAF, TZA, TGO, UGA, ZMB, ZWE, CHN]
+  technologies: [economy_wide]
+  study_period: "2000-2012 (projects); Afrobarometer waves 2-5"
+  funding_conflicts: "Not reported in the working paper; AidData (which supplied the project data) is funded by USAID, the World Bank and others, per its standard notice."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://docs.aiddata.org/ad4/pdfs/wps33_chinese_aid_and_local_corruption.pdf"
+    - "https://api.crossref.org/works/10.1016/j.jpubeco.2018.01.002"
+    - "https://api.openalex.org/works/doi:10.1016/j.jpubeco.2018.01.002"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 5 batch D5 (NR2-046). Bibliographic details verified via Crossref and OpenAlex. The published JPubE PDF (CC BY-NC-ND) was blocked by a bot check, so the open AidData Working Paper 33 (Dec 2016) was read via pdftotext: abstract, Section 4 results, Section 5 conclusions, Tables 2, 5 and 7. All page and table locations refer to the working paper; the published coefficients may differ slightly."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Active vs not-yet-active sites removes fixed site selection, but projects may start where local conditions are changing."}
+    identification_strategy: {rating: moderate, note: "Spatial-temporal difference-in-differences from project timing; credible but not randomised."}
+    measurement_quality: {rating: moderate, note: "Self-reported bribe payments; project geocodes of varying precision (only precise codes used)."}
+    counterfactual_credibility: {rating: moderate, note: "Not-yet-active sites are a reasonable comparison; World Bank placebo-style comparison helps."}
+    sample_coverage: {rating: high, note: "98,449 respondents, 29 countries, four survey waves."}
+    statistical_uncertainty: {rating: high, note: "Clustered SEs reported; main differences strongly significant."}
+    robustness: {rating: high, note: "Stable across distance cut-offs, terminated-project controls, ordinal outcomes and sub-samples (Table 3)."}
+    external_validity: {rating: moderate, note: "African recipients of Chinese aid 2000-2012; donor practices may have changed since."}
+    transparency_reproducibility: {rating: moderate, note: "Public Afrobarometer and AidData geocoded data; code not checked."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Bears on development-finance statecraft and partner governance, not on industrial outcomes directly."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Site choice handled by active vs inactive contrast; timing of starts could still be selected."}
+    policy_endogeneity: {level: some_concerns, note: "Project start dates could respond to local political conditions."}
+    reverse_causality: {level: low, note: "Corruption experience measured after site selection; inactive sites show no gap."}
+    omitted_variables: {level: some_concerns, note: "Region and year fixed effects only; time-varying local shocks remain possible."}
+    pre_trend_violation: {level: some_concerns, note: "Inactive-site coefficients near zero support parallel levels, but trends are not tested directly."}
+    anticipation_effects: {level: low, note: "Inactive sites (pre-treatment) show no bribery gap."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects vary by distance and sector (transport vs health)."}
+    spillovers_to_controls: {level: some_concerns, note: "Effects fade with distance; controls within 50 km of other projects excluded or controlled."}
+    survivorship_bias: {level: low, note: "Repeated cross-sections of respondents, not surviving units."}
+    publication_bias: {level: unclear, note: "Single study; adverse finding is the headline."}
+    model_dependence: {level: low, note: "Linear probability models; ordinal versions agree."}
+  us_applicability: {rating: low, note: "Evidence on Chinese aid in Africa; relevant to US development-finance competition only by contrast, not as a US programme evaluation."}
+
+policy_cases:
+  - policy_case_id: isaksson2018chinese-pc1
+    program: "Chinese official development finance (ODA-like) projects in Africa, geocoded by AidData"
+    legislation: []
+    instrument_ids: [development_finance]
+    objective: "Development assistance and diplomatic influence in recipient countries"
+    rationales: [none_identified]
+    rationale_evidence: "The paper evaluates side effects of aid; it does not assess the rationale for the projects."
+    barriers: []
+    country: CHN
+    geographic_scale: project
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2012"
+    policy_intensity: ""
+    eligibility: "Recipient-government requests; China's non-interference approach, few governance conditions"
+    conditionality: "Little governance conditionality, per the authors' characterisation"
+    design_features: [eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "Bilateral state-to-state finance, often implemented by Chinese contractors"
+  - policy_case_id: isaksson2018chinese-pc2
+    program: "World Bank (IBRD/IDA) projects in Africa, geocoded (comparison donor)"
+    legislation: []
+    instrument_ids: [development_finance]
+    objective: "Development assistance with explicit anti-corruption safeguards"
+    rationales: [none_identified]
+    rationale_evidence: "Comparison case; rationale not assessed."
+    barriers: []
+    country: WLD
+    geographic_scale: project
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1995-2014 (per AidData World Bank geocoded data)"
+    policy_intensity: ""
+    eligibility: "IDA/IBRD-eligible African countries"
+    conditionality: "Fiduciary and anti-corruption safeguards"
+    design_features: [review_mechanism]
+    complementary_policies: ""
+    institutional_arrangements: "Multilateral lender with procurement and audit rules"
+
+findings:
+  - finding_id: isaksson2018chinese-f1
+    policy_case_id: isaksson2018chinese-pc1
+    research_question: "Does development finance used as statecraft carry governance costs in partner countries?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Respondents living within 50 km of an active Chinese project site were about 6 percentage points more likely to report paying a police bribe and about 4 points more likely to report a permit bribe than those near not-yet-active sites."
+    mechanism: "Authors favour norm transmission (descriptive norms legitimising bribery) over a resource-windfall channel."
+    conditions: "African recipients, 2000-2012, precise geocodes, 50 km buffer; larger at shorter distances."
+    limitations: "Self-reported bribery; timing of project start not randomised; working-paper estimates."
+    design_features_tested: []
+    source_location: "AidData WP 33, Table 2 and Section 4.1, pp. 19-20"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: isaksson2018chinese-f2
+    policy_case_id: isaksson2018chinese-pc1
+    research_question: "Does development finance used as statecraft deliver local economic gains?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Chinese project sites show no detectable effect on local night-time light, and controlling for light leaves the bribery gap unchanged."
+    mechanism: "Rules out the explanation that more economic activity simply creates more bribe opportunities."
+    conditions: "Night-light data end in 2010, so the sample is smaller; 50 km buffer around survey clusters."
+    limitations: "Night lights are a coarse proxy for local activity; contrasts with Dreher et al. who find regional light gains from Chinese aid at a higher level of aggregation."
+    design_features_tested: []
+    source_location: "AidData WP 33, Table 5 col. 3 and Section 4.3 text, p. 25"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: isaksson2018chinese-f3
+    policy_case_id: isaksson2018chinese-pc1
+    research_question: "Do aid-induced governance effects persist after projects end?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Respondents near terminated Chinese projects still report more police and permit bribes than those near not-yet-active sites, though less than near active ones, and the gap shrinks with distance."
+    mechanism: "Lingering norm effects after the implementation phase."
+    conditions: "Specification that keeps respondents near terminated projects with a terminated-project dummy."
+    limitations: "Persistence comparison for permit bribes only marginally significant."
+    design_features_tested: []
+    source_location: "AidData WP 33, Table 3 cols. 1-3 and Section 4.2, pp. 20-21; Figure 3"
+    strategic_choices: [partner]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: isaksson2018chinese-f4
+    policy_case_id: isaksson2018chinese-pc2
+    research_question: "Does donor design (safeguards, conditionality) shape the governance side-effects of development finance?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "World Bank project sites show no significant bribery difference between active and not-yet-active sites, while they do raise local night lights; the authors note US and Japanese projects in Uganda, if anything, coincide with less corruption."
+    mechanism: "Donors with explicit anti-corruption policies and procurement rules do not transmit corrupt norms."
+    conditions: "Same design and countries as the Chinese analysis; Uganda donor comparison is a small sub-sample."
+    limitations: "Donor comparison is not a test of any single design feature; World Bank and Chinese projects differ in sector mix and placement."
+    design_features_tested: [{feature: review_mechanism, result: "Donor with fiduciary safeguards shows no bribery effect, unlike lightly conditioned Chinese finance (cross-donor comparison, not a within-programme test)."}]
+    source_location: "AidData WP 33, Table 7 and Section 4.4 text, pp. 27-28; Section 5, pp. 31-32"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: isaksson2018chinese-e1
+    finding_id: isaksson2018chinese-f1
+    outcome_measure: "Paid a bribe to police in past year (dummy)"
+    treatment_measure: "Lives within 50 km of an active vs a not-yet-active Chinese project site"
+    estimate: 0.0616
+    unit: "probability (difference in difference, active50 minus inactive50)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "63,596 respondents"
+    estimation_method: "Linear probability model, region and year fixed effects, SEs clustered by survey cluster; F = 40.79"
+    specification: "Baseline, Table 2 col. 1"
+    time_horizon: "During project implementation"
+    baseline: "Authors report this is about a 50 percent increase on the mean"
+    geography: AFR-29 (Afrobarometer countries)
+    technology: economy_wide
+    transferability: "Chinese aid in Africa 2000-2012"
+    source_location: "AidData WP 33, Table 2, col. 1, difference-in-difference row"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at AidData WP 33, Table 2 col. 1 (diff-in-diff 0.0616, F=40.79, N=63,596)"
+  - estimate_id: isaksson2018chinese-e2
+    finding_id: isaksson2018chinese-f1
+    outcome_measure: "Paid a bribe for a document or permit in past year (dummy)"
+    treatment_measure: "Lives within 50 km of an active vs a not-yet-active Chinese project site"
+    estimate: 0.0401
+    unit: "probability (difference in difference, active50 minus inactive50)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "63,684 respondents"
+    estimation_method: "Linear probability model, region and year fixed effects, clustered SEs; F = 16.83"
+    specification: "Baseline, Table 2 col. 2"
+    time_horizon: "During project implementation"
+    baseline: "Authors report about a 29 percent increase on the mean"
+    geography: AFR-29 (Afrobarometer countries)
+    technology: economy_wide
+    transferability: "Chinese aid in Africa 2000-2012"
+    source_location: "AidData WP 33, Table 2, col. 2, difference-in-difference row"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at AidData WP 33, Table 2 col. 2 (diff-in-diff 0.0401, F=16.83, N=63,684)"
+  - estimate_id: isaksson2018chinese-e3
+    finding_id: isaksson2018chinese-f4
+    outcome_measure: "Paid a bribe to police in past year (dummy)"
+    treatment_measure: "Lives within 50 km of an active vs a not-yet-active World Bank project site"
+    estimate: 0.0116
+    unit: "probability (difference in difference)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "76,986 respondents"
+    estimation_method: "Linear probability model, region and year fixed effects; F = 1.331, p = 0.249"
+    specification: "Table 7 col. 1"
+    time_horizon: "During project implementation"
+    baseline: ""
+    geography: AFR-29 (Afrobarometer countries)
+    technology: economy_wide
+    transferability: "World Bank projects in Africa"
+    source_location: "AidData WP 33, Table 7, col. 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at AidData WP 33, Table 7 col. 1 (diff-in-diff 0.0116, F=1.331, p=0.249, N=76,986)"

@@ -148,3 +148,44 @@ test_that("an AIB node with diverging complete physical data is classified on pr
                                 tibble::tibble(node_id = "poly", exporter_iso = c("CHN", "DEU"), production_share = c(0.9, 0.05)))
   expect_equal(pe$production_exposure, c(0.9, 0.45, NA))
 })
+
+test_that("the downstream leeway lifts a prize just under the bar where the economy is Preserve or Catch Up downstream", {
+  th <- sp_choice_thresholds(list(prize_threshold = 0.6, prize_leeway = list(enabled = TRUE, band = 0.05)))
+  tbl <- data.frame(iso3 = c("IND", "IND", "IND", "IND", "USA", "USA"),
+                    tech = c("Solar", "Solar", "Solar", "Solar", "Solar", "Solar"),
+                    supply_chain = c("Extraction", "Refining", "Components", "Assembly", "Refining", "Components"))
+  down <- data.frame(iso3 = tbl$iso3, tech = tbl$tech, supply_chain = tbl$supply_chain,
+                     choice = c("watch", "watch", "preserve", "watch", "watch", "partner"))
+  prize <- c(0.57, 0.576, 0.59, 0.30, 0.576, 0.59)
+  lw <- sp_choice_downstream_leeway(tbl, prize, rep(FALSE, 6), th, down)
+  expect_equal(lw, c("Components:preserve", "Components:preserve", NA, NA, NA, NA))
+  # outside the band, capped, or disabled: no leeway
+  expect_true(is.na(sp_choice_downstream_leeway(tbl[2, ], 0.549, FALSE, th, down)))
+  expect_true(is.na(sp_choice_downstream_leeway(tbl[2, ], 0.59, TRUE, th, down)))
+  expect_true(all(is.na(sp_choice_downstream_leeway(tbl, prize, rep(FALSE, 6), sp_choice_thresholds(list()), down))))
+  # the rule reads the lifted prize; the large-yard Watch stays unless lifts_large_yard
+  li <- sp_choice_leeway_inputs(c(0.576, 0.576), c(TRUE, FALSE), c("Components:preserve", NA), th)
+  expect_equal(li$prize, c(0.6, 0.576))
+  expect_equal(li$large, c(TRUE, FALSE))
+  th2 <- sp_choice_thresholds(list(prize_threshold = 0.6, prize_leeway = list(enabled = TRUE, band = 0.05, lifts_large_yard = TRUE)))
+  expect_equal(sp_choice_leeway_inputs(0.576, TRUE, "Components:preserve", th2)$large, FALSE)
+})
+
+test_that("the leeway turns a near-bar triage cell into Catch Up and records it in the trace and the reason", {
+  cfg <- list(prize_threshold = 0.6, need_threshold = 0.67, cp_preserve_pct = 0.75,
+              prize_leeway = list(enabled = TRUE, band = 0.05))
+  cell <- function(stage, prize, pathway, cp) data.frame(
+    Country = "India", iso3 = "IND", tech = "Solar", supply_chain = stage, strategic_posture = "deploy", posture_variant = "deploy",
+    posture_exclusion = NA_character_, supply_chain_need = 0.89, industrial_opportunity = prize, strategic_industrial_value = prize, cp_contender_pct = cp,
+    cp_contender_basis = "contenders", cp_is_contender = TRUE, t3_capability_lo = "moderate", t3_capability_mid = "moderate",
+    pathway_credible = pathway, large_yard_case = FALSE, stringsAsFactors = FALSE)
+  tbl <- rbind(cell("Refining", 0.576, "yes", 0.5), cell("Components", 0.9, "yes", 0.95))
+  out <- sp_decision_choice(tbl, cfg)
+  expect_equal(out$strategic_choice, c("catch_up", "preserve"))
+  expect_equal(out$choice_base, c("partner", "preserve"))
+  expect_equal(out$prize_leeway, c("Components:preserve", NA))
+  expect_equal(out$choice_prize[1], 0.576)
+  expect_match(out$decision_trace[1], '"leeway":0.05,"downstream_stage":"Components","downstream_choice":"preserve"', fixed = TRUE)
+  expect_match(sp_choice_reason(out, cfg)[1], "within 0.05 of the bar and the economy is Preserve downstream, in Component Manufacturing")
+  expect_equal(sp_choice_rerun(out, cfg), out$strategic_choice)
+})

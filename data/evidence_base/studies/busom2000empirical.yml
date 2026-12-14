@@ -1,0 +1,176 @@
+study:
+  study_id: busom2000empirical
+  title: "An Empirical Evaluation of The Effects of R&D Subsidies"
+  authors: ["Busom, Isabel"]
+  year: 2000
+  journal_or_publisher: "Economics of Innovation and New Technology 9(2), 111-148"
+  doi: "10.1080/10438590000000006"
+  working_paper_id: "Burch Center Working Paper B99-05"
+  url: "https://eml.berkeley.edu/~burch/rdsub.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Burch Center Working Paper B99-05, UC Berkeley (May 1999) - version read", url: "https://eml.berkeley.edu/~burch/rdsub.pdf", relation: earlier_working_paper}
+    - {label: "SSRN record 170561", url: "https://doi.org/10.2139/ssrn.170561", relation: same_working_paper_other_series}
+  summary: >-
+    An early firm-level evaluation of R&D support from Spain's CDTI, which granted subsidised loans to R&D projects.
+    Using a 1988 cross-section of 154 R&D-performing firms (75 recipients), the paper first models who gets support
+    and then estimates R&D effort equations separately for participants and non-participants, correcting for selection.
+    Smaller firms were more likely to receive support, consistent with an agency goal. Predicting what recipients would
+    have spent without support from the non-participant equation, recipients' aggregate R&D is substantially higher than
+    the counterfactual, so on average support adds effort. But for about 30 percent of recipients predicted
+    counterfactual effort is at least as high as actual effort on both expenditure and personnel measures, so full
+    crowding out cannot be ruled out. Small sample, single year, subsidy amounts unobserved and a poorly fitting
+    non-participant equation make the results indicative only.
+  research_designs: [structural_model, observational_regression]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [additionality]
+  countries: [ESP]
+  technologies: [manufacturing_general]
+  study_period: "1988"
+  funding_conflicts: "NATO Fellowships Program, Spanish Ministerio de Educacion (DGICYT PB93-0679, CICYT SEC96-2300); no conflicts identified (title-page note, WP version)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://eml.berkeley.edu/~burch/rdsub.pdf", "https://api.crossref.org/works/10.1080/10438590000000006", "https://api.openalex.org/works/doi:10.1080/10438590000000006"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Bibliographic details via Crossref/OpenAlex. SSRN link in batch list was behind a bot check, so read the free UC Berkeley Burch Center working-paper version (May 1999) found by web search: abstract, sections 3, 5-8. The PDF text has no usable page numbers, so locations cite WP sections. The published EINT version was not read and may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Selection-corrected switching regressions on one cross-section; counterfactual effort built from a non-participant equation the author says may omit relevant variables."}
+    identification_strategy: {rating: low, note: "Relies on functional form and exclusion restrictions; the bivariate participation model could not be identified and was replaced by a reduced-form probit."}
+    measurement_quality: {rating: low, note: "Total R&D includes the subsidy, whose size is unknown, so partial crowding out cannot be measured."}
+    counterfactual_credibility: {rating: low, note: "Counterfactual is a model prediction for each recipient."}
+    sample_coverage: {rating: low, note: "154 Spanish firms already doing R&D in 1988; cannot test whether support induces new R&D performers."}
+    statistical_uncertainty: {rating: low, note: "Small sample; uncertainty around firm-level counterfactual predictions not reported."}
+    robustness: {rating: moderate, note: "Four estimators and two effort measures (expenditure, personnel) give similar patterns."}
+    external_validity: {rating: low, note: "Late-1980s Spanish subsidised-loan programme; different scale and institutions from current US R&D support."}
+    transparency_reproducibility: {rating: low, note: "Survey data not public."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Bears on R&D subsidy additionality and agency selection rules."}
+  bias_risks:
+    selection_bias: {level: high, note: "Participation is endogenous; correction relies on modelling assumptions."}
+    policy_endogeneity: {level: some_concerns, note: "Agency selection rule favours small firms and certain industries."}
+    reverse_causality: {level: some_concerns, note: "Firms with larger R&D plans apply for and obtain support."}
+    omitted_variables: {level: high, note: "Author notes poor fit of the non-participant equation suggests missing variables."}
+    pre_trend_violation: {level: not_applicable, note: "Cross-section."}
+    anticipation_effects: {level: not_applicable, note: "Cross-section."}
+    treatment_heterogeneity: {level: high, note: "Aggregate additionality coexists with firm-level full crowding out for about 30 percent of recipients."}
+    spillovers_to_controls: {level: unclear, note: "Not examined."}
+    survivorship_bias: {level: some_concerns, note: "Only firms performing R&D in 1988 sampled."}
+    publication_bias: {level: low, note: "Reports crowding-out evidence alongside additionality."}
+    model_dependence: {level: high, note: "Results hinge on the selection model and on dropping insignificant variables in the participant regression."}
+  us_applicability: {rating: low, note: "Small Spanish programme from the 1980s; relevant mainly as a caution on selection rules and additionality for US R&D grants."}
+
+policy_cases:
+  - policy_case_id: busom2000empirical-pc1
+    program: "CDTI (Centro para el Desarrollo Tecnologico e Industrial) subsidised loans for firm R&D projects, Spain"
+    legislation: []
+    instrument_ids: [concessional_loan, applied_rd_grant]
+    primary_instrument: concessional_loan
+    objective: "Raise private R&D effort, with an apparent preference for smaller firms."
+    rationales: [knowledge_spillovers, financial_market_failure]
+    rationale_evidence: "Assumed; the study tests additionality, not the existence of spillovers."
+    barriers: [limited_access_to_finance, technical_uncertainty]
+    country: ESP
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Spain was an R&D laggard within the OECD at the time."
+    implementation_period: "1988"
+    policy_intensity: "213 of 541 project applications approved (39 percent); public funding averaged 39 percent of approved project R&D cost (Section 3)"
+    eligibility: "Firm R&D projects, competitive application"
+    conditionality: ""
+    design_features: [competitive_allocation, firm_size]
+    complementary_policies: "Some firms also in EU-level R&D programmes (controlled with a dummy)."
+    institutional_arrangements: "CDTI, an agency of the Spanish Ministry of Industry."
+
+findings:
+  - finding_id: busom2000empirical-f1
+    policy_case_id: busom2000empirical-pc1
+    instrument_attribution: primary
+    research_question: "Did R&D support raise recipients' R&D effort on average?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Recipients' predicted R&D with support substantially exceeds their predicted R&D without it, both in expenditure and in R&D personnel, implying that support induced additional private effort in the aggregate."
+    mechanism: "Lower cost of financing R&D projects raises the scale of R&D undertaken."
+    conditions: "Firms already doing R&D in 1988; aggregate over 70 recipients."
+    limitations: "Counterfactual from a poorly fitting non-participant equation; subsidy size unknown, so partial crowding out cannot be assessed."
+    design_features_tested: []
+    source_location: "Section 7 'Did public subsidies crowd out private effort?'; Section 8 Conclusions (WP version)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: busom2000empirical-f2
+    policy_case_id: busom2000empirical-pc1
+    instrument_attribution: primary
+    research_question: "Does R&D support crowd out private R&D for some recipients?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "For 29 recipients (expenditure) and 30 (personnel), predicted effort without support is at least as large as with support; for 20 firms, almost 30 percent of recipients, this holds on both measures, so full crowding out cannot be ruled out."
+    mechanism: "The agency funded projects firms would have carried out anyway, or grants were too small to change plans."
+    conditions: "Firm-level comparisons from the selection model."
+    limitations: "Indicative only, by the author's account; no uncertainty bands on firm-level predictions. The decrease sign denotes possible full crowding out of private R&D for these firms, which is not ruled out rather than established."
+    design_features_tested: [{feature: competitive_allocation, result: "The agency's selection rule did not screen out firms that would have done the R&D anyway; author suggests refining it."}]
+    source_location: "Section 7, final paragraphs; Section 8 Conclusions (WP version)"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: busom2000empirical-f3
+    policy_case_id: busom2000empirical-pc1
+    instrument_attribution: primary
+    research_question: "Which firms obtain R&D support?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Smaller firms, older firms, firms with prior patents, partly publicly owned firms and chemical/pharmaceutical firms were more likely to receive support; foreign-owned firms were less likely. Firm size remains related to R&D intensity whether or not a firm is supported."
+    mechanism: "Reflects both application decisions and the agency's selection rule, which cannot be separated in these data. Because experience variables matter, the author suggests subsidies may not be the best tool to start R&D in firms with none."
+    conditions: "Reduced-form probit on participation."
+    limitations: "Cannot separate application from approval."
+    design_features_tested: [{feature: firm_size, result: "Support was skewed toward smaller firms, consistent with an agency goal."}]
+    source_location: "Section 5 'Participation in public R&D programs: estimation and results' and Table 4 (Appendix II); Section 8 Conclusions (WP version)"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: busom2000empirical-e1
+    finding_id: busom2000empirical-f1
+    outcome_measure: "Aggregate R&D expenditure of 70 recipients: predicted with support vs predicted counterfactual without support"
+    treatment_measure: "CDTI R&D support (participation)"
+    estimate: 15368
+    unit: "million pesetas (counterfactual aggregate R&D without support; predicted actual total 27,798 million pesetas)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "70 recipient firms"
+    estimation_method: "Predictions from participant and non-participant OLS effort equations within a selection framework"
+    specification: "Absolute R&D expenditure equations"
+    time_horizon: "1988"
+    baseline: "Predicted total with support 27,798 million pesetas"
+    geography: ESP
+    technology: manufacturing_general
+    transferability: "Indicative only"
+    source_location: "Section 7, paragraph beginning 'To calculate an estimate' (WP version)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at WP Section 7, paragraph 'To calculate an estimate' (15,368 vs 27,798 MPta, 70 firms)"

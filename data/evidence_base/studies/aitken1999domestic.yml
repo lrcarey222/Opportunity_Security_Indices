@@ -1,0 +1,188 @@
+study:
+  study_id: aitken1999domestic
+  title: "Do Domestic Firms Benefit from Direct Foreign Investment? Evidence from Venezuela"
+  authors: ["Aitken, Brian J.", "Harrison, Ann E."]
+  year: 1999
+  journal_or_publisher: "American Economic Review 89(3): 605-618"
+  doi: "10.1257/aer.89.3.605"
+  working_paper_id: ""
+  url: "https://repository.upenn.edu/server/api/core/bitstreams/13d82601-43c6-4be7-9263-f7612c1cfde1/content"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Aitken and Harrison (1997), 'Do Domestic Firms Benefit from Foreign Direct Investment? Evidence from Panel Data', mimeo, Columbia University", url: "", relation: earlier_working_paper}
+  summary: "Uses an annual census panel of more than 4,000 Venezuelan manufacturing plants (1976-1989) to separate two effects of inward foreign investment: the productivity of plants that receive foreign equity, and the productivity of wholly domestic plants in the same four-digit industry. Foreign equity is associated with higher plant productivity, but once plant fixed effects or differencing are used the own-plant gain survives only for small plants, consistent with foreign investors picking already productive plants. Rising foreign ownership in an industry is associated with lower productivity in domestically owned plants, which the authors read as a market-stealing effect. Netting the two, the economy-wide effect is small: slightly positive with output weighting and negative in other specifications. The paper shows that earlier cross-industry evidence of positive spillovers can be produced by foreign investors locating in more productive sectors. It evaluates FDI presence, not a specific incentive, so its policy content is about whether spillover arguments justify FDI subsidies."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [VEN]
+  technologies: [manufacturing_general]
+  study_period: "1976-1989"
+  funding_conflicts: "No funding disclosed in the sections read; first author was IMF staff at publication."
+  full_text_availability: open_access
+  sources_consulted: ["https://repository.upenn.edu/server/api/core/bitstreams/13d82601-43c6-4be7-9263-f7612c1cfde1/content", "https://api.crossref.org/works/10.1257/aer.89.3.605"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Bibliographic details verified via Crossref. Read the published AER article from the Penn repository copy (abstract, introduction, Section III text, Tables 1 and 4, conclusion). Minus signs are lost in the PDF text layer; signs of sector-level coefficients taken from the authors' text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Plant and industry effects and differencing deal with fixed sorting of FDI, but not with time-varying sector shocks that drive both FDI and domestic productivity."}
+    identification_strategy: {rating: low, note: "No exogenous source of variation in foreign ownership; identification from within-plant and within-industry changes."}
+    measurement_quality: {rating: moderate, note: "Census output deflated by sector prices; productivity differences may partly reflect price or markup changes, which is the market-stealing mechanism the authors propose."}
+    counterfactual_credibility: {rating: low, note: "Comparison is plants in industries with less foreign entry; no explicit counterfactual for FDI policy."}
+    sample_coverage: {rating: high, note: "Annual census of Venezuelan manufacturing plants over 13 years."}
+    statistical_uncertainty: {rating: moderate, note: "Heteroskedasticity-robust SEs reported; no clustering at the industry level where Sector_DFI varies."}
+    robustness: {rating: moderate, note: "Negative sector effect persists across OLS, WLS and first to fourth differences; own-plant effect is fragile for large plants."}
+    external_validity: {rating: low, note: "Protected, oil-dependent economy in the 1980s with FDI restrictions; spillover sign may differ in open, high-capability economies."}
+    transparency_reproducibility: {rating: moderate, note: "Census microdata described; appendix tables available on request only."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Bears on whether expected knowledge spillovers from foreign investment justify incentives to attract it, including allied investment."}
+  bias_risks:
+    selection_bias: {level: high, note: "Authors show foreign investors select more productive plants and sectors, which drives the cross-section correlation."}
+    policy_endogeneity: {level: not_applicable, note: "No specific policy evaluated."}
+    reverse_causality: {level: some_concerns, note: "Industry productivity trends can attract or repel foreign entry."}
+    omitted_variables: {level: some_concerns, note: "Time-varying sector demand and protection changes not fully controlled."}
+    pre_trend_violation: {level: unclear, note: "Not an event design; pre-trends not tested."}
+    anticipation_effects: {level: not_applicable, note: "Not an event design."}
+    treatment_heterogeneity: {level: high, note: "Own-plant and spillover effects differ sharply by plant size."}
+    spillovers_to_controls: {level: not_applicable, note: "Spillovers to domestic plants are the object of study."}
+    survivorship_bias: {level: some_concerns, note: "Differenced samples require plants observed in consecutive years; exits of market-stolen plants could understate negative effects."}
+    publication_bias: {level: low, note: "Paper reports an adverse result against the prior literature."}
+    model_dependence: {level: some_concerns, note: "Productivity from a log-linear production function with industry deflators."}
+  us_applicability: {rating: low, note: "Developing-country setting with large technology gaps; relevant to the US mainly as a caution that within-industry foreign entry can displace domestic producers rather than upgrade them."}
+
+policy_cases:
+  - policy_case_id: aitken1999domestic-pc1
+    program: "Inward foreign direct investment in Venezuelan manufacturing, including partial liberalisation from 1986 (no specific incentive evaluated)"
+    legislation: []
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Attract foreign investment on the expectation of technology spillovers to domestic firms."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Tests and fails to find the within-industry knowledge-spillover rationale that the authors say is used to justify FDI incentives; spillovers to domestic plants in the same industry are negative."
+    barriers: [limited_production_experience]
+    country: VEN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Domestic plants below foreign-affiliate productivity; several sectors closed to FDI in the sample period."
+    implementation_period: "1976-1989"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [foreign_investment_treatment]
+    complementary_policies: "Authors mention tax holidays, import duty exemptions and infrastructure subsidies offered to foreign firms in emerging markets generally; not evaluated."
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: aitken1999domestic-f1
+    policy_case_id: aitken1999domestic-pc1
+    research_question: "Does foreign investment in an industry raise the productivity of domestically owned firms in that industry?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Domestically owned plants in four-digit industries with more foreign ownership are significantly less productive; the authors state that raising foreign share from 0 to 10 percent is associated with up to a 2.67 percentage point fall in domestic productivity, and the negative effect holds in first to fourth differences."
+    mechanism: "Market stealing: foreign entrants take demand from domestic plants, which then spread fixed costs over less output."
+    conditions: "Within-industry (horizontal) effects in a protected developing-country manufacturing sector; larger for small domestic plants."
+    limitations: "No exogenous variation in foreign entry; output-based productivity may capture demand loss rather than technical regress."
+    design_features_tested: []
+    source_location: "Table 1, col. 1 and cols 5-8, p. 610; text pp. 610-611"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: aitken1999domestic-f2
+    policy_case_id: aitken1999domestic-pc1
+    research_question: "Do plants that receive foreign equity become more productive?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Foreign equity is positively associated with plant productivity in pooled OLS, but with plant-level controls the gain is robust only for plants with fewer than 50 employees; for large plants it disappears, which the authors attribute to foreign investors choosing already productive plants."
+    mechanism: "Transfer of firm-specific assets to recipient plants, combined with selection of productive targets."
+    conditions: "Small recipient plants."
+    limitations: "Selection on unobservables not addressed beyond fixed effects."
+    design_features_tested: []
+    source_location: "Abstract p. 605; introduction p. 606; Table 3 discussed pp. 614-615"
+    strategic_choices: [catch_up, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: aitken1999domestic-f3
+    policy_case_id: aitken1999domestic-pc1
+    research_question: "What is the net economy-wide productivity effect of foreign investment once spillovers are counted?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Adding own-plant gains and negative spillovers gives a small net effect: about a 0.04 percentage point annual gain with output weighting, and losses of about 0.7 percentage points (unweighted OLS) or 1.4 points (within estimates) in other specifications. The authors conclude gains appear to be captured by joint ventures."
+    mechanism: "Positive own-plant effects offset by market stealing from domestic competitors."
+    conditions: "Venezuelan manufacturing 1976-1989."
+    limitations: "Net figure combines associational coefficients with actual foreign shares; not a policy counterfactual."
+    design_features_tested: []
+    source_location: "Table 4, last row, p. 616; text pp. 616-617"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: aitken1999domestic-e1
+    finding_id: aitken1999domestic-f1
+    outcome_measure: "Log real plant output (TFP regression with inputs), domestic plants"
+    treatment_measure: "Sector_DFI: employment-weighted foreign equity share in the four-digit industry"
+    estimate: -0.267
+    unit: "log output per unit of foreign share (0-1)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.061
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "43,010 observations; 10,257 plants"
+    estimation_method: "OLS with four-digit industry and year dummies, heteroskedasticity-robust SEs"
+    specification: "Table 1 column 1; sign from authors' text (minus signs absent in PDF text layer)"
+    time_horizon: "Annual, 1976-1989"
+    baseline: ""
+    geography: VEN
+    technology: manufacturing_general
+    transferability: "Developing-country horizontal spillovers; low for the US."
+    source_location: "Table 1, col. 1, row Sector_DFI, p. 610"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 1, col. 1, row Sector_DFI, p. 610 (0.267, SE 0.061); negative sign confirmed by text p. 611 (0-10 percent foreign share -> up to 2.67-point decline)"
+  - estimate_id: aitken1999domestic-e2
+    finding_id: aitken1999domestic-f2
+    outcome_measure: "Log real plant output (TFP regression with inputs)"
+    treatment_measure: "Plant_DFI: foreign share of plant equity"
+    estimate: 0.105
+    unit: "log output per unit of foreign share (0-1)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.027
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "43,010 observations"
+    estimation_method: "OLS with four-digit industry and year dummies"
+    specification: "Table 1 column 1 (pooled, before plant-level controls)"
+    time_horizon: "Annual, 1976-1989"
+    baseline: ""
+    geography: VEN
+    technology: manufacturing_general
+    transferability: "Own-plant association; not robust for large plants."
+    source_location: "Table 1, col. 1, row Plant_DFI, p. 610; text p. 609"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 1, col. 1, row Plant_DFI, p. 610 (0.105, SE 0.027) and text p. 609"

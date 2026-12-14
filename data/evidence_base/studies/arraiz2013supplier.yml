@@ -1,0 +1,292 @@
+study:
+  study_id: arraiz2013supplier
+  title: "Supplier development programs and firm performance: evidence from Chile"
+  authors: ["Arráiz, Irani", "Henríquez, Francisca", "Stucchi, Rodolfo"]
+  year: 2013
+  journal_or_publisher: "Small Business Economics 41(1): 277-293"
+  doi: "10.1007/s11187-012-9428-x"
+  working_paper_id: "IDB OVE/WP-04/11"
+  url: "http://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=36182301"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IDB Office of Evaluation and Oversight Working Paper OVE/WP-04/11 (May 2011), Impact of the Chilean Supplier Development Program on the performance of SME and their large firm customers (version read)", url: "http://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=36182301", relation: earlier_working_paper}
+    - {label: "SSRN 1847123", url: "https://doi.org/10.2139/ssrn.1847123", relation: same_working_paper_other_series}
+  summary: "Evaluates CORFO's Supplier Development Program (PDP), which co-finances (up to half of costs) diagnostic and development projects in which a large sponsor firm upgrades a group of its SME suppliers' management, quality and production standards. Using the full population of tax-compliant Chilean firms 1998-2008, the authors match participating suppliers and sponsors to similar firms by propensity score and estimate differences-in-differences with lagged treatment. Supplier effects are estimated for agribusiness, where most projects sit. Suppliers gained sales, employment, wages and a higher probability of staying active within a year of approval, but did not become exporters. Sponsors gained sales and a higher probability of exporting only after two years, with no effect on their employment, wages or survival. Effects are short-run and sector-specific, and selection into sponsor-chosen supplier groups is only addressed on observables and fixed effects."
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, complementarity]
+  countries: [CHL]
+  technologies: [agriculture, manufacturing_general]
+  study_period: "1998-2008 (programme cohorts 2003-2008)"
+  funding_conflicts: "Authors were IDB staff/consultants; data access from CORFO (the programme agency) and the tax authority. Views stated as the authors' own. No industry funding."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["http://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=36182301", "https://ideas.repec.org/p/idb/ovewps/0411.html", "https://api.openalex.org/works/doi:10.1007/s11187-012-9428-x"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/web search; SSRN copy not fetched. Read the IDB OVE working paper (May 2011), the open earlier version of the published Small Business Economics article: abstract, introduction, programme description, Tables 5-6, results text (pp. 12-13) and conclusion (pp. 14-15). Table 6 is garbled in text conversion, so estimates are taken from the results text. The published version may report different numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Matched DiD with firm fixed effects; sponsors choose which suppliers join, so selection on unobserved supplier quality remains."}
+    identification_strategy: {rating: moderate, note: "Conditional parallel trends; ex ante trend tests pass on the common-support sample."}
+    measurement_quality: {rating: moderate, note: "Tax records measure sales, employment and wages well; 'sustainability' is positive reported sales, not true survival."}
+    counterfactual_credibility: {rating: moderate, note: "Matched non-participants from the full tax population; supplier analysis restricted to agribusiness."}
+    sample_coverage: {rating: moderate, note: "Population data, but supplier estimates only for agribusiness (79 percent of sponsors were agribusiness); 176 sponsors."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors reported; several sponsor effects significant only at 10 percent."}
+    robustness: {rating: low, note: "Two lag structures only."}
+    external_validity: {rating: low, note: "Agribusiness export supply chains in Chile; short horizon."}
+    transparency_reproducibility: {rating: low, note: "Confidential tax microdata."}
+    conflicts_of_interest: {rating: moderate, note: "Development-bank evaluators of a model the IDB promotes; no direct financial stake identified."}
+    neis_relevance: {rating: moderate, note: "Evidence on supplier-development linkages around anchor firms, but in agribusiness rather than energy manufacturing."}
+  bias_risks:
+    selection_bias: {level: high, note: "Sponsors select suppliers they expect to grow."}
+    policy_endogeneity: {level: some_concerns, note: "Projects launched where sponsors anticipated export opportunities."}
+    reverse_causality: {level: low, note: "Lagged treatment dummies."}
+    omitted_variables: {level: some_concerns, note: "Time-varying sponsor demand shocks could drive both participation and supplier sales."}
+    pre_trend_violation: {level: low, note: "Ex ante trend tests not rejected on common support (Table 5)."}
+    anticipation_effects: {level: unclear, note: "Not discussed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Suppliers vs sponsors differ; non-agribusiness suppliers not estimated."}
+    spillovers_to_controls: {level: some_concerns, note: "Sponsors may shift purchases from non-participating suppliers, inflating supplier effects."}
+    survivorship_bias: {level: some_concerns, note: "Exit is proxied by absence from tax records."}
+    publication_bias: {level: unclear, note: "Single evaluation by an institution promoting the model."}
+    model_dependence: {level: some_concerns, note: "Propensity-score specification and lag choice."}
+  us_applicability: {rating: low, note: "US supplier-development efforts (MEP, anchor-firm supplier programmes around battery and chip plants) are analogous in concept, but Chilean agribusiness export chains differ sharply."}
+
+policy_cases:
+  - policy_case_id: arraiz2013supplier-pc1
+    program: "CORFO Supplier Development Program (Programa de Desarrollo de Proveedores, PDP)"
+    legislation: []
+    instrument_ids: [supplier_development]
+    objective: "Build stable, mutually beneficial long-term relations between large buying firms (potential exporters) and their SME suppliers, raising suppliers' standards and competitiveness."
+    rationales: [coordination_failure, information_asymmetry]
+    rationale_evidence: "Argued from the linkages literature (weak FDI linkages, absorptive capacity); not tested."
+    barriers: [weak_supplier_ecosystem, supplier_qualification_cost, coordination_failure]
+    country: CHL
+    geographic_scale: national
+    technologies: [agriculture, manufacturing_general]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Suppliers needed to meet international production standards after Chile's trade agreements."
+    implementation_period: "Programme since 1998; cohorts evaluated 2003-2008"
+    policy_intensity: "CORFO pays up to 50 percent of diagnostic (ceiling USD 16,000) and development-stage costs (annual ceiling USD 110,000; USD 5,000 per supplier), August 2010 values"
+    eligibility: "Projects sponsored by a large firm including a group of its SME suppliers."
+    conditionality: "Co-financing by the sponsor; staged diagnosis then up to three years of development."
+    design_features: [firm_size, risk_sharing, duration]
+    complementary_policies: "Chile's trade agreements created the export demand that motivated the programme."
+    institutional_arrangements: "CORFO (economic development agency) via intermediary agents."
+
+findings:
+  - finding_id: arraiz2013supplier-f1
+    policy_case_id: arraiz2013supplier-pc1
+    research_question: "Does supplier development raise the output of participating domestic suppliers?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Agribusiness suppliers' sales rose on average by about 16, 11 and 9 percent one, two and three years after programme approval relative to matched firms."
+    mechanism: "Sponsors absorbed suppliers' higher output after upgrading of techniques, management and quality."
+    conditions: "Agribusiness suppliers tied to export-oriented sponsors; effects appear within a year."
+    limitations: "Sponsor may redirect purchases from non-participating suppliers, so effects may be partly displacement."
+    design_features_tested: []
+    source_location: "Section 4 results text, p. 12, discussing Table 6, p. 13 (WP)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: arraiz2013supplier-f2
+    policy_case_id: arraiz2013supplier-pc1
+    research_question: "Does supplier development create jobs and raise pay at suppliers?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Supplier employment rose about 8, 9 and 10 percent and average salaries about 9, 16 and 8 percent one, two and three years after approval."
+    mechanism: "Higher sales requiring more labour; possibly upskilling."
+    conditions: "As above."
+    limitations: "Employment and wage effects significant at lower levels in Table 6; not net of displacement."
+    design_features_tested: []
+    source_location: "Section 4 results text, p. 12; Table 6, p. 13 (WP)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: arraiz2013supplier-f3
+    policy_case_id: arraiz2013supplier-pc1
+    research_question: "Does supplier development improve supplier survival?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Participating suppliers were about 2.5 percent more likely to report positive sales one and two years after approval, and 2.1 percent three years after, than similar non-participants."
+    mechanism: "More stable commercial links with the sponsor."
+    conditions: "As above."
+    limitations: "Survival proxied by positive reported sales in tax records."
+    design_features_tested: []
+    source_location: "Section 4 results text, p. 13; Table 6 columns 1-2, p. 13 (WP)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: arraiz2013supplier-f4
+    policy_case_id: arraiz2013supplier-pc1
+    research_question: "Do upgraded suppliers become exporters themselves?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "The programme had no impact on suppliers' probability of becoming exporters."
+    mechanism: "Suppliers upgrade to serve the domestic sponsor, which exports; they remain embedded as domestic suppliers."
+    conditions: "Short horizon."
+    limitations: "Exporting by SMEs is rare, limiting power."
+    design_features_tested: []
+    source_location: "Section 4 results text, pp. 12-13; Table 6 columns 5-6, p. 13 (WP)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: arraiz2013supplier-f5
+    policy_case_id: arraiz2013supplier-pc1
+    research_question: "Do anchor firms benefit from developing their suppliers?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Sponsor firms' sales rose about 19 and 25 percent two and three years after approval, and their probability of exporting rose about 4.6 and 3.7 percent; nothing appeared in the first year."
+    mechanism: "Sponsors must demonstrate improved product quality to their own buyers before sales respond."
+    conditions: "176 sponsors, mostly agribusiness."
+    limitations: "Several sponsor coefficients significant only at 10 percent; small sponsor sample."
+    design_features_tested: []
+    source_location: "Section 4 results text, p. 13; Table 6 panel (b), p. 13 (WP)"
+    strategic_choices: [catch_up, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: arraiz2013supplier-f6
+    policy_case_id: arraiz2013supplier-pc1
+    research_question: "Do anchor firms add jobs or pay when suppliers are developed?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "The programme had no impact on sponsor firms' employment, salaries or sustainability."
+    mechanism: "Gains for sponsors come through sales and export access rather than expansion of their own workforce."
+    conditions: "As above."
+    limitations: "Small sponsor sample limits power."
+    design_features_tested: []
+    source_location: "Section 4 results text, p. 13; Table 6 panel (b), p. 13 (WP)"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: arraiz2013supplier-e1
+    finding_id: arraiz2013supplier-f1
+    outcome_measure: "Supplier annual sales"
+    treatment_measure: "PDP participation, one year after programme approval"
+    estimate: 16
+    unit: "percent change in sales relative to matched non-participants"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "9,681 observations, 1,383 firms (supplier panel)"
+    estimation_method: "Propensity-score matching with differences-in-differences, firm fixed effects"
+    specification: "Lagged treatment dummies; text-reported percentage"
+    time_horizon: "One year after approval (11 and 9 percent at two and three years)"
+    baseline: ""
+    geography: CHL
+    technology: agriculture
+    transferability: "Agribusiness suppliers to export-oriented sponsors."
+    source_location: "Section 4 results text, p. 12 (WP), discussing Table 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4 results text, p. 12 (WP), discussing Table 6"
+  - estimate_id: arraiz2013supplier-e2
+    finding_id: arraiz2013supplier-f2
+    outcome_measure: "Supplier employment"
+    treatment_measure: "PDP participation, one year after programme approval"
+    estimate: 8
+    unit: "percent change in employment relative to matched non-participants"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Supplier panel, 1,383 firms"
+    estimation_method: "Propensity-score matching with differences-in-differences, firm fixed effects"
+    specification: "Text-reported percentage"
+    time_horizon: "One year after approval (9 and 10 percent at two and three years)"
+    baseline: ""
+    geography: CHL
+    technology: agriculture
+    transferability: "As above."
+    source_location: "Section 4 results text, p. 12 (WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4 results text, p. 12 (WP)"
+  - estimate_id: arraiz2013supplier-e3
+    finding_id: arraiz2013supplier-f5
+    outcome_measure: "Sponsor firm annual sales"
+    treatment_measure: "PDP sponsorship, two years after programme approval"
+    estimate: 19
+    unit: "percent change in sales relative to matched non-sponsors"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "176 sponsor firms"
+    estimation_method: "Propensity-score matching with differences-in-differences, firm fixed effects"
+    specification: "Text-reported percentage"
+    time_horizon: "Two years after approval (25 percent at three years)"
+    baseline: ""
+    geography: CHL
+    technology: agriculture
+    transferability: "Mostly agribusiness sponsors."
+    source_location: "Section 4 results text, p. 13 (WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4 results text, p. 13 (WP)"
+  - estimate_id: arraiz2013supplier-e4
+    finding_id: arraiz2013supplier-f5
+    outcome_measure: "Probability that the sponsor firm exports"
+    treatment_measure: "PDP sponsorship, two years after programme approval"
+    estimate: 4.6
+    unit: "percent (as reported in the text)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "176 sponsor firms"
+    estimation_method: "Propensity-score matching with differences-in-differences, firm fixed effects"
+    specification: "Linear probability, text-reported"
+    time_horizon: "Two years after approval (3.7 at three years)"
+    baseline: ""
+    geography: CHL
+    technology: agriculture
+    transferability: "As above."
+    source_location: "Section 4 results text, p. 13 (WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4 results text, p. 13 (WP)"
