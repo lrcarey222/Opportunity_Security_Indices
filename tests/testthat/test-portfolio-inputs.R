@@ -93,3 +93,25 @@ test_that("chemistry-weighted intensity is used only when both chemistry values 
   expect_equal(pm_graphite_intensity(cfg, "central"), 0.8 * 900 + 0.2 * 1400)
   expect_equal(pm_graphite_intensity(cfg, "low"), (0.8 * 900 + 0.2 * 1400) * 0.8)
 })
+
+test_that("IEA supply block parser finds the year header and stops at the top-3 row", {
+  sh <- data.frame(a = c("", "", "Graphite - Battery grade", "Japan", "Korea", "Top 3 share"),
+                   b = c("", "2025", "", "68.5", "5.2", "0.9"), c = c("", "2030", "", "149", "10.4", "0.9"),
+                   d = c("", "2035", "", "163", "11.1", "0.9"), e = c("", "2040", "", "165", "11.1", "0.9"))
+  x <- pm_iea_supply_block(sh, "Graphite - Battery grade")
+  expect_equal(sort(unique(x$country)), c("Japan", "Korea"))
+  expect_equal(x$supply_kt[x$country == "Japan" & x$year == 2030], 149)
+})
+
+test_that("partner balance: own demand, surplus and the US pro-rata increment", {
+  cells <- data.frame(Country = c("Japan", "Hungary"), existing_total = c(10, 100), committed_under_construction = c(0, 0), announced = c(0, 0))
+  iea <- data.frame(country = c("Japan", "Germany", "Indonesia"), year = 2030, supply_kt = c(60, 10, 90))
+  b <- pm_partner_balance(cells, iea, groups = c(Japan = "Japan", Hungary = "EU"), supply_groups = c(Japan = "Japan", Germany = "EU"),
+                          util = 0.5, completion = list(committed_under_construction = 1, announced = 0), intensity_t_gwh = 1000,
+                          us_demand_kt = 55, us_existing_partner_kt = 20, year = 2030)
+  expect_equal(b$allied_demand_kt, 55)                 # (10 + 100) GWh x 0.5 x 1 kt/GWh; Indonesia not trusted
+  expect_equal(b$allied_supply_kt, 70)
+  expect_equal(b$us_prorata_claim_kt, 35)              # 55 / (55 + 55) x 70
+  expect_equal(b$us_prorata_increment_kt, 15)
+  expect_equal(b$largest_surplus_group, "Japan")
+})

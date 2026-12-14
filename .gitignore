@@ -84,3 +84,4 @@ paper/notes/
 # QC / expert review: reviewer submissions and private exports never enter git
 qc/private/
 **/review_submissions/
+outputs/portfolio/pilot_us/battery_chain/research/_work/

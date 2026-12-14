@@ -1,0 +1,138 @@
+"naat_id","stage","chem","company","city","state","status","workforce","workforce_planned","capacity_model","jobs_per_unit","qc_year"
+"2055","anode",,"Focus Graphite","Kingston","ON","planned",10,FALSE,44.3,0.225733634311512,2022
+"2097","anode",,"Nouveau Monde Graphite","Bécancour","QC","planned",89,FALSE,44,2.02272727272727,2026
+"2008","anode",,"Alabama Graphite Products LLC","Kelllyton","AL","planned",30,FALSE,12.5,2.4,2026
+"2151","anode",,"Vianode AS","St. Thomas","ON","construction",300,FALSE,70,4.28571428571429,2026
+"1062","anode",,"Northern Graphite","Lac-des-Îles","QC","operating",65,FALSE,15,4.33333333333333,2026
+"2016","anode",,"Amsted Graphite Materials","Anmoore","WV","planned",140,FALSE,30,4.66666666666667,2025
+"2017","anode",,"Anovion","Sanborn","NY","operating",30,FALSE,5,6,2022
+"2061","anode",,"Graphex Technologies LLC","Warren","MI","construction",125,TRUE,15,8.33333333333333,2026
+"2134","anode",,"Syrah Technologies LLC","Vidalia","LA","construction",101,TRUE,11.25,8.97777777777778,2022
+"2018","anode",,"Anovion","Bainbridge","GA","planned",400,TRUE,40,10,2026
+"2099","anode",,"Novonix","Chattanooga","TN","construction",200,TRUE,18,11.1111111111111,2023
+"2050","anode",,"Epsilon Advanced Materials (EAM)","Wilmington","NC","planned",500,TRUE,30,16.6666666666667,2025
+"2114","anode",,"SGL Carbon","Morganton","NC","operating",90,FALSE,5,18,2026
+"2100","anode",,"Novonix Anode Materials LLC (NAM)","Chattanooga","TN","planned",1000,TRUE,31.5,31.7460317460317,2026
+"2013","anode",,"Allied Graphite","Mesa","AZ","operating",65,FALSE,1,65,2026
+"2098","anode",,"Novonix","Chattanooga","TN","operating",200,FALSE,2,100,2023
+"1092","anode",,"Titan Mining Corp.","Gouverneur","NY","construction",140,FALSE,1.2,116.666666666667,2025
+"2154","cam","lfp","Wildcat Discovery Technologies","San Diego","CA","planned",65,TRUE,100,0.65,2024
+"2028","cam",,"BASF Canada","Bécancour","QC","planned",345,TRUE,100,3.45,2023
+"2153","cam","lfp","Wildcat Discovery Technologies","San Diego","CA","planned",65,TRUE,15,4.33333333333333,2024
+"2067","cam","lfp","ICL-IP America Inc.","St. Louis","MO","cancelled",150,TRUE,30,5,2022
+"2029","cam","nmc_nca","BASF Toda America LLC","Battle Creek","MI","operating",9,FALSE,1.334,6.74662668665667,2022
+"2030","cam","nmc_nca","BASF Toda America LLC","Battle Creek","MI","operating",9,FALSE,1.334,6.74662668665667,2022
+"2045","cam","nmc_nca","EcoPro CAM Canada LP","Bécancour  Facility","QC","construction",345,TRUE,45,7.66666666666667,2024
+"2071","cam","lfp","L&F/Mitra Chem","Muskegon","MI","planned",150,TRUE,15,10,2026
+"2126","cam",,"Sparkz Inc.","Sacramento","CA","operating",50,FALSE,5,10,2026
+"2059","cam","lfp","Gotion","Big Rapids","MI","cancelled",1763,TRUE,150,11.7533333333333,2026
+"2060","cam","lfp","Gotion","Big Rapids","MI","cancelled",588,TRUE,50,11.76,2026
+"2155","cam",,"Wildcat Discovery Technologies","San Diego","CA","planned",65,TRUE,5,13,2024
+"2031","cam",,"BASF Toda America LLC","Battle Creek","MI","operating",18,FALSE,1.334,13.4932533733133,2022
+"2075","cam","nmc_nca","LG Chem","Clarksville","TN","construction",860,TRUE,60,14.3333333333333,2026
+"2001","cam","mixed","6K Inc.","North Andover","MA","planned",150,TRUE,10,15,2022
+"2092","cam","nmc_nca","NEI Corp.","Somerset","NJ","operating",30,FALSE,2,15,2026
+"2002","cam","lfp","6K Inc.","Jackson","TN","planned",260,TRUE,6.5,40,2026
+"2003","cam","nmc_nca","6K Inc.","Jackson","TN","planned",260,TRUE,6.5,40,2026
+"2032","cam","nmc_nca","BASF Toda America LLC","Elyria","OH","operating",146,FALSE,2.5,58.4,2026
+"2087","cam","lfp","Nano One Materials Corp.","Candiac","QC","operating",132,TRUE,0.2,660,2026
+"4052","cells",,"Hyundai-LGES JV","Savannah","GA","construction",400,TRUE,30,13.3333333333333,2025
+"4108","cells","nmc_nca","Toyota","Liberty","NC","operating",500,TRUE,30,16.6666666666667,2025
+"4046","cells","mixed","FREYR",,"GA","cancelled",720,TRUE,34,21.1764705882353,2025
+"4067","cells","lfp","LION Electric","Mirabel","QC","cancelled",135,TRUE,5,27,2025
+"4051","cells",,"Honda - LGES Partnership","Alliston","ON","planned",1000,FALSE,36,27.7777777777778,2026
+"4090","cells","nmc_nca","Saft America Inc.","Jacksonville","FL","operating",45,FALSE,1.5,30,2025
+"4106","cells","nmc_nca","Tesla Inc. Panasonic Corp.","Sparks","NV","construction",300,TRUE,10,30,2025
+"4112","cells",,"Volkswagen - PowerCo","St. Thomas","ON","construction",3000,TRUE,90,33.3333333333333,2023
+"4109","cells","mixed","Ultium Cells LLC (JV of GM and LG Energy Solution)","Spring Hill","TN","operating",1700,TRUE,45,37.7777777777778,2026
+"4110","cells","nmc_nca","Ultium Cells LLC (JV of GM and LG Energy Solution)","Warren","OH","operating",1700,FALSE,45,37.7777777777778,2026
+"4007","cells",,"AESC","Florence","SC","paused",1170,TRUE,30,39,2026
+"4107","cells","nmc_nca","Tesla Inc.","Austin","TX","operating",400,FALSE,10,40,2025
+"4099","cells","nmc_nca","StarPlus Energy (JV Stellantis - Samsung SDI Co) Ltd","Kokomo","IN","planned",1400,TRUE,34,41.1764705882353,2025
+"4098","cells","lfp","StarPlus Energy (JV Stellantis – Samsung SDI Co.) Ltd.","Kokomo","IN","construction",1400,TRUE,33,42.4242424242424,2026
+"4100","cells",,"Statevolt","Los Angeles","CA","cancelled",2500,TRUE,54,46.2962962962963,2025
+"4047","cells","lfp","Samsung SDI","near New Carlisle","IN","construction",1700,TRUE,36,47.2222222222222,2026
+"4060","cells","lfp","LG Energy Solution","Lansing","MI","operating",1700,TRUE,35,48.5714285714286,2026
+"4080","cells","nmc_nca","Northvolt","Montreal","QC","cancelled",3000,TRUE,60,50,2025
+"4079","cells","mixed","NextStar Energy (LG Energy Solution)","Windsor","ON","operating",2500,TRUE,49.5,50.5050505050505,2026
+"4020","cells","nmc_nca","Clarios","Holland","MI","operating",85,FALSE,1.646,51.640340218712,2023
+"4050","cells",,"L-H Battery Company (LG Energy Solution / Honda)","Jeffersonville","OH","operating",2200,TRUE,40,55,2026
+"4055","cells",,"IM3NY","Endicott","NY","cancelled",1600,TRUE,29,55.1724137931034,2025
+"4062","cells","nmc_nca","LG Energy Solution Ltd.","Queens Creek","AZ","construction",2000,TRUE,36,55.5555555555556,2026
+"4036","cells","nmc_nca","EnPower Inc.","Indianapolis","IN","operating",49,FALSE,0.86,56.9767441860465,2026
+"4048","cells","lfp","Gotion","Manteno","IL","planned",2600,TRUE,40,65,2026
+"4014","cells",,"Amprius","Brighton","CO","cancelled",330,TRUE,5,66,2025
+"4008","cells","nmc_nca","AESC","Bowling Green","KY","paused",2000,TRUE,30,66.6666666666667,2025
+"4044","cells","nmc_nca","Forge Nano – Forge Battery","Morrisville","NC","construction",204,TRUE,3,68,2026
+"4042","cells","lfp","Ford Motor Co.","Marshall","MI","construction",1700,TRUE,20,85,2026
+"4063","cells","nmc_nca","LG Energy Solution Ltd","Holland","MI","operating",1495,FALSE,16.5,90.6060606060606,2025
+"4012","cells",,"Amplify Cell Technologies","Byhalia","MS","construction",2000,FALSE,21,95.2380952380952,2025
+"4053","cells",,"Hyundai-SK On","Bartow County","GA","operating",3500,TRUE,35,100,2026
+"4054","cells",,"IM3NY","Endicott","NY","cancelled",100,FALSE,1,100,2025
+"4056","cells",,"IM3NY","Endicott","NY","cancelled",800,TRUE,8,100,2025
+"4072","cells",,"Lyten Inc.","Reno","NV","planned",1000,FALSE,10,100,2025
+"4006","cells","nmc_nca","Fixx Energy","Smyrna","TN","operating",350,FALSE,3,116.666666666667,2026
+"4037","cells","lfp","Shelbyville Battery Manufacturing (Canadian Solar)","Shelbyville","KY","planned",700,FALSE,6,116.666666666667,2026
+"4061","cells","lfp","LG Energy Solution Ltd.","Queens Creek","AZ","paused",2000,TRUE,17,117.647058823529,2026
+"4011","cells",,"American Lithium Energy","Vista","CA","operating",30,FALSE,0.25,120,2025
+"4028","cells","nmc_nca","Electrovaya","Mississauga","ON","operating",65,FALSE,0.5,130,2025
+"4095","cells","nmc_nca","SK Battery America","Commerce","GA","operating",1300,FALSE,9.8,132.65306122449,2026
+"4040","cells","nmc_nca","SK On Tennessee","Stanton","TN","construction",5800,TRUE,43,134.883720930233,2026
+"4096","cells","nmc_nca","SK Battery America","Commerce","GA","operating",1700,TRUE,12.2,139.344262295082,2026
+"4074","cells","lfp","Microvast","Clarksville","TN","paused",287,TRUE,2,143.5,2026
+"4076","cells",,"Nanotech Energy","Chico","CA","operating",23,FALSE,0.15,153.333333333333,2026
+"4069","cells","lfp","Lithion Battery Inc.","Henderson","NV","operating",31,FALSE,0.2,155,2025
+"4104","cells",,"Stryten Energy","Cumming","GA","planned",400,FALSE,2.5,160,2025
+"4097","cells",,"Solid Power Inc.","Louisville","CO","operating",127,FALSE,0.75,169.333333333333,2023
+"4010","cells","lfp","American Battery Factory","Tucson","AZ","construction",1000,TRUE,5.5,181.818181818182,2026
+"4085","cells","lfp","Pomega Energy Storage Technologies","Walterboro","SC","construction",575,TRUE,3,191.666666666667,2025
+"4064","cells","nmc_nca","LG Energy Solution Ltd","Holland","MI","construction",1200,TRUE,5,240,2025
+"4059","cells","nmc_nca","Kore Power","Buckeye","AZ","cancelled",3000,TRUE,12,250,2025
+"4075","cells",,"Nanoramic Laboratories","Bridgeport","CT","planned",300,FALSE,1,300,2025
+"4113","cells","nmc_nca","Xalt Energy MI LLC","Midland","MI","cancelled",265,FALSE,0.75,353.333333333333,2022
+"4029","cells","nmc_nca","Electrovaya","Jamestown","NY","operating",250,TRUE,0.5,500,2026
+"4002","cells","lfp","A123 Systems","Novi","MI","operating",493,FALSE,0.969,508.771929824561,2022
+"4017","cells",,"Blue Solutions Canada Inc.","Boucherville","QC","operating",450,FALSE,0.6,750,2025
+"4038","cells",,"Factorial Energy","Methuen","MA","planned",150,FALSE,0.2,750,2026
+"4083","cells","nmc_nca","Panasonic","De Soto","KS","operating",4000,TRUE,5,800,2026
+"4070","cells",,"Luna Lithium Battery","Ciudad Sahagún","Hidalgo","cancelled",900,TRUE,1,900,2025
+"4077","cells","nmc_nca","Navitas Systems, LLC","Ann Arbor","MI","operating",118,FALSE,0.1,1180,2025
+"4094","cells",,"Sion Power","Tucson","AZ","planned",100,FALSE,0.075,1333.33333333333,2025
+"4045","cells",,"Form Energy","Weirton","WV","operating",750,FALSE,0.5,1500,2025
+"4057","cells",,"Ion Storage Systems","Beltsville","MD","planned",70,FALSE,0.01,7000,2025
+"4027","cells","nmc_nca","EC Power","State College","PA","cancelled",12,FALSE,0.001,12000,2025
+"4082","cells","lfp","Our Next Energy Inc.","Van Buren Township","MI","operating",2100,TRUE,0.01,210000,2026
+"1042","lithium",,"LithiumBank Resources","Sturgeon Lake","AB","planned",4,FALSE,181.008615,0.022098395703431,2024
+"1006","lithium",,"Anson Resources","Moab","UT","planned",5,FALSE,69.199,0.0722553794129973,2026
+"2104","lithium",,"Elevra Lithium","Bessemer City","NC","planned",20,FALSE,52.8,0.378787878787879,2026
+"1059","lithium",,"NION Nickel Inc.","Amos","QC","planned",22,FALSE,39.3046107331822,0.559730769230769,2023
+"2112","lithium",,"Rock Tech Lithium","Red Rock","ON","planned",25,FALSE,21.12,1.18371212121212,2026
+"2042","lithium",,"Controlled Thermal Resources","Imperial","CA","planned",50,FALSE,30.8734,1.61951712477408,2022
+"2043","lithium",,"Controlled Thermal Resources","Imperial","CA","planned",50,FALSE,30.8734,1.61951712477408,2022
+"1016","lithium",,"Controlled Thermal Resources","Imperial","CA","planned",50,FALSE,30.8734,1.61951712477408,2022
+"2014","lithium",,"American Battery Technology Co.","Tonopah","NV","planned",50,FALSE,26.4,1.89393939393939,2026
+"2079","lithium",,"Lithium Americas Corp.","Humboldt County","NV","construction",65,FALSE,30.02172,2.165099134893,2026
+"2094","lithium",,"Nemaska Lithium (Rio Tinto /Investissement Québec)","Bécancour","QC","construction",69,FALSE,28,2.46428571428571,2026
+"2105","lithium",,"Piedmont Lithium","Etowah","TN","cancelled",120,TRUE,46.3101,2.59122739963852,2022
+"1003","lithium",,"Albemarle Corporation","Silver Peak","NV","operating",75,FALSE,26.615,2.81795979710689,2026
+"1036","lithium",,"Ioneer","Esmeralda County","NV","planned",600,FALSE,130.4135,4.60075068915411,2026
+"2124","lithium",,"Sonora Lithium Ltd","Bacadehuachi","Sonora","planned",169,TRUE,35.02534,4.82507807204727,2022
+"1004","lithium",,"Albemarle Corporation","Kings Mountain","NC","operating",170,FALSE,29.2765,5.80670503646269,2021
+"1012","lithium",,"Century Lithium","Clayton Valley","NV","planned",183,TRUE,27.4,6.67883211678832,2026
+"2009","lithium",,"Albemarle Corp.","Richburg","SC","cancelled",300,TRUE,44,6.81818181818182,2026
+"2023","lithium",,"Arcadium Lithium","Bessemer City","NC","operating",112,FALSE,13.2,8.48484848484848,2022
+"2069","lithium",,"Ioneer","Silver Peak (nearest)","NV","planned",290,TRUE,19.32249,15.0084176521763,2026
+"1017","lithium",,"Corporation Lithium Éléments Critiques","Montreal","QC","planned",500,TRUE,30.484821,16.4016052447872,2021
+"1069","lithium",,"Rio Tinto","Boron","CA","operating",1000,FALSE,53.23,18.7863986473793,2024
+"2073","lithium",,"Lanxess 70% 
+Standard Lithium 30%","El Dorado","AR","planned",143,FALSE,6.97313,20.5072901265285,2022
+"2074","lithium",,"Lanxess 70% 
+Standard Lithium 30%","Magnolia","AR","planned",143,FALSE,6.97313,20.5072901265285,2022
+"2072","lithium",,"Lanxess 70% 
+Standard Lithium 30%","El Dorado","AR","planned",144,FALSE,6.97313,20.650697749791,2022
+"2010","lithium",,"Albemarle Corp.","Magnolia","AR","planned",600,FALSE,22.5,26.6666666666667,2026
+"2080","lithium",,"Mangrove Lithium","Delta","BC","construction",52,FALSE,0.88,59.0909090909091,2025
+"2026","lithium",,"Ascend Elements","Covington","GA","construction",180,TRUE,2.64,68.1818181818182,2026
+"2044","lithium",,"E3 Lithium Corp.","Olds","AB","planned",42,FALSE,0.5323,78.9028743189931,2026
+"2142","pcam","nmc_nca","Toda Advanced Materials","Sarnia","ON","operating",32,FALSE,4,8,2022
+"2025","pcam","nmc_nca","Ascend Elements","Hopkinsville","KY","paused",400,TRUE,27,14.8148148148148,2026
