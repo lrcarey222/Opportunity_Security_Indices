@@ -373,9 +373,9 @@ describe('home and the shell', () => {
       expect(screen.queryAllByRole('link').filter((a) => /\/memo$/.test(a.getAttribute('href') ?? ''))).toEqual([]);
       // the Country card speaks the canonical framework, its glyph a miniature Country Strategy Map (design section 5; colour
       // alone since 2026-10-30): three technology rows x six stages, all six choice colours and a node not assessed, no
-      // letters or arrows, Accelerate only in the Deployment column; no legacy corner glyph
+      // letters or arrows, the deployment priority only in the Deployment column; no legacy corner glyph
       expect(screen.getByText(/^Pick a country to see its recommended choice at each supply-chain step/)).toBeTruthy();
-      expect(screen.getByText(/^A six-stage strategy map: what to secure, preserve, catch up in, partner for, accelerate or leave open/)).toBeTruthy();
+      expect(screen.getByText(/^A six-stage strategy map: what to secure, preserve, catch up in, partner for, push deployment of or leave open/)).toBeTruthy();
       // the strategic question leads each card, and the Allied Industrial Base is told in one line (the NEIS copy refresh)
       expect(screen.getByText('Where are the real bottlenecks and opportunities?')).toBeTruthy();
       expect(screen.getByText('Who should work with whom, and for what?')).toBeTruthy();
@@ -387,14 +387,14 @@ describe('home and the shell', () => {
       expect(map.getAttribute('aria-hidden')).toBe('true');
       const glyphCells = [...map.querySelectorAll('[data-verb]')] as HTMLElement[];
       expect(glyphCells.length).toBe(18);
-      expect(new Set(glyphCells.map((c) => c.getAttribute('data-verb')))).toEqual(new Set(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed']));
+      expect(new Set(glyphCells.map((c) => c.getAttribute('data-verb')))).toEqual(new Set(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed']));
       expect(map.textContent).toBe('');
       for (const c of glyphCells) {
         const v = c.getAttribute('data-verb') as Verb | 'not_assessed';
         if (v === 'not_assessed') expect(c.style.background).toContain('repeating-linear-gradient');
         else expect(cssHex(c.style.background), v).toBe(VERB_COLOR[v]);
       }
-      expect(glyphCells.filter((c) => c.getAttribute('data-verb') === 'accelerate').every((c) => [...(c.parentElement?.children ?? [])].indexOf(c) === 4)).toBe(true);
+      expect(glyphCells.filter((c) => (c.getAttribute('data-verb') ?? '').startsWith('deploy_')).every((c) => [...(c.parentElement?.children ?? [])].indexOf(c) === 4)).toBe(true);
       expect(screen.queryByTestId('quadrant-glyph')).toBeNull();
       expect(screen.getByRole('link', { name: 'Where does coordination change the outcome?' }).getAttribute('href')).toBe('/aib');
       expect(screen.getByRole('link', { name: 'glossary' }).getAttribute('href')).toBe('/glossary');

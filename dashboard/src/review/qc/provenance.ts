@@ -109,7 +109,7 @@ export const RECIPES = {
     transform: 'Strong position = Competitive Position among contenders at or above the bar, the economy a contender (>= contenders.min_share of world supply) and the capability lower bound at least moderate (decision_engine.R sp_choice_high_cp).',
   },
   contenders: { label: 'Contender line', file: SP, key: 'decision_framework.contenders', transform: 'Contender = measured world-supply share >= min_share; with fewer than min_n contenders the cross-country percentile stands in.' },
-  deployment_threshold: { label: 'Accelerate bar', file: SP, key: 'decision_framework.deployment_threshold', transform: 'At Deployment & Use: deployment need at or above the bar -> Accelerate, else Watch.' },
+  deployment_threshold: { label: 'Former deployment-need bar', file: SP, key: 'decision_framework.deployment_threshold', transform: 'Context only since schema 3: the Deploy priority (config/deploy_priority.yml) decides Deployment & Use.' },
   large_yard: {
     label: 'Large-yard case', file: SP, key: 'decision_framework.large_yard', measures: ['min_signals', 'required', 'position_first'],
     transform: 'mature and passive required; at least min_signals of the eight commodity signals; vetoed by a credible leap or learning points >= 2; with position_first a strong position is tested first (strategic_value.R sp_large_yard_case).',

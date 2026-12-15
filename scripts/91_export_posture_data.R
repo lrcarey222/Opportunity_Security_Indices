@@ -146,7 +146,7 @@ manifest <- list(
   details = stats::setNames(lapply(details, function(d) d$file), isos),
   counts = list(countries = length(isos), cells = length(core$cells$p), division_nodes = length(core$division$t),
                 choices = as.list(table(factor(tbl$strategic_choice[!is.na(tbl$strategic_choice)],
-                                               c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed"))))),
+                                               c("secure", "preserve", "catch_up", "partner", "deploy_high", "deploy_medium", "deploy_low", "watch", "not_assessed"))))),
   stamps = change_stamps
 )
 writeLines(to_json(manifest), file.path(out_dir, "manifest.json"), useBytes = TRUE)

@@ -20,7 +20,7 @@ describe('shared vocabularies', () => {
   });
   it('answer options come from the canonical constants and always end with the three reviewer states', () => {
     const post = answerOptions('posture_cell');
-    expect(post.map((o) => o.value)).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', ...REVIEWER_STATES]);
+    expect(post.map((o) => o.value)).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', ...REVIEWER_STATES]);
     expect(post.find((o) => o.value === 'catch_up')!.label).toBe(CHOICE_NAME.catch_up);
     // the model state stays a possible conclusion, never a reviewer option
     expect(conclusionOptions('posture_cell').find((o) => o.value === 'not_assessed')).toMatchObject(NOT_ASSESSED_OPTION);

@@ -120,6 +120,11 @@ labels:
     preserve: Preserve
     catch_up: Catch Up
     partner: Partner
+    # posture schema 3 (2026-12-14): the deployment priority replaces Accelerate / Watch at Deployment & Use; the
+    # earlier keys stay so vintages before it keep their words
+    deploy_high: High deployment priority
+    deploy_medium: Medium deployment priority
+    deploy_low: Low deployment priority
     accelerate: Accelerate
     watch: Watch
     not_assessed: Not assessed

@@ -25,7 +25,9 @@ export interface PostureCounts {
   preserve: number;
   catch_up: number;
   partner: number;
-  accelerate: number;
+  deploy_high: number;
+  deploy_medium: number;
+  deploy_low: number;
   watch: number;
 }
 
@@ -46,7 +48,7 @@ export function cellKeyParts(key: string | null | undefined, meta: Pick<PostureM
 }
 
 export function countPostures(cells: readonly PostureCell[]): PostureCounts {
-  const n: PostureCounts = { S: 0, C: 0, D: 0, N: 0, secure: 0, preserve: 0, catch_up: 0, partner: 0, accelerate: 0, watch: 0 };
+  const n: PostureCounts = { S: 0, C: 0, D: 0, N: 0, secure: 0, preserve: 0, catch_up: 0, partner: 0, deploy_high: 0, deploy_medium: 0, deploy_low: 0, watch: 0 };
   for (const c of cells) {
     n[c.posture]++;
     const v = verbOf(c);
@@ -75,8 +77,9 @@ export function sectorTakeaway(tech: string, stage: string, cells: PostureCell[]
   if (stage === DEPLOYMENT_STAGE) {
     const bits: string[] = [];
     if (n.S) bits.push(`${plural(n.S, 'country', 'countries')} must secure it`);
-    if (n.accelerate) bits.push(`${n.accelerate} should accelerate deployment`);
-    if (n.watch) bits.push(`${n.watch} need no acceleration (watch)`);
+    if (n.deploy_high) bits.push(`${n.deploy_high} should push deployment (high deployment priority)`);
+    if (n.deploy_medium) bits.push(`${n.deploy_medium} should deploy more (medium deployment priority)`);
+    if (n.deploy_low) bits.push(`${n.deploy_low} have no strong case for a push (low deployment priority)`);
     if (n.N) bits.push(`${n.N} are not assessed`);
     return `In ${node}, ${listAnd(bits)}.`;
   }
@@ -230,7 +233,7 @@ export function parsePostureNode(
     return bad(words, tech);
   }
   if (!offered.includes(stage)) {
-    return bad(stage === DEPLOYMENT_STAGE ? `${stage} is left out here: its choice reads deployment need (Accelerate or Watch) and it has no prize of its own` : `${stage || 'an empty name'} is not a supply-chain stage`, tech);
+    return bad(stage === DEPLOYMENT_STAGE ? `${stage} is left out here: its choice reads the Deploy priority (High, Medium or Low) and it has no prize of its own` : `${stage || 'an empty name'} is not a supply-chain stage`, tech);
   }
   return { tech, stage, problem: null };
 }

@@ -110,7 +110,7 @@ export default function CountryAboutView() {
       </p>
       <p className={p}>
         The sections follow that order: the Country Strategy Map (each step colored by its choice and grouped by fence); the High fence (Secure); the Medium fence (Preserve, Catch
-        Up and Partner at the producing stages, with the prize, the competitive position and the best-placed partners behind them, and Accelerate at Deployment &amp; Use); the Low
+        Up and Partner at the producing stages, with the prize, the competitive position and the best-placed partners behind them, and a High or Medium Deploy priority at Deployment &amp; Use); the Low
         fence (Watch: keep open); policy alignment; where the country fits in the Allied Industrial Base (the compacts in which it has a role); and Evidence &amp; methodology. One
         drawer answers the same five questions for any step, from every section.
       </p>
@@ -132,7 +132,7 @@ export default function CountryAboutView() {
       </p>
       <p className={p}>
         <strong className="text-paper">Choice</strong>: the Secure tests come first (control-system risk, chokepoint risk, system resilience). At Deployment &amp; Use deployment need
-        decides Accelerate or Watch. At the producing stages need and the prize decide whether a step matters and Competitive Position decides the response: Preserve a strong position
+        decides the Deploy priority (High, Medium or Low). At the producing stages need and the prize decide whether a step matters and Competitive Position decides the response: Preserve a strong position
         with a prize; Catch Up where the prize is high and there is a credible pathway (a capability anchor to build from, corroborated by a signal of another kind); Partner where the
         need is high and the domestic case weak; and Watch where the need is low, with a low prize and also with a high prize where there is neither a strong position nor a credible
         pathway (a deliberate conclusion: domestic production is a low priority). A step whose need or prize is not measured is not assessed, never Watch.{' '}
@@ -175,7 +175,7 @@ export default function CountryAboutView() {
       <p className={p}>
         {POLICY_ALIGNMENT_INTRO} <Term id="policy_alignment">Policy alignment</Term> sets each assessed step&apos;s choice beside its observed policy (support, protection or
         localization, and its momentum where the time series allows): {ALIGNMENT_NAME.under_prioritized.toLowerCase()} when a Secure, Preserve or Catch Up step gets weak support,
-        or an Accelerate step weak deployment policy; {ALIGNMENT_NAME.over_prioritized.toLowerCase()} when a Watch step gets heavy protection;{' '}
+        or a High or Medium Deploy priority weak deployment policy; {ALIGNMENT_NAME.over_prioritized.toLowerCase()} when a Watch step gets heavy protection;{' '}
         {ALIGNMENT_NAME.misaligned.toLowerCase()} when a Partner step meets localization; {ALIGNMENT_NAME.mixed.toLowerCase()} when the sources disagree. There is no overall score,
         and where policy data are thin the alignment says so ({ALIGNMENT_NAME.insufficient_data.toLowerCase()}).
       </p>

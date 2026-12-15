@@ -10,11 +10,12 @@ pe_tbl <- function() {
   g <- expand.grid(iso3 = c("AAA", "BBB"), tech = c("Batteries", "Solar"), supply_chain = SUPPLY_CHAIN_STAGES, stringsAsFactors = FALSE)
   g$Country <- ifelse(g$iso3 == "AAA", "Aland", "Bland")
   g$strategic_posture <- "deploy"
-  g$strategic_choice <- "watch"
+  # Deployment cells take a Deploy priority (schema 3); the producing stages keep Watch
+  g$strategic_choice <- ifelse(g$supply_chain == "Deployment", "deploy_low", "watch")
   g$posture_variant <- "deploy"
   g$delivery_mode <- "diversified_global"
   g$compete_mode <- NA_character_
-  g$deploy_mode <- "watch"
+  g$deploy_mode <- g$strategic_choice
   g$need_type <- ifelse(g$supply_chain == "Deployment", "deployment", "supply_chain")
   g$supply_chain_need <- ifelse(g$supply_chain == "Deployment", NA_real_, 0.2)
   g$deployment_need <- ifelse(g$supply_chain == "Deployment", 0.1234, NA_real_)
@@ -79,12 +80,12 @@ test_that("the core document is columnar, six-stage and carries the freshness me
   expect_equal(as.character(core$meta$stages), SUPPLY_CHAIN_STAGES)
   expect_equal(core$meta$benchmark_period, "2022-2024")
   expect_equal(core$meta$momentum_through, "Aug 2026")
-  expect_equal(core$schema_version, 2L)
+  expect_equal(core$schema_version, 3L)
   expect_setequal(unique(core$cells$p), c("C", "D"))
   i <- which(core$cells$m == "partner")
   expect_equal(as.character(core$cells$mom)[i], "up")
   expect_true(is.na(core$cells$dm[i]))
-  expect_true(all(core$cells$dm[core$cells$p == "D"] == "watch"))
+  expect_true(all(core$cells$dm[core$cells$p == "D"] %in% c("watch", "deploy_low")))
   # the relevant Need: supply_chain_need at the producing stages, deployment_need at Deployment & Use
   dep <- core$cells$s == match("Deployment", SUPPLY_CHAIN_STAGES) - 1L
   expect_true(all(core$cells$need[dep] == 0.123))
@@ -136,7 +137,7 @@ test_that("momentum direction and the through label", {
 test_that("the detail document carries the drawer fields, the deciding words, and no repeated design text", {
   d <- posture_detail_doc(pe_tbl(), "AAA", pe_cfg, created = "x")
   expect_equal(d$country, "Aland")
-  expect_equal(d$schema_version, 2L)
+  expect_equal(d$schema_version, 3L)
   expect_length(d$cells, 12)
   p <- Filter(function(c) identical(c$mode, "partner"), d$cells)[[1]]
   expect_equal(p$stage, "Components")
@@ -169,8 +170,11 @@ test_that("a cell that breaks the framework invariants stops the export", {
   bad$deploy_mode[1] <- NA_character_
   expect_error(posture_core_doc(bad, pe_div(), pe_countries, pe_cfg, created = "x"), "invariants")
   acc <- pe_tbl()
-  acc$deploy_mode[acc$supply_chain == "Components" & acc$strategic_posture == "deploy"] <- "accelerate"
-  expect_error(posture_core_doc(acc, pe_div(), pe_countries, pe_cfg, created = "x"), "accelerate_off_deployment")
+  acc$deploy_mode[acc$supply_chain == "Components" & acc$strategic_posture == "deploy"] <- "deploy_high"
+  expect_error(posture_core_doc(acc, pe_div(), pe_countries, pe_cfg, created = "x"), "deploy_priority_off_deployment")
+  wd <- pe_tbl()
+  wd$deploy_mode[wd$supply_chain == "Deployment"] <- "watch"
+  expect_error(posture_core_doc(wd, pe_div(), pe_countries, pe_cfg, created = "x"), "watch_at_deployment")
   cmp <- pe_tbl()
   j <- which(cmp$supply_chain == "Deployment")[1]
   cmp$strategic_posture[j] <- "compete"
@@ -342,4 +346,11 @@ test_that("the yards and the strategic value travel in the core and the detail, 
   expect_null(core0$cells$io)
   expect_equal(core0$meta$prize_measure, "market")
   expect_equal(POSTURE_BUDGET_DETAIL, 160 * 1024)
+})
+
+test_that("the Deploy priority lenses travel as one compact categorical string", {
+  expect_equal(posture_lens_string(list(lens_security = "strong", lens_demand = "weak", lens_climate = NA_character_,
+                                        climate_basis = "bnef_national")), "s;w;na:bnef_national")
+  expect_equal(posture_lens_string(list(lens_security = "weak", lens_demand = "strong", lens_climate = "strong", climate_basis = NA)), "w;s;s")
+  expect_null(posture_lens_string(list(lens_security = NA, lens_demand = NA, lens_climate = NA)))
 })

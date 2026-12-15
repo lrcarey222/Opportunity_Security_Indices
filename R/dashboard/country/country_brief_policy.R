@@ -98,10 +98,10 @@ country_brief_policy_facts <- function(slice, means, records, lenses, tb, cfg, s
   ok <- is.na(pm$review)
   strong <- pm[!is.na(pm$s) & pm$s >= strong_bar, , drop = FALSE]
   strong <- strong[order(-strong$s), , drop = FALSE]
-  beyond_all <- pm[pm$cls == "beyond_goal" & pm$choice %in% c("watch", "partner"), , drop = FALSE]
+  beyond_all <- pm[pm$cls == "beyond_goal" & pm$choice %in% c("watch", "partner", "deploy_low"), , drop = FALSE]
   beyond_all <- beyond_all[order(-beyond_all$excess), , drop = FALSE]
-  # producing steps apart from deployment: a Watch deployment step is one below the Accelerate bar, not one to
-  # leave unsupported, so its excess is a weaker signal
+  # producing steps apart from deployment (Watch is a producing-stage choice since the deployment priority,
+  # 2026-12-11; a Low deployment priority is not one to leave unsupported, so deployment rows stay apart)
   beyond <- beyond_all[beyond_all$stage != "Deployment", , drop = FALSE]
   beyond_dep <- beyond_all[beyond_all$stage == "Deployment", , drop = FALSE]
   gaps <- pm[ok & pm$cls %in% c("large_gap", "partial_gap"), , drop = FALSE]

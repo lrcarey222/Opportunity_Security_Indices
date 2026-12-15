@@ -297,16 +297,16 @@ describe('Strategic Choices (spec XIV)', () => {
     inRouter(<StrategicChoices core={core} cells={cells} detail={detail} name="Aland" onOpen={onOpen} aibHref={(t, s) => `/aib?node=${t}|${s}`} />);
     expect(screen.getByRole('heading', { name: STRATEGIC_CHOICES_TITLE })).toBeTruthy();
     const groups = screen.getAllByTestId('choice-group');
-    expect(groups.map((g) => g.getAttribute('data-verb'))).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch']);
+    expect(groups.map((g) => g.getAttribute('data-verb'))).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch']);
     // the choice colour (a swatch, no mark), the verb, the count
     expect(groups.map((g) => within(g).getByRole('heading', { level: 4 }).textContent)).toEqual([
-      'Secure · High fence3', 'Preserve · Medium fence2', 'Catch Up · Medium fence1', 'Partner · Medium fence1', 'Accelerate · Medium fence1', 'Watch · Low fence3',
+      'Secure · High fence3', 'Preserve · Medium fence2', 'Catch Up · Medium fence1', 'Partner · Medium fence1', 'High deployment priority · Medium fence1', 'Medium deployment priority · Medium fence0', 'Low deployment priority · Low fence1', 'Watch · Low fence2',
     ]);
     for (const g of groups) {
       const sw = within(g).getByRole('heading', { level: 4 }).querySelector('[data-swatch]') as HTMLElement;
       expect(cssHex(sw.style.background), g.getAttribute('data-verb') ?? '').toBe(VERB_COLOR[g.getAttribute('data-verb') as Verb]);
     }
-    const [secure, preserve, catchUp, partner, accelerate, watch] = groups;
+    const [secure, preserve, catchUp, partner, accelerate, , , watch] = groups;
     expect(secure.textContent).toContain('Protect what cannot be allowed to fail');
     expect(secure.textContent).toContain('Main riskXXX holds 70% of world supply; 80% of imports come from potentially coercive suppliers');
     expect(secure.textContent).toContain('Recommended treatmentDiversify refining through allied offtake and hold a strategic stock.');
@@ -319,8 +319,8 @@ describe('Strategic Choices (spec XIV)', () => {
     expect(partner.textContent).toContain('Diversification valuemoving 10% of imports to BBB would cut import concentration (HHI) by 0.050');
     expect(partner.textContent).toMatch(/AIB status\s?covered/);
     expect(within(partner).getByTestId('choice-aib-link').getAttribute('href')).toBe('/aib?node=Batteries|Extraction');
-    expect(accelerate.textContent).toContain('Deploy faster at home');
-    expect(accelerate.textContent).toContain('Deployment priorityhigh');
+    expect(accelerate.textContent).toContain('Push deployment: two or more strong cases');
+    expect(accelerate.textContent).toContain('Deploy priorityHigh');
     expect(accelerate.textContent).toContain('Domestic manufacturing priorityset at the producing stages (Partner at Extraction;');
     expect(watch.textContent).toContain('Keep open: buy competitively, do not force localization');
     // the engine's reasons (detail watch_reasons), not a UI guess: no weak domestic case on a low-prize node

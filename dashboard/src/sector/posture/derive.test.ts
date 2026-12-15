@@ -31,16 +31,16 @@ describe('the Sector strategy chart: Competitive Position against the relevant n
     expect(notPlottedReason(node('Batteries', 'Refining')[0])).toBeNull();
   });
 
-  it('Deployment & Use is plotted on deployment need, with Accelerate and Watch (never Partner)', () => {
+  it('Deployment & Use is plotted on deployment need, with the deployment priorities (never Partner)', () => {
     const pts = strategyPoints(node('Batteries', 'Deployment'), names);
-    expect(new Set(pts.map((p) => p.verb))).toEqual(new Set(['accelerate', 'watch']));
+    expect(new Set(pts.map((p) => p.verb))).toEqual(new Set(['deploy_high', 'deploy_low']));
     expect(pts.every((p) => p.cell.needType === 'deployment')).toBe(true);
-    expect(verbsOfStage('Deployment')).toEqual(['secure', 'accelerate', 'watch']);
+    expect(verbsOfStage('Deployment')).toEqual(['secure', 'deploy_high', 'deploy_medium', 'deploy_low']);
     expect(verbsOfStage('Refining')).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'watch']);
   });
 
-  it('region labels are tendencies by stage and prize: Accelerate / Watch at Deployment; Preserve right of the bar when the prize is high; Partner / Watch when it is low; none when mixed', () => {
-    expect(regionLabels('Deployment', null, T).map((r) => r.label)).toEqual(['ACCELERATE', 'WATCH']);
+  it('region labels are tendencies by stage and prize: none at Deployment (no need threshold decides); Preserve right of the bar when the prize is high; Partner / Watch when it is low; none when mixed', () => {
+    expect(regionLabels('Deployment', null, T)).toEqual([]);
     expect(regionLabels('Assembly', 'high', T).map((r) => r.label)).toEqual(['PRESERVE', 'CATCH UP OR PARTNER', 'CATCH UP OR WATCH']);
     expect(regionLabels('Assembly', 'high', T)[0].x).toBeGreaterThan(T.cp);
     expect(regionLabels('Extraction', 'low', T).map((r) => r.label)).toEqual(['PARTNER', 'PRESERVE · REVIEW', 'WATCH']);
@@ -69,7 +69,7 @@ describe("the node's prize and the decision rule, in words", () => {
   });
 
   it('the rule follows the stage and the prize, at the core thresholds', () => {
-    expect(decisionWords('Deployment', null, T)).toMatch(/^At Deployment & Use the choice reads deployment need only: at or above 67, Accelerate; below it, Watch\./);
+    expect(decisionWords('Deployment', null, T)).toMatch(/^At Deployment & Use the choice is the Deploy priority: High where at least two of the security, demand and climate cases/);
     expect(decisionWords('Deployment', null, T)).toContain('not a call to manufacture the equipment at home');
     const high = decisionWords('Assembly', { n: 3, min: 0.8, median: 0.8, max: 0.9, high: 3, kind: 'high' }, T);
     expect(high).toMatch(/^Where the prize is high, Competitive Position decides: the top quarter of this step's main producers \(at or above 75\) Preserve; below it, a credible pathway \(a capability anchor and a corroborating signal\) means Catch Up/);
@@ -91,7 +91,7 @@ describe('the takeaway: the six verbs, named economies, "led by" for a longer gr
       'In battery materials refining, 1 economy should secure it (Aland); and 2 economies should leave it open (low domestic priority).',
     );
     expect(sectorStrategyTakeaway('Batteries', 'Deployment', node('Batteries', 'Deployment'), names, core.meta)).toBe(
-      'In battery storage, 2 economies should deploy faster (Bland and Aland); and 1 economy should watch rather than accelerate deployment (need below the bar for acceleration).',
+      'In battery storage, 2 economies should push deployment (high deployment priority) (Bland and Aland); and 1 economy should not push deployment (low deployment priority: no strong case) (Cland).',
     );
     // a node without a phrase falls back to "<technology> <stage word>"; not assessed is counted last
     expect(sectorStrategyTakeaway('Batteries', 'Recovery', node('Batteries', 'Recovery'), names, core.meta)).toBe(
@@ -113,7 +113,7 @@ describe('the takeaway: the six verbs, named economies, "led by" for a longer gr
   it('the counts are grouped by fence, as the legend is (not the Secure / Compete / Deploy families)', () => {
     expect(fenceCountsText(node('Batteries', 'Components'))).toBe('0 High fence · 3 Medium fence · 0 Low fence');
     expect(fenceCountsText(node('Batteries', 'Refining'))).toBe('1 High fence · 0 Medium fence · 2 Low fence');
-    // Deployment & Use: Accelerate is Medium fence, Watch Low fence
+    // Deployment & Use: a High or Medium deployment priority is Medium fence, a Low one Low fence
     expect(fenceCountsText(node('Batteries', 'Deployment'))).toBe('0 High fence · 2 Medium fence · 1 Low fence');
     // not assessed counts in no fence (the card adds "N not assessed")
     expect(fenceCountsText(node('Batteries', 'Recovery'))).toBe('0 High fence · 0 Medium fence · 2 Low fence');
@@ -150,6 +150,6 @@ describe('the takeaway: the six verbs, named economies, "led by" for a longer gr
     expect([u.pathname, u.searchParams.get('node'), u.hash]).toEqual(['/countries/AAA', 'Electric Grid|Assembly', '#strategy']);
     const cells = node('Batteries', 'Components');
     expect(cells.map(verbRank)).toEqual([2, 2, 3]);
-    expect(verbRank(null)).toBe(6);
+    expect(verbRank(null)).toBe(8);
   });
 });

@@ -14,12 +14,12 @@ yr_full_cfg <- function() yaml::read_yaml(file.path(yr_repo_root(), "config", "s
 yr_cfg <- function() yr_full_cfg()$decision_framework
 yr_post <- function() yr_full_cfg()$strategic_posture
 
-test_that("each choice maps to the paper's yard: Secure small, Preserve / Catch Up / Partner and Accelerate medium, Watch large", {
-  v <- c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "watch", "not_assessed", NA)
-  st <- c("Assembly", "Assembly", "Refining", "Extraction", "Deployment", "Components", "Deployment", "Assembly", "Assembly")
-  expect_equal(sp_yard_of_choice(v, st), c("small", "medium", "medium", "medium", "medium", "large", "large", NA, NA))
-  # Accelerate is a Deployment choice: elsewhere it has no yard
-  expect_true(is.na(sp_yard_of_choice("accelerate", "Assembly")))
+test_that("each choice maps to the paper's yard: Secure small, Preserve / Catch Up / Partner and Deploy High / Medium medium, Low and Watch large", {
+  v <- c("secure", "preserve", "catch_up", "partner", "deploy_high", "deploy_medium", "deploy_low", "watch", "not_assessed", NA)
+  st <- c("Assembly", "Assembly", "Refining", "Extraction", "Deployment", "Deployment", "Deployment", "Components", "Assembly", "Assembly")
+  expect_equal(sp_yard_of_choice(v, st), c("small", "medium", "medium", "medium", "medium", "medium", "large", "large", NA, NA))
+  # a High Deploy priority is a Deployment choice: elsewhere it has no yard
+  expect_true(is.na(sp_yard_of_choice("deploy_high", "Assembly")))
   expect_equal(unname(SP_YARD_FENCE[c("small", "medium", "large")]), c("high", "medium", "low"))
 })
 

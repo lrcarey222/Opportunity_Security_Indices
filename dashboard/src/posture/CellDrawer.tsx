@@ -43,11 +43,7 @@ import { POSTURE_TERMS } from './basis.tsx';
 import { cpClearsBar, DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
 import { cellKey, cellKeyParts, countryCells, countryNames, pct } from './derive.ts';
 import { plainReason, ratioVsCurrentWords, type DeploymentCases, type Family, type NodeDetail } from './detail.ts';
-import {
-  ALIGNMENT_CONFIDENCE_LABEL, ALIGNMENT_LABEL, DEPLOY_CASE_LABEL, deployCaseWords, ALIGNMENT_WORDS, alignmentFlagWords, basisWords, borderlineWords, choiceWord, deliveryWords, EVIDENCE_LABEL, flagWords, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE,
-  pathwayEvidenceWords, traceCodeWords, traceNumberWords, traceTestWords, FENCE_LABEL, MARKET_PRIZE_LABEL, nodeFence,
-  nodeFill, NOT_ASSESSED_BORDER, PATHWAY_LABEL, POLICY_SOURCE_LABEL, prizeLabel, RATIONALE_LABEL, RATIONALE_WORDS, VERB_LABEL, VERB_OUTLINE, verbOf,
-} from './grammar.ts';
+import { ALIGNMENT_CONFIDENCE_LABEL, ALIGNMENT_LABEL, ALIGNMENT_WORDS, alignmentFlagWords, basisWords, borderlineWords, choiceWord, deliveryWords, DEPLOY_CASE_LABEL, deployCaseWords, deployLensWords, EVIDENCE_LABEL, FENCE_LABEL, flagWords, MARKET_PRIZE_LABEL, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE, nodeFence, nodeFill, NOT_ASSESSED_BORDER, PATHWAY_LABEL, pathwayEvidenceWords, POLICY_SOURCE_LABEL, prizeLabel, RATIONALE_LABEL, RATIONALE_WORDS, traceCodeWords, traceNumberWords, traceTestWords, VERB_LABEL, VERB_OUTLINE, verbOf } from './grammar.ts';
 import { chinaShareWords, currentTradeSourceWords } from './currentTrade.ts';
 import { postureMomentum } from './momentum.ts';
 import { catchUpPositionWords, countryRankWords, manufacturingPriority, manufacturingPriorityWord, policyMomentumWords, protectionWords, remoteCommandWords, watchReasons } from './sections.ts';
@@ -127,7 +123,7 @@ function familyText(f: Family | null | undefined, scenarios: Record<string, stri
 
 /**
  * Why more deployment is needed (R deployment_need.R dn_cases): the main case, then each case's percentile within
- * the technology. A descriptive tag beside Accelerate or Watch, never the choice; a case with no data is "Not
+ * the technology. A descriptive tag beside the Deploy priority (High, Medium or Low), never the choice; a case with no data is "Not
  * assessed", never weak; fossil technologies have no climate-target case.
  */
 function DeploymentCaseRows({ cases }: { cases: DeploymentCases }) {
@@ -382,9 +378,10 @@ function ChoiceAnswer({
           />
         </div>
       )}
-      {v === 'accelerate' && (
+      {(v === 'deploy_high' || v === 'deploy_medium' || v === 'deploy_low') && (
         <p className="mt-1 text-sm text-paper-dim">
-          {CHOICE_DEFINITION.accelerate} Domestic manufacturing priority, read at the producing stages, is{' '}
+          {CHOICE_DEFINITION[v]} {deployLensWords(d?.deployment?.lenses) ? `${deployLensWords(d?.deployment?.lenses)}. ` : ''}
+          Domestic manufacturing priority, read at the producing stages, is{' '}
           {manufacturingPriorityWord(manufacturingPriority(cell.tech, cells))} ({manufacturingPriority(cell.tech, cells).words}).
         </p>
       )}
@@ -739,7 +736,7 @@ export function CellDrawer({ cell, detail, detailStatus, detailError, country, c
           <p className="mt-1 inline-flex items-center gap-2 text-sm text-paper-dim">
             <span
               className="inline-block h-3 w-3 shrink-0 rounded-sm"
-              style={{ background: nodeFill(cell), border: na ? NOT_ASSESSED_BORDER : verbOf(cell) === 'watch' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }}
+              style={{ background: nodeFill(cell), border: na ? NOT_ASSESSED_BORDER : verbOf(cell) === 'watch' || verbOf(cell) === 'deploy_low' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }}
               data-testid="cell-drawer-chip"
               data-verb={verbOf(cell) ?? 'not_assessed'}
               aria-hidden="true"

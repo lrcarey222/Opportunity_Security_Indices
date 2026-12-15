@@ -231,8 +231,8 @@ export function SectorStrategyIntro() {
       Unlike the measured values on the rest of these pages, this is a recommendation. For each economy at one technology and stage it asks what problem needs solving
       (<Term id={POSTURE_TERMS.supplyChainNeed}>supply-chain vulnerability</Term>, or <Term id={POSTURE_TERMS.deploymentNeed}>deployment need</Term> at Deployment &amp;
       Use), how valuable productive capability is here (the prize, <Term id={POSTURE_TERMS.strategicValue}>Strategic Industrial Value</Term>) and how strong the economy
-      already is (<Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>), and recommends one choice: Secure, Preserve, Catch Up, Partner, Accelerate or
-      Watch. The thresholds are fixed. Current policy is compared with the choice afterwards, never used to make it.
+      already is (<Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>), and recommends one choice: Secure, Preserve, Catch Up, Partner or Watch, and at Deployment &amp; Use a
+      deployment priority (High, Medium or Low). The thresholds are fixed. Current policy is compared with the choice afterwards, never used to make it.
     </>
   );
 }

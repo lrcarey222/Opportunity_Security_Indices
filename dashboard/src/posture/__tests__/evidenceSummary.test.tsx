@@ -62,22 +62,22 @@ describe('why this conclusion', () => {
 });
 
 describe('the deployment row', () => {
-  const dep = (o: Partial<PostureCell>) => cell({ stage: 'Deployment', posture: 'D', mode: null, deployMode: 'accelerate', ...o });
+  const dep = (o: Partial<PostureCell>) => cell({ stage: 'Deployment', posture: 'D', mode: null, deployMode: 'deploy_high', ...o });
   it('Accelerate technologies, their cases and the deployment policy gap, from Deployment & Use cells only', () => {
     const d = deploymentSummary([
       dep({ tech: 'Solar', deployCase: 'climate+security', alignment: 'deployment_gap' }),
       dep({ tech: 'Wind', deployCase: 'climate', alignment: 'insufficient_data' }),
-      dep({ tech: 'Gas', deployMode: 'watch' }),
+      dep({ tech: 'Gas', deployMode: 'deploy_low' }),
       dep({ tech: 'Nuclear', posture: 'N', deployMode: null }),
-      cell({ tech: 'Batteries', posture: 'D', mode: null, deployMode: 'accelerate' }), // not a Deployment & Use cell
+      cell({ tech: 'Batteries', posture: 'D', mode: null, deployMode: 'deploy_high' }), // not a Deployment & Use cell
     ]);
     expect(d).toEqual({ assessed: 3, notAssessed: 1, accelerate: ['Solar', 'Wind'], cases: [{ id: 'climate', n: 2 }, { id: 'security', n: 1 }], gap: 1, policyThin: 1 });
     expect(deploymentLine(d)).toBe(
-      'Faster deployment (Accelerate) for Solar and Wind (2 of 3 assessed technologies); why: climate (2), energy security (1); deployment policy lags for 1 of them, not enough policy evidence for 1. 1 not assessed (insufficient evidence).',
+      'A high or medium deployment priority for Solar and Wind (2 of 3 assessed technologies); why: climate (2), energy security (1); deployment policy lags for 1 of them, not enough policy evidence for 1. 1 not assessed (insufficient evidence).',
     );
   });
   it('no Accelerate, and nothing assessed, in words (never zero need)', () => {
-    expect(deploymentLine(deploymentSummary([dep({ deployMode: 'watch' })]))).toBe('No technology needs faster deployment (Accelerate) among 1 assessed technology.');
+    expect(deploymentLine(deploymentSummary([dep({ deployMode: 'deploy_low' })]))).toBe('No technology has a high or medium deployment priority among 1 assessed technology.');
     expect(deploymentLine(deploymentSummary([dep({ posture: 'N', deployMode: null })]))).toBe('Deployment need not assessed for any technology (insufficient evidence).');
   });
 });

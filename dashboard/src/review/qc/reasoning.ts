@@ -209,7 +209,7 @@ function postureReasoning(def: Pick<CaseDefinition, 'key' | 'explorer_path'>, b:
     const fams: [string, { value: number | null; note: string | null } | undefined][] = [['demand under current policies', dp?.demand], ['gap to 2030 national targets', dp?.policyGap], ['system constraints', dp?.system]];
     steps.push({
       id: 'deployment', label: 'Deployment need', level: dn === null ? 'Not measured' : dn >= th.deployment ? 'High' : dn >= 0.4 ? 'Moderate' : 'Low', value: dn, threshold: th.deployment,
-      sentence: dn === null ? 'Deployment need is not measured.' : `Deployment need is ${f3(dn)} against the bar of ${th.deployment}${fams.some(([, f]) => !f || f.value === null) ? `; not measured: ${fams.filter(([, f]) => !f || f.value === null).map(([k]) => k).join(', ')}` : ''}.`,
+      sentence: dn === null ? 'Deployment need is not measured.' : `Deployment need is ${f3(dn)} (context: the Deploy priority reads the security, demand and climate cases)${fams.some(([, f]) => !f || f.value === null) ? `; not measured: ${fams.filter(([, f]) => !f || f.value === null).map(([k]) => k).join(', ')}` : ''}.`,
       drivers: fams.map(([k, f]) => `${k}: ${f && f.value !== null ? f3(f.value) : 'not measured'}${f?.note ? ` (${cleanNote(f.note)})` : ''}`),
     });
   }
@@ -221,7 +221,7 @@ function postureReasoning(def: Pick<CaseDefinition, 'key' | 'explorer_path'>, b:
   } else if (path === 'not_assessed') {
     rule = `The Explorer makes no call: ${plainReason(d.notAssessedReason) ?? 'an input is not measured'}. A call needs trade data for at least 5 comparable importers${dep ? ', or a deployment-need series' : ''}.`;
   } else if (path === 'deployment') {
-    rule = `At Deployment & Use the only question is whether the energy system needs much more of the technology: deployment need at or above ${th.deployment} means ${CHOICE_NAME.accelerate}, below means ${choiceOptionLabel('watch')}. It says nothing about where equipment is made.`;
+    rule = `At Deployment & Use the choice is the Deploy priority: ${CHOICE_NAME.deploy_high} where at least two of the security, demand and climate cases for deploying more are strong, ${CHOICE_NAME.deploy_medium} where one is, ${CHOICE_NAME.deploy_low} where none is. It says nothing about where equipment is made.`;
   } else if (path === 'large_yard') {
     rule = `This step looks like a commodity: ${inp.largeN ?? 'n/a'} commodity signals hold (${inp.largeMin ?? 5} needed). The Explorer then prefers affordable, diversified access (${choiceOptionLabel('watch')}) unless ${name} already ranks in the top quarter of producers.`;
   } else if (lv.hp && lv.ch) rule = `High value and a top-quarter position: keep and strengthen it (${CHOICE_NAME.preserve}).`;
@@ -283,11 +283,15 @@ function postureReasoning(def: Pick<CaseDefinition, 'key' | 'explorer_path'>, b:
         lv.ly ? `fewer than ${inp.largeMin ?? 5} commodity signals held (now ${inp.largeN ?? 'n/a'})` : `${inp.largeMin ?? 5} or more commodity signals held (now ${inp.largeN ?? 'n/a'})`,
         `Commodity signals ${inp.largeN ?? 'n/a'} of ${inp.largeMin ?? 5} needed`);
   }
-  if (dep && inp.dn !== null)
-    tryFlip('deployment', { dn: !lv.dn }, Math.abs(inp.dn - th.deployment),
-      `Deployment need is ${lv.dn ? 'at or above' : 'below'} the bar (${f3(inp.dn)} against ${th.deployment}).`,
-      `deployment need ${lv.dn ? `fell below ${th.deployment}` : `reached ${th.deployment}`} (now ${f3(inp.dn)})`,
-      `Deployment need ${f3(inp.dn)} vs bar ${th.deployment} (${signed3(inp.dn - th.deployment)})`);
+  // the Deploy priority (schema 3) counts the strong security, demand and climate cases: its neighbours are one level
+  // up (one more strong case) and one level down (one strong case fewer); deployment need is context, never a bar
+  if (dep && (shipped === 'deploy_high' || shipped === 'deploy_medium' || shipped === 'deploy_low')) {
+    const order: Choice[] = ['deploy_low', 'deploy_medium', 'deploy_high'];
+    const k = order.indexOf(shipped);
+    const why = 'The Deploy priority counts how many of the security, demand and climate cases for deploying more are strong.';
+    if (k < order.length - 1) flips.push({ input: 'deployment', alt: order[k + 1], dist: 0.5, why, need: 'one more of the security, demand and climate cases were strong', margin: 'One more strong case' });
+    if (k > 0) flips.push({ input: 'deployment', alt: order[k - 1], dist: 0.5, why, need: 'one of its strong cases weakened', margin: 'One strong case fewer' });
+  }
   // not assessed: what a call would be with the missing input measured
   if (shipped === 'not_assessed') {
     const missingNeed = dep ? inp.dn === null : inp.need === null;

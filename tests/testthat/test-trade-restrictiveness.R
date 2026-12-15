@@ -161,7 +161,7 @@ test_that("tri_by_cell reports each group's TRI, coverage under `keep`, and the 
 
 test_that("verdicts follow the posture's fence: open gate for trusted partners, low fence for Watch, high fence for Secure", {
   v <- tri_posture_verdict(
-    choice = c("secure", "secure", "secure", "preserve", "partner", "watch", "watch", "not_assessed", NA, "accelerate"),
+    choice = c("secure", "secure", "secure", "preserve", "partner", "watch", "watch", "not_assessed", NA, "deploy_high"),
     tri_all = c(3, 20, 20, 20, 16, 4, 12, NA, 3, 30),
     tri_trusted = c(4.5, 2, 2, 7, 2, 1, 6, NA, 1, NA),
     tri_coercive = c(2.9, 30, 10, 35, 28, 2, 40, NA, 5, 40)

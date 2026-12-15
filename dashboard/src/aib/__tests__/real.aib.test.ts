@@ -443,7 +443,8 @@ describe.skipIf(!havePosture)('the real allied division (public/data/posture, sc
     expect(core.division.filter((d) => d.stage === DEPLOYMENT_STAGE)).toEqual([]);
     const off = core.division.filter((d) => d.partnerDemand !== (partner.get(key(d.tech, d.stage)) ?? 0) || d.secureDemand !== (secure.get(key(d.tech, d.stage)) ?? 0));
     expect(off.map((d) => `${d.tech}|${d.stage}: partner ${d.partnerDemand}, secure ${d.secureDemand}`)).toEqual([]);
-    // Accelerate exists only at Deployment, which has no division node
-    expect(core.cells.filter((c) => c.deployMode === 'accelerate' && c.stage !== DEPLOYMENT_STAGE)).toEqual([]);
+    // a deployment priority (High / Medium / Low) exists only at Deployment, which has no division node
+    const PRIORITY = new Set(['deploy_high', 'deploy_medium', 'deploy_low']);
+    expect(core.cells.filter((c) => c.deployMode != null && PRIORITY.has(c.deployMode) && c.stage !== DEPLOYMENT_STAGE)).toEqual([]);
   });
 });

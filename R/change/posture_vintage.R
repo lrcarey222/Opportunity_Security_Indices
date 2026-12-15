@@ -40,7 +40,7 @@ assessment_id <- function(iso3, tech, stage, prefix = "aib:posture") paste(prefi
 # The family of a choice (secure / compete / deploy / not_assessed).
 posture_family_of <- function(choice) {
   dplyr::case_when(choice == "secure" ~ "secure", choice %in% c("preserve", "catch_up", "partner") ~ "compete",
-                   choice %in% c("accelerate", "watch") ~ "deploy", choice == "not_assessed" ~ "not_assessed",
+                   choice %in% c("deploy_high", "deploy_medium", "deploy_low", "accelerate", "watch") ~ "deploy", choice == "not_assessed" ~ "not_assessed",
                    TRUE ~ NA_character_)
 }
 
