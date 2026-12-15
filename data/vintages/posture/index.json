@@ -1310,9 +1310,9 @@
       "git_commit": "3d2cd92a-dirty",
       "commit_dirty": true,
       "stamp_source": "bundle",
-      "provisional": true,
+      "provisional": false,
       "core_file": "dashboard/public/data/posture/posture-core.50d587ac.json",
-      "core_commit": null,
+      "core_commit": "0c7dc52f",
       "method": {
         "id": "m-744667d7",
         "engine": "m-0c4ccecd",
