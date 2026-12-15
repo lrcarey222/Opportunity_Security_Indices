@@ -1,9 +1,9 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-bbfe95c0ddbb",
+  "data_release": "rel-d266f4404c5c",
   "built_at": "2026-12-15T00:00:00Z",
-  "app_commit": "3acbcc88",
+  "app_commit": "41f4d94c",
   "layer": "bundle",
   "status": {
     "pass": 31,
@@ -36,11 +36,11 @@
       "area": "provenance",
       "status": "warn",
       "n": 3,
-      "detail": "AIB bundle created 2026-12-11T15:10:53Z; 3 of 4 AIB files carry no git commit (manifest, compacts and scenario documents)",
+      "detail": "AIB bundle created 2026-12-15T13:13:12Z; 3 of 4 AIB files carry no git commit (manifest, compacts and scenario documents)",
       "examples": [
-        "aib/compacts.c6f7b059.json",
-        "aib/scenario-managed.a4aadaf3.json",
-        "aib/scenario-baseline.26100974.json"
+        "aib/compacts.82f3bb30.json",
+        "aib/scenario-managed.5ebc524d.json",
+        "aib/scenario-baseline.364027e0.json"
       ]
     },
     {
@@ -76,7 +76,7 @@
       "area": "provenance",
       "status": "info",
       "n": 4,
-      "detail": "the bundles come from 4 commits (59b8755f, 4bb2adc, 0c79f765, a54a9d3) and 5 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-11, 2026-12-14); only the data release ID ties them together",
+      "detail": "the bundles come from 4 commits (59b8755f, 4bb2adc, 0c79f765, a54a9d3) and 5 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-14, 2026-12-15); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-bbfe95c0ddbb: every bundle stamp present",
+      "detail": "data release rel-d266f4404c5c: every bundle stamp present",
       "examples": []
     },
     {
