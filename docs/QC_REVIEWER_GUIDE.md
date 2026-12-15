@@ -4,7 +4,7 @@ Thank you for helping NEIS test the Allied Industrial Base (AIB) Explorer. This 
 are asking you to do, how the review pages work and what happens to your answers. It takes about five
 minutes to read.
 
-Contact for questions: **[NEIS contact name and email: to be added by NEIS before launch]**
+Contact for questions: reply to the NEIS email that invited you.
 
 ---
 
@@ -401,9 +401,11 @@ the gap. Those gaps are themselves useful findings.
   includes them, and never for a reviewer who chose to stay anonymous.
 - Nothing you write is published. NEIS's validation report describes results in aggregate and does not
   name reviewers.
-- How long NEIS keeps review data, and who at NEIS can see it: **[to be stated by NEIS before launch]**.
+- Answers are stored in a private RMI database that only the NEIS review team can read. They are used only for
+  this validation and deleted within 12 months of the round closing. To withdraw your answers, reply to the NEIS
+  email that invited you.
 
-Contact: **[NEIS contact name and email: to be added by NEIS before launch]**
+Contact: reply to the NEIS email that invited you.
 
 ---
 
