@@ -2,7 +2,7 @@
   "schema": "osi-country-brief-lint",
   "iso3": "GBR",
   "src_sha256": "caaeeb8a2c312047e27230e259a4c47e81ee6f7713c6d5afb61226ea0a8a1931",
-  "facts_sha256": "5facb12e982ceb4c99640031077bce722c00399e549d104cade60d939bf375cd",
+  "facts_sha256": "b70774fe47c9df0ce9b8b797c711699932fa760ef946684165b409aa3b20d683",
   "claims_sha256": "778feaabdefb872135549fff9b5c2688fa7cd94c361d4bad3da15ffca96a8f50",
   "words": 2584,
   "words_tables": 1994,

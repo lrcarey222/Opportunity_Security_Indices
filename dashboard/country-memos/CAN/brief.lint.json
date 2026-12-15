@@ -2,7 +2,7 @@
   "schema": "osi-country-brief-lint",
   "iso3": "CAN",
   "src_sha256": "0a051cb40cca24b4e60573c9462a8dc6c285e987b3027a06e5db9583ada5107f",
-  "facts_sha256": "8384653d880e799e979cc68146459d01e2970204d2e4f098cd3128880a19766f",
+  "facts_sha256": "cd4f318379e6d017f822f4a0193c5201507d36e10a930344d4918c0b41d394d7",
   "claims_sha256": "d27368224fe524f827e58737d4fc836153fbe1e8acd4cc99ba08dcb0d442f487",
   "words": 2798,
   "words_tables": 1783,
