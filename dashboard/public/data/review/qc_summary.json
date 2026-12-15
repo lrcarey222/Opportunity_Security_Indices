@@ -3,7 +3,7 @@
   "schema_version": 1,
   "data_release": "rel-d266f4404c5c",
   "built_at": "2026-12-15T00:00:00Z",
-  "app_commit": "41f4d94c",
+  "app_commit": "e23c71d1",
   "layer": "bundle",
   "status": {
     "pass": 31,
