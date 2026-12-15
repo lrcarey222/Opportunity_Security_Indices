@@ -23,7 +23,8 @@ Labels: Established (operating plant), Emerging (pipeline only), Ready (fitting 
 neighbouring-stage plants), Partial (site + one of the two), Site only, Weak; Not covered where a stage has no
 plant source. A 0-100 evidence score ranks candidates within a stage (relative, screening grade).
 
-The US choice per stage (Secure, Preserve, Catch Up, Partner, Accelerate, Watch; the AIB Explorer's terms) comes
+The US choice per stage (Secure, Preserve, Catch Up, Partner, Watch, and at Deployment & Use the High / Medium /
+Low deployment priority; the AIB Explorer's terms, content/vocabulary.ts CHOICE_NAME) comes
 from dashboard/public/data/posture/posture-detail-USA.*.json in this repository. <tech>_node_homes.csv lists, for
 each stage, the choice and the candidates best placed to host it.
 
@@ -53,13 +54,16 @@ LABELS = ["Established", "Emerging", "Ready", "Partial", "Site only", "Weak", "N
 # OSI posture bundle: the subnational module sits inside the Opportunity_Security_Indices repository
 OSI_ROOT = Path(os.environ["OSI_ROOT"]) if os.environ.get("OSI_ROOT") else ROOT.parent
 CHOICE = {"compete_preserve": "Preserve", "compete_catch_up": "Catch Up", "compete_partner": "Partner",
-          "deploy_accelerate": "Accelerate"}
+          "deploy_high": "High deployment priority", "deploy_medium": "Medium deployment priority",
+          "deploy_low": "Low deployment priority"}
 CHOICE_MEANS = {
     "Secure": "high fence: keep the capability at home or with trusted partners; domestic hosts matter most",
     "Preserve": "a strong position worth keeping: expand where it already is",
     "Catch Up": "a high prize with a credible pathway: build new domestic capacity",
     "Partner": "rely on trusted partners rather than duplicate at home: few domestic hosts needed",
-    "Accelerate": "deployment priority high",
+    "High deployment priority": "at least two of the security, demand and climate cases for deploying more are strong",
+    "Medium deployment priority": "one of the security, demand and climate cases is strong",
+    "Low deployment priority": "none of the security, demand and climate cases is strong",
     "Watch": "low domestic priority",
     "Not assessed": "need or prize not measured",
 }
@@ -81,7 +85,8 @@ def us_posture(osi_tech: str) -> pd.DataFrame:
         elif post == "compete":
             ch = CHOICE.get(var, "Compete")
         elif post == "deploy":
-            ch = "Accelerate" if var == "deploy_accelerate" else "Watch"
+            # schema 3 (PR #422): the Deploy priority at Deployment & Use, Watch at the producing stages
+            ch = CHOICE.get(var, "Watch")
         else:
             ch = "Not assessed"
         rows.append({"stage_osi": c["stage"], "us_choice": ch, "us_variant": var,
@@ -434,7 +439,8 @@ def summary(df, p, req, homes, cfg, path: Path) -> None:
              f"Method: scripts/sector_fit.py and docs/sector_fit.md; stage map: config/sector_fit/{cfg['file_stem']}.yml.", "",
              "## US choice and best-placed hosts", "",
              "US choice per node from the OSI posture bundle (AIB Explorer terms). Secure, Preserve and Catch Up "
-             "need domestic hosts; Partner relies on trusted partners; Watch is a low domestic priority.", "",
+             "need domestic hosts; Partner relies on trusted partners; Watch is a low domestic priority. At Deployment & Use "
+             "the choice is a deployment priority (High / Medium / Low): it says nothing about where equipment is made.", "",
              homes[["stage", "us_choice", "established_n", "emerging_n", "ready_n", "top_established", "top_emerging",
                     "top_ready", "home_gap"]].to_markdown(index=False), "",
              "## Candidates by label", "", counts.reset_index().to_markdown(index=False), ""]

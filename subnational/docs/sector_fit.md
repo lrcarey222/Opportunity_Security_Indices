@@ -28,7 +28,9 @@ It is used here as method guidance, not as data.
 
 Each stage carries the US choice for its OSI node, read from the posture bundle in this repository
 (`dashboard/public/data/posture/posture-detail-USA.*.json`; set `OSI_ROOT` to read another checkout). The
-choices use the AIB Explorer's terms: Secure, Preserve, Catch Up, Partner, Accelerate, Watch.
+choices use the AIB Explorer's terms: Secure, Preserve, Catch Up, Partner and Watch. At Deployment & Use the
+choice is a High, Medium or Low deployment priority (posture schema 3, PR #422). That priority is about
+deploying more, not about where the equipment is made.
 
 `<tech>_node_homes.csv` puts the two together. For each stage it gives:
 - the choice;
@@ -42,11 +44,12 @@ domestic priority.
 
 | technology | Extraction | Refining | Components | Assembly | Deployment | Recovery |
 |---|---|---|---|---|---|---|
-| Batteries | Partner | Secure | Preserve | Preserve | Accelerate | Catch Up |
-| Solar | Watch | Watch | Watch | Preserve | Watch | Not assessed |
-| Electric Grid | Watch | Watch | Preserve | Preserve | Watch | Not assessed |
+| Batteries | Partner | Secure | Preserve | Preserve | Medium deployment priority | Catch Up |
+| Solar | Watch | Watch | Watch | Preserve | Medium deployment priority | Not assessed |
+| Electric Grid | Watch | Watch | Preserve | Preserve | Medium deployment priority | Not assessed |
 
-(US posture bundle of 2026-12-11, commit c0b44e28.)
+(US posture bundle `posture-detail-USA.a55df8bb.json`, created 2026-12-14, engine commit 59b8755f; the join
+reads whichever bundle is in `dashboard/public/data/posture/`, so rerun `sector_fit.py` after each re-export.)
 
 ## Plant sources
 
