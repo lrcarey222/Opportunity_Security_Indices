@@ -2,7 +2,7 @@
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
   "src_sha256": "1ec72430f1a5ad078ff5dab860e2f670072d09216daa6c4c6b26e70572e6cc5d",
-  "facts_sha256": "4070884910e5548ea5424ee47dc51098cdbfff01154147fe23c4c60a623cc365",
+  "facts_sha256": "5320045ff234fcad8c8fae01a5d4c9384053985694301ab968ca58e002b32659",
   "claims_sha256": "ba4a929e99747c25cc1567fb479193b1e94e049eaaf5cb802d01121dba0b4093",
   "words": 3022,
   "words_tables": 2179,

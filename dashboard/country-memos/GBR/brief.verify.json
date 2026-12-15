@@ -4,10 +4,10 @@
   "status": "pass",
   "verifier": "independent AI verifier (fresh context; 2026-12-13 deployment-priority refresh, group FRA/GBR/IND); and the fixer's own check of the sentences reworded after its findings; unchanged sentences and claims carried from the verified 2026-12-12 brief",
   "writer": "AI writer",
-  "verified_at": "2026-12-14T18:38:32Z",
+  "verified_at": "2026-12-14T23:42:55Z",
   "src_sha256": "caaeeb8a2c312047e27230e259a4c47e81ee6f7713c6d5afb61226ea0a8a1931",
   "claims_sha256": "778feaabdefb872135549fff9b5c2688fa7cd94c361d4bad3da15ffca96a8f50",
-  "facts_sha256": "5facb12e982ceb4c99640031077bce722c00399e549d104cade60d939bf375cd",
+  "facts_sha256": "b70774fe47c9df0ce9b8b797c711699932fa760ef946684165b409aa3b20d683",
   "claims_checked": [
     {
       "id": "c1",
@@ -1150,6 +1150,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c229",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c230",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -1161,6 +1166,11 @@
     },
     {
       "id": "c232",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c233",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -1180,6 +1190,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c237",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c238",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -1195,6 +1210,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c241",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c242",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -1206,6 +1226,11 @@
     },
     {
       "id": "c244",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c245",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -1280,6 +1305,26 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c260",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c261",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c262",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c263",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c264",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -1316,6 +1361,26 @@
     },
     {
       "id": "c271",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c272",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c273",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c274",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c275",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -1405,6 +1470,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c293",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c294",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -1420,7 +1490,37 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c297",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c298",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c299",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c300",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c301",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c302",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c303",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -1471,6 +1571,16 @@
     },
     {
       "id": "c313",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c314",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c315",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -1570,6 +1680,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c335",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c336",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -1595,12 +1710,22 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c341",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c342",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
       "id": "c343",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c344",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -2285,6 +2410,16 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c481",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c482",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c483",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -2525,6 +2660,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c531",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c532",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -2760,7 +2900,22 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c579",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c580",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c581",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c582",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -2976,6 +3131,16 @@
     },
     {
       "id": "c625",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c626",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c627",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -3210,6 +3375,11 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c674",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c675",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
@@ -3385,12 +3555,27 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c710",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c711",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c712",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
       "id": "c713",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c714",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -3566,6 +3751,16 @@
     },
     {
       "id": "c749",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c750",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c751",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -3791,6 +3986,16 @@
     },
     {
       "id": "c796",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c797",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c798",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -4021,6 +4226,11 @@
     },
     {
       "id": "c844",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c845",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -4270,12 +4480,27 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c895",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c896",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c897",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
       "id": "c898",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c899",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -4481,6 +4706,11 @@
     },
     {
       "id": "c940",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c941",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -4896,6 +5126,11 @@
     },
     {
       "id": "c1024",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c1025",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -5600,12 +5835,22 @@
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
+      "id": "c1166",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
       "id": "c1167",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
     {
       "id": "c1168",
+      "verdict": "ok",
+      "note": "carried over: same sentence, path and display as the verified brief"
+    },
+    {
+      "id": "c1169",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
     },
@@ -5623,251 +5868,6 @@
       "id": "c1172",
       "verdict": "ok",
       "note": "carried over: same sentence, path and display as the verified brief"
-    },
-    {
-      "id": "c229",
-      "verdict": "ok",
-      "note": "matches facts (capitalized); own-demand clause consistent with the donor/partner deployment priority"
-    },
-    {
-      "id": "c233",
-      "verdict": "ok",
-      "note": "matches facts (capitalized); own-demand clause consistent with the donor/partner deployment priority"
-    },
-    {
-      "id": "c237",
-      "verdict": "ok",
-      "note": "matches facts (capitalized); own-demand clause consistent with the donor/partner deployment priority"
-    },
-    {
-      "id": "c241",
-      "verdict": "ok",
-      "note": "matches facts (capitalized); own-demand clause consistent with the donor/partner deployment priority"
-    },
-    {
-      "id": "c245",
-      "verdict": "ok",
-      "note": "matches facts (capitalized); own-demand clause consistent with the donor/partner deployment priority"
-    },
-    {
-      "id": "c260",
-      "verdict": "ok",
-      "note": "matches facts"
-    },
-    {
-      "id": "c261",
-      "verdict": "ok",
-      "note": "matches facts; strong lenses correct"
-    },
-    {
-      "id": "c262",
-      "verdict": "ok",
-      "note": "matches facts (capitalized)"
-    },
-    {
-      "id": "c263",
-      "verdict": "ok",
-      "note": "matches facts"
-    },
-    {
-      "id": "c272",
-      "verdict": "ok",
-      "note": "matches facts (capitalized)"
-    },
-    {
-      "id": "c273",
-      "verdict": "ok",
-      "note": "matches facts; used as context, not as the reason"
-    },
-    {
-      "id": "c274",
-      "verdict": "ok",
-      "note": "matches facts"
-    },
-    {
-      "id": "c275",
-      "verdict": "ok",
-      "note": "matches facts; used as context, not as the reason"
-    },
-    {
-      "id": "c293",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c297",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c298",
-      "verdict": "ok",
-      "note": "d 'Deployment policy below the middle' equals the facts display at cells.solar-deployment.policy_flag; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c299",
-      "verdict": "ok",
-      "note": "d 'Deployment needed faster than policy supports' equals the facts display at cells.solar-deployment.gap; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c301",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c302",
-      "verdict": "ok",
-      "note": "d 'Deployment policy below the middle' equals the facts display at cells.geothermal-deployment.policy_flag; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c303",
-      "verdict": "ok",
-      "note": "d 'Deployment needed faster than policy supports' equals the facts display at cells.geothermal-deployment.gap; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c314",
-      "verdict": "ok",
-      "note": "d 'Heavy protection or localization' equals the facts display at cells.oil-refining.policy_flag; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c315",
-      "verdict": "ok",
-      "note": "d 'Localizing what is not a domestic priority' equals the facts display at cells.oil-refining.gap; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c335",
-      "verdict": "ok",
-      "note": "d '14 December 2026' equals the facts display at meta.as_of_label; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c341",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c344",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c481",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c482",
-      "verdict": "ok",
-      "note": "d 'Low' equals the facts display at cells.batteries-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c531",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c579",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c580",
-      "verdict": "ok",
-      "note": "d 'Low' equals the facts display at cells.electric-grid-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c582",
-      "verdict": "ok",
-      "note": "d 'broadly aligned' equals the facts display at cells.electric-grid-deployment.alignment; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c626",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c627",
-      "verdict": "ok",
-      "note": "d 'Medium' equals the facts display at cells.electric-vehicles-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c674",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c710",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c711",
-      "verdict": "ok",
-      "note": "d 'Medium' equals the facts display at cells.geothermal-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c714",
-      "verdict": "ok",
-      "note": "d 'deployment policy lags' equals the facts display at cells.geothermal-deployment.alignment; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c750",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c751",
-      "verdict": "ok",
-      "note": "d 'Medium' equals the facts display at cells.green-hydrogen-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c797",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c798",
-      "verdict": "ok",
-      "note": "d 'Medium' equals the facts display at cells.nuclear-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c845",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c895",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c896",
-      "verdict": "ok",
-      "note": "d 'Medium' equals the facts display at cells.solar-deployment.fence; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c899",
-      "verdict": "ok",
-      "note": "d 'deployment policy lags' equals the facts display at cells.solar-deployment.alignment; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c941",
-      "verdict": "ok",
-      "note": "matches facts; used as the step's priority"
-    },
-    {
-      "id": "c1025",
-      "verdict": "ok",
-      "note": "d 'Not assessed' equals the facts display at cells.electric-vehicles-deployment.layers.ev-charging-mgmt.choice; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c1166",
-      "verdict": "ok",
-      "note": "d '14 December 2026' equals the facts display at meta.as_of_label; the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "c1169",
-      "verdict": "ok",
-      "note": "matches facts"
     }
   ],
   "sentences_checked": [
@@ -5888,6 +5888,11 @@
     },
     {
       "id": "s1.4",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s1.5",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -5963,6 +5968,11 @@
     },
     {
       "id": "s1.20",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s1.21",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7017,12 +7027,22 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s4.57",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s4.58",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
       "id": "s4.59",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s4.60",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7037,6 +7057,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s4.63",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s4.64",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -7047,12 +7072,22 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s4.66",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s4.67",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
       "id": "s4.68",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s4.69",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7092,12 +7127,52 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s5.1",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.2",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.3",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s5.4",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
       "id": "s5.5",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.6",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.7",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.8",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.9",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s5.10",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7222,6 +7297,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s6.24",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s6.25",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -7237,6 +7317,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s6.28",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s6.29",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -7248,6 +7333,11 @@
     },
     {
       "id": "s6.31",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s6.32",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7333,6 +7423,11 @@
     },
     {
       "id": "s6.49",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "s6.50",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7482,6 +7577,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "s7.27",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "s7.28",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -7502,12 +7602,22 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.2",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.3",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
       "id": "a.4",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.5",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -7592,12 +7702,22 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.22",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.23",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
       "id": "a.24",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.25",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -8407,6 +8527,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.187",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.188",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -8652,6 +8777,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.237",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.238",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -8887,6 +9017,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.285",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.286",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -9113,6 +9248,11 @@
     },
     {
       "id": "a.331",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.332",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -9352,6 +9492,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.380",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.381",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -9523,6 +9668,11 @@
     },
     {
       "id": "a.415",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.416",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -9718,6 +9868,11 @@
     },
     {
       "id": "a.455",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.456",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -9948,6 +10103,11 @@
     },
     {
       "id": "a.502",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.503",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -10183,6 +10343,11 @@
     },
     {
       "id": "a.550",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.551",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -10432,6 +10597,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.601",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.602",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -10653,6 +10823,11 @@
     },
     {
       "id": "a.646",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.647",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -11882,6 +12057,11 @@
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
     {
+      "id": "a.893",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
       "id": "a.894",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
@@ -11903,6 +12083,11 @@
     },
     {
       "id": "a.898",
+      "verdict": "ok",
+      "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
+    },
+    {
+      "id": "a.899",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
     },
@@ -11935,191 +12120,6 @@
       "id": "a.905",
       "verdict": "ok",
       "note": "carried over: identical text in the 2026-12-13 deployment-priority refresh (posture 2e8e2ce4)"
-    },
-    {
-      "id": "s1.5",
-      "verdict": "ok",
-      "note": "the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "s1.21",
-      "verdict": "ok",
-      "note": "EV High; wind and solar Medium."
-    },
-    {
-      "id": "s4.57",
-      "verdict": "ok",
-      "note": "Durable list matches the dev row named in the preceding label; own-demand clause consistent with priorities."
-    },
-    {
-      "id": "s4.60",
-      "verdict": "ok",
-      "note": "Durable list matches the dev row named in the preceding label; own-demand clause consistent with priorities."
-    },
-    {
-      "id": "s4.63",
-      "verdict": "ok",
-      "note": "Durable list matches the dev row named in the preceding label; own-demand clause consistent with priorities."
-    },
-    {
-      "id": "s4.66",
-      "verdict": "ok",
-      "note": "Durable list matches the dev row named in the preceding label; own-demand clause consistent with priorities."
-    },
-    {
-      "id": "s4.69",
-      "verdict": "ok",
-      "note": "Durable list matches the dev row named in the preceding label; own-demand clause consistent with priorities."
-    },
-    {
-      "id": "s5.1",
-      "verdict": "ok",
-      "note": "Rule wording."
-    },
-    {
-      "id": "s5.2",
-      "verdict": "ok",
-      "note": "counts.deploy_high = 1 (EV); strong security+demand."
-    },
-    {
-      "id": "s5.3",
-      "verdict": "ok",
-      "note": "Wind, solar, nuclear, geothermal Medium on security alone; wind/solar climate weak on bnef_national basis."
-    },
-    {
-      "id": "s5.6",
-      "verdict": "ok",
-      "note": "Figure caption matches rule."
-    },
-    {
-      "id": "s5.7",
-      "verdict": "ok",
-      "note": "Matches review rule."
-    },
-    {
-      "id": "s5.8",
-      "verdict": "ok",
-      "note": "dn 69 and 64 used as context; demand weak, climate weak via enabling basis; both Low."
-    },
-    {
-      "id": "s5.9",
-      "verdict": "ok",
-      "note": "Wind turbines Catch Up; s2.54 confirms cable/switchgear basket."
-    },
-    {
-      "id": "s5.10",
-      "verdict": "ok",
-      "note": "Coal Low; 6.3 to 0.0 GW."
-    },
-    {
-      "id": "s6.24",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "s6.28",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "s6.32",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "s6.50",
-      "verdict": "ok",
-      "note": "Wind, solar, geothermal alignment = deployment policy lags; wind/solar Medium."
-    },
-    {
-      "id": "s7.27",
-      "verdict": "ok",
-      "note": "EV High, wind and solar Medium."
-    },
-    {
-      "id": "a.2",
-      "verdict": "ok",
-      "note": "the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "a.5",
-      "verdict": "ok",
-      "note": "States the new rule correctly."
-    },
-    {
-      "id": "a.22",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "a.25",
-      "verdict": "ok",
-      "note": "Table cell matches cells.oil-deployment.choice"
-    },
-    {
-      "id": "a.187",
-      "verdict": "ok",
-      "note": "Table cell matches cells.oil-deployment.choice"
-    },
-    {
-      "id": "a.237",
-      "verdict": "ok",
-      "note": "Table cell matches cells.oil-deployment.choice"
-    },
-    {
-      "id": "a.285",
-      "verdict": "ok",
-      "note": "Table cell matches cells.oil-deployment.choice"
-    },
-    {
-      "id": "a.332",
-      "verdict": "ok",
-      "note": "Table cell matches cells.electric-vehicles-deployment.choice"
-    },
-    {
-      "id": "a.380",
-      "verdict": "ok",
-      "note": "Table cell matches cells.oil-deployment.choice"
-    },
-    {
-      "id": "a.416",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "a.456",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "a.503",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "a.551",
-      "verdict": "ok",
-      "note": "Table cell matches cells.oil-deployment.choice"
-    },
-    {
-      "id": "a.601",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "a.647",
-      "verdict": "ok",
-      "note": "Table cell matches cells.wind-deployment.choice"
-    },
-    {
-      "id": "a.893",
-      "verdict": "ok",
-      "note": "the fixer's own check against the facts, of a sentence reworded after the independent verifier's findings (2026-12-14)"
-    },
-    {
-      "id": "a.899",
-      "verdict": "ok",
-      "note": "Matches counts.layers_assessed."
     }
   ],
   "warnings_cleared": [

@@ -2,7 +2,7 @@
   "schema": "osi-country-brief-lint",
   "iso3": "DEU",
   "src_sha256": "36503b5be025805f356166666623537514f9af0baed64a61b7b92560e16073ad",
-  "facts_sha256": "f158305381207bd11c5f177ae04582da76f2ad1bf1938202df21b44806ca3238",
+  "facts_sha256": "0f30bda64f45105f290c03d7f5940a8d0d0708f006bbfedfc5ec5dbe056ea9c2",
   "claims_sha256": "4f6a4a66138df375d342b36dca9ddbbef78ae03235a8c27f8ece6f1c676d5189",
   "words": 2615,
   "words_tables": 1866,
