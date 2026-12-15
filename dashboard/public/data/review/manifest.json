@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-manifest",
   "schema_version": 1,
-  "built_at": "2026-12-15T13:22:12.297Z",
-  "app_commit": "b27eda8a",
+  "built_at": "2026-12-15T00:00:00Z",
+  "app_commit": "41f4d94c",
   "data_release": {
     "id": "rel-d266f4404c5c",
     "stamps": {
@@ -37,7 +37,7 @@
       "status": "draft",
       "opens": null,
       "closes": null,
-      "description": "First structured expert review of the published AIB Explorer. Reviewers judge assigned cases blind (posture cells, AIB stress-test nodes, sector chains, strategic compacts and the US-Japan partnership memo) before they see the Explorer's conclusion, red-team the most consequential method choices, and test whether the framework's terms are read as intended. Results are structured elicitation for NEIS, not a poll: every disagreement is recorded with its cause (data, method, missing context, framework ambiguity or actionability). Nothing is published.",
+      "description": "First structured expert review of the published AIB Explorer. Reviewers judge assigned cases blind (posture cells, AIB stress-test nodes, sector chains, and strategic compacts) before they see the Explorer's conclusion, red-team the most consequential method choices, and test whether the framework's terms are read as intended. Results are structured elicitation for NEIS, not a poll: every disagreement is recorded with its cause (data, method, missing context, framework ambiguity or actionability). Nothing is published.",
       "review_types": [
         "case",
         "methodology",
@@ -46,7 +46,7 @@
         "threat",
         "break_model"
       ],
-      "n_cases": 23,
+      "n_cases": 22,
       "case_ids": [
         "CASE_001",
         "CASE_002",
@@ -68,7 +68,6 @@
         "CASE_018",
         "CASE_019",
         "CASE_020",
-        "CASE_021",
         "CASE_022",
         "CASE_023"
       ],
@@ -135,33 +134,33 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "1620f2fb41e9cf388511cf31a708d56fade7da5cbd426fd200ea0d245864aacb",
-      "bytes": 613152
+      "sha256": "ad33fb7bd2bba3846e53fff535c9a79f7f211175f57ac8e0e87d7a6662447c45",
+      "bytes": 587287
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "4146eb102e2d817af66f27a84b23a2e8b1380404355892ef9db6fd7f1e1f3236",
-      "bytes": 159083
+      "sha256": "c90941d103a9546b2da65d5101bb6fe126cc55040d8fb61838431f6579963554",
+      "bytes": 158668
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "c4b33102603f1c2bbc54c79557a3bab7b260d87c8217ae2e9b022f0307b2c1f6",
-      "bytes": 29584
+      "sha256": "5b4ae77e5182c5c0529f91e0b75765beb4dcc015859fae7a82b093c27300e3eb",
+      "bytes": 29580
     },
     {
       "file": "method_cards.json",
-      "sha256": "cb5e241f6b9483f02c6d0e6577867633c8e7716f9fddbd07be575c84070bfdc2",
-      "bytes": 45427
+      "sha256": "462287d92cad4da1043099c5a5a24b13d13b54691e8508acd20f3b480ab6767c",
+      "bytes": 45423
     },
     {
       "file": "qc_summary.json",
-      "sha256": "ab6b8f5b4926a06a59269e5ae38d1424a11f5f25c9f677e0bbd6fcf422a9b770",
-      "bytes": 34179
+      "sha256": "4abcc087e490c57f6838725303686dcc654445837a9c8c1a486f1bc194660291",
+      "bytes": 34175
     },
     {
       "file": "rapid_fire.json",
-      "sha256": "334b0ae0288caea1aea7788f8912adc00a261bcf6bc9080e6bc20c361f7c4857",
-      "bytes": 33339
+      "sha256": "7d3c4a2995835e2c40ae1c6d86c4820b857374f1de365747d66df19e80ddf867",
+      "bytes": 33335
     },
     {
       "file": "robustness.json",
@@ -186,18 +185,6 @@
       "file": "aib/scenario-managed.5ebc524d.json",
       "sha256": "1890425a31ae7fbf0df0113a8429ab4970ae3588616556fe2f13ed86952dfb52",
       "created": "2026-12-14T21:16:41",
-      "git_commit": null
-    },
-    {
-      "file": "partnerships/manifest.json",
-      "sha256": "1208466355fed3e9d6ac7ef488b573bf9c5484ee9a29baaf4c97a8f2d121e740",
-      "created": null,
-      "git_commit": null
-    },
-    {
-      "file": "partnerships/memo-USA_JPN.6a60e9e1.json",
-      "sha256": "c7fae10c2c7adab6f0b4390c9797dd1c9ce54cfd7a1f5703d3453cde816ff3e1",
-      "created": "2026-12-15T00:54:51Z",
       "git_commit": null
     },
     {

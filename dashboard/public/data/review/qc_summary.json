@@ -2,8 +2,8 @@
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
   "data_release": "rel-d266f4404c5c",
-  "built_at": "2026-12-15T13:22:12.297Z",
-  "app_commit": "b27eda8a",
+  "built_at": "2026-12-15T00:00:00Z",
+  "app_commit": "41f4d94c",
   "layer": "bundle",
   "status": {
     "pass": 31,
