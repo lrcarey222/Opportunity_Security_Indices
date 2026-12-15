@@ -1,66 +1,67 @@
 data_release,layer,subject_kind,dimension,key,n,stable,sensitive,fragile,not_testable,fence_change,flips,possible,note
-rel-966a771163d2,bundle,posture_cell,all,all,14124,7626,434,949,5115,1236,,,
-rel-966a771163d2,bundle,posture_cell,stage,Assembly,2354,1469,78,272,535,320,,,
-rel-966a771163d2,bundle,posture_cell,stage,Components,2354,1531,55,254,514,221,,,
-rel-966a771163d2,bundle,posture_cell,stage,Deployment,2354,1384,38,261,671,293,,,
-rel-966a771163d2,bundle,posture_cell,stage,Extraction,2354,1343,155,28,828,182,,,
-rel-966a771163d2,bundle,posture_cell,stage,Recovery,2354,386,0,21,1947,20,,,
-rel-966a771163d2,bundle,posture_cell,stage,Refining,2354,1513,108,113,620,200,,,
-rel-966a771163d2,bundle,posture_cell,tech,Batteries,1284,998,64,139,83,189,,,
-rel-966a771163d2,bundle,posture_cell,tech,Coal,1284,789,70,91,334,155,,,
-rel-966a771163d2,bundle,posture_cell,tech,Electric Grid,1284,848,5,139,292,135,,,
-rel-966a771163d2,bundle,posture_cell,tech,Electric Vehicles,1284,755,62,82,385,135,,,
-rel-966a771163d2,bundle,posture_cell,tech,Gas,1284,828,8,120,328,120,,,
-rel-966a771163d2,bundle,posture_cell,tech,Geothermal,1284,138,2,25,1119,26,,,
-rel-966a771163d2,bundle,posture_cell,tech,Green Hydrogen,1284,79,2,9,1194,11,,,
-rel-966a771163d2,bundle,posture_cell,tech,Nuclear,1284,851,35,89,309,110,,,
-rel-966a771163d2,bundle,posture_cell,tech,Oil,1284,853,98,72,261,108,,,
-rel-966a771163d2,bundle,posture_cell,tech,Solar,1284,820,83,78,303,156,,,
-rel-966a771163d2,bundle,posture_cell,tech,Wind,1284,667,5,105,507,91,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,accelerate,514,372,38,104,0,140,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,catch_up,364,191,23,150,0,128,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,not_assessed,4887,0,0,0,4887,0,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,partner,1467,1024,210,233,0,370,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,preserve,116,56,3,57,0,42,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,secure,228,0,0,0,228,0,,,
-rel-966a771163d2,bundle,posture_cell,baseline_choice,watch,6548,5983,160,405,0,556,,,
-rel-966a771163d2,bundle,posture_cell,spec,need_minus,,,,,,,204,3,local: Need threshold 0.62 (-0.05)
-rel-966a771163d2,bundle,posture_cell,spec,need_plus,,,,,,,216,14,local: Need threshold 0.72 (+0.05)
-rel-966a771163d2,bundle,posture_cell,spec,prize_minus,,,,,,,46,1,local: Prize threshold 0.55 (-0.05)
-rel-966a771163d2,bundle,posture_cell,spec,prize_plus,,,,,,,174,0,local: Prize threshold 0.65 (+0.05)
-rel-966a771163d2,bundle,posture_cell,spec,cp_minus,,,,,,,18,3,local: Competitive Position bar 0.7 (-0.05)
-rel-966a771163d2,bundle,posture_cell,spec,cp_plus,,,,,,,27,0,local: Competitive Position bar 0.8 (+0.05)
-rel-966a771163d2,bundle,posture_cell,spec,cp_strict,,,,,,,8,0,local: Competitive Position strictly above 0.75 (not at or above)
-rel-966a771163d2,bundle,posture_cell,spec,deployment_minus,,,,,,,153,4,local: Deployment threshold 0.55 (-0.05)
-rel-966a771163d2,bundle,posture_cell,spec,deployment_plus,,,,,,,102,2,local: Deployment threshold 0.65 (+0.05)
-rel-966a771163d2,bundle,posture_cell,spec,large_min4,,,,,,,204,66,structural: Large-yard case on 4 of 8 commodity signals (not 5)
-rel-966a771163d2,bundle,posture_cell,spec,large_min6,,,,,,,160,0,structural: Large-yard case on 6 of 8 commodity signals (not 5)
-rel-966a771163d2,bundle,posture_cell,spec,position_first_off,,,,,,,5,0,structural: Large-yard case before Competitive Position (position_first off)
-rel-966a771163d2,bundle,posture_cell,spec,deployment_fallback,,,,,,,140,2,"structural: Deployment threshold 0.67 (the value of the TS fallback DEFAULT_THRESHOLDS.deployment, also in the R sensitivity grid)"
-rel-966a771163d2,bundle,posture_cell,driver,cp_contender_pct,,,,,,,48,,
-rel-966a771163d2,bundle,posture_cell,driver,cp_inclusive_rule,,,,,,,8,,
-rel-966a771163d2,bundle,posture_cell,driver,deployment_need,,,,,,,261,,
-rel-966a771163d2,bundle,posture_cell,driver,deployment_threshold_fallback,,,,,,,142,,
-rel-966a771163d2,bundle,posture_cell,driver,large_yard_min_signals,,,,,,,430,,
-rel-966a771163d2,bundle,posture_cell,driver,position_first,,,,,,,5,,
-rel-966a771163d2,bundle,posture_cell,driver,strategic_industrial_value,,,,,,,221,,
-rel-966a771163d2,bundle,posture_cell,driver,supply_chain_need,,,,,,,437,,
-rel-966a771163d2,bundle,posture_cell,not_runnable,market-only gate 0.33 / Unknown counted 0.5,,,,,,,,,market-only gate 0.33 / Unknown counted 0.5 (needs node attributes)
-rel-966a771163d2,bundle,posture_cell,not_runnable,need floor 0.05,,,,,,,,,need floor 0.05 (needs supply_chain_need_score and the uncapped percentile)
-rel-966a771163d2,bundle,posture_cell,not_runnable,deployment needing >= 2 families,,,,,,,,,deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle)
-rel-966a771163d2,bundle,posture_cell,not_runnable,need-floor-cap-aware need 0.60,,,,,,,,,need-floor-cap-aware need 0.60 (the bundle does not mark capped need)
-rel-966a771163d2,bundle,posture_cell,not_runnable,prize family weights,,,,,,,,,prize family weights (needs the family scores of every cell)
-rel-966a771163d2,bundle,aib_node,all,all,77,34,14,26,3,39,,,
-rel-966a771163d2,bundle,aib_node,baseline_choice,BUILD,50,24,3,23,0,25,,,
-rel-966a771163d2,bundle,aib_node,baseline_choice,COORDINATE,1,0,0,1,0,1,,,
-rel-966a771163d2,bundle,aib_node,baseline_choice,INSUFFICIENT DATA,3,0,0,0,3,0,,,
-rel-966a771163d2,bundle,aib_node,baseline_choice,LOW INTERVENTION,22,10,11,1,0,12,,,
-rel-966a771163d2,bundle,aib_node,baseline_choice,MANAGE SPECIALIZATION,1,0,0,1,0,1,,,
-rel-966a771163d2,bundle,aib_node,spec,china_50,,,,,,,25,,
-rel-966a771163d2,bundle,aib_node,spec,conservative,,,,,,,3,,
-rel-966a771163d2,bundle,aib_node,spec,growth_1.25x,,,,,,,1,,
-rel-966a771163d2,bundle,aib_node,spec,growth_unlimited,,,,,,,1,,
-rel-966a771163d2,bundle,aib_node,spec,largest_stage,,,,,,,16,,
-rel-966a771163d2,bundle,aib_node,spec,largest_subsector,,,,,,,18,,
-rel-966a771163d2,bundle,aib_node,spec,largest_technology,,,,,,,12,,
-rel-966a771163d2,bundle,aib_node,spec,release,,,,,,,9,,
+rel-22bf11067f0a,bundle,posture_cell,all,all,14124,7950,399,683,5092,940,,,
+rel-22bf11067f0a,bundle,posture_cell,stage,Assembly,2354,1470,78,271,535,321,,,
+rel-22bf11067f0a,bundle,posture_cell,stage,Components,2354,1531,55,254,514,221,,,
+rel-22bf11067f0a,bundle,posture_cell,stage,Deployment,2354,1706,0,0,648,0,,,
+rel-22bf11067f0a,bundle,posture_cell,stage,Extraction,2354,1344,158,24,828,181,,,
+rel-22bf11067f0a,bundle,posture_cell,stage,Recovery,2354,386,0,21,1947,20,,,
+rel-22bf11067f0a,bundle,posture_cell,stage,Refining,2354,1513,108,113,620,197,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Batteries,1284,1014,61,107,102,154,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Coal,1284,839,67,63,315,124,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Electric Grid,1284,873,0,100,311,91,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Electric Vehicles,1284,768,61,70,385,122,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Gas,1284,852,1,85,346,78,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Geothermal,1284,180,0,0,1104,0,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Green Hydrogen,1284,90,0,0,1194,0,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Nuclear,1284,889,34,67,294,88,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Oil,1284,864,96,63,261,97,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Solar,1284,871,79,46,288,123,,,
+rel-22bf11067f0a,bundle,posture_cell,tech,Wind,1284,710,0,82,492,63,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,catch_up,378,194,23,161,0,132,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,deploy_high,417,417,0,0,0,0,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,deploy_low,462,462,0,0,0,0,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,deploy_medium,827,827,0,0,0,0,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,not_assessed,4864,0,0,0,4864,0,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,partner,1458,1019,214,225,0,369,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,preserve,116,60,3,53,0,42,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,secure,228,0,0,0,228,0,,,
+rel-22bf11067f0a,bundle,posture_cell,baseline_choice,watch,5374,4971,159,244,0,397,,,
+rel-22bf11067f0a,bundle,posture_cell,spec,need_minus,,,,,,,206,4,local: Need threshold 0.62 (-0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,need_plus,,,,,,,210,14,local: Need threshold 0.72 (+0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,prize_minus,,,,,,,35,1,local: Prize threshold 0.55 (-0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,prize_plus,,,,,,,184,0,local: Prize threshold 0.65 (+0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,cp_minus,,,,,,,24,2,local: Competitive Position bar 0.7 (-0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,cp_plus,,,,,,,19,0,local: Competitive Position bar 0.8 (+0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,cp_strict,,,,,,,6,0,local: Competitive Position at or above 0.75 (not strictly above)
+rel-22bf11067f0a,bundle,posture_cell,spec,deployment_minus,,,,,,,0,0,local: Deployment threshold 0.55 (-0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,deployment_plus,,,,,,,0,0,local: Deployment threshold 0.65 (+0.05)
+rel-22bf11067f0a,bundle,posture_cell,spec,large_min4,,,,,,,205,66,structural: Large-yard case on 4 of 8 commodity signals (not 5)
+rel-22bf11067f0a,bundle,posture_cell,spec,large_min6,,,,,,,159,0,structural: Large-yard case on 6 of 8 commodity signals (not 5)
+rel-22bf11067f0a,bundle,posture_cell,spec,position_first_off,,,,,,,7,0,structural: Large-yard case before Competitive Position (position_first off)
+rel-22bf11067f0a,bundle,posture_cell,spec,deployment_fallback,,,,,,,0,0,"structural: Deployment threshold 0.67 (the value of the TS fallback DEFAULT_THRESHOLDS.deployment, also in the R sensitivity grid)"
+rel-22bf11067f0a,bundle,posture_cell,driver,cp_contender_pct,,,,,,,45,,
+rel-22bf11067f0a,bundle,posture_cell,driver,cp_inclusive_rule,,,,,,,6,,
+rel-22bf11067f0a,bundle,posture_cell,driver,large_yard_min_signals,,,,,,,430,,
+rel-22bf11067f0a,bundle,posture_cell,driver,position_first,,,,,,,7,,
+rel-22bf11067f0a,bundle,posture_cell,driver,strategic_industrial_value,,,,,,,220,,
+rel-22bf11067f0a,bundle,posture_cell,driver,supply_chain_need,,,,,,,434,,
+rel-22bf11067f0a,bundle,posture_cell,not_runnable,market-only gate 0.33 / Unknown counted 0.5,,,,,,,,,market-only gate 0.33 / Unknown counted 0.5 (needs node attributes)
+rel-22bf11067f0a,bundle,posture_cell,not_runnable,need floor 0.05,,,,,,,,,need floor 0.05 (needs supply_chain_need_score and the uncapped percentile)
+rel-22bf11067f0a,bundle,posture_cell,not_runnable,deployment needing >= 2 families,,,,,,,,,deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle)
+rel-22bf11067f0a,bundle,posture_cell,not_runnable,need-floor-cap-aware need 0.60,,,,,,,,,need-floor-cap-aware need 0.60 (the bundle does not mark capped need)
+rel-22bf11067f0a,bundle,posture_cell,not_runnable,prize family weights,,,,,,,,,prize family weights (needs the family scores of every cell)
+rel-22bf11067f0a,bundle,aib_node,all,all,77,37,15,22,3,36,,,
+rel-22bf11067f0a,bundle,aib_node,baseline_choice,BUILD,51,27,5,19,0,23,,,
+rel-22bf11067f0a,bundle,aib_node,baseline_choice,COORDINATE,1,0,0,1,0,1,,,
+rel-22bf11067f0a,bundle,aib_node,baseline_choice,INSUFFICIENT DATA,3,0,0,0,3,0,,,
+rel-22bf11067f0a,bundle,aib_node,baseline_choice,LOW INTERVENTION,21,10,10,1,0,11,,,
+rel-22bf11067f0a,bundle,aib_node,baseline_choice,MANAGE SPECIALIZATION,1,0,0,1,0,1,,,
+rel-22bf11067f0a,bundle,aib_node,spec,china_50,,,,,,,21,,
+rel-22bf11067f0a,bundle,aib_node,spec,conservative,,,,,,,3,,
+rel-22bf11067f0a,bundle,aib_node,spec,growth_1.25x,,,,,,,1,,
+rel-22bf11067f0a,bundle,aib_node,spec,growth_unlimited,,,,,,,1,,
+rel-22bf11067f0a,bundle,aib_node,spec,largest_stage,,,,,,,16,,
+rel-22bf11067f0a,bundle,aib_node,spec,largest_subsector,,,,,,,18,,
+rel-22bf11067f0a,bundle,aib_node,spec,largest_technology,,,,,,,12,,
+rel-22bf11067f0a,bundle,aib_node,spec,release,,,,,,,10,,
+rel-22bf11067f0a,bundle,aib_node,spec,trade_only,,,,,,,1,,
