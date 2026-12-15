@@ -2,7 +2,7 @@
   "schema": "osi-country-brief-lint",
   "iso3": "FRA",
   "src_sha256": "14cb6c3026a6da15a4507fb0fbe05c8cdb769f19b3eb042e7bd788ffd143a38d",
-  "facts_sha256": "3d7829a831e887027e917f65eb63360ba8851bdd10b0e57a1ac229753926e452",
+  "facts_sha256": "93959b9769a281a40fbfc8f317440b713108a88b5d6db867bd916d9f097f5942",
   "claims_sha256": "ce4cb890ca46c1b0f7d0f66709d68b4c40b87155d39db4b6b170e990f2283095",
   "words": 2583,
   "words_tables": 1835,

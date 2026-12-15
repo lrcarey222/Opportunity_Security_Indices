@@ -2,7 +2,7 @@
   "schema": "osi-country-brief-lint",
   "iso3": "JPN",
   "src_sha256": "8bca1d29f4b41f6c696aa7c4ab6b69dcd8346efb88bdf81154d67ebfb3a30cb4",
-  "facts_sha256": "48d303855215d48a0a57e23fc1f07a0353db6da9d9e7afbc2ea6e6f4f02fc284",
+  "facts_sha256": "88bbde4d43d8bbd1ae03ac35bb1e2e2739f820ee2cebf6fb3064d98361ef413f",
   "claims_sha256": "e7c04d275b8bf8dcf1aab40b854e9fd78f1480d2ecdc455477e2b50ebad81309",
   "words": 2523,
   "words_tables": 2049,

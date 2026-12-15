@@ -21,9 +21,9 @@
       "src": ["neis_strategy"],
       "m": "the date of the data release"
     },
-    "posture_created": "2026-12-14T13:10:45Z",
+    "posture_created": "2026-12-14T23:07:43Z",
     "aib_created": "2026-12-11T15:10:53Z",
-    "git_commit": "6c6316e8",
+    "git_commit": "59b8755f",
     "editions": {
       "posture_edition": "dashboard data of 14 December 2026",
       "aib_edition": "run of 11 December 2026",
@@ -7001,8 +7001,8 @@
           "m": "the configured benchmark of the policy design for gas networks and use (deploy_medium|diversified_global)"
         },
         "exit": {
-          "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
-          "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "v": "Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "d": "Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
           "m": "the configured exit of the policy design for gas networks and use (deploy_medium|diversified_global)"
         }
@@ -8335,8 +8335,8 @@
           "m": "the configured benchmark of the policy design for clean hydrogen production and use (deploy_medium|diversified_global)"
         },
         "exit": {
-          "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
-          "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "v": "Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "d": "Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
           "m": "the configured exit of the policy design for clean hydrogen production and use (deploy_medium|diversified_global)"
         }
@@ -13806,8 +13806,8 @@
           "m": "the configured benchmark of the policy design for wind power (deploy_medium|diversified_global)"
         },
         "exit": {
-          "v": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
-          "d": "Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "v": "Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
+          "d": "Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.",
           "src": ["neis_strategy", "posture_design"],
           "m": "the configured exit of the policy design for wind power (deploy_medium|diversified_global)"
         }
