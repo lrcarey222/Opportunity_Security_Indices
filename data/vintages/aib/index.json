@@ -123,8 +123,8 @@
       "created": "2026-12-15T13:13:12Z",
       "git_commit": "df7e93be",
       "doc_file": "compacts.82f3bb30.json",
-      "bundle_commit": null,
-      "provisional": true,
+      "bundle_commit": "c30a2cba",
+      "provisional": false,
       "method": {
         "id": "m-5dadfa91"
       },
