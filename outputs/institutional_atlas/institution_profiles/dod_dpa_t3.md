@@ -41,7 +41,7 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 |---|---|---|---|
 | US-DPA-T3-MATERIALS | obligated | $1.02bn | FALSE |
 | US-DPA-T3-MATERIALS | outlaid | $996.2m | FALSE |
-| US-DPA-DETERMINATIONS | obligated | $            1 | TRUE |
+| US-DPA-DETERMINATIONS | obligated | $1 | TRUE |
 | US-DPA-DETERMINATIONS | outlaid | $17.3m | TRUE |
 
 ### Financial position (measures are not additive)

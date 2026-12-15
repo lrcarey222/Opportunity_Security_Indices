@@ -84,8 +84,8 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DOE-COAL-PLANT-FUNDING | outlaid | $308.1m | FALSE |
 | US-45U-NUCLEAR | tax_expenditure_revenue_loss | $2.59bn | FALSE |
 | US-48C-ALLOCATIONS | tax_expenditure_revenue_loss | $1.68bn | FALSE |
-| US-DPA-DETERMINATIONS | obligated | $            1 | TRUE |
-| US-IRA-DPA-30001 | obligated | $            1 | TRUE |
+| US-DPA-DETERMINATIONS | obligated | $1 | TRUE |
+| US-IRA-DPA-30001 | obligated | $1 | TRUE |
 | US-DPA-DETERMINATIONS | outlaid | $17.3m | TRUE |
 | US-IRA-DPA-30001 | outlaid | $17.3m | TRUE |
 

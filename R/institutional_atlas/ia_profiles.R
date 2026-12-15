@@ -13,7 +13,7 @@ ia_md_table <- function(df, cols = names(df), headers = cols, max_rows = 60) {
 }
 
 ia_fmt_usd <- function(x) {
-  ifelse(is.na(x), "", ifelse(abs(x) >= 1e9, sprintf("$%.2fbn", x / 1e9), ifelse(abs(x) >= 1e6, sprintf("$%.1fm", x / 1e6), sprintf("$%s", format(round(x), big.mark = ",")))))
+  ifelse(is.na(x), "", ifelse(abs(x) >= 1e9, sprintf("$%.2fbn", x / 1e9), ifelse(abs(x) >= 1e6, sprintf("$%.1fm", x / 1e6), paste0("$", formatC(round(x), format = "f", digits = 0, big.mark = ",")))))
 }
 
 ia_get <- function(df, id_col, id, field) { v <- df[[field]][match(id, df[[id_col]])]; if (is.null(v) || !length(v)) NA_character_ else v }
