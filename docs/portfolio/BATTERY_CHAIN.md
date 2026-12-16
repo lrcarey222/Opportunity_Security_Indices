@@ -191,6 +191,44 @@ See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
   - production location: about 3 Mt CO2e avoided over plant lifetimes;
   - deployment kept going if the cutoff happens: about 22 Mt (121 Mt for a 3-year cutoff).
 
+### Net-zero demand (`--demand=net_zero`)
+
+US cell demand in 2035 on a path to net zero by 2050 is about 1,430 GWh (EV 1,200, storage 230), against 410 GWh in the central case. Source: `research/net_zero_demand.md`. No US-specific source exists; the figure scales global IEA NZE. Everything else (pipeline, partners, options) stays at the central case. With demand far above the central case, domestic NMC cells are now capped at the pipeline's output (`pipeline_dom`).
+
+- **Every cell floor is infeasible with today's option set**, even 50% or NMC-only 80%.
+- **Budget runs:**
+  - no new money gives 7% coverage;
+  - $1bn a year gives 20% ($10.6bn PV);
+  - $4bn a year gives 27% ($20.1bn PV).
+- **Why coverage stops at 27%:** the option sizes were set for central demand, and there is no NMC cell plant option.
+- **In GWh,** 27% is about 380 GWh of trusted cells, more than the central 80% target protects (about 330 GWh).
+- **With every option size cap multiplied by 4** (`--programme-scale=4`, a partial run that crashed later), 50% by 2035 becomes feasible at about $46bn. 80% is still infeasible.
+
+### Security, climate and cost together (`frontier_cost_transition.csv`)
+
+The optimiser can now target climate directly. The climate measure is transition potential: emissions avoided because EV and storage deployment continues during a cutoff, in Mt CO2e net of the no-new-policy baseline. It is conditional on the cutoff and not probability-weighted. Each cell below is the minimum federal PV for a common cell floor and a transition-potential floor, for 2035. The 3-year cutoff is shown in brackets. Method: [PORTFOLIO_MODEL_SPEC.md](PORTFOLIO_MODEL_SPEC.md), "Climate term".
+
+| Transition potential floor | No cell floor | Cells ≥ 50% | Cells ≥ 80% |
+|---|---|---|---|
+| None | $0 | $2.8bn, delivers 11 Mt ($3.9bn, 65 Mt) | $14.8bn, delivers 22 Mt ($17.3bn, 121 Mt) |
+| 10 Mt | $0.3bn ($0.1bn) | $2.9bn ($3.9bn) | $14.8bn ($17.3bn) |
+| 20 Mt | $2.0bn ($0.2bn) | $3.3bn ($3.9bn) | $14.8bn ($17.3bn) |
+| 30 Mt | $9.2bn ($0.3bn) | $9.2bn ($3.9bn) | $17.0bn ($17.3bn) |
+| 35 Mt (about the 1-year maximum) | $19.8bn | $19.8bn | $19.8bn |
+| 100 Mt (3-year) | – | ($6.1bn) | ($17.3bn) |
+| 150 Mt (3-year) | – | ($13.4bn) | ($19.6bn) |
+
+The trade-offs:
+
+- **Climate and security buy different things.**
+  - The cheapest climate portfolio protects NMC deployment first, through a graphite stockpile and allied pCAM, NMC cathode and NMC cell offtake. NMC cells avoid more emissions per GWh than storage LFP cells.
+  - It reaches the 80% portfolio's 22 Mt for about $2–3bn, against $14.8bn. Lowest cell coverage is then only about 30%, because LFP storage is left exposed.
+- **Security already buys most of the climate value.**
+  - An 80% cell floor delivers 22 Mt (1-year) or 121 Mt (3-year) at no extra cost.
+  - Raising that to 30 Mt (1-year) adds $2.2bn. Raising it to 150 Mt (3-year) adds $2.3bn.
+- **A 3-year cutoff makes climate insurance cheap.** A graphite stockpile alone gives about 50 Mt for $0.5bn, and allied offtake takes it to about 125 Mt for $6.1bn. This is because more deployment is lost, not deferred, in a long cutoff (forgone share 0.6 against 0.35–0.4).
+- **The 1-year ceiling is about 35–40 Mt.** Beyond that, no portfolio in the option set keeps more deployment going.
+
 ## What it says
 
 1. **The NMC chain is nearly secure on today's pipeline.**

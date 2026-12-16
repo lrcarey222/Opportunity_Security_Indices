@@ -91,6 +91,15 @@ The decision unit is a **policy intervention or package applied to one capabilit
 - `max_resilience`: maximise m, where m × demand_c ≤ available supply for every required c, d and y (a maximin coverage).
 - `weighted`: user weights over normalised metrics. Labelled **normative** in configuration and outputs.
 
+**Climate term (transition potential).** The emissions avoided because deployment continues during a disruption can enter the optimiser, not just the outputs.
+- **Expression:** Σ over stages with a deployment-emissions value of k_c × trusted supply_c, for one disruption and year. The defaults are the scenario's first disruption and last resilience year (`objective.climate_disruption`, `objective.climate_year`).
+- **Weight:** k_c = `pm_tp_coef()` = disruption years × forgone share × avoided Mt per unit, floored at 0. The same weights drive the climate and baseline reporting LPs and `transition_potential_mt`, so the optimiser and the report agree.
+- **Two uses:**
+  - `weights.transition` in the weighted objective;
+  - `epsilon.transition_min`, a floor on *net* potential in Mt over the no-new-policy baseline. `pm_run` solves the baseline LP once, stores it as `epsilon.transition_baseline_mt`, and adds it to the row.
+- **Trade-off surface:** `pm_frontier_transition()` returns the minimum fiscal cost for each pair of (common cell floor, transition floor). It writes `frontier_cost_transition.csv` when a scenario file has `frontiers.cost_transition`.
+- **Caveat:** the potential is conditional on the disruption occurring; it is not probability-weighted.
+
 Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins. `max_resilience` is solved lexicographically: maximise m, then minimise fiscal PV with m held at its optimum. A tie-break weight alone falls below GLPK's tolerance.
 
 `demand_mult` may be one number or a list by capability (with `default`), for stages growing at different rates.

@@ -6,8 +6,8 @@
 # Baselines: plant-by-plant pipeline (research/pipeline.md). Policy options: current law (research/current_law.md).
 # Graphite options are taken from the graphite pilot dataset. Config: config/portfolio/pilot_us/battery_chain.yml.
 #
-# Usage: Rscript scripts/61_build_portfolio_battery_chain.R [--demand=low|central|high] [--disruption-years=1|3]
-#          [--pipeline=central|slip] [--links=on|off] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
+# Usage: Rscript scripts/61_build_portfolio_battery_chain.R [--demand=low|central|high|net_zero] [--disruption-years=1|3]
+#          [--pipeline=central|slip] [--links=on|off] [--programme-scale=1] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
 # Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks]/ (GENERATED),
 #        config/portfolio/scenarios_<that name>.yml (GENERATED from pilot_us/battery_chain_scenarios.yml) and
 #        outputs/portfolio/pilot_us/battery_chain/chain_packages_<name>.csv
@@ -25,18 +25,27 @@ for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.
 opt <- function(name, default) { a <- grep(paste0("^--", name, "="), commandArgs(trailingOnly = TRUE), value = TRUE); if (length(a)) sub(paste0("^--", name, "="), "", a[1]) else default }
 case <- opt("demand", "central"); dy <- opt("disruption-years", "1"); pipe <- opt("pipeline", "central"); links_on <- opt("links", "on") == "on"
 gds <- opt("graphite-dataset", "pilot_graphite_china_parity_learn-central_allied-central")
-stopifnot(case %in% c("low", "central", "high"), dy %in% c("1", "3"), pipe %in% c("central", "slip"))
+psk <- as.numeric(opt("programme-scale", "1"))   # multiplies every option size cap (plants, offtake, stockpile, graphite tranches)
+stopifnot(dy %in% c("1", "3"), pipe %in% c("central", "slip"))
 cfg_dir <- file.path(repo_root, "config", "portfolio")
 bc <- yaml::read_yaml(file.path(cfg_dir, "pilot_us", "battery_chain.yml"))
+if (psk != 1) {
+  for (id in names(bc$programmes)) bc$programmes[[id]]$max_plants <- ceiling(bc$programmes[[id]]$max_plants * psk)
+  for (id in names(bc$allied)) { a <- bc$allied[[id]]
+    if (!is.null(a$max_plants)) bc$allied[[id]]$max_plants <- ceiling(a$max_plants * psk)
+    if (!is.null(a$cap)) bc$allied[[id]]$cap <- a$cap * psk }
+  for (id in names(bc$stockpiles)) bc$stockpiles[[id]]$max_tranches <- ceiling(bc$stockpiles[[id]]$max_tranches * psk)
+}
+if (!case %in% names(bc$segments$ev$gwh[["2030"]])) stop("--demand must be one of: ", paste(names(bc$segments$ev$gwh[["2030"]]), collapse = ", "))
 name <- paste0("pilot_battery_chain", if (case != "central") paste0("_demand-", case) else "", if (dy != "1") paste0("_dy", dy) else "",
-               if (pipe != "central") paste0("_", pipe) else "", if (!links_on) "_nolinks" else "")
+               if (pipe != "central") paste0("_", pipe) else "", if (!links_on) "_nolinks" else "", if (psk != 1) paste0("_progx", psk) else "")
 out_dir <- file.path(cfg_dir, name); dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 od <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "battery_chain"); dir.create(od, recursive = TRUE, showWarnings = FALSE)
 
 # --- demand by stage, 2030 and 2035 ---------------------------------------------------------------------------------
 it <- bc$intensity
 stage_demand <- function(yr) {
-  seg <- function(s) bc$segments[[s]]$gwh[[yr]][[case]]; lfp <- function(s) bc$segments[[s]]$lfp_share[[yr]]
+  seg <- function(s) bc$segments[[s]]$gwh[[yr]][[case]]; lfp <- function(s) { v <- bc$segments[[s]]$lfp_share[[yr]]; if (is.list(v)) v[[if (case %in% names(v)) case else "default"]] else v }
   cn <- seg("ev") * (1 - lfp("ev")) + seg("storage") * (1 - lfp("storage")); cl <- seg("ev") * lfp("ev") + seg("storage") * lfp("storage")
   camn <- cn * it$cam_nmc_t_per_gwh / 1000; caml <- cl * it$cam_lfp_t_per_gwh / 1000
   c(US_CELLS_NMC = cn, US_CELLS_LFP = cl, US_CAM_NMC = camn, US_CAM_LFP = caml,
@@ -52,6 +61,11 @@ dom <- function(s, yr) as.numeric(bl[[s]]$dom[[yr]] %||% 0); par <- function(s, 
 d30["US_PCAM"] <- dom("cam_nmc", "2030") * it$pcam_t_per_t_cam; d35["US_PCAM"] <- dom("cam_nmc", "2035") * it$pcam_t_per_t_cam
 
 # --- capabilities -----------------------------------------------------------------------------------------------------
+# NMC cells: domestic = dom_share x demand, capped at the pipeline's trusted NMC output (pipeline_dom). The cap binds only
+# when demand is far above the central case (e.g. --demand=net_zero); then the baseline is absolute plus committed additions.
+nmc_dem <- function(yr) (if (yr == "2030") d30 else d35)[["US_CELLS_NMC"]]
+nmc_dom <- function(yr) min(bl$cells_nmc$dom_share * nmc_dem(yr), as.numeric(bl$cells_nmc$pipeline_dom[[yr]] %||% Inf))
+nmc_capped <- any(vapply(c("2030", "2035"), function(yr) nmc_dom(yr) < bl$cells_nmc$dom_share * nmc_dem(yr) - 1e-9, logical(1)))
 cap_row <- function(id, label, unit, stage, posture, src, dm, pm, shares = FALSE) {
   D <- d30[[id]]
   data.frame(capability_id = id, label = label, family = "batteries", tech_id = "Batteries", stage_id = stage, aib_posture = posture,
@@ -67,7 +81,7 @@ caps <- rbind(
   cap_row("US_CAM_LFP", "LFP cathode active material (kt)", "kt/yr", "Components", "catch_up", paste(SRC_P, "EV-PCAM-LFP;EV-BATPAC6", sep = ";"), dom("cam_lfp", "2030"), par("cam_lfp", "2030")),
   cap_row("US_GRAPHITE", "Battery-grade graphite (kt AAM)", "kt/yr", "Components", "secure", paste(SRC_P, "EV-BATPAC6;EV-COMTRADE-GRA", sep = ";"), dom("graphite", "2030"), par("graphite", "2030")),
   cap_row("US_CELLS_NMC", "NMC/NCA lithium-ion cells (GWh)", "GWh/yr", "Assembly", "preserve", paste(SRC_P, "EV-IEA-GEVO-US-OUTLOOK", sep = ";"),
-          bl$cells_nmc$dom_share * d30[["US_CELLS_NMC"]], bl$cells_nmc$par_share * d30[["US_CELLS_NMC"]], shares = TRUE),
+          nmc_dom("2030"), bl$cells_nmc$par_share * d30[["US_CELLS_NMC"]], shares = !nmc_capped),
   cap_row("US_CELLS_LFP", "LFP lithium-ion cells (GWh)", "GWh/yr", "Assembly", "catch_up", paste(SRC_P, "EV-PCAM-LFP;EV-IEA-GEVO-US-OUTLOOK", sep = ";"), dom("cells_lfp", "2030"), par("cells_lfp", "2030")))
 demand_mult_2035 <- round(d35[caps$capability_id] / d30[caps$capability_id], 4)
 
@@ -129,6 +143,10 @@ for (s in list(c("lithium", "US_LI_CHEM"), c("pcam", "US_PCAM"), c("cam_nmc", "U
   committed(paste0(toupper(s[1]), "_COMMITTED_DOM"), s[2], dom(s[1], "2035") - dom(s[1], "2030"), "domestic")
   committed(paste0(toupper(s[1]), "_COMMITTED_PAR"), s[2], par(s[1], "2035") - par(s[1], "2030"), "sourcing", "KOR")
 }
+if (nmc_capped) {
+  committed("CELLS_NMC_COMMITTED_DOM", "US_CELLS_NMC", nmc_dom("2035") - nmc_dom("2030"), "domestic")
+  committed("CELLS_NMC_COMMITTED_PAR", "US_CELLS_NMC", bl$cells_nmc$par_share * (nmc_dem("2035") - nmc_dem("2030")), "sourcing", "KOR")
+}
 new <- pm_rows_to_df(rows)
 
 # --- graphite options from the graphite pilot dataset (authorities aligned with current law) ----------------------------
@@ -138,6 +156,7 @@ gdis <- utils::read.csv(file.path(gdir, "disruptions.csv"), colClasses = "charac
 for (cc in setdiff(names(new$interventions), names(giv))) giv[[cc]] <- ""
 dom_g <- giv$delivery == "domestic" & giv$institution == "DOE_LPO"
 giv$institution[dom_g] <- au$materials$institution; giv$authority[dom_g] <- au$materials$authority; giv$authority_status[dom_g] <- au$materials$status
+if (psk != 1) { nt <- suppressWarnings(as.numeric(giv$n_tranches)); ok <- !is.na(nt); giv$n_tranches[ok] <- as.character(ceiling(nt[ok] * psk)) }
 iv <- rbind(new$interventions, giv[, names(new$interventions)])
 
 # --- outcomes: US direct jobs and production-location emissions on domestic plant rows; outcome_params for pm_outcomes() ---

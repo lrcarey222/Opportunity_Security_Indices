@@ -26,6 +26,16 @@ pm_outcome_param <- function(data, key, cid = "*") {
   if (nrow(hit)) hit$value[1] else NA_real_
 }
 
+# Transition-potential weight of one unit of trusted supply of a capability during a disruption (Mt CO2e per unit):
+# disruption_years x forgone_share x avoided Mt per unit. NA if the capability has no deployment-emissions value.
+# The same weight drives the climate objective term, the climate/baseline reporting LPs and transition_potential_mt.
+pm_tp_coef <- function(data, cid) {
+  a <- pm_outcome_param(data, "deploy_avoided_mt_per_unit", cid)
+  if (is.na(a)) return(NA_real_)
+  dy <- pm_outcome_param(data, "disruption_years"); ls <- pm_outcome_param(data, "forgone_share", cid)
+  (if (is.na(dy)) 1 else dy) * (if (is.na(ls)) 1 else ls) * a
+}
+
 pm_outcomes <- function(results, data) {
   tt <- results$totals; cov <- results$coverage
   inv <- pm_num0(tt$investment); invp <- pm_num0(tt$investment_private)

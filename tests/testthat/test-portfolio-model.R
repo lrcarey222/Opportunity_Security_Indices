@@ -326,4 +326,48 @@ test_that("outcomes: investment, baseline supply and transition potential agains
   expect_equal(cl$trusted_supply, 100, tolerance = 1e-6)
   expect_equal(o$transition_potential_mt, 40 * 2 * 0.5 * 0.01, tolerance = 1e-9)
   expect_equal(o$transition_efficiency_mt_per_bn_investment, 0.4 / 0.2, tolerance = 1e-9)
+
+  # climate term: a net transition-potential floor buys the plant without any security floor; above what the plant can
+  # deliver it is infeasible; a weighted objective buys it only when the climate weight outweighs the fiscal cost
+  sc0 <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0)), objective = list(type = "min_fiscal"))
+  r0 <- pm_run(d, sc0, duals = FALSE)
+  expect_equal(nrow(r0$results$portfolio), 0)
+  sce <- sc0; sce$objective$epsilon <- list(transition_min = 0.4)
+  re <- pm_run(d, sce, duals = FALSE)
+  expect_equal(re$status, "optimal")
+  expect_true("CAMPLANT" %in% re$results$portfolio$intervention_id)
+  expect_equal(re$results$outcomes$transition_potential_mt, 0.4, tolerance = 1e-6)
+  sce$objective$epsilon$transition_min <- 0.5
+  expect_equal(pm_run(d, sce, duals = FALSE)$status, "infeasible")
+  scw <- sc0; scw$objective <- list(type = "weighted", weights = list(fiscal = 1, transition = 1000))
+  expect_true("CAMPLANT" %in% pm_run(d, scw, duals = FALSE)$results$portfolio$intervention_id)
+  scw$objective$weights$transition <- 1
+  expect_equal(nrow(pm_run(d, scw, duals = FALSE)$results$portfolio), 0)
+})
+
+test_that("climate term: reported transition potential meets the net floor (signed weights, shared inputs)", {
+  skip_if_not_installed("Rglpk")
+  cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
+    unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
+    baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
+  iv <- pm_tiny_iv("CAMPLANT", cap = "CAM", grant = 10, gross_capacity = 40)
+  dis <- data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0)
+  sc <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0)), objective = list(type = "min_fiscal"))
+  # A: a second stage with a negative avoided value shares the input
+  opA <- data.frame(key = c("deploy_avoided_mt_per_unit", "deploy_avoided_mt_per_unit", "forgone_share", "disruption_years"),
+                    capability_id = c("CELL", "CELL2", "*", "*"), value = c(0.01, -0.01, 0.5, 2), note = "")
+  dA <- pm_tiny(list(iv), caps = rbind(cap("CELL", 60, 0, 40), cap("CELL2", 100, 0, 0), cap("CAM", 0, 50, 50)), disruptions = dis,
+    chain_links = data.frame(link_id = c("L1", "L2"), downstream = c("CELL", "CELL2"), input = "CAM", note = "", intensity = 1, partner_china_share = 0),
+    outcome_params = opA)
+  s1 <- sc; s1$objective$epsilon <- list(transition_min = 0.1)
+  rA <- pm_run(dA, s1, duals = FALSE)
+  expect_equal(rA$status, "optimal"); expect_gte(rA$results$outcomes$transition_potential_mt, 0.1 - 1e-6)
+  # B: two positive stages with different input intensities; the report must not move input to the lower-potential stage
+  opB <- data.frame(key = c("deploy_avoided_mt_per_unit", "deploy_avoided_mt_per_unit"), capability_id = c("CELL", "CELL2"), value = c(0.01, 0.0048), note = "")
+  dB <- pm_tiny(list(iv), caps = rbind(cap("CELL", 200, 0, 0), cap("CELL2", 400, 0, 0), cap("CAM", 0, 50, 50)), disruptions = dis,
+    chain_links = data.frame(link_id = c("L1", "L2"), downstream = c("CELL", "CELL2"), input = "CAM", note = "", intensity = c(1, 0.5), partner_china_share = 0),
+    outcome_params = opB)
+  s2 <- sc; s2$objective$epsilon <- list(transition_min = 0.39)
+  rB <- pm_run(dB, s2, duals = FALSE)
+  expect_equal(rB$status, "optimal"); expect_gte(rB$results$outcomes$transition_potential_mt, 0.39 - 1e-6)
 })

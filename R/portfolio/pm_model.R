@@ -261,6 +261,17 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   op <- data$outcome_params
   dcaps <- if (!is.null(op) && nrow(op)) intersect(op$capability_id[op$key == "deploy_avoided_mt_per_unit"], capt$capability_id) else character(0)
   for (cid in dcaps) for (d in dis) for (yr in ryears) stage_expr(cid, d, yr)
+  # climate term: gross transition potential (Mt) of trusted supply in one disruption and year, default the first listed
+  # disruption and the last resilience year. Net potential = this minus the no-new-policy baseline (pm_run adds it to the
+  # epsilon row). Weights are pm_tp_coef(), signed, exactly as in the reporting LPs and transition_potential_mt.
+  tp_d <- sc$objective$climate_disruption %||% dis[1]
+  tp_y <- as.integer(sc$objective$climate_year %||% (if (length(ryears)) max(ryears) else NA))
+  tpv <- list(vars = integer(0), coefs = numeric(0), const = 0, disruption = tp_d, year = tp_y)
+  if (length(dcaps) && tp_d %in% dis && isTRUE(tp_y %in% ryears)) for (cid in dcaps) {
+    k <- pm_tp_coef(data, cid); if (is.na(k) || k == 0) next
+    e <- stage_expr(cid, tp_d, tp_y)
+    tpv$vars <- c(tpv$vars, e$vars); tpv$coefs <- c(tpv$coefs, k * e$coefs); tpv$const <- tpv$const + k * e$const
+  }
   # material balance: what domestic makers and backfill draw from an input cannot exceed the input's trusted supply
   for (key in names(pool)) {
     pl <- pool[[key]]; e <- stage_cov[[key]]$expr
@@ -309,6 +320,11 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   if (!is.null(eps$afford_max)) addrow("eps_afford_max", "epsilon", affv$vars, affv$coefs, "<=", eps$afford_max, req = TRUE, scale = abs(eps$afford_max) + 1)
   if (!is.null(eps$jobs_min)) addrow("eps_jobs_min", "epsilon", jobv$vars, jobv$coefs, ">=", eps$jobs_min, req = TRUE, scale = abs(eps$jobs_min) + 1)
   if (!is.null(eps$competitive_min)) addrow("eps_competitive_min", "epsilon", compv$vars, compv$coefs, ">=", eps$competitive_min, req = TRUE, scale = abs(eps$competitive_min) + 1)
+  if (!is.null(eps$transition_min)) {   # net Mt over the no-new-policy baseline (transition_baseline_mt, set by pm_run)
+    if (!length(tpv$vars)) stop("epsilon transition_min needs deploy_avoided_mt_per_unit outcome_params and the climate disruption/year among the scenario's disruptions and resilience years")
+    tb <- as.numeric(eps$transition_baseline_mt %||% 0)
+    addrow("eps_transition_min", "epsilon", tpv$vars, tpv$coefs, ">=", eps$transition_min + tb - tpv$const, req = TRUE, scale = abs(eps$transition_min) + 1)
+  }
 
   # ---- objective ----
   nv <- length(vn); obj <- numeric(nv); maximize <- TRUE
@@ -326,6 +342,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     if (!is.null(wt$affordability)) acc(affv, -wt$affordability / s("affordability"))
     if (!is.null(wt$competitive)) acc(compv, wt$competitive / s("competitive"))
     if (!is.null(wt$fiscal)) acc(fisv, -wt$fiscal / s("fiscal"))
+    if (!is.null(wt$transition)) acc(tpv, wt$transition / s("transition"))
     acc(fisv, -1e-6)
   } else stop("Unknown objective type: ", obj_type)
 
@@ -349,7 +366,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     metrics = list(fiscal_pv = sc_fiscal_pv, exposure = sc_exposure, econ_pv = sc_econ, resource_pv = sc_res, emissions = sc_em,
                    jobs = sc_jobs, afford_pv = sc_aff, competitive = sc_comp, partner_benefit = sc_pben, partner_fiscal = sc_pfis,
                    investment = sc_inv, investment_private = sc_invp),
-    expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv),
+    expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv, transition = tpv),
     var = data.frame(name = vn, type = vt, lb = vlb, ub = vub),
     row = data.frame(name = rn, group = rg, dir = rdir, rhs = rrhs, requirement = rreq, scale = rscale),
     A = list(i = ri, j = ci, v = vv, nrow = length(rn), ncol = nv), obj = obj, maximize = maximize, mvar = mvar, stage_cov = stage_cov, flow_vars = flow_vars,

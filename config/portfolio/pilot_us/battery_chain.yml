@@ -7,8 +7,13 @@
 # ---- driver: US cell demand in two segments (IEA GEVO 2026 STEPS US cell output 340 GWh 2030 / 410 GWh 2035 includes
 # stationary storage [D/J], Annex C p.271; storage from SEIA/Benchmark, Wood Mackenzie and BNEF [D/J]; research/pcam_lfp.md)
 segments:
-  ev:      {gwh: {"2030": {low: 160, central: 220, high: 300}, "2035": {low: 200, central: 270, high: 380}}, lfp_share: {"2030": 0.20, "2035": 0.30}}   # LFP share [J] (0.10-0.35)
-  storage: {gwh: {"2030": {low: 90,  central: 120, high: 150}, "2035": {low: 100, central: 140, high: 200}}, lfp_share: {"2030": 0.95, "2035": 0.95}}   # [S/J] LFP >90% of storage
+  ev:      {gwh: {"2030": {low: 160, central: 220, high: 300, net_zero: 450}, "2035": {low: 200, central: 270, high: 380, net_zero: 1200}},
+            lfp_share: {"2030": {default: 0.20, net_zero: 0.30}, "2035": {default: 0.30, net_zero: 0.45}}}   # LFP share [J] (0.10-0.35; net zero 0.15-0.60)
+  storage: {gwh: {"2030": {low: 90,  central: 120, high: 150, net_zero: 160}, "2035": {low: 100, central: 140, high: 200, net_zero: 230}}, lfp_share: {"2030": 0.95, "2035": 0.95}}   # [S/J] LFP >90% of storage
+# net_zero [D/J] (research/net_zero_demand.md): a delayed-start US path consistent with net zero by 2050. EV 2030 = 15.5 M LDV x 40% EV x 69 kWh
+# + MHDV ~40 GWh; EV 2035 = 95% LDV EV x 72 kWh + MHDV ~120 GWh (IEA GEVO 2026 global NZE ~9 TWh in 2035 x 12-15% US share = 1.1-1.35 TWh;
+# 2035 Report >1.3 TWh). Storage ~40 GW x 4 h (2030), ~50 GW x 4.5 h (2035), within NREL 100%-clean-by-2035 install rates. Ranges: EV 300-700 /
+# 900-1,400; storage 120-200 / 150-350. No US-specific net-zero battery GWh source exists; global scaling and 2020-22 US pathways.
 
 # ---- intensities (BatPaC 6.0 designs incl. yields 0.941 x 0.95 = 1.119; research/pcam_lfp.md)
 intensity:
@@ -54,7 +59,7 @@ baseline:
     cam_nmc:   {dom: {"2030": 73.9, "2035": 96.2}, par: {"2030": 140, "2035": 170}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
     cam_lfp:   {dom: {"2030": 8.8, "2035": 10.5}, par: {"2030": 65, "2035": 100}}   # [D] dom; [J] partner = Korean LFP CAM ~50% to US
     graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 73.8, "2035": 73.8}} # [D] dom; [D] partner = 2024 non-China imports
-    cells_nmc: {dom_share: 0.90, par_share: 0.05}   # [D/J] pipeline trusted NMC output 224 GWh exceeds the 182 GWh NMC demand; capped at 90%
+    cells_nmc: {dom_share: 0.90, par_share: 0.05, pipeline_dom: {"2030": 224, "2035": 246.6}}   # [D/J] pipeline trusted NMC output 224 GWh exceeds the 182 GWh NMC demand; capped at 90%
     cells_lfp: {dom: {"2030": 92.9, "2035": 102.2}, par: {"2030": 5, "2035": 5}}   # [D] dom (Chinese-licensed lines at 0.5); [J] partner
   slip:
     lithium:   {dom: {"2030": 28,  "2035": 60.3}}
@@ -62,7 +67,7 @@ baseline:
     cam_nmc:   {dom: {"2030": 38,  "2035": 49.6}}
     cam_lfp:   {dom: {"2030": 0,   "2035": 2.5}}
     graphite:  {dom: {"2030": 5.1, "2035": 15.1}}
-    cells_nmc: {dom_share: 0.65}
+    cells_nmc: {dom_share: 0.65, pipeline_dom: {"2030": 152.8, "2035": 179}}
     cells_lfp: {dom: {"2030": 61.6, "2035": 73.9}}
 
 plants:

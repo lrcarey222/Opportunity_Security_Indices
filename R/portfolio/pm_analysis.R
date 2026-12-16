@@ -53,6 +53,30 @@ pm_frontier_epsilon <- function(data, cfg, spec) {
   }))
 }
 
+# Security-climate-cost surface: minimum fiscal cost for each pair of (common floor on spec$capabilities, net transition
+# potential floor in Mt over the no-new-policy baseline). Reports the delivered transition potential and lowest cell coverage.
+pm_frontier_transition <- function(data, cfg, spec) {
+  floors <- unlist(spec$floors %||% 0)
+  do.call(rbind, lapply(floors, function(f) do.call(rbind, lapply(unlist(spec$transition_min), function(tm) {
+    sc <- pm_set_floors(pm_compose_scenario(cfg, spec$base), spec$capabilities, f)
+    keep <- sc$objective[intersect(names(sc$objective), c("climate_disruption", "climate_year"))]
+    sc$objective <- c(list(type = "min_fiscal", epsilon = list(transition_min = tm)), keep)
+    if (!is.null(spec$climate_disruption)) sc$objective$climate_disruption <- spec$climate_disruption
+    if (!is.null(spec$climate_year)) sc$objective$climate_year <- spec$climate_year
+    sc$label <- sprintf("%s|floor=%.2f|transition_min=%g", spec$base, f, tm)
+    r <- pm_run(data, sc, duals = FALSE)
+    tp <- NA_real_; cov <- NA_real_
+    if (r$status == "optimal") {
+      o <- r$results$outcomes; m <- r$model$expr$transition
+      hit <- o[o$disruption %in% m$disruption & o$year %in% m$year, , drop = FALSE]
+      if (nrow(hit)) tp <- hit$transition_potential_mt[1]
+      cv <- r$results$coverage; cv <- cv[cv$capability_id %in% spec$capabilities & cv$disruption %in% m$disruption & cv$year %in% m$year, ]
+      if (nrow(cv)) cov <- min(cv$coverage)
+    }
+    pm_summary_row(r, list(floor = f, transition_min = tm, transition_potential_mt = tp, cell_coverage_min = cov))
+  }))))
+}
+
 # Interoperability dividend: identical requirements and objective under each international regime, per capability
 # family (floors only on that family) and for all families together. Dividend = independent - coordinated (fiscal
 # saving, positive = coordination cheaper) and coordinated - independent (net value). It can be zero or negative:
