@@ -1,0 +1,468 @@
+indicator_id,label,classification_code,year,value,unit,n_months,complete_year,value_note,source_id,classification_system,classification_version
+frb_g17.assemblies_autos,Autos,336111,1967,7.64166666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1968,9.15833333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1969,8.51666666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1970,6.70833333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1971,8.58333333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1972,8.85,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1973,9.56666666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1974,7.26666666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1975,6.75,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1976,8.49166666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1977,9.22384166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1978,9.18515,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1979,8.347475,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1980,6.314525,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1981,6.21985833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1982,5.07475833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1983,6.81498333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1984,7.75334166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1985,8.17645,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1986,7.79735833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1987,7.02605,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1988,7.04695,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1989,6.743125,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1990,6.06015,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1991,5.49989166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1992,5.64391666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1993,5.957075,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1994,6.53143333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1995,6.31526666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1996,6.0901,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1997,5.8822,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1998,5.5084,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,1999,5.572225,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2000,5.45116666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2001,4.80876666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2002,5.0238,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2003,4.467975,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2004,4.16564166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2005,4.25645833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2006,4.294475,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2007,3.86529166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2008,3.721925,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2009,2.1954,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2010,2.71906666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2011,2.95035,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2012,4.09709166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2013,4.351375,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2014,4.27770833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2015,4.15320833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2016,3.888925,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2017,3.007325,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2018,2.78335,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2019,2.50668333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2020,1.9021,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2021,1.57418333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2022,1.69210833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2023,1.748725,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2024,1.42579166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2025,1.278275,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_autos,Autos,336111,2026,1.19608,"million units, annual rate",10,FALSE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1979,0.426708333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1980,0.3256,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1981,0.277141666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1982,0.18115,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1983,0.195316666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1984,0.284191666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1985,0.276366666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1986,0.24245,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1987,0.299133333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1988,0.333991666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1989,0.2533,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1990,0.225441666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1991,0.175691666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1992,0.215258333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1993,0.263416666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1994,0.3311,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1995,0.3686,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1996,0.299658333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1997,0.337091666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1998,0.3778,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,1999,0.43345,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2000,0.393116666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2001,0.256508333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2002,0.264775,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2003,0.260758333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2004,0.361225,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2005,0.424133333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2006,0.462016666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2007,0.277716666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2008,0.222558333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2009,0.132483333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2010,0.145483333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2011,0.23945,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2012,0.268291666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2013,0.251216666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2014,0.282508333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2015,0.3154,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2016,0.2576,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2017,0.271641666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2018,0.328416666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2019,0.343358333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2020,0.238525,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2021,0.28745,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2022,0.317583333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2023,0.331833333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2024,0.335375,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2025,0.255783333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_heavy_medium_trucks,Heavy & medium trucks,336120,2026,0.29039,"million units, annual rate",10,FALSE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1977,2.96811666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1978,3.2599,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1979,2.58405,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1980,1.30256666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1981,1.39238333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1982,1.72098333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1983,2.25249166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1984,2.88483333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1985,3.17735,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1986,3.25139166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1987,3.50415,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1988,3.71501666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1989,3.75261666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1990,3.427575,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1991,3.19700833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1992,3.79095,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1993,4.58271666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1994,5.243275,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1995,5.27671666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1996,5.53715,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1997,5.90948333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1998,6.13471666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,1999,7.00941666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2000,6.87616666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2001,6.3851,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2002,7.17026666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2003,7.41480833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2004,7.430325,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2005,7.22409166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2006,6.45523333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2007,6.57641666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2008,4.68391666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2009,3.39958333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2010,4.86049166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2011,5.39081666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2012,5.94850833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2013,6.43895,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2014,7.11410833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2015,7.62400833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2016,7.94525833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2017,7.847175,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2018,8.18850833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2019,8.0413,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2020,6.71260833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2021,7.31183333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2022,7.99238333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2023,8.63949166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2024,8.79021666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2025,8.73375833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_light_trucks,Light trucks,336112,2026,9.12678,"million units, annual rate",10,FALSE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1967,9.234575,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1968,11.1126416666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1969,10.4983666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1970,8.47439166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1971,10.6900583333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1972,11.3624916666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1973,12.6326666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1974,10.000125,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1975,9.09929166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1976,11.542825,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1977,12.7846916666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1978,12.98795,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1979,11.3582416666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1980,7.942675,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1981,7.88936666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1982,6.97688333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1983,9.26279166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1984,10.9223833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1985,11.6301666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1986,11.2912166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1987,10.8293416666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1988,11.095975,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1989,10.7490416666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1990,9.71316666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1991,8.87259166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1992,9.650125,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1993,10.8032166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1994,12.105825,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1995,11.9605916666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1996,11.926925,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1997,12.128775,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1998,12.0209083333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,1999,13.0150833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2000,12.7204416666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2001,11.4503833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2002,12.4588666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2003,12.14355,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2004,11.9571916666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2005,11.9046833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2006,11.2117333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2007,10.7194166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2008,8.62841666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2009,5.72745,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2010,7.72505833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2011,8.58058333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2012,10.3138916666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2013,11.0415416666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2014,11.6742916666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2015,12.092625,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2016,12.0918083333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2017,11.1261166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2018,11.300275,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2019,10.8913666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2020,8.85323333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2021,9.173475,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2022,10.0020833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2023,10.7200666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2024,10.5513666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2025,10.267825,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_total_sa,Total assemblies,3361,2026,10.61328,"million units, annual rate",10,FALSE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1967,1.59290833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1968,1.95430833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1969,1.9817,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1970,1.76605833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1971,2.106725,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1972,2.51249166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1973,3.066,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1974,2.73345833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1975,2.3493,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1976,3.05115833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1977,3.560825,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1978,3.8028,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1979,3.01076666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1980,1.62818333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1981,1.66951666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1982,1.90211666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1983,2.44784166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1984,3.16904166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1985,3.45373333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1986,3.49384166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1987,3.803275,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1988,4.04901666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1989,4.00590833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1990,3.65300833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1991,3.3727,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1992,4.0062,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1993,4.84614166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1994,5.57439166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1995,5.64533333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1996,5.83681666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1997,6.246575,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1998,6.512525,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,1999,7.44286666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2000,7.26926666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2001,6.64163333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2002,7.43503333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2003,7.67556666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2004,7.79155833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2005,7.64820833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2006,6.91726666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2007,6.854125,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2008,4.9065,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2009,3.53206666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2010,5.00598333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2011,5.63026666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2012,6.21679166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2013,6.690175,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2014,7.39659166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2015,7.93941666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2016,8.20286666666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2017,8.1188,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2018,8.51695833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2019,8.38465833333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2020,6.95113333333333,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2021,7.59929166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2022,8.30999166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2023,8.971325,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2024,9.1256,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2025,8.98954166666667,"million units, annual rate",12,TRUE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.assemblies_trucks,All trucks (incl. heavy & medium),3361,2026,9.41717,"million units, annual rate",10,FALSE,annual mean of SAAR = approx. calendar-year units (million),frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1948,79.8081583333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1949,79.4550083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1950,99.9088,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1951,89.4867333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1952,74.4583833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1953,91.3697416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1954,76.3576666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1955,100.498683333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1956,78.9622,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1957,80.612,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1958,56.6192833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1959,72.4415666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1960,78.9258166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1961,67.4693166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1962,80.3343833333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1963,86.477125,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1964,85.5107333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1965,102.400816666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1966,93.8031083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1967,78.865525,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1968,90.1282583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1969,86.7993583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1970,66.43465,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1971,79.2583,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1972,83.340075,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1972,84.3668,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1972,79.7109083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1973,87.7864416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1973,91.776275,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1973,87.97535,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1974,84.4055916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1974,76.7225416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1974,69.58155,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1975,73.5116083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1975,66.108575,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1975,63.6782166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1976,78.3677666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1976,81.8398083333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1976,82.2576583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1977,82.37505,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1977,89.8794333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1977,90.2330166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1978,84.3839916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1978,90.6987583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1978,91.0277916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1979,83.9311583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1979,80.8063583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1979,79.7685166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1980,78.4431833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1980,59.6102833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1980,56.8749,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1981,76.7182083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1981,57.3071666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1981,59.4082916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1982,70.401,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1982,50.7806916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1982,52.134225,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1983,73.003375,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1983,67.268025,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1983,66.5105166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1984,79.01695,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1984,81.704875,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1984,78.0160583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1985,77.6817833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1985,83.425025,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1985,83.483325,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1986,78.0061666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1986,79.1887416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1986,80.129775,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1987,80.5179833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1987,77.8439166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1987,75.0078416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1988,83.7392333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1988,82.4381583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1988,78.1595833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1989,83.1210916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1989,80.856675,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1989,81.2256916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1990,81.421675,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1990,72.0712083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1990,71.8169166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1991,78.4694583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1991,64.3116666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1991,63.8539666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1992,79.6681083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1992,72.5554333333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1992,71.0562666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1993,80.4901,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1993,78.6576416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1993,79.192025,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1994,82.9047833333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1994,85.8534416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1994,86.7374333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1995,83.21295,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1995,83.1200583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1995,81.9749583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1996,82.1860833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1996,80.3322333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1996,81.683225,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1997,83.0282166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1997,81.7320333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1997,86.0063166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1998,81.487875,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1998,79.1339833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1998,83.437675,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,1999,80.4205416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,1999,83.7510333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,1999,91.540725,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2000,79.5693583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2000,81.545075,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2000,89.3248333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2001,73.5541666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2001,72.75925,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2001,80.1693666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2002,72.7783583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2002,79.0280333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2002,85.5045666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2003,73.9112416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2003,78.7946333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2003,85.4953083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2004,76.3844416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2004,77.3124916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2004,80.951725,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2005,78.4713333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2005,77.3938916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2005,79.3889666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2006,78.692525,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2006,72.0818083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2006,70.836275,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2007,79.0671416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2007,71.2061916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2007,72.147325,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2008,74.6317416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2008,57.8001416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2008,57.452225,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2009,65.2480166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2009,43.9179083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2009,44.2427083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2010,70.7535916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2010,59.2615333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2010,63.2226416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2011,73.6468333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2011,64.355625,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2011,66.9085416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2012,74.8877583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2012,70.7493583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2012,74.2211916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2013,75.1409166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2013,72.3352,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2013,77.1964083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2014,76.4399166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2014,77.3635,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2014,80.892925,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2015,76.9048833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2015,80.625775,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2015,84.609775,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2016,76.2082416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2016,80.2017083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2016,84.9218583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2017,76.9835333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2017,76.31085,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2017,75.7627666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2018,78.7003583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2018,77.0507583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2018,76.05335,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2019,77.0873583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2019,73.6497833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2019,73.379125,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2020,72.74235,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2020,61.62365,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2020,60.7849666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2021,77.3051916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2021,65.5710833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2021,60.8381833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2022,77.4159083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2022,71.3886916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2022,66.9672166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2023,76.899275,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2023,72.803375,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2023,69.933725,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2024,76.67895,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2024,68.0463833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2024,62.1502,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2025,76.7537333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2025,64.5912583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2025,58.0855583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: manufacturing (31-33),31-33,2026,76.92038,percent of capacity,10,FALSE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: motor vehicles & parts (3361-3363),3361-3363,2026,65.74164,percent of capacity,10,FALSE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: automobiles & light trucks (33611),33611,2026,58.87832,percent of capacity,10,FALSE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017

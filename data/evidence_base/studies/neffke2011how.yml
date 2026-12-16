@@ -1,0 +1,235 @@
+study:
+  study_id: neffke2011how
+  title: How Do Regions Diversify over Time? Industry Relatedness and the Development of New Growth Paths in Regions
+  authors:
+  - Neffke, Frank
+  - Henning, Martin
+  - Boschma, Ron
+  year: 2011
+  journal_or_publisher: 'Economic Geography 87(3): 237-265'
+  doi: 10.1111/j.1944-8287.2011.01121.x
+  working_paper_id: Papers in Evolutionary Economic Geography 09.16 (Utrecht, 2009)
+  url: http://econ.geo.uu.nl/peeg/peeg0916.pdf
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: Papers in Evolutionary Economic Geography 09.16, 16 October 2009 (the version read)
+    url: http://econ.geo.uu.nl/peeg/peeg0916.pdf
+    relation: earlier_working_paper
+  summary: Uses Swedish plant-level product data for 70 regions, 1969-2002, and a revealed-relatedness measure based on product
+    co-production within plants to ask how regional industrial portfolios evolve. Industries technologically close to a region's
+    existing portfolio are more likely to be present, more likely to enter within five years, and less likely to exit; regional
+    technological coherence persisted despite substantial turnover. Linear probability, probit and logit models, with controls
+    for region and industry size, all give the same signs. A case study of Linkoping shows exits of related industries cascading.
+    Estimates are conditional correlations, not causal effects of any policy. The working paper version was read; published
+    numbers may differ.
+  research_designs:
+  - observational_regression
+  - descriptive_statistics
+  - institutional_case_study
+  primary_design: observational_regression
+  pillars:
+  - sectors
+  themes:
+  - place_based
+  - sequencing
+  countries:
+  - SWE
+  technologies:
+  - manufacturing_general
+  study_period: 1969-2002
+  funding_conflicts: Not reported in sections read.
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+  - http://econ.geo.uu.nl/peeg/peeg0916.pdf
+  - https://api.crossref.org/works/10.1111/j.1944-8287.2011.01121.x
+  - https://ideas.repec.org/p/egu/wpaper/0916.html
+  review_status: draft_extraction
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: 'Read PEEG 09.16 working paper: abstract, Section 6 (pp. 25-28) incl. footnote 14. Published version not read.'
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: low
+      note: Closeness to portfolio is an outcome of past regional history; no exogenous variation.
+    identification_strategy:
+      rating: low
+      note: Cross-sectional and panel associations.
+    measurement_quality:
+      rating: moderate
+      note: Relatedness from within-plant co-production of products.
+    counterfactual_credibility:
+      rating: low
+      note: No counterfactual.
+    sample_coverage:
+      rating: high
+      note: All Swedish regions and manufacturing industries, 33 years.
+    statistical_uncertainty:
+      rating: moderate
+      note: Robust SEs reported.
+    robustness:
+      rating: moderate
+      note: Same signs across LPM, probit, logit and with size controls.
+    external_validity:
+      rating: moderate
+      note: Manufacturing in a small open economy; relatedness patterns are broadly replicated elsewhere.
+    transparency_reproducibility:
+      rating: moderate
+      note: Plant-product data from Statistics Sweden.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Core evidence on path dependence in regional diversification, e.g. whether ICE-related regions can enter EV/battery
+        activities.
+  bias_risks:
+    selection_bias:
+      level: some_concerns
+      note: Regions and industries differ in unobserved ways.
+    policy_endogeneity:
+      level: not_applicable
+      note: No policy evaluated.
+    reverse_causality:
+      level: some_concerns
+      note: Entering industries also change relatedness of the portfolio.
+    omitted_variables:
+      level: high
+      note: Regional amenities, policy and demand omitted.
+    pre_trend_violation:
+      level: not_applicable
+      note: Not an event design.
+    anticipation_effects:
+      level: not_applicable
+      note: Not applicable.
+    treatment_heterogeneity:
+      level: some_concerns
+      note: Effects vary by region size.
+    spillovers_to_controls:
+      level: not_applicable
+      note: No control group.
+    survivorship_bias:
+      level: low
+      note: Full population.
+    publication_bias:
+      level: unclear
+      note: Widely replicated literature; selective emphasis possible.
+    model_dependence:
+      level: low
+      note: LPM and probit agree in sign.
+  us_applicability:
+    rating: moderate
+    note: Mechanism (regions branch into related industries) plausibly applies to US automotive regions moving into EVs; Swedish
+      magnitudes do not transfer directly and relatedness of ICE and EV activities must be measured, not assumed.
+policy_cases: []
+findings:
+- finding_id: neffke2011how-f1
+  policy_case_id: ''
+  research_question: Are industries related to a region's existing portfolio more likely to enter it?
+  pillar: sectors
+  outcome_id: firm_entry_exit
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: associational
+  principal_result: Entry probability within five years rises from about 2.7 to 14.7 percent as an industry's closeness to
+    the regional portfolio rises from 0 to 10 (linear probability model).
+  mechanism: Regions branch into industries that can reuse their existing skills, technologies and inputs.
+  conditions: Swedish regions, five-year windows, 1969-2002.
+  limitations: Associational; closeness is itself a product of history. Outcome is regional industry entry, mapped to vocab
+    'firm_entry_exit' (no regional-diversification outcome exists).
+  design_features_tested: []
+  source_location: Working paper text p. 27; Table 3
+  strategic_choices:
+  - catch_up
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: neffke2011how-f2
+  policy_case_id: ''
+  research_question: Are industries unrelated to a region's portfolio more likely to exit?
+  pillar: sectors
+  outcome_id: firm_entry_exit
+  effect_sign: decrease
+  assessment: favourable
+  causal_designation: associational
+  principal_result: Exit probability falls from about 20.8 to 10.8 percent as closeness rises from 0 to 10; coherence of regional
+    portfolios is persistent over time.
+  mechanism: Related industries share inputs and labour pools that sustain each other; exits of related industries can cascade.
+  conditions: Swedish regions 1969-2002.
+  limitations: Associational; 'decrease' refers to exit probability.
+  design_features_tested: []
+  source_location: Working paper text p. 27; Table 4; Linkoping case section
+  strategic_choices:
+  - preserve
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: neffke2011how-f3
+  policy_case_id: ''
+  research_question: Do size controls remove the relatedness effect?
+  pillar: sectors
+  outcome_id: firm_entry_exit
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: associational
+  principal_result: Adding log region and industry employment substantially reduces the closeness coefficients, but closeness
+    remains strongly significant for membership, entry and exit.
+  mechanism: Size explains part, not all, of the relatedness pattern.
+  conditions: Same data.
+  limitations: Still associational.
+  design_features_tested: []
+  source_location: Working paper text p. 27; Tables 2-4, cols. 4-5
+  strategic_choices:
+  - catch_up
+  relevance: medium
+  verification_status: draft_extraction
+effect_estimates:
+- estimate_id: neffke2011how-e1
+  finding_id: neffke2011how-f1
+  outcome_measure: probability an industry enters a region within 5 years
+  treatment_measure: closeness to regional portfolio rising from 0 to 10
+  estimate: 14.7
+  unit: percent predicted entry probability at closeness = 10
+  estimate_type: observed_associational
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_reported
+  sample_size: 52,226 industry-region entry opportunities (pooled)
+  estimation_method: Linear probability model, robust SEs
+  specification: Closeness only (Table 3 col. 1)
+  time_horizon: Five-year window
+  baseline: 2.7 percent at closeness = 0
+  geography: SWE
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Working paper text p. 27 (Table 3, col. 1)
+  verification_status: draft_extraction
+- estimate_id: neffke2011how-e2
+  finding_id: neffke2011how-f2
+  outcome_measure: probability an industry exits a region within 5 years
+  treatment_measure: closeness to regional portfolio rising from 0 to 10
+  estimate: 10.8
+  unit: percent predicted exit probability at closeness = 10
+  estimate_type: observed_associational
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_reported
+  sample_size: 20,854 exit opportunities (pooled)
+  estimation_method: Linear probability model, robust SEs
+  specification: Closeness only (Table 4 col. 1)
+  time_horizon: Five-year window
+  baseline: 20.8 percent at closeness = 0
+  geography: SWE
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Working paper text p. 27 (Table 4, col. 1)
+  verification_status: draft_extraction

@@ -1,0 +1,143 @@
+study:
+  study_id: poole2013knowledge
+  title: 'Knowledge Transfers from Multinational to Domestic Firms: Evidence from Worker Mobility'
+  authors:
+  - Poole, Jennifer P.
+  year: 2013
+  journal_or_publisher: 'Review of Economics and Statistics 95(2): 393-406'
+  doi: 10.1162/REST_a_00258
+  working_paper_id: ''
+  url: https://doi.org/10.1162/REST_a_00258
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: 'Replication: Haller, Flaherty and Balsvik, CESifo Working Paper 10654 (2023) (not read)'
+    url: https://www.cesifo.org/DocDL/cesifo1_wp10654.pdf
+    relation: related_work
+  summary: Uses Brazilian matched establishment-worker data to test whether knowledge moves from multinationals to domestic
+    firms through workers. According to the abstract, wages of incumbent workers at domestic establishments rise with the
+    share of new hires who previously worked at multinationals, consistent with positive wage spillovers through worker mobility;
+    effects are larger when the arriving workers and the incumbent workers are higher-skilled. Full text was not accessible,
+    so no estimates or identification details are recorded.
+  research_designs:
+  - observational_regression
+  primary_design: observational_regression
+  pillars:
+  - sectors
+  themes:
+  - complementarity
+  countries:
+  - BRA
+  technologies:
+  - manufacturing_general
+  study_period: Not verified (full text not read)
+  funding_conflicts: Not verified.
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+  - https://ideas.repec.org/a/tpr/restat/v95y2013i2p393-406.html
+  - https://api.crossref.org/works/10.1162/REST_a_00258
+  review_status: abstract_reviewed
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: Publisher full text paywalled; only the RePEc abstract was read. A 2006 job-market version on a third-party mirror
+      was not used.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: unclear
+      note: Full text not read.
+    identification_strategy:
+      rating: unclear
+      note: Full text not read.
+    measurement_quality:
+      rating: unclear
+      note: Full text not read.
+    counterfactual_credibility:
+      rating: unclear
+      note: Full text not read.
+    sample_coverage:
+      rating: unclear
+      note: Full text not read.
+    statistical_uncertainty:
+      rating: unclear
+      note: Full text not read.
+    robustness:
+      rating: unclear
+      note: Full text not read.
+    external_validity:
+      rating: unclear
+      note: Full text not read.
+    transparency_reproducibility:
+      rating: unclear
+      note: Full text not read.
+    conflicts_of_interest:
+      rating: unclear
+      note: Not checked.
+    neis_relevance:
+      rating: high
+      note: Worker mobility from foreign firms as a diffusion channel; relevant to Asian battery-maker plants in the US.
+  bias_risks:
+    selection_bias:
+      level: unclear
+      note: Full text not read.
+    policy_endogeneity:
+      level: unclear
+      note: Full text not read.
+    reverse_causality:
+      level: unclear
+      note: Full text not read.
+    omitted_variables:
+      level: unclear
+      note: Full text not read.
+    pre_trend_violation:
+      level: unclear
+      note: Full text not read.
+    anticipation_effects:
+      level: unclear
+      note: Full text not read.
+    treatment_heterogeneity:
+      level: unclear
+      note: Full text not read.
+    spillovers_to_controls:
+      level: unclear
+      note: Full text not read.
+    survivorship_bias:
+      level: unclear
+      note: Full text not read.
+    publication_bias:
+      level: unclear
+      note: Full text not read.
+    model_dependence:
+      level: unclear
+      note: Full text not read.
+  us_applicability:
+    rating: low
+    note: Middle-income economy; mechanism plausibly transfers to workers moving from foreign-owned EV/battery plants in the
+      US, but magnitudes unverified.
+policy_cases: []
+findings:
+- finding_id: poole2013knowledge-f1
+  policy_case_id: ''
+  research_question: Do workers moving from multinationals to domestic firms raise incumbent wages there?
+  pillar: sectors
+  outcome_id: earnings
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: associational
+  principal_result: Per the abstract, incumbent wages in domestic establishments rise with hiring of former multinational
+    workers, interpreted as knowledge spillovers through worker mobility; effects increase with the skill of both movers and
+    incumbents.
+  mechanism: Former multinational employees carry know-how that raises co-workers' productivity and pay.
+  conditions: Brazil; matched employer-employee data.
+  limitations: Abstract only; identification and magnitudes not verified. Wage outcome is an indirect proxy for productivity
+    spillovers.
+  design_features_tested: []
+  source_location: Abstract (RePEc)
+  strategic_choices:
+  - partner
+  - catch_up
+  relevance: high
+  verification_status: abstract_reviewed
+effect_estimates: []

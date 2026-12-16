@@ -1,0 +1,215 @@
+# Industrial Capability Space: Outputs B (capability map), H (quantitative evidence inventory) and I
+# (capability preservation research matrix) built from the registries (pure; no IO).
+
+# Output H categories required by the brief, mapped from relationship types.
+CS_EVIDENCE_CATEGORIES <- c(
+  competition_innovation = "Competition effects on innovation",
+  entry_incumbent_response = "Competition effects on innovation",
+  import_exposure_productivity = "Competition effects on productivity",
+  input_liberalization_productivity = "Competition effects on productivity",
+  fdi_supplier_productivity = "Foreign investment spillovers",
+  fdi_horizontal_spillover = "Foreign investment spillovers",
+  jv_technology_transfer = "Foreign investment spillovers",
+  worker_mobility_diffusion = "Foreign investment spillovers",
+  learning_by_doing = "Learning by doing",
+  scale_capability_accumulation = "Learning by doing",
+  absorptive_capacity = "Supplier development and absorptive capacity",
+  clustering_productivity = "Agglomeration effects",
+  relatedness_diversification = "Agglomeration effects",
+  exit_capability_depreciation = "Industrial exit and capability loss",
+  production_network_propagation = "Production networks",
+  industrial_policy_outcomes = "Industrial policy outcomes")
+
+# Join relationship links to Evidence Base studies, findings and estimates -> one row per link.
+cs_evidence_inventory <- function(links, studies, findings, estimates) {
+  l <- links
+  l$category <- unname(CS_EVIDENCE_CATEGORIES[l$relationship_type])
+  l$category[is.na(l$category)] <- "Other"
+  s <- studies[, intersect(c("study_id", "title", "authors", "year", "journal_or_publisher", "doi", "full_text_availability", "review_status", "countries", "study_period"), names(studies))]
+  f <- findings[, intersect(c("finding_id", "outcome_id", "effect_sign", "causal_designation", "principal_result", "source_location", "verification_status"), names(findings))]
+  names(f)[names(f) == "source_location"] <- "finding_location"
+  names(f)[names(f) == "verification_status"] <- "finding_verification"
+  e <- estimates[, intersect(c("estimate_id", "outcome_measure", "treatment_measure", "estimate", "unit", "estimate_type", "standard_error", "ci_lower", "ci_upper", "ci_level", "significance", "sample_size", "time_horizon", "geography", "source_location", "verification_status"), names(estimates))]
+  names(e)[names(e) == "source_location"] <- "estimate_location"
+  names(e)[names(e) == "verification_status"] <- "estimate_verification"
+  out <- merge(l, s, by = "study_id", all.x = TRUE)
+  out <- merge(out, f, by = "finding_id", all.x = TRUE)
+  out$estimate_id[!is.na(out$estimate_id) & !nzchar(out$estimate_id)] <- NA
+  out <- merge(out, e, by = "estimate_id", all.x = TRUE)
+  out$has_estimate <- !is.na(out$estimate)
+  out[order(out$category, out$relationship_type, out$study_id, out$link_id), ]
+}
+
+cs_evidence_summary <- function(inv) {
+  key <- paste(inv$category, inv$causal_credibility, sep = "|")
+  agg <- data.frame(
+    category = inv$category, causal_credibility = inv$causal_credibility,
+    study_id = inv$study_id, has_estimate = inv$has_estimate, conflict = !is.na(inv$conflicts_with) & nzchar(inv$conflicts_with))
+  out <- do.call(rbind, lapply(split(agg, key), function(d) data.frame(
+    category = d$category[1], causal_credibility = d$causal_credibility[1], n_links = nrow(d),
+    n_studies = length(unique(d$study_id)), n_with_estimate = sum(d$has_estimate), n_flagged_conflict = sum(d$conflict))))
+  out[order(out$category, out$causal_credibility), ]
+}
+
+# Output I: the curated research matrix (one row per capability x dimension) to a wide display table.
+CS_PRESERVATION_DIMENSIONS <- c("direct_productivity", "cross_sector_transferability", "knowledge_spillovers",
+  "dependence_on_domestic_auto", "dependence_on_scale", "obsolescence_exposure", "recoverability",
+  "competition_benefits", "competition_risks", "international_partnership_access")
+
+cs_preservation_wide <- function(pm) {
+  pm <- pm[pm$dimension %in% CS_PRESERVATION_DIMENSIONS, ]
+  w <- stats::reshape(pm[, c("capability_id", "dimension", "evidence_status")], idvar = "capability_id",
+                      timevar = "dimension", direction = "wide")
+  names(w) <- sub("^evidence_status\\.", "", names(w))
+  w[, c("capability_id", intersect(CS_PRESERVATION_DIMENSIONS, names(w)))]
+}
+
+# ---- Output I, derived layer --------------------------------------------------------------------
+# Every cell of the preservation matrix records what the module's registries say about one capability on
+# one dimension, and how it got there. Nothing is scored or summed across dimensions. Derivation rules
+# (docs/capability_space/DIAGNOSTICS.md, Output I):
+#   * link-based dimensions take the relationship links whose capability_ids name the capability or its
+#     family. All current links are family-level, so capability cells inherit them (basis
+#     "family_links"); a capability-level link takes precedence (basis "capability_links").
+#   * status: no links -> unknown; a link with a conflicts_with flag (a curated, explicit disagreement) ->
+#     contested; effect signs are reported but never used to infer conflict, because their meaning depends on
+#     the outcome (fewer defects is a "decrease");
+#     any credible_causal / plausibly_causal / structural_model link -> partially_evidenced; otherwise
+#     hypothesized. "measured" is never derived: it needs a curated override citing module observations.
+#   * cross_sector_transferability carries the ontology's curated transferability status (which can be
+#     partially_evidenced where the ontology cites evidence); obsolescence_exposure comes from the pilot
+#     mapping's ICE/EV relations and dependence_on_domestic_auto from the ontology's application domains:
+#     these two are mapping facts, so they are "hypothesized" at most.
+#   * curated overrides (data/capability_space/curated/preservation_overrides.csv) replace a derived cell
+#     and keep the derived status in derived_status for audit.
+CS_PRESERVATION_RELATIONSHIPS <- list(
+  direct_productivity = c("learning_by_doing", "clustering_productivity", "import_exposure_productivity"),
+  knowledge_spillovers = c("fdi_supplier_productivity", "fdi_horizontal_spillover", "worker_mobility_diffusion",
+                           "clustering_productivity", "absorptive_capacity", "relatedness_diversification"),
+  dependence_on_scale = c("scale_capability_accumulation", "learning_by_doing"),
+  recoverability = c("exit_capability_depreciation"),
+  competition_benefits = c("competition_innovation", "entry_incumbent_response", "import_exposure_productivity",
+                           "input_liberalization_productivity"),
+  competition_risks = c("competition_innovation", "entry_incumbent_response", "import_exposure_productivity",
+                        "exit_capability_depreciation"),
+  international_partnership_access = c("jv_technology_transfer", "fdi_supplier_productivity", "fdi_horizontal_spillover"))
+
+# Effect signs kept per dimension (benefits = signs that can show a gain, risks = signs that can show a loss).
+CS_PRESERVATION_SIGNS <- list(competition_benefits = c("increase", "mixed", "no_detectable_effect"),
+                              competition_risks = c("decrease", "mixed", "no_detectable_effect"))
+
+.cs_strong_cred <- c("credible_causal", "plausibly_causal", "structural_model")
+.cs_cred_order <- c("credible_causal", "plausibly_causal", "structural_model", "descriptive_correlation",
+                    "qualitative", "theoretical")
+
+.cs_link_cell <- function(lk) {
+  if (!nrow(lk)) return(list(status = "unknown", n = 0L, links = "", studies = "", best = NA_character_,
+                             signs = "", note = "No relationship link in the literature registry."))
+  signs <- lk$effect_sign[!is.na(lk$effect_sign)]
+  opposing <- all(c("increase", "decrease") %in% signs)
+  conflict <- any(!is.na(lk$conflicts_with) & nzchar(lk$conflicts_with))
+  best <- .cs_cred_order[min(match(lk$causal_credibility, .cs_cred_order), na.rm = TRUE)]
+  status <- if (conflict) "contested" else if (any(lk$causal_credibility %in% .cs_strong_cred))
+    "partially_evidenced" else "hypothesized"
+  st <- table(signs)
+  list(status = status, n = nrow(lk), links = paste(sort(lk$link_id), collapse = ";"),
+       studies = paste(sort(unique(lk$study_id)), collapse = ";"), best = best,
+       signs = paste(sprintf("%s:%d", names(st), as.integer(st)), collapse = ";"),
+       note = sprintf("%d link(s), %d stud%s; strongest design %s%s%s.", nrow(lk), length(unique(lk$study_id)),
+                      if (length(unique(lk$study_id)) == 1) "y" else "ies", best,
+                      if (opposing) "; effect signs differ across outcomes" else "", if (conflict) "; conflicts flagged" else ""))
+}
+
+# capabilities: compiled capabilities table (capability_id, level, family_id, transferability_status,
+#   transferability_evidence, applications ';'-collapsed). links: relationship links with effect_sign joined
+#   from the Evidence Base findings. ice_ev: capability_ice_ev_summary. overrides: curated cells or NULL.
+cs_preservation_matrix <- function(capabilities, links, ice_ev, overrides = NULL, auto_domains = "automotive") {
+  caps <- capabilities[capabilities$level %in% c("family", "capability"), ]
+  lk_ids <- strsplit(links$capability_ids, ";", fixed = TRUE)
+  rows <- list()
+  for (i in seq_len(nrow(caps))) {
+    cid <- caps$capability_id[i]; fam <- caps$family_id[i]
+    own <- vapply(lk_ids, function(x) cid %in% x, logical(1))
+    inh <- vapply(lk_ids, function(x) fam %in% x, logical(1)) & !own
+    for (dim in CS_PRESERVATION_DIMENSIONS) {
+      if (dim %in% names(CS_PRESERVATION_RELATIONSHIPS)) {
+        keep <- links$relationship_type %in% CS_PRESERVATION_RELATIONSHIPS[[dim]]
+        if (dim %in% names(CS_PRESERVATION_SIGNS)) keep <- keep & links$effect_sign %in% CS_PRESERVATION_SIGNS[[dim]]
+        use <- if (any(own & keep)) own & keep else inh & keep
+        basis <- if (any(own & keep)) "capability_links" else if (any(inh & keep)) "family_links" else "none"
+        cell <- .cs_link_cell(links[use, , drop = FALSE])
+        rows[[length(rows) + 1]] <- data.frame(capability_id = cid, level = caps$level[i], dimension = dim,
+          evidence_status = cell$status, basis = basis, n_links = cell$n, best_design = cell$best,
+          effect_signs = cell$signs, link_ids = cell$links, study_ids = cell$studies, note = cell$note)
+      } else {
+        rows[[length(rows) + 1]] <- .cs_mapping_cell(caps[i, ], dim, ice_ev, auto_domains)
+      }
+    }
+  }
+  out <- do.call(rbind, rows)
+  out$derived_status <- out$evidence_status
+  out$curated <- FALSE
+  out$confidence <- NA_character_
+  if (!is.null(overrides) && nrow(overrides)) {
+    key <- paste(out$capability_id, out$dimension); okey <- paste(overrides$capability_id, overrides$dimension)
+    m <- match(okey, key)
+    if (anyNA(m)) stop("Preservation override for unknown cell: ", paste(okey[is.na(m)], collapse = ", "))
+    out$evidence_status[m] <- overrides$evidence_status
+    out$note[m] <- overrides$note
+    out$basis[m] <- "curated_override"
+    out$curated[m] <- TRUE
+    out$confidence[m] <- overrides$confidence
+    out$study_ids[m] <- ifelse(nzchar(overrides$refs), overrides$refs, out$study_ids[m])
+  }
+  rownames(out) <- NULL
+  out
+}
+
+.cs_mapping_cell <- function(cap, dim, ice_ev, auto_domains) {
+  base <- data.frame(capability_id = cap$capability_id, level = cap$level, dimension = dim,
+                     evidence_status = "unknown", basis = "none", n_links = 0L, best_design = NA_character_,
+                     effect_signs = "", link_ids = "", study_ids = "", note = "")
+  if (dim == "cross_sector_transferability") {
+    st <- cap$transferability_status
+    base$evidence_status <- if (is.na(st) || !nzchar(st)) "unknown" else st
+    base$basis <- "ontology_transferability"
+    base$note <- if (is.na(cap$transferability_evidence)) "" else cap$transferability_evidence
+  } else if (dim == "obsolescence_exposure") {
+    r <- ice_ev[ice_ev$capability_id == cap$capability_id, ]
+    if (nrow(r)) {
+      base$evidence_status <- "hypothesized"; base$basis <- "pilot_mapping_ice_ev"
+      base$note <- sprintf("%s (ICE/EV relations across %d pilot activities: %s).", r$classification[1],
+                           r$n_activities[1], r$relations[1])
+    } else base$note <- "Not required by any pilot activity."
+  } else if (dim == "dependence_on_domestic_auto") {
+    apps <- strsplit(ifelse(is.na(cap$applications), "", cap$applications), ";", fixed = TRUE)[[1]]
+    apps <- apps[nzchar(apps)]
+    if (length(apps)) {
+      other <- setdiff(apps, auto_domains)
+      base$evidence_status <- "hypothesized"; base$basis <- "ontology_applications"
+      base$note <- sprintf("%d of %d mapped application domains are outside automotive (%s).", length(other),
+                           length(apps), if (length(other)) paste(other, collapse = ", ") else "none")
+    } else base$note <- "No application domains mapped."
+  }
+  base
+}
+
+# ---- Output B: capability map of the pilot ----------------------------------------------------------
+# One row per capability required by at least one pilot activity: where it is needed, how essential,
+# how the ICE-to-EV shift touches it, and how well each requirement is supported. Counts only.
+cs_capability_map <- function(matrix, capabilities) {
+  caps <- capabilities[, c("capability_id", "name", "family_id", "level", "transferability_status")]
+  rows <- lapply(split(matrix, matrix$capability_id), function(d) data.frame(
+    capability_id = d$capability_id[1],
+    n_activities = length(unique(d$activity_id)),
+    n_essential = sum(d$essentiality == "essential"),
+    activities = paste(sort(unique(d$activity_id)), collapse = ";"),
+    ice_ev_relations = paste(sort(unique(d$ice_ev_relation)), collapse = ";"),
+    requirement_natures = paste(sort(unique(d$requirement_nature)), collapse = ";"),
+    n_strong = sum(d$evidence_strength == "strong"), n_moderate = sum(d$evidence_strength == "moderate"),
+    n_weak = sum(d$evidence_strength == "weak"),
+    n_low_confidence = sum(d$confidence == "low")))
+  out <- merge(do.call(rbind, rows), caps, by = "capability_id", all.x = TRUE)
+  out[order(out$family_id, out$capability_id), c("capability_id", "name", "family_id", "level", setdiff(names(out),
+    c("capability_id", "name", "family_id", "level")))]
+}

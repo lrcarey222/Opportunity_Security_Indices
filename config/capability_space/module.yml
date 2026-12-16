@@ -1,0 +1,114 @@
+# Industrial Capability Space: module configuration (docs/capability_space/README.md).
+# Read by scripts/utils/capability_space_io.R (cs_config()). Override the file with OPSI_CAPABILITY_SPACE.
+# Everything an acquisition script needs to know about scope lives here, so a new country, industry
+# or technology is a config change plus mappings, not a new pipeline.
+schema_version: "0.1.0"
+
+paths:
+  # All relative to the repo root. raw is git-ignored and immutable per vintage (one folder per retrieval
+  # date); normalized is git-ignored (large); tables and diagnostics are committed (small, validated).
+  raw: data/raw/capability_space
+  normalized: outputs/capability_space/normalized
+  observations: outputs/capability_space/observations
+  tables: outputs/capability_space/tables
+  diagnostics: outputs/capability_space/diagnostics
+  qa: outputs/capability_space/qa
+  # Curated, tracked inputs
+  ontology: data/capability_space/ontology
+  mappings: data/capability_space/mappings
+  concordances: data/capability_space/concordances
+  events: data/capability_space/events
+  curated: data/capability_space/curated
+  literature_links: data/capability_space/literature
+  sources: config/capability_space/sources
+
+# API keys are read from the environment only (never written anywhere). The io helper also reads a
+# .Renviron named by OPSI_RENVIRON when the variable is not already set.
+api_keys:
+  bea: BEA_KEY
+  bls: BLS_KEY
+  census: CENSUS_API_KEY
+  uspto: USPTO_KEY
+  comtrade: COMTRADE_API_KEY
+
+# Polite request pacing for every HTTP fetch (seconds between calls) and retry policy.
+http:
+  pause_seconds: 0.4
+  retries: 3
+  timeout_seconds: 120
+  user_agent: "osi-capability-space/0.1 (research data pipeline)"
+
+# Pilot scope ---------------------------------------------------------------------------------------
+pilot:
+  geography: USA
+  label: "US automotive and EV pilot"
+  start_year: 1980
+
+# Industries collected at full detail for the pilot and its comparators. NAICS 2017/2022 codes (the
+# 2017-2022 revision did not change 3361-3363 or the comparators below). `role` drives the diagnostics:
+# focal = the automotive industry; ev_adjacent = industries carrying EV-specific content that the
+# statistics cannot separate from other uses; comparator = cross-sector relatedness comparisons.
+industries:
+  - {naics: "3361",   label: "Motor vehicle manufacturing", role: focal, group: vehicles}
+  - {naics: "336111", label: "Automobile manufacturing", role: focal, group: vehicles}
+  - {naics: "336112", label: "Light truck and utility vehicle manufacturing", role: focal, group: vehicles}
+  - {naics: "336120", label: "Heavy duty truck manufacturing", role: focal, group: vehicles}
+  # NAICS 2022 successors (trade data from 2023 and the 2022 Economic Census use them; 2017 codes end in 2022):
+  - {naics: "336110", label: "Automobile and light duty motor vehicle manufacturing (NAICS 2022; = 336111+336112)", role: focal, group: vehicles}
+  - {naics: "3362",   label: "Motor vehicle body and trailer manufacturing", role: focal, group: bodies}
+  - {naics: "3363",   label: "Motor vehicle parts manufacturing", role: focal, group: parts}
+  - {naics: "33631",  label: "Motor vehicle gasoline engine and engine parts", role: focal, group: parts}
+  - {naics: "33632",  label: "Motor vehicle electrical and electronic equipment", role: focal, group: parts}
+  - {naics: "33633",  label: "Motor vehicle steering and suspension components", role: focal, group: parts}
+  - {naics: "33634",  label: "Motor vehicle brake systems", role: focal, group: parts}
+  - {naics: "33635",  label: "Motor vehicle transmission and power train parts", role: focal, group: parts}
+  - {naics: "33636",  label: "Motor vehicle seating and interior trim", role: focal, group: parts}
+  - {naics: "33637",  label: "Motor vehicle metal stamping", role: focal, group: parts}
+  - {naics: "33639",  label: "Other motor vehicle parts", role: focal, group: parts}
+  - {naics: "335911", label: "Storage battery manufacturing", role: ev_adjacent, group: batteries}
+  - {naics: "335910", label: "Battery manufacturing (NAICS 2022; = 335911+335912)", role: ev_adjacent, group: batteries}
+  - {naics: "335312", label: "Motor and generator manufacturing", role: ev_adjacent, group: motors}
+  - {naics: "334413", label: "Semiconductor and related device manufacturing", role: ev_adjacent, group: semis}
+  - {naics: "3364",   label: "Aerospace product and parts manufacturing", role: comparator, group: aerospace}
+  - {naics: "3353",   label: "Electrical equipment manufacturing", role: comparator, group: grid_equipment}
+  - {naics: "335311", label: "Power, distribution and specialty transformer manufacturing", role: comparator, group: grid_equipment}
+  - {naics: "335313", label: "Switchgear and switchboard apparatus manufacturing", role: comparator, group: grid_equipment}
+  - {naics: "3344",   label: "Semiconductor and other electronic component manufacturing", role: comparator, group: semis}
+  - {naics: "3335",   label: "Metalworking machinery manufacturing", role: comparator, group: machinery}
+  - {naics: "333514", label: "Special die and tool, die set, jig and fixture manufacturing", role: comparator, group: tooling}
+  - {naics: "333511", label: "Industrial mold manufacturing", role: comparator, group: tooling}
+  - {naics: "333249", label: "Other industrial machinery manufacturing (incl. robots)", role: comparator, group: machinery}
+  - {naics: "333248", label: "All other industrial machinery manufacturing (NAICS 2022 successor of 333249)", role: comparator, group: machinery}
+  - {naics: "3332",   label: "Industrial machinery manufacturing", role: comparator, group: machinery}
+  - {naics: "3336",   label: "Engine, turbine and power transmission equipment", role: comparator, group: machinery}
+  - {naics: "3339",   label: "Other general purpose machinery", role: comparator, group: machinery}
+  - {naics: "3345",   label: "Navigational, measuring, electromedical and control instruments", role: comparator, group: instruments}
+  - {naics: "3341",   label: "Computer and peripheral equipment", role: comparator, group: data_center}
+  - {naics: "3365",   label: "Railroad rolling stock", role: comparator, group: transport_equipment}
+  - {naics: "3366",   label: "Ship and boat building", role: comparator, group: transport_equipment}
+  - {naics: "3369",   label: "Other transportation equipment", role: comparator, group: transport_equipment}
+  - {naics: "3311",   label: "Iron and steel mills and ferroalloy", role: comparator, group: materials}
+  - {naics: "3315",   label: "Foundries", role: comparator, group: metal_forming}
+  - {naics: "3321",   label: "Forging and stamping", role: comparator, group: metal_forming}
+  - {naics: "3327",   label: "Machine shops; screws, nuts and bolts", role: comparator, group: metal_forming}
+  - {naics: "3261",   label: "Plastics product manufacturing", role: comparator, group: materials}
+  - {naics: "3262",   label: "Rubber product manufacturing", role: comparator, group: materials}
+  - {naics: "325",    label: "Chemical manufacturing", role: comparator, group: materials}
+  - {naics: "31-33",  label: "Manufacturing", role: benchmark, group: total}
+
+# Comparator sectors named in the brief, as NAICS groups for the relatedness diagnostics (Output E).
+comparator_sectors:
+  grid_equipment: ["3353", "335311", "335313"]
+  stationary_storage: ["335911"]
+  industrial_machinery: ["3332", "3339", "3336"]
+  robotics: ["333249"]
+  aerospace: ["3364"]
+  nuclear_components: ["3324", "332410"]   # power boilers and heat exchangers; no NAICS isolates nuclear
+  semiconductors: ["334413", "3344"]
+  data_center_equipment: ["3341", "3353"]
+  tooling: ["333514", "333511", "3335"]
+
+# Countries for internationally harmonised sources (OECD, Comtrade, patents). ISO3. Pull all available
+# where the source makes that cheap; this list is the minimum.
+countries_core: [USA, CHN, JPN, KOR, DEU, FRA, ITA, ESP, GBR, CAN, MEX, IND, AUS, BRA, SWE, CZE, POL, HUN, SVK, TUR, THA, IDN, VNM, MYS, TWN]
+eu_aggregate: EU27

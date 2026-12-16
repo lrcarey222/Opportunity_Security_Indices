@@ -1,0 +1,97 @@
+study:
+  study_id: melitz2003impact
+  title: "The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity"
+  authors: ["Melitz, Marc J."]
+  year: 2003
+  journal_or_publisher: "Econometrica 71(6): 1695-1725"
+  doi: "10.1111/1468-0262.00467"
+  working_paper_id: "NBER w8881"
+  url: "https://econpapers.repec.org/RePEc:ecm:emetrp:v:71:y:2003:i:6:p:1695-1725"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 8881 (2002)", url: "https://doi.org/10.3386/w8881", relation: earlier_working_paper}
+  summary: "A dynamic industry model with firms that differ in productivity and face fixed costs of entering and exporting. Exposure to trade lets only the more productive firms export, while the least productive firms exit; further trade liberalization reallocates market share toward more productive firms and raises aggregate industry productivity and welfare without any change in individual firm productivity. In this evidence base it is the benchmark theoretical statement of the selection and reallocation channel through which competition can raise measured industry productivity. It is a theoretical result: it predicts direction under its assumptions (monopolistic competition, fixed firm productivity draws) and does not measure magnitudes."
+  research_designs: [theoretical]
+  primary_design: theoretical
+  pillars: [sectors]
+  themes: []
+  countries: [WLD]
+  technologies: [manufacturing_general]
+  study_period: "Not applicable (theory)"
+  funding_conflicts: "Not reported in the sources read."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://econpapers.repec.org/RePEc:ecm:emetrp:v:71:y:2003:i:6:p:1695-1725"
+    - "https://api.crossref.org/works/10.1111/1468-0262.00467"
+    - "Shu and Steinwender (2019), Section VI p. 60 (characterisation of the model)"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "A JSTOR scan was available locally but is image-only and could not be machine-read; findings are recorded from the RePEc abstract and the Shu and Steinwender characterisation, without equations or page-level locations. No estimates (theory)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Internally consistent general-equilibrium model."}
+    identification_strategy: {rating: low, note: "Not empirical."}
+    measurement_quality: {rating: low, note: "Not empirical."}
+    counterfactual_credibility: {rating: low, note: "Model counterfactuals only."}
+    sample_coverage: {rating: low, note: "Not empirical."}
+    statistical_uncertainty: {rating: low, note: "Not empirical."}
+    robustness: {rating: moderate, note: "Widely extended; results depend on productivity being fixed after entry."}
+    external_validity: {rating: moderate, note: "General mechanism; magnitude depends on context."}
+    transparency_reproducibility: {rating: high, note: "Analytical model."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Selection channel behind competition-productivity links."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not applicable (theory)."}
+    policy_endogeneity: {level: unclear, note: "Not applicable."}
+    reverse_causality: {level: unclear, note: "Not applicable."}
+    omitted_variables: {level: unclear, note: "Not applicable."}
+    pre_trend_violation: {level: unclear, note: "Not applicable."}
+    anticipation_effects: {level: unclear, note: "Not applicable."}
+    treatment_heterogeneity: {level: unclear, note: "Not applicable."}
+    spillovers_to_controls: {level: unclear, note: "Not applicable."}
+    survivorship_bias: {level: unclear, note: "Not applicable."}
+    publication_bias: {level: unclear, note: "Not applicable."}
+    model_dependence: {level: high, note: "Results are conditional on model assumptions."}
+  us_applicability: {rating: moderate, note: "General mechanism; says nothing about whether surviving producers are domestic or foreign-owned, or about capability loss from exit."}
+
+policy_cases: []
+
+findings:
+  - finding_id: melitz2003impact-f1
+    policy_case_id: ""
+    research_question: "How does trade exposure change industry composition and aggregate productivity when firms differ in productivity?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "In the model, trade exposure induces only more productive firms to export and the least productive to exit; further liberalization reallocates market share toward more productive firms, raising aggregate industry productivity and welfare even though no firm's own productivity changes."
+    mechanism: "Selection on productivity via fixed export costs and higher factor prices; market-share reallocation."
+    conditions: "Monopolistic competition, fixed firm productivity draws, fixed entry and export costs."
+    limitations: "Theory; no magnitudes. Abstracts from within-firm learning, innovation, and capability loss from exit. Recorded from the abstract and a secondary characterisation because the scanned full text could not be machine-read."
+    design_features_tested: []
+    source_location: "Abstract (RePEc); characterisation in Shu and Steinwender (2019) p. 60"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: melitz2003impact-f2
+    policy_case_id: ""
+    research_question: "Which firms exit and which expand under trade exposure?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The least productive firms are forced to exit when the industry is exposed to trade, while more productive firms enter export markets and expand."
+    mechanism: "Exit threshold rises with trade exposure."
+    conditions: "As f1."
+    limitations: "As f1."
+    design_features_tested: []
+    source_location: "Abstract (RePEc)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

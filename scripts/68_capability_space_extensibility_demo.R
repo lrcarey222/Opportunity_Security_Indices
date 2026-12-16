@@ -1,0 +1,96 @@
+# Industrial Capability Space: extensibility demonstration (brief Phase 6). Architecture validation only; not a
+# second empirical pilot, and no conclusion about Korea or grid power electronics should be drawn from it.
+#
+# Technology: grid power electronics, added as data/capability_space/mappings/extension_grid_power_electronics.yml
+#   (no new capability ids). Output: how each requirement reuses capabilities the auto pilot already maps.
+# Country: Korea, added by filtering observations the acquisition scripts already hold for every country
+#   (Atlas HS92 exports, USPTO PatentsView inventor-country counts). Output: Korea vs the United States on
+#   export RCA for the pilot's product groups plus the grid power-electronics HS6 codes, and patent
+#   specialization in the CPC subclasses that the grid mapping and the auto pilot share.
+#
+# Writes outputs/capability_space/diagnostics/X_extensibility/. Run after scripts/66 and the trade and patent
+# fetchers: Rscript scripts/68_capability_space_extensibility_demo.R [--countries=KOR,USA]
+
+local({
+  fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  here <- if (length(fa)) dirname(normalizePath(sub("^--file=", "", fa[1]), winslash = "/")) else "scripts"
+  source(file.path(here, "utils", "capability_space_io.R"), local = FALSE)
+})
+root <- cs_find_root(); cs_source_engine(root); cfg <- cs_config(root)
+suppressPackageStartupMessages(library(ggplot2))
+arg <- grep("^--countries=", commandArgs(trailingOnly = TRUE), value = TRUE)
+countries <- if (length(arg)) strsplit(sub("^--countries=", "", arg), ",")[[1]] else c("KOR", "USA")
+d <- cs_path(cfg, "diagnostics", "X_extensibility"); dir.create(d, recursive = TRUE, showWarnings = FALSE)
+wcsv <- function(df, name) readr::write_csv(df, file.path(d, name), na = "")
+note <- "Source: RMI NEIS Industrial Capability Space; Growth Lab Atlas (HS92); USPTO PatentsView. Architecture demonstration."
+
+# --- 1. Technology extension: capability reuse ----------------------------------------------------------
+apps <- read.csv(file.path(cs_path(cfg, "tables"), "capability_applications.csv"), colClasses = "character", na.strings = "")
+if (!any(startsWith(apps$activity_id, "GPE-"))) stop("No GPE activities in capability_applications.csv: rerun scripts/66 first.")
+reuse <- cs_capability_reuse(apps, "GPE-")
+wcsv(reuse, "gpe_capability_reuse.csv")
+cat("Grid power electronics:", nrow(reuse), "requirements;", paste(names(table(reuse$reuse)), table(reuse$reuse), collapse = ", "), "\n")
+
+# --- 2. Country extension: export RCA -------------------------------------------------------------------
+read_obs <- function(source_id, keep) {
+  f <- file.path(cs_path(cfg, "observations"), paste0(source_id, ".csv.gz"))
+  if (!file.exists(f)) stop("Missing observations: ", f, " (run the fetcher first)")
+  readr::read_csv(f, col_types = readr::cols(.default = "c"), progress = FALSE,
+                  col_select = dplyr::all_of(keep))
+}
+cols <- c("indicator_id", "geo_id", "classification_code", "period", "value", "status")
+atlas <- read_obs("atlas_hs92", cols)
+auto_hs <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character")
+gpe <- yaml::read_yaml(file.path(root, "data", "capability_space", "mappings", "extension_grid_power_electronics.yml"))$activities
+groups <- rbind(unique(data.frame(code = auto_hs$hs92_code, group = auto_hs$product_group)),
+                data.frame(code = unique(unlist(lapply(gpe, `[[`, "hs6"))), group = "grid_power_electronics (GPE ext.)"))
+groups <- groups[!is.na(groups$code) & nzchar(groups$code), ]
+dup <- groups$code[duplicated(groups$code)]
+if (length(dup)) cat("Note: HS92 codes in more than one group (counted in each):", paste(unique(dup), collapse = ", "), "\n")
+ex <- atlas[atlas$indicator_id == "atlas_hs92.exports" & atlas$status %in% c("reported", "zero"), ]
+sh <- atlas[atlas$indicator_id == "atlas_hs92.world_export_share" & atlas$status %in% c("reported", "zero"), ]
+ex <- data.frame(geo_id = ex$geo_id, period = as.integer(ex$period), code = ex$classification_code, value = as.numeric(ex$value))
+sh <- data.frame(geo_id = sh$geo_id, period = as.integer(sh$period), code = sh$classification_code, world_share = as.numeric(sh$value))
+ex <- merge(ex, sh, by = c("geo_id", "period", "code"), all.x = TRUE)
+absent <- setdiff(groups$code, ex$code)
+if (length(absent)) cat("WARNING: mapped HS92 codes with no Atlas observations (rerun fetch_trade.R --only=atlas):",
+                        paste(absent, collapse = ", "), "\n")
+tot <- atlas[atlas$indicator_id == "atlas_hs92.total_exports" & atlas$status == "reported", ]
+tot <- data.frame(geo_id = tot$geo_id, period = as.integer(tot$period), value = as.numeric(tot$value))
+rm(atlas); invisible(gc())
+rca <- cs_group_rca(ex, tot, groups)
+rca_c <- rca[rca$geo_id %in% countries, ]
+wcsv(rca_c, "export_rca_by_group.csv")
+p1 <- ggplot(rca_c, aes(period, rca, colour = geo_id)) + geom_hline(yintercept = 1, colour = "grey60") + geom_line() +
+  facet_wrap(~ group, scales = "free_y") +
+  labs(title = sprintf("Extensibility demo: export RCA by product group, %s", paste(countries, collapse = " vs ")),
+       subtitle = "Same code path as the US pilot; the grid power-electronics group comes from the extension mapping file.",
+       x = NULL, y = "Revealed comparative advantage (1 = world average)", colour = NULL, caption = note) +
+  theme_minimal(base_size = 9)
+ggsave(file.path(d, "X1_export_rca.png"), p1, width = 12, height = 7, dpi = 150, bg = "white")
+
+# --- 3. Country extension: patent specialization -------------------------------------------------------
+pat <- read_obs("uspto_patentsview", cols)
+pat <- pat[pat$indicator_id == "uspto_pv.grants_by_filing_year_frac" & pat$status == "reported", ]
+# Patent observations are fractional counts by inventor country x CPC subclass (classification_code); the
+# all-classes total has no code. Subclasses shared by the grid mapping and the auto pilot:
+subclasses <- c(H02M = "Power conversion (inverters, converters)", H02J = "Power supply and distribution circuits (incl. grid, charging)",
+                H01F = "Magnets, inductors, transformers", H02K = "Electric machines", H01M = "Batteries and fuel cells",
+                B60L = "Electric vehicle propulsion and charging", F02B = "Internal-combustion piston engines")
+if (!any(pat$classification_code %in% names(subclasses))) stop("Patent observations carry no CPC subclass codes in classification_code.")
+pc <- pat[pat$classification_code %in% names(subclasses), ]
+pc <- data.frame(geo_id = pc$geo_id, period = as.integer(pc$period), scope = pc$classification_code, value = as.numeric(pc$value))
+pt <- pat[is.na(pat$classification_code), ]
+pt <- data.frame(geo_id = pt$geo_id, period = as.integer(pt$period), value = as.numeric(pt$value))
+spec <- cs_patent_specialization(pc, pt)
+spec_c <- spec[spec$geo_id %in% countries & spec$period >= 1990 & spec$period <= 2021, ]
+spec_c$label <- paste(spec_c$scope, subclasses[spec_c$scope])
+wcsv(spec_c[, setdiff(names(spec_c), "label")], "patent_specialization_by_subclass.csv")
+p2 <- ggplot(spec_c, aes(period, specialization, colour = geo_id)) + geom_hline(yintercept = 1, colour = "grey60") +
+  geom_line() + facet_wrap(~ label, scales = "free_y", ncol = 3) +
+  labs(title = "Extensibility demo: US patent grants, inventor-country specialization by CPC subclass",
+       subtitle = "Fractional counts by filing year; (country share of the subclass) / (country share of all grants). Filing years after 2021 are truncated by grant lags.",
+       x = "Filing year", y = "Specialization (1 = average)", colour = NULL, caption = note) +
+  theme_minimal(base_size = 8)
+ggsave(file.path(d, "X2_patent_specialization.png"), p2, width = 12, height = 9, dpi = 150, bg = "white")
+cat("Wrote", d, "\n")

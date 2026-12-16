@@ -1,0 +1,141 @@
+source:
+  source_id: atlas_hs92
+  name: "Growth Lab International Trade Data (HS92), country-product-year, 6-digit"
+  publisher: "Growth Lab at Harvard University (Harvard Dataverse doi:10.7910/DVN/T4CHWJ)"
+  url: "https://doi.org/10.7910/DVN/T4CHWJ"
+  access: open_bulk
+  licence: "CC0 1.0 (Harvard Dataverse dataset licence, V18 checked 2026-12-15); citation requested"
+  redistribution: open
+  citation: "The Growth Lab at Harvard University (2026). International Trade Data (HS, 92), V18. Harvard Dataverse. doi:10.7910/DVN/T4CHWJ."
+  acquisition_script: scripts/capability_space/fetch_trade.R
+  coverage: "All reporting countries x HS92 6-digit codes of the automotive basket x 1995-2024 (normalized); observations: product level for countries_core + USA, basket-group level and total exports for all countries."
+  workstream: "Trade and competition"
+  status: acquired
+  notes: >-
+    Read in place from the OSI copy staged for the Atlas 2024 release (Dataverse V18, file
+    hs92_country_product_year_6.csv, located through OPSI_ATLAS_HS92_DIR or the sibling stages worktree;
+    the OSI source register lists the previous vintage as atlas_hs92_2023_vintage, config/source_register.yml).
+    Values are Growth Lab's mirror-reconciled Comtrade flows in current USD. HS2017+ codes are mapped to HS92
+    via data/capability_space/concordances/auto_trade_hs6.csv (hs92_code); 870340-870380 (hybrid and
+    battery-electric cars) have NO HS92 equivalent and fall inside 870390 'other vehicles', which therefore
+    mixes EVs with other residual vehicles; industrial robots (847950) have no HS92 code. Each HS92 code
+    is counted once when summing to basket groups. World totals and country total exports are summed
+    from the same file (all products, all countries), so shares and RCA are internally consistent.
+indicators:
+  - indicator_id: atlas_hs92.exports
+    name: "Exports by country and HS92 product (Atlas, mirror-reconciled)"
+    measures: "Export value of the HS92 6-digit product by the country in the year, current USD."
+    does_not_measure: "Domestic value added, production, or exports of firms headquartered in the country."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "All countries (observations: countries_core + USA)"
+    time_coverage: "1995-2024"
+    method: "As published by the Growth Lab (export_value)."
+    known_biases: "Re-exports (e.g. HKG, SGP, NLD, BEL) inflate hubs; HS92 concordance from newer revisions blurs new products (EVs, Li-ion cells within 850780)."
+    intl_comparability: "High (harmonised and reconciled)."
+    evidence_type: observed
+  - indicator_id: atlas_hs92.imports
+    name: "Imports by country and HS92 product (Atlas)"
+    measures: "Import value of the HS92 product by the country in the year, current USD."
+    does_not_measure: "Domestic absorption of the good (re-exports not netted)."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "All countries (observations: countries_core + USA)"
+    time_coverage: "1995-2024"
+    method: "As published (import_value)."
+    known_biases: "As exports."
+    intl_comparability: "High."
+    evidence_type: observed
+  - indicator_id: atlas_hs92.world_export_share
+    name: "World export market share by HS92 product"
+    measures: "Country exports of the product / exports of the product by all countries in the file."
+    does_not_measure: "Share of world production or of firms' global sales."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "share (0-1)"
+    geo_coverage: "countries_core + USA"
+    time_coverage: "1995-2024"
+    method: "x_cpy / sum_c x_cpy; not_applicable where world exports are 0."
+    known_biases: "Hub re-exports; HS92 aggregation of new products."
+    intl_comparability: "High."
+    evidence_type: derived
+  - indicator_id: atlas_hs92.rca
+    name: "Balassa revealed comparative advantage by HS92 product"
+    measures: "Product's share in the country's exports relative to its share in world exports (>1 = revealed advantage)."
+    does_not_measure: "Underlying capability, cost competitiveness or profitability; it is a trade-structure ratio."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "index (Balassa)"
+    geo_coverage: "countries_core + USA"
+    time_coverage: "1995-2024"
+    method: "(x_cpy / X_cy) / (W_py / W_y), X and W summed over all HS92 products in the file."
+    known_biases: "Unbounded and skewed for small exporters; sensitive to re-exports and to large-country size; policy-distorted trade (FDI assembly, tariffs) shifts it without capability change."
+    intl_comparability: "High."
+    evidence_type: derived
+  - indicator_id: atlas_hs92.basket_exports
+    name: "Exports by country and automotive basket product group (HS92)"
+    measures: "Sum of HS92 exports over the HS92 codes of a basket product group."
+    does_not_measure: "Automotive-specific exports for multi-use codes."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "All countries"
+    time_coverage: "1995-2024"
+    method: "Sum over unique HS92 codes assigned to the group (cs_trade_hs92_groups)."
+    known_biases: "finished_vehicles_ev has no HS92 codes of its own (EVs sit in 870390, assigned to finished_vehicles_ice)."
+    intl_comparability: "High."
+    evidence_type: derived
+  - indicator_id: atlas_hs92.basket_imports
+    name: "Imports by country and automotive basket product group (HS92)"
+    measures: "Sum of HS92 imports over the HS92 codes of a basket product group."
+    does_not_measure: "Automotive-specific imports for multi-use codes."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "All countries"
+    time_coverage: "1995-2024"
+    method: "Sum over unique HS92 codes assigned to the group."
+    known_biases: "As basket_exports."
+    intl_comparability: "High."
+    evidence_type: derived
+  - indicator_id: atlas_hs92.basket_world_export_share
+    name: "World export market share by automotive basket product group (HS92)"
+    measures: "Country group exports / world group exports."
+    does_not_measure: "Production share."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "share (0-1)"
+    geo_coverage: "All countries"
+    time_coverage: "1995-2024"
+    method: "x_cgy / sum_c x_cgy."
+    known_biases: "As basket_exports."
+    intl_comparability: "High."
+    evidence_type: derived
+  - indicator_id: atlas_hs92.basket_rca
+    name: "Balassa RCA by automotive basket product group (HS92)"
+    measures: "Group share of the country's exports relative to the group's share of world exports."
+    does_not_measure: "Capability itself; cost competitiveness."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "index (Balassa)"
+    geo_coverage: "All countries"
+    time_coverage: "1995-2024"
+    method: "(x_cgy / X_cy) / (W_gy / W_y)."
+    known_biases: "As rca; group composition is OSI-defined."
+    intl_comparability: "High."
+    evidence_type: derived
+  - indicator_id: atlas_hs92.total_exports
+    name: "Total goods exports by country (Atlas HS92, all products)"
+    measures: "Sum of export_value over all HS92 6-digit products for the country and year; the RCA denominator."
+    does_not_measure: "Services exports; official national totals (excludes unallocated trade)."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "All countries"
+    time_coverage: "1995-2024"
+    method: "Streaming sum over the full country-product-year file."
+    known_biases: "Differs slightly from national totals (reconciliation, confidential trade)."
+    intl_comparability: "High."
+    evidence_type: derived

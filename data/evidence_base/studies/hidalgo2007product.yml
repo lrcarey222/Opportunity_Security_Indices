@@ -1,0 +1,193 @@
+study:
+  study_id: hidalgo2007product
+  title: The Product Space Conditions the Development of Nations
+  authors:
+  - Hidalgo, Cesar A.
+  - Klinger, Bailey
+  - Barabasi, Albert-Laszlo
+  - Hausmann, Ricardo
+  year: 2007
+  journal_or_publisher: 'Science 317(5837): 482-487'
+  doi: 10.1126/science.1144581
+  working_paper_id: arXiv:0708.2090
+  url: https://arxiv.org/abs/0708.2090
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: arXiv preprint 0708.2090 (2007; the version read)
+    url: https://arxiv.org/pdf/0708.2090
+    relation: preprint
+  summary: 'Builds a network of relatedness (''proximity'') between 775 SITC-4 export products from the probability that countries
+    export both with revealed comparative advantage. The resulting product space is heterogeneous: a dense core of machinery,
+    metal products and chemicals and a sparse periphery. Countries gain comparative advantage preferentially in products close
+    to those they already export: for most products, density of related exports is higher in countries that transitioned into
+    them, and the probability of moving into a product rises with the proximity of the nearest existing export. Simulations
+    suggest peripheral countries cannot reach the core without jumping unusually long distances. Evidence is descriptive;
+    it shows path dependence in export diversification but does not identify what policy, if any, enables jumps.'
+  research_designs:
+  - descriptive_statistics
+  - calibrated_model
+  primary_design: descriptive_statistics
+  pillars:
+  - sectors
+  themes:
+  - sequencing
+  countries:
+  - WLD
+  technologies:
+  - economy_wide
+  study_period: 1975-2000 (trade data); transitions 1990-1995
+  funding_conflicts: Not reported in sections read.
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+  - https://arxiv.org/pdf/0708.2090
+  - https://api.crossref.org/works/10.1126/science.1144581
+  review_status: draft_extraction
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: Read the arXiv preprint (main text and figure discussion). Science pagination not checked; locations refer to preprint
+      figures.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: low
+      note: Descriptive; proximity measured from the same trade data used for transitions.
+    identification_strategy:
+      rating: low
+      note: No identification.
+    measurement_quality:
+      rating: moderate
+      note: RCA from cleaned COMTRADE-based (Feenstra) data; outcome-based relatedness.
+    counterfactual_credibility:
+      rating: low
+      note: No counterfactual.
+    sample_coverage:
+      rating: high
+      note: Global coverage of countries and products.
+    statistical_uncertainty:
+      rating: low
+      note: Little formal inference reported in main text.
+    robustness:
+      rating: moderate
+      note: Widely replicated in later work.
+    external_validity:
+      rating: moderate
+      note: Cross-country export structure; product-level, not firm-level.
+    transparency_reproducibility:
+      rating: high
+      note: Public data, simple method.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Foundational relatedness measure used in OSI-style capability mapping.
+  bias_risks:
+    selection_bias:
+      level: some_concerns
+      note: Countries differ in unobservables.
+    policy_endogeneity:
+      level: not_applicable
+      note: No policy evaluated.
+    reverse_causality:
+      level: some_concerns
+      note: Proximity and transitions co-determined.
+    omitted_variables:
+      level: high
+      note: Factor endowments and policy omitted.
+    pre_trend_violation:
+      level: not_applicable
+      note: Not an event design.
+    anticipation_effects:
+      level: not_applicable
+      note: Not applicable.
+    treatment_heterogeneity:
+      level: some_concerns
+      note: Varies by region.
+    spillovers_to_controls:
+      level: not_applicable
+      note: No control group.
+    survivorship_bias:
+      level: low
+      note: Full panel.
+    publication_bias:
+      level: unclear
+      note: Highly cited; replication mostly confirmatory.
+    model_dependence:
+      level: some_concerns
+      note: Proximity thresholds in simulations are chosen.
+  us_applicability:
+    rating: moderate
+    note: The US already sits in the product-space core; relevance is to whether vehicle and battery capabilities are 'near'
+      each other, which the product space measures only through co-export patterns.
+policy_cases: []
+findings:
+- finding_id: hidalgo2007product-f1
+  policy_case_id: ''
+  research_question: Do countries develop comparative advantage in products related to their current exports?
+  pillar: sectors
+  outcome_id: exports
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: descriptive
+  principal_result: For 79 percent of products, the density of related exports is higher in countries that gained comparative
+    advantage in the product than in those that did not; the probability of transition rises monotonically with proximity
+    of the nearest existing export (about 15 percent over five years at proximity 0.8, near zero at 0.1).
+  mechanism: Capabilities (skills, institutions, infrastructure, inputs) are product-specific and more easily redeployed to
+    nearby products.
+  conditions: Global SITC-4 exports; transitions from RCA < 0.5 in 1990 to RCA > 1 in 1995.
+  limitations: Descriptive; relatedness is inferred from co-export, not from measured capabilities. Outcome mapped to 'exports'.
+  design_features_tested: []
+  source_location: Preprint text and Figures 3B-3D, pp. 4-5
+  strategic_choices:
+  - catch_up
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: hidalgo2007product-f2
+  policy_case_id: ''
+  research_question: Can countries reach the product-space core by moving only to nearby products?
+  pillar: sectors
+  outcome_id: competitiveness
+  effect_sign: mixed
+  assessment: mechanism_only
+  causal_designation: modelled
+  principal_result: Simulated diffusion shows that at high proximity thresholds peripheral countries (e.g. Chile) cannot spread
+    to the core while core-adjacent countries (e.g. Korea) can; the authors argue poor countries must make infrequent long
+    'jumps'.
+  mechanism: Sparse, modular product space limits paths to sophisticated products.
+  conditions: Simulation holding the product space fixed.
+  limitations: Mechanical simulation; no policy content; proximity thresholds are choices.
+  design_features_tested: []
+  source_location: Preprint text and Figure 4A, pp. 5-6
+  strategic_choices:
+  - catch_up
+  - watch
+  relevance: medium
+  verification_status: draft_extraction
+effect_estimates:
+- estimate_id: hidalgo2007product-e1
+  finding_id: hidalgo2007product-f1
+  outcome_measure: share of products with ratio of density (transitioning vs non-transitioning countries) > 1
+  treatment_measure: country transitioned into the product 1990-1995
+  estimate: 79
+  unit: percent of products
+  estimate_type: descriptive_statistic
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_applicable
+  sample_size: 775 SITC-4 products
+  estimation_method: Descriptive ratio
+  specification: ''
+  time_horizon: 1990-1995
+  baseline: ''
+  geography: WLD
+  technology: economy_wide
+  transferability: ''
+  source_location: Preprint Figure 3C and text p. 5
+  verification_status: draft_extraction

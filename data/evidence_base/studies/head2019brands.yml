@@ -1,0 +1,173 @@
+study:
+  study_id: head2019brands
+  title: "Brands in Motion: How Frictions Shape Multinational Production"
+  authors: ["Head, Keith", "Mayer, Thierry"]
+  year: 2019
+  journal_or_publisher: "American Economic Review 109(9): 3073-3124"
+  doi: "10.1257/aer.20161345"
+  working_paper_id: "CEP Discussion Paper 1551; CEPII WP 2015-26"
+  url: "https://cep.lse.ac.uk/pubs/download/dp1551.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEP Discussion Paper 1551 (June 2018) - the version read", url: "https://cep.lse.ac.uk/pubs/download/dp1551.pdf", relation: earlier_working_paper}
+    - {label: "CEPII Working Paper 2015-26", url: "https://www.cepii.fr/PDF_PUB/wp/2015/wp2015-26.pdf", relation: earlier_working_paper}
+  summary: >-
+    Builds and estimates a multinational-production model of the global car industry using model-level data on
+    where each brand assembles each car and where it sells it. Four decisions are estimated: which factory supplies each
+    market, market shares, which models to offer and where to distribute the brand. Frictions arise from trade costs,
+    distance between headquarters and assembly sites, and marketing/distribution costs; deep regional agreements lower
+    all three. Car tariffs identify a large sourcing elasticity, so brands readily shift assembly among their plants when
+    trade costs change. Counterfactuals (NAFTA termination, Brexit, TPP/CPTPP, CETA/TTIP) show large production
+    reallocations for small partner countries, method-dependent effects for the US, third-country effects, and
+    consumer losses from disintegration.
+  research_designs: [structural_model, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [interoperability]
+  countries: [USA, CAN, MEX, GBR, EUU, JPN, KOR]
+  technologies: [automotive]
+  study_period: "2000-2016 (car model-level sourcing and sales)"
+  funding_conflicts: "Not read in the pages consulted; academic authors (UBC, Sciences Po/CEPII)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://cep.lse.ac.uk/pubs/download/dp1551.pdf"
+    - "https://api.crossref.org/works/10.1257/aer.20161345"
+    - "https://api.openalex.org/works/doi:10.1257/aer.20161345"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read CEP DP 1551 (June 2018): abstract, introduction pp. 4-6, Table 3 (PDF p. 24), Section 7.1 NAFTA termination pp. 39-42 incl. Figure 5. AER published tables not read; numbers may differ from the AER version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Elasticities estimated from tariff variation; counterfactuals are model-dependent."}
+    identification_strategy: {rating: moderate, note: "Sourcing elasticity identified from car-tariff variation across origin-destination pairs."}
+    measurement_quality: {rating: high, note: "Model-level assembly and sales data (IHS)."}
+    counterfactual_credibility: {rating: moderate, note: "Results vary across eight estimation/simulation settings, which the paper shows."}
+    sample_coverage: {rating: high, note: "Global car industry."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors on elasticities; counterfactuals shown as ranges across methods, not CIs."}
+    robustness: {rating: moderate, note: "Segmented vs unified markets, IRS vs CRS, two simulation methods."}
+    external_validity: {rating: high, note: "Directly about car assembly location and trade policy."}
+    transparency_reproducibility: {rating: moderate, note: "Commercial data; AER replication package."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "How trade frictions move vehicle assembly between allied countries."}
+  bias_risks:
+    selection_bias: {level: low, note: "Full set of brands and models."}
+    policy_endogeneity: {level: some_concerns, note: "Tariffs and RTAs not randomly assigned."}
+    reverse_causality: {level: low, note: "Tariffs set at country level."}
+    omitted_variables: {level: some_concerns, note: "Plant capacity constraints and adjustment costs simplified."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: low, note: "Results reported by country and method."}
+    spillovers_to_controls: {level: not_applicable, note: "General equilibrium within the industry is modelled."}
+    survivorship_bias: {level: low, note: "Brand entry/exit modelled."}
+    publication_bias: {level: low, note: "Reports results unfavourable to several policies."}
+    model_dependence: {level: high, note: "US output response flips sign between simulation methods."}
+  us_applicability: {rating: high, note: "Directly quantifies US, Canadian and Mexican assembly responses to North American trade arrangements."}
+
+policy_cases:
+  - policy_case_id: head2019brands-pc1
+    program: "Counterfactual termination of NAFTA: end of tariff preferences and deep integration among US, Canada and Mexico (MFN car tariffs 2.5% US, 6% Canada, 34% Mexico)"
+    legislation: ["NAFTA (1994)"]
+    instrument_ids: [trade_liberalization, reciprocal_market_access]
+    primary_instrument: trade_liberalization
+    objective: "Evaluate the value of regional integration to each member's car production and consumers."
+    rationales: [none_identified]
+    rationale_evidence: "Positive evaluation of a trade arrangement; no market-failure rationale tested."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: regional_bloc
+    technologies: [automotive]
+    supply_chain_nodes: [Assembly, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Counterfactual on 2016 baseline"
+    policy_intensity: "MFN car tariffs 2.5% (US), 6% (Canada), 34% (Mexico) reinstated; deep-RTA frictions removed"
+    eligibility: ""
+    conditionality: ""
+    design_features: [trusted_partner_eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "Trilateral trade agreement."
+
+findings:
+  - finding_id: head2019brands-f1
+    policy_case_id: head2019brands-pc1
+    research_question: "Where would car assembly move if North American integration ended?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Ending NAFTA cuts Canadian car output by 44-47 percent under increasing returns and Mexican output by up to 29 percent; the US effect is method-dependent, from a contraction of 2.4 percent or less (DEV) to an expansion of up to 11 percent (EHA), while US brands' combined US market share still falls (36 to 34 percent under EHA)."
+    mechanism: "A large sourcing elasticity lets brands that also build in the US shift US-bound production home when Canadian/Mexican costs rise; loss of deep integration raises headquarters-plant frictions."
+    conditions: "Assumes no reinstated Auto Pact; 2016 sourcing patterns (83 percent of Canadian and 55 percent of Mexican output went to the US)."
+    limitations: "Sign of the US production effect depends on simulation method; CEP DP numbers."
+    design_features_tested: [{feature: trusted_partner_eligibility, result: "Regional integration supports partner-country assembly; its removal reallocates rather than creates production."}]
+    source_location: "CEP DP 1551, Section 7.1, pp. 39-41, Figure 5 (p. 40)"
+    strategic_choices: [partner, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: head2019brands-f2
+    policy_case_id: head2019brands-pc1
+    research_question: "What does disintegration cost car buyers?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Car buyers in all three countries lose: about three percent of consumer surplus for Canadian and Mexican buyers even in the best case (worst case 5.4 percent for Canada), and under 2 percent for US buyers."
+    mechanism: "Higher costs of supplying each market from the cheapest plant and reduced model variety."
+    conditions: "As f1."
+    limitations: "Model-dependent; CEP DP numbers."
+    design_features_tested: []
+    source_location: "CEP DP 1551, Section 7.1, pp. 41-42"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: head2019brands-f3
+    policy_case_id: ""
+    research_question: "How mobile is car assembly across a brand's plants in response to trade costs?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "The sourcing elasticity identified from car tariffs is about 7.7, and increasing returns to scale magnify country-level output reallocations by roughly 24-28 percent; regional agreements lower trade, headquarters-plant and marketing frictions, and marketing costs (median ad valorem equivalent 68 percent) exceed trade costs (24 percent)."
+    mechanism: "Brands hold multiple plants and re-optimise sourcing; deep RTAs reduce multiple frictions at once."
+    conditions: "Global car industry, 2000-2016."
+    limitations: "outcome_id trade_diversion is the closest available for a sourcing elasticity."
+    design_features_tested: []
+    source_location: "CEP DP 1551, introduction p. 5; Table 3 col. 1 (PDF p. 24); Section 7.1 p. 42"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: head2019brands-e1
+    finding_id: head2019brands-f3
+    outcome_measure: "Probability a brand sources a model for market n from origin country l (PPML sourcing equation)"
+    treatment_measure: "ln(1 + car tariff imposed by n on l-origin cars)"
+    estimate: -7.696
+    unit: "coefficient (equals minus the sourcing elasticity)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.893
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "PPML with fixed effects"
+    specification: "Table 3, col. 1 (sourcing)"
+    time_horizon: "2000-2016"
+    baseline: ""
+    geography: WLD
+    technology: automotive
+    transferability: "Industry-wide elasticity; relevant to assembly relocation under tariff changes."
+    source_location: "CEP DP 1551, Table 3, col. 1 (PDF p. 24)"
+    verification_status: draft_extraction

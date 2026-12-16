@@ -1,0 +1,270 @@
+study:
+  study_id: bloom2016trade
+  title: "Trade Induced Technical Change? The Impact of Chinese Imports on Innovation, IT and Productivity"
+  authors: ["Bloom, Nicholas", "Draca, Mirko", "Van Reenen, John"]
+  year: 2016
+  journal_or_publisher: "Review of Economic Studies 83(1): 87-117"
+  doi: "10.1093/restud/rdv039"
+  working_paper_id: "NBER w16717; CEP DP 1000"
+  url: "https://warwick.ac.uk/fac/soc/economics/staff/mdraca/titc1.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 16717 (2011)", url: "https://www.nber.org/papers/w16717", relation: earlier_working_paper}
+    - {label: "CEP Discussion Paper 1000 (January 2011)", url: "https://cep.lse.ac.uk/pubs/download/dp1000.pdf", relation: same_working_paper_other_series}
+    - {label: "Warwick WRAP accepted version", url: "https://wrap.warwick.ac.uk/84539/", relation: accepted_manuscript}
+  summary: "Studies how the rise of Chinese imports affected technical change in twelve European countries (1996-2007) using firm and plant panels with patents, IT adoption and TFP. In five-year differences, firms in industries with larger rises in the Chinese import share increased patenting, IT intensity and TFP (within-firm effect). Using the abolition of textile and clothing quotas after China's WTO accession as an instrument in that sector, IV estimates are larger. Chinese imports also cut employment and survival, more so for low-tech firms, reallocating activity toward technologically advanced firms (between-firm effect). Within and between effects are of similar size and together account for roughly 14-15 percent of European technology upgrading over 2000-2007. Imports from high-wage countries show no significant effect. The results are the leading 'positive' evidence in the China-shock innovation debate and contrast with US findings."
+  research_designs: [observational_regression, instrumental_variables, natural_experiment]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: []
+  countries: [EUU, CHN]
+  technologies: [manufacturing_general, textiles]
+  study_period: "1996-2007"
+  funding_conflicts: "Not reviewed in the sections read; academic authors."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://warwick.ac.uk/fac/soc/economics/staff/mdraca/titc1.pdf"
+    - "https://wrap.warwick.ac.uk/84539/"
+    - "https://api.crossref.org/works/10.1093/restud/rdv039"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the Review of Economic Studies advance-access version (Sept 2015) hosted on Draca's Warwick page: Sections 4-5 text and Tables 1, 2, 4, 6. Page numbers are that manuscript's printed numbers. The advance-access abstract says 15 percent; the published abstract (LSE/CEP pages) says 14 percent; Table 6 total for patents is 13.9."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "OLS long differences with firm effects; IV only for textiles/clothing."}
+    identification_strategy: {rating: moderate, note: "Quota abolition is plausibly exogenous but confined to one low-tech sector."}
+    measurement_quality: {rating: moderate, note: "Patents from EPO matched to Amadeus; IT from Harte-Hanks; TFP from accounts."}
+    counterfactual_credibility: {rating: moderate, note: "Industry trends added in robustness reduce but keep significance."}
+    sample_coverage: {rating: high, note: "Large multi-country firm and plant panels."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered by country-industry; IV patents estimate only significant at 10 percent."}
+    robustness: {rating: moderate, note: "Coefficients shrink with industry trends (Table 1 panel B)."}
+    external_validity: {rating: moderate, note: "Europe 1996-2007, low-wage import shock; not autos-specific."}
+    transparency_reproducibility: {rating: moderate, note: "Commercial data; replication files posted by authors."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Core evidence for competition-innovation from Chinese imports."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Patenting firms are larger; survival-conditioned within-firm sample."}
+    policy_endogeneity: {level: low, note: "Quota levels set decades earlier."}
+    reverse_causality: {level: some_concerns, note: "European technical change could affect Chinese import shares; addressed by IV in textiles."}
+    omitted_variables: {level: some_concerns, note: "Sector technology trends (the issue ADHPS 2020 stress for the US)."}
+    pre_trend_violation: {level: some_concerns, note: "Authors test pre-trends in quota industries; general sample relies on trends controls."}
+    anticipation_effects: {level: low, note: "Quota abolition ex ante uncertain (authors)."}
+    treatment_heterogeneity: {level: some_concerns, note: "Low-tech firms shrink and exit."}
+    spillovers_to_controls: {level: unclear, note: "Not assessed."}
+    survivorship_bias: {level: some_concerns, note: "Within-firm effects estimated on survivors; Table 7 bounds dynamic selection."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Normalisation of import share matters for magnitudes."}
+  us_applicability: {rating: moderate, note: "European firms; the US firm-level evidence (autor2020foreign) has the opposite sign."}
+
+policy_cases: []
+
+findings:
+  - finding_id: bloom2016trade-f1
+    policy_case_id: ""
+    research_question: "Does Chinese import competition change innovation within incumbent firms?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "In five-year differences with country-year effects, a 10 percentage point rise in the Chinese import share is associated with about 3.2 percent more patenting; IT intensity and TFP also rise. Coefficients fall but stay significant at 10 percent or better with three-digit industry trends; citations per patent do not fall."
+    mechanism: "Falling profits on low-tech goods lower the opportunity cost of innovation ('trapped factors') and push firms up the quality ladder."
+    conditions: "12 European countries, 1996-2007, firm and plant panels."
+    limitations: "OLS; China import share could correlate with sector technology trends."
+    design_features_tested: []
+    source_location: "Table 1 panels A-B, p. 33; text p. 13"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bloom2016trade-f2
+    policy_case_id: ""
+    research_question: "Is the within-firm effect causal (quota-abolition IV)?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "In textiles and clothing, instrumenting Chinese imports with the 2000 quota coverage removed after WTO accession gives larger positive coefficients for patents (significant at 10 percent) and IT (significant at 1 percent) than OLS."
+    mechanism: "As f1."
+    conditions: "Textile and clothing firms only; first-stage F about 21-24."
+    limitations: "Low-tech sector; patents IV imprecise."
+    design_features_tested: []
+    source_location: "Table 2 cols. 1-6, p. 34"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bloom2016trade-f3
+    policy_case_id: ""
+    research_question: "Does Chinese import competition reallocate activity across firms?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Chinese import growth lowers firm employment growth and survival, with positive interactions with initial patents, IT or TFP: low-tech firms shrink and exit faster. A 10 pp rise in Chinese imports is associated with about 0.57 pp lower survival probability, roughly a 25 percent rise in exit rates for patenting firms."
+    mechanism: "Selection toward technologically advanced firms."
+    conditions: "Same European panels."
+    limitations: "Linear survival term insignificant in the patenting sample; OLS."
+    design_features_tested: []
+    source_location: "Table 4, p. 36; text pp. 20-21"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bloom2016trade-f4
+    policy_case_id: ""
+    research_question: "How much of European technical change is attributable to Chinese imports?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Imputed from the estimates, Chinese imports account for about 13.9 percent of the 2000-2007 rise in patents per employee (within 5.1, between 6.7, exit 2.1) and about 13.5 percent of the rise in TFP; including offshoring raises these shares."
+    mechanism: "Within-firm upgrading plus reallocation."
+    conditions: "Accounting exercise based on Table 1 and 4 coefficients."
+    limitations: "Inherits OLS identification; partial-equilibrium accounting."
+    design_features_tested: []
+    source_location: "Table 6 panels A and C, p. 38"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bloom2016trade-f5
+    policy_case_id: ""
+    research_question: "Do imports from high-wage countries have the same effect?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Coefficients on import growth from high-wage countries are always insignificant in the technology equations, alone or with Chinese imports; all low-wage country imports behave like Chinese imports. The authors suggest rich-country imports compete in higher-tech goods, where a Schumpeterian effect offsets escape-competition."
+    mechanism: "Type of import competitor matters: low-wage imports squeeze low-tech margins, high-wage imports squeeze high-tech rents."
+    conditions: "Same panels; exchange-rate IV tried."
+    limitations: "Coefficients not reported in the main text."
+    design_features_tested: []
+    source_location: "Section 'Low wage vs. high wage country trade', p. 27"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bloom2016trade-e1
+    finding_id: bloom2016trade-f1
+    outcome_measure: "Five-year difference in ln(patents)"
+    treatment_measure: "Change in Chinese import share of world imports, industry-country"
+    estimate: 0.321
+    unit: "change in ln patents per unit change in import share"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.102
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "30,277 observations; 8,480 firms"
+    estimation_method: "OLS five-year differences, country-year dummies"
+    specification: "Table 1 panel A col. 1; with industry trends 0.191 (SE 0.102)"
+    time_horizon: "Five years"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 1, panel A, col. 1, p. 33"
+    verification_status: draft_extraction
+  - estimate_id: bloom2016trade-e2
+    finding_id: bloom2016trade-f1
+    outcome_measure: "Five-year difference in TFP"
+    treatment_measure: "Change in Chinese import share"
+    estimate: 0.257
+    unit: "coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.072
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "292,167 observations; 89,369 firms"
+    estimation_method: "OLS five-year differences"
+    specification: "Table 1 panel A col. 3; with industry trends 0.128 (SE 0.053)"
+    time_horizon: "Five years"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 1, panel A, col. 3, p. 33"
+    verification_status: draft_extraction
+  - estimate_id: bloom2016trade-e3
+    finding_id: bloom2016trade-f2
+    outcome_measure: "Change in ln(patents), textiles and clothing firms"
+    treatment_measure: "Change in Chinese imports instrumented by 2000 quota coverage"
+    estimate: 1.864
+    unit: "IV coefficient"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.001
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "3,443 observations; 1,866 firms"
+    estimation_method: "2SLS; first-stage F 24.1"
+    specification: "OLS on same sample 1.160 (SE 0.377)"
+    time_horizon: "2005-1999 differences"
+    baseline: ""
+    geography: EUU
+    technology: textiles
+    transferability: "Low-tech sector only."
+    source_location: "Table 2, col. 3, p. 34"
+    verification_status: draft_extraction
+  - estimate_id: bloom2016trade-e4
+    finding_id: bloom2016trade-f3
+    outcome_measure: "Firm employment growth (ln N)"
+    treatment_measure: "Change in Chinese imports (interaction with lagged patents 0.389, SE 0.043)"
+    estimate: -0.361
+    unit: "coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.134
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "19,844 observations; 6,335 firms"
+    estimation_method: "OLS five-year differences"
+    specification: "Table 4 panel A col. 1 (TECH = patents)"
+    time_horizon: "Five years"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, panel A, col. 1, p. 36"
+    verification_status: draft_extraction
+  - estimate_id: bloom2016trade-e5
+    finding_id: bloom2016trade-f4
+    outcome_measure: "Share of 2000-2007 rise in patents per employee attributable to Chinese imports"
+    treatment_measure: "Product-market Chinese import competition"
+    estimate: 13.9
+    unit: "percent of total increase"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Imputation from Tables 1 and 4"
+    specification: "Within 5.1, between 6.7, exit 2.1; with offshoring 17.1"
+    time_horizon: "2000-2007"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 6, panel A, p. 38"
+    verification_status: draft_extraction

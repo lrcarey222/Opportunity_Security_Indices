@@ -1,0 +1,205 @@
+# Industrial Capability Space table schemas (docs/capability_space/DATA_ARCHITECTURE.md).
+# One entry per logical entity. R/capability_space/cs_schema.R validates tables against this file:
+# column presence and order-independent type, required (no NA / empty), enumerations (vocab: <key>),
+# primary keys (unique) and foreign keys (fk: <table>.<column>). `list` columns are ';'-separated text.
+schema_version: "0.1.0"
+
+tables:
+
+  # A. Capability registry (one row per family, capability or manifestation) ----------------------------
+  capabilities:
+    file: tables/capabilities.csv
+    primary_key: [capability_id]
+    columns:
+      capability_id: {type: character, required: true, pattern: "^CAP-[A-Z]{3}(-[0-9]{3}(-[a-z0-9-]+)?)?$"}
+      level: {type: character, required: true, vocab: ontology_level}
+      name: {type: character, required: true}
+      definition: {type: character, required: true}
+      parent_id: {type: character, fk: capabilities.capability_id}
+      family_id: {type: character, required: true, fk: capabilities.capability_id}
+      knowledge_skills: {type: list}
+      equipment_assets: {type: list}
+      processes: {type: list}
+      applications: {type: list}
+      transferability_evidence: {type: character}
+      transferability_status: {type: character, vocab: evidence_status}
+      granularity_note: {type: character}
+      references: {type: list}
+      status: {type: character, required: true}
+
+  capability_relations:
+    file: tables/capability_relations.csv
+    primary_key: [capability_id, related_id, relation]
+    columns:
+      capability_id: {type: character, required: true, fk: capabilities.capability_id}
+      related_id: {type: character, required: true, fk: capabilities.capability_id}
+      relation: {type: character, required: true}   # related | complement | substitute | prerequisite
+      note: {type: character}
+
+  # B. Capability application mapping -----------------------------------------------------------------
+  capability_applications:
+    file: tables/capability_applications.csv
+    primary_key: [mapping_id]
+    columns:
+      mapping_id: {type: character, required: true}
+      capability_id: {type: character, required: true, fk: capabilities.capability_id}
+      activity_id: {type: character, required: true, fk: pilot_activities.activity_id}
+      technology_id: {type: character}           # OSI technology (energy_hs6_master tech) or 'Automotive (ICE)'
+      node_id: {type: list}                      # AIB node ids (aib_slug of the dictionary sub_sector)
+      industrial_process: {type: character}
+      requirement_nature: {type: character, required: true, vocab: requirement_nature}
+      essentiality: {type: character, required: true, vocab: essentiality}
+      ice_ev_relation: {type: character, required: true, vocab: ice_ev_relation}
+      evidence: {type: character, required: true}
+      evidence_refs: {type: list}
+      basis: {type: character, required: true, vocab: mapping_basis}
+      confidence: {type: character, required: true, vocab: confidence}
+      notes: {type: character}
+
+  pilot_activities:
+    file: tables/pilot_activities.csv
+    primary_key: [activity_id]
+    columns:
+      activity_id: {type: character, required: true}
+      name: {type: character, required: true}
+      description: {type: character}
+      vehicle_scope: {type: character, required: true}   # ice | ev | both
+      osi_technology: {type: list}
+      aib_nodes: {type: list}
+      naics: {type: list}
+      hs6: {type: list}
+
+  # C. Classification concordances (one long table; many-to-many) -------------------------------------
+  concordances:
+    file: tables/concordances.csv
+    primary_key: [concordance_id]
+    columns:
+      concordance_id: {type: character, required: true}
+      from_system: {type: character, required: true, vocab: classification_systems}
+      from_version: {type: character, required: true}
+      from_code: {type: character, required: true}
+      to_system: {type: character, required: true, vocab: classification_systems}
+      to_version: {type: character, required: true}
+      to_code: {type: character, required: true}
+      mapping_quality: {type: character, required: true, vocab: mapping_quality}
+      weight: {type: numeric}          # only when the source supplies one (e.g. trade-weighted); else NA
+      method: {type: character, required: true}
+      source_id: {type: character, required: true}
+      note: {type: character}
+
+  capability_concordances:
+    file: tables/capability_concordances.csv
+    primary_key: [capability_id, system, version, code]
+    columns:
+      capability_id: {type: character, required: true, fk: capabilities.capability_id}
+      system: {type: character, required: true, vocab: classification_systems}
+      version: {type: character, required: true}
+      code: {type: character, required: true}
+      code_label: {type: character}
+      mapping_quality: {type: character, required: true, vocab: mapping_quality}
+      method: {type: character, required: true}
+      score: {type: numeric}           # reproducible similarity score when the method computes one
+      note: {type: character}
+
+  # D. Capability observations (long; native granularity) ---------------------------------------------
+  observations:
+    file: observations/<source_id>.csv.gz
+    primary_key: [observation_id]
+    columns:
+      observation_id: {type: character, required: true}
+      indicator_id: {type: character, required: true, fk: indicators.indicator_id}
+      capability_id: {type: character}
+      geo_id: {type: character, required: true}       # ISO3; subnational 'USA-ST-26', 'USA-CO-26163', 'USA-MSA-19820'
+      geo_level: {type: character, required: true, vocab: geo_level}
+      technology_id: {type: character}
+      node_id: {type: character}
+      classification_system: {type: character, required: true, vocab: classification_systems}
+      classification_version: {type: character}
+      classification_code: {type: character}
+      counterpart_geo_id: {type: character}           # partner country for bilateral flows
+      period: {type: character, required: true}      # '2019', '2019-Q3', '2019-07'
+      period_type: {type: character, required: true, vocab: period_type}
+      value: {type: numeric}
+      unit: {type: character, required: true}
+      price_basis: {type: character, required: true, vocab: price_basis}
+      status: {type: character, required: true, vocab: observation_status}
+      uncertainty: {type: numeric}                    # source-reported SE / MOE where given
+      uncertainty_type: {type: character}
+      source_id: {type: character, required: true, fk: sources.source_id}
+      source_series_id: {type: character}
+      vintage: {type: character, required: true}       # retrieval folder date
+      extraction_date: {type: character, required: true}
+      evidence_type: {type: character, required: true, vocab: evidence_type}
+      quality_flag: {type: character, required: true, vocab: quality_flag}
+      quality_note: {type: character}
+
+  # E. Indicator registry -------------------------------------------------------------------------------
+  indicators:
+    file: tables/indicators.csv
+    primary_key: [indicator_id]
+    columns:
+      indicator_id: {type: character, required: true}
+      name: {type: character, required: true}
+      measures: {type: character, required: true}
+      does_not_measure: {type: character, required: true}
+      concept_dimension: {type: character, required: true, vocab: concept_dimensions}
+      capability_dimensions: {type: list}
+      unit: {type: character, required: true}
+      geo_coverage: {type: character}
+      time_coverage: {type: character}
+      method: {type: character, required: true}
+      known_biases: {type: character}
+      source_id: {type: character, required: true, fk: sources.source_id}
+      intl_comparability: {type: character}
+      evidence_type: {type: character, required: true, vocab: evidence_type}
+
+  sources:
+    file: tables/sources.csv
+    primary_key: [source_id]
+    columns:
+      source_id: {type: character, required: true}
+      name: {type: character, required: true}
+      publisher: {type: character, required: true}
+      url: {type: character, required: true}
+      access: {type: character, required: true, vocab: access}
+      licence: {type: character}
+      redistribution: {type: character, vocab: redistribution}
+      citation: {type: character}
+      acquisition_script: {type: character}
+      coverage: {type: character}
+      workstream: {type: character}
+      status: {type: character, required: true}   # acquired | partial | documented_not_acquired | blocked
+      notes: {type: character}
+
+  # F. Empirical relationship registry: links Evidence Base findings to relationship types and capabilities
+  relationship_links:
+    file: tables/relationship_links.csv
+    primary_key: [link_id]
+    columns:
+      link_id: {type: character, required: true}
+      study_id: {type: character, required: true}
+      finding_id: {type: character}
+      estimate_id: {type: character}
+      relationship_type: {type: character, required: true}
+      capability_ids: {type: list}
+      independent_variable: {type: character, required: true}
+      dependent_variable: {type: character, required: true}
+      mechanism: {type: character}
+      causal_credibility: {type: character, required: true, vocab: causal_credibility}
+      external_validity: {type: character, required: true, vocab: external_validity}
+      us_auto_relevance: {type: character, required: true, vocab: confidence}
+      conflicts_with: {type: list}
+      note: {type: character}
+
+  # G. Competition exposure and industrial policy events ----------------------------------------------
+  events:
+    file: tables/events.csv
+    primary_key: [event_id]
+    columns:
+      event_id: {type: character, required: true}
+      name: {type: character, required: true}
+      geo_ids: {type: list}
+      event_type: {type: list}
+      start_date: {type: character, required: true}
+      end_date: {type: character}
+      suitability: {type: character, required: true, vocab: event_suitability}

@@ -1,0 +1,52 @@
+scope_id,cpc_prefix,prefix_level,label,domain,innovation_type_hint,hint_basis,vehicle_specific,note
+VEH-B60K,B60K,subclass,"Vehicle propulsion units and drive arrangements, fuel and cooling, instrumentation",conventional_vehicle,product,inferred,yes,B60K1 and B60K6 split out below
+VEH-B60K1,B60K1/,main_group,Arrangement of electric propulsion units in vehicles,electric_vehicle,product,inferred,yes,
+VEH-B60K6,B60K6/,main_group,Hybrid propulsion arrangements (multiple prime movers),electric_vehicle,product,inferred,yes,Hybrids include ICE content
+VEH-B60L,B60L,subclass,"Propulsion of electrically-propelled vehicles; EV power supply, charging, regenerative braking",electric_vehicle,product,inferred,yes,B60L53 (charging) and B60L58 (traction battery monitoring) are inside
+VEH-B60W,B60W,subclass,"Conjoint control of vehicle sub-units; driver assistance and road-vehicle drive control",software_controls,software,inferred,yes,Includes hybrid control (B60W20) and ADAS/autonomy
+VEH-B62D,B62D,subclass,"Motor vehicles and trailers: bodies, chassis, steering",conventional_vehicle,product,inferred,yes,Shared by ICE and EV platforms despite the domain label
+VEH-B60R,B60R,subclass,"Vehicle fittings and electrical circuits not elsewhere classified (bumpers, airbags, wiring)",conventional_vehicle,product,inferred,yes,Shared by ICE and EV
+VEH-B60T,B60T,subclass,Vehicle brake control systems,conventional_vehicle,product,inferred,yes,Shared by ICE and EV
+VEH-B60G,B60G,subclass,Vehicle suspension arrangements,conventional_vehicle,product,inferred,yes,Shared by ICE and EV
+ICE-F02B,F02B,subclass,Internal-combustion piston engines; combustion engines in general,conventional_vehicle,product,inferred,partly,Includes stationary and marine engines
+ICE-F02D,F02D,subclass,Controlling combustion engines,conventional_vehicle,software,inferred,partly,Engine control
+ICE-F02F,F02F,subclass,"Cylinders, pistons or casings for combustion engines",conventional_vehicle,product,inferred,partly,
+ICE-F02M,F02M,subclass,Supplying combustion engines with combustible mixtures (fuel injection),conventional_vehicle,product,inferred,partly,
+ICE-F01N,F01N,subclass,Gas-flow silencers or exhaust apparatus (aftertreatment),conventional_vehicle,product,inferred,partly,
+DRV-F16H,F16H,subclass,"Gearing (transmissions, differentials)",conventional_vehicle,product,inferred,partly,EV reduction gears and e-axles also classify here
+BAT-H01M,H01M,subclass,Processes or means for direct conversion of chemical into electrical energy (batteries; fuel cells),battery,product,inferred,no,Residual H01M after the main groups below
+BAT-H01M4,H01M4/,main_group,Electrodes (active materials),battery,materials,inferred,no,Cathode/anode materials
+BAT-H01M10,H01M10/,main_group,Secondary cells and their manufacture,battery,product,inferred,no,Includes H01M10/04 manufacture (process)
+BAT-H01M50,H01M50/,main_group,"Battery structural parts (casings, separators, terminals, pack structure)",battery,product,inferred,no,Created 2021; CPC current back-classifies earlier patents
+BAT-H01M8,H01M8/,main_group,Fuel cells and their manufacture,adjacent_fuel_cells,product,inferred,no,
+PWR-H02J7,H02J7/,main_group,Circuit arrangements for charging or depolarising batteries or supplying loads from batteries,power_electronics,product,inferred,no,Charging circuits; not EV-specific
+PWR-H02K,H02K,subclass,Dynamo-electric machines (electric motors and generators),power_electronics,product,inferred,no,Traction motors are a minority of H02K
+PWR-H02M,H02M,subclass,"Power conversion (inverters, converters)",power_electronics,product,inferred,no,
+PWR-H02P,H02P,subclass,Control or regulation of electric motors and generators,power_electronics,software,inferred,no,
+PWR-H01L29,H01L29/,main_group,Semiconductor devices adapted for rectifying/amplifying/switching (pre-2025 scheme; incl. power MOSFET/IGBT),power_electronics,product,inferred,no,All discrete semiconductor devices; power devices are a subset
+PWR-H01L25,H01L25/,main_group,Assemblies of semiconductor devices (incl. power modules),power_electronics,product,inferred,no,Broad: also memory/logic stacks
+PWR-H10D,H10D,subclass,Inorganic electric semiconductor devices (2025 successor of H01L29),power_electronics,product,inferred,no,CPC current may move H01L29 patents here; count both
+MFG-B25J,B25J,subclass,"Manipulators; industrial robots",production_equipment,equipment,inferred,no,
+MFG-B21D,B21D,subclass,"Working or processing of sheet metal (stamping, pressing)",manufacturing_process,process,inferred,no,
+MFG-B21J,B21J,subclass,Forging; hammering; pressing metal,manufacturing_process,process,inferred,no,
+MFG-B22D,B22D,subclass,"Casting of metals (incl. die casting, gigacasting)",manufacturing_process,process,inferred,no,
+MFG-B23K,B23K,subclass,"Soldering, welding, cladding, laser working",manufacturing_process,process,inferred,no,
+MFG-B23P,B23P,subclass,"Other metal working; assembling, combined operations",manufacturing_process,process,inferred,no,
+MFG-B23Q,B23Q,subclass,"Details and accessories of machine tools",production_equipment,equipment,inferred,no,
+CTL-G05B,G05B,subclass,"Control or regulating systems in general (industrial control, PLC, process control)",software_controls,software,inferred,no,
+TST-G01M,G01M,subclass,"Testing static or dynamic balance of machines; testing structures or apparatus (incl. vehicle testing)",adjacent_testing_measurement,equipment,inferred,partly,
+TST-G01R,G01R,subclass,"Measuring electric variables (incl. battery state-of-charge measurement)",adjacent_testing_measurement,equipment,inferred,no,
+MAT-C22C,C22C,subclass,"Alloys (incl. lightweight aluminium and steel grades)",materials,materials,inferred,no,
+MAT-C01D15,C01D15/,main_group,Lithium compounds,materials,materials,inferred,no,Battery-material precursors
+MAT-C01G51,C01G51/,main_group,Compounds of cobalt,materials,materials,inferred,no,Battery-material precursors
+MAT-C01G53,C01G53/,main_group,Compounds of nickel,materials,materials,inferred,no,Battery-material precursors
+Y02-Y02T10,Y02T10/,main_group,Road transport of goods or passengers: climate-mitigation technologies,conventional_vehicle,product,inferred,yes,Residual Y02T10 (ICE efficiency etc.); EV part split out below
+Y02-Y02T10-EV,Y02T10/6,group_prefix,"Y02T10/60-72: electric machines, energy storage, EV charging and power electronics in road transport",electric_vehicle,product,inferred,yes,Prefix match also catches 10/6x subgroups
+Y02-Y02T10-EV7,Y02T10/7,group_prefix,Y02T10/70-72: energy storage and charging for electromobility,electric_vehicle,product,inferred,yes,
+Y02-Y02T90,Y02T90/,main_group,Enabling technologies with potential contribution to GHG mitigation in transport (EV charging infrastructure; hydrogen),electric_vehicle,product,inferred,yes,
+Y02-Y02E60-10,Y02E60/10,group_prefix,Energy storage using batteries,battery,product,inferred,no,Y02E60/10 and its subgroups
+Y02-Y02P,Y02P,subclass,Climate change mitigation technologies in the production or processing of goods,manufacturing_process,process,inferred,no,Broad: all manufacturing sectors
+ADJ-H02J3,H02J3/,main_group,"Circuit arrangements for AC mains or AC distribution networks (grid)",adjacent_grid,product,inferred,no,
+ADJ-H01F27,H01F27/,main_group,Details of transformers or inductances,adjacent_grid,product,inferred,no,
+ADJ-B64,B64,class,"Aircraft; aviation; cosmonautics",adjacent_aerospace,product,inferred,no,
+ADJ-G21,G21,class,Nuclear physics; nuclear engineering,adjacent_nuclear,product,inferred,no,
