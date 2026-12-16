@@ -6,6 +6,7 @@ import { cleanup, render, screen, waitFor } from '@testing-library/react';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { MemoryRouter } from 'react-router';
+import { CellDetail } from './CellDetail.tsx';
 import CountryPolicyStrength from './CountryPolicyStrength.tsx';
 import SectorPolicyStrength from './SectorPolicyStrength.tsx';
 import { gapReading, gapText, type CountrySlice, type StrengthCell } from './data.ts';
@@ -99,5 +100,38 @@ describe.skipIf(!index)('policy-strength slices', () => {
       </MemoryRouter>,
     );
     await waitFor(() => expect(screen.getByTestId('sector-strength-one').textContent).toContain('China'));
+  });
+});
+
+describe('time-limited authority caveats', () => {
+  const labelled = { ...classes, labels: { beyond_goal: 'Beyond', little_required: 'Little', large_gap: 'Large', partial_gap: 'Partial', on_track: 'On track', not_assessed: 'n/a' } } as unknown as CountrySlice['classes'];
+  const detail = (top: StrengthCell['top']) =>
+    render(
+      <MemoryRouter>
+        <CellDetail
+          cell={{ tech: 'Nuclear', stage: 'Deployment', s: 40, sl: null, su: null, i: 30, pat: null, n: top.length, pos: null, verb: 'accelerate', need: 0.5,
+            req: { choice: 50, need: 50, competitiveness: null, aib_role: null }, roles: [], top }}
+          classes={labelled} set="us_pilot" iso3="USA" country="the United States"
+        />
+      </MemoryRouter>,
+    );
+  it('flags EXIM and DPA programmes with a dated chip and one note per authority', () => {
+    detail([
+      { id: 'US-EXIM-NUCLEAR', name: 'EXIM nuclear', s: 10, i: 5 },
+      { id: 'US-EXIM-SCRI', name: 'EXIM SCRI', s: 8, i: 4 },
+      { id: 'US-DPA-T3-MATERIALS', name: 'DPA Title III', s: 6, i: 3 },
+      { id: 'US-45X-BATT', name: '45X', s: 5, i: 2 },
+    ]);
+    expect(screen.getByTestId('caveat-chip-US-EXIM-NUCLEAR').textContent).toContain('31 Dec 2026');
+    expect(screen.getByTestId('caveat-chip-US-DPA-T3-MATERIALS').textContent).toMatch(/public law/);
+    expect(screen.queryByTestId('caveat-chip-US-45X-BATT')).toBeNull();
+    const notes = screen.getAllByTestId('detail-caveat').map((n) => n.textContent ?? '');
+    expect(notes).toHaveLength(2);
+    expect(notes[0]).toMatch(/635f.*checked 15 Dec 2026|checked 2026-12-15.*635f/);
+    expect(notes[1]).toContain('H.R. 1520');
+  });
+  it('shows no note when no programme carries a caveat', () => {
+    detail([{ id: 'US-45X-BATT', name: '45X', s: 5, i: 2 }]);
+    expect(screen.queryByTestId('detail-caveat')).toBeNull();
   });
 });

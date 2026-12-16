@@ -125,9 +125,11 @@ Policy also runs well beyond the choice in {{pol.counts.beyond|nw}} Watch or Par
 
 @table policy_module
 
+Some programmes in the table rest on time-limited authorities: {{pol.caveats.exim_charter}}. {{pol.caveats.dpa_title3|cap}}. For batteries, {{caveats.batteries_components_basket}}.
+
 ### How this has changed
 
-Spending rose after the infrastructure law and the IRA, peaking at {{spend.peak}} in {{spend.peak_year}}; it was {{spend.last}} in {{spend.last_year}}. Treasury's latest estimates, which reflect last year's reconciliation law and its cuts to the clean-energy credits, project in-scope energy tax expenditures to fall from {{spend.te.base}} in {{spend.te.base_year}} to {{spend.te.proj}} in {{spend.te.proj_year}}, {{spend.te.change}} lower.
+Spending rose after the infrastructure law and the IRA, peaking at {{spend.peak}} in {{spend.peak_year}}; it was {{spend.last}} in {{spend.last_year}}. The peak includes {{spend.terminated.ggrf.peak}} of {{spend.terminated.ggrf.label}}, {{spend.terminated.ggrf.status}}: obligated, but not ongoing support. Treasury's latest estimates, which reflect last year's reconciliation law and its cuts to the clean-energy credits, project in-scope energy tax expenditures to fall from {{spend.te.base}} in {{spend.te.base_year}} to {{spend.te.proj}} in {{spend.te.proj_year}}, {{spend.te.change}} lower.
 
 The strength now comes from different tools. Of the {{pol.counts.top|nw}} programmes that add most to a step's strength, only {{pol.counts.ira|nw}}, {{pol.lists.ira}}, was last changed in the IRA years; the others are dated by their latest action. Since {{pol.recent_from}}, {{pol.counts.recent|nw}} were adopted or last changed. Of those, {{pol.counts.recent_trade|nw}} are trade and security tools: {{pol.lists.recent_trade}}. The module holds no earlier score, so this shift is read from the programmes' dates.
 

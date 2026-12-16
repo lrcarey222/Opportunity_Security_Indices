@@ -311,6 +311,16 @@ sources:
     edition: "export of 2026-10-26"
     licence: "attribution"
     url: "https://www.iea.org/policies"
+  us_statutes:
+    label: "Status of time-limited U.S. authorities, checked by the authors: 12 U.S.C. 635f (Export-Import Bank charter); H.R. 1520 and the White House statement of 12 December 2026 (Defense Production Act Title III extension)"
+    edition: "checked 2026-12-15"
+    licence: "public domain"
+    url: "https://www.congress.gov/"
+  epa_ggrf:
+    label: "U.S. Environmental Protection Agency, Greenhouse Gas Reduction Fund (National Clean Investment Fund, Clean Communities Investment Accelerator, Solar for All): grant terminations of 2025, litigation pending"
+    edition: "2025"
+    licence: "public domain"
+    url: "https://www.epa.gov/greenhouse-gas-reduction-fund"
   ei:
     label: "Energy Institute, Statistical Review of World Energy 2026: oil consumption"
     edition: "2026 (data to 2025)"
@@ -392,6 +402,7 @@ policy_module:
     US-FED-ENERGY-PERMITTING: "federal energy permitting measures"
     US-FERC-INTERCONNECTION: "FERC interconnection rules"
     US-DPA-T3-MATERIALS: "Defense Production Act Title III awards for battery and grid materials"
+    US-DPA-DETERMINATIONS: "Defense Production Act determinations for solar, grid and energy infrastructure"
     US-DOE-LEU-HALEU: "the Energy Department's enriched-uranium purchases"
     US-48E-STORAGE: "the clean electricity investment credit (48E) for storage"
     US-48E45Y-SOLAR: "the clean electricity credits (48E and 45Y) for solar"
@@ -413,3 +424,39 @@ policy_module:
   programme_years:
     US-USG-EQUITY-MINERALS: 2025
     US-MINERALS-PERMITTING: 2025
+  # dated caveats on time-limited authorities (handbook review P02/I03, checked 2026-12-15; re-check 2027-01-02 and
+  # update or drop when EXIM is reauthorised or the DPA extension gets its public law number). A programme in `ids`
+  # carries `short` after its name in the step lists (pol.cells.<step>.programmes); the brief cites `text` as
+  # pol.caveats.<id> when any of `ids` is in the economy's set. Display only: no score changes.
+  programme_caveats:
+    exim_charter:
+      ids: [US-EXIM-NUCLEAR, US-EXIM-DFC-LNG, US-EXIM-SCRI, US-EXIM-VAULT]
+      as_of: "2026-12-15"
+      short: "authority for new deals lapses 31 December 2026 unless renewed"
+      text: "the Export-Import Bank cannot approve new transactions after 31 December 2026 unless Congress reauthorizes it (12 U.S.C. 635f), and no reauthorization had passed by 15 December 2026"
+      src: [us_statutes]
+    dpa_title3:
+      ids: [US-DPA-T3-MATERIALS, US-DPA-DETERMINATIONS, US-DPA-FOSSIL-2026]
+      as_of: "2026-12-15"
+      short: "extension signed 12 December 2026, no public law number yet"
+      text: "the extension of Defense Production Act Title III to 30 September 2027 (H.R. 1520) was signed on 12 December 2026, the White House says, but had no public law number by 15 December 2026"
+      src: [us_statutes]
+  # spending lines whose programmes have since been terminated (handbook review P03): their obligations stay in every
+  # total (they were obligated) and the brief cites them as spend.terminated.<id>. Matched on the File B federal
+  # account and program activity.
+  terminated_lines:
+    ggrf:
+      account: "068-0103"
+      program_activity: "GREENHOUSE GAS REDUCTION FUND"
+      label: "Greenhouse Gas Reduction Fund grants (National Clean Investment Fund, Clean Communities Investment Accelerator, Solar for All)"
+      status: "terminated by EPA in 2025, with litigation pending"
+      src: [epa_ggrf]
+
+# Dated data caveats a brief cites as caveats.<id> (by economy). 2026-12-15, handbook review I05: the battery
+# components export position rests on one HS6 code; under NEIS review, no score change.
+data_caveats:
+  USA:
+    batteries_components_basket:
+      as_of: "2026-12-15"
+      text: "the Preserve call for battery components rests on HS 850790 (accumulator parts), where the United States has about 30% of world exports but about 6% of world cell capacity (Global Clean Investment Monitor, 2025); the basket is under review"
+      src: [comtrade_matrix, cim]

@@ -722,7 +722,21 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
     sf <- country_brief_spend_facts(pol_in$spend, pol_in$te_proj, tb, cfg)
     if (!is.null(sf)) out$spend <- sf
   }
+  dc <- country_brief_data_caveats(cfg[["data_caveats"]][[iso3]])
+  if (!is.null(dc)) out$caveats <- dc
   out
+}
+
+# The dated data caveats of one economy (config data_caveats.<ISO3>.<id>: as_of, text, src), cited as
+# caveats.<id>; NULL when it has none.
+country_brief_data_caveats <- function(dc) {
+  if (!length(dc)) return(NULL)
+  out <- stats::setNames(lapply(names(dc), function(k) {
+    z <- dc[[k]]
+    country_brief_fv(z[["as_of"]] %||% k, z[["text"]], unlist(z[["src"]]) %||% "neis_strategy", sprintf("dated data caveat (checked %s)", z[["as_of"]] %||% "n/a"))
+  }), names(dc))
+  out <- Filter(Negate(is.null), out)
+  if (length(out)) out else NULL
 }
 
 # The configured instruments of a set of posture variants (config/posture_policy_design.csv: ";"-joined

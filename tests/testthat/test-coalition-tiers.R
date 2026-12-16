@@ -12,7 +12,23 @@ coalition_test_load <- function() {
   source(file.path(root, "R", "categories", "production", "critical_minerals_production.R"), local = FALSE)
   source(file.path(root, "R", "categories", "reserves", "reserves.R"), local = FALSE)
   source(file.path(root, "R", "categories", "reserves", "usgs_mcs.R"), local = FALSE)
+  source(file.path(root, "R", "categories", "investment", "investment_momentum.R"), local = FALSE)
+  source(file.path(root, "R", "categories", "foreign_dependency", "market_share_manufacturing.R"), local = FALSE)
   source(file.path(root, "R", "indices", "coalition.R"), local = FALSE)
+}
+
+# The GCIM mfg_ind_capacity sheet as investment_read_gcim_sheet() returns it (invented values).
+coalition_test_gcim <- function() {
+  data.frame(
+    Country = c("China", "Viet Nam", "Germany", "France", "US", "Not specified",
+                "China", "Germany", "US", "China", "Viet Nam", "China", "South Korea"),
+    Segment = "Manufacturing",
+    Technology = c(rep("Solar", 6), rep("Batteries", 3), "Solar", "Solar", "Wind", "Batteries"),
+    Product = c(rep("Modules", 6), rep("Cells", 3), "Wafers", "Wafers", "Nacelles", "Cells"),
+    Category = c(rep("Current operational capacity", 12), "Announced - anticipated capacity"),
+    Value = c(80, 6, 2, 1, 4, 7, 90, 4, 6, 50, 50, 10, 30),
+    stringsAsFactors = FALSE
+  )
 }
 
 # Fixtures: AAA..III are invented codes, so nothing depends on the real country roster.
@@ -249,19 +265,24 @@ test_that("EU stage weights follow the basis priority and sum to one per (tech, 
 
 test_that("every supplier measure carries the stage the themes give the same data", {
   coalition_test_load()
-  expect_equal(unname(COALITION_CLEANTECH_STAGES[c("Batteries", "Solar", "Wind", "Green Hydrogen")]),
-               c("Components", "Assembly", "Assembly", "Assembly"))
-  expect_true(all(COALITION_CLEANTECH_STAGES %in% SUPPLY_CHAIN_MANUFACTURING_STAGES))
-  # IEA manufacturing capacity: battery cell capacity is Components, the end products Assembly.
-  cleantech <- data.frame(X = c("China", "Viet Nam", "Korea", "EU", "Other"),
-                          `Solar - Current` = c(80, 5, 0, 0, 15), `Batteries - Current` = c(75, 0, 10, 5, 10),
-                          `Wind - Current` = c(60, 0, 0, 20, 20), `Electrolyzers - Current` = c(50, 0, 0, 25, 25),
-                          check.names = FALSE)
-  ct <- coalition_shares_cleantech(cleantech)
+  # GCIM manufacturing capacity: battery cells are Batteries Assembly (the #383 remap, not
+  # Components), modules and nacelles Assembly; only these three products are tested.
+  expect_setequal(paste(COALITION_GCIM_PRODUCTS$technology, COALITION_GCIM_PRODUCTS$product),
+                  c("Batteries Cells", "Solar Modules", "Wind Nacelles"))
+  ct <- coalition_shares_gcim(coalition_test_gcim(), eu_members = c("DEU", "FRA"))
   stage_of <- unique(ct[c("tech", "supply_chain")])
-  expect_equal(stage_of$supply_chain[match(c("Solar", "Batteries", "Wind", "Green Hydrogen"), stage_of$tech)],
-               c("Assembly", "Components", "Assembly", "Assembly"))
-  expect_error(coalition_shares_cleantech(cleantech, tech_stages = c(Solar = "Assembly")), "no stage in tech_stages for Wind")
+  expect_equal(stage_of$supply_chain[match(c("Solar", "Batteries", "Wind"), stage_of$tech)], rep("Assembly", 3))
+  expect_false(any(ct$supply_chain == "Components"))
+  expect_true(all(ct$measure == "iea_manufacturing_capacity"))
+  expect_match(unique(ct$source), "Clean Investment Monitor")
+  # IEA ETP 2026 electrolysers: Green Hydrogen Assembly, Europe as an aggregate row.
+  el <- coalition_shares_electrolysers(utils::read.csv(file.path(coalition_test_root(), "data", "reference", "iea_etp2026_electrolyser_shares.csv"),
+                                                       stringsAsFactors = FALSE, na.strings = ""))
+  expect_equal(el$world_share[match(c("CHN", "EUU", "USA"), el$iso3)], c(0.60, 0.16, 0.10))
+  expect_true(all(el$tech == "Green Hydrogen" & el$supply_chain == "Assembly"))
+  expect_equal(el$is_aggregate[match(c("CHN", "EUU", "USA"), el$iso3)], c(FALSE, TRUE, FALSE))
+  expect_false(any(grepl("Rest", el$country)))
+  expect_match(unique(el$source), "Energy Technology Perspectives 2026")
 
   # IEA mineral supply: mining Extraction, refining Refining; the measure follows the stage.
   critical <- data.frame(
@@ -326,8 +347,6 @@ test_that("major_supplier_shares computes world shares from each source", {
     Year = 2025, ISO3166_alpha3 = c("WLD", "T-EU", "USA", "ITA", "O-EUR"),
     Var = "oilprod_kbd", Value = c(1000, 10, 200, 6, 4), stringsAsFactors = FALSE
   )
-  cleantech <- data.frame(X = c("China", "Viet Nam", "EU", "US", "Other"),
-                          `Solar - Current` = c(79, 5, 0, 0, 16), check.names = FALSE)
   trade <- data.frame(
     Country = c("Chile", "Chile", "Chile"), iso3c = "CHL", tech = c("Batteries", "Batteries", "Semiconductors"),
     supply_chain = c("Extraction", "Extraction", "Components"), sub_sector = "All",
@@ -337,8 +356,8 @@ test_that("major_supplier_shares computes world shares from each source", {
   )
   techs <- c("Electric Grid", "Green Hydrogen", "Oil", "Solar", "Batteries")
   s <- major_supplier_shares(critical = critical, mineral_demand = demand, ei = ei,
-                             cleantech_midstream = cleantech, trade_tbl = trade, techs = techs,
-                             ei_vars = c(Oil = "oilprod_kbd"), cleantech_tech_map = c(Solar = "Solar"))
+                             gcim_capacity = coalition_test_gcim(), trade_tbl = trade, techs = techs,
+                             ei_vars = c(Oil = "oilprod_kbd"), eu_members = c("DEU", "FRA"))
 
   share <- function(i, t, st, m) s$world_share[s$iso3 == i & s$tech == t & s$supply_chain == st & s$measure == m]
   expect_equal(share("CHL", "Electric Grid", "Extraction", "iea_mineral_mining"), 0.25)
@@ -348,14 +367,23 @@ test_that("major_supplier_shares computes world shares from each source", {
   expect_equal(share("USA", "Oil", "Extraction", "ei_production"), 0.2)
   expect_true(s$is_aggregate[s$iso3 == "EUU" & s$measure == "ei_production"])
   expect_equal(share("EUU", "Oil", "Extraction", "ei_production"), 0.01)
-  expect_equal(share("VNM", "Solar", "Assembly", "iea_manufacturing_capacity"), 0.05)
-  expect_true(s$is_aggregate[s$iso3 == "EUU" & s$measure == "iea_manufacturing_capacity"])
+  # GCIM module shares are of every listed row, "Not specified" capacity included (80 + 6 + 2 + 1 + 4 + 7 = 100).
+  expect_equal(share("VNM", "Solar", "Assembly", "iea_manufacturing_capacity"), 0.06)
+  expect_equal(share("DEU", "Solar", "Assembly", "iea_manufacturing_capacity"), 0.02)
+  expect_false(any(s$country == "Not specified"))
+  # The EU row is the members' sum, an aggregate that is never tested.
+  expect_true(all(s$is_aggregate[s$iso3 == "EUU" & s$measure == "iea_manufacturing_capacity"]))
+  expect_equal(share("EUU", "Solar", "Assembly", "iea_manufacturing_capacity"), 0.03)
+  # Battery cells are Assembly; Korea's only row is announced capacity, so its current share is 0.
+  expect_equal(share("USA", "Batteries", "Assembly", "iea_manufacturing_capacity"), 0.06)
+  expect_equal(share("KOR", "Batteries", "Assembly", "iea_manufacturing_capacity"), 0)
+  expect_false(any(s$measure == "iea_manufacturing_capacity" & s$supply_chain == "Components"))
   expect_false(any(grepl("Other|Rest", s$country)))
   expect_equal(share("CHL", "Batteries", "Extraction", "atlas_export_share"), 0.14)
   expect_equal(s$year[s$measure == "atlas_export_share"], 2023L)
   expect_false(any(s$tech == "Semiconductors"))
   # The test passes at the threshold and never on an aggregate row.
-  expect_true(s$major[s$iso3 == "VNM"])
+  expect_true(s$major[s$iso3 == "VNM" & s$measure == "iea_manufacturing_capacity"])
   expect_true(s$major[s$iso3 == "JPN" & s$tech == "Electric Grid"])
   expect_false(any(s$major[s$is_aggregate]))
   expect_equal(anyDuplicated(s[c("iso3", "tech", "supply_chain", "measure", "mineral")]), 0)

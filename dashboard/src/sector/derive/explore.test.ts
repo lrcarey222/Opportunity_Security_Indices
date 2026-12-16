@@ -21,7 +21,8 @@ describe('explore: measures, items, years', () => {
     expect(layoutOf(v('trade.exports'))).toBe('country');
     expect(layoutOf(v('trade.flow'))).toBe('dyad');
     expect(layoutOf(v('production.ev_region'))).toBe('region');
-    expect(layoutOf(v('manufacturing.share_now'))).toBe('entity');
+    expect(layoutOf(v('manufacturing.share_etp'))).toBe('entity');
+    expect(layoutOf(v('manufacturing.share_now'))).toBe('country');
     expect(layoutOf(v('prices.latest'))).toBe('world');
     expect(layoutOf(v('technology.trl'))).toBe('cell_global');
     expect(layoutOf(v('policy.records'))).toBe('policy');

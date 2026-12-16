@@ -110,8 +110,13 @@ const REFINED_PRODUCTION: SectorChart = {
 };
 const MFG_SHARE: SectorChart = {
   label: 'Share of world manufacturing capacity',
-  theme: 'manufacturing', m: 'manufacturing.share_now', item: CELL, chart: 'all', stages: ['Components', 'Assembly'], basis: 'source',
-  note: 'Shares of global manufacturing capacity (IEA), the measure a manufacturing step’s world supply share reads where IEA reports it.',
+  theme: 'manufacturing', m: 'manufacturing.share_now', item: CELL, techs: ['Batteries', 'Electric Vehicles', 'Solar', 'Wind'], chart: 'all', stages: ['Components', 'Assembly'], basis: 'source',
+  note: 'Country shares of the operational 2025 manufacturing capacity of the stage’s product (Clean Investment Monitor), the measure a manufacturing step’s world supply share reads where the supplier table has it.',
+};
+const MFG_ETP_SHARE: SectorChart = {
+  label: 'Share of world electrolyser manufacturing capacity (IEA)',
+  theme: 'manufacturing', m: 'manufacturing.share_etp', item: CELL, techs: ['Green Hydrogen'], chart: 'all', stages: ['Components', 'Assembly'], basis: 'source',
+  note: 'Shares of global electrolyser manufacturing capacity (IEA Energy Technology Perspectives), the measure a Green Hydrogen manufacturing step’s world supply share reads.',
 };
 const ANNUAL_INVESTMENT: SectorChart = {
   label: 'Annual clean-technology investment',
@@ -183,9 +188,9 @@ const MFG_CAPACITY: SectorChart = {
   note: 'Manufacturing capacity by product and status (Clean Investment Monitor): operating, under construction and announced, the capacity the pathway test and Competitive Position read.',
 };
 const MFG_PIPELINE_SHARE: SectorChart = {
-  label: 'Announced capacity, share of world 2035',
-  theme: 'manufacturing', m: 'manufacturing.share_2035', item: CELL, chart: 'all', stages: ['Components', 'Assembly'], basis: 'related',
-  note: 'Shares of announced global manufacturing capacity, the 2035 pipeline (IEA); the pathway test reads the Clean Investment Monitor’s pipeline.',
+  label: 'GCIM pipeline to 2030, share of world',
+  theme: 'manufacturing', m: 'manufacturing.share_2030', item: CELL, techs: ['Batteries', 'Electric Vehicles', 'Solar', 'Wind'], chart: 'all', stages: ['Components', 'Assembly'], basis: 'related',
+  note: 'Country shares of the capacity of the stage’s product expected by 2030 if every plant is built (Clean Investment Monitor: operational, under construction and announced); the pathway test reads the same monitor’s pipeline capacity.',
 };
 const WAGES: SectorChart = {
   label: 'Wages in the step’s activity',
@@ -238,6 +243,7 @@ const NEED: readonly FenceFamily[] = [
     charts: [
       { ...EXPORTS_SHARE, label: 'World exports by supplier group', chart: 'key', note: 'World exports of the stage’s HS6 basket split by group (key figures): the coalition’s share is the trusted suppliers’ share of world supply the score reads.' },
       MFG_SHARE,
+      MFG_ETP_SHARE,
       REFINED_PRODUCTION,
       MINE_PRODUCTION,
     ],
@@ -261,6 +267,7 @@ const POSITION: readonly FenceFamily[] = [
       MINE_PRODUCTION,
       REFINED_PRODUCTION,
       MFG_SHARE,
+      MFG_ETP_SHARE,
       { label: 'Fuel production, share of world', theme: 'production', m: 'production.fuels', item: FOSSIL_FUEL, chart: 'map', as: 'share', stages: ['Extraction'], basis: 'related', note: 'Fuel production (Energy Institute), share of world.' },
       { label: 'Uranium mine production, share of world', theme: 'production', m: 'production.uranium', item: CELL, techs: ['Nuclear'], chart: 'map', as: 'share', stages: ['Extraction'], basis: 'related', note: 'Uranium mine production, share of world.' },
       EXPORTS_SHARE,

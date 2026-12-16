@@ -50,7 +50,9 @@ source(local({
 #   scripts/10 resolves it), ei_stat_review_world_energy.csv, ei_stat_review_world_energy_wide.xlsx
 #   (the mineral "P-R" sheets of critical_minerals_production_specs() with
 #   supplier_measures$ei_mineral_production, and the fuel reserves sheets of reserves_specs() with
-#   supplier_measures$reserves, read as scripts/10 reads them), iea_cleantech_Midstream.csv,
+#   supplier_measures$reserves, read as scripts/10 reads them), GCIM_Investment_Capacity_aggregated.xlsx
+#   (sheet mfg_ind_capacity, copied to a temp dir before reading), data/reference
+#   iea_etp2026_electrolyser_shares.csv (supplier_measures$electrolyser_shares_file),
 #   uranium_production.csv and, with supplier_measures$reserves, MCS2026_World_Data.csv (USGS
 #   Mineral Commodity Summaries 2026 commodity data release: the critical-mineral reserves, read
 #   as scripts/10 reads them) and uranium_resources.csv (both uranium files with the
@@ -81,6 +83,8 @@ source(file.path(repo_root, "R", "categories", "reserves", "reserves.R"))
 source(file.path(repo_root, "R", "categories", "reserves", "uranium.R"))
 source(file.path(repo_root, "R", "categories", "reserves", "usgs_mcs.R"))
 source(file.path(repo_root, "R", "categories", "production", "critical_minerals_production.R"))
+source(file.path(repo_root, "R", "categories", "investment", "investment_momentum.R"))
+source(file.path(repo_root, "R", "categories", "foreign_dependency", "market_share_manufacturing.R"))
 source(file.path(repo_root, "R", "indices", "coalition.R"))
 
 config <- getOption("opportunity_security.config")
@@ -127,7 +131,8 @@ if (!file.exists(uranium_resources_path)) {
 }
 gdp_path <- file.path(raw_data_path, "wdi_gdp.csv")
 ei_path <- file.path(raw_data_path, "ei_stat_review_world_energy.csv")
-cleantech_midstream_path <- file.path(raw_data_path, "iea_cleantech_Midstream.csv")
+gcim_capacity_path <- file.path(raw_data_path, "GCIM_Investment_Capacity_aggregated.xlsx")
+electrolyser_shares_path <- file.path(raw_inputs_reference_dir(repo_root), measures_cfg[["electrolyser_shares_file"]])
 use_ei_minerals <- isTRUE(measures_cfg$ei_mineral_production)
 use_reserves <- isTRUE(measures_cfg$reserves)
 supplier_share <- as.numeric(tier_cfg$supplier_share)
@@ -151,7 +156,7 @@ geo_coalition_path <- file.path(processed_dir, "geo_coalition_tbl.rds")
 trade_path <- file.path(processed_dir, "trade_concentration_tbl.rds")
 
 required <- c(
-  agreements_path, uranium_production_path, gdp_path, ei_path, cleantech_midstream_path,
+  agreements_path, uranium_production_path, gdp_path, ei_path, gcim_capacity_path, electrolyser_shares_path,
   critical_minerals_path, bloc_path, trade_path, if (use_ei_minerals || use_reserves) ei_wide_path,
   if (use_reserves) c(uranium_resources_path, usgs_mcs_path)
 )
@@ -171,7 +176,18 @@ if (length(missing_inputs) > 0) {
   agreements_tbl <- utils::read.csv(agreements_path, stringsAsFactors = FALSE, na.strings = "", encoding = "UTF-8")
   gdp_raw <- utils::read.csv(gdp_path, stringsAsFactors = FALSE, check.names = FALSE)
   ei <- utils::read.csv(ei_path, stringsAsFactors = FALSE)
-  cleantech_midstream <- utils::read.csv(cleantech_midstream_path, stringsAsFactors = FALSE, check.names = FALSE)
+  # GCIM manufacturing capacity: the workbook sits in the shared data/raw that OneDrive and Excel
+  # may lock, so it is read from a temp copy.
+  gcim_tmp <- file.path(tempdir(), basename(gcim_capacity_path))
+  if (!file.copy(gcim_capacity_path, gcim_tmp, overwrite = TRUE)) stop("Could not copy ", gcim_capacity_path, " to ", tempdir())
+  gcim_capacity <- investment_read_gcim_sheet(
+    gcim_tmp,
+    investment_resolve_gcim_sheet(readxl::excel_sheets(gcim_tmp), investment_gcim_sheet_patterns[["capacity"]], "manufacturing/industry capacity"),
+    c("Country", "Segment", "Technology", "Product", "Category", "Value"),
+    label = "manufacturing/industry capacity"
+  )
+  electrolyser_shares <- utils::read.csv(electrolyser_shares_path, stringsAsFactors = FALSE, na.strings = "", encoding = "UTF-8")
+  gcim_products <- do.call(rbind, lapply(measures_cfg[["gcim_products"]], as.data.frame, stringsAsFactors = FALSE))
   uranium_production <- utils::read.csv(uranium_production_path, stringsAsFactors = FALSE)
   critical <- read_iea_critical_minerals(critical_minerals_path)
   mineral_demand <- reserves_build_mineral_demand_clean(critical)
@@ -228,7 +244,8 @@ if (length(missing_inputs) > 0) {
     ei_minerals = ei_minerals,
     uranium_production = uranium_production,
     ei = ei,
-    cleantech_midstream = cleantech_midstream,
+    gcim_capacity = gcim_capacity,
+    electrolyser_shares = electrolyser_shares,
     trade_tbl = trade_tbl,
     ei_reserves = ei_reserves,
     uranium_resources = uranium_resources,
@@ -240,9 +257,10 @@ if (length(missing_inputs) > 0) {
     mineral_min_demand_share = as.numeric(measures_cfg$mineral_min_demand_share),
     eu_code = eu_code,
     ei_vars = unlist(measures_cfg$ei_production_vars),
-    cleantech_tech_map = unlist(measures_cfg$cleantech_tech_map),
-    cleantech_status = measures_cfg$cleantech_status,
-    cleantech_year = as.integer(measures_cfg$cleantech_year),
+    gcim_products = gcim_products,
+    gcim_category = measures_cfg[["gcim_category"]],
+    gcim_year = as.integer(measures_cfg[["gcim_year"]]),
+    eu_members = eu_members,
     uranium_resources_variable = uranium_resources_variable(URANIUM_DEFAULT_COST_CATEGORY)
   )
 
@@ -402,7 +420,7 @@ if (length(missing_inputs) > 0) {
   message("  Written to ", normalizePath(out_dir, winslash = "/", mustWork = FALSE))
 
   rm(
-    bloc_tbl, geo_coalition_tbl, trade_tbl, agreements_tbl, gdp_raw, ei, cleantech_midstream,
+    bloc_tbl, geo_coalition_tbl, trade_tbl, agreements_tbl, gdp_raw, ei, gcim_capacity, gcim_tmp, electrolyser_shares, gcim_products,
     uranium_production, uranium_resources, critical, mineral_demand, ei_minerals, ei_reserves, usgs_reserves, tier_args,
     sensitivity_args, sensitivity_tbl, core, partners, partner_routes, nodes, eu_rows, excluded, china_partners, changed,
     basis_counts, country_names, unnamed, no_source, unknown_agreements, major_flow, stage_counts,
@@ -412,7 +430,7 @@ if (length(missing_inputs) > 0) {
 rm(list = intersect(c(
   "coalition_settings", "tier_cfg", "measures_cfg", "eu_cfg", "weights_cfg", "techs", "stages",
   "eu_members", "eu_code", "out_dir", "agreements_path", "uranium_production_path", "uranium_resources_path",
-  "gdp_path", "ei_path", "cleantech_midstream_path", "use_ei_minerals", "use_reserves", "supplier_share",
+  "gdp_path", "ei_path", "gcim_capacity_path", "electrolyser_shares_path", "use_ei_minerals", "use_reserves", "supplier_share",
   "supplier_reserves_share", "ei_wide_path", "usgs_mcs_path", "critical_minerals_path", "bloc_path", "geo_coalition_path",
   "trade_path", "required", "missing_inputs", "geo_core", "reserves_major", "reserves_detail", "reserves_only",
   "reserves_also", "below_bar"

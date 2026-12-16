@@ -30,6 +30,20 @@ pm_ev_line <- function(ev, ids, include_unverified = FALSE) {
   e <- e[order(e$publication_date, e$evidence_id), ]
   sprintf("- %s %s", pm_ev_tag(e), pm_claim_clean(e$claim))
 }
+# Dated caveats on time-limited authorities for a "Financing lanes" line (config `institution_caveats`, P02/I03):
+# one sentence naming each listed institution that has a caveat, "" when none does. `listed` holds the
+# institutions the line names (abbreviations, as institutions.csv), `isos` the economies whose institutions it
+# names.
+pm_institution_caveats <- function(listed, isos, caveats) {
+  if (!length(listed) || !length(caveats)) return("")
+  hit <- Filter(function(z) isTRUE(z[["abbreviation"]] %in% listed) && (is.null(z[["iso3"]]) || any(z[["iso3"]] %in% isos)), caveats)
+  if (!length(hit)) return("")
+  as_of <- unique(vapply(hit, function(z) if (is.null(z[["as_of"]])) NA_character_ else as.character(z[["as_of"]]), ""))
+  as_of <- as_of[!is.na(as_of)]
+  sprintf(" Time-limited authority%s: %s.", if (length(as_of)) sprintf(" (checked %s)", paste(as_of, collapse = ", ")) else "",
+          paste(vapply(hit, function(z) sprintf("%s: %s", z[["abbreviation"]], sub("[.]\\s*$", "", z[["text"]])), ""), collapse = "; "))
+}
+
 pm_need_txt <- function(band, need) ifelse(is.na(band), "n/a", ifelse(band == "not_measured", "not measured",
   ifelse(band == "low" & !is.na(need) & need >= 0.67, sprintf("low (cell %s; not a material buyer)", pm_f2(need)),
          ifelse(is.na(need), band, sprintf("%s %s", band, pm_f2(need))))))
@@ -430,8 +444,11 @@ pm_memo_sections <- function(d, prof, cc, arch, trade_tbl, inv_tbl, third, deals
         sprintf("- **Compact portfolio:** %s.", paste(sprintf("%s (%s)", sc, sel$compact_fit), collapse = "; ")),
         {scm <- sel$strategic_compact_id
          both <- function(fam) { z <- c(inst_of(a, fam, scm), inst_of(b, fam, scm)); if (length(z)) paste(unique(z), collapse = ", ") else "none listed" }
-         sprintf("- **Financing lanes:** %s: %s; %s: %s; demand-side tools (offtake, stockpiles, procurement): %s; third-country finance: %s.",
-                 A, inst_txt(a, "finance", cm = scm), B, inst_txt(b, "finance", cm = scm), both("demand|security"), both("development"))},
+         listed <- unique(c(inst_of(a, "finance", scm), inst_of(b, "finance", scm), inst_of(a, "demand|security", scm), inst_of(b, "demand|security", scm),
+                            inst_of(a, "development", scm), inst_of(b, "development", scm)))
+         sprintf("- **Financing lanes:** %s: %s; %s: %s; demand-side tools (offtake, stockpiles, procurement): %s; third-country finance: %s.%s",
+                 A, inst_txt(a, "finance", cm = scm), B, inst_txt(b, "finance", cm = scm), both("demand|security"), both("development"),
+                 pm_institution_caveats(listed, c(a, b), cfg[["institution_caveats"]]))},
         {oth <- mech$name[!mech$mechanism_id %in% mea$host_mechanism & mech$status %in% PM_ACTIVE_MECH & !mech$mechanism_type %in% c("plurilateral", "trade_agreement", "trade_policy", "dialogue")]
          sprintf("- **Governance:** one bilateral steering line inside %s%s. Projects are selected by a joint committee, not by one side.",
                  if (nrow(hm)) hm$name[1] else "a new joint steering committee", if (length(oth)) sprintf(", with the existing sector mechanisms running their workstreams (%s)", paste(oth, collapse = "; ")) else "")},

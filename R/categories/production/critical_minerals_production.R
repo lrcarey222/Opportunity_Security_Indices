@@ -95,6 +95,71 @@ critical_minerals_production_latest_year <- function(production_inputs) {
   max(years)
 }
 
+# ---- USGS mine-production fill ----
+# EI lists the main producers of each mineral and puts the rest in "Other": an economy it leaves out
+# (or prints as 0) became a 0 in the theme, although USGS reports real mine output for some of them
+# (U.S. nickel and cobalt). `fill_spec` (data/reference/usgs_mine_production_fill.csv: mineral,
+# usgs_commodity, usgs_unit, scale, ei_unit) names the minerals to fill and the factor from the USGS
+# unit to the EI sheet's unit; an optional `countries` column (semicolon-separated) limits the fill to those
+# economies (the United States in the shipped spec). Natural graphite and manganese are not listed: USGS prints a dash (no
+# U.S. mine output) for them, so their zeros are true zeros. Reads the "World Mine Production" rows of
+# the MCS commodity table (MCS2026_World_Data.csv, read as text), "Mine production" for each country
+# (not the rounded World total or "Other countries"), in `year` when USGS has it, else its latest year.
+# Values are parsed by usgs_mcs_parse_value() (R/categories/reserves/usgs_mcs.R): withheld ("W") and
+# not-available codes stay NA, a dash is 0 (and fills nothing). Returns mineral, Country, value (EI unit), status,
+# usgs_year, unit.
+critical_minerals_production_usgs_mine_fill <- function(mcs, fill_spec, year = NULL) {
+  need <- c("Section", "Commodity", "Country", "Statistics", "Statistics_detail", "Unit", "Year", "Value")
+  missing_cols <- setdiff(need, names(mcs))
+  if (length(missing_cols) > 0) {
+    stop("The MCS table lacks column(s): ", paste(missing_cols, collapse = ", "), ".")
+  }
+  spec_cols <- c("mineral", "usgs_commodity", "usgs_unit", "scale", "ei_unit")
+  if (length(setdiff(spec_cols, names(fill_spec))) > 0) {
+    stop("fill_spec needs columns ", paste(spec_cols, collapse = ", "), ".")
+  }
+  out <- lapply(seq_len(nrow(fill_spec)), function(i) {
+    s <- fill_spec[i, , drop = FALSE]
+    rows <- mcs[
+      mcs$Commodity == s$usgs_commodity & grepl("^World Mine Production", mcs$Section) &
+        mcs$Statistics == "Production" & stringr::str_squish(mcs$Statistics_detail) == "Mine production",
+      , drop = FALSE
+    ]
+    if (nrow(rows) == 0) {
+      stop("The MCS table has no 'Mine production' rows for ", s$usgs_commodity, ".")
+    }
+    units <- unique(rows$Unit)
+    if (!identical(units, as.character(s$usgs_unit))) {
+      stop("MCS ", s$usgs_commodity, " mine production is in '", paste(units, collapse = "', '"),
+           "', not '", s$usgs_unit, "'; update the fill spec before scaling it.")
+    }
+    years <- suppressWarnings(as.integer(rows$Year))
+    use_year <- if (!is.null(year) && as.integer(year) %in% years) as.integer(year) else max(years, na.rm = TRUE)
+    rows <- rows[years %in% use_year, , drop = FALSE]
+    label <- stringr::str_squish(rows$Country)
+    rows <- rows[!is_aggregate_or_residual(label) & !grepl("^world total", label, ignore.case = TRUE), , drop = FALSE]
+    scope <- if ("countries" %in% names(s)) stringr::str_squish(unlist(strsplit(as.character(s$countries), ";"))) else character()
+    scope <- scope[!is.na(scope) & nzchar(scope)]
+    if (length(scope) > 0) {
+      rows <- rows[standardize_country_names(stringr::str_squish(rows$Country)) %in% standardize_country_names(scope), , drop = FALSE]
+    }
+    parsed <- usgs_mcs_parse_value(rows$Value, rows$Notes)
+    if (anyNA(parsed$status)) {
+      stop("MCS ", s$usgs_commodity, " mine production: unrecognised value code(s) ",
+           paste0("'", unique(rows$Value[is.na(parsed$status)]), "'", collapse = ", "), ".")
+    }
+    tibble::tibble(
+      mineral = as.character(s$mineral),
+      Country = standardize_country_names(stringr::str_squish(rows$Country)),
+      value = parsed$value * as.numeric(s$scale),
+      status = parsed$status,
+      usgs_year = use_year,
+      unit = as.character(s$ei_unit)
+    )
+  })
+  dplyr::bind_rows(out)
+}
+
 # ---- Build a single mineral production table ----
 # Convert a raw EI sheet into raw + index values for one mineral.
 critical_minerals_production_build_table <- function(sheet_data,
@@ -105,6 +170,7 @@ critical_minerals_production_build_table <- function(sheet_data,
                                                      country_reference,
                                                      year = NULL,
                                                      val_col = NULL,
+                                                     mine_fill = NULL,
                                                      gamma = 0.5) {
   country_names <- country_reference$Country
 
@@ -146,7 +212,25 @@ critical_minerals_production_build_table <- function(sheet_data,
       !is.na(Country),
       !grepl("Total World|Other|OECD|OPEC|Orinoco", Country)
     ) %>%
-    dplyr::mutate(raw_value = as.numeric(raw_value) %>% tidyr::replace_na(0))
+    dplyr::mutate(raw_value = as.numeric(raw_value) %>% tidyr::replace_na(0), filled_from = NA_character_)
+
+  # USGS mine output for an economy EI omits or prints as 0 (critical_minerals_production_usgs_mine_fill(),
+  # rows of this mineral). A withheld USGS figure stays NA; a USGS zero changes nothing.
+  if (!is.null(mine_fill) && nrow(mine_fill) > 0) {
+    fill <- mine_fill[mine_fill$mineral == tech_name & mine_fill$Country %in% country_names &
+                        mine_fill$status != "zero", , drop = FALSE]
+    ei_zero <- raw$Country[raw$raw_value == 0]
+    fill <- fill[!fill$Country %in% raw$Country | fill$Country %in% ei_zero, , drop = FALSE]
+    if (nrow(fill) > 0) {
+      raw <- raw[!raw$Country %in% fill$Country, , drop = FALSE]
+      raw <- dplyr::bind_rows(raw, tibble::tibble(
+        Country = fill$Country,
+        raw_value = fill$value,
+        filled_from = paste0("USGS MCS ", fill$usgs_year + 1L, " mine production in ", fill$usgs_year,
+                             " (", fill$status, "), as EI lists none")
+      ))
+    }
+  }
 
   dummy_zero <- tibble::tibble(Country = "_ZERO_", raw_value = 0)
 
@@ -157,7 +241,9 @@ critical_minerals_production_build_table <- function(sheet_data,
     dplyr::filter(Country != "_ZERO_") %>%
     tidyr::complete(
       Country = country_names,
-      fill = list(raw_value = 0, index_value = 0)
+      fill = list(raw_value = 0, index_value = 0),
+      # Only economies absent from the sheet become 0; a withheld USGS fill stays NA.
+      explicit = FALSE
     ) %>%
     tidyr::pivot_longer(
       c(raw_value, index_value),
@@ -174,6 +260,9 @@ critical_minerals_production_build_table <- function(sheet_data,
       Year = year,
       source = ei_stat_review_source(year),
       explanation = dplyr::case_when(
+        data_type == "raw" & !is.na(filled_from) ~ stringr::str_glue(
+          "{tech_name} production ({unit_desc}): {filled_from}"
+        ),
         data_type == "raw" ~ stringr::str_glue(
           "{tech_name} production in {value_year} ({unit_desc}) from sheet '{sheet_id}'"
         ),
@@ -267,6 +356,7 @@ critical_minerals_production <- function(production_inputs,
                                          mineral_demand_clean,
                                          country_reference,
                                          year = critical_minerals_production_latest_year(production_inputs),
+                                         mine_fill = NULL,
                                          gamma = 0.5) {
   production_tables <- lapply(production_inputs, function(spec) {
     critical_minerals_production_build_table(
@@ -277,6 +367,7 @@ critical_minerals_production <- function(production_inputs,
       sheet_id = spec$sheet,
       country_reference = country_reference,
       year = year,
+      mine_fill = mine_fill,
       gamma = gamma
     )
   })

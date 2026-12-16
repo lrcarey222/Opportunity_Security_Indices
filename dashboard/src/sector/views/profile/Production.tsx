@@ -3,9 +3,10 @@
 //     production vs consumption pairs; the EI series 1965-2025 (top 6 + rest of world, 10 y | 25 y | All)
 //     and the shares of world production by group (sector-series);
 //   * Nuclear Extraction: uranium by group over the years, and the producers;
-//   * manufacturing at Components and Assembly: IEA capacity shares by entity, now vs 2035 (projection;
-//     the IEA gives one figure for the two stages, shown on both with a "same figure as" note); CIM
-//     capacity by product (native units, never summed across products);
+//   * manufacturing at Refining, Components and Assembly: CIM country shares of the stage's one product,
+//     operational 2025 vs the GCIM pipeline to 2030 (projection; handbook update 2026-12-15); Green
+//     Hydrogen: IEA ETP electrolyser shares by entity (one figure for the two stages, shown on both with a
+//     "same figure as" note); CIM capacity by product (native units, never summed across products);
 //   * EV Assembly: IEA regions, production and sales, 2021-2024, and the net-export ratio;
 //   * clean technologies at Extraction: mining of the minerals the technology uses; at Refining: their
 //     refining (design C3).
@@ -31,16 +32,19 @@ import { LeagueCard } from '../cards.tsx';
 import { ChunkGate, HowToRead, markGroup, measureConc, SPLIT_COLUMNS, SPLIT_READING, shareSplitRow, SplitTable, useHighlight } from '../common.tsx';
 import { useModel } from '../../data/SectorDataProvider.tsx';
 import { useSeries } from '../data.ts';
-import { Dumbbell, GroupArea, GroupLegend, LabelledLines, SectorChartCard, ShareSplitChart, type DumbbellRow, type ShareSplitRow } from '../kit.tsx';
+import { Dumbbell, GroupArea, GroupLegend, LabelledLines, LeagueBars, SectorChartCard, ShareSplitChart, type DumbbellRow, type LeagueRow, type ShareSplitRow } from '../kit.tsx';
 import { useSectorUrl } from '../state.tsx';
 import { baseYear } from '../TechChainView.tsx';
 import { linkedWith, useProfile, vOf } from './ctx.tsx';
 
 const PRODUCTION_FAMILIES = new Set(['production', 'capacity']);
 
+/** Measures shown only in their own card (the GCIM pipeline share: in the capacity-share dumbbell). */
+const OWN_CARD_ONLY = new Set(['manufacturing.share_2030']);
+
 /** Country-level production vars of the cell itself (generation, uranium, ...). */
 function ownVars(model: SectorModel, cell: ItemInfo): VarInfo[] {
-  return model.vars.filter((v) => PRODUCTION_FAMILIES.has(v.family) && v.native_level === 'country' && model.availOf(v, cell.idx).some((a) => a.chunk === 'facts'));
+  return model.vars.filter((v) => PRODUCTION_FAMILIES.has(v.family) && v.native_level === 'country' && !OWN_CARD_ONLY.has(v.id) && model.availOf(v, cell.idx).some((a) => a.chunk === 'facts'));
 }
 
 export function hasProduction(model: SectorModel, cell: ItemInfo): boolean {
@@ -192,51 +196,98 @@ function ProdVsCons({ fuel, facts }: { fuel: ItemInfo; facts: FactsIndex }) {
 }
 
 function EntityShares() {
-  const { cell, facts } = useProfile();
-  return <EntitySharesCard cell={cell} facts={facts} />;
+  const { cell, facts, highlight } = useProfile();
+  return (
+    <>
+      <CimSharesCard cell={cell} facts={facts} highlight={highlight} />
+      <EntitySharesCard cell={cell} facts={facts} />
+    </>
+  );
 }
 
-/** IEA entity shares of manufacturing capacity, current vs announced 2035 (profile S5, Explore entity layout). */
-export function EntitySharesCard({ cell, facts }: { cell: ItemInfo; facts: FactsIndex | null }) {
+/** Rows a share dumbbell shows: the largest economies by either value, plus the highlighted one. */
+const CIM_SHARE_TOP = 10;
+
+/**
+ * CIM country shares of manufacturing capacity, operational 2025 vs the GCIM pipeline to 2030, one product
+ * per cell (profile S5; handbook update 2026-12-15, replacing the IEA ETP 2024 entity shares and their
+ * "announced 2035" pipeline). Each stage has its own product, so no "same figure as" note.
+ */
+export function CimSharesCard({ cell, facts, highlight }: { cell: ItemInfo; facts: FactsIndex | null; highlight?: GeoInfo | null }) {
   const model = useModel();
   const vNow = vOf(model, 'manufacturing.share_now');
-  const v35 = vOf(model, 'manufacturing.share_2035');
+  const v30 = vOf(model, 'manufacturing.share_2030');
   if (!facts || !vNow || !model.availOf(vNow, cell.idx).length) return null;
   const yN = facts.latestYear(vNow.idx, cell.idx);
-  const y35 = v35 ? facts.latestYear(v35.idx, cell.idx) : null;
+  const y30 = v30 && model.availOf(v30, cell.idx).length ? facts.latestYear(v30.idx, cell.idx) : null;
+  if (yN === null) return null;
+  const now = facts.rows(vNow.idx, cell.idx, yN).filter((r) => model.geos[r.geo]?.kind === 'country');
+  const later = v30 && y30 !== null ? facts.rows(v30.idx, cell.idx, y30).filter((r) => model.geos[r.geo]?.kind === 'country') : [];
+  const val = (r: { value: number } | undefined) => (r && Number.isFinite(r.value) ? r.value : NaN);
+  const all: DumbbellRow[] = [...new Set([...now, ...later].map((r) => r.geo))].map((g) => {
+    const gi = model.geos[g];
+    const a = val(later.find((r) => r.geo === g));
+    const b = val(now.find((r) => r.geo === g));
+    return { id: gi.code, label: gi.name, a, b, group: markGroup(gi), aLabel: `${Number.isFinite(a) ? fmtShare(a) : 'none listed'} (GCIM pipeline to ${y30 ?? 2030})`, bLabel: `${Number.isFinite(b) ? fmtShare(b) : 'none listed'} (operational ${yN})` };
+  });
+  const size = (r: DumbbellRow) => Math.max(Number.isFinite(r.a) ? r.a : 0, Number.isFinite(r.b) ? r.b : 0);
+  all.sort((p, q) => size(q) - size(p) || p.label.localeCompare(q.label));
+  const rows = all.slice(0, CIM_SHARE_TOP);
+  const hl = highlight ? all.find((r) => r.id === highlight.code) : undefined;
+  if (hl && !rows.includes(hl)) rows.push(hl);
+  rows.sort((p, q) => (Number.isFinite(q.b) ? q.b : -1) - (Number.isFinite(p.b) ? p.b : -1));
+  const top = rows[0];
+  return (
+    <SectorChartCard
+      title={`Share of global manufacturing capacity: operational ${yN} and GCIM pipeline to ${y30 ?? 2030}`}
+      vars={[{ var: vNow.id, item: cell.slug, year: yN }, ...(v30 && y30 !== null ? [{ var: v30.id, item: cell.slug, year: y30 }] : [])]}
+      subExtra={<HowToRead>Each row is one economy, the {CIM_SHARE_TOP} largest plus the one you highlighted. The filled dot is its share of the world’s operational factory capacity for this stage’s product in {yN}; the hollow dot its share of the capacity expected by {y30 ?? 2030} if every plant under construction or announced is built (a projection of announced plans, not a forecast). A line running to the right means its share would grow.</HowToRead>}
+      table={() => <TableView rows={all} caption="Manufacturing capacity shares" cols={[{ id: 'e', header: 'Economy', value: (r) => r.label }, { id: 'b', header: `Operational ${yN}`, value: (r) => r.bLabel }, { id: 'a', header: `GCIM pipeline to ${y30 ?? 2030}`, value: (r) => r.aLabel }]} />}
+      csv={() => ({ name: `${cell.slug}-capacity-shares`, text: sectorCsv(model, [...now.map((r) => ({ geo: model.geos[r.geo], v: vNow, item: cell, year: yN, value: Number.isFinite(r.value) ? r.value : null, status: r.status, share: r.value })), ...(v30 && y30 !== null ? later.map((r) => ({ geo: model.geos[r.geo], v: v30, item: cell, year: y30, value: Number.isFinite(r.value) ? r.value : null, status: r.status, share: r.value })) : [])]) })}
+      legend={<GroupLegend groups={['china', 'core', 'partner', 'rest']} highlight={highlight?.name ?? null} projection />}
+      notes={<p>Shares are of the economies the Clean Investment Monitor lists, for one product per stage (see capacity by product); it has no world total, so plants it does not track are not counted.</p>}
+      summary={top ? `${top.label} holds ${fmtShare(top.b)} of operational capacity and ${Number.isFinite(top.a) ? fmtShare(top.a) : 'no listed share'} of the GCIM pipeline to ${y30 ?? 2030}.` : 'No capacity shares.'}
+    >
+      <Dumbbell rows={rows} xLabel="Share of global capacity" aName={`GCIM pipeline to ${y30 ?? 2030} (projection)`} bName={`Operational ${yN}`} ariaLabel="Manufacturing capacity shares by economy" selected={highlight?.code ?? null} tickFormat={(x) => `${Math.round(x * 100)}%`} />
+    </SectorChartCard>
+  );
+}
+
+/** IEA entity shares of electrolyser manufacturing capacity (Green Hydrogen; profile S5, Explore entity layout). */
+export function EntitySharesCard({ cell, facts }: { cell: ItemInfo; facts: FactsIndex | null }) {
+  const model = useModel();
+  const vNow = vOf(model, 'manufacturing.share_etp');
+  if (!facts || !vNow || !model.availOf(vNow, cell.idx).length) return null;
+  const yN = facts.latestYear(vNow.idx, cell.idx);
   if (yN === null) return null;
   const now = facts.rows(vNow.idx, cell.idx, yN);
-  const later = v35 && y35 !== null ? facts.rows(v35.idx, cell.idx, y35) : [];
-  const geos = [...new Set([...now, ...later].map((r) => r.geo))];
-  const rows: DumbbellRow[] = geos.map((g) => {
-    const gi = model.geos[g];
-    const a = later.find((r) => r.geo === g);
-    const b = now.find((r) => r.geo === g);
-    // IEA's 0 means "under 1% or not reported" (status nq): words, and no dot at 0
-    const noFigure = (r: typeof a) => !!r && (r.status === 'nq' || !Number.isFinite(r.value) || (r.value === 0 && gi.kind !== 'residual'));
-    const word = (r: typeof a) => (!r ? 'not reported' : noFigure(r) ? '<1% or not reported' : fmtShare(r.value));
-    const val = (r: typeof a) => (!r || noFigure(r) ? NaN : r.value);
-    return { id: gi.code, label: gi.kind === 'residual' ? 'Other' : gi.name, a: val(a), b: val(b), group: gi.kind === 'residual' ? ('neutral' as const) : markGroup(gi), aLabel: `${word(a)} (${y35 ?? '2035'}, projection)`, bLabel: `${word(b)} (current)` };
-  }).sort((a, z) => (Number.isFinite(z.b) ? z.b : -1) - (Number.isFinite(a.b) ? a.b : -1));
+  const rows: LeagueRow[] = now
+    .map((r) => {
+      const gi = model.geos[r.geo];
+      // IEA's 0 means "under 1% or not reported" (status nq): words, and no bar at 0
+      const noFigure = r.status === 'nq' || !Number.isFinite(r.value) || (r.value === 0 && gi.kind !== 'residual');
+      return { id: gi.code, label: gi.kind === 'residual' ? 'Other' : gi.name, group: gi.kind === 'residual' ? ('rest' as const) : markGroup(gi), value: noFigure ? NaN : r.value, display: noFigure ? '<1% or not reported' : fmtShare(r.value) };
+    })
+    .sort((a, z) => (Number.isFinite(z.value) ? z.value : -1) - (Number.isFinite(a.value) ? a.value : -1));
   // the IEA gives one figure for the technology's manufacturing: Components and Assembly both carry it (design C2)
   const same = sameFigureText(model, facts, vNow, cell, yN);
   return (
     <SectorChartCard
-      title="Share of global manufacturing capacity: current and announced 2035"
-      vars={[{ var: vNow.id, item: cell.slug, year: yN }, ...(v35 && y35 !== null ? [{ var: v35.id, item: cell.slug, year: y35 }] : [])]}
-      subExtra={<HowToRead>Each row is one economy or the EU as the IEA reports it; the filled dot is its share of world factory capacity today, the hollow dot its share in 2035 if every announced plant is built (a projection, not a forecast). A line running to the right means its share would grow.</HowToRead>}
-      table={() => <TableView rows={rows} caption="Manufacturing capacity shares" cols={[{ id: 'e', header: 'Entity', value: (r) => r.label }, { id: 'b', header: 'Current', value: (r) => r.bLabel }, { id: 'a', header: '2035 (projection)', value: (r) => r.aLabel }]} />}
-      csv={() => ({ name: `${cell.slug}-capacity-shares`, text: sectorCsv(model, [...now.map((r) => ({ geo: null, economy: model.geos[r.geo].name, v: vNow, item: cell, year: yN, value: Number.isFinite(r.value) ? r.value : null, status: r.status, share: r.value })), ...(v35 ? later.map((r) => ({ geo: null, economy: model.geos[r.geo].name, v: v35, item: cell, year: y35, value: Number.isFinite(r.value) ? r.value : null, status: r.status, share: r.value })) : [])]) })}
-      legend={<GroupLegend groups={['china', 'core', 'partner']} projection />}
+      title={`Share of global electrolyser manufacturing capacity, ${yN} (IEA)`}
+      vars={[{ var: vNow.id, item: cell.slug, year: yN }]}
+      subExtra={<HowToRead>Each bar is one economy or the EU as the IEA reports it: its share of the world’s electrolyser factory capacity. The rest of the world is not attributed.</HowToRead>}
+      table={() => <TableView rows={rows} caption="Electrolyser manufacturing capacity shares" cols={[{ id: 'e', header: 'Entity', value: (r) => r.label }, { id: 'v', header: `Share, ${yN}`, value: (r) => r.display }]} />}
+      csv={() => ({ name: `${cell.slug}-capacity-shares`, text: sectorCsv(model, now.map((r) => ({ geo: null, economy: model.geos[r.geo].name, v: vNow, item: cell, year: yN, value: Number.isFinite(r.value) ? r.value : null, status: r.status, share: r.value }))) })}
+      legend={<GroupLegend groups={['china', 'core', 'partner']} />}
       notes={
         <>
-          <p>The IEA reports these shares for a few economies and the EU, not for every country. Where it gives 0, the share is under 1% or not reported, so the chart shows "&lt;1% or not reported" and no dot. Labels name every row because some colours repeat.</p>
+          <p>The IEA (Energy Technology Perspectives) reports these shares for a few economies and Europe, shown as the EU, not for every country. Where it gives 0, the share is under 1% or not reported. The Clean Investment Monitor has no electrolyser product, so Green Hydrogen keeps the IEA measure.</p>
           {same && <p data-testid="same-figure-note">{same}</p>}
         </>
       }
-      summary={rows[0] ? `${rows[0].label} holds ${fmtShare(rows[0].b)} of current capacity and ${Number.isFinite(rows[0].a) ? fmtShare(rows[0].a) : 'an unreported share'} of announced 2035 capacity.` : 'No entity shares.'}
+      summary={rows[0] ? `${rows[0].label} holds ${rows[0].display} of electrolyser manufacturing capacity.` : 'No entity shares.'}
     >
-      <Dumbbell rows={rows} xLabel="Share of global capacity" aName="2035 announced (projection)" bName="Current" ariaLabel="Manufacturing capacity shares by entity" tickFormat={(x) => `${Math.round(x * 100)}%`} />
+      <LeagueBars rows={rows} axisLabel={`Share of global capacity, ${yN}`} ariaLabel="Electrolyser manufacturing capacity shares by entity" tickFormat={(x) => `${Math.round(x * 100)}%`} />
     </SectorChartCard>
   );
 }

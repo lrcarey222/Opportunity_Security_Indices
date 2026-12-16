@@ -77,7 +77,7 @@ export function layoutBanner(v: VarInfo): string | null {
     case 'region':
       return 'Reported for regions; countries in a region share its value, so countries are not ranked.';
     case 'entity':
-      return 'IEA reports these shares for five economies and the EU.';
+      return 'The IEA reports these shares for a few economies and the EU (Europe), not for every country.';
     case 'world':
       return v.theme === 'prices' ? 'World prices: the same for every country.' : 'A world value: the same for every country.';
     case 'cell_global':
