@@ -1,0 +1,1367 @@
+candidate_id,fit_total,readiness_total,overall_fit,overall_readiness,priority_tier,archetype,binding_constraint
+GA-M12260,10,9,High,High,Tier 1,Diversified industrial region,Power
+KS-M28140,10,8,High,High,Tier 1,Coal-transition community,"Power, Proactive State Partner"
+KY-M30460,10,8,High,High,Tier 1,Coal-transition community,"Power, Proactive State Partner"
+VA-M40060,10,8,High,High,Tier 1,Diversified industrial region,"Power, Permitting"
+SC-M12260,10,8,High,High,Tier 1,Diversified industrial region,"People, Power"
+OH-M45780,9,9,High,High,Tier 1,Port & heavy-industry complex,Permitting
+GA-M29300,9,9,High,High,Tier 1,Grid-constrained growth corridor,Power
+NV-M39900,9,8,High,High,Tier 1,Grid-constrained growth corridor,"Power, Proactive State Partner"
+TX-M13140,9,8,High,High,Tier 1,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+LA-M35380,9,8,High,High,Tier 1,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+PA-M10900,9,8,High,High,Tier 1,Coal-transition community,"Permitting, Proactive State Partner"
+IA-M16300,9,8,High,High,Tier 1,Coal-transition community,"Permitting, Proactive State Partner"
+NY-M40380,9,8,High,High,Tier 1,Diversified industrial region,"Power, Permitting"
+IL-M40420,9,8,High,High,Tier 1,Diversified industrial region,"Permitting, Proactive State Partner"
+MI-M40980,9,8,High,High,Tier 1,Diversified industrial region,"People, Property"
+VA-M40220,9,8,High,High,Tier 1,Diversified industrial region,"Power, Permitting"
+OH-M15940,9,8,High,High,Tier 1,Coal-transition community,"Permitting, Proactive State Partner"
+OH-M30620,9,8,High,High,Tier 1,Diversified industrial region,"Permitting, Proactive State Partner"
+TX-M18580,9,7,High,Moderate,Tier 1,Port & heavy-industry complex,"People, Permitting, Proactive State Partner"
+AL-M13820,9,7,High,Moderate,Tier 1,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+AR-M14180,9,7,High,Moderate,Tier 1,Grid-constrained growth corridor,"People, Power, Proactive State Partner"
+OH-M49660,9,7,High,Moderate,Tier 1,Coal-transition community,"People, Permitting, Proactive State Partner"
+TX-M30980,9,7,High,Moderate,Tier 1,Coal-transition community,"People, Permitting, Proactive State Partner"
+WV-R052,9,7,High,Moderate,Tier 1,Coal-transition community,"People, Permitting, Proactive State Partner"
+VA-M13980,9,6,High,Moderate,Tier 1,Coal-transition community,Permitting
+CA-M44700,9,6,High,Moderate,Tier 1,Diversified industrial region,Permitting
+AR-M45500,9,6,High,Moderate,Tier 1,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-M48900,9,5,High,Moderate,Tier 1,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+OK-M46140,8,10,High,High,Tier 1,Port & heavy-industry complex,none
+NM-M10740,8,10,High,High,Tier 1,Diversified industrial region,none
+MI-M47664,8,9,High,High,Tier 1,Large-metro advanced-manufacturing core,Permitting
+LA-M12940,8,9,High,High,Tier 1,Port & heavy-industry complex,Proactive State Partner
+MI-M19804,8,9,High,High,Tier 1,Port & heavy-industry complex,Permitting
+OH-M17140,8,9,High,High,Tier 1,Port & heavy-industry complex,Permitting
+LA-M29340,8,9,High,High,Tier 1,Port & heavy-industry complex,Proactive State Partner
+PA-M49620,8,9,High,High,Tier 1,Diversified industrial region,Proactive State Partner
+KY-M31140,8,8,High,High,Tier 1,Port & heavy-industry complex,"Power, Permitting"
+GA-M12054,8,8,High,High,Tier 1,Large-metro advanced-manufacturing core,"Power, Proactive State Partner"
+OH-M17410,8,8,High,High,Tier 1,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+IN-M26900,8,8,High,High,Tier 1,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+TN-M34980,8,8,High,High,Tier 1,Large-metro advanced-manufacturing core,"Power, Proactive State Partner"
+SC-M17900,8,8,High,High,Tier 1,Grid-constrained growth corridor,"Power, Proactive State Partner"
+OH-M18140,8,8,High,High,Tier 1,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+SC-M43900,8,8,High,High,Tier 1,Grid-constrained growth corridor,"Power, Proactive State Partner"
+FL-M27260,8,8,High,High,Tier 1,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+SC-M16700,8,8,High,High,Tier 1,Port & heavy-industry complex,"Power, Proactive State Partner"
+GA-M42340,8,8,High,High,Tier 1,Port & heavy-industry complex,"Power, Proactive State Partner"
+SC-M16740,8,8,High,High,Tier 1,Diversified industrial region,"Property, Proactive State Partner"
+FL-M45294,8,8,High,High,Tier 1,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+IL-M37900,8,8,High,High,Tier 1,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+IA-M19780,8,8,High,High,Tier 1,Diversified industrial region,"Permitting, Proactive State Partner"
+LA-M43340,8,8,High,High,Tier 1,Coal-transition community,"People, Proactive State Partner"
+AZ-M38060,8,7,High,Moderate,Tier 1,Large-metro advanced-manufacturing core,"Power, Permitting, Proactive State Partner"
+TN-M16860,8,7,High,Moderate,Tier 1,Grid-constrained growth corridor,"People, Power, Proactive State Partner"
+SC-M22500,8,7,High,Moderate,Tier 1,Grid-constrained growth corridor,"Property, Power, Proactive State Partner"
+TN-M28700,8,7,High,Moderate,Tier 1,Diversified industrial region,Proactive State Partner
+OH-M19430,8,7,High,Moderate,Tier 1,Coal-transition community,Proactive State Partner
+KY-M21060,8,7,High,Moderate,Tier 1,Grid-constrained growth corridor,"Property, Power, Proactive State Partner"
+MI-M22420,8,7,High,Moderate,Tier 1,Diversified industrial region,"People, Power, Proactive State Partner"
+GA-M10500,8,7,High,Moderate,Tier 1,Coal-transition community,"People, Power, Proactive State Partner"
+IN-M45460,8,6,High,Moderate,Tier 1,Coal-transition community,Proactive State Partner
+UT-M39340,8,6,High,Moderate,Tier 1,Diversified industrial region,Proactive State Partner
+IN-M43780,8,6,High,Moderate,Tier 1,Diversified industrial region,Proactive State Partner
+AL-M45180,8,6,High,Moderate,Tier 1,Rural/small-metro large-site corridor,Proactive State Partner
+SC-M36700,8,6,High,Moderate,Tier 1,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OH-M18740,8,6,High,Moderate,Tier 1,Coal-transition community,"People, Property, Permitting, Proactive State Partner"
+NC-M20500,8,5,High,Moderate,Tier 1,Coal-transition community,Proactive State Partner
+SC-M24860,7,10,Moderate,High,Tier 2,Large-metro advanced-manufacturing core,none
+MI-M24340,7,10,Moderate,High,Tier 2,Large-metro advanced-manufacturing core,none
+PA-M38300,7,9,Moderate,High,Tier 2,Port & heavy-industry complex,Permitting
+MO-M28140,7,9,Moderate,High,Tier 2,Large-metro advanced-manufacturing core,Proactive State Partner
+KS-R278,7,9,Moderate,High,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+VA-M47260,7,9,Moderate,High,Tier 2,Large-metro advanced-manufacturing core,Permitting
+MS-M27140,7,9,Moderate,High,Tier 2,Diversified industrial region,Proactive State Partner
+MI-M11460,7,9,Moderate,High,Tier 2,Diversified industrial region,Permitting
+GA-M31924,7,8,Moderate,High,Tier 2,Grid-constrained growth corridor,"Power, Proactive State Partner"
+OR-M38900,7,8,Moderate,High,Tier 2,Port & heavy-industry complex,"Power, Proactive State Partner"
+IL-M16984,7,8,Moderate,High,Tier 2,Port & heavy-industry complex,Permitting
+FL-M37340,7,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+WI-M31540,7,8,Moderate,High,Tier 2,Coal-transition community,"Permitting, Proactive State Partner"
+TX-M43300,7,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+OH-M10420,7,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+IA-M43580,7,8,Moderate,High,Tier 2,Coal-transition community,"Permitting, Proactive State Partner"
+WI-M11540,7,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+IL-M19340,7,8,Moderate,High,Tier 2,Diversified industrial region,"People, Permitting"
+AR-R139,7,8,Moderate,High,Tier 2,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+IA-M19340,7,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+TX-M12420,7,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Proactive State Partner
+TX-M26420,7,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Permitting
+TX-M19124,7,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+TX-M41700,7,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+NY-M15380,7,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Power, Permitting, Proactive State Partner"
+MN-M33460,7,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Permitting
+MD-M12580,7,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Permitting
+MA-M15764,7,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Power, Permitting, Proactive State Partner"
+NY-M10580,7,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,"Power, Permitting, Proactive State Partner"
+AL-M46220,7,7,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+GA-M47580,7,7,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,"Property, Power, Proactive State Partner"
+TN-M28940,7,7,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+FL-M29460,7,7,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+TX-M21340,7,7,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+TN-M27180,7,7,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+VA-M19260,7,7,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,"Power, Permitting, Proactive State Partner"
+VA-M31340,7,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+OH-M22300,7,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+SC-M24940,7,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"Property, Power, Proactive State Partner"
+AR-M22900,7,7,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Proactive State Partner"
+IA-M22700,7,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+LA-M26380,7,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Proactive State Partner"
+CA-M36084,7,6,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Permitting
+CA-M31084,7,6,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Permitting
+NV-M29820,7,6,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,Proactive State Partner
+AZ-M46060,7,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CO-M19740,7,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+NC-M24660,7,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+NC-M39580,7,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CA-M41940,7,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+CA-M40900,7,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+CA-M41740,7,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+GA-M27600,7,6,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,"People, Property, Power, Proactive State Partner"
+TX-R133,7,6,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+SC-M23500,7,6,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,"People, Property, Power, Proactive State Partner"
+CA-M12540,7,6,Moderate,Moderate,Tier 2,Coal-transition community,Permitting
+CA-M41884,7,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+AR-M20980,7,6,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,"People, Property, Power, Proactive State Partner"
+CO-M39380,7,6,Moderate,Moderate,Tier 2,Coal-transition community,"People, Power, Permitting, Proactive State Partner"
+NC-M41820,7,6,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+NC-M49180,7,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+IN-M29200,7,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+IA-R219,7,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+IN-M31140,7,5,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+TX-M45500,7,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CA-M37100,7,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+IN-M29020,7,4,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,Proactive State Partner
+CT-M14860,7,4,Moderate,Moderate,Tier 2,Coal-transition community,Permitting
+MI-M13020,6,10,Moderate,High,Tier 2,Coal-transition community,none
+KS-M48620,6,9,Moderate,High,Tier 2,Diversified industrial region,Proactive State Partner
+OK-M34780,6,9,Moderate,High,Tier 2,Rural/small-metro large-site corridor,People
+MN-M20260,6,8,Moderate,High,Tier 2,Port & heavy-industry complex,"People, Permitting"
+AL-M33660,6,8,Moderate,High,Tier 2,Port & heavy-industry complex,"Power, Proactive State Partner"
+RI-M39300,6,8,Moderate,High,Tier 2,Diversified industrial region,"Power, Permitting"
+WI-M24580,6,8,Moderate,High,Tier 2,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+NY-M45060,6,8,Moderate,High,Tier 2,Diversified industrial region,"Power, Permitting"
+MS-M32820,6,8,Moderate,High,Tier 2,Diversified industrial region,"People, Proactive State Partner"
+AR-M30780,6,8,Moderate,High,Tier 2,Diversified industrial region,"Power, Proactive State Partner"
+MI-M33780,6,8,Moderate,High,Tier 2,Coal-transition community,"People, Permitting"
+GA-M40660,6,8,Moderate,High,Tier 2,Coal-transition community,"Power, Proactive State Partner"
+MS-R079,6,8,Moderate,High,Tier 2,Rural/small-metro large-site corridor,"Property, Proactive State Partner"
+GA-M23580,6,8,Moderate,High,Tier 2,Diversified industrial region,"Power, Proactive State Partner"
+KY-M36980,6,8,Moderate,High,Tier 2,Coal-transition community,"Power, Proactive State Partner"
+AR-M22220,6,8,Moderate,High,Tier 2,Diversified industrial region,"Property, Proactive State Partner"
+AL-M33860,6,7,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,Proactive State Partner
+TN-M32820,6,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Proactive State Partner
+MO-M41180,6,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,Proactive State Partner
+ID-M14260,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+IL-M36837,6,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,"Property, Permitting, Proactive State Partner"
+IL-M29404,6,7,Moderate,Moderate,Tier 2,Coal-transition community,Permitting
+TX-M47020,6,7,Moderate,Moderate,Tier 2,Port & heavy-industry complex,"People, Permitting, Proactive State Partner"
+MS-R099,6,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Proactive State Partner"
+GA-M31420,6,7,Moderate,Moderate,Tier 2,Coal-transition community,"People, Power, Proactive State Partner"
+IL-M16580,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Permitting, Proactive State Partner"
+KS-M45820,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Proactive State Partner"
+NC-M40580,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+WI-M36780,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Permitting, Proactive State Partner"
+LA-M33740,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Proactive State Partner"
+AR-R046,6,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Power, Proactive State Partner"
+KS-M23780,6,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Proactive State Partner"
+AR-M38220,6,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+TX-M23104,6,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+NC-M16740,6,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Proactive State Partner
+IN-R127,6,6,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+AL-M19460,6,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+UT-M14940,6,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+TN-M17300,6,6,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+TX-M11100,6,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+NC-M25860,6,6,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+TX-M34420,6,6,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+IL-M19500,6,6,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,"People, Power, Permitting, Proactive State Partner"
+TX-M17780,6,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+NC-M43140,6,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"Property, Power, Permitting, Proactive State Partner"
+CA-M33700,6,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+IL-M28100,6,6,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+NJ-M15804,6,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+IL-R092,6,6,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Permitting, Proactive State Partner"
+KY-R051,6,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+KY-R204,6,6,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Power, Proactive State Partner"
+KY-R112,6,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+UT-M41620,6,5,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+UT-M36260,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+CA-M11244,6,5,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+CA-M40140,6,5,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+IN-M29414,6,5,Moderate,Moderate,Tier 2,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+CA-M23420,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+TN-R110,6,5,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,Proactive State Partner
+MA-M49340,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+IN-M47700,6,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+AL-M12220,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+WA-M13380,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+NC-M48980,6,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+CA-M20940,6,5,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,Permitting
+CT-M35300,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+MA-M44140,6,5,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+OK-R063,5,9,Moderate,High,Tier 2,Coal-transition community,People
+MS-M25060,5,9,Moderate,High,Tier 2,Port & heavy-industry complex,Proactive State Partner
+SD-M43620,5,9,Moderate,High,Tier 2,Diversified industrial region,Proactive State Partner
+KY-M17140,5,9,Moderate,High,Tier 2,Diversified industrial region,Proactive State Partner
+IL-M41180,5,8,Moderate,High,Tier 2,Port & heavy-industry complex,Permitting
+FL-M33124,5,8,Moderate,High,Tier 2,Port & heavy-industry complex,"Permitting, Proactive State Partner"
+PA-M37964,5,8,Moderate,High,Tier 2,Port & heavy-industry complex,"Power, Permitting"
+IL-M14010,5,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+FL-M35840,5,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+FL-M22744,5,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+IA-M36540,5,8,Moderate,High,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+MI-M45900,5,8,Moderate,High,Tier 2,Diversified industrial region,"People, Property"
+OK-M11620,5,8,Moderate,High,Tier 2,Rural/small-metro large-site corridor,"People, Property"
+AL-M26620,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+WA-M42644,5,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Power, Permitting, Proactive State Partner"
+GA-M19140,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Power, Proactive State Partner"
+NM-M23700,5,7,Moderate,Moderate,Tier 2,Grid-constrained growth corridor,People
+WI-M48140,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+SC-M44940,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Power, Proactive State Partner"
+SC-M42860,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Proactive State Partner"
+MA-M39300,5,7,Moderate,Moderate,Tier 2,Coal-transition community,"Power, Permitting, Proactive State Partner"
+GA-R241,5,7,Moderate,Moderate,Tier 2,Coal-transition community,"Property, Power, Proactive State Partner"
+MN-M41060,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+TX-M15180,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Permitting, Proactive State Partner"
+KY-M26580,5,7,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Proactive State Partner"
+PA-M39740,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Permitting, Proactive State Partner"
+FL-M48424,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Permitting, Proactive State Partner"
+MO-M41140,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Proactive State Partner"
+OH-R025,5,7,Moderate,Moderate,Tier 2,Coal-transition community,"People, Permitting, Proactive State Partner"
+KY-R096,5,7,Moderate,Moderate,Tier 2,Coal-transition community,"Property, Power, Proactive State Partner"
+LA-M35060,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Proactive State Partner"
+VA-M44420,5,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+OH-R106,5,7,Moderate,Moderate,Tier 2,Coal-transition community,"People, Permitting, Proactive State Partner"
+WI-M33340,5,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+IN-M23060,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+ND-M22020,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CO-M24540,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+MN-R097,5,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"Property, Power, Permitting, Proactive State Partner"
+FL-M37860,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+TX-M46340,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CO-M17820,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+FL-M19660,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CA-M46700,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+MD-M23224,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+OH-M13340,5,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Permitting, Proactive State Partner"
+WA-M31020,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Power, Permitting, Proactive State Partner"
+OH-M45660,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+PA-M21500,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+PA-M25850,5,6,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Power, Proactive State Partner"
+SC-R386,5,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+GA-M17980,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OH-M41780,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+VA-M25500,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+GA-M12020,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OH-M31930,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+KS-M21380,5,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+AR-M12900,5,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+AR-M27860,5,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+KY-R086,5,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+OH-M41400,5,6,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Permitting, Proactive State Partner"
+UT-R361,5,5,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+NC-M11700,5,5,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+IA-M17540,5,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+WA-M34180,5,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+AL-M11500,5,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+MD-M47764,5,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+KY-M25775,5,5,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+WV-M48260,5,4,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+CT-M47930,5,4,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+OK-M36420,4,10,Moderate,High,Tier 2,Diversified industrial region,none
+LA-M29180,4,10,Moderate,High,Tier 2,Diversified industrial region,none
+PA-M25420,4,9,Moderate,High,Tier 2,Coal-transition community,Proactive State Partner
+MS-M29860,4,9,Moderate,High,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+MI-M27020,4,9,Moderate,High,Tier 2,Rural/small-metro large-site corridor,People
+OK-M21420,4,9,Moderate,High,Tier 2,Diversified industrial region,People
+OK-M38620,4,9,Moderate,High,Tier 2,Rural/small-metro large-site corridor,People
+PA-M33874,4,8,Moderate,High,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+SD-R290,4,8,Moderate,High,Tier 2,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+KS-M32700,4,8,Moderate,High,Tier 2,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+OR-M10540,4,8,Moderate,High,Tier 2,Diversified industrial region,"Power, Proactive State Partner"
+LA-M34020,4,8,Moderate,High,Tier 2,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+FL-M41304,4,7,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+FL-M36740,4,7,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Proactive State Partner
+IA-M32380,4,7,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+IL-M20994,4,7,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+GA-M46660,4,7,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Power, Proactive State Partner"
+IL-M34500,4,7,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Permitting, Proactive State Partner"
+KS-M29940,4,7,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Proactive State Partner"
+AL-R084,4,6,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+WA-M21794,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+IN-M21140,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+MO-M44180,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+MO-M27900,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+NY-M35614,4,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+CT-M25540,4,6,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,Permitting
+IN-M18820,4,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+FL-M15980,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+ID-M30300,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+PA-M29540,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+GA-R159,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NE-M35740,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+PA-M41260,4,6,Moderate,Moderate,Tier 2,Coal-transition community,"People, Property, Power, Proactive State Partner"
+KY-R243,4,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+SC-M35140,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ID-M26820,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+GA-M16860,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+AR-M40780,4,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+NC-M24140,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+OH-M47540,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+IA-M36900,4,6,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Property, Permitting, Proactive State Partner"
+KS-M26740,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+IL-M44580,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+PA-M30140,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OH-M48940,4,6,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+NJ-M35084,4,5,Moderate,Moderate,Tier 2,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+IN-M18020,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CA-M32900,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,"Permitting, Proactive State Partner"
+WV-M26580,4,5,Moderate,Moderate,Tier 2,Coal-transition community,Proactive State Partner
+NV-M49080,4,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+TX-M20300,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+CO-M22660,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+MT-M13740,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+MI-M35660,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+CA-M42220,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+TX-M18620,4,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+TN-M18260,4,5,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,Proactive State Partner
+NJ-M45940,4,5,Moderate,Moderate,Tier 2,Coal-transition community,Permitting
+CA-M34900,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+CT-M35980,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Permitting
+NC-M40260,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+AZ-M39150,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,Proactive State Partner
+NC-M35900,4,5,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+WY-M40540,4,4,Moderate,Moderate,Tier 2,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+TX-R035,4,4,Moderate,Moderate,Tier 2,Coal-transition community,"People, Proactive State Partner"
+NV-M37220,4,4,Moderate,Moderate,Tier 2,Diversified industrial region,"People, Proactive State Partner"
+CO-M14500,6,3,Moderate,Low,Tier 3,Diversified industrial region,"Permitting, Proactive State Partner"
+NC-M24780,6,3,Moderate,Low,Tier 3,Diversified industrial region,"Power, Proactive State Partner"
+PA-M42540,3,9,Low,High,Tier 3,Coal-transition community,Proactive State Partner
+OK-R181,3,9,Low,High,Tier 3,Rural/small-metro large-site corridor,People
+NE-M30700,3,8,Low,High,Tier 3,Diversified industrial region,Proactive State Partner
+NE-M36540,3,8,Low,High,Tier 3,Diversified industrial region,Proactive State Partner
+VA-M49020,3,8,Low,High,Tier 3,Diversified industrial region,"People, Permitting"
+TN-M34100,3,7,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+VA-M11694,3,7,Low,Moderate,Tier 3,Diversified industrial region,Permitting
+MA-M14454,3,7,Low,Moderate,Tier 3,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+WA-M38900,3,7,Low,Moderate,Tier 3,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+WA-M45104,3,7,Low,Moderate,Tier 3,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+MN-M31860,3,7,Low,Moderate,Tier 3,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+WI-M29100,3,7,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+IA-M26980,3,7,Low,Moderate,Tier 3,Diversified industrial region,"People, Permitting, Proactive State Partner"
+MS-M24980,3,7,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Property, Proactive State Partner"
+WI-M43020,3,7,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+IL-M39500,3,7,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+SD-M43580,3,7,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Proactive State Partner"
+PA-M42780,3,7,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Proactive State Partner"
+PA-M14100,3,7,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Proactive State Partner"
+IN-M12140,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+TN-M43180,3,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NJ-M35614,3,6,Low,Moderate,Tier 3,Large-metro advanced-manufacturing core,Permitting
+IA-M34700,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WI-R254,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+TX-M28660,3,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WI-M31820,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+TX-M31180,3,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+IA-M20220,3,6,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+NY-M46540,3,6,Low,Moderate,Tier 3,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+FL-M38940,3,6,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+GA-M15660,3,6,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NY-M28880,3,6,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+VA-M28700,3,6,Low,Moderate,Tier 3,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+IL-M40300,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Property, Permitting, Proactive State Partner"
+MN-M40340,3,6,Low,Moderate,Tier 3,Diversified industrial region,"People, Power, Permitting, Proactive State Partner"
+PA-M32740,3,6,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+PA-M30380,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+GA-M16340,3,6,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+PA-M44980,3,6,Low,Moderate,Tier 3,Coal-transition community,"People, Property, Power, Proactive State Partner"
+IL-M27300,3,6,Low,Moderate,Tier 3,Coal-transition community,"People, Property, Permitting, Proactive State Partner"
+PA-M11020,3,6,Low,Moderate,Tier 3,Coal-transition community,"People, Property, Power, Proactive State Partner"
+IL-M19940,3,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Property, Permitting, Proactive State Partner"
+NJ-M29484,3,5,Low,Moderate,Tier 3,Large-metro advanced-manufacturing core,"Permitting, Proactive State Partner"
+MO-R196,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WA-M28420,3,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NH-M40484,3,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+TN-R293,3,5,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+IA-R268,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+IN-R064,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+TN-M11940,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M38500,3,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+IN-M17140,3,5,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+TX-M14780,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+IA-R179,3,5,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+MN-M49380,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+CO-M22820,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+MN-M12380,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+MN-M39860,3,5,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+GA-M20140,3,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Power
+NY-M21300,3,5,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+MN-M19810,3,5,Low,Moderate,Tier 3,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+DE-M48864,3,4,Low,Moderate,Tier 3,Port & heavy-industry complex,"People, Permitting, Proactive State Partner"
+CA-M47300,3,4,Low,Moderate,Tier 3,Diversified industrial region,"Permitting, Proactive State Partner"
+WA-M16500,3,4,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+CA-M25260,3,4,Low,Moderate,Tier 3,Diversified industrial region,"Permitting, Proactive State Partner"
+FL-R029,3,4,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+NC-M22180,3,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+DE-M42580,3,4,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+NC-M28820,3,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+OH-M44220,3,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+MD-M48864,3,4,Low,Moderate,Tier 3,Diversified industrial region,Permitting
+NJ-M47220,3,4,Low,Moderate,Tier 3,Diversified industrial region,Permitting
+WY-R316,3,3,Low,Low,Tier 3,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+UT-R289,3,3,Low,Low,Tier 3,Coal-transition community,"People, Proactive State Partner"
+MI-M33220,2,9,Low,High,Tier 3,Diversified industrial region,People
+NE-M24260,2,8,Low,High,Tier 3,Diversified industrial region,Proactive State Partner
+NH-M31700,2,7,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WI-M20740,2,7,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+OR-M21660,2,7,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WI-M22540,2,7,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NY-M35004,2,7,Low,Moderate,Tier 3,Large-metro advanced-manufacturing core,Permitting
+NE-M18100,2,7,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+OR-M41420,2,7,Low,Moderate,Tier 3,Diversified industrial region,"People, Power, Proactive State Partner"
+WI-M28450,2,6,Low,Moderate,Tier 3,Coal-transition community,"Permitting, Proactive State Partner"
+ND-R351,2,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+WA-M44060,2,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+ME-M38860,2,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NE-R317,2,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+AL-M42460,2,6,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+AL-M18980,2,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+OR-M25840,2,6,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+TN-R074,2,6,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+IN-M33140,2,6,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+WI-M49220,2,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+AL-M23460,2,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+ID-M17660,2,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NE-M28260,2,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+SD-M10100,2,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+AL-M20020,2,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WI-M39540,2,5,Low,Moderate,Tier 3,Diversified industrial region,"Permitting, Proactive State Partner"
+WI-M27500,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WA-M34580,2,5,Low,Moderate,Tier 3,Port & heavy-industry complex,Proactive State Partner
+MO-M25300,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+AL-R377,2,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WI-R137,2,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+AL-M45980,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+TX-M11980,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+FL-M36100,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+TN-M46100,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+IN-M47780,2,5,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+NC-M47820,2,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WI-M44620,2,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M47180,2,5,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+IN-M33900,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WA-M49420,2,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+IN-M23140,2,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+MN-M26780,2,4,Low,Moderate,Tier 3,Diversified industrial region,Power
+NC-M40460,2,3,Low,Low,Tier 3,Diversified industrial region,"Power, Proactive State Partner"
+ND-M47420,1,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+TN-M17420,1,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+MO-M27620,1,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+TX-R160,1,6,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+OR-M32780,1,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+AR-M32820,1,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WI-M43100,1,5,Low,Moderate,Tier 3,Coal-transition community,"Permitting, Proactive State Partner"
+NC-R100,1,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WV-R103,1,5,Low,Moderate,Tier 3,Coal-transition community,Proactive State Partner
+IN-M26540,1,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+FL-M34940,1,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NE-M25580,1,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+OR-M40700,1,5,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WA-M47460,1,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NC-R230,1,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NC-M29900,1,4,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+WA-M39420,1,4,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+WA-M10140,1,4,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M31500,1,4,Low,Moderate,Tier 3,Rural/small-metro large-site corridor,Proactive State Partner
+OR-M13460,0,6,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+NH-M18180,0,5,Low,Moderate,Tier 3,Diversified industrial region,Proactive State Partner
+CA-M42020,0,3,Low,Low,Tier 3,Diversified industrial region,"Permitting, Proactive State Partner"
+MI-M29620,10,9,High,High,Not shortlisted,Coal-transition community,Power
+MI-M26090,9,6,High,Moderate,Not shortlisted,Grid-constrained growth corridor,"People, Property, Power, Permitting"
+MI-M12980,9,6,High,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MI-M34740,9,6,High,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting"
+OH-R061,9,5,High,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+MI-M28020,8,7,High,Moderate,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+MS-M46980,8,7,High,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+LA-M10780,8,7,High,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Proactive State Partner"
+TX-M38920,8,5,High,Moderate,Not shortlisted,Port & heavy-industry complex,"People, Property, Power, Permitting, Proactive State Partner"
+IA-R252,8,5,High,Moderate,Not shortlisted,Diversified industrial region,Power
+MI-M27100,7,8,Moderate,High,Not shortlisted,Diversified industrial region,"People, Power"
+KY-M14540,7,7,Moderate,Moderate,Not shortlisted,Coal-transition community,Power
+MI-R081,7,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+TX-M47380,7,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M13060,7,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+OH-M43380,7,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+KY-M17300,7,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M23380,7,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+KS-M19980,7,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NY-M13780,7,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+WV-M16620,7,5,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+MI-M21540,6,8,Moderate,High,Not shortlisted,Rural/small-metro large-site corridor,"People, Power"
+OK-R211,6,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power"
+OK-M30020,6,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MI-R056,6,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MI-M10940,6,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+TX-M36220,6,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+OH-R226,6,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+MI-R203,6,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+NV-M16180,6,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NV-M23820,6,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-M37420,6,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+KS-M30580,6,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+TX-R144,6,4,Moderate,Moderate,Not shortlisted,Grid-constrained growth corridor,Proactive State Partner
+TX-R135,6,4,Moderate,Moderate,Not shortlisted,Grid-constrained growth corridor,Proactive State Partner
+IN-M31980,6,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+IA-R176,6,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+SC-R085,6,2,Moderate,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MI-M31220,5,8,Moderate,High,Not shortlisted,Diversified industrial region,"People, Property"
+NM-M29740,5,8,Moderate,High,Not shortlisted,Diversified industrial region,"People, Permitting"
+MS-M18060,5,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+MI-M10980,5,7,Moderate,Moderate,Not shortlisted,Port & heavy-industry complex,"People, Property, Power"
+NM-M26020,5,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+IA-M47940,5,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+MS-M46180,5,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Property, Power, Proactive State Partner"
+MI-M15620,5,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+NM-M22140,5,7,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+MI-M10300,5,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MI-M34380,5,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+LA-M19760,5,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Proactive State Partner"
+GA-M45620,5,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+VA-R256,5,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+AL-M22520,5,6,Moderate,Moderate,Not shortlisted,Coal-transition community,"Power, Proactive State Partner"
+IA-M11180,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Power, Permitting, Proactive State Partner"
+SC-R332,5,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+GA-R378,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MI-M17740,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MI-R380,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+SD-M15100,5,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+LA-M35340,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WI-M31940,5,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+FL-M37460,5,6,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Permitting, Proactive State Partner"
+KY-M37140,5,6,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+MS-M25620,5,6,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+SD-M39660,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OH-M49780,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+IL-R058,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Permitting, Proactive State Partner"
+SD-M33580,5,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+IN-M21780,5,5,Moderate,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+GA-M11140,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+TX-M10180,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MT-M24500,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+AZ-M22380,5,5,Moderate,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+NY-M32390,5,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Permitting
+OK-M32540,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+HI-M46520,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+KY-M40080,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+VA-M32300,5,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+NV-M21220,5,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+CA-M17020,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Permitting
+MN-M22260,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+IL-M37140,5,5,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+OH-M49300,5,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+OH-R123,5,5,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+IL-R223,5,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+IA-M15460,5,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+TX-M31260,5,4,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+TX-M15220,5,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+OH-M35420,5,4,Moderate,Moderate,Not shortlisted,Coal-transition community,Power
+OH-M26580,5,4,Moderate,Moderate,Not shortlisted,Coal-transition community,Power
+IA-M37800,5,4,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+VA-R098,5,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-M27460,5,3,Moderate,Low,Not shortlisted,Coal-transition community,"Power, Permitting"
+VA-R095,5,3,Moderate,Low,Not shortlisted,Coal-transition community,"People, Power"
+GA-M12460,4,8,Moderate,High,Not shortlisted,Diversified industrial region,"People, Property"
+MI-R260,4,7,Moderate,Moderate,Not shortlisted,Port & heavy-industry complex,"People, Property, Power"
+ND-M24220,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Proactive State Partner"
+MN-R172,4,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting"
+IL-R161,4,7,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Permitting, Proactive State Partner"
+OK-M44660,4,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+SC-M34680,4,7,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Power, Proactive State Partner"
+NM-M42140,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+KS-R368,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Proactive State Partner"
+PA-M20180,4,7,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Proactive State Partner"
+MI-M25880,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+OK-R302,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+KY-R025,4,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Proactive State Partner"
+VA-R191,4,7,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Permitting, Proactive State Partner"
+OK-M48220,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MS-M32940,4,7,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Proactive State Partner"
+TX-M33260,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MI-M32100,4,6,Moderate,Moderate,Not shortlisted,Port & heavy-industry complex,People
+FL-M37260,4,6,Moderate,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+OH-M19580,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+OH-M48260,4,6,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+IA-M22800,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+OK-M20460,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+GA-M15260,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OK-M11060,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+NM-R375,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+NM-M43500,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+IL-R330,4,6,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Power, Permitting, Proactive State Partner"
+NV-R076,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+MI-R185,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+PA-M44300,4,6,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+OH-M17060,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+OH-M32020,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+SD-M47980,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NM-R323,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+AR-M31620,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OK-M49260,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+MI-M13660,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+NM-R285,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+SD-M49460,4,6,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+KS-M11680,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MS-M32620,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ME-M12620,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MS-R255,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TN-M18900,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MS-M24900,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MS-M37060,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+KY-M34660,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MS-M15020,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+AR-M11660,4,6,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R272,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+AR-M15780,4,5,Moderate,Moderate,Not shortlisted,Grid-constrained growth corridor,Power
+TX-M13700,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+MN-M22020,4,5,Moderate,Moderate,Not shortlisted,Grid-constrained growth corridor,People
+IN-R118,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+OH-M31900,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M37580,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M45020,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+GA-R011,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+FL-M23540,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+OK-M25100,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+GA-M45580,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+OK-M12780,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+TN-M24620,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+NY-R041,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+MT-M33540,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+SC-M25940,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+AZ-M29420,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+KY-M23180,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M39020,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+KY-M18340,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,Power
+MN-R141,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+IA-R384,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+LA-M36660,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+AR-M26300,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+NV-M21980,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+PA-M26860,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+MD-M25180,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+VA-R167,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+VA-R371,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+LA-R335,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M19180,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+LA-R184,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+MT-M14580,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+CA-M39820,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+KS-R280,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+GA-M20060,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M44100,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+GA-M22340,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+MS-M35020,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+OR-M35440,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,People
+OK-M33060,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M34540,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+KY-M34460,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-M27780,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+KY-M31580,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,Power
+OH-M24820,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+OH-M23680,4,5,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+KY-M19220,4,5,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+CO-M24300,4,5,Moderate,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+TX-R390,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+NC-M15500,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-R198,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+IN-M30900,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AZ-M49740,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M25820,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MN-M10660,4,4,Moderate,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+WV-M37620,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+IN-M27540,4,4,Moderate,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+VA-R103,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+NC-R109,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M23300,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+NC-R169,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+IA-R369,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+CO-R311,4,4,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+KY-M33180,4,4,Moderate,Moderate,Not shortlisted,Coal-transition community,Power
+KY-R110,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+SC-R238,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-M47620,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+MT-R190,4,4,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+IA-R388,4,4,Moderate,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M48540,4,4,Moderate,Moderate,Not shortlisted,Coal-transition community,People
+TX-M48660,4,3,Moderate,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+IA-M44740,4,3,Moderate,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+TX-M44860,4,3,Moderate,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+IN-M14020,4,2,Moderate,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+NM-M16100,3,8,Low,High,Not shortlisted,Rural/small-metro large-site corridor,People
+KS-R251,3,7,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+GA-R072,3,7,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+KS-M31740,3,7,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Proactive State Partner"
+MN-M24220,3,7,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power, Permitting"
+GA-M45700,3,7,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+OK-M21120,3,7,Low,Moderate,Not shortlisted,Diversified industrial region,People
+WV-M25180,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+ND-M13900,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TN-M27740,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NM-M17580,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,People
+MI-M31940,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+SC-M34820,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ND-M19860,3,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+LA-M40820,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,People
+NC-R146,3,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+MS-M24740,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,People
+PA-R194,3,6,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+NM-M40740,3,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+OR-M11820,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+PA-M48700,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+SC-R248,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+GA-M25980,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MN-M32140,3,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+MI-M37950,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+OK-R171,3,6,Low,Moderate,Not shortlisted,Coal-transition community,People
+PA-M42380,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+PA-R113,3,6,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+OR-R019,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+GA-M48180,3,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+LA-R090,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,People
+OK-M43060,3,6,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M45380,3,6,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Permitting, Proactive State Partner"
+UT-M30860,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WY-M23940,3,5,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+ND-R318,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+MN-M21860,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+WI-M48020,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+VT-M15540,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IN-M34620,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AR-R171,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-M39060,3,5,Low,Moderate,Not shortlisted,Coal-transition community,Power
+AL-M19300,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NY-M28740,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+GA-R308,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IA-M32260,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MN-R318,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+KY-M43700,3,5,Low,Moderate,Not shortlisted,Coal-transition community,Power
+GA-M18380,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+MI-M42300,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power"
+IL-M32060,3,5,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+NM-R340,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+PA-M14620,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NM-M10460,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+MO-M17860,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-M30820,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+KY-M23190,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+SD-M26700,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+GA-R207,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+GA-M44340,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+AR-M31680,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M38700,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+LA-R189,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,People
+IL-R282,3,5,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting, Proactive State Partner"
+IL-R179,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,People
+MS-M18420,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+AR-R350,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,People
+AR-R198,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MS-R175,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-M36340,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M15900,3,5,Low,Moderate,Not shortlisted,Coal-transition community,People
+OH-R197,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+MS-M17380,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MS-M17260,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MT-R158,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Permitting
+MS-R090,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M31380,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+IL-M16460,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+AR-M42620,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+VA-R147,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Permitting, Proactive State Partner"
+IL-M23660,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+AR-M37500,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-R088,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+AR-M34260,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+KS-M41140,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MS-R149,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,People
+SD-M43940,3,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+IL-R129,3,5,Low,Moderate,Not shortlisted,Coal-transition community,People
+OR-M18300,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,People
+KY-M23980,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IL-M20820,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+PA-M30260,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+AR-M25460,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MO-R111,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IA-M16140,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+PA-M26500,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-R048,3,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+TX-M46900,3,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+NV-R229,3,4,Low,Moderate,Not shortlisted,Grid-constrained growth corridor,"People, Power"
+ID-M46300,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WY-M29660,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+AL-M10700,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+WV-M17220,3,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+TX-M32580,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M38380,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TN-M46460,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+AL-M42820,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+WV-M48540,3,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+WV-M13220,3,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+AZ-M43320,3,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+TX-M23620,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+FL-M45220,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M37300,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M24600,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+OH-M35940,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MN-M48820,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IA-M30180,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MN-M22060,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+MT-R315,3,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Permitting"
+IA-M44020,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+IA-R383,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+SD-R342,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+NM-R311,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+OH-M47920,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+GA-M44900,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+KY-M32460,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NC-R131,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+GA-M34220,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M15740,3,4,Low,Moderate,Not shortlisted,Coal-transition community,Power
+NC-M22580,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NC-M34340,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MT-R303,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+MN-M24330,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+IL-M16660,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+CA-M49700,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Permitting
+MN-M14660,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-M12860,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-R044,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MA-M11200,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M46780,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+WI-R185,3,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+CA-M42034,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Permitting
+GA-M47080,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MD-M41540,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+CA-M46380,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-M36460,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-M27060,3,4,Low,Moderate,Not shortlisted,Coal-transition community,Power
+NY-M18500,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-R188,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MN-M13420,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+NC-M27340,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+NY-M42900,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MA-M12700,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+NY-M11220,3,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+TX-M28780,3,3,Low,Low,Not shortlisted,Grid-constrained growth corridor,"People, Proactive State Partner"
+IN-M13260,3,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting"
+AK-R298,3,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+TX-M13300,3,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+NC-M31300,3,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NY-M48060,3,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+KY-R162,3,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+FL-M18880,3,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+IL-M16060,3,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+VA-M14140,3,3,Low,Low,Not shortlisted,Coal-transition community,"People, Power"
+CO-R102,3,3,Low,Low,Not shortlisted,Coal-transition community,"People, Power"
+LA-R093,3,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+NY-M12180,3,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+MD-M19060,3,3,Low,Low,Not shortlisted,Coal-transition community,"People, Power"
+VA-R140,3,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+CA-R166,3,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+TX-M14420,3,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+CA-M45000,3,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Permitting"
+CA-M13860,3,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Permitting"
+CA-R076,3,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Permitting"
+GA-R202,3,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+CO-M10480,3,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+ID-R316,2,7,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+GA-M27700,2,7,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+TN-R099,2,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M28340,2,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting, Proactive State Partner"
+WI-M20260,2,6,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NE-M43580,2,6,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+PA-M16540,2,6,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+KS-M25700,2,6,Low,Moderate,Not shortlisted,Diversified industrial region,People
+PA-M20700,2,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Power, Proactive State Partner"
+ME-R107,2,5,Low,Moderate,Not shortlisted,Grid-constrained growth corridor,"Power, Proactive State Partner"
+WY-M16940,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-R181,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+LA-R120,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-R249,2,5,Low,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+TX-M29700,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MO-M42740,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+MO-R125,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-M41660,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+WI-M48580,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+TX-M14300,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+KS-R244,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+WI-R354,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+GA-R128,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+LA-M33380,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+OK-M10220,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+GA-R117,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+UT-M16260,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+LA-M14220,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+KS-M38260,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+UT-M41100,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+WI-M32860,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+CA-M41500,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NY-M24020,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+AL-M21460,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NM-M29780,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+MI-R379,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+VT-R138,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+OH-M15340,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MN-M36940,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+MN-M49100,2,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Power
+OR-M18700,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+KS-M11860,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+LA-M43640,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+FL-M42680,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+IA-R370,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+FL-M29380,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+SD-M38180,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,People
+OK-R280,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+GA-R237,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+VA-M29470,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+MN-M35580,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-M23900,2,5,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+TX-R343,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+AL-R258,2,4,Low,Moderate,Not shortlisted,Coal-transition community,"Power, Proactive State Partner"
+NE-M30420,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AL-M29300,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+FL-R072,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+IN-R083,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+WI-M13180,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+ID-M15420,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+MI-M44780,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+AL-M22840,2,4,Low,Moderate,Not shortlisted,Coal-transition community,"Power, Proactive State Partner"
+ID-M41760,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WI-R253,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+NM-M45340,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+ID-M13940,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TX-M20900,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AL-M17980,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TX-M33420,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NM-M21580,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+KS-M41460,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+TX-M19620,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+IN-M42980,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M37940,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MS-M44260,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+NJ-M48864,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Permitting"
+OH-M16380,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+WY-M17650,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+IN-M39980,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+OK-M22900,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+NY-M38460,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+VA-M16820,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+PA-R114,2,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Power"
+TN-R112,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+WI-M38420,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MS-R347,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+MN-M10820,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+MT-M15580,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+WI-M27020,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+VT-M30150,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+VT-M40860,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+OH-M11740,2,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+NC-M47260,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+NY-M18660,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+VA-R057,2,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+TX-R329,2,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+TX-M34860,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AZ-M43420,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+ID-M34140,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+IA-M36820,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+ID-M38540,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+LA-M35020,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+AZ-M37740,2,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+DC-M47764,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MT-M25740,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+SC-R154,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+NC-M25780,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+GA-M18460,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+VA-R200,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+VA-R173,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+GA-M33300,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+CA-M39780,2,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"Power, Permitting"
+GA-M45740,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+GA-R199,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+NJ-M12100,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Permitting"
+IL-R353,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+CO-R372,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+IL-M15460,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+KY-M15820,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+MD-M15700,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting"
+GA-R105,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+CA-R022,2,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"Power, Permitting"
+NY-M24100,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+MT-R364,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+MN-M29100,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+MD-M30500,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Permitting"
+CA-R205,2,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+IL-M30660,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+IL-R224,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+NY-M33910,2,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+TX-R365,2,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+TX-M44500,2,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+WV-M14140,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+OR-M12520,2,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+KY-M38210,2,2,Low,Low,Not shortlisted,Coal-transition community,"People, Power, Proactive State Partner"
+OH-M11900,2,2,Low,Low,Not shortlisted,Coal-transition community,"People, Property, Power"
+NC-M11360,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+SC-R262,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+KY-R052,2,2,Low,Low,Not shortlisted,Coal-transition community,"People, Property, Power"
+GA-M21640,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MT-R403,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Permitting"
+CA-M46020,2,2,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Permitting"
+SC-R284,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+OH-R052,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+IL-M16020,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MN-R326,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+VT-R143,2,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+CA-M23820,2,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting"
+AZ-M35700,2,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+UT-M39220,2,1,Low,Low,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+OK-R295,1,7,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+TN-M20540,1,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+WY-R257,1,6,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+VA-R240,1,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Property, Permitting, Proactive State Partner"
+IL-R273,1,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,People
+MO-R178,1,5,Low,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+TX-R376,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AZ-R285,1,5,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+WY-M16220,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+CA-M42200,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-M32180,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TX-R352,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+WV-M34060,1,5,Low,Moderate,Not shortlisted,Coal-transition community,Proactive State Partner
+MO-M33620,1,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+WI-M39960,1,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+IN-M24700,1,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+NE-M42420,1,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+NM-M19700,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+WI-M43890,1,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+FL-M17500,1,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+OK-M20340,1,5,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+WY-M40180,1,4,Low,Moderate,Not shortlisted,Grid-constrained growth corridor,"People, Proactive State Partner"
+OK-R365,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+CA-M42100,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AK-R264,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+MO-R310,1,4,Low,Moderate,Not shortlisted,Port & heavy-industry complex,"Power, Proactive State Partner"
+NC-R309,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+AL-R397,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TX-R331,1,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+AZ-R157,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MO-R245,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TX-R201,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-R401,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+WA-M48300,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+ID-M36620,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TN-R096,1,4,Low,Moderate,Not shortlisted,Coal-transition community,"Power, Proactive State Partner"
+ME-R077,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+KS-R178,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-M16020,1,4,Low,Moderate,Not shortlisted,Port & heavy-industry complex,"Power, Proactive State Partner"
+FL-M48680,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-M24180,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TN-M32660,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+WI-M12660,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+KS-M27900,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MI-M26340,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MN-M43620,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+AL-M40770,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-M33020,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WY-M21740,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+AL-M10760,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+OR-M45520,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+WI-M33460,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+WA-M36500,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AL-M37120,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+ID-M34300,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+MO-M30060,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NM-M31060,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MT-M28060,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+TN-M29980,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TN-M37540,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+UT-M46860,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+LA-M25220,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AK-M21820,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TN-M32280,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TN-M22190,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+OR-M28900,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+TN-M49010,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+FL-M26140,1,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+AL-M21640,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+CO-M44460,1,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+MD-R005,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Power
+TN-M35460,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-M48460,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WV-M19060,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MO-M43460,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+KS-M24460,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+OK-M45140,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+PA-M43740,1,4,Low,Moderate,Not shortlisted,Coal-transition community,"Property, Power"
+WI-R225,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,Proactive State Partner
+MI-M37020,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+NM-M40760,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MO-M38740,1,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+WI-R209,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+FL-M39460,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MO-M28860,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+VA-R033,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,People
+FL-M11580,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+OR-M24420,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+FL-M36380,1,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-R411,1,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+ID-R187,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TX-M27380,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NE-R389,1,3,Low,Low,Not shortlisted,Grid-constrained growth corridor,"People, Power, Proactive State Partner"
+PA-R210,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+TX-M26660,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-M43660,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-M20580,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+UT-R404,1,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+NC-M32000,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TN-M42940,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NC-M10620,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NC-M35100,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WA-M36830,1,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+MA-M38340,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting"
+TX-M45880,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MO-M22100,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+ID-M39940,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+HI-M27980,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+WV-M21180,1,3,Low,Low,Not shortlisted,Coal-transition community,"Power, Proactive State Partner"
+AZ-M40940,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NC-M21020,1,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+DE-M20100,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+OR-M36620,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+CO-M40090,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MO-M39500,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+VT-M12740,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+VT-M14710,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+AK-M27940,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+HI-M25900,1,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Power"
+AR-M22620,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MO-M28380,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NJ-M10900,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Permitting, Proactive State Partner"
+WA-M43220,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+NC-M33980,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+HI-M28180,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+MS-M38100,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MO-M40620,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MN-M47420,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+OR-M15060,1,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NY-M26460,1,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+TX-R358,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+IA-R097,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+WV-R095,1,2,Low,Low,Not shortlisted,Coal-transition community,"People, Power, Proactive State Partner"
+IN-M47340,1,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+KY-R095,1,2,Low,Low,Not shortlisted,Coal-transition community,"People, Power, Proactive State Partner"
+NC-M48200,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+CO-M44540,1,2,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Power, Proactive State Partner"
+TX-M23240,1,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+IN-M19540,1,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+CO-M15860,1,2,Low,Low,Not shortlisted,Coal-transition community,"People, Power, Proactive State Partner"
+TX-M10860,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+WV-M21900,1,2,Low,Low,Not shortlisted,Coal-transition community,"People, Power, Proactive State Partner"
+GA-M28680,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+CO-M20420,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+CO-M33940,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+FL-M42700,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+WA-M38820,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+IA-M43980,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MD-M36180,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Permitting"
+NY-M36580,1,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+TX-R381,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R221,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R313,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-M39700,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WV-R167,1,1,Low,Low,Not shortlisted,Coal-transition community,"People, Property, Power, Proactive State Partner"
+TX-M28500,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+CO-R338,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-M49820,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-M14820,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-M40100,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-M46620,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WV-M49020,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WA-M30300,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-M28620,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-M14380,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+CA-M43760,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Permitting, Proactive State Partner"
+FL-M28580,1,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MT-R351,1,0,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+ND-M48780,0,6,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+WA-M14740,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+NE-R339,0,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+ND-R322,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+NE-M13100,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AZ-R126,0,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+ND-M27420,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+ND-R387,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+MO-M47660,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+AK-M11260,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+OK-R111,0,5,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+NE-M35820,0,5,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+TN-R145,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+ID-R195,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AL-R165,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+ID-R274,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AR-R181,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+TX-R402,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MO-R150,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+AL-R246,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NH-M30150,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NE-M23340,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-M32340,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NM-R263,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+ME-M30340,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TN-M30280,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+ND-M33500,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+KS-R232,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+ME-M12300,0,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"Power, Proactive State Partner"
+ND-R395,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+TX-R259,0,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+KS-R372,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+WA-R213,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,Proactive State Partner
+WI-R265,0,4,Low,Moderate,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+OK-R278,0,4,Low,Moderate,Not shortlisted,Coal-transition community,"People, Property, Power"
+OR-M29260,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+PA-R121,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+KS-R277,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+FL-R013,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+MN-R290,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Power"
+AL-R170,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NH-M28300,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+OK-R281,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+NM-R250,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+MI-M43780,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+OK-R305,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"People, Property, Power"
+PA-R271,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+PA-R188,0,4,Low,Moderate,Not shortlisted,Diversified industrial region,"Property, Power"
+KS-M36840,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+TX-R334,0,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+AL-R300,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+WV-R197,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-R369,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+ID-R362,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+MO-R216,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NE-R231,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+WV-R114,0,3,Low,Low,Not shortlisted,Coal-transition community,"People, Proactive State Partner"
+WI-R223,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+TX-M11380,0,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+SD-R348,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+WY-R315,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NC-R349,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+MO-R393,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+CA-M21700,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+SD-R307,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+UT-M25720,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+MO-R299,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NY-R283,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power"
+NC-R291,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+WI-R153,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+SD-R276,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+OR-R213,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NE-R236,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+IA-R265,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+SD-R394,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+IA-R307,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+WY-R382,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+WA-R356,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Proactive State Partner"
+SD-M46820,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+WA-R124,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Power, Proactive State Partner"
+NH-R143,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+MO-R179,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+TN-R266,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+AR-R120,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+NH-M29060,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+NY-R227,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power"
+NE-R359,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+AK-R360,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+CO-M20780,0,3,Low,Low,Not shortlisted,Rural/small-metro large-site corridor,"People, Proactive State Partner"
+NE-R374,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+PA-M25770,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+PA-R324,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+PA-R136,0,3,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+TN-R071,0,3,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+TX-R337,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+CO-R359,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+IN-M35220,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+TX-R314,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+IN-R321,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+TX-R400,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+TX-R409,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+TX-R363,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NC-R050,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+NC-R371,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+IN-M11420,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+OH-M46500,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+OR-R297,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+CT-M39480,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Power, Permitting, Proactive State Partner"
+OH-R062,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+IA-R396,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+UT-R229,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+WA-M39040,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+IA-R223,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+WA-R206,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+ID-M30860,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-R346,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+NC-R266,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+ND-R276,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NE-R307,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WY-M43260,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ID-M27220,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WA-M21260,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+VT-M13540,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+OR-M26220,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Proactive State Partner"
+MO-R392,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ID-R407,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MO-M14700,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ID-M25200,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MO-R367,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WA-R373,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Power, Proactive State Partner"
+SD-R351,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+CT-M45860,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Permitting"
+MA-M24640,0,2,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Permitting"
+NY-R049,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power"
+AK-M28540,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+ID-M14940,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MO-M22780,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WY-M27220,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TN-R222,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NE-R398,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WY-R339,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NE-R410,0,2,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R408,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R399,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+FL-R170,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WV-R173,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+IN-R058,0,1,Low,Low,Not shortlisted,Coal-transition community,"Property, Power, Permitting, Proactive State Partner"
+WA-R366,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R320,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+TX-R132,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+CO-M14720,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+OR-R391,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-R115,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+NC-M38240,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WV-M11694,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+UT-R316,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+IN-R051,0,1,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+MT-R276,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting"
+NC-R200,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+UT-M21740,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WA-R019,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WA-M36020,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+WA-R148,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+IN-M18220,0,1,Low,Low,Not shortlisted,Diversified industrial region,"Property, Power, Permitting, Proactive State Partner"
+CO-R374,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Proactive State Partner"
+MD-M20660,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting"
+MD-R088,0,1,Low,Low,Not shortlisted,Coal-transition community,"People, Property, Power, Permitting"
+MA-M34880,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting"
+MA-M47240,0,1,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting"
+IN-R162,0,0,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+CA-M18860,0,0,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+CA-R142,0,0,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"
+CA-M17340,0,0,Low,Low,Not shortlisted,Diversified industrial region,"People, Property, Power, Permitting, Proactive State Partner"

@@ -334,10 +334,15 @@ export const COMPONENTS: { key: keyof PlaceRow['comps']; label: string }[] = [
   { key: 'signal', label: 'Signal' },
 ];
 
-export type SortKey = 'rank' | 'name' | 'score' | 'plants' | 'capacity' | 'investment' | 'workforce' | 'neighbours' | 'site' | 'signal';
+export type SortKey = 'rank' | 'name' | 'score' | 'plants' | 'capacity' | 'investment' | 'workforce' | 'neighbours' | 'site' | 'signal' | 'fit' | 'readiness' | `aiz:${string}`;
 
-export function sortRows(rows: PlaceRow[], key: SortKey, desc: boolean): PlaceRow[] {
+export const RATING_WORD = ['Low', 'Moderate', 'High'] as const;
+
+export function sortRows(rows: PlaceRow[], key: SortKey, desc: boolean, aiz?: PlacesDoc['aiz']): PlaceRow[] {
   const v = (r: PlaceRow): number | string => {
+    if (key.startsWith('aiz:')) return aiz?.points[key.slice(4)]?.[r.r] ?? -1;
+    if (key === 'fit') return aiz?.fit_total[r.r] ?? -1;
+    if (key === 'readiness') return aiz?.readiness_total[r.r] ?? -1;
     switch (key) {
       case 'name':
         return r.name;
@@ -352,7 +357,7 @@ export function sortRows(rows: PlaceRow[], key: SortKey, desc: boolean): PlaceRo
       case 'rank':
         return -(r.labelCode * 1000 - (r.score ?? 0));
       default:
-        return r.comps[key] ?? -1;
+        return r.comps[key as keyof PlaceRow['comps']] ?? -1;
     }
   };
   const out = [...rows].sort((a, b) => {

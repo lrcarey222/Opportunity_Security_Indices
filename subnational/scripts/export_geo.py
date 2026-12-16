@@ -10,6 +10,10 @@ Writes outputs/explorer_geo/:
                       (comp_naics_*), manufacturing jobs, the high-voltage network (km of >= 230 / >= 345 kV lines,
                       substations), generation and the interconnection queue (EIA-860M, LBNL), heavy-industry
                       emissions (GHGRP), the largest industrial-land cluster and Phase 1 eligible clusters (OSM)
+  aiz_ratings.csv     the AIZ assessment's Phase 2 ratings, long: candidate_id, dimension_id, dimension_name, group
+                      (Fit / Readiness), points (0 Low, 1 Moderate, 2 High), rating, confidence, drivers
+  aiz_summary.csv     per candidate: fit_total, readiness_total, overall_fit, overall_readiness, priority_tier,
+                      archetype, binding_constraint
   hv_lines.geojson    transmission lines >= 230 kV in service (EIA U.S. Energy Atlas, Electric Power Transmission
                       Lines; HIFLD-derived, public), simplified to ~1 km, with their voltage
 
@@ -85,6 +89,15 @@ def main() -> None:
     p1 = pd.read_sql("select candidate_id, largest_cluster_acres, eligible_clusters_near_hv230_n from phase1_screening", con)
     w = w.reindex(g.candidate_id).join(p1.set_index("candidate_id"))
     w.round(3).reset_index().rename(columns={"index": "candidate_id"}).to_csv(OUT / "region_metrics.csv", index=False)
+
+    # the AIZ Phase 2 ratings (Fit and Readiness; the supplementary policy dimension is not scored in Phase 3)
+    rt = pd.read_sql("select candidate_id, dimension_id, dimension_name, \"group\", points, rating, confidence, drivers "
+                     "from rating where \"group\" in ('Fit', 'Readiness')", con)
+    rt["dimension_name"] = rt.dimension_name.str.replace("\ufffd", "-", regex=False)
+    rt.to_csv(OUT / "aiz_ratings.csv", index=False)
+    sm = pd.read_sql("select candidate_id, fit_total, readiness_total, overall_fit, overall_readiness, priority_tier, "
+                     "archetype, binding_constraint from candidate_comparison", con)
+    sm.to_csv(OUT / "aiz_summary.csv", index=False)
 
     # transmission lines >= 230 kV
     lines = []

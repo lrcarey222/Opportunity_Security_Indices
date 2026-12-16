@@ -57,6 +57,15 @@ export function syntheticPlaces(): PlacesDoc {
       t: [0], s: [1], r: [0], name: ['Ultium Spring Hill'], company: ['Ultium'], status: ['Operating'], operating: [true], capex: [2300],
       lat: [35.7], lon: [-86.9], layer: ['cells'], source: ['CIM'],
     },
+    aiz: {
+      dims: [
+        { id: 'fit_competitiveness', short: 'Competitiveness', name: 'Industrial Competitiveness & Growth Potential', group: 'Fit' },
+        { id: 'rdy_power', short: 'Power', name: 'Power - Energy Infrastructure & Availability', group: 'Readiness' },
+      ],
+      points: { fit_competitiveness: [2, 1, 0], rdy_power: [1, 2, 0] },
+      fit_total: [9, 6, 2], readiness_total: [8, 7, 1], overall_fit: ['High', 'Moderate', 'Low'], overall_readiness: ['High', 'High', 'Low'],
+      archetype: ['Diversified industrial region', 'Port & heavy-industry complex', ''], binding: ['Power', '', ''],
+    },
     credits: ['Synthetic credit line.'],
   };
 }
@@ -68,12 +77,18 @@ export const syntheticStates: FeatureCollection = {
 
 export const syntheticManifest: SubnationalManifest = {
   version: 1, created: '2026-12-16T00:00:00Z', git_commit: 'synthetic', posture: { bundle: 'posture-detail-USA.synthetic.json' },
-  regions: 3, cells: 12, plants: 1, files: { places: 'places.x.json', states: 'us-states.x.json', hv_lines: 'hv.x.json', deploy_plants: 'dep.x.json' }, credits: ['Synthetic credit line.'],
+  regions: 3, cells: 12, plants: 1, files: { places: 'places.x.json', states: 'us-states.x.json', hv_lines: 'hv.x.json', deploy_plants: 'dep.x.json', aiz_drivers: 'aiz.x.json' }, credits: ['Synthetic credit line.'],
 };
 
 export const syntheticHv: FeatureCollection = {
   type: 'FeatureCollection',
   features: [{ type: 'Feature', properties: { kv: 500 }, geometry: { type: 'LineString', coordinates: [[-88, 35.5], [-84, 36]] } }],
+};
+
+export const syntheticAiz = {
+  version: 1,
+  drivers: { fit_competitiveness: ['strong mfg', 'strengths: port (p80)', ''], rdy_power: ['near 345 kV', 'nearest >=230 kV 0.0 mi', ''] },
+  confidence: { fit_competitiveness: ['High', 'High', 'Low'], rdy_power: ['Low', 'Medium', 'Low'] },
 };
 
 export const syntheticDeploy = {
@@ -85,6 +100,6 @@ export const syntheticDeploy = {
 export function syntheticSource(over: { places?: unknown } = {}): SubnationalSource {
   return {
     manifest: () => Promise.resolve(syntheticManifest),
-    json: (f) => Promise.resolve(f === 'places.x.json' ? (over.places ?? syntheticPlaces()) : f === 'hv.x.json' ? syntheticHv : f === 'dep.x.json' ? syntheticDeploy : syntheticStates),
+    json: (f) => Promise.resolve(f === 'places.x.json' ? (over.places ?? syntheticPlaces()) : f === 'hv.x.json' ? syntheticHv : f === 'dep.x.json' ? syntheticDeploy : f === 'aiz.x.json' ? syntheticAiz : syntheticStates),
   };
 }

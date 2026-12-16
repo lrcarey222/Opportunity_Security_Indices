@@ -59,6 +59,20 @@ describe('Where in the US', () => {
     expect(router.state.location.search).toContain('tech=solar');
   });
 
+  it('switches the table bars to the AIZ ratings and shows them in the drawer', async () => {
+    setSubnationalSource(syntheticSource());
+    const router = open('/countries/USA/places?tech=batteries&stage=assembly');
+    fireEvent.click(await screen.findByRole('radio', { name: 'AIZ ratings' }, T));
+    expect(router.state.location.search).toContain('bars=aiz');
+    const table = screen.getByRole('table');
+    expect(within(table).getByText('Fit /10')).toBeTruthy();
+    expect(within(table).getAllByLabelText(/Industrial Competitiveness & Growth Potential: High/).length).toBe(1);
+    fireEvent.click(within(table).getByRole('button', { name: 'Savannah, GA' }));
+    const sec = await screen.findByLabelText('AIZ assessment', {}, T);
+    expect(within(sec).getByText(/Readiness High \(7\/10\)/)).toBeTruthy();
+    expect(await within(sec).findByText(/strengths: port \(p80\)/, {}, T)).toBeTruthy();
+  });
+
   it('sorts the table by a column', async () => {
     setSubnationalSource(syntheticSource());
     const router = open('/countries/USA/places?tech=batteries&stage=assembly');

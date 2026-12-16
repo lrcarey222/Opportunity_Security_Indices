@@ -47,8 +47,8 @@ The stage fit is shown at `/countries/USA/places`, and the US country profile li
 - technology and step pickers;
 - the US choice for the step;
 - a map of the regions, with optional plant markers and >= 230 kV lines;
-- a sortable ranked table with the evidence score's component bars;
-- a drawer for each region, showing what makes its label for the step: the criteria, workforce, sites, neighbouring plants, the region's grid and power indicators, and the national choice.
+- a sortable ranked table, whose bars show either the step's evidence components or the AIZ Fit and Readiness ratings;
+- a drawer for each region, showing what makes its label for the step: the criteria, workforce, sites, neighbouring plants, the region's grid and power indicators, the national choice, and the region's AIZ ratings with their drivers.
 
 Deployment uses EIA-860M plants (MW).
 

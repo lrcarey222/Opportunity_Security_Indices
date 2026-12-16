@@ -6,8 +6,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { FeatureCollection } from 'geojson';
 import {
-  SUBNATIONAL_DATA_DIR, SUBNATIONAL_MANIFEST_FILE, SubnationalContractError, checkDeployPlants, checkPlaces, checkStates, checkSubnationalManifest,
-  type DeployPlantsDoc, type PlacesDoc, type SubnationalManifest,
+  SUBNATIONAL_DATA_DIR, SUBNATIONAL_MANIFEST_FILE, SubnationalContractError, checkAizDrivers, checkDeployPlants, checkPlaces, checkStates, checkSubnationalManifest,
+  type AizDriversDoc, type DeployPlantsDoc, type PlacesDoc, type SubnationalManifest,
 } from './contract.ts';
 
 export type SubnationalLoadCode = 'NO_DATA' | 'NEWER' | 'CONTRACT' | 'NETWORK';
@@ -173,3 +173,4 @@ function useExtra<T>(file: string | undefined, enabled: boolean, check: (x: unkn
 
 export const useHvLines = (m: SubnationalManifest, enabled: boolean) => useExtra<FeatureCollection>(m.files.hv_lines, enabled, checkStates, 'The high-voltage lines');
 export const useDeployPlants = (m: SubnationalManifest, enabled: boolean) => useExtra<DeployPlantsDoc>(m.files.deploy_plants, enabled, checkDeployPlants, 'The Deployment plants');
+export const useAizDrivers = (m: SubnationalManifest, enabled: boolean) => useExtra<AizDriversDoc>(m.files.aiz_drivers, enabled, checkAizDrivers, 'The AIZ rating drivers');

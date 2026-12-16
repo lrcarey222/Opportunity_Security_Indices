@@ -22,7 +22,7 @@ export interface SubnationalManifest {
   plants: number;
   /** hv_lines (transmission lines >= 230 kV) and deploy_plants (EIA-860M plants of the Deployment steps) are
    *  loaded only when the map shows them */
-  files: { places: string; states: string; hv_lines?: string; deploy_plants?: string };
+  files: { places: string; states: string; hv_lines?: string; deploy_plants?: string; aiz_drivers?: string };
   credits: string[];
 }
 
@@ -151,8 +151,36 @@ export interface PlaceRules {
   site_max_miles_hv: number;
 }
 
+/** The AIZ Landscape Assessment's Phase 2 ratings (5 Fit and 5 Readiness dimensions; 0 Low, 1 Moderate, 2 High). */
+export interface PlaceAiz {
+  dims: { id: string; short: string; name: string; group: string }[];
+  points: Record<string, (number | null)[]>;
+  fit_total: (number | null)[];
+  readiness_total: (number | null)[];
+  overall_fit: string[];
+  overall_readiness: string[];
+  archetype: string[];
+  binding: string[];
+}
+
+/** The ratings' drivers and confidence, by dimension id (loaded when a region opens). */
+export interface AizDriversDoc {
+  version: number;
+  drivers: Record<string, string[]>;
+  confidence: Record<string, string[]>;
+}
+
+export function checkAizDrivers(x: unknown): string[] {
+  if (!isObj(x)) return ['the AIZ drivers file is not an object'];
+  const p = versionProblems(x.version, 'AIZ drivers');
+  if (!isObj(x.drivers) || !isObj(x.confidence)) p.push('AIZ drivers: drivers and confidence must be objects');
+  return p;
+}
+
 export interface PlacesDoc {
   version: number;
+  /** the AIZ Phase 2 ratings of each region */
+  aiz?: PlaceAiz;
   labels: string[];
   /** the label rules' thresholds (config/sector_fit/*.yml) */
   rules?: PlaceRules;
@@ -214,6 +242,11 @@ export function checkPlaces(x: unknown): string[] {
   }
   for (const k of ['hv', 'sv', 'nd', 'cp', 'cw', 'cn', 'cs', 'cg']) {
     if (c[k] !== undefined && (!Array.isArray(c[k]) || (c[k] as unknown[]).length !== n)) p.push(`places: cells.${k} must have ${n} entries`);
+  }
+  if (x.aiz !== undefined) {
+    const a = x.aiz as Record<string, unknown>;
+    if (!isObj(a) || !Array.isArray(a.dims) || !isObj(a.points)) p.push('places: aiz needs dims and points');
+    else for (const [k, v] of Object.entries(a.points)) if (!Array.isArray(v) || v.length !== nReg) p.push(`places: aiz.points.${k} must have ${nReg} entries`);
   }
   if (reg.ind !== undefined) {
     if (!isObj(reg.ind)) p.push('places: regions.ind must be an object');

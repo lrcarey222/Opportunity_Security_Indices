@@ -44,7 +44,7 @@
 //   Where in the US page    /countries/USA/places (2026-12-16): entry + CountryLayout + the places view (with
 //                           its US map) + country manifest + sub-national manifest + places file + state
 //                           outlines                                                           <= 1 MB
-//   Where in the US, all on the page + the lazily loaded high-voltage lines and Deployment plants <= 1.5 MB
+//   Where in the US, all on the page + the lazily loaded high-voltage lines, Deployment plants and AIZ drivers <= 1.5 MB
 //   Sub-national data       public/data/subnational/** (every file; not in All data)           <= 1 MB
 //
 // Fails above a limit, when a manifest lists a chunk file that does not exist, or when a route chunk
@@ -610,8 +610,8 @@ if (keys.places) {
   const code = closure([entryKey, keys.countryLayout, keys.places].filter(Boolean));
   figure('Where in the US /countries/USA/places', [['code', codeSize(code)], ['font', fontSize], ['country manifest', countryManifestSize], ...subnationalSizes], LIMITS.placesPage, subnationalManifest ? '' : 'Sub-national data absent (subnational/scripts/export_explorer.py): code only');
   if (subnationalManifest) {
-    const lazy = [['high-voltage lines', subnationalListed(subnationalManifest.files?.hv_lines)], ['Deployment plants', subnationalListed(subnationalManifest.files?.deploy_plants)]];
-    figure('Where in the US, lines and Deployment plants on', [['code', codeSize(code)], ['font', fontSize], ['country manifest', countryManifestSize], ...subnationalSizes, ...lazy], LIMITS.placesPageAll, 'lazy files');
+    const lazy = [['high-voltage lines', subnationalListed(subnationalManifest.files?.hv_lines)], ['Deployment plants', subnationalListed(subnationalManifest.files?.deploy_plants)], ['AIZ rating drivers', subnationalListed(subnationalManifest.files?.aiz_drivers)]];
+    figure('Where in the US, lines, plants and a region open', [['code', codeSize(code)], ['font', fontSize], ['country manifest', countryManifestSize], ...subnationalSizes, ...lazy], LIMITS.placesPageAll, 'lazy files');
   }
 }
 if (subnationalManifest) figure('Sub-national data', [['manifest + places + states', walkFiles(subnationalDir).reduce((s2, f) => s2 + gz(f), 0)]], LIMITS.subnationalData, 'not counted in All data');

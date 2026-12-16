@@ -4,7 +4,8 @@
 // regions by place evidence (Established, Emerging, Ready, Partial, Site only, Weak) for that step, and a region
 // opens a drawer that shows what makes its label for the step: the criteria the rule reads, the evidence score's
 // components, the region's indicators and the national choice. URL state: ?tech=&stage=&region=&plants=1&lines=1
-// &show=&sort=. Lazy route chunk: the Country profile never loads it (its only link is the PlacesTeaser card).
+// &show=&sort=&dir=&bars=aiz. The table's bars are the step's evidence components or, with bars=aiz, the AIZ
+// assessment's Fit and Readiness ratings. Lazy route chunk: the Country profile never loads it (its only link is the PlacesTeaser card).
 
 import { useMemo, type ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
@@ -13,11 +14,11 @@ import { Loading, Notice, PageHead, Segmented, Switch } from '../components/ui.t
 import { Term } from '../components/Term.tsx';
 import { useTitle } from '../shell/title.ts';
 import { PAGE } from '../country/CountryLayout.tsx';
-import { useDeployPlants, useHvLines, useSubnational } from './data.ts';
+import { useAizDrivers, useDeployPlants, useHvLines, useSubnational } from './data.ts';
 import type { PlaceStage, PlacesDoc, SubnationalManifest } from './contract.ts';
 import { UsMap } from './UsMap.tsx';
 import {
-  COMPONENTS, DEFAULT_RULES, INDICATOR_GROUPS, LABEL_COLOR, LABEL_MEANING, criteria, fmtCap, fmtCapex, labelReason, plantsOf, regionStages, sortRows,
+  COMPONENTS, DEFAULT_RULES, INDICATOR_GROUPS, LABEL_COLOR, RATING_WORD, LABEL_MEANING, criteria, fmtCap, fmtCapex, labelReason, plantsOf, regionStages, sortRows,
   stageLabels, stagePlants, stageRows, type PlaceRow, type SortKey,
 } from './derive.ts';
 
@@ -87,6 +88,7 @@ function Places({ doc, states, manifest }: { doc: PlacesDoc; states: FeatureColl
   const show = sp.get('show') === 'partial' ? 'partial' : 'core';
   const sortQ = (sp.get('sort') ?? 'rank') as SortKey;
   const desc = sp.get('dir') !== 'asc';
+  const bars = sp.get('bars') === 'aiz' && doc.aiz ? 'aiz' : 'evidence';
   const set = (pairs: Record<string, string | null>) => {
     const n = new URLSearchParams(sp);
     for (const [k, v] of Object.entries(pairs)) {
@@ -102,7 +104,7 @@ function Places({ doc, states, manifest }: { doc: PlacesDoc; states: FeatureColl
   const plants = useMemo(() => (isDeploy ? (deploy ? plantsOf(deploy.plants, ti, si) : []) : stagePlants(doc, ti, si)), [doc, ti, si, isDeploy, deploy]);
   const hasCapacity = !!stage.capacity_unit;
   const shown = rows.filter((r) => (SHOW[show] as readonly string[]).includes(r.label));
-  const table = useMemo(() => sortRows(shown, sortQ, desc), [shown, sortQ, desc]);
+  const table = useMemo(() => sortRows(shown, sortQ, desc, doc.aiz), [shown, sortQ, desc, doc.aiz]);
   const plantHint = isDeploy ? 'EIA-860M plants, sized by MW' : plants.length ? `${plants.length} plants` : 'No plant list for this step';
   return (
     <div className={PAGE}>
@@ -143,6 +145,9 @@ function Places({ doc, states, manifest }: { doc: PlacesDoc; states: FeatureColl
             rows={table}
             hasCapacity={hasCapacity}
             show={show}
+            bars={bars}
+            aiz={doc.aiz}
+            onBars={(v) => set({ bars: v === 'aiz' ? 'aiz' : null })}
             sort={sortQ}
             desc={desc}
             onShow={(v) => set({ show: v === 'core' ? null : v })}
@@ -152,7 +157,7 @@ function Places({ doc, states, manifest }: { doc: PlacesDoc; states: FeatureColl
         </>
       )}
       <Footer credits={manifest.credits} posture={manifest.posture} />
-      {region >= 0 && <RegionDrawer doc={doc} r={region} ti={ti} si={si} onClose={() => set({ region: null })} onPick={(t, s) => set({ tech: doc.techs[t].id, stage: doc.techs[t].stages[s].id, sort: null, dir: null })} />}
+      {region >= 0 && <RegionDrawer doc={doc} manifest={manifest} r={region} ti={ti} si={si} onClose={() => set({ region: null })} onPick={(t, s) => set({ tech: doc.techs[t].id, stage: doc.techs[t].stages[s].id, sort: null, dir: null })} />}
     </div>
   );
 }
@@ -216,23 +221,43 @@ function SortTh({ k, cur, desc, onSort, children, num }: { k: SortKey; cur: Sort
   );
 }
 
+function RatingBar({ v, label }: { v: number | null | undefined; label: string }) {
+  if (v === null || v === undefined) return <span className="text-paper-mute">–</span>;
+  const col = v >= 2 ? '#62c5ee' : v >= 1 ? '#1889b0' : '#4b5563';
+  return (
+    <span className="inline-flex items-center gap-0.5" title={`${label}: ${RATING_WORD[v] ?? v}`} aria-label={`${label}: ${RATING_WORD[v] ?? v}`}>
+      {[0, 1, 2].map((i) => (
+        <span key={i} className="inline-block h-2 w-3 rounded-sm" style={{ background: i <= v ? col : '#1f2937', outline: '1px solid #374151' }} />
+      ))}
+    </span>
+  );
+}
+
 function RankTable({
-  stage, rows, hasCapacity, show, sort, desc, onShow, onSort, onSelect,
+  stage, rows, hasCapacity, show, bars, aiz, onBars, sort, desc, onShow, onSort, onSelect,
 }: {
-  stage: PlaceStage; rows: PlaceRow[]; hasCapacity: boolean; show: 'core' | 'partial'; sort: SortKey; desc: boolean;
+  stage: PlaceStage; rows: PlaceRow[]; hasCapacity: boolean; show: 'core' | 'partial'; bars: 'evidence' | 'aiz'; aiz: PlacesDoc['aiz'];
+  onBars: (v: 'evidence' | 'aiz') => void; sort: SortKey; desc: boolean;
   onShow: (v: 'core' | 'partial') => void; onSort: (k: SortKey) => void; onSelect: (r: number) => void;
 }) {
-  const comps = COMPONENTS.filter((c) => rows.some((r) => r.comps[c.key] !== null));
+  const comps = bars === 'evidence' ? COMPONENTS.filter((c) => rows.some((r) => r.comps[c.key] !== null)) : [];
+  const dims = bars === 'aiz' && aiz ? aiz.dims : [];
   return (
     <section className="mb-6" aria-label="Ranked regions">
       <div className="mb-2 flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2 className="text-lg font-medium text-paper">Regions for {stage.osi_stage.toLowerCase()}, ranked</h2>
           <p className="text-xs text-paper-mute">
-            Ordered by label, then the evidence score for this step; click a column to sort. The bars are the score&apos;s components: each a percentile among all regions for this step.
+            Ordered by label, then the evidence score for this step; click a column to sort.{' '}
+            {bars === 'evidence'
+              ? "The bars are the score's components: each a percentile among all regions for this step."
+              : 'The bars are the AIZ Landscape Assessment ratings of the region (Low, Moderate, High), the same for every step: five Fit and five Readiness dimensions.'}
           </p>
         </div>
-        <Segmented label="Show" hideLabel value={show} options={[{ value: 'core', label: 'Established, Emerging, Ready' }, { value: 'partial', label: '+ Partial' }]} onChange={onShow} />
+        <div className="flex flex-wrap items-end gap-3">
+          {aiz && <Segmented label="Bars" value={bars} options={[{ value: 'evidence', label: 'Step evidence' }, { value: 'aiz', label: 'AIZ ratings' }]} onChange={onBars} />}
+          <Segmented label="Show" hideLabel value={show} options={[{ value: 'core', label: 'Established, Emerging, Ready' }, { value: 'partial', label: '+ Partial' }]} onChange={onShow} />
+        </div>
       </div>
       {!rows.length ? (
         <p className="mb-6 text-sm text-paper-mute">No region has these labels for this step.</p>
@@ -248,6 +273,17 @@ function RankTable({
                 {comps.map((c) => (
                   <SortTh key={c.key} k={c.key} cur={sort} desc={desc} onSort={onSort}>
                     {c.label}
+                  </SortTh>
+                ))}
+                {dims.length > 0 && (
+                  <>
+                    <SortTh k="fit" cur={sort} desc={desc} onSort={onSort} num>Fit /10</SortTh>
+                    <SortTh k="readiness" cur={sort} desc={desc} onSort={onSort} num>Readiness /10</SortTh>
+                  </>
+                )}
+                {dims.map((d) => (
+                  <SortTh key={d.id} k={`aiz:${d.id}`} cur={sort} desc={desc} onSort={onSort}>
+                    <span title={d.name}>{d.short}</span>
                   </SortTh>
                 ))}
                 <SortTh k="plants" cur={sort} desc={desc} onSort={onSort} num>Plants (op. / planned)</SortTh>
@@ -275,6 +311,17 @@ function RankTable({
                       <Bar v={r.comps[c.key]} label={c.label} />
                     </td>
                   ))}
+                  {dims.length > 0 && aiz && (
+                    <>
+                      <td className="num">{aiz.fit_total[r.r] ?? '–'}</td>
+                      <td className="num">{aiz.readiness_total[r.r] ?? '–'}</td>
+                    </>
+                  )}
+                  {dims.map((d) => (
+                    <td key={d.id}>
+                      <RatingBar v={aiz?.points[d.id]?.[r.r]} label={d.name} />
+                    </td>
+                  ))}
                   <td className="num">
                     {r.plantsOp} / {r.plantsPipe}
                   </td>
@@ -300,7 +347,8 @@ function Mark({ met }: { met: boolean | null }) {
   );
 }
 
-function RegionDrawer({ doc, r, ti, si, onClose, onPick }: { doc: PlacesDoc; r: number; ti: number; si: number; onClose: () => void; onPick: (t: number, s: number) => void }) {
+function RegionDrawer({ doc, manifest, r, ti, si, onClose, onPick }: { doc: PlacesDoc; manifest: SubnationalManifest; r: number; ti: number; si: number; onClose: () => void; onPick: (t: number, s: number) => void }) {
+  const drivers = useAizDrivers(manifest, !!doc.aiz);
   const items = useMemo(() => regionStages(doc, r), [doc, r]);
   const g = doc.regions;
   const rules = doc.rules ?? DEFAULT_RULES;
@@ -415,6 +463,48 @@ function RegionDrawer({ doc, r, ti, si, onClose, onPick }: { doc: PlacesDoc; r: 
         </ul>
         <p className="mt-2 text-xs text-paper-mute">The choice comes from the national strategy (need, prize and position); the label above says how well this region could host the step.</p>
       </section>
+
+      {doc.aiz && (
+        <section className="panel mb-4 px-4 py-3" aria-label="AIZ assessment">
+          <div className="eyebrow mb-1">AIZ Landscape Assessment (the region, all technologies)</div>
+          <p className="text-sm text-paper">
+            {g.tier[r] || 'Not shortlisted'} · Fit {doc.aiz.overall_fit[r] || '–'} ({doc.aiz.fit_total[r] ?? '–'}/10) · Readiness {doc.aiz.overall_readiness[r] || '–'} ({doc.aiz.readiness_total[r] ?? '–'}/10)
+          </p>
+          {(doc.aiz.archetype[r] || doc.aiz.binding[r]) && (
+            <p className="text-xs text-paper-mute">
+              {doc.aiz.archetype[r]}
+              {doc.aiz.binding[r] ? ` · binding constraint: ${doc.aiz.binding[r]}` : ''}
+            </p>
+          )}
+          {['Fit', 'Readiness'].map((grp) => (
+            <div key={grp} className="mt-2">
+              <div className="label">{grp}</div>
+              <ul className="space-y-1.5 text-xs">
+                {doc.aiz!.dims
+                  .filter((d) => d.group === grp)
+                  .map((d) => (
+                    <li key={d.id}>
+                      <div className="flex items-center justify-between gap-3">
+                        <span className="text-paper-dim">{d.name}</span>
+                        <span className="flex items-center gap-2">
+                          <RatingBar v={doc.aiz!.points[d.id]?.[r]} label={d.name} />
+                          <span className="w-16 text-paper">{RATING_WORD[doc.aiz!.points[d.id]?.[r] ?? -1] ?? '–'}</span>
+                        </span>
+                      </div>
+                      {drivers?.drivers[d.id]?.[r] && (
+                        <div className="text-paper-mute">
+                          {drivers.drivers[d.id][r]}
+                          {drivers.confidence[d.id]?.[r] ? ` (confidence ${drivers.confidence[d.id][r].toLowerCase()})` : ''}
+                        </div>
+                      )}
+                    </li>
+                  ))}
+              </ul>
+            </div>
+          ))}
+          <p className="mt-2 text-xs text-paper-mute">Screening-grade ratings from public data (the AIZ national pilot). They describe the region as a whole; the step&apos;s label above is specific to {tech.name.toLowerCase()} {stage.osi_stage.toLowerCase()}.</p>
+        </section>
+      )}
 
       {g.ind && (
         <section className="mb-4" aria-label="Region indicators">

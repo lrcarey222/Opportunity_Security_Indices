@@ -12,6 +12,7 @@ Writes dashboard/public/data/subnational/ (the contract is dashboard/src/subnati
                              projects are counted in cells but not listed)
   us-states.<hash>.json      state outlines (GeoJSON)
   hv-lines.<hash>.json       transmission lines >= 230 kV (GeoJSON; loaded only when the map shows them)
+  aiz-drivers.<hash>.json    the AIZ ratings' drivers and confidence, by dimension (loaded when a region opens)
   deploy-plants.<hash>.json  EIA-860M battery and solar plants of the Deployment steps (columnar; loaded only when the
                              map shows them)
 
@@ -48,12 +49,17 @@ INDICATORS = {
     "metals_tco2e": "decarb_ghgrp_ind_metals_tco2e", "largest_cluster_ac": "largest_cluster_acres",
     "clusters_near_hv": "eligible_clusters_near_hv230_n",
 }
+AIZ_DIMS = [("fit_competitiveness", "Competitiveness"), ("fit_decarbonization", "Decarbonization"),
+            ("fit_feasibility", "Feasibility"), ("fit_catalytic", "Catalytic"), ("fit_demonstration", "Demonstration"),
+            ("rdy_people", "People"), ("rdy_property", "Property"), ("rdy_power", "Power"),
+            ("rdy_permitting", "Permitting"), ("rdy_partner", "Partner")]
 CREDITS = [
     "Plants: Clean Investment Monitor (Rhodium Group and MIT CEEPR); EPA Greenhouse Gas Reporting Program.",
     "Battery cell capacity: NAATBatt Lithium-Ion Battery Supply Chain Database, credit DOE / National Laboratory of "
     "the Rockies (NLR) / Alliance for Energy Innovation / NAATBatt International (region totals only).",
     "Mines and deposits: U.S. Geological Survey (active mines and mineral plants, 2003; MRDS).",
     "Generation and storage plants: EIA-860M (August 2026). Transmission lines: EIA U.S. Energy Atlas (HIFLD-derived).",
+    "AIZ Fit and Readiness ratings: the AIZ Landscape Assessment national pilot (screening grade, public data).",
     "Industry specialisation: BLS QCEW. Industrial land: OpenStreetMap contributors (ODbL). Boundaries: US Census.",
 ]
 
@@ -92,6 +98,21 @@ def main() -> None:
     rm = pd.read_csv(GEO / "region_metrics.csv").set_index("candidate_id").reindex(geo.candidate_id)
     for k, col in INDICATORS.items():
         regions["ind"][k] = _num(rm[col], 2) if col in rm else [None] * len(geo)
+    # the AIZ Phase 2 ratings: points (0-2) in the places file, drivers and confidence in a lazy file
+    rt = pd.read_csv(GEO / "aiz_ratings.csv")
+    sm = pd.read_csv(GEO / "aiz_summary.csv").set_index("candidate_id").reindex(geo.candidate_id)
+    names = rt.drop_duplicates("dimension_id").set_index("dimension_id")
+    wide = rt.pivot_table(index="candidate_id", columns="dimension_id", values="points").reindex(geo.candidate_id)
+    aiz = {"dims": [{"id": d, "short": sh, "name": names.dimension_name.get(d, sh), "group": names.group.get(d, "")}
+                    for d, sh in AIZ_DIMS],
+           "points": {d: _num(wide[d], 0) for d, _ in AIZ_DIMS},
+           "fit_total": _num(sm.fit_total, 0), "readiness_total": _num(sm.readiness_total, 0),
+           "overall_fit": _str(sm.overall_fit), "overall_readiness": _str(sm.overall_readiness),
+           "archetype": _str(sm.archetype), "binding": _str(sm.binding_constraint)}
+    drv_w = rt.pivot_table(index="candidate_id", columns="dimension_id", values="drivers", aggfunc="first").reindex(geo.candidate_id)
+    conf_w = rt.pivot_table(index="candidate_id", columns="dimension_id", values="confidence", aggfunc="first").reindex(geo.candidate_id)
+    aiz_drivers = {"version": VERSION, "drivers": {d: _str(drv_w[d]) for d, _ in AIZ_DIMS},
+                   "confidence": {d: _str(conf_w[d]) for d, _ in AIZ_DIMS}}
     techs, cells, plants = [], [], []
     posture = {}
     for ti, (tid, tname) in enumerate(TECHS):
@@ -174,11 +195,12 @@ def main() -> None:
     rules = {"naics_lq_min": cfg0["naics_lq_min"], "naics_min_emp": cfg0["naics_min_emp"],
              "capacity_min_for_label": cfg0.get("capacity_min_for_label", 1.0), "site_max_miles_hv": cfg0["site_max_miles_hv"]}
     places = {"version": VERSION, "labels": LABELS, "rules": rules, "techs": techs, "regions": regions, "cells": cells_col,
-              "plants": plants_col, "credits": CREDITS}
+              "plants": plants_col, "aiz": aiz, "credits": CREDITS}
     states = json.loads((GEO / "us_states.geojson").read_text(encoding="utf-8"))
     hv = json.loads((GEO / "hv_lines.geojson").read_text(encoding="utf-8"))
     files = {"places": _write(places, "places"), "states": _write(states, "us-states"), "hv_lines": _write(hv, "hv-lines"),
-             "deploy_plants": _write({"version": VERSION, "plants": plant_cols(dpl)}, "deploy-plants")}
+             "deploy_plants": _write({"version": VERSION, "plants": plant_cols(dpl)}, "deploy-plants"),
+             "aiz_drivers": _write(aiz_drivers, "aiz-drivers")}
     try:
         commit = subprocess.run(["git", "rev-parse", "--short=8", "HEAD"], cwd=REPO, capture_output=True,
                                 text=True).stdout.strip()
