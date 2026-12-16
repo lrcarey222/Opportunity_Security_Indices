@@ -132,6 +132,8 @@ No plant data: labels rest on workforce (NAICS 3353 transformers and switchgear,
 
 ## Deployment (transmission and distribution networks)
 
+The high-voltage network already in place: km of lines >= 345 kV (EIA Energy Atlas transmission lines) and substations (OSM and Overture, voltage from the line endpoints). Ready = at least 100 km of >= 345 kV lines in the region. No plant data: it never reaches Established or Emerging.
+
 |   rank_in_stage | candidate_name                                       | label   |   evidence_score |   plants_operating_n |   plants_pipeline_n |   capex_operating_musd |   capex_pipeline_musd | layers_present   | specialised_industries   | local_signals               |   adjacent_plants_n | priority_tier   |
 |----------------:|:-----------------------------------------------------|:--------|-----------------:|---------------------:|--------------------:|-----------------------:|----------------------:|:-----------------|:-------------------------|:----------------------------|--------------------:|:----------------|
 |               1 | Phoenix-Mesa-Chandler, AZ                            | Ready   |             25   |                    0 |                   0 |                      0 |                     0 |                  |                          | >= 345 kV lines, km (1,836) |                   0 | Tier 1          |

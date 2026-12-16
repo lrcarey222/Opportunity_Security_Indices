@@ -41,6 +41,39 @@ cell capacity (GWh/yr) comes from the NAATBatt database. Someone has to register
 `scripts/fetch/plant_capacity.py --file <workbook>`. Plant rows stay local; outputs carry candidate totals,
 credited to DOE/NLR/Alliance/NAATBatt.
 
+## In the Explorer: "Where in the US"
+
+The stage fit is shown at `/countries/USA/places`, and the US country profile links to it. The page has:
+- technology and step pickers;
+- the US choice for the step;
+- a map of the regions, with optional plant markers and >= 230 kV lines;
+- a sortable ranked table, whose bars show either the step's evidence components or the AIZ Fit and Readiness ratings;
+- a drawer for each region, showing what makes its label for the step: the criteria, workforce, sites, neighbouring plants, the region's grid and power indicators, the national choice, and the region's AIZ ratings with their drivers.
+
+Deployment uses EIA-860M plants (MW).
+
+Rebuild after the stage fit, or after a posture re-export:
+
+```bash
+python scripts/sector_fit.py --tech batteries
+```
+
+```bash
+python scripts/sector_fit.py --tech solar
+```
+
+```bash
+python scripts/sector_fit.py --tech electric_grid
+```
+
+```bash
+python scripts/export_explorer.py
+```
+
+`export_explorer.py` reads only tracked files and writes `dashboard/public/data/subnational/` (contract:
+`dashboard/src/subnational/contract.ts`). `scripts/export_geo.py` writes the region centroids and state outlines
+it uses (`outputs/explorer_geo/`). It needs the local data, and is rerun only when the candidate geography changes.
+
 ## US national pilot
 
 A reproducible database and pilot candidate comparison for the *AIZ Landscape Assessment Framework*,

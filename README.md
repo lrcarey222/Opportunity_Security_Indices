@@ -147,8 +147,8 @@ technology x stage cards from the posture bundle (`scripts/41_export_fantasy_dra
 candidate AIZs. It includes the US national pilot (1,366 candidate regions screened, 479 shortlisted, 67 in
 Tier 1, with researched profiles) and a Europe Phase 1 prototype for eight EU countries (1,095 candidates built
 from functional urban areas). A technology x stage layer (`scripts/sector_fit.py`, batteries first) labels each
-US candidate for each supply-chain stage, linking OSI's nodes to local clusters. Data stays outside git
-(`AIZ_DATA_ROOT`). It is not yet wired into the Explorer.
+US candidate for each supply-chain stage, linking OSI's nodes to local clusters; the Explorer shows it at
+`/countries/USA/places` ("Where in the US"). Data stays outside git (`AIZ_DATA_ROOT`).
 See [subnational/README.md](subnational/README.md).
 
 ## Data
