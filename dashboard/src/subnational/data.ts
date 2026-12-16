@@ -6,8 +6,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { FeatureCollection } from 'geojson';
 import {
-  SUBNATIONAL_DATA_DIR, SUBNATIONAL_MANIFEST_FILE, SubnationalContractError, checkPlaces, checkStates, checkSubnationalManifest,
-  type PlacesDoc, type SubnationalManifest,
+  SUBNATIONAL_DATA_DIR, SUBNATIONAL_MANIFEST_FILE, SubnationalContractError, checkDeployPlants, checkPlaces, checkStates, checkSubnationalManifest,
+  type DeployPlantsDoc, type PlacesDoc, type SubnationalManifest,
 } from './contract.ts';
 
 export type SubnationalLoadCode = 'NO_DATA' | 'NEWER' | 'CONTRACT' | 'NETWORK';
@@ -101,6 +101,7 @@ let sharedSource: SubnationalSource | null = null;
 export function setSubnationalSource(src: SubnationalSource | null): void {
   sharedSource = src;
   shared = null;
+  extras.clear();
 }
 
 function loadShared(): Promise<SubnationalData> {
@@ -137,3 +138,38 @@ export function useSubnational(): SubnationalState {
   const retry = useCallback(() => setTick((t) => t + 1), []);
   return { data, error, retry };
 }
+
+// ---- the optional files, loaded on demand (the high-voltage lines, the Deployment plants) ----------------
+
+const extras = new Map<string, Promise<unknown>>();
+
+function loadExtra<T>(file: string, check: (x: unknown) => string[], what: string): Promise<T> {
+  let pr = extras.get(file);
+  if (!pr) {
+    pr = (sharedSource ?? httpSubnationalSource()).json(file).then((x) => {
+      const probs = check(x);
+      if (probs.length) throw new SubnationalContractError(what, probs);
+      return x;
+    });
+    pr.catch(() => extras.delete(file));
+    extras.set(file, pr);
+  }
+  return pr as Promise<T>;
+}
+
+/** An optional file of the bundle, fetched only while `enabled` (null until it arrives or when absent). */
+function useExtra<T>(file: string | undefined, enabled: boolean, check: (x: unknown) => string[], what: string): T | null {
+  const [v, setV] = useState<T | null>(null);
+  useEffect(() => {
+    if (!file || !enabled) return;
+    let live = true;
+    loadExtra<T>(file, check, what).then((x) => live && setV(x), () => live && setV(null));
+    return () => {
+      live = false;
+    };
+  }, [file, enabled, check, what]);
+  return enabled ? v : null;
+}
+
+export const useHvLines = (m: SubnationalManifest, enabled: boolean) => useExtra<FeatureCollection>(m.files.hv_lines, enabled, checkStates, 'The high-voltage lines');
+export const useDeployPlants = (m: SubnationalManifest, enabled: boolean) => useExtra<DeployPlantsDoc>(m.files.deploy_plants, enabled, checkDeployPlants, 'The Deployment plants');

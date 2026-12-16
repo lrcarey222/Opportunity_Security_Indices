@@ -12,6 +12,8 @@ import { LABEL_COLOR, bubbleValue, fmtCap, fmtCapex, type PlaceRow, type PlantRo
 
 export interface UsMapProps {
   states: FeatureCollection;
+  /** transmission lines >= 230 kV (properties.kv), drawn under the bubbles when given */
+  hvLines?: FeatureCollection | null;
   rows: PlaceRow[];
   plants: PlantRow[];
   showPlants: boolean;
@@ -23,7 +25,7 @@ export interface UsMapProps {
 
 const DRAWN = new Set(['Established', 'Emerging', 'Ready', 'Partial']);
 
-export function UsMap({ states, rows, plants, showPlants, hasCapacity, capacityUnit, selected, onSelect }: UsMapProps) {
+export function UsMap({ states, hvLines, rows, plants, showPlants, hasCapacity, capacityUnit, selected, onSelect }: UsMapProps) {
   const [ref, width] = useWidth<HTMLDivElement>();
   const [hover, setHover] = useState<PlaceRow | null>(null);
   const w = Math.max(320, width || 900);
@@ -48,6 +50,14 @@ export function UsMap({ states, rows, plants, showPlants, hasCapacity, capacityU
             <path key={String(f.id ?? i)} d={path(f) ?? undefined} fill={INK[700]} fillOpacity={0.55} stroke={INK[500]} strokeWidth={0.6} />
           ))}
         </g>
+        {hvLines && (
+          <g aria-label="Transmission lines >= 230 kV" pointerEvents="none">
+            {hvLines.features.map((f, i) => {
+              const kv = Number((f.properties as { kv?: number } | null)?.kv ?? 0);
+              return <path key={i} d={path(f) ?? undefined} fill="none" stroke={kv >= 500 ? '#fde68a' : kv >= 345 ? '#fbbf24' : '#a16207'} strokeOpacity={kv >= 345 ? 0.75 : 0.45} strokeWidth={kv >= 500 ? 1.4 : kv >= 345 ? 1 : 0.5} />;
+            })}
+          </g>
+        )}
         <g>
           {order.map((r) => {
             const xy = proj([r.lon as number, r.lat as number]);
@@ -81,6 +91,16 @@ export function UsMap({ states, rows, plants, showPlants, hasCapacity, capacityU
             {plants.map((p, i) => {
               const xy = proj([p.lon, p.lat]);
               if (!xy) return null;
+              if (p.mwOp !== null || p.mwPipe !== null) {
+                // EIA-860M plants: circles sized by MW (operating filled, planned-only hollow)
+                const mw = (p.mwOp ?? 0) || (p.mwPipe ?? 0);
+                const rr = Math.max(0.8, Math.sqrt(mw) / 6);
+                return (
+                  <circle key={i} cx={xy[0]} cy={xy[1]} r={rr} fill={p.operating ? '#ffffff' : 'none'} fillOpacity={0.6} stroke="#ffffff" strokeWidth={0.4}>
+                    <title>{`${p.name}${p.company ? ` (${p.company})` : ''}: ${p.mwOp ? `${Math.round(p.mwOp)} MW operating` : ''}${p.mwOp && p.mwPipe ? ', ' : ''}${p.mwPipe ? `${Math.round(p.mwPipe)} MW planned` : ''}`}</title>
+                  </circle>
+                );
+              }
               return (
                 <rect key={i} x={xy[0] - 2} y={xy[1] - 2} width={4} height={4} transform={`rotate(45 ${xy[0]} ${xy[1]})`} fill={p.operating ? '#ffffff' : 'none'} stroke="#ffffff" strokeWidth={0.8}>
                   <title>{`${p.name}${p.company ? ` (${p.company})` : ''}: ${p.status}${p.capex ? `, ${fmtCapex(p.capex)}` : ''}`}</title>

@@ -17,16 +17,17 @@ export function syntheticPlaces(): PlacesDoc {
       id: 'batteries', name: 'Batteries', osi_tech: 'Batteries',
       stages: [
         stage('extraction', 'Extraction', { covered: false, us_choice: 'Partner', note: 'No mine data in the fixture.', counts: { 'Not covered': 3 } }),
-        stage('assembly', 'Assembly', { capacity_unit: 'GWh/yr', counts: { Established: 1, Ready: 1, Weak: 1 } }),
+        stage('assembly', 'Assembly', { capacity_unit: 'GWh/yr', naics: ['3361', '3363'], counts: { Established: 1, Ready: 1, Weak: 1 } }),
+        stage('deployment', 'Deployment', { capacity_unit: 'MW', capacity_from: 'plants', has_site: false, adjacent_rule: '', us_choice: 'Medium deployment priority', counts: { Established: 1, Weak: 2 } }),
       ],
     },
     { id: 'solar', name: 'Solar', osi_tech: 'Solar', stages: [stage('assembly', 'Assembly', { us_choice: 'Watch', counts: { Emerging: 1, Weak: 2 } })] },
   ];
-  // cells, block by block: (t, s) = (0,0), (0,1), (1,0); regions 0..2
-  const t = [0, 0, 0, 0, 0, 0, 1, 1, 1];
-  const s = [0, 0, 0, 1, 1, 1, 0, 0, 0];
-  const r = [0, 1, 2, 0, 1, 2, 0, 1, 2];
-  const l = [6, 6, 6, 0, 2, 5, 5, 1, 5];
+  // cells, block by block: (t, s) = (0,0), (0,1), (0,2), (1,0); regions 0..2
+  const t = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1];
+  const s = [0, 0, 0, 1, 1, 1, 2, 2, 2, 0, 0, 0];
+  const r = [0, 1, 2, 0, 1, 2, 0, 1, 2, 0, 1, 2];
+  const l = [6, 6, 6, 0, 2, 5, 0, 5, 5, 5, 1, 5];
   const n = t.length;
   const z = (v: number | null = 0) => Array<number | null>(n).fill(v);
   const e = (v = '') => Array<string>(n).fill(v);
@@ -41,11 +42,16 @@ export function syntheticPlaces(): PlacesDoc {
     },
     cells: {
       t, s, r, l,
-      e: [null, null, null, 90, 60, 5, 1, 70, 2], po: [0, 0, 0, 3, 0, 0, 0, 0, 0], pp: [0, 0, 0, 1, 0, 0, 0, 2, 0],
-      xo: [0, 0, 0, 3351, 0, 0, 0, 0, 0], xp: [0, 0, 0, 80, 0, 0, 0, 900, 0], go: [null, null, null, 48, null, null, null, null, null],
-      gp: z(null), a: [0, 0, 0, 4, 2, 0, 0, 1, 0],
-      si: ['', '', '', '3361 (LQ 2.0, 9,000 jobs)', '3363 (LQ 1.5, 2,000 jobs)', '', '', '', ''], ls: e(), ly: ['', '', '', 'cells, modules-packs', '', '', '', 'modules', ''],
+      e: [null, null, null, 90, 60, 5, 80, 3, 1, 1, 70, 2], po: [0, 0, 0, 3, 0, 0, 2, 0, 0, 0, 0, 0], pp: [0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 2, 0],
+      xo: [0, 0, 0, 3351, 0, 0, 0, 0, 0, 0, 0, 0], xp: [0, 0, 0, 80, 0, 0, 0, 0, 0, 0, 900, 0],
+      go: [null, null, null, 48, null, null, 250, null, null, null, null, null], gp: [null, null, null, null, null, null, 100, null, null, null, null, null],
+      a: [0, 0, 0, 4, 2, 0, 0, 0, 0, 0, 1, 0],
+      si: ['', '', '', '3361 (LQ 2.0, 9,000 jobs)', '3363 (LQ 1.5, 2,000 jobs)', '', '', '', '', '', '', ''], ls: e(),
+      ly: ['', '', '', 'cells, modules-packs', '', '', 'storage', '', '', '', 'modules', ''],
       lq: z(1), fs: z(1), fa: z(500), sd: e(),
+      nd: ['', '', '', '3361|2.0|9000;3363|1.1|800', '3361|0.5|300;3363|1.5|2000', '', '', '', '', '', '', ''],
+      cp: [null, null, null, 95, 0, 0, 90, 0, 0, 0, 60, 0], cw: [null, null, null, 80, 60, 0, null, null, null, 0, 0, 0],
+      cn: [null, null, null, 70, 50, 0, null, null, null, 0, 40, 0], cs: [null, null, null, 60, 55, 10, null, null, null, 0, 0, 0], cg: z(null),
     },
     plants: {
       t: [0], s: [1], r: [0], name: ['Ultium Spring Hill'], company: ['Ultium'], status: ['Operating'], operating: [true], capex: [2300],
@@ -62,12 +68,23 @@ export const syntheticStates: FeatureCollection = {
 
 export const syntheticManifest: SubnationalManifest = {
   version: 1, created: '2026-12-16T00:00:00Z', git_commit: 'synthetic', posture: { bundle: 'posture-detail-USA.synthetic.json' },
-  regions: 3, cells: 9, plants: 1, files: { places: 'places.x.json', states: 'us-states.x.json' }, credits: ['Synthetic credit line.'],
+  regions: 3, cells: 12, plants: 1, files: { places: 'places.x.json', states: 'us-states.x.json', hv_lines: 'hv.x.json', deploy_plants: 'dep.x.json' }, credits: ['Synthetic credit line.'],
+};
+
+export const syntheticHv: FeatureCollection = {
+  type: 'FeatureCollection',
+  features: [{ type: 'Feature', properties: { kv: 500 }, geometry: { type: 'LineString', coordinates: [[-88, 35.5], [-84, 36]] } }],
+};
+
+export const syntheticDeploy = {
+  version: 1,
+  plants: { t: [0, 0], s: [2, 2], r: [0, 0], name: ['Storage A', 'Storage B'], company: ['X', 'Y'], status: ['Operating', 'Planned'], operating: [true, false], capex: [0, 0],
+    lat: [36.1, 36.2], lon: [-86.8, -86.7], layer: ['storage', 'storage'], source: ['EIA-860M', 'EIA-860M'], mwo: [250, 0], mwp: [0, 100] },
 };
 
 export function syntheticSource(over: { places?: unknown } = {}): SubnationalSource {
   return {
     manifest: () => Promise.resolve(syntheticManifest),
-    json: (f) => Promise.resolve(f === 'places.x.json' ? (over.places ?? syntheticPlaces()) : syntheticStates),
+    json: (f) => Promise.resolve(f === 'places.x.json' ? (over.places ?? syntheticPlaces()) : f === 'hv.x.json' ? syntheticHv : f === 'dep.x.json' ? syntheticDeploy : syntheticStates),
   };
 }

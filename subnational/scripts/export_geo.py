@@ -6,6 +6,12 @@ Writes outputs/explorer_geo/:
   us_states.geojson   state outlines dissolved from the county boundaries in data/interim/us_counties.geojson,
                       simplified to ~2 km (public-domain US Census cartographic boundaries); parts east of the
                       180th meridian (the western Aleutians) are dropped
+  region_metrics.csv  the indicators the stage-fit evidence reads, by candidate: QCEW jobs and location quotients
+                      (comp_naics_*), manufacturing jobs, the high-voltage network (km of >= 230 / >= 345 kV lines,
+                      substations), generation and the interconnection queue (EIA-860M, LBNL), heavy-industry
+                      emissions (GHGRP), the largest industrial-land cluster and Phase 1 eligible clusters (OSM)
+  hv_lines.geojson    transmission lines >= 230 kV in service (EIA U.S. Energy Atlas, Electric Power Transmission
+                      Lines; HIFLD-derived, public), simplified to ~1 km, with their voltage
 
 scripts/export_explorer.py reads these with the stage-fit outputs, so the Explorer export runs from tracked files.
 Rerun only when the candidate geography changes (scripts/build_geography.py).
@@ -18,12 +24,22 @@ import sys
 from pathlib import Path
 
 import pandas as pd
-from shapely.geometry import MultiPolygon, Polygon, mapping, shape
+from shapely.geometry import LineString, MultiPolygon, Polygon, mapping, shape
 from shapely.geometry.polygon import orient
 from shapely.ops import unary_union
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import DB_PATH, INTERIM, OUTPUTS  # noqa: E402
+from common import DB_PATH, INTERIM, OUTPUTS, RAW  # noqa: E402
+
+METRICS = [
+    "people_mfg_emp", "people_mfg_lq", "people_total_emp",
+    *[f"comp_naics_{c}_{k}" for c in ("325", "331", "332", "333", "335", "3344", "3353", "3359", "3361", "3363",
+                                      "3364", "2211", "23821") for k in ("emp", "lq")],
+    "power_tx_km_ge230kv", "power_tx_km_ge345kv", "power_substations_ge230kv", "power_substations_ge345kv",
+    "power_gen_operating_mw", "power_gen_storage_mw", "power_gen_wind_solar_mw",
+    "power_queue_active_storage_mw", "power_queue_active_solar_wind_mw", "power_queue_active_mw",
+    "power_ind_price_mean_cents_kwh", "decarb_ghgrp_ind_chemicals_tco2e", "decarb_ghgrp_ind_metals_tco2e",
+]
 
 OUT = OUTPUTS / "explorer_geo"
 
@@ -63,6 +79,30 @@ def main() -> None:
                       "geometry": json.loads(json.dumps(mapping(geom)), parse_float=lambda v: round(float(v), 3))})
     (OUT / "us_states.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats},
                                                       separators=(",", ":")), encoding="utf-8")
+    # indicators by candidate (long -> wide), plus the Phase 1 land measures
+    cm = pd.read_sql("select candidate_id, metric_id, value from candidate_metric", con)
+    w = cm[cm.metric_id.isin(METRICS)].pivot_table(index="candidate_id", columns="metric_id", values="value")
+    p1 = pd.read_sql("select candidate_id, largest_cluster_acres, eligible_clusters_near_hv230_n from phase1_screening", con)
+    w = w.reindex(g.candidate_id).join(p1.set_index("candidate_id"))
+    w.round(3).reset_index().rename(columns={"index": "candidate_id"}).to_csv(OUT / "region_metrics.csv", index=False)
+
+    # transmission lines >= 230 kV
+    lines = []
+    for page in sorted((RAW / "grid_infrastructure" / "eia_atlas_tx_lines").glob("page_*.json")):
+        for f in json.loads(page.read_text(encoding="utf-8"))["features"]:
+            a, geo = f["attributes"], f.get("geometry") or {}
+            kv = a.get("VOLTAGE")
+            if not kv or kv < 230 or str(a.get("STATUS", "")).upper() != "IN SERVICE":
+                continue
+            for path in geo.get("paths", []):
+                if len(path) < 2:
+                    continue
+                ls = LineString(path).simplify(0.01)
+                lines.append({"type": "Feature", "properties": {"kv": int(kv)},
+                              "geometry": {"type": "LineString", "coordinates": [[round(x, 3), round(y, 3)] for x, y in ls.coords]}})
+    (OUT / "hv_lines.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": lines}, separators=(",", ":")),
+                                          encoding="utf-8")
+    print(f"region metrics: {w.shape}; hv lines: {len(lines)} ({(OUT / 'hv_lines.geojson').stat().st_size // 1024} KB)")
     print(f"candidates: {len(g)}; states: {len(feats)}; "
           f"states file {(OUT / 'us_states.geojson').stat().st_size // 1024} KB")
 

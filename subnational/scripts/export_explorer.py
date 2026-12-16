@@ -11,6 +11,9 @@ Writes dashboard/public/data/subnational/ (the contract is dashboard/src/subnati
                              technology x stage x region, columnar), plants (columnar; grid-storage and solar-farm
                              projects are counted in cells but not listed)
   us-states.<hash>.json      state outlines (GeoJSON)
+  hv-lines.<hash>.json       transmission lines >= 230 kV (GeoJSON; loaded only when the map shows them)
+  deploy-plants.<hash>.json  EIA-860M battery and solar plants of the Deployment steps (columnar; loaded only when the
+                             map shows them)
 
 Run after scripts/sector_fit.py for every technology (and after each posture re-export).
 """
@@ -34,11 +37,23 @@ GEO = MOD / "outputs" / "explorer_geo"
 TECHS = [("batteries", "Batteries"), ("solar", "Solar"), ("electric_grid", "Electric Grid")]
 LABELS = ["Established", "Emerging", "Ready", "Partial", "Site only", "Weak", "Not covered"]
 VERSION = 1
+# the region indicators the drawer shows (outputs/explorer_geo/region_metrics.csv), short key -> column
+INDICATORS = {
+    "mfg_emp": "people_mfg_emp", "mfg_lq": "people_mfg_lq",
+    "tx230_km": "power_tx_km_ge230kv", "tx345_km": "power_tx_km_ge345kv",
+    "subs230": "power_substations_ge230kv", "subs345": "power_substations_ge345kv",
+    "gen_mw": "power_gen_operating_mw", "storage_mw": "power_gen_storage_mw", "wind_solar_mw": "power_gen_wind_solar_mw",
+    "q_storage_mw": "power_queue_active_storage_mw", "q_wind_solar_mw": "power_queue_active_solar_wind_mw",
+    "price_ind": "power_ind_price_mean_cents_kwh", "chem_tco2e": "decarb_ghgrp_ind_chemicals_tco2e",
+    "metals_tco2e": "decarb_ghgrp_ind_metals_tco2e", "largest_cluster_ac": "largest_cluster_acres",
+    "clusters_near_hv": "eligible_clusters_near_hv230_n",
+}
 CREDITS = [
     "Plants: Clean Investment Monitor (Rhodium Group and MIT CEEPR); EPA Greenhouse Gas Reporting Program.",
     "Battery cell capacity: NAATBatt Lithium-Ion Battery Supply Chain Database, credit DOE / National Laboratory of "
     "the Rockies (NLR) / Alliance for Energy Innovation / NAATBatt International (region totals only).",
     "Mines and deposits: U.S. Geological Survey (active mines and mineral plants, 2003; MRDS).",
+    "Generation and storage plants: EIA-860M (August 2026). Transmission lines: EIA U.S. Energy Atlas (HIFLD-derived).",
     "Industry specialisation: BLS QCEW. Industrial land: OpenStreetMap contributors (ODbL). Boundaries: US Census.",
 ]
 
@@ -71,8 +86,12 @@ def main() -> None:
         "settlement": geo.settlement_type.tolist(), "population": _num(geo.population, 0),
         "lat": _num(geo.lat, 4), "lon": _num(geo.lon, 4),
         "tier": [("" if pd.isna(tier.priority_tier.get(c)) else tier.priority_tier.get(c)) for c in geo.candidate_id],
+        "ind": {},
         "shortlisted": [bool(tier.phase1_shortlisted.get(c)) if c in tier.index else False for c in geo.candidate_id],
     }
+    rm = pd.read_csv(GEO / "region_metrics.csv").set_index("candidate_id").reindex(geo.candidate_id)
+    for k, col in INDICATORS.items():
+        regions["ind"][k] = _num(rm[col], 2) if col in rm else [None] * len(geo)
     techs, cells, plants = [], [], []
     posture = {}
     for ti, (tid, tname) in enumerate(TECHS):
@@ -101,6 +120,10 @@ def main() -> None:
                 "adjacent_rule": "" if pd.isna(r0.get("adjacent_rule")) else r0["adjacent_rule"],
                 "note": " ".join(str(s.get("note", "")).split()),
                 "home_gap": "" if pd.isna(hr.home_gap) else hr.home_gap,
+                "naics": [str(c) for c in s.get("naics", [])],
+                "signals": [{"label": x["label"], "min": x.get("min", 0)} for x in s.get("signals", [])],
+                "capacity_from": s.get("capacity_from", "naatbatt" if r0.get("capacity_unit") == "GWh/yr" else None),
+                "has_site": s.get("site", True) is not False,
                 "counts": {lab: int((g.label == lab).sum()) for lab in LABELS if (g.label == lab).any()},
             })
             if not posture and pd.notna(r0.get("posture_bundle")):
@@ -113,13 +136,17 @@ def main() -> None:
                 "go": g.capacity_operating, "gp": g.capacity_pipeline,
                 "a": g.adjacent_plants_n, "si": g.specialised_industries, "ls": g.local_signals,
                 "ly": g.layers_present, "lq": g.max_relevant_lq, "fs": g.fitting_sites_n,
-                "fa": g.largest_fitting_site_acres, "sd": g.get("sources_differ", pd.Series(index=g.index, dtype=object))}))
+                "fa": g.largest_fitting_site_acres, "sd": g.get("sources_differ", pd.Series(index=g.index, dtype=object)),
+                "hv": g.fitting_sites_near_hv_n, "sv": g.signal_value, "nd": g.naics_detail,
+                "cp": g.get("score_plants"), "cw": g.get("score_workforce"), "cn": g.get("score_neighbours"),
+                "cs": g.get("score_site"), "cg": g.get("score_signal")}))
             if len(p):
-                q = p[(p.stage == s["id"]) & (s["id"] != "deployment")].drop_duplicates("point_id")
+                q = p[p.stage == s["id"]].drop_duplicates("point_id")
                 q = q.assign(r=q.candidate_id.map(reg_idx))
                 plants.append(pd.DataFrame({"t": ti, "s": si, "r": q.r, "name": q["name"], "company": q.company,
                                             "status": q.status, "o": q.status_group == "operating", "capex": q.capex_musd,
-                                            "lat": q.lat, "lon": q.lon, "layer": q.layer, "source": q.source}))
+                                            "lat": q.lat, "lon": q.lon, "layer": q.layer, "source": q.source,
+                                            "mwo": q.get("cap_op"), "mwp": q.get("cap_pl")}))
         techs.append({"id": tid, "name": tname, "osi_tech": cfg["osi_tech"], "stages": st_out})
     c = pd.concat(cells, ignore_index=True)
     cells_col = {
@@ -127,17 +154,31 @@ def main() -> None:
         "l": c.l.astype(int).tolist(), "e": _num(c.e, 0), "po": _num(c.po, 0), "pp": _num(c.pp, 0),
         "xo": _num(c.xo, 0), "xp": _num(c.xp, 0), "go": _num(c.go, 1), "gp": _num(c.gp, 1), "a": _num(c.a, 0),
         "si": _str(c.si), "ls": _str(c.ls), "ly": _str(c.ly), "lq": _num(c.lq, 2), "fs": _num(c.fs, 0),
-        "fa": _num(c.fa, 0), "sd": _str(c.sd)}
-    pl = pd.concat(plants, ignore_index=True) if plants else pd.DataFrame()
-    plants_col = {
-        "t": pl.t.astype(int).tolist(), "s": pl.s.astype(int).tolist(),
-        "r": [-1 if pd.isna(v) else int(v) for v in pl.r], "name": _str(pl["name"]), "company": _str(pl.company),
-        "status": _str(pl.status), "operating": [bool(v) for v in pl.o], "capex": _num(pl.capex, 0),
-        "lat": _num(pl.lat, 4), "lon": _num(pl.lon, 4), "layer": _str(pl.layer), "source": _str(pl.source)}
-    places = {"version": VERSION, "labels": LABELS, "techs": techs, "regions": regions, "cells": cells_col,
+        "fa": _num(c.fa, 0), "sd": _str(c.sd), "hv": _num(c.hv, 0), "sv": _num(c.sv, 1), "nd": _str(c.nd),
+        "cp": _num(c.cp, 0), "cw": _num(c.cw, 0), "cn": _num(c.cn, 0), "cs": _num(c.cs, 0), "cg": _num(c.cg, 0)}
+    allp = pd.concat(plants, ignore_index=True) if plants else pd.DataFrame()
+    # deployment plants (EIA-860M, ~9,000) go to their own file, loaded only when the map shows them
+    dep_sel = allp.apply(lambda r: techs[int(r.t)]["stages"][int(r.s)]["id"] == "deployment", axis=1) if len(allp) else []
+    dpl = allp[dep_sel] if len(allp) else allp
+    pl = allp[~dep_sel] if len(allp) else allp
+
+    def plant_cols(pl):
+        return {
+            "t": pl.t.astype(int).tolist(), "s": pl.s.astype(int).tolist(),
+            "r": [-1 if pd.isna(v) else int(v) for v in pl.r], "name": _str(pl["name"]), "company": _str(pl.company),
+            "status": _str(pl.status), "operating": [bool(v) for v in pl.o], "capex": _num(pl.capex, 0),
+            "lat": _num(pl.lat, 3), "lon": _num(pl.lon, 3), "layer": _str(pl.layer), "source": _str(pl.source),
+            "mwo": _num(pl.mwo, 1), "mwp": _num(pl.mwp, 1)}
+    plants_col = plant_cols(pl)
+    cfg0 = yaml.safe_load((MOD / "config" / "sector_fit" / f"{TECHS[0][0]}.yml").read_text(encoding="utf-8"))
+    rules = {"naics_lq_min": cfg0["naics_lq_min"], "naics_min_emp": cfg0["naics_min_emp"],
+             "capacity_min_for_label": cfg0.get("capacity_min_for_label", 1.0), "site_max_miles_hv": cfg0["site_max_miles_hv"]}
+    places = {"version": VERSION, "labels": LABELS, "rules": rules, "techs": techs, "regions": regions, "cells": cells_col,
               "plants": plants_col, "credits": CREDITS}
     states = json.loads((GEO / "us_states.geojson").read_text(encoding="utf-8"))
-    files = {"places": _write(places, "places"), "states": _write(states, "us-states")}
+    hv = json.loads((GEO / "hv_lines.geojson").read_text(encoding="utf-8"))
+    files = {"places": _write(places, "places"), "states": _write(states, "us-states"), "hv_lines": _write(hv, "hv-lines"),
+             "deploy_plants": _write({"version": VERSION, "plants": plant_cols(dpl)}, "deploy-plants")}
     try:
         commit = subprocess.run(["git", "rev-parse", "--short=8", "HEAD"], cwd=REPO, capture_output=True,
                                 text=True).stdout.strip()
@@ -145,7 +186,7 @@ def main() -> None:
         commit = ""
     manifest = {"version": VERSION, "created": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "git_commit": commit, "posture": posture, "regions": len(geo), "cells": len(c),
-                "plants": len(pl), "files": files, "credits": CREDITS}
+                "plants": len(pl), "deploy_plants": len(dpl), "files": files, "credits": CREDITS}
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     sizes = {k: (OUT / v).stat().st_size // 1024 for k, v in files.items()}
     print(f"wrote {OUT}: {len(geo)} regions, {len(c)} cells, {len(pl)} plants; sizes KB {sizes}")

@@ -44,6 +44,7 @@
 //   Where in the US page    /countries/USA/places (2026-12-16): entry + CountryLayout + the places view (with
 //                           its US map) + country manifest + sub-national manifest + places file + state
 //                           outlines                                                           <= 1 MB
+//   Where in the US, all on the page + the lazily loaded high-voltage lines and Deployment plants <= 1.5 MB
 //   Sub-national data       public/data/subnational/** (every file; not in All data)           <= 1 MB
 //
 // Fails above a limit, when a manifest lists a chunk file that does not exist, or when a route chunk
@@ -126,6 +127,8 @@ const LIMITS = {
   // the "Where in the US" page and its data (2026-12-16: places 140 kB + states 76 kB gzipped; code + country
   // manifest on top). Lazy route under /countries; the Country profile only carries a static link card.
   placesPage: 1 * MB,
+  // with the two on-demand files (2026-12-16: high-voltage lines 189 kB, EIA-860M Deployment plants 175 kB gzipped)
+  placesPageAll: 1.5 * MB,
   subnationalData: 1 * MB,
 };
 // each file of the agreements bundle (gzipped): the columnar global file and an economy's file
@@ -606,6 +609,10 @@ const subnationalSizes = subnationalManifest
 if (keys.places) {
   const code = closure([entryKey, keys.countryLayout, keys.places].filter(Boolean));
   figure('Where in the US /countries/USA/places', [['code', codeSize(code)], ['font', fontSize], ['country manifest', countryManifestSize], ...subnationalSizes], LIMITS.placesPage, subnationalManifest ? '' : 'Sub-national data absent (subnational/scripts/export_explorer.py): code only');
+  if (subnationalManifest) {
+    const lazy = [['high-voltage lines', subnationalListed(subnationalManifest.files?.hv_lines)], ['Deployment plants', subnationalListed(subnationalManifest.files?.deploy_plants)]];
+    figure('Where in the US, lines and Deployment plants on', [['code', codeSize(code)], ['font', fontSize], ['country manifest', countryManifestSize], ...subnationalSizes, ...lazy], LIMITS.placesPageAll, 'lazy files');
+  }
 }
 if (subnationalManifest) figure('Sub-national data', [['manifest + places + states', walkFiles(subnationalDir).reduce((s2, f) => s2 + gz(f), 0)]], LIMITS.subnationalData, 'not counted in All data');
 if (agreementsManifest) console.log(`  data/agreements/: manifest ${size(agreementsManifestSize)}, global ${size(agreementsGlobalSize)}; ${agreementsCountries.length} economy files (largest ${size(agreementsMaxCountry)}), ${size(agreementsData)} in all`);

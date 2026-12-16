@@ -169,9 +169,30 @@ def load_plants(con, cfg: dict, cfg_dir: Path) -> pd.DataFrame:
                             "technology": None, "subcategory": f"{r.commodity} ({r.site_type})", "status": r.status,
                             "status_group": st, "capex_musd": 0.0, "lat": r.lat, "lon": r.lon,
                             "candidate_id": c2c.get(str(r.county_fips).zfill(5))}, f"USGS {r.source}")
+    # EIA-860M generating plants (deployment): one row per plant, with its operating and planned MW
+    eia_rules = [L for L in rules if L.get("source") == "eia"]
+    if eia_rules:
+        for pid, name, lat, lon, cid, attrs in con.execute(
+                "select point_id, name, lat, lon, candidate_id, attrs from asset_point where layer='generator_plant'"):
+            a = json.loads(attrs)
+            tech = str(a.get("primary_technology") or "")
+            op = float(a.get("operating_mw") or 0)
+            pl = float(a.get("planned_mw") or 0) + float(a.get("under_construction_mw") or 0)
+            if op <= 0 and pl <= 0:
+                continue
+            for L in eia_rules:
+                if re.search(L["technology"], tech):
+                    add(L, {"point_id": f"eia:{a.get('plant_id')}", "source": "EIA-860M", "name": name,
+                            "company": a.get("entity_name"), "technology": tech, "subcategory": tech,
+                            "status": "Operating" if op > 0 else "Planned", "status_group": "operating" if op > 0 else "pipeline",
+                            "capex_musd": 0.0, "cap_op": op, "cap_pl": pl, "lat": lat, "lon": lon, "candidate_id": cid},
+                        f"EIA-860M primary technology ({a.get('vintage', '')})")
     p = pd.DataFrame(rows)
     if p.empty:
         return p
+    for k in ("cap_op", "cap_pl"):
+        if k not in p:
+            p[k] = np.nan
     p = p.drop_duplicates(["point_id", "layer"])
     unlisted = sorted(set(p.loc[p.layer_basis.str.contains("not listed"), "company"]))
     if unlisted:
@@ -285,6 +306,10 @@ def main() -> None:
         cap_by = (cs.groupby(["candidate_id", "status_group"]).capacity.sum().unstack(fill_value=0)
                   if len(cs) else pd.DataFrame())
         cap_unit = cs.capacity_unit.iloc[0] if len(cs) else None
+        if st.get("capacity_from") == "plants" and len(sp):   # e.g. EIA-860M megawatts at Deployment & Use
+            cap_by = sp.groupby("candidate_id")[["cap_op", "cap_pl"]].sum(min_count=1).rename(
+                columns={"cap_op": "operating", "cap_pl": "pipeline"})
+            cap_unit = st.get("capacity_unit", "MW")
         # neighbouring-stage plants within each stage-specific distance of the candidate centroid
         adj_capex = np.zeros(len(cand))
         adj_n = np.zeros(len(cand), dtype=int)
@@ -297,9 +322,10 @@ def main() -> None:
                 adj_n[m] += 1
         for i, c in cand.iterrows():
             cid = c.candidate_id
-            hits, mx = [], 0.0
+            hits, mx, detail = [], 0.0, []
             for code in st.get("naics", []):
                 lq, emp = metric(cid, f"comp_naics_{code}_lq"), metric(cid, f"comp_naics_{code}_emp")
+                detail.append(f"{code}|{'' if pd.isna(lq) else round(float(lq), 2)}|{'' if pd.isna(emp) else int(emp)}")
                 if pd.notna(lq) and pd.notna(emp) and emp >= cfg["naics_min_emp"]:
                     mx = max(mx, min(float(lq), 5.0))
                     if lq >= cfg["naics_lq_min"]:
@@ -328,6 +354,7 @@ def main() -> None:
                  "capacity_pipeline": (float(cap_by.at[cid, "pipeline"]) if cid in cap_by.index and "pipeline" in cap_by else np.nan),
                  "capacity_unit": cap_unit, "layers_present": lay.get(cid, ""),
                  "specialised_industries": "; ".join(hits), "local_signals": "; ".join(sig_hits),
+                 "naics_detail": ";".join(detail),
                  "max_relevant_lq": mx, "signal_value": sig_val,
                  "adjacent_rule": "; ".join(adj_desc),
                  "adjacent_plants_n": int(adj_n[i]), "adjacent_capex_musd": float(adj_capex[i]),
@@ -360,14 +387,18 @@ def main() -> None:
         ["Not covered", "Established", "Emerging", "Ready", "Partial", "Site only"], "Weak")
     parts = []
     for sid, g in df.groupby("stage"):
-        own_size = g.capex_operating_musd + 0.5 * g.capex_pipeline_musd + (g.plants_operating_n + 0.5 * g.plants_pipeline_n)
-        comps = [pct_rank(np.log1p(own_size)), pct_rank(g.max_relevant_lq.where(g.max_relevant_lq >= 1, 0)),
-                 pct_rank(np.log1p(g.adjacent_capex_musd + g.adjacent_plants_n))]
+        own_size = (g.capex_operating_musd + 0.5 * g.capex_pipeline_musd + (g.plants_operating_n + 0.5 * g.plants_pipeline_n)
+                    + g.capacity_operating.fillna(0) + 0.5 * g.capacity_pipeline.fillna(0))
+        comps = {"score_plants": pct_rank(np.log1p(own_size)),
+                 "score_workforce": pct_rank(g.max_relevant_lq.where(g.max_relevant_lq >= 1, 0)),
+                 "score_neighbours": pct_rank(np.log1p(g.adjacent_capex_musd + g.adjacent_plants_n))}
         if g.fitting_sites_n.notna().any():
-            comps.append(pct_rank(g.largest_fitting_site_acres))
+            comps["score_site"] = pct_rank(g.largest_fitting_site_acres)
         if g.signal_value.notna().any():
-            comps.append(pct_rank(g.signal_value))
-        parts.append((sum(comps) / len(comps) * 100).round(1).rename("evidence_score"))
+            comps["score_signal"] = pct_rank(g.signal_value)
+        part = pd.DataFrame({k: (v * 100).round(0) for k, v in comps.items()}, index=g.index)
+        part["evidence_score"] = (sum(comps.values()) / len(comps) * 100).round(1)
+        parts.append(part)
     df = df.join(pd.concat(parts))
     df.loc[df.label == "Not covered", "evidence_score"] = np.nan
     if len(post):

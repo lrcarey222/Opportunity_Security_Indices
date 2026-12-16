@@ -20,7 +20,9 @@ export interface SubnationalManifest {
   regions: number;
   cells: number;
   plants: number;
-  files: { places: string; states: string };
+  /** hv_lines (transmission lines >= 230 kV) and deploy_plants (EIA-860M plants of the Deployment steps) are
+   *  loaded only when the map shows them */
+  files: { places: string; states: string; hv_lines?: string; deploy_plants?: string };
   credits: string[];
 }
 
@@ -44,6 +46,13 @@ export interface PlaceStage {
   note: string;
   home_gap: string;
   counts: Partial<Record<PlaceLabel, number>>;
+  /** QCEW industries whose specialisation counts for the step */
+  naics?: string[];
+  /** metric signals (label, threshold) */
+  signals?: { label: string; min: number }[];
+  /** where capacity comes from: NAATBatt cell plants, or the step's own plants (EIA-860M MW) */
+  capacity_from?: string | null;
+  has_site?: boolean;
 }
 
 export interface PlaceTech {
@@ -63,6 +72,8 @@ export interface PlaceRegions {
   lon: (number | null)[];
   tier: string[];
   shortlisted: boolean[];
+  /** region indicators (subnational/outputs/explorer_geo/region_metrics.csv), one column per key */
+  ind?: Record<string, (number | null)[]>;
 }
 
 type Num = (number | null)[];
@@ -97,6 +108,16 @@ export interface PlaceCells {
   fa: Num;
   /** where the plant sources disagree ('' when they agree) */
   sd: string[];
+  /** fitting sites within 3 mi of >= 230 kV; the signal value; each industry of the step as "code|lq|jobs" (;-joined) */
+  hv?: Num;
+  sv?: Num;
+  nd?: string[];
+  /** the evidence score's components, each a 0-100 percentile within the step: plants, workforce, neighbours, site, signal */
+  cp?: Num;
+  cw?: Num;
+  cn?: Num;
+  cs?: Num;
+  cg?: Num;
 }
 
 export interface PlacePlants {
@@ -113,11 +134,28 @@ export interface PlacePlants {
   lon: Num;
   layer: string[];
   source: string[];
+  /** EIA-860M plants: operating and planned MW */
+  mwo?: Num;
+  mwp?: Num;
+}
+
+export interface DeployPlantsDoc {
+  version: number;
+  plants: PlacePlants;
+}
+
+export interface PlaceRules {
+  naics_lq_min: number;
+  naics_min_emp: number;
+  capacity_min_for_label: number;
+  site_max_miles_hv: number;
 }
 
 export interface PlacesDoc {
   version: number;
   labels: string[];
+  /** the label rules' thresholds (config/sector_fit/*.yml) */
+  rules?: PlaceRules;
   techs: PlaceTech[];
   regions: PlaceRegions;
   cells: PlaceCells;
@@ -174,6 +212,13 @@ export function checkPlaces(x: unknown): string[] {
   for (const k of ['s', 'r', 'l', 'e', 'po', 'pp', 'xo', 'xp', 'go', 'gp', 'a', 'si', 'ls', 'ly', 'lq', 'fs', 'fa', 'sd']) {
     if (!Array.isArray(c[k]) || (c[k] as unknown[]).length !== n) p.push(`places: cells.${k} must have ${n} entries`);
   }
+  for (const k of ['hv', 'sv', 'nd', 'cp', 'cw', 'cn', 'cs', 'cg']) {
+    if (c[k] !== undefined && (!Array.isArray(c[k]) || (c[k] as unknown[]).length !== n)) p.push(`places: cells.${k} must have ${n} entries`);
+  }
+  if (reg.ind !== undefined) {
+    if (!isObj(reg.ind)) p.push('places: regions.ind must be an object');
+    else for (const [k, v] of Object.entries(reg.ind)) if (!Array.isArray(v) || v.length !== nReg) p.push(`places: regions.ind.${k} must have ${nReg} entries`);
+  }
   if (p.length) return p;
   const ts = techs as PlaceTech[];
   const cc = c as unknown as PlaceCells;
@@ -192,6 +237,16 @@ export function checkPlaces(x: unknown): string[] {
       if (!Array.isArray(pl[k]) || (pl[k] as unknown[]).length !== m) p.push(`places: plants.${k} must have ${m} entries`);
     }
   }
+  return p;
+}
+
+export function checkDeployPlants(x: unknown): string[] {
+  if (!isObj(x)) return ['the deployment plants file is not an object'];
+  const p = versionProblems(x.version, 'deployment plants');
+  const pl = x.plants;
+  if (!isObj(pl) || !Array.isArray(pl.t)) return [...p, 'deployment plants: plants.t must be a list'];
+  const m = (pl.t as unknown[]).length;
+  for (const k of ['s', 'r', 'name', 'operating', 'lat', 'lon']) if (!Array.isArray(pl[k]) || (pl[k] as unknown[]).length !== m) p.push(`deployment plants: plants.${k} must have ${m} entries`);
   return p;
 }
 

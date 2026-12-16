@@ -44,16 +44,39 @@ describe('Where in the US', () => {
     expect(screen.getByText('Synthetic credit line.')).toBeTruthy();
   });
 
-  it('opens a region drawer with its evidence at every step and jumps to a step', async () => {
+  it('opens a region drawer that explains its label for the step and jumps to another step', async () => {
     setSubnationalSource(syntheticSource());
     const router = open('/countries/USA/places?tech=batteries&stage=assembly');
     fireEvent.click(await screen.findByRole('button', { name: 'Savannah, GA' }, T));
-    const drawer = screen.getByLabelText('Savannah, GA: evidence by step');
-    expect(within(drawer).getByText('Ready')).toBeTruthy();
-    expect(within(drawer).getByText('Emerging')).toBeTruthy();
+    const drawer = screen.getByLabelText('Savannah, GA: evidence for Batteries Assembly');
+    const why = within(drawer).getByLabelText('Why this label');
+    expect(within(why).getByText('Ready')).toBeTruthy();
+    expect(within(why).getByText('Industrial site')).toBeTruthy();
+    expect(within(why).getByText('Neighbouring-stage plants')).toBeTruthy();
+    expect(within(drawer).getByLabelText('US choice')).toBeTruthy();
     expect(router.state.location.search).toContain('region=GA-M42340');
-    fireEvent.click(within(drawer).getAllByRole('button', { name: 'Assembly' })[1]);
+    fireEvent.click(within(drawer).getByTitle(/^Assembly: Emerging/));
     expect(router.state.location.search).toContain('tech=solar');
+  });
+
+  it('sorts the table by a column', async () => {
+    setSubnationalSource(syntheticSource());
+    const router = open('/countries/USA/places?tech=batteries&stage=assembly');
+    fireEvent.click(await screen.findByRole('button', { name: /^Region/ }, T));
+    expect(router.state.location.search).toContain('sort=name');
+  });
+
+  it('shows the Deployment plants by MW and the high-voltage lines when switched on', async () => {
+    setSubnationalSource(syntheticSource());
+    const { container } = render(<div />);
+    void container;
+    open('/countries/USA/places?tech=batteries&stage=deployment&plants=1&lines=1');
+    const head = await screen.findByLabelText('US choice for this step', {}, T);
+    expect(within(head).getByText('Medium deployment priority')).toBeTruthy();
+    await screen.findByLabelText('Transmission lines >= 230 kV', {}, T);
+    const plants = await screen.findByLabelText('Plants', {}, T);
+    expect(plants.querySelectorAll('circle')).toHaveLength(2);
+    expect(screen.getAllByText('250 MW / 100 MW').length).toBeGreaterThan(0);
   });
 
   it('says when a step is not covered and switches technology', async () => {

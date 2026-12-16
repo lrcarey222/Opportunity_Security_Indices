@@ -56,6 +56,7 @@ reads whichever bundle is in `dashboard/public/data/posture/`, so rerun `sector_
 | source | stages | status |
 |---|---|---|
 | Clean Investment Monitor | battery and solar stages | operating / under construction / announced; capex |
+| EIA-860M generating plants (August 2026) | battery and solar Deployment & Use: plants with operating MW and planned or under-construction MW, by primary technology (Batteries; Solar Photovoltaic) | operating if any MW operate; capacity summed per region (`capacity_from: plants`) |
 | EPA GHGRP reporters (by NAICS) | grid refining (copper and non-ferrous smelting 331410, primary aluminium 331313) and components (rolling and drawing) | operating only |
 | USGS active mines and mineral plants (2003) | extraction: Established | `scripts/fetch/usgs_minerals.py`; only mines, not processing plants |
 | USGS MRDS deposits (producers, past producers, prospects; mostly before 2005) | extraction: Ready (a resource signal, not a plant) | same script; occurrences dropped |
@@ -153,6 +154,28 @@ Assembly:
   (AESC), and Lansing.
 - **Ready** (no plant yet): Southern and Midwest auto-parts regions near existing plants, such as San
   Antonio, Huntsville, Knoxville, Fort Wayne and Elkhart.
+
+## What the Explorer shows for a region
+
+For each region and step, `<tech>_candidate_stage.csv` carries the evidence behind the label:
+- the plants;
+- every industry of the step with its LQ and jobs (`naics_detail`);
+- the local signals;
+- the neighbouring plants and the rule they were counted under;
+- the fitting sites (and how many sit within 3 mi of >= 230 kV);
+- the evidence score's components (`score_plants`, `score_workforce`, `score_neighbours`, `score_site`, `score_signal`), each a 0-100 percentile within the step.
+
+`outputs/explorer_geo/region_metrics.csv` adds the region's own indicators:
+- workforce;
+- the high-voltage network;
+- generation and queue;
+- power price;
+- heavy-industry emissions;
+- industrial land.
+
+`hv_lines.geojson` holds the transmission lines of 230 kV and above (EIA U.S. Energy Atlas) for the map. The
+Explorer's region drawer turns these into a checklist of the rule's criteria, with the score's bars, the
+indicators and the national choice.
 
 ## Adjacency rules from the co-location check (December 2026)
 

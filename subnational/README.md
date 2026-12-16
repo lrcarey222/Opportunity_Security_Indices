@@ -46,9 +46,11 @@ credited to DOE/NLR/Alliance/NAATBatt.
 The stage fit is shown at `/countries/USA/places`, and the US country profile links to it. The page has:
 - technology and step pickers;
 - the US choice for the step;
-- a map of the regions;
-- a ranked table;
-- a drawer for each region showing its evidence at every step.
+- a map of the regions, with optional plant markers and >= 230 kV lines;
+- a sortable ranked table with the evidence score's component bars;
+- a drawer for each region, showing what makes its label for the step: the criteria, workforce, sites, neighbouring plants, the region's grid and power indicators, and the national choice.
+
+Deployment uses EIA-860M plants (MW).
 
 Rebuild after the stage fit, or after a posture re-export:
 
