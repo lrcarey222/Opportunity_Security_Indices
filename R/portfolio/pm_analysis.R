@@ -1,7 +1,7 @@
 # Portfolio allocation model: frontiers, interoperability dividend, robustness and marginal values (pure; no IO).
 
 pm_summary_row <- function(r, extra = list()) {
-  base <- list(scenario = r$scenario, status = r$status)
+  base <- list(scenario = r$scenario, status = r$status, time_limited = isTRUE(r$time_limited))
   if (r$status == "optimal") {
     tt <- r$results$totals
     base <- c(base, as.list(tt[, c("net_value_pv", "fiscal_pv", "fiscal_total_nominal", "exposure", "emissions_mt", "afford_pv", "jobs",

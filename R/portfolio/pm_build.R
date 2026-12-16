@@ -13,7 +13,7 @@
 pm_ctx_learning <- function(plant, ctx, k = 1, cross = TRUE) {
   lc <- ctx$learning %||% list(b = 0, opex_learning_annual = 0, opex_learning_years = 0)
   m <- if (cross) k^lc$b else 1
-  utils::modifyList(plant, list(capex = plant$capex * m, var_cost = plant$var_cost * m,
+  utils::modifyList(plant, list(capex = plant$capex * m, var_cost = plant$var_cost * m, var_cost_social = if (!is.null(plant$var_cost_social)) plant$var_cost_social * m,
                                 opex_learning_annual = lc$opex_learning_annual, opex_learning_years = lc$opex_learning_years, price = ctx$market))
 }
 

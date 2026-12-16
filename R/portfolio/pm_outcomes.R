@@ -7,6 +7,8 @@
 # Two emissions channels are kept apart and never summed:
 #   production_emissions_avoided_mt   lifetime emissions avoided by producing in the US instead of importing from China
 #                                     (intervention column emissions_mt; per tranche, expected)
+#   transition_potential_expected_mt_per_yr  cutoff_probability_annual x transition_potential_mt (if set)
+#   trade_*                           trade-regime effects from scripts/61 --trade (same on every row; see pm_trade.R)
 #   transition_potential_mt           avoided emissions from deployment that the portfolio keeps going during a disruption:
 #                                     sum over capabilities with deploy_avoided_mt_per_unit of
 #                                     (trusted supply - baseline supply) x disruption_years x forgone_share x avoided per unit, where
@@ -87,5 +89,12 @@ pm_outcomes <- function(results, data) {
           transition_efficiency_mt_per_bn_investment = if (!is.na(tp) && inv > 0) tp / (inv / 1000) else NA_real_,
           transition_efficiency_mt_per_bn_federal = if (!is.na(tp) && pm_num0(tt$fiscal_pv) > 0) tp / (tt$fiscal_pv / 1000) else NA_real_)
   })
-  do.call(rbind, rows)
+  out <- do.call(rbind, rows)
+  # expected transition potential per year (insurance value) next to the trade regime's certain deployment emissions
+  pc <- pm_outcome_param(data, "cutoff_probability_annual")
+  if (!is.na(pc)) out$transition_potential_expected_mt_per_yr <- pc * out$transition_potential_mt
+  # trade regime effects (scripts/61 --trade): scenario-invariant; they depend on the regime and demand, not the portfolio
+  op <- data$outcome_params
+  if (!is.null(op) && nrow(op)) for (k in unique(op$key[grepl("^trade_", op$key) & op$capability_id == "*"])) out[[k]] <- pm_outcome_param(data, k)
+  out
 }

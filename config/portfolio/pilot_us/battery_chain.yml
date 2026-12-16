@@ -258,3 +258,51 @@ outcomes:
     earnings_share: {booming: 0.10, average: 0.20, distressed: 0.36}   # [S/D] annual earnings gain to original residents per total local job / wage; distressed 1.8x, booming 0.5x average
     benefit_years: 20
     benefit_discount: 0.03
+
+# ---- trade regimes (--trade=<regime>): US duties on Chinese supply -> US prices -> EV and storage deployment, buyer cost,
+# certain deployment emissions and tariff revenue (docs/portfolio/PRICE_DEPLOYMENT_DESIGN.md; research/price_deployment_*).
+# Without --trade the model prices Chinese supply untariffed (all plant `price` values exclude US duties) and demand is fixed.
+trade:
+  regimes:   # ad valorem duty on Chinese supply by stage, relative to the untariffed base [S/D]
+    none:            {lithium: 0, pcam: 0, cam_nmc: 0, cam_lfp: 0, aam: 0, cells_nmc: 0, cells_lfp: 0}   # untariffed comparator
+    mfn:             {lithium: 0.037, pcam: 0.037, cam_nmc: 0.037, cam_lfp: 0.037, aam: 0.037, cells_nmc: 0.034, cells_lfp: 0.034}
+    current:         {lithium: 0.287, pcam: 0.287, cam_nmc: 0.287, cam_lfp: 0.412, aam: 0.412, cells_nmc: 0.306, cells_lfp: 0.284}   # Dec 2026: MFN + 301 25% (+ forced-labour 301 12.5% on LFP CAM and AAM, inferred from collected rates; under CIT challenge); IEEPA ended 2026-02-24; no AD/CVD on AAM
+    excess_capacity: {lithium: 0.487, pcam: 0.487, cam_nmc: 0.487, cam_lfp: 0.612, aam: 0.612, cells_nmc: 0.506, cells_lfp: 0.484}   # current + pending 25 Nov 2026 excess-capacity 301 (+20%) [scenario]
+  china_price:   # untariffed Chinese price, $/t (materials) or $/kWh (cells); consistent with the plant `price` values above
+    lithium: 15000     # [D] battery-grade carbonate (plants.lithium_us.price)
+    pcam: 12000        # [D/J] China 8-series ~$12k (plants.pcam_us note)
+    cam_nmc: 25000     # [S] NCM622 China DDP (plants.cathode_us.price)
+    cam_lfp: 8000      # [D/J] plants.cathode_lfp_us.price
+    aam: 4000          # [D] graphite_plants.yml china_parity
+    cells_nmc: 65      # [J] China NMC cell; BNEF 2026 BEV cell average $78, China lower
+    cells_lfp: 50      # [S/D] plants.cells_lfp_us.price
+  price_setting_share:   # share of the US market price set by Chinese supply at the margin (m); the rest is US/allied supply whose cost moves only through its own tariffed inputs [J]
+    lithium: 0.1       # US imports are Chile/Argentina carbonate (research/lithium_ownership.md)
+    pcam: 0.2          # partner pCAM mostly Korean/Japanese
+    cam_nmc: 0.2       # Korean/Japanese CAM
+    cam_lfp: 0.8       # LFP CAM is Chinese or Chinese-process
+    aam: 0.7           # China ~90% of anode supply
+    cells_nmc: 0.1     # 96% of US EV cells are NMC/NCA from Korean/Japanese-owned US plants (ICCT 2026)
+    cells_lfp: 0.8     # storage cells largely imported from China
+  border_pass_through: 0.94     # [S] tariff to duty-inclusive import price (Gopinath-Neiman NBER w34620)
+  demand_anchor: current        # the segment GWh above (IEA STEPS 2026, SEIA/WoodMac) are projected under today's duties
+  graphite_dataset:             # graphite options priced at the regime's US AAM price (graphite_plants.yml price_scenarios)
+    none: pilot_graphite_china_parity_learn-central_allied-central
+    mfn: pilot_graphite_china_parity_learn-central_allied-central
+    current: pilot_graphite_tariff_current_learn-central_allied-central
+    excess_capacity: pilot_graphite_tariff_excess_learn-central_allied-central
+  avoided_mt_per_gwh:           # lifetime avoided Mt CO2e per GWh by segment (research/deployment_emissions.md; outcomes block blends these by chemistry)
+    ev_nmc: 0.60                # [D/J] ICCT 2024 US LDV, net of battery manufacture
+    ev_lfp: 0.75                # [D/J] LFP packs
+    storage: 0.10               # [D/J] range -0.40 to 0.45, sign depends on dispatch
+  ev:
+    elasticity: -2.0            # [S/J] aggregate EV demand wrt EV price (range -0.9 to -2.8; Allcott et al. 2026, Xing-Leard-Li 2021)
+    pass_through: 0.9           # [J] pack cost to vehicle price (range 0.5-1.0)
+    pack_kwh: 89                # [S] ICCT 2026 300-mile crossover
+    vehicle_price: 57096        # [S] KBB/Cox Nov-2026 average EV transaction price
+  storage:
+    elasticity: {"2030": -0.8, "2035": -1.5}   # [J] short run / long run, wrt turnkey system price (range -0.3 to -3.0)
+    turnkey_price: 225          # [D] US turnkey $/kWh (BNEF 2026 "about 3x" China $75)
+  harberger: 0.5                # consumer surplus loss on forgone units = 0.5 x forgone GWh x price rise
+  pv: {first_year: 2027, last_year: 2052, base_year: 2027, discount: 0.03}   # same horizon as the model's fiscal PV: 2030 values before 2030, linear 2030->2035, flat after
+  cutoff_probability_annual: 0.05   # [J] for an expected-value view of transition potential (Mt per year) next to certain deployment emissions

@@ -191,6 +191,48 @@ See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
   - production location: about 3 Mt CO2e avoided over plant lifetimes;
   - deployment kept going if the cutoff happens: about 22 Mt (121 Mt for a 3-year cutoff).
 
+### Who pays: trade regimes (`--trade=none|current|excess_capacity`)
+
+Method: [PRICE_DEPLOYMENT_DESIGN.md](PRICE_DEPLOYMENT_DESIGN.md). Each regime does the following:
+- **Duties.** It sets US duties on Chinese supply at each stage.
+- **Prices.** The duties pass through to US prices at each stage (in proportion to Chinese supply's share in setting the price) and cascade through the input intensities to cells.
+- **Demand.** EV and storage demand respond to the cell price.
+- **US plants.** They earn the higher market price and pay more for tariffed inputs. Their social value stays at untariffed prices, because duties are transfers.
+- **Allied offtake.** Premiums shrink by the price rise.
+- **Market response.** The market builds more US capacity on its own: the rise in the counterfactual investment probability, capped at the 2035 import gap.
+
+The configured demand is IEA STEPS, projected under today's duties, so `current` reproduces it and `none` is the untariffed counterfactual. Buyer cost and revenue are PV over the model's fiscal horizon (2027–2052, 3%).
+
+| 2035, 1-year cutoff | Untariffed (`none`) | Current duties (Dec 2026) | + pending excess-capacity 301 |
+|---|---|---|---|
+| Cell price rise, NMC / LFP ($/kWh) | 0 / 0 | 5.3 / 12.0 | 8.7 / 20.1 |
+| Deployment lost vs untariffed, 2035 | – | 17 GWh (EV 5.6, storage 11.8) | 29 GWh (EV 9.4, storage 19.8) |
+| Certain deployment emissions | – | 4.8 Mt per year of deployment (115 Mt, 2027–52) | 8.0 Mt (192 Mt) |
+| Buyer cost (PV) | – | $62bn | $100bn |
+| … returned as tariff revenue | – | $40bn | $56bn |
+| … deadweight loss | – | $1.4bn | $3.9bn |
+| Coverage with no new money | 23% | 27% | 32% |
+| Federal cost, 50% cells | $3.9bn | $0.9bn | $0.3bn |
+| Federal cost, 80% cells | $16.6bn | $7.6bn | $4.9bn |
+| Transition potential of the 80% portfolio, if the cutoff happens | 24 Mt | 22 Mt | 21 Mt |
+| … expected per year at a 5%/yr cutoff probability | 1.2 Mt | 1.1 Mt | 1.0 Mt |
+
+What it says:
+
+- **Tariffs move the cost of security from taxpayers to buyers, at a steep exchange rate.** Today's duties cut the federal cost of 80% trusted cells by about $9bn. Buyers pay about $62bn more:
+  - about $40bn comes back as tariff revenue;
+  - most of the rest is a transfer to US and allied producers;
+  - about $1.4bn is a real efficiency loss.
+- **The climate cost is certain; the climate benefit of security is insurance.** Current duties lose about 17 GWh of deployment a year by 2035, about 4.8 Mt of lifetime emissions per year of deployment. The 80% portfolio's insurance value is about 22 Mt if a 1-year cutoff happens, or about 1.1 Mt a year at a 5% annual cutoff probability. Duties only break even on climate if the annual cutoff probability is above roughly 20%.
+- **Tariffs do buy some security on their own.** The market builds more US cathode and LFP cells without support, so coverage with no new money rises from 23% to 27% (current) and 32% (excess-capacity).
+- **EV exposure is small; storage carries most of the loss.** US EV cells are mostly NMC from Korean- and Japanese-owned US plants. Storage is Chinese LFP.
+
+Caveats:
+- **Judgements, untested.** Pass-through to vehicle and storage prices, the storage demand responses, Chinese supply's share in setting each price, and the investment-response calibration behind the market response are all judgements. None has been put through a sensitivity run.
+- **Forced-labour 301 coverage.** Coverage of graphite and LFP cathode is inferred from collected rates, and the action is under challenge.
+- **The legacy base dataset is a hybrid.** Without `--trade`, it prices Chinese supply untariffed but keeps today's demand. Compare regimes with `--trade=none`.
+- **Solver limits.** Two solves hit the 5-minute solver limit, flagged in `scenario_summary.csv` (`time_limited`): `STAGES80_2035` under current duties and `B2000_2035` under excess-capacity.
+
 ### Net-zero demand (`--demand=net_zero`)
 
 US cell demand in 2035 on a path to net zero by 2050 is about 1,430 GWh (EV 1,200, storage 230), against 410 GWh in the central case. Source: `research/net_zero_demand.md`. No US-specific source exists; the figure scales global IEA NZE. Everything else (pipeline, partners, options) stays at the central case. With demand far above the central case, domestic NMC cells are now capped at the pipeline's output (`pipeline_dom`).
