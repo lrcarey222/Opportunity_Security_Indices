@@ -29,6 +29,7 @@ test_that("API frame drops echoed predicate columns and clean keeps employed per
 })
 
 test_that("weighted median and aggregation", {
+  skip_if_not_installed("data.table")
   expect_equal(cs_acs_occupations_wmedian(c(1, 2, 3), c(1, 1, 10)), 3)
   expect_equal(cs_acs_occupations_wmedian(c(5, 1), c(1, 1)), 1)
   expect_true(is.na(cs_acs_occupations_wmedian(numeric(), numeric())))

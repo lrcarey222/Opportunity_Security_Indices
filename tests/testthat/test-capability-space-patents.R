@@ -1,5 +1,6 @@
 root <- normalizePath(testthat::test_path("..", ".."), winslash = "/")
-suppressPackageStartupMessages(library(data.table))
+# CI does not install data.table; the tests that need it skip there.
+if (requireNamespace("data.table", quietly = TRUE)) suppressPackageStartupMessages(library(data.table))
 source(file.path(root, "R", "capability_space", "cs_schema.R"))
 source(file.path(root, "R", "capability_space", "cs_patents.R"))
 
@@ -26,6 +27,7 @@ test_that("ISO2 -> ISO3 maps unknowns to XXX and keeps Namibia", {
 })
 
 test_that("inventor shares sum to one per patent; whole counts once per country", {
+  skip_if_not_installed("data.table")
   inv <- data.frame(patent_id = c(1L, 1L, 1L, 2L), country = c("USA", "USA", "JPN", "DEU"))
   sh <- cs_patents_inventor_shares(inv)
   expect_equal(sh[patent_id == 1 & country == "USA", frac], 2 / 3)
@@ -34,6 +36,7 @@ test_that("inventor shares sum to one per patent; whole counts once per country"
 })
 
 test_that("counts by code x year x country use fractional shares and unknown country", {
+  skip_if_not_installed("data.table")
   codes <- data.frame(patent_id = c(1L, 1L, 2L, 3L), code = c("H01M", "B60L", "H01M", "H01M"))
   yrs <- data.frame(patent_id = 1:3, year = c(2023L, 2023L, 2024L))
   sh <- cs_patents_inventor_shares(data.frame(patent_id = c(1L, 1L, 2L), country = c("USA", "JPN", "USA")))
@@ -45,6 +48,7 @@ test_that("counts by code x year x country use fractional shares and unknown cou
 })
 
 test_that("co-occurrence counts pairs and diagonal, fractional weights sum to patents", {
+  skip_if_not_installed("data.table")
   codes <- data.frame(patent_id = c(1L, 1L, 1L, 2L), code = c("A", "B", "C", "A"))
   per <- data.frame(patent_id = 1:2, period = "2021-2025")
   co <- cs_patents_cooccurrence(codes, per)
@@ -55,6 +59,7 @@ test_that("co-occurrence counts pairs and diagonal, fractional weights sum to pa
 })
 
 test_that("citation flows split each citation over code combinations", {
+  skip_if_not_installed("data.table")
   cites <- data.frame(citing = c(1L, 1L), cited = c(10L, 11L), period = "2021-2025")
   a <- data.frame(patent_id = 1L, code = c("B60L", "H01M"))
   b <- data.frame(patent_id = 10L, code = "H01M")
@@ -74,6 +79,7 @@ test_that("firm groups and assignee types", {
 })
 
 test_that("counts convert to schema-valid observations", {
+  skip_if_not_installed("data.table")
   cnt <- data.frame(code = c("ALL", "H01M"), year = 2023L, country = c("USA", "XXX"), whole = c(5, 1), frac = c(4.5, 1))
   o <- cs_patents_counts_to_obs(cnt, "frac", "uspto_pv.grants_frac", "test")
   o <- cs_make_observations(o, defaults = list(source_id = "uspto_patentsview", vintage = "2026-12-15",
@@ -85,6 +91,7 @@ test_that("counts convert to schema-valid observations", {
 })
 
 test_that("modal country ignores blanks and geocoding outliers", {
+  skip_if_not_installed("data.table")
   m <- cs_patents_modal_country(c("a", "a", "a", "b", "c"), c("JPN", "PRK", "", NA, "USA"), c(10, 1, 50, 3, 2))
   expect_equal(m, c("JPN", "JPN", "JPN", NA, "USA"))
 })
