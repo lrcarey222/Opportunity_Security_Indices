@@ -41,6 +41,10 @@
 //                           economy file instead of the global file                            <= 1 MB
 //   each Agreements file    global 400 kB, an economy's file 120 kB
 //   Agreements data         public/data/agreements/** (every file; not in All data)            <= 4 MB
+//   Where in the US page    /countries/USA/places (2026-12-16): entry + CountryLayout + the places view (with
+//                           its US map) + country manifest + sub-national manifest + places file + state
+//                           outlines                                                           <= 1 MB
+//   Sub-national data       public/data/subnational/** (every file; not in All data)           <= 1 MB
 //
 // Fails above a limit, when a manifest lists a chunk file that does not exist, or when a route chunk
 // the figures need cannot be found in the build. A data bundle that is absent (CI without the
@@ -64,6 +68,8 @@ const countryDir = process.env.BUDGET_COUNTRY_DIR ? resolve(root, process.env.BU
 const aibDir = process.env.BUDGET_AIB_DIR ? resolve(root, process.env.BUDGET_AIB_DIR) : join(dataDir, 'aib');
 // BUDGET_AGREEMENTS_DIR: another partnership-agreements bundle (e.g. src/agreements/__fixtures__/synthetic/data/agreements)
 const agreementsDir = process.env.BUDGET_AGREEMENTS_DIR ? resolve(root, process.env.BUDGET_AGREEMENTS_DIR) : join(dataDir, 'agreements');
+// the sub-national bundle (subnational/scripts/export_explorer.py)
+const subnationalDir = join(dataDir, 'subnational');
 
 const KB = 1024;
 const MB = 1024 * 1024;
@@ -117,6 +123,10 @@ const LIMITS = {
   // kinds (compact case strings) to 2.43 MB; a page still loads only the core and one drawer (per-file limits in
   // src/posture/__tests__/budget.test.ts and the R exporter are unchanged)
   postureData: 2.6 * MB,
+  // the "Where in the US" page and its data (2026-12-16: places 140 kB + states 76 kB gzipped; code + country
+  // manifest on top). Lazy route under /countries; the Country profile only carries a static link card.
+  placesPage: 1 * MB,
+  subnationalData: 1 * MB,
 };
 // each file of the agreements bundle (gzipped): the columnar global file and an economy's file
 const AGREEMENTS_FILE_LIMIT = { global: 400 * KB, country: 120 * KB };
@@ -248,6 +258,8 @@ const keys = {
   aibAbout: routeKey('the compacts about view', /src\/aib\/views\/AibAboutView\.tsx$/, 'AibAboutView', false),
   // the partnership agreements page (/aib/agreements, 2026-11-06); optional in a build without it
   aibAgreements: routeKey('the agreements view', /src\/agreements\/views\/AgreementsView\.tsx$/, 'AgreementsView', false),
+  // the sub-national page (/countries/USA/places, 2026-12-16); optional in a build without it
+  places: routeKey('the places view', /src\/subnational\/PlacesView\.tsx$/, 'PlacesView', false),
 };
 
 const codeSize = (files) => [...files].reduce((s, f) => s + gz(join(dist, f)), 0);
@@ -577,6 +589,25 @@ if (aibManifest) console.log(`  data/aib/: manifest ${size(aibManifestSize)}, ${
 else console.log('  (public/data/aib/manifest.json not found: export the Sectoral Compacts bundle with scripts/84)');
 if (postureManifest) console.log(`  data/posture/: manifest ${size(postureManifestSize)}, ${postureManifest.core} ${size(postureCoreSize)}; ${postureDetails.length} drawer documents (largest ${size(postureMaxDetail)}), ${size(postureData)} in all`);
 else console.log('  (public/data/posture/manifest.json not found: export the posture bundle with scripts/91)');
+// the sub-national bundle: JSON files, gzipped on the wire; absent: code only
+const subnationalManifest = readManifest(join(subnationalDir, 'manifest.json'));
+const subnationalListed = (name) => {
+  if (!name) return 0;
+  const file = join(subnationalDir, name);
+  if (!existsSync(file)) {
+    fail(`Sub-national file ${name} is listed in its manifest but missing`);
+    return 0;
+  }
+  return gz(file);
+};
+const subnationalSizes = subnationalManifest
+  ? [['sub-national manifest', gz(join(subnationalDir, 'manifest.json'))], ['places file', subnationalListed(subnationalManifest.files?.places)], ['state outlines', subnationalListed(subnationalManifest.files?.states)]]
+  : [];
+if (keys.places) {
+  const code = closure([entryKey, keys.countryLayout, keys.places].filter(Boolean));
+  figure('Where in the US /countries/USA/places', [['code', codeSize(code)], ['font', fontSize], ['country manifest', countryManifestSize], ...subnationalSizes], LIMITS.placesPage, subnationalManifest ? '' : 'Sub-national data absent (subnational/scripts/export_explorer.py): code only');
+}
+if (subnationalManifest) figure('Sub-national data', [['manifest + places + states', walkFiles(subnationalDir).reduce((s2, f) => s2 + gz(f), 0)]], LIMITS.subnationalData, 'not counted in All data');
 if (agreementsManifest) console.log(`  data/agreements/: manifest ${size(agreementsManifestSize)}, global ${size(agreementsGlobalSize)}; ${agreementsCountries.length} economy files (largest ${size(agreementsMaxCountry)}), ${size(agreementsData)} in all`);
 else console.log('  (public/data/agreements/manifest.json not found: export the partnership agreements with scripts/43)');
 console.log('');

@@ -252,7 +252,10 @@ def main() -> None:
     if (INTERIM / "plant_capacity.csv").exists():
         layer_stage = {L["id"]: L["stage"] for L in cfg["layers"]}
         capt = pd.read_csv(INTERIM / "plant_capacity.csv")
-        capt = capt[capt.layer.isin(layer_stage)].assign(stage=lambda d: d.layer.map(layer_stage))
+        # capacities belong to one technology (NAATBatt: Batteries); layer ids repeat across technologies
+        # (battery cells vs solar cells), so match the technology first
+        tech_col = capt["technology"] if "technology" in capt else pd.Series("Batteries", index=capt.index)
+        capt = capt[(tech_col == cfg["technology"]) & capt.layer.isin(layer_stage)].assign(stage=lambda d: d.layer.map(layer_stage))
         capt = capt.dropna(subset=["candidate_id"])
     bar = dict(zip(req.stage, req.site_bar_acres))
     post = us_posture(cfg["osi_tech"])

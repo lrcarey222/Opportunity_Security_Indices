@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "created": "2026-12-16T12:58:58Z",
+  "git_commit": "6d14a646",
+  "posture": {
+    "bundle": "posture-detail-USA.a55df8bb.json",
+    "commit": "59b8755f"
+  },
+  "regions": 1366,
+  "cells": 24588,
+  "plants": 535,
+  "files": {
+    "places": "places.11308554.json",
+    "states": "us-states.bbd39f36.json"
+  },
+  "credits": [
+    "Plants: Clean Investment Monitor (Rhodium Group and MIT CEEPR); EPA Greenhouse Gas Reporting Program.",
+    "Battery cell capacity: NAATBatt Lithium-Ion Battery Supply Chain Database, credit DOE / National Laboratory of the Rockies (NLR) / Alliance for Energy Innovation / NAATBatt International (region totals only).",
+    "Mines and deposits: U.S. Geological Survey (active mines and mineral plants, 2003; MRDS).",
+    "Industry specialisation: BLS QCEW. Industrial land: OpenStreetMap contributors (ODbL). Boundaries: US Census."
+  ]
+}

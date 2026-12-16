@@ -1,0 +1,201 @@
+// The sub-national data contract ("Where in the US", /countries/USA/places): the bundle that
+// subnational/scripts/export_explorer.py writes to public/data/subnational/. A manifest (fetched with no-cache)
+// names two hashed files: `places` (technologies -> stages with the US choice, the regions and one cell per
+// technology x stage x region, all columnar) and `states` (US state outlines, GeoJSON). Pure data and checks:
+// every check returns the problems found (empty = valid), never throws.
+
+export const SUBNATIONAL_VERSION = 1;
+export const SUBNATIONAL_DATA_DIR = 'data/subnational/';
+export const SUBNATIONAL_MANIFEST_FILE = 'manifest.json';
+
+/** The place-evidence labels, in order (the label code of a cell is an index into this list). */
+export const PLACE_LABELS = ['Established', 'Emerging', 'Ready', 'Partial', 'Site only', 'Weak', 'Not covered'] as const;
+export type PlaceLabel = (typeof PLACE_LABELS)[number];
+
+export interface SubnationalManifest {
+  version: number;
+  created: string;
+  git_commit: string;
+  posture: { bundle?: string; commit?: string };
+  regions: number;
+  cells: number;
+  plants: number;
+  files: { places: string; states: string };
+  credits: string[];
+}
+
+export interface PlaceStage {
+  id: string;
+  name: string;
+  osi_stage: string;
+  osi_node: string;
+  us_choice: string | null;
+  us_variant: string | null;
+  choice_means: string;
+  us_confidence: string | null;
+  us_need: number | null;
+  us_prize: number | null;
+  us_position: number | null;
+  covered: boolean;
+  plant_data: boolean;
+  capacity_unit: string | null;
+  site_bar_acres: number | null;
+  adjacent_rule: string;
+  note: string;
+  home_gap: string;
+  counts: Partial<Record<PlaceLabel, number>>;
+}
+
+export interface PlaceTech {
+  id: string;
+  name: string;
+  osi_tech: string;
+  stages: PlaceStage[];
+}
+
+export interface PlaceRegions {
+  id: string[];
+  name: string[];
+  state: string[];
+  settlement: string[];
+  population: (number | null)[];
+  lat: (number | null)[];
+  lon: (number | null)[];
+  tier: string[];
+  shortlisted: boolean[];
+}
+
+type Num = (number | null)[];
+
+/** One entry per technology x stage x region (t, s index techs[t].stages[s]; r indexes the regions). */
+export interface PlaceCells {
+  t: number[];
+  s: number[];
+  r: number[];
+  /** the label code (PLACE_LABELS) */
+  l: number[];
+  /** evidence score 0-100 (relative within the stage) */
+  e: Num;
+  /** plants operating / in the pipeline */
+  po: Num;
+  pp: Num;
+  /** plant capex, US$ million (2024), operating / pipeline */
+  xo: Num;
+  xp: Num;
+  /** capacity (stage capacity_unit), operating / pipeline */
+  go: Num;
+  gp: Num;
+  /** neighbouring-stage plants within the stage's distance */
+  a: Num;
+  /** specialised industries, local signals, layers present (text) */
+  si: string[];
+  ls: string[];
+  ly: string[];
+  lq: Num;
+  /** fitting industrial sites and the largest one, acres */
+  fs: Num;
+  fa: Num;
+  /** where the plant sources disagree ('' when they agree) */
+  sd: string[];
+}
+
+export interface PlacePlants {
+  t: number[];
+  s: number[];
+  /** region index, -1 when the plant is outside every candidate region */
+  r: number[];
+  name: string[];
+  company: string[];
+  status: string[];
+  operating: boolean[];
+  capex: Num;
+  lat: Num;
+  lon: Num;
+  layer: string[];
+  source: string[];
+}
+
+export interface PlacesDoc {
+  version: number;
+  labels: string[];
+  techs: PlaceTech[];
+  regions: PlaceRegions;
+  cells: PlaceCells;
+  plants: PlacePlants;
+  credits: string[];
+}
+
+export class SubnationalContractError extends Error {
+  readonly problems: string[];
+  constructor(what: string, problems: string[]) {
+    super(`${what}: ${problems.slice(0, 3).join('; ')}`);
+    this.name = 'SubnationalContractError';
+    this.problems = problems;
+  }
+}
+
+const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+const isStr = (x: unknown): x is string => typeof x === 'string';
+
+function versionProblems(v: unknown, what: string): string[] {
+  if (typeof v !== 'number') return [`${what}: version is missing`];
+  if (Math.floor(v) > SUBNATIONAL_VERSION) return [`${what}: version ${v} needs a newer app`];
+  return [];
+}
+
+export function checkSubnationalManifest(x: unknown): string[] {
+  if (!isObj(x)) return ['the manifest is not an object'];
+  const p = versionProblems(x.version, 'manifest');
+  const f = x.files;
+  if (!isObj(f) || !isStr(f.places) || !isStr(f.states)) p.push('manifest: files.places and files.states must be file names');
+  if (!Array.isArray(x.credits)) p.push('manifest: credits must be a list');
+  return p;
+}
+
+/** Column lengths, label codes and indices of the places document. */
+export function checkPlaces(x: unknown): string[] {
+  if (!isObj(x)) return ['the places document is not an object'];
+  const p = versionProblems(x.version, 'places');
+  if (!Array.isArray(x.labels) || x.labels.join('|') !== PLACE_LABELS.join('|')) p.push(`places: labels must be ${PLACE_LABELS.join(', ')}`);
+  const techs = x.techs;
+  if (!Array.isArray(techs) || !techs.length) return [...p, 'places: techs must be a non-empty list'];
+  techs.forEach((t, i) => {
+    if (!isObj(t) || !isStr(t.id) || !Array.isArray(t.stages) || !t.stages.length) p.push(`places: techs[${i}] needs an id and stages`);
+  });
+  const reg = x.regions;
+  if (!isObj(reg) || !Array.isArray(reg.id)) return [...p, 'places: regions.id must be a list'];
+  const nReg = (reg.id as unknown[]).length;
+  for (const k of ['name', 'state', 'settlement', 'population', 'lat', 'lon', 'tier', 'shortlisted']) {
+    if (!Array.isArray(reg[k]) || (reg[k] as unknown[]).length !== nReg) p.push(`places: regions.${k} must have ${nReg} entries`);
+  }
+  const c = x.cells;
+  if (!isObj(c) || !Array.isArray(c.t)) return [...p, 'places: cells.t must be a list'];
+  const n = (c.t as unknown[]).length;
+  for (const k of ['s', 'r', 'l', 'e', 'po', 'pp', 'xo', 'xp', 'go', 'gp', 'a', 'si', 'ls', 'ly', 'lq', 'fs', 'fa', 'sd']) {
+    if (!Array.isArray(c[k]) || (c[k] as unknown[]).length !== n) p.push(`places: cells.${k} must have ${n} entries`);
+  }
+  if (p.length) return p;
+  const ts = techs as PlaceTech[];
+  const cc = c as unknown as PlaceCells;
+  for (let i = 0; i < n; i++) {
+    const t = ts[cc.t[i]];
+    if (!t || !t.stages[cc.s[i]] || cc.r[i] < 0 || cc.r[i] >= nReg || cc.l[i] < 0 || cc.l[i] >= PLACE_LABELS.length) {
+      p.push(`places: cell ${i} has an index out of range`);
+      break;
+    }
+  }
+  const pl = x.plants;
+  if (!isObj(pl) || !Array.isArray(pl.t)) p.push('places: plants.t must be a list');
+  else {
+    const m = (pl.t as unknown[]).length;
+    for (const k of ['s', 'r', 'name', 'company', 'status', 'operating', 'capex', 'lat', 'lon', 'layer', 'source']) {
+      if (!Array.isArray(pl[k]) || (pl[k] as unknown[]).length !== m) p.push(`places: plants.${k} must have ${m} entries`);
+    }
+  }
+  return p;
+}
+
+export function checkStates(x: unknown): string[] {
+  if (!isObj(x) || x.type !== 'FeatureCollection' || !Array.isArray(x.features)) return ['the states file is not a GeoJSON FeatureCollection'];
+  return [];
+}

@@ -23,6 +23,8 @@ export const countryRoute: RouteObject = {
     { path: 'about', lazy: view(() => import('./views/CountryAboutView.tsx')) },
     { path: ':iso3', lazy: view(() => import('./views/CountryProfileView.tsx')) },
     { path: ':iso3/memo', lazy: view(() => import('./views/MemoView.tsx')) },
+    // the sub-national view ("Where in the US", subnational/): US only, its own lazy chunk
+    { path: ':iso3/places', lazy: view(() => import('../subnational/PlacesView.tsx')) },
     { path: ':iso3/*', element: <ToProfile /> },
   ],
 };
