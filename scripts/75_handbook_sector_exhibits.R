@@ -112,6 +112,22 @@ imo <- rds("investment_momentum_tbl")
 cim_mod_gw <- imo$value[imo$data_type == "raw" & imo$iso3c %in% "USA" & imo$tech == "Solar" & imo$supply_chain == "Assembly" & grepl("Operating", imo$variable)][1]
 cim_cells <- rcsv("gcim_cells", file.path(root, "outputs", "portfolio", "pilot_us", "graphite", "gcim_us_cell_capacity.csv"))
 cim_cell_gwh <- cim_cells$existing_operational[cim_cells$Country == "US"][1]
+# GCIM (global Clean Investment Monitor) sheet mfg_ind_capacity: 2025 current operational capacity by economy. Copied to a temp
+# file before reading so the shared stages raw folder is never opened in place.
+gcim_f <- file.path(SR, "GCIM_Investment_Capacity_aggregated.xlsx")
+if (!file.exists(gcim_f)) stop("GCIM workbook not found: ", gcim_f, ". Expected in $OPSI_STAGES_DIR/data/raw.")
+FD$gcim <- fdate(gcim_f); gcim_tmp <- tempfile(fileext = ".xlsx"); file.copy(gcim_f, gcim_tmp)
+gc <- hbs_gcim_capacity(suppressMessages(readxl::read_excel(gcim_tmp, sheet = "mfg_ind_capacity", col_names = FALSE)))
+G <- function(tech, prod) { r <- gc[gc$technology == tech & gc$product == prod, ]; if (nrow(r) != 1) stop("GCIM product not found: ", tech, " ", prod); r }
+GCIM_DS <- sprintf("GCIM_Investment_Capacity_aggregated.xlsx, sheet mfg_ind_capacity, status 'Current operational capacity' (stages data/raw, file %s)", FD$gcim)
+bu <- rcsv("bnef_updates", file.path(root, "data", "reference", "handbook", "bnef_capacity_updates.csv"), colClasses = c(year = "character"))
+bu$value <- as.numeric(gsub('"', "", bu$value))
+O26 <- function(product, geo = "United States") { v <- bu$value[grepl("Outlook 2026", bu$bnef_file) & bu$product == product & bu$geography == geo]; if (length(v) != 1) stop("BNEF Outlook 2026 row not found: ", product); v }
+o26 <- function(product) O26(product) / O26(product, "World")
+U <- function(id) { v <- bu$value[bu$bnef_id == id]; if (length(v) != 1) stop("BNEF update row not found: ", id); v }
+# Facts added in the 2025-basis update take ids from FACT-1532 upward (FACT-1515..1531 stay as issued).
+NZ <- 1531
+addz <- function(...) { NZ <<- NZ + 1; addf(..., id = sprintf("FACT-%04d", NZ)) }
 # Facts added in the BNEF update take ids from FACT-1515 upward (FACT-1500..1514 stay as issued).
 NY <- 1514
 addy <- function(...) { NY <<- NY + 1; addf(..., id = sprintf("FACT-%04d", NY)) }
@@ -210,6 +226,13 @@ add_src("SRC-1024", "dataset", "BloombergNEF", 2025, "Risk-Adjusted Battery Manu
 add_src("SRC-1025", "dataset", "BloombergNEF", 2026, "US Favors Local Solar Manufacturers With Higher Tariffs", "BloombergNEF", "",
         "File '2026-08-31 - US Favors Local Solar Manufacturers With Higher Tariffs.xlsx', sheet 'Domestic manufacturing' (US operational crystalline-silicon capacity by company, August 2026; no world total). Transcribed as BNU-018..021.",
         BNEF_LIC, "bnef2026ussolar", "data/reference/handbook/bnef_capacity_updates.csv")
+add_src("SRC-1026", "dataset", "Rhodium Group; MIT Center for Energy and Environmental Policy Research", 2026, "Clean Investment Monitor Global 2026 (Q4 2025 data, released March 2026): manufacturing capacity by economy", "Rhodium Group and MIT CEEPR",
+        "https://www.cleaninvestmentmonitor.org/",
+        "GCIM_Investment_Capacity_aggregated.xlsx, sheet mfg_ind_capacity: capacity by country, technology, product and status; 'Current operational capacity' (2025). World = all rows including 'Not specified', which is never a country row. Units: solar and wind GW, batteries GWh, EAM kt, ZEVs vehicles.",
+        "check terms before publication", "rhodium2026gcim", "stages data/raw/GCIM_Investment_Capacity_aggregated.xlsx")
+add_src("SRC-1027", "dataset", "BloombergNEF", 2026, "Energy Transition Supply Chains Outlook 2026 (Figure 7: clean energy manufacturing capacity by location in 2025)", "BloombergNEF", "",
+        "File '2026-05-27 - Energy Transition Supply Chains Outlook 2026.xlsx', sheet 'Figure 7': 2025 capacity for 11 products in six regions (China, US, Europe, Japan and South Korea, Southeast Asia, Other). Used as a cross-check only; transcribed as BNU-022..054.",
+        BNEF_LIC, "bnef2026supplychainsoutlook", "data/reference/handbook/bnef_capacity_updates.csv")
 add_src("SRC-1021", "report", "IEA", 2026, "Energy Technology Perspectives 2026", "International Energy Agency", ETP26_URL,
         "PDF page numbers equal printed page numbers. Pages used: 177 (Ch. 4 highlights), 182-183 (investment, trade), 185 (Figure 4.4, tariffs), 191-192 (Figures 4.6-4.7, US domestic shares), 196 (Figure 4.9, manufacturing capacity), 217, 220, 229-230 (solar PV), 235-236 (wind), 244, 247-248 (batteries, Box 5.5), 259 (heat pumps), 271-272 (Figure 6.1, concentration), 327 (Figure 7.19, cost of manufacturing vs China), 335 (wind turbines), 340 (batteries), 345 (electrolysers). Values transcribed in data/reference/handbook/iea_etp_2026_extract.csv (ETP26-001..074); Figure 7.19 ranges read from the chart (about +/-5 pp).",
         "CC BY 4.0", "iea2026etp", "data/reference/handbook/iea_etp_2026_extract.csv",
@@ -222,18 +245,32 @@ cat("FIG-S01\n")
 mid_long <- do.call(rbind, lapply(setdiff(names(mid), ""), function(k) data.frame(region = mid[[1]], key = k, value = mid[[k]] / 100)))
 mid_long$product <- sub(" - .*$", "", mid_long$key); mid_long$basis <- sub("^.* - ", "", mid_long$key)
 mid_us <- mid_long[mid_long$region == "US", ]
-# Manufacturing capacity: BNEF 2024 US shares by product (SRC-1022), grouped by technology and ordered by stage; heat pumps
-# (an ETP comparator outside the 11 AIB technologies) from IEA ETP 2026 p.259. A BNEF zero is a reported zero, not missing.
-bs <- bn[order(match(bn$tech, c("Solar", "Batteries", "Wind", "Green Hydrogen")), match(bn$stage, c("Refining", "Components", "Assembly"))), ]
-TECH_GRP <- c(Solar = "Solar manufacturing\ncapacity (BNEF 2024)", Batteries = "Battery manufacturing\ncapacity (BNEF 2024)",
-              Wind = "Wind manufacturing\ncapacity (BNEF 2024)", `Green Hydrogen` = "Hydrogen manufacturing\ncapacity (BNEF 2024)")
-s01 <- rbind(data.frame(group = TECH_GRP[bs$tech], item = paste0(bs$stage, ": ", bs$label), value = bs$us_share, period = "2024", src = "SRC-1022",
-                        tech = bs$tech, stage = bs$stage, stringsAsFactors = FALSE),
-             data.frame(group = "Heat pumps, comparator\n(IEA ETP 2026)", item = "Manufacturing capacity", value = etv("ETP26-012") / 100, period = "2024", src = "SRC-1021",
-                        tech = "Heat pumps", stage = "Assembly", stringsAsFactors = FALSE))
+# Manufacturing capacity: GCIM 2025 current operational capacity (SRC-1026) where GCIM covers the product; BNEF ETS 2025 (2024)
+# for nodes GCIM does not cover (electrolyte, separator, battery-metal refining); IEA ETP 2026 (2024) for electrolysers and heat
+# pumps. GCIM's cobalt and nickel sulfate rows list China only, so BNEF is kept there. A zero is a reported zero, not missing.
+GROWS <- data.frame(tech = c(rep("Solar", 4), rep("Batteries", 3), "Wind", "Wind", "Electric Vehicles"),
+  product = c("Polysilicon", "Wafers", "Cells", "Modules", "EAM", "Cells", "Modules", "Blades", "Nacelles", "ZEVs"),
+  gtech = c(rep("Solar", 4), rep("Batteries", 3), "Wind", "Wind", "Zero Emission Vehicles"),
+  stage = c("Refining", "Components", "Components", "Assembly", "Components", "Assembly", "Assembly", "Components", "Assembly", "Assembly"),
+  label = c("polysilicon", "wafers", "cells", "modules", "electrode active materials", "cells", "modules and packs", "blades", "nacelles", "zero-emission vehicles"),
+  unit = c("GW", "GW", "GW", "GW", "kt", "GWh", "GWh", "GW", "GW", "vehicles"), stringsAsFactors = FALSE)
+gr <- do.call(rbind, lapply(seq_len(nrow(GROWS)), function(i) cbind(GROWS[i, ], G(GROWS$gtech[i], GROWS$product[i])[, c("world", "us", "china", "not_specified", "top1", "top1_share", "top3", "top3_share", "us_share", "china_share")])))
+R1 <- function(tech, product) gr[gr$tech == tech & gr$product == product, ]
+TECH_GRP <- c(Solar = "Solar manufacturing\ncapacity (GCIM 2025)", Batteries = "Battery manufacturing\ncapacity (GCIM 2025; BNEF 2024)",
+              Wind = "Wind manufacturing\ncapacity (GCIM 2025)", `Electric Vehicles` = "Vehicles\n(GCIM 2025; IEA GEVO 2026)")
+bk <- bn[bn$tech == "Batteries" & bn$label %in% c("electrolyte", "separator", "lithium", "cobalt sulfate", "nickel sulfate"), ]
+s01m <- rbind(data.frame(group = TECH_GRP[gr$tech], item = paste0(gr$stage, ": ", gr$label), value = gr$us_share, period = "2025", src = "SRC-1026", tech = gr$tech, stage = gr$stage, stringsAsFactors = FALSE),
+              data.frame(group = TECH_GRP[["Batteries"]], item = paste0(bk$stage, ": ", bk$label, " (2024)"), value = bk$us_share, period = "2024", src = "SRC-1022", tech = "Batteries", stage = bk$stage, stringsAsFactors = FALSE))
+s01m <- s01m[order(match(s01m$tech, c("Solar", "Batteries", "Wind", "Electric Vehicles")), match(s01m$stage, c("Refining", "Components", "Assembly"))), ]
+s01 <- rbind(s01m[s01m$tech != "Electric Vehicles", ],
+             data.frame(group = "Hydrogen: electrolysers\n(IEA ETP 2026)", item = "Manufacturing capacity (2024)", value = etv("ETP26-009") / 100, period = "2024", src = "SRC-1021",
+                        tech = "Green Hydrogen", stage = "Assembly", stringsAsFactors = FALSE),
+             data.frame(group = "Heat pumps, comparator\n(IEA ETP 2026)", item = "Manufacturing capacity (2024)", value = etv("ETP26-012") / 100, period = "2024", src = "SRC-1021",
+                        tech = "Heat pumps", stage = "Assembly", stringsAsFactors = FALSE),
+             s01m[s01m$tech == "Electric Vehicles", ])
 ev_us <- msm[msm$iso3c == "USA" & msm$tech == "Electric Vehicles" & msm$data_type == "raw", ]
 ev_share <- ev_us$value[ev_us$variable == "market_share"]; ev_prod <- ev_us$value[ev_us$variable == "Domestic.Production"]; ev_sales <- ev_us$value[ev_us$variable == "Domestic.sales"]
-s01 <- rbind(s01, data.frame(group = "Vehicle production\n(IEA GEVO 2026)", item = "Electric car production", value = ev_share, period = "2024",
+s01 <- rbind(s01, data.frame(group = TECH_GRP[["Electric Vehicles"]], item = "Electric car production, North America (2024)", value = ev_share, period = "2024",
                              src = "SRC-1002", tech = "Electric Vehicles", stage = "Assembly"))
 mineral_rows <- function(measure, grp, src, stage) {
   m <- mss[mss$measure == measure & !mss$is_aggregate, c("iso3", "mineral", "year", "value", "unit", "world_share")]
@@ -256,38 +293,54 @@ em_w <- stats::reshape(em[, c("Area", "Electricity source", "Generation (TWh)")]
 names(em_w) <- c("source", "us", "world")
 s01 <- rbind(s01, data.frame(group = "Electricity generation\n(Ember)", item = paste(em_w$source, "generation"), value = em_w$us / em_w$world,
                              period = "2025", src = "SRC-1009", tech = em_w$source, stage = "Deployment"))
-s01$label <- ifelse(is.na(s01$value), HB_MISSING_LABEL, ifelse(s01$src == "SRC-1022", bpu(s01$value), hbs_pct(s01$value)))
+s01$label <- ifelse(is.na(s01$value), HB_MISSING_LABEL, ifelse(s01$src %in% c("SRC-1022", "SRC-1026"), bpu(s01$value), hbs_pct(s01$value)))
+BAS <- c(g = "2025: GCIM current operational capacity", b = "2024: BNEF ETS 2025 (no 2025 source)", e = "2024: IEA ETP 2026", o = "Other measures (latest year)")
+s01$basis <- factor(ifelse(s01$src == "SRC-1026", BAS[["g"]], ifelse(s01$src == "SRC-1022", BAS[["b"]], ifelse(s01$src == "SRC-1021", BAS[["e"]], BAS[["o"]]))), levels = BAS)
 s01$group <- factor(s01$group, levels = unique(s01$group))
 s01$item_f <- factor(paste(s01$group, s01$item), levels = rev(paste(s01$group, s01$item)))
 xmax <- max(s01$value, na.rm = TRUE) * 1.18
 p <- ggplot(s01, aes(y = item_f)) +
-  geom_col(aes(x = value), fill = HB_NEIS[["blue"]], width = 0.7, na.rm = TRUE) +
+  geom_col(aes(x = value, fill = basis), width = 0.7, na.rm = TRUE) +
   geom_col(data = s01[is.na(s01$value), ], aes(x = xmax * 0.06), fill = HB_MISSING_FILL, colour = HB_INK[["hairline"]], linewidth = 0.2, width = 0.7) +
   geom_text(aes(x = ifelse(is.na(value), xmax * 0.07, value), label = label), hjust = -0.1, size = TXT, family = FAM, colour = HB_INK[["secondary"]]) +
+  scale_fill_manual(values = stats::setNames(c(HB_NEIS[["blue"]], HB_NEIS[["light_blue"]], HB_NEIS[["teal"]], HB_NEIS[["navy"]]), BAS), name = NULL, drop = FALSE) +
   scale_y_discrete(labels = function(x) sub("^[^\n]*\n[^)]*\\) ", "", x)) +
   scale_x_continuous(labels = function(x) paste0(round(100 * x), "%"), limits = c(0, xmax), expand = c(0, 0)) +
   facet_grid(group ~ ., scales = "free_y", space = "free_y") + labs(x = "US share of world total", y = NULL) + thm("x") +
-  theme(strip.text.y = element_text(angle = 0, hjust = 0, size = rel(0.85)), panel.spacing.y = unit(0.25, "lines"))
-s01_tab <- s01[, c("group", "item", "tech", "stage", "value", "period", "src")]; s01_tab$group <- gsub("\n", " ", s01_tab$group)
+  theme(strip.text.y = element_text(angle = 0, hjust = 0, size = rel(0.85)), panel.spacing.y = unit(0.25, "lines"), legend.position = "top") +
+  guides(fill = guide_legend(ncol = 1))
+s01_tab <- s01[, c("group", "item", "tech", "stage", "value", "period", "src", "basis")]; s01_tab$group <- gsub("\n", " ", s01_tab$group)
 hb_write_csv(s01_tab, file.path(P$tables, "ch01_us_share_world_production.csv"))
-# FACT-1001..1008: BNEF 2024 US capacity shares (ids kept from earlier versions); displaced ETP 2026 content at FACT-1515+
-bfact <- function(rows, lead, headline = FALSE) {
-  r1 <- rows[1, ]
-  addf(sprintf("%s BNEF puts the US at %s.", lead, paste(sprintf("%s of world %s manufacturing capacity (%s)", bpu(rows$us_share), bname(rows),
-                                                         ifelse(rows$unit %in% c("MW", "MWh"), sprintf("%s of %s %s; China %s", format(round(rows$us), big.mark = ","), format(round(rows$world), big.mark = ","), rows$unit, bpct(rows$china_share)), sprintf("China %s", bpct(rows$china_share)))), collapse = "; ")),
-       round(100 * r1$us_share, 2), "% of world manufacturing capacity (US)", "United States", "2024", "SRC-1022", "Figures 1 and 3 (capacity by location, 2024)", BNEF_DS,
-       record = paste(rows$tech, rows$label, sep = " | ", collapse = "; "), exhibits = c("FIG-S01a", "FIG-S06"), headline = headline,
-       caveats = "Nameplate capacity by facility location (not corporate parent) at end-2024; capacity is not output. A 0% is a reported zero. BNEF subscription data: check redistribution of derived shares before publication.")
-}
+# FACT-1001..1008: GCIM 2025 US capacity shares (ids kept); BNEF and IEA as cross-checks; BNEF-only nodes keep 2024 values, labelled.
+gnum <- function(x, u) if (u == "vehicles") format(round(x), big.mark = ",") else formatC(x, format = "f", digits = 1, big.mark = ",")
+gfact <- function(rows, lead, xcheck = "", headline = FALSE, extra_cav = "")
+  addf(sprintf("%s GCIM (current operational capacity, 2025) puts the US at %s.%s", lead,
+               paste(sprintf("%s of world %s %s capacity (%s of %s %s; China %s)", bpu(rows$us_share), c(Solar = "solar", Batteries = "battery", Wind = "wind", `Electric Vehicles` = "")[rows$tech], rows$label, mapply(gnum, rows$us, rows$unit), mapply(gnum, rows$world, rows$unit), rows$unit, bpct(rows$china_share)), collapse = "; "),
+               if (nzchar(xcheck)) paste0(" Cross-checks: ", xcheck, ".") else ""),
+       round(100 * rows$us_share[1], 2), "% of world manufacturing capacity (US, 2025)", "United States", "2025", "SRC-1026", "sheet mfg_ind_capacity, 'Current operational capacity'", GCIM_DS,
+       record = paste(rows$gtech, rows$product, sep = " | ", collapse = "; "), exhibits = c("FIG-S01a", "FIG-S06"), headline = headline,
+       caveats = paste("World includes capacity whose location GCIM records as 'Not specified'. 'Current operational' excludes plants still ramping, so GCIM can read below BNEF for fast-growing US nodes. GCIM licence: check terms before publication.", extra_cav))
+xc <- function(...) paste(c(...), collapse = "; ")
 f_s01 <- c(
-  bfact(B("Solar", "modules"), "Solar PV modules, 2024:", TRUE),
-  bfact(B("Batteries", "cells"), "Lithium-ion battery cells, 2024:", TRUE),
-  bfact(B("Wind", "nacelles"), "Wind nacelles, 2024:", TRUE),
-  bfact(B("Green Hydrogen", "electrolyser stacks"), "Electrolyser stacks, 2024 (IEA ETP 2026 gives 10% of electrolyser capacity, FACT-1515):"),
-  bfact(B("Solar", "polysilicon"), "Polysilicon, 2024:"),
-  bfact(rbind(B("Solar", "cells"), B("Solar", "wafers")), "Solar cells and wafers, 2024 (the wafer value is a reported zero):"),
-  bfact(rbind(B("Batteries", "cathode"), B("Batteries", "anode"), B("Batteries", "electrolyte"), B("Batteries", "separator")), "Battery components, 2024:"),
-  bfact(rbind(B("Batteries", "lithium"), B("Batteries", "cobalt sulfate"), B("Batteries", "nickel sulfate")), "Battery metal refining, 2024 (cobalt and nickel sulfate are reported zeros):"))
+  gfact(R1("Solar", "Modules"), "Solar PV modules, 2025:", xc(sprintf("BNEF ETS Outlook 2026 %s (2025)", bpct(o26("Modules"))), sprintf("BNEF ETS 2025 %s (2024)", bpct(B("Solar", "modules")$us_share))), TRUE),
+  gfact(R1("Batteries", "Cells"), "Lithium-ion battery cells, 2025:", xc(sprintf("BNEF ETS Outlook 2026 %s (2025)", bpct(o26("Battery cells"))), sprintf("BNEF ETS 2025 %s (2024)", bpct(B("Batteries", "cells")$us_share))), TRUE),
+  gfact(R1("Wind", "Nacelles"), "Wind nacelles, 2025:", xc(sprintf("BNEF ETS Outlook 2026 %s (2025)", bpct(o26("Nacelles"))), sprintf("BNEF nacelle database %s (2025)", bpct(U("BNU-003") / U("BNU-007"))), sprintf("BNEF ETS 2025 %s (2024)", bpct(B("Wind", "nacelles")$us_share))), TRUE),
+  addf(sprintf("Electrolysers: GCIM has no 2025 electrolyser capacity by economy. IEA ETP 2026 puts the US at %s%% of global electrolyser manufacturing capacity in 2024 (shown in FIG-S01a); BNEF gives %s of stack capacity in 2025 (ETS Outlook 2026) and %s in 2024 (ETS 2025).",
+               etv("ETP26-009"), bpct(o26("Electrolyser stacks")), bpct(B("Green Hydrogen", "electrolyser stacks")$us_share)),
+       etv("ETP26-009"), "% of global electrolyser manufacturing capacity (US, 2024)", "United States", "2024-2025", "SRC-1021", ETP_LOC("ETP26-009"), ETP_DS("ETP26-009"),
+       record = "ETP26-009; BNEF Outlook 2026 Figure 7; BNEF ETS 2025", exhibits = c("FIG-S01a", "FIG-S06"), status = "ai_extracted",
+       caveats = "IEA electrolysers vs BNEF stacks differ in product scope and source; BNEF subscription data (check redistribution)."),
+  gfact(R1("Solar", "Polysilicon"), "Polysilicon, 2025:", xc(sprintf("BNEF ETS Outlook 2026 %s (2025)", bpct(o26("Polysilicon"))), sprintf("BNEF ETS 2025 %s (2024)", bpct(B("Solar", "polysilicon")$us_share)))),
+  gfact(rbind(R1("Solar", "Cells"), R1("Solar", "Wafers")), "Solar cells and wafers, 2025:", xc(sprintf("BNEF ETS Outlook 2026 cells %s, wafers %s (2025)", bpu(o26("Cells")), bpu(o26("Wafers"))))),
+  gfact(R1("Batteries", "EAM"), "Battery components, 2025 (GCIM electrode active materials, cathode plus anode):",
+        xc(sprintf("BNEF ETS 2025 (2024) cathode %s, anode %s, electrolyte %s, separator %s", bpu(B("Batteries", "cathode")$us_share), bpu(B("Batteries", "anode")$us_share), bpu(B("Batteries", "electrolyte")$us_share), bpu(B("Batteries", "separator")$us_share)),
+           sprintf("BNEF ETS Outlook 2026 (2025) cathode %s, anode %s, electrolyte %s, separator %s", bpu(o26("Cathode")), bpu(o26("Anode")), bpu(o26("Electrolyte")), bpu(o26("Separator")))),
+        extra_cav = "GCIM does not split cathode from anode and has no electrolyte or separator rows; FIG-S01a shows electrolyte and separator at their 2024 BNEF values, labelled."),
+  addf(sprintf("Battery metal refining has no 2025 source on one basis; in 2024 BNEF put the US at %s. FIG-S01a shows these 2024 values, labelled.",
+               paste(sprintf("%s of world %s capacity", bpu(bn$us_share[bn$tech == "Batteries" & bn$stage == "Refining"]), bname(bn[bn$tech == "Batteries" & bn$stage == "Refining", ])), collapse = "; ")),
+       round(100 * B("Batteries", "lithium")$us_share, 2), "% of world manufacturing capacity (US, 2024)", "United States", "2024", "SRC-1022", "Figures 1 and 3 (capacity by location, 2024)", BNEF_DS,
+       record = "Batteries | lithium; cobalt sulfate; nickel sulfate", exhibits = c("FIG-S01a", "FIG-S06"),
+       caveats = "GCIM's 2025 cobalt and nickel sulfate rows list only China, so they were not used. 0% values are reported zeros. BNEF subscription data: check redistribution before publication."))
 etp_cap <- function(k, label) addy(sprintf("IEA ETP 2026 puts world %s manufacturing capacity at %s %s installed as of November 2025, with %s %s committed (final investment decision or under construction) and %s %s at a preliminary stage to 2030.",
                                            label, k$inst, k$unit, k$com, k$unit, k$pre, k$unit),
                                    k$inst, k$unit, "World", "2025 (Nov 2025 cut-off); 2030 pipeline", "SRC-1021", ETP_LOC(k$ids), ETP_DS(k$ids), record = paste(k$ids, collapse = "; "),
@@ -305,7 +358,7 @@ f_etp_cap <- c(
   addy("IEA ETP 2026 reports that US solar PV module and cell manufacturing capacity expanded fivefold between 2022 and 2024 (India: threefold).",
        etv("ETP26-036"), "multiple of 2022 capacity", "United States", "2022-2024", "SRC-1021", ETP_LOC("ETP26-036"), ETP_DS("ETP26-036"), record = "ETP26-036",
        exhibits = "FIG-S01a", status = "ai_extracted", caveats = "Growth multiple only. Levels: BNEF 2024 (FACT-1001) and CIM 2025 (FACT-2196)."))
-CROSS_CAV <- "Cross-source, different dates and definitions; indicative only."
+CROSS_CAV <- "Cross-source, different dates and definitions; indicative only. Superseded as an estimate by the single-source GCIM 2025 shares (FACT-1001, FACT-1002); kept as a sensitivity."
 f_sens <- c(
   addy(sprintf("Sensitivity: CIM operating US module capacity in 2025 (%s GW/yr, FACT-2196) divided by IEA ETP 2026 world installed module capacity (%s TW/yr, November 2025) gives about %s.", formatC(cim_mod_gw, format = "f", digits = 1), etv("ETP26-001"), bpct(cim_mod_gw / (1000 * etv("ETP26-001")))),
        round(100 * cim_mod_gw / (1000 * etv("ETP26-001")), 1), "% (indicative US share of world module capacity)", "United States", "2025", "SRC-1010", "CIM/GCIM capacity (investment_momentum_tbl) over ETP 2026 p.196 Figure 4.9",
@@ -316,13 +369,22 @@ f_sens <- c(
   addy(sprintf("BNEF records %s GW of US solar module manufacturing capacity in 2024 and CIM records %s GW/yr operating in 2025 (FACT-2196); the two are consistent.", formatC(B("Solar", "modules")$us / 1000, format = "f", digits = 1), formatC(cim_mod_gw, format = "f", digits = 1)),
        round(B("Solar", "modules")$us / 1000, 1), "GW (US module capacity, BNEF 2024)", "United States", "2024-2025", "SRC-1022", "Figures 1 and 3; CIM capacity by status", paste(BNEF_DS, "; ", stages_ds("investment_momentum_tbl")),
        record = "Solar | modules", caveats = "Different sources and dates (end-2024 vs 2025 operating); consistency check, not a reconciliation."))
-for (i in which(!is.na(s01$value) & !(s01$src %in% c("SRC-1021", "SRC-1022")))) {
+f_gc_extra <- c(
+  gfact_z <- addz(sprintf("GCIM (current operational capacity, 2025) puts the US at %s of world zero-emission vehicle manufacturing capacity (%s of %s vehicles a year; China %s). This is capacity in the United States alone, unlike the IEA North America production share.",
+                          bpct(R1("Electric Vehicles", "ZEVs")$us_share), gnum(R1("Electric Vehicles", "ZEVs")$us, "vehicles"), gnum(R1("Electric Vehicles", "ZEVs")$world, "vehicles"), bpct(R1("Electric Vehicles", "ZEVs")$china_share)),
+                  round(100 * R1("Electric Vehicles", "ZEVs")$us_share, 2), "% of world ZEV manufacturing capacity (US, 2025)", "United States", "2025", "SRC-1026", "sheet mfg_ind_capacity, 'Current operational capacity'", GCIM_DS,
+                  record = "Zero Emission Vehicles | ZEVs", exhibits = c("FIG-S01a", "FIG-S06"), headline = TRUE, caveats = "Capacity, not production. World includes 'Not specified' capacity. GCIM licence: check terms before publication."),
+  addz(sprintf("GCIM (2025) puts the US at %s of world wind blade manufacturing capacity and %s of world battery module and pack capacity.", bpct(R1("Wind", "Blades")$us_share), bpct(R1("Batteries", "Modules")$us_share)),
+       round(100 * R1("Wind", "Blades")$us_share, 2), "% of world manufacturing capacity (US, 2025)", "United States", "2025", "SRC-1026", "sheet mfg_ind_capacity, 'Current operational capacity'", GCIM_DS,
+       record = "Wind | Blades; Batteries | Modules", exhibits = c("FIG-S01a", "FIG-S06"), caveats = "GCIM licence: check terms before publication."))
+for (i in which(!is.na(s01$value) & !(s01$src %in% c("SRC-1021", "SRC-1022", "SRC-1026")))) {
   r <- s01[i, ]
-  f_s01 <- c(f_s01, addf(sprintf("The US accounted for %s of world %s (%s).", r$label, sub(" \\(IEA GEVO 2026\\)", "", r$item), r$period), round(100 * r$value, 2), "% of world total",
-                         "United States", r$period, r$src, gsub("\n", " ", as.character(r$group)), stages_ds("major_supplier_shares_tbl"),
+  f_s01 <- c(f_s01, addf(if (r$src == "SRC-1002") sprintf("North America (IEA region: United States, Canada and Mexico) accounted for %s of world electric car production in %s; IEA GEVO 2026 does not give US-only production.", r$label, r$period)
+                         else sprintf("The US accounted for %s of world %s (%s).", r$label, r$item, r$period), round(100 * r$value, 2), "% of world total",
+                         if (r$src == "SRC-1002") "North America (IEA region)" else "United States", r$period, r$src, gsub("\n", " ", as.character(r$group)), stages_ds("major_supplier_shares_tbl"),
                          record = paste(r$tech, r$item, sep = " | "), exhibits = "FIG-S01a",
                          caveats = if (grepl("pipeline", r$item)) "Pipeline share counts announced capacity as recorded in the IEA extract; announced is not built." else if (grepl("capacity", r$item)) "IEA extract gives integer percentages; 0% may be rounding of a small positive share." else "",
-                         headline = r$item %in% c("Gas production", "Electric car production")))
+                         headline = r$item %in% c("Gas production")))
 }
 na_rows <- is.na(s01$value) & s01$src != "SRC-1021"; na_items <- s01$item[na_rows]
 f_s01 <- c(f_s01, addf(sprintf("The US is not separately listed (n/a, not zero) in the source tables for: %s.", paste(unique(paste0(na_items, " (", gsub("\n.*", "", s01$group[na_rows]), ")")), collapse = "; ")),
@@ -333,17 +395,18 @@ spec <- hb_figure("FIG-S01a", p, s01_tab, title = "US share of world production 
                   question = "What share of world production or manufacturing capacity does the US hold at each supply-chain node with a physical measure?",
                   units = "% of world total (capacity, tonnes of contained mineral, EJ/kb/d of fuel, TWh, vehicles)", period = "2023-2025 (latest per source)",
                   denominator = "World total of the same measure in the same source and year",
-                  source_note = sprintf("BloombergNEF, Energy Transition Supply Chains 2025, Figures 1 and 3 (manufacturing capacity by facility location, 2024; workbook file %s); IEA Energy Technology Perspectives 2026 (CC BY 4.0) p.259 (heat pumps, ETP26-012); IEA Global EV Outlook 2026; IEA Critical Minerals Dataset; Energy Institute Statistical Review 2026; OECD-NEA/IAEA Red Book 2026 Table 1.18; Ember Yearly Electricity Data (file %s). NEIS tables major_supplier_shares_tbl and market_share_manufacturing_tbl (stages 3c40c9d6, %s).",
-                                        FD$bnef, FD$ember, FD$major_supplier_shares_tbl),
+                  source_note = sprintf("Rhodium Group / MIT CEEPR, Clean Investment Monitor Global 2026 (Q4 2025 data), sheet mfg_ind_capacity, current operational capacity 2025 (file %s); BloombergNEF, Energy Transition Supply Chains 2025, Figures 1 and 3 (2024; workbook file %s); IEA Energy Technology Perspectives 2026 (CC BY 4.0) p.345 (electrolysers) and p.259 (heat pumps); IEA Global EV Outlook 2026 (North America region); IEA Critical Minerals Dataset; Energy Institute Statistical Review 2026; OECD-NEA/IAEA Red Book 2026 Table 1.18; Ember Yearly Electricity Data (file %s). NEIS tables major_supplier_shares_tbl and market_share_manufacturing_tbl (stages 3c40c9d6, %s).",
+                                        FD$gcim, FD$bnef, FD$ember, FD$major_supplier_shares_tbl),
                   caveats = c("Measures differ by node (capacity, mine output, generation), so bars are comparable only within a panel.",
-                              "Manufacturing capacity is BNEF 2024 nameplate capacity by facility location (not corporate parent), ordered by stage within each technology. A 0% bar (wafers, cobalt and nickel sulfate) is a reported zero, not missing. BNEF subscription data: check redistribution of derived shares before publication.",
-                              "Cross-checks: IEA ETP 2026 puts the US at 10% of electrolyser capacity (BNEF 12.0% of stacks); CIM's 51.9 GW/yr of operating modules in 2025 matches BNEF's 50.1 GW in 2024. Domestic shares of demand are in FIG-S02.",
+                              "Manufacturing capacity is GCIM 2025 current operational capacity by economy (blue). Nodes GCIM does not cover keep their 2024 values: battery electrolyte, separator and metal refining from BNEF ETS 2025 (light blue), electrolysers and heat pumps from IEA ETP 2026 (teal); every 2024 row is labelled (2024). A 0% bar is a reported zero.",
+                              "GCIM's world total includes capacity with location 'Not specified'. 'Current operational' excludes ramping plants, so for US battery cells GCIM reads below BNEF ETS Outlook 2026, and above it for modules and nacelles (R67; values in the local cross-check file). Licences: GCIM check terms; BNEF subscription, check redistribution of derived shares.",
+                              "The electric-car production row is the IEA North America region (US, Canada, Mexico), not the US alone; US-only ZEV manufacturing capacity is the GCIM row above it.",
                               "Heat pumps are an IEA ETP 2026 comparator outside the 11 AIB technologies (ai_extracted). The ETP 2024 shares this panel used before are in tables/ch01_etp2024_superseded.csv.",
                               "Copper, nickel and rare earths each serve several technologies; each mineral appears once here."),
                   verification_status = "ai_extracted",
                   explanation = "Shows the US share of the world total for each node where a physical production or capacity measure exists, from manufacturing capacity through mining, refining, fuels and generation.",
                   interpretation_risks = c("Capacity is not output; utilisation differs by product and country.", "Not listed in the IEA mineral tables is shown as n/a, not zero; a BNEF zero is a reported zero."),
-                  chapter = "1", body_h = 10.2, fact_ids = c(f_s01, f_etp_cap[1], f_etp_cap[7], "FACT-1503"), src_ids = c("SRC-1022", "SRC-1021", "SRC-1002", "SRC-1003", "SRC-1004", "SRC-1005", "SRC-1009", "SRC-1019"), script = SCRIPT)
+                  chapter = "1", body_h = 10.8, fact_ids = c(f_s01, f_gc_extra, f_etp_cap[1], f_etp_cap[7], "FACT-1503"), src_ids = c("SRC-1026", "SRC-1022", "SRC-1027", "SRC-1021", "SRC-1002", "SRC-1003", "SRC-1004", "SRC-1005", "SRC-1009", "SRC-1019"), script = SCRIPT)
 R$save(spec, "sectors")
 
 # FIG-S01b: US share of world exports by technology x stage (Atlas 2024)
@@ -398,8 +461,8 @@ fos$consumption <- fos$value_sur / (fos$value_ss / 100 - 1); fos$production <- f
 em_us <- ember[ember$Area == "United States" & ember$Year == 2025, ]
 gen <- em_us$`Generation (TWh)`[em_us$`Electricity source` == "Total generation"]; dem <- em_us$`Generation (TWh)`[em_us$`Electricity source` == "Demand"]
 s02 <- rbind(
-  data.frame(item = "Electric cars (units)", production = ev_prod * 1e6, demand = ev_sales * 1e6, unit = "vehicles", period = "2024", src = "SRC-1002",
-             note = "IEA GEVO: domestic production vs domestic sales"),
+  data.frame(item = "Electric cars, North America (units)", production = ev_prod * 1e6, demand = ev_sales * 1e6, unit = "vehicles", period = "2024", src = "SRC-1002",
+             note = "IEA GEVO 2026: production vs sales for the IEA North America region (United States, Canada, Mexico); GEVO gives no US-only production"),
   data.frame(item = paste(fos$tech, "(EJ)"), production = fos$production, demand = fos$consumption, unit = "EJ", period = as.character(fos$Year), src = "SRC-1004",
              note = "EI Statistical Review: production vs consumption (coal production from EIA where EI does not report)"),
   data.frame(item = "Electricity (TWh)", production = gen, demand = dem, unit = "TWh", period = "2025", src = "SRC-1009", note = "Ember: total generation vs demand"),
@@ -437,12 +500,14 @@ hb_write_csv(s02[, c("item", "production", "demand", "unit", "ratio", "basis", "
 f_s02 <- c()
 for (i in which(!is.na(s02$ratio) & s02$src != "SRC-1021")) {
   r <- s02[i, ]
-  f_s02 <- c(f_s02, addf(sprintf("US domestic production of %s was %s of domestic demand in %s (production %s %s; demand %s %s).", sub(" \\(.*", "", tolower(r$item)),
+  f_s02 <- c(f_s02, addf(if (r$src == "SRC-1002") sprintf("Electric car production in the IEA North America region (United States, Canada and Mexico) was %s of the region's electric car sales in %s (production %s; sales %s vehicles). IEA GEVO 2026 does not report US-only production.",
+                                                        hbs_pct(r$ratio, 1), r$period, hb_fmt(r$production), hb_fmt(r$demand))
+                         else sprintf("US domestic production of %s was %s of domestic demand in %s (production %s %s; demand %s %s).", sub(" \\(.*", "", tolower(r$item)),
                                  hbs_pct(r$ratio, 1), r$period, hb_fmt(r$production), r$unit, hb_fmt(r$demand), r$unit),
-                         round(100 * r$ratio, 1), "% of domestic demand", "United States", r$period, r$src, r$note,
+                         round(100 * r$ratio, 1), if (r$src == "SRC-1002") "% of regional sales" else "% of domestic demand", if (r$src == "SRC-1002") "North America (IEA region)" else "United States", r$period, r$src, r$note,
                          if (r$src == "SRC-1004") stages_ds("import_dependence_tbl") else if (r$src == "SRC-1002") stages_ds("market_share_manufacturing_tbl") else "Ember yearly electricity (stages raw)",
-                         exhibits = "FIG-S02", headline = r$item == "Electric cars (units)",
-                         caveats = if (r$src == "SRC-1004") "Consumption derived from EI self-sufficiency and surplus fields in import_dependence_tbl." else ""))
+                         exhibits = "FIG-S02", headline = r$item == "Electric cars, North America (units)",
+                         caveats = if (r$src == "SRC-1004") "Consumption derived from EI self-sufficiency and surplus fields in import_dependence_tbl." else if (r$src == "SRC-1002") "Regional figure, not the US alone; corrected 2026-12-16 (earlier versions called it US production). For US-only manufacturing capacity see the GCIM ZEV share (FACT-1532)." else ""))
 }
 # ETP 2026 domestic-share facts (explicit ids in the free range)
 f_s02 <- c(f_s02,
@@ -468,7 +533,7 @@ spec <- hb_figure("FIG-S02", p, s02[, c("item", "production", "demand", "unit", 
                   caveats = c("Blue bars are computed from production and demand levels; teal bars are shares as published by IEA ETP 2026, with no levels.",
                               "IEA's battery-cell share counts domestic production 'eligible for financial support' (p.192 wording); the module share is of supply. 2025e values are IEA estimates from trade data for the first three quarters of 2025.",
                               "Wind nacelles (observed), grid equipment, uranium and critical minerals have no consistent production/demand pair in the baseline or in ETP 2026 (n/a, not zero).",
-                              "EV production includes vehicles later exported."),
+                              "The electric-car row is the IEA North America region (US, Canada, Mexico), not the US alone, and production includes vehicles later exported."),
                   verification_status = "ai_extracted",
                   explanation = "Compares domestic output with domestic use for electric cars, fossil fuels and electricity, adds the IEA ETP 2026 domestic shares for PV modules, battery cells and wind blades, and shows the remaining gaps.",
                   interpretation_risks = c("A ratio above 100% means net exports in volume terms, not that every product grade is self-supplied.", "IEA shares and computed ratios use different denominators (supply vs demand); compare within a row only."),
@@ -721,13 +786,19 @@ for (i in seq_len(nrow(by_stage))) f_bal <- c(f_bal, addf(sprintf("US %s trade i
 # FIG-S06: global concentration of production / capacity
 # ------------------------------------------------------------------------------------------------------------
 cat("FIG-S06\n")
-# Manufacturing capacity, 2024: BNEF (SRC-1022) for 14 products. Top three = China plus the next two of US, Europe, Japan and
-# South Korea (ROW is not one producer and is excluded). Heat pumps (ETP comparator) and two production rows from IEA ETP 2026.
-BN_GRP <- "Manufacturing capacity (BNEF, 2024)"; ETP_CAP_GRP <- "Heat pumps (IEA ETP 2026)"; ETP_PROD_GRP <- "Production (IEA ETP 2026, 2024)"
-bs6 <- bn[order(match(bn$tech, c("Solar", "Batteries", "Wind", "Green Hydrogen")), -match(bn$stage, c("Refining", "Components", "Assembly"))), ]
-TECH_SHORT6 <- c(Solar = "Solar", Batteries = "Battery", Wind = "Wind", `Green Hydrogen` = "Hydrogen")
+# Manufacturing capacity: GCIM 2025 (SRC-1026) top three economies, China and US for the products GCIM covers (real countries;
+# 'Not specified' capacity counts in the world total only). BNEF 2024 rows (top three = China plus the next two of US, Europe,
+# Japan and South Korea; ROW excluded) for nodes GCIM does not cover. Heat pumps and two production rows from IEA ETP 2026.
+GC_GRP <- "Manufacturing capacity (GCIM, 2025)"; BN_GRP <- "Manufacturing capacity, nodes without a 2025 source (BNEF, 2024)"
+ETP_CAP_GRP <- "Heat pumps (IEA ETP 2026)"; ETP_PROD_GRP <- "Production (IEA ETP 2026, 2024)"
+gr6 <- gr[order(match(gr$tech, c("Solar", "Batteries", "Wind", "Electric Vehicles")), -match(gr$stage, c("Refining", "Components", "Assembly"))), ]
+bs6 <- bn[bn$label %in% c("electrolyte", "separator", "lithium", "cobalt sulfate", "nickel sulfate", "electrolyser stacks"), ]
+cap1 <- function(nm) paste0(toupper(substr(nm, 1, 1)), substring(nm, 2))
+GNAME <- function(r) cap1(paste0(c(Solar = "solar ", Batteries = "battery ", Wind = "wind ", `Electric Vehicles` = "")[r$tech], r$label))
 etp_conc <- rbind(
-  data.frame(group = BN_GRP, item = { nm <- bname(bs6); paste0(toupper(substr(nm, 1, 1)), substring(nm, 2), " capacity") }, top1 = bs6$top1, top1_share = bs6$top1_share, top3_share = bs6$top3_share,
+  data.frame(group = GC_GRP, item = paste(GNAME(gr6), "capacity"), top1 = gr6$top1, top1_share = gr6$top1_share, top3_share = gr6$top3_share,
+             china_share = gr6$china_share, us_share = gr6$us_share, period = "2025", src = "SRC-1026", stringsAsFactors = FALSE),
+  data.frame(group = BN_GRP, item = paste(cap1(bname(bs6)), "capacity"), top1 = bs6$top1, top1_share = bs6$top1_share, top3_share = bs6$top3_share,
              china_share = bs6$china_share, us_share = bs6$us_share, period = "2024", src = "SRC-1022", stringsAsFactors = FALSE),
   data.frame(group = c(ETP_CAP_GRP, ETP_PROD_GRP, ETP_PROD_GRP), item = c("Heat pump capacity", "Cathode active material production", "Battery cell production"), top1 = "China",
              top1_share = c(etv("ETP26-013"), etv("ETP26-019"), etv("ETP26-018")) / 100, top3_share = c(etv("ETP26-013") + etv("ETP26-012") + 20, NA, NA) / 100,
@@ -772,11 +843,16 @@ cfact <- function(rows, lead, headline = FALSE)
        round(100 * rows$top3_share[1], 1), "% of world manufacturing capacity (top three)", "World", "2024", "SRC-1022", "Figures 1 and 3 (capacity by location, 2024)", BNEF_DS,
        record = paste(rows$tech, rows$label, sep = " | ", collapse = "; "), exhibits = "FIG-S06", headline = headline,
        caveats = "Top three = China plus the next two of US, Europe, Japan and South Korea; ROW is not one producer and is excluded. Europe is a region. Facility location, not parent company. BNEF subscription data: check redistribution before publication.")
+gfact6 <- function(rows, lead, headline = FALSE)
+  addf(sprintf("%s: %s.", lead, paste(sprintf("%s, top three %s (%s), China %s, US %s", tolower(GNAME(rows)), bpct(rows$top3_share), rows$top3, bpct(rows$china_share), bpu(rows$us_share)), collapse = "; ")),
+       round(100 * rows$top3_share[1], 1), "% of world manufacturing capacity (top three economies, 2025)", "World", "2025", "SRC-1026", "sheet mfg_ind_capacity, 'Current operational capacity'", GCIM_DS,
+       record = paste(rows$gtech, rows$product, sep = " | ", collapse = "; "), exhibits = "FIG-S06", headline = headline,
+       caveats = "Top three are individual economies. Capacity whose location GCIM records as 'Not specified' is in the world total but is never a country row. GCIM licence: check terms before publication.")
 f_s06 <- c(
-  cfact(bn[bn$tech == "Solar", ], "BNEF manufacturing capacity by facility location in 2024, solar", TRUE),
-  cfact(bn[bn$tech == "Batteries" & bn$stage != "Refining", ], "BNEF manufacturing capacity by facility location in 2024, lithium-ion batteries", TRUE),
-  cfact(bn[bn$tech == "Batteries" & bn$stage == "Refining", ], "BNEF manufacturing capacity by facility location in 2024, battery metal refining"),
-  cfact(bn[bn$tech %in% c("Wind", "Green Hydrogen"), ], "BNEF manufacturing capacity by facility location in 2024, wind and hydrogen"))
+  gfact6(gr[gr$tech == "Solar", ], "GCIM current operational manufacturing capacity in 2025, solar", TRUE),
+  gfact6(gr[gr$tech == "Batteries", ], "GCIM current operational manufacturing capacity in 2025, batteries", TRUE),
+  gfact6(gr[gr$tech %in% c("Wind", "Electric Vehicles"), ], "GCIM current operational manufacturing capacity in 2025, wind and zero-emission vehicles"),
+  cfact(bs6, "Nodes without a 2025 source; BNEF manufacturing capacity by facility location in 2024"))
 f_s06 <- c(f_s06,
   addy(sprintf("IEA ETP 2026 puts China's share of global solar PV manufacturing capacity in 2024 at around %s%% for modules and about %s%% for wafers. ETP 2026 does not state the top-three or US shares.", etv("ETP26-014"), etv("ETP26-015")),
        etv("ETP26-014"), "% of global manufacturing capacity (China)", "China", "2024", "SRC-1021", ETP_LOC("ETP26-014"), ETP_DS(c("ETP26-014", "ETP26-015")),
@@ -798,7 +874,7 @@ f_s06 <- c(f_s06,
   addx(sprintf("IEA ETP 2026 reports that China produced %s%% of the world's solar PV modules and %s%% of upstream wafers and polysilicon in 2024.", etv("ETP26-022"), etv("ETP26-023")),
        etv("ETP26-022"), "% of global production (China)", "China", "2024", "SRC-1021", ETP_LOC("ETP26-022"), ETP_DS(c("ETP26-022", "ETP26-023")),
        record = "ETP26-022; ETP26-023", status = "ai_extracted", caveats = "Production share (p.217), distinct from the capacity shares on p.272."))
-for (i in which(!(s06$src %in% c("SRC-1021", "SRC-1022")))) { r <- s06[i, ]
+for (i in which(!(s06$src %in% c("SRC-1021", "SRC-1022", "SRC-1026")))) { r <- s06[i, ]
   f_s06 <- c(f_s06, addf(sprintf("The three largest producers held %s of world %s (%s); the largest was %s (%s)%s.", hbs_pct(r$top3_share), tolower(r$item), r$period, r$top1, hbs_pct(r$top1_share),
                                  if (!is.na(r$china_share) && r$top1 != "China") paste0(" and China held ", hbs_pct(r$china_share)) else ""),
                          round(100 * r$top3_share, 1), "% of world total", "World", r$period, r$src, as.character(r$group),
@@ -809,14 +885,16 @@ spec <- hb_figure("FIG-S06", p, s06, title = "Global concentration of production
                   subtitle = "Share of world total held by the three largest producers, with China and the US marked; latest year per source",
                   question = "How concentrated is world production or manufacturing capacity at each node, and where do China and the US sit?",
                   units = "% of world total", period = "2023-2025", denominator = "World total of the same measure",
-                  source_note = sprintf("BloombergNEF, Energy Transition Supply Chains 2025, Figures 1 and 3 (manufacturing capacity by facility location, 2024; workbook file %s); IEA Energy Technology Perspectives 2026 (CC BY 4.0) p.259 (heat pumps) and p.244 (production); IEA Critical Minerals Dataset (mining, refining); Energy Institute Statistical Review 2026; OECD-NEA/IAEA Red Book 2026. NEIS major_supplier_shares_tbl (stages 3c40c9d6, %s).", FD$bnef, FD$major_supplier_shares_tbl),
-                  caveats = c("BNEF manufacturing rows: top three = China plus the next two of US, Europe, Japan and South Korea; BNEF's ROW is not one producer and is excluded. Europe is a region, which raises its rank against single countries. A US marker at 0% is a reported zero. BNEF subscription data: check redistribution before publication.",
-                              "IEA ETP 2026 China capacity shares agree with BNEF within rounding (modules 80% vs 79.9%, wafers 95% vs 96.0%, cells 85% vs 82.3%; FACT-1525, FACT-1526).",
+                  source_note = sprintf("Rhodium Group / MIT CEEPR, Clean Investment Monitor Global 2026 (Q4 2025 data), sheet mfg_ind_capacity, current operational capacity 2025 (file %s); BloombergNEF, Energy Transition Supply Chains 2025, Figures 1 and 3 (2024; workbook file %s); IEA Energy Technology Perspectives 2026 (CC BY 4.0) p.259 (heat pumps) and p.244 (production); IEA Critical Minerals Dataset (mining, refining); Energy Institute Statistical Review 2026; OECD-NEA/IAEA Red Book 2026. NEIS major_supplier_shares_tbl (stages 3c40c9d6, %s).", FD$gcim, FD$bnef, FD$major_supplier_shares_tbl),
+                  caveats = c("GCIM 2025 rows: top three are individual economies; capacity with location 'Not specified' is in the world total only. GCIM licence: check terms before publication.",
+                              "BNEF 2024 rows (nodes without a 2025 source): top three = China plus the next two of US, Europe, Japan and South Korea; BNEF's ROW is not one producer and is excluded. Europe is a region, which raises its rank against single countries. A US marker at 0% is a reported zero. BNEF subscription data: check redistribution before publication.",
+                              sprintf("China, three sources: modules GCIM 2025 %s, BNEF 2024 79.9%%, IEA 2024 about 80%%; wafers %s, 96.0%%, about 95%%; battery cells %s, 82.3%%, about 85%% (FACT-1525, FACT-1526).",
+                                      bpct(R1("Solar", "Modules")$china_share), bpct(R1("Solar", "Wafers")$china_share), bpct(R1("Batteries", "Cells")$china_share)),
                               "Heat pumps (ETP comparator outside the 11 AIB technologies): bar = sum of the three producers ETP 2026 names (China, US, EU). The two 'Production' rows are ETP 2026 production shares; their top three and US share are not stated (grey, n/a, not zero).",
                               "Rest-of-world rows are excluded from the top three. ETP 2024 capacity shares used before are in tables/ch01_etp2024_superseded.csv."),
                   verification_status = "ai_extracted", explanation = "Bars show the combined share of the three largest producers where the source states it (grey = not stated); markers show China (orange) and the US (navy).",
                   interpretation_risks = c("Production concentration is not trade concentration; ownership of foreign assets is not captured."),
-                  chapter = "1", body_h = 7.4, fact_ids = Filter(function(id) grepl("FIG-S06", FACTS[[id]]$exhibit_ids), f_s06), src_ids = c("SRC-1022", "SRC-1021", "SRC-1003", "SRC-1004", "SRC-1005", "SRC-1019"), script = SCRIPT)
+                  chapter = "1", body_h = 7.8, fact_ids = Filter(function(id) grepl("FIG-S06", FACTS[[id]]$exhibit_ids), f_s06), src_ids = c("SRC-1026", "SRC-1022", "SRC-1021", "SRC-1003", "SRC-1004", "SRC-1005", "SRC-1019"), script = SCRIPT)
 R$save(spec, "sectors")
 
 # reserves table (USGS) for chapter 1 facts
@@ -1243,33 +1321,38 @@ U <- function(id) { v <- bu$value[bu$bnef_id == id]; if (length(v) != 1) stop("B
 yr_num <- function(y) ifelse(y == "2026-08", 2026 + 7 / 12, suppressWarnings(as.numeric(sub("e$", "", y))))
 VT <- c(rep = "Reported or commissioned", fc = "Forecast made earlier", xs = "Cross-source indicative ratio")
 SER <- c(ets = "BNEF ETS 2025, Figure 1 (2024)", nac = "BNEF nacelle factory database (May 2026)", bat = "BNEF risk-adjusted battery outlook (data 2025-04-16)",
-         xs = "US (CIM or BNEF) / IEA ETP 2026 world")
+         xs = "US (BNEF c-Si) / IEA ETP 2026 world", gc = "GCIM current operational (2025)", o26 = "BNEF ETS Outlook 2026, Figure 7 (2025)")
 tl <- rbind(
   data.frame(tech = "Solar modules", year = "2024", us = B("Solar", "modules")$us / 1000, world = B("Solar", "modules")$world / 1000, unit = "GW", type = VT[["rep"]], series = SER[["ets"]], src = "SRC-1022", ids = "FACT-1001"),
-  data.frame(tech = "Solar modules", year = "2025", us = cim_mod_gw, world = 1000 * etv("ETP26-001"), unit = "GW", type = VT[["xs"]], series = SER[["xs"]], src = "SRC-1010; SRC-1021", ids = "FACT-1522"),
+  data.frame(tech = c("Solar modules", "Battery cells", "Wind nacelles"), year = "2025", us = c(R1("Solar", "Modules")$us, R1("Batteries", "Cells")$us / 1000, R1("Wind", "Nacelles")$us),
+             world = c(R1("Solar", "Modules")$world, R1("Batteries", "Cells")$world / 1000, R1("Wind", "Nacelles")$world), unit = c("GW", "TWh", "GW"), type = VT[["rep"]], series = SER[["gc"]], src = "SRC-1026", ids = c("FACT-1001", "FACT-1002", "FACT-1003")),
+  data.frame(tech = c("Solar modules", "Battery cells", "Wind nacelles"), year = "2025", us = c(O26("Modules"), O26("Battery cells") / 1000, O26("Nacelles") / 1000),
+             world = c(O26("Modules", "World"), O26("Battery cells", "World") / 1000, O26("Nacelles", "World") / 1000), unit = c("GW", "TWh", "GW"), type = VT[["rep"]], series = SER[["o26"]], src = "SRC-1027", ids = "BNEF Outlook 2026 Figure 7"),
   data.frame(tech = "Solar modules", year = "2026-08", us = U("BNU-021"), world = 1000 * etv("ETP26-001"), unit = "GW (c-Si only)", type = VT[["xs"]], series = SER[["xs"]], src = "SRC-1025; SRC-1021", ids = "BNU-021; ETP26-001"),
   data.frame(tech = "Battery cells", year = "2024", us = B("Batteries", "cells")$us / 1e6, world = B("Batteries", "cells")$world / 1e6, unit = "TWh", type = VT[["rep"]], series = SER[["ets"]], src = "SRC-1022", ids = "FACT-1002"),
   data.frame(tech = "Battery cells", year = c("2024", "2025", "2026"), us = c(U("BNU-011"), U("BNU-012"), U("BNU-013")), world = c(U("BNU-014"), U("BNU-015"), U("BNU-016")), unit = "TWh",
              type = VT[c("rep", "fc", "fc")], series = SER[["bat"]], src = "SRC-1024", ids = c("BNU-011; BNU-014", "BNU-012; BNU-015", "BNU-013; BNU-016")),
-  data.frame(tech = "Battery cells", year = "2025", us = cim_cell_gwh / 1000, world = etv("ETP26-005"), unit = "TWh", type = VT[["xs"]], series = SER[["xs"]], src = "SRC-1010; SRC-1021", ids = "FACT-1523"),
   data.frame(tech = "Wind nacelles", year = "2024", us = B("Wind", "nacelles")$us / 1000, world = B("Wind", "nacelles")$world / 1000, unit = "GW", type = VT[["rep"]], series = SER[["ets"]], src = "SRC-1022", ids = "FACT-1003"),
   data.frame(tech = "Wind nacelles", year = c("2023", "2024", "2025", "2026e"), us = c(U("BNU-001"), U("BNU-002"), U("BNU-003"), U("BNU-004")), world = c(U("BNU-005"), U("BNU-006"), U("BNU-007"), U("BNU-008")), unit = "GW",
              type = VT[c("rep", "rep", "rep", "fc")], series = SER[["nac"]], src = "SRC-1023", ids = c("BNU-001; BNU-005", "BNU-002; BNU-006", "BNU-003; BNU-007", "BNU-004; BNU-008")))
 tl$share <- tl$us / tl$world
 tl$basis <- c(ets = "ETS 2025 capacity by facility location, end-2024", nac = "nacelle factory database, nameplate by year (2026e includes capacity expected to be commissioned)",
-              bat = "risk-adjusted cumulative capacity; 2024 commissioned, 2025-2026 forecast as of April 2025", xs = "cross-source ratio: different dates and definitions; indicative only")[match(tl$series, SER)]
+              bat = "risk-adjusted cumulative capacity; 2024 commissioned, 2025-2026 forecast as of April 2025", xs = "cross-source ratio: different dates and definitions; indicative only",
+              gc = "GCIM current operational capacity by economy, 2025; world includes 'Not specified'", o26 = "BNEF capacity by facility location, 2025; world = sum of six regions")[match(tl$series, SER)]
 tl$basis[tl$year == "2026-08"] <- "cross-source ratio: BNEF US operational c-Si modules (Aug 2026) / ETP 2026 world installed (Nov 2025); different dates; c-Si only; indicative"
-tl$x <- yr_num(tl$year) + c(-0.09, 0.09, 0, 0.18)[match(tl$series, SER)]
+tl$x <- yr_num(tl$year) + c(-0.12, 0.12, 0, 0, -0.27, 0.27)[match(tl$series, SER)]
 tl$tech <- factor(tl$tech, levels = c("Solar modules", "Battery cells", "Wind nacelles"))
 hb_write_csv(tl[, c("tech", "year", "share", "us", "world", "unit", "type", "series", "basis", "src", "ids")], file.path(P$tables, "ch01_us_manufacturing_capacity_share_timeline.csv"))
 ln <- tl[tl$series %in% SER[c("nac", "bat")], ]
 p <- ggplot(tl, aes(x, share)) +
   geom_line(data = ln, aes(group = series, colour = series), linewidth = 0.5) +
   geom_point(aes(colour = series, shape = type, fill = series), size = 2.4, stroke = 0.8) +
-  geom_text(data = tl[!(tl$series == SER[["bat"]] & tl$year == "2024"), ], aes(label = bpct(share), colour = series, vjust = ifelse(series == SER[["ets"]], 2.1, -1.1)), size = TXT_S, family = FAM, show.legend = FALSE) +
+  geom_text(data = tl[!(tl$series == SER[["bat"]] & tl$year == "2024") & !(tl$series %in% SER[c("gc", "o26")]), ], aes(label = bpct(share), colour = series, vjust = ifelse(series == SER[["ets"]], 2.1, -1.1)), size = TXT_S, family = FAM, show.legend = FALSE) +
+  geom_text(data = tl[tl$series == SER[["gc"]], ], aes(label = bpct(share), colour = series), vjust = -1.1, size = TXT_S, family = FAM, show.legend = FALSE) +
+  geom_text(data = tl[tl$series == SER[["o26"]], ], aes(label = bpct(share), colour = series), vjust = 2.1, size = TXT_S, family = FAM, show.legend = FALSE) +
   scale_shape_manual(values = stats::setNames(c(21, 1, 2), VT), name = NULL) +
-  scale_colour_manual(values = stats::setNames(c(HB_NEIS[["blue"]], HB_NEIS[["navy"]], HB_NEIS[["green"]], HB_NEIS[["orange"]]), SER), name = NULL) +
-  scale_fill_manual(values = stats::setNames(c(HB_NEIS[["blue"]], HB_NEIS[["navy"]], HB_NEIS[["green"]], HB_NEIS[["orange"]]), SER), guide = "none") +
+  scale_colour_manual(values = stats::setNames(c(HB_NEIS[["blue"]], HB_NEIS[["navy"]], HB_NEIS[["green"]], HB_NEIS[["grey"]], HB_NEIS[["orange"]], HB_NEIS[["purple"]]), SER), name = NULL) +
+  scale_fill_manual(values = stats::setNames(c(HB_NEIS[["blue"]], HB_NEIS[["navy"]], HB_NEIS[["green"]], HB_NEIS[["grey"]], HB_NEIS[["orange"]], HB_NEIS[["purple"]]), SER), guide = "none") +
   scale_x_continuous(breaks = 2023:2026, labels = c("2023", "2024", "2025", "2026"), limits = c(2022.7, 2027)) +
   scale_y_continuous(labels = function(x) paste0(round(100 * x), "%"), breaks = seq(0, 0.08, 0.02), limits = c(0, 0.09), expand = c(0, 0)) +
   facet_wrap(~tech, nrow = 1) + labs(x = NULL, y = "US share of world manufacturing capacity") + thm("y") +
@@ -1296,21 +1379,22 @@ f_s01c <- c(
        round(100 * U("BNU-021") / (1000 * etv("ETP26-001")), 1), "% (indicative US share of world module capacity)", "United States", "2026-08", "SRC-1025", "BNEF 'Domestic manufacturing' over ETP 2026 p.196 Figure 4.9",
        paste("data/reference/handbook/bnef_capacity_updates.csv (BNU-021); ", ETP_DS("ETP26-001")), record = "BNU-021; ETP26-001", exhibits = "FIG-S01c", status = "ai_extracted",
        caveats = "Cross-source, different dates (Aug 2026 vs Nov 2025), c-Si only; indicative."))
-for (id in c("FACT-1001", "FACT-1002", "FACT-1003", "FACT-1522", "FACT-1523")) FACTS[[id]]$exhibit_ids <- paste(c(setdiff(strsplit(FACTS[[id]]$exhibit_ids, ";")[[1]], ""), "FIG-S01c"), collapse = ";")
+for (id in c("FACT-1001", "FACT-1002", "FACT-1003")) FACTS[[id]]$exhibit_ids <- paste(c(setdiff(strsplit(FACTS[[id]]$exhibit_ids, ";")[[1]], ""), "FIG-S01c"), collapse = ";")
 spec <- hb_figure("FIG-S01c", p, tl[, c("tech", "year", "share", "us", "world", "unit", "type", "series", "basis", "src", "ids")],
                   title = "US share of world manufacturing capacity since 2024: solar modules, battery cells and wind nacelles",
-                  subtitle = "Filled = reported or commissioned; open circle = forecast made earlier; triangle = cross-source indicative ratio",
+                  subtitle = "Filled = reported or commissioned; open circle = forecast made earlier; grey triangle = cross-source indicative ratio",
                   question = "How has the US share of world manufacturing capacity for solar modules, battery cells and wind nacelles changed since 2024, and how firm are the latest estimates?",
                   units = "% of world manufacturing capacity (GW or TWh)", period = "2023-2026 (August 2026 for solar)", denominator = "World capacity of the same product in the same source; for cross-source ratios, IEA ETP 2026 world installed capacity (p.196, Figure 4.9)",
-                  source_note = "BloombergNEF: Energy Transition Supply Chains 2025, sheet 'Figures 1, 3' (2024); 'Global Wind Turbine Nacelle Manufacturing Capacity 2026', sheet 'Manufacturing capacity database' (data 2026-05-26); 'Risk-Adjusted Battery Manufacturing Outlook Under Strain', sheet 'Figure 5' (data 2025-04-16); 'US Favors Local Solar Manufacturers With Higher Tariffs', sheet 'Domestic manufacturing' (2026-08). IEA Energy Technology Perspectives 2026 (CC BY 4.0) p.196 Figure 4.9 for cross-source denominators; Clean Investment Monitor (FACT-2196, FACT-2200). Transcribed in data/reference/handbook/bnef_capacity_updates.csv.",
+                  source_note = "Rhodium Group / MIT CEEPR, Clean Investment Monitor Global 2026, sheet mfg_ind_capacity (current operational, 2025). BloombergNEF: Energy Transition Supply Chains Outlook 2026, sheet 'Figure 7' (2025; file dated 2026-05-27); Energy Transition Supply Chains 2025, sheet 'Figures 1, 3' (2024); 'Global Wind Turbine Nacelle Manufacturing Capacity 2026', sheet 'Manufacturing capacity database' (data 2026-05-26); 'Risk-Adjusted Battery Manufacturing Outlook Under Strain', sheet 'Figure 5' (data 2025-04-16); 'US Favors Local Solar Manufacturers With Higher Tariffs', sheet 'Domestic manufacturing' (2026-08). IEA Energy Technology Perspectives 2026 (CC BY 4.0) p.196 Figure 4.9 for cross-source denominators; Clean Investment Monitor (FACT-2196, FACT-2200). Transcribed in data/reference/handbook/bnef_capacity_updates.csv.",
                   caveats = c(sprintf("Wind 2024 appears twice: %s in ETS 2025 Figure 1 and %s in the May 2026 nacelle database (different vintages; nacelle data corrected May 2025). Neither is preferred.", bpct(B("Wind", "nacelles")$us_share), bpct(U("BNU-002") / U("BNU-006"))),
                               "Battery 2025 and 2026 values are risk-adjusted forecasts made in April 2025; nacelle 2026e includes capacity expected to be commissioned.",
-                              "Solar has no BNEF world total by location after 2024: 2025 (CIM / ETP) and 2026-08 (BNEF c-Si / ETP) points are cross-source ratios with different dates and definitions, indicative only.",
+                              sprintf("2025 now has single-source shares from GCIM (current operational) and BNEF ETS Outlook 2026 (Figure 7), so the 2025 cross-source CIM/ETP triangles were dropped (they remain as sensitivity facts FACT-1522, FACT-1523). The August 2026 solar point (BNEF c-Si / ETP world, about %s) is kept as a demoted grey triangle: cross-source, different dates, c-Si only.", bpct(U("BNU-021") / (1000 * etv("ETP26-001")))),
+                              "GCIM 'current operational' excludes ramping plants, so it can read below BNEF for fast-growing US nodes (battery cells 6.4% vs 7.1%).",
                               "BloombergNEF subscription data: terms and conditions apply; check redistribution of derived shares before publication. Values transcribed by an AI agent (ai_extracted)."),
                   verification_status = "ai_extracted", explanation = "Each panel shows the US share of world capacity by year and source; marker shape shows how firm each value is.",
                   interpretation_risks = c("Points from different series are not a single time series; compare within a series.", "Capacity is not output."),
-                  status = "partial", chapter = "1", body_h = 3.6, fact_ids = c("FACT-1001", "FACT-1002", "FACT-1003", "FACT-1522", "FACT-1523", f_s01c),
-                  src_ids = c("SRC-1022", "SRC-1023", "SRC-1024", "SRC-1025", "SRC-1021", "SRC-1010"), script = SCRIPT)
+                  status = "partial", chapter = "1", body_h = 3.6, fact_ids = c("FACT-1001", "FACT-1002", "FACT-1003", f_s01c),
+                  src_ids = c("SRC-1026", "SRC-1027", "SRC-1022", "SRC-1023", "SRC-1024", "SRC-1025", "SRC-1021"), script = SCRIPT)
 R$save(spec, "sectors")
 
 # ------------------------------------------------------------------------------------------------------------
@@ -1397,23 +1481,23 @@ brief1 <- c(
   "## Exhibits", ex_tab("1"), "",
   "Analytical tables (chapter 1):", tables_md(1), "",
   "## Relevant patterns",
-  sprintf("- US physical shares are highest in fuels (gas production %s of world, oil %s) and lowest in most mineral refining (FIG-S01a). In BNEF 2024 manufacturing capacity the US holds %s of solar modules, %s of battery cells, %s of wind nacelles and %s of electrolyser stacks, but %s of solar cells and 0%% of wafers (FIG-S01a); IEA ETP 2026 gives 10%% for electrolysers and 25%% for heat pumps.",
-          hbs_pct(s01$value[s01$item == "Gas production"]), hbs_pct(s01$value[s01$item == "Oil production"]), bpct(B("Solar", "modules")$us_share), bpct(B("Batteries", "cells")$us_share),
-          bpct(B("Wind", "nacelles")$us_share), bpct(B("Green Hydrogen", "electrolyser stacks")$us_share), bpct(B("Solar", "cells")$us_share, 2)),
-  sprintf("- Since 2024 (FIG-S01c): the US share of world nacelle capacity edges down in BNEF's factory database (%s in 2023, %s in 2025, %s in 2026e) as China's capacity grows faster; BNEF's April 2025 forecasts put the US battery cell share rising from %s (2024) to %s (2026); solar module shares after 2024 exist only as cross-source ratios (about %s in 2025 and %s in August 2026), not on one basis.",
-          bpct(U("BNU-001") / U("BNU-005")), bpct(U("BNU-003") / U("BNU-007")), bpct(U("BNU-004") / U("BNU-008")), bpct(U("BNU-011") / U("BNU-014")), bpct(U("BNU-013") / U("BNU-016")),
-          bpct(cim_mod_gw / (1000 * etv("ETP26-001"))), bpct(U("BNU-021") / (1000 * etv("ETP26-001")))),
+  sprintf("- US physical shares are highest in fuels (gas production %s of world, oil %s) and lowest in most mineral refining (FIG-S01a). In GCIM 2025 current operational manufacturing capacity the US holds %s of solar modules, %s of battery cells, %s of wind nacelles and %s of zero-emission vehicles, but %s of solar cells and %s of wafers (FIG-S01a); IEA ETP 2026 gives 10%% for electrolysers and 25%% for heat pumps (2024).",
+          hbs_pct(s01$value[s01$item == "Gas production"]), hbs_pct(s01$value[s01$item == "Oil production"]), bpct(R1("Solar", "Modules")$us_share), bpct(R1("Batteries", "Cells")$us_share),
+          bpct(R1("Wind", "Nacelles")$us_share), bpct(R1("Electric Vehicles", "ZEVs")$us_share), bpu(R1("Solar", "Cells")$us_share), bpu(R1("Solar", "Wafers")$us_share)),
+  sprintf("- Since 2024 (FIG-S01c): for 2025, GCIM gives the US %s of module, %s of cell and %s of nacelle capacity, against %s, %s and %s in BNEF ETS Outlook 2026; the US nacelle share edges down in BNEF's factory database (%s in 2023, %s in 2026e) as China's capacity grows faster, and BNEF's April 2025 forecasts put the US cell share rising to %s in 2026.",
+          bpct(R1("Solar", "Modules")$us_share), bpct(R1("Batteries", "Cells")$us_share), bpct(R1("Wind", "Nacelles")$us_share), bpct(o26("Modules")), bpct(o26("Battery cells")), bpct(o26("Nacelles")),
+          bpct(U("BNU-001") / U("BNU-005")), bpct(U("BNU-004") / U("BNU-008")), bpct(U("BNU-013") / U("BNU-016"))),
   sprintf("- IEA ETP 2026 domestic shares: US PV module supply met by domestic production rose from around %s%% (2023) to about %s%% (2025e); domestic production eligible for financial support met almost %s%% of US cell demand in 2024 and %s%% in 2025e; %s%% of US blade demand was met domestically in 2024, with Mexico supplying about %s%% (FIG-S02).",
           etv("ETP26-027"), etv("ETP26-028"), etv("ETP26-029"), etv("ETP26-030"), etv("ETP26-033"), etv("ETP26-035")),
-  sprintf("- Electric cars: US production equalled %s of US sales in 2024 (FIG-S02).", hbs_pct(ev_prod / ev_sales)),
+  sprintf("- Electric cars: production in the IEA North America region equalled %s of the region's sales in 2024 (FIG-S02); GCIM puts the US alone at %s of world zero-emission vehicle manufacturing capacity in 2025.", hbs_pct(ev_prod / ev_sales), bpct(R1("Electric Vehicles", "ZEVs")$us_share)),
   sprintf("- Solar and wind generation grew from %s TWh and %s TWh in 2015 to %s TWh and %s TWh in 2025 while coal fell from %s TWh to %s TWh (FIG-S03a).",
           round(gy("Solar", 2015)), round(gy("Wind", 2015)), round(gy("Solar", 2025)), round(gy("Wind", 2025)), round(gy("Coal", 2015)), round(gy("Coal", 2025))),
   sprintf("- Estimated actual clean-technology manufacturing investment rose from US$%s in 2018 to US$%s in 2024 and US$%s in 2025 (2024 dollars); batteries are the largest category (FIG-S04a).",
           hb_fmt(tot_y$usd_m[tot_y$year == 2018] * 1e6), hb_fmt(tot_y$usd_m[tot_y$year == 2024] * 1e6), hb_fmt(tot_y$usd_m[tot_y$year == 2025] * 1e6)),
   sprintf("- China's share of US battery-assembly-basket imports was %s in %s and %s in the 12 months to %s; Mexico and Canada are the largest suppliers in most grid, EV, wind and refining baskets (FIG-S05).",
           hbs_pct(ba$china_share), ba$trade_year, hbs_pct(ba$t12m_china_share), ba$t12m_window_end),
-  sprintf("- World supply is most concentrated in refining (graphite, rare earths, lithium) and in solar and battery manufacturing capacity: BNEF puts China at %s of wafer, %s of module, %s of battery cell and %s of anode capacity in 2024, consistent with IEA ETP 2026 (FIG-S06).",
-          bpct(B("Solar", "wafers")$china_share), bpct(B("Solar", "modules")$china_share), bpct(B("Batteries", "cells")$china_share), bpct(B("Batteries", "anode")$china_share)),
+  sprintf("- World supply is most concentrated in refining (graphite, rare earths, lithium) and in solar and battery manufacturing capacity: GCIM puts China at %s of wafer, %s of module, %s of battery cell and %s of electrode active material capacity in 2025, consistent with BNEF and IEA (FIG-S06).",
+          bpct(R1("Solar", "Wafers")$china_share), bpct(R1("Solar", "Modules")$china_share), bpct(R1("Batteries", "Cells")$china_share), bpct(R1("Batteries", "EAM")$china_share)),
   sprintf("- IEA ETP 2026 Figure 7.19 puts the additional cost of manufacturing above China in every product and region group shown except part of the EMDE polysilicon range; US estimates in the text are about +%s%% for polysilicon and +%s%% for NMC cells excluding tax credits (2024), and almost +%s%% for cells after IRA support (2025e). US industrial electricity (US$%.0f/MWh in 2024) was below the EU, Japan and Korea (FIG-S07a, FIG-S07b).",
           etv("ETP26-046"), etv("ETP26-047"), etv("ETP26-049"), pv("USA", 2024)),
   sprintf("- IEA ETP 2026 estimates US clean-technology manufacturing investment (six technologies) at more than USD %s billion in 2024, about %s%% lower in 2025; US and EU together held around %s%% of global manufacturing investment in 2025. Effective US tariff and duty rates in 2025 averaged %s%% on solar PV and %s%% on EVs.",
@@ -1422,7 +1506,7 @@ brief1 <- c(
   "## Caveats and outstanding questions",
   paste0("- ", c(DISC, GAPS[grepl("^S0|^Ch1", GAPS)],
                  "IEA ETP 2026 (SRC-1021) replaced the ETP 2024 extracts on 2026-12-15 for manufacturing capacity, concentration and production costs. All ETP 2026 values were extracted by an AI agent from the report (status ai_extracted) and need checking against the cited pages. Figure 7.19 values were read from the chart, approximate (about \u00b15 pp); IEA data files should replace them. Superseded ETP 2024 values: tables/ch01_etp2024_superseded.csv.",
-                 "US shares of world manufacturing capacity by product come from BNEF Energy Transition Supply Chains 2025 (2024 capacity by facility location; SRC-1022), a subscription source whose redistribution of derived shares must be checked before publication. IEA ETP 2026 Figure 4.9 has no numeric US shares. Indicative cross-source shares (CIM 2025 over ETP 2026 world capacity: modules about 4.0%, cells about 6.7%) are consistent in order of magnitude with BNEF (3.3%, 4.6%) but mix dates and definitions.",
+                 "US shares of world manufacturing capacity by product come from GCIM 2025 current operational capacity by economy (SRC-1026; world includes 'Not specified'; licence: check terms). BNEF ETS Outlook 2026 (2025) and ETS 2025 (2024) and IEA ETP 2026 are cross-checks; nodes GCIM does not cover keep 2024 BNEF values, labelled. GCIM excludes ramping plants, so it reads below BNEF for US battery cells.",
                  "IEA's US manufacturing-investment figures (six technologies, ETP 2026 p.182) and the Clean Investment Monitor's manufacturing segment (FIG-S04a) have different scopes and methods; cite both with their scope, do not reconcile.",
                  "Comtrade/Atlas data year is 2024 throughout (current T12M window only where stated). China has no monthly Comtrade reports after 2024-12; this matters for China-as-reporter data, not for US-reported imports from China.",
                  QC_NOTE, "Postures, Yards & Fences, composite indices and IPS scores in the source tables were deliberately not used.")), "")

@@ -85,3 +85,30 @@ hbs_bnef_capacity <- function(x) {
   out$top1_share <- apply(val[c("Mainland China", peers), , drop = FALSE], 2, max) / out$world
   out
 }
+
+# GCIM (Rhodium Group / MIT CEEPR Clean Investment Monitor, global) sheet "mfg_ind_capacity", read with col_names = FALSE.
+# Current operational capacity (2025) by product and economy. World = all rows of the product, including 'Not specified'
+# (which is never a country row). Returns one row per Technology x Product with US, China and top-three country shares.
+hbs_gcim_capacity <- function(x, status = "Current operational capacity", sector = "Manufacturing") {
+  x <- as.data.frame(x, stringsAsFactors = FALSE)
+  hr <- which(apply(x, 1, function(r) any(r %in% "Country") && any(r %in% "Category")))[1]
+  if (is.na(hr)) stop("hbs_gcim_capacity(): header row with 'Country' and 'Category' not found")
+  names(x) <- as.character(unlist(x[hr, ])); x <- x[-seq_len(hr), , drop = FALSE]
+  need <- c("Country", "Sector", "Technology", "Product", "Category", "Value")
+  if (!all(need %in% names(x))) stop("hbs_gcim_capacity(): missing columns ", paste(setdiff(need, names(x)), collapse = ", "))
+  x$Value <- suppressWarnings(as.numeric(x$Value))
+  x <- x[x$Category %in% status & x$Sector %in% sector & !is.na(x$Value), need]
+  agg <- stats::aggregate(Value ~ Technology + Product + Country, x, sum)
+  do.call(rbind, lapply(split(agg, paste(agg$Technology, agg$Product, sep = "|")), function(d) {
+    w <- sum(d$Value); cc <- d[!(d$Country %in% c("Not specified", "Not Specified", "")), ]; cc <- cc[order(-cc$Value), ]
+    data.frame(technology = d$Technology[1], product = d$Product[1], world = w,
+               us = sum(cc$Value[cc$Country %in% c("US", "United States")]), china = sum(cc$Value[cc$Country == "China"]),
+               not_specified = w - sum(cc$Value),
+               top1 = ifelse(cc$Country[1] == "US", "US", cc$Country[1]), top1_share = cc$Value[1] / w,
+               top3 = paste(ifelse(head(cc$Country, 3) == "US", "US", head(cc$Country, 3)), collapse = ", "), top3_share = sum(head(cc$Value, 3)) / w,
+               stringsAsFactors = FALSE)
+  })) -> out
+  rownames(out) <- NULL
+  out$us_share <- out$us / out$world; out$china_share <- out$china / out$world
+  out
+}
