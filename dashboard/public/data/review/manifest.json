@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-manifest",
   "schema_version": 1,
-  "built_at": "2026-12-15T14:35:36.711Z",
-  "app_commit": "f6508308",
+  "built_at": "2026-12-15T17:25:18.206Z",
+  "app_commit": "66431e21",
   "data_release": {
     "id": "rel-ea28ed7b6891",
     "stamps": {
@@ -34,10 +34,10 @@
     {
       "campaign_id": "aib_qc_2027_round1",
       "name": "AIB Explorer Expert Validation - Round 1",
-      "status": "draft",
-      "opens": null,
+      "status": "active",
+      "opens": "2026-12-15",
       "closes": null,
-      "description": "First structured expert review of the published AIB Explorer. Reviewers judge assigned cases blind (posture cells, AIB stress-test nodes, sector chains, and strategic compacts) before they see the Explorer's conclusion, red-team the most consequential method choices, and test whether the framework's terms are read as intended. Results are structured elicitation for NEIS, not a poll: every disagreement is recorded with its cause (data, method, missing context, framework ambiguity or actionability). Nothing is published.",
+      "description": "First structured expert review of the published AIB Explorer. Reviewers judge assigned cases blind (posture cells, AIB stress-test nodes, sector chains, and strategic compacts) before they see the Explorer's conclusion, red-team the most consequential method choices, and test whether the framework's terms are read as intended. Results are structured elicitation for NEIS, not a poll: every disagreement is recorded with its cause (data, method, missing context, framework ambiguity or actionability). Nothing is published. Your answers are stored in a private RMI database that only the NEIS review team can read; they are used only for this validation and deleted within 12 months of the round closing. Questions, or to withdraw your answers: reply to the NEIS email that invited you.",
       "review_types": [
         "case",
         "methodology",
@@ -134,17 +134,17 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "a980a17d16de9f2c839d31bb9848f5eb90f549fe5fa78112c534871f758b5c43",
+      "sha256": "3ddfc1ead50c1d61a45bb07c3b2c403e948a867f1a8723fb7baf4e8fe2076edb",
       "bytes": 587379
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "42a4dcd2f6223f13e81fbf10dc7c4f916b82620681d984bc689e4683c7e3660b",
+      "sha256": "786b4b09d9177e4ef814a7e717525ffaf7fe5eaff6f52d82a8baea8ffef5a8bc",
       "bytes": 158632
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "5b84fbc08a8ff67ea2ec0d6cff96c5a4d56023ca63b66d97f2745d97dca2b9e7",
+      "sha256": "ad2f40eac42df03204f9b06eb551ce30376c35be356d5bbc3e58d5168ca7bd71",
       "bytes": 29584
     },
     {
@@ -154,17 +154,17 @@
     },
     {
       "file": "method_cards.json",
-      "sha256": "d2772076e8e455e5810af5713548000153eb2c2f60b49d5de6099cd6239ca6e0",
+      "sha256": "8dc6aeb8f4cb48f966dec5fe5679b0528e1ba5da7f1c953ca4142bfe5cfce98c",
       "bytes": 45427
     },
     {
       "file": "qc_summary.json",
-      "sha256": "1ff217ef3f97621ef8aa010cbf5f5b453440f9d4c14ec3aff4471c35f0e32e9d",
+      "sha256": "bd482680ff11ed60c2b06b5b806d91a40009ebb9f9aaddc125665781bc18969a",
       "bytes": 34167
     },
     {
       "file": "rapid_fire.json",
-      "sha256": "4841aeb44107d1a67435a7d0d7ea4ac3568c0403aac6780f0255a3645674aacd",
+      "sha256": "6cafd93e68e6f2687df8385f67ae0158300ccf2093bdd16d9e42bd0668b10279",
       "bytes": 33339
     },
     {
