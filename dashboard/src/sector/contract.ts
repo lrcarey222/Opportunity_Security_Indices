@@ -308,7 +308,10 @@ export const WORLD_BASES = ['source_world', 'sum_all', 'one', 'sum_listed', 'non
 export type WorldBasis = (typeof WORLD_BASES)[number];
 export const EU_MODES = ['members', 'bloc'] as const;
 export type EuMode = (typeof EU_MODES)[number];
-/** Licence classes on the public build; `restricted` (BNEF, BCG) never ships (user decision 2026-10-10). */
+/**
+ * Licence classes on the public build; raw values of `restricted` sources (BNEF, BCG) never ship (user
+ * decision 2026-10-10). Some indicators are derived in part from licensed BNEF data (handbook update I06).
+ */
 export const LICENCES = ['open', 'attribution'] as const;
 export const PROVENANCES = ['P', 'D', 'X'] as const;
 export const PHASES = ['1', '2', 'hold'] as const;
@@ -436,8 +439,13 @@ export const VAR_CATALOGUE = [
   { id: 'production.ev_region', phase: '1', level: 'region', chunks: ['facts', 'series'], scope: 'build' },
   { id: 'production.ev_region_sales', phase: '1', level: 'region', chunks: ['facts', 'series'], scope: 'build' },
   // manufacturing
-  { id: 'manufacturing.share_now', phase: '1', level: 'entity', chunks: ['facts'], scope: 'build' },
-  { id: 'manufacturing.share_2035', phase: '1', level: 'entity', chunks: ['facts'], scope: 'build' },
+  // Country shares of CIM capacity, one product per cell (handbook update 2026-12-15, S01/S02/S08):
+  // operational 2025 and the GCIM pipeline to 2030 (operational + construction + announced). Replaces
+  // the IEA ETP 2024 entity shares and manufacturing.share_2035 (the ETP 2024 pipeline; id retired).
+  { id: 'manufacturing.share_now', phase: '1', level: 'country', chunks: ['facts'], scope: 'build' },
+  { id: 'manufacturing.share_2030', phase: '1', level: 'country', chunks: ['facts'], scope: 'build' },
+  // IEA ETP electrolyser shares (Green Hydrogen only; CIM has no electrolyser product)
+  { id: 'manufacturing.share_etp', phase: '1', level: 'entity', chunks: ['facts'], scope: 'build' },
   { id: 'manufacturing.ev_net_export_ratio', phase: '1', level: 'region', chunks: ['facts'], scope: 'build' },
   // operational capacity of one product per sector (CIM; usability pass 2026-11-25): Solar Refining's
   // polysilicon, the Solar and Batteries Components / Assembly products (additive)

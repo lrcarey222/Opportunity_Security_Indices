@@ -96,7 +96,7 @@ test_that("per-fact notes ship in facts.notes; their caveats stay on a measure o
   expect_true(all(grepl("-(components|assembly)$", ik[pair])))
   key <- paste(vid[nt$var + 1L], sub("-(components|assembly)$", "", ik), nt$geo, nt$year)[pair]
   expect_true(all(table(key) == 2L))
-  expect_setequal(unique(vid[nt$var + 1L][pair]), c("investment.annual", "manufacturing.share_now", "manufacturing.share_2035"))
+  expect_setequal(unique(vid[nt$var + 1L][pair]), c("investment.annual", "manufacturing.share_etp"))
   # The critical-minerals capex split between Batteries and Electric Vehicles Refining.
   split <- nt$note == "cim_minerals_split"
   expect_setequal(unique(ik[split]), c("cell:batteries-refining", "cell:electric-vehicles-refining"))
@@ -105,7 +105,9 @@ test_that("per-fact notes ship in facts.notes; their caveats stay on a measure o
   expect_identical(cv[["production.fuels"]], "eia_production|ei_residual")
   expect_identical(cv[["consumption.self_sufficiency"]], "self_sufficiency_ref")
   expect_identical(cv[["investment.annual"]], "cim_estimate|cim_ev_purchases|same_figure_pair|cim_minerals_split|cim_geothermal")
-  expect_identical(cv[["manufacturing.share_2035"]], "projection_pipeline|iea_etp_zero|same_figure_pair")
+  expect_identical(cv[["manufacturing.share_etp"]], "iea_etp_zero|same_figure_pair")
+  expect_identical(cv[["manufacturing.share_2030"]], "cim_pipeline_2030|cim_share_basis")
+  expect_false("manufacturing.share_2035" %in% vid)
   # The R mirror of the contract: a note without its fact is an error; an unknown note id stops the build.
   m <- dash_osb_decode(dash_osb_encode(chunks$`sector-meta`, "m", "chunk"))$objects
   sizes <- list(geo = nrow(m$dims$geo), items = nrow(m$dims$items), vars = nrow(m$dict$vars))

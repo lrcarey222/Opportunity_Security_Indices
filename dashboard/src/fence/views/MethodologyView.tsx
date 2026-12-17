@@ -10,6 +10,7 @@ import { useYards } from '../state/YardsContext.tsx';
 import { SectionHead, YardBadge, ProvBadge } from '../components/kit.tsx';
 import { METHOD_STATEMENT, PAGE } from '../FenceLayout.tsx';
 import { MIXED_YARD_NOTE, YARD_DEFINITION } from '../../content/vocabulary.ts';
+import { BNEF_DERIVED_NOTE } from '../../content/licenceNotes.ts';
 
 const GLOSSARY: { gate: InputDef['gate']; title: string }[] = [
   { gate: 'gate1', title: 'Gate 1 · Acute harm' },
@@ -25,7 +26,8 @@ const SAFEGUARDS = [
   'A percentile is never treated as an absolute resilience threshold.',
   'Raw measures are shown wherever they are interpretable, with source and year.',
   'Where data are unavailable the tool says so; nothing is imputed from unrelated indicators.',
-  'Restricted (BNEF, BCG) data cannot enter: the build checks the Sector bundle for them.',
+  BNEF_DERIVED_NOTE,
+  'Raw restricted values (BNEF, BCG) cannot enter: the build checks the Sector bundle for them.',
   'Normalised index components are shown as relative ranks and never feed the engine.',
   'The optional coupled-pillar methodology is not used.',
   'Technology-stage evidence is labelled as such; it is never presented as component-level.',

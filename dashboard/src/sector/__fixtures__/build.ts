@@ -256,8 +256,9 @@ const VARS: VarDef[] = [
   { id: 'production.refining', family: 'production', label: 'Refined output, base case', short: 'Refining', unit: 'kt', data_year: '2025 · 2030-2040 projection', years: [2025, 2030, 2035, 2040], level: 'country', axis: 'mineral', agg: 'sum', basis: 'source_world', source: 'iea_cm', roster: 'iea_cm', caveats: ['iea_top6'], projection_from: 2030, prov: 'X' },
   { id: 'production.mine_usgs', family: 'production', label: 'Mine production (USGS)', short: 'Mine production', unit: 'kt', data_year: '2025e', years: [2025], level: 'country', axis: 'mineral', agg: 'sum', basis: 'source_world', source: 'usgs', roster: 'usgs', prov: 'X' },
   { id: 'production.ev_region', family: 'production', label: 'EV production', short: 'EV production', unit: 'mveh', data_year: '2024', years: [2024], level: 'region', axis: 'cell', agg: 'sum', basis: 'sum_listed', source: 'iea_ev', series_window: '2021-2024', prov: 'P' },
-  { id: 'manufacturing.share_now', family: 'capacity', label: 'Share of global manufacturing capacity', short: 'Capacity share', unit: 'share', data_year: 'current (2024)', years: [2024], level: 'entity', axis: 'cell', agg: 'sum', basis: 'one', source: 'iea_etp', prov: 'P' },
-  { id: 'manufacturing.share_2035', family: 'capacity', label: 'Share of announced 2035 capacity', short: '2035 share', unit: 'share', data_year: '2035 · projection', years: [2035], level: 'entity', axis: 'cell', agg: 'sum', basis: 'one', source: 'iea_etp', projection_from: 2035, prov: 'P' },
+  { id: 'manufacturing.share_now', family: 'capacity', label: 'Share of global manufacturing capacity (operational, 2025)', short: 'Capacity share', unit: 'share', data_year: '2025 (operational)', years: [2025], level: 'country', axis: 'cell', agg: 'sum', basis: 'one', source: 'cim', roster: 'cim', prov: 'X' },
+  { id: 'manufacturing.share_2030', family: 'capacity', label: 'Share of manufacturing capacity announced to 2030 (GCIM pipeline to 2030)', short: '2030 pipeline share', unit: 'share', data_year: 'announced to 2030 (GCIM pipeline)', years: [2030], level: 'country', axis: 'cell', agg: 'sum', basis: 'one', source: 'cim', roster: 'cim', projection_from: 2030, prov: 'X' },
+  { id: 'manufacturing.share_etp', family: 'capacity', label: 'Share of global electrolyser manufacturing capacity (IEA)', short: 'Electrolyser share', unit: 'share', data_year: '2024', years: [2024], level: 'entity', axis: 'cell', agg: 'sum', basis: 'one', source: 'iea_etp', prov: 'P' },
   { id: 'manufacturing.capacity', family: 'capacity', label: 'Manufacturing capacity by product', short: 'Capacity', unit: 'gwh', data_year: '2025', years: [2025], level: 'country', axis: 'cell', agg: 'none', basis: 'none', source: 'cim', prov: 'X' },
   { id: 'investment.annual', family: 'investment', label: 'Annual investment', short: 'Investment', unit: 'usd_bn_2024', data_year: '2018-2025', years: [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], level: 'country', axis: 'cell', agg: 'sum', basis: 'sum_all', source: 'cim', roster: 'cim', caveats: ['est_q4', 'same_figure_pair'], primary_for: ['batteries-deployment'], section: 'investment', prov: 'P' },
   { id: 'investment.power_additions', family: 'investment', label: 'Power capacity additions', short: 'Additions', unit: 'gw', data_year: '2018-2025', years: [2025], level: 'country', axis: 'cell', agg: 'sum', basis: 'sum_all', source: 'cim', series_window: '2018-2025', prov: 'X' },
@@ -434,10 +435,14 @@ function otherFacts(): Fact[] {
   // Components and Assembly, every fact noted same_figure_pair (design C2)
   for (const c of [bc, bm]) {
     for (let y = 2018; y <= 2025; y++) add('investment.annual', c, y, Object.entries(inv).map(([g, xs]) => [g, xs[y - 2018], y === 2025 ? 'est' : xs[y - 2018] === 0 ? 'zero' : 'obs'] as [string, number, Status]));
-    // IEA entities: manufacturing shares (sum to 1 with the residual)
-    add('manufacturing.share_now', c, 2024, [['E:iea:China', 0.83], ['E:iea:EU', 0.07], ['E:iea:USA', 0.06], ['E:iea:IND', NaN, 'nq'], ['RES:iea', 0.04]]);
-    add('manufacturing.share_2035', c, 2035, [['E:iea:China', 0.65], ['E:iea:EU', 0.13], ['E:iea:USA', 0.14], ['E:iea:IND', 0.03], ['RES:iea', 0.05]]);
+    // IEA entities: electrolyser-style entity shares (sum to 1 with the residual; the real bundle has them
+    // on Green Hydrogen only, the fixture puts them on the batteries pair to exercise the entity layout)
+    add('manufacturing.share_etp', c, 2024, [['E:iea:China', 0.83], ['E:iea:EU', 0.07], ['E:iea:USA', 0.06], ['E:iea:IND', NaN, 'nq'], ['RES:iea', 0.04]]);
   }
+  // CIM country shares of battery-cell capacity at Batteries Assembly (the stage's own product: no pair
+  // copy): operational 2025 and the GCIM pipeline to 2030, each summing to 1 over the listed economies
+  add('manufacturing.share_now', bm, 2025, [['CHN', 0.8], ['USA', 0.06], ['KOR', 0.05], ['DEU', 0.04], ['JPN', 0.03], ['IDN', 0.01], ['VNM', 0, 'zero'], ['FRA', 0.01]]);
+  add('manufacturing.share_2030', bm, 2030, [['CHN', 0.7], ['USA', 0.12], ['KOR', 0.05], ['DEU', 0.05], ['JPN', 0.03], ['IDN', 0.02], ['VNM', 0.01], ['FRA', 0.02]]);
   // TRL (cell_global, on WLD)
   for (const c of ['batteries-assembly', 'batteries-extraction', 'geothermal-extraction', 'oil-extraction', 'solar-deployment']) {
     add('technology.trl', cell(c), 2025, [['WLD', c === 'geothermal-extraction' ? 7 : 9]]);
@@ -696,7 +701,7 @@ export function buildSectorFixture(): SectorFixture {
     if (s === 'batteries-assembly') {
       cov(s, 'exports', 'country', 13, null, ['comtrade_matrix']);
       cov(s, 'investment', 'country', 6, null, ['cim']);
-      cov(s, 'capacity', 'region', 4, null, ['iea_etp']);
+      cov(s, 'capacity', 'country', 8, null, ['cim', 'iea_etp']);
       cov(s, 'technology', 'global', 0, null, ['iea_trl']);
       cov(s, 'reserves', 'none', 0, 'not_applicable', []);
       cov(s, 'policy', 'country', 6, null, ['pams']);
@@ -812,7 +817,7 @@ export function buildSectorFixture(): SectorFixture {
     ]),
     'dict.cells': table(META_SPEC['dict.cells'], [
       // section_cards: the var ids each cell's profile can show (scripts/87 convention, build_log A 1)
-      { slug: 'batteries-assembly', cell_blurb: 'Cathode and anode materials, lithium chemicals, electrolytes, separators, cells and packs.', section_cards: 'trade.exports|trade.imports|trade.net|trade.flow|trade.rca|trade.atlas_share|manufacturing.share_now|manufacturing.share_2035|investment.annual|prices.wages|prices.lending_rate|prices.ppi_yoy|technology.trl|technology.trl_change|policy.records' },
+      { slug: 'batteries-assembly', cell_blurb: 'Cathode and anode materials, lithium chemicals, electrolytes, separators, cells and packs.', section_cards: 'trade.exports|trade.imports|trade.net|trade.flow|trade.rca|trade.atlas_share|manufacturing.share_now|manufacturing.share_2030|manufacturing.share_etp|investment.annual|prices.wages|prices.lending_rate|prices.ppi_yoy|technology.trl|technology.trl_change|policy.records' },
       { slug: 'oil-extraction', cell_blurb: 'Crude oil production, reserves and trade.', section_cards: 'trade.exports|trade.imports|trade.net|trade.flow|resources.fuel_reserves|production.fuels|consumption.balance|prices.latest|prices.yoy|prices.monthly|prices.lending_rate|technology.trl|policy.records' },
       { slug: 'oil-deployment', cell_blurb: 'Refined products and oil-fired power: consumption and generation.', section_cards: 'consumption.per_capita|consumption.pc_change|prices.lending_rate|policy.records' },
       { slug: 'gas-extraction', cell_blurb: 'Natural gas production, reserves and trade.', section_cards: 'resources.fuel_reserves|production.fuels|consumption.balance|consumption.self_sufficiency' },
@@ -847,7 +852,7 @@ export function buildSectorFixture(): SectorFixture {
   // facts.notes: the assumed-zero balance of Viet Nam gas, and an EIA-filled German gas production
   // same_figure_pair on every investment and capacity-share fact Components and Assembly both carry (design C2)
   const pairRows = obsRows
-    .filter((r) => (r.item === cell('batteries-components') || r.item === cell('batteries-assembly')) && ['investment.annual', 'manufacturing.share_now', 'manufacturing.share_2035'].includes(VARS[r.var].id))
+    .filter((r) => (r.item === cell('batteries-components') || r.item === cell('batteries-assembly')) && ['investment.annual', 'manufacturing.share_etp'].includes(VARS[r.var].id))
     .map((r) => ({ var: r.var, item: r.item, geo: r.geo, year: r.year, note: 'same_figure_pair' }));
   const noteRows = [
     ...pairRows,

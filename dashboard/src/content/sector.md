@@ -276,5 +276,5 @@ note" column of every table carries the fact's own notes (an assumed-zero produc
   fuels are not shown as an energy mix.
 * **Unverified units.** Where a unit could not be confirmed (the geothermal cost currency, the wind
   threshold, some commodity prices), the unit is labelled "unit to confirm".
-* **Licensed data.** BNEF and BCG data are licensed and are not part of the public explorer.
+* **Licensed data.** Raw BloombergNEF values are never shown; some indicators (deployment cost position, demand inputs, overcapacity premium) are derived in part from licensed BNEF data. BCG data are licensed and not part of the public explorer.
 * **Perspective dials.** The Country profile's dials do not apply here: measured data do not move with priorities.

@@ -97,19 +97,25 @@ supplier_measures:
     Oil: oilprod_kbd
     Gas: gasprod_ej
     Coal: coalprod_ej
-  # IEA clean-tech manufacturing capacity (iea_cleantech_Midstream.csv): IEA label -> technology.
-  # "Current" is installed capacity (2024). Staged as the Foreign Dependency theme stages it
-  # (COALITION_CLEANTECH_STAGES in R/indices/coalition.R): Batteries Components (cell capacity),
-  # Solar, Wind and Green Hydrogen Assembly (modules, nacelles, electrolysers).
+  # Manufacturing capacity (measure iea_manufacturing_capacity, id kept for the posture nodes and
+  # dashboards): each economy's share of world current operational capacity in the Clean Investment
+  # Monitor (GCIM_Investment_Capacity_aggregated.xlsx, sheet mfg_ind_capacity; Q4 2025 snapshot, year
+  # 2025), for the three products the IEA ETP 2024 measure covered, so no new route opens. Staged by
+  # investment_product_to_stage(): all three are Assembly (battery cells are Batteries Assembly, the
+  # #383 remap). GCIM lists EU members one by one; their sum is an EUU aggregate row, never tested.
+  # Replaced the IEA ETP 2024 "Current" columns of iea_cleantech_Midstream.csv on 2026-12-15.
+  gcim_products:
+    - {technology: Batteries, product: Cells, tech: Batteries}
+    - {technology: Solar, product: Modules, tech: Solar}
+    - {technology: Wind, product: Nacelles, tech: Wind}
+  gcim_category: Current operational capacity
+  gcim_year: 2025
+  # Green Hydrogen Assembly (no HS6 basket): electrolyser manufacturing capacity shares from IEA ETP
+  # 2026 p.345 (2024; CC BY 4.0), data/reference/iea_etp2026_electrolyser_shares.csv. "Europe" in the
+  # source is filed as the EUU aggregate row.
+  electrolyser_shares_file: iea_etp2026_electrolyser_shares.csv
   # The export shares (trade_concentration_tbl.rds market_share) need no setting: each is read in
   # the trade table's own six-stage cell (each HS6 code in its master stage).
-  cleantech_tech_map:
-    Solar: Solar
-    Wind: Wind
-    Batteries: Batteries
-    Electrolyzers: Green Hydrogen
-  cleantech_status: Current
-  cleantech_year: 2024
 
 # The EU as one network node. EUU is the World Bank / WDI code of the European Union.
 eu_node:

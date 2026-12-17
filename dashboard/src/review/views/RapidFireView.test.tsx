@@ -18,7 +18,7 @@ import { validateSubmission } from '../manifest.ts';
 import type { RapidFirePayload, Submission } from '../model.ts';
 import { assignCases } from '../assign.ts';
 import { campaignOf } from '../data/store.ts';
-import { CONTINUE_LABEL, SKIP_LABEL } from '../ReviewLayout.tsx';
+import { BACK_TO_CASES_LABEL, CONTINUE_LABEL, SKIP_LABEL } from '../ReviewLayout.tsx';
 import { rapidFireDraftSlot } from '../storage.ts';
 import { RAPID_TEXT } from './RapidFireView.tsx';
 import { CAMPAIGN_ID, CASES, casesFile, installDomStubs, koreaBatteriesProfile, manifest, resetReviewFixture, useReviewFixture } from './__fixtures__/reviewFixture.ts';
@@ -231,16 +231,18 @@ describe('/review/rapid', () => {
     expect(screen.getAllByRole('link', { name: CONTINUE_LABEL })[0].getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
   });
 
-  it('is step 2 of the main journey: in the main nav right after the profile, with a quiet skip to the cases', async () => {
+  it('is step 4 of the main journey (after the cases, owner decision 2026-12-16): last in the main nav, with a quiet way back to the open cases', async () => {
     setUp();
     renderAt('/review/rapid');
     await ready();
     expect(main().textContent).toContain(RAPID_TEXT.eyebrow);
     const skip = screen.getByTestId('rapid-skip');
-    expect(skip.textContent).toBe(SKIP_LABEL);
+    // cases still open: the quiet link goes back to them (SKIP_LABEL, to the summary, is for when every case is in)
+    expect(skip.textContent).toBe(BACK_TO_CASES_LABEL);
+    expect(skip.textContent).not.toBe(SKIP_LABEL);
     expect(skip.getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
     const nav = screen.getByRole('navigation', { name: 'Expert review pages' });
-    expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(['Overview', 'Your profile', 'Rapid fire', 'Your cases']);
+    expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(['Overview', 'Your profile', 'Your cases', 'Rapid fire']);
     const optional = screen.getByRole('navigation', { name: 'Optional review pages' });
     expect(within(optional).queryByRole('link', { name: 'Rapid fire' })).toBeNull();
     expect(bareAcronyms(main())).toEqual([]);

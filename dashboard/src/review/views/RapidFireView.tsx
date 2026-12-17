@@ -1,7 +1,7 @@
-// /review/rapid: the rapid-fire round (docs/QC_REVIEWER_GUIDE.md "Rapid fire"). Owner decision 2026-12-07: it comes
-// first, right after the profile (step 2 of the journey), but is never a gate: the page offers "Skip to your cases",
-// and once a round is sent the main button is "Continue to your cases" (ReviewLayout.tsx casesAction: through the
-// calibration when unread, to the summary when every assigned case is in). About 30 short statements
+// /review/rapid: the rapid-fire round (docs/QC_REVIEWER_GUIDE.md "Rapid fire"). Owner decision 2026-12-16: it comes
+// after the cases (step 4 of the journey; first from 2026-12-07 to 2026-12-16) and is optional, never a gate: the
+// page offers "Skip it and see your summary" (or "Back to your cases" while assigned cases are open), and once a round
+// is sent the main button is "See your summary" (or "Continue to your cases": ReviewLayout.tsx casesAction). About 30 short statements
 // drawn from the Explorer's results (public/data/review/rapid_fire.json through ReviewStore.rapidFire()), one at a
 // time in an order shuffled per reviewer (rapidFireFlow.ts). Five answer buttons and a separate Skip (neutral is an
 // opinion, a skip is not); an answer moves on at once. Keys 1-5 answer, S skips; Back revises the previous answer;
@@ -24,7 +24,7 @@ import { IssueReportDialog } from '../components/IssueReportDialog.tsx';
 import { newSubmission } from '../context.ts';
 import { reviewStore } from '../data/store.ts';
 import { RAPID_FIRE_RATING_LABEL, RAPID_FIRE_RATINGS, RAPID_FIRE_SKIP, type RapidFireAnswer, type RapidFireFile, type RapidFirePayload, type RapidFireRating, type RapidFireStatement, type Submission } from '../model.ts';
-import { casesAction, CONTINUE_LABEL, MODULE, REVIEW_PATH, SKIP_LABEL, useReviewCtx, withQuery } from '../ReviewLayout.tsx';
+import { afterRapidLabel, BACK_TO_CASES_LABEL, casesAction, MODULE, REVIEW_PATH, SKIP_LABEL, useReviewCtx, withQuery } from '../ReviewLayout.tsx';
 import {
   draftOf,
   initialRapidFireState,
@@ -46,7 +46,7 @@ import { rapidFireDraftSlot } from '../storage.ts';
 /** The page's words (tests check them for banned words and bare acronyms). */
 export const RAPID_TEXT = {
   title: 'Rapid fire',
-  eyebrow: 'Step 2 of 4',
+  eyebrow: 'Step 4 of 4 (optional)',
   lede: (n: number) => {
     const m = Math.max(1, Math.round(n / 6));
     return `${n} short statements drawn from the Explorer’s results. Answer on instinct: about ${m} ${m === 1 ? 'minute' : 'minutes'}.`;
@@ -139,7 +139,7 @@ export default function RapidFireView() {
         {ctx.profile && ctx.rapidFire !== 'submitted' && (
           <p className="mt-2 text-sm">
             <Link className="text-paper-mute underline hover:text-paper" to={casesAction(ctx).to} data-testid="rapid-skip">
-              {SKIP_LABEL}
+              {casesAction(ctx).state === 'all_done' ? SKIP_LABEL : BACK_TO_CASES_LABEL}
             </Link>
           </p>
         )}
@@ -177,22 +177,22 @@ export default function RapidFireView() {
   );
 }
 
-/** The way on from the round to the cases (ReviewLayout.tsx casesAction). */
+/** The way on from the round: the summary once every assigned case is in, else the open cases (casesAction). */
 function ContinueLink() {
   const ctx = useReviewCtx();
   return (
     <Link className="link" to={casesAction(ctx).to}>
-      {CONTINUE_LABEL}
+      {afterRapidLabel(ctx)}
     </Link>
   );
 }
 
-/** The main button once a round is sent: on to the cases, through the calibration when unread, or to the summary. */
+/** The main button once a round is sent: to the summary, or back to the open cases (through the calibration). */
 function ContinueButton({ testId }: { testId: string }) {
   const ctx = useReviewCtx();
   return (
     <Link className="btn btn-primary btn-sm" to={casesAction(ctx).to} data-testid={testId}>
-      {CONTINUE_LABEL}
+      {afterRapidLabel(ctx)}
     </Link>
   );
 }

@@ -7,6 +7,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { MemoryRouter } from 'react-router';
 import { PolicyModule } from './PolicyModuleView.tsx';
+import { CellPanel } from './parts.tsx';
 import { assess, moduleCellKey, type ModuleCell, type PolicyModuleBundle } from './data.ts';
 
 const file = join(__dirname, '..', '..', 'public', 'data', 'policy-module', 'policy-module.json');
@@ -76,5 +77,22 @@ describe.skipIf(!bundle)('policy module views', () => {
     at(`?view=method&cell=${encodeURIComponent(moduleCellKey(c))}&step=8`);
     expect(screen.getByTestId('step-title').textContent).toContain('Against the strategic goals');
     expect(screen.getByTestId('lens-table')).toBeTruthy();
+  });
+});
+
+describe.skipIf(!bundle)('time-limited authority caveats in the cell panel', () => {
+  const b = bundle as PolicyModuleBundle;
+  it('marks EXIM programmes with a dated chip and note', () => {
+    const c = b.cells.find((x) => x.top.some((t) => t.policy_id.startsWith('US-EXIM-')));
+    expect(c).toBeTruthy();
+    const cell = c as ModuleCell;
+    render(
+      <MemoryRouter>
+        <CellPanel cell={cell} b={b} measure="strength" labHref="/lab/policy-strength" />
+      </MemoryRouter>,
+    );
+    const exim = cell.top.find((t) => t.policy_id.startsWith('US-EXIM-'))!;
+    expect(screen.getByTestId(`caveat-chip-${exim.policy_id}`).textContent).toContain('31 Dec 2026');
+    expect(screen.getAllByTestId('panel-caveat').some((n) => /635f/.test(n.textContent ?? ''))).toBe(true);
   });
 });

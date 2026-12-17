@@ -39,6 +39,51 @@ sources:
       - data/raw/trade_war_tracker
     status: integrated
 
+  - source_id: iea_etp_2026
+    name: IEA, Energy Technology Perspectives 2026 (report figures and text, hand-curated extracts)
+    publisher: International Energy Agency
+    url: https://www.iea.org/reports/energy-technology-perspectives-2026
+    licence: CC BY 4.0 (stated on every report page); cite IEA (2026), Energy Technology Perspectives 2026
+    redistribution: open
+    published: December 2026 (project pipeline cut-off November 2025)
+    coverage: Manufacturing capacity by region and technology, 2024; electrolyser capacity shares (China, Europe, United States)
+    limitations: Values are read from the report PDF (status ai_extracted until a researcher checks them). Supersedes the ETP 2024 extracts (iea_cleantech_midstream, cut-off June 2024). ETP reports "Europe", not the EU.
+    consumers:
+      - script:10_build_themes.R
+      - script:13_build_coalition.R
+      - project:handbook_research_pack
+    # the full report extract (data/reference/handbook/iea_etp_2026_extract.csv) is on feat/handbook-research-pack only
+    location:
+      - data/reference/iea_etp2026_electrolyser_shares.csv
+    status: integrated
+
+  - source_id: institutional_atlas
+    name: US Institutional Atlas (Handbook Part III), registries of US institutions, programmes, authorities and congressional jurisdictions
+    publisher: This project (NEIS, RMI), compiled from public US government sources (Congress.gov, govinfo, agency and statute pages)
+    licence: Project-authored compilation; the underlying US government sources are public domain
+    coverage: 82 institutions, 151 programmes, 44 arrangements (December 2026 build)
+    limitations: Records carry ai_extracted or source_checked verification status per row; not yet shown in the Explorer.
+    consumers:
+      - script:70_pull_atlas_congress.R
+      - script:71_build_institutional_atlas.R
+      - script:72_build_atlas_explorer.R
+    location:
+      - data/institutional_atlas
+    status: integrated
+
+  - source_id: evidence_base
+    name: Industrial Policy Evidence Base, coded studies of industrial-policy instruments and outcomes
+    publisher: This project (NEIS, RMI), coded from published studies
+    licence: Project-authored coding; each study keeps its own copyright and is cited, not redistributed
+    coverage: 241 studies, 993 findings (December 2026 build)
+    limitations: Study coding is AI-assisted and partly reviewed; not yet shown in the Explorer.
+    consumers:
+      - script:50_build_evidence_base.R
+      - script:52_build_evidence_explorer.R
+    location:
+      - data/evidence_base
+    status: integrated
+
   # --- Read on main by chart modules only ---------------------------------------------------
 
   - source_id: comtrade_trade_timeseries
@@ -882,6 +927,51 @@ sources:
       - data/raw/federal_spending/treasury_te
     status: branch_only
     branch: feat/federal-spending-tracker
+
+  - source_id: bnef_nacelle_db
+    name: BloombergNEF, Global Wind Turbine Nacelle Manufacturing Capacity 2026 (factory database)
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription; QC only, not shipped
+    redistribution: internal
+    published: May 2026
+    coverage: Nacelle manufacturing capacity by factory and year to 2030
+    limitations: Only aggregates are kept (data/reference/handbook/bnef_capacity_updates.csv, git-ignored); the raw tables stay in the RMI BNEF folder. Used to cross-check GCIM and ETP 2026 shares, never as an Explorer input.
+    consumers:
+      - project:handbook_research_pack
+    location:
+      - data/reference/handbook/bnef_capacity_updates.csv
+    status: branch_only
+    branch: feat/handbook-research-pack
+
+  - source_id: bnef_battery_outlook
+    name: BloombergNEF, Risk-Adjusted Battery Manufacturing Outlook
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription; QC only, not shipped
+    redistribution: internal
+    published: May 2025 (data as of 2025-04-16)
+    coverage: Battery cell manufacturing capacity by region; 2024 commissioned, 2025 onward risk-adjusted forecasts
+    limitations: Only aggregates are kept (data/reference/handbook/bnef_capacity_updates.csv, git-ignored). QC cross-check only.
+    consumers:
+      - project:handbook_research_pack
+    location:
+      - data/reference/handbook/bnef_capacity_updates.csv
+    status: branch_only
+    branch: feat/handbook-research-pack
+
+  - source_id: bnef_us_solar_capacity
+    name: BloombergNEF, US Favors Local Solar Manufacturers With Higher Tariffs (US operational solar manufacturing capacity)
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription; QC only, not shipped
+    redistribution: internal
+    published: August 2026
+    coverage: US operational crystalline-silicon capacity by component; no world total
+    limitations: A US share needs a cross-source denominator (ETP 2026 world capacity) and is indicative only. Only aggregates are kept (git-ignored). QC cross-check only.
+    consumers:
+      - project:handbook_research_pack
+    location:
+      - data/reference/handbook/bnef_capacity_updates.csv
+    status: branch_only
+    branch: feat/handbook-research-pack
 
   # --- Archived: kept on disk, read by no live code on main ------------------------------------
 

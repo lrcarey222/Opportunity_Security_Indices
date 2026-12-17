@@ -11,7 +11,7 @@ The posture is categorical: no score or index is computed for it. Observed polic
 
 **Caveat on observed policy.** Revealed Policy Priority rests on GTA NIPO and IEA PAMS records. A low observed policy priority is low observed NIPO/PAMS intervention, not proof that the government gives the node no priority: GTA does not record standards, technical regulation, most domestic regulation or agreed international measures, and NIPO has no Deployment evidence.
 
-The table holds 14454 nodes: 228 Secure, 1952 Compete, 7057 Deploy, 330 not classified.
+The table holds 14454 nodes: 228 Secure, 1952 Compete, 7080 Deploy, 330 not classified.
 
 ## Secure
 
@@ -109,7 +109,7 @@ _A node with neither a security case nor a capability case: openness is the reco
 
 ### Japan - Batteries - Deployment
 
-**Recommended posture: DEPLOY** (deploy) | Confidence: High (100% of relevant inputs known) | Primary rationale: Openness | Delivery: Diversified global
+**Recommended posture: DEPLOY** (deploy_medium) | Confidence: High (100% of relevant inputs known) | Primary rationale: Deployment | Delivery: Diversified global
 
 - **Evidence:** Competitive Position 93rd percentile (across countries) | Strategic Need 59th percentile (across countries) | Observed Policy Priority 96th percentile (within the country) | Evidence specificity: High
 
@@ -128,19 +128,19 @@ _A node with neither a security case nor a capability case: openness is the reco
 
 **Policy design**
 
-- Fence (low, cross cutting): A low fence: cross-cutting safeguards only (genuine trade remedies, forced-labour restrictions, basic security and safety standards).
-- Gate (wide open): Wide open: diversified imports, broad supplier access and competition keep the good cheap and fast to deploy. Delivery (diversified global): The gate stays wide open to a broad supplier base.
-- Build: Build what enables deployment (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.
+- Fence (moderate, cross cutting): A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.
+- Gate (open): Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.
+- Build: Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.
 
 **Evaluation**
 
-- **Benchmark:** Delivered cost and deployment pace match or beat peers, with diversified supply and adequate resilience. Domestic production share is not a benchmark.
-- **Exit condition:** Re-test if concentration rises (the largest coercive supplier or the import HHI crosses its watch line), a control layer or physical chokepoint is identified, or a credible capability case emerges.
-- **Review:** every 5 years
+- **Benchmark:** Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.
+- **Exit condition:** Re-test when the security, demand or climate case for deploying more changes, a control layer or physical chokepoint is identified, or concentration rises past its watch line.
+- **Review:** every 3 years
 - **Success metrics:**
+  - Deployment against the need (the gap to the energy-system requirement closes)
   - Delivered cost and pace of deployment
   - Supplier diversity (HHI) and the share held by any potentially coercive supplier
-  - Compliance with cross-cutting safeguards (forced labour, safety, trade law)
 
 ## Under-prioritized Secure
 

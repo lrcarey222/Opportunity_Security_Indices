@@ -1,6 +1,7 @@
 // Copied values at six stages (design C2, 2026-10-28): some sources give one figure for a technology's
 // manufacturing, not one per stage, and the bundle carries it on both Components and Assembly (CIM
-// manufacturing capex, the IEA manufacturing capacity shares): every such fact has the facts.notes id
+// manufacturing capex, the IEA electrolyser capacity shares; the CIM country
+// capacity shares are one product per stage and never copied): every such fact has the facts.notes id
 // `same_figure_pair`. Batteries — Refining and Electric Vehicles — Refining split one critical-minerals
 // capex series (`cim_minerals_split`). Each cell shows the figure with a "same figure as" note; a total
 // over cells counts a pair once (R sector_count_once(): drop the Assembly copy). Pure.

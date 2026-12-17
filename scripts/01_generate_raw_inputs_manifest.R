@@ -142,6 +142,7 @@ serialize_entry <- function(e) {
     coverage = e$coverage,
     units = e$units,
     limitations = e$limitations,
+    status = e$status,
     consumers = if (length(e$consumers) > 0) as.list(e$consumers) else NULL,
     staged_from = e$staged_from,
     optional = if (isTRUE(e$optional)) TRUE else NULL,

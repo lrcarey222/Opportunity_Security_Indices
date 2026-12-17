@@ -180,7 +180,7 @@ build_country <- function(home) {
     slug <- cl$id
     base_ctx <- list(home = home, home_name = home_name, technology = cl$technology, stage = cl$stage, scope = "stage",
                      scope_id = slug, scope_label = paste0(cl$label, " (whole stage)"), caveats = I(cl$caveats))
-    for (mkey in c("exports", "mfg_capacity", "mfg_pipeline")) {
+    for (mkey in intersect(c("exports", "mfg_capacity", "mfg_pipeline", "mfg_etp"), names(measures))) {
       md <- measures[[mkey]]
       srow <- summary_for(md$var, slug, md$year)
       if (is.null(srow)) next

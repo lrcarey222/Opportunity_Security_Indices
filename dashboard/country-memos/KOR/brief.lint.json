@@ -1,9 +1,9 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "KOR",
-  "src_sha256": "f27549775d1af70000bb0836c48d3cbe6efb2e78486a8e7f1c298c743bae2049",
-  "facts_sha256": "3b956f7cc4b66ed9aedd04d452a8f9e8938da8841ad826a70d4845aa280da618",
-  "claims_sha256": "be580a1eca52750ad2052b9f00e6f084f6d905bd1e66a6d6ea882da7a02cc3cc",
+  "src_sha256": "c0c55f54cc0b50552a6214f112a3910bf454b2e1acfb96f5894ed9b38be03a48",
+  "facts_sha256": "a85ab88ec816f8a8b46aacd1bcb77a72316b04bd4b5e3e878b30e310ab4c5a24",
+  "claims_sha256": "c4ff1e9e08d8c3cd9e5f909212327d6a2448738a8f0d2d163e8c6f38e834c325",
   "words": 2635,
   "words_tables": 2034,
   "words_sections": {

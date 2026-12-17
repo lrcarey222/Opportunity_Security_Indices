@@ -121,7 +121,10 @@ export function familyVar(model: SectorModel, item: ItemInfo, family: FamilyId):
   if (!cands.length) return null;
   const score = (v: VarInfo) => {
     const it = measureItem(model, item, v) ?? item;
-    return (v.primary_for.includes(item.slug) ? 0 : 10) + (model.summary.some((s) => s.item === it.idx && s.var === v.idx) ? 0 : 5) + (v.native_level === 'country' ? 0 : 2);
+    // a measured quantity leads before a precomputed share of it (world_basis 'one'): since the 2025 GCIM shares
+    // became country-level (2026-12-16), manufacturing.share_now ties with manufacturing.capacity_now and would
+    // otherwise win on dictionary order, so the capacity row would switch basis between stages of one chain
+    return (v.primary_for.includes(item.slug) ? 0 : 10) + (model.summary.some((s) => s.item === it.idx && s.var === v.idx) ? 0 : 5) + (v.native_level === 'country' ? 0 : 2) + (v.world_basis === 'one' ? 1 : 0);
   };
   return cands.slice().sort((a, z) => score(a) - score(z) || a.idx - z.idx)[0];
 }

@@ -176,7 +176,7 @@ describe('variable charts: every mapped measure exists in the Sector catalogue',
       'World exports by supplier group', 'Share of world manufacturing capacity', 'Refined production, share of world', 'Mine production, share of world',
       'Clean-energy demand for the step’s minerals', 'World energy supply outlook', 'Electric-car sales', 'Annual clean-technology investment', 'Electricity generation from the technology',
       'Power capacity added', 'Electric cars on the road', 'Change in oil use per person', 'Deployment investment', 'Manufacturing capacity by status',
-      'Announced capacity, share of world 2035', 'Export feasibility (Harvard Atlas)', 'Wages in the step’s activity', 'Lending rate', 'Mineral reserves', 'Fuel reserves', 'Uranium resources',
+      'GCIM pipeline to 2030, share of world', 'Export feasibility (Harvard Atlas)', 'Wages in the step’s activity', 'Lending rate', 'Mineral reserves', 'Fuel reserves', 'Uranium resources',
       'Electric share of new-car sales', 'Solar and wind generation', 'Balance of the fuel it displaces',
     ]) expect(labels.has(l), l).toBe(true);
   });
@@ -265,6 +265,13 @@ describe('variable charts: every mapped measure exists in the Sector catalogue',
     expect(chartsAt(share, { tech: 'Oil', stage: 'Extraction' }).map((c) => c.m)).toEqual(['production.fuels', 'trade.exports']);
     expect(chartsAt(share, { tech: 'Nuclear', stage: 'Extraction' }).map((c) => c.m)).toEqual(['production.uranium', 'trade.exports']);
     expect(chartsAt(share, { tech: 'Solar', stage: 'Components' }).map((c) => c.m)).toEqual(['manufacturing.share_now', 'trade.exports']);
+    expect(chartsAt(share, { tech: 'Green Hydrogen', stage: 'Assembly' }).map((c) => c.m)).toEqual(['manufacturing.share_etp', 'trade.exports']);
+    // the CIM capacity shares cover one product per cell: none at Batteries, Wind or EV Components (2026-12-16 review)
+    for (const tech of ['Batteries', 'Wind', 'Electric Vehicles']) {
+      expect(chartsAt(share, { tech, stage: 'Components' }).map((c) => c.m)).toEqual(['trade.exports']);
+      expect(chartsAt(fam('position', 'pipeline'), { tech, stage: 'Components' }).map((c) => c.m)).toEqual(['manufacturing.capacity']);
+      expect(chartsAt(share, { tech, stage: 'Assembly' }).map((c) => c.m)).toEqual(['manufacturing.share_now', 'trade.exports']);
+    }
     // world demand growth: mineral demand at the mineral stages, the WEO outlook of the technology's fuel, EV sales for EVs
     const prize = fam('prize', 'node-prize');
     expect(chartsAt(prize, { tech: 'Solar', stage: 'Refining' }).map((c) => c.m)).toEqual(['consumption.mineral_demand', 'consumption.weo']);

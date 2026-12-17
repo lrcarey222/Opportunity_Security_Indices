@@ -1,10 +1,10 @@
 // /review: the campaign's start page (UX v2, docs/QC_UX_REVIEW.md 14). It leads with "Help us break the AIB
 // Explorer" and three short paragraphs (what is being tested, what NEIS wants to learn, how a case works), the
 // reviewer's own cases ("3 cases. Take as long as you need.": no time per case is shown, owner decision 2026-12-07),
-// and ONE primary action (ReviewLayout.tsx primaryAction): to the profile when there is none; then "Start with rapid
-// fire" (owner decision 2026-12-07: rapid fire comes first), with a quiet "Skip to your cases" beside it so the round
-// is never a gate; then through the one-minute calibration when it has not been read to the next open case (an
-// unfinished one first; the resume state is said under the button). Only once every assigned case is in does it
+// and ONE primary action (ReviewLayout.tsx primaryAction): to the profile when there is none; then through the
+// one-minute calibration when it has not been read to the next open case (an unfinished one first; the resume state
+// is said under the button); once every assigned case is in, "Finish with rapid fire" (owner decision 2026-12-16:
+// rapid fire after the cases), with a quiet "Skip it and see your summary" beside it so the round is never a gate. Only once every assigned case is in does it
 // offer "Want to go deeper?" (methodology, a case we got wrong, the framework). Lower down: the campaign, what happens to the answers (getSink().mode said
 // plainly: Demo stays in this browser / Packet you download and send a file / Live sent to private RMI storage; the
 // endpoint URL and the service behind it are never shown), in Live mode a "Send them again" notice for answers whose
@@ -76,14 +76,14 @@ export function casesLine(required: readonly ReviewCase[], isSubmitted: (id: str
 }
 
 function ActionNote({ action, next, nCases }: { action: PrimaryAction; next: ReviewCase | null; nCases: number }) {
-  const then = nCases ? `Then your ${nCases === 1 ? 'case' : `${nCases} cases`}.` : 'Then your cases.';
+  void nCases;
   switch (action.state) {
     case 'no_profile':
       return <>First, a two-minute profile of what you know. It decides which cases you are given and stays in this browser.</>;
     case 'rapid':
-      return <>First, about 5 minutes of short statements from the Explorer&rsquo;s results: agree or disagree on instinct. {then}</>;
+      return <>Your cases are in. To finish, an optional 5 minutes of short statements from the Explorer&rsquo;s results: agree or disagree on instinct.</>;
     case 'rapid_resume':
-      return <>You have an unfinished rapid-fire round. Your answers so far are saved in this browser. {then}</>;
+      return <>You have an unfinished rapid-fire round. Your answers so far are saved in this browser.</>;
     case 'no_cases':
       return <>No case in this campaign matches your profile yet. Your cases page lets you add areas or choose a case yourself.</>;
     case 'calibration':
@@ -166,7 +166,7 @@ export default function ReviewHome() {
   const mine = ctx.mySubmissions;
   const count = (k: string) => mine.filter((s) => s.kind === k).length;
   const rapidStep = action.state === 'rapid' || action.state === 'rapid_resume';
-  // the quiet way past the rapid-fire round: the same way on as its end screen
+  // the quiet way past the rapid-fire round: to the summary (it is offered only once every assigned case is in)
   const skip = rapidStep ? casesAction(ctx) : null;
 
   // live mode: this reviewer's unconfirmed sends travel in the download too, also those outside this campaign (an

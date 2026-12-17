@@ -90,12 +90,12 @@ describe('/review', () => {
     // the reviewer's own pages lead; the deeper work is a quieter second row; no admin link
     const nav = screen.getByRole('navigation', { name: 'Expert review pages' });
     expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(REVIEW_LINKS.map((l) => l.label));
-    // rapid fire sits in the main journey, right after the profile (owner decision 2026-12-07)
+    // rapid fire sits in the main journey, after the cases (owner decision 2026-12-16)
     expect(within(nav).getAllByRole('link').map((a) => [a.textContent, a.getAttribute('href')])).toEqual([
       ['Overview', '/review'],
       ['Your profile', '/review/profile'],
-      ['Rapid fire', '/review/rapid'],
       ['Your cases', '/review/cases'],
+      ['Rapid fire', '/review/rapid'],
     ]);
     const optional = screen.getByRole('navigation', { name: 'Optional review pages' });
     expect(within(optional).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/review/methods', '/review/break', '/review/framework']);
@@ -108,7 +108,7 @@ describe('/review', () => {
     expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
     expect(screen.getByTestId('home-cases-line').textContent).toBe(HOME_PLAN);
     noCaseMinutes(main().textContent ?? '');
-    expect(screen.getByTestId('review-progress').textContent).toContain('2. Rapid fire: about 5 minutes');
+    expect(screen.getByTestId('review-progress').textContent).toContain('4. Rapid fire: optional, about 5 minutes');
     expect(screen.queryByRole('heading', { name: 'Want to go deeper?' })).toBeNull();
     // lower down: the storage mode, the campaign, the release
     expect(screen.getByText(SINK_MODE_TEXT.local.title)).toBeTruthy();
@@ -127,55 +127,59 @@ describe('/review', () => {
     expect(document.body.textContent).not.toMatch(AVOID_RE);
   });
 
-  it('with a profile: rapid fire comes first, with a quiet skip to the cases; the cases carry no time estimate', async () => {
+  it('with a profile: the cases come first (through the calibration), rapid fire after them; the cases carry no time estimate', async () => {
     const { storage } = useReviewFixture();
     storage.saveProfile(koreaBatteriesProfile());
     renderAt('/review');
     await lead();
     expect(screen.getByTestId('home-lead').textContent).toContain(HOME_LEAD.selected);
-    expect(primary().getAttribute('data-state')).toBe('rapid');
-    expect(primary().textContent).toBe('Start with rapid fire');
-    expect(primary().getAttribute('href')).toBe('/review/rapid');
-    expect(screen.getByTestId('home-resume').textContent).toContain('Then your 3 cases.');
-    // never a gate: the skip goes the way the cases would (through the calibration to the first case)
-    const skip = screen.getByTestId('home-skip-rapid');
-    expect(skip.textContent).toBe(SKIP_LABEL);
-    expect(skip.getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    expect(primary().getAttribute('data-state')).toBe('calibration');
+    expect(primary().textContent).toBe('Review your assigned cases');
+    expect(primary().getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
     expect(main().querySelectorAll('.btn-primary')).toHaveLength(1);
     expect(screen.getByTestId('home-cases-line').textContent).toBe('3 cases. Take as long as you need.');
     noCaseMinutes(main().textContent ?? '');
     const progress = screen.getByTestId('review-progress').textContent ?? '';
-    expect(progress).toContain('2. Rapid fire: about 5 minutes');
-    expect(progress).toContain('3. Before you start: one minute');
-    expect(progress).toContain('4. Your cases: 0 of 3 submitted');
+    expect(progress).toContain('2. Before you start: one minute');
+    expect(progress).toContain('3. Your cases: 0 of 3 submitted');
+    expect(progress).toContain('4. Rapid fire: optional, about 5 minutes');
     expect(screen.queryByRole('heading', { name: 'Want to go deeper?' })).toBeNull();
     expect(bareAcronyms(main())).toEqual([]);
     expect(document.body.textContent).not.toMatch(AVOID_RE);
   });
 
-  it('a rapid-fire round under way is resumed; once sent, the action goes through the calibration to the first case', async () => {
+  it('with every case in, rapid fire is offered (resumed when under way) with a quiet skip to the summary; once sent, the summary', async () => {
     const { storage } = useReviewFixture();
     const p = koreaBatteriesProfile();
     storage.saveProfile(p);
+    for (const id of ['CASE_001', 'CASE_002', 'CASE_003']) submitReview(storage, p, id);
+    renderAt('/review');
+    await lead();
+    expect(primary().getAttribute('data-state')).toBe('rapid');
+    expect(primary().textContent).toBe('Finish with rapid fire');
+    expect(primary().getAttribute('href')).toBe('/review/rapid');
+    expect(screen.getByTestId('home-resume').textContent).toContain('Your cases are in.');
+    const skip = screen.getByTestId('home-skip-rapid');
+    expect(skip.textContent).toBe(SKIP_LABEL);
+    expect(skip.getAttribute('href')).toBe('/review/summary');
+    cleanup();
     storage.saveDraft(...rapidFireDraftSlot(CAMPAIGN_ID, p.reviewer_id), { version: 1, set_sha256: SHA(7), order: ['RF_001', 'RF_002'], index: 1, phase: 'answering', answers: { RF_001: 'agree' } });
     renderAt('/review');
     await lead();
     expect(primary().getAttribute('data-state')).toBe('rapid_resume');
     expect(primary().textContent).toBe('Resume rapid fire');
-    expect(primary().getAttribute('href')).toBe('/review/rapid');
     expect(screen.getByTestId('home-resume').textContent).toContain('unfinished rapid-fire round');
-    expect(screen.getByTestId('review-progress').textContent).toContain('2. Rapid fire: in progress');
-    expect(screen.getByTestId('home-skip-rapid')).toBeTruthy();
+    expect(screen.getByTestId('review-progress').textContent).toContain('4. Rapid fire: in progress');
     cleanup();
     storage.deleteDraft(...rapidFireDraftSlot(CAMPAIGN_ID, p.reviewer_id));
     submitRapid(storage, p);
     renderAt('/review');
     await lead();
-    expect(primary().getAttribute('data-state')).toBe('calibration');
-    expect(primary().textContent).toBe('Review your assigned cases');
-    expect(primary().getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    expect(primary().getAttribute('data-state')).toBe('all_done');
+    expect(primary().getAttribute('href')).toBe('/review/summary');
     expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
-    expect(screen.getByTestId('review-progress').textContent).toContain('2. Rapid fire: sent');
+    expect(screen.getByTestId('review-progress').textContent).toContain('4. Rapid fire: sent');
   });
 
   it('in progress: resumes the unfinished case (a v2 draft), says so, and a v1 draft still counts as started; a reviewer already on the cases is not sent back to rapid fire', async () => {
@@ -190,7 +194,7 @@ describe('/review', () => {
     expect(primary().getAttribute('href')).toBe('/review/case/CASE_002');
     expect(screen.getByTestId('home-resume').textContent).toContain('You have an unfinished case: KOR: Batteries refining');
     expect(screen.getByTestId('review-progress').textContent).toContain('0 of 3 submitted');
-    expect(screen.getByTestId('review-progress').textContent).toContain('3. Before you start: read');
+    expect(screen.getByTestId('review-progress').textContent).toContain('2. Before you start: read');
     expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
     expect((screen.getByRole('button', { name: /Download your answers \(0\)/ }) as HTMLButtonElement).disabled).toBe(true);
     // the cases page shows both drafts as started
@@ -218,11 +222,12 @@ describe('/review', () => {
     expect(screen.getByRole('link', { name: 'Your summary so far' }).getAttribute('href')).toBe('/review/summary');
   });
 
-  it('all assigned cases in: the action is the summary and only now "Want to go deeper?" appears', async () => {
+  it('all assigned cases in and rapid fire sent: the action is the summary and only now "Want to go deeper?" appears', async () => {
     const { storage } = useReviewFixture();
     const p = koreaBatteriesProfile();
     storage.saveProfile(p);
     for (const id of ['CASE_001', 'CASE_002', 'CASE_003']) submitReview(storage, p, id);
+    submitRapid(storage, p);
     renderAt('/review');
     await lead();
     expect(primary().getAttribute('data-state')).toBe('all_done');
@@ -236,7 +241,7 @@ describe('/review', () => {
       ['Find a case we got wrong', '/review/break'],
       ['Review the framework', '/review/framework'],
     ]);
-    expect((screen.getByRole('button', { name: /Download your answers \(3\)/ }) as HTMLButtonElement).disabled).toBe(false);
+    expect((screen.getByRole('button', { name: /Download your answers \(4\)/ }) as HTMLButtonElement).disabled).toBe(false);
     expect(main().querySelectorAll('.btn-primary')).toHaveLength(1);
     expect(bareAcronyms(main())).toEqual([]);
     expect(document.body.textContent).not.toMatch(AVOID_RE);
@@ -251,8 +256,7 @@ describe('/review', () => {
     storage.saveProfile(koreaBatteriesProfile());
     renderAt(`/review?campaign=${CAMPAIGN_ID}`);
     await lead();
-    expect(primary().getAttribute('href')).toBe(`/review/rapid?campaign=${CAMPAIGN_ID}`);
-    expect(screen.getByTestId('home-skip-rapid').getAttribute('href')).toBe(`/review/start?campaign=${CAMPAIGN_ID}&next=${encodeURIComponent(`/review/case/CASE_001?campaign=${CAMPAIGN_ID}`)}`);
+    expect(primary().getAttribute('href')).toBe(`/review/start?campaign=${CAMPAIGN_ID}&next=${encodeURIComponent(`/review/case/CASE_001?campaign=${CAMPAIGN_ID}`)}`);
   });
 
   it('a build without review data says so with the command that builds it; a failed load offers Retry', async () => {
@@ -389,7 +393,7 @@ describe('journey helpers (ReviewLayout.tsx)', () => {
     ...o,
   });
 
-  it('primaryAction follows the journey once rapid fire is sent (or the reviewer has gone on to the cases)', () => {
+  it('primaryAction leads through the cases whatever the round (owner decision 2026-12-16: rapid fire after the cases)', () => {
     const sent = { rapidFire: 'submitted' as const };
     expect(primaryAction(ctx({ profile: null }))).toMatchObject({ state: 'no_profile', to: '/review/profile', label: 'Start the review' });
     expect(primaryAction(ctx({ ...sent, nextCase: null }))).toMatchObject({ state: 'no_cases', to: '/review/cases' });
@@ -397,19 +401,18 @@ describe('journey helpers (ReviewLayout.tsx)', () => {
     expect(primaryAction(ctx(sent))).toMatchObject({ state: 'next', to: '/review/case/CASE_001' });
     expect(primaryAction(ctx({ ...sent, statusOf: () => 'in_progress' }))).toMatchObject({ state: 'resume', to: '/review/case/CASE_001' });
     expect(primaryAction(ctx({ ...sent, allAssignedDone: true, nextCase: null }))).toMatchObject({ state: 'all_done', to: '/review/summary', label: 'See your summary' });
-    // a reviewer who skipped rapid fire and started a case is not sent back to it
-    expect(primaryAction(ctx({ rapidFire: 'not_started', anyCaseStarted: true, statusOf: () => 'in_progress' }))).toMatchObject({ state: 'resume', to: '/review/case/CASE_001' });
-    expect(primaryAction(ctx({ rapidFire: 'in_progress', anyCaseStarted: true }))).toMatchObject({ state: 'next' });
-    // every assigned case in without a round: the summary (it offers the round)
-    expect(primaryAction(ctx({ rapidFire: 'not_started', allAssignedDone: true, nextCase: null }))).toMatchObject({ state: 'all_done' });
+    // an unsent or unfinished round never comes before an open case
+    expect(primaryAction(ctx({ rapidFire: 'not_started' }))).toMatchObject({ state: 'next', to: '/review/case/CASE_001' });
+    expect(primaryAction(ctx({ rapidFire: 'in_progress', statusOf: () => 'in_progress' }))).toMatchObject({ state: 'resume' });
+    expect(primaryAction(ctx({ rapidFire: 'not_started', calibrationSeen: false }))).toMatchObject({ state: 'calibration' });
   });
 
-  it('primaryAction puts rapid fire first after the profile (owner decision 2026-12-07)', () => {
-    expect(primaryAction(ctx())).toMatchObject({ state: 'rapid', to: '/review/rapid', label: 'Start with rapid fire', caseId: null });
-    expect(primaryAction(ctx({ rapidFire: 'not_started', calibrationSeen: false }))).toMatchObject({ state: 'rapid' });
-    expect(primaryAction(ctx({ rapidFire: 'not_started', nextCase: null }))).toMatchObject({ state: 'rapid' });
-    expect(primaryAction(ctx({ rapidFire: 'in_progress' }))).toMatchObject({ state: 'rapid_resume', to: '/review/rapid', label: 'Resume rapid fire' });
-    expect(primaryAction(ctx({ rapidFire: 'not_started', carry: '?campaign=c' }))).toMatchObject({ to: '/review/rapid?campaign=c' });
+  it('primaryAction offers rapid fire once every assigned case is in, unless a round was sent', () => {
+    const done = { allAssignedDone: true, nextCase: null };
+    expect(primaryAction(ctx({ ...done, rapidFire: 'not_started' }))).toMatchObject({ state: 'rapid', to: '/review/rapid', label: 'Finish with rapid fire', caseId: null });
+    expect(primaryAction(ctx({ ...done, rapidFire: 'in_progress' }))).toMatchObject({ state: 'rapid_resume', to: '/review/rapid', label: 'Resume rapid fire' });
+    expect(primaryAction(ctx({ ...done, rapidFire: 'not_started', carry: '?campaign=c' }))).toMatchObject({ to: '/review/rapid?campaign=c' });
+    expect(primaryAction(ctx({ ...done, rapidFire: 'submitted' }))).toMatchObject({ state: 'all_done', to: '/review/summary' });
     // the skip (and rapid fire's way on) is casesAction: the cases whatever the round
     expect(casesAction(ctx({ calibrationSeen: false }))).toMatchObject({ state: 'calibration', to: '/review/start?next=%2Freview%2Fcase%2FCASE_001' });
     expect(casesAction(ctx())).toMatchObject({ state: 'next', to: '/review/case/CASE_001' });
@@ -452,8 +455,8 @@ describe('journey helpers (ReviewLayout.tsx)', () => {
     expect(draftStatus({ version: 1, step: 'blind', blind: { choice: null, factors: [] } })).toBe('in_progress');
   });
 
-  it('the deeper links carry the names the home page uses; rapid fire is in the main nav, right after the profile', () => {
+  it('the deeper links carry the names the home page uses; rapid fire is in the main nav, after the cases', () => {
     expect(REVIEW_DEEPER_LINKS.map((l) => l.label)).toEqual(['Challenge the methodology', 'Find a case we got wrong', 'Review the framework']);
-    expect(REVIEW_LINKS.map((l) => l.label)).toEqual(['Overview', 'Your profile', 'Rapid fire', 'Your cases']);
+    expect(REVIEW_LINKS.map((l) => l.label)).toEqual(['Overview', 'Your profile', 'Your cases', 'Rapid fire']);
   });
 });

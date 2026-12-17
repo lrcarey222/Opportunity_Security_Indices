@@ -382,24 +382,24 @@ test_that("display strings follow the shared cases (A8.3)", {
 })
 
 test_that("an EU member's regional figure carries the eu_region_share note and words; others do not", {
-  # the IEA ETP 2035 share is copied to every EU member (0.15); a non-member and a member with its own value
-  raw_rows <- data.frame(table = "market_share_manufacturing_tbl", iso3 = c("FIN", "BEL", "DEU", "FRA", "SWE", "USA"), tech = "Wind",
-                         stage = "Components", category = "Foreign Dependency", variable = "Overall Market Share",
-                         value = c(0.15, 0.15, 0.15, 0.15, 0.2, 0.15), Year = 2035, source = "IEA", explanation = "x", stringsAsFactors = FALSE)
+  # the IEA ETP 2026 electrolyser share of Europe is copied to every EU member (0.16); a non-member and a member with its own value
+  raw_rows <- data.frame(table = "market_share_manufacturing_tbl", iso3 = c("FIN", "BEL", "DEU", "FRA", "SWE", "USA"), tech = "Green Hydrogen",
+                         stage = "Assembly", category = "Foreign Dependency", variable = "Overall Market Share",
+                         value = c(0.16, 0.16, 0.16, 0.16, 0.2, 0.16), Year = 2024, source = "IEA", explanation = "x", stringsAsFactors = FALSE)
   map <- list(list(pillar = "eo", category = "Foreign Dependency", variable = "Overall Market Share", table = "market_share_manufacturing_tbl",
-                   raw_variable = "Overall Market Share", raw_tech = "cell", label = "Share of world manufacturing capacity, 2035 (announced)",
-                   unit = "", unit_kind = "share", source = "iea_etp", eu_region = "the EU's announced share, carried by each EU member"))
+                   raw_variable = "Overall Market Share", raw_tech = "cell", label = "Share of world electrolyser manufacturing capacity, 2024",
+                   unit = "", unit_kind = "share", source = "iea_etp", eu_region = "Europe's share, carried by each EU member"))
   eu <- c("FIN", "BEL", "DEU", "FRA", "SWE")
   vals <- country_eu_region_values(raw_rows, map, eu, min_share = 0.75)
   expect_length(vals, 1)
-  expect_equal(unname(vals), 0.15)
+  expect_equal(unname(vals), 0.16)
   idx <- country_raw_index(raw_rows)
-  cell <- list(key = "wind-components", tech = "Wind", stage = "Components")
+  cell <- list(key = "green-hydrogen-assembly", tech = "Green Hydrogen", stage = "Assembly")
   raw_of <- function(iso, member) country_raw_fn(iso, cell, "eo", raw_rows, idx, map, list(), cfg, eu_member = member, eu_vals = vals)(
     "Foreign Dependency", "Overall Market Share")$raw
   fin <- raw_of("FIN", TRUE)
   expect_equal(fin$note, "eu_region_share")
-  expect_equal(fin$note_d, "the EU's announced share, carried by each EU member")
+  expect_equal(fin$note_d, "Europe's share, carried by each EU member")
   expect_null(raw_of("USA", FALSE)$note)                 # same value, not a member
   expect_null(raw_of("SWE", TRUE)$note)                  # a member with its own value
   expect_null(raw_of("SWE", TRUE)$note_d)
@@ -545,4 +545,19 @@ test_that("caveats print running-text names, spell out the sources and keep the 
   for (w in cfg$words$policy_basis) expect_false(grepl("\\b(IEA|PAMS|CAT)\\b", w))
   for (s in cfg$sources) expect_false(grepl("\\b(IEA|GTA|OSI)\\b", s$label), info = s$id)
   for (id in names(cfg$source_names)) for (f in c("label", "short")) if (!is.null(cfg$source_names[[id]][[f]])) expect_false(grepl("\\bIEA\\b", cfg$source_names[[id]][[f]]), info = id)
+})
+
+test_that("a raw-table entry's source_by_cell overrides its source at those cells (GCIM Market Share, ETP at Green Hydrogen)", {
+  # 2026-12-16 review: the Market Share rows are GCIM except the Green Hydrogen cells (IEA ETP 2026 electrolysers)
+  raw_rows <- data.frame(table = "foreign_dependency_tbl", iso3 = "USA", tech = c("Green Hydrogen", "Solar"), stage = "Assembly",
+                         category = "Foreign Dependency", variable = "Market Share", value = c(0.1, 0.04), Year = c(2024, 2025),
+                         source = "x", explanation = "x", stringsAsFactors = FALSE)
+  e <- Filter(function(z) identical(z$variable, "Market Share") && identical(z$table, "foreign_dependency_tbl"), cfg$raw_tables)[[1]]
+  expect_identical(e$source, "cim")
+  expect_identical(e$source_by_cell[["green-hydrogen-assembly"]], "iea_etp")
+  idx <- country_raw_index(raw_rows)
+  src_at <- function(key, tech) country_raw_fn("USA", list(key = key, tech = tech, stage = "Assembly"), "es", raw_rows, idx, list(e), list(), cfg)(
+    "Foreign Dependency", "Market Share")$raw$source
+  expect_identical(src_at("green-hydrogen-assembly", "Green Hydrogen"), "iea_etp")
+  expect_identical(src_at("solar-assembly", "Solar"), "cim")
 })

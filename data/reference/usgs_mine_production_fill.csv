@@ -1,0 +1,3 @@
+"mineral","usgs_commodity","usgs_unit","scale","ei_unit","countries","note"
+"Nickel","Nickel","metric tons",0.001,"Thousand tonnes","United States","USGS nickel content; EI Nickel P-R is thousand tonnes of nickel content. Fills U.S. mine output, which EI omits. countries limits the fill (semicolon-separated; empty = every economy EI omits or prints as 0)."
+"Cobalt","Cobalt","metric tons",0.001,"Thousand tonnes","United States","USGS cobalt content; EI Cobalt P-R is thousand tonnes. Fills U.S. mine output, which EI omits. Natural graphite and manganese are not filled: USGS shows no U.S. mine output (a dash), so their zeros are true zeros."
