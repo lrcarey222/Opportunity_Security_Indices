@@ -54,12 +54,14 @@ pm_institution_caveats <- function(listed, isos, caveats) {
 # The statutory sources of the institution caveats as rows of the evidence layer (policy_evidence.csv columns,
 # all character), so the memo's source list names them. `columns`: the evidence table's column names.
 pm_caveat_evidence <- function(caveats, columns) {
-  srcs <- Filter(function(s) !is.null(s) && !is.null(s[["id"]]), lapply(caveats %||% list(), function(z) z[["src"]]))
-  if (!length(srcs)) return(NULL)
-  rows <- lapply(srcs, function(s) {
+  hit <- Filter(function(z) !is.null(z[["src"]]) && !is.null(z[["src"]][["id"]]), caveats %||% list())
+  if (!length(hit)) return(NULL)
+  rows <- lapply(hit, function(z) {
+    s <- z[["src"]]
     r <- stats::setNames(as.list(rep("", length(columns))), columns)
+    # the caveat's own economies (its iso3), so the evidence row names the country the authority belongs to
     val <- list(evidence_id = s[["id"]], item_type = "policy", name = s[["name"]], institution = s[["institution"]],
-                countries = "USA", status = "in_force", publication_date = s[["publication_date"]] %||% "",
+                countries = paste(unlist(z[["iso3"]]), collapse = ";"), status = "in_force", publication_date = s[["publication_date"]] %||% "",
                 access_date = s[["access_date"]] %||% "", technology = "cross_sector", compact = "cross_sector",
                 stage = "cross_stage", instrument = "statute", source = s[["source"]], url = s[["url"]] %||% "",
                 claim = s[["name"]], verification = s[["verification"]] %||% "partial", basis = "external")
