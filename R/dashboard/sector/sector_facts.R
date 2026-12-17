@@ -630,65 +630,70 @@ sector_etp_entity <- function(iso3, eu_members) {
          ifelse(iso3 == "IND", "E:iea_etp:india", ifelse(iso3 == "VNM", "E:iea_etp:viet-nam", NA_character_)))))
 }
 
-# IEA ETP shares: current (major_supplier_shares_tbl iea_manufacturing_capacity world_share) and
-# announced 2035 (foreign_dependency_tbl Market Share, EU members carry the EU value). A 0 means
-# "under 1% or not reported" (status nq, value kept). The IEA reports one share per technology's
-# manufacturing: the pipeline files it at one manufacturing stage and copies it onto the other
-# (supply_chain_fill_manufacturing_pair(): foreign_dependency_tbl holds the copies, explanation
-# "; copied from"; major_supplier_shares_tbl only the filed rows, which sector_pair_fill() copies the
-# same way). Both cells ship the figure, each with the note same_figure_pair.
-sector_facts_mfg <- function(fd, mss, eu_members) {
+# Codes of a supplier-table row that is the source's residual ("Rest of world", "Other"), not an
+# economy: dropped from the entity shares (world_basis one puts the residual in "not attributed").
+SECTOR_ETP_RESIDUAL_ISO3 <- c("ROW", "WLD", "OTH", "XXX")
+
+# IEA ETP electrolyser shares (Green Hydrogen; Explorer handbook update 2026-12-15): the electrolyser
+# rows of major_supplier_shares_tbl measure iea_manufacturing_capacity (world_share), one entity per
+# economy or the EU ("Europe" in ETP 2026, filed as EUU). Green Hydrogen is the one manufacturing
+# technology the Clean Investment Monitor has no product for, so it keeps the IEA measure; every other
+# technology's country shares come from the CIM workbook (sector_facts_cim_shares()), and the
+# supplier table's rows for them are not read here. A 0 means "under 1% or not reported" (status nq,
+# value kept). The IEA gives one share for the technology's manufacturing: the pipeline files it at
+# one manufacturing stage and sector_pair_fill() copies it onto the other, so both cells ship the
+# figure with the note same_figure_pair. Residual rows (SECTOR_ETP_RESIDUAL_ISO3, codes that are not
+# ISO3) are dropped; any other economy the entity map does not know stops.
+sector_facts_mfg <- function(mss, eu_members) {
   s <- mss[mss$measure == "iea_manufacturing_capacity", , drop = FALSE]
-  ent <- sector_etp_entity(s$iso3, eu_members)
-  if (anyNA(ent)) stop("IEA manufacturing capacity: unknown entities ", paste(unique(s$iso3[is.na(ent)]), collapse = ", "))
-  tslug <- SECTOR_ETP_TECH[s$tech]
-  if (anyNA(tslug)) stop("IEA manufacturing capacity: unknown techs ", paste(unique(s$tech[is.na(tslug)]), collapse = ", "))
-  if (!all(s$supply_chain %in% SUPPLY_CHAIN_MANUFACTURING_STAGES)) stop("IEA manufacturing capacity filed outside Components and Assembly")
-  s <- tibble::tibble(iso3 = s$iso3, entity = ent, tslug = unname(tslug), tech = s$tech, supply_chain = as.character(s$supply_chain),
-                      year = as.integer(s$year), value = s$world_share)
-  s <- sector_pair_fill(s, c("entity", "tslug", "year"), label = "IEA ETP current shares")
-  a <- sector_fx("manufacturing.share_now", paste0("cell:", s$tslug, "-", tolower(s$supply_chain)), s$entity, s$year, s$value,
+  tslug <- unname(SECTOR_ETP_TECH[as.character(s$tech)])
+  h2 <- !is.na(tslug) & tslug == "green-hydrogen"
+  n_other <- sum(!h2)
+  s <- s[h2, , drop = FALSE]
+  if (!nrow(s)) stop("IEA manufacturing capacity: no electrolyser (Green Hydrogen) rows in major_supplier_shares_tbl")
+  if (!all(s$supply_chain %in% SUPPLY_CHAIN_MANUFACTURING_STAGES)) stop("IEA electrolyser shares filed outside Components and Assembly")
+  iso <- as.character(s$iso3)
+  ent <- sector_etp_entity(iso, eu_members)
+  resid <- is.na(ent) & (is.na(iso) | iso %in% SECTOR_ETP_RESIDUAL_ISO3 | !grepl("^[A-Z]{3}$", iso))
+  if (any(is.na(ent) & !resid)) stop("IEA electrolyser shares: unknown entities ", paste(unique(iso[is.na(ent) & !resid]), collapse = ", "))
+  n_resid <- sum(resid)
+  s <- s[!resid, , drop = FALSE]
+  s <- tibble::tibble(iso3 = as.character(s$iso3), entity = ent[!resid], tslug = "green-hydrogen", tech = as.character(s$tech),
+                      supply_chain = as.character(s$supply_chain), year = as.integer(s$year), value = as.double(s$world_share))
+  # EU members carrying the EU value collapse onto the EU entity (copies must agree).
+  n0 <- nrow(s)
+  s <- sector_debroadcast(s, c("entity", "supply_chain", "year"), "IEA electrolyser shares (EU members)")
+  n_eu_copies <- n0 - nrow(s)
+  s <- sector_pair_fill(s, c("entity", "tslug", "year"), label = "IEA ETP electrolyser shares")
+  a <- sector_fx("manufacturing.share_etp", paste0("cell:", s$tslug, "-", tolower(s$supply_chain)), s$entity, s$year, s$value,
                  ifelse(s$value == 0, "nq", "obs"), "major_supplier_shares_tbl", "iea_manufacturing_capacity",
                  key = paste(s$iso3, s$tech, s$supply_chain))
   na <- sector_fact_notes(a$facts, ifelse(s$pair, SECTOR_PAIR_NOTE, NA_character_))
-  r <- sector_raw_rows(fd)
-  r <- r[r$variable == "Market Share", , drop = FALSE]
-  heat <- !r$tech %in% names(SECTOR_ETP_TECH)
-  r <- r[!heat, , drop = FALSE]
-  if (!all(r$supply_chain %in% SUPPLY_CHAIN_MANUFACTURING_STAGES)) stop("IEA 2035 shares filed outside Components and Assembly")
-  r$entity <- sector_etp_entity(r$iso3c, eu_members)
-  if (anyNA(r$entity)) stop("IEA 2035 shares: unknown economies ", paste(unique(r$iso3c[is.na(r$entity)]), collapse = ", "))
-  r$copy <- grepl("; copied from ", as.character(r$explanation), fixed = TRUE)
-  d <- sector_debroadcast(r[c("entity", "tech", "supply_chain", "value", "iso3c", "copy")], c("entity", "tech", "supply_chain"), "IEA 2035 shares (EU members)")
-  d$tslug <- unname(SECTOR_ETP_TECH[d$tech])
-  n_eu_copies <- nrow(r) - nrow(d)
-  d <- sector_pair_fill(d, c("entity", "tslug"), label = "IEA ETP 2035 shares")
-  b <- sector_fx("manufacturing.share_2035", paste0("cell:", d$tslug, "-", tolower(d$supply_chain)), d$entity, 2035L, d$value,
-                 ifelse(d$value == 0, "nq", "obs"), "foreign_dependency_tbl", "Market Share", key = paste(d$entity, d$tech, d$supply_chain))
-  nb <- sector_fact_notes(b$facts, ifelse(d$pair, SECTOR_PAIR_NOTE, NA_character_))
-  world <- unique(dplyr::bind_rows(a$facts, b$facts)[c("var", "item_key", "year")])
+  world <- unique(a$facts[c("var", "item_key", "year")])
   world$value <- 1
   world$basis <- "one"
-  c(sector_result(dplyr::bind_rows(a$facts, b$facts), dplyr::bind_rows(a$ledger, b$ledger),
-                  dplyr::bind_rows(sector_excl("foreign_dependency_tbl", "Market Share", "Heat Pumps (no cell)", sum(heat)),
-                                   sector_excl("foreign_dependency_tbl", "Market Share", "EU member copies of the EU value", n_eu_copies))),
-    list(world = world, notes = dplyr::bind_rows(na, nb)))
+  c(sector_result(a$facts, a$ledger,
+                  dplyr::bind_rows(sector_excl("major_supplier_shares_tbl", "iea_manufacturing_capacity",
+                                               "other technologies (the Sector page reads their country shares from the CIM workbook)", n_other),
+                                   sector_excl("major_supplier_shares_tbl", "iea_manufacturing_capacity", "the source's residual (Rest of world)", n_resid),
+                                   sector_excl("major_supplier_shares_tbl", "iea_manufacturing_capacity", "EU member copies of the EU value", n_eu_copies))),
+    list(world = world, notes = na))
 }
 
 # Operational manufacturing capacity of one product per stage (CIM), the country-level capacity
-# measure of the stages where the IEA gives none (Solar Refining: polysilicon) or one share per
-# technology that Components and Assembly both carry (manufacturing.share_now, same_figure_pair).
-# Explorer usability pass, 2026-11-25: Solar Refining led with export value, where Germany led and
-# China held 9%, against China's ~97% of polysilicon capacity. One product per cell, so units never
-# mix and a cell's figure is never another cell's: polysilicon (Refining), wafers (Components; cells,
-# the other Components product, stay in manufacturing.capacity), modules (Assembly); battery cells
-# (Components; electrode active materials are in kt) and modules (Assembly). Values are the
+# measure of the manufacturing stages (Explorer usability pass, 2026-11-25: Solar Refining led with
+# export value, where Germany led and China held 9%, against China's ~97% of polysilicon capacity).
+# One product per cell, so units never mix and a cell's figure is never another cell's: polysilicon
+# (Solar Refining), wafers (Solar Components; cells, the other Components product, stay in
+# manufacturing.capacity), modules (Solar Assembly); battery cells (Batteries Assembly; electrode
+# active materials are in kt at Refining), nacelles (Wind Assembly) and zero-emission vehicles
+# (Electric Vehicles Assembly; Explorer handbook update 2026-12-15, items S01/S08). Values are the
 # operational rows of sector_cim_capacity() verbatim (CIM's "current operational" plus "operational
 # yet to come online", 2025), in the product's unit; the share is of the economies CIM lists
 # (world_basis sum_listed). capacity: the output of sector_cim_capacity().
 SECTOR_CIM_SHARE_PRODUCTS <- c(`solar-refining` = "Polysilicon", `solar-components` = "Wafers", `solar-assembly` = "Modules",
-                               `batteries-assembly` = "Cells")
-SECTOR_CIM_SHARE_UNITS <- c(GW = "gw", GWh = "gwh")
+                               `batteries-assembly` = "Cells", `wind-assembly` = "Nacelles", `electric-vehicles-assembly` = "ZEVs")
+SECTOR_CIM_SHARE_UNITS <- c(GW = "gw", GWh = "gwh", vehicles = "vehicles")
 sector_facts_cim_capacity <- function(capacity, products = SECTOR_CIM_SHARE_PRODUCTS) {
   op <- capacity[capacity$cap_status == "operational", , drop = FALSE]
   cell <- sub("^cell:", "", op$item_key)
@@ -707,6 +712,58 @@ sector_facts_cim_capacity <- function(capacity, products = SECTOR_CIM_SHARE_PROD
                                   product = products[[cl]])
   }
   c(sector_result(dplyr::bind_rows(out)), list(units = dplyr::bind_rows(units)))
+}
+
+# Country shares of CIM manufacturing capacity, one product per cell (SECTOR_CIM_SHARE_PRODUCTS;
+# Explorer handbook update 2026-12-15, items S01/S02/S08, replacing the IEA ETP 2024 shares and the
+# ETP "announced 2035" pipeline): manufacturing.share_now is the economy's share of CIM's "current
+# operational" capacity of 2025 (the coalition supplier test's measure; plants still ramping up are
+# left out, so it is not manufacturing.capacity_now over its sum), manufacturing.share_2030 its share
+# of the capacity CIM anticipates by 2030 if every plant is built: operational (current and ramping) +
+# under construction + announced (paused excluded), the "GCIM pipeline to 2030". capacity: the output
+# of sector_cim_capacity(split_ramping = TRUE). Shares are of the economies CIM lists (no world total, no EU
+# row), so they add up to 1 per cell and year (world value 1, basis one). Each figure is the stage's
+# own product, never copied onto the other manufacturing stage: no same_figure_pair note.
+SECTOR_CIM_SHARE_VARS <- list(
+  manufacturing.share_now = list(statuses = "operational", year = 2025L),
+  manufacturing.share_2030 = list(statuses = c("operational", "ramping", "construction", "announced"), year = 2030L)
+)
+sector_facts_cim_shares <- function(capacity, products = SECTOR_CIM_SHARE_PRODUCTS, vars = SECTOR_CIM_SHARE_VARS) {
+  if (!"ramping" %in% capacity$cap_status) stop("CIM capacity shares: no 'ramping' rows; read the capacity with sector_cim_capacity(split_ramping = TRUE)")
+  cell <- sub("^cell:", "", capacity$item_key)
+  out <- list()
+  for (v in names(vars)) {
+    for (cl in names(products)) {
+      x <- capacity[cell == cl & capacity$product == products[[cl]] & capacity$cap_status %in% vars[[v]][["statuses"]], , drop = FALSE]
+      if (!nrow(x)) stop("CIM capacity shares: no ", products[[cl]], " capacity at ", cl, " for ", v)
+      if (length(unique(x$unit)) != 1) stop("CIM capacity shares: mixed units for ", products[[cl]], " at ", cl)
+      a <- stats::aggregate(list(value = as.numeric(x$value)), list(geo = x$geo), sum)
+      tot <- sum(a$value)
+      if (!is.finite(tot) || tot <= 0) stop("CIM capacity shares: no ", products[[cl]], " capacity at ", cl, " for ", v)
+      a <- a[order(a$geo), , drop = FALSE]
+      out[[paste(v, cl)]] <- tibble::tibble(var = v, item_key = paste0("cell:", cl), geo = as.character(a$geo), year = vars[[v]][["year"]],
+                                            value = a$value / tot, status = ifelse(a$value == 0, "zero", "obs"), obs_year = NA_integer_)
+    }
+  }
+  facts <- dplyr::bind_rows(out)
+  world <- unique(facts[c("var", "item_key", "year")])
+  world$value <- 1
+  world$basis <- "one"
+  c(sector_result(facts), list(world = world))
+}
+
+# Cross-check of the CIM country shares (S01): China's share of world manufacturing capacity in IEA
+# ETP 2026 (2024 data, p. 272: about 95% of wafers, 80% of modules and 85% of battery cells). Not
+# shipped as data; scripts/87 reports the gap to manufacturing.share_now (WARN above `tol`).
+SECTOR_ETP26_CHINA_CHECK <- tibble::tibble(item_key = c("cell:solar-components", "cell:solar-assembly", "cell:batteries-assembly"),
+                                           product = c("Wafers", "Modules", "Cells"), etp2026 = c(0.95, 0.80, 0.85))
+sector_cim_share_crosscheck <- function(facts, ref = SECTOR_ETP26_CHINA_CHECK, tol = 0.10) {
+  f <- facts[facts$var == "manufacturing.share_now" & facts$geo == "CHN", , drop = FALSE]
+  out <- ref
+  out$cim <- f$value[match(ref$item_key, f$item_key)]
+  out$gap <- out$cim - out$etp2026
+  out$ok <- !is.na(out$gap) & abs(out$gap) <= tol
+  out
 }
 
 # The IEA EV region measures and the cell each is filed at in market_share_manufacturing_tbl:

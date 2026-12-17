@@ -35,9 +35,9 @@
 # supply_chain of R/utils/supply_chain_stages.R, each staged as the themes stage the same data:
 # mine production (IEA mining, EI minerals, Red Book uranium), fuel production (EI oil, gas, coal)
 # and every reserves measure are Extraction; IEA refining is Refining
-# (iea_critical_minerals_supply_stage()); IEA manufacturing capacity is Components for batteries
-# (cell capacity) and Assembly for solar, wind and electrolysers (COALITION_CLEANTECH_STAGES, as the
-# Foreign Dependency theme stages it); the export shares are the trade table's own cells, each HS6
+# (iea_critical_minerals_supply_stage()); manufacturing capacity (GCIM battery cells, PV modules and
+# nacelles; IEA ETP 2026 electrolysers) is Assembly, each GCIM product staged by
+# investment_product_to_stage() as the Foreign Dependency theme stages it; the export shares are the trade table's own cells, each HS6
 # code in its master stage. Before, the trade test read one Upstream and one Midstream basket per
 # technology; split by stage, the baskets are smaller, and a country can now clear supplier_share
 # in one of them (an Extraction basket of one or two ore codes, say) without having cleared it in
@@ -68,14 +68,15 @@ COALITION_ROUTES <- c("core", "agreement", "supplier", "supplier: reserves")
 # Measures of major_supplier_shares() that are stocks (reserves, identified resources) rather
 # than flows. They are tested at supplier_reserves_share instead of supplier_share.
 COALITION_RESERVES_MEASURES <- c("usgs_reserves", "ei_reserves", "uranium_resources")
-# Stage of the IEA manufacturing capacity of each technology (coalition_shares_cleantech()), the
-# primary stage the Foreign Dependency theme gives the same data (foreign_dependency_cleantech_stage()):
-# the IEA measures cell capacity for batteries, a component of the pack, and the end product
-# (modules, nacelles, electrolysers) for the others. The theme also copies each figure onto the
-# other manufacturing stage for scoring; the supplier test counts it once, here. Spelled out, not
-# taken from R/utils/supply_chain_stages.R, so this file still sources on its own.
-COALITION_CLEANTECH_STAGES <- c(
-  Solar = "Assembly", Wind = "Assembly", Batteries = "Components", `Green Hydrogen` = "Assembly"
+# GCIM products of the manufacturing-capacity supplier measure: battery cells, PV modules and
+# nacelles, the three products the IEA ETP 2024 measure it replaces covered, so no new route opens.
+# Staged by investment_product_to_stage(): all three are Assembly (battery cells are Batteries
+# Assembly under the #383 remap, not Components). config/coalition.yml gcim_products overrides it.
+COALITION_GCIM_PRODUCTS <- data.frame(
+  technology = c("Batteries", "Solar", "Wind"),
+  product = c("Cells", "Modules", "Nacelles"),
+  tech = c("Batteries", "Solar", "Wind"),
+  stringsAsFactors = FALSE
 )
 
 # Columns of a major_supplier_shares() table.
@@ -630,69 +631,71 @@ coalition_shares_ei_production <- function(ei,
   dplyr::bind_rows(out)
 }
 
-# IEA clean-technology manufacturing capacity (iea_cleantech_Midstream.csv, as
-# market_share_manufacturing reads it): one row per economy, columns "<Technology> - Current" and
-# "<Technology> - Pipeline" in percent of world capacity. `status` "Current" is the installed
-# capacity (2024 in market_share_manufacturing's reading). For the technologies in `tech_map` (IEA
-# label -> pipeline tech; electrolysers are Green Hydrogen), each in its stage of `tech_stages`
-# (pipeline tech -> stage; COALITION_CLEANTECH_STAGES: Batteries Components, the others Assembly).
-# The IEA reports the EU as one bloc: that row becomes eu_code with is_aggregate = TRUE (it is not a
-# member-level share). Shares are each row over the column total including "Other", so rounding
-# in the published percentages does not leave the total off 100.
-coalition_shares_cleantech <- function(cleantech_midstream,
-                                       tech_map = c(Solar = "Solar", Wind = "Wind",
-                                                    Batteries = "Batteries", Electrolyzers = "Green Hydrogen"),
-                                       status = "Current",
-                                       year = 2024L,
-                                       eu_code = "EUU",
-                                       eu_labels = c("EU", "European Union"),
-                                       tech_stages = COALITION_CLEANTECH_STAGES) {
-  if (!inherits(cleantech_midstream, "data.frame") || ncol(cleantech_midstream) < 2) {
-    stop("cleantech_midstream must be a data.frame with a label column and technology columns.")
+# Manufacturing capacity per economy from the Clean Investment Monitor (GCIM; the mfg_ind_capacity
+# sheet as investment_read_gcim_sheet() reads it): each economy's share of world current operational
+# capacity of each product in `products` (gcim_product_capacity_shares(),
+# R/categories/foreign_dependency/market_share_manufacturing.R, which the caller sources), in the
+# product's stage. Capacity GCIM could not place ("Not specified") stays in the world total and is no
+# supplier. GCIM lists EU members one by one; their sum is added as one `eu_code` row with
+# is_aggregate = TRUE (eu_stage_weights() coverage), never tested and never added to the world total.
+# Measure id "iea_manufacturing_capacity" is kept (posture nodes and the dashboards key on it).
+coalition_shares_gcim <- function(gcim_capacity,
+                                  products = COALITION_GCIM_PRODUCTS,
+                                  category = "Current operational capacity",
+                                  year = 2025L,
+                                  eu_code = "EUU",
+                                  eu_members = NULL,
+                                  source = "Rhodium Group and MIT CEEPR, Clean Investment Monitor Global 2026 (Q4 2025 data)") {
+  s <- gcim_product_capacity_shares(gcim_capacity, products = products, category = category)
+  s <- s[!s$is_residual, , drop = FALSE]
+  iso3 <- country_name_to_iso3(s$country)
+  if (anyNA(iso3)) {
+    stop("GCIM capacity rows with no ISO3 code: ", paste(unique(s$country[is.na(iso3)]), collapse = ", "))
   }
-  unstaged <- setdiff(unname(tech_map), names(tech_stages))
-  if (length(unstaged) > 0) {
-    stop("coalition_shares_cleantech: no stage in tech_stages for ", paste(unstaged, collapse = ", "), ".")
+  s$iso3 <- iso3
+  if (anyDuplicated(paste(s$iso3, s$tech, s$supply_chain))) {
+    stop("GCIM capacity lists one economy twice for a product.")
   }
-  label <- trimws(as.character(cleantech_midstream[[1]]))
-  # "Solar - Current" (check.names = FALSE) or "Solar...Current" (read.csv default).
-  col_key <- trimws(gsub("[^A-Za-z]+", " ", names(cleantech_midstream)))
-  col_tech <- sub(" (Current|Pipeline)$", "", col_key)
-  col_status <- ifelse(grepl(" (Current|Pipeline)$", col_key), sub("^.* ", "", col_key), NA_character_)
-
-  is_eu <- label %in% eu_labels
-  residual <- !is_eu & is_aggregate_or_residual(label)
-  iso3 <- ifelse(is_eu, eu_code, country_name_to_iso3(label))
-  unmatched <- !residual & is.na(iso3)
-  if (any(unmatched)) {
-    stop("Clean-tech manufacturing rows with no ISO3 code: ", paste(label[unmatched], collapse = ", "))
-  }
-
-  out <- list()
-  for (iea_tech in names(tech_map)) {
-    j <- which(tolower(col_tech) == tolower(iea_tech) & col_status == status)
-    if (length(j) != 1) {
-      stop("iea_cleantech_Midstream has no single '", iea_tech, " - ", status, "' column.")
+  label <- paste0("GCIM manufacturing capacity: ", s$technology, " ", tolower(s$product), " (", tolower(category), ")")
+  out <- list(coalition_supplier_rows(
+    iso3 = s$iso3, country = s$country, tech = s$tech, supply_chain = s$supply_chain,
+    measure = "iea_manufacturing_capacity", measure_label = label, year = year, value = s$value,
+    unit = "share of world capacity (GCIM product units)", world_share = s$world_share, source = source
+  ))
+  if (length(eu_members) > 0) {
+    eu <- s[s$iso3 %in% eu_members, , drop = FALSE]
+    if (nrow(eu) > 0) {
+      eu_sum <- stats::aggregate(cbind(value, world_share) ~ tech + supply_chain + technology + product, data = eu, FUN = sum)
+      out[[2]] <- coalition_supplier_rows(
+        iso3 = rep(eu_code, nrow(eu_sum)), country = "European Union", tech = eu_sum$tech, supply_chain = eu_sum$supply_chain,
+        measure = "iea_manufacturing_capacity",
+        measure_label = paste0("GCIM manufacturing capacity: ", eu_sum$technology, " ", tolower(eu_sum$product),
+                               " (", tolower(category), "), sum of the EU members"),
+        year = year, value = eu_sum$value, unit = "share of world capacity (GCIM product units)",
+        world_share = eu_sum$world_share, source = source, is_aggregate = TRUE
+      )
     }
-    value <- suppressWarnings(as.numeric(cleantech_midstream[[j]]))
-    total <- sum(value, na.rm = TRUE)
-    keep <- !residual & !is.na(value)
-    out[[length(out) + 1L]] <- coalition_supplier_rows(
-      iso3 = iso3[keep],
-      country = ifelse(is_eu[keep], "European Union", label[keep]),
-      tech = tech_map[[iea_tech]],
-      supply_chain = tech_stages[[tech_map[[iea_tech]]]],
-      measure = "iea_manufacturing_capacity",
-      measure_label = paste0("IEA manufacturing capacity: ", iea_tech, " (", status, ")"),
-      year = year,
-      value = value[keep],
-      unit = "% of world capacity",
-      world_share = if (total > 0) value[keep] / total else NA_real_,
-      source = "IEA Energy Technology Perspectives 2024 (manufacturing capacity)",
-      is_aggregate = is_eu[keep]
-    )
   }
   dplyr::bind_rows(out)
+}
+
+# Green Hydrogen Assembly (electrolyser manufacturing capacity) from IEA ETP 2026
+# (data/reference/iea_etp2026_electrolyser_shares.csv, checked by electrolyser_capacity_shares(),
+# market_share_manufacturing.R): China and the United States as economies, Europe as the
+# `eu_code` aggregate row (is_aggregate, never tested), the residual dropped. Same measure id as GCIM.
+coalition_shares_electrolysers <- function(electrolyser_shares, eu_code = "EUU") {
+  e <- electrolyser_capacity_shares(electrolyser_shares)
+  coalition_supplier_rows(
+    iso3 = e$iso3,
+    country = ifelse(e$iso3 == eu_code, "European Union", e$entity),
+    tech = "Green Hydrogen", supply_chain = "Assembly",
+    measure = "iea_manufacturing_capacity",
+    measure_label = ifelse(e$iso3 == eu_code,
+                           "IEA ETP 2026 electrolyser manufacturing capacity (Europe in the source)",
+                           "IEA ETP 2026 electrolyser manufacturing capacity"),
+    year = e$year, value = e$share, unit = "share of world capacity", world_share = e$share,
+    source = paste0(e$source, ", p.345"), is_aggregate = e$is_aggregate | e$iso3 == eu_code
+  )
 }
 
 # Export shares of each technology x stage HS6 basket: the trade theme's raw `market_share`
@@ -754,8 +757,11 @@ coalition_shares_trade <- function(trade_tbl, techs, stages = SUPPLY_CHAIN_SUPPL
 #   sheet does not cover at the mining stage (manganese, zinc, PGMs; coalition_shares_ei_minerals());
 # - uranium_production: Nuclear Extraction (coalition_shares_uranium());
 # - ei: Oil, Gas and Coal Extraction (production; coalition_shares_ei_production());
-# - cleantech_midstream: Solar, Wind, Batteries and Green Hydrogen manufacturing capacity, Batteries
-#   Components and the others Assembly (cleantech_stages), EU as a bloc (coalition_shares_cleantech());
+# - gcim_capacity: current operational manufacturing capacity per economy of the GCIM products in
+#   gcim_products (battery cells, PV modules and nacelles, all Assembly), with an EU aggregate row
+#   (coalition_shares_gcim());
+# - electrolyser_shares: Green Hydrogen Assembly from IEA ETP 2026, Europe as an aggregate row
+#   (coalition_shares_electrolysers());
 # - trade_tbl: export shares of every six-stage tech x stage HS6 basket (coalition_shares_trade());
 # - usgs_reserves + mineral_demand: USGS MCS reserves of the critical minerals (usgs_mcs_reserves(),
 #   Extraction of the technologies that use them; coalition_shares_usgs_reserves()), measure
@@ -769,14 +775,15 @@ coalition_shares_trade <- function(trade_tbl, techs, stages = SUPPLY_CHAIN_SUPPL
 # SUPPLY_CHAIN_SUPPLY_STAGES). `threshold` is the row's bar (coalition_supplier_threshold():
 # supplier_reserves_share for the reserves measures, supplier_share otherwise) and `major` is
 # TRUE where a country-level (not aggregate) world share reaches it. Aggregate rows (the EU in EI
-# and the IEA manufacturing data) are kept for reference and the EU weights' coverage check, never
+# and the manufacturing-capacity data) are kept for reference and the EU weights' coverage check, never
 # for the test.
 major_supplier_shares <- function(critical = NULL,
                                   mineral_demand = NULL,
                                   ei_minerals = NULL,
                                   uranium_production = NULL,
                                   ei = NULL,
-                                  cleantech_midstream = NULL,
+                                  gcim_capacity = NULL,
+                                  electrolyser_shares = NULL,
                                   trade_tbl = NULL,
                                   ei_reserves = NULL,
                                   uranium_resources = NULL,
@@ -788,11 +795,10 @@ major_supplier_shares <- function(critical = NULL,
                                   mineral_min_demand_share = 0.01,
                                   eu_code = "EUU",
                                   ei_vars = c(Oil = "oilprod_kbd", Gas = "gasprod_ej", Coal = "coalprod_ej"),
-                                  cleantech_tech_map = c(Solar = "Solar", Wind = "Wind",
-                                                         Batteries = "Batteries", Electrolyzers = "Green Hydrogen"),
-                                  cleantech_status = "Current",
-                                  cleantech_year = 2024L,
-                                  cleantech_stages = COALITION_CLEANTECH_STAGES,
+                                  gcim_products = COALITION_GCIM_PRODUCTS,
+                                  gcim_category = "Current operational capacity",
+                                  gcim_year = 2025L,
+                                  eu_members = NULL,
                                   uranium_resources_variable = NULL) {
   coalition_check_share(supplier_share, "supplier_share")
   coalition_check_share(supplier_reserves_share, "supplier_reserves_share")
@@ -820,11 +826,14 @@ major_supplier_shares <- function(critical = NULL,
   if (!is.null(ei)) {
     parts[[length(parts) + 1L]] <- coalition_shares_ei_production(ei, vars = ei_vars, eu_code = eu_code)
   }
-  if (!is.null(cleantech_midstream)) {
-    parts[[length(parts) + 1L]] <- coalition_shares_cleantech(
-      cleantech_midstream, tech_map = cleantech_tech_map, status = cleantech_status,
-      year = cleantech_year, eu_code = eu_code, tech_stages = cleantech_stages
+  if (!is.null(gcim_capacity)) {
+    parts[[length(parts) + 1L]] <- coalition_shares_gcim(
+      gcim_capacity, products = gcim_products, category = gcim_category, year = gcim_year,
+      eu_code = eu_code, eu_members = eu_members
     )
+  }
+  if (!is.null(electrolyser_shares)) {
+    parts[[length(parts) + 1L]] <- coalition_shares_electrolysers(electrolyser_shares, eu_code = eu_code)
   }
   if (!is.null(trade_tbl)) {
     parts[[length(parts) + 1L]] <- coalition_shares_trade(trade_tbl, techs = techs, stages = stages)

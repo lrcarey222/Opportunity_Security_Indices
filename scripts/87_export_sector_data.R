@@ -491,7 +491,9 @@ add_check("EI production gaps: from EIA (obs / zero, note eia_production) or ass
                   fn_count("consumption.balance", "eia_consumption"), fn_count("consumption.balance", "production_assumed_zero"),
                   fn_count("consumption.self_sufficiency", "production_assumed_zero"), fn_count("consumption.balance", "fossil_assumed_zero")))
 rm(fn_all)
-results$mfg <- sector_facts_mfg(rd("foreign_dependency_tbl"), mss, eu_members)
+# IEA ETP electrolyser shares (Green Hydrogen only; the other technologies' country shares come from
+# the CIM workbook below, manufacturing.share_now / share_2030; Explorer handbook update 2026-12-15).
+results$mfg <- sector_facts_mfg(mss, eu_members)
 worlds$mfg <- results$mfg$world
 results$ev <- sector_facts_ev_regions(rd("market_share_manufacturing_tbl"))
 results$investment <- sector_facts_investment(six_stage(rd("investment_momentum_tbl"), "investment_momentum_tbl"))
@@ -869,9 +871,18 @@ if (with_dev) {
 # the series chunk ships every product and status (manufacturing.capacity).
 step("CIM manufacturing capacity by product")
 cim_wb <- tmp_copy(file.path(raw_dir, "GCIM_Investment_Capacity_aggregated.xlsx"))
-cim_cap <- sector_cim_capacity(investment_read_gcim_sheet(cim_wb, "mfg_ind_capacity", c("Country", "Segment", "Technology", "Product", "Category", "Value"), "capacity"),
-                               iso3_of, investment_product_to_stage)
+cim_sheet <- investment_read_gcim_sheet(cim_wb, "mfg_ind_capacity", c("Country", "Segment", "Technology", "Product", "Category", "Value"), "capacity")
+cim_cap <- sector_cim_capacity(cim_sheet, iso3_of, investment_product_to_stage)
 results$cim_capacity <- sector_facts_cim_capacity(cim_cap)
+# Country shares of the same products: operational 2025 (manufacturing.share_now) and the GCIM
+# pipeline to 2030 (manufacturing.share_2030); cross-checked against IEA ETP 2026's China shares.
+results$cim_shares <- sector_facts_cim_shares(sector_cim_capacity(cim_sheet, iso3_of, investment_product_to_stage, split_ramping = TRUE))
+worlds$cim_shares <- results$cim_shares$world
+xc <- sector_cim_share_crosscheck(results$cim_shares$facts)
+add_check("CIM capacity shares: China's operational share within 10 points of IEA ETP 2026 (2024 data; wafers, modules, battery cells)",
+          if (all(xc$ok)) "PASS" else "WARN", nrow(xc),
+          paste(sprintf("%s %s: CIM %.0f%%, ETP 2026 %.0f%%", sub("^cell:", "", xc$item_key), xc$product, 100 * xc$cim, 100 * xc$etp2026), collapse = "; "))
+rm(xc, cim_sheet)
 cim_iu <- dplyr::bind_rows(lapply(Filter(function(u) identical(u$var, "manufacturing.capacity_now"), dict_raw$item_units),
                                   function(u) tibble::tibble(item_key = paste0(u$axis, ":", u$item), unit = u$unit)))
 cim_units <- results$cim_capacity$units

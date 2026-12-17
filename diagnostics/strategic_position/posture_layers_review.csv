@@ -29,7 +29,7 @@
 "Australia","Solar","Components","pv-cells-wafers","hardware","deploy","deploy_diversify","high","no","no","none","CHN",0.259461652156663,0.476468435829383,"allied","deploy",
 "Australia","Solar","Components","pv-nextgen","hardware","deploy","deploy_diversify","high","no","no","none","CHN",0.259461652156663,0.476468435829383,"allied","deploy",
 "Australia","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.290393268778684,0.639841643689181,"allied","secure",
-"Australia","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.797979797979798,0.639841643689181,"diversified_global","compete|deploy","large_yard_case"
+"Australia","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.843872186923316,0.639841643689181,"diversified_global","compete|deploy","large_yard_case"
 "Australia","Solar","Assembly","pv-racking","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.290393268778684,0.639841643689181,"allied","deploy",
 "Australia","Wind","Refining","ree-separation","material","secure","secure_input","high","yes","yes","physical","CHN",0.839394380876601,0.372989800573594,"mixed","secure",
 "Australia","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.536405962332646,"mixed","secure",
@@ -64,7 +64,7 @@
 "China","Solar","Components","pv-cells-wafers","hardware","compete","compete_preserve","high","no","no","none","JPN",0.0974709370197374,0.639049763568648,"domestic","compete",
 "China","Solar","Components","pv-nextgen","hardware","compete","compete_preserve","high","no","no","none","JPN",0.0974709370197374,0.639049763568648,"domestic","compete",
 "China","Solar","Assembly","pv-inverter-firmware-dist","control","deploy","deploy","high","yes","no","none","DEU",0.0844189539896214,0.751419167621091,"diversified_global","deploy",
-"China","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none",,0,0.751419167621091,"domestic","compete",
+"China","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","USA",0.0450602056742228,0.751419167621091,"domestic","compete",
 "China","Solar","Assembly","pv-racking","structure","deploy","deploy","high","no","no","none","DEU",0.0844189539896214,0.751419167621091,"diversified_global","deploy",
 "China","Wind","Refining","ree-separation","material","compete","compete_preserve","high","yes","no","none","USA",0.0526722775716959,0.100121843146242,"domestic","compete",
 "China","Wind","Components","ree-magnets","material","compete","compete_preserve","high","yes","no","none","USA",0.0526722775716959,0.763347645856322,"domestic","compete",
@@ -99,7 +99,7 @@
 "Germany","Solar","Components","pv-cells-wafers","hardware","compete","compete_catch_up","moderate","no","no","none","CHN",0.259461652156663,0.178232006397496,"mixed","compete","cp_contender_pct"
 "Germany","Solar","Components","pv-nextgen","hardware","compete","compete_catch_up","moderate","no","no","none","CHN",0.259461652156663,0.178232006397496,"mixed","compete","cp_contender_pct"
 "Germany","Solar","Assembly","pv-inverter-firmware-dist","control","deploy","deploy_floor","moderate","yes","no","none","CHN",0.290393268778684,0.212986868070456,"diversified_global","deploy",
-"Germany","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.797979797979798,0.212986868070456,"domestic","compete|deploy","cp_contender_pct"
+"Germany","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.843872186923316,0.212986868070456,"domestic","compete|deploy","cp_contender_pct"
 "Germany","Solar","Assembly","pv-racking","structure","deploy","deploy_floor","moderate","no","no","none","CHN",0.290393268778684,0.212986868070456,"diversified_global","deploy",
 "Germany","Wind","Refining","ree-separation","material","compete","compete_catch_up","high","yes","no","none","CHN",0.839394380876601,0.0447883822718848,"domestic","compete",
 "Germany","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.296408918938548,"mixed","secure",
@@ -134,7 +134,7 @@
 "India","Solar","Components","pv-cells-wafers","hardware","compete","compete_preserve","high","no","no","none","CHN",0.259461652156663,0.587414820115489,"domestic","compete",
 "India","Solar","Components","pv-nextgen","hardware","compete","compete_preserve","high","no","no","none","CHN",0.259461652156663,0.587414820115489,"domestic","compete",
 "India","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.290393268778684,0.586194235278231,"allied","secure",
-"India","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.797979797979798,0.586194235278231,"domestic","compete",
+"India","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.843872186923316,0.586194235278231,"domestic","compete",
 "India","Solar","Assembly","pv-racking","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.290393268778684,0.586194235278231,"allied","deploy",
 "India","Wind","Refining","ree-separation","material","compete","compete_catch_up","high","yes","no","none","CHN",0.839394380876601,0.0834354905769945,"domestic","compete",
 "India","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.708100748361141,"mixed","secure",
@@ -169,7 +169,7 @@
 "Japan","Solar","Components","pv-cells-wafers","hardware","compete","compete_catch_up","high","no","no","none","CHN",0.259461652156663,0.310598518387269,"mixed","compete",
 "Japan","Solar","Components","pv-nextgen","hardware","compete","compete_catch_up","high","no","no","none","CHN",0.259461652156663,0.310598518387269,"mixed","compete",
 "Japan","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.290393268778684,0.520993785990278,"allied","secure",
-"Japan","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.797979797979798,0.520993785990278,"diversified_global","compete|deploy","large_yard_case"
+"Japan","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.843872186923316,0.520993785990278,"diversified_global","compete|deploy","large_yard_case"
 "Japan","Solar","Assembly","pv-racking","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.290393268778684,0.520993785990278,"allied","deploy",
 "Japan","Wind","Refining","ree-separation","material","secure","secure_input","high","yes","yes","physical","CHN",0.839394380876601,0.759269445726047,"mixed","secure",
 "Japan","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.582865354167824,"mixed","secure",
@@ -204,7 +204,7 @@
 "South Korea","Solar","Components","pv-cells-wafers","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.259461652156663,0.263308631206066,"domestic","compete","cp_contender_pct"
 "South Korea","Solar","Components","pv-nextgen","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.259461652156663,0.263308631206066,"domestic","compete","cp_contender_pct"
 "South Korea","Solar","Assembly","pv-inverter-firmware-dist","control","deploy","deploy","high","yes","no","none","CHN",0.290393268778684,0.247583132595395,"diversified_global","deploy",
-"South Korea","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.797979797979798,0.247583132595395,"domestic","compete",
+"South Korea","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.843872186923316,0.247583132595395,"domestic","compete",
 "South Korea","Solar","Assembly","pv-racking","structure","deploy","deploy","high","no","no","none","CHN",0.290393268778684,0.247583132595395,"diversified_global","deploy",
 "South Korea","Wind","Refining","ree-separation","material","secure","secure_input","high","yes","yes","physical","CHN",0.839394380876601,0.679842339605922,"mixed","secure",
 "South Korea","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.583601073895939,"mixed","secure",
@@ -239,7 +239,7 @@
 "United Kingdom","Solar","Components","pv-cells-wafers","hardware","compete","compete_catch_up","high","no","no","none","CHN",0.259461652156663,0.235031087179144,"mixed","compete",
 "United Kingdom","Solar","Components","pv-nextgen","hardware","compete","compete_catch_up","high","no","no","none","CHN",0.259461652156663,0.235031087179144,"mixed","compete",
 "United Kingdom","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","moderate","yes","yes","digital","CHN",0.290393268778684,0.291308513370981,"allied","secure",
-"United Kingdom","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.797979797979798,0.291308513370981,"diversified_global","compete|deploy","large_yard_case"
+"United Kingdom","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.843872186923316,0.291308513370981,"diversified_global","compete|deploy","large_yard_case"
 "United Kingdom","Solar","Assembly","pv-racking","structure","deploy","deploy","high","no","no","none","CHN",0.290393268778684,0.291308513370981,"diversified_global","deploy",
 "United Kingdom","Wind","Refining","ree-separation","material","compete","compete_partner","high","yes","no","none","CHN",0.839394380876601,0.0309934589514083,"diversified_global","compete",
 "United Kingdom","Wind","Components","ree-magnets","material","compete","compete_catch_up","high","yes","no","none","CHN",0.839394380876601,0.248101328748823,"domestic","compete",
@@ -274,7 +274,7 @@
 "United States","Solar","Components","pv-cells-wafers","hardware","compete","compete_preserve","high","no","no","none","CHN",0.259461652156663,0.184693975932079,"domestic","compete",
 "United States","Solar","Components","pv-nextgen","hardware","compete","compete_preserve","high","no","no","none","CHN",0.259461652156663,0.184693975932079,"domestic","compete",
 "United States","Solar","Assembly","pv-inverter-firmware-dist","control","deploy","deploy","high","yes","no","none","CHN",0.290393268778684,0.210946222825114,"diversified_global","deploy",
-"United States","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.797979797979798,0.210946222825114,"domestic","compete",
+"United States","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.843872186923316,0.210946222825114,"domestic","compete",
 "United States","Solar","Assembly","pv-racking","structure","deploy","deploy","high","no","no","none","CHN",0.290393268778684,0.210946222825114,"diversified_global","deploy",
 "United States","Wind","Refining","ree-separation","material","compete","compete_catch_up","high","yes","no","none","CHN",0.839394380876601,0.196768346156248,"domestic","compete",
 "United States","Wind","Components","ree-magnets","material","compete","compete_preserve","high","yes","no","none","CHN",0.839394380876601,0.140153862304183,"domestic","compete",

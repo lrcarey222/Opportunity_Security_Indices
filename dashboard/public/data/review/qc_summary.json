@@ -1,9 +1,9 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-d266f4404c5c",
-  "built_at": "2026-12-15T00:00:00Z",
-  "app_commit": "e23c71d1",
+  "data_release": "rel-9872ea79c1a0",
+  "built_at": "2026-12-16T00:00:00Z",
+  "app_commit": "e1df2b32",
   "layer": "bundle",
   "status": {
     "pass": 31,
@@ -18,7 +18,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "posture manifest and core stamped 2026-12-14T23:07:43Z @ 59b8755f",
+      "detail": "posture manifest and core stamped 2026-12-16T14:41:38Z @ e1df2b32",
       "examples": []
     },
     {
@@ -52,13 +52,13 @@
       "detail": "14 partnership files read; none carries a git commit (per-memo generated_at only)",
       "examples": [
         "partnerships/manifest.json",
-        "partnerships/memo-JPN_KOR.9b3c6d4d.json",
-        "partnerships/memo-KOR_AUS.c0948973.json",
-        "partnerships/memo-KOR_CAN.fc04d660.json",
-        "partnerships/memo-USA_AUS.225fb733.json",
-        "partnerships/memo-USA_CAN.255a5a1e.json",
-        "partnerships/memo-USA_DEU.c3bed784.json",
-        "partnerships/memo-USA_EUU.5a07d063.json"
+        "partnerships/memo-JPN_KOR.4e6f3f3d.json",
+        "partnerships/memo-KOR_AUS.f6bafca4.json",
+        "partnerships/memo-KOR_CAN.a93f69db.json",
+        "partnerships/memo-USA_AUS.43304d77.json",
+        "partnerships/memo-USA_CAN.d2e786cc.json",
+        "partnerships/memo-USA_DEU.04e31984.json",
+        "partnerships/memo-USA_EUU.720096cb.json"
       ]
     },
     {
@@ -67,7 +67,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "country 2026-10-31T15:58:15Z @ 4bb2adc, sector 2026-12-02T22:44:58Z @ 0c79f765, strategic 2026-10-30T21:17:20Z @ a54a9d3: all stamped",
+      "detail": "country 2026-10-31T15:58:15Z @ 4bb2adc, sector 2026-12-16T21:40:38Z @ e1df2b32, strategic 2026-10-30T21:17:20Z @ a54a9d3: all stamped",
       "examples": []
     },
     {
@@ -75,8 +75,8 @@
       "layer": "bundle",
       "area": "provenance",
       "status": "info",
-      "n": 4,
-      "detail": "the bundles come from 4 commits (59b8755f, 4bb2adc, 0c79f765, a54a9d3) and 5 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-14, 2026-12-15); only the data release ID ties them together",
+      "n": 3,
+      "detail": "the bundles come from 3 commits (e1df2b32, 4bb2adc, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-12-15, 2026-12-16); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-d266f4404c5c: every bundle stamp present",
+      "detail": "data release rel-9872ea79c1a0: every bundle stamp present",
       "examples": []
     },
     {
@@ -413,14 +413,14 @@
       "n": 13,
       "detail": "13 of 13 shipped memos are not independently verified (rule-generated; no claim-level provenance shipped)",
       "examples": [
-        "USA_JPN: verified false, generated 2026-12-15T00:54:51Z, as of 2026-12-14",
-        "JPN_KOR: verified false, generated 2026-12-15T01:12:11Z, as of 2026-12-14",
-        "USA_DEU: verified false, generated 2026-12-15T01:05:24Z, as of 2026-12-14",
-        "USA_KOR: verified false, generated 2026-12-15T00:59:18Z, as of 2026-12-14",
-        "USA_AUS: verified false, generated 2026-12-15T01:17:33Z, as of 2026-12-14",
-        "KOR_CAN: verified false, generated 2026-12-15T01:23:53Z, as of 2026-12-14",
-        "KOR_AUS: verified false, generated 2026-12-15T01:28:55Z, as of 2026-12-14",
-        "USA_IND: verified false, generated 2026-12-15T01:37:50Z, as of 2026-12-14"
+        "USA_JPN: verified false, generated 2026-12-16T21:48:19Z, as of 2026-12-16",
+        "JPN_KOR: verified false, generated 2026-12-16T17:05:46Z, as of 2026-12-16",
+        "USA_DEU: verified false, generated 2026-12-16T21:52:24Z, as of 2026-12-16",
+        "USA_KOR: verified false, generated 2026-12-16T21:48:57Z, as of 2026-12-16",
+        "USA_AUS: verified false, generated 2026-12-16T21:49:59Z, as of 2026-12-16",
+        "KOR_CAN: verified false, generated 2026-12-16T17:12:09Z, as of 2026-12-16",
+        "KOR_AUS: verified false, generated 2026-12-16T17:15:10Z, as of 2026-12-16",
+        "USA_IND: verified false, generated 2026-12-16T21:53:13Z, as of 2026-12-16"
       ]
     },
     {
