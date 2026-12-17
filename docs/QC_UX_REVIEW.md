@@ -375,7 +375,27 @@ The review data were rebuilt after the fixes. The rebuild is byte-identical acro
 - **Method cards.** The brief links each assumption to its method card, and several card examples name the Explorer's conclusion for a review case (MC_015: polysilicon is Low intervention; MC_013: Japan's EV refining is Secure). The examples stay hidden while any assigned case is unsubmitted, optional outside and self-selected cases included (`MethodCardsView.tsx` exampleHoldReason).
 - **Admin.** The prior (did the blind answer differ?) is computed, not asked, so the reviewer is never asked to restate it after seeing the answer.
 
-## Rapid fire comes first (owner decision, 2026-12-07)
+## Rapid fire after the cases (owner decision, 2026-12-16)
+
+**The decision.** The NEIS lead moved the rapid-fire round after the cases ("Let's do the rapid fire after the
+cases"), reversing the 2026-12-07 order below. The journey is now profile -> "Before you start" -> assigned cases ->
+rapid fire (optional) -> summary.
+
+- `ReviewLayout.tsx` `primaryAction`: no profile -> the profile; otherwise `casesAction` (the calibration when
+  unread, the next or unfinished case) until every assigned case is in; then "Finish with rapid fire" ("Resume rapid
+  fire" when a round is under way) unless a round was sent; then the summary.
+- Still never a gate. The home page puts a quiet "Skip it and see your summary" under the rapid-fire button; the
+  rapid-fire page offers "Back to your cases" while assigned cases are open, and "Skip it and see your summary" once
+  they are in. After sending a round the main button is "See your summary" (or "Continue to your cases" when cases
+  are still open: `afterRapidLabel`).
+- A profile save goes to the cases (through the calibration when unread). The last case's done screen offers
+  "Finish with rapid fire" when no round was sent. The main nav is Overview / Your profile / Your cases / Rapid fire,
+  and the progress strip is profile, before you start, cases, rapid fire (optional).
+- Blind-first is unaffected: rapid-fire statements still cannot touch a review case's subject, and doing the round
+  after the cases removes the path the 2026-12-07 order opened (post-round reasons carried into the cases).
+- Admin note: `open_cases_at_start` will now be empty for most rounds.
+
+## Rapid fire comes first (owner decision, 2026-12-07; reversed 2026-12-16)
 
 **The decision.** The NEIS lead decided that the rapid-fire round comes first: "It's easiest to understand, and the most likely piece people will complete." The reviewer journey is now profile -> rapid fire -> "Before you start" -> assigned cases -> summary.
 
