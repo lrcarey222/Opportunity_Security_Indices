@@ -95,3 +95,67 @@ test_that("the fill replaces an EI zero or omission, never an EI figure, and lif
   expect_equal(raw(after, "Indonesia"), 2200)
   expect_equal(raw(after, "Japan"), 0)
 })
+
+test_that("the demand-weighted theme keeps one raw row per economy, mineral, year and variable", {
+  # Regression: build_weighted() completed economies per explanation, so the USGS-filled U.S. row
+  # (its own explanation) gave every economy a second 2025 raw row of 0, the U.S. included.
+  source(file.path(repo_root, "R", "utils", "iea_critical_minerals.R"))
+  cr <- data.frame(Country = c("Indonesia", "Philippines", "United States", "Canada", "Japan"))
+  spec <- umf_spec()
+  fill <- critical_minerals_production_usgs_mine_fill(umf_mcs(), spec, year = 2025)
+  ni <- critical_minerals_production_build_table(
+    umf_sheet(c("Indonesia", "Philippines", "Canada"), c(2200, 330, 40)),
+    "Thousand tonnes", "Nickel", "Thousand tonnes", "Nickel P-R", cr, year = 2025, mine_fill = fill
+  )
+  co <- critical_minerals_production_build_table(
+    umf_sheet(c("Indonesia", "Philippines", "Canada"), c(30, 4, 3)),
+    "Thousand tonnes", "Cobalt", "Thousand tonnes", "Cobalt P-R", cr, year = 2025, mine_fill = fill
+  )
+  demand <- tibble::tibble(
+    Mineral = c("Nickel", "Cobalt"),
+    tech = "Batteries",
+    share_24 = c(0.6, 0.4)
+  )
+  out <- dplyr::ungroup(critical_minerals_production_build_weighted(
+    dplyr::bind_rows(ni, co), demand, cr
+  ))
+  keys <- out[, c("Country", "tech", "variable", "data_type", "Year")]
+  expect_equal(nrow(keys), nrow(dplyr::distinct(keys)))
+  raw <- out[out$data_type == "raw", ]
+  expect_equal(nrow(raw), 2L * nrow(cr))
+  us <- raw[raw$Country == "United States", ]
+  expect_equal(us$value[us$tech == "Nickel"], 10)
+  expect_equal(us$value[us$tech == "Cobalt"], 0.3)
+  expect_true(all(grepl("USGS MCS", us$explanation)))
+  # Every other economy keeps the EI sheet's explanation, and none is missing.
+  expect_false(anyNA(out$explanation))
+  expect_false(any(grepl("USGS", raw$explanation[raw$Country != "United States"])))
+  expect_equal(raw$value[raw$Country == "Japan"], c(0, 0))
+})
+
+test_that("an estimated USGS figure is labelled estimated, and the edition comes from the table", {
+  # MCS 2026 notes the 2025 U.S. nickel and cobalt mine output as "Estimated."; the label must say so,
+  # and name the file's edition (MCS 2026) even when the fill reads its 2024 column.
+  mcs <- umf_mcs()
+  est <- mcs$Commodity %in% c("Nickel", "Cobalt") & mcs$Country == "United States" & mcs$Year == "2025" &
+    mcs$Statistics_detail == "Mine production"
+  mcs$Notes[est] <- "Estimated."
+  spec <- umf_spec()
+  fill <- critical_minerals_production_usgs_mine_fill(mcs, spec, year = 2025)
+  expect_equal(unique(fill$status), "estimated")
+  expect_equal(unique(fill$edition), 2026L)
+  fill24 <- critical_minerals_production_usgs_mine_fill(mcs, spec, year = 2024)
+  expect_equal(fill24$value[fill24$mineral == "Nickel"], 7.49)
+  expect_equal(fill24$status[fill24$mineral == "Nickel"], "reported")
+  expect_equal(unique(fill24$edition), 2026L)
+  expect_equal(unique(critical_minerals_production_usgs_mine_fill(mcs, spec, year = 2025, edition = 2027)$edition), 2027L)
+
+  cr <- data.frame(Country = c("Indonesia", "United States"))
+  lab <- function(f, yr) {
+    t <- critical_minerals_production_build_table(umf_sheet("Indonesia", 2200), "Thousand tonnes", "Nickel", "Thousand tonnes",
+                                                  "Nickel P-R", cr, year = yr, mine_fill = f)
+    t$explanation[t$Country == "United States" & t$data_type == "raw"]
+  }
+  expect_match(lab(fill, 2025), "USGS MCS 2026 mine production in 2025 (estimated)", fixed = TRUE)
+  expect_match(lab(fill24, 2024), "USGS MCS 2026 mine production in 2024 (reported)", fixed = TRUE)
+})

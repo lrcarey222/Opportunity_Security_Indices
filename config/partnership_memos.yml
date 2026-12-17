@@ -215,16 +215,37 @@ data_caveats:   # share: production -> the memos read the member's production sh
 # Dated caveats on time-limited authorities, printed after the "Financing lanes" line of any pair or compact memo
 # that lists the institution (handbook review P02/I03, checked 2026-12-15; re-check 2027-01-02 and update or drop
 # when EXIM is reauthorised or the DPA extension gets its public law number). `abbreviation` matches
-# data/reference/partnership_evidence/institutions.csv.
+# data/reference/partnership_evidence/institutions.csv; `label` (optional) is what the sentence prints instead;
+# `src` is the statutory source, added to the memo's evidence (pm_caveat_evidence()) and cited on the caveat, so the
+# legal facts do not inherit the line's OSI-tables citation (2026-12-16 review).
 institution_caveats:
   - abbreviation: EXIM
     iso3: USA
     as_of: "2026-12-15"
     text: "EXIM's authority to approve new transactions lapses at close of business on 31 December 2026 unless Congress reauthorises it (12 U.S.C. 635f); no reauthorisation had been enacted by 15 December 2026"
+    src:
+      id: STAT-EXIM-635F
+      name: "Export-Import Bank charter sunset"
+      institution: "U.S. Congress"
+      source: "12 U.S.C. 635f (Export-Import Bank charter); congress.gov, no reauthorisation enacted when checked"
+      url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title12-section635f&num=0&edition=prelim"
+      access_date: "2026-12-15"
+      verification: verified
+  # OSC lending rests on 10 U.S.C. 149 (Atlas program_authority osc_10usc149), which the DPA sunset does not touch;
+  # the label keeps the caveat on DPA Title III awards (2026-12-16 review)
   - abbreviation: DoW OSC
+    label: "DoW (DPA Title III awards; OSC lending rests on 10 U.S.C. 149, which this does not affect)"
     iso3: USA
     as_of: "2026-12-15"
     text: "Defense Production Act Title III authority was due to sunset on 11 December 2026; Congress cleared the H.R. 1520 extension to 30 September 2027 on 11 December and the White House says it was signed on 12 December, but no public law number had been assigned by 15 December 2026"
+    src:
+      id: STAT-DPA-HR1520
+      name: "Defense Production Act Title III extension (H.R. 1520, 119th Congress)"
+      institution: "U.S. Congress; The White House"
+      source: "H.R. 1520 (congress.gov); White House statement of 12 December 2026; no public law number when checked"
+      url: "https://www.congress.gov/"
+      access_date: "2026-12-15"
+      verification: partial
 
 # Display names in the Compact memos (the AIB country names are World Bank style: "Korea, Rep.")
 display_names: {KOR: "Korea", COD: "DR Congo", COG: "Congo", EGY: "Egypt", HKG: "Hong Kong", IRN: "Iran", LAO: "Laos",

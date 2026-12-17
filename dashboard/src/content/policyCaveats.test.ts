@@ -6,6 +6,43 @@ import { join } from 'node:path';
 import { caveatsFor, policyCaveat, POLICY_CAVEATS } from './policyCaveats.ts';
 
 const dataDir = join(__dirname, '..', '..', 'public', 'data');
+const atlasAuthority = join(__dirname, '..', '..', '..', 'data', 'institutional_atlas', 'crosswalks', 'program_authority.csv');
+
+/** Programmes the Institutional Atlas places under a time-limited authority (DPA Title III or the EXIM charter),
+ * by an "establishes" or "terminates" row whose authority is not marked unconfirmed. The coverage test reads this
+ * list, not an id prefix: a DoD record can rest on DPA Title III (US-DOD-REE-MAGNETS). */
+function atlasTimeLimitedIds(): Set<string> {
+  const out = new Set<string>();
+  if (!existsSync(atlasAuthority)) return out;
+  const lines = readFileSync(atlasAuthority, 'utf8').split(/\r?\n/).filter(Boolean);
+  const head = lines[0].split(',');
+  const col = (n: string) => head.indexOf(n);
+  for (const line of lines.slice(1)) {
+    const f = line.split(',');
+    const authority = f[col('authority_id')];
+    const relation = f[col('relation')];
+    if (!['dpa_title_iii', 'exim_act_1945'].includes(authority)) continue;
+    if (!['establishes', 'terminates'].includes(relation)) continue;
+    if (/not confirmed/i.test(line)) continue;
+    out.add(f[col('program_id')]);
+  }
+  return out;
+}
+
+function shippedText(): string {
+  const parts: string[] = [];
+  const walk = (d: string) => {
+    if (!existsSync(d)) return;
+    for (const f of readdirSync(d, { withFileTypes: true })) {
+      const p = join(d, f.name);
+      if (f.isDirectory()) walk(p);
+      else if (f.name.endsWith('.json')) parts.push(readFileSync(p, 'utf8'));
+    }
+  };
+  walk(join(dataDir, 'policy-strength'));
+  walk(join(dataDir, 'policy-module'));
+  return parts.join('\n');
+}
 
 function shippedIds(): Set<string> {
   const out = new Set<string>();
@@ -44,5 +81,15 @@ describe('policy caveats', () => {
   it('cover every EXIM and DPA record in the shipped policy bundles', () => {
     const ids = shippedIds();
     for (const id of ids) expect(policyCaveat(id), id).toBeTruthy();
+  });
+  it('cover every shipped record the Institutional Atlas places under DPA Title III or the EXIM charter', () => {
+    const atlas = atlasTimeLimitedIds();
+    expect(atlas.has('US-DOD-REE-MAGNETS')).toBe(true);
+    expect(atlas.has('US-DOD-MP-PRICE-FLOOR')).toBe(false); // its DPA basis is unconfirmed
+    const text = shippedText();
+    const shipped = [...atlas].filter((id) => text.includes(`"${id}"`));
+    expect(shipped).toContain('US-DOD-REE-MAGNETS');
+    for (const id of shipped) expect(policyCaveat(id), id).toBeTruthy();
+    expect(policyCaveat('US-DOD-REE-MAGNETS')).toBe(POLICY_CAVEATS['US-DPA-T3-MATERIALS']);
   });
 });

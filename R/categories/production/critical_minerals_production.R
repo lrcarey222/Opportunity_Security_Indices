@@ -106,14 +106,24 @@ critical_minerals_production_latest_year <- function(production_inputs) {
 # the MCS commodity table (MCS2026_World_Data.csv, read as text), "Mine production" for each country
 # (not the rounded World total or "Other countries"), in `year` when USGS has it, else its latest year.
 # Values are parsed by usgs_mcs_parse_value() (R/categories/reserves/usgs_mcs.R): withheld ("W") and
-# not-available codes stay NA, a dash is 0 (and fills nothing). Returns mineral, Country, value (EI unit), status,
-# usgs_year, unit.
-critical_minerals_production_usgs_mine_fill <- function(mcs, fill_spec, year = NULL) {
+# not-available codes stay NA, a dash is 0 (and fills nothing). A figure USGS notes as "Estimated."
+# has status "estimated", not "reported". `edition` is the MCS edition the table comes from; by
+# default the latest data year the table's mine-production rows carry plus one (MCS 2026 carries
+# 2024 and 2025), so the label names the file's edition even when the fill reads an earlier year.
+# Returns mineral, Country, value (EI unit), status, usgs_year, edition, unit.
+critical_minerals_production_usgs_mine_fill <- function(mcs, fill_spec, year = NULL, edition = NULL) {
   need <- c("Section", "Commodity", "Country", "Statistics", "Statistics_detail", "Unit", "Year", "Value")
   missing_cols <- setdiff(need, names(mcs))
   if (length(missing_cols) > 0) {
     stop("The MCS table lacks column(s): ", paste(missing_cols, collapse = ", "), ".")
   }
+  if (is.null(edition)) {
+    mine_years <- suppressWarnings(as.integer(mcs$Year[grepl("^World Mine Production", mcs$Section) &
+                                                         mcs$Statistics == "Production"]))
+    if (!any(!is.na(mine_years))) stop("The MCS table has no dated mine-production rows to set its edition from.")
+    edition <- max(mine_years, na.rm = TRUE) + 1L
+  }
+  edition <- as.integer(edition)
   spec_cols <- c("mineral", "usgs_commodity", "usgs_unit", "scale", "ei_unit")
   if (length(setdiff(spec_cols, names(fill_spec))) > 0) {
     stop("fill_spec needs columns ", paste(spec_cols, collapse = ", "), ".")
@@ -148,12 +158,15 @@ critical_minerals_production_usgs_mine_fill <- function(mcs, fill_spec, year = N
       stop("MCS ", s$usgs_commodity, " mine production: unrecognised value code(s) ",
            paste0("'", unique(rows$Value[is.na(parsed$status)]), "'", collapse = ", "), ".")
     }
+    notes <- if ("Notes" %in% names(rows)) stringr::str_squish(as.character(rows$Notes)) else rep(NA_character_, nrow(rows))
+    status <- ifelse(parsed$status == "reported" & grepl("^Estimated", notes, ignore.case = TRUE), "estimated", parsed$status)
     tibble::tibble(
       mineral = as.character(s$mineral),
       Country = standardize_country_names(stringr::str_squish(rows$Country)),
       value = parsed$value * as.numeric(s$scale),
-      status = parsed$status,
+      status = status,
       usgs_year = use_year,
+      edition = edition,
       unit = as.character(s$ei_unit)
     )
   })
@@ -226,7 +239,8 @@ critical_minerals_production_build_table <- function(sheet_data,
       raw <- dplyr::bind_rows(raw, tibble::tibble(
         Country = fill$Country,
         raw_value = fill$value,
-        filled_from = paste0("USGS MCS ", fill$usgs_year + 1L, " mine production in ", fill$usgs_year,
+        filled_from = paste0("USGS MCS ", if ("edition" %in% names(fill)) fill$edition else fill$usgs_year + 1L,
+                             " mine production in ", fill$usgs_year,
                              " (", fill$status, "), as EI lists none")
       ))
     }
@@ -284,6 +298,17 @@ critical_minerals_production_build_table <- function(sheet_data,
 }
 
 # ---- Demand-weighted rollup ----
+# The most frequent non-missing value of `x` (first in order of appearance on a tie); NA when
+# every value is missing.
+critical_minerals_production_modal <- function(x) {
+  x <- as.character(x[!is.na(x)])
+  if (length(x) == 0) {
+    return(NA_character_)
+  }
+  counts <- table(factor(x, levels = unique(x)))
+  names(counts)[which.max(counts)]
+}
+
 # Combine mineral-level indices into technology-level production scores.
 critical_minerals_production_build_weighted <- function(critical_min_production,
                                                         mineral_demand_clean,
@@ -339,11 +364,21 @@ critical_minerals_production_build_weighted <- function(critical_min_production,
         )
       )
     } %>%
-    dplyr::group_by(tech, supply_chain, category, data_type, source, variable, explanation, Year) %>%
+    # Completed per series, not per explanation: a USGS-filled row (critical_minerals_production_
+    # build_table()) carries its own explanation, and grouping by it gave every economy a second
+    # raw row of 0 for the filled mineral (and the filled economy a 0 beside its USGS value).
+    # Economies the completion adds take the series' prevailing explanation; a filled row keeps
+    # its USGS one. explicit = FALSE keeps a withheld USGS figure NA, as in build_table().
+    dplyr::group_by(tech, supply_chain, category, data_type, source, variable, Year) %>%
     tidyr::complete(
       Country = country_reference$Country,
-      fill = list(value = 0)
-    )
+      fill = list(value = 0),
+      explicit = FALSE
+    ) %>%
+    dplyr::mutate(explanation = dplyr::coalesce(
+      explanation,
+      critical_minerals_production_modal(explanation)
+    ))
 
   critical_min_prod
 }

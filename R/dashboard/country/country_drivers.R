@@ -262,7 +262,9 @@ country_raw_fn <- function(iso3, cell, pillar, raw_rows, raw_idx, raw_map, dict,
     unit <- if (!is.null(ubc)) ubc[[1]] else e[["unit"]] %||% du$short %||% ""
     kind <- if (!is.null(ubc)) ubc[[2]] else e$unit_kind %||% du$kind %||% (if (grepl("^Share", r$explanation %||% "")) "share" else "number")
     scale <- if (!is.null(ubc) || !is.null(e$unit_kind)) 1 else du$scale %||% 1
-    src <- e[["source"]] %||% du$source %||% NA_character_
+    # a per-cell source override (source_by_cell, like unit_by_cell): the Market Share rows read GCIM except the Green
+    # Hydrogen cells, which read IEA ETP 2026 electrolysers (2026-12-16 review)
+    src <- e$source_by_cell[[cell$key]] %||% e[["source"]] %||% du$source %||% NA_character_
     # a measure with a single data year in the Sector dictionary (EI reserves: end-2020) prints that year
     year <- e[["year"]] %||% (if (!is.null(du) && length(du$years) == 1) as.character(du$years[[1]]) else country_raw_year(r$Year, r$explanation))
     note <- if (!is.null(e$dict)) note_fn(e$dict, item, iso3, year) else NA_character_

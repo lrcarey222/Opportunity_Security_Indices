@@ -35,7 +35,10 @@ brief_cfg <- yaml::read_yaml(file.path(repo_root, "config", "country_brief.yml")
 test_that("EXIM and DPA programmes carry their dated caveat in step lists, and the brief can cite it", {
   pc <- brief_cfg[["policy_module"]][["programme_caveats"]]
   for (id in c("US-EXIM-NUCLEAR", "US-EXIM-DFC-LNG", "US-EXIM-SCRI", "US-EXIM-VAULT")) expect_identical(country_brief_programme_caveat(id, pc), pc[["exim_charter"]])
-  for (id in c("US-DPA-T3-MATERIALS", "US-DPA-DETERMINATIONS", "US-DPA-FOSSIL-2026")) expect_identical(country_brief_programme_caveat(id, pc), pc[["dpa_title3"]])
+  # US-DOD-REE-MAGNETS is a DPA Title III awards record (Atlas program_authority dpa_title_iii; 2026-12-16 review)
+  for (id in c("US-DPA-T3-MATERIALS", "US-DPA-DETERMINATIONS", "US-DPA-FOSSIL-2026", "US-DOD-REE-MAGNETS")) expect_identical(country_brief_programme_caveat(id, pc), pc[["dpa_title3"]])
+  # the EXIM note names EXIM: US-EXIM-DFC-LNG is joint with DFC, whose authority runs to 2031
+  expect_match(pc[["exim_charter"]][["short"]], "^EXIM's ")
   expect_null(country_brief_programme_caveat("US-45X-BATT", pc))
   expect_identical(country_brief_programme_label("US-45X-BATT", "the 45X credit", pc), "the 45X credit")
   expect_match(country_brief_programme_label("US-EXIM-NUCLEAR", "EXIM nuclear finance", pc), "^EXIM nuclear finance \\(.*31 December 2026.*\\)$")
@@ -47,6 +50,19 @@ test_that("EXIM and DPA programmes carry their dated caveat in step lists, and t
   expect_true(all(c("us_statutes", "epa_ggrf") %in% names(brief_cfg[["sources"]])))
   expect_null(country_brief_programme_caveat_facts(pc, "US-45X-BATT"))
   expect_match(country_brief_programme_caveat_facts(pc, "US-DPA-T3-MATERIALS")$dpa_title3$d, "H.R. 1520", fixed = TRUE)
+})
+
+test_that("a step's world-supply shares cite the engine's measure: IEA ETP 2026 at Green Hydrogen Assembly", {
+  ss <- brief_cfg[["share_sources"]]
+  expect_identical(country_brief_share_src(ss, "Green Hydrogen", "Assembly"), "iea_etp2026")
+  expect_identical(country_brief_share_src(ss, "Batteries", "Assembly"), "comtrade_matrix")
+  expect_identical(country_brief_share_src(list(), "Green Hydrogen", "Assembly"), "comtrade_matrix")
+  expect_true("iea_etp2026" %in% names(brief_cfg[["sources"]]))
+  expect_match(brief_cfg[["sources"]][["iea_etp2026"]][["licence"]], "CC BY 4.0", fixed = TRUE)
+  # the battery-basket caveat's cell-capacity figure is GCIM Global 2026: the cim source names that edition and capacity
+  expect_true("cim" %in% unlist(brief_cfg[["data_caveats"]][["USA"]][["batteries_components_basket"]][["src"]]))
+  expect_match(brief_cfg[["sources"]][["cim"]][["edition"]], "Global 2026", fixed = TRUE)
+  expect_match(brief_cfg[["sources"]][["cim"]][["label"]], "capacity by economy", fixed = TRUE)
 })
 
 test_that("terminated spending lines are cited without changing the totals", {
@@ -62,7 +78,10 @@ test_that("terminated spending lines are cited without changing the totals", {
   expect_equal(t$peak$v, 20e9)
   expect_equal(t$peak_share$v, 1 / 3)
   expect_identical(t$years$d, "FY2024")          # stray adjustments (under 1%) are not years of the line
-  expect_match(t$status$d, "terminated by EPA in 2025")
+  # dated court facts, not "terminated" as a conclusion (2026-12-16 review)
+  expect_match(t$status$d, "EPA moved to terminate in 2025", fixed = TRUE)
+  expect_match(t$status$d, "enjoined or held unlawful", fixed = TRUE)
+  expect_match(brief_cfg[["sources"]][["epa_ggrf"]][["edition"]], "^checked 2026-")
   expect_true(all(c("us_fed_spending", "epa_ggrf") %in% t$label$src))
   expect_null(country_brief_terminated_facts(sp[sp$account != "068-0103" | is.na(sp$account), ], z, W, 2024L, 60e9))
   tb <- list(cells = data.frame(key = "solar-deployment", name = "solar power", stringsAsFactors = FALSE))

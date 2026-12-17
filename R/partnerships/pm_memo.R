@@ -34,14 +34,48 @@ pm_ev_line <- function(ev, ids, include_unverified = FALSE) {
 # one sentence naming each listed institution that has a caveat, "" when none does. `listed` holds the
 # institutions the line names (abbreviations, as institutions.csv), `isos` the economies whose institutions it
 # names.
+# A caveat prints its `label` when it has one (else the abbreviation) and cites its own `src` as an evidence tag
+# ([External <id>, <verification>]; pm_caveat_evidence() adds the item to the evidence the document reads).
 pm_institution_caveats <- function(listed, isos, caveats) {
   if (!length(listed) || !length(caveats)) return("")
   hit <- Filter(function(z) isTRUE(z[["abbreviation"]] %in% listed) && (is.null(z[["iso3"]]) || any(z[["iso3"]] %in% isos)), caveats)
   if (!length(hit)) return("")
   as_of <- unique(vapply(hit, function(z) if (is.null(z[["as_of"]])) NA_character_ else as.character(z[["as_of"]]), ""))
   as_of <- as_of[!is.na(as_of)]
-  sprintf(" Time-limited authority%s: %s.", if (length(as_of)) sprintf(" (checked %s)", paste(as_of, collapse = ", ")) else "",
-          paste(vapply(hit, function(z) sprintf("%s: %s", z[["abbreviation"]], sub("[.]\\s*$", "", z[["text"]])), ""), collapse = "; "))
+  tags <- unique(unlist(lapply(hit, function(z) {
+    s <- z[["src"]]
+    if (is.null(s) || is.null(s[["id"]])) character() else sprintf(" [External %s, %s]", s[["id"]], s[["verification"]] %||% "partial")
+  })))
+  sprintf(" Time-limited authority%s: %s.%s", if (length(as_of)) sprintf(" (checked %s)", paste(as_of, collapse = ", ")) else "",
+          paste(vapply(hit, function(z) sprintf("%s: %s", z[["label"]] %||% z[["abbreviation"]], sub("[.]\\s*$", "", z[["text"]])), ""), collapse = "; "),
+          paste(tags, collapse = ""))
+}
+
+# The statutory sources of the institution caveats as rows of the evidence layer (policy_evidence.csv columns,
+# all character), so the memo's source list names them. `columns`: the evidence table's column names.
+pm_caveat_evidence <- function(caveats, columns) {
+  srcs <- Filter(function(s) !is.null(s) && !is.null(s[["id"]]), lapply(caveats %||% list(), function(z) z[["src"]]))
+  if (!length(srcs)) return(NULL)
+  rows <- lapply(srcs, function(s) {
+    r <- stats::setNames(as.list(rep("", length(columns))), columns)
+    val <- list(evidence_id = s[["id"]], item_type = "policy", name = s[["name"]], institution = s[["institution"]],
+                countries = "USA", status = "in_force", publication_date = s[["publication_date"]] %||% "",
+                access_date = s[["access_date"]] %||% "", technology = "cross_sector", compact = "cross_sector",
+                stage = "cross_stage", instrument = "statute", source = s[["source"]], url = s[["url"]] %||% "",
+                claim = s[["name"]], verification = s[["verification"]] %||% "partial", basis = "external")
+    for (k in intersect(names(val), columns)) r[[k]] <- as.character(val[[k]] %||% "")
+    as.data.frame(r, stringsAsFactors = FALSE, check.names = FALSE)
+  })
+  do.call(rbind, rows)
+}
+
+# `ev` with the caveat sources appended (an id already in `ev` is not added twice).
+pm_add_caveat_evidence <- function(ev, caveats) {
+  add <- pm_caveat_evidence(caveats, names(ev))
+  if (is.null(add)) return(ev)
+  add <- add[!add$evidence_id %in% ev$evidence_id, , drop = FALSE]
+  if (!nrow(add)) return(ev)
+  rbind(ev, add[names(ev)])
 }
 
 pm_need_txt <- function(band, need) ifelse(is.na(band), "n/a", ifelse(band == "not_measured", "not measured",

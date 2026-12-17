@@ -26,13 +26,16 @@ measures:
   # as 2024), and the retired ETP pipeline-to-2035 measure is replaced by the GCIM pipeline to 2030.
   mfg_capacity: {var: manufacturing.share_now, year: 2025, scope: stage,       label: "global manufacturing capacity"}
   mfg_pipeline: {var: manufacturing.share_2030, year: 2030, scope: stage,      label: "manufacturing capacity in the pipeline to 2030 (operational, under construction and announced)"}
+  # 2026-12-16 review: Green Hydrogen Components and Assembly have no GCIM product and no HS6 basket; their only
+  # stage concentration evidence is the IEA ETP 2026 electrolyser shares (CHN, Europe filed as the EU, USA).
+  mfg_etp:      {var: manufacturing.share_etp, year: 2024, scope: stage,       label: "global electrolyser manufacturing capacity (IEA ETP 2026)"}
   refining:     {var: production.refining,     year: 2025, scope: mineral,     label: "world refined production"}
   mining:       {var: production.mining,       year: 2025, scope: mineral,     label: "world mine production"}
   reserves:     {var: resources.mineral_reserves, year: 2025, scope: mineral,  label: "world reserves"}
 
 # The measure whose concentration feeds the engine, in order of preference, by scope type.
 engine_measure_priority:
-  stage: [mfg_capacity, exports]
+  stage: [mfg_capacity, mfg_etp, exports]
   subcomponent: [sub_exports]
   mineral: [refining, mining]
 

@@ -331,7 +331,7 @@ country_brief_terminated_facts <- function(spend, z, W, peak, peak_usd, src = CO
   by_y <- stats::aggregate(usd ~ year, s, sum)
   yrs <- sort(by_y$year[by_y$usd >= 0.01 * sum(s$usd)])
   Filter(Negate(is.null), list(
-    label = country_brief_fv(lab, lab, Sx, "programmes whose obligations are in the ledger but which have since been terminated"),
+    label = country_brief_fv(lab, lab, Sx, "programmes whose obligations are in the ledger but whose termination has since been ordered (its status says whether it stands)"),
     status = country_brief_fv(z[["status"]], z[["status"]], Sx, sprintf("the status of %s", lab)),
     total = country_brief_usd(sum(s$usd), Sx, sprintf("obligations of %s in the ledger window (kept in every total)", lab)),
     late = country_brief_usd(late, Sx, sprintf("obligations of %s, %s-%s", lab, fy(W$late[1]), fy(W$late[2]))),

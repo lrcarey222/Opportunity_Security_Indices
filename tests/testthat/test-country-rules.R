@@ -546,3 +546,18 @@ test_that("caveats print running-text names, spell out the sources and keep the 
   for (s in cfg$sources) expect_false(grepl("\\b(IEA|GTA|OSI)\\b", s$label), info = s$id)
   for (id in names(cfg$source_names)) for (f in c("label", "short")) if (!is.null(cfg$source_names[[id]][[f]])) expect_false(grepl("\\bIEA\\b", cfg$source_names[[id]][[f]]), info = id)
 })
+
+test_that("a raw-table entry's source_by_cell overrides its source at those cells (GCIM Market Share, ETP at Green Hydrogen)", {
+  # 2026-12-16 review: the Market Share rows are GCIM except the Green Hydrogen cells (IEA ETP 2026 electrolysers)
+  raw_rows <- data.frame(table = "foreign_dependency_tbl", iso3 = "USA", tech = c("Green Hydrogen", "Solar"), stage = "Assembly",
+                         category = "Foreign Dependency", variable = "Market Share", value = c(0.1, 0.04), Year = c(2024, 2025),
+                         source = "x", explanation = "x", stringsAsFactors = FALSE)
+  e <- Filter(function(z) identical(z$variable, "Market Share") && identical(z$table, "foreign_dependency_tbl"), cfg$raw_tables)[[1]]
+  expect_identical(e$source, "cim")
+  expect_identical(e$source_by_cell[["green-hydrogen-assembly"]], "iea_etp")
+  idx <- country_raw_index(raw_rows)
+  src_at <- function(key, tech) country_raw_fn("USA", list(key = key, tech = tech, stage = "Assembly"), "es", raw_rows, idx, list(e), list(), cfg)(
+    "Foreign Dependency", "Market Share")$raw$source
+  expect_identical(src_at("green-hydrogen-assembly", "Green Hydrogen"), "iea_etp")
+  expect_identical(src_at("solar-assembly", "Solar"), "cim")
+})

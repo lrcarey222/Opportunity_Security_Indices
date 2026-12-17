@@ -78,6 +78,7 @@ source(local({
 source(file.path(repo_root, "scripts", "utils", "raw_inputs.R"))
 source(file.path(repo_root, "R", "utils", "supply_chain_stages.R"))
 source(file.path(repo_root, "R", "utils", "country.R"))
+source(file.path(repo_root, "R", "utils", "schema.R"))
 source(file.path(repo_root, "R", "utils", "iea_critical_minerals.R"))
 source(file.path(repo_root, "R", "categories", "reserves", "reserves.R"))
 source(file.path(repo_root, "R", "categories", "reserves", "uranium.R"))

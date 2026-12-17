@@ -133,7 +133,8 @@ electrolyser_capacity_shares <- function(shares, tolerance = 0.005) {
 # (its own year). GCIM is a census of tracked plants, so a roster economy it does not list holds an
 # observed zero; ETP names three entities, so only they (and, for Europe, each EU member, which
 # carries the bloc share) get an electrolyser row. Returns Country, tech, supply_chain, product,
-# market_share, market_share_index (median_scurve within each tech x stage), Year, source, basis.
+# market_share, market_share_index (median_scurve within each tech x stage, over the entities the
+# source names: an EU bloc counts once), Year, source, basis.
 market_share_manufacturing_capacity_shares <- function(ei,
                                                        gcim_capacity,
                                                        electrolyser_shares = NULL,
@@ -186,10 +187,24 @@ market_share_manufacturing_capacity_shares <- function(ei,
     )
   }
 
-  dplyr::bind_rows(gcim_rows, h2_rows) %>%
+  # The index ranks each entity the source names once: the EU members that carry ETP's Europe
+  # share are one bloc entity in the rank pool (as the ETP 2024 path's country2 list did), and
+  # every member then takes the bloc's index. Ranking the 26 copies would weigh the bloc 26 times
+  # and move every other entity's index with the size of the roster's EU membership.
+  rows <- dplyr::bind_rows(gcim_rows, h2_rows)
+  rows$rank_key <- ifelse(rows$basis %in% "eu_bloc", paste0("bloc:", eu_code), rows$Country)
+  idx <- rows %>%
+    dplyr::distinct(tech, supply_chain, rank_key, market_share) %>%
     dplyr::group_by(tech, supply_chain) %>%
     dplyr::mutate(market_share_index = median_scurve(market_share, gamma = gamma)) %>%
     dplyr::ungroup()
+  if (anyDuplicated(idx[c("tech", "supply_chain", "rank_key")])) {
+    stop("A bloc's member rows carry different shares; they must all carry the bloc share.")
+  }
+  rows %>%
+    dplyr::left_join(idx[c("tech", "supply_chain", "rank_key", "market_share_index")],
+                     by = c("tech", "supply_chain", "rank_key")) %>%
+    dplyr::select(-rank_key)
 }
 
 # Canonical "Market Share" rows (raw share and index) per economy, tech and stage, plus the

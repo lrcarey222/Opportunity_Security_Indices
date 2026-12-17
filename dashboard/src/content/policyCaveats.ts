@@ -52,6 +52,9 @@ export const POLICY_CAVEATS: Readonly<Record<string, PolicyCaveat>> = {
   'US-DPA-T3-MATERIALS': DPA,
   'US-DPA-DETERMINATIONS': DPA,
   'US-DPA-FOSSIL-2026': DPA,
+  // DoD DPA Title III and IBAS awards for rare-earth separation and magnets (Atlas program_authority:
+  // dpa_title_iii). US-DOD-MP-PRICE-FLOOR stays out until its DPA basis is confirmed (2026-12-16 review).
+  'US-DOD-REE-MAGNETS': DPA,
 };
 
 /** The caveat on one policy record, if any. */

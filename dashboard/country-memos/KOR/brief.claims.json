@@ -3858,11 +3858,11 @@
       "id": "c322",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 14 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "14 December 2026",
-      "d": "14 December 2026",
+      "v": "16 December 2026",
+      "d": "16 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -14118,11 +14118,11 @@
       "id": "c1177",
       "section": 0,
       "sentence_id": "a.926",
-      "sentence": "14 December 2026",
+      "sentence": "16 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "14 December 2026",
-      "d": "14 December 2026",
+      "v": "16 December 2026",
+      "d": "16 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -16298,7 +16298,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 14 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -21842,7 +21842,7 @@
       "id": "a.926",
       "section": 0,
       "kind": "gtd",
-      "text": "14 December 2026"
+      "text": "16 December 2026"
     },
     {
       "id": "a.927",

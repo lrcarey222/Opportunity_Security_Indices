@@ -8,7 +8,7 @@ import { buildSectorFixture, fixtureItem } from '../__fixtures__/build.ts';
 import { validateChunk } from '../contract.ts';
 import { factsIndexOf } from '../data/facts.ts';
 import { modelOf } from '../data/model.ts';
-import { acrossRows, defaultItem, exploreRows, inScope, kpis, layoutBanner, layoutOf, pickItem, pickVar, pickYear, resultLine, shareLegal, themeVars } from './explore.ts';
+import { acrossRows, defaultItem, exploreRows, inScope, kpis, layoutBanner, layoutOf, pickItem, pickVar, pickYear, resultLine, RETIRED_VAR_ALIAS, shareLegal, themeVars } from './explore.ts';
 import { slice } from './summary.ts';
 
 const fx = buildSectorFixture();
@@ -36,6 +36,11 @@ describe('explore: measures, items, years', () => {
     expect(pickVar(model, 'trade', 'trade.rca')?.id).toBe('trade.rca');
     expect(pickVar(model, 'trade', 'prices.latest')?.id).toBe('trade.exports');
     expect(themeVars(model, 'trade').every((x) => model.availOf(x).length > 0)).toBe(true);
+    // a retired id from an older bundle's link opens its replacement (2026-12-16: share_2035 -> share_2030)
+    expect(RETIRED_VAR_ALIAS['manufacturing.share_2035']).toBe('manufacturing.share_2030');
+    const mfg = themeVars(model, 'manufacturing').map((x) => x.id);
+    const want = mfg.includes('manufacturing.share_2030') ? 'manufacturing.share_2030' : pickVar(model, 'manufacturing', null)?.id;
+    expect(pickVar(model, 'manufacturing', 'manufacturing.share_2035')?.id).toBe(want);
   });
 
   it('sub-component trade is a view of exports / imports, not a measure (C5.4)', () => {

@@ -570,9 +570,11 @@ describe.skipIf(!HAVE)('Sector real bundle (public/data/sector)', () => {
       // Extraction its trade; 58 before the CIM plant-capacity rows of 2026-11-25 added five capacity rows, Solar
       // Refining / Components / Assembly and Batteries Components / Assembly, all China at 50% or more; 62 since
       // 2026-12-02, when battery cells moved to Batteries Assembly with the HS-basket stages and Batteries Components,
-      // HS 8507.90 parts, lost its capacity row); 11 have one holder at 50% or more (7 before 2026-11-25, 12 until
-      // 2026-12-02)
-      expect([h('concentration').values.n, h('concentration').values.n_total]).toEqual([11, 62]);
+      // HS 8507.90 parts, lost its capacity row; 64 since 2026-12-16, when the GCIM 2025 country-level capacity
+      // shares added Wind Assembly (nacelles, China 74%) and Electric Vehicles Assembly (zero-emission vehicles,
+      // China 69%)); 13 have one holder at 50% or more (7 before 2026-11-25, 12 until 2026-12-02, 11 until
+      // 2026-12-16)
+      expect([h('concentration').values.n, h('concentration').values.n_total]).toEqual([13, 64]);
       const res = h('reserves');
       expect([res.labels.geo, res.labels.item, pct1(res.values.share)]).toEqual(['ZAF', 'pgms', 82.7]);
       const en = h('energy');
@@ -805,6 +807,21 @@ describe.skipIf(!HAVE)('Sector real bundle (public/data/sector)', () => {
         }
       }
       expect(problems).toEqual([]);
+      // a cell-item measure the picker offers at a step has data at that step (2026-12-16 review: the CIM capacity
+      // shares were offered at Batteries, Wind and EV Components, which have no product)
+      const steps: string[] = [];
+      for (const vs of Object.values(VARIABLE_CHARTS)) for (const fv of vs) for (const c of fv.charts) {
+        if (c.item.kind !== 'cell' || !c.m.startsWith('manufacturing.share_')) continue;
+        const v = model.varById.get(c.m);
+        if (!v) continue;
+        for (const tech of c.techs ?? []) for (const stage of c.stages ?? []) {
+          if (c.cells && !c.cells.includes(`${tech}|${stage}`)) continue;
+          const slug = `${tech.toLowerCase().replace(/ /g, '-')}-${stage.toLowerCase()}`;
+          const it = model.item('cell', slug);
+          if (!it || !model.availOf(v, it.idx).length) steps.push(`${fv.id}: ${c.m} at ${slug}`);
+        }
+      }
+      expect(steps).toEqual([]);
       // the linked rule: Batteries Extraction -> graphite (its heaviest mineral with mine data), Electric Grid Refining -> copper, a manufacturing stage -> its ILO activity
       const linked = (cell: string, m: string) => {
         const v = V(m);

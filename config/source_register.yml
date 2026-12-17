@@ -49,11 +49,12 @@ sources:
     coverage: Manufacturing capacity by region and technology, 2024; electrolyser capacity shares (China, Europe, United States)
     limitations: Values are read from the report PDF (status ai_extracted until a researcher checks them). Supersedes the ETP 2024 extracts (iea_cleantech_midstream, cut-off June 2024). ETP reports "Europe", not the EU.
     consumers:
+      - script:10_build_themes.R
       - script:13_build_coalition.R
       - project:handbook_research_pack
+    # the full report extract (data/reference/handbook/iea_etp_2026_extract.csv) is on feat/handbook-research-pack only
     location:
       - data/reference/iea_etp2026_electrolyser_shares.csv
-      - data/reference/handbook/iea_etp_2026_extract.csv
     status: integrated
 
   - source_id: institutional_atlas

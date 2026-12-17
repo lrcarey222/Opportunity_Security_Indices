@@ -128,3 +128,37 @@ test_that("the two pillars read the same rows; a product the sheet lacks stops",
   two <- rbind(GCIM_CAPACITY_PRODUCTS, data.frame(technology = "Solar", product = "Wafers", tech = "Solar"))
   expect_error(gcim_product_capacity_shares(msm_gcim(), two), "Two GCIM products fall in one")
 })
+
+test_that("the electrolyser index counts the EU bloc once, however many members carry its share", {
+  # Regression (2026-12-16 review): ranking every member copy of ETP's Europe share in one pool
+  # weighed the bloc once per member, so an entity below the bloc moved with the size of the
+  # roster's EU membership. The bloc is one entity in the rank pool and each member takes its index.
+  # A fourth listed entity (India, invented) makes the pool sensitive to the copies.
+  elec <- msm_elec()
+  elec <- rbind(elec, elec[elec$iso3 %in% "USA", ])
+  elec$iso3[nrow(elec)] <- "IND"
+  elec$entity[nrow(elec)] <- "India"
+  elec$share[nrow(elec)] <- 0.05
+  elec$share[is.na(elec$iso3) | elec$iso3 == ""] <- 0.09
+  ei2 <- msm_ei()
+  ei7 <- rbind(ei2, data.frame(Country = c("Italy", "Spain", "Poland", "Cyprus", "Latvia"), EU = 1))
+  idx <- function(ei, c) {
+    o <- market_share_manufacturing_build_capacity(ei, msm_gcim(), elec)
+    msm_share(o, c, "Green Hydrogen", data_type = "index")
+  }
+  # Four entities, each ranked once: CHN 0.60, Europe 0.16, USA 0.10, IND 0.05.
+  ent <- median_scurve(c(0.60, 0.16, 0.10, 0.05))
+  for (ei in list(ei2, ei7)) {
+    expect_equal(idx(ei, "China"), ent[1])
+    expect_equal(idx(ei, "Germany"), ent[2])
+    expect_equal(idx(ei, "United States"), ent[3])
+    expect_equal(idx(ei, "India"), ent[4])
+  }
+  expect_equal(idx(ei7, "Cyprus"), idx(ei7, "Germany"))
+  expect_gt(idx(ei7, "United States"), 0)
+  expect_lt(idx(ei7, "United States"), idx(ei7, "Germany"))
+  # With the shipped file ETP names three entities and the United States holds the smallest share,
+  # so it takes the bottom of that three-entity pool (sheet item 17 asks NEIS about this).
+  o <- market_share_manufacturing_build_capacity(ei7, msm_gcim(), msm_elec())
+  expect_equal(msm_share(o, "United States", "Green Hydrogen", data_type = "index"), 0)
+})

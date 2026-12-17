@@ -221,7 +221,9 @@ export default function CountryAboutView() {
         concentrated world exports are) never count as a reason. Trade partners, factory projects and policy counts are context, not causes: the index&apos;s Energy Security does not measure how
         concentrated a country&apos;s own suppliers are. Shares of world manufacturing capacity are each country&apos;s own: its share of current operational capacity in 2025 of the
         stage&apos;s product (solar cells and modules, wind blades and nacelles, battery cells, zero-emission vehicles), from the Clean Investment Monitor (Rhodium Group and MIT CEEPR, 2026
-        Global CIM, Q4 2025 data, released March 2026); the Sector pages also show each country&apos;s share of the GCIM pipeline to 2030 (announced, under construction and operating). They
+        Global CIM, Q4 2025 data, released March 2026); the Sector pages also show each country&apos;s share of the GCIM pipeline to 2030 (announced, under construction and operating).
+        The Sector page&apos;s capacity share reads one product per step, which differs in two places: wafers, not cells, at Solar Components, and no blade share at Wind Components.
+        Until the Country data are next exported, the figures shown here may still be the earlier International Energy Agency ones described below. They
         replace the regional &ldquo;Pipeline&rdquo; column of the International Energy Agency&apos;s Energy Technology Perspectives 2024 (project cut-off June 2024), which earlier versions
         called announced 2035 shares. Two kinds of figure are regional, not the country&apos;s own: electrolyser manufacturing shares (International Energy Agency, Energy Technology
         Perspectives 2026, which reports Europe as one bloc) and the electric-vehicle production, sales and trade figures by region (International Energy Agency, Global EV Outlook 2026). The

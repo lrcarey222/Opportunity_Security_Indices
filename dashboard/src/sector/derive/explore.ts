@@ -147,11 +147,24 @@ export function themeVars(model: SectorModel, theme: string): VarInfo[] {
   return model.varsOfTheme(theme).filter((v) => !Object.hasOwn(SUB_VAR_BASE, v.id) && (model.availByVar.get(v.idx) ?? []).length > 0);
 }
 
-/** The measure: `m` when it belongs to the theme and has data (a sub-component var: its whole-basket var), else the theme default, else the first. */
+/** Retired measure ids that links in older bundles still carry -> the measure that replaced them (the Country bundle of
+ * 2026-10-31 links manufacturing.share_2035, the ETP 2024 pipeline, which the GCIM pipeline to 2030 replaced on
+ * 2026-12-15). */
+export const RETIRED_VAR_ALIAS: Readonly<Record<string, string>> = { 'manufacturing.share_2035': 'manufacturing.share_2030' };
+
+/** The measure: `m` when it belongs to the theme and has data (a sub-component var: its whole-basket var; a retired id: its
+ * replacement), else the theme default, else the first. */
 export function pickVar(model: SectorModel, theme: string, m: string | null): VarInfo | null {
   const vars = themeVars(model, theme);
   const byId = (id: string | null | undefined) => (id ? (vars.find((v) => v.id === id) ?? null) : null);
-  return byId(m) ?? byId(m && Object.hasOwn(SUB_VAR_BASE, m) ? SUB_VAR_BASE[m] : null) ?? byId(model.themes.find((t) => t.slug === theme)?.default_var) ?? vars[0] ?? null;
+  return (
+    byId(m) ??
+    byId(m && Object.hasOwn(SUB_VAR_BASE, m) ? SUB_VAR_BASE[m] : null) ??
+    byId(m && Object.hasOwn(RETIRED_VAR_ALIAS, m) ? RETIRED_VAR_ALIAS[m] : null) ??
+    byId(model.themes.find((t) => t.slug === theme)?.default_var) ??
+    vars[0] ??
+    null
+  );
 }
 
 /** Items with data for a var, in item order. */

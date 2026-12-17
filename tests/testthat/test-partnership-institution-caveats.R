@@ -33,3 +33,20 @@ test_that("pm_institution_caveats names only the listed institutions of the list
   expect_match(two, "EXIM: lapses 31 December 2026; DoW OSC: extension pending.$")
   expect_false(grepl("KEXIM", pm_institution_caveats("KEXIM", "KOR", cav)))
 })
+
+test_that("each caveat cites its own statutory source, and DoW OSC names the DPA awards, not OSC lending", {
+  cav <- ic_cfg[["institution_caveats"]]
+  for (z in cav) expect_true(nzchar(z[["src"]][["id"]] %||% ""), info = z[["abbreviation"]])
+  two <- pm_institution_caveats(c("EXIM", "DoW OSC"), "USA", cav)
+  expect_match(two, "[External STAT-EXIM-635F, verified]", fixed = TRUE)
+  expect_match(two, "[External STAT-DPA-HR1520, partial]", fixed = TRUE)
+  expect_match(two, "DoW (DPA Title III awards; OSC lending rests on 10 U.S.C. 149", fixed = TRUE)
+  expect_false(grepl("DoW OSC:", two, fixed = TRUE))
+  ev <- data.frame(evidence_id = "E01", name = "x", source = "y", url = "", access_date = "2026-11-06", publication_date = "",
+                   verification = "verified", countries = "USA|JPN", stringsAsFactors = FALSE)
+  ev2 <- pm_add_caveat_evidence(ev, cav)
+  expect_setequal(ev2$evidence_id, c("E01", "STAT-EXIM-635F", "STAT-DPA-HR1520"))
+  expect_identical(names(ev2), names(ev))
+  expect_identical(nrow(pm_add_caveat_evidence(ev2, cav)), nrow(ev2))
+  expect_match(ev2$source[ev2$evidence_id == "STAT-EXIM-635F"], "12 U.S.C. 635f", fixed = TRUE)
+})

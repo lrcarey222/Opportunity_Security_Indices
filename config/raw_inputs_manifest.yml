@@ -801,8 +801,13 @@ inputs:
   cadence: quarterly
   owner: lcarey@rmi.org
   vintage: 2026 Global CIM (Q4 2025 data), released March 2026
-  licence: Rhodium Group and MIT CEEPR Clean Investment Monitor terms (to confirm before widening
-    what ships; per-economy capacity already ships as manufacturing.capacity_now)
+  licence: "CC BY 4.0 for the database's 'Investment Data' (data on public and private investments in
+    the manufacturing and deployment of emission-reducing technologies, and charts of it), per the
+    cleaninvestmentmonitor.org terms and conditions (Rhodium Group, last modified 8 September 2023;
+    read 2026-12-16); the rest of the site is all rights reserved. The capacity fields (mfg_ind_capacity:
+    GW, GWh, vehicles) are covered only on the reading that they are part of the Investment Data, which
+    sits in the same dashboard download; confirmation from Rhodium Group / MIT CEEPR is pending (NEIS
+    decision sheet item 12), so redistribution stays unset until it is recorded."
   publisher: Rhodium Group and MIT CEEPR
   published: March 2026 (2026 Global CIM, Q4 2025 data)
   limitations: Global CIM vintage; the US CIM (2026-Q2, August 2026) revises 2025 US capex by 4-23%
@@ -815,8 +820,10 @@ inputs:
     so a relabelled release needs no code change.
   required_by:
   - scripts/10_build_themes.R
+  - scripts/13_build_coalition.R
   - scripts/31_build_aib_trade_network.R
   - scripts/40_build_index_vintages.R
+  - scripts/87_export_sector_data.R
 - id: geothermal_lcoe
   path: geothermal_lcoe_mw.csv
   source_type: manual

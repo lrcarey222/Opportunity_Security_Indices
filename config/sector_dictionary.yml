@@ -350,10 +350,10 @@ sources:
     edition: "2025"
     url: "https://www.iea.org/reports/world-energy-outlook-2025"
     licence: attribution
-    attribution: "Source: IEA (2025), World Energy Outlook 2025."
+    attribution: "Source: IEA (2025), World Energy Outlook 2025, CC BY-NC-SA 4.0."
     accessed: "2026-09"
     transform: "World total energy supply by fuel, 2024 and 2035 (STEPS)."
-    issues: null
+    issues: "Licence CC BY-NC-SA 4.0 (the IEA dataset page for the Annex A free dataset): non-commercial use; adapted data shared under the same licence."
   - id: iea_ctg
     short: "IEA Clean Energy Technology Guide"
     citation: "IEA (2026), ETP Clean Energy Technology Guide, public dataset"
@@ -716,7 +716,7 @@ caveats:
   - {id: cim_pipeline_2030, text: "GCIM pipeline to 2030: the economy's share of the capacity the Clean Investment Monitor expects by 2030 if every plant is built (operational in 2025, under construction and announced; paused plants left out). A projection of announced plans, not a forecast."}
   - {id: cim_share_basis, text: "Shares of the capacity of the sector's one product (see the capacity measure) over the economies the Clean Investment Monitor lists; it has no world total, so plants it does not track are not counted."}
   - {id: etp_crosscheck, text: "Cross-check: IEA Energy Technology Perspectives 2026 puts China at about 95% of wafer, 80% of module and 85% of battery-cell manufacturing capacity in 2024."}
-  - {id: batteries_components_basket, text: "Batteries Components trade rests on one code, HS 8507.90 (parts of electric accumulators). The United States is about 30% of world exports of it but holds about 6% of the world's battery-cell manufacturing capacity (Clean Investment Monitor, 2025), so the export position overstates US battery manufacturing. The basket is under review by NEIS."}
+  - {id: batteries_components_basket, text: "Batteries Components trade rests on one code, HS 8507.90 (parts of electric accumulators). In the Harvard Atlas export data, which the world supply share and the posture engine read, the United States holds about 30% of world exports of it (about 3% in the exporter-reported UN Comtrade exports shown on this page) but about 6% of the world's battery-cell manufacturing capacity (Clean Investment Monitor, 2025), so the Atlas-based position overstates US battery manufacturing. The basket is under review by NEIS."}
   - {id: solar_generation_sources, text: "Solar sources differ: EI gives the generation shown here (scale), the IEA World Energy Outlook 2025 the base of the projections and Ember the observed capacity additions. Their US solar totals for 2024 and 2025 differ by 1-8%, so figures from different cards are not compared directly."}
   - {id: ev_net_export, text: "(Production - sales) / sales: positive means the region produces more EVs than it buys."}
   - {id: cim_estimate, text: "2025 includes estimated fourth-quarter values."}
@@ -1844,7 +1844,7 @@ vars:
     family: capacity
     label: "Share of global manufacturing capacity (current operational, 2025)"
     short: "Capacity share"
-    definition: "The economy's share of the current operational manufacturing capacity of the sector's one product in 2025 (polysilicon, wafers, modules, battery cells, nacelles or zero-emission vehicles; see the capacity measure), over the economies the Clean Investment Monitor lists. Plants still ramping up ('operational yet to come online') are left out, so the share can differ from the capacity measure, which counts them. Each stage has its own product, so Components and Assembly never share a figure."
+    definition: "The economy's share of the current operational manufacturing capacity of the sector's one product in 2025 (polysilicon, wafers, modules, battery cells, nacelles or zero-emission vehicles; see the capacity measure), over the economies the Clean Investment Monitor lists. Plants still ramping up ('operational yet to come online') are left out, so the share can differ from the capacity measure, which counts them. Each stage has its own product, so Components and Assembly never share a figure. At Solar Components the product is wafers; the index's Market Share and the Country pages read solar cells there, and wind blades at Wind Components, which this measure does not cover."
     unit: share
     data_year: "2025 (current operational)"
     years: [2025]

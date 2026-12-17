@@ -272,16 +272,26 @@ sources:
     edition: "2022-2024 data"
     licence: "attribution"
     url: "https://comtradeplus.un.org/"
+  atlas:
+    label: "Harvard Growth Lab, Atlas of Economic Complexity, HS6 exports"
+    edition: "V18, data to 2024"
+    licence: "attribution"
+    url: "https://atlas.hks.harvard.edu/"
   iea_weo:
     label: "International Energy Agency, World Energy Outlook 2025 (Stated Policies Scenario) and Global Critical Minerals Outlook: demand 2024-2035"
     edition: "2025"
     licence: "CC BY-NC-SA 4.0 (free dataset)"
     url: "https://www.iea.org/"
+  # covers both the capex series and the GCIM Global 2026 capacity by economy (the battery-basket caveat's 6%; 2026-12-16)
   cim:
-    label: "Clean Investment Monitor: clean-technology manufacturing investment and capacity (aggregated), world capital expenditure 2021-22 to 2024-25"
-    edition: null
+    label: "Clean Investment Monitor (Rhodium Group and MIT CEEPR): manufacturing investment 2021-22 to 2024-25 and capacity by economy"
+    edition: "Global 2026 edition, Q4 2025 data"
     licence: "attribution"
     url: "https://www.cleaninvestmentmonitor.org/"
+  iea_etp2026:
+    label: "International Energy Agency, Energy Technology Perspectives 2026: electrolyser manufacturing capacity (p. 345)"
+    edition: "2024 data"
+    licence: "CC BY 4.0"
   ember:
     label: "Ember, electricity generation and capacity data (2020-2025) and 2030 Renewable Target Tracker"
     edition: null
@@ -297,7 +307,7 @@ sources:
     licence: "public domain (USAspending.gov)"
     url: "https://www.usaspending.gov/"
   treasury_te:
-    label: "U.S. Department of the Treasury, Office of Tax Analysis, Tax Expenditures (revenue loss and outlay effects), mapped to technology and supply-chain step by the authors"
+    label: "U.S. Treasury, Office of Tax Analysis, Tax Expenditures, mapped to technology and step by the authors"
     edition: "{te_edition}"
     licence: "public domain"
     url: "https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures"
@@ -312,13 +322,12 @@ sources:
     licence: "attribution"
     url: "https://www.iea.org/policies"
   us_statutes:
-    label: "Status of time-limited U.S. authorities, checked by the authors: 12 U.S.C. 635f (Export-Import Bank charter); H.R. 1520 and the White House statement of 12 December 2026 (Defense Production Act Title III extension)"
+    label: "12 U.S.C. 635f (EXIM charter); H.R. 1520 and the White House statement, 12 Dec 2026 (DPA Title III)"
     edition: "checked 2026-12-15"
     licence: "public domain"
-    url: "https://www.congress.gov/"
   epa_ggrf:
-    label: "U.S. Environmental Protection Agency, Greenhouse Gas Reduction Fund (National Clean Investment Fund, Clean Communities Investment Accelerator, Solar for All): grant terminations of 2025, litigation pending"
-    edition: "2025"
+    label: "U.S. EPA, Greenhouse Gas Reduction Fund; Climate United Fund v. Citibank, D.C. Cir. No. 25-5122 (en banc, 4 August 2026); Solar for All rulings (D.R.I., D.D.C., September 2026)"
+    edition: "checked 2026-12-16"
     licence: "public domain"
     url: "https://www.epa.gov/greenhouse-gas-reduction-fund"
   ei:
@@ -432,16 +441,19 @@ policy_module:
     exim_charter:
       ids: [US-EXIM-NUCLEAR, US-EXIM-DFC-LNG, US-EXIM-SCRI, US-EXIM-VAULT]
       as_of: "2026-12-15"
-      short: "authority for new deals lapses 31 December 2026 unless renewed"
-      text: "the Export-Import Bank cannot approve new transactions after 31 December 2026 unless Congress reauthorizes it (12 U.S.C. 635f), and no reauthorization had passed by 15 December 2026"
+      # names EXIM: US-EXIM-DFC-LNG is a joint EXIM and DFC record, and DFC's authority runs to 2031 (2026-12-16 review)
+      short: "EXIM's new-deal authority lapses 31 December 2026 unless renewed"
+      text: "the Export-Import Bank cannot approve new transactions after 31 December 2026 unless Congress reauthorizes it (12 U.S.C. 635f); none had passed by 15 December 2026"
       src: [us_statutes]
     dpa_title3:
-      ids: [US-DPA-T3-MATERIALS, US-DPA-DETERMINATIONS, US-DPA-FOSSIL-2026]
+      # US-DOD-REE-MAGNETS: DPA Title III and IBAS awards (Atlas program_authority dpa_title_iii); US-DOD-MP-PRICE-FLOOR
+      # stays out until its DPA basis is confirmed (2026-12-16 review)
+      ids: [US-DPA-T3-MATERIALS, US-DPA-DETERMINATIONS, US-DPA-FOSSIL-2026, US-DOD-REE-MAGNETS]
       as_of: "2026-12-15"
       short: "extension signed 12 December 2026, no public law number yet"
       text: "the extension of Defense Production Act Title III to 30 September 2027 (H.R. 1520) was signed on 12 December 2026, the White House says, but had no public law number by 15 December 2026"
       src: [us_statutes]
-  # spending lines whose programmes have since been terminated (handbook review P03): their obligations stay in every
+  # spending lines whose programmes the agency has since moved to terminate (handbook review P03): their obligations stay in every
   # total (they were obligated) and the brief cites them as spend.terminated.<id>. Matched on the File B federal
   # account and program activity.
   terminated_lines:
@@ -449,8 +461,16 @@ policy_module:
       account: "068-0103"
       program_activity: "GREENHOUSE GAS REDUCTION FUND"
       label: "Greenhouse Gas Reduction Fund grants (National Clean Investment Fund, Clean Communities Investment Accelerator, Solar for All)"
-      status: "terminated by EPA in 2025, with litigation pending"
+      # dated facts, not a conclusion (2026-12-16 review; re-check with the EXIM/DPA caveats on 2027-01-02)
+      status: "which EPA moved to terminate in 2025; courts have since enjoined or held unlawful the terminations (appeals pending)"
       src: [epa_ggrf]
+
+# Sources of the world-supply shares of a step (share, trusted_share, coercive_top_share and the AIB division share)
+# where the engine's measure is not the trade data (config/strategic_position.yml supply_measure_priority): Green
+# Hydrogen Assembly has no HS6 basket and reads the IEA ETP 2026 electrolyser shares (2026-12-16 review). Every
+# other step keeps comtrade_matrix.
+share_sources:
+  "Green Hydrogen|Assembly": [iea_etp2026]
 
 # Dated data caveats a brief cites as caveats.<id> (by economy). 2026-12-15, handbook review I05: the battery
 # components export position rests on one HS6 code; under NEIS review, no score change.
@@ -458,5 +478,5 @@ data_caveats:
   USA:
     batteries_components_basket:
       as_of: "2026-12-15"
-      text: "the Preserve call for battery components rests on HS 850790 (accumulator parts), where the United States has about 30% of world exports but about 6% of world cell capacity (Global Clean Investment Monitor, 2025); the basket is under review"
-      src: [comtrade_matrix, cim]
+      text: "the Preserve call for battery components rests on HS 850790 (accumulator parts), where the United States has about 30% of world exports in the Atlas data (14% in UN Comtrade, 2022-2024) but about 6% of world cell capacity (2025, Clean Investment Monitor); the basket is under review"
+      src: [atlas, comtrade_matrix, cim]
