@@ -72,9 +72,9 @@ describe('/review/start', () => {
     cleanup();
     renderAt('/review');
     const cta = await screen.findByTestId('home-primary', {}, T);
-    // rapid fire comes first (owner decision 2026-12-07); the way past it goes straight to the case
-    expect(cta.getAttribute('href')).toBe('/review/rapid');
-    expect(screen.getByTestId('home-skip-rapid').getAttribute('href')).toBe('/review/case/CASE_001');
+    // the cases come first, rapid fire after them (owner decision 2026-12-16): the home action goes straight to the case
+    expect(cta.getAttribute('href')).toBe('/review/case/CASE_001');
+    expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
     cleanup();
     renderAt('/review/cases');
     await screen.findByRole('list', { name: 'Your assigned cases' }, T);

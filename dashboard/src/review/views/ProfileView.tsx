@@ -3,8 +3,8 @@
 // knows (the shared tags of review/tags.ts), each selected one rated 1-5, familiarity with NEIS and with the
 // Explorer, and whom they have advised. No biography. The form autosaves as a draft on every change and resumes
 // from it; "Save profile" stores the profile (review/storage.ts) with a random reviewer id made here, once,
-// and goes to the rapid-fire round on the first save (owner decision 2026-12-07: rapid fire comes first), later to
-// the cases (through the one-minute calibration when it has not been read). UX v2: the review mode, decision review (the
+// and goes on to the cases (through the one-minute calibration when it has not been read; owner decision 2026-12-16:
+// rapid fire comes after the cases). UX v2: the review mode, decision review (the
 // default: factual realism, strategic reasoning, an actionable conclusion) or technical review (each measure from
 // raw value to classification), saved on the profile and as the stored mode (storage.ts saveReviewMode).
 // Everything stays in this browser; submissions carry only a digest and the tags (the mode is not in the digest).
@@ -228,14 +228,14 @@ export default function ProfileView() {
   const save = () => {
     if (errors.length) return;
     const p = profileOf(form, ctx.profile, new Date().toISOString());
-    // the first save goes on to the rapid-fire round (owner decision 2026-12-07); a later one back to the cases
-    const firstSave = !ctx.profile;
+    // a save goes on to the cases, through the calibration when it has not been read (owner decision 2026-12-16:
+    // rapid fire comes after the cases)
     const durable = ctx.saveProfile(p);
     ctx.setReviewMode(p.review_mode ?? 'decision');
     ctx.storage.deleteDraft(ref0, ref1, ref2);
     setTouched(false);
     setSaved(durable ? 'Profile saved in this browser.' : 'Profile kept for this visit only (browser storage is unavailable).');
-    navigate(withQuery(firstSave ? REVIEW_PATH.rapid : ctx.calibrationSeen ? REVIEW_PATH.cases : REVIEW_PATH.calibration, ctx.carry));
+    navigate(withQuery(ctx.calibrationSeen ? REVIEW_PATH.cases : REVIEW_PATH.calibration, ctx.carry));
   };
 
   return (
