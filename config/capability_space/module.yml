@@ -13,6 +13,7 @@ paths:
   tables: outputs/capability_space/tables
   diagnostics: outputs/capability_space/diagnostics
   qa: outputs/capability_space/qa
+  review: outputs/capability_space/review
   # Curated, tracked inputs
   ontology: data/capability_space/ontology
   mappings: data/capability_space/mappings

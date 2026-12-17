@@ -101,8 +101,28 @@ if (!is.null(overrides)) {
   if (length(setdiff(refs, eb$studies$study_id))) stop("Override refs not in Evidence Base: ",
                                                         paste(setdiff(refs, eb$studies$study_id), collapse = ", "))
 }
-pm <- cs_preservation_matrix(capabilities, links, ice_ev, overrides)
+# Draft capability-level resolution of the family tags (AI-drafted, adversarially checked, awaiting expert review).
+tag_file <- file.path(root, "data", "capability_space", "literature", "link_capability_tags.csv")
+tags <- if (file.exists(tag_file)) read.csv(tag_file, colClasses = "character", na.strings = "") else NULL
+if (!is.null(tags)) {
+  tags$capability_ids[is.na(tags$capability_ids)] <- ""
+  tag_issues <- cs_validate_link_tags(tags, links, capabilities)
+  if (nrow(tag_issues)) { print(tag_issues); stop("link_capability_tags.csv has ", nrow(tag_issues), " problem(s)") }
+}
+pm <- cs_preservation_matrix(capabilities, links, ice_ev, overrides, tags = tags)
 pm$name <- capabilities$name[match(pm$capability_id, capabilities$capability_id)]
+if (!is.null(tags)) {
+  # What the draft tags change relative to pure family inheritance (cells, not scores).
+  pm0 <- cs_preservation_matrix(capabilities, links, ice_ev, overrides)
+  k <- match(paste(pm$capability_id, pm$dimension), paste(pm0$capability_id, pm0$dimension))
+  chg <- pm$link_ids != pm0$link_ids[k] | pm$evidence_status != pm0$evidence_status[k]
+  eff <- data.frame(capability_id = pm$capability_id, name = pm$name, dimension = pm$dimension,
+                    status_family_only = pm0$evidence_status[k], status_with_tags = pm$evidence_status,
+                    links_family_only = pm0$link_ids[k], links_with_tags = pm$link_ids, basis = pm$basis)[chg, ]
+  wcsv(eff, dI, "preservation_tag_effect.csv")
+  cat("Draft tags:", nrow(tags), "(link, family) pairs;", sum(tags$resolution == "specific"), "specific;",
+      sum(chg), "cells change,", sum(chg & pm$evidence_status != pm0$evidence_status[k]), "change status\n")
+}
 wcsv(pm, dI, "preservation_matrix_long.csv")
 wide <- cs_preservation_wide(pm)
 wide$name <- capabilities$name[match(wide$capability_id, capabilities$capability_id)]
@@ -119,7 +139,7 @@ pI <- ggplot(pmc, aes(x = dimension, y = label, fill = evidence_status)) + geom_
                                hypothesized = "#E0E0E0", unknown = "#FFFFFF"), drop = FALSE) +
   scale_y_discrete(limits = rev) +
   labs(title = "Output I. Capability preservation research matrix: state of evidence",
-       subtitle = "Each cell says what is known, not how much a capability is worth. x = curated override. Family-level literature is inherited by its capabilities.",
+       subtitle = "Each cell says what is known, not how much a capability is worth. x = curated override. Family-level links reach the capabilities named in the draft tag file, else the whole family.",
        x = NULL, y = NULL, fill = "Evidence status", caption = note) +
   theme_minimal(base_size = 8) + theme(axis.text.x = element_text(angle = 35, hjust = 1), panel.grid = element_blank())
 ggsave(file.path(dI, "I1_preservation_evidence_status.png"), pI, width = 11, height = 12, dpi = 150, bg = "white")

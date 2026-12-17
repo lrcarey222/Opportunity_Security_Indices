@@ -46,6 +46,54 @@ test_that("preservation matrix derives status from links without scoring", {
   expect_false(any(grepl("score", names(pm))))
 })
 
+test_that("draft capability tags narrow family links to the named capabilities", {
+  tags <- data.frame(link_id = c("l1", "l3"), family_id = "CAP-MFG", resolution = c("specific", "family_general"),
+                     capability_ids = c("CAP-MFG-002", ""), stringsAsFactors = FALSE)
+  pm <- cs_preservation_matrix(caps, links, ice, tags = tags)
+  cell <- function(id, d) pm[pm$capability_id == id & pm$dimension == d, ]
+  # l1 (learning_by_doing) now reaches CAP-MFG-002 only; CAP-MFG-001 loses it
+  expect_equal(cell("CAP-MFG-001", "direct_productivity")$evidence_status, "unknown")
+  expect_equal(cell("CAP-MFG-001", "direct_productivity")$basis, "none")
+  expect_equal(cell("CAP-MFG-002", "direct_productivity")$basis, "capability_links")  # l2 names it directly
+  # a family_general resolution keeps the family-wide inheritance
+  expect_equal(cell("CAP-MFG-001", "recoverability")$link_ids, "l3")
+  expect_equal(cell("CAP-MFG-001", "recoverability")$basis, "family_links")
+  # untagged pairs (l4) still inherit; family rows keep every family link
+  expect_equal(cell("CAP-MFG-001", "competition_benefits")$link_ids, "l4")
+  expect_equal(cell("CAP-MFG", "direct_productivity")$link_ids, "l1")
+  # without tags the result is unchanged
+  expect_equal(cs_preservation_matrix(caps, links, ice, tags = NULL), cs_preservation_matrix(caps, links, ice))
+})
+
+test_that("draft tags are basis capability_tags_draft when no direct link exists", {
+  lk <- links; lk$capability_ids[2] <- "CAP-MFG"  # l2 becomes family-level too
+  tags <- data.frame(link_id = "l2", family_id = "CAP-MFG", resolution = "specific", capability_ids = "CAP-MFG-002",
+                     stringsAsFactors = FALSE)
+  pm <- cs_preservation_matrix(caps, lk, ice, tags = tags)
+  r <- pm[pm$capability_id == "CAP-MFG-002" & pm$dimension == "dependence_on_scale", ]
+  expect_equal(r$basis, "capability_tags_draft"); expect_equal(r$link_ids, "l1;l2")
+  r1 <- pm[pm$capability_id == "CAP-MFG-001" & pm$dimension == "dependence_on_scale", ]
+  expect_equal(r1$link_ids, "l1"); expect_equal(r1$evidence_status, "hypothesized")
+})
+
+test_that("link tag validation flags bad rows", {
+  tags <- data.frame(link_id = c("l1", "l1", "zz", "l3", "l4", "l4"),
+                     family_id = c("CAP-MFG", "CAP-MFG", "CAP-MFG", "CAP-OPS", "CAP-MFG", "CAP-MFG"),
+                     resolution = c("specific", "specific", "specific", "family_general", "specific", "family_general"),
+                     capability_ids = c("CAP-MFG-001", "CAP-OPS-001", "CAP-MFG-001", "", "", "CAP-MFG-001"),
+                     stringsAsFactors = FALSE)
+  v <- cs_validate_link_tags(tags, links, caps)
+  expect_true(any(grepl("duplicate", v$issue)))
+  expect_true(any(grepl("not a capability of the family: CAP-OPS-001", v$issue)))
+  expect_true(any(v$link_id == "zz" & v$issue == "unknown link_id"))
+  expect_true(any(v$link_id == "l3" & grepl("family is not tagged", v$issue)))
+  expect_true(any(grepl("specific resolution without", v$issue)))
+  expect_true(any(grepl("non-specific resolution", v$issue)))
+  ok <- data.frame(link_id = "l1", family_id = "CAP-MFG", resolution = "specific", capability_ids = "CAP-MFG-001",
+                   stringsAsFactors = FALSE)
+  expect_equal(nrow(cs_validate_link_tags(ok, links, caps)), 0)
+})
+
 test_that("curated overrides replace cells and keep the derived status", {
   ov <- data.frame(capability_id = "CAP-MFG-001", dimension = "recoverability", evidence_status = "hypothesized",
                    confidence = "low", refs = "s9", note = "curated", stringsAsFactors = FALSE)
