@@ -45,6 +45,8 @@ Rscript scripts/66_build_capability_space.R --strict
 # 4. Diagnostics A-I, then the Phase 6 demo
 Rscript scripts/67_capability_space_diagnostics.R
 Rscript scripts/68_capability_space_extensibility_demo.R
+# 5. Expert review workbook (needs openxlsx)
+Rscript scripts/capability_space/build_review_packet.R
 ```
 
 API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 12.3M observations in about 50 minutes.
@@ -71,7 +73,7 @@ API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USP
 
 ## Before this feeds the Explorer
 
-1. Sector-expert review of the capability mappings (`status: draft` → `reviewed`).
+1. Sector-expert review of the capability mappings and the draft link tags (`status: draft` → `reviewed`). The workbook is `outputs/capability_space/review/capability_space_review_packet.xlsx`, rebuilt by `Rscript scripts/capability_space/build_review_packet.R`.
 2. Vintage-stamp the build through the change layer. (Sources are registered in `config/source_register.yml`; add a row for any new source.)
 3. Acquire NBER-CES and historical OEWS (backlog #1–2).
 4. Decide which outputs belong in the Explorer at all. The node capability profile (audit section 4.1) is the natural first step; the preservation matrix is a research-agenda tool, not a public display.
