@@ -22,6 +22,8 @@ def eu_nipo(country):
         s.fold_title("DEU-VULCAN-LITHIUM", r"^Germany: .*Vulcan Energy")
         s.excl_title("EU Horizon Europe grant to a German firm outside the 11 technologies (aero-engines, truck R&D)", r"^Germany: .*Horizon Europe")
     s.fold_title("EU-INNOVATION-FUND", r"^" + country + r": .*Innovation Fund")
+    # January 2027 extract: provisional safeguard on hybrid vehicles (in force 1 Dec 2026)
+    s.fold_title("EU-HYBRID-SAFEGUARD", r"safeguard measure on imports of certain new hybrid vehicles")
     s.excl_title("EU grant or loan to a project in another member state; counts for that country, not this one",
                  r"^(?!EU:)(?!" + country + r":)[^:]{3,120}: ")
     # EU-wide instruments

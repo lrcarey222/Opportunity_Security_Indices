@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Brazil's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 31 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 221 Brazil NIPO measures linked to these cells (December 2026 extract): 100 folded, 121 excluded. |
+| `nipo_screen.csv` | All 205 Brazil NIPO measures linked to these cells (January 2027 extract): 85 folded, 120 excluded. |
 | `pams_screen.csv` | All 66 IEA PAMS candidates: 25 folded, 41 excluded. |
 
 About 80 general tariff entries (ex-tarifario lists, auto parts not made locally, capital goods and IT goods) are excluded with one title rule; they lower duties on goods not made in Brazil. BNDES wind and solar loans conditional on Finame-accredited equipment are folded into one local-content finance record.
