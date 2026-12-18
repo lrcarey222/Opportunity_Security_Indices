@@ -8,7 +8,7 @@
 //   Strategic /overview     entry + StrategicLayout + Overview + world atlas + engine worker
 //                           + data/manifest.json + the `initial` data chunks                    <= 3 MB
 //   Sector landing /sector  entry + SectorLayout + the Sector home view + sector manifest + meta <= 700 kB
-//   Sector profile          the landing + the profile view + facts                             <= 1.3 MB
+//   Sector profile          the landing + the profile view + facts                             <= 1.31 MB
 //   each sector chunk       meta 150 kB, facts 670 kB, trade 520 kB each, policy 250 kB,
 //                           policy-text 700 kB, series 900 kB, atlas 1.3 MB, dev 1.2 MB, fdi, climate and
 //                           climate-src 300 kB each
@@ -78,7 +78,10 @@ const LIMITS = {
   home: 400 * KB,
   strategic: 3 * MB,
   sectorLanding: 700 * KB,
-  sectorProfile: 1.3 * MB,
+  // 1.31 MB since 2026-12-18: the change layer (lazy change notes on the strategy card, the cell drawer's change block
+  // and NEIS link) adds 0.8 kB of code to this view; main reached 1330.7 kB of the 1331.2 kB limit with #433
+  // (measured 1331.5 kB with the change layer)
+  sectorProfile: 1.31 * MB,
   sectorData: 9 * MB,
   countryLanding: 700 * KB,
   // 2026-11-25 (usability pass): 900 -> 910 kB for the plain-language glossary text (why each term matters, the
@@ -124,6 +127,9 @@ const LIMITS = {
   // kinds (compact case strings) to 2.43 MB; a page still loads only the core and one drawer (per-file limits in
   // src/posture/__tests__/budget.test.ts and the R exporter are unchanged)
   postureData: 2.6 * MB,
+  // the change layer (scripts/45; 2026-11-26): manifest + columnar change records + the NEIS assessment index, all
+  // loaded lazily (the cell drawer's "Changed since last vintage" and /changes); about 0.2 MB gzipped when added
+  changesData: 0.5 * MB,
   // the "Where in the US" page and its data (2026-12-16: places 140 kB + states 76 kB gzipped; code + country
   // manifest on top). Lazy route under /countries; the Country profile only carries a static link card.
   placesPage: 1 * MB,
@@ -340,8 +346,19 @@ const postureManifestSize = postureManifest ? gz(join(postureDir, 'manifest.json
 const postureCoreSize = postureManifest ? postureListed(postureManifest.core) : 0;
 const postureDetails = postureManifest ? Object.entries(postureManifest.details ?? {}).map(([iso3, f]) => [iso3, postureListed(f)]) : [];
 const postureMaxDetail = maxOf(postureDetails.map(([, n]) => n));
-const postureData = postureManifestSize + postureCoreSize + postureDetails.reduce((s, [, n]) => s + n, 0);
+// Home's landing signals (posture-signals.<md5>.json, since 2026-11-26), loaded after idle on Home
+const postureSignalsSize = postureManifest?.signals ? postureListed(postureManifest.signals) : 0;
+const postureData = postureManifestSize + postureCoreSize + postureSignalsSize + postureDetails.reduce((s, [, n]) => s + n, 0);
 const postureNote = postureManifest ? '' : 'posture data absent (scripts/91): not counted';
+
+// Change layer (scripts/45): manifest, the change records and the assessment index NEIS Intelligence reads.
+const changesDir = join(dataDir, 'changes');
+const changesManifest = readManifest(join(changesDir, 'manifest.json'));
+const changesFile = (name) => (name && existsSync(join(changesDir, name)) ? gz(join(changesDir, name)) : (name ? (fail(`change file ${name} is listed in its manifest but missing`), 0) : 0));
+const aibChangesManifest = existsSync(join(changesDir, 'aib-manifest.json')) ? readManifest(join(changesDir, 'aib-manifest.json')) : null;
+const changesData = (changesManifest
+  ? gz(join(changesDir, 'manifest.json')) + changesFile(changesManifest.changes) + changesFile(changesManifest.assessments) + changesFile(changesManifest.context)
+  : 0) + (aibChangesManifest ? gz(join(changesDir, 'aib-manifest.json')) + changesFile(aibChangesManifest.changes) : 0);
 
 // ---- the figures -------------------------------------------------------------------------------------
 const figures = [];
@@ -563,7 +580,8 @@ if (keys.reviewCase) {
   );
 }
 if (reviewManifest) figure('Review data', [[`${reviewFiles.length} files`, reviewData]], LIMITS.reviewData);
-figure('All data', [['Strategic', strategicData], ['Sector', sectorData], ['Country', countryData], ['Compacts', aibData], ['Posture', postureData], ['Review', reviewData]], LIMITS.allData);
+if (changesManifest) figure('Change data', [['posture + partnership changes, assessment index', changesData]], LIMITS.changesData);
+figure('All data', [['Strategic', strategicData], ['Sector', sectorData], ['Country', countryData], ['Compacts', aibData], ['Posture', postureData], ['Review', reviewData], ['Changes', changesData]], LIMITS.allData);
 
 // ---- report ------------------------------------------------------------------------------------------
 console.log('Data chunks');

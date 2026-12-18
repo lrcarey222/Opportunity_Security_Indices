@@ -84,6 +84,8 @@ paper/notes/
 # QC / expert review: reviewer submissions and private exports never enter git
 qc/private/
 **/review_submissions/
+# change layer input store (content-addressed engine inputs for bridge runs; large)
+data/vintages/inputs/
 outputs/portfolio/pilot_us/battery_chain/research/_work/
 # Handbook research pack: BNEF-derived values are subscription data (redistribution not yet cleared), kept local only.
 data/reference/handbook/bnef_capacity_updates.csv

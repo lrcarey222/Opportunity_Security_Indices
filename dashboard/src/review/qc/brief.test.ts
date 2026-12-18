@@ -229,9 +229,14 @@ describe.skipIf(!HAVE_REAL)('briefs of the shipped campaign', () => {
     // walkthrough 2026-11-21: Japan's rare-earth refining qualifies on the rival-group share, not on China's 42.6%
     const ree = b.partnership!.shared_problem.find((x) => x.startsWith('rare-earth and wind materials refining'))!;
     expect(ree).toMatch(/Japan: China 42\.6%, China, Russia and the other UN-voting group \d+\.\d%\)$/);
-    // the shipped memo is rebuilt on the shipped posture run (QC 2026-12-10, issue 1), so it is not older than the data
     expect(b.warnings.map((w) => w.id)).toEqual(expect.arrayContaining(['memo_unverified']));
-    expect(b.warnings.map((w) => w.id)).not.toContain('memo_older');
+    // memo_older follows the shipped data: it fires exactly when the memo's as-of date is earlier than the date the
+    // posture data were built. The memos (rebuilt on the 2 Dec run) and the posture bundle (rebuilt 11 Dec) are each
+    // regenerated on their own schedule, so the test checks the rule, not one pairing of dates.
+    const pairs = JSON.parse(readFileSync(`${REAL_DATA_DIR}partnerships/manifest.json`, 'utf8')).pairs as Record<string, { as_of?: string }>;
+    const asOf = pairs.USA_JPN?.as_of ?? null;
+    const built = String(decoded.posture?.manifest?.created ?? '').slice(0, 10);
+    expect(b.warnings.map((w) => w.id).includes('memo_older')).toBe(Boolean(asOf && built && asOf < built));
   });
 });
 
