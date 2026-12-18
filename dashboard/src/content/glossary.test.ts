@@ -30,6 +30,7 @@ const SPEC_IDS = [
   'partnership_depth', 'agreement_gap', 'electro_industrial_agreement', 'delivery_evidence', 'coding_basis',
   // terms reviewers meet everywhere (external review readiness, 2026-11-23)
   'supply_chain_step', 'trusted_network', 'supply_exposed', 'data_release',
+  'place_evidence',
 ];
 
 describe('glossary content (C3.2)', () => {

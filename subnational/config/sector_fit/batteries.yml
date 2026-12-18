@@ -48,7 +48,7 @@ layers:
   - {id: cells,         stage: assembly, technology: Batteries, subcategory: "(?i)cells"}
   - {id: modules-packs, stage: assembly, technology: Batteries, subcategory: "(?i)modules|packs"}
   # Deployment
-  - {id: storage,       stage: deployment, technology: Storage, subcategory: "(?i)batteries"}
+  - {id: storage,       stage: deployment, source: eia, technology: "^Batteries$"}   # EIA-860M battery plants (MW)
   # Recovery
   - {id: recycling,     stage: recovery, materials_layer: recycling}
   # Customers (not a battery stage; used for adjacency only)
@@ -93,7 +93,11 @@ stages:
     osi_node: batteries:deployment:stage
     signals: [{metric: power_queue_active_storage_mw, min: 1, label: "storage in queue, MW"}]
     extra_metrics: [power_gen_storage_mw]
+    capacity_from: plants         # EIA-860M operating and planned (incl. under construction) MW of battery plants
+    capacity_unit: MW
     site: false
+    note: "EIA-860M (August 2026) battery storage plants: operating MW, and planned or under-construction MW at
+      plants whose primary technology is batteries. Grid storage only: EV batteries are not counted here."
   - id: recovery
     osi_stage: Recovery
     name: Recovery (recycling)

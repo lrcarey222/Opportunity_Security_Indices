@@ -23,7 +23,8 @@ Labels: Established (operating plant), Emerging (pipeline only), Ready (fitting 
 neighbouring-stage plants), Partial (site + one of the two), Site only, Weak; Not covered where a stage has no
 plant source. A 0-100 evidence score ranks candidates within a stage (relative, screening grade).
 
-The US choice per stage (Secure, Preserve, Catch Up, Partner, Accelerate, Watch; the AIB Explorer's terms) comes
+The US choice per stage (Secure, Preserve, Catch Up, Partner, Watch, and at Deployment & Use the High / Medium /
+Low deployment priority; the AIB Explorer's terms, content/vocabulary.ts CHOICE_NAME) comes
 from dashboard/public/data/posture/posture-detail-USA.*.json in this repository. <tech>_node_homes.csv lists, for
 each stage, the choice and the candidates best placed to host it.
 
@@ -53,13 +54,16 @@ LABELS = ["Established", "Emerging", "Ready", "Partial", "Site only", "Weak", "N
 # OSI posture bundle: the subnational module sits inside the Opportunity_Security_Indices repository
 OSI_ROOT = Path(os.environ["OSI_ROOT"]) if os.environ.get("OSI_ROOT") else ROOT.parent
 CHOICE = {"compete_preserve": "Preserve", "compete_catch_up": "Catch Up", "compete_partner": "Partner",
-          "deploy_accelerate": "Accelerate"}
+          "deploy_high": "High deployment priority", "deploy_medium": "Medium deployment priority",
+          "deploy_low": "Low deployment priority"}
 CHOICE_MEANS = {
     "Secure": "high fence: keep the capability at home or with trusted partners; domestic hosts matter most",
     "Preserve": "a strong position worth keeping: expand where it already is",
     "Catch Up": "a high prize with a credible pathway: build new domestic capacity",
     "Partner": "rely on trusted partners rather than duplicate at home: few domestic hosts needed",
-    "Accelerate": "deployment priority high",
+    "High deployment priority": "at least two of the security, demand and climate cases for deploying more are strong",
+    "Medium deployment priority": "one of the security, demand and climate cases is strong",
+    "Low deployment priority": "none of the security, demand and climate cases is strong",
     "Watch": "low domestic priority",
     "Not assessed": "need or prize not measured",
 }
@@ -81,7 +85,8 @@ def us_posture(osi_tech: str) -> pd.DataFrame:
         elif post == "compete":
             ch = CHOICE.get(var, "Compete")
         elif post == "deploy":
-            ch = "Accelerate" if var == "deploy_accelerate" else "Watch"
+            # schema 3 (PR #422): the Deploy priority at Deployment & Use, Watch at the producing stages
+            ch = CHOICE.get(var, "Watch")
         else:
             ch = "Not assessed"
         rows.append({"stage_osi": c["stage"], "us_choice": ch, "us_variant": var,
@@ -164,9 +169,30 @@ def load_plants(con, cfg: dict, cfg_dir: Path) -> pd.DataFrame:
                             "technology": None, "subcategory": f"{r.commodity} ({r.site_type})", "status": r.status,
                             "status_group": st, "capex_musd": 0.0, "lat": r.lat, "lon": r.lon,
                             "candidate_id": c2c.get(str(r.county_fips).zfill(5))}, f"USGS {r.source}")
+    # EIA-860M generating plants (deployment): one row per plant, with its operating and planned MW
+    eia_rules = [L for L in rules if L.get("source") == "eia"]
+    if eia_rules:
+        for pid, name, lat, lon, cid, attrs in con.execute(
+                "select point_id, name, lat, lon, candidate_id, attrs from asset_point where layer='generator_plant'"):
+            a = json.loads(attrs)
+            tech = str(a.get("primary_technology") or "")
+            op = float(a.get("operating_mw") or 0)
+            pl = float(a.get("planned_mw") or 0) + float(a.get("under_construction_mw") or 0)
+            if op <= 0 and pl <= 0:
+                continue
+            for L in eia_rules:
+                if re.search(L["technology"], tech):
+                    add(L, {"point_id": f"eia:{a.get('plant_id')}", "source": "EIA-860M", "name": name,
+                            "company": a.get("entity_name"), "technology": tech, "subcategory": tech,
+                            "status": "Operating" if op > 0 else "Planned", "status_group": "operating" if op > 0 else "pipeline",
+                            "capex_musd": 0.0, "cap_op": op, "cap_pl": pl, "lat": lat, "lon": lon, "candidate_id": cid},
+                        f"EIA-860M primary technology ({a.get('vintage', '')})")
     p = pd.DataFrame(rows)
     if p.empty:
         return p
+    for k in ("cap_op", "cap_pl"):
+        if k not in p:
+            p[k] = np.nan
     p = p.drop_duplicates(["point_id", "layer"])
     unlisted = sorted(set(p.loc[p.layer_basis.str.contains("not listed"), "company"]))
     if unlisted:
@@ -247,7 +273,10 @@ def main() -> None:
     if (INTERIM / "plant_capacity.csv").exists():
         layer_stage = {L["id"]: L["stage"] for L in cfg["layers"]}
         capt = pd.read_csv(INTERIM / "plant_capacity.csv")
-        capt = capt[capt.layer.isin(layer_stage)].assign(stage=lambda d: d.layer.map(layer_stage))
+        # capacities belong to one technology (NAATBatt: Batteries); layer ids repeat across technologies
+        # (battery cells vs solar cells), so match the technology first
+        tech_col = capt["technology"] if "technology" in capt else pd.Series("Batteries", index=capt.index)
+        capt = capt[(tech_col == cfg["technology"]) & capt.layer.isin(layer_stage)].assign(stage=lambda d: d.layer.map(layer_stage))
         capt = capt.dropna(subset=["candidate_id"])
     bar = dict(zip(req.stage, req.site_bar_acres))
     post = us_posture(cfg["osi_tech"])
@@ -277,6 +306,10 @@ def main() -> None:
         cap_by = (cs.groupby(["candidate_id", "status_group"]).capacity.sum().unstack(fill_value=0)
                   if len(cs) else pd.DataFrame())
         cap_unit = cs.capacity_unit.iloc[0] if len(cs) else None
+        if st.get("capacity_from") == "plants" and len(sp):   # e.g. EIA-860M megawatts at Deployment & Use
+            cap_by = sp.groupby("candidate_id")[["cap_op", "cap_pl"]].sum(min_count=1).rename(
+                columns={"cap_op": "operating", "cap_pl": "pipeline"})
+            cap_unit = st.get("capacity_unit", "MW")
         # neighbouring-stage plants within each stage-specific distance of the candidate centroid
         adj_capex = np.zeros(len(cand))
         adj_n = np.zeros(len(cand), dtype=int)
@@ -289,9 +322,10 @@ def main() -> None:
                 adj_n[m] += 1
         for i, c in cand.iterrows():
             cid = c.candidate_id
-            hits, mx = [], 0.0
+            hits, mx, detail = [], 0.0, []
             for code in st.get("naics", []):
                 lq, emp = metric(cid, f"comp_naics_{code}_lq"), metric(cid, f"comp_naics_{code}_emp")
+                detail.append(f"{code}|{'' if pd.isna(lq) else round(float(lq), 2)}|{'' if pd.isna(emp) else int(emp)}")
                 if pd.notna(lq) and pd.notna(emp) and emp >= cfg["naics_min_emp"]:
                     mx = max(mx, min(float(lq), 5.0))
                     if lq >= cfg["naics_lq_min"]:
@@ -320,6 +354,7 @@ def main() -> None:
                  "capacity_pipeline": (float(cap_by.at[cid, "pipeline"]) if cid in cap_by.index and "pipeline" in cap_by else np.nan),
                  "capacity_unit": cap_unit, "layers_present": lay.get(cid, ""),
                  "specialised_industries": "; ".join(hits), "local_signals": "; ".join(sig_hits),
+                 "naics_detail": ";".join(detail),
                  "max_relevant_lq": mx, "signal_value": sig_val,
                  "adjacent_rule": "; ".join(adj_desc),
                  "adjacent_plants_n": int(adj_n[i]), "adjacent_capex_musd": float(adj_capex[i]),
@@ -352,14 +387,18 @@ def main() -> None:
         ["Not covered", "Established", "Emerging", "Ready", "Partial", "Site only"], "Weak")
     parts = []
     for sid, g in df.groupby("stage"):
-        own_size = g.capex_operating_musd + 0.5 * g.capex_pipeline_musd + (g.plants_operating_n + 0.5 * g.plants_pipeline_n)
-        comps = [pct_rank(np.log1p(own_size)), pct_rank(g.max_relevant_lq.where(g.max_relevant_lq >= 1, 0)),
-                 pct_rank(np.log1p(g.adjacent_capex_musd + g.adjacent_plants_n))]
+        own_size = (g.capex_operating_musd + 0.5 * g.capex_pipeline_musd + (g.plants_operating_n + 0.5 * g.plants_pipeline_n)
+                    + g.capacity_operating.fillna(0) + 0.5 * g.capacity_pipeline.fillna(0))
+        comps = {"score_plants": pct_rank(np.log1p(own_size)),
+                 "score_workforce": pct_rank(g.max_relevant_lq.where(g.max_relevant_lq >= 1, 0)),
+                 "score_neighbours": pct_rank(np.log1p(g.adjacent_capex_musd + g.adjacent_plants_n))}
         if g.fitting_sites_n.notna().any():
-            comps.append(pct_rank(g.largest_fitting_site_acres))
+            comps["score_site"] = pct_rank(g.largest_fitting_site_acres)
         if g.signal_value.notna().any():
-            comps.append(pct_rank(g.signal_value))
-        parts.append((sum(comps) / len(comps) * 100).round(1).rename("evidence_score"))
+            comps["score_signal"] = pct_rank(g.signal_value)
+        part = pd.DataFrame({k: (v * 100).round(0) for k, v in comps.items()}, index=g.index)
+        part["evidence_score"] = (sum(comps.values()) / len(comps) * 100).round(1)
+        parts.append(part)
     df = df.join(pd.concat(parts))
     df.loc[df.label == "Not covered", "evidence_score"] = np.nan
     if len(post):
@@ -434,7 +473,8 @@ def summary(df, p, req, homes, cfg, path: Path) -> None:
              f"Method: scripts/sector_fit.py and docs/sector_fit.md; stage map: config/sector_fit/{cfg['file_stem']}.yml.", "",
              "## US choice and best-placed hosts", "",
              "US choice per node from the OSI posture bundle (AIB Explorer terms). Secure, Preserve and Catch Up "
-             "need domestic hosts; Partner relies on trusted partners; Watch is a low domestic priority.", "",
+             "need domestic hosts; Partner relies on trusted partners; Watch is a low domestic priority. At Deployment & Use "
+             "the choice is a deployment priority (High / Medium / Low): it says nothing about where equipment is made.", "",
              homes[["stage", "us_choice", "established_n", "emerging_n", "ready_n", "top_established", "top_emerging",
                     "top_ready", "home_gap"]].to_markdown(index=False), "",
              "## Candidates by label", "", counts.reset_index().to_markdown(index=False), ""]

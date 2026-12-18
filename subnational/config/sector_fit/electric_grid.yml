@@ -73,6 +73,9 @@ stages:
     signals: [{metric: power_tx_km_ge345kv, min: 100, label: ">= 345 kV lines, km"}]
     extra_metrics: [power_substations_ge345kv, power_tx_km_ge230kv]
     site: false
+    note: "The high-voltage network already in place: km of lines >= 345 kV (EIA Energy Atlas transmission lines)
+      and substations (OSM and Overture, voltage from the line endpoints). Ready = at least 100 km of >= 345 kV
+      lines in the region. No plant data: it never reaches Established or Emerging."
   - id: recovery
     osi_stage: Recovery
     name: Recovery (conductor and equipment recycling)

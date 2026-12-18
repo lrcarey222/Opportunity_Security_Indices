@@ -27,7 +27,7 @@ layers:
   - {id: modules,      stage: assembly,   technology: Solar, subcategory: "(?i)modules|CdTE"}
   - {id: racking-trackers, stage: assembly, technology: Solar, subcategory: "(?i)tracker|torque|mounting|racking"}
   - {id: inverters,    stage: assembly,   technology: Solar, subcategory: "(?i)inverter|optimizer"}
-  - {id: solar-farms,  stage: deployment, technology: Solar, subcategory: "(?i)photovoltaic", segment: Energy and Industry}
+  - {id: solar-farms,  stage: deployment, source: eia, technology: "^Solar Photovoltaic$"}   # EIA-860M PV plants (MW)
 
 stages:
   - id: extraction
@@ -68,7 +68,11 @@ stages:
     osi_node: solar:deployment:stage
     signals: [{metric: power_queue_active_solar_wind_mw, min: 1, label: "solar and wind in queue, MW"}]
     extra_metrics: [power_gen_wind_solar_mw]
+    capacity_from: plants         # EIA-860M operating and planned (incl. under construction) MW of PV plants
+    capacity_unit: MW
     site: false
+    note: "EIA-860M (August 2026) utility-scale PV plants (1 MW and up): operating MW, and planned or
+      under-construction MW at plants whose primary technology is solar PV. Rooftop solar is not included."
   - id: recovery
     osi_stage: Recovery
     name: Recovery (module recycling)
