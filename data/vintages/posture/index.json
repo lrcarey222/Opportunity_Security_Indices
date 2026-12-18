@@ -1512,9 +1512,9 @@
       "git_commit": "3850739a-dirty",
       "commit_dirty": true,
       "stamp_source": "bundle",
-      "provisional": true,
+      "provisional": false,
       "core_file": "dashboard/public/data/posture/posture-core.ccb9eaf5.json",
-      "core_commit": null,
+      "core_commit": "03e5d45d",
       "method": {
         "id": "m-64677fd4",
         "engine": "m-d22a8d2c",
