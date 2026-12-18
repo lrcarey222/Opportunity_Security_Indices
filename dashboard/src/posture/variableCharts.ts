@@ -22,6 +22,8 @@
 //   chart       the chart shown first (sector/derive/explore.ts ExplorePart); the reader can pick another one the
 //               layout has
 //   stages      the stages where the measure speaks for the family (every stage when absent); techs likewise
+//   cells       the steps ("<tech>|<stage>") where the measure has data, when that is narrower than techs x stages
+//               (a one-product-per-cell measure: the CIM capacity shares; 2026-12-16 review)
 //   as          'share': open on "Share of world" (a world supply share)
 //   basis       'source': the Sector measure comes from the source the family reads; 'related': a Sector
 //               measure of the same thing, not the family's own input. The note says which, in a sentence.
@@ -61,6 +63,8 @@ export interface SectorChart {
   chart: ExplorePart;
   stages?: readonly SupplyStage[];
   techs?: readonly string[];
+  /** the steps ("<tech>|<stage>") the measure covers, when narrower than techs x stages */
+  cells?: readonly string[];
   as?: 'share';
   basis: 'source' | 'related';
   /** one sentence: what the chart shows against the family */
@@ -108,10 +112,19 @@ const REFINED_PRODUCTION: SectorChart = {
   theme: 'production', m: 'production.refining', item: LINKED, techs: MINERAL_TECHS, chart: 'map', as: 'share', stages: ['Refining'], basis: 'source',
   note: 'Refined supply of the step’s minerals (IEA Critical Minerals), the measure a mineral Refining step’s world supply share reads.',
 };
+/** The steps the Sector page's CIM capacity shares cover: one product per cell (R SECTOR_CIM_SHARE_PRODUCTS; wafers at
+ * Solar Components, no Batteries, Wind or Electric Vehicles Components product). */
+const CIM_SHARE_CELLS = ['Solar|Components', 'Solar|Assembly', 'Batteries|Assembly', 'Wind|Assembly', 'Electric Vehicles|Assembly'] as const;
 const MFG_SHARE: SectorChart = {
   label: 'Share of world manufacturing capacity',
-  theme: 'manufacturing', m: 'manufacturing.share_now', item: CELL, chart: 'all', stages: ['Components', 'Assembly'], basis: 'source',
-  note: 'Shares of global manufacturing capacity (IEA), the measure a manufacturing step’s world supply share reads where IEA reports it.',
+  theme: 'manufacturing', m: 'manufacturing.share_now', item: CELL, techs: ['Batteries', 'Electric Vehicles', 'Solar', 'Wind'], chart: 'all', stages: ['Components', 'Assembly'],
+  cells: CIM_SHARE_CELLS, basis: 'source',
+  note: 'Country shares of the operational 2025 manufacturing capacity of the stage’s product (Clean Investment Monitor; plants still ramping up left out): wafers at Solar Components, modules, battery cells, nacelles and zero-emission vehicles at Assembly. The supplier table reads the same monitor’s shares of battery cells, modules and nacelles at Assembly where it has no export share; the Market Share index reads solar cells, not wafers, at Solar Components.',
+};
+const MFG_ETP_SHARE: SectorChart = {
+  label: 'Share of world electrolyser manufacturing capacity (IEA)',
+  theme: 'manufacturing', m: 'manufacturing.share_etp', item: CELL, techs: ['Green Hydrogen'], chart: 'all', stages: ['Components', 'Assembly'], basis: 'source',
+  note: 'Shares of global electrolyser manufacturing capacity (IEA Energy Technology Perspectives), the measure a Green Hydrogen manufacturing step’s world supply share reads.',
 };
 const ANNUAL_INVESTMENT: SectorChart = {
   label: 'Annual clean-technology investment',
@@ -183,9 +196,10 @@ const MFG_CAPACITY: SectorChart = {
   note: 'Manufacturing capacity by product and status (Clean Investment Monitor): operating, under construction and announced, the capacity the pathway test and Competitive Position read.',
 };
 const MFG_PIPELINE_SHARE: SectorChart = {
-  label: 'Announced capacity, share of world 2035',
-  theme: 'manufacturing', m: 'manufacturing.share_2035', item: CELL, chart: 'all', stages: ['Components', 'Assembly'], basis: 'related',
-  note: 'Shares of announced global manufacturing capacity, the 2035 pipeline (IEA); the pathway test reads the Clean Investment Monitor’s pipeline.',
+  label: 'GCIM pipeline to 2030, share of world',
+  theme: 'manufacturing', m: 'manufacturing.share_2030', item: CELL, techs: ['Batteries', 'Electric Vehicles', 'Solar', 'Wind'], chart: 'all', stages: ['Components', 'Assembly'],
+  cells: CIM_SHARE_CELLS, basis: 'related',
+  note: 'Country shares of the capacity of the stage’s product expected by 2030 if every plant is built (Clean Investment Monitor: operational, under construction and announced); the pathway test reads the same monitor’s pipeline capacity.',
 };
 const WAGES: SectorChart = {
   label: 'Wages in the step’s activity',
@@ -238,6 +252,7 @@ const NEED: readonly FenceFamily[] = [
     charts: [
       { ...EXPORTS_SHARE, label: 'World exports by supplier group', chart: 'key', note: 'World exports of the stage’s HS6 basket split by group (key figures): the coalition’s share is the trusted suppliers’ share of world supply the score reads.' },
       MFG_SHARE,
+      MFG_ETP_SHARE,
       REFINED_PRODUCTION,
       MINE_PRODUCTION,
     ],
@@ -261,6 +276,7 @@ const POSITION: readonly FenceFamily[] = [
       MINE_PRODUCTION,
       REFINED_PRODUCTION,
       MFG_SHARE,
+      MFG_ETP_SHARE,
       { label: 'Fuel production, share of world', theme: 'production', m: 'production.fuels', item: FOSSIL_FUEL, chart: 'map', as: 'share', stages: ['Extraction'], basis: 'related', note: 'Fuel production (Energy Institute), share of world.' },
       { label: 'Uranium mine production, share of world', theme: 'production', m: 'production.uranium', item: CELL, techs: ['Nuclear'], chart: 'map', as: 'share', stages: ['Extraction'], basis: 'related', note: 'Uranium mine production, share of world.' },
       EXPORTS_SHARE,
@@ -356,6 +372,7 @@ export function chartApplies(c: SectorChart, node: ChartNode): boolean {
   return (
     (!c.stages || (c.stages as readonly string[]).includes(node.stage)) &&
     (!c.techs || c.techs.includes(node.tech)) &&
+    (!c.cells || c.cells.includes(`${node.tech}|${node.stage}`)) &&
     (c.item.kind !== 'tech' || Object.hasOwn(c.item.items, node.tech))
   );
 }

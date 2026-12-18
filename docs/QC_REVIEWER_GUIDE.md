@@ -4,7 +4,7 @@ Thank you for helping NEIS test the Allied Industrial Base (AIB) Explorer. This 
 are asking you to do, how the review pages work and what happens to your answers. It takes about five
 minutes to read.
 
-Contact for questions: **[NEIS contact name and email: to be added by NEIS before launch]**
+Contact for questions: reply to the NEIS email that invited you.
 
 ---
 
@@ -69,13 +69,12 @@ Manufacturing, Final Assembly & Equipment, Deployment & Use, Recovery & Recyclin
    public Explorer but are not linked from its menus.
 2. The first page has one main button. It takes you, in turn, to:
    - your profile, if you have none (**Start the review**);
-   - the **rapid fire** round, about five minutes of short statements to agree or disagree with on instinct
-     (**Start with rapid fire**, or **Resume rapid fire** if you stopped part way). It is the easiest part and the
-     most useful one to finish if you are short of time, but it is not required: **Skip to your cases**, just
-     under the button, goes straight on;
    - the one-minute **Before you start** page, if you have not read it;
    - your next case, with any unfinished case first;
-   - your summary, once every assigned case is in.
+   - once every assigned case is in, the **rapid fire** round, about five minutes of short statements to agree or
+     disagree with on instinct (**Finish with rapid fire**, or **Resume rapid fire** if you stopped part way). It
+     is optional: **Skip it and see your summary**, just under the button, goes straight on;
+   - your summary.
 
    The campaign details, the privacy notes, the storage mode and the answer download are lower down, under
    "About this review".
@@ -100,10 +99,10 @@ Manufacturing, Final Assembly & Equipment, Deployment & Use, Recovery & Recyclin
 5. You can **stay anonymous**. Your name, organisation and role are all optional. If you choose to stay
    anonymous, your name is never attached to your answers.
 
-Saving your profile for the first time takes you to the rapid-fire round. When you send it, **Continue to your
-cases** takes you on (through **Before you start** if you have not read it).
+Saving your profile takes you on to your cases (through **Before you start** if you have not read it). The
+rapid-fire round comes after your cases.
 
-The menu has four entries: **Overview**, **Your profile**, **Rapid fire** and **Your cases**. A quieter
+The menu has four entries: **Overview**, **Your profile**, **Your cases** and **Rapid fire**. A quieter
 "Optional:" row links to Challenge the methodology, Find a case we got wrong and Review the framework.
 
 ### What is stored, and where
@@ -322,10 +321,10 @@ Under **Framework**, short scenarios ask what the Explorer's framework would con
 situation. You answer before you see the intended reading. A mismatch tells us the framework is unclear,
 not that you were wrong. You can also mark the terms you found confusing.
 
-## Rapid fire (first, about five minutes)
+## Rapid fire (last, about five minutes)
 
-**Rapid fire** comes right after your profile (it is also in the menu). It is quick, and it is the part we most
-hope everyone finishes, but you can skip it and go straight to your cases. About 30 short statements drawn from the Explorer's results
+**Rapid fire** comes after your cases (it is also in the menu, and you can do it at any time). It is quick and
+optional: you can skip it and go to your summary. About 30 short statements drawn from the Explorer's results
 come up one at a time, for example that a country should secure a stage of a supply chain, or that a stage
 needs no special action. Answer on instinct, in about five minutes: **1** strongly disagree, **2** disagree,
 **3** neutral, **4** agree, **5** strongly agree. Click a button or press its number; the next statement
@@ -401,9 +400,11 @@ the gap. Those gaps are themselves useful findings.
   includes them, and never for a reviewer who chose to stay anonymous.
 - Nothing you write is published. NEIS's validation report describes results in aggregate and does not
   name reviewers.
-- How long NEIS keeps review data, and who at NEIS can see it: **[to be stated by NEIS before launch]**.
+- Answers are stored in a private RMI database that only the NEIS review team can read. They are used only for
+  this validation and deleted within 12 months of the round closing. To withdraw your answers, reply to the NEIS
+  email that invited you.
 
-Contact: **[NEIS contact name and email: to be added by NEIS before launch]**
+Contact: reply to the NEIS email that invited you.
 
 ---
 

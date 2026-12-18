@@ -2,8 +2,8 @@
   "schema": "osi-country-brief-lint",
   "iso3": "IND",
   "src_sha256": "a90625dadb5a0796f7936b97f45d7b5a261b6dd0ecc8c1b87a1949241ded64be",
-  "facts_sha256": "4e03c93808899b604634cf166fc743460d417eea6c6bb44f0a9db6cc1259a57f",
-  "claims_sha256": "badc591b2b5b6d78ae6342f0d246be7aa7b4c560fd521394c9bd4beafdc79e77",
+  "facts_sha256": "060c1d557aee803e1cb00c94b54277ad2a21ef7b1308264936c151532813507c",
+  "claims_sha256": "4fe652337767cf7f689042350d21f519f52d1147b4f6c9676c57f45094845c93",
   "words": 2690,
   "words_tables": 1442,
   "words_sections": {

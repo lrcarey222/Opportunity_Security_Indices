@@ -1,7 +1,7 @@
 {
   "schema": "osi-sector",
   "schema_version": 2,
-  "bundle_id": "1e92cab926faecbfc79cac803f4f1935",
+  "bundle_id": "f7ca75d551656bc46b065202183bf992",
   "created": "2026-10-10T00:00:00Z",
   "git_commit": null,
   "generator": "scripts/87_export_sector_data.R",
@@ -23,18 +23,18 @@
   "chunks": [
     {
       "name": "sector-meta",
-      "file": "sector-meta.7887f020.osb",
-      "bytes": 175008,
-      "bytes_gz": 46022,
-      "md5": "7887f020c50010b21188a5e5b73de76b",
+      "file": "sector-meta.f3244d47.osb",
+      "bytes": 178976,
+      "bytes_gz": 47314,
+      "md5": "f3244d47da3b80710d9cf41656c0f70d",
       "tech": null
     },
     {
       "name": "sector-facts",
-      "file": "sector-facts.29f97230.osb",
-      "bytes": 42152,
-      "bytes_gz": 6194,
-      "md5": "29f97230d7f65bcacf5173ef449e0872",
+      "file": "sector-facts.a3026aab.osb",
+      "bytes": 41752,
+      "bytes_gz": 6163,
+      "md5": "a3026aab6f363f7e34cef52b43684bee",
       "tech": null
     },
     {
@@ -71,10 +71,10 @@
     },
     {
       "name": "sector-series",
-      "file": "sector-series.635902b5.osb",
+      "file": "sector-series.7e84462d.osb",
       "bytes": 19168,
-      "bytes_gz": 3598,
-      "md5": "635902b53f4a7615846a581e5950bcaa",
+      "bytes_gz": 3597,
+      "md5": "7e84462dacb6b2422ed81388fe0bc9ed",
       "tech": null
     },
     {
@@ -549,7 +549,7 @@
     {
       "check": "dictionary: valid, every measure of the build has an entry",
       "status": "PASS",
-      "n": 75,
+      "n": 77,
       "detail": null
     },
     {
@@ -622,19 +622,19 @@
       "check": "budget: per chunk and in total (sector <= 9 MB gz; with Strategic <= 26.5 MB gz)",
       "status": "PASS",
       "n": 9,
-      "detail": "sector 67 kB gz"
+      "detail": "sector 68 kB gz"
     }
   ],
   "sources": [
     {
       "path": "config/sector_dictionary.yml",
       "mtime": "synthetic",
-      "bytes": 174870,
-      "md5": "76a03916b3209ee58b7ae700093aa7d6"
+      "bytes": 182377,
+      "md5": "ac872f078e53b59af553734b60ce373a"
     }
   ],
   "budget": {
-    "sector_gz": 68766,
+    "sector_gz": 70026,
     "combined_gz": null,
     "limit_sector_gz": 9437184,
     "limit_combined_gz": 27787264

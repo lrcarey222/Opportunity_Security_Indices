@@ -10,7 +10,9 @@
 #   means     named numeric: mean_strength of every set in the Explorer index (the peer comparison)
 #   records   the set's records.yml records (policy_id, dates, status, package_id, instrument_archetype)
 #   lenses    goal_lenses.yml
-#   spend     NULL, or data.frame(year, tech, stage, kind = "spend" | "tax", usd): in-scope support by fiscal year
+#   spend     NULL, or data.frame(year, tech, stage, kind = "spend" | "tax", usd[, account, activity]): in-scope
+#             support by fiscal year; account and activity (File B federal account and program activity, NA for tax
+#             rows) match policy_module.terminated_lines
 #   te_proj   NULL, or data.frame(year, usd): the latest Treasury edition's in-scope tax expenditures by year
 
 COUNTRY_BRIEF_POL_SRC <- c("neis_ips", "gta_nipo", "iea_pams")
@@ -48,6 +50,32 @@ country_brief_programme_name <- function(id, r, names_cfg) {
   if (!is.null(nm)) return(nm)
   nm <- sub(":.*$", "", country_brief_chr(r$policy_name) %||% id)
   if (is.na(nm)) id else nm
+}
+
+# A programme's dated caveat (config policy_module.programme_caveats: entries with ids, as_of, short, text, src),
+# NULL when it has none.
+country_brief_programme_caveat <- function(id, caveats) {
+  for (k in names(caveats %||% list())) if (id %in% unlist(caveats[[k]][["ids"]])) return(caveats[[k]])
+  NULL
+}
+
+# A programme's name in a step list: its running-text name, then its caveat's short note in brackets.
+country_brief_programme_label <- function(id, name, caveats) {
+  cv <- country_brief_programme_caveat(id, caveats)
+  if (is.null(cv) || !nzchar(cv[["short"]] %||% "")) name else sprintf("%s (%s)", name, cv[["short"]])
+}
+
+# The caveats the brief cites (pol.caveats.<id>): the entries with at least one programme in `ids` (the set's
+# records), the full dated text as the display.
+country_brief_programme_caveat_facts <- function(caveats, ids, src = COUNTRY_BRIEF_POL_SRC) {
+  caveats <- caveats %||% list()
+  keep <- Filter(function(k) any(unlist(caveats[[k]][["ids"]]) %in% ids), names(caveats))
+  if (!length(keep)) return(NULL)
+  stats::setNames(lapply(keep, function(k) {
+    z <- caveats[[k]]
+    country_brief_fv(z[["as_of"]] %||% k, z[["text"]], unlist(z[["src"]]) %||% src,
+                     sprintf("dated caveat on a time-limited authority (checked %s): %s", z[["as_of"]] %||% "n/a", paste(unlist(z[["ids"]]), collapse = ", ")))
+  }), keep)
 }
 
 # The cell table of the policy section: one row per step with the measured strength, the level the brief's
@@ -138,7 +166,7 @@ country_brief_policy_facts <- function(slice, means, records, lenses, tb, cfg, s
   cell_programmes <- function(i) {
     ids <- strsplit(pm$top_ids[i], ";", fixed = TRUE)[[1]]
     if (!length(ids)) return(NULL)
-    nm <- unique(vapply(ids, pname, ""))
+    nm <- unique(vapply(ids, function(id) country_brief_programme_label(id, pname(id), pc[["programme_caveats"]]), ""))
     country_brief_list(utils::head(nm, 2), P, sprintf("the programmes that contribute most to policy strength in %s", pm$name[i]))
   }
   cells <- stats::setNames(lapply(seq_len(nrow(pm)), function(i) Filter(Negate(is.null), list(
@@ -204,6 +232,7 @@ country_brief_policy_facts <- function(slice, means, records, lenses, tb, cfg, s
     extract = country_brief_fv(slice$nipo_extract, slice$nipo_extract, P, "the policy extract the records were screened from"),
     version = country_brief_fv(slice$methodology_version, slice$methodology_version, P, "the policy-strength methodology version"))
   pol$counts <- Filter(Negate(is.null), pol$counts)
+  pol$caveats <- country_brief_programme_caveat_facts(pc[["programme_caveats"]], unique(c(names(rec), pr$id)))
   rows <- unique(c(utils::head(strong$key, 3), utils::head(beyond$key, 2), utils::head(gaps$key, 3)))
   list(pol = Filter(Negate(is.null), pol), order = utils::head(rows, max_rows), top_keys = pkey(top$id))
 }
@@ -261,6 +290,13 @@ country_brief_spend_facts <- function(spend, te_proj, tb, cfg) {
     top_share = country_brief_pct(sum(bc$usd[bc$key %in% top3]) / tot_l, Sx, "share of the later window's support going to the three largest steps"),
     cells = cells,
     lists = list(top = country_brief_list(nm(top3), Sx, "the steps that receive the most federal support in the later window, largest first", top3)))
+  # obligations of programmes since terminated (policy_module.terminated_lines): kept in every total above
+  tl <- pc[["terminated_lines"]] %||% list()
+  if (length(tl) && all(c("account", "activity") %in% names(spend))) {
+    term <- Filter(Negate(is.null), stats::setNames(lapply(names(tl), function(k)
+      country_brief_terminated_facts(spend, tl[[k]], W, peak, by_year$usd[by_year$year == peak])), names(tl)))
+    if (length(term)) out$terminated <- term
+  }
   if (!is.null(te_proj) && nrow(te_proj) >= 3) {
     te_proj <- te_proj[order(te_proj$year), , drop = FALSE]
     y0 <- te_proj$year[1]; y2 <- y0 + (pc$te_horizon %||% 2L)
@@ -275,6 +311,33 @@ country_brief_spend_facts <- function(spend, te_proj, tb, cfg) {
     }
   }
   out
+}
+
+# The facts of one terminated spending line (config policy_module.terminated_lines.<id>: account, program_activity,
+# label, status, src): its obligations over the ledger window, in the later window and in the peak year, and their
+# share of the peak year's support. NULL when the ledger holds none of it. The totals are not changed: the money
+# was obligated; the facts say it is no longer ongoing support.
+country_brief_terminated_facts <- function(spend, z, W, peak, peak_usd, src = COUNTRY_BRIEF_SPEND_SRC[1]) {
+  hit <- spend$kind == "spend" & spend$account %in% unlist(z[["account"]]) & toupper(spend$activity) %in% toupper(unlist(z[["program_activity"]]))
+  hit[is.na(hit)] <- FALSE
+  s <- spend[hit, , drop = FALSE]
+  if (!nrow(s) || sum(s$usd) <= 0) return(NULL)
+  Sx <- unique(c(src, unlist(z[["src"]])))
+  fy <- function(y) sprintf("FY%d", y)
+  lab <- z[["label"]] %||% "terminated programmes"
+  late <- sum(s$usd[s$year >= W$late[1] & s$year <= W$late[2]])
+  pk <- sum(s$usd[s$year == peak])
+  # the years that carry the money (at least 1% of the line's obligations; stray adjustments left out)
+  by_y <- stats::aggregate(usd ~ year, s, sum)
+  yrs <- sort(by_y$year[by_y$usd >= 0.01 * sum(s$usd)])
+  Filter(Negate(is.null), list(
+    label = country_brief_fv(lab, lab, Sx, "programmes whose obligations are in the ledger but whose termination has since been ordered (its status says whether it stands)"),
+    status = country_brief_fv(z[["status"]], z[["status"]], Sx, sprintf("the status of %s", lab)),
+    total = country_brief_usd(sum(s$usd), Sx, sprintf("obligations of %s in the ledger window (kept in every total)", lab)),
+    late = country_brief_usd(late, Sx, sprintf("obligations of %s, %s-%s", lab, fy(W$late[1]), fy(W$late[2]))),
+    peak = if (pk > 0) country_brief_usd(pk, Sx, sprintf("obligations of %s in the peak fiscal year", lab)),
+    peak_share = if (pk > 0 && !is.na(peak_usd) && peak_usd > 0) country_brief_pct(pk / peak_usd, Sx, sprintf("share of the peak fiscal year's in-scope federal support from %s", lab)),
+    years = country_brief_fv(I(yrs), if (length(yrs) > 1) sprintf("%s-%s", fy(min(yrs)), fy(max(yrs))) else fy(yrs), Sx, sprintf("the fiscal years with obligations of %s", lab))))
 }
 
 # The generated tables of the policy section.

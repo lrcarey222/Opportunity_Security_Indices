@@ -44,8 +44,8 @@ export interface BoardColDef {
 /**
  * The board columns in chain order (4.7), at the six stages (2026-10-28): Extraction (reserves, mining,
  * exports), Refining (refined output, exports, the critical-minerals capex), Components and Assembly
- * (exports; the manufacturing capacity shares and capex, which the sources give once for the two stages
- * and the bundle carries on both: shown once, on Assembly), Deployment (generation, investment) and
+ * (exports; the manufacturing capacity share of the Assembly product (CIM; IEA electrolysers for Green
+ * Hydrogen) and the capex, which the source gives once for the two stages: shown on Assembly), Deployment (generation, investment) and
  * Recovery (exports). Columns without data are dropped.
  */
 export const BOARD_COLS: readonly BoardColDef[] = [
@@ -57,7 +57,7 @@ export const BOARD_COLS: readonly BoardColDef[] = [
   { key: 'investment_refining', label: 'Investment: Refining', stage: 'refining', vars: ['investment.annual'], mineralVars: [] },
   { key: 'exports_components', label: 'Exports: Components', stage: 'components', vars: ['trade.exports'], mineralVars: [] },
   { key: 'exports_assembly', label: 'Exports: Assembly', stage: 'assembly', vars: ['trade.exports'], mineralVars: [] },
-  { key: 'capacity', label: 'Manufacturing capacity', stage: 'assembly', vars: ['manufacturing.share_now'], mineralVars: [] },
+  { key: 'capacity', label: 'Manufacturing capacity', stage: 'assembly', vars: ['manufacturing.share_now', 'manufacturing.share_etp'], mineralVars: [] },
   { key: 'investment_manufacturing', label: 'Manufacturing investment', stage: 'assembly', vars: ['investment.annual'], mineralVars: [] },
   { key: 'generation', label: 'Generation', stage: 'deployment', vars: ['production.generation'], mineralVars: [] },
   { key: 'investment_deployment', label: 'Investment: Deployment', stage: 'deployment', vars: ['investment.annual'], mineralVars: [] },

@@ -96,3 +96,7 @@ paper/notes/
 qc/private/
 **/review_submissions/
 outputs/portfolio/pilot_us/battery_chain/research/_work/
+# Handbook research pack: BNEF-derived values are subscription data (redistribution not yet cleared), kept local only.
+data/reference/handbook/bnef_capacity_updates.csv
+docs/handbook_research_pack/_work/
+docs/handbook_research_pack/BRIEF_*.txt

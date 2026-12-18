@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "1ec72430f1a5ad078ff5dab860e2f670072d09216daa6c4c6b26e70572e6cc5d",
-  "facts_sha256": "5320045ff234fcad8c8fae01a5d4c9384053985694301ab968ca58e002b32659",
-  "claims_sha256": "ba4a929e99747c25cc1567fb479193b1e94e049eaaf5cb802d01121dba0b4093",
-  "words": 3022,
-  "words_tables": 2179,
+  "src_sha256": "490e4be09b3d193f8b313f63684e7ce81b93595804c240665ac9b7937e2f1e70",
+  "facts_sha256": "dd8f1b7803dcc5b8b47b18b7946f276351ff63cb45e2aea55d5ffe3fc97087e5",
+  "claims_sha256": "18d62f3e97e8831ebebec2a98e510a2992a8f70f35f91837233ca7c1275aa6df",
+  "words": 3161,
+  "words_tables": 2188,
   "words_sections": {
     "1": 449,
     "2": 645,
     "3": 353,
     "4": 427,
     "5": 147,
-    "6": 551,
+    "6": 690,
     "7": 450
   },
-  "n_claims": 1221,
-  "n_sentences": 1296,
+  "n_claims": 1227,
+  "n_sentences": 1300,
   "n_errors": 0,
-  "n_warnings": 6,
+  "n_warnings": 8,
   "items": [
     {
       "id": "l1",
@@ -55,18 +55,34 @@
     {
       "id": "l5",
       "severity": "warning",
+      "check": "long_sentence",
+      "detail": "49 words: \"For batteries, the Preserve call for battery components rests on HS 850790 (accumulator pa\"",
+      "section": 6,
+      "sentence_id": "s6.99"
+    },
+    {
+      "id": "l6",
+      "severity": "warning",
       "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
       "section": 0,
       "sentence_id": "a.4"
     },
     {
-      "id": "l6",
+      "id": "l7",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one', 'two' outside a token: \"at deployment, a High, Medium or Low priority: two or more strong cases (security, demand,\"",
       "section": 0,
       "sentence_id": "a.6"
+    },
+    {
+      "id": "l8",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 3161 words (aim 1800-3050)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }
