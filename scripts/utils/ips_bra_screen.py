@@ -68,6 +68,10 @@ pams.excl("Energy-efficiency, access, biofuels, social or old measure", [9740, 7
           394, 6659, 6661, 9790, 1383, 1757, 6266])
 pams.excl("General environmental licensing or power-sector reform; not targeted", [5433, 5419, 5431, 6155])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("BRA-ADCVD-PIPES", [150672])
+nipo.fold("BRA-FUNDO-CLIMA", [163201, 163202])
+
 if __name__ == "__main__":
     a = sys.argv
     nipo.run(a[1], "Entry ID", a[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")

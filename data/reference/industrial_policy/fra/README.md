@@ -10,9 +10,9 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of France's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 53 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 35 France NIPO measures linked to these cells (December 2026 extract): 26 folded, 9 excluded. |
+| `nipo_screen.csv` | All 36 France NIPO measures linked to these cells (January 2027 extract): 27 folded, 9 excluded. |
 | `pams_screen.csv` | All 84 IEA PAMS candidates: 32 folded, 52 excluded. |
-| `eu_nipo_screen.csv` | All 2,278 EU-level (EUU) NIPO rows linked to these cells (December 2026 extract): 801 folded, 1477 excluded (mostly per-member-state duplicates of trade remedies on products outside the 11 technologies, tariff suspensions, and grants to projects in other member states). |
+| `eu_nipo_screen.csv` | All 2,305 EU-level (EUU) NIPO rows linked to these cells (January 2027 extract): 828 folded, 1477 excluded (mostly per-member-state duplicates of trade remedies on products outside the 11 technologies, tariff suspensions, and grants to projects in other member states). |
 | `eu_pams_screen.csv` | All 129 EU-level IEA PAMS candidates: 33 folded, 96 excluded. |
 
 EU-level instruments (records with ids starting EU-) are screened from the EU candidates in `eu_nipo_screen.csv` and `eu_pams_screen.csv` (shared logic in `scripts/utils/ips_eu_screen.py`); EU grants and loans count only for the member state where the project is.

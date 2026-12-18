@@ -51,3 +51,5 @@ entry_id,decision,record_id,reason,register_policy_id
 160232,excluded,,General venture and growth fund commitments; not specific to the 11 technologies,NIPO-GBR-BRITISH-BUSINESS-BANK-FUND-COMMITMENTS
 161855,programme,UK-CFD,The record covers CfD rounds with the Clean Industry Bonus,NIPO-GBR-CLEAN-INDUSTRY-BONUS
 162827,programme,UK-CEIS,No-mapping record until eligible technologies are published,NIPO-GBR-CLEAN-ENERGY-INVESTMENT-AND-SCALE-SCHEME
+162828,excluded,,Electricity-cost relief for energy-intensive industry; not a cell instrument,NIPO-GBR-BRITISH-INDUSTRIAL-COMPETITIVENESS-SCHEME
+163229,excluded,,Strategic (military and dual-use) export control list update; not a cell instrument,NIPO-GBR-STRATEGIC-EXPORT-CONTROL-LIST-UPDATE-2026

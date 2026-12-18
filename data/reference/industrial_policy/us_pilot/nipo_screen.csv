@@ -81,7 +81,6 @@ entry_id,decision,record_id,reason
 84981,excluded,,"Investment screening, drones or IT manufacturing; not these cells"
 90120,excluded,,Section 201 safeguard expired in Feb 2026 (CSOL-04); NIPO in-force flag is stale
 99790,programme,US-STATE-LNG-INCENTIVES,
-100369,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 100575,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 100622,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 100623,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
@@ -107,6 +106,7 @@ entry_id,decision,record_id,reason
 105544,programme,US-ADCVD-OCTG-PIPE,
 105550,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 105551,programme,US-ADCVD-OCTG-PIPE,
+105553,excluded,,"AD/CVD on prestressed concrete steel wire strand (construction steel), linked to grid components through a shared HS code"
 105575,programme,US-ADCVD-SOLAR,
 105578,programme,US-ADCVD-WIND-TOWERS,
 105586,programme,US-ADCVD-OCTG-PIPE,
@@ -143,6 +143,7 @@ entry_id,decision,record_id,reason
 105853,programme,US-ADCVD-SILICON-METAL,
 105854,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 105856,programme,US-ADCVD-OCTG-PIPE,
+105858,excluded,,"AD/CVD on prestressed concrete steel wire strand (construction steel), linked to grid components through a shared HS code"
 105859,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 105863,programme,US-ADCVD-OCTG-PIPE,
 105869,programme,US-ADCVD-OCTG-PIPE,
@@ -455,6 +456,7 @@ entry_id,decision,record_id,reason
 146607,excluded,,"P.L. 119-21 provision outside these cells, linked through HS codes (45Z clean-fuel credit; steel procurement rule)"
 146609,excluded,,"P.L. 119-21 provision outside these cells, linked through HS codes (45Z clean-fuel credit; steel procurement rule)"
 146766,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+146770,programme,US-232-POLYSILICON,
 147907,programme,US-ADCVD-OCTG-PIPE,
 147908,programme,US-ADCVD-OCTG-PIPE,
 148197,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
@@ -536,6 +538,9 @@ entry_id,decision,record_id,reason
 158023,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 158024,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 158276,programme,US-BIS-BLACKMASS-EXPORTS,
+158358,programme,US-232-POLYSILICON,
+158360,programme,US-232-POLYSILICON,
+158362,programme,US-232-POLYSILICON,
 158421,programme,US-USG-EQUITY-MINERALS,
 158606,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 158608,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
@@ -552,8 +557,6 @@ entry_id,decision,record_id,reason
 159045,programme,US-DOW-SERRA-VERDE-OFFTAKE,
 159312,programme,US-USG-EQUITY-MINERALS,
 159617,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
-160211,programme,US-232-POLYSILICON,
-160212,programme,US-232-POLYSILICON,
 160577,programme,US-ADCVD-ALUMINIUM-FOIL,
 160698,programme,US-STATE-BATTERY-INCENTIVES,
 160733,programme,US-DOE-NUCLEAR-RDD,
@@ -563,3 +566,18 @@ entry_id,decision,record_id,reason
 162151,programme,US-DOE-IDP-GRID-MATERIALS,
 162152,programme,US-DOE-IDP-GRID-MATERIALS,
 162704,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+163556,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163557,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163559,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163565,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+163569,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163570,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163574,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163575,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163580,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+163755,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+163781,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163796,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+163797,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+163800,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"
+163806,excluded,,"EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments"

@@ -91,7 +91,7 @@ records:
     policy_name: "UK Export Finance guarantees for carmakers (Jaguar Land Rover supply-chain guarantee, Ford, Lotus, Bamford Bus)"
     source_database: gta_nipo
     source_ids: ["UK Export Finance"]
-    nipo_ids: [103339, 121033, 121035, 149022, 149541]
+    nipo_ids: [103339, 121033, 121035, 149022, 149541, 163401, 163402]
     status: in_force
     instrument_type_raw: "loan guarantee"
     instrument_archetype: loan_guarantee
@@ -181,7 +181,7 @@ records:
     policy_name: "National Wealth Fund (GBP 27.8bn; formerly UK Infrastructure Bank): lithium (Cornish Lithium, Green Lithium), silicon anode (Nexeon), subsea cable (XLCC)"
     source_database: gta_nipo
     source_ids: ["National Wealth Fund"]
-    nipo_ids: [122994, 138488, 139778, 149655, 149657, 152309, 159976]
+    nipo_ids: [122994, 138488, 139778, 149655, 149657, 152309, 159976, 162810]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -526,7 +526,7 @@ records:
     policy_name: "UK Export Finance for energy exports (offshore wind blades and subsea services, battery-electric buses, pumps)"
     source_database: gta_nipo
     source_ids: ["UK Export Finance"]
-    nipo_ids: [121110, 138855, 145853, 145938, 148253, 148664, 148693]
+    nipo_ids: [121110, 138855, 145853, 145938, 148253, 148664, 148693, 163413]
     status: in_force
     instrument_type_raw: "export finance promotion"
     instrument_archetype: export_finance_promotion

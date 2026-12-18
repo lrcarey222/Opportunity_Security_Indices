@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Saudi Arabia's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 15 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 21 Saudi Arabia NIPO measures linked to these cells (December 2026 extract): 16 folded, 5 excluded. |
+| `nipo_screen.csv` | All 21 Saudi Arabia NIPO measures linked to these cells (January 2027 extract): 16 folded, 5 excluded. |
 | `pams_screen.csv` | All 6 IEA PAMS candidates: 3 folded, 3 excluded. |
 
 Only six PAMS candidates exist; most records come from statute and PIF announcements (many marked verify). Manara Minerals (mining assets abroad) is excluded.

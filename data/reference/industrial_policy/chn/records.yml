@@ -235,7 +235,7 @@ records:
     policy_name: "New-energy-vehicle industry support: provincial and city NEV programmes (2025-28), CNY 15bn NEV fund, CDB loans (SAIC) and CNY 6bn for all-solid-state battery R&D"
     source_database: gta_nipo
     source_ids: ["Provincial NEV programmes"]
-    nipo_ids: [129198, 133303, 136868, 146235, 146244, 146245, 152225, 152226, 152229, 152232, 152233, 156726, 156727]
+    nipo_ids: [129198, 136868, 146235, 146244, 146245, 152225, 152226, 152229, 152232, 152233, 156726, 156727]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant

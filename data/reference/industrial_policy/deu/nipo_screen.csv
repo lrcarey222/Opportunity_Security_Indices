@@ -1,7 +1,6 @@
 entry_id,decision,record_id,reason
 13266,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 63170,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
-101176,programme,DEU-EXPORT-CREDIT-ENERGY,
 101825,programme,DEU-EXPORT-CREDIT-ENERGY,
 102236,excluded,,Northvolt Heide gigafactory paused after Northvolt's 2025 bankruptcy (verify)
 106598,programme,DEU-UNIPER-RESCUE,
@@ -113,3 +112,9 @@ entry_id,decision,record_id,reason
 161475,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
 162429,programme,DEU-EXPORT-CREDIT-ENERGY,
 162723,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
+163034,programme,DEU-EXPORT-CREDIT-ENERGY,
+163035,programme,DEU-EXPORT-CREDIT-ENERGY,
+163169,programme,DEU-EMOBILITY-BATTERY-RD,
+163176,programme,DEU-EMOBILITY-BATTERY-RD,
+163228,programme,DEU-EXPORT-CREDIT-ENERGY,
+163431,programme,DEU-EXPORT-CREDIT-ENERGY,
