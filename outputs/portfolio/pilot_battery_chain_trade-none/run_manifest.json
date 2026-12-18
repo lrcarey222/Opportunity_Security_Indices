@@ -1,0 +1,11 @@
+{
+  "dataset": "pilot_battery_chain_trade-none",
+  "data_status": "pilot",
+  "inputs_checksum": "072a608002cc9257000acf1c017aa9970002a3bf0003b767000dcfc849800ec31584fd1f0004f35000017a4d0001764018ba7b20",
+  "git_commit": "e171ce22",
+  "solver": "GLPK via Rglpk 0.6.5.1",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": true,
+  "runtime_seconds": 1136.9,
+  "note": "Pilot: see data_gaps.csv"
+}

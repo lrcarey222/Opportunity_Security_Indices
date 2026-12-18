@@ -40,6 +40,7 @@ Rscript scripts/60_build_portfolio_magnets_dataset.R [--basis=direct|consumption
 Rscript scripts/55_build_portfolio_model.R pilot_magnets                                # magnets floor scenarios
 Rscript scripts/61_build_portfolio_battery_chain.R [--disruption-years=1|3] [--pipeline=central|slip] [--links=on|off] [--demand=]  # battery chain dataset + its scenario file
 Rscript scripts/55_build_portfolio_model.R pilot_battery_chain                          # (or _dy3, _slip, _nolinks)
+Rscript scripts/61_build_portfolio_battery_chain.R --trade=none|current|excess_capacity   # trade regime datasets (prices, deployment, buyer cost)
 Rscript scripts/62_naatbatt_crosscheck.R   # NAATBatt cross-check of the battery plant pipeline (workbook path: OPSI_NAATBATT_XLSX)
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```

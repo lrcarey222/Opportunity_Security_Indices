@@ -1,0 +1,11 @@
+{
+  "dataset": "pilot_battery_chain_trade-excess_capacity",
+  "data_status": "pilot",
+  "inputs_checksum": "072d24f402cc9257000acf1c017aa9970002a3bf0003b767000dcfc84118e2fe191e82490004f35000017a4d000176401979bd2d",
+  "git_commit": "e171ce22",
+  "solver": "GLPK via Rglpk 0.6.5.1",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": true,
+  "runtime_seconds": 1377.2,
+  "note": "Pilot: see data_gaps.csv"
+}

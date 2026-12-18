@@ -100,6 +100,7 @@ if (!quick && !is.null(cfg$frontiers)) {
   fr <- cfg$frontiers
   if (!is.null(fr$resilience_cost)) { x <- pm_frontier_resilience(data, cfg, fr$resilience_cost); wcsv(x, "frontier_resilience_cost.csv"); save_chart(pm_chart_resilience_frontier(x, status), "frontier_resilience_cost.png") }
   if (!is.null(fr$budget_value)) { x <- pm_frontier_budget(data, cfg, fr$budget_value); wcsv(x, "frontier_budget_value.csv"); save_chart(pm_chart_budget_frontier(x, status), "frontier_budget_value.png") }
+  if (!is.null(fr$cost_transition)) { x <- pm_frontier_transition(data, cfg, fr$cost_transition); wcsv(x, "frontier_cost_transition.csv") }
   if (!is.null(fr$value_emissions)) { x <- pm_frontier_epsilon(data, cfg, fr$value_emissions); wcsv(x, "frontier_value_emissions.csv"); save_chart(pm_chart_epsilon(x, status), "frontier_value_emissions.png") }
 }
 if (!quick && !is.null(cfg$dividend)) { x <- pm_dividend(data, cfg); wcsv(x, "interoperability_dividend.csv"); save_chart(pm_chart_dividend(x, status), "interoperability_dividend.png", w = 10) }

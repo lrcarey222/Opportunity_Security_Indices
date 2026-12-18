@@ -1,0 +1,11 @@
+{
+  "dataset": "pilot_battery_chain_demand-net_zero",
+  "data_status": "pilot",
+  "inputs_checksum": "071ebab002cc9257000acf1c017aa9970002a3bf0003b767000dcfc83b1f53a0073a6f460004f35000017a4d0001764011340c16",
+  "git_commit": "31fe9102",
+  "solver": "GLPK via Rglpk 0.6.5.1",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": false,
+  "runtime_seconds": 1671.7,
+  "note": "Pilot: see data_gaps.csv"
+}

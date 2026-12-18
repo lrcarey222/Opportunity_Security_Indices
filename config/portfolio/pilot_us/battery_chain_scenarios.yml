@@ -63,5 +63,14 @@ scenarios:
   B2000_2035: {fiscal: b2000, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_CELLS_NMC, US_CELLS_LFP]}}
   B4000_2035: {fiscal: b4000, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_CELLS_NMC, US_CELLS_LFP]}}
 
+# Security-climate-cost surface (pm_frontier_transition): minimum federal cost for each pair of a common cell floor and a net
+# transition-potential floor (Mt avoided over the no-new-policy baseline, first disruption and last resilience year of base).
+frontiers:
+  cost_transition:
+    base: CELLS80_2035
+    capabilities: [US_CELLS_NMC, US_CELLS_LFP]
+    floors: [0, 0.5, 0.8]
+    transition_min: [0, 5, 10, 15, 20, 25, 30, 35, 50, 75, 100, 125, 150]
+
 charts:
   portfolio_scenario: CELLS80_2035

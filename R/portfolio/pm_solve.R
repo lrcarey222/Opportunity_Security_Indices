@@ -41,6 +41,16 @@ pm_row_activity <- function(model, x) {
 
 # Main entry: build, solve, and on infeasibility diagnose which requirements cannot be met.
 pm_run <- function(data, sc, duals = TRUE) {
+  # a transition-potential floor is net of the no-new-policy baseline: solve the baseline once and carry it in the scenario
+  eps <- sc$objective$epsilon
+  if (!is.null(eps$transition_min) && is.null(eps$transition_baseline_mt)) {
+    sc0 <- sc; sc0$objective$epsilon$transition_min <- NULL
+    tb <- pm_transition_baseline(pm_build_model(data, sc0))
+    if (is.na(tb)) return(list(model = NULL, solution = NULL, status = "error", scenario = sc$label,
+      diagnosis = data.frame(constraint = "(baseline)", group = "epsilon", required = NA, shortfall = NA, share_unmet = NA,
+                             note = "no-new-policy baseline LP failed; a net transition-potential floor cannot be set")))
+    sc$objective$epsilon$transition_baseline_mt <- tb
+  }
   model <- pm_build_model(data, sc)
   sol <- pm_solve_model(model)
   res <- list(model = model, solution = sol, status = sol$status, scenario = sc$label)
@@ -113,6 +123,15 @@ pm_constraint_report <- function(model, x, duals = TRUE, tol = 1e-6) {
 #              (outcome_params deploy_avoided_mt_per_unit), so shared inputs go to the deployment that avoids most.
 #   "baseline" the same rule with no new policy: every choice off, committed (forced) capacity on.
 # Returns the solution vector, or NULL when the LP fails (callers report NA, never a silent zero-flow fallback).
+# Gross transition potential (Mt) of the no-new-policy baseline for the model's climate disruption and year.
+pm_transition_baseline <- function(model) {
+  tp <- model$expr$transition
+  if (is.null(tp) || !length(tp$vars)) return(0)
+  xb <- pm_flow_max(model, numeric(length(model$obj)), "baseline")
+  if (is.null(xb)) return(NA_real_)
+  sum(tp$coefs * xb[tp$vars]) + tp$const
+}
+
 pm_flow_max <- function(model, x, mode = c("report", "climate", "baseline")) {
   mode <- match.arg(mode)
   fv <- model$flow_vars %||% integer(0)
@@ -130,10 +149,12 @@ pm_flow_max <- function(model, x, mode = c("report", "climate", "baseline")) {
     m2$obj[fv] <- 1
     if (!is.na(model$mvar)) lb[model$mvar] <- max(0, x[model$mvar] - 1e-9)
   } else {
-    m2$obj[fv] <- 1e-3
+    # maximise transition potential itself (signed pm_tp_coef weights on deployment stages, as in the epsilon row),
+    # with a 1e-6 tie-break that reports otherwise idle flows without moving shared inputs between stages
+    m2$obj[fv] <- 1e-6
     for (scv in model$stage_cov) {
-      a <- pm_outcome_param(model$data, "deploy_avoided_mt_per_unit", scv$capability_id)
-      if (!is.na(a)) { v <- intersect(scv$expr$vars, fv); m2$obj[v] <- 1e-3 + max(a, 0) }
+      a <- pm_tp_coef(model$data, scv$capability_id)
+      if (!is.na(a)) { v <- intersect(scv$expr$vars, fv); m2$obj[v] <- a + 1e-6 }
     }
     if (!is.na(model$mvar)) lb[model$mvar] <- 0
     rq <- m2$row$requirement; m2$row$rhs[rq] <- ifelse(m2$row$dir[rq] == ">=", -1e12, 1e12)   # floors do not bind

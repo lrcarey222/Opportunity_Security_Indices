@@ -120,7 +120,8 @@ pm_derive_intervention <- function(p, pol, cf_pol = list(), social_rate = 0.03, 
   P1 <- rp(w); P0 <- rp(c0)
   addl <- if (P1 > 0) max(0, (P1 - P0) / P1) else 0
   # social value of the additional plant: unsubsidised, untaxed (taxes are transfers) resource flows at the social rate
-  base <- pm_project_cashflows(utils::modifyList(p, list(tax_rate = 0, price = social_price %||% p$price)), list())
+  # social value: untariffed prices and costs (p$var_cost_social, when a trade regime has raised input costs) -- duties are transfers
+  base <- pm_project_cashflows(utils::modifyList(p, list(tax_rate = 0, price = social_price %||% p$price, var_cost = p$var_cost_social %||% p$var_cost)), list())
   ext <- c(0, ifelse(seq_len(p$build_years + p$life) > p$build_years, base$output * (p$external_benefit_per_unit %||% 0), 0))
   social_npv <- pm_npv(base$fcf + ext, social_rate)
   loan_rate <- pol$public_loan_rate %||% NA
