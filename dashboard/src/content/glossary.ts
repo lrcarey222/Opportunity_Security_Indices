@@ -1000,6 +1000,14 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     modules: EVERY,
     related: ['supply_chain_step'],
   },
+  {
+    id: 'place_evidence',
+    term: 'Place evidence (US regions)',
+    short: 'How strongly a US region already hosts, or could host, a supply-chain step: Established, Emerging, Ready, Partial, Site only or Weak. It describes the place, not a policy choice.',
+    more: 'Established means an operating plant in the step; Emerging, plants under construction or announced but none operating. Ready means no plant yet but an industrial site as large as the step usually needs, a local signal (a specialised industry, a chemical complex, known deposits or queued projects) and neighbouring-stage plants nearby; Partial, the site and one of the two; Site only, a fitting site and little else; Weak, little evidence. Screening grade, from plant, workforce and land data: the US choice for the step comes from the strategy.',
+    modules: ['country'],
+    related: ['supply_chain_step', 'need'],
+  },
 ];
 
 /** Fill {{placeholders}} (unknown keys are left as written, so a test can catch them). */

@@ -28,7 +28,9 @@ It is used here as method guidance, not as data.
 
 Each stage carries the US choice for its OSI node, read from the posture bundle in this repository
 (`dashboard/public/data/posture/posture-detail-USA.*.json`; set `OSI_ROOT` to read another checkout). The
-choices use the AIB Explorer's terms: Secure, Preserve, Catch Up, Partner, Accelerate, Watch.
+choices use the AIB Explorer's terms: Secure, Preserve, Catch Up, Partner and Watch. At Deployment & Use the
+choice is a High, Medium or Low deployment priority (posture schema 3, PR #422). That priority is about
+deploying more, not about where the equipment is made.
 
 `<tech>_node_homes.csv` puts the two together. For each stage it gives:
 - the choice;
@@ -42,17 +44,19 @@ domestic priority.
 
 | technology | Extraction | Refining | Components | Assembly | Deployment | Recovery |
 |---|---|---|---|---|---|---|
-| Batteries | Partner | Secure | Preserve | Preserve | Accelerate | Catch Up |
-| Solar | Watch | Watch | Watch | Preserve | Watch | Not assessed |
-| Electric Grid | Watch | Watch | Preserve | Preserve | Watch | Not assessed |
+| Batteries | Partner | Secure | Preserve | Preserve | Medium deployment priority | Catch Up |
+| Solar | Watch | Watch | Watch | Preserve | Medium deployment priority | Not assessed |
+| Electric Grid | Watch | Watch | Preserve | Preserve | Medium deployment priority | Not assessed |
 
-(US posture bundle of 2026-12-11, commit c0b44e28.)
+(US posture bundle `posture-detail-USA.a55df8bb.json`, created 2026-12-14, engine commit 59b8755f; the join
+reads whichever bundle is in `dashboard/public/data/posture/`, so rerun `sector_fit.py` after each re-export.)
 
 ## Plant sources
 
 | source | stages | status |
 |---|---|---|
 | Clean Investment Monitor | battery and solar stages | operating / under construction / announced; capex |
+| EIA-860M generating plants (August 2026) | battery and solar Deployment & Use: plants with operating MW and planned or under-construction MW, by primary technology (Batteries; Solar Photovoltaic) | operating if any MW operate; capacity summed per region (`capacity_from: plants`) |
 | EPA GHGRP reporters (by NAICS) | grid refining (copper and non-ferrous smelting 331410, primary aluminium 331313) and components (rolling and drawing) | operating only |
 | USGS active mines and mineral plants (2003) | extraction: Established | `scripts/fetch/usgs_minerals.py`; only mines, not processing plants |
 | USGS MRDS deposits (producers, past producers, prospects; mostly before 2005) | extraction: Ready (a resource signal, not a plant) | same script; occurrences dropped |
@@ -150,6 +154,28 @@ Assembly:
   (AESC), and Lansing.
 - **Ready** (no plant yet): Southern and Midwest auto-parts regions near existing plants, such as San
   Antonio, Huntsville, Knoxville, Fort Wayne and Elkhart.
+
+## What the Explorer shows for a region
+
+For each region and step, `<tech>_candidate_stage.csv` carries the evidence behind the label:
+- the plants;
+- every industry of the step with its LQ and jobs (`naics_detail`);
+- the local signals;
+- the neighbouring plants and the rule they were counted under;
+- the fitting sites (and how many sit within 3 mi of >= 230 kV);
+- the evidence score's components (`score_plants`, `score_workforce`, `score_neighbours`, `score_site`, `score_signal`), each a 0-100 percentile within the step.
+
+`outputs/explorer_geo/region_metrics.csv` adds the region's own indicators:
+- workforce;
+- the high-voltage network;
+- generation and queue;
+- power price;
+- heavy-industry emissions;
+- industrial land.
+
+`hv_lines.geojson` holds the transmission lines of 230 kV and above (EIA U.S. Energy Atlas) for the map. The
+Explorer's region drawer turns these into a checklist of the rule's criteria, with the score's bars, the
+indicators and the national choice.
 
 ## Adjacency rules from the co-location check (December 2026)
 

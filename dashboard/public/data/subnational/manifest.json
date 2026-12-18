@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "created": "2026-12-16T14:39:22Z",
+  "git_commit": "57878117",
+  "posture": {
+    "bundle": "posture-detail-USA.a55df8bb.json",
+    "commit": "59b8755f"
+  },
+  "regions": 1366,
+  "cells": 24588,
+  "plants": 535,
+  "deploy_plants": 9381,
+  "files": {
+    "places": "places.2cd324b8.json",
+    "states": "us-states.bbd39f36.json",
+    "hv_lines": "hv-lines.b61661cb.json",
+    "deploy_plants": "deploy-plants.cf96c3d2.json",
+    "aiz_drivers": "aiz-drivers.be8cb9ca.json"
+  },
+  "credits": [
+    "Plants: Clean Investment Monitor (Rhodium Group and MIT CEEPR); EPA Greenhouse Gas Reporting Program.",
+    "Battery cell capacity: NAATBatt Lithium-Ion Battery Supply Chain Database, credit DOE / National Laboratory of the Rockies (NLR) / Alliance for Energy Innovation / NAATBatt International (region totals only).",
+    "Mines and deposits: U.S. Geological Survey (active mines and mineral plants, 2003; MRDS).",
+    "Generation and storage plants: EIA-860M (August 2026). Transmission lines: EIA U.S. Energy Atlas (HIFLD-derived).",
+    "AIZ Fit and Readiness ratings: the AIZ Landscape Assessment national pilot (screening grade, public data).",
+    "Industry specialisation: BLS QCEW. Industrial land: OpenStreetMap contributors (ODbL). Boundaries: US Census."
+  ]
+}
