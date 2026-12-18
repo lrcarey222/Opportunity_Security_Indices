@@ -69,7 +69,7 @@ need_tbl <- ips_read_aib_need(Sys.getenv("OPSI_IPS_NEED_TABLE"))
 if (is.null(need_tbl)) message("No AIB need table (OPSI_IPS_NEED_TABLE): policy gap left blank.")
 
 records <- ips_read_records(rec_path, onto)
-contexts <- ips_read_contexts(ctx_path, onto, need_tbl)
+contexts <- ips_attach_partners(ips_read_contexts(ctx_path, onto, need_tbl), ref, onto)
 unscored <- setdiff(
   unique(unlist(lapply(records, function(r) paste(r$country, r$mappings$tech, r$mappings$stage, sep = " | ")))),
   vapply(contexts, function(x) paste(x$country, x$tech, x$stage, sep = " | "), character(1)))

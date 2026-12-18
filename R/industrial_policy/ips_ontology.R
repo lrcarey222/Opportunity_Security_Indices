@@ -153,6 +153,31 @@ ips_validate_ontology <- function(onto) {
   bad <- setdiff(c(sq$before_constraint, sq$after_constraint), cons)
   if (length(bad)) add("sequencing rules name unknown constraints: ", paste(unique(bad), collapse = ", "))
 
+  # 0.10.0 tables
+  if (!is.null(onto$diagnostic)) {
+    dg <- onto$diagnostic
+    bad <- setdiff(dg$constraint_id, cons)
+    if (length(bad)) add("diagnostic conditions name unknown constraints: ", paste(unique(bad), collapse = ", "))
+    if (!all(dg$effect %in% c("less_binding", "more_binding"))) add("diagnostic conditions use unknown effects")
+    if (!all(dg$condition_type %in% c("maturity", "frontier_maturity", "position", "geography"))) add("diagnostic conditions use unknown condition types")
+    bad <- setdiff(dg$condition_value[dg$condition_type %in% c("maturity", "frontier_maturity")], IPS_MATURITY_IDS)
+    if (length(bad)) add("diagnostic conditions name unknown maturity ids: ", paste(bad, collapse = ", "))
+    bad <- setdiff(dg$condition_value[dg$condition_type == "position"], IPS_POSITION_IDS)
+    if (length(bad)) add("diagnostic conditions name unknown positions: ", paste(bad, collapse = ", "))
+  }
+  ids_in <- function(x) unique(trimws(unlist(strsplit(x[!is.na(x)], ";", fixed = TRUE))))
+  for (tb in c("gateways", "interactions", "interop")) {
+    t <- onto[[tb]]
+    if (is.null(t)) next
+    cols <- intersect(c("instruments", "instruments_a", "instruments_b"), names(t))
+    bad <- setdiff(ids_in(unlist(t[cols])), inst)
+    if (length(bad)) add(tb, " rules name unknown instruments: ", paste(bad, collapse = ", "))
+  }
+  if (!is.null(onto$gateways)) {
+    bad <- setdiff(ids_in(onto$gateways$target[onto$gateways$test %in% c("coverage_at_least", "demand_present", "proven_technology")]), cons)
+    if (length(bad)) add("gateway requirements name unknown constraints: ", paste(bad, collapse = ", "))
+  }
+
   # NIPO map
   nm <- onto$nipo_map
   bad <- setdiff(nm$instrument_id[!is.na(nm$instrument_id) & nzchar(nm$instrument_id)], inst)

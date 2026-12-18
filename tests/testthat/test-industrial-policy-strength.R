@@ -6,6 +6,9 @@ ipt_root <- function() normalizePath(test_path("..", ".."), winslash = "/", must
 source(file.path(ipt_root(), "scripts", "utils", "industrial_policy_io.R"))
 ips_source_engine(ipt_root())
 onto <- ips_read_config(ipt_root())
+# The 0.9.0 maturity rule (instrument x maturity / position fit scored, capped and in context fit), kept selectable for the
+# 0.9.0 / 0.10.0 comparison (scripts/61). Since 0.10.0 the same judgement is reported, not scored (test-ips-revision.R).
+onto09m <- onto; onto09m$methodology$revision$maturity_mode <- "instrument_fit"
 
 # Entries folded by the policy register's screen (nipo_screen_register.csv, scripts/utils/ips_register_screen.py; also
 # copied into nipo_ids): checked for valid decisions and record ids, and returned so the nipo_ids comparison includes them.
@@ -109,18 +112,23 @@ test_that("every GTA intervention type has an archetype mapping row", {
 
 test_that("A: FOAK capability + FOAK commercial support gets a strong maturity fit", {
   s <- ips_score_policy(ipt_rec(archetype = "foak_commercial_support", cells = list(c("Nuclear", "Deployment"))),
-                        ipt_ctx("Nuclear", "Deployment", "foak", ipt_need(high_capital_cost = 1)), onto)
+                        ipt_ctx("Nuclear", "Deployment", "foak", ipt_need(high_capital_cost = 1)), onto09m)
   expect_equal(s$subscores$maturity$status, "observed")
   expect_equal(s$subscores$maturity$score, 15)
   expect_false("wrong_maturity" %in% s$caps_triggered$cap_id)
+  # 0.10.0: the same judgement is reported (not scored) with its theoretical fit
+  s10 <- ips_score_policy(ipt_rec(archetype = "foak_commercial_support", cells = list(c("Nuclear", "Deployment"))),
+                          ipt_ctx("Nuclear", "Deployment", "foak", ipt_need(high_capital_cost = 1)), onto)
+  expect_equal(s10$subscores$maturity$status, "not_applicable")
+  expect_equal(s10$subscores$maturity$detail$theoretical_fit, 3)
 })
 
 test_that("B: mature capability + basic R&D grant does not get a strong maturity fit", {
   s <- ips_score_policy(ipt_rec(archetype = "rd_grant_mission", cells = list(c("Solar", "Components"))),
-                        ipt_ctx("Solar", "Components", "mature", ipt_need(rd_underinvestment = 1)), onto)
+                        ipt_ctx("Solar", "Components", "mature", ipt_need(rd_underinvestment = 1)), onto09m)
   expect_lte(s$subscores$maturity$score, 5)
   a <- ips_score_policy(ipt_rec(archetype = "rd_grant_mission", cells = list(c("Solar", "Components"))),
-                        ipt_ctx("Solar", "Components", "research", ipt_need(rd_underinvestment = 1)), onto)
+                        ipt_ctx("Solar", "Components", "research", ipt_need(rd_underinvestment = 1)), onto09m)
   expect_gt(a$subscores$maturity$score, s$subscores$maturity$score)
 })
 
@@ -174,7 +182,8 @@ test_that("E: scale matters: identical interventions with different materiality 
 test_that("F: unknown implementation details are unknown, not zero", {
   thin <- ipt_rec(evidence = list(objective_statement = list(value = "explicit", confidence = "high")))
   s <- ips_score_policy(thin, ipt_ctx(), onto)
-  for (id in c("materiality", "coverage", "additionality", "certainty", "bundle", "conditionality", "monitoring")) {
+  for (id in c("materiality", "coverage", "additionality", "certainty", "political_durability", "conditionality", "evaluation_exit",
+              "enforcement")) {
     expect_equal(s$subscores[[id]]$status, "unknown", info = id)
     expect_true(is.na(s$subscores[[id]]$score), info = id)
     expect_gt(length(s$subscores[[id]]$missing_fields), 0)
@@ -186,13 +195,13 @@ test_that("F: unknown implementation details are unknown, not zero", {
   expect_lt(s$raw_score_lower, s$raw_score_upper)
   expect_true(s$display_status %in% c("incomplete", "insufficient_evidence"))
   # an observed absence ("none") is scored, an unknown is not
-  none <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(monitoring = list(value = "none", confidence = "high"))), ipt_ctx(), onto)
-  expect_equal(none$subscores$monitoring$score, 0)
-  expect_equal(none$subscores$monitoring$status, "observed")
-  # half a two-part sub-score is partial
+  none <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(conditionality = list(value = "none", confidence = "high"))), ipt_ctx(), onto)
+  expect_equal(none$subscores$conditionality$score, 0)
+  expect_equal(none$subscores$conditionality$status, "observed")
+  # half a two-part sub-score is partial (0.10.0: evaluation and exit = monitoring + exit logic)
   part <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(exit_logic = NULL)), ipt_ctx(), onto)
-  expect_equal(part$subscores$durability_exit$status, "partial")
-  expect_equal(part$subscores$durability_exit$observed_max, 2)
+  expect_equal(part$subscores$evaluation_exit$status, "partial")
+  expect_equal(part$subscores$evaluation_exit$observed_max, 2)
   # no need profile -> the binding-constraint fit is unknown and the headline is withheld
   nn <- ips_score_policy(ipt_rec(), ipt_ctx(need = NULL), onto)
   expect_equal(nn$subscores$binding_constraint$status, "unknown")
@@ -245,18 +254,23 @@ test_that("an uncovered gateway constraint caps the cell score and is flagged", 
 test_that("I: a large but mis-targeted intervention triggers the cap", {
   big <- ipt_rec(archetype = "import_tariff_or_restriction", cells = list(c("Solar", "Deployment")),
                  evidence = ipt_full_evidence(materiality_price_wedge = list(value = 0.5, confidence = "high")))
-  s <- ips_score_policy(big, ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)), onto)
+  s <- ips_score_policy(big, ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)), onto09m)
   expect_equal(s$subscores$materiality$score, 8)
   expect_true("both_wrong" %in% s$caps_triggered$cap_id)
   expect_lte(s$final_score, 30)
   expect_lt(s$final_score, s$pre_cap_score)
+  # 0.10.0: maturity no longer caps; the wrong stage still does
+  s10 <- ips_score_policy(big, ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)), onto)
+  expect_true("wrong_stage" %in% s10$caps_triggered$cap_id)
+  expect_false(any(c("both_wrong", "wrong_maturity") %in% s10$caps_triggered$cap_id))
+  expect_lte(s10$final_score, 50)
   # an announcement without an operational instrument is capped at 40
   ann <- ipt_rec(archetype = "strategy_or_announcement", evidence = ipt_full_evidence(legal_form = list(value = "strategy_or_announcement", confidence = "high")))
   a <- ips_score_policy(ann, ipt_ctx(), onto)
   expect_true("announcement_only" %in% a$caps_triggered$cap_id)
   expect_lte(a$final_score, 40)
   # the caps are configurable
-  o2 <- onto; o2$methodology$caps$both_wrong$max_score <- 10
+  o2 <- onto09m; o2$methodology$caps$both_wrong$max_score <- 10
   expect_lte(ips_score_policy(big, ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)), o2)$final_score, 10)
 })
 
@@ -413,9 +427,9 @@ test_that("positions derive from the share of the leader's score, momentum and t
 
 test_that("a subsidy to a mature industry that trails the frontier is not marked down as windfall", {
   rec <- ipt_rec("PI", "production_incentive")
-  lead <- ips_score_policy(rec, ipt_pctx("leader"), onto)$subscores$maturity
-  lag <- ips_score_policy(rec, ipt_pctx("lagging"), onto)$subscores$maturity
-  old <- ips_score_policy(rec, ipt_ctx(maturity = "mature"), onto)$subscores$maturity      # no position: technology only
+  lead <- ips_score_policy(rec, ipt_pctx("leader"), onto09m)$subscores$maturity
+  lag <- ips_score_policy(rec, ipt_pctx("lagging"), onto09m)$subscores$maturity
+  old <- ips_score_policy(rec, ipt_ctx(maturity = "mature"), onto09m)$subscores$maturity      # no position: technology only
   expect_gt(lag$score, lead$score)
   expect_equal(lag$score, 15)                                     # production incentive x lagging = 3/3
   expect_equal(old$score, 15 * onto$fit_maturity$mature[onto$fit_maturity$instrument_id == "production_incentive"] / 3)
@@ -424,16 +438,16 @@ test_that("a subsidy to a mature industry that trails the frontier is not marked
 
 test_that("technology-risk instruments ignore position; 'both' averages; Deployment cells fall back to technology", {
   rd <- ipt_rec("RD", "rd_grant_mission")
-  a <- ips_score_policy(rd, ipt_pctx("leader"), onto)$subscores$maturity$score
-  b <- ips_score_policy(rd, ipt_pctx("absent"), onto)$subscores$maturity$score
+  a <- ips_score_policy(rd, ipt_pctx("leader"), onto09m)$subscores$maturity$score
+  b <- ips_score_policy(rd, ipt_pctx("absent"), onto09m)$subscores$maturity$score
   expect_equal(a, b)
   cg <- ipt_rec("CG", "capital_grant")
-  m <- ips_score_policy(cg, ipt_pctx("lagging"), onto)$subscores$maturity
+  m <- ips_score_policy(cg, ipt_pctx("lagging"), onto09m)$subscores$maturity
   tf <- onto$fit_maturity$mature[onto$fit_maturity$instrument_id == "capital_grant"]
   pf <- onto$fit_position$lagging[onto$fit_position$instrument_id == "capital_grant"]
   expect_equal(m$score, 15 * mean(c(tf, pf)) / 3)
   dep <- ipt_rec("DEP", "production_incentive", cells = list(c("Batteries", "Deployment")))
-  d <- ips_score_policy(dep, ipt_pctx("lagging", stage = "Deployment"), onto)$subscores$maturity
+  d <- ips_score_policy(dep, ipt_pctx("lagging", stage = "Deployment"), onto09m)$subscores$maturity
   expect_true(is.na(d$detail$position))
   expect_match(d$reasoning, "not applied at this stage")
 })
