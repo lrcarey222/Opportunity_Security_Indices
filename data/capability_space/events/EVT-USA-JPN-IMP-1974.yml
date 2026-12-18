@@ -1,0 +1,57 @@
+event_id: EVT-USA-JPN-IMP-1974
+name: "Japanese passenger-car import competition in the US market (1974-1981)"
+geo_ids: [USA]
+counterpart_geo_ids: [JPN, DEU]
+event_types: [import_surge, exchange_rate_shock]
+policy_or_market_change: >-
+  After the 1973-74 and 1979 oil shocks, imported small cars, increasingly Japanese, gained share of the US
+  passenger-car market. The import share roughly doubled between 1974 and 1981 and Japanese car exports to the US
+  more than doubled between 1974 and 1980 (Atsumi 2017 Tables 1-2; the annual Ward's-derived figures are kept out
+  of the repository, see competition_measures). There was no single policy trigger; this is a
+  market shift driven by fuel prices, product mix and relative costs, later met by the 1981 VER.
+start_date: "1974"
+end_date: "1981"
+key_dates:
+  - {date: "1974", what: "UAW president Leonard Woodcock proposes fixing import shares", source: "Atsumi (2017), p. 85"}
+  - {date: "1980", what: "Japanese car exports to the US reach their pre-VER peak", source: "Atsumi (2017), Table 2 and section 2.3 text"}
+  - {date: "1981-04", what: "Brock-Tanaka agreement on VER ends the unrestricted phase", source: "Atsumi (2017), p. 89"}
+affected_industries:
+  - {system: SIC, version: "1987", codes: ["3711", "3714"]}
+  - {system: NAICS, version: "2022", codes: ["336111", "3363"]}
+affected_products:
+  - {system: HS, version: "n/a (pre-HS, TSUS era)", description: "Passenger motor cars; small cars most exposed"}
+affected_firms: [General Motors, Ford, Chrysler, American Motors, Toyota, Nissan (Datsun), Honda, Volkswagen]
+competition_measures:
+  - "Import share of US passenger-car sales, 1974-1984 [Atsumi 2017 Table 1b; curated auto_hist.us_import_share_new_cars; Ward's-derived series, cite-only: values kept local in the git-ignored data/capability_space/curated/restricted/auto_history_wards_atsumi2017.csv]."
+  - "Japanese car exports to the US, 1974-1995 [Atsumi 2017 Table 2; curated auto_hist.jpn_car_exports_to_us; local only, as above]."
+  - "Market shares of GM, Ford and Chrysler, 1974-1984 [Atsumi 2017 Table 1b, from Ward's; not curated]."
+data_available:
+  - {dataset: "curated_auto_history (Atsumi 2017 Tables 1-2, from Ward's/JAMA; local only, git-ignored)", coverage: "US car sales and imports 1974-1984; Japanese exports 1974-1995", pre_event: "1974", post_event: "1984", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "EPA Automotive Trends (fleet tables)", coverage: "Model years 1975-2025, fleet-level", pre_event: "1975 only", post_event: "1976-1981", source_id_or_url: epa_auto_trends, in_module: "yes"}
+  - {dataset: "BEA NIPA industry employment, SIC editions", coverage: "1948-2000 national industry lines", pre_event: "1948-1973", post_event: "1974-1981", source_id_or_url: bea_nipa_industry_employment, in_module: "yes"}
+  - {dataset: "Census Business Dynamics Statistics", coverage: "1978-2023, NAICS sector/3-4 digit", pre_event: "none before 1978", post_event: "1978-1981", source_id_or_url: census_bds, in_module: "yes"}
+  - {dataset: "USPTO PatentsView", coverage: "grants 1976-2025", pre_event: "1976 only", post_event: "1977-1981", source_id_or_url: uspto_patentsview, in_module: "yes"}
+  - {dataset: "Ward's Automotive Yearbook (model-level sales, production)", coverage: "annual, model/plant level", pre_event: "yes", post_event: "yes", source_id_or_url: "licensed (Ward's Intelligence)", in_module: "no"}
+treatment_groups: ["US small-car segments and plants producing them", "Commuting zones dependent on small-car assembly and parts"]
+comparison_groups: ["Large-car, truck and van segments with low Japanese presence (imperfect: demand also shifted)", "Non-automotive durable manufacturing"]
+potential_identification:
+  - {strategy: "Segment-level DiD (small vs large cars)", why_might_fail: "The oil-price shock moved demand across segments directly, so segment exposure is confounded with the demand shift."}
+  - {strategy: "Shift-share of regional exposure (pre-period plant mix x national import growth)", why_might_fail: "Few plants; plant mix correlated with firm (GM/Ford/Chrysler) financial distress and union contracts."}
+  - {strategy: "Event study around import peaks", why_might_fail: "Gradual surge without a sharp date; 1979-82 recession overlaps."}
+confounders: ["1970s oil shocks and federal fuel-economy (CAFE) standards", "early-1980s recessions and high interest rates", "Dollar appreciation 1979-1985", "Chrysler federal loan guarantee", "Emissions and safety regulation"]
+capability_mechanisms:
+  - {family: CAP-PRO, mechanism: "Hypothesized accumulation or erosion: import competition could push incumbents to adopt lean/process practices, or erode process capability through lost scale. Direction unknown."}
+  - {family: CAP-DES, mechanism: "Pressure to design small, fuel-efficient cars; incumbents' small-car design capability was the contested margin."}
+  - {family: CAP-ORG, mechanism: "Organizational routines (labour relations, quality management) exposed by comparison with Japanese producers."}
+existing_studies:
+  - {citation: "Crandall, R. W. (1987). The Effects of U.S. Trade Protection for Autos and Steel. Brookings Papers on Economic Activity 1987(1), 271-.", study_id: null}
+  - {citation: "MacDuffie, J. P. (1995). Human Resource Bundles and Manufacturing Performance. ILR Review 48(2): 197-221.", study_id: macduffie1995human}
+  - {citation: "Atsumi, T. (2017). A review of Japanese voluntary export restraint (VER) on automobiles. Meiji Gakuin University, no. 154.", study_id: null}
+suitability: descriptive_benchmark
+suitability_reason: >-
+  Market-driven surge with no sharp date and heavy macro and regulatory confounding; useful as a descriptive
+  benchmark of incumbent responses to a capable foreign entrant (the closest US analogue to Chinese EV
+  competition), not as a clean shock.
+sources:
+  - {citation: "Atsumi, T. (2017). A review of Japanese voluntary export restraint (VER) on automobiles. Meiji Gakuin University, Faculty of Economics, no. 154.", url: "https://econ.meijigakuin.ac.jp/research/publication/154-5.pdf", accessed: "2026-12-15"}
+  - {citation: "Crandall, R. W. (1987). The Effects of U.S. Trade Protection for Autos and Steel. Brookings Papers on Economic Activity 1987(1).", url: "https://www.brookings.edu/bpea/", accessed: "2026-12-15"}

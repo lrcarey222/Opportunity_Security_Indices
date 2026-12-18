@@ -1,0 +1,744 @@
+# Generated for the census_structure workstream (2026-12-15). Edit freely; keep ids stable.
+source:
+  source_id: census_asm
+  name: Annual Survey of Manufactures (Census Data API timeseries/asm)
+  publisher: U.S. Census Bureau
+  url: https://api.census.gov/data/timeseries/asm/industry
+  access: api_key_free
+  licence: Public domain (US Government work)
+  redistribution: open
+  citation: U.S. Census Bureau (2026). Annual Survey of Manufactures, Census Data
+    API timeseries/asm/{industry,state,area2017,benchmark2017,benchmark2022,product}.
+    Retrieved 2026-12-15.
+  acquisition_script: scripts/capability_space/fetch_census_structure.R
+  coverage: USA and states x every manufacturing NAICS code published (2-6 digit nationally;
+    states at the depth the ASM publishes) ; 2002-2021 as published (2002-2016 timeseries/asm/industry
+    and asm/state; 2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product
+    rows are Economic Census years and not published); benchmark-revised 2013-2016
+    (benchmark2017, NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+  workstream: WS1 industrial structure and productivity
+  status: partial
+  notes: 'As-published and benchmark-revised estimates are separate indicator ids;
+    do not splice them without care. 2017 and 2022 values come from the Economic Census
+    (census_ecn). The ASM ended with reference year 2021 (2022 is an Economic Census
+    year) and is replaced by the Annual Integrated Economic Survey (AIES) from reference
+    year 2023; AIES data are not in timeseries/asm and are not acquired here. classification_version
+    follows the NAICS vintage of each reference year. Status partial: AIES 2023+ not
+    acquired.'
+indicators:
+  - indicator_id: census_asm.establishments
+    name: Number of establishments
+    measures: Number of establishments, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (ESTAB), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.employment
+    name: Number of employees (average, all employees)
+    measures: Number of employees (average, all employees), by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (EMP), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.annual_payroll
+    name: Annual payroll
+    measures: Annual payroll, by 6-digit NAICS manufacturing industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (PAYANN), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.production_workers
+    name: Production workers, average for year
+    measures: Production workers, average for year, by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (EMPAVPW), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.production_worker_payroll
+    name: Production workers' wages
+    measures: Production workers' wages, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (PAYANPW), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.production_worker_hours
+    name: Production workers' hours
+    measures: Production workers' hours, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand hours
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (HOURS), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.shipments
+    name: Total value of shipments and receipts for services
+    measures: Total value of shipments and receipts for services, by 6-digit NAICS
+      manufacturing industry and area.
+    does_not_measure: Output net of intra-industry double counting; shipments include
+      resales and interplant transfers.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (RCPTOT), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.value_added
+    name: Census value added
+    measures: Census value added, by 6-digit NAICS manufacturing industry and area.
+    does_not_measure: 'Value added in the national-accounts sense: Census value added
+      = shipments - materials +/- inventory change and is not net of purchased services
+      (overstates NIPA value added).'
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (VALADD), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.cost_of_materials
+    name: Total cost of materials
+    measures: Total cost of materials, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (CSTMTOT), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.cost_purchased_electricity
+    name: Cost of purchased electricity
+    measures: Cost of purchased electricity, by 6-digit NAICS manufacturing industry
+      and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (CSTELEC), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.electricity_purchased
+    name: Quantity of electricity purchased
+    measures: Quantity of electricity purchased, by 6-digit NAICS manufacturing industry
+      and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand kWh
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (ELECPCH), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.capex_total
+    name: Total capital expenditures (new and used)
+    measures: Total capital expenditures (new and used), by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capital stock or capacity; R&D or intangible investment.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (CEXTOT), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.capex_buildings
+    name: Capital expenditures for buildings and structures
+    measures: Capital expenditures for buildings and structures, by 6-digit NAICS
+      manufacturing industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (CEXBLD), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.capex_machinery
+    name: Capital expenditures for machinery and equipment
+    measures: Capital expenditures for machinery and equipment, by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (CEXMCH), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.inventories_begin
+    name: Total inventories, beginning of year
+    measures: Total inventories, beginning of year, by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (INVTOTB), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.inventories_end
+    name: Total inventories, end of year
+    measures: Total inventories, end of year, by 6-digit NAICS manufacturing industry
+      and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (INVTOTE), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.fringe_benefits
+    name: Total fringe benefits (employer cost)
+    measures: Total fringe benefits (employer cost), by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (BENEFIT), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.depreciation
+    name: Total depreciation charges
+    measures: Total depreciation charges, by 6-digit NAICS manufacturing industry
+      and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: As published (DPRTOT), ASM sample estimate; relative standard error (_S)
+      kept as uncertainty where offered.
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.employment_benchmarked
+    name: Number of employees (average, all employees) (benchmark-revised)
+    measures: Number of employees (average, all employees), by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (EMP), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.annual_payroll_benchmarked
+    name: Annual payroll (benchmark-revised)
+    measures: Annual payroll, by 6-digit NAICS manufacturing industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (PAYANN), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.production_workers_benchmarked
+    name: Production workers, average for year (benchmark-revised)
+    measures: Production workers, average for year, by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (EMPAVPW), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.production_worker_payroll_benchmarked
+    name: Production workers' wages (benchmark-revised)
+    measures: Production workers' wages, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (PAYANPW), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.production_worker_hours_benchmarked
+    name: Production workers' hours (benchmark-revised)
+    measures: Production workers' hours, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand hours
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (HOURS), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.shipments_benchmarked
+    name: Total value of shipments and receipts for services (benchmark-revised)
+    measures: Total value of shipments and receipts for services, by 6-digit NAICS
+      manufacturing industry and area.
+    does_not_measure: Output net of intra-industry double counting; shipments include
+      resales and interplant transfers.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (RCPTOT), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.value_added_benchmarked
+    name: Census value added (benchmark-revised)
+    measures: Census value added, by 6-digit NAICS manufacturing industry and area.
+    does_not_measure: 'Value added in the national-accounts sense: Census value added
+      = shipments - materials +/- inventory change and is not net of purchased services
+      (overstates NIPA value added).'
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (VALADD), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.cost_of_materials_benchmarked
+    name: Total cost of materials (benchmark-revised)
+    measures: Total cost of materials, by 6-digit NAICS manufacturing industry and
+      area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (CSTMTOT), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.inventories_begin_benchmarked
+    name: Total inventories, beginning of year (benchmark-revised)
+    measures: Total inventories, beginning of year, by 6-digit NAICS manufacturing
+      industry and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (INVTOTB), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.inventories_end_benchmarked
+    name: Total inventories, end of year (benchmark-revised)
+    measures: Total inventories, end of year, by 6-digit NAICS manufacturing industry
+      and area.
+    does_not_measure: Capability or productivity by itself; firm-level heterogeneity;
+      ownership.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x 6-digit NAICS
+    time_coverage: 2013-2016 (NAICS2012), 2018-2021 (NAICS2017)
+    method: As published (INVTOTE), benchmarked to the following Economic Census (timeseries/asm/benchmark2017,
+      benchmark2022).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific survey; concept close to UNIDO INDSTAT / Eurostat
+      SBS for shipments, value added, payroll.
+    evidence_type: observed
+  - indicator_id: census_asm.product_shipments
+    name: Product-class shipments (ASM)
+    measures: 'Value of product shipments by ASM product class code (PSCODE: 7-digit
+      NAICS-based product class), national.'
+    does_not_measure: Shipments of the industry (products are made in many industries);
+      quantities.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA x ASM product classes
+    time_coverage: 2002-2016 except Economic Census years 2007, 2012 (not published); the API product series stops at 2016
+    method: As published (PRODVAL, timeseries/asm/product).
+    known_biases: 'Establishment-based classification by primary product; EV and ICE
+      activity are mixed within 3361/3363. Value added is the Census concept (not
+      NIPA). Nominal USD. Withheld cells: the API writes most withheld or unpublished
+      cells as 0 with no flag, so unflagged zeros are recorded as not_available (true
+      zeros cannot be told apart).'
+    intl_comparability: US-specific product classification.
+    evidence_type: observed
+  - indicator_id: census_asm.value_added_per_production_hour
+    name: Census value added per production-worker hour
+    measures: VALADD / HOURS (USD per production-worker hour, nominal).
+    does_not_measure: Total labour productivity (non-production workers excluded from
+      the denominator); real productivity.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: USD per hour
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: 'Derived: VALADD (USD thousands) / HOURS (thousand hours), both reported
+      and HOURS > 0.'
+    known_biases: Nominal; rises with prices and with the non-production share of
+      employment; Census value added includes purchased services.
+    intl_comparability: Nominal USD; not PPP.
+    evidence_type: derived
+  - indicator_id: census_asm.value_added_per_employee
+    name: Census value added per employee
+    measures: VALADD / EMP (USD per employee, nominal).
+    does_not_measure: Real productivity; TFP; hourly productivity.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: USD per employee
+    geo_coverage: USA and states x every manufacturing NAICS code published (2-6 digit
+      nationally; states at the depth the ASM publishes)
+    time_coverage: 2002-2021 as published (2002-2016 timeseries/asm/industry and asm/state;
+      2018-2021 timeseries/asm/area2017; 2007 and 2012 state/product rows are Economic
+      Census years and not published); benchmark-revised 2013-2016 (benchmark2017,
+      NAICS2012) and 2018-2021 (benchmark2022, NAICS2017)
+    method: 'Derived: VALADD (USD thousands) * 1000 / EMP, both reported and EMP >
+      0.'
+    known_biases: Nominal; Census value added includes purchased services and is not
+      deflated.
+    intl_comparability: Nominal USD; not PPP.
+    evidence_type: derived
+

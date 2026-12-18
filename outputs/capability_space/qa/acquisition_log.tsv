@@ -1,0 +1,562 @@
+2026-12-15T11:54:42	bea_explore	download failed: gdp_year.json - HTTP 503
+2026-12-15T11:58:07	uspto_patentsview	data_dictionary_PVGPATDIS.xlsx: ok (2 s)
+2026-12-15T11:58:09	uspto_patentsview	g_cpc_title.tsv.zip: ok (2 s)
+2026-12-15T11:58:12	uspto_patentsview	g_location_disambiguated.tsv.zip: ok (2 s)
+2026-12-15T11:58:19	uspto_patentsview	g_application.tsv.zip: ok (7 s)
+2026-12-15T11:58:35	uspto_patentsview	g_patent.tsv.zip: ok (16 s)
+2026-12-15T11:59:05	uspto_patentsview	g_cpc_current.tsv.zip: ok (30 s)
+2026-12-15T11:59:28	uspto_patentsview	g_assignee_disambiguated.tsv.zip: ok (23 s)
+2026-12-15T11:59:46	bea_io_summary	download failed: api_InputOutput_TableID.json - HTTP 503
+2026-12-15T12:00:04	uspto_patentsview	g_inventor_disambiguated.tsv.zip: ok (36 s)
+2026-12-15T12:03:27	uspto_patentsview	g_us_patent_citation.tsv.zip: ok (203 s)
+2026-12-15T12:04:00	acs_pums_ind_occ	2023: 2 INDP codes, replicate weights yes
+2026-12-15T12:05:24	onet_db	file not in release: Skills
+2026-12-15T12:05:48	acs_pums_ind_occ	2023: 22973 person records, 496 cells
+2026-12-15T12:05:52	acs_pums_ind_occ	2010: 2 INDP codes, replicate weights no
+2026-12-15T12:06:04	acs_pums_ind_occ	2010: 13992 person records, 423 cells
+2026-12-15T12:07:37	acs_pums_ind_occ	wrote 4595 observations to acs_pums_ind_occ.csv.gz
+2026-12-15T12:09:37	acs_pums_ind_occ	concordances: 1719 IND->NAICS rows, 2045 OCC->SOC rows; observed codes missing: IND 0/4, OCC 3/550
+2026-12-15T12:09:56	bea_explore	download failed: n65d.json - HTTP 503
+2026-12-15T12:11:29	onet_db	file not in release: Technology Skills
+2026-12-15T12:11:29	onet_db	file not in release: Tools Used
+2026-12-15T12:12:30	epa_auto_trends	MY2024 detail volume 14802850 vs Table 2.1 14799 thousand (gap 0.03%)
+2026-12-15T12:12:32	epa_auto_trends	MY2024 BEV share derived 7.2% vs Table 4.2 7.2%
+2026-12-15T12:12:32	epa_auto_trends	MY2024 PHEV share derived 2.5% vs Table 4.2 2.5%
+2026-12-15T12:12:32	epa_auto_trends	MY2024 HEV share derived 14.8% vs Table 4.2 14.8%
+2026-12-15T12:12:44	epa_auto_trends	wrote 634 observations to epa_auto_trends.csv.gz
+2026-12-15T12:13:47	acs_pums_ind_occ	2005: 93 INDP codes, replicate weights no
+2026-12-15T12:14:02	census_trade_hs	download failed: codes_hs6_ch25_2016.json - Timeout was reached: [api.census.gov] SSL/TLS connection timeout
+2026-12-15T12:14:06	census_bds	national rows 18124, state rows 46920 (kept 4692), startup rows 18124
+2026-12-15T12:14:14	acs_pums_ind_occ	2005: 20/93 codes
+2026-12-15T12:14:43	acs_pums_ind_occ	2005: 40/93 codes
+2026-12-15T12:14:59	epa_auto_trends	MY2024 detail volume 14802850 vs Table 2.1 14799 thousand (gap 0.03%)
+2026-12-15T12:14:59	epa_auto_trends	MY2024 BEV share derived 7.2% vs Table 4.2 7.2%
+2026-12-15T12:14:59	epa_auto_trends	MY2024 PHEV share derived 2.5% vs Table 4.2 2.5%
+2026-12-15T12:14:59	epa_auto_trends	MY2024 HEV share derived 14.8% vs Table 4.2 14.8%
+2026-12-15T12:15:08	acs_pums_ind_occ	2005: 60/93 codes
+2026-12-15T12:15:18	epa_auto_trends	wrote 634 observations to epa_auto_trends.csv.gz
+2026-12-15T12:15:28	onet_db	wrote 294025 observations to onet_db.csv.gz
+2026-12-15T12:15:28	onet_db	O*NET 31.1 Database - December 2026 Release: 1016 occupations, 10 rating domains, 294025 observations
+2026-12-15T12:15:36	acs_pums_ind_occ	2005: 80/93 codes
+2026-12-15T12:15:41	census_trade_hs	download failed: codes_hs6_ch25_2016.json - Timeout was reached: [api.census.gov] SSL/TLS connection timeout
+2026-12-15T12:16:02	census_bds	wrote 601956 observations to census_bds.csv.gz
+2026-12-15T12:16:02	census_structure	done
+2026-12-15T12:16:07	acs_pums_ind_occ	2005: 233341 person records, 12162 cells
+2026-12-15T12:16:09	acs_pums_ind_occ	2008: 93 INDP codes, replicate weights no
+2026-12-15T12:16:33	acs_pums_ind_occ	2008: 20/93 codes
+2026-12-15T12:16:55	census_cbp	download failed: cbp_1998_county_pilot.json - HTTP 400
+2026-12-15T12:16:55	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-15T12:16:59	census_cbp	1998: 100230 national+state rows (32244 manufacturing), 0 county rows
+2026-12-15T12:17:00	acs_pums_ind_occ	2008: 40/93 codes
+2026-12-15T12:17:12	epa_auto_trends	MY2024 detail volume 14802850 vs Table 2.1 14799 thousand (gap 0.03%)
+2026-12-15T12:17:12	epa_auto_trends	MY2024 BEV share derived 7.2% vs Table 4.2 7.2%
+2026-12-15T12:17:12	epa_auto_trends	MY2024 PHEV share derived 2.5% vs Table 4.2 2.5%
+2026-12-15T12:17:12	epa_auto_trends	MY2024 HEV share derived 14.8% vs Table 4.2 14.8%
+2026-12-15T12:17:21	census_cbp	download failed: cbp_1999_county_pilot.json - HTTP 400
+2026-12-15T12:17:21	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-15T12:17:23	acs_pums_ind_occ	2008: 60/93 codes
+2026-12-15T12:17:23	census_cbp	1999: 100615 national+state rows (32480 manufacturing), 0 county rows
+2026-12-15T12:17:27	epa_auto_trends	wrote 634 observations to epa_auto_trends.csv.gz
+2026-12-15T12:17:41	census_cbp	download failed: cbp_2000_county_pilot.json - HTTP 400
+2026-12-15T12:17:41	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-15T12:17:43	census_cbp	2000: 100677 national+state rows (32543 manufacturing), 0 county rows
+2026-12-15T12:17:52	acs_pums_ind_occ	2008: 80/93 codes
+2026-12-15T12:18:03	census_cbp	download failed: cbp_2001_county_pilot.json - HTTP 400
+2026-12-15T12:18:03	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-15T12:18:05	census_cbp	2001: 100799 national+state rows (32556 manufacturing), 0 county rows
+2026-12-15T12:18:23	census_cbp	download failed: cbp_2002_county_pilot.json - HTTP 400
+2026-12-15T12:18:23	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-15T12:18:25	census_cbp	2002: 100579 national+state rows (32250 manufacturing), 0 county rows
+2026-12-15T12:18:32	acs_pums_ind_occ	2008: 242942 person records, 12138 cells
+2026-12-15T12:18:32	acs_pums_ind_occ	2010: 93 INDP codes, replicate weights no
+2026-12-15T12:18:43	census_cbp	download failed: cbp_2003_county_pilot.json - HTTP 400
+2026-12-15T12:18:43	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-15T12:18:45	census_cbp	2003: 101545 national+state rows (32244 manufacturing), 0 county rows
+2026-12-15T12:18:46	census_trade_hs	download failed: codes_hs6_ch25_2016.json - Timeout was reached: [api.census.gov] SSL/TLS connection timeout
+2026-12-15T12:19:00	acs_pums_ind_occ	2010: 20/93 codes
+2026-12-15T12:19:04	census_cbp	download failed: cbp_2004_county_pilot.json - HTTP 400
+2026-12-15T12:19:04	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-15T12:19:06	census_cbp	2004: 101433 national+state rows (32162 manufacturing), 0 county rows
+2026-12-15T12:19:10	bea_gdp_by_industry	21 tables, 81055 tidy rows, years 1997-2025
+2026-12-15T12:19:10	bea_io_summary	download failed: api_InputOutput_262.json - HTTP 503
+2026-12-15T12:19:23	census_cbp	download failed: cbp_2005_us.json - HTTP 500
+2026-12-15T12:19:23	census_cbp	no data: cbp_2005_us.json
+2026-12-15T12:19:24	acs_pums_ind_occ	2010: 40/93 codes
+2026-12-15T12:19:24	census_cbp	download failed: cbp_2005_state.json - HTTP 400
+2026-12-15T12:19:24	census_cbp	no data: cbp_2005_state.json
+2026-12-15T12:19:25	census_cbp	download failed: cbp_2005_county_pilot.json - HTTP 400
+2026-12-15T12:19:25	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-15T12:19:25	census_cbp	2005: 0 national+state rows (0 manufacturing), 0 county rows
+2026-12-15T12:19:37	bea_gdp_by_industry	validation: error duplicate_key 8497 duplicate observation_id || warning implausible_negative 564 negative values in count/value units
+2026-12-15T12:19:42	census_cbp	download failed: cbp_2006_us.json - HTTP 500
+2026-12-15T12:19:42	census_cbp	no data: cbp_2006_us.json
+2026-12-15T12:19:43	acs_pums_ind_occ	2010: 60/93 codes
+2026-12-15T12:19:52	bea_gdp_by_industry	wrote 81055 observations to bea_gdp_by_industry.csv.gz
+2026-12-15T12:19:59	census_cbp	download failed: cbp_2006_state.json - HTTP 500
+2026-12-15T12:19:59	census_cbp	no data: cbp_2006_state.json
+2026-12-15T12:20:00	census_cbp	download failed: cbp_2006_county_pilot.json - HTTP 400
+2026-12-15T12:20:00	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-15T12:20:00	census_cbp	2006: 0 national+state rows (0 manufacturing), 0 county rows
+2026-12-15T12:20:05	nber_ces	download failed: nberces5818v1_n2012.csv - Timeout was reached: [data.nber.org] Failed to connect to data.nber.org port 443 after 10019 ms: Timeout was reached
+2026-12-15T12:20:07	acs_pums_ind_occ	2010: 80/93 codes
+2026-12-15T12:20:21	census_cbp	download failed: cbp_2007_county_pilot.json - HTTP 400
+2026-12-15T12:20:21	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-15T12:20:23	census_cbp	2007: 103204 national+state rows (32605 manufacturing), 0 county rows
+2026-12-15T12:20:26	bls_oews	wrote 6415 observations to bls_oews.csv.gz
+2026-12-15T12:20:26	bls_oews	100 new API calls this run; 6415 observations (4767 reported)
+2026-12-15T12:20:35	acs_pums_ind_occ	2010: 219681 person records, 12096 cells
+2026-12-15T12:20:37	acs_pums_ind_occ	2012: 92 INDP codes, replicate weights no
+2026-12-15T12:20:42	census_trade_hs	download failed: codes_hs6_ch25_2016.json - Timeout was reached: [api.census.gov] SSL/TLS connection timeout
+2026-12-15T12:20:49	bea_underlying_gdp_by_industry	16 tables, 114115 tidy rows, years 1997-2025
+2026-12-15T12:20:50	census_cbp	download failed: cbp_2008_county_pilot.json - HTTP 400
+2026-12-15T12:20:50	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-15T12:20:53	census_cbp	2008: 105747 national+state rows (32860 manufacturing), 0 county rows
+2026-12-15T12:20:59	acs_pums_ind_occ	2012: 20/92 codes
+2026-12-15T12:21:02	census_asm	rows: industry 9395, state 48718, area2017 us 2592 / state 20846, bm2017 2608, bm2022 2592, product 32292
+2026-12-15T12:21:14	census_cbp	download failed: cbp_2009_county_pilot.json - HTTP 400
+2026-12-15T12:21:14	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-15T12:21:15	census_cbp	2009: 105447 national+state rows (32719 manufacturing), 0 county rows
+2026-12-15T12:21:28	acs_pums_ind_occ	2012: 40/92 codes
+2026-12-15T12:21:51	census_cbp	download failed: cbp_2010_county_pilot.json - HTTP 400
+2026-12-15T12:21:51	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-15T12:21:52	acs_pums_ind_occ	2012: 60/92 codes
+2026-12-15T12:21:54	census_cbp	2010: 105339 national+state rows (32666 manufacturing), 0 county rows
+2026-12-15T12:22:14	bea_underlying_gdp_by_industry	wrote 114115 observations to bea_underlying_gdp_by_industry.csv.gz
+2026-12-15T12:22:15	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6020000A.json - HTTP 404
+2026-12-15T12:22:16	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6020000B.json - HTTP 404
+2026-12-15T12:22:17	acs_pums_ind_occ	2012: 80/92 codes
+2026-12-15T12:22:17	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6020000C.json - HTTP 404
+2026-12-15T12:22:18	bea_nipa_industry_employment	BEA API error for NIPA_T6020000D.json - Error retrieving NIPA data. | 201 | Invalid TableName was requested.
+2026-12-15T12:22:19	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6030000A.json - HTTP 404
+2026-12-15T12:22:20	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6030000B.json - HTTP 404
+2026-12-15T12:22:21	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6030000C.json - HTTP 404
+2026-12-15T12:22:22	bea_nipa_industry_employment	BEA API error for NIPA_T6030000D.json - Error retrieving NIPA data. | 201 | Invalid TableName was requested.
+2026-12-15T12:22:22	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6040000A.json - HTTP 404
+2026-12-15T12:22:23	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6040000B.json - HTTP 404
+2026-12-15T12:22:24	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6040000C.json - HTTP 404
+2026-12-15T12:22:25	bea_nipa_industry_employment	BEA API error for NIPA_T6040000D.json - Error retrieving NIPA data. | 201 | Invalid TableName was requested.
+2026-12-15T12:22:26	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6050000A.json - HTTP 404
+2026-12-15T12:22:26	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6050000B.json - HTTP 404
+2026-12-15T12:22:27	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6050000C.json - HTTP 404
+2026-12-15T12:22:28	bea_nipa_industry_employment	BEA API error for NIPA_T6050000D.json - Error retrieving NIPA data. | 201 | Invalid TableName was requested.
+2026-12-15T12:22:29	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6060000A.json - HTTP 404
+2026-12-15T12:22:29	census_cbp	download failed: cbp_2011_county_pilot.json - HTTP 400
+2026-12-15T12:22:29	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-15T12:22:29	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6060000B.json - HTTP 404
+2026-12-15T12:22:30	bea_nipa_industry_employment	download failed: dbnomics_NIPA-T6060000C.json - HTTP 404
+2026-12-15T12:22:31	census_cbp	2011: 105381 national+state rows (32618 manufacturing), 0 county rows
+2026-12-15T12:22:36	bls_ip_via_fred	probing 298 candidate industries (L00)
+2026-12-15T12:22:38	bea_nipa_industry_employment	BEA API error for NIPA_T6060000D.json - Error retrieving NIPA data. | 201 | Invalid TableName was requested.
+2026-12-15T12:22:43	acs_pums_ind_occ	2012: 221561 person records, 11815 cells
+2026-12-15T12:22:45	acs_pums_ind_occ	2015: 92 INDP codes, replicate weights no
+2026-12-15T12:22:59	census_cbp	2012: 101809 national+state rows (29507 manufacturing), 8652 county rows
+2026-12-15T12:23:03	bls_ces	BLS API calls this run: 12
+2026-12-15T12:23:03	bls_ces	136 of 276 requested CES series returned data
+2026-12-15T12:23:07	acs_pums_ind_occ	2015: 20/92 codes
+2026-12-15T12:23:28	census_cbp	2013: 101682 national+state rows (29499 manufacturing), 8562 county rows
+2026-12-15T12:23:29	acs_pums_ind_occ	2015: 40/92 codes
+2026-12-15T12:23:37	bea_gdp_by_industry	21 tables, 72471 tidy rows, years 1997-2025
+2026-12-15T12:23:41	bls_ces	wrote 52854 observations to bls_ces.csv.gz
+2026-12-15T12:23:50	acs_pums_ind_occ	2015: 60/92 codes
+2026-12-15T12:24:02	census_cbp	2014: 101693 national+state rows (29544 manufacturing), 8504 county rows
+2026-12-15T12:24:06	bea_gdp_by_industry	validation: warning implausible_negative 282 negative values in count/value units
+2026-12-15T12:24:08	census_asm	wrote 1184895 observations to census_asm.csv.gz
+2026-12-15T12:24:08	census_structure	done
+2026-12-15T12:24:11	bea_gdp_by_industry	wrote 72471 observations to bea_gdp_by_industry.csv.gz
+2026-12-15T12:24:12	acs_pums_ind_occ	2015: 80/92 codes
+2026-12-15T12:24:34	census_cbp	2015: 101730 national+state rows (29552 manufacturing), 8465 county rows
+2026-12-15T12:24:36	bea_underlying_gdp_by_industry	16 tables, 114115 tidy rows, years 1997-2025
+2026-12-15T12:24:38	acs_pums_ind_occ	2015: 233626 person records, 11995 cells
+2026-12-15T12:24:40	acs_pums_ind_occ	2017: 92 INDP codes, replicate weights no
+2026-12-15T12:25:05	acs_pums_ind_occ	2017: 20/92 codes
+2026-12-15T12:25:06	census_cbp	2016: 101693 national+state rows (29478 manufacturing), 8366 county rows
+2026-12-15T12:25:09	bls_ces	BLS API calls this run: 12
+2026-12-15T12:25:10	bls_ces	148 of 288 requested CES series returned data
+2026-12-15T12:25:28	bea_underlying_gdp_by_industry	wrote 114115 observations to bea_underlying_gdp_by_industry.csv.gz
+2026-12-15T12:25:29	acs_pums_ind_occ	2017: 40/92 codes
+2026-12-15T12:25:36	census_cbp	2017: 90333 national+state rows (23229 manufacturing), 1869 county rows
+2026-12-15T12:25:31	uspto_patentsview	[1.3 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
+2026-12-15T12:25:39	bls_ces	wrote 57576 observations to bls_ces.csv.gz
+2026-12-15T12:25:49	acs_pums_ind_occ	2017: 60/92 codes
+2026-12-15T12:25:54	census_cbp	2018: 90189 national+state rows (23264 manufacturing), 1851 county rows
+2026-12-15T12:26:12	acs_pums_ind_occ	2017: 80/92 codes
+2026-12-15T12:26:34	acs_pums_ind_occ	2017: 241632 person records, 11906 cells
+2026-12-15T12:26:36	acs_pums_ind_occ	2019: 91 INDP codes, replicate weights no
+2026-12-15T12:26:44	uspto_patentsview	[2.5 min] filing dates matched: 8512784; last complete grant year 2025
+2026-12-15T12:26:52	bea_nipa_industry_employment	validation: warning implausible_negative 320 negative values in count/value units
+2026-12-15T12:26:54	bea_nipa_industry_employment	wrote 45742 observations to bea_nipa_industry_employment.csv.gz
+2026-12-15T12:27:00	bea_nipa_industry_employment	20 tables; editions A,B,C,D
+2026-12-15T12:29:48	bea_fixed_assets	wrote 182016 observations to bea_fixed_assets.csv.gz
+2026-12-15T12:29:55	bea_industry	line->GDP label concordance: 165 of 199 lines matched exactly
+2026-12-15T16:34:31	census_cbp	download failed: cbp_1998_county_pilot.json - HTTP 400
+2026-12-15T16:34:31	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-15T16:34:33	census_cbp	1998: 100230 national+state rows (32244 manufacturing), 0 county rows
+2026-12-15T16:34:39	census_cbp	download failed: cbp_1999_county_pilot.json - HTTP 400
+2026-12-15T16:34:39	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-15T16:34:41	census_cbp	1999: 100615 national+state rows (32480 manufacturing), 0 county rows
+2026-12-15T16:34:48	census_cbp	download failed: cbp_2000_county_pilot.json - HTTP 400
+2026-12-15T16:34:48	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-15T16:34:50	census_cbp	2000: 100677 national+state rows (32543 manufacturing), 0 county rows
+2026-12-15T16:34:57	acs_pums_ind_occ	2005: 93 INDP codes, replicate weights no
+2026-12-15T16:35:00	census_cbp	download failed: cbp_2001_county_pilot.json - HTTP 400
+2026-12-15T16:35:00	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-15T16:35:00	acs_pums_ind_occ	2005: 20/93 codes
+2026-12-15T16:35:02	census_cbp	2001: 100799 national+state rows (32556 manufacturing), 0 county rows
+2026-12-15T16:35:03	acs_pums_ind_occ	2005: 40/93 codes
+2026-12-15T16:35:06	acs_pums_ind_occ	2005: 60/93 codes
+2026-12-15T16:35:09	census_cbp	download failed: cbp_2002_county_pilot.json - HTTP 400
+2026-12-15T16:35:09	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-15T16:35:10	census_cbp	2002: 100579 national+state rows (32250 manufacturing), 0 county rows
+2026-12-15T16:35:10	acs_pums_ind_occ	2005: 80/93 codes
+2026-12-15T16:35:18	census_cbp	download failed: cbp_2003_county_pilot.json - HTTP 400
+2026-12-15T16:35:18	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-15T16:35:19	census_cbp	2003: 101545 national+state rows (32244 manufacturing), 0 county rows
+2026-12-15T16:35:21	acs_pums_ind_occ	2005: 233341 person records, 12162 cells
+2026-12-15T16:35:21	acs_pums_ind_occ	2008: 93 INDP codes, replicate weights no
+2026-12-15T16:35:23	acs_pums_ind_occ	2008: 20/93 codes
+2026-12-15T16:35:26	census_cbp	download failed: cbp_2004_county_pilot.json - HTTP 400
+2026-12-15T16:35:26	acs_pums_ind_occ	2008: 40/93 codes
+2026-12-15T16:35:26	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-15T16:35:27	census_cbp	2004: 101433 national+state rows (32162 manufacturing), 0 county rows
+2026-12-15T16:35:28	acs_pums_ind_occ	2008: 60/93 codes
+2026-12-15T16:35:32	acs_pums_ind_occ	2008: 80/93 codes
+2026-12-15T16:35:36	bls_ip_via_fred	probing 298 candidate industries (L00)
+2026-12-15T16:35:40	frb_g17_via_fred	probing 242 candidate series
+2026-12-15T16:35:42	acs_pums_ind_occ	2008: 242942 person records, 12138 cells
+2026-12-15T16:35:42	acs_pums_ind_occ	2010: 93 INDP codes, replicate weights no
+2026-12-15T16:35:44	census_cbp	download failed: cbp_2005_us.json - HTTP 500
+2026-12-15T16:35:44	census_cbp	no data: cbp_2005_us.json
+2026-12-15T16:35:45	acs_pums_ind_occ	2010: 20/93 codes
+2026-12-15T16:35:45	census_cbp	download failed: cbp_2005_state.json - HTTP 400
+2026-12-15T16:35:45	census_cbp	no data: cbp_2005_state.json
+2026-12-15T16:35:46	census_cbp	download failed: cbp_2005_county_pilot.json - HTTP 400
+2026-12-15T16:35:46	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-15T16:35:46	census_cbp	2005: 0 national+state rows (0 manufacturing), 0 county rows
+2026-12-15T16:35:47	acs_pums_ind_occ	2010: 40/93 codes
+2026-12-15T16:35:49	acs_pums_ind_occ	2010: 60/93 codes
+2026-12-15T16:35:53	acs_pums_ind_occ	2010: 80/93 codes
+2026-12-15T16:36:01	acs_pums_ind_occ	2010: 219681 person records, 12096 cells
+2026-12-15T16:36:01	acs_pums_ind_occ	2012: 92 INDP codes, replicate weights no
+2026-12-15T16:36:02	census_cbp	download failed: cbp_2006_us.json - HTTP 500
+2026-12-15T16:36:02	census_cbp	no data: cbp_2006_us.json
+2026-12-15T16:36:04	acs_pums_ind_occ	2012: 20/92 codes
+2026-12-15T16:36:06	acs_pums_ind_occ	2012: 40/92 codes
+2026-12-15T16:36:08	acs_pums_ind_occ	2012: 60/92 codes
+2026-12-15T16:36:11	acs_pums_ind_occ	2012: 80/92 codes
+2026-12-15T16:36:19	acs_pums_ind_occ	2012: 221561 person records, 11815 cells
+2026-12-15T16:36:19	acs_pums_ind_occ	2015: 92 INDP codes, replicate weights no
+2026-12-15T16:36:19	census_cbp	download failed: cbp_2006_state.json - HTTP 500
+2026-12-15T16:36:19	census_cbp	no data: cbp_2006_state.json
+2026-12-15T16:36:20	census_cbp	download failed: cbp_2006_county_pilot.json - HTTP 400
+2026-12-15T16:36:20	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-15T16:36:20	census_cbp	2006: 0 national+state rows (0 manufacturing), 0 county rows
+2026-12-15T16:36:21	acs_pums_ind_occ	2015: 20/92 codes
+2026-12-15T16:36:23	acs_pums_ind_occ	2015: 40/92 codes
+2026-12-15T16:36:26	acs_pums_ind_occ	2015: 60/92 codes
+2026-12-15T16:36:28	census_cbp	download failed: cbp_2007_county_pilot.json - HTTP 400
+2026-12-15T16:36:28	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-15T16:36:29	acs_pums_ind_occ	2015: 80/92 codes
+2026-12-15T16:36:30	census_cbp	2007: 103204 national+state rows (32605 manufacturing), 0 county rows
+2026-12-15T16:36:38	census_cbp	download failed: cbp_2008_county_pilot.json - HTTP 400
+2026-12-15T16:36:38	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-15T16:36:39	census_cbp	2008: 105747 national+state rows (32860 manufacturing), 0 county rows
+2026-12-15T16:36:40	acs_pums_ind_occ	2015: 233626 person records, 11995 cells
+2026-12-15T16:36:41	acs_pums_ind_occ	2017: 92 INDP codes, replicate weights no
+2026-12-15T16:36:44	acs_pums_ind_occ	2017: 20/92 codes
+2026-12-15T16:36:47	acs_pums_ind_occ	2017: 40/92 codes
+2026-12-15T16:36:48	census_cbp	download failed: cbp_2009_county_pilot.json - HTTP 400
+2026-12-15T16:36:48	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-15T16:36:49	census_cbp	2009: 105447 national+state rows (32719 manufacturing), 0 county rows
+2026-12-15T16:36:50	acs_pums_ind_occ	2017: 60/92 codes
+2026-12-15T16:36:54	acs_pums_ind_occ	2017: 80/92 codes
+2026-12-15T16:36:58	census_cbp	download failed: cbp_2010_county_pilot.json - HTTP 400
+2026-12-15T16:36:58	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-15T16:36:59	census_cbp	2010: 105339 national+state rows (32666 manufacturing), 0 county rows
+2026-12-15T16:37:06	acs_pums_ind_occ	2017: 241632 person records, 11906 cells
+2026-12-15T16:37:06	acs_pums_ind_occ	2019: 91 INDP codes, replicate weights no
+2026-12-15T16:37:09	uspto_patentsview	[1.4 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
+2026-12-15T16:37:23	acs_pums_ind_occ	2019: 20/91 codes
+2026-12-15T16:37:45	acs_pums_ind_occ	2019: 40/91 codes
+2026-12-15T16:37:49	census_cbp	download failed: cbp_1998_county_pilot.json - HTTP 400
+2026-12-15T16:37:49	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-15T16:38:01	census_cbp	1998: 100230 national+state rows (32244 manufacturing), 9368 county rows
+2026-12-15T16:38:07	acs_pums_ind_occ	2019: 60/91 codes
+2026-12-15T16:38:08	census_cbp	download failed: cbp_1999_county_pilot.json - HTTP 400
+2026-12-15T16:38:08	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-15T16:38:19	census_cbp	1999: 100615 national+state rows (32480 manufacturing), 9284 county rows
+2026-12-15T16:38:26	census_cbp	download failed: cbp_2000_county_pilot.json - HTTP 400
+2026-12-15T16:38:26	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-15T16:38:29	uspto_patentsview	[2.7 min] filing dates matched: 8512784; last complete grant year 2025
+2026-12-15T16:38:30	acs_pums_ind_occ	2019: 80/91 codes
+2026-12-15T16:38:36	census_cbp	2000: 100677 national+state rows (32543 manufacturing), 9170 county rows
+2026-12-15T16:38:43	census_cbp	download failed: cbp_2001_county_pilot.json - HTTP 400
+2026-12-15T16:38:43	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-15T16:38:53	census_cbp	2001: 100799 national+state rows (32556 manufacturing), 9075 county rows
+2026-12-15T16:38:53	acs_pums_ind_occ	2019: 250354 person records, 12841 cells
+2026-12-15T16:38:54	acs_pums_ind_occ	2021: 91 INDP codes, replicate weights no
+2026-12-15T16:38:59	census_cbp	download failed: cbp_2002_county_pilot.json - HTTP 400
+2026-12-15T16:38:59	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-15T16:39:08	census_cbp	2002: 100579 national+state rows (32250 manufacturing), 8953 county rows
+2026-12-15T16:39:14	census_cbp	download failed: cbp_2003_county_pilot.json - HTTP 400
+2026-12-15T16:39:14	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-15T16:39:24	census_cbp	2003: 101545 national+state rows (32244 manufacturing), 8951 county rows
+2026-12-15T16:39:30	census_cbp	download failed: cbp_2004_county_pilot.json - HTTP 400
+2026-12-15T16:39:30	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-15T16:39:39	census_cbp	2004: 101433 national+state rows (32162 manufacturing), 9012 county rows
+2026-12-15T16:39:47	acs_pums_ind_occ	2021: 20/91 codes
+2026-12-15T16:39:57	census_cbp	download failed: cbp_2005_us.json - HTTP 500
+2026-12-15T16:39:57	census_cbp	no data: cbp_2005_us.json
+2026-12-15T16:39:57	census_cbp	download failed: cbp_2005_state.json - HTTP 400
+2026-12-15T16:39:57	census_cbp	no data: cbp_2005_state.json
+2026-12-15T16:39:58	census_cbp	download failed: cbp_2005_county_pilot.json - HTTP 400
+2026-12-15T16:39:58	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-15T16:40:15	census_cbp	download failed: cbp_2005_county_pilot_g1.json - HTTP 500
+2026-12-15T16:40:15	census_cbp	no data: cbp_2005_county_pilot_g1.json
+2026-12-15T16:40:32	census_cbp	download failed: cbp_2005_county_pilot_g2.json - HTTP 500
+2026-12-15T16:40:32	census_cbp	no data: cbp_2005_county_pilot_g2.json
+2026-12-15T16:40:36	bea_gdp_by_industry	21 tables, 72471 tidy rows, years 1997-2025
+2026-12-15T16:40:40	acs_pums_ind_occ	2021: 40/91 codes
+2026-12-15T16:40:48	census_cbp	download failed: cbp_2005_county_pilot_g3.json - HTTP 500
+2026-12-15T16:40:48	census_cbp	no data: cbp_2005_county_pilot_g3.json
+2026-12-15T16:40:49	bea_gdp_by_industry	validation: warning implausible_negative 351 negative values in count/value units
+2026-12-15T16:40:53	bea_gdp_by_industry	wrote 72471 observations to bea_gdp_by_industry.csv.gz
+2026-12-15T16:41:05	census_cbp	download failed: cbp_2005_county_pilot_g4.json - HTTP 500
+2026-12-15T16:41:05	census_cbp	no data: cbp_2005_county_pilot_g4.json
+2026-12-15T16:41:16	bea_underlying_gdp_by_industry	16 tables, 114115 tidy rows, years 1997-2025
+2026-12-15T16:41:22	census_cbp	download failed: cbp_2005_county_pilot_g5.json - HTTP 500
+2026-12-15T16:41:22	census_cbp	no data: cbp_2005_county_pilot_g5.json
+2026-12-15T16:41:32	bea_underlying_gdp_by_industry	validation: warning implausible_negative 70 negative values in count/value units
+2026-12-15T16:41:32	acs_pums_ind_occ	2021: 60/91 codes
+2026-12-15T16:41:34	bea_underlying_gdp_by_industry	wrote 114115 observations to bea_underlying_gdp_by_industry.csv.gz
+2026-12-15T16:41:39	census_cbp	download failed: cbp_2005_county_pilot_g6.json - HTTP 500
+2026-12-15T16:41:39	census_cbp	no data: cbp_2005_county_pilot_g6.json
+2026-12-15T16:41:56	census_cbp	download failed: cbp_2005_county_pilot_g7.json - HTTP 500
+2026-12-15T16:41:56	census_cbp	no data: cbp_2005_county_pilot_g7.json
+2026-12-15T16:41:56	census_cbp	2005: 0 national+state rows (0 manufacturing), 0 county rows
+2026-12-15T16:42:00	bls_ip_via_fred	probing 298 candidate industries (L00)
+2026-12-15T16:42:07	bea_nipa_industry_employment	download failed: NIPA_T60700D.json - HTTP 503
+2026-12-15T16:42:11	bea_nipa_industry_employment	BEA API error for NIPA_T60800D.json - Error retrieving NIPA data. | 201 | Table was discontinued due to budget constraints. For more information: https://www.bea.gov/itable/discontinued-data-tables
+2026-12-15T16:42:12	census_cbp	download failed: cbp_2006_us.json - HTTP 500
+2026-12-15T16:42:12	census_cbp	no data: cbp_2006_us.json
+2026-12-15T16:42:16	bea_nipa_industry_employment	validation: warning implausible_negative 320 negative values in count/value units
+2026-12-15T16:42:21	bea_nipa_industry_employment	wrote 45742 observations to bea_nipa_industry_employment.csv.gz
+2026-12-15T16:42:21	frb_g17_via_fred	probing 242 candidate series
+2026-12-15T16:42:26	acs_pums_ind_occ	2021: 80/91 codes
+2026-12-15T16:42:29	census_cbp	download failed: cbp_2006_state.json - HTTP 500
+2026-12-15T16:42:29	census_cbp	no data: cbp_2006_state.json
+2026-12-15T16:42:30	census_cbp	download failed: cbp_2006_county_pilot.json - HTTP 400
+2026-12-15T16:42:30	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-15T16:42:30	bea_nipa_industry_employment	20 tables; editions A,B,C,D
+2026-12-15T16:42:47	census_cbp	download failed: cbp_2006_county_pilot_g1.json - HTTP 500
+2026-12-15T16:42:47	census_cbp	no data: cbp_2006_county_pilot_g1.json
+2026-12-15T16:43:04	census_cbp	download failed: cbp_2006_county_pilot_g2.json - HTTP 500
+2026-12-15T16:43:04	census_cbp	no data: cbp_2006_county_pilot_g2.json
+2026-12-15T16:43:07	acs_pums_ind_occ	2021: 248510 person records, 12987 cells
+2026-12-15T16:43:07	acs_pums_ind_occ	2023: 91 INDP codes, replicate weights yes
+2026-12-15T16:43:21	census_cbp	download failed: cbp_2006_county_pilot_g3.json - HTTP 500
+2026-12-15T16:43:21	census_cbp	no data: cbp_2006_county_pilot_g3.json
+2026-12-15T16:43:37	bea_fixed_assets	validation: warning implausible_negative 3 negative values in count/value units
+2026-12-15T16:43:37	census_cbp	download failed: cbp_2006_county_pilot_g4.json - HTTP 500
+2026-12-15T16:43:37	census_cbp	no data: cbp_2006_county_pilot_g4.json
+2026-12-15T16:43:41	bea_fixed_assets	wrote 182016 observations to bea_fixed_assets.csv.gz
+2026-12-15T16:43:48	bea_industry	line->GDP label concordance: 165 of 199 lines matched exactly
+2026-12-15T16:43:54	census_cbp	download failed: cbp_2006_county_pilot_g5.json - HTTP 500
+2026-12-15T16:43:54	census_cbp	no data: cbp_2006_county_pilot_g5.json
+2026-12-15T16:44:17	census_cbp	download failed: cbp_2006_county_pilot_g6.json - HTTP 500
+2026-12-15T16:44:17	census_cbp	no data: cbp_2006_county_pilot_g6.json
+2026-12-15T16:44:36	census_cbp	download failed: cbp_2006_county_pilot_g7.json - HTTP 500
+2026-12-15T16:44:36	census_cbp	no data: cbp_2006_county_pilot_g7.json
+2026-12-15T16:44:36	census_cbp	2006: 0 national+state rows (0 manufacturing), 0 county rows
+2026-12-15T16:44:44	census_cbp	download failed: cbp_2007_county_pilot.json - HTTP 400
+2026-12-15T16:44:44	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-15T16:44:53	census_cbp	2007: 103204 national+state rows (32605 manufacturing), 9078 county rows
+2026-12-15T16:45:02	census_cbp	download failed: cbp_2008_county_pilot.json - HTTP 400
+2026-12-15T16:45:02	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-15T16:45:02	bls_ip_via_fred	probing 298 candidate industries (L00)
+2026-12-15T16:45:15	census_cbp	2008: 105747 national+state rows (32860 manufacturing), 9105 county rows
+2026-12-15T16:45:23	census_cbp	download failed: cbp_2009_county_pilot.json - HTTP 400
+2026-12-15T16:45:23	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-15T16:45:36	census_cbp	2009: 105447 national+state rows (32719 manufacturing), 8759 county rows
+2026-12-15T16:45:44	census_cbp	download failed: cbp_2010_county_pilot.json - HTTP 400
+2026-12-15T16:45:44	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-15T16:45:54	census_cbp	2010: 105339 national+state rows (32666 manufacturing), 8686 county rows
+2026-12-15T16:46:01	census_cbp	download failed: cbp_2011_county_pilot.json - HTTP 400
+2026-12-15T16:46:01	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-15T16:46:12	census_cbp	2011: 105381 national+state rows (32618 manufacturing), 8562 county rows
+2026-12-15T16:46:21	census_cbp	2012: 101809 national+state rows (29507 manufacturing), 8652 county rows
+2026-12-15T16:46:29	census_cbp	2013: 101682 national+state rows (29499 manufacturing), 8562 county rows
+2026-12-15T16:46:37	census_cbp	2014: 101693 national+state rows (29544 manufacturing), 8504 county rows
+2026-12-15T16:46:40	bea_io_mne	downloads done (0.4 min)
+2026-12-15T16:46:41	acs_pums_ind_occ	2023: 20/91 codes
+2026-12-15T16:46:46	census_cbp	2015: 101730 national+state rows (29552 manufacturing), 8465 county rows
+2026-12-15T16:46:55	census_cbp	2016: 101693 national+state rows (29478 manufacturing), 8366 county rows
+2026-12-15T16:47:03	census_cbp	2017: 90333 national+state rows (23229 manufacturing), 1869 county rows
+2026-12-15T16:47:10	census_cbp	2018: 90189 national+state rows (23264 manufacturing), 1851 county rows
+2026-12-15T16:47:35	uspto_patentsview	[11.8 min] CPC subclass pairs: 18185601; in-scope CPC rows 6125361 on 1437893 patents
+2026-12-15T16:47:52	census_cbp	2019: 90220 national+state rows (23209 manufacturing), 1814 county rows
+2026-12-15T16:48:17	bea_io_mne	summary matrices parsed
+2026-12-15T16:48:34	census_cbp	2020: 90099 national+state rows (23092 manufacturing), 1782 county rows
+2026-12-15T16:48:52	census_cbp	2021: 90238 national+state rows (23088 manufacturing), 1768 county rows
+2026-12-15T16:48:59	bea_io_mne	detail matrices parsed
+2026-12-15T16:49:09	census_cbp	2022: 90379 national+state rows (23132 manufacturing), 1791 county rows
+2026-12-15T16:49:39	census_cbp	2023: 90215 national+state rows (22979 manufacturing), 1792 county rows
+2026-12-15T16:50:11	bea_io_mne	concordance: 816 rows, 663 BEA codes; quality ambiguous 332, exact 98, inferred 77, partial 309
+2026-12-15T16:50:12	acs_pums_ind_occ	2023: 40/91 codes
+2026-12-15T16:52:32	bea_io_mne	downloads done (0.5 min)
+2026-12-15T16:52:56	uspto_patentsview	[17.1 min] inventor rows: 22258463; share of inventors with unknown country 0.0071
+2026-12-15T16:53:46	acs_pums_ind_occ	2023: 60/91 codes
+2026-12-15T16:54:04	bea_io_mne	summary matrices parsed
+2026-12-15T16:54:52	bea_io_mne	detail matrices parsed
+2026-12-15T16:55:51	census_trade_hs	basket: 280 HS6 codes in 8 groups
+2026-12-15T16:56:44	bea_io_mne	concordance: 2023 rows, 663 BEA codes; quality ambiguous 114, exact 319, inferred 77, partial 1513
+2026-12-15T16:56:45	census_trade_naics	download failed: naics_exports_2013.json - HTTP 524
+2026-12-15T16:57:22	acs_pums_ind_occ	2023: 80/91 codes
+2026-12-15T16:57:24	bea_amne_inward	BEA API error for mne_inward_Industry_s9_own0.json - 1 | no data found
+2026-12-15T16:57:24	bea_io_mne	MNE: no data for Industry series 9
+2026-12-15T16:57:42	bea_amne_inward	BEA API error for mne_inward_Industry_s25_own0.json - 1 | no data found
+2026-12-15T16:57:42	bea_io_mne	MNE: no data for Industry series 25
+2026-12-15T16:59:01	frb_g17_via_fred	wrote 106360 observations to frb_g17_via_fred.csv.gz
+2026-12-15T16:59:22	census_cbp	wrote 3063696 observations to census_cbp.csv.gz
+2026-12-15T16:59:29	census_ecn	ecnbasic_2012_us: 386 manufacturing rows
+2026-12-15T16:59:35	bea_amne_inward	BEA API error for mne_inward_IndustryByCountry_s22.json - 1 | no data found
+2026-12-15T16:59:35	bea_io_mne	FDI position: no data for IndustryByCountry
+2026-12-15T16:59:56	bea_io_mne	MNE series names: 8=Employment; 7=Compensation of Employees; 6=Value Added (Gross Product); 14=Research and Development Expenditures; 4=Total Sales; 10=U.S. Exports of Goods; 12=U.S. Imports of Goods; 1=Total Assets; 22=Foreign Direct Investment Position in the United States on a Historical-Cost Basis
+2026-12-15T17:00:18	census_ecn	ecnbasic_2012_state: 22238 manufacturing rows
+2026-12-15T17:00:19	bea_io_summary	wrote 16354 observations to bea_io_summary.csv.gz
+2026-12-15T17:00:19	bea_io_mne	bea_io_summary: 16354 observations, 8 indicators
+2026-12-15T17:00:22	census_ecn	ecnbasic_2017_us: 648 manufacturing rows
+2026-12-15T17:00:29	bea_io_detail	wrote 59088 observations to bea_io_detail.csv.gz
+2026-12-15T17:00:29	bea_io_mne	bea_io_detail: 59088 observations, 49 indicators
+2026-12-15T17:00:33	cs_derived_bea_io	wrote 10913 observations to cs_derived_bea_io.csv.gz
+2026-12-15T17:00:33	bea_io_mne	cs_derived_bea_io: 10913 observations, 7 indicators
+2026-12-15T17:00:39	bea_amne_inward	wrote 160039 observations to bea_amne_inward.csv.gz
+2026-12-15T17:00:40	bea_io_mne	bea_amne_inward: 160039 observations, 9 indicators
+2026-12-15T17:00:40	bea_io_mne	done in 8.7 min
+2026-12-15T17:01:06	census_ecn	ecnbasic_2017_state: 21818 manufacturing rows
+2026-12-15T17:01:09	census_ecn	ecnbasic_2022_us: 630 manufacturing rows
+2026-12-15T17:01:23	acs_pums_ind_occ	2023: 267012 person records, 12710 cells
+2026-12-15T17:01:25	acs_pums_ind_occ	2024: 91 INDP codes, replicate weights yes
+2026-12-15T17:01:43	census_ecn	ecnbasic_2022_state: 21258 manufacturing rows
+2026-12-15T17:04:04	bea_io_mne	downloads done (0.5 min)
+2026-12-15T17:04:42	census_ecn	wrote 1261196 observations to census_ecn.csv.gz
+2026-12-15T17:04:42	census_structure	done
+2026-12-15T17:05:08	acs_pums_ind_occ	2024: 20/91 codes
+2026-12-15T17:05:11	census_cbp	download failed: cbp_1998_county_pilot.json - HTTP 400
+2026-12-15T17:05:11	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-15T17:05:15	census_cbp	1998: 100230 national+state rows (32244 manufacturing), 9368 county rows
+2026-12-15T17:05:22	census_cbp	download failed: cbp_1999_county_pilot.json - HTTP 400
+2026-12-15T17:05:22	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-15T17:05:25	census_cbp	1999: 100615 national+state rows (32480 manufacturing), 9284 county rows
+2026-12-15T17:05:34	census_cbp	download failed: cbp_2000_county_pilot.json - HTTP 400
+2026-12-15T17:05:34	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-15T17:05:37	census_cbp	2000: 100677 national+state rows (32543 manufacturing), 9170 county rows
+2026-12-15T17:05:37	bea_io_mne	summary matrices parsed
+2026-12-15T17:05:45	census_cbp	download failed: cbp_2001_county_pilot.json - HTTP 400
+2026-12-15T17:05:45	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-15T17:05:47	census_cbp	2001: 100799 national+state rows (32556 manufacturing), 9075 county rows
+2026-12-15T17:05:54	census_cbp	download failed: cbp_2002_county_pilot.json - HTTP 400
+2026-12-15T17:05:54	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-15T17:05:57	census_cbp	2002: 100579 national+state rows (32250 manufacturing), 8953 county rows
+2026-12-15T17:06:05	census_cbp	download failed: cbp_2003_county_pilot.json - HTTP 400
+2026-12-15T17:06:05	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-15T17:06:09	census_cbp	2003: 101545 national+state rows (32244 manufacturing), 8951 county rows
+2026-12-15T17:06:17	census_cbp	download failed: cbp_2004_county_pilot.json - HTTP 400
+2026-12-15T17:06:17	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-15T17:06:20	census_cbp	2004: 101433 national+state rows (32162 manufacturing), 9012 county rows
+2026-12-15T17:06:28	bea_io_mne	detail matrices parsed
+2026-12-15T17:06:40	census_cbp	download failed: cbp_2005_county_pilot.json - HTTP 400
+2026-12-15T17:06:40	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-15T17:06:50	census_cbp	2005: 103143 national+state rows (32627 manufacturing), 9041 county rows
+2026-12-15T17:07:10	census_cbp	download failed: cbp_2006_county_pilot.json - HTTP 400
+2026-12-15T17:07:10	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-15T17:07:20	census_cbp	2006: 103093 national+state rows (32568 manufacturing), 9017 county rows
+2026-12-15T17:07:28	census_cbp	download failed: cbp_2007_county_pilot.json - HTTP 400
+2026-12-15T17:07:28	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-15T17:07:31	census_cbp	2007: 103204 national+state rows (32605 manufacturing), 9078 county rows
+2026-12-15T17:07:41	census_trade_hs	validated 685534 observations, 0 issues
+2026-12-15T17:07:42	census_cbp	download failed: cbp_2008_county_pilot.json - HTTP 400
+2026-12-15T17:07:42	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-15T17:07:46	census_cbp	2008: 105747 national+state rows (32860 manufacturing), 9105 county rows
+2026-12-15T17:07:54	census_cbp	download failed: cbp_2009_county_pilot.json - HTTP 400
+2026-12-15T17:07:54	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-15T17:07:56	census_trade_hs	wrote 685534 observations to census_trade_hs.csv.gz
+2026-12-15T17:07:57	bea_io_mne	concordance: 2023 rows, 663 BEA codes; quality ambiguous 114, exact 319, inferred 77, partial 1513
+2026-12-15T17:07:58	census_cbp	2009: 105447 national+state rows (32719 manufacturing), 8759 county rows
+2026-12-15T17:08:05	census_cbp	download failed: cbp_2010_county_pilot.json - HTTP 400
+2026-12-15T17:08:05	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-15T17:08:08	census_cbp	2010: 105339 national+state rows (32666 manufacturing), 8686 county rows
+2026-12-15T17:08:16	census_cbp	download failed: cbp_2011_county_pilot.json - HTTP 400
+2026-12-15T17:08:16	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-15T17:08:18	census_cbp	2011: 105381 national+state rows (32618 manufacturing), 8562 county rows
+2026-12-15T17:08:28	census_cbp	2012: 101809 national+state rows (29507 manufacturing), 8652 county rows
+2026-12-15T17:08:38	census_cbp	2013: 101682 national+state rows (29499 manufacturing), 8562 county rows
+2026-12-15T17:08:46	acs_pums_ind_occ	2024: 40/91 codes
+2026-12-15T17:08:47	census_cbp	2014: 101693 national+state rows (29544 manufacturing), 8504 county rows
+2026-12-15T17:08:58	census_cbp	2015: 101730 national+state rows (29552 manufacturing), 8465 county rows
+2026-12-15T17:09:04	bea_amne_inward	BEA API error for mne_inward_IndustryByCountry_s22.json - 1 | no data found
+2026-12-15T17:09:04	bea_io_mne	FDI position: no data for IndustryByCountry
+2026-12-15T17:09:08	census_cbp	2016: 101693 national+state rows (29478 manufacturing), 8366 county rows
+2026-12-15T17:09:15	bea_io_mne	MNE series names: 8=Employment; 7=Compensation of Employees; 6=Value Added (Gross Product); 14=Research and Development Expenditures; 4=Total Sales; 10=U.S. Exports of Goods; 12=U.S. Imports of Goods; 1=Total Assets; 22=Foreign Direct Investment Position in the United States on a Historical-Cost Basis
+2026-12-15T17:09:16	census_cbp	2017: 90333 national+state rows (23229 manufacturing), 1869 county rows
+2026-12-15T17:09:24	census_cbp	2018: 90189 national+state rows (23264 manufacturing), 1851 county rows
+2026-12-15T17:09:29	bea_io_summary	wrote 16354 observations to bea_io_summary.csv.gz
+2026-12-15T17:09:29	bea_io_mne	bea_io_summary: 16354 observations, 8 indicators
+2026-12-15T17:09:34	bea_io_detail	wrote 59088 observations to bea_io_detail.csv.gz
+2026-12-15T17:09:34	bea_io_mne	bea_io_detail: 59088 observations, 49 indicators
+2026-12-15T17:09:34	census_cbp	2019: 90220 national+state rows (23209 manufacturing), 1814 county rows
+2026-12-15T17:09:36	cs_derived_bea_io	wrote 10859 observations to cs_derived_bea_io.csv.gz
+2026-12-15T17:09:36	bea_io_mne	cs_derived_bea_io: 10859 observations, 7 indicators
+2026-12-15T17:09:41	bea_amne_inward	wrote 177975 observations to bea_amne_inward.csv.gz
+2026-12-15T17:09:41	bea_io_mne	bea_amne_inward: 177975 observations, 9 indicators
+2026-12-15T17:09:41	bea_io_mne	done in 6.1 min
+2026-12-15T17:09:43	census_cbp	2020: 90099 national+state rows (23092 manufacturing), 1782 county rows
+2026-12-15T17:09:51	census_cbp	2021: 90238 national+state rows (23088 manufacturing), 1768 county rows
+2026-12-15T17:10:00	census_cbp	2022: 90379 national+state rows (23132 manufacturing), 1791 county rows
+2026-12-15T17:10:07	atlas_hs92	atlas: 993314 basket rows, 6755 country-years; file read in place: hs92_country_product_year_6.csv
+2026-12-15T17:10:09	census_cbp	2023: 90215 national+state rows (22979 manufacturing), 1792 county rows
+2026-12-15T17:11:00	uspto_patentsview	[35.2 min] counts built: subclass x grant year x country rows 575231
+2026-12-15T17:11:54	uspto_patentsview	[36.1 min] co-classification pairs: 245704
+2026-12-15T17:12:22	acs_pums_ind_occ	2024: 60/91 codes
+2026-12-15T17:13:32	atlas_hs92	validated 768431 observations, 0 issues
+2026-12-15T17:13:43	atlas_hs92	wrote 768431 observations to atlas_hs92.csv.gz
+2026-12-15T17:13:43	census_trade_hs	fetch_trade.R finished steps: atlas
+2026-12-15T17:16:22	acs_pums_ind_occ	2024: 80/91 codes
+2026-12-15T17:19:04	census_cbp	wrote 3346711 observations to census_cbp.csv.gz
+2026-12-15T17:19:41	census_asm	rows: industry 9395, state 48718, area2017 us 2592 / state 20846, bm2017 2608, bm2022 2592, product 32292
+2026-12-15T17:19:58	acs_pums_ind_occ	2024: 265111 person records, 12888 cells
+2026-12-15T17:20:48	bls_ip_via_fred	wrote 134801 observations to bls_ip_via_fred.csv.gz
+2026-12-15T17:21:21	acs_pums_ind_occ	wrote 617690 observations to acs_pums_ind_occ.csv.gz
+2026-12-15T17:21:35	census_asm	wrote 1184895 observations to census_asm.csv.gz
+2026-12-15T17:21:35	census_structure	done
+2026-12-15T17:21:44	acs_pums_ind_occ	concordances: 1719 IND->NAICS rows, 2249 OCC->SOC rows; observed codes missing: IND 0/460, OCC 0/1824
+2026-12-15T17:24:25	bls_ip_via_fred	probing 298 candidate industries (L00)
+2026-12-15T17:26:04	bls_ip_via_fred	wrote 134801 observations to bls_ip_via_fred.csv.gz
+2026-12-15T17:26:04	frb_g17_via_fred	probing 242 candidate series
+2026-12-15T17:28:13	frb_g17_via_fred	wrote 106360 observations to frb_g17_via_fred.csv.gz
+2026-12-15T17:28:17	bls_ces	BLS API calls this run: 0
+2026-12-15T17:28:17	bls_ces	148 of 288 requested CES series returned data
+2026-12-15T17:28:24	bls_ces	wrote 57576 observations to bls_ces.csv.gz
+2026-12-15T17:28:34	census_trade_naics	validated 235138 observations, 0 issues
+2026-12-15T17:28:36	census_trade_naics	wrote 235138 observations to census_trade_naics.csv.gz
+2026-12-15T17:28:36	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-15T17:28:45	uspto_patentsview	[53.0 min] patent-level in-scope table: 1437893
+2026-12-15T17:28:53	uspto_patentsview	[53.1 min] assignee tables written
+2026-12-15T17:32:18	census_trade_naics	validated 256620 observations, 0 issues
+2026-12-15T17:32:21	census_trade_naics	wrote 256620 observations to census_trade_naics.csv.gz
+2026-12-15T17:32:21	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-15T17:47:14	uspto_patentsview	[71.4 min] citations made by in-scope patents: 19720343 (cited id non-utility: 235357)
+2026-12-15T17:48:40	uspto_patentsview	[72.9 min] citation flow rows: 204794
+2026-12-15T17:50:35	uspto_patentsview	wrote 2347049 observations to uspto_patentsview.csv.gz
+2026-12-15T17:51:17	uspto_patentsview	[75.5 min] validation issues: 0
+2026-12-15T17:51:17	uspto_patentsview	[75.5 min] spot: utility grants 2023 = 312067; with CPC H01M 2023 = 5580; US-inventor fractional 2023 = 145804
+2026-12-15T17:51:17	uspto_patentsview	[75.5 min] done
+2026-12-15T17:54:17	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-15T17:54:17	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-16T07:26:07	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-16T07:26:07	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-16T09:00:57	atlas_hs92	atlas: 1069458 basket rows, 6755 country-years; file read in place: hs92_country_product_year_6.csv
+2026-12-16T09:06:53	atlas_hs92	validated 807431 observations, 0 issues
+2026-12-16T09:07:07	atlas_hs92	wrote 807431 observations to atlas_hs92.csv.gz
+2026-12-16T09:07:07	census_trade_hs	fetch_trade.R finished steps: atlas
+2026-12-16T09:09:47	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-16T09:09:47	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz

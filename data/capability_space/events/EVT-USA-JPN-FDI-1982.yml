@@ -1,0 +1,62 @@
+event_id: EVT-USA-JPN-FDI-1982
+name: "Japanese transplant assembly investment in the US (Honda Marysville 1982 onward)"
+geo_ids: [USA]
+counterpart_geo_ids: [JPN]
+event_types: [fdi_entry, joint_venture_mandate]
+policy_or_market_change: >-
+  Japanese automakers began assembling vehicles in the US, starting with Honda of America Manufacturing in 1982,
+  followed by Nissan (light trucks 1983, cars 1985), the GM-Toyota NUMMI joint venture (1984), Mazda (1987),
+  Toyota's own plant and Mitsubishi-Chrysler's Diamond-Star (1988) and Subaru-Isuzu (end of 1989). US production
+  by Japanese manufacturers grew from a token start in 1982 to close to 2 million vehicles by 1995 and exceeded
+  their car exports to the US for the first time in 1993. The entry was partly a response to the VER, though Atsumi notes plans
+  pre-dated it.
+start_date: "1982"
+end_date: "1995"
+key_dates:
+  - {date: "1978", what: "Honda sets up Honda of America Manufacturing (HAM)", source: "Atsumi (2017), p. 90"}
+  - {date: "1982", what: "HAM (Honda) starts US production", source: "Atsumi (2017), p. 90 and Table 2"}
+  - {date: "1983", what: "Nissan (NMMC) starts light-truck production", source: "Atsumi (2017), p. 90"}
+  - {date: "1984", what: "NUMMI (GM-Toyota JV) starts passenger-car production", source: "Atsumi (2017), p. 90"}
+  - {date: "1987-09", what: "Mazda (MMUC) starts production, building Mazda and Ford cars", source: "Atsumi (2017), p. 91"}
+  - {date: "1988", what: "Diamond-Star Motors (Mitsubishi-Chrysler) starts production", source: "Atsumi (2017), p. 91"}
+  - {date: "1989", what: "Subaru-Isuzu Automotive starts production at the end of the year", source: "Atsumi (2017), p. 91"}
+  - {date: "1993", what: "Japanese-owned US production exceeds Japanese car exports to the US", source: "Atsumi (2017), p. 91 and Table 2"}
+affected_industries:
+  - {system: SIC, version: "1987", codes: ["3711", "3714"]}
+  - {system: NAICS, version: "2022", codes: ["336111", "336112", "3363"]}
+affected_products:
+  - {system: HS, version: "n/a", description: "Passenger cars and light trucks assembled in the US"}
+affected_firms: [Honda, Nissan, Toyota, Mazda, Mitsubishi, Subaru, Isuzu, General Motors, Ford, Chrysler]
+competition_measures:
+  - "US production by Japanese manufacturers, 1982-1995 [Atsumi 2017 Table 2; curated auto_hist.jpn_transplant_us_production; Ward's-derived series, cite-only: values kept local in the git-ignored data/capability_space/curated/restricted/auto_history_wards_atsumi2017.csv]."
+  - "Japanese car exports to the US, falling from their 1986 peak to 1995 [Atsumi 2017 Table 2; curated auto_hist.jpn_car_exports_to_us; local only, as above]."
+data_available:
+  - {dataset: "curated_auto_history (Ward's/JAMA via Atsumi 2017; local only, git-ignored)", coverage: "Transplant production 1982-1995; exports 1974-1995", pre_event: "1974-1981", post_event: "1982-1995", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "Curated US light-vehicle assembly plants (start year, owner, JV partners)", coverage: "current and historic plants", pre_event: "n/a", post_event: "plant start years", source_id_or_url: "data/capability_space/curated/us_light_vehicle_assembly_plants.csv", in_module: "yes"}
+  - {dataset: "Census County Business Patterns", coverage: "1998-2023 (NAICS); SIC-era CBP not in module", pre_event: "no", post_event: "late only", source_id_or_url: census_cbp, in_module: "yes"}
+  - {dataset: "Census LBD / CMF plant microdata", coverage: "plant-level 1976-", pre_event: "yes", post_event: "yes", source_id_or_url: "restricted (FSRDC)", in_module: "no"}
+  - {dataset: "USPTO PatentsView (inventor location x assignee)", coverage: "1976-2025", pre_event: "1976-1981", post_event: "1982-", source_id_or_url: uspto_patentsview, in_module: "yes"}
+treatment_groups: ["Counties/commuting zones receiving a transplant (OH, TN, KY, CA, IN, IL, MI)", "US parts suppliers that became transplant suppliers"]
+comparison_groups: ["Runner-up sites in each location decision (million-dollar-plant style)", "Counties with Big Three plants and no transplant"]
+potential_identification:
+  - {strategy: "Winner vs runner-up county DiD", why_might_fail: "Runner-up lists for 1980s auto plants are not systematically documented; sites chosen for non-union labour and existing Japanese clusters (Head, Ries and Swenson 1995)."}
+  - {strategy: "Supplier-level event study (entry into transplant supply chains)", why_might_fail: "Selection of suppliers by quality; restricted microdata needed."}
+  - {strategy: "Synthetic control for host states", why_might_fail: "Few treated units and multiple overlapping plants per state; other inward FDI at the same time."}
+confounders: ["VER (EVT-USA-JPN-VER-1981) driving location", "State incentive packages", "Right-to-work vs union status of sites", "Dollar movements after 1985", "Big Three restructuring and plant closures"]
+capability_mechanisms:
+  - {family: CAP-PRO, mechanism: "Transfer of lean production routines into US plants and JVs (NUMMI) - possible accumulation of US-located process capability; ownership-specific, may not diffuse."}
+  - {family: CAP-SCN, mechanism: "Formation of new supplier networks around transplants; supplier upgrading or displacement of incumbent suppliers."}
+  - {family: CAP-ORG, mechanism: "Work organisation and HR practices (MacDuffie 1995) as the capability transferred; contested whether transferable to brownfield union plants."}
+  - {family: CAP-SCL, mechanism: "US-located build and ramp capacity accumulated by foreign-owned firms."}
+existing_studies:
+  - {citation: "Head, K., Ries, J. and Swenson, D. (1995). Agglomeration benefits and location choice: Evidence from Japanese manufacturing investments in the United States. Journal of International Economics 38(3-4): 223-247.", study_id: head1995agglomeration}
+  - {citation: "MacDuffie, J. P. (1995). Human Resource Bundles and Manufacturing Performance. ILR Review 48(2): 197-221.", study_id: macduffie1995human}
+  - {citation: "Head, K. and Mayer, T. (2019). Brands in Motion: How Frictions Shape Multinational Production. American Economic Review 109(9): 3073-3124.", study_id: head2019brands}
+  - {citation: "Atsumi, T. (2017). A review of Japanese voluntary export restraint (VER) on automobiles. Meiji Gakuin University, no. 154.", study_id: null}
+suitability: causal_candidate
+suitability_reason: >-
+  Staggered plant openings with known dates and locations allow regional event studies of supplier and local
+  productivity spillovers. Locations were chosen (agglomeration, labour), entry was induced by the VER, and
+  plant-level outcome data are restricted, so causal claims need careful counterfactual site selection.
+sources:
+  - {citation: "Atsumi, T. (2017). A review of Japanese voluntary export restraint (VER) on automobiles. Meiji Gakuin University, Faculty of Economics, no. 154.", url: "https://econ.meijigakuin.ac.jp/research/publication/154-5.pdf", accessed: "2026-12-15"}

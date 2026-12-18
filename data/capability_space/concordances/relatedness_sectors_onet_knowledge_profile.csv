@@ -1,0 +1,29 @@
+sector_id,native_system,native_code,mapping_quality,note
+auto_vehicles,ACS_INDP_2022,3570,partial,INDP 3570 = NAICS 3361+3362+3363; one vector shared by auto_vehicles/auto_bodies/auto_parts (no within-auto pairs)
+auto_bodies,ACS_INDP_2022,3570,partial,INDP 3570 = NAICS 3361+3362+3363; one vector shared by auto_vehicles/auto_bodies/auto_parts (no within-auto pairs)
+auto_parts,ACS_INDP_2022,3570,partial,INDP 3570 = NAICS 3361+3362+3363; one vector shared by auto_vehicles/auto_bodies/auto_parts (no within-auto pairs)
+grid_equipment,ACS_INDP_2022,3490,partial,INDP 3490 = NAICS 3351+3353+3359 (lighting; electrical equipment; other electrical incl. batteries)
+electronic_components,ACS_INDP_2022,3390,partial,INDP 3390 = NAICS 3344+3346 (includes magnetic/optical media)
+computers_datacenter,ACS_INDP_2022,3365,exact,NAICS 3341
+instruments_controls,ACS_INDP_2022,3380,exact,NAICS 3345
+aerospace,ACS_INDP_2022,3580,exact,INDP 3580 (336411-336413) + 3590 (336414-336419) summed = NAICS 3364
+aerospace,ACS_INDP_2022,3590,exact,INDP 3580 (336411-336413) + 3590 (336414-336419) summed = NAICS 3364
+rail_equipment,ACS_INDP_2022,3670,exact,NAICS 3365
+ships_boats,ACS_INDP_2022,3680,exact,NAICS 3366
+ag_construction_mining_machinery,ACS_INDP_2022,3070,exact,INDP 3070 (33311) + 3080 (33312+33313) summed = NAICS 3331
+ag_construction_mining_machinery,ACS_INDP_2022,3080,exact,INDP 3070 (33311) + 3080 (33312+33313) summed = NAICS 3331
+metalworking_machinery,ACS_INDP_2022,3170,exact,NAICS 3335
+engines_turbines,ACS_INDP_2022,3180,exact,NAICS 3336
+boilers_nuclear_components,ACS_INDP_2022,2870,partial,INDP 2870 = NAICS 3323+3324 (architectural/structural metals dominate)
+foundries,ACS_INDP_2022,2770,exact,NAICS 3315
+forging_stamping,ACS_INDP_2022,2780,exact,NAICS 3321
+machine_shops,ACS_INDP_2022,2880,exact,NAICS 3327
+plastics_products,ACS_INDP_2022,2370,exact,NAICS 3261
+iron_steel,ACS_INDP_2022,2670,partial,INDP 2670 = NAICS 3311+3312 (includes steel products from purchased steel)
+appliances,ACS_INDP_2022,3470,exact,NAICS 3352
+chemicals,ACS_INDP_2022,2170,exact,INDP 2170+2180+2190+2270+2280+2290 summed = NAICS 325
+chemicals,ACS_INDP_2022,2180,exact,INDP 2170+2180+2190+2270+2280+2290 summed = NAICS 325
+chemicals,ACS_INDP_2022,2190,exact,INDP 2170+2180+2190+2270+2280+2290 summed = NAICS 325
+chemicals,ACS_INDP_2022,2270,exact,INDP 2170+2180+2190+2270+2280+2290 summed = NAICS 325
+chemicals,ACS_INDP_2022,2280,exact,INDP 2170+2180+2190+2270+2280+2290 summed = NAICS 325
+chemicals,ACS_INDP_2022,2290,exact,INDP 2170+2180+2190+2270+2280+2290 summed = NAICS 325

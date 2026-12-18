@@ -1,0 +1,24 @@
+activity_id,name,description,vehicle_scope,osi_technology,aib_nodes,naics,hs6
+GPE-01,"Grid-scale inverter and converter design (PV, storage, HVDC/FACTS)",,not_vehicle,Electric Grid;Solar;Batteries,static-converters-and-inverters;power-electronics-components,335999;335311,850440;850490
+GPE-02,Power module and converter manufacturing,,not_vehicle,Electric Grid;Semiconductors,power-semiconductors;static-converters-and-inverters,334413;335999,854129;850440
+GPE-03,Transformer and magnetics manufacturing for converters,,not_vehicle,Electric Grid,transformers;grain-oriented-electrical-steel-goes,335311,850421;850422;850423;850431
+ACT-01,Vehicle architecture and product development,,both,Electric Vehicles,electric-and-plug-in-cars,336111;336112;541330,
+ACT-02,Body and chassis engineering,,both,,,336111;336112;33633;33634;33637,870710;870790;870830;870880
+ACT-03,"Stamping, casting, forging and machining",,both,,,33637;3315;3321;3327;33631;33635,870829;840991;848340
+ACT-04,"Precision tooling, dies and molds",,both,,,333514;333511;333517,848071;848041;820730;846229
+ACT-05,Conventional engines and transmissions,,ice,,,33631;33635;336310;336350,840734;840820;840991;840999;870840
+ACT-06,Electric motors and drivetrains,,ev,Electric Vehicles,electric-motors;motor-and-generator-parts;rare-earth-permanent-magnets;non-oriented-electrical-steel-ngo,335312;33632;33635,850132;850133;850134;850300;850511
+ACT-07,Power electronics and semiconductors,,ev,Electric Vehicles;Semiconductors;Electric Grid,power-semiconductors;static-converters-and-inverters;power-electronics-components;integrated-circuits,334413;33632;335999,854129;854121;850440;854231;854239
+ACT-08,Battery materials and components,,ev,Batteries,lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals;manganese-dioxide-emd;cathode-materials-and-precursors;synthetic-graphite-anode-grade;battery-materials-foil-electrolyte;accumulator-parts-and-separators,325180;331410;335911;326113,282520;283691;284190;380110;741011;760711
+ACT-09,Battery cell manufacturing,,ev,Batteries,li-ion-cells-and-packs,335911,850760
+ACT-10,Battery pack manufacturing and integration,,ev,Batteries;Electric Vehicles,li-ion-cells-and-packs,335911;33632;336390,850760;850790
+ACT-11,Battery management systems,,ev,Batteries;Electric Vehicles,li-ion-cells-and-packs;integrated-circuits,33632;334413,850790;854239
+ACT-12,Thermal management,,both,Electric Vehicles,ev-components,336390;3334,841520;870891
+ACT-13,Embedded software and vehicle controls,,both,Electric Vehicles,automatic-controllers;integrated-circuits,336111;33632;5112,854231;903289
+ACT-14,Industrial automation and robotics,,both,,,333249;333922;3361,847950;853710
+ACT-15,Manufacturing equipment,,both,Batteries;Semiconductors,semiconductor-manufacturing-equipment,3335;333249;333517,845710;846229;847989;851521;847950
+ACT-16,Final vehicle assembly,,both,Electric Vehicles,electric-and-plug-in-cars;electric-buses-trucks-and-tractors,336111;336112;336120,870322;870323;870324;870340;870360;870380
+ACT-17,"Testing, quality assurance and certification",,both,Electric Vehicles,,3361;541380,903180;902480
+ACT-18,Supplier development and coordination,,both,,,3361;3363,
+ACT-19,"Factory design, construction and production ramp-up",,both,Electric Vehicles;Batteries,,236210;541330;3361;335911,
+ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854912

@@ -1,0 +1,37 @@
+# Validation log
+
+Spot checks of module observations against independently published figures, made by the acquisition and diagnostic scripts' authors during the build (2026-12-15/16). A check passes when the module value equals the published figure up to rounding. Re-run the relevant fetcher's tests to repeat the structural checks; the figures below were compared by hand.
+
+| # | Source | Check | Module value | Reference | Result |
+|---|---|---|---|---|---|
+| 1 | `bea_gdp_by_industry` | Value added, motor vehicles, bodies and trailers, and parts (3361MV), 2022 | $167bn | BEA GDP by Industry interactive table, same vintage | pass |
+| 2 | `bls_ip_via_fred` | Labor productivity index, NAICS 3361, 2025 | 100.975 | FRED series IPUEN3361L000000000 | pass |
+| 3 | `census_cbp` | Michigan, NAICS 3361, employment, 2022 | 41,251 | CBP 2022 published table | pass |
+| 4 | `bls_oews` | Employment, NAICS 336100 (latest release) | 284,300 | OEWS industry-specific estimates | pass |
+| 5 | `bls_oews` | Mechanical engineers (17-2141) in 336100 | 4,330 | OEWS industry-specific estimates | pass |
+| 6 | `census_trade_hs` | US imports of HS 870380 (BEV), 2024; of which China | $22.81bn; $111M | Census USA Trade Online | pass |
+| 7 | `census_trade_hs` | US imports of HS 850760 (Li-ion), 2024; of which China | $23.61bn; $16.32bn | Census USA Trade Online | pass |
+| 8 | `census_ecn` | Manufacturing shipments, 2022 Economic Census | $7.049T | Economic Census 2022 core statistics | pass |
+| 9 | `acs_pums_ind_occ` | Manufacturing employment, 2023 | within 0.1% | ACS table C24030 (2023 1-year) | pass |
+| 10 | `uspto_patentsview` | Utility patent grants, 2023 | 312,067 | USPTO PatentsView totals (fetcher spot check in `qa/acquisition_log.tsv`; `qa/uspto_patentsview_validation.csv` holds only schema issues, none) | pass |
+| 11 | `cs_derived_bea_io` | Recomputed total requirements vs BEA-published, 2017 | a few percent lower | BEA 2026 total requirements table | documented difference: the recompute uses the 2024 make/use release (the one with a matching domestic table); vintages never mixed (`qa/bea_io_requirements_recompute.csv`, `F_production_network/F2_qa_recomputed_total_vs_api_2017.csv`) |
+| 12 | `bea_nipa_industry_employment` | NAICS 3361–3363 FTE vs SIC 1987 series, overlap years 1998–2000 | ratio 1.27–1.29 | Edition overlap (`A_industrial_transformation/A5_edition_overlaps.csv`) | documented: editions kept as separate segments, not spliced |
+| 13 | Diagnostics | Output decomposition residual (output − LP − hours) | < 1e-5 | identity | pass |
+
+## Structural validation (every build)
+
+`scripts/66_build_capability_space.R` validates each table against `config/capability_space/schema.yml` (types, required fields, vocabularies, foreign keys, primary keys) and checks every observation file for mixed units within an indicator, status/value agreement (a `reported` cell must have a value; a suppressed cell must not), period format, implausible negatives and unregistered indicators. Build of 2026-12-16: 0 errors, 5 warnings (see `COVERAGE_AND_QUALITY.md`).
+
+## Tests
+
+`tests/testthat/test-capability-space-*.R` cover the schema helpers, every fetcher's parsing functions on fixtures, and the diagnostic helpers. They use fixtures only and need no network or acquired data.
+
+## Licensed rows
+
+The 82 Ward's-derived values in `curated_auto_history` (via Atsumi 2017) may be cited but not redistributed. They are kept in the git-ignored `data/capability_space/curated/restricted/auto_history_wards_atsumi2017.csv`, and the G4 diagnostic outputs built from them are git-ignored too. The build reads the file when it is present.
+
+The battery-cell plant rows in `data/capability_space/curated/us_battery_cell_plants_ownership.csv` are kept in git (decision 2026-12-16). They are re-keyed from `outputs/portfolio/pilot_us/battery_chain/research/pipeline_plants.csv`, which is already tracked on main. That plant pipeline is built partly on GCIM Q4-2025. The module adds owner HQ, JV partners and technology licensing from company releases and news. It republishes no GCIM rows beyond what main already holds.
+
+## Credential hygiene
+
+BEA echoes the API UserID in responses. The BEA fetchers scrub it before writing raw files, and about 23 early raw files were scrubbed after the fact. No key is written to any committed file; keys are read from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`) through `cs_key()`.

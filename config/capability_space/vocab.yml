@@ -1,0 +1,79 @@
+# Industrial Capability Space controlled vocabularies. Every enumerated column in schema.yml points here.
+schema_version: "0.1.0"
+
+# The six concepts the module keeps apart (docs/capability_space/CONCEPTUAL_FRAMEWORK.md). Every indicator
+# says which one it measures; a capability observation is evidence ABOUT a capability, rarely of it.
+concept_dimensions: [activity, capability, performance, productivity, economic_value, economic_security]
+
+# How an observation was produced.
+evidence_type: [observed, derived, modeled, engineering_estimate, expert_assessed, curated_fact]
+
+# Observation status: a value is only interpretable with its status. zero is a reported 0; the others carry
+# NA in `value`. Never fill a missing or suppressed cell with 0.
+observation_status: [reported, zero, missing, suppressed, not_available, not_applicable, withheld_disclosure, estimated_by_source]
+
+# Quality flag on one observation (the source's own flags map onto these; keep the source flag in quality_note).
+quality_flag: [good, caution, poor, unknown]
+
+geo_level: [world, country, country_group, state, county, msa, commuting_zone, region_custom, firm, facility]
+
+period_type: [annual, quarterly, monthly, benchmark_year, multi_year_average, point_in_time]
+
+price_basis: [nominal, real_chained, real_constant, index, quantity, ratio, not_applicable]
+
+# Classification systems used in concordances and observations. Versions are separate columns.
+classification_systems: [NAICS, SIC, BEA_ISI, ISIC, NACE, HS, SITC, BEA_IO, BEA_GDP, SOC, ISCO, ONET_SOC, ONET_ELEMENT, CPC_PATENT, IPC, ACS_IND, ACS_OCC, CEN_PROD, AIB_NODE, OSI_TECH, NONE]
+
+# Concordance mapping quality (brief section 6C).
+mapping_quality: [exact, partial, inferred, ambiguous]
+
+# Capability application mapping (6B)
+requirement_nature: [design_knowledge, process_knowledge, production_equipment, skilled_labor, materials_knowledge, software_controls, testing_qualification, organizational_routine, infrastructure, supplier_network]
+essentiality: [essential, complementary, substitutable]
+# Is this capability shared between conventional and electric vehicles? (Output B; research hypotheses)
+ice_ev_relation: [shared, ev_increasing, ice_declining, ev_new, not_vehicle_specific]
+
+# Evidence status for capability-level claims (Output I and the mapping tables). Never a score.
+evidence_status: [measured, partially_evidenced, hypothesized, unknown, contested]
+
+# Confidence on a curated mapping or assessment.
+confidence: [high, medium, low]
+
+# Basis for a curated mapping.
+mapping_basis: [engineering_literature, official_classification_text, statistical_association, expert_judgement, company_disclosure, academic_study, government_report]
+
+# Granularity levels in the ontology.
+ontology_level: [family, capability, manifestation]
+
+# Empirical relationship types (6F). A finding in the Evidence Base links to one of these in
+# data/capability_space/literature/relationship_links.csv.
+relationship_types:
+  competition_innovation: "Product-market or import competition -> innovation (patents, R&D, new products)"
+  import_exposure_productivity: "Import exposure (final goods) -> productivity, exit, reallocation"
+  input_liberalization_productivity: "Cheaper or more varied imported inputs -> downstream productivity"
+  entry_incumbent_response: "Entry (domestic or foreign) -> incumbent innovation and productivity"
+  scale_capability_accumulation: "Domestic production scale -> capability accumulation"
+  exit_capability_depreciation: "Firm or industry exit -> capability depreciation and recovery"
+  fdi_supplier_productivity: "Foreign investment -> domestic supplier productivity (vertical spillovers)"
+  fdi_horizontal_spillover: "Foreign investment -> same-industry domestic firm productivity"
+  jv_technology_transfer: "Joint ventures / licensing -> technology transfer and quality upgrading"
+  worker_mobility_diffusion: "Worker mobility -> knowledge diffusion"
+  relatedness_diversification: "Capability relatedness -> industrial diversification"
+  clustering_productivity: "Agglomeration / clustering -> productivity"
+  learning_by_doing: "Cumulative production -> unit cost or labor requirement"
+  production_network_propagation: "Shocks and policies propagating through input-output networks"
+  industrial_policy_outcomes: "Industrial policy -> capability, productivity, entry"
+  absorptive_capacity: "Own R&D / capability -> ability to absorb external knowledge"
+
+# Causal credibility of a linked finding (simplified from the Evidence Base causal designation).
+causal_credibility: [credible_causal, plausibly_causal, structural_model, descriptive_correlation, qualitative, theoretical]
+
+external_validity: [high, moderate, low, very_low, unclear]
+
+# Competition / policy event registry (6G, section 10)
+event_types: [import_surge, trade_restriction, voluntary_export_restraint, tariff_change, trade_agreement, wto_accession, fdi_entry, fdi_requirement, joint_venture_mandate, subsidy_program, industry_exit, market_entry, technology_licensing, exchange_rate_shock, regulatory_change, ownership_change]
+event_suitability: [causal_candidate, descriptive_benchmark, neither, unclear]
+
+# Source access conditions (12)
+access: [open_bulk, open_api, api_key_free, registration_free, licensed_paid, restricted_microdata, not_accessed]
+redistribution: [open, cite_only, internal, unknown]

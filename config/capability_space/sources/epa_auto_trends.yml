@@ -1,0 +1,219 @@
+source:
+  source_id: epa_auto_trends
+  name: "The 2025 EPA Automotive Trends Report (EPA-420-R-26-001) and model-year detailed fuel economy and technology data"
+  publisher: "US Environmental Protection Agency, Office of Transportation and Air Quality"
+  url: "https://www.epa.gov/automotive-trends"
+  access: open_bulk
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US EPA (2026). The 2025 EPA Automotive Trends Report: Greenhouse Gas Emissions, Fuel Economy, and Technology since 1975. EPA-420-R-26-001, February 2026. Tables 2.1, 3.1, 3.3, 4.2; and Model Year 2024 Fuel Economy and Technology Data (CSV, posted 2026-05)."
+  acquisition_script: scripts/capability_space/fetch_epa_trends.R
+  coverage: "Light-duty vehicles produced for sale in the US. Fleet: model years 1975-2025 (2025 preliminary; Table 3.1 and 4.2 are 5-year steps before 2010). Manufacturer x powertrain x CAFE fleet production: model year 2024 only."
+  workstream: "WS6 physical manufacturing and product performance"
+  status: partial
+  notes: >-
+    'Production' is production for US sale, wherever built: it is NOT US assembly output and says nothing
+    about plant location or ownership. Manufacturer = NHTSA CAFE manufacturer for the model year (2024
+    definitions applied back in time by EPA; Stellantis = FCA US LLC in the CSV). The full annual series by
+    manufacturer and the 'detailed data' tables live only in EPA's Qlik app (edap.epa.gov), which has no
+    scriptable export, so this source is 'partial': report tables are parsed from the PDF with pdftools, and
+    the model-type CSV is aggregated. Powertrain for the CSV is derived (see R/capability_space/cs_epa_trends.R)
+    and reconciled in the script to Table 4.2 (BEV, PHEV, mild+strong hybrid within 0.2 pp) and Table 2.1
+    (total volume within 1%). Each edition revises all earlier model years; never mix vintages. Real-world
+    FE for EVs is in mpg-equivalent, so fleet FE moves with the BEV share, not only with engine efficiency.
+indicators:
+  - indicator_id: epa_trends.production
+    name: "Light-duty vehicles produced for US sale"
+    measures: "Model-year production volume of new light-duty vehicles for sale in the US (Table 2.1)."
+    does_not_measure: "US vehicle assembly; imports are included and US-built exports excluded."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand vehicles"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2024"
+    method: "As published, Table 2.1."
+    known_biases: "Model year, not calendar year."
+    intl_comparability: "None directly; national market concept."
+    evidence_type: observed
+  - indicator_id: epa_trends.real_world_fe
+    name: "Estimated real-world fuel economy, new fleet"
+    measures: "Production-weighted estimated real-world fuel economy (mpg; mpge for electric operation)."
+    does_not_measure: "Engine or powertrain efficiency at constant vehicle mix; manufacturing capability."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES, CAP-SYS]
+    unit: "mpg (real-world; mpge for EVs)"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2025 (2025 preliminary)"
+    method: "As published, Table 2.1."
+    known_biases: "Mixes efficiency gains with mix shifts (cars to trucks, ICE to BEV)."
+    intl_comparability: "Low: US test cycles and adjustment."
+    evidence_type: observed
+  - indicator_id: epa_trends.weight
+    name: "Average new-vehicle weight"
+    measures: "Production-weighted average inertia weight (Table 3.1)."
+    does_not_measure: "Lightweighting capability at constant size and content."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES]
+    unit: "lbs"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2025, 5-year steps before 2010"
+    method: "As published, Table 3.1."
+    known_biases: "Mix-driven (truck share, battery mass)."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.horsepower
+    name: "Average new-vehicle horsepower"
+    measures: "Production-weighted average rated horsepower (Table 3.1)."
+    does_not_measure: "Powertrain technology level on its own."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES]
+    unit: "hp"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2025, 5-year steps before 2010"
+    method: "As published, Table 3.1."
+    known_biases: "Mix-driven."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.zero_to_sixty
+    name: "Average 0-60 mph acceleration time"
+    measures: "EPA-estimated production-weighted 0-60 mph time (Table 3.1)."
+    does_not_measure: "Measured acceleration of each vehicle; EPA estimates it from power and weight."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES]
+    unit: "seconds"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1980-2025, 5-year steps before 2010"
+    method: "As published, Table 3.1."
+    known_biases: "Estimated, not measured."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.footprint
+    name: "Average vehicle footprint"
+    measures: "Production-weighted wheelbase x track width (Table 3.1)."
+    does_not_measure: "Capability."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "ft2"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2010-2025"
+    method: "As published, Table 3.1."
+    known_biases: "None noted."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.car_share
+    name: "Car share of production"
+    measures: "Share of production regulated as cars (Table 3.1)."
+    does_not_measure: "Body style as consumers see it; regulatory class definitions changed over time."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "percent of production"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2025, 5-year steps before 2010"
+    method: "As published, Table 3.1."
+    known_biases: "Regulatory class, not use."
+    intl_comparability: "None."
+    evidence_type: observed
+  - indicator_id: epa_trends.truck_share
+    name: "Truck share of production"
+    measures: "Share of production regulated as light trucks (Table 3.1)."
+    does_not_measure: "Body style as consumers see it."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "percent of production"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2025, 5-year steps before 2010"
+    method: "As published, Table 3.1."
+    known_biases: "Regulatory class, not use."
+    intl_comparability: "None."
+    evidence_type: observed
+  - indicator_id: epa_trends.powertrain_share
+    name: "Production share by powertrain"
+    measures: "Share of production by powertrain (classification_code powertrain:<type>; Table 4.2)."
+    does_not_measure: "Where powertrains or batteries were made, or who made them."
+    concept_dimension: activity
+    capability_dimensions: [CAP-SYS]
+    unit: "percent of production"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY1975-2025, 5-year steps before 2010"
+    method: "As published, Table 4.2. '-' published as none is stored as not_available."
+    known_biases: "Gasoline stop/start split starts 2012."
+    intl_comparability: "Moderate (definitions differ from IEA/EV Volumes)."
+    evidence_type: observed
+  - indicator_id: epa_trends.production_by_mfr_powertrain
+    name: "Production by CAFE manufacturer, powertrain and CAFE fleet"
+    measures: "Model-year production for US sale summed over model types; classification_code mfr:<CAFE manufacturer>|powertrain:<BEV|PHEV|HEV|ICE|FCEV>|cafe_fleet:<D|I|none>."
+    does_not_measure: "Assembly location. cafe_fleet D/I applies to passenger cars only and is a domestic-content (75%) test, not a plant location; light trucks are 'none'."
+    concept_dimension: activity
+    capability_dimensions: [CAP-SYS, CAP-SCL]
+    unit: "vehicles"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2024"
+    method: "Detailed CSV: Model_Type_Actual_Prod_Vol taken once per model type (CAFE mfr x compliance category x MODEL_TYPE_INDEX); powertrain derived from DRIVE_SOURCE, FUEL_USAGE and CHARGE_DEPLETING_FE_CALC_APPR (HEV includes mild hybrids). Reconciled to Tables 2.1 and 4.2 in the script."
+    known_biases: "Derived classification; total differs from Table 2.1 by under 0.1%."
+    intl_comparability: "None."
+    evidence_type: derived
+  - indicator_id: epa_trends.mfr_real_world_fe
+    name: "Manufacturer estimated real-world fuel economy, MY2024"
+    measures: "Table 3.3, classification_code mfr:<name>."
+    does_not_measure: "Efficiency at constant mix; Tesla is all-BEV (mpge)."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES, CAP-SYS]
+    unit: "mpg (real-world; mpge for EVs)"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2024"
+    method: "As published, Table 3.3."
+    known_biases: "Mix-driven."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.mfr_weight
+    name: "Manufacturer average weight, MY2024"
+    measures: "Table 3.3."
+    does_not_measure: "Lightweighting capability."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES]
+    unit: "lbs"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2024"
+    method: "As published, Table 3.3."
+    known_biases: "Mix-driven."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.mfr_horsepower
+    name: "Manufacturer average horsepower, MY2024"
+    measures: "Table 3.3."
+    does_not_measure: "Technology level."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES]
+    unit: "hp"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2024"
+    method: "As published, Table 3.3."
+    known_biases: "Mix-driven."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.mfr_zero_to_sixty
+    name: "Manufacturer average 0-60 time, MY2024"
+    measures: "Table 3.3 (EPA estimate)."
+    does_not_measure: "Measured acceleration."
+    concept_dimension: performance
+    capability_dimensions: [CAP-DES]
+    unit: "seconds"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2024"
+    method: "As published, Table 3.3."
+    known_biases: "Estimated."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: epa_trends.mfr_footprint
+    name: "Manufacturer average footprint, MY2024"
+    measures: "Table 3.3."
+    does_not_measure: "Capability."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "ft2"
+    geo_coverage: "USA (market)"
+    time_coverage: "MY2024"
+    method: "As published, Table 3.3."
+    known_biases: "None noted."
+    intl_comparability: "Low."
+    evidence_type: observed

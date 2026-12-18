@@ -1,0 +1,170 @@
+study:
+  study_id: levitt2013toward
+  title: "Toward an Understanding of Learning by Doing: Evidence from an Automobile Assembly Plant"
+  authors: ["Levitt, Steven D.", "List, John A.", "Syverson, Chad"]
+  year: 2013
+  journal_or_publisher: "Journal of Political Economy 121(4): 643-681"
+  doi: "10.1086/671137"
+  working_paper_id: "NBER w18017"
+  url: "https://s3.amazonaws.com/fieldexperiments-papers2/papers/00463.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 18017 (April 2012) - the version read (fieldexperiments.com copy)", url: "https://s3.amazonaws.com/fieldexperiments-papers2/papers/00463.pdf", relation: earlier_working_paper}
+  summary: >-
+    Uses station-by-car defect records from one assembly plant of a major automaker over a single model year that
+    followed a platform redesign, a line re-layout and a move to team production. Fits power-law learning curves of
+    average defects per car against cumulative output, tests for forgetting, and exploits two natural ramp-ups:
+    the start of a second shift and the launch of two further model variants. Defects fall very fast early in the
+    year; the second shift starts near the first shift's current quality, implying the knowledge is embodied in the
+    plant's physical and organisational capital rather than in individual workers; new variants restart learning and
+    temporarily raise defects on related variants. Outcome is quality (defects), not unit cost, because line speed
+    was demand-driven. A single plant, so magnitudes are illustrative rather than industry parameters.
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: [sequencing]
+  countries: [WLD]
+  technologies: [automotive]
+  study_period: "One model year (production weeks from about week 34 of year 1 to week 30 of year 2; plant and years not disclosed)"
+  funding_conflicts: "Data provided by the automaker; WP acknowledgements thank plant staff. No funding conflict stated in pages read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://s3.amazonaws.com/fieldexperiments-papers2/papers/00463.pdf"
+    - "https://api.crossref.org/works/10.1086/671137"
+    - "https://api.openalex.org/works/doi:10.1086/671137"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Bibliographic details from Crossref (JPE 121(4) 643-681, Aug 2013). Read NBER WP 18017 (April 2012): introduction pp. 3-5, Sections I and III (pp. 5-17), Table 1 (PDF p. 41). Plant location is not disclosed, so countries is WLD. Published JPE tables not read; WP numbers may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Learning curve is associational; time-trend and forgetting checks help separate experience from calendar time but line speed and experience co-move."}
+    identification_strategy: {rating: moderate, note: "Second-shift and variant launches give useful within-plant contrasts, not randomised."}
+    measurement_quality: {rating: high, note: "Census of defects by station and car from the plant's own quality system."}
+    counterfactual_credibility: {rating: moderate, note: "Comparisons are across shifts and variants within one plant."}
+    sample_coverage: {rating: low, note: "One plant, one model year."}
+    statistical_uncertainty: {rating: high, note: "Robust standard errors reported; learning rates precisely estimated."}
+    robustness: {rating: moderate, note: "Weekly vs daily data and forgetting specifications agree."}
+    external_validity: {rating: low, note: "Single plant after a redesign; authors note generalisability concerns common to the literature."}
+    transparency_reproducibility: {rating: low, note: "Proprietary data."}
+    conflicts_of_interest: {rating: moderate, note: "Data access depended on the firm; no specific conflict identified."}
+    neis_relevance: {rating: high, note: "Direct evidence on ramp-up learning in vehicle assembly and where production knowledge is stored."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "A plant willing to share data after a major reorganisation."}
+    policy_endogeneity: {level: not_applicable, note: "No policy."}
+    reverse_causality: {level: some_concerns, note: "Management raises line speed as quality improves, so output responds to learning."}
+    omitted_variables: {level: some_concerns, note: "Unobserved management interventions during ramp-up."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: low, note: "Heterogeneity across stations reported explicitly (top quintile >80 percent of defects)."}
+    spillovers_to_controls: {level: some_concerns, note: "Shifts share the plant, which is the point of the second-shift test."}
+    survivorship_bias: {level: not_applicable, note: "Single plant."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Power-law functional form; R2 high."}
+  us_applicability: {rating: moderate, note: "Mechanisms (fast early learning, knowledge embodied in plant organisation, variant launches as setbacks) bear on new US EV and battery plant ramp-ups; magnitudes do not transfer."}
+
+policy_cases: []
+
+findings:
+  - finding_id: levitt2013toward-f1
+    policy_case_id: ""
+    research_question: "How fast do new vehicle assembly operations learn, and is the learning tied to production experience or calendar time?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Defects per car fall more than 80 percent in the first eight weeks; the power-law learning elasticity of defects on cumulative output is about -0.28 to -0.30 (about an 18.8 percent fall in defect rates per doubling of output), and adding a time trend leaves learning intact, so improvement tracks production rather than time."
+    mechanism: "Cumulative production generates problem-solving at the few stations responsible for most defects."
+    conditions: "First model year after a platform redesign, line re-layout and switch to team production."
+    limitations: "Quality (defects), not unit cost; one plant; associational. outcome_id 'learning' is used because there is no quality outcome id."
+    design_features_tested: []
+    source_location: "NBER WP 18017, introduction p. 4; Section III pp. 10-12 incl. n. 10; Table 1 (PDF p. 41)"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: levitt2013toward-f2
+    policy_case_id: ""
+    research_question: "Is production knowledge embodied in workers or in the plant's physical and organisational capital?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "When a second shift starts nearly two months after the first, its defect rates are from the outset at or below the first shift's contemporaneous rates; learning is not restarted, which the authors read as knowledge embodied in the plant's physical or organisational capital rather than in specific workers."
+    mechanism: "Codified procedures, station fixes and team routines transfer across crews."
+    conditions: "Second shift drawn into an already-debugged line."
+    limitations: "Second-shift workers may include transfers from the first shift; single plant."
+    design_features_tested: []
+    source_location: "NBER WP 18017, introduction p. 4; Section III (shift-specific results, Table 2)"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: levitt2013toward-f3
+    policy_case_id: ""
+    research_question: "Do new product variants restart learning and disrupt existing production?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "New model variants start with much higher defect rates and their ramp-ups coincide with higher defects on the existing variant: almost 30 percent higher during Model 3's ramp-up and under 10 percent during Model 2's, with no significant spillover from Model 3 to the more distant Model 2."
+    mechanism: "Problem-solving resources are diverted to the new variant, most from its closest relative in product space."
+    conditions: "Shared-platform variants with variant-specific parts and procedures."
+    limitations: "Ramp-up windows are three to five weeks; associational. outcome_id 'productivity' used for quality (defect rates)."
+    design_features_tested: []
+    source_location: "NBER WP 18017, Section III pp. 16-17, Table 3"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: levitt2013toward-e1
+    finding_id: levitt2013toward-f1
+    outcome_measure: "Log average defects per car"
+    treatment_measure: "Log cumulative production (production experience)"
+    estimate: -0.284
+    unit: "power-law learning elasticity (weekly data)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.008
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "47 weeks"
+    estimation_method: "OLS power law, heteroskedasticity-robust SE"
+    specification: "Table 1 panel A col. 1 (no time trend); col. 2 with trend -0.329 (0.018); daily data col. 1 -0.301 (0.006), 224 days"
+    time_horizon: "One model year"
+    baseline: "Start of production after redesign"
+    geography: WLD
+    technology: automotive
+    transferability: "Single plant; quality not cost. Authors' footnote converts -0.3 to an 18.8 percent defect fall per doubling (progress ratio 0.812)."
+    source_location: "NBER WP 18017, Table 1 panel A col. 1 (PDF p. 41); text p. 10"
+    verification_status: draft_extraction
+  - estimate_id: levitt2013toward-e2
+    finding_id: levitt2013toward-f1
+    outcome_measure: "Weekly retention of the production-experience stock"
+    treatment_measure: "Perpetual-inventory experience with retention parameter"
+    estimate: 0.965
+    unit: "retention rate per week (1 minus forgetting)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.023
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "47 weeks"
+    estimation_method: "Nonlinear least squares"
+    specification: "Table 1 panel A col. 3 (daily data 0.985, s.e. 0.003)"
+    time_horizon: "One model year"
+    baseline: ""
+    geography: WLD
+    technology: automotive
+    transferability: "Authors note forgetting adds little fit relative to a time trend (pp. 11-12)."
+    source_location: "NBER WP 18017, Table 1 panel A col. 3 (PDF p. 41); text pp. 11-12"
+    verification_status: draft_extraction

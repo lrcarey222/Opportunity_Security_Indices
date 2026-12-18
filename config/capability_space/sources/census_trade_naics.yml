@@ -1,0 +1,118 @@
+source:
+  source_id: census_trade_naics
+  name: "US international trade in goods by NAICS-based product code and partner country (Census international trade API)"
+  publisher: "U.S. Census Bureau, Economic Indicators Division"
+  url: "https://api.census.gov/data/timeseries/intltrade/imports/naics"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "U.S. Census Bureau (2026). International Trade API, timeseries/intltrade/imports/naics and exports/naics, December year-to-date values. Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_trade.R
+  coverage: "USA x 2013-2025. Imports: all NAICS-based trade codes (levels NA2-NA6) x all Census partner codes. Exports: NAICS 33* x all partners, other codes (11, 21, 31, 32, 9x) world total only, because all-code x all-partner export queries time out (HTTP 524). Normalized file holds all of it; observations cover the module.yml industries."
+  workstream: "Trade and competition"
+  status: acquired
+  notes: >-
+    The NAICS codes are Census trade product codes assigned from HS10 / Schedule B via the Census
+    HS-NAICS concordance (commodity-based, not establishment-based): they line up with ASM/EC product
+    shipments by industry for import penetration, but some ASM industries have no trade counterpart.
+    Imports for consumption (CON_VAL_YR) are the conventional numerator/denominator component for import
+    penetration = imports / (shipments - exports + imports); the ratio itself is not computed here (to be
+    joined with Census ASM shipments). The full all-NAICS x all-partner table is in
+    outputs/capability_space/normalized/census_trade_naics/us_trade_naics_partner_all.csv.gz. The API
+    omits zero cells. NAICS version follows the codes observed in the API (2012-based to 2016, 2017-based
+    2017-2022, 2022-based from 2023; classification_version is set per year). Codes that changed:
+    336111 + 336112 -> 336110, 335911 (+335912) -> 335910, 333249 (+333244) -> 333248 from 2023; the
+    successors and the unchanged 5-digit parents (33611, 33591, 33324) are included as observations so a
+    continuous series exists. The 2017-based module codes end in 2022.
+indicators:
+  - indicator_id: trade_naics.imports_general
+    name: "US general imports by NAICS-based product code and partner"
+    measures: "Customs value of US general imports of goods classified to the NAICS product code, by country of origin."
+    does_not_measure: "Imports by the industry's establishments (it is a product classification); domestic content."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "As published (GEN_VAL_YR, December YTD)."
+    known_biases: "HS-to-NAICS assignment is one-to-one by HS10, so multi-industry products fall wholly in one NAICS."
+    intl_comparability: "US-specific classification."
+    evidence_type: observed
+  - indicator_id: trade_naics.imports_consumption
+    name: "US imports for consumption by NAICS-based product code and partner"
+    measures: "Customs value of goods entering US consumption, by NAICS product code and origin; the import component of import penetration."
+    does_not_measure: "Import penetration itself (needs domestic shipments)."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "As published (CON_VAL_YR, December YTD)."
+    known_biases: "As imports_general."
+    intl_comparability: "US-specific classification."
+    evidence_type: observed
+  - indicator_id: trade_naics.exports_total
+    name: "US total exports by NAICS-based product code and partner"
+    measures: "FAS value of US exports (domestic and foreign merchandise) by NAICS product code and destination; the export component of import penetration."
+    does_not_measure: "Exports of the industry's establishments; domestic-only exports."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "As published (ALL_VAL_YR, December YTD)."
+    known_biases: "Includes re-exports, which overstate exports in an apparent-consumption denominator."
+    intl_comparability: "US-specific classification."
+    evidence_type: observed
+  - indicator_id: trade_naics.import_share_partner
+    name: "Partner share of US imports for consumption by NAICS code"
+    measures: "Share (0-1) of CHN, JPN, KOR, MEX, CAN, DEU, EU27 in US imports for consumption of the NAICS code."
+    does_not_measure: "Market share in US consumption."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "share (0-1)"
+    geo_coverage: "USA x 7 partners"
+    time_coverage: "2013-2025"
+    method: "CON_VAL_YR(partner) / CON_VAL_YR(world)."
+    known_biases: "Transshipment, origin rules; EU aggregate includes GBR before 2020."
+    intl_comparability: "n/a"
+    evidence_type: derived
+  - indicator_id: trade_naics.import_source_hhi
+    name: "Source-country concentration of US imports by NAICS code (HHI, 0-1)"
+    measures: "HHI of partner-country shares of US imports for consumption of the NAICS code."
+    does_not_measure: "Firm concentration or supply risk by itself."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "index (0-1)"
+    geo_coverage: "USA"
+    time_coverage: "2013-2025"
+    method: "sum_c share_c^2 over country-level partners with positive imports."
+    known_biases: "Partner coding; groupings excluded."
+    intl_comparability: "n/a"
+    evidence_type: derived
+  - indicator_id: trade_naics.import_growth_yoy
+    name: "Year-on-year growth of US imports for consumption by NAICS code"
+    measures: "Fractional nominal change from the previous year in US imports for consumption (world)."
+    does_not_measure: "Volume growth."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "fraction"
+    geo_coverage: "USA"
+    time_coverage: "2014-2025"
+    method: "value_t / value_{t-1} - 1."
+    known_biases: "Nominal; concordance revisions in 2017 and 2022."
+    intl_comparability: "n/a"
+    evidence_type: derived
+  - indicator_id: trade_naics.trade_balance
+    name: "US trade balance by NAICS code and partner"
+    measures: "Total exports minus general imports for the world total and CHN, JPN, KOR, MEX, CAN, DEU, EU27."
+    does_not_measure: "Value-added balance or competitiveness."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x 8 partners"
+    time_coverage: "2013-2025"
+    method: "ALL_VAL_YR - GEN_VAL_YR; absent side = 0 when the other side exists."
+    known_biases: "FAS vs customs valuation; re-exports."
+    intl_comparability: "n/a"
+    evidence_type: derived

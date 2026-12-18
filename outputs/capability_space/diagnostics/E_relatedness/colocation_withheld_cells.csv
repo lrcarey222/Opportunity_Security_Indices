@@ -1,0 +1,10 @@
+sector_id,counties_in_universe,counties_all_years_withheld,counties_some_year_withheld,counties_positive_reported,sector_year_cells,withheld_cells,nonzero_reported_cells,source_id,indicator_id,classification
+aerospace,2068,358,579,107,10340,2314,347,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+auto_bodies,2068,589,927,149,10340,3754,463,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+auto_parts,2068,739,1224,382,10340,4907,1287,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+auto_vehicles,2068,161,289,11,10340,1076,29,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+batteries,2068,75,135,5,10340,509,14,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+grid_equipment,2068,512,763,178,10340,3204,623,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+metalworking_machinery,2068,670,938,152,10340,4033,484,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+motors_generators,2068,209,338,25,10340,1347,79,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+semiconductors,2068,141,330,56,10340,1110,169,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)

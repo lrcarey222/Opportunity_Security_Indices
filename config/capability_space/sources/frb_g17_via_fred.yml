@@ -1,0 +1,265 @@
+# Federal Reserve G.17 Industrial Production and Capacity Utilization, via FRED (productivity workstream).
+source:
+  source_id: frb_g17_via_fred
+  name: "Federal Reserve Statistical Release G.17, Industrial Production and Capacity Utilization (FRED mirror)"
+  publisher: "Board of Governors of the Federal Reserve System; distributed by Federal Reserve Bank of St. Louis (FRED)"
+  url: "https://fred.stlouisfed.org/graph/fredgraph.csv"
+  access: open_bulk
+  licence: "Public domain (Federal Reserve Board data); FRED terms of use for the mirror"
+  redistribution: open
+  citation: "Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization, retrieved from FRED, Federal Reserve Bank of St. Louis (series IPG<code>S/N, CAPUTLG<code>S, CAPG<code>S, IPMAN, MCUMFN, CUMFNS, MVA*, DAUPSA/DAUPNSA). Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_productivity.R
+  coverage: "USA national; monthly (IP from 1919/1939/1972 depending on series, to 2026-10/11); IP indexes (SA and NSA) for 45 manufacturing codes (all 3-digit manufacturing NAICS, total manufacturing and published 4- to 6-digit cells incl. 3361, 33611, 336111, 336112, 33612/336120, 3362, 3363, 3361-3363, 3364-3369, 3353, 3344, 3332, 3335, 3359); capacity and utilization for 27 codes; motor vehicle assemblies; domestic auto production."
+  workstream: "WS1 industrial structure and productivity"
+  status: acquired
+  notes: >-
+    242 candidate ids (IPG/CAPUTLG/CAPG x every 3-digit manufacturing code and the module industries, plus Fed
+    aggregates 3361T3 = NAICS 3361-3363 and 3364T9 = 3364-3369, plus named series) were probed one by one; 154
+    exist and are kept, each with its FRED title and units text in normalized/frb_g17_via_fred/series_meta.
+    classification_code is the NAICS 2017 code G.17 publishes (Fed aggregates written as ranges). Motor vehicle
+    assemblies are physical product counts, not an industry aggregate: they are coded to the NAICS industry that
+    assembles them (autos 336111, light trucks 336112, heavy and medium trucks 336120, totals 3361) for
+    convenience; read them as product quantities. DAUPSA/DAUPNSA (domestic auto production, thousands of units)
+    are BEA-published series on FRED, grouped here for convenience. IP and capacity indexes are 2022=100; the
+    Fed revises history annually. CUMFNS is the SIC-basis manufacturing utilization (longer history), MCUMFN the
+    NAICS basis. Capacity utilization for subindustries below 4 digits is not published.
+indicators:
+  - indicator_id: frb_g17.ip_index_sa
+    name: Industrial production index, SA
+    measures: Real output volume index of the industry (Fed G.17), seasonally adjusted.
+    does_not_measure: Productivity (no input side), value added or capability; volume
+      index built from physical product data and deflated shipments/production-worker
+      hours.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2022=100
+    geo_coverage: USA national
+    time_coverage: 1919-2026 monthly (start varies by industry)
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Some industries are estimated from production-worker hours with
+      productivity trends rather than physical output; annual revisions.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.ip_index_nsa
+    name: Industrial production index, NSA
+    measures: Real output volume index, not seasonally adjusted.
+    does_not_measure: Productivity (no input side), value added or capability; volume
+      index built from physical product data and deflated shipments/production-worker
+      hours.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2022=100
+    geo_coverage: USA national
+    time_coverage: 1919-2026 monthly (start varies)
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Some industries are estimated from production-worker hours with
+      productivity trends rather than physical output; annual revisions.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.capacity_utilization
+    name: Capacity utilization (NAICS basis)
+    measures: Output as a percent of sustainable maximum output (capacity).
+    does_not_measure: Efficiency or competitiveness; low utilization can reflect retooling,
+      strikes or demand, not lack of capability.
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent of capacity
+    geo_coverage: USA national
+    time_coverage: 1948-2026 monthly (start varies)
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Capacity estimates are partly trend-based; sensitive to how firms
+      report sustainable capacity.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.capacity_utilization_sic_basis
+    name: Capacity utilization, manufacturing (SIC basis)
+    measures: Manufacturing utilization on the older SIC definition (long history).
+    does_not_measure: As NAICS utilization; definitions differ.
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent of capacity
+    geo_coverage: USA national
+    time_coverage: 1948-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: SIC/NAICS boundary differences.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.capacity_index
+    name: Industrial capacity index
+    measures: Index of sustainable maximum output (capacity).
+    does_not_measure: Physical plant counts or nameplate capacity; it is an estimate
+      from surveys and trends.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2022=100
+    geo_coverage: USA national
+    time_coverage: 1948-2026 monthly (start varies)
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Partly trend-based.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_autos
+    name: 'Motor vehicle assemblies: autos'
+    measures: Number of passenger cars assembled in the US, seasonally adjusted annual
+      rate.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_light_trucks
+    name: 'Motor vehicle assemblies: light trucks'
+    measures: Number of light trucks (incl. SUVs, pickups, minivans) assembled in
+      the US, SAAR.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_heavy_medium_trucks
+    name: 'Motor vehicle assemblies: heavy and medium trucks'
+    measures: Number of heavy and medium trucks assembled in the US, SAAR.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_trucks
+    name: 'Motor vehicle assemblies: trucks'
+    measures: Number of trucks assembled in the US, SAAR.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_autos_light_trucks
+    name: 'Motor vehicle assemblies: autos and light trucks'
+    measures: Number of autos and light trucks assembled in the US, SAAR.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_total_sa
+    name: 'Motor vehicle assemblies: total, SA'
+    measures: Total motor vehicles assembled in the US, SAAR.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.assemblies_total_nsa
+    name: 'Motor vehicle assemblies: total, NSA'
+    measures: Total motor vehicles assembled in the US, not seasonally adjusted annual
+      rate.
+    does_not_measure: Value, content, powertrain (EV vs ICE) or domestic content;
+      foreign-owned transplants included.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million units, annual rate
+    geo_coverage: USA national
+    time_coverage: 1967-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: Counts assemblies by vehicle body type; light truck reclassification
+      shifted counts from autos over time.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.domestic_auto_production_sa
+    name: Domestic auto production, SA
+    measures: Domestic auto production (units), seasonally adjusted.
+    does_not_measure: Light trucks (cars only); content or value.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand units
+    geo_coverage: USA national
+    time_coverage: 1993-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: BEA series; definitions of autos exclude light trucks, which dominate
+      US production since 2010s.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+  - indicator_id: frb_g17.domestic_auto_production_nsa
+    name: Domestic auto production, NSA
+    measures: Domestic auto production (units), not seasonally adjusted.
+    does_not_measure: Light trucks (cars only); content or value.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand units
+    geo_coverage: USA national
+    time_coverage: 1993-2026 monthly
+    method: As published (FRED mirror of G.17 / BEA).
+    known_biases: BEA series; definitions of autos exclude light trucks, which dominate
+      US production since 2010s.
+    intl_comparability: Industrial production indexes exist for most OECD countries
+      (OECD MEI, Eurostat STS) but weighting and coverage differ; assemblies are US-specific
+      counts.
+    evidence_type: observed
+
