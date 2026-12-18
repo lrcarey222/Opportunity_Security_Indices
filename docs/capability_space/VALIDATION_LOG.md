@@ -17,6 +17,8 @@ Spot checks of module observations against independently published figures, made
 | 11 | `cs_derived_bea_io` | Recomputed total requirements vs BEA-published, 2017 | a few percent lower | BEA 2026 total requirements table | documented difference: the recompute uses the 2024 make/use release (the one with a matching domestic table); vintages never mixed (`qa/bea_io_requirements_recompute.csv`, `F_production_network/F2_qa_recomputed_total_vs_api_2017.csv`) |
 | 12 | `bea_nipa_industry_employment` | NAICS 3361–3363 FTE vs SIC 1987 series, overlap years 1998–2000 | ratio 1.27–1.29 | Edition overlap (`A_industrial_transformation/A5_edition_overlaps.csv`) | documented: editions kept as separate segments, not spliced |
 | 13 | Diagnostics | Output decomposition residual (output − LP − hours) | < 1e-5 | identity | pass |
+| 14 | `oecd_stan` | USA value added, ISIC C29, 2017 and 2022 (current USD) | $147.7bn; $154.3bn | Module `bea_gdp_by_industry` 3361MV: $159.1bn; $166.6bn | documented difference: STAN is about 7% lower in both years, and 2017–2022 growth agrees (+4.5% vs +4.7%). The gap is in compensation (−$6.5bn in 2017) and gross operating surplus (−$4.5bn); net production taxes differ by only $0.4bn, so valuation is not the explanation. This fits the C29 vs NAICS 3361–3363 boundary (`concordances/isic4_naics_stan.csv`) and the OECD's earlier national-accounts vintage. Use STAN for cross-country ratios and BEA for US levels |
+| 15 | `oecd_stan` | Korea, manufacturing (C) value added and employment, 2022 | KRW 616tn; 4.50M persons | Order of magnitude against Korea's GDP (manufacturing about a quarter) | plausibility only: no independent KOSIS figure checked (KOSIS not acquired) |
 
 ## Structural validation (every build)
 

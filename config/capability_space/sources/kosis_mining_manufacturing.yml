@@ -1,0 +1,40 @@
+# Statistics Korea Mining and Manufacturing Survey via KOSIS (Korea as a full second country; not acquired).
+source:
+  source_id: kosis_mining_manufacturing
+  name: "Mining and Manufacturing Survey (광업·제조업조사), Statistics Korea, via the KOSIS OpenAPI"
+  publisher: "Statistics Korea (KOSTAT)"
+  url: "https://kosis.kr/openapi/"
+  access: registration_free
+  licence: "KOSIS terms of use (Korea Open Government License type 1 for most KOSTAT tables: attribution); confirm per table"
+  redistribution: unknown
+  citation: "Statistics Korea, Mining and Manufacturing Survey, KOSIS. To be completed with table id and retrieval date."
+  acquisition_script: "not written (needs a KOSIS OpenAPI key; see notes)"
+  coverage: "Korea; establishments with 10+ workers; KSIC 10th revision to 5 digits (C30 motor vehicles, C28 electrical equipment, C26 electronic components); establishments, workers, shipments, value added, tangible fixed assets; annual."
+  workstream: "WS1 industrial structure (Korea extension, backlog #10)"
+  status: documented_not_acquired
+  notes: >-
+    Acquisition requirement: the KOSIS OpenAPI needs a free account and an apiKey issued at kosis.kr/openapi.
+    Store it in the environment as KOSIS_API_KEY (never in the repo), like the other module keys, and use the
+    module's user agent. Not attempted: registering an account is the user's decision. What it adds beyond
+    OECD STAN (acquired, oecd_stan): KSIC 5-digit detail inside motor vehicles and parts (e.g. 30121 passenger
+    cars, 303 parts subdivisions), batteries (28202 secondary batteries) and power-electronics-related classes,
+    establishment counts, and a Korean-classification check on STAN's estimated cells. Needed with it: a KSIC
+    10th revision to ISIC Rev. 4 concordance (Statistics Korea publishes classification linkage tables). Write it as
+    a concordance with mapping_quality per row; never relabel KSIC codes as ISIC or NAICS (EXTENDING.md). Note
+    the KSIC division numbering differs from ISIC: KSIC C30 is motor vehicles (ISIC C29) and KSIC C28 is
+    electrical equipment (ISIC C27). Table ids and variable codes are not listed here because they were not
+    verified against the live API; confirm them in KOSIS before writing the fetcher.
+indicators:
+  - indicator_id: kosis_mm.value_added
+    name: "Value added by KSIC class, establishments with 10+ workers (not acquired)"
+    measures: "Census value added (shipments less material, fuel, electricity and outsourced processing costs) by KSIC class."
+    does_not_measure: "National-accounts value added; establishments under 10 workers; capability."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "KRW million, current prices"
+    geo_coverage: "KOR"
+    time_coverage: "to confirm"
+    method: "Not acquired."
+    known_biases: "Census value added includes some purchased services; establishment-size cutoff."
+    intl_comparability: "Close to the US Economic Census / ASM concept, not to national accounts."
+    evidence_type: observed

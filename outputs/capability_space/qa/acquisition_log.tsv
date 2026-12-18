@@ -560,3 +560,43 @@
 2026-12-16T09:07:07	census_trade_hs	fetch_trade.R finished steps: atlas
 2026-12-16T09:09:47	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
 2026-12-16T09:09:47	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-16T21:00:31	oecd_stan	KOR: 36391 observations; C29 value added 1990-2023
+2026-12-16T21:00:38	oecd_stan	wrote 36391 observations to oecd_stan.csv.gz
+2026-12-16T21:13:59	oecd_stan	USA: 64652 observations; C29 value added 1990-2025
+2026-12-16T21:13:59	oecd_stan	KOR: 36391 observations; C29 value added 1990-2023
+2026-12-16T21:13:59	oecd_stan	JPN: 37832 observations; C29 value added 1990-2024
+2026-12-16T21:13:59	oecd_stan	DEU: 67141 observations; C29 value added 1991-2023
+2026-12-16T21:13:59	oecd_stan	MEX: 48620 observations; C29 value added 1990-2024
+2026-12-16T21:14:01	oecd_stan	CAN: 49859 observations; C29 value added 1990-2024
+2026-12-16T21:14:02	oecd_stan	FRA: 68831 observations; C29 value added 1990-2025
+2026-12-16T21:14:02	oecd_stan	ITA: 60289 observations; C29 value added 1990-2023
+2026-12-16T21:14:02	oecd_stan	ESP: 53329 observations; C29 value added 1993-2023
+2026-12-16T21:14:03	oecd_stan	GBR: 59621 observations; C29 value added 1990-2023
+2026-12-16T21:14:04	oecd_stan	CZE: 75006 observations; C29 value added 1990-2025
+2026-12-16T21:14:05	oecd_stan	SVK: 61704 observations; C29 value added 1993-2024
+2026-12-16T21:14:06	oecd_stan	HUN: 59921 observations; C29 value added 1991-2024
+2026-12-16T21:14:06	oecd_stan	POL: 51782 observations; C29 value added 1994-2024
+2026-12-16T21:14:06	oecd_stan	SWE: 63856 observations; C29 value added 1990-2023
+2026-12-16T21:14:48	oecd_stan	wrote 858834 observations to oecd_stan.csv.gz
+2026-12-16T21:16:03	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-16T21:16:04	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-17T08:59:44	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-17T08:59:44	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-17T09:20:40	oecd_stan	USA: 64652 observations; C29 value added 1990-2025
+2026-12-17T09:20:41	oecd_stan	KOR: 36391 observations; C29 value added 1990-2023
+2026-12-17T09:20:42	oecd_stan	JPN: 37832 observations; C29 value added 1990-2024
+2026-12-17T09:20:43	oecd_stan	DEU: 67141 observations; C29 value added 1991-2023
+2026-12-17T09:20:44	oecd_stan	MEX: 48620 observations; C29 value added 1990-2024
+2026-12-17T09:20:44	oecd_stan	CAN: 49859 observations; C29 value added 1990-2024
+2026-12-17T09:20:45	oecd_stan	FRA: 68831 observations; C29 value added 1990-2025
+2026-12-17T09:20:45	oecd_stan	ITA: 60289 observations; C29 value added 1990-2023
+2026-12-17T09:20:45	oecd_stan	ESP: 53329 observations; C29 value added 1993-2023
+2026-12-17T09:20:46	oecd_stan	GBR: 59621 observations; C29 value added 1990-2023
+2026-12-17T09:20:46	oecd_stan	CZE: 75006 observations; C29 value added 1990-2025
+2026-12-17T09:20:47	oecd_stan	SVK: 61704 observations; C29 value added 1993-2024
+2026-12-17T09:20:47	oecd_stan	HUN: 59921 observations; C29 value added 1991-2024
+2026-12-17T09:20:48	oecd_stan	POL: 51782 observations; C29 value added 1994-2024
+2026-12-17T09:20:48	oecd_stan	SWE: 63856 observations; C29 value added 1990-2023
+2026-12-17T09:21:16	oecd_stan	wrote 858834 observations to oecd_stan.csv.gz
+2026-12-17T09:22:12	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-17T09:22:12	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz

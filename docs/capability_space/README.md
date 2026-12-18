@@ -38,6 +38,7 @@ Rscript scripts/capability_space/fetch_acs_occupations.R
 Rscript scripts/capability_space/fetch_patents.R               # stages download/build/all; large
 Rscript scripts/capability_space/fetch_trade.R                 # --only=basket,hs,naics,atlas
 Rscript scripts/capability_space/fetch_epa_trends.R
+Rscript scripts/capability_space/fetch_oecd_stan.R             # 15 OECD countries; --countries=USA,KOR
 # 2. Evidence Base (new studies)
 Rscript scripts/50_build_evidence_base.R
 # 3. Compile and validate
@@ -47,7 +48,7 @@ Rscript scripts/67_capability_space_diagnostics.R
 Rscript scripts/68_capability_space_extensibility_demo.R
 ```
 
-API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 12.3M observations in about 50 minutes.
+API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 13.2M observations in about 50 minutes.
 
 ## Deliverables
 
