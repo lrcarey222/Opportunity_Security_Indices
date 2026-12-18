@@ -741,6 +741,25 @@ sources:
       - data/raw/capability_space/uspto_patentsview
     status: integrated
 
+  - source_id: oecd_stan
+    name: OECD STAN Database for Structural Analysis, 2025 edition (ISIC Rev. 4)
+    publisher: OECD Directorate for Science, Technology and Innovation
+    url: https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_STAN@DF_STAN_2025,1.0
+    licence: CC BY 4.0 (OECD data published from July 2024)
+    redistribution: open
+    retrieved: '2026-12-16'
+    coverage: 15 OECD auto-producing members; about 150 ISIC Rev. 4 activities and STAN aggregates; annual from
+      1990 to the latest reported year.
+    limitations: National currency or persons, so cross-country levels need PPPs that STAN does not carry; about a
+      third of kept values are OECD estimates (status estimated_by_source).
+    consumers:
+      - script:capability_space/fetch_oecd_stan.R
+      - script:66_build_capability_space.R
+      - script:68_capability_space_extensibility_demo.R
+    location:
+      - data/raw/capability_space/oecd_stan
+    status: integrated
+
   # --- Staged only on unmerged branches ----------------------------------------------------
 
   - source_id: wits_trains_tariffs

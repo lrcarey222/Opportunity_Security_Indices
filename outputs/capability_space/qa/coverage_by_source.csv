@@ -23,7 +23,9 @@ curated_mfg_performance,15,56,100,0,0,country/region_custom/state/world,1989,203
 curated_ownership,,,,,,,,,open_bulk,"Wikipedia text CC BY-SA 4.0 (facts extracted, attribution via source_url); GCIM-derived pipeline rows per that project's terms",cite_only,partial
 epa_auto_trends,15,634,88.8,0,11.2,country,1975,2025,open_bulk,Public domain (US Government work),open,partial
 frb_g17_via_fred,14,106360,100,0,0,country,1948,2026,open_bulk,Public domain (Federal Reserve Board data); FRED terms of use for the mirror,open,acquired
+kosis_mining_manufacturing,,,,,,,,,registration_free,KOSIS terms of use (Korea Open Government License type 1 for most KOSTAT tables: attribution); confirm per table,unknown,documented_not_acquired
 nber_ces,,,,,,,,,open_bulk,"Free for research use with citation (Becker, Gray and Marvakov 2021)",cite_only,documented_not_acquired
 oecd_patent_statistics,,,,,,,,,open_api,OECD terms (CC BY 4.0 for OECD data since 2024),cite_only,documented_not_acquired
+oecd_stan,16,858834,100,0,0,country,1990,2025,open_api,CC BY 4.0 (OECD data published from July 2024),open,acquired
 onet_db,11,294025,100,0,0,country,2004,2026,open_bulk,CC BY 4.0 (O*NET Resource Center licence); attribution required,open,acquired
 uspto_patentsview,3,2347049,100,0,0,country,1901,2025,api_key_free,PatentsView data are released under CC BY 4.0; underlying USPTO grant records are US Government works,cite_only,acquired
