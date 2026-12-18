@@ -80,6 +80,8 @@ compacts <- compacts[compacts$scenario == cfg$inputs$aib_scenario, , drop = FALS
 devpart <- if (file.exists(devpart_path)) as.data.frame(readRDS(devpart_path)) else { warning("no development-partnership table: ", devpart_path); NULL }
 evdir <- file.path(ref_dir, "partnership_evidence")
 ev <- rchr(file.path(evdir, "policy_evidence.csv"))
+# the statutory sources of the time-limited-authority caveats, cited on the caveat (config institution_caveats src)
+ev <- pm_add_caveat_evidence(ev, cfg[["institution_caveats"]])
 mech_bi <- rchr(file.path(evdir, "bilateral_mechanisms.csv"))
 mech_pl <- rchr(file.path(evdir, "plurilateral_mechanisms.csv"))
 # plurilateral bodies from their own file; the bilateral file adds the two-party channels among members

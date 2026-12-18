@@ -279,7 +279,8 @@ pm_group_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl, i
                                      c("rec_id", "node_label", "capability_owner", "destination", "investment_logic", "demand_case", "private_actors", "public_instrument", "additionality_label", "key_obstacle", "time_horizon"),
                                      c("ID", "Node", "Capital / capability owner", "Destination (AIB-ranked hosts)", "Logic", "Demand case", "Private actors (evidence)", "Public instrument", "Additionality", "Key obstacle", "Horizon")) else "_No node passes the investment rules._", "",
       "- [Inference] Additionality = mean of three named components: the market failure (chokepoint 1, capacity constraint 0.75, gap or emerging bottleneck 0.5, none 0), one minus existing commitments in the evidence layer (a committed project at the node is partial coverage, 0.5; an announced one 0.25) and one minus a working market (member buyers already take 30% or more of their imports of the node from member suppliers). It is **low** where there is no failure, or where the market already works and projects are committed.", "",
-      sprintf("- [Data] Public finance on each side: %s.", paste(sprintf("%s %s", nm1(mem), vapply(mem, function(i) { z <- inst_of(i, "finance"); if (length(z)) paste(z, collapse = ", ") else "none listed" }, character(1))), collapse = "; ")), "")
+      sprintf("- [Data] Public finance on each side: %s.%s", paste(sprintf("%s %s", nm1(mem), vapply(mem, function(i) { z <- inst_of(i, "finance"); if (length(z)) paste(z, collapse = ", ") else "none listed" }, character(1))), collapse = "; "),
+              pm_institution_caveats(unique(unlist(lapply(mem, inst_of, "finance"))), mem, cfg[["institution_caveats"]])), "")
 
   # ---- 8. Third-country ------------------------------------------------------------------------------------
   add("## 8. Third-Country and Development Cooperation", "")

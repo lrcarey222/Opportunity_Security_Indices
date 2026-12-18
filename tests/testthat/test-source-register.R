@@ -125,6 +125,27 @@ test_that("manifest entries accept the register fields and reject an unknown red
   expect_identical(row$consumers, "script:a.R; chart:b.R")
   expect_identical(row$location, "data/raw/x.csv")
   expect_identical(row$status, "integrated")
+
+  # A manifest entry may override its register status (a superseded input still read by the pipeline).
+  a <- normalize_raw_input_entry(list(path = "old.csv", source_type = "manual", status = "archived"))
+  expect_identical(source_register_from_manifest(list(a))$status, "archived")
+})
+
+test_that("the register carries the ETP 2026, module and QC-only BNEF rows and the filled IEA licences", {
+  sr_load()
+  reg <- build_source_register(sr_repo_root())
+  row <- function(id) reg[reg$source_id == id, , drop = FALSE]
+  expect_identical(row("iea_etp_2026")$licence, "CC BY 4.0 (stated on every report page); cite IEA (2026), Energy Technology Perspectives 2026")
+  expect_identical(row("iea_cleantech_midstream")$status, "archived")
+  for (id in c("institutional_atlas", "evidence_base")) expect_identical(row(id)$status, "integrated")
+  for (id in c("bnef_nacelle_db", "bnef_battery_outlook", "bnef_us_solar_capacity")) {
+    expect_identical(row(id)$licence, "BloombergNEF subscription; QC only, not shipped")
+    expect_identical(row(id)$redistribution, "internal")
+  }
+  for (id in c("iea_clean_tech_guide", "iea_cleantech_midstream", "iea_ev_outlook", "iea_pams", "iea_relative_costs")) {
+    expect_false(is.na(row(id)$licence), info = id)
+  }
+  expect_match(row("gcim_investment_capacity")$published, "2026 Global CIM, Q4 2025 data", fixed = TRUE)
 })
 
 test_that("the committed register builds without errors and docs/source_register.csv is current", {

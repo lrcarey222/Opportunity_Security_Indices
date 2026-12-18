@@ -3,6 +3,7 @@
 // there, and a link to the full decomposition in the policy-strength lab. Shared by the Country and Sector cards.
 
 import { Link } from 'react-router';
+import { CAVEAT_KIND_LABEL, caveatsFor, policyCaveat } from '../content/policyCaveats.ts';
 import { stageDisplay } from '../lib/stages.ts';
 import { VERB_LABEL } from '../posture/grammar.ts';
 import type { Verb } from '../posture/contract.ts';
@@ -98,12 +99,22 @@ export function CellDetail({ cell, classes, set, iso3, country, measure = 'stren
             {cell.top.map((t) => (
               <li key={t.id}>
                 {t.name} <span className="text-xs text-paper-mute">(adds {fmt(t.s)} to strength, {fmt(t.i)} to intensity)</span>
+                {policyCaveat(t.id) && (
+                  <span className="ml-1 inline-block border hairline px-1 text-xs text-paper-mute" title={policyCaveat(t.id)?.text} data-testid={`caveat-chip-${t.id}`}>
+                    {policyCaveat(t.id)?.label}
+                  </span>
+                )}
               </li>
             ))}
           </ol>
         ) : (
           <p className="mt-1 text-sm text-paper-mute">No policy record reaches this step.</p>
         )}
+        {caveatsFor(cell.top.map((t) => t.id)).map((c) => (
+          <p key={c.label} className="mt-1 text-xs text-paper-mute" data-testid="detail-caveat">
+            <span className="text-paper-dim">{CAVEAT_KIND_LABEL[c.kind]} (checked {c.as_of}):</span> {c.text} Source: {c.source}.
+          </p>
+        ))}
       </div>
       <p className="text-xs text-paper-mute">
         <Link className="link" to={labPath(set, iso3, cell.tech, cell.stage)}>

@@ -97,6 +97,8 @@ imports <- imports[imports$reporter_iso %in% c(a, b, members), , drop = FALSE]
 devpart <- if (file.exists(devpart_path)) as.data.frame(readRDS(devpart_path)) else { warning("no development-partnership table: ", devpart_path); NULL }
 evdir <- file.path(ref_dir, "partnership_evidence")
 ev <- utils::read.csv(need_file(file.path(evdir, "policy_evidence.csv")), stringsAsFactors = FALSE, colClasses = "character")
+# the statutory sources of the time-limited-authority caveats, cited on the caveat (config institution_caveats src)
+ev <- pm_add_caveat_evidence(ev, cfg[["institution_caveats"]])
 mech <- utils::read.csv(need_file(file.path(evdir, "bilateral_mechanisms.csv")), stringsAsFactors = FALSE, colClasses = "character")
 mech <- mech[vapply(strsplit(mech$pair, "\\|"), function(z) all(c(a, b) %in% z), logical(1)), , drop = FALSE]
 # a plurilateral platform of more than three economies is not a bilateral mechanism: it neither covers a compact

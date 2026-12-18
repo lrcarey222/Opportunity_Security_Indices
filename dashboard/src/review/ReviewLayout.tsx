@@ -4,9 +4,9 @@
 // (useReviewCtx): the campaign, its cases, the profile, the assignments (review/assign.ts), the progress of each
 // case (v2 drafts, v1 drafts still read), where the rapid-fire round stands, the review mode and whether the
 // calibration screen was seen. The page head "Expert review" carries the reviewer's journey (owner decision,
-// 2026-12-07, docs/QC_UX_REVIEW.md "Rapid fire comes first"): the profile, the rapid-fire round (never a gate), the
-// one-minute calibration, the assigned cases. The page links: the reviewer's own pages first (Overview, Your
-// profile, Rapid fire, Your cases); the optional deeper work (methodology, a case we got wrong, the framework)
+// 2026-12-16, docs/QC_UX_REVIEW.md "Rapid fire after the cases"; it came first from 2026-12-07): the profile, the
+// one-minute calibration, the assigned cases, then the rapid-fire round (optional, never a gate). The page links: the
+// reviewer's own pages first (Overview, Your profile, Your cases, Rapid fire); the optional deeper work (methodology, a case we got wrong, the framework)
 // demoted to a quieter second row (the routes stay reachable; the admin dashboard is deliberately not linked).
 // No time per case is estimated or shown (owner decision, 2026-12-07: unlimited time per case). Drafts autosave
 // from the views on every change; the head offers to resume an unfinished case. The campaign is ?campaign=<id>
@@ -185,14 +185,18 @@ export interface PrimaryAction {
   caseId: string | null;
 }
 export const START_LABEL = 'Start the review';
-export const RAPID_LABEL = 'Start with rapid fire';
+export const RAPID_LABEL = 'Finish with rapid fire';
 export const RAPID_RESUME_LABEL = 'Resume rapid fire';
 export const PRIMARY_LABEL = 'Review your assigned cases';
 export const SUMMARY_LABEL = 'See your summary';
-/** The way on from the rapid-fire round (its end screen). */
+/** The way on from the rapid-fire round (its end screen) while assigned cases are still open. */
 export const CONTINUE_LABEL = 'Continue to your cases';
-/** The quiet link past the rapid-fire round (home page, rapid-fire page): rapid fire is never a gate for the cases. */
-export const SKIP_LABEL = 'Skip to your cases';
+/** The way on from the rapid-fire round once every assigned case is in. */
+export const RAPID_DONE_LABEL = 'See your summary';
+/** The quiet link past the rapid-fire round (home page, rapid-fire page): the round is optional, never a gate. */
+export const SKIP_LABEL = 'Skip it and see your summary';
+/** The rapid-fire page's quiet link while assigned cases are still open (the round comes after them). */
+export const BACK_TO_CASES_LABEL = 'Back to your cases';
 
 type JourneyCtx = Pick<ReviewCtx, 'profile' | 'statusOf' | 'nextCase' | 'allAssignedDone' | 'calibrationSeen' | 'carry'>;
 
@@ -212,19 +216,24 @@ export function casesAction(ctx: JourneyCtx): PrimaryAction {
 }
 
 /**
- * The primary action of the review home (owner decision 2026-12-07: rapid fire comes first): the profile; then the
- * rapid-fire round (resumed when one is under way) until the reviewer has sent a round or gone on to the cases
- * (rapid fire is never a gate: the home page offers SKIP_LABEL beside it); then casesAction: the calibration when
- * unread, the next open case, or the summary when every assigned case is in.
+ * The primary action of the review home (owner decision 2026-12-16: rapid fire after the cases): the profile; then
+ * casesAction (the calibration when unread, the next open case) until every assigned case is in; then the
+ * rapid-fire round (resumed when one is under way) unless a round was sent (it is optional: the home page offers
+ * SKIP_LABEL beside it); then the summary.
  */
 export function primaryAction(ctx: JourneyCtx & Partial<Pick<ReviewCtx, 'rapidFire' | 'anyCaseStarted'>>): PrimaryAction {
-  if (!ctx.profile) return casesAction(ctx);
+  if (!ctx.profile || !ctx.allAssignedDone) return casesAction(ctx);
   const rapid = ctx.rapidFire ?? 'not_started';
-  if (rapid !== 'submitted' && !ctx.anyCaseStarted && !ctx.allAssignedDone) {
+  if (rapid !== 'submitted') {
     const resume = rapid === 'in_progress';
     return { state: resume ? 'rapid_resume' : 'rapid', to: withQuery(REVIEW_PATH.rapid, ctx.carry), label: resume ? RAPID_RESUME_LABEL : RAPID_LABEL, caseId: null };
   }
   return casesAction(ctx);
+}
+
+/** The rapid-fire page's way on: back to the open cases, or the summary once every assigned case is in. */
+export function afterRapidLabel(ctx: JourneyCtx): string {
+  return casesAction(ctx).state === 'all_done' ? RAPID_DONE_LABEL : CONTINUE_LABEL;
 }
 
 interface Loaded {
@@ -272,8 +281,8 @@ function ModuleTitle() {
 export const REVIEW_LINKS: readonly { to: string; label: string; end?: boolean }[] = [
   { to: REVIEW_PATH.home, label: 'Overview', end: true },
   { to: REVIEW_PATH.profile, label: 'Your profile' },
-  { to: REVIEW_PATH.rapid, label: 'Rapid fire' },
   { to: REVIEW_PATH.cases, label: 'Your cases' },
+  { to: REVIEW_PATH.rapid, label: 'Rapid fire' },
 ];
 
 /** The optional deeper work, demoted to a second row (same names as the home page's "Want to go deeper?"). The
@@ -319,16 +328,16 @@ function Head({ ctx, children }: { ctx: Pick<ReviewCtx, 'carry'> | null; childre
   );
 }
 
-/** The journey indicator: profile, the rapid-fire round, the calibration screen, the assigned cases. The optional
- *  deeper work is not counted. */
+/** The journey indicator: profile, the calibration screen, the assigned cases, the rapid-fire round (optional). The
+ *  optional deeper work is not counted. */
 function Progress({ ctx }: { ctx: ReviewCtx }) {
   const required = ctx.assignments.filter((a) => !a.optional);
   const done = required.filter((a) => ctx.statusOf(a.case_id) === 'submitted').length;
   const steps: { label: string; state: string; done: boolean }[] = [
     { label: '1. Your profile', state: ctx.profile ? 'saved' : 'to do', done: !!ctx.profile },
-    { label: '2. Rapid fire', state: ctx.rapidFire === 'submitted' ? 'sent' : ctx.rapidFire === 'in_progress' ? 'in progress' : 'about 5 minutes', done: ctx.rapidFire === 'submitted' },
-    { label: '3. Before you start', state: ctx.calibrationSeen ? 'read' : 'one minute', done: ctx.calibrationSeen },
-    { label: '4. Your cases', state: ctx.profile ? `${done} of ${required.length} submitted` : 'after the profile', done: required.length > 0 && done === required.length },
+    { label: '2. Before you start', state: ctx.calibrationSeen ? 'read' : 'one minute', done: ctx.calibrationSeen },
+    { label: '3. Your cases', state: ctx.profile ? `${done} of ${required.length} submitted` : 'after the profile', done: required.length > 0 && done === required.length },
+    { label: '4. Rapid fire', state: ctx.rapidFire === 'submitted' ? 'sent' : ctx.rapidFire === 'in_progress' ? 'in progress' : 'optional, about 5 minutes', done: ctx.rapidFire === 'submitted' },
   ];
   return (
     <div className="mt-4 space-y-3" data-testid="review-progress">

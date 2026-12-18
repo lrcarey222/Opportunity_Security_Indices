@@ -39,6 +39,7 @@ import { Link, useSearchParams } from 'react-router';
 import { isProducingStage, stageDisplay } from '../lib/stages.ts';
 import { Term } from '../components/Term.tsx';
 import { CHOICE_DEFINITION, CONTROL_LAYER_NOTE, STRATEGY_STEP, WATCH_DEPLOYMENT_DEFINITION, WATCH_PROSE_LABEL } from '../content/vocabulary.ts';
+import { BNEF_DERIVED_NOTE } from '../content/licenceNotes.ts';
 import { POSTURE_TERMS } from './basis.tsx';
 import { cpClearsBar, DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
 import { cellKey, cellKeyParts, countryCells, countryNames, pct } from './derive.ts';
@@ -169,6 +170,8 @@ function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: No
           At Deployment &amp; Use, Need means how urgently the domestic energy system needs more of the technology (expected demand, policy and climate gaps, system
           requirements), not supply-chain vulnerability. The scenarios are not interchangeable.
         </p>
+        {/* once per drawer: the Position answer carries the note when Competitive Position families are shown */}
+        {!(d?.cpFamilies?.length) && <p className="mt-1 text-xs text-paper-mute" data-testid="drawer-bnef-note">{BNEF_DERIVED_NOTE}</p>}
       </>
     );
   }
@@ -321,6 +324,7 @@ function PositionAnswer({ cell, d, core, status }: { cell: PostureCell; d: NodeD
         {cell.evidence && <Row k="Evidence" v={EVIDENCE_LABEL[cell.evidence]} />}
       </dl>
       {tr && meta.momentum_through && <p className="mt-1 text-xs text-paper-mute">Data through {meta.momentum_through}.</p>}
+      {(d?.cpFamilies?.length ?? 0) > 0 && <p className="mt-1 text-xs text-paper-mute" data-testid="drawer-bnef-note">{BNEF_DERIVED_NOTE}</p>}
       <Pending status={status} />
     </>
   );

@@ -497,7 +497,10 @@ export interface RawValue extends Fv {
   /** short source name for the "(2024, UN Comtrade)" line */
   source_label: string | null;
   /** e.g. "production_assumed_zero", "eia_production", "eu_region_share" (additive 2026-10-14: the EU's regional
-   *  figure, copied to each EU member: IEA ETP 2035 manufacturing shares, IEA EV-region figures) */
+   *  figure, copied to each EU member: IEA Global EV Outlook 2026 EV-region figures and the IEA ETP 2026 electrolyser
+   *  share (Europe as one bloc). Until 2026-12 also the IEA ETP 2024 "Pipeline" manufacturing shares (cut-off June
+   *  2024, mislabelled "announced 2035"); those are now per-country GCIM current operational capacity shares (2025;
+   *  2026 Global CIM, Q4 2025 data)) */
   note: string | null;
   /** additive 2026-10-14: the note in plain words ("the EU's announced share, carried by each EU member"); absent
    *  when there is no note */

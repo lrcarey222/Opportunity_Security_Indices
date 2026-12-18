@@ -8,7 +8,7 @@
 //   Strategic /overview     entry + StrategicLayout + Overview + world atlas + engine worker
 //                           + data/manifest.json + the `initial` data chunks                    <= 3 MB
 //   Sector landing /sector  entry + SectorLayout + the Sector home view + sector manifest + meta <= 700 kB
-//   Sector profile          the landing + the profile view + facts                             <= 1.3 MB
+//   Sector profile          the landing + the profile view + facts                             <= 1.31 MB
 //   each sector chunk       meta 150 kB, facts 670 kB, trade 520 kB each, policy 250 kB,
 //                           policy-text 700 kB, series 900 kB, atlas 1.3 MB, dev 1.2 MB, fdi, climate and
 //                           climate-src 300 kB each
@@ -71,7 +71,10 @@ const LIMITS = {
   home: 400 * KB,
   strategic: 3 * MB,
   sectorLanding: 700 * KB,
-  sectorProfile: 1.3 * MB,
+  // 1.31 MB since 2026-12-18: the change layer (lazy change notes on the strategy card, the cell drawer's change block
+  // and NEIS link) adds 0.8 kB of code to this view; main reached 1330.7 kB of the 1331.2 kB limit with #433
+  // (measured 1331.5 kB with the change layer)
+  sectorProfile: 1.31 * MB,
   sectorData: 9 * MB,
   countryLanding: 700 * KB,
   // 2026-11-25 (usability pass): 900 -> 910 kB for the plain-language glossary text (why each term matters, the
