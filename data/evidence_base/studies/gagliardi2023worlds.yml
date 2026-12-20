@@ -1,0 +1,177 @@
+study:
+  study_id: gagliardi2023worlds
+  title: "The World's Rust Belts: The Heterogeneous Effects of Deindustrialization on 1,993 Cities in Six Countries"
+  authors: ["Gagliardi, Luisa", "Moretti, Enrico", "Serafinelli, Michel"]
+  year: 2023
+  journal_or_publisher: "NBER Working Paper Series"
+  doi: "10.3386/w31948"
+  working_paper_id: "NBER w31948"
+  url: "https://eml.berkeley.edu/~moretti/rust.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Revised draft dated December 2024 on the author's Berkeley page, the version read", url: "https://eml.berkeley.edu/~moretti/rust.pdf", relation: later_revision}
+    - {label: "SSRN preprint (2023), not read", url: "https://doi.org/10.2139/ssrn.4660275", relation: same_working_paper_other_series}
+  summary: "Harmonises decadal local-labour-market data for 1,993 cities in France, Germany (West), Great Britain, Italy, Japan and the United States and follows employment from each country's manufacturing-employment peak to 2010. Cities with a larger manufacturing share at the peak grew more slowly afterwards, most steeply in the US. Yet 34 percent of former manufacturing hubs (top tercile of manufacturing share) out-grew their national average, against only 17 percent in the US. The second half asks why: a higher initial college-graduate share predicts faster post-peak employment growth, with no difference before the peak; an instrument based on distance to historical colleges gives a larger coefficient. The gain works through human-capital-intensive services, not through retaining manufacturing. It is the broadest descriptive evidence on how often, and where, places recover from losing their industrial base; the college-share effect is plausibly but not cleanly causal."
+  research_designs: [descriptive_statistics, observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: [place_based, resilience]
+  countries: [USA, DEU, FRA, GBR, ITA, JPN]
+  technologies: [manufacturing_general]
+  study_period: "Each country's manufacturing-employment peak (about 1960s-1990s) to 2010; pre-trends up to two decades before peak"
+  funding_conflicts: "Serafinelli acknowledges UK Department for Business, Energy and Industrial Strategy support; Moretti acknowledges the Clausen Center (title-page footnote). No conflicts stated."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://eml.berkeley.edu/~moretti/rust.pdf", "https://api.openalex.org/works?search=The%20World%27s%20Rust%20Belts"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read the December 2024 revision in full text: abstract, introduction (pp. 1-4), Sections 3.1-3.2 (pp. 12-13), Tables 3, 5, 6, 8 (pp. 43, 45-46, 48). Page numbers are the draft's printed numbers. Working paper; numbers may change on publication. Found while searching for Feyrer, Sacerdote and Stern (2007), which could not be read (Project MUSE bot check)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Descriptive part is robust; college-share effect relies on an IV the authors say cannot fully rule out reverse causality or omitted variables."}
+    identification_strategy: {rating: moderate, note: "Distance to colleges existing 20-50 years before the peak; flat pre-trends by college share."}
+    measurement_quality: {rating: moderate, note: "Harmonised but country-specific local labour market definitions and industry codes."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual for the deindustrialisation shock itself; comparisons are relative to national means."}
+    sample_coverage: {rating: high, note: "All local labour markets in six large industrial countries."}
+    statistical_uncertainty: {rating: moderate, note: "IV coefficient 2.95 with SE 0.88; services estimate imprecise."}
+    robustness: {rating: moderate, note: "Stable across instrument lags and hub definitions; robust to high-tech manufacturing share."}
+    external_validity: {rating: high, note: "Six countries, decades of data."}
+    transparency_reproducibility: {rating: moderate, note: "Mostly public census data; harmonisation effort substantial."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Shows US manufacturing hubs recovered least often after losing industry."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "College location is not random."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: some_concerns, note: "Expected growth could attract graduates; addressed with historical-distance instrument."}
+    omitted_variables: {level: some_concerns, note: "Amenities correlated with colleges."}
+    pre_trend_violation: {level: low, note: "No difference in pre-peak growth by college share."}
+    anticipation_effects: {level: not_applicable, note: "Secular decline."}
+    treatment_heterogeneity: {level: high, note: "Recovery shares range from 0.17 (US) to 0.47 (Germany)."}
+    spillovers_to_controls: {level: unclear, note: "Cities within a country interact through migration."}
+    survivorship_bias: {level: low, note: "All cities included."}
+    publication_bias: {level: unclear, note: "Working paper."}
+    model_dependence: {level: low, note: "Linear growth regressions."}
+  us_applicability: {rating: high, note: "US cities included and singled out as the weakest recoverers; directly relevant to auto-dependent places facing EV-transition plant exits."}
+
+policy_cases: []
+
+findings:
+  - finding_id: gagliardi2023worlds-f1
+    policy_case_id: ""
+    research_question: "Do cities that depended most on manufacturing lose more total employment after national manufacturing peaks, and does the US differ?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "A higher manufacturing share at the national peak predicts slower subsequent total employment growth in all six countries; the slope is steepest in the US (-0.37, SE 0.09) versus a pooled -0.169 (SE 0.016). The country slopes for Germany (-0.09, SE 0.06) and Japan (-0.13, SE 0.14) are not statistically different from zero."
+    mechanism: "Larger labour-demand shock where manufacturing was more important."
+    conditions: "Decadal growth from each country's manufacturing peak to 2010, relative to the national mean."
+    limitations: "Associational; manufacturing decline is not separately instrumented."
+    design_features_tested: []
+    source_location: "Introduction p. 2; Section 3.1, p. 12; Figures 4a-4b"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gagliardi2023worlds-f2
+    policy_case_id: ""
+    research_question: "How often do former manufacturing hubs fully recover their employment after deindustrialisation?"
+    pillar: sectors
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "34 percent of former manufacturing hubs grew faster than their national mean after the peak (positive relative growth); the share is 0.47 in Germany and only 0.17 in the US, falling to about 0.06 in the US for the most manufacturing-intensive hubs."
+    mechanism: "Recovery is common but uneven; US hubs recover least often."
+    conditions: "Hubs = top tercile of manufacturing share at the country's peak year."
+    limitations: "Recovery measured by total employment, not by retained manufacturing capability or wages."
+    design_features_tested: []
+    source_location: "Table 3, col. 1 (p. 43); Table 4 (p. 44); text p. 13"
+    strategic_choices: [preserve, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gagliardi2023worlds-f3
+    policy_case_id: ""
+    research_question: "Does a stronger local skill base help cities recover after losing manufacturing?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "A one percentage point higher initial college share is associated with 2.95 percentage points faster decadal employment growth (IV); a one standard deviation higher share implies about 9.1 points faster growth per decade. Before the peak, high- and low-college cities grew alike."
+    mechanism: "Skilled workforces attract expanding human-capital-intensive services that more than offset factory job losses."
+    conditions: "Table 5 col. 8 pools four countries (Germany, Italy, UK, US): Japan lacks college-share data and France lacks the high-tech share control; columns without that control (N = 1,826) also include France. IV based on distance to historical colleges."
+    limitations: "Authors cannot fully exclude reverse causality or omitted amenities; the IV estimate (2.95) is more than twice the comparable OLS (1.22, Table 5 col. 4), and equality with OLS is rejected at the 10 percent level."
+    design_features_tested: []
+    source_location: "Table 5, col. 8 (p. 45); Table 7 (p. 47); introduction pp. 3-4"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gagliardi2023worlds-f4
+    policy_case_id: ""
+    research_question: "Does a higher skill base slow the loss of manufacturing jobs themselves?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "A higher college share does not slow manufacturing employment decline; if anything, OLS and IV coefficients on manufacturing employment growth are negative. Recovery comes from services, not retained manufacturing."
+    mechanism: "Reallocation out of manufacturing rather than preservation of the industrial base."
+    conditions: "Same sample; manufacturing employment growth as the outcome."
+    limitations: "OLS coefficients are all negative and significant, but the preferred IV (Table 8 col. 8) is -0.98 (SE 1.16), not significant, and col. 7 is also imprecise; the negative sign rests mainly on OLS, so treat as associational."
+    design_features_tested: []
+    source_location: "Table 8 (p. 48); introduction p. 4"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gagliardi2023worlds-e1
+    finding_id: gagliardi2023worlds-f2
+    outcome_measure: "Share of former manufacturing hubs with post-peak employment growth above the national mean (positive relative growth), United States"
+    treatment_measure: "Top-tercile manufacturing share at national manufacturing peak"
+    estimate: 0.172
+    unit: "share of hubs"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "US local labour markets in the hub tercile"
+    estimation_method: "Descriptive share"
+    specification: "Hubs = top tercile"
+    time_horizon: "US manufacturing peak to 2010"
+    baseline: "All-country share 0.340; Germany 0.472"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, col. 1 (p. 43)"
+    verification_status: draft_extraction
+  - estimate_id: gagliardi2023worlds-e2
+    finding_id: gagliardi2023worlds-f3
+    outcome_measure: "Mean decadal growth rate of total employment"
+    treatment_measure: "Initial college-educated share of the workforce (IV: log distance to college existing 20 years before peak)"
+    estimate: 2.95
+    unit: "growth-rate change per unit change in college share (1 pp share -> 2.95 pp faster decadal growth)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.88
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,478 cities (Germany, Italy, UK, US)"
+    estimation_method: "2SLS with country fixed effects and controls for manufacturing share, total employment, urban and high-tech share"
+    specification: "Table 5, column 8"
+    time_horizon: "Peak to 2010"
+    baseline: "Cities with lower college share"
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Pooled four countries (France and Japan not in this column); first-stage AP F about 30."
+    source_location: "Table 5, col. 8 (p. 45)"
+    verification_status: draft_extraction

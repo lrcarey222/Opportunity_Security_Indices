@@ -600,3 +600,372 @@
 2026-12-17T09:21:16	oecd_stan	wrote 858834 observations to oecd_stan.csv.gz
 2026-12-17T09:22:12	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
 2026-12-17T09:22:12	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-20T12:24:05	census_cbp_county_totals	1998: 6263 county total rows
+2026-12-20T12:24:09	census_cbp_county_totals	1999: 6258 county total rows
+2026-12-20T12:24:12	census_cbp_county_totals	2000: 6254 county total rows
+2026-12-20T12:24:15	census_cbp_county_totals	2001: 6259 county total rows
+2026-12-20T12:24:22	census_cbp_county_totals	2002: 6268 county total rows
+2026-12-20T12:24:26	census_cbp_county_totals	2003: 6429 county total rows
+2026-12-20T12:24:29	census_cbp_county_totals	2004: 6592 county total rows
+2026-12-20T12:24:33	census_cbp_county_totals	2005: 6430 county total rows
+2026-12-20T12:24:36	census_cbp_county_totals	2006: 6429 county total rows
+2026-12-20T12:24:40	census_cbp_county_totals	2007: 6426 county total rows
+2026-12-20T12:24:43	census_cbp_county_totals	2008: 6474 county total rows
+2026-12-20T12:24:47	census_cbp_county_totals	2009: 6467 county total rows
+2026-12-20T12:24:51	census_cbp_county_totals	2010: 6472 county total rows
+2026-12-20T12:24:55	census_cbp_county_totals	2011: 6467 county total rows
+2026-12-20T12:25:01	census_cbp_county_totals	2012: 6415 county total rows
+2026-12-20T12:25:07	census_cbp_county_totals	2013: 6410 county total rows
+2026-12-20T12:25:13	census_cbp_county_totals	2014: 6414 county total rows
+2026-12-20T12:25:21	census_cbp_county_totals	2015: 6412 county total rows
+2026-12-20T12:25:27	census_cbp_county_totals	2016: 6413 county total rows
+2026-12-20T12:25:32	census_cbp_county_totals	2017: 6213 county total rows
+2026-12-20T12:25:36	census_cbp_county_totals	2018: 6213 county total rows
+2026-12-20T12:25:40	census_cbp_county_totals	2019: 6208 county total rows
+2026-12-20T12:25:44	census_cbp_county_totals	2020: 6207 county total rows
+2026-12-20T12:25:48	census_cbp_county_totals	2021: 6212 county total rows
+2026-12-20T12:25:52	census_cbp_county_totals	2022: 6211 county total rows
+2026-12-20T12:25:56	census_cbp_county_totals	2023: 6218 county total rows
+2026-12-20T12:27:05	census_cbp_county_totals	wrote 495102 observations to census_cbp_county_totals.csv.gz
+2026-12-20T12:27:05	census_structure	done
+2026-12-20T12:27:56	census_cbp_county_totals	1998: 6263 county total rows
+2026-12-20T12:27:57	census_cbp_county_totals	1999: 6258 county total rows
+2026-12-20T12:27:58	census_cbp_county_totals	2000: 6254 county total rows
+2026-12-20T12:27:58	census_cbp_county_totals	2001: 6259 county total rows
+2026-12-20T12:27:59	census_cbp_county_totals	2002: 6268 county total rows
+2026-12-20T12:28:00	census_cbp_county_totals	2003: 6429 county total rows
+2026-12-20T12:28:00	census_cbp_county_totals	2004: dropped 158 exact duplicate API rows
+2026-12-20T12:28:01	census_cbp_county_totals	2004: 6434 county total rows
+2026-12-20T12:28:01	census_cbp_county_totals	2005: 6430 county total rows
+2026-12-20T12:28:02	census_cbp_county_totals	2006: 6429 county total rows
+2026-12-20T12:28:03	census_cbp_county_totals	2007: 6426 county total rows
+2026-12-20T12:28:03	census_cbp_county_totals	2008: 6474 county total rows
+2026-12-20T12:28:04	census_cbp_county_totals	2009: 6467 county total rows
+2026-12-20T12:28:05	census_cbp_county_totals	2010: 6472 county total rows
+2026-12-20T12:28:06	census_cbp_county_totals	2011: 6467 county total rows
+2026-12-20T12:28:06	census_cbp_county_totals	2012: 6415 county total rows
+2026-12-20T12:28:07	census_cbp_county_totals	2013: 6410 county total rows
+2026-12-20T12:28:08	census_cbp_county_totals	2014: 6414 county total rows
+2026-12-20T12:28:09	census_cbp_county_totals	2015: 6412 county total rows
+2026-12-20T12:28:09	census_cbp_county_totals	2016: 6413 county total rows
+2026-12-20T12:28:10	census_cbp_county_totals	2017: 6213 county total rows
+2026-12-20T12:28:11	census_cbp_county_totals	2018: 6213 county total rows
+2026-12-20T12:28:12	census_cbp_county_totals	2019: 6208 county total rows
+2026-12-20T12:28:13	census_cbp_county_totals	2020: 6207 county total rows
+2026-12-20T12:28:13	census_cbp_county_totals	2021: 6212 county total rows
+2026-12-20T12:28:14	census_cbp_county_totals	2022: 6211 county total rows
+2026-12-20T12:28:15	census_cbp_county_totals	2023: 6218 county total rows
+2026-12-20T12:29:09	census_cbp_county_totals	wrote 494628 observations to census_cbp_county_totals.csv.gz
+2026-12-20T12:29:09	census_structure	done
+2026-12-20T12:32:30	census_cbp_county_totals	download failed: cbp_1998_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:30	census_cbp_county_totals	no data: cbp_1998_county_sizeclass_3361.json
+2026-12-20T12:32:30	census_cbp_county_totals	1998 3361: no size-class rows
+2026-12-20T12:32:30	census_cbp_county_totals	download failed: cbp_1998_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:30	census_cbp_county_totals	no data: cbp_1998_county_sizeclass_3362.json
+2026-12-20T12:32:30	census_cbp_county_totals	1998 3362: no size-class rows
+2026-12-20T12:32:31	census_cbp_county_totals	download failed: cbp_1998_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:31	census_cbp_county_totals	no data: cbp_1998_county_sizeclass_3363.json
+2026-12-20T12:32:31	census_cbp_county_totals	1998 3363: no size-class rows
+2026-12-20T12:32:31	census_cbp_county_totals	1998: size classes fetched
+2026-12-20T12:32:32	census_cbp_county_totals	download failed: cbp_1999_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:32	census_cbp_county_totals	no data: cbp_1999_county_sizeclass_3361.json
+2026-12-20T12:32:32	census_cbp_county_totals	1999 3361: no size-class rows
+2026-12-20T12:32:32	census_cbp_county_totals	download failed: cbp_1999_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:32	census_cbp_county_totals	no data: cbp_1999_county_sizeclass_3362.json
+2026-12-20T12:32:32	census_cbp_county_totals	1999 3362: no size-class rows
+2026-12-20T12:32:33	census_cbp_county_totals	download failed: cbp_1999_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:33	census_cbp_county_totals	no data: cbp_1999_county_sizeclass_3363.json
+2026-12-20T12:32:33	census_cbp_county_totals	1999 3363: no size-class rows
+2026-12-20T12:32:33	census_cbp_county_totals	1999: size classes fetched
+2026-12-20T12:32:33	census_cbp_county_totals	download failed: cbp_2000_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:33	census_cbp_county_totals	no data: cbp_2000_county_sizeclass_3361.json
+2026-12-20T12:32:33	census_cbp_county_totals	2000 3361: no size-class rows
+2026-12-20T12:32:34	census_cbp_county_totals	download failed: cbp_2000_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:34	census_cbp_county_totals	no data: cbp_2000_county_sizeclass_3362.json
+2026-12-20T12:32:34	census_cbp_county_totals	2000 3362: no size-class rows
+2026-12-20T12:32:34	census_cbp_county_totals	download failed: cbp_2000_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:34	census_cbp_county_totals	no data: cbp_2000_county_sizeclass_3363.json
+2026-12-20T12:32:34	census_cbp_county_totals	2000 3363: no size-class rows
+2026-12-20T12:32:34	census_cbp_county_totals	2000: size classes fetched
+2026-12-20T12:32:35	census_cbp_county_totals	download failed: cbp_2001_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:35	census_cbp_county_totals	no data: cbp_2001_county_sizeclass_3361.json
+2026-12-20T12:32:35	census_cbp_county_totals	2001 3361: no size-class rows
+2026-12-20T12:32:36	census_cbp_county_totals	download failed: cbp_2001_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:36	census_cbp_county_totals	no data: cbp_2001_county_sizeclass_3362.json
+2026-12-20T12:32:36	census_cbp_county_totals	2001 3362: no size-class rows
+2026-12-20T12:32:38	census_cbp_county_totals	download failed: cbp_2001_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:38	census_cbp_county_totals	no data: cbp_2001_county_sizeclass_3363.json
+2026-12-20T12:32:38	census_cbp_county_totals	2001 3363: no size-class rows
+2026-12-20T12:32:38	census_cbp_county_totals	2001: size classes fetched
+2026-12-20T12:32:39	census_cbp_county_totals	download failed: cbp_2002_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:39	census_cbp_county_totals	no data: cbp_2002_county_sizeclass_3361.json
+2026-12-20T12:32:39	census_cbp_county_totals	2002 3361: no size-class rows
+2026-12-20T12:32:43	census_cbp_county_totals	download failed: cbp_2002_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:43	census_cbp_county_totals	no data: cbp_2002_county_sizeclass_3362.json
+2026-12-20T12:32:43	census_cbp_county_totals	2002 3362: no size-class rows
+2026-12-20T12:32:45	census_cbp_county_totals	download failed: cbp_2002_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:45	census_cbp_county_totals	no data: cbp_2002_county_sizeclass_3363.json
+2026-12-20T12:32:45	census_cbp_county_totals	2002 3363: no size-class rows
+2026-12-20T12:32:45	census_cbp_county_totals	2002: size classes fetched
+2026-12-20T12:32:46	census_cbp_county_totals	download failed: cbp_2003_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:46	census_cbp_county_totals	no data: cbp_2003_county_sizeclass_3361.json
+2026-12-20T12:32:46	census_cbp_county_totals	2003 3361: no size-class rows
+2026-12-20T12:32:47	census_cbp_county_totals	download failed: cbp_2003_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:47	census_cbp_county_totals	no data: cbp_2003_county_sizeclass_3362.json
+2026-12-20T12:32:47	census_cbp_county_totals	2003 3362: no size-class rows
+2026-12-20T12:32:48	census_cbp_county_totals	download failed: cbp_2003_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:48	census_cbp_county_totals	no data: cbp_2003_county_sizeclass_3363.json
+2026-12-20T12:32:48	census_cbp_county_totals	2003 3363: no size-class rows
+2026-12-20T12:32:48	census_cbp_county_totals	2003: size classes fetched
+2026-12-20T12:32:48	census_cbp_county_totals	download failed: cbp_2004_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:48	census_cbp_county_totals	no data: cbp_2004_county_sizeclass_3361.json
+2026-12-20T12:32:48	census_cbp_county_totals	2004 3361: no size-class rows
+2026-12-20T12:32:49	census_cbp_county_totals	download failed: cbp_2004_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:49	census_cbp_county_totals	no data: cbp_2004_county_sizeclass_3362.json
+2026-12-20T12:32:49	census_cbp_county_totals	2004 3362: no size-class rows
+2026-12-20T12:32:49	census_cbp_county_totals	download failed: cbp_2004_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:49	census_cbp_county_totals	no data: cbp_2004_county_sizeclass_3363.json
+2026-12-20T12:32:49	census_cbp_county_totals	2004 3363: no size-class rows
+2026-12-20T12:32:49	census_cbp_county_totals	2004: size classes fetched
+2026-12-20T12:32:50	census_cbp_county_totals	download failed: cbp_2005_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:50	census_cbp_county_totals	no data: cbp_2005_county_sizeclass_3361.json
+2026-12-20T12:32:50	census_cbp_county_totals	2005 3361: no size-class rows
+2026-12-20T12:32:51	census_cbp_county_totals	download failed: cbp_2005_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:51	census_cbp_county_totals	no data: cbp_2005_county_sizeclass_3362.json
+2026-12-20T12:32:51	census_cbp_county_totals	2005 3362: no size-class rows
+2026-12-20T12:32:51	census_cbp_county_totals	download failed: cbp_2005_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:51	census_cbp_county_totals	no data: cbp_2005_county_sizeclass_3363.json
+2026-12-20T12:32:51	census_cbp_county_totals	2005 3363: no size-class rows
+2026-12-20T12:32:51	census_cbp_county_totals	2005: size classes fetched
+2026-12-20T12:32:52	census_cbp_county_totals	download failed: cbp_2006_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:52	census_cbp_county_totals	no data: cbp_2006_county_sizeclass_3361.json
+2026-12-20T12:32:52	census_cbp_county_totals	2006 3361: no size-class rows
+2026-12-20T12:32:52	census_cbp_county_totals	download failed: cbp_2006_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:52	census_cbp_county_totals	no data: cbp_2006_county_sizeclass_3362.json
+2026-12-20T12:32:52	census_cbp_county_totals	2006 3362: no size-class rows
+2026-12-20T12:32:53	census_cbp_county_totals	download failed: cbp_2006_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:53	census_cbp_county_totals	no data: cbp_2006_county_sizeclass_3363.json
+2026-12-20T12:32:53	census_cbp_county_totals	2006 3363: no size-class rows
+2026-12-20T12:32:53	census_cbp_county_totals	2006: size classes fetched
+2026-12-20T12:32:53	census_cbp_county_totals	download failed: cbp_2007_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:53	census_cbp_county_totals	no data: cbp_2007_county_sizeclass_3361.json
+2026-12-20T12:32:53	census_cbp_county_totals	2007 3361: no size-class rows
+2026-12-20T12:32:54	census_cbp_county_totals	download failed: cbp_2007_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:54	census_cbp_county_totals	no data: cbp_2007_county_sizeclass_3362.json
+2026-12-20T12:32:54	census_cbp_county_totals	2007 3362: no size-class rows
+2026-12-20T12:32:55	census_cbp_county_totals	download failed: cbp_2007_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:55	census_cbp_county_totals	no data: cbp_2007_county_sizeclass_3363.json
+2026-12-20T12:32:55	census_cbp_county_totals	2007 3363: no size-class rows
+2026-12-20T12:32:55	census_cbp_county_totals	2007: size classes fetched
+2026-12-20T12:32:55	census_cbp_county_totals	download failed: cbp_2008_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:55	census_cbp_county_totals	no data: cbp_2008_county_sizeclass_3361.json
+2026-12-20T12:32:55	census_cbp_county_totals	2008 3361: no size-class rows
+2026-12-20T12:32:56	census_cbp_county_totals	download failed: cbp_2008_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:56	census_cbp_county_totals	no data: cbp_2008_county_sizeclass_3362.json
+2026-12-20T12:32:56	census_cbp_county_totals	2008 3362: no size-class rows
+2026-12-20T12:32:56	census_cbp_county_totals	download failed: cbp_2008_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:56	census_cbp_county_totals	no data: cbp_2008_county_sizeclass_3363.json
+2026-12-20T12:32:56	census_cbp_county_totals	2008 3363: no size-class rows
+2026-12-20T12:32:56	census_cbp_county_totals	2008: size classes fetched
+2026-12-20T12:32:57	census_cbp_county_totals	download failed: cbp_2009_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:57	census_cbp_county_totals	no data: cbp_2009_county_sizeclass_3361.json
+2026-12-20T12:32:57	census_cbp_county_totals	2009 3361: no size-class rows
+2026-12-20T12:32:58	census_cbp_county_totals	download failed: cbp_2009_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:58	census_cbp_county_totals	no data: cbp_2009_county_sizeclass_3362.json
+2026-12-20T12:32:58	census_cbp_county_totals	2009 3362: no size-class rows
+2026-12-20T12:32:58	census_cbp_county_totals	download failed: cbp_2009_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:58	census_cbp_county_totals	no data: cbp_2009_county_sizeclass_3363.json
+2026-12-20T12:32:58	census_cbp_county_totals	2009 3363: no size-class rows
+2026-12-20T12:32:58	census_cbp_county_totals	2009: size classes fetched
+2026-12-20T12:32:59	census_cbp_county_totals	download failed: cbp_2010_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:59	census_cbp_county_totals	no data: cbp_2010_county_sizeclass_3361.json
+2026-12-20T12:32:59	census_cbp_county_totals	2010 3361: no size-class rows
+2026-12-20T12:32:59	census_cbp_county_totals	download failed: cbp_2010_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:59	census_cbp_county_totals	no data: cbp_2010_county_sizeclass_3362.json
+2026-12-20T12:32:59	census_cbp_county_totals	2010 3362: no size-class rows
+2026-12-20T12:33:00	census_cbp_county_totals	download failed: cbp_2010_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:00	census_cbp_county_totals	no data: cbp_2010_county_sizeclass_3363.json
+2026-12-20T12:33:00	census_cbp_county_totals	2010 3363: no size-class rows
+2026-12-20T12:33:00	census_cbp_county_totals	2010: size classes fetched
+2026-12-20T12:33:01	census_cbp_county_totals	download failed: cbp_2011_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:01	census_cbp_county_totals	no data: cbp_2011_county_sizeclass_3361.json
+2026-12-20T12:33:01	census_cbp_county_totals	2011 3361: no size-class rows
+2026-12-20T12:33:01	census_cbp_county_totals	download failed: cbp_2011_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:01	census_cbp_county_totals	no data: cbp_2011_county_sizeclass_3362.json
+2026-12-20T12:33:01	census_cbp_county_totals	2011 3362: no size-class rows
+2026-12-20T12:33:02	census_cbp_county_totals	download failed: cbp_2011_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:02	census_cbp_county_totals	no data: cbp_2011_county_sizeclass_3363.json
+2026-12-20T12:33:02	census_cbp_county_totals	2011 3363: no size-class rows
+2026-12-20T12:33:02	census_cbp_county_totals	2011: size classes fetched
+2026-12-20T12:33:06	census_cbp_county_totals	2012: size classes fetched
+2026-12-20T12:33:11	census_cbp_county_totals	2013: size classes fetched
+2026-12-20T12:33:11	census_cbp_county_totals	download failed: cbp_2014_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:11	census_cbp_county_totals	no data: cbp_2014_county_sizeclass_3361.json
+2026-12-20T12:33:11	census_cbp_county_totals	2014 3361: no size-class rows
+2026-12-20T12:33:13	census_cbp_county_totals	download failed: cbp_2014_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:13	census_cbp_county_totals	no data: cbp_2014_county_sizeclass_3362.json
+2026-12-20T12:33:13	census_cbp_county_totals	2014 3362: no size-class rows
+2026-12-20T12:33:13	census_cbp_county_totals	download failed: cbp_2014_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:13	census_cbp_county_totals	no data: cbp_2014_county_sizeclass_3363.json
+2026-12-20T12:33:13	census_cbp_county_totals	2014 3363: no size-class rows
+2026-12-20T12:33:13	census_cbp_county_totals	2014: size classes fetched
+2026-12-20T12:33:22	census_cbp_county_totals	2015: size classes fetched
+2026-12-20T12:33:29	census_cbp_county_totals	2016: size classes fetched
+2026-12-20T12:33:30	census_cbp_county_totals	download failed: cbp_2017_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:30	census_cbp_county_totals	no data: cbp_2017_county_sizeclass_3361.json
+2026-12-20T12:33:30	census_cbp_county_totals	2017 3361: no size-class rows
+2026-12-20T12:33:31	census_cbp_county_totals	download failed: cbp_2017_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:31	census_cbp_county_totals	no data: cbp_2017_county_sizeclass_3362.json
+2026-12-20T12:33:31	census_cbp_county_totals	2017 3362: no size-class rows
+2026-12-20T12:33:31	census_cbp_county_totals	download failed: cbp_2017_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:31	census_cbp_county_totals	no data: cbp_2017_county_sizeclass_3363.json
+2026-12-20T12:33:31	census_cbp_county_totals	2017 3363: no size-class rows
+2026-12-20T12:33:31	census_cbp_county_totals	2017: size classes fetched
+2026-12-20T12:33:32	census_cbp_county_totals	download failed: cbp_2018_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:32	census_cbp_county_totals	no data: cbp_2018_county_sizeclass_3361.json
+2026-12-20T12:33:32	census_cbp_county_totals	2018 3361: no size-class rows
+2026-12-20T12:33:32	census_cbp_county_totals	download failed: cbp_2018_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:32	census_cbp_county_totals	no data: cbp_2018_county_sizeclass_3362.json
+2026-12-20T12:33:32	census_cbp_county_totals	2018 3362: no size-class rows
+2026-12-20T12:33:33	census_cbp_county_totals	download failed: cbp_2018_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:33	census_cbp_county_totals	no data: cbp_2018_county_sizeclass_3363.json
+2026-12-20T12:33:33	census_cbp_county_totals	2018 3363: no size-class rows
+2026-12-20T12:33:33	census_cbp_county_totals	2018: size classes fetched
+2026-12-20T12:33:34	census_cbp_county_totals	download failed: cbp_2019_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:34	census_cbp_county_totals	no data: cbp_2019_county_sizeclass_3361.json
+2026-12-20T12:33:34	census_cbp_county_totals	2019 3361: no size-class rows
+2026-12-20T12:33:34	census_cbp_county_totals	download failed: cbp_2019_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:34	census_cbp_county_totals	no data: cbp_2019_county_sizeclass_3362.json
+2026-12-20T12:33:34	census_cbp_county_totals	2019 3362: no size-class rows
+2026-12-20T12:33:35	census_cbp_county_totals	download failed: cbp_2019_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:35	census_cbp_county_totals	no data: cbp_2019_county_sizeclass_3363.json
+2026-12-20T12:33:35	census_cbp_county_totals	2019 3363: no size-class rows
+2026-12-20T12:33:35	census_cbp_county_totals	2019: size classes fetched
+2026-12-20T12:33:35	census_cbp_county_totals	download failed: cbp_2020_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:35	census_cbp_county_totals	no data: cbp_2020_county_sizeclass_3361.json
+2026-12-20T12:33:35	census_cbp_county_totals	2020 3361: no size-class rows
+2026-12-20T12:33:36	census_cbp_county_totals	download failed: cbp_2020_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:36	census_cbp_county_totals	no data: cbp_2020_county_sizeclass_3362.json
+2026-12-20T12:33:36	census_cbp_county_totals	2020 3362: no size-class rows
+2026-12-20T12:33:37	census_cbp_county_totals	download failed: cbp_2020_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:37	census_cbp_county_totals	no data: cbp_2020_county_sizeclass_3363.json
+2026-12-20T12:33:37	census_cbp_county_totals	2020 3363: no size-class rows
+2026-12-20T12:33:37	census_cbp_county_totals	2020: size classes fetched
+2026-12-20T12:33:37	census_cbp_county_totals	download failed: cbp_2021_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:37	census_cbp_county_totals	no data: cbp_2021_county_sizeclass_3361.json
+2026-12-20T12:33:37	census_cbp_county_totals	2021 3361: no size-class rows
+2026-12-20T12:33:38	census_cbp_county_totals	download failed: cbp_2021_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:38	census_cbp_county_totals	no data: cbp_2021_county_sizeclass_3362.json
+2026-12-20T12:33:38	census_cbp_county_totals	2021 3362: no size-class rows
+2026-12-20T12:33:39	census_cbp_county_totals	download failed: cbp_2021_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:39	census_cbp_county_totals	no data: cbp_2021_county_sizeclass_3363.json
+2026-12-20T12:33:39	census_cbp_county_totals	2021 3363: no size-class rows
+2026-12-20T12:33:39	census_cbp_county_totals	2021: size classes fetched
+2026-12-20T12:33:40	census_cbp_county_totals	download failed: cbp_2022_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:40	census_cbp_county_totals	no data: cbp_2022_county_sizeclass_3361.json
+2026-12-20T12:33:40	census_cbp_county_totals	2022 3361: no size-class rows
+2026-12-20T12:33:40	census_cbp_county_totals	download failed: cbp_2022_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:40	census_cbp_county_totals	no data: cbp_2022_county_sizeclass_3362.json
+2026-12-20T12:33:40	census_cbp_county_totals	2022 3362: no size-class rows
+2026-12-20T12:33:43	census_cbp_county_totals	download failed: cbp_2022_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:43	census_cbp_county_totals	no data: cbp_2022_county_sizeclass_3363.json
+2026-12-20T12:33:43	census_cbp_county_totals	2022 3363: no size-class rows
+2026-12-20T12:33:43	census_cbp_county_totals	2022: size classes fetched
+2026-12-20T12:33:44	census_cbp_county_totals	download failed: cbp_2023_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:44	census_cbp_county_totals	no data: cbp_2023_county_sizeclass_3361.json
+2026-12-20T12:33:44	census_cbp_county_totals	2023 3361: no size-class rows
+2026-12-20T12:33:44	census_cbp_county_totals	download failed: cbp_2023_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:44	census_cbp_county_totals	no data: cbp_2023_county_sizeclass_3362.json
+2026-12-20T12:33:44	census_cbp_county_totals	2023 3362: no size-class rows
+2026-12-20T12:33:48	census_cbp_county_totals	download failed: cbp_2023_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:48	census_cbp_county_totals	no data: cbp_2023_county_sizeclass_3363.json
+2026-12-20T12:33:48	census_cbp_county_totals	2023 3363: no size-class rows
+2026-12-20T12:33:48	census_cbp_county_totals	2023: size classes fetched
+2026-12-20T12:33:49	census_cbp_county_totals	size classes per year: 2012=1 2013=1 2015=10 2016=10
+2026-12-20T12:33:49	census_structure	done
+2026-12-20T12:36:10	census_cbp_county_totals	download failed: cbp_1998_county_sz_3361.json - HTTP 400
+2026-12-20T12:36:10	census_cbp_county_totals	no data: cbp_1998_county_sz_3361.json
+2026-12-20T12:37:27	census_cbp_county_totals	download failed: cbp_1998_county_sz_3361.json - HTTP 400
+2026-12-20T12:37:27	census_cbp_county_totals	no data: cbp_1998_county_sz_3361.json
+2026-12-20T12:37:40	census_cbp_county_totals	download failed: cbp_1998_county_sz_3362.json - HTTP 400
+2026-12-20T12:37:40	census_cbp_county_totals	no data: cbp_1998_county_sz_3362.json
+2026-12-20T12:37:54	census_cbp_county_totals	download failed: cbp_1998_county_sz_3363.json - HTTP 400
+2026-12-20T12:37:54	census_cbp_county_totals	no data: cbp_1998_county_sz_3363.json
+2026-12-20T12:38:07	census_cbp_county_totals	1998: size classes fetched
+2026-12-20T12:38:07	census_cbp_county_totals	download failed: cbp_1999_county_sz_3361.json - HTTP 400
+2026-12-20T12:38:07	census_cbp_county_totals	no data: cbp_1999_county_sz_3361.json
+2026-12-20T12:38:20	census_cbp_county_totals	download failed: cbp_1999_county_sz_3362.json - HTTP 400
+2026-12-20T12:38:20	census_cbp_county_totals	no data: cbp_1999_county_sz_3362.json
+2026-12-20T12:38:33	census_cbp_county_totals	download failed: cbp_1999_county_sz_3363.json - HTTP 400
+2026-12-20T12:38:33	census_cbp_county_totals	no data: cbp_1999_county_sz_3363.json
+2026-12-20T12:38:47	census_cbp_county_totals	1999: size classes fetched
+2026-12-20T12:38:47	census_cbp_county_totals	download failed: cbp_2000_county_sz_3361.json - HTTP 400
+2026-12-20T12:38:47	census_cbp_county_totals	no data: cbp_2000_county_sz_3361.json
+2026-12-20T12:39:00	census_cbp_county_totals	download failed: cbp_2000_county_sz_3362.json - HTTP 400
+2026-12-20T12:39:00	census_cbp_county_totals	no data: cbp_2000_county_sz_3362.json
+2026-12-20T12:39:15	census_cbp_county_totals	download failed: cbp_2000_county_sz_3363.json - HTTP 400
+2026-12-20T12:39:15	census_cbp_county_totals	no data: cbp_2000_county_sz_3363.json
+2026-12-20T12:39:28	census_cbp_county_totals	2000: size classes fetched
+2026-12-20T12:39:29	census_cbp_county_totals	download failed: cbp_2001_county_sz_3361.json - HTTP 400
+2026-12-20T12:39:29	census_cbp_county_totals	no data: cbp_2001_county_sz_3361.json
+2026-12-20T12:39:44	census_cbp_county_totals	download failed: cbp_2001_county_sz_3362.json - HTTP 400
+2026-12-20T12:39:44	census_cbp_county_totals	no data: cbp_2001_county_sz_3362.json
+2026-12-20T12:39:58	census_cbp_county_totals	download failed: cbp_2001_county_sz_3363.json - HTTP 400
+2026-12-20T12:39:58	census_cbp_county_totals	no data: cbp_2001_county_sz_3363.json
+2026-12-20T12:40:13	census_cbp_county_totals	2001: size classes fetched
+2026-12-20T12:40:14	census_cbp_county_totals	download failed: cbp_2002_county_sz_3361.json - HTTP 400
+2026-12-20T12:40:14	census_cbp_county_totals	no data: cbp_2002_county_sz_3361.json
+2026-12-20T12:40:28	census_cbp_county_totals	download failed: cbp_2002_county_sz_3362.json - HTTP 400
+2026-12-20T12:40:28	census_cbp_county_totals	no data: cbp_2002_county_sz_3362.json
+2026-12-20T12:40:42	census_cbp_county_totals	download failed: cbp_2002_county_sz_3363.json - HTTP 400
+2026-12-20T12:40:42	census_cbp_county_totals	no data: cbp_2002_county_sz_3363.json
+2026-12-20T12:40:56	census_cbp_county_totals	2002: size classes fetched
+2026-12-20T12:40:57	census_cbp_county_totals	download failed: cbp_2003_county_sz_3361.json - HTTP 400
+2026-12-20T12:40:57	census_cbp_county_totals	no data: cbp_2003_county_sz_3361.json
+2026-12-20T12:41:11	census_cbp_county_totals	download failed: cbp_2003_county_sz_3362.json - HTTP 400
+2026-12-20T12:41:11	census_cbp_county_totals	no data: cbp_2003_county_sz_3362.json
+2026-12-20T12:41:26	census_cbp_county_totals	download failed: cbp_2003_county_sz_3363.json - HTTP 400
+2026-12-20T12:41:26	census_cbp_county_totals	no data: cbp_2003_county_sz_3363.json
+2026-12-20T12:41:41	census_cbp_county_totals	2003: size classes fetched
+2026-12-20T12:41:41	census_cbp_county_totals	download failed: cbp_2004_county_sz_3361.json - HTTP 400
+2026-12-20T12:41:41	census_cbp_county_totals	no data: cbp_2004_county_sz_3361.json
+2026-12-20T12:41:54	census_cbp_county_totals	download failed: cbp_2004_county_sz_3362.json - HTTP 400
+2026-12-20T12:41:54	census_cbp_county_totals	no data: cbp_2004_county_sz_3362.json
+2026-12-20T12:42:08	census_cbp_county_totals	download failed: cbp_2004_county_sz_3363.json - HTTP 400
+2026-12-20T12:42:08	census_cbp_county_totals	no data: cbp_2004_county_sz_3363.json
+2026-12-20T12:42:22	census_cbp_county_totals	2004: size classes fetched
+2026-12-20T12:42:23	census_cbp_county_totals	download failed: cbp_2005_county_sz_3361.json - HTTP 400
+2026-12-20T12:42:23	census_cbp_county_totals	no data: cbp_2005_county_sz_3361.json
+2026-12-20T12:42:39	census_cbp_county_totals	download failed: cbp_2005_county_sz_3362.json - HTTP 400
+2026-12-20T12:42:39	census_cbp_county_totals	no data: cbp_2005_county_sz_3362.json
+2026-12-20T12:42:56	census_cbp_county_totals	download failed: cbp_2005_county_sz_3363.json - HTTP 400
+2026-12-20T12:42:56	census_cbp_county_totals	no data: cbp_2005_county_sz_3363.json
+2026-12-20T12:43:11	census_cbp_county_totals	2005: size classes fetched
+2026-12-20T12:43:19	census_cbp_county_totals	2006: size classes fetched
+2026-12-20T12:43:28	census_cbp_county_totals	2007: size classes fetched
+2026-12-20T12:43:36	census_cbp_county_totals	2008: size classes fetched
+2026-12-20T12:43:44	census_cbp_county_totals	2009: size classes fetched
+2026-12-20T12:43:52	census_cbp_county_totals	2010: size classes fetched
+2026-12-20T12:44:00	census_cbp_county_totals	2011: size classes fetched
+2026-12-20T12:44:04	census_cbp_county_totals	2012: size classes fetched
+2026-12-20T12:44:27	census_cbp_county_totals	2013: size classes fetched
+2026-12-20T12:44:28	census_cbp_county_totals	download failed: cbp_2014_county_sz_3361.json - HTTP 400
+2026-12-20T12:44:28	census_cbp_county_totals	no data: cbp_2014_county_sz_3361.json
+2026-12-20T12:44:49	census_cbp_county_totals	download failed: cbp_2014_county_sz_3362.json - HTTP 400
+2026-12-20T12:44:49	census_cbp_county_totals	no data: cbp_2014_county_sz_3362.json
+2026-12-20T12:45:19	census_cbp_county_totals	download failed: cbp_2014_county_sz_3363.json - HTTP 400
+2026-12-20T12:45:19	census_cbp_county_totals	no data: cbp_2014_county_sz_3363.json
+2026-12-20T12:45:38	census_cbp_county_totals	2014: size classes fetched
+2026-12-20T12:45:43	census_cbp_county_totals	2015: size classes fetched
+2026-12-20T12:45:48	census_cbp_county_totals	2016: size classes fetched
+2026-12-20T12:45:51	census_cbp_county_totals	2017: size classes fetched
+2026-12-20T12:45:54	census_cbp_county_totals	2018: size classes fetched
+2026-12-20T12:45:57	census_cbp_county_totals	2019: size classes fetched
+2026-12-20T12:46:01	census_cbp_county_totals	2020: size classes fetched
+2026-12-20T12:46:04	census_cbp_county_totals	2021: size classes fetched
+2026-12-20T12:46:07	census_cbp_county_totals	2022: size classes fetched
+2026-12-20T12:46:11	census_cbp_county_totals	2023: size classes fetched
+2026-12-20T12:46:12	census_cbp_county_totals	size classes per year: 1998=13 1999=13 2000=13 2001=13 2002=13 2003=13 2004=13 2005=13 2006=14 2007=14 2008=14 2009=14 2010=14 2011=14 2012=1 2013=1 2014=9 2015=10 2016=10 2017=10 2018=10 2019=10 2020=13 2021=13 2022=12 2023=11
+2026-12-20T12:46:16	census_structure	done
+2026-12-20T13:04:33	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-20T13:04:33	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz

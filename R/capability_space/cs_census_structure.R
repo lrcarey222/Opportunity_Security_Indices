@@ -228,3 +228,17 @@ cs_census_structure_ratio <- function(long, num_id, den_id, new_id, unit, scale 
              evidence_type = "derived", quality_flag = "good",
              quality_note = NA_character_, stringsAsFactors = FALSE)
 }
+
+# CBP employment-size class codes (EMPSZES), verified against the Census Data API on 2026-12-20 (state and county
+# queries for 1998, 2002, 2005, 2010, 2016, 2017 and 2022). 212 is used before 2017 and 210 from 2017; county
+# queries in some years add the 262-273 breakdown of 1,000+.
+CS_CBP_EMPSZES <- data.frame(
+  empszes = c("001", "210", "212", "220", "230", "241", "242", "251", "252", "254", "260", "262", "263", "271", "273"),
+  size_label = c("All establishments", "Establishments with less than 5 employees", "Establishments with 1 to 4 employees",
+                 "Establishments with 5 to 9 employees", "Establishments with 10 to 19 employees",
+                 "Establishments with 20 to 49 employees", "Establishments with 50 to 99 employees",
+                 "Establishments with 100 to 249 employees", "Establishments with 250 to 499 employees",
+                 "Establishments with 500 to 999 employees", "Establishments with 1,000 employees or more",
+                 "Establishments with 1,000 to 1,499 employees", "Establishments with 1,500 to 2,499 employees",
+                 "Establishments with 2,500 to 4,999 employees", "Establishments with 5,000 employees or more"),
+  stringsAsFactors = FALSE)

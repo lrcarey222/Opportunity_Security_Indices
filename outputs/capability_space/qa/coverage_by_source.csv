@@ -14,9 +14,10 @@ bls_oews,4,6415,74.3,0,25.7,country,2025,2025,api_key_free,Public domain (US Gov
 census_asm,31,1184895,76.3,5.2,17.9,country/state,2002,2021,api_key_free,Public domain (US Government work),open,partial
 census_bds,27,601956,100,0,0,country/state,1978,2023,api_key_free,Public domain (US Government work),open,acquired
 census_cbp,4,3346711,74.4,25.6,0,country/county/state,1998,2023,api_key_free,Public domain (US Government work),open,acquired
+census_cbp_county_totals,3,494628,95.5,4.5,0,county,1998,2023,api_key_free,Public domain (US Government work),open,acquired
 census_ecn,20,1261196,56,0,44,country/state,2012,2022,api_key_free,Public domain (US Government work),open,partial
-census_trade_hs,12,685534,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
-census_trade_naics,7,256620,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
+census_trade_hs,12,707508,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
+census_trade_naics,7,271423,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
 cs_derived_bea_io,7,10859,99.9,0,0,country,1997,2025,api_key_free,Derived from public-domain BEA data,open,acquired
 curated_auto_history,12,111,100,0,0,country,1974,2024,open_bulk,"Mixed: Federal Register and USTR notices public domain; EU Official Journal reusable with attribution; OICA statistics free to consult, cite OICA; Atsumi (2017) academic note, figures from Ward's Automotive Yearbook (licensed) and JAMA - cite, do not redistribute the underlying Ward's series.",cite_only,partial
 curated_mfg_performance,15,56,100,0,0,country/region_custom/state/world,1989,2035,open_bulk,Mixed: facts cited from public pages; BNEF and Harbour full reports are proprietary and were not read,cite_only,partial

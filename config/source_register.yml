@@ -786,6 +786,24 @@ sources:
       - data/raw/capability_space/uspto_patentsview
     status: integrated
 
+  - source_id: census_cbp_county_totals
+    name: County Business Patterns, county totals ('00', '31-33') and county establishments by size class for NAICS 3361-3363
+    publisher: U.S. Census Bureau
+    url: https://api.census.gov/data/2022/cbp
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-20'
+    coverage: USA counties, 1998-2023 (size classes 1998-2011 and 2014-2023; none published for 2012-2013).
+    limitations: County manufacturing employment withheld in small counties before 2017 and noise-infused from 2007;
+      from 2017 county size classes are published only for disclosable cells.
+    consumers:
+      - script:capability_space/fetch_census_structure.R
+      - script:capability_space/diag_anchor_regions.R
+      - script:capability_space/diag_anchor_events.R
+    location:
+      - data/raw/capability_space/census_cbp_county_totals
+    status: integrated
+
   - source_id: oecd_stan
     name: OECD STAN Database for Structural Analysis, 2025 edition (ISIC Rev. 4)
     publisher: OECD Directorate for Science, Technology and Innovation
