@@ -600,3 +600,10 @@
 2026-12-17T09:21:16	oecd_stan	wrote 858834 observations to oecd_stan.csv.gz
 2026-12-17T09:22:12	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
 2026-12-17T09:22:12	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-18T14:32:41	census_trade_hs	HS6 kept from mapping files (outside the auto basket): 741011, 760711, 820730, 841520, 847989, 848340, 850421, 850422, 850423, 850431, 850490, 853710, 854912, 902480, 903180, 903289
+2026-12-18T14:32:41	census_trade_hs	mapping HS6 under headings not pulled (add to the basket rules to fetch them): 8483, 8207, 7410, 7607, 8415, 9032, 8537, 9031, 9024, 8549
+2026-12-18T14:36:22	census_trade_hs	validated 707508 observations, 0 issues
+2026-12-18T14:36:45	census_trade_hs	wrote 707508 observations to census_trade_hs.csv.gz
+2026-12-18T15:31:08	census_trade_naics	validated 271423 observations, 0 issues
+2026-12-18T15:31:11	census_trade_naics	wrote 271423 observations to census_trade_naics.csv.gz
+2026-12-18T15:31:11	census_trade_hs	fetch_trade.R finished steps: hs,naics

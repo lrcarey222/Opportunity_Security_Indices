@@ -158,4 +158,113 @@ if (!file.exists(stan_file)) {
   print(cov[cov$geo_id %in% countries & cov$activity %in% c("C29", "C29_30"),
             c("geo_id", "activity", "ratio", "n_years", "first_year", "last_year", "share_estimated")], row.names = FALSE)
 }
+
+# --- 5. Technology extension: grid power electronics as a data pilot (backlog #19) -------------------------
+# The US industries and HS6 codes of the grid mapping (extension_grid_power_electronics.yml), through the same
+# fetchers as the auto pilot: industry structure (Census ASM), import penetration (Census NAICS trade over ASM and
+# Economic Census shipments) and partner shares of US imports (Census HS6). Descriptive only; the NAICS codes are
+# broader than grid power electronics (335999 also holds UPS and other electrical equipment, 335311 all
+# transformers), and that caveat is printed on every chart.
+gpe_naics <- c("335311", "335313", "335999")
+gpe_lab <- c("335311" = "335311 Transformers (power, distribution, specialty)",
+             "335313" = "335313 Switchgear and switchboard apparatus",
+             "335999" = "335999 All other electrical equipment (incl. static converters, inverters, UPS)")
+rd <- function(src, inds, codes = NULL) {
+  f <- file.path(cs_path(cfg, "observations"), paste0(src, ".csv.gz"))
+  if (!file.exists(f)) stop("Missing observations: ", f)
+  x <- data.table::fread(f, colClasses = "character", showProgress = FALSE,
+         select = c("indicator_id", "geo_id", "classification_code", "classification_version", "counterpart_geo_id",
+                    "period", "value", "status", "unit"))
+  x <- x[x$indicator_id %in% inds & (is.null(codes) | x$classification_code %in% codes), ]
+  x$value <- suppressWarnings(as.numeric(x$value)); x$year <- as.integer(x$period)
+  as.data.frame(x)
+}
+# ASM: national rows; where a year is published on two NAICS bases keep the one matching the year's basis (as G1).
+asm <- rd("census_asm", c("census_asm.shipments", "census_asm.value_added", "census_asm.employment"), gpe_naics)
+asm <- asm[asm$geo_id == "USA", ]
+asm$vnum <- as.integer(gsub("[^0-9]", "", asm$classification_version))
+asm <- asm[!is.na(asm$vnum) & asm$vnum <= asm$year, ]
+asm <- asm[order(asm$indicator_id, asm$classification_code, asm$year, -asm$vnum), ]
+asm <- asm[!duplicated(asm[, c("indicator_id", "classification_code", "year")]), ]
+x5 <- data.frame(naics_code = asm$classification_code, year = asm$year, indicator_id = asm$indicator_id,
+                 value = asm$value, status = asm$status, naics_version = asm$classification_version, unit = asm$unit)
+wcsv(x5[order(x5$indicator_id, x5$naics_code, x5$year), ], "grid_industry_structure.csv")
+x5p <- x5[!is.na(x5$value), ]
+x5p$panel <- c(census_asm.shipments = "Shipments, $bn (current)", census_asm.value_added = "Value added, $bn (current)",
+               census_asm.employment = "Employees, thousands")[x5p$indicator_id]
+x5p$v <- ifelse(x5p$indicator_id == "census_asm.employment", x5p$value / 1e3, x5p$value / 1e6)   # ASM $1,000 -> $bn
+x5p$label <- unname(gpe_lab[x5p$naics_code])
+p5 <- ggplot(x5p, aes(year, v, colour = label)) + geom_line(linewidth = 0.8) + geom_point(size = 0.9) +
+  facet_wrap(~ panel, ncol = 3, scales = "free_y") +
+  labs(title = "Grid power-electronics extension: US industry structure, 2002-2021 (Census ASM)",
+       subtitle = "The NAICS codes are broader than grid power electronics: 335999 also holds UPS and other electrical equipment; 335311 all transformers.\nASM ended with 2021 (replaced by the Annual Integrated Economic Survey).",
+       x = NULL, y = NULL, colour = NULL, caption = "Source: Census Annual Survey of Manufactures (census_asm); NAICS basis of each year. Architecture demonstration.") +
+  theme_minimal(base_size = 9) + theme(legend.position = "bottom", legend.direction = "vertical")
+ggsave(file.path(d, "X5_grid_industry_structure.png"), p5, width = 12, height = 5.5, dpi = 150, bg = "white")
+
+# Import penetration: imports / (shipments - exports + imports), ASM (to 2021) and Economic Census (2017, 2022)
+tn <- rd("census_trade_naics", c("trade_naics.imports_consumption", "trade_naics.exports_total"), gpe_naics)
+tn <- tn[tn$counterpart_geo_id == "WLD", ]
+miss_tn <- setdiff(gpe_naics, unique(tn$classification_code))
+if (length(miss_tn)) message("No Census NAICS trade for: ", paste(miss_tn, collapse = ", "), " (rerun fetch_trade.R --only=naics)")
+tr <- merge(tn[tn$indicator_id == "trade_naics.imports_consumption", c("classification_code", "year", "value", "classification_version")],
+            tn[tn$indicator_id == "trade_naics.exports_total", c("classification_code", "year", "value")],
+            by = c("classification_code", "year"), all = TRUE, suffixes = c("_imp", "_exp"))
+names(tr) <- c("naics_code", "year", "imports", "trade_version", "exports")
+ecn <- rd("census_ecn", "census_ecn.shipments", gpe_naics)
+ecn <- ecn[ecn$geo_id == "USA", ]; ecn <- ecn[!duplicated(ecn[, c("classification_code", "year")]), ]
+den <- rbind(
+  data.frame(naics_code = asm$classification_code, year = asm$year, shipments = asm$value * 1e3,
+             shipments_version = asm$classification_version, denominator_source = "Census ASM shipments")[asm$indicator_id == "census_asm.shipments", ],
+  data.frame(naics_code = ecn$classification_code, year = ecn$year, shipments = ecn$value * 1e3,
+             shipments_version = ecn$classification_version, denominator_source = "Census Economic Census shipments"))
+x6 <- merge(tr, den, by = c("naics_code", "year"))
+x6 <- if (nrow(x6)) cs_diag_industry_import_pen(x6) else x6
+wcsv(x6[order(x6$naics_code, x6$denominator_source, x6$year), ], "grid_import_penetration.csv")
+if (nrow(x6)) {
+  x6p <- x6[!is.na(x6$import_penetration), ]
+  x6p$label <- unname(gpe_lab[x6p$naics_code])
+  p6 <- ggplot(x6p, aes(year, 100 * import_penetration, colour = label, shape = denominator_source)) +
+    geom_line(data = x6p[x6p$denominator_source == "Census ASM shipments", ], linewidth = 0.7) + geom_point(size = 2) +
+    labs(title = "Grid power-electronics extension: US import penetration by industry",
+         subtitle = "Imports for consumption / (domestic shipments - exports + imports). Trade is product-based (HS->NAICS), shipments establishment-based;\ncomponents and flags in grid_import_penetration.csv. Lines: ASM (to 2021); points also Economic Census (2017, 2022).",
+         x = NULL, y = "Import penetration, %", colour = NULL, shape = NULL,
+         caption = "Source: Census international trade by NAICS; Census ASM and Economic Census. Import penetration is one indicator of competitive pressure. Architecture demonstration.") +
+    theme_minimal(base_size = 9) + theme(legend.position = "bottom", legend.box = "vertical")
+  ggsave(file.path(d, "X6_grid_import_penetration.png"), p6, width = 10, height = 6.5, dpi = 150, bg = "white")
+}
+
+# Partner shares of US general imports for the grid mapping's HS6 codes (HS code sets, not activities, so no code
+# is counted twice).
+gpe_partners <- c("CHN", "MEX", "KOR", "JPN", "TWN", "VNM", "DEU", "CAN", "EU27")
+gpe_groups <- list("850440 Static converters (inverters, rectifiers, chargers, UPS)" = "850440",
+                   "850490 Parts of transformers and static converters" = "850490",
+                   "854129 Transistors, 1 W or more (power devices)" = "854129",
+                   "850421-850431 Transformers (liquid-dielectric; small dry-type)" = c("850421", "850422", "850423", "850431"))
+th <- rd("census_trade_hs", "trade_hs.imports_general", unlist(gpe_groups))
+th <- th[th$counterpart_geo_id %in% c(gpe_partners, "WLD"), ]
+miss_hs <- setdiff(unlist(gpe_groups), unique(th$classification_code))
+if (length(miss_hs)) message("No Census HS6 rows for: ", paste(miss_hs, collapse = ", "), " (rerun fetch_trade.R --only=hs)")
+grp_of <- setNames(rep(names(gpe_groups), lengths(gpe_groups)), unlist(gpe_groups))
+th$group <- unname(grp_of[th$classification_code])
+agg <- stats::aggregate(value ~ group + year + counterpart_geo_id, data = th[!is.na(th$value), ], FUN = sum)
+names(agg)[3] <- "partner"
+x7 <- if (nrow(agg)) cs_diag_industry_partner_shares(agg, partners = gpe_partners, overlapping = "EU27") else agg
+x7$note <- ifelse(x7$partner == "EU27", "EU27 includes DEU (excluded from 'Other' residual)",
+                  ifelse(x7$recorded, "", "no recorded trade (API omits zero cells)"))
+wcsv(x7[order(x7$group, x7$partner, x7$year), ], "grid_partner_import_shares.csv")
+if (nrow(x7)) {
+  x7p <- x7[x7$total > 0 & x7$partner != "EU27", ]
+  p7 <- ggplot(x7p, aes(year, 100 * share, colour = partner)) + geom_line(linewidth = 0.7) +
+    facet_wrap(~ group, ncol = 2) +
+    scale_colour_manual(values = c(CHN = "#d7301f", MEX = "#1b9e77", KOR = "#7570b3", JPN = "#1b6ca8", TWN = "#e7298a",
+                                   VNM = "#66a61e", DEU = "#666666", CAN = "#e6ab02", "Other (rest of world)" = "#bbbbbb"), name = NULL) +
+    labs(title = "Grid power-electronics extension: partner shares of US imports, 2013-2025",
+         subtitle = "Share of US general imports (customs value) for the HS6 codes in the grid mapping. Country of origin, not owner nationality.\n850440 and 854129 also serve EVs, data centres and consumer electronics: the codes cannot isolate grid use.",
+         x = NULL, y = "Share of US imports, %",
+         caption = "Source: Census international trade by HS6 (trade_hs.imports_general; HS2012 2013-16, HS2017 2017-21, HS2022 2022+). Architecture demonstration.") +
+    theme_minimal(base_size = 9) + theme(legend.position = "bottom") + guides(colour = guide_legend(nrow = 1))
+  ggsave(file.path(d, "X7_grid_partner_import_shares.png"), p7, width = 11, height = 7.5, dpi = 150, bg = "white")
+}
+cat("Grid extension: structure rows", nrow(x5), "; import penetration rows", nrow(x6), "; partner-share rows", nrow(x7), "\n")
 cat("Wrote", d, "\n")

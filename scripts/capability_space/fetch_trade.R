@@ -133,6 +133,12 @@ if (any(c("basket", "hs") %in% steps)) {
     cs_log(cfg, sid, sprintf("basket: %d HS6 codes in %d groups", nrow(basket), length(unique(basket$product_group))))
   }
 }
+# HS6 codes named in any mapping file (`hs6:` of pilot and extension activities, e.g. grid power electronics).
+# The HS step keeps their product-level rows as well as the basket's, and the Atlas step does the same, so a new
+# technology needs no fetcher change. They are not added to the basket groups.
+map_codes <- unique(unlist(lapply(list.files(file.path(root, cfg$paths$mappings), pattern = "\\.ya?ml$", full.names = TRUE),
+                                  function(mf) unlist(lapply(yaml::read_yaml(mf)$activities, function(a) a$hs6)))))
+map_codes <- map_codes[!is.na(map_codes)]
 single_tech <- function(code) { t <- basket$osi_tech[match(code, basket$hs6)]; ifelse(!is.na(t) & !grepl(";", t), t, NA_character_) }
 
 if ("hs" %in% steps) {
@@ -149,7 +155,12 @@ if ("hs" %in% steps) {
                  c("COMM_LVL=HS10", "E_COMMODITY=8703*", time_pred)), sprintf("hs10_8703_exports_%d_%d.json", min(years), max(years)))
   if (nrow(he)) { u <- cs_trade_unit_values(he, "E_COMMODITY", "ALL_VAL_YR", "QTY_1_YR"); if (nrow(u)) uv[[length(uv) + 1]] <- cbind(flow = "exports", u) }
   uv <- do.call(rbind, uv)
-  imp <- imp[imp$code %in% basket$hs6, ]; exp <- exp[exp$code %in% basket$hs6, ]
+  keep_hs6 <- union(basket$hs6, map_codes)
+  extra <- setdiff(map_codes, basket$hs6)
+  if (length(extra)) cs_log(cfg, sid, paste("HS6 kept from mapping files (outside the auto basket):", paste(sort(extra), collapse = ", ")))
+  miss_heads <- setdiff(unique(substr(extra, 1, 4)), heads)
+  if (length(miss_heads)) cs_log(cfg, sid, paste("mapping HS6 under headings not pulled (add to the basket rules to fetch them):", paste(miss_heads, collapse = ", ")))
+  imp <- imp[imp$code %in% keep_hs6, ]; exp <- exp[exp$code %in% keep_hs6, ]
   long <- rbind(imp, exp)
   cs_write_normalized(cfg, long, sid, "us_trade_hs6_partner")
   ver <- cs_trade_hs_version(long$year)
@@ -250,12 +261,8 @@ if ("atlas" %in% steps) {
   if (is.na(atlas_dir)) stop("Atlas HS92 folder not found (set OPSI_ATLAS_HS92_DIR).")
   f <- file.path(atlas_dir, "hs92_country_product_year_6.csv")
   hs92_group <- cs_trade_hs92_groups(basket)
-  # Product-level rows are also kept for every HS6 code named in a mapping file (`hs6:` of pilot and
-  # extension activities, e.g. grid power electronics), so a new technology needs no fetcher change.
-  # They are not added to the basket groups.
-  map_codes <- unique(unlist(lapply(list.files(file.path(root, cfg$paths$mappings), pattern = "\\.ya?ml$", full.names = TRUE),
-                                    function(mf) unlist(lapply(yaml::read_yaml(mf)$activities, function(a) a$hs6)))))
-  atlas_codes <- union(hs92_group$hs92_code, map_codes[!is.na(map_codes)])
+  # Product-level rows are also kept for every HS6 code named in a mapping file (map_codes above).
+  atlas_codes <- union(hs92_group$hs92_code, map_codes)
   acc <- new.env(); acc$tot <- list(); acc$bas <- list()
   cb <- function(x, pos) {
     r <- cs_trade_atlas_chunk(x, atlas_codes)

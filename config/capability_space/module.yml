@@ -73,6 +73,10 @@ industries:
   - {naics: "3353",   label: "Electrical equipment manufacturing", role: comparator, group: grid_equipment}
   - {naics: "335311", label: "Power, distribution and specialty transformer manufacturing", role: comparator, group: grid_equipment}
   - {naics: "335313", label: "Switchgear and switchboard apparatus manufacturing", role: comparator, group: grid_equipment}
+  # Grid power-electronics extension (mappings/extension_grid_power_electronics.yml, backlog #19). role extension =
+  # the focal industries of a second technology; 335311 above is its transformer industry (GPE-03).
+  - {naics: "3359",   label: "Other electrical equipment and component manufacturing", role: extension, group: grid_power_electronics}
+  - {naics: "335999", label: "All other miscellaneous electrical equipment and component manufacturing (incl. static power converters, inverters, UPS)", role: extension, group: grid_power_electronics}
   - {naics: "3344",   label: "Semiconductor and other electronic component manufacturing", role: comparator, group: semis}
   - {naics: "3335",   label: "Metalworking machinery manufacturing", role: comparator, group: machinery}
   - {naics: "333514", label: "Special die and tool, die set, jig and fixture manufacturing", role: comparator, group: tooling}
