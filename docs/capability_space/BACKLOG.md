@@ -42,6 +42,8 @@ Ordered by what most limits the pilot's evidence today. P1 = blocks a diagnostic
 | 24 | Anchor role (J2): from 2017 CBP does not publish county size classes for small cells. Bounding 2017+ would need QCEW size-class data (also suppressed) or restricted microdata. |
 | 25 | Curated plants: Van Nuys closure set to 1992 and Buffalo's corrected to 1958 (assembly ended then; Buffalo Stamping continues), both sourced, 2026-12-20. Still open: the county of USLV031 (Rivian Georgia), whose site straddles Morgan and Walton counties with no source assigning the main building. |
 | 26 | Anchor-literature gaps: Feyrer, Sacerdote and Stern (2007) and Goolsbee and Krueger (2015) were found but could not be read (access blocked), so they are not in the Evidence Base. |
+| 27 | Anchor role (J5): BERD flag 'r' is read as relative standard error above 50% from a summary of the BERD Technical Notes; confirm it against the verbatim notes (the xlsx tables carry no symbol key). NCSES sampling errors per cell are available on request only. |
+| 28 | Anchor role (J6): ACES 2019 uses X where 2020-2022 use Z (value) and the reverse in the RSE tables; confirm against a 2019 symbol key. The 1997 capital flow table is the latest benchmark: a newer equipment-by-buyer source (e.g. ACES by equipment type, or a future BEA capital flow table) would update J6b. Where auto equipment is made (imported vs domestic machine tools and robots) is not measured. |
 
 ## Not in scope, by design
 
