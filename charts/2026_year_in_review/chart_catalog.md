@@ -798,8 +798,8 @@ Common fields for all 5B-5G charts:
   - Twelve numbered markers call out curated moments, keyed by GTA state act in
     `data/raw/05_industrial_policy/manual/policy_moments_2026.csv`. The script stops if a state act is missing or its
     announcement date disagrees with GTA.
-  - Marker colour: blue for subsidies, tax credits and strategies; orange where GTA flags a tariff, trade-defence,
-    export-control, localisation or sanctions instrument.
+  - Marker colour: blue where GTA flags a tariff, trade-defence, export-control, localisation or sanctions
+    instrument; orange for subsidies, tax credits and strategies.
   - The key under the chart gives each moment's date and our own short description. GTA entry titles are not
     reproduced.
 - **Finding:**
