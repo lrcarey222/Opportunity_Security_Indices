@@ -99,6 +99,40 @@ p <- ggplot(spl, aes(year, counties, fill = kind)) + geom_col(position = "stack"
        x = NULL, y = "Counties", caption = "Source: Census County Business Patterns (census_cbp, census_cbp_county_totals). Intervals, not estimates. RMI NEIS Industrial Capability Space.") +
   theme_minimal(base_size = 9) + theme(legend.position = "bottom")
 ggsave(file.path(d, "J2_county_dependence.png"), p, width = 12, height = 6, dpi = 150, bg = "white")
+# --- Commuting zones (2020 ERS): the same bounds summed to labour markets ------------------------------------------
+# A CZ's manufacturing denominator is known only when every member county's is; a county withheld anywhere in the CZ
+# makes the CZ share unknown (never imputed).
+cw <- fread(file.path(cs_path(cfg, "concordances"), "county_cz2020.csv"), colClasses = "character")
+# CZ denominators come from every member county's totals, not only from the counties with auto establishments.
+tot_cz <- as.data.frame(totals[, .(county_fips = paste0(state, county), year, mfg_emp, total_emp)][!endsWith(county_fips, "999")])
+bz <- as.data.table(cs_cz_aggregate_bounds(as.data.frame(bb), cw, tot_cz))
+bz <- merge(bz, unique(cw[, .(cz2020, cz_name)])[!duplicated(cz2020)], by = "cz2020", all.x = TRUE)
+setcolorder(bz, c("year", "cz2020", "cz_name"))
+wcsv(bz[order(year, cz2020)], "J2_cz_auto_employment_bounds.csv")
+sz_cz <- rbind(as.data.table(cs_anchor_dependence_summary(as.data.frame(bz), share = "mfg")),
+               as.data.table(cs_anchor_dependence_summary(as.data.frame(bz), share = "total")))
+setnames(sz_cz, c("counties_certain", "counties_certain_margin", "counties_possible", "counties_unknown_denominator"),
+         c("czs_certain", "czs_certain_margin", "czs_possible", "czs_unknown_denominator"))
+wcsv(sz_cz, "J2_cz_dependence_summary.csv")
+top <- bz[year == max(bz$year) & !is.na(share_mfg_lower) & share_mfg_lower >= 0.25][order(-share_mfg_lower)]
+wcsv(top[, .(year, cz2020, cz_name, auto_emp_lower = lower, auto_emp_upper = upper, mfg_emp, share_mfg_lower, share_mfg_upper)],
+     "J2_cz_certain_25pct_latest.csv")
+# Sensitivity: NAICS 3362 (bodies and trailers) includes recreational vehicles and truck trailers, which dominate some
+# places (e.g. the South Bend-Elkhart CZ). The same bounds without 3362 (vehicle assembly 3361 + parts 3363 only):
+b_core <- as.data.table(cs_anchor_auto_bounds(as.data.frame(sz[naics %in% c("3361", "3363")]),
+                                              as.data.frame(reported[naics %in% c("3361", "3363")]), as.data.frame(totals)))
+b_core[, county_fips := paste0(state, county)]
+b_core <- b_core[year %in% ok_years]
+bz_core <- as.data.table(cs_cz_aggregate_bounds(as.data.frame(b_core), cw, tot_cz))
+sens <- rbind(as.data.table(cs_anchor_dependence_summary(as.data.frame(b_core), share = "mfg"))[, `:=`(unit = "county", codes = "3361+3363")],
+              as.data.table(cs_anchor_dependence_summary(as.data.frame(bz_core), share = "mfg"))[, `:=`(unit = "commuting zone", codes = "3361+3363")],
+              as.data.table(cs_anchor_dependence_summary(as.data.frame(bb), share = "mfg"))[, `:=`(unit = "county", codes = "3361-3363")],
+              as.data.table(cs_anchor_dependence_summary(as.data.frame(bz), share = "mfg"))[, `:=`(unit = "commuting zone", codes = "3361-3363")])
+wcsv(sens, "J2_sensitivity_excluding_3362.csv")
+print(sens[year == 2016, .(unit, codes, threshold, certain = counties_certain, certain_margin = counties_certain_margin, floor = auto_emp_floor_in_certain)])
+cat("J2 CZ:", nrow(bz), "CZ-years;", nrow(top), "CZs certainly >= 25% of manufacturing jobs in", max(bz$year), "\n")
+print(sz_cz[share_of == "mfg" & year %in% c(1998, 2007, 2016)])
+
 cat("J2:", nrow(b), "county-years;", sum(b$exact), "exact;", sum(!is.finite(b$upper)), "unbounded\n")
 print(chk[year %in% c(2002, 2007, 2016, 2017, 2022)])
 print(sp[year %in% c(1998, 2002, 2007, 2011, 2016)])

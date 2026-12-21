@@ -804,6 +804,23 @@ sources:
       - data/raw/capability_space/census_cbp_county_totals
     status: integrated
 
+  - source_id: usda_ers_commuting_zones
+    name: USDA ERS Commuting Zones and Labor Market Areas, 2020 commuting zones
+    publisher: USDA Economic Research Service
+    url: https://www.ers.usda.gov/data-products/commuting-zones-and-labor-market-areas
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-20'
+    coverage: 3,222 US counties and county equivalents (incl. Puerto Rico; Connecticut planning regions) in 598 2020 commuting zones.
+    limitations: 2020 definitions applied to all years 1998-2023; three Alaska legacy splits are mapped partially; territories other than Puerto Rico are not covered.
+    consumers:
+      - script:capability_space/fetch_commuting_zones.R
+      - script:capability_space/diag_anchor_regions.R
+      - script:capability_space/diag_anchor_events.R
+    location:
+      - data/raw/capability_space/usda_ers_commuting_zones
+    status: integrated
+
   - source_id: oecd_stan
     name: OECD STAN Database for Structural Analysis, 2025 edition (ISIC Rev. 4)
     publisher: OECD Directorate for Science, Technology and Innovation

@@ -56,50 +56,85 @@ The other two are not supplier industries in the intended sense: a wholesale mar
 
 The 158 counties at 25%+ held at least 288,000 auto jobs, against about 902,000 nationally in CBP (3361-3363), so at least a third of US auto employment sits in counties where autos are a quarter or more of manufacturing jobs.
 
+**Commuting zones (labour markets).**
+- **Method.** Counties are mapped to the USDA ERS 2020 commuting zones (`data/capability_space/concordances/county_cz2020.csv`).
+  - The 2020 boundaries are held fixed for every year.
+  - Legacy CBP county codes map through documented Census changes; three Alaska splits are partial.
+  - A CZ's manufacturing denominator sums *every* member county and is unknown if any member's total is withheld.
+- **Files:** `J2_cz_auto_employment_bounds.csv`, `J2_cz_dependence_summary.csv`, `J2_cz_certain_25pct_latest.csv`.
+- **2016:** autos were certainly at least 10% of manufacturing jobs in 66 CZs (64 after the noise margin), and at least 25% in 10 (9). The ten 25% CZs:
+  - Jackson MI;
+  - South Bend-Elkhart (largely RVs, see below);
+  - Columbia TN;
+  - Detroit (34-54%);
+  - Clarksville TN-KY;
+  - Concordia KS;
+  - Columbus IN;
+  - Lansing;
+  - Bardstown KY;
+  - Vincennes IN.
+
+  No CZ is certainly 50%+. Those ten CZs held at least 171,000 auto jobs.
+
+**Sensitivity without NAICS 3362** (`J2_sensitivity_excluding_3362.csv`). Bodies and trailers include recreational vehicles and truck trailers. With vehicle assembly and parts only (3361+3363):
+
+| 2016, certainly at least | Counties | Commuting zones |
+|---|---|---|
+| 10% of manufacturing jobs | 316 | 49 |
+| 25% of manufacturing jobs | 119 | 7 |
+| 50% of manufacturing jobs | 18 | 0 |
+
 **Comparisons across years.** These are affected by two changes in the data:
 - in 2007-2014 the county manufacturing total is withheld for 170-184 counties (grey in the chart);
 - 2014-2016 publish 1,000+ employees as one open class, so intervals are wider.
 
 **What this does not show.**
 - **Exact levels:** interval widths are reported, not hidden.
-- **Commuting zones:** counties are not labour markets, and no county-to-CZ crosswalk is in the module yet (backlog).
 - **2017 onward:** not covered by this method.
 - **Dependence on its own:** dependence measures exposure, not the effect of losing the plant (J4).
 
 ## J4. County outcomes around assembly-plant openings and closures (descriptive event study)
 
-**What is shown.**
+**Events.**
 - **Data.** Openings and closures of the 96 curated US light-vehicle assembly plants, with counties from `data/capability_space/curated/assembly_plants_county.csv` (checked against CBP county 3361 establishments).
 - **Clean events.** An event is clean when no other plant event occurred in the county within 5 years and its base year falls inside CBP 1998-2023.
-- **Curated exclusions** (`assembly_plant_event_exclusions.csv`): Buffalo's 2007 closure is unverified as a light-vehicle assembly closure; Dearborn Truck (2004) and Lansing Delta Township (2006) are same-site or adjacent-county replacements.
-- **Events used:** 14 closures and 10 openings. `J4_events.csv` lists every event with its status.
-- **Comparison.** Each county's outcome is indexed to the year before the event (= 100) and compared with the median index of the same state's comparison counties over the same calendar years. Comparison counties are real counties that never hosted a listed plant (including both candidate counties of the one plant whose county is undetermined) and never had any NAICS 3361 establishment.
-- **Files:** `J4_event_paths.csv` (per event), `J4_event_summary.csv` (median, mean, interquartile range of the gap; events with data and share negative at each year), `J4_event_study.png`.
-- **Outcomes:**
-  - all-industry employment;
-  - manufacturing employment;
-  - manufacturing establishments;
-  - auto-parts (3363) establishments;
-  - non-auto manufacturing establishments (manufacturing minus 3361-3363), which excludes the plant itself.
+- **Corrections and exclusions:**
+  - Buffalo's light-vehicle assembly ended in 1958, not 2007, and Van Nuys closed in 1992. Both are sourced in the plant list and fall outside the window.
+  - Dearborn Truck (2004) and Lansing Delta Township (2006) are same-site or adjacent-county replacements (`assembly_plant_event_exclusions.csv`).
+- **Events used:** 14 closures and 10 openings (`J4_events.csv`).
+- **Outcomes:** all-industry employment, manufacturing employment, manufacturing establishments, auto-parts (3363) establishments, and non-auto manufacturing establishments (manufacturing minus 3361-3363, which excludes the plant itself). The last two stop in 2016, because from 2017 CBP does not publish county cells with fewer than 3 establishments.
 
-  The last two stop in 2016. Through 2016 an absent county cell is a published zero; from 2017 CBP does not publish cells with fewer than 3 establishments.
+**Five comparison designs** (J4b, `J4_design_comparison.csv`). None is pooled with another, and all are descriptive.
 
-**Descriptive results.** Medians across events, with the number of events with data at that year.
+| Design | How the comparison is built |
+|---|---|
+| (a) Same-state | Event county vs the median of same-state counties that never hosted an assembly plant or any NAICS 3361 establishment (`J4_event_*`). Pre-trends are visible: closure counties were already declining relative to these comparisons. |
+| (b) Matched, national | Each event county vs the 10 comparison counties nationwide with the closest pre-period index path (rel. years -5 to -2). Candidates must be of similar size (0.25x-4x the event county's base-year level); ties go to closer size; counties in the event's own commuting zone are excluded. Pre-event gaps are near zero by construction. |
+| (c) Matched, same Census region | As (b), with matches restricted to the event's Census region. |
+| (d) Commuting zones | CZ-clean events (no other plant event in the CZ within 5 years) vs 10 pre-trend-matched comparison CZs. These comparison CZs are all non-metro, while most event CZs are metro areas, so this is a weak comparison. CZ manufacturing employment is mostly unknown because a member county is withheld. |
+| (e) Composition check | As (b), but only for events that are also CZ-clean. It separates the design from the event set. |
 
-*Closures (14 events)*
-- **Non-auto manufacturing establishments** fell relative to comparison counties: -1.4 index points three years after closure (negative in 12 of 13 events) and -2.4 after eight (8 of 10).
-- **Manufacturing employment** was about 10-12 points lower from the first year on (negative in 13 of 14 at +1 and 13 of 13 at +8). This includes the plant's own jobs.
-- **All-industry employment** was -2.4 at +1 (11 of 14 negative) and -3.0 at +3, then back to about 0 by +8 (6 of 13 negative).
-- **Auto-parts establishments** show no consistent change: median -0.3 at +3, with an interquartile range of -50 to +27.
+Matched units per event are in `J4_matched_matches.csv`. Events that could not be matched are in `J4_matched_dropped.csv` with the reason: events before 2003 lack the pre-period, and a base-year value may be missing.
 
-*Pre-trends are not flat.* Closure counties were already declining relative to their comparison counties: non-auto manufacturing establishments went from +4.9 five years before to 0 the year before, and manufacturing employment from +15.7. After the closure, manufacturing employment drops and then levels off, and the non-auto establishment gap widens only slowly. On this design, the closure's own effect cannot be separated from a county already in decline.
+**Placebo** (`J4_placebo_summary.csv`). Pseudo-events in similar-size comparison counties at the real event years are matched exactly as in (b). The grey band in J4b is the 5-95% range of the median of the same number of placebo events. Real medians inside the band are indistinguishable from what similar counties show anyway.
 
-*Openings (10 events)*
-- **Employment:** all-industry employment rose relative to comparison counties, +6.6 at one year to +18.3 at five (no negative event among 7 at +3 and +5). Manufacturing employment rose 15-29 points over one to five years. Both followed a pre-opening decline: manufacturing employment was -14 five years before.
-- **Non-auto establishments:** non-auto manufacturing establishments did not rise (-2.3 at +3, 6 events).
+**Descriptive results (design (b) unless stated).**
+
+*Closures (about 12-13 events with data)*
+- **All-industry employment** was 3-5 index points below matched counties at one to five years (-3.1, -4.1, -4.8). This is outside the placebo band (for example [-2.9, +3.8] at three years). It holds in every matched design (-3.4 to -4.5 at three years) and includes the plant's own jobs.
+- **Manufacturing employment** fell about 9 points in the first year, outside the band [-4.8, +4.3]. Later years (-6 to -9) are mostly inside a wider band.
+- **Non-auto manufacturing establishments** (spillover to other manufacturers) are within the placebo band through five years (-0.6, -3.3, -2.6). At eight years the gap is -5.8, just outside the band, on 9 events. For CZ-clean events only (design (e)) the gap is about 0 until -4.5 at eight years. The earlier, larger same-state reading (-1.4 at three years in 12 of 13 events) reflected the pre-trend and four metro closures with other plant events nearby.
+- **Auto-parts establishments** show no consistent change.
+
+*Openings (8 events at one year, 4-5 later)*
+- **Manufacturing employment** was +27 to +42 points above matched counties at one to five years, far outside the placebo band.
+- **All-industry employment** was +6.7 at one year (outside the band) and +5 to +9 later.
+- **Non-auto manufacturing establishments** did not rise.
+
+**Reading.** At county level, closing an assembly plant is followed by a total-employment shortfall of a few percent that exceeds what similar counties show by chance. This includes the plant's own jobs. Openings are followed by large manufacturing gains. Spillover to other local manufacturers' establishment counts is too small or too noisy to detect with about a dozen events. The literature (Gathmann et al. 2020; Jofre-Monseny et al. 2018) remains the main evidence on spillovers.
 
 **What this does not show.**
-- **No causal effect.** Plant siting and closure decisions are not random. Comparison counties are matched only on state. There are few events, with wide dispersion.
-- **Not labour markets.** Effects can spill past county lines, and commuting zones are not used.
-- **Employment caveats.** County employment can be withheld (status kept, never imputed) and is noise-infused from 2007. Establishment counts say nothing about size.
-- **Better designs exist.** Winner and runner-up site comparisons (Greenstone, Hornbeck and Moretti 2010) or plant-level microdata (FSRDC) are needed for causal claims. The added literature (Gathmann et al. 2020; Jofre-Monseny et al. 2018) uses such designs for European closures.
+- **No causal effect.** Siting and closures are not random; matching on pre-trends removes only what the pre-period predicts.
+- **Thin event sets** with wide dispersion; establishment counts say nothing about size.
+- **Employment caveats.** County employment can be withheld (never imputed) and is noise-infused from 2007.
+- **Better designs exist.** Runner-up sites for openings (Greenstone, Hornbeck and Moretti 2010) or FSRDC plant microdata are needed for causal estimates.

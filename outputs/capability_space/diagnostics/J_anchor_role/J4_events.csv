@@ -1,4 +1,5 @@
 plant_id,event_type,plant_name,county_fips,event_year,clean,note,in_data,excluded_reason,used
+USLV074,closure,Buffalo Assembly,36029,1958,TRUE,"",FALSE,"Corrected: Ford's Buffalo light-vehicle assembly ended in 1958 (Fuhrmann Boulevard plant; operations moved to Lorain, OH), not 2007, so closure_year is now 1958, which is outside the 1999-2023 event window; the only Ford site operating in Erie County after that is Buffalo Stamping (Woodlawn/Hamburg, opened 1950, still operating), a stamping plant, and CBP shows only heavy-truck (336120) establishments in Erie County in 1998-2001, so there is no 1999-2023 light-vehicle assembly closure event here.",FALSE
 USLV072,closure,Mahwah Assembly,34003,1980,TRUE,"",FALSE,"",FALSE
 USLV060,closure,Fremont Assembly (GM),06001,1982,FALSE,another plant event in the county within 5 years,FALSE,"",FALSE
 USLV073,closure,San Jose Assembly (Ford Milpitas),06085,1984,TRUE,"",FALSE,"",FALSE
@@ -11,6 +12,7 @@ USLV082,closure,Leeds Assembly,29095,1988,TRUE,"",FALSE,"",FALSE
 USLV089,closure,Pontiac Assembly,26125,1988,FALSE,another plant event in the county within 5 years,FALSE,"",FALSE
 USLV078,closure,Framingham Assembly,25017,1989,TRUE,"",FALSE,"",FALSE
 USLV075,closure,Atlanta Lakewood Assembly,13121,1990,TRUE,"",FALSE,"",FALSE
+USLV092,closure,Van Nuys Assembly,06037,1992,TRUE,"",FALSE,"",FALSE
 USLV093,closure,Willow Run Assembly,26161,1993,TRUE,"",FALSE,"",FALSE
 USLV085,closure,North Tarrytown Assembly,36119,1996,TRUE,"",FALSE,"",FALSE
 USLV095,closure,Buick City,26049,1999,TRUE,"",TRUE,"",TRUE
@@ -25,7 +27,6 @@ USLV081,closure,Lansing Craft Centre,26065,2006,FALSE,another plant event in the
 USLV088,closure,Oklahoma City Assembly,40109,2006,TRUE,"",TRUE,"",TRUE
 USLV067,closure,Norfolk Assembly,51710,2007,TRUE,"",TRUE,"",TRUE
 USLV068,closure,Wixom Assembly Plant,26125,2007,FALSE,another plant event in the county within 5 years,TRUE,"",FALSE
-USLV074,closure,Buffalo Assembly,36029,2007,TRUE,"",TRUE,"Unverified: the curated plant note says Buffalo may have been a stamping plant in later years, and CBP shows only heavy-truck (336120) establishments in Erie County in 1998-2001, so 2007 is not a confirmed light-vehicle assembly closure.",FALSE
 USLV059,closure,Newark Assembly,10003,2008,FALSE,another plant event in the county within 5 years,TRUE,"",FALSE
 USLV077,closure,Doraville Assembly,13089,2008,TRUE,"",TRUE,"",TRUE
 USLV084,closure,Moraine Assembly,39113,2008,TRUE,"",TRUE,"",TRUE
@@ -45,13 +46,13 @@ USLV095,opening,Buick City,26049,1904,TRUE,"",FALSE,"",FALSE
 USLV024,opening,Toledo Assembly Complex,39095,1910,TRUE,"",FALSE,"",FALSE
 USLV079,opening,Janesville Assembly Plant,55105,1919,TRUE,"",FALSE,"",FALSE
 USLV087,opening,Detroit (Clark Street) Assembly,26163,1921,TRUE,"",FALSE,"",FALSE
-USLV074,opening,Buffalo Assembly,36029,1923,TRUE,"",FALSE,"",FALSE
 USLV086,opening,Norwood Assembly,39061,1923,TRUE,"",FALSE,"",FALSE
 USLV067,opening,Norfolk Assembly,51710,1925,TRUE,"",FALSE,"",FALSE
 USLV069,opening,Twin Cities Assembly Plant,27123,1925,TRUE,"",FALSE,"",FALSE
 USLV075,opening,Atlanta Lakewood Assembly,13121,1927,TRUE,"",FALSE,"",FALSE
 USLV089,opening,Pontiac Assembly,26125,1927,TRUE,"",FALSE,"",FALSE
 USLV082,opening,Leeds Assembly,29095,1929,TRUE,"",FALSE,"",FALSE
+USLV074,opening,Buffalo Assembly,36029,1931,TRUE,"",FALSE,"",FALSE
 USLV076,opening,Baltimore Assembly,24510,1935,TRUE,"",FALSE,"",FALSE
 USLV083,opening,Linden Assembly,34039,1937,TRUE,"",FALSE,"",FALSE
 USLV025,opening,Warren Truck Assembly,26099,1938,TRUE,"",FALSE,"",FALSE
