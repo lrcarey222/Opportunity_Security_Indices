@@ -1,0 +1,36 @@
+{
+  "id": "05G_portfolio_shares",
+  "family": "05_industrial_policy",
+  "title": "Policy design is spread evenly; money goes to deployment-heavy technologies",
+  "subtitle": "Each country's distribution of policy strength (A) and spending (B) across seven clean technologies",
+  "notes": [
+    "Note: Strength = IPS 0.9.0 mean over six stages; spending = central-government subsidy value (CEEPR basis), annual average 2021-25, all stages and RD&D. China central government only. Italy's Superbonus counted as buildings efficiency (outside these technologies)."
+  ],
+  "source": "Sources: NEIS Industrial Policy Strength module (0.9.0); NEIS subsidy-value ledgers and US federal spending tracker.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05G_portfolio_shares.png",
+      "svg": "figures/05_industrial_policy/white/05G_portfolio_shares.svg"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05G_portfolio_shares.png",
+      "svg": "figures/05_industrial_policy/blue/05G_portfolio_shares.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05G_portfolio_shares.csv"
+  },
+  "height_in": {
+    "white": 8.8765,
+    "blue": 8.8765
+  },
+  "rendered": "2026-12-02 18:52",
+  "measures": "Within-country shares of strength and of spending across technologies.",
+  "finding": "EVs take the largest spending share in 3 of 11 economies; solar in 4.",
+  "coverage": "11 major economies x 7 technologies",
+  "vintage": "IPS 0.9.0; ledgers 2021-25",
+  "publication": false,
+  "variant_of": "05G_portfolio_similarity",
+  "caveats": [
+    "Spending shares depend heavily on deployment subsidies (EV purchase, solar tax credits)."
+  ],
+  "headline": "Policy design is spread evenly; money goes to deployment-heavy technologies"
+}

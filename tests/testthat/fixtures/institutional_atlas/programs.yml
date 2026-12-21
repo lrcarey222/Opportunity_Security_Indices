@@ -1,0 +1,97 @@
+programs:
+- program_id: US-IRC-45X
+  name: 45X credit
+  program_origin: ips_package
+  ips_policy_ids:
+  - US-45X-BATT
+  - US-45X-SOLAR
+  jurisdiction_level: federal
+  financial_forms:
+  - tax_credit
+  implementation_status: active
+  tax_expenditure_provisions:
+  - 45X
+  funding:
+  - fiscal_measure: score_estimate
+    amount_usd: 30600000000
+    period: FY2022-2031
+    law: hr5376-117
+    source_id: fx_statute
+    location: JCT
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- program_id: US-DOE-LPO-1706
+  name: Energy Dominance Financing
+  program_origin: atlas
+  jurisdiction_level: federal
+  financial_forms:
+  - loan_guarantee
+  - direct_loan
+  implementation_status: active
+  geographic_scope: domestic_only
+  funding:
+  - fiscal_measure: loan_authority
+    amount_usd: 250000000000
+    period: 2022-2026
+    source_id: fx_statute
+    location: s.50141
+  - fiscal_measure: appropriated
+    amount_usd: 5000000000
+    period: FY2022
+    source_id: fx_statute
+    location: s.50141
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- program_id: US-EXIM-GENERAL
+  name: EXIM financing
+  program_origin: atlas
+  jurisdiction_level: federal
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  implementation_status: active
+  geographic_scope: domestic_and_foreign
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- program_id: US-FX-AUTH-ONLY
+  name: Authorized program
+  program_origin: atlas
+  jurisdiction_level: federal
+  financial_forms:
+  - grant
+  implementation_status: authorized_not_funded
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    conflict: none
+    limitations: fixture

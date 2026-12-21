@@ -49,7 +49,8 @@ export interface CellSpec {
 }
 
 const POSTURE_OF: Record<string, 'secure' | 'compete' | 'deploy' | 'not_assessed'> = {
-  secure: 'secure', preserve: 'compete', catch_up: 'compete', partner: 'compete', accelerate: 'deploy', watch: 'deploy', not_assessed: 'not_assessed',
+  secure: 'secure', preserve: 'compete', catch_up: 'compete', partner: 'compete', deploy_high: 'deploy', deploy_medium: 'deploy', deploy_low: 'deploy',
+  watch: 'deploy', not_assessed: 'not_assessed',
 };
 const CODE_OF = { secure: 'S', compete: 'C', deploy: 'D', not_assessed: 'N' } as const;
 
@@ -81,7 +82,7 @@ export function mkDetail(s: CellSpec): NodeDetail {
 export function mkCell(s: CellSpec): PostureCell {
   const posture = POSTURE_OF[s.choice];
   const stage = (s.stage ?? 'Refining') as PostureCell['stage'];
-  const yard = s.choice === 'secure' ? 'small' : s.choice === 'watch' ? 'large' : s.choice === 'not_assessed' ? null : 'medium';
+  const yard = s.choice === 'secure' ? 'small' : s.choice === 'watch' || s.choice === 'deploy_low' ? 'large' : s.choice === 'not_assessed' ? null : 'medium';
   return {
     iso3: s.iso3 ?? 'AAA', tech: s.tech ?? 'Batteries', stage, posture: CODE_OF[posture], variant: null,
     mode: posture === 'compete' ? (s.choice as PostureCell['mode']) : null,
@@ -154,7 +155,7 @@ export function mkAibDoc(nodes: AibNode[], extra: Record<string, unknown> = {}):
 /** DecodedBundles around a posture core, an AIB doc and memos (stamps complete unless overridden). */
 export function mkDecoded(o: { posture?: ReturnType<typeof mkPosture> | null; aib?: AibDoc | null; memos?: DecodedBundles['partnerships'] } = {}): DecodedBundles {
   return {
-    posture: o.posture ? { manifest: { schema: 'osi-posture', schema_version: 2, created: o.posture.core.created, git_commit: o.posture.core.gitCommit }, core: o.posture.core, details: o.posture.details } : null,
+    posture: o.posture ? { manifest: { schema: 'osi-posture', schema_version: 3, created: o.posture.core.created, git_commit: o.posture.core.gitCommit }, core: o.posture.core, details: o.posture.details } : null,
     aib: o.aib ? { manifest: { created: '2026-01-01T00:00:00Z' }, doc: o.aib, managed: null, baseline: null, problems: [] } : null,
     partnerships: o.memos ?? null,
     manifests: { country: { created: 'c', git_commit: 'g' }, sector: { created: 's', git_commit: 'g' }, strategic: { created: 'e', git_commit: 'g' } },

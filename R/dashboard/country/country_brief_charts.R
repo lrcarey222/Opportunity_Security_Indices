@@ -4,8 +4,8 @@
 #   strategy_map    the technology x six-stage Strategy Map of the Country page, simplified for print: each
 #                   step in its choice's colour with the choice written in, a corner flag in the colour of
 #                   the other fence where the step's parts sit behind more than one ("Mixed High/Medium"),
-#                   and a legend grouped by fence (High: Secure; Medium: Preserve, Catch Up, Partner,
-#                   Accelerate; Low: Watch).
+#                   and a legend grouped by fence (High: Secure; Medium: Preserve, Catch Up, Partner, a High
+#                   or Medium deployment priority; Low: Watch, a Low deployment priority).
 #   value_position  Strategic Industrial Value (x) against Competitive Position (y) for the producing steps
 #                   with both measures, marked by choice, Secure (or holding a Secure layer) ringed in orange,
 #                   the prize (60) and position (75) bars dashed, the most important steps labelled.
@@ -14,8 +14,13 @@
 # dotted outline on the map, a hollow, unlabelled marker on the scatter, a separate grey group on the
 # deployment chart.
 
-COUNTRY_BRIEF_CHOICE_LABEL <- c(secure = "Secure", preserve = "Preserve", catch_up = "Catch Up", partner = "Partner", accelerate = "Accelerate",
-                                watch = "Watch", not_assessed = "Not assessed")
+COUNTRY_BRIEF_CHOICE_LABEL <- c(secure = "Secure", preserve = "Preserve", catch_up = "Catch Up", partner = "Partner",
+                                deploy_high = "High deployment priority", deploy_medium = "Medium deployment priority",
+                                deploy_low = "Low deployment priority", watch = "Watch", not_assessed = "Not assessed")
+# the words written into a map tile (the Deployment column names the stage, so the priority alone)
+COUNTRY_BRIEF_TILE_LABEL <- c(COUNTRY_BRIEF_CHOICE_LABEL[c("secure", "preserve", "catch_up", "partner")],
+                              deploy_high = "High priority", deploy_medium = "Medium priority", deploy_low = "Low priority",
+                              COUNTRY_BRIEF_CHOICE_LABEL[c("watch", "not_assessed")])
 COUNTRY_BRIEF_MIXED_SHORT <- c(mixed_high_medium = "Mixed H/M", mixed_medium_low = "Mixed M/L", mixed_high_low = "Mixed H/L", mixed_high_medium_low = "Mixed H/M/L")
 
 # The yards of a step's parts other than its own choice's (the corner-flag colours), from its layers.
@@ -36,7 +41,7 @@ country_brief_map_plot <- function(cells, layers, cfg, techs, stages, stage_disp
   d$y <- length(techs) + 1 - match(d$tech, techs)
   d$fill <- unname(col[d$choice])
   d$tcol <- unname(txt[d$choice])
-  d$label <- unname(COUNTRY_BRIEF_CHOICE_LABEL[d$choice])
+  d$label <- unname(COUNTRY_BRIEF_TILE_LABEL[d$choice])
   d$label[d$choice == "not_assessed"] <- "n.a."
   d$mix <- ifelse(d$mixed, unname(COUNTRY_BRIEF_MIXED_SHORT[d$yard_rollup]), NA_character_)
   w <- 0.47
@@ -67,15 +72,15 @@ country_brief_map_plot <- function(cells, layers, cfg, techs, stages, stage_disp
   bands <- data.frame(x = c(2.5, 5, 6), y = n_t + 1.55, label = c("Supply-chain strategy", "Energy system", "Circularity"))
   # legend rows under the grid, grouped by fence
   leg <- data.frame(
-    key = c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed"),
-    lab = c("Secure", "Preserve", "Catch Up", "Partner", "Accelerate", "Watch", "Not assessed"),
-    x = c(0.62, 1.82, 2.82, 3.82, 4.82, 5.72, 5.72),
-    y = c(-0.35, -0.35, -0.35, -0.35, -0.35, -0.35, -1.05))
+    key = c("secure", "preserve", "catch_up", "partner", "watch", "deploy_high", "deploy_medium", "deploy_low", "not_assessed"),
+    lab = c("Secure", "Preserve", "Catch Up", "Partner", "Watch", "High", "Medium", "Low", "Not assessed"),
+    x = c(0.62, 1.82, 2.82, 3.82, 5.72, 1.82, 2.82, 3.82, 5.72),
+    y = c(-0.35, -0.35, -0.35, -0.35, -0.35, -1.05, -1.05, -1.05, -1.05))
   leg$fill <- unname(col[leg$key])
   fence_lab <- data.frame(x = c(0.52, 1.72, 5.62), y = 0.25, label = c("High fence", "Medium fence", "Low fence"))
   counts <- table(factor(d$choice, levels = names(COUNTRY_BRIEF_CHOICE_LABEL)))
   leg$lab <- sprintf("%s (%d)", leg$lab, as.integer(counts[leg$key]))
-  mix_leg <- data.frame(id = c("m1", "m1", "m1"), x = c(0.62 + 0.2 - 0.12, 0.62 + 0.2, 0.62 + 0.2), y = c(-1.05 - 0.17, -1.05 - 0.17, -1.05 + 0.05))
+  mix_leg <- data.frame(id = c("m1", "m1", "m1"), x = c(0.62 + 0.2 - 0.12, 0.62 + 0.2, 0.62 + 0.2), y = c(-1.7 - 0.17, -1.7 - 0.17, -1.7 + 0.05))
   ggplot2::ggplot() +
     ggplot2::geom_tile(data = as, ggplot2::aes(x = x, y = y), fill = as$fill, colour = "white", linewidth = 0.6, width = 2 * w + 0.04, height = 2 * h + 0.08) +
     ggplot2::geom_tile(data = na, ggplot2::aes(x = x, y = y), fill = "white", colour = cc$muted, linewidth = 0.3, linetype = "dashed", width = 2 * w - 0.02, height = 2 * h) +
@@ -93,15 +98,16 @@ country_brief_map_plot <- function(cells, layers, cfg, techs, stages, stage_disp
     ggplot2::geom_tile(data = leg[leg$key == "not_assessed", ], ggplot2::aes(x = x, y = y), fill = "white", colour = cc$muted, linetype = "dashed", linewidth = 0.3,
                        width = 0.2, height = 0.36) +
     ggplot2::geom_text(data = leg, ggplot2::aes(x = x + 0.15, y = y, label = lab), hjust = 0, size = 2.4, colour = cc$ink, family = base_family) +
-    ggplot2::geom_tile(ggplot2::aes(x = 0.62, y = -1.05), fill = col[["partner"]], width = 0.2, height = 0.36) +
+    ggplot2::geom_text(ggplot2::aes(x = 0.52, y = -1.05, label = "Deployment priority"), hjust = 0, size = 2.2, colour = cc$ink, family = base_family, fontface = "bold") +
+    ggplot2::geom_tile(ggplot2::aes(x = 0.62, y = -1.7), fill = col[["partner"]], width = 0.2, height = 0.36) +
     ggplot2::geom_polygon(data = mix_leg, ggplot2::aes(x = x, y = y, group = id), fill = ycol[["small"]], colour = "white", linewidth = 0.3) +
-    ggplot2::geom_text(ggplot2::aes(x = 0.92, y = -1.05, label = "Mixed step: a corner flag shows the fence of its other parts, High (orange), Medium (violet) or Low (grey)"),
+    ggplot2::geom_text(ggplot2::aes(x = 0.92, y = -1.7, label = "Mixed step: a corner flag shows the fence of its other parts, High (orange), Medium (violet) or Low (grey)"),
                        hjust = 0, size = 2.4, colour = cc$ink, family = base_family) +
-    ggplot2::geom_tile(ggplot2::aes(x = 0.62, y = -1.7), fill = "white", colour = cc$ink, linewidth = 0.45, linetype = "11", width = 0.2, height = 0.36) +
-    ggplot2::geom_text(ggplot2::aes(x = 0.77, y = -1.7, label = "Review / insufficient evidence: low confidence, a review flag, a thin anchor or a known data artifact (not a headline call)"),
+    ggplot2::geom_tile(ggplot2::aes(x = 0.62, y = -2.35), fill = "white", colour = cc$ink, linewidth = 0.45, linetype = "11", width = 0.2, height = 0.36) +
+    ggplot2::geom_text(ggplot2::aes(x = 0.77, y = -2.35, label = "Review / insufficient evidence: low confidence, a review flag, a thin anchor or a known data artifact (not a headline call)"),
                        hjust = 0, size = 2.4, colour = cc$ink, family = base_family) +
     ggplot2::scale_x_continuous(limits = c(0.45, 6.6), expand = c(0, 0)) +
-    ggplot2::scale_y_continuous(breaks = seq_along(techs), labels = rev(techs), limits = c(-2.0, n_t + 1.85), expand = c(0, 0)) +
+    ggplot2::scale_y_continuous(breaks = seq_along(techs), labels = rev(techs), limits = c(-2.65, n_t + 1.85), expand = c(0, 0)) +
     ggplot2::coord_cartesian(clip = "off") +
     ggplot2::theme_void(base_family = base_family) +
     ggplot2::theme(axis.text.y = ggplot2::element_text(size = 7, colour = cc$ink, hjust = 1, margin = ggplot2::margin(r = 3)),
@@ -196,11 +202,12 @@ country_brief_scatter_plot <- function(cells, layers, cfg, thresholds, base_fami
 # The alternative text of the two figures (the screen's <img alt>, Word's description).
 country_brief_alt <- function(id, cells, country) {
   if (id == "aib_roles") return(sprintf("Matrix of %s's roles in the strategic compacts of the Allied Industrial Base: where it is essential, holds a substitutable role, or relies on trusted partners.", country))
-  if (id == "deployment") return(sprintf("Bar chart of %s's deployment need by technology, marking Accelerate and Watch, why more of each is needed, and the kind of each Watch.", country))
+  if (id == "deployment") return(sprintf("Chart of %s's deployment priorities by technology: High or Medium, the security, demand and climate cases behind each, and deployment need as context.", country))
   if (id == "strategy_map") {
     n <- table(factor(cells$choice, levels = names(COUNTRY_BRIEF_CHOICE_LABEL)))
-    sprintf("Strategy Map of %s: %d technologies by six supply-chain stages. %d Secure, %d Preserve, %d Catch Up, %d Partner, %d Accelerate, %d Watch and %d not assessed; %d steps mixed.",
-            country, length(unique(cells$tech)), n[["secure"]], n[["preserve"]], n[["catch_up"]], n[["partner"]], n[["accelerate"]], n[["watch"]],
+    sprintf("Strategy Map of %s: %d technologies by six supply-chain stages. %d Secure, %d Preserve, %d Catch Up, %d Partner, %d Watch; deployment priority %d High, %d Medium and %d Low; %d not assessed; %d steps mixed.",
+            country, length(unique(cells$tech)), n[["secure"]], n[["preserve"]], n[["catch_up"]], n[["partner"]], n[["watch"]],
+            n[["deploy_high"]], n[["deploy_medium"]], n[["deploy_low"]],
             n[["not_assessed"]], sum(cells$mixed))
   } else {
     sprintf("Scatter of %s's producing steps by Strategic Industrial Value and Competitive Position, marked by strategic choice.", country)
@@ -274,41 +281,54 @@ country_brief_matrix_plot <- function(mx, cfg, base_family = "sans") {
                    plot.margin = ggplot2::margin(4, 6, 4, 4), plot.background = ggplot2::element_rect(fill = "white", colour = NA))
 }
 
-# Figure 4: deployment need by technology, Accelerate or Watch, with why more is needed (the deployment case)
-# and the kind of Watch, and a lighter bar where
-# the measure rests on a single indicator or low confidence.
+# Figure 4: the deployment priority by technology (user decision 2026-12-11): one row per technology, High
+# first, then Medium, then Low (within each by deployment need); its three lenses as marks (filled: a strong
+# case; hollow: weak; a dash: not assessed), the priority as a coloured tag, and deployment need as context
+# (a number, never the choice). Review cases sit apart in grey (17B: a single-indicator call is a warning).
 country_brief_deployment_plot <- function(dep, cfg, thresholds, base_family = "sans") {
   cc <- cfg$charts
   col <- unlist(cc$colors)
   d <- dep
+  if (!nrow(d)) return(ggplot2::ggplot() + ggplot2::theme_void())
   d$is_review <- if (is.null(d$review)) FALSE else !is.na(d$review)
-  # the headline bars by need, then the review cases apart (17B: a single-indicator Accelerate is a warning, not a priority)
-  d <- d[order(d$is_review, -d$dn), , drop = FALSE]
-  n_ok <- sum(!d$is_review)
+  rank <- match(d$choice, c("deploy_high", "deploy_medium", "deploy_low"))
+  d <- d[order(d$is_review, rank, -ifelse(is.na(d$dn), -1, d$dn)), , drop = FALSE]
   d$y <- rev(seq_len(nrow(d))) + ifelse(d$is_review, 0, 0.8 * any(d$is_review))
-  d$v <- 100 * d$dn
-  d$weak <- d$confidence %in% "low" | (!is.na(d$families) & d$families < 2)
-  d$fill <- ifelse(d$is_review, "#e5e7eb", unname(col[ifelse(d$choice == "accelerate", "accelerate", "watch")]))
-  d$alpha <- 1
-  d$lab <- ifelse(d$is_review, sprintf("%d  review: single low-confidence indicator", as.integer(country_brief_round(d$v))),
-                  sprintf("%d  %s", as.integer(country_brief_round(d$v)), d$driver %||% ""))
-  bar <- 100 * (thresholds$deployment %||% 0.6)
-  rv_head <- if (any(d$is_review)) data.frame(x = 0.5, y = max(d$y[d$is_review]) + 0.6, label = "Review / insufficient evidence (not a deployment priority)") else data.frame(x = numeric(), y = numeric(), label = character())
-  ggplot2::ggplot(d) +
-    ggplot2::geom_col(ggplot2::aes(x = v, y = y), orientation = "y", fill = d$fill, alpha = d$alpha, width = 0.7) +
-    ggplot2::geom_vline(xintercept = bar, linetype = "22", colour = cc$muted, linewidth = 0.4) +
-    ggplot2::annotate("text", x = bar + 0.8, y = max(d$y) + 0.75, label = sprintf("Accelerate at %d", as.integer(bar)), hjust = 0, size = 2.4,
-                      colour = cc$muted, family = base_family) +
-    ggplot2::geom_text(ggplot2::aes(x = v + 1.2, y = y, label = lab), hjust = 0, size = 2.5, colour = cc$ink, family = base_family) +
-    ggplot2::geom_text(data = rv_head, ggplot2::aes(x = x, y = y, label = label), hjust = 0, size = 2.4, colour = cc$muted, family = base_family, fontface = "italic") +
-    ggplot2::scale_y_continuous(breaks = d$y, labels = country_brief_cap_vec(d$name), expand = c(0.02, 0.02), limits = c(0.4, max(d$y) + 1.1)) +
-    ggplot2::scale_x_continuous("Deployment need (0-100)", limits = c(0, 140), breaks = seq(0, 100, 20), expand = c(0, 0)) +
-    ggplot2::theme_minimal(base_family = base_family, base_size = 8.5) +
-    ggplot2::theme(panel.grid.major.y = ggplot2::element_blank(), panel.grid.minor = ggplot2::element_blank(),
-                   panel.grid.major.x = ggplot2::element_line(colour = "#eef0f3", linewidth = 0.3), axis.title.y = ggplot2::element_blank(),
-                   axis.text.y = ggplot2::element_text(size = 7.5, colour = cc$ink), axis.title.x = ggplot2::element_text(size = 7.5, colour = cc$ink, hjust = 0.35),
-                   axis.text.x = ggplot2::element_text(size = 7, colour = cc$muted), plot.margin = ggplot2::margin(4, 8, 4, 4),
-                   plot.background = ggplot2::element_rect(fill = "white", colour = NA))
+  lens <- c("security", "demand", "climate")
+  lx <- c(security = 1, demand = 2, climate = 3)
+  m <- do.call(rbind, lapply(lens, function(k) data.frame(y = d$y, x = lx[[k]], reading = d[[k]] %||% rep(NA_character_, nrow(d)),
+                                                         review = d$is_review, stringsAsFactors = FALSE)))
+  st <- m[m$reading %in% "strong", , drop = FALSE]
+  wk <- m[m$reading %in% "weak", , drop = FALSE]
+  na <- m[!m$reading %in% c("strong", "weak"), , drop = FALSE]
+  pri_lab <- c(deploy_high = "High", deploy_medium = "Medium", deploy_low = "Low")
+  d$tag <- ifelse(d$is_review, "Review", unname(pri_lab[d$choice]))
+  d$fill <- ifelse(d$is_review, "#e5e7eb", unname(col[d$choice]))
+  d$need_lab <- ifelse(is.na(d$dn), "n.a.", as.character(as.integer(country_brief_round(100 * d$dn))))
+  ink <- cc$ink
+  mark <- "#374151"
+  heads <- data.frame(x = c(lx, 4.35, 5.45), y = max(d$y) + 0.95,
+                      label = c("Security", "Demand", "Climate", "Priority", "Deployment\nneed (context)"))
+  rv_head <- if (any(d$is_review)) data.frame(x = 0.55, y = max(d$y[d$is_review]) + 0.6, label = "Review / insufficient evidence (not a headline priority)") else
+    data.frame(x = numeric(), y = numeric(), label = character())
+  ggplot2::ggplot() +
+    ggplot2::geom_point(data = st, ggplot2::aes(x = x, y = y), shape = 21, size = 3.1, fill = ifelse(st$review, "#9ca3af", mark), colour = ifelse(st$review, "#9ca3af", mark), stroke = 0.4) +
+    ggplot2::geom_point(data = wk, ggplot2::aes(x = x, y = y), shape = 21, size = 3.1, fill = "white", colour = ifelse(wk$review, "#9ca3af", mark), stroke = 0.6) +
+    ggplot2::geom_segment(data = na, ggplot2::aes(x = x - 0.09, xend = x + 0.09, y = y, yend = y), colour = "#9ca3af", linewidth = 0.5) +
+    ggplot2::geom_tile(data = d, ggplot2::aes(x = 4.35, y = y), fill = d$fill, colour = "white", width = 0.82, height = 0.72) +
+    ggplot2::geom_text(data = d, ggplot2::aes(x = 4.35, y = y, label = tag), size = 2.35, colour = ink, family = base_family,
+                       fontface = ifelse(d$choice %in% "deploy_high" & !d$is_review, "bold", "plain")) +
+    ggplot2::geom_text(data = d, ggplot2::aes(x = 5.45, y = y, label = need_lab), size = 2.4, colour = cc$muted, family = base_family) +
+    ggplot2::geom_text(data = heads, ggplot2::aes(x = x, y = y, label = label), size = 2.3, colour = ink, family = base_family, lineheight = 0.9, fontface = "bold") +
+    ggplot2::geom_text(data = rv_head, ggplot2::aes(x = x, y = y, label = label), hjust = 0, size = 2.3, colour = cc$muted, family = base_family, fontface = "italic") +
+    ggplot2::annotate("text", x = 0.55, y = 0.05, hjust = 0, size = 2.2, colour = cc$muted, family = base_family,
+                      label = "Filled: a strong case. Hollow: weak. Dash: not assessed. High: two or more strong cases; Medium: one; Low: none.") +
+    ggplot2::scale_y_continuous(breaks = d$y, labels = country_brief_cap_vec(d$tech), expand = c(0, 0), limits = c(-0.3, max(d$y) + 1.5)) +
+    ggplot2::scale_x_continuous(limits = c(0.5, 6.1), expand = c(0, 0)) +
+    ggplot2::coord_cartesian(clip = "off") +
+    ggplot2::theme_void(base_family = base_family) +
+    ggplot2::theme(axis.text.y = ggplot2::element_text(size = 7.5, colour = ink, hjust = 1, margin = ggplot2::margin(r = 4)),
+                   plot.margin = ggplot2::margin(4, 8, 4, 4), plot.background = ggplot2::element_rect(fill = "white", colour = NA))
 }
 
 country_brief_cap_vec <- function(x) vapply(x, country_brief_cap1, "", USE.NAMES = FALSE)

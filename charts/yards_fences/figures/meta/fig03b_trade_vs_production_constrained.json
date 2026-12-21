@@ -1,0 +1,40 @@
+{
+  "id": "fig03b_trade_vs_production_constrained",
+  "figure": "fig03",
+  "title": "Trade data alone overstate what partners can supply in wafers, cobalt and lithium ores",
+  "subtitle": "Share of the trusted network's 2024 imports supplied after China's exports stop and trade is reallocated, by whether production data limit who can expand",
+  "notes": [
+    "Note: Same scenario as Figure 3A, for the 18 nodes with credible production or capacity data (IEA, GCIM; at least 80% of world output). 'Trade data only' lets any exporter redirect its observed exports; 'production data applied' freezes exporters that the production data do not list as producers at their current shipments (e.g. semiconductor wafers from Japan, Taiwan and Korea filed under the same HS code as solar wafers). Labels give the difference in points where it is 3 or more."
+  ],
+  "source": "Source: NEIS Center Allied Industrial Base model (OSI), UN Comtrade 2024 bilateral trade, IEA and GCIM production and capacity shares.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig03b_trade_vs_production_constrained.png",
+      "svg": "figures/svg/fig03b_trade_vs_production_constrained.svg"
+    },
+    "blue": {
+      "png": "figures/png/fig03b_trade_vs_production_constrained_blue.png",
+      "svg": "figures/svg/fig03b_trade_vs_production_constrained_blue.svg",
+      "pdf": "figures/pdf/fig03b_trade_vs_production_constrained_blue.pdf"
+    },
+    "data": "figures/data/fig03b_trade_vs_production_constrained.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 7.7279,
+    "blue": 7.7279
+  },
+  "rendered": "2026-12-09 14:36",
+  "headline": "Trade data alone overstate what partners can supply in wafers, cobalt and lithium ores",
+  "caption": "Coverage of the trusted network's traded demand after a full stop of Chinese exports: before adaptation (grey), after reallocation using trade data only (hollow) and after reallocation where production data decide who can supply (filled).",
+  "finding": "Applying production data changes the result materially only where an HS code mixes products or re-exports: wafers (19 points: semiconductor wafers share HS 3818.00), cobalt intermediates (13), lithium minerals (9), rare-earth oxides and polysilicon (4 each). For Li-ion cells, PV modules, solar cells, anode graphite and lithium chemicals both methods agree that reallocation recovers almost nothing, so the capacity verdict in Figure 3A does not depend on the physical rule.",
+  "caveats": [
+    "The physical rule decides who can supply, not how much; listed producers keep their full trade response.",
+    "Exposure is still measured on trade, so dependence embodied in downstream goods (polysilicon in wafers and cells) is not captured.",
+    "Several nodes are 'Usable with caution' in the AIB data-quality screen."
+  ],
+  "vintage": "AIB stress test of the canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 Comtrade trade, 64-economy trusted network",
+  "status": "Requires targeted validation",
+  "placement": "Small yard (technical box or appendix)",
+  "version": "B"
+}

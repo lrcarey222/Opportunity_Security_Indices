@@ -2,6 +2,7 @@
 // reads one cell against every goal lens.
 
 import { Link } from 'react-router';
+import { CAVEAT_KIND_LABEL, caveatsFor, policyCaveat } from '../content/policyCaveats.ts';
 import { fmt } from '../policyLab/data.ts';
 import {
   ALIGNMENT_LABEL, assess, CLASS_STYLE, goalWords, levelStyle, PATTERN_LABEL, VERB_LABEL,
@@ -201,6 +202,11 @@ export function CellPanel({ cell, b, measure, methodHref, labHref }: { cell: Mod
                   <td>
                     <div className="text-paper">{t.policy_id}</div>
                     <div className="text-xs text-paper-mute">{t.name}</div>
+                    {policyCaveat(t.policy_id) && (
+                      <span className="mt-0.5 inline-block border hairline px-1 text-xs text-paper-mute" title={policyCaveat(t.policy_id)?.text} data-testid={`caveat-chip-${t.policy_id}`}>
+                        {policyCaveat(t.policy_id)?.label}
+                      </span>
+                    )}
                   </td>
                   <td className="tabular">{fmt(t.strength_contribution, 1)}</td>
                   <td className="tabular">{fmt(t.intensity_contribution, 0)}</td>
@@ -211,6 +217,11 @@ export function CellPanel({ cell, b, measure, methodHref, labHref }: { cell: Mod
         ) : (
           <p className="text-sm text-paper-mute">No policy records reach this cell.</p>
         )}
+        {caveatsFor(cell.top.map((t) => t.policy_id)).map((c) => (
+          <p key={c.label} className="mt-2 text-xs text-paper-mute" data-testid="panel-caveat">
+            <span className="text-paper-dim">{CAVEAT_KIND_LABEL[c.kind]} (checked {c.as_of}):</span> {c.text} Source: {c.source}.
+          </p>
+        ))}
       </div>
 
       <div className="flex flex-wrap gap-3 text-sm">

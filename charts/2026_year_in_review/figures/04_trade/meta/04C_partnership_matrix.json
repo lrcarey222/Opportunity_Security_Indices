@@ -1,0 +1,42 @@
+{
+  "id": "04C_partnership_matrix",
+  "family": "04_trade",
+  "title": "Who signed with whom in 2026: the US row is full, most others are near-empty",
+  "subtitle": "Bilateral industrial cooperation agreements of 2026 between pairs (number + main instrument); 'Clubs' counts plurilateral agreements each actor joined",
+  "notes": [
+    "Note: Letters give the most common main instrument in the cell: T trade and market access, I strategic investment and projects, F public finance, O offtake/price floors/stockpiles, S economic security and rules, D R&D and dialogue. EU-level agreements are counted for the EU, not its member states; member-state agreements (e.g. US-Poland) are counted separately. Plurilateral agreements are not split into bilateral cells."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04C_partnership_matrix.png",
+      "svg": "figures/04_trade/white/04C_partnership_matrix.svg",
+      "pdf": "figures/04_trade/white/04C_partnership_matrix.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04C_partnership_matrix.png",
+      "svg": "figures/04_trade/blue/04C_partnership_matrix.svg"
+    },
+    "data": "figures/04_trade/data/04C_partnership_matrix.csv"
+  },
+  "height_in": {
+    "white": 8.7897,
+    "blue": 8.7897
+  },
+  "rendered": "2026-12-02 19:02",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Country-by-country count of bilateral 2026 agreements, with plurilateral memberships shown separately.",
+  "finding": "The US has bilateral 2026 agreements with 16 of the 19 other actors shown; outside US rows the densest pairs are Japan-Australia and Japan-India.",
+  "coverage": "Top 20 actors by bilateral agreements",
+  "caveats": [
+    "Counts, not depth or value"
+  ],
+  "publication": true,
+  "recommended": false,
+  "why_it_matters": "Shows how hub-and-spoke the 2026 architecture is.",
+  "question_2027": "Do spokes start connecting to each other (e.g. Japan-EU, Korea-India) rather than only to Washington?",
+  "originality": "Medium",
+  "suitability": "High"
+}

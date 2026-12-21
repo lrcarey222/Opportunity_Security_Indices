@@ -1,0 +1,12 @@
+"estimand","group","dim","runs","p_min","dropped_at_min","p_max","dropped_at_max","share_p_below_05","est_min","est_max","sign_flips"
+"primary","geopolitics","policy unit",21,0.319,"EU",0.658,"SGP",0,-0.272015229185704,1.62927390953671,1
+"primary","market_access","policy unit",21,0.003,"GBR",0.143,"SGP",0.619047619047619,1.02358175114564,2.31933452032951,0
+"primary","balance","policy unit",21,0.4325,"BRA",0.9955,"CAN",0,-0.393833413081008,0.518246241739404,5
+"primary","leverage","policy unit",21,0.5065,"GBR",0.96,"SGP",0,-0.508725128789512,0.546542276434829,2
+"primary","vulnerability","technology",9,0.088,"Electric Vehicles",0.867,"Solar",0,-1.57270542732778,3.55718773524233,1
+"primary","competition","technology",9,0.002,"Electric Grid",0.375,"Batteries",0.888888888888889,-3.14939025557668,-1.39756784387681,0
+"primary","deployment","technology",9,0.3935,"Coal",0.9885,"Oil",0,-1.16880072705882,1.32704353484379,4
+"change_total","geopolitics","policy unit",21,0.2745,"ISR",0.9925,"MEX",0,-1.65760612296587,0.161347983027436,3
+"change_total","market_access","policy unit",21,0.0025,"CHN",0.484,"KOR",0.0476190476190476,0.533411733003527,5.66506500843121,0
+"change_total","balance","policy unit",21,0.042,"BRA",0.85,"KOR",0.0476190476190476,0.466301581183197,1.65564396643668,0
+"change_total","leverage","policy unit",21,0.091,"BRA",0.4035,"GBR",0,0.32732963418355,1.30962363779672,0

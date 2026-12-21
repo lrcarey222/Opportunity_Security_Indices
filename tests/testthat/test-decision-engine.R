@@ -1,6 +1,6 @@
 # Guards the canonical decision (R/strategic_position/decision_engine.R; docs/strategic_position.md,
 # "Choice"; spec Parts VIII-X and XXII "Decision engine"): Secure override first, Deployment & Use decided
-# on deployment_need, Need x Prize triage with Competitive Position deciding the response, not_assessed
+# on the Deploy priority (High / Medium / Low), Need x Prize triage with Competitive Position deciding the response, not_assessed
 # never Watch, and observed policy never an input (alignment is downstream).
 
 de_repo_root <- function() normalizePath(test_path("..", ".."), winslash = "/", mustWork = TRUE)
@@ -25,7 +25,7 @@ de_cells <- function(...) {
     posture_confidence = "high", posture_exclusion = NA_character_, security_rationale = NA_character_,
     security_routes_met = NA_character_, delivery_mode = "diversified_global",
     decision_trace = "{\"tests\":[],\"posture\":\"deploy\"}",
-    supply_chain_need = 0.9, industrial_opportunity = 0.9, deployment_need = NA_real_,
+    supply_chain_need = 0.9, industrial_opportunity = 0.9, deployment_need = NA_real_, deploy_priority = NA_character_,
     cp_contender_pct = 0.5, cp_contender_basis = "contenders", cp_is_contender = TRUE, t3_capability_lo = "moderate",
     pathway_credible = "no", pathway_basis = "none_observed_fires",
     home_share = 0.05, trusted_world_share = 0.6, coercive_world_share = 0.3, coercive_top_share = 0.2,
@@ -56,73 +56,64 @@ test_that("the Secure override comes first, whatever need, prize and position sa
   expect_equal(de(supply_chain = "Deployment", strategic_posture = "secure", deployment_need = 0.1)$strategic_choice, "secure")
 })
 
-test_that("Deployment & Use is decided on deployment_need: high -> Accelerate, low -> Watch, missing -> not assessed", {
-  a <- de(supply_chain = "Deployment", deployment_need = 0.9)
-  expect_equal(a$strategic_posture, "deploy")
-  expect_equal(a$deploy_mode, "accelerate")
-  expect_true(is.na(a$compete_mode))
-  expect_equal(a$decision_step, "deployment_need")
-  w <- de(supply_chain = "Deployment", deployment_need = 0.2)
-  expect_equal(w$deploy_mode, "watch")
-  expect_equal(w$strategic_choice, "watch")
-  na <- de(supply_chain = "Deployment", deployment_need = NA_real_)
-  expect_equal(na$strategic_posture, "not_assessed")
-  expect_true(is.na(na$deploy_mode))
-  # the supply-chain inputs at Deployment are ignored (no Assembly proxy decides anything there)
-  expect_equal(de(supply_chain = "Deployment", deployment_need = 0.9, supply_chain_need = 0.1, industrial_opportunity = 0.1)$deploy_mode,
-               "accelerate")
-  expect_equal(de(supply_chain = "Deployment", deployment_need = 0.1, supply_chain_need = 0.99, industrial_opportunity = 0.99,
-                  cp_contender_pct = 0.99, t3_capability_lo = "strong", pathway_credible = "yes")$deploy_mode, "watch")
+test_that("Deployment & Use is decided on the Deploy priority: High, Medium, Low, or not assessed", {
+  h <- de(supply_chain = "Deployment", deploy_priority = "high", deployment_need = 0.2)
+  expect_equal(h$strategic_posture, "deploy")
+  expect_equal(h$strategic_choice, "deploy_high")
+  expect_equal(h$deploy_mode, "deploy_high")
+  expect_true(is.na(h$compete_mode))
+  expect_equal(h$decision_step, "deploy_priority")
+  expect_equal(de(supply_chain = "Deployment", deploy_priority = "medium")$strategic_choice, "deploy_medium")
+  l <- de(supply_chain = "Deployment", deploy_priority = "low", deployment_need = 0.9)
+  expect_equal(l$strategic_choice, "deploy_low")
+  expect_equal(l$deploy_mode, "deploy_low")
+  for (na in c(NA_character_, "not_assessed")) {
+    x <- de(supply_chain = "Deployment", deploy_priority = na)
+    expect_equal(x$strategic_posture, "not_assessed")
+    expect_true(is.na(x$deploy_mode))
+  }
+  # deployment need and the supply-chain inputs at Deployment never decide: only the priority does
+  expect_equal(de(supply_chain = "Deployment", deploy_priority = "high", supply_chain_need = 0.1, industrial_opportunity = 0.1)$deploy_mode,
+               "deploy_high")
+  expect_equal(de(supply_chain = "Deployment", deploy_priority = "low", supply_chain_need = 0.99, industrial_opportunity = 0.99,
+                  cp_contender_pct = 0.99, t3_capability_lo = "strong", pathway_credible = "yes")$deploy_mode, "deploy_low")
 })
 
-test_that("the deployment case is a tag on Accelerate and Watch, never the choice", {
+test_that("the Deploy priority carries its reason, the deployment case tag and the kind of a Low", {
   case_cols <- list(dn_case = "security+demand", dn_case_security = 0.9, dn_case_security_material = TRUE,
-                    dn_case_climate = NA_real_, dn_case_climate_material = NA, dn_case_demand = 0.82, dn_case_demand_material = TRUE)
-  a <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.9), case_cols))
-  expect_equal(a$deploy_case, "security+demand")
-  expect_match(sp_choice_reason(a, de_cfg()), "mainly for energy security and demand growth")
-  # the tag never moves the choice: the same need without it decides the same way
-  expect_equal(a$strategic_choice, de(supply_chain = "Deployment", deployment_need = 0.9)$strategic_choice)
-  # a Watch with a strong material case says so in its reasons; a strong but immaterial case does not count
-  w <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.5), case_cols))
-  expect_equal(w$strategic_choice, "watch")
-  expect_match(w$watch_reasons, "strong_deployment_case")
-  expect_match(sp_choice_reason(w, de_cfg()), "though the case on energy security and demand growth is strong")
-  # a dual tag whose second case is below the bar: only the strong case is called strong
-  half <- utils::modifyList(case_cols, list(dn_case_demand = 0.7))
-  w3 <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.5), half))
-  expect_match(sp_choice_reason(w3, de_cfg()), "though the case on energy security is strong[.]")
-  # the kind of Watch shows as a reason and in the sentence (public trend data only)
-  pd <- do.call(de, c(list(supply_chain = "Deployment", tech = "Coal", deployment_need = 0.3, dn_watch_kind = "phase_down"), case_cols))
-  expect_match(pd$watch_reasons, "phase_down")
+                    dn_case_climate = NA_real_, dn_case_climate_material = NA, dn_case_demand = 0.82, dn_case_demand_material = TRUE,
+                    deploy_priority_reason = "Strong on security and demand", lens_security = "strong", lens_demand = "strong",
+                    lens_climate = "weak")
+  h <- do.call(de, c(list(supply_chain = "Deployment", deploy_priority = "high"), case_cols))
+  expect_equal(h$deploy_case, "security+demand")
+  expect_match(sp_choice_reason(h, de_cfg()), "High deployment priority. Strong on security and demand.")
+  tr <- jsonlite::fromJSON(h$decision_trace, simplifyVector = FALSE)
+  expect_equal(tr[[2]]$test, "deploy_priority")
+  expect_equal(tr[[2]]$result, "high")
+  expect_match(tr[[2]]$value, "security strong; demand strong; climate weak")
+  # a Low keeps the kind of the old Deployment Watch (public trend data only)
+  pd <- do.call(de, c(list(supply_chain = "Deployment", tech = "Coal", deploy_priority = "low", dn_watch_kind = "phase_down"), case_cols))
   expect_equal(pd$watch_kind, "phase_down")
   expect_match(sp_choice_reason(pd, de_cfg()), "plan for its phase-down")
-  mo <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.3, dn_watch_kind = "momentum", deployment_trend_growth = 22.8), case_cols))
-  expect_match(sp_choice_reason(mo, de_cfg()), "already growing fast [(][+]23% a year[)]")
-  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.9, dn_watch_kind = "momentum"), case_cols))$watch_kind))
-  # a fossil Accelerate that the pathway phases down says so
-  fa <- do.call(de, c(list(supply_chain = "Deployment", tech = "Gas", deployment_need = 0.9, dn_phase_down = TRUE), case_cols))
-  expect_match(sp_choice_reason(fa, de_cfg()), "pathway deploys substantially less of it")
-  imm <- utils::modifyList(case_cols, list(dn_case = "none", dn_case_security_material = FALSE, dn_case_demand_material = FALSE))
-  w2 <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.5), imm))
-  expect_false(grepl("strong_deployment_case", w2$watch_reasons))
-  expect_equal(w2$deploy_case, "none")
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", deploy_priority = "high", dn_watch_kind = "momentum"), case_cols))$watch_kind))
+  # Deployment cells are never Watch, so they carry no watch reasons
+  expect_true(is.na(pd$watch_reasons))
   # not assessed, Secure and the producing stages carry no tag
-  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", deployment_need = NA_real_), case_cols))$deploy_case))
-  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", strategic_posture = "secure", deployment_need = 0.9), case_cols))$deploy_case))
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", deploy_priority = NA_character_), case_cols))$deploy_case))
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", strategic_posture = "secure", deploy_priority = "high"), case_cols))$deploy_case))
   expect_true(is.na(do.call(de, c(list(supply_chain = "Components"), case_cols))$deploy_case))
 })
 
 test_that("a Deployment cell never becomes Partner, Preserve or Catch Up", {
-  grid <- expand.grid(dn = c(NA, 0.1, 0.5, 0.66, 0.67, 0.9), n = c(NA, 0.1, 0.9), o = c(NA, 0.1, 0.9), cp = c(0.1, 0.95),
+  grid <- expand.grid(dn = c(NA, "not_assessed", "low", "medium", "high"), n = c(NA, 0.1, 0.9), o = c(NA, 0.1, 0.9), cp = c(0.1, 0.95),
                       pw = c("yes", "no", "unknown"), stringsAsFactors = FALSE)
   x <- do.call(rbind, lapply(seq_len(nrow(grid)), function(i) de_cells(
-    iso3 = paste0("T", i), supply_chain = "Deployment", deployment_need = grid$dn[i], supply_chain_need = grid$n[i],
+    iso3 = paste0("T", i), supply_chain = "Deployment", deploy_priority = grid$dn[i], supply_chain_need = grid$n[i],
     industrial_opportunity = grid$o[i], cp_contender_pct = grid$cp[i], t3_capability_lo = "strong", pathway_credible = grid$pw[i])))
   out <- sp_decision_choice(x, de_cfg(), de_post())
   expect_true(all(is.na(out$compete_mode)))
   expect_true(all(out$strategic_posture %in% c("deploy", "not_assessed")))
-  expect_true(all(out$strategic_choice %in% c("accelerate", "watch", "not_assessed")))
+  expect_true(all(out$strategic_choice %in% c("deploy_high", "deploy_medium", "deploy_low", "not_assessed")))
 })
 
 test_that("high prize: strong position -> Preserve; weak position with a credible pathway -> Catch Up", {
@@ -349,16 +340,13 @@ test_that("without a capability anchor a high prize is Partner or Watch, flagged
   # no greenfield flag for a low prize, a Preserve, or Deployment
   expect_false(de(supply_chain_need = 0.9, industrial_opportunity = 0.2, pathway_credible = "no", catch_up_anchor = FALSE)$greenfield_option)
   expect_false(de(industrial_opportunity = 0.9, cp_contender_pct = 0.9, pathway_credible = "no", catch_up_anchor = FALSE)$greenfield_option)
-  expect_true(is.na(de(supply_chain = "Deployment", deployment_need = 0.9)$greenfield_option))
+  expect_true(is.na(de(supply_chain = "Deployment", deploy_priority = "high")$greenfield_option))
 })
 
-test_that("Accelerate takes the deploy_accelerate design (a medium, permeable fence); Watch at Deployment stays deploy", {
-  a <- de(supply_chain = "Deployment", deployment_need = 0.9)
-  expect_equal(a$strategic_choice, "accelerate")
-  expect_equal(a$posture_variant, "deploy_accelerate")
-  w <- de(supply_chain = "Deployment", deployment_need = 0.2)
-  expect_equal(w$strategic_choice, "watch")
-  expect_true(w$posture_variant %in% c("deploy", "deploy_diversify", "deploy_floor"))
+test_that("High and Medium take the medium, permeable fence design; Low takes the plain Deploy design", {
+  expect_equal(de(supply_chain = "Deployment", deploy_priority = "high")$posture_variant, "deploy_high")
+  expect_equal(de(supply_chain = "Deployment", deploy_priority = "medium")$posture_variant, "deploy_medium")
+  expect_true(de(supply_chain = "Deployment", deploy_priority = "low")$posture_variant %in% c("deploy", "deploy_diversify", "deploy_floor"))
 })
 
 test_that("a need capped by the score floor reads as low need and the reason says why", {
@@ -373,11 +361,11 @@ test_that("a need capped by the score floor reads as low need and the reason say
 
 test_that("every output respects the posture / mode invariants", {
   grid <- expand.grid(stage = c("Extraction", "Components", "Deployment", "Recovery"), n = c(NA, 0.2, 0.9), o = c(NA, 0.2, 0.9),
-                      cp = c(0.3, 0.9), pw = c("yes", "no", "unknown"), dn = c(NA, 0.2, 0.9), sec = c(FALSE, TRUE),
+                      cp = c(0.3, 0.9), pw = c("yes", "no", "unknown"), dn = c(NA, "low", "high"), sec = c(FALSE, TRUE),
                       stringsAsFactors = FALSE)
   x <- do.call(rbind, lapply(seq_len(nrow(grid)), function(i) de_cells(
     iso3 = paste0("T", i), supply_chain = grid$stage[i], supply_chain_need = grid$n[i], industrial_opportunity = grid$o[i],
-    cp_contender_pct = grid$cp[i], pathway_credible = grid$pw[i], deployment_need = grid$dn[i],
+    cp_contender_pct = grid$cp[i], pathway_credible = grid$pw[i], deploy_priority = grid$dn[i],
     strategic_posture = ifelse(grid$sec[i], "secure", "deploy"), posture_variant = ifelse(grid$sec[i], "secure_input", "deploy"),
     security_rationale = ifelse(grid$sec[i], "systemic_resilience", NA_character_))))
   out <- sp_decision_choice(x, de_cfg(), de_post())
@@ -401,7 +389,8 @@ test_that("observed policy never determines the recommendation", {
   set.seed(7)
   x <- do.call(rbind, lapply(1:60, function(i) de_cells(
     iso3 = paste0("T", i), supply_chain = sample(c("Refining", "Assembly", "Deployment"), 1),
-    supply_chain_need = runif(1), industrial_opportunity = runif(1), cp_contender_pct = runif(1), deployment_need = runif(1),
+    supply_chain_need = runif(1), industrial_opportunity = runif(1), cp_contender_pct = runif(1),
+    deploy_priority = sample(c("high", "medium", "low"), 1),
     pathway_credible = sample(c("yes", "no", "unknown"), 1))))
   a <- x
   a$policy_priority_percentile <- runif(60)
@@ -433,14 +422,15 @@ test_that("borderline inputs are named, lower confidence and give the other poss
   clear <- de(supply_chain_need = 0.95, industrial_opportunity = 0.1, cp_contender_pct = 0.1)
   expect_true(is.na(clear$decision_borderline))
   expect_equal(clear$choice_possible, "partner")
-  d <- de(supply_chain = "Deployment", deployment_need = th$deployment - 0.01)
-  expect_equal(d$decision_borderline, "deployment_need")
-  expect_equal(d$choice_possible, "accelerate|watch")
+  # the Deploy priority has no numeric threshold, so a Deployment cell is never borderline on it
+  d <- de(supply_chain = "Deployment", deploy_priority = "medium", deployment_need = th$deployment - 0.01)
+  expect_true(is.na(d$decision_borderline))
+  expect_equal(d$choice_possible, "deploy_medium")
 })
 
 test_that("the compact decision trace is a JSON array of {step, test, value, threshold, result}", {
   x <- rbind(de_cells(iso3 = "A", industrial_opportunity = 0.9, cp_contender_pct = 0.3, pathway_credible = "yes", pathway_basis = "pipeline"),
-             de_cells(iso3 = "B", supply_chain = "Deployment", deployment_need = 0.8),
+             de_cells(iso3 = "B", supply_chain = "Deployment", deploy_priority = "high"),
              de_cells(iso3 = "C", strategic_posture = "secure", posture_variant = "secure_input", security_routes_met = "physical"))
   out <- sp_decision_choice(x, de_cfg(), de_post())
   tr <- lapply(out$decision_trace, jsonlite::fromJSON, simplifyVector = FALSE)
@@ -454,7 +444,7 @@ test_that("the compact decision trace is a JSON array of {step, test, value, thr
   expect_equal(tr[[1]][[4]]$test, "strategic_industrial_value")
   expect_equal(tr[[1]][[6]]$value, "pipeline")
   expect_equal(tr[[1]][[7]]$result, "catch_up")
-  expect_equal(vapply(tr[[2]], `[[`, "", "test"), c("secure_override", "deployment_need", "choice"))
+  expect_equal(vapply(tr[[2]], `[[`, "", "test"), c("secure_override", "deploy_priority", "choice"))
   expect_equal(tr[[2]][[2]]$result, "high")
   expect_equal(vapply(tr[[3]], `[[`, "", "step"), c("secure", "choice"))
   # the engine's full trace is kept
@@ -472,7 +462,7 @@ test_that("the engine's own reading survives as engine_* diagnostics", {
 test_that("choice reasons and threshold sensitivity come from the stored inputs", {
   x <- rbind(de_cells(iso3 = "A", industrial_opportunity = 0.9, cp_contender_pct = 0.9),
              de_cells(iso3 = "B", supply_chain_need = 0.9, industrial_opportunity = 0.2, cp_contender_pct = 0.3),
-             de_cells(iso3 = "C", supply_chain = "Deployment", deployment_need = 0.9),
+             de_cells(iso3 = "C", supply_chain = "Deployment", deploy_priority = "high"),
              de_cells(iso3 = "D", supply_chain_need = NA_real_))
   out <- sp_decision_choice(x, de_cfg(), de_post())
   r <- sp_choice_reason(out, de_cfg())
@@ -540,7 +530,7 @@ test_that("policy alignment follows spec X and never feeds back", {
           policy_protection_priority = 0.9)
   expect_equal(al(m), "misaligned")
   expect_equal(sp_policy_alignment_flag(m, a_cfg, has_record = TRUE), "partner_autarkic")
-  acc <- list(supply_chain = "Deployment", deployment_need = 0.9)
+  acc <- list(supply_chain = "Deployment", deploy_priority = "high")
   g <- mk(acc, policy_priority_percentile = 0.2, pams_priority = 0.2)
   expect_equal(al(g), "deployment_gap")
   expect_equal(sp_policy_alignment_flag(g, a_cfg, has_record = TRUE), "weak_deployment_policy")
@@ -586,8 +576,8 @@ test_that("policy alignment follows spec X and never feeds back", {
   pz <- mk(par, policy_priority_percentile = 0.5, nipo_priority = 0.5, pams_priority = 0.5, policy_protection_stock = 0)
   expect_equal(al(pz), "aligned")
   expect_equal(conf(pz), "high")
-  # a Watch deployment whose equipment carries heavy local-content protection
-  dw <- mk(list(supply_chain = "Deployment", deployment_need = 0.2), policy_priority_percentile = 0.4, pams_priority = 0.4,
+  # a Low-priority deployment (the old Deployment Watch) whose equipment carries heavy local-content protection
+  dw <- mk(list(supply_chain = "Deployment", deploy_priority = "low"), policy_priority_percentile = 0.4, pams_priority = 0.4,
            deployment_localisation_priority = 0.9)
   expect_equal(al(dw), "over_prioritized")
   expect_equal(sp_policy_alignment_flag(dw, a_cfg, has_record = TRUE), "watch_localisation_deployment")

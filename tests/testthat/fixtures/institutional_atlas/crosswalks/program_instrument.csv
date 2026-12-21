@@ -1,0 +1,4 @@
+program_id,instrument_id,primacy,financial_form,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+US-IRC-45X,production_incentive,primary,tax_credit,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+US-DOE-LPO-1706,loan_guarantee,primary,loan_guarantee,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+US-EXIM-GENERAL,export_finance_promotion,primary,direct_loan,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,

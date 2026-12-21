@@ -118,7 +118,8 @@ restricted_sources: ["BNEF", "Bloomberg", "BCG"]
 # figure uses (and the Sector Insights link); `constant: true` marks world-market measures that are the
 # same for every economy in a sector (never a driver). A variable not listed here shows "Index
 # component; no single raw figure". `eu_region` (2026-10-14) marks a regional figure that the pipeline
-# copies to every EU member (IEA ETP 2035 manufacturing-capacity shares; IEA EV-region figures): an EU
+# copies to every EU member (IEA ETP 2026 electrolyser shares, Europe as one bloc, since 2026-12-15 when the
+# ETP 2024 pipeline shares were retired for GCIM country capacity; IEA EV-region figures): an EU
 # member whose value equals the one value the EU members share gets the raw note `eu_region_share`, with
 # these words as `note_d` (the page and the memos say it; caveat eu_region_share when a memo cites it).
 raw_tables:
@@ -155,12 +156,12 @@ raw_tables:
   - {pillar: es, category: "Trade", variable: "deficit_gdp", table: trade_concentration_tbl, raw_variable: "deficit_gdp", raw_tech: cell, dict: null, label: "Trade deficit in these goods, share of GDP", unit: "of GDP", unit_kind: share, source: atlas}
   - {pillar: es, category: "Trade", variable: "market_share", table: trade_concentration_tbl, raw_variable: "market_share", raw_tech: cell, dict: trade.atlas_share, item: cell, label: "Share of world exports"}
   - {pillar: es, category: "Trade", variable: "HHI", table: trade_concentration_tbl, raw_variable: "HHI", raw_tech: cell, dict: null, label: "How concentrated world exports of these goods are", unit: "", unit_kind: hhi, source: comtrade_reported, constant: true}
-  - {pillar: es, category: "Foreign Dependency", variable: "Market Share", table: foreign_dependency_tbl, raw_variable: "Market Share", raw_tech: cell, dict: manufacturing.share_2035, item: cell, label: "Share of world manufacturing capacity, 2035 (announced)", eu_region: "the EU's announced share, carried by each EU member"}
+  - {pillar: es, category: "Foreign Dependency", variable: "Market Share", table: foreign_dependency_tbl, raw_variable: "Market Share", raw_tech: cell, dict: null, label: "Share of world manufacturing capacity (current operational; electrolysers from Energy Technology Perspectives 2026)", unit: "", unit_kind: share, source: cim, source_by_cell: {green-hydrogen-components: iea_etp, green-hydrogen-assembly: iea_etp}, eu_region: "Europe's electrolyser share (Energy Technology Perspectives 2026), carried by each EU member"}
   - {pillar: es, category: "Foreign Dependency", variable: "market_share", table: foreign_dependency_tbl, raw_variable: "market_share", raw_tech: cell, dict: null, label: "Region's share of world electric-vehicle production", unit: "", unit_kind: share, source: iea_ev, eu_region: "the EU's share, carried by each EU member"}
   - {pillar: es, category: "Foreign Dependency", variable: "net_export", table: foreign_dependency_tbl, raw_variable: "net_export_ratio", raw_tech: cell, dict: manufacturing.ev_net_export_ratio, item: cell, label: "Region's electric-vehicle net export ratio", eu_region: "the EU's ratio, carried by each EU member"}
   - {pillar: es, category: "Foreign Dependency", variable: "production", table: foreign_dependency_tbl, raw_variable: "Domestic.Production", raw_tech: cell, dict: null, label: "Region's electric-vehicle production", unit: "million vehicles", unit_kind: mvehicles, source: iea_ev, eu_region: "the EU's figure, carried by each EU member"}
   - {pillar: es, category: "Foreign Dependency", variable: "sales", table: foreign_dependency_tbl, raw_variable: "Domestic.sales", raw_tech: cell, dict: null, label: "Region's electric-vehicle sales", unit: "million vehicles", unit_kind: mvehicles, source: iea_ev, eu_region: "the EU's figure, carried by each EU member"}
-  - {pillar: eo, category: "Foreign Dependency", variable: "Overall Market Share", table: market_share_manufacturing_tbl, raw_variable: "Overall Market Share", raw_tech: cell, dict: null, label: "Share of world manufacturing capacity, 2035 (announced)", unit: "", unit_kind: share, source: iea_etp, eu_region: "the EU's announced share, carried by each EU member"}
+  - {pillar: eo, category: "Foreign Dependency", variable: "Overall Market Share", table: market_share_manufacturing_tbl, raw_variable: "Overall Market Share", raw_tech: cell, dict: null, label: "Share of world manufacturing capacity (current operational; electrolysers from Energy Technology Perspectives 2026)", unit: "", unit_kind: share, source: cim, source_by_cell: {green-hydrogen-components: iea_etp, green-hydrogen-assembly: iea_etp}, eu_region: "Europe's electrolyser share (Energy Technology Perspectives 2026), carried by each EU member"}
   - {pillar: eo, category: "Foreign Dependency", variable: "market_share", table: foreign_dependency_tbl, raw_variable: "market_share", raw_tech: cell, dict: null, label: "Region's share of world electric-vehicle production", unit: "", unit_kind: share, source: iea_ev, eu_region: "the EU's share, carried by each EU member"}
   - {pillar: eo, category: "Foreign Dependency", variable: "net_export", table: foreign_dependency_tbl, raw_variable: "net_export_ratio", raw_tech: cell, dict: manufacturing.ev_net_export_ratio, item: cell, label: "Region's electric-vehicle net export ratio", eu_region: "the EU's ratio, carried by each EU member"}
   - {pillar: eo, category: "Foreign Dependency", variable: "production", table: foreign_dependency_tbl, raw_variable: "Domestic.Production", raw_tech: cell, dict: null, label: "Region's electric-vehicle production", unit: "million vehicles", unit_kind: mvehicles, source: iea_ev, eu_region: "the EU's figure, carried by each EU member"}
@@ -279,7 +280,7 @@ caveats:
   # 2026-10-14: shortened from 43 to 26 words (section 5 budget); the extract and its as-of date stay in {nipo_vintage}
   nipo_context: {trigger: nipo_token, text: "Industrial-policy measures from the {nipo_vintage} are context only, outside the Policy index."}
   # 2026-10-14: a cited driver whose raw figure is the EU's regional value (raw note eu_region_share)
-  eu_region_share: {trigger: cited_raw_note_eu_region_share, text: "Each EU member carries the EU's announced 2035 manufacturing-capacity shares and electric-vehicle figures."}
+  eu_region_share: {trigger: cited_raw_note_eu_region_share, text: "Each EU member carries Europe's electrolyser manufacturing share (International Energy Agency, Energy Technology Perspectives 2026) and the EU's electric-vehicle figures."}
 
 # Sources the sheet cites besides the Sector dictionary's (merged by id; the dictionary wins for its own).
 sources:

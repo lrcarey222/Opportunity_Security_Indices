@@ -29,7 +29,7 @@ export interface WhyChoice {
 
 type Detail = Pick<NodeDetail, 'stage' | 'trace' | 'reason' | 'choicePossible' | 'pivotal' | 'notAssessedReason' | 'posture' | 'mode' | 'deployMode'>;
 
-const CHOICES: readonly ChoiceOrNa[] = ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed'];
+const CHOICES: readonly ChoiceOrNa[] = ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed'];
 const isChoice = (v: unknown): v is ChoiceOrNa => typeof v === 'string' && (CHOICES as readonly string[]).includes(v);
 
 const num = (v: unknown): number | null => (typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'string' && v !== '' && Number.isFinite(Number(v)) ? Number(v) : null);
@@ -128,7 +128,8 @@ export function whyChoice(d: Detail, meta: Pick<PostureMeta, 'thresholds'>): Why
   if (!d.trace.length) return fallback();
 
   const sec = read(d, null, 'secure_override');
-  const dn = read(d, t.deployment, 'deployment_need');
+  // schema 3: the Deploy priority step (result high / medium / low); schema 2 read deployment_need
+  const dn = read(d, t.deployment, 'deploy_priority', 'deployment_need');
   const ly = read(d, null, 'large_yard_case');
   const need = read(d, t.need, 'supply_chain_need');
   const prize = read(d, t.prize, 'strategic_industrial_value', 'industrial_opportunity');
@@ -153,12 +154,10 @@ export function whyChoice(d: Detail, meta: Pick<PostureMeta, 'thresholds'>): Why
     const why = code && code in RATIONALE_NAME ? ` (${RATIONALE_NAME[code as SecurityRationale].toLowerCase()})` : '';
     because = `An acute vulnerability was found${why}, so Secure applies whatever the economic prize.`;
   } else if (dep) {
-    if (dn.result === 'high') {
-      implied = 'accelerate';
-      because = `Deployment need is at or above the bar ${nums('need', dn)}: the energy system needs more of it. This says nothing about where the equipment is made.`;
-    } else if (dn.result === 'low') {
-      implied = 'watch';
-      because = `Deployment need is below the bar ${nums('need', dn)}, so no major acceleration is needed.`;
+    if (dn.result === 'high' || dn.result === 'medium' || dn.result === 'low') {
+      implied = dn.result === 'high' ? 'deploy_high' : dn.result === 'medium' ? 'deploy_medium' : 'deploy_low';
+      const lenses = typeof dn.step?.value === 'string' ? ` (${dn.step.value})` : '';
+      because = `${dn.result === 'high' ? 'At least two of' : dn.result === 'medium' ? 'One of' : 'None of'} the security, demand and climate cases for deploying more is strong${lenses}. This says nothing about where the equipment is made.`;
     } else {
       implied = 'not_assessed';
       because = d.notAssessedReason ?? 'Deployment need is not measured, so this step is not assessed.';

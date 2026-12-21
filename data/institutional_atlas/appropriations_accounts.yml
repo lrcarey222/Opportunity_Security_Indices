@@ -1,0 +1,2790 @@
+# US Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: 011-0400
+  title: Salaries and Expenses
+  agency_code: '011'
+  institution_id: ustr
+  budget_function: 'Multiple: 376 Other advancement of commerce; 802 Executive direction and management'
+  funding_type: discretionary
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 011-0400-0-1-999. FY2026 appropriation $65,000,000 (P.L. 119-74 Div. A Title
+    IV). USTR also receives trade enforcement activities funding under a separate paragraph.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_ustr
+      location: FY2027 Budget Appendix, PDF p. 1096, 1097 (011-0400-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 011 and account code 0400
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title IV
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 011-1001
+  title: Trade and Development Agency
+  agency_code: '011'
+  institution_id: ustda
+  budget_function: 151 International development and humanitarian assistance
+  funding_type: discretionary
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 011-1001-0-1-151.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_ustda
+      location: FY2027 Budget Appendix, PDF p. 839 (011-1001-0-1-151)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 011 and account code 1001
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 012-1230
+  title: Rural Electrification and Telecommunications Loans Program Account
+  agency_code: '012'
+  institution_id: usda_rus
+  budget_function: 271 Energy supply
+  funding_type: mixed
+  appropriations_bill: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  house_subcommittee_id: hsap01
+  senate_subcommittee_id: ssap01
+  in_fedspend: true
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 012-1230-0-1-271. program_map.csv map_ids: PM0113, PM0114.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_usda
+      location: FY2027 Budget Appendix, PDF p. 156, 157 (012-1230-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 012 and account code 1230
+    - source_id: pl_119_37
+      location: P.L. 119-37, Division B
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 012-1908
+  title: Rural Energy for America Program
+  agency_code: '012'
+  budget_function: 451 Community development
+  funding_type: mandatory
+  appropriations_bill: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  house_subcommittee_id: hsap01
+  senate_subcommittee_id: ssap01
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 012-1908-0-1-451. program_map.csv map_ids: PM0112.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_usda
+      location: FY2027 Budget Appendix, PDF p. 150 (012-1908-0-1-451)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 012 and account code 1908
+    - source_id: pl_119_37
+      location: P.L. 119-37, Division B
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 012-2042
+  title: High Energy Cost Grants
+  agency_code: '012'
+  institution_id: usda_rus
+  budget_function: 452 Area and regional development
+  funding_type: discretionary
+  appropriations_bill: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  house_subcommittee_id: hsap01
+  senate_subcommittee_id: ssap01
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 012-2042-0-1-452. program_map.csv map_ids: PM0115.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_usda
+      location: FY2027 Budget Appendix, PDF p. 152 (012-2042-0-1-452)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 012 and account code 2042
+    - source_id: pl_119_37
+      location: P.L. 119-37, Division B
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 012-2073
+  title: Energy Assistance Payments
+  agency_code: '012'
+  budget_function: 452 Area and regional development
+  funding_type: mandatory
+  appropriations_bill: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  house_subcommittee_id: hsap01
+  senate_subcommittee_id: ssap01
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 012-2073-0-1-452. program_map.csv map_ids: PM0117.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_usda
+      location: FY2027 Budget Appendix, PDF p. 141 (012-2073-0-1-452)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 012 and account code 2073
+    - source_id: pl_119_37
+      location: P.L. 119-37, Division B
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 012-3106
+  title: Biorefinery Assistance Program Account
+  agency_code: '012'
+  budget_function: 452 Area and regional development
+  funding_type: mandatory
+  appropriations_bill: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  house_subcommittee_id: hsap01
+  senate_subcommittee_id: ssap01
+  in_fedspend: true
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 012-3106-0-1-452. program_map.csv map_ids: PM0116.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_usda
+      location: FY2027 Budget Appendix, PDF p. 151 (012-3106-0-1-452)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 012 and account code 3106
+    - source_id: pl_119_37
+      location: P.L. 119-37, Division B
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 013-0300
+  title: Operations and Administration
+  agency_code: '013'
+  institution_id: doc_bis
+  budget_function: 'Multiple: 054 Defense-related activities; 376 Other advancement of commerce'
+  funding_type: discretionary
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0143, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 013-0300-0-1-999. FY2026 appropriation $235,000,000, of
+    which $94,000,000 available until expended (P.L. 119-74 Div. A Title I).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 211, 212 (013-0300-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 013 and account code 0300
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 013-0500
+  title: Scientific and Technical Research and Services
+  agency_code: '013'
+  institution_id: doc_nist
+  budget_function: 376 Other advancement of commerce
+  funding_type: mixed
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 013-0500-0-1-376. program_map.csv map_ids: PM0139.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 226, 227 (013-0500-0-1-376)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 013 and account code 0500
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 013-0520
+  title: Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Fund
+  agency_code: '013'
+  institution_id: doc_chips
+  budget_function: 376 Other advancement of commerce
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 013-0520-0-1-376. program_map.csv map_ids: PM0138. CHIPS for America Fund:
+    advance mandatory appropriations under CHIPS Act of 2022 sec. 102(a)(2) for FY2022-FY2026 ($50,000,000,000 total; $39,000,000,000
+    for 15 U.S.C. 4652 incentives). Up to $6,000,000,000 of FY2022 incentive funds may cover credit subsidy (see 013-0521).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 229 (013-0520-0-1-376)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 013 and account code 0520
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 013-0521
+  title: Creating Helpful Incentives to Produce Semiconductors (CHIPS) Loan Program Account
+  agency_code: '013'
+  institution_id: doc_chips
+  budget_function: '376'
+  funding_type: unknown
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: program
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0143, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 013-0521-0-1-376. CHIPS loan program account; credit subsidy
+    funded from 013-0520 (CHIPS Act sec. 102(a)(2)(B)).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 229 (013-0521-0-1-376)
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations.
+- account_id: 013-0525
+  title: Industrial Technology Services
+  agency_code: '013'
+  institution_id: doc_nist
+  budget_function: 376 Other advancement of commerce
+  funding_type: mixed
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 013-0525-0-1-376. program_map.csv map_ids: PM0140.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 227 (013-0525-0-1-376)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 013 and account code 0525
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 013-1250
+  title: Operations and Administration
+  agency_code: '013'
+  institution_id: doc_ita
+  budget_function: 376 Other advancement of commerce
+  funding_type: discretionary
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0143, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 013-1250-0-1-376. FY2026 appropriation $582,000,000 (P.L.
+    119-74 Div. A Title I), including not less than $16,400,000 for China AD/CVD enforcement and compliance.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 210, 211 (013-1250-0-1-376)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 013 and account code 1250
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 013-2050
+  title: Economic Development Assistance Programs
+  agency_code: '013'
+  institution_id: doc_eda
+  budget_function: 452 Area and regional development
+  funding_type: mixed
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 013-2050-0-1-452. program_map.csv map_ids: PM0141, PM0142.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doc
+      location: FY2027 Budget Appendix, PDF p. 205, 206 (013-2050-0-1-452)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 013 and account code 2050
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 014-0804
+  title: Surveys, Investigations, and Research
+  agency_code: '014'
+  institution_id: usgs
+  budget_function: 306 Other natural resources
+  funding_type: discretionary
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 014-0804-0-1-306. program_map.csv map_ids: PM0135.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doi
+      location: FY2027 Budget Appendix, PDF p. 643, 644 (014-0804-0-1-306)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 014 and account code 0804
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 014-1109
+  title: Management of Lands and Resources
+  agency_code: '014'
+  institution_id: doi
+  budget_function: 302 Conservation and land management
+  funding_type: discretionary
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 014-1109-0-1-302. program_map.csv map_ids: PM0130.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doi
+      location: FY2027 Budget Appendix, PDF p. 613, 614 (014-1109-0-1-302)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 014 and account code 1109
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 014-1917
+  title: Ocean Energy Management
+  agency_code: '014'
+  institution_id: doi
+  budget_function: 302 Conservation and land management
+  funding_type: discretionary
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 014-1917-0-1-302, 014-1917-2-1-302. program_map.csv map_ids: PM0131, PM0132,
+    PM0133, PM0134. PBD FY2027 lists the bureau as "Marine Minerals Administration"; fedspend File B lists Bureau of Ocean
+    Energy Management. Bureau name change not verified against a primary reorganisation document. The enacted FY2026 act (P.L.
+    119-74 Div. C) still uses the heading Bureau of Ocean Energy Management.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doi
+      location: FY2027 Budget Appendix, PDF p. 624, 625, 626 (014-1917-0-1-302, 014-1917-2-1-302)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 014 and account code 1917
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 014-2100
+  title: Operation of Indian Programs
+  agency_code: '014'
+  institution_id: doi
+  budget_function: 'Multiple: 302 Conservation and land management; 452 Area and regional development; 501 Elementary, secondary,
+    and vocational education'
+  funding_type: discretionary
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 014-2100-0-1-999. program_map.csv map_ids: PM0136.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doi
+      location: FY2027 Budget Appendix, PDF p. 666, 667, 668 (014-2100-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 014 and account code 2100
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 014-2641
+  title: Energy Community Revitalization Program
+  agency_code: '014'
+  institution_id: doi
+  budget_function: 302 Conservation and land management
+  funding_type: discretionary
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 014-2641-0-1-302. program_map.csv map_ids: PM0129.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doi
+      location: FY2027 Budget Appendix, PDF p. 698 (014-2641-0-1-302)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 014 and account code 2641
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 014-5015
+  title: Abandoned Mine Reclamation Fund
+  agency_code: '014'
+  institution_id: doi
+  budget_function: 'Multiple: 302 Conservation and land management; 551 Health care services'
+  funding_type: mandatory
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 014-5015-0-2-999. program_map.csv map_ids: PM0128.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doi
+      location: FY2027 Budget Appendix, PDF p. 629, 630 (014-5015-0-2-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 014 and account code 5015
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 020-0140
+  title: Grants for Specified Energy Property in Lieu of Tax Credits, Recovery Act
+  agency_code: '020'
+  institution_id: treasury
+  budget_function: 271 Energy supply
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'program_map.csv map_ids: PM0156. ARRA section 1603 payments in lieu of tax credits; no FY2027 Appendix schedule found.'
+  provenance:
+    sources:
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0140
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0912
+  title: Taxpayer Services
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 803 Central fiscal operations
+  funding_type: discretionary
+  appropriations_bill: Financial Services and General Government
+  house_subcommittee_id: hsap23
+  senate_subcommittee_id: ssap23
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0158, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 020-0912-0-1-803.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 977 (020-0912-0-1-803)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0912
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division E, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 020-0913
+  title: Enforcement
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 'Multiple: 751 Federal law enforcement activities; 803 Central fiscal operations'
+  funding_type: mixed
+  appropriations_bill: Financial Services and General Government
+  house_subcommittee_id: hsap23
+  senate_subcommittee_id: ssap23
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0158, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 020-0913-0-1-999.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 978 (020-0913-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0913
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division E, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 020-0919
+  title: Technology and Operations Support
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 803 Central fiscal operations
+  funding_type: mixed
+  appropriations_bill: Financial Services and General Government
+  house_subcommittee_id: hsap23
+  senate_subcommittee_id: ssap23
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0158, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 020-0919-0-1-803.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 979, 980 (020-0919-0-1-803)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0919
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division E, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 020-0921
+  title: Business Systems Modernization
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 803 Central fiscal operations
+  funding_type: unknown
+  appropriations_bill: Financial Services and General Government
+  house_subcommittee_id: hsap23
+  senate_subcommittee_id: ssap23
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0158, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 020-0921-0-1-803.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 980 (020-0921-0-1-803)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0921
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division E, Title I
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 020-0931
+  title: Payment Where Certain Tax Credits Exceed Liability for Corporate Tax
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 376 Other advancement of commerce
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0158, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 020-0931-0-1-376. Refundable portion of certain corporate
+    credits. Mandatory.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 985 (020-0931-0-1-376)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0931
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0947
+  title: Payment to Issuer of New Clean Renewable Energy Bonds
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 271 Energy supply
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0947-0-1-271. program_map.csv map_ids: PM0154.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 986 (020-0947-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0947
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0948
+  title: Payment to Issuer of Qualified Energy Conservation Bonds
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 272 Energy conservation
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0948-0-1-272. program_map.csv map_ids: PM0155.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 986 (020-0948-0-1-272)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0948
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0958
+  title: Energy Security
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 803 Central fiscal operations
+  funding_type: discretionary
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0958-0-1-803. program_map.csv map_ids: PM0157.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 982 (020-0958-0-1-803)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0958
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0962
+  title: Advanced Manufacturing Investment Credit
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 376 Other advancement of commerce
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0962-0-1-376. program_map.csv map_ids: PM0153. Elective payments of the
+    26 U.S.C. 48D advanced manufacturing investment credit. Mandatory.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 980 (020-0962-0-1-376)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0962
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0963
+  title: Elective Payment for Energy Property and Electricity Produced from Certain Renewable Resources, Etc.
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 271 Energy supply
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0963-0-1-271. program_map.csv map_ids: PM0146, PM0147, PM0148, PM0149,
+    PM0150, PM0151, PM0152. Receives outlays for elective payments under 26 U.S.C. 6417 (energy credits). Mandatory; not provided
+    in annual appropriations acts.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 980 (020-0963-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0963
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0964
+  title: Clean Vehicle Credit
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 272 Energy conservation
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0964-0-1-272. program_map.csv map_ids: PM0144.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 981 (020-0964-0-1-272)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0964
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 020-0965
+  title: Credit for Previously-owned Clean Vehicles
+  agency_code: '020'
+  institution_id: treasury_irs
+  budget_function: 272 Energy conservation
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 020-0965-0-1-272. program_map.csv map_ids: PM0145.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_treasury
+      location: FY2027 Budget Appendix, PDF p. 981 (020-0965-0-1-272)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 020 and account code 0965
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 031-0200
+  title: Salaries and Expenses
+  agency_code: '031'
+  institution_id: nrc
+  budget_function: 276 Energy information, policy, and regulation
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 031-0200-0-1-276. FY2026 appropriation $952,700,000, reduced by fee revenues
+    estimated at $804,509,977 (P.L. 119-74, Division B, Title IV).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_nrc
+      location: FY2027 Budget Appendix, PDF p. 1242, 1243 (031-0200-0-1-276)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 031 and account code 0200
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title IV
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 034-0100
+  title: Salaries and Expenses
+  agency_code: '034'
+  institution_id: usitc
+  budget_function: 153 Conduct of foreign affairs
+  funding_type: discretionary
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 034-0100-0-1-153. FY2026 appropriation $122,000,000 (P.L. 119-74 Div. A Title
+    IV).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_usitc
+      location: FY2027 Budget Appendix, PDF p. 1222 (034-0100-0-1-153)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 034 and account code 0100
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title IV
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 047-4542
+  title: Federal Buildings Fund
+  agency_code: '047'
+  budget_function: 804 General property and records management
+  funding_type: mixed
+  appropriations_bill: Financial Services and General Government
+  house_subcommittee_id: hsap23
+  senate_subcommittee_id: ssap23
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 047-4542-0-4-804, 047-4542-2-4-804. program_map.csv map_ids: PM0159.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_gsa
+      location: FY2027 Budget Appendix, PDF p. 1103, 1104, 1105 (047-4542-0-4-804, 047-4542-2-4-804)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 047 and account code 4542
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division E, Title V
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 049-0100
+  title: Research and Related Activities
+  agency_code: 049
+  institution_id: nsf
+  budget_function: 'Multiple: 054 Defense-related activities; 251 General science and basic research'
+  funding_type: mixed
+  appropriations_bill: Commerce, Justice, Science, and Related Agencies
+  house_subcommittee_id: hsap19
+  senate_subcommittee_id: ssap16
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 049-0100-0-1-999. FY2026 appropriation $7,176,500,000 (P.L. 119-74 Div. A
+    Title III). Hosts NSF TIP directorate activities.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_nsf
+      location: FY2027 Budget Appendix, PDF p. 1129, 1130 (049-0100-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 049 and account code 0100
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division A, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 068-0103
+  title: State and Tribal Assistance Grants
+  agency_code: 068
+  institution_id: epa
+  budget_function: 304 Pollution control and abatement
+  funding_type: mixed
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 068-0103-0-1-304. program_map.csv map_ids: PM0108.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_epa
+      location: FY2027 Budget Appendix, PDF p. 1073, 1074 (068-0103-0-1-304)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 068 and account code 0103
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C, Title II
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 068-0107
+  title: Science and Technology
+  agency_code: 068
+  institution_id: epa
+  budget_function: 304 Pollution control and abatement
+  funding_type: mixed
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 068-0107-0-1-304. program_map.csv map_ids: PM0110.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_epa
+      location: FY2027 Budget Appendix, PDF p. 1068, 1069 (068-0107-0-1-304)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 068 and account code 0107
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C, Title II
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 068-0108
+  title: Environmental Programs and Management
+  agency_code: 068
+  institution_id: epa
+  budget_function: 304 Pollution control and abatement
+  funding_type: mixed
+  appropriations_bill: Interior, Environment, and Related Agencies
+  house_subcommittee_id: hsap06
+  senate_subcommittee_id: ssap17
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 068-0108-0-1-304. program_map.csv map_ids: PM0109.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_epa
+      location: FY2027 Budget Appendix, PDF p. 1070, 1071, 1072 (068-0108-0-1-304)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 068 and account code 0108
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division C, Title II
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 069-0548
+  title: Highway Infrastructure Programs
+  agency_code: 069
+  institution_id: dot_fhwa
+  budget_function: 401 Ground transportation
+  funding_type: discretionary
+  appropriations_bill: Transportation, Housing and Urban Development, and Related Agencies
+  house_subcommittee_id: hsap20
+  senate_subcommittee_id: ssap24
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 069-0548-0-1-401. program_map.csv map_ids: PM0121.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dot
+      location: FY2027 Budget Appendix, PDF p. 896 (069-0548-0-1-401)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 069 and account code 0548
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division D
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 069-1339
+  title: Research, Engineering, and Development
+  agency_code: 069
+  institution_id: dot
+  budget_function: 402 Air transportation
+  funding_type: mandatory
+  appropriations_bill: Transportation, Housing and Urban Development, and Related Agencies
+  house_subcommittee_id: hsap20
+  senate_subcommittee_id: ssap24
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 069-1339-0-1-402. program_map.csv map_ids: PM0125, PM0126.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dot
+      location: FY2027 Budget Appendix, PDF p. 887 (069-1339-0-1-402)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 069 and account code 1339
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division D
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 069-1402
+  title: Natural Gas Distribution Infrastructure Safety and Modernization Grant Program
+  agency_code: 069
+  institution_id: dot
+  budget_function: 407 Other transportation
+  funding_type: discretionary
+  appropriations_bill: Transportation, Housing and Urban Development, and Related Agencies
+  house_subcommittee_id: hsap20
+  senate_subcommittee_id: ssap24
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 069-1402-0-1-407. program_map.csv map_ids: PM0124.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dot
+      location: FY2027 Budget Appendix, PDF p. 926 (069-1402-0-1-407)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 069 and account code 1402
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division D
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 069-2812
+  title: Transit Infrastructure Grants
+  agency_code: 069
+  institution_id: dot_fta
+  budget_function: 401 Ground transportation
+  funding_type: discretionary
+  appropriations_bill: Transportation, Housing and Urban Development, and Related Agencies
+  house_subcommittee_id: hsap20
+  senate_subcommittee_id: ssap24
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 069-2812-0-1-401. program_map.csv map_ids: PM0123.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dot
+      location: FY2027 Budget Appendix, PDF p. 920, 921 (069-2812-0-1-401)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 069 and account code 2812
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division D
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 069-8083
+  title: Federal-aid Highways
+  agency_code: 069
+  institution_id: dot_fhwa
+  budget_function: 401 Ground transportation
+  funding_type: mixed
+  appropriations_bill: Transportation, Housing and Urban Development, and Related Agencies
+  house_subcommittee_id: hsap20
+  senate_subcommittee_id: ssap24
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 069-8083-0-7-401, 069-8083-2-7-401. program_map.csv map_ids: PM0122.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dot
+      location: FY2027 Budget Appendix, PDF p. 898, 899 (069-8083-0-7-401, 069-8083-2-7-401)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 069 and account code 8083
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division D
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 077-0110
+  title: Program Account
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: 151 International development and humanitarian assistance
+  funding_type: mandatory
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 077-0110-0-1-151. FCRA program account for DFC direct loans and guarantees;
+    FY2026 total loan or guaranteed principal capped at $15,000,000,000 (P.L. 119-75 Div. F).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 842 (077-0110-0-1-151)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 077 and account code 0110
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 077-0111
+  title: Inspector General
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: 151 International development and humanitarian assistance
+  funding_type: discretionary
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 077-0111-0-1-151.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 843 (077-0111-0-1-151)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 077 and account code 0111
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 077-0400
+  title: Microenterprise and Small Enterprise Development Program Account, United States International Development Finance
+    Corporation
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: '151'
+  funding_type: unknown
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 077-0400-0-1-151.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 847 (077-0400-0-1-151)
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 077-0401
+  title: Urban and Environmental Credit Program Account
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: 151 International development and humanitarian assistance
+  funding_type: mandatory
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 077-0401-0-1-151.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 845, 846 (077-0401-0-1-151)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 077 and account code 0401
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 077-0410
+  title: Insurance of Debt Program Account
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: 151 International development and humanitarian assistance
+  funding_type: mandatory
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 077-0410-0-1-151.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 839, 840 (077-0410-0-1-151)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 077 and account code 0410
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 077-4483
+  title: Corporate Capital Account
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: 151 International development and humanitarian assistance
+  funding_type: discretionary
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 077-4483-0-3-151. Corporate Capital Account; FY2026 appropriation $983,250,000
+    ($243,000,000 administrative; $740,250,000 programs), payable to the Program Account (P.L. 119-75 Div. F). Not an FCRA
+    account; transfers to 077-0110.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 840, 841 (077-4483-0-3-151)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 077 and account code 4483
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 077-4484
+  title: Direct Loan Financing Account, United States International Development Finance Corporation
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: '151'
+  funding_type: none
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: false
+  credit_account_type: financing
+  note: 'FY2027 Appendix identification code(s): 077-4484-0-3-151. Title inferred from the Appendix schedule content (direct
+    loan obligations); heading not captured.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 844, 845 (077-4484-0-3-151)
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations.
+- account_id: 077-4485
+  title: Guaranteed Loan Financing Account, United States International Development Finance Corporation
+  agency_code: '077'
+  institution_id: dfc
+  budget_function: '151'
+  funding_type: none
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: false
+  credit_account_type: financing
+  note: 'FY2027 Appendix identification code(s): 077-4485-0-3-151.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dfc
+      location: FY2027 Budget Appendix, PDF p. 843, 844 (077-4485-0-3-151)
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations.
+- account_id: 083-0100
+  title: Export-Import Bank Loans Program Account
+  agency_code: 083
+  institution_id: exim
+  budget_function: 155 International financial programs
+  funding_type: mixed
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: true
+  credit_account_type: program
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0120, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 083-0100-0-1-155. FY2026: administrative expenses not to
+    exceed $125,000,000 and program costs not to exceed $20,000,000, offset by receipts to an estimated $0 net general fund
+    appropriation (P.L. 119-75 Div. F Title VI). Charter (12 U.S.C. 635f) runs to 2026-12-31; no extension found in public
+    laws through P.L. 119-153.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_exim
+      location: FY2027 Budget Appendix, PDF p. 1196, 1197 (083-0100-0-1-155)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 083 and account code 0100
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 083-0105
+  title: Inspector General
+  agency_code: 083
+  institution_id: exim
+  budget_function: 155 International financial programs
+  funding_type: discretionary
+  appropriations_bill: 'National Security, Department of State, and Related Programs (Senate: State, Foreign Operations, and
+    Related Programs)'
+  house_subcommittee_id: hsap04
+  senate_subcommittee_id: ssap20
+  in_fedspend: true
+  credit_account_type: none
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0120, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 083-0105-0-1-155.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_exim
+      location: FY2027 Budget Appendix, PDF p. 1195, 1196 (083-0105-0-1-155)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 083 and account code 0105
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division F, Title VI
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 083-4027
+  title: Export-Import Bank of the United States Liquidating Account
+  agency_code: 083
+  institution_id: exim
+  budget_function: 155 International financial programs
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: liquidating
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0120, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 083-4027-0-3-155. Liquidating account for pre-1992 credit.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_exim
+      location: FY2027 Budget Appendix, PDF p. 1199, 1200 (083-4027-0-3-155)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 083 and account code 4027
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 083-4161
+  title: Export-Import Bank Direct Loan Financing Account
+  agency_code: 083
+  institution_id: exim
+  budget_function: '155'
+  funding_type: none
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: false
+  credit_account_type: financing
+  note: 'FY2027 Appendix identification code(s): 083-4161-0-3-155.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_exim
+      location: FY2027 Budget Appendix, PDF p. 1197, 1198 (083-4161-0-3-155)
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations.
+- account_id: 083-4162
+  title: Export-Import Bank Guaranteed Loan Financing Account
+  agency_code: 083
+  institution_id: exim
+  budget_function: '155'
+  funding_type: none
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: false
+  credit_account_type: financing
+  note: 'FY2027 Appendix identification code(s): 083-4162-0-3-155.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_exim
+      location: FY2027 Budget Appendix, PDF p. 1198, 1199 (083-4162-0-3-155)
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations.
+- account_id: 086-0482
+  title: Green and Resilient Retrofit Program for Multifamily Housing
+  agency_code: 086
+  budget_function: 604 Housing assistance
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 086-0482-0-1-604. program_map.csv map_ids: PM0161. IRA sec. 30002 account;
+    unobligated balances rescinded by P.L. 119-21 sec. 30002.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_hud
+      location: FY2027 Budget Appendix, PDF p. 587 (086-0482-0-1-604)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 086 and account code 0482
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 089-0208
+  title: Title 17 Innovative Technology Loan Guarantee Program
+  agency_code: 089
+  institution_id: doe_lpo
+  budget_function: 271 Energy supply
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 089-0208-0-1-271. program_map.csv map_ids: PM0088, PM0089. FY2027 Appendix
+    narrative describes Title 17 as run by the Office of Energy Dominance Financing. FY2026 act (P.L. 119-74) provided $35,000,000
+    administrative expenses offset by fees (net general fund estimated $0) and $150,000,000 for section 1703(b)(4) small modular/advanced
+    reactor loan guarantee costs derived by transfer from IIJA unobligated balances (sec. 311(c)(5)). Receives the P.L. 119-21
+    sec. 50403 energy dominance financing appropriation (placement in this account per budget schedules not separately confirmed).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 412, 413 (089-0208-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0208
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0209
+  title: Title 17 Innovative Technology Loan Guarantee Program, Recovery Act
+  agency_code: 089
+  institution_id: doe_lpo
+  funding_type: unknown
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: program
+  note: 'program_map.csv map_ids: PM0090, PM0091. Recovery Act account; no FY2027 Appendix schedule or PBD row found (likely
+    inactive or closed; not confirmed). Title taken from fedspend File B (federal_account_name).'
+  provenance:
+    sources:
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    - source_id: repo_fedspend_file_b
+      location: outputs/federal_spending/file_b_lines.csv.gz, federal_account_symbol 089-0209
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 089-0212
+  title: Federal Energy Regulatory Commission
+  agency_code: 089
+  institution_id: ferc
+  budget_function: 276 Energy information, policy, and regulation
+  funding_type: offsetting_collections
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0212-0-1-276. program_map.csv map_ids: PM0072. FERC salaries and expenses:
+    FY2026 appropriation of $520,000,000 offset by up to $520,000,000 of fees and annual charges (P.L. 119-74, Division B);
+    net budget authority is about zero. Account is out of scope in program_map.csv.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 406, 407 (089-0212-0-1-276)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0212
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 089-0213
+  title: Fossil Energy
+  agency_code: 089
+  institution_id: doe_fecm
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0213-0-1-271. program_map.csv map_ids: PM0056, PM0057, PM0058, PM0059,
+    PM0060.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 402, 403 (089-0213-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0213
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0215
+  title: Energy Conservation
+  agency_code: 089
+  institution_id: doe
+  budget_function: 272 Energy conservation; 452 Area and regional development
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'program_map.csv map_ids: PM0104. PBD row exists (zero budget authority); no FY2027 Appendix schedule found.'
+  provenance:
+    sources:
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0215
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0218
+  title: Strategic Petroleum Reserve
+  agency_code: 089
+  institution_id: doe
+  budget_function: 274 Emergency energy preparedness
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0218-0-1-274. program_map.csv map_ids: PM0079.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 404 (089-0218-0-1-274)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0218
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0219
+  title: Naval Petroleum and Oil Shale Reserves
+  agency_code: 089
+  institution_id: doe
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0219-0-1-271. program_map.csv map_ids: PM0083.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 403, 404 (089-0219-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0219
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0222
+  title: Science
+  agency_code: 089
+  institution_id: doe_sc
+  budget_function: 251 General science and basic research
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0222-0-1-251. program_map.csv map_ids: PM0012, PM0013, PM0014.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 388, 389 (089-0222-0-1-251)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0222
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0224
+  title: Energy Supply and Conservation
+  agency_code: 089
+  institution_id: doe
+  budget_function: 'Multiple: 271 Energy supply; 272 Energy conservation'
+  funding_type: unknown
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0224-0-1-999. program_map.csv map_ids: PM0105.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 391 (089-0224-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0224
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 089-0233
+  title: SPR Petroleum Account
+  agency_code: 089
+  institution_id: doe
+  budget_function: 274 Emergency energy preparedness
+  funding_type: mandatory
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0233-0-1-274. program_map.csv map_ids: PM0080.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 405 (089-0233-0-1-274)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0233
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0235
+  title: Clean Coal Technology
+  agency_code: 089
+  institution_id: doe_fecm
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0235-0-1-271. program_map.csv map_ids: PM0106.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 407 (089-0235-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0235
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0318
+  title: Electricity
+  agency_code: 089
+  institution_id: doe_oe
+  budget_function: 271 Energy supply
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0318-0-1-271. program_map.csv map_ids: PM0061, PM0062, PM0063, PM0064,
+    PM0065, PM0066.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 392, 393 (089-0318-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0318
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0319
+  title: Nuclear Energy
+  agency_code: 089
+  institution_id: doe_ne
+  budget_function: 'Multiple: 053 Atomic energy defense activities; 271 Energy supply'
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0319-0-1-999. program_map.csv map_ids: PM0040, PM0041, PM0042, PM0043,
+    PM0044, PM0045, PM0046.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 391, 392 (089-0319-0-1-999)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0319
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0321
+  title: Energy Efficiency and Renewable Energy
+  agency_code: 089
+  institution_id: doe_eere
+  budget_function: '270'
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0321-0-1-270. program_map.csv map_ids: PM0015, PM0016, PM0017, PM0018,
+    PM0019, PM0020, PM0021, PM0022, PM0023, PM0024, PM0025, PM0026, PM0027.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 397, 398 (089-0321-0-1-270)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0321
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0322
+  title: Advanced Technology Vehicles Manufacturing Loan Program Account
+  agency_code: 089
+  institution_id: doe_lpo
+  budget_function: 272 Energy conservation
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 089-0322-0-1-272. program_map.csv map_ids: PM0084, PM0085. IRA sec. 50142
+    ATVM credit subsidy was repealed and its unobligated balance rescinded by P.L. 119-21 sec. 50402(a). FY2026 administrative
+    expenses $9,500,000 (P.L. 119-74).'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 410, 411 (089-0322-0-1-272)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0322
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0323
+  title: Advanced Technology Vehicle Manufacturing Loan Program, Recovery Act
+  agency_code: 089
+  institution_id: doe_lpo
+  funding_type: unknown
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: program
+  note: 'program_map.csv map_ids: PM0086, PM0087. Recovery Act account; no FY2027 Appendix schedule or PBD row found (likely
+    inactive or closed; not confirmed). Title taken from fedspend File B (federal_account_name).'
+  provenance:
+    sources:
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    - source_id: repo_fedspend_file_b
+      location: outputs/federal_spending/file_b_lines.csv.gz, federal_account_symbol 089-0323
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 089-0337
+  title: Advanced Research Projects Agency--Energy
+  agency_code: 089
+  institution_id: doe_arpa_e
+  budget_function: '270'
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0337-0-1-270. program_map.csv map_ids: PM0068.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 390, 391 (089-0337-0-1-270)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0337
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0342
+  title: Office of Indian Energy Policy and Programs
+  agency_code: 089
+  institution_id: doe
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0342-0-1-271. program_map.csv map_ids: PM0098.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 400 (089-0342-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0342
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0346
+  title: Technology Commercialization
+  agency_code: 089
+  institution_id: doe
+  budget_function: 276 Energy information, policy, and regulation
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0346-0-1-276. program_map.csv map_ids: PM0099. OMB title "Technology
+    Commercialization"; fedspend File B title "Technology Transitions".'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 398, 399 (089-0346-0-1-276)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0346
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0350
+  title: Tribal Energy Loan Guarantee Program
+  agency_code: 089
+  institution_id: doe_lpo
+  budget_function: 271 Energy supply
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 089-0350-0-1-271. program_map.csv map_ids: PM0092.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 414, 415 (089-0350-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0350
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-0360
+  title: Defense Production Act
+  agency_code: 089
+  institution_id: doe
+  budget_function: 272 Energy conservation
+  funding_type: mandatory
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-0360-0-1-272. program_map.csv map_ids: PM0101.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 416 (089-0360-0-1-272)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 0360
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-2250
+  title: Cybersecurity, Energy Security, and Emergency Response
+  agency_code: 089
+  institution_id: doe_ceser
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-2250-0-1-271. program_map.csv map_ids: PM0067.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 395, 396 (089-2250-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 2250
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-2297
+  title: Office of Clean Energy Demonstrations
+  agency_code: 089
+  institution_id: doe_oced
+  budget_function: '270'
+  funding_type: mixed
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-2297-0-1-270. program_map.csv map_ids: PM0047, PM0048, PM0049, PM0050,
+    PM0051, PM0052, PM0053, PM0054, PM0055. Office of Clean Energy Demonstrations account; PBD shows no new budget authority
+    for FY2026-FY2027 and FY2026 act (P.L. 119-74 sec. 311) transfers IIJA demonstration balances to other accounts.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 399 (089-2297-0-1-270)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 2297
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-2298
+  title: National Energy Technology Laboratory Research and Development
+  agency_code: 089
+  institution_id: national_labs
+  budget_function: '271'
+  funding_type: unknown
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-2298-0-1-271. program_map.csv map_ids: PM0100.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 403 (089-2298-0-1-271)
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency.
+- account_id: 089-2300
+  title: Carbon Dioxide Transportation Infrastructure Finance and Innovation Program Account
+  agency_code: 089
+  institution_id: doe_lpo
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 089-2300-0-1-271. program_map.csv map_ids: PM0093.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 414 (089-2300-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 2300
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-2301
+  title: Grid Deployment
+  agency_code: 089
+  institution_id: doe_gdo
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-2301-0-1-271. program_map.csv map_ids: PM0095.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 394 (089-2301-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 2301
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-2304
+  title: Environmental Reviews
+  agency_code: 089
+  institution_id: doe
+  budget_function: 276 Energy information, policy, and regulation
+  funding_type: mandatory
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-2304-0-1-276. program_map.csv map_ids: PM0096.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 417 (089-2304-0-1-276)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 2304
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-2305
+  title: Energy Projects
+  agency_code: 089
+  institution_id: doe
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-2305-0-1-271. program_map.csv map_ids: PM0097.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 417 (089-2305-0-1-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 2305
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-4380
+  title: Transmission Facilitation Fund
+  agency_code: 089
+  institution_id: doe_gdo
+  budget_function: 271 Energy supply
+  funding_type: mandatory
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-4380-0-3-271. program_map.csv map_ids: PM0094. Transmission Facilitation
+    Fund (revolving, fund code 3); program uses capacity contracts, loans and public-private partnerships. Not classified
+    here as an FCRA program account.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 395 (089-4380-0-3-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 4380
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-4397
+  title: American Energy Independence Fund
+  agency_code: 089
+  institution_id: doe
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-4397-0-3-271. program_map.csv map_ids: PM0103.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 395 (089-4397-0-3-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 4397
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-4404
+  title: Western Area Power Administration, Borrowing Authority, Recovery Act
+  agency_code: 089
+  institution_id: doe
+  budget_function: 271 Energy supply
+  funding_type: mandatory
+  appropriations_bill: none (mandatory, permanent or non-budgetary; not provided in the annual bill)
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-4404-0-3-271. program_map.csv map_ids: PM0039. WAPA Recovery Act borrowing
+    authority; not an annual appropriation.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 421, 422 (089-4404-0-3-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 4404
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. funding_type
+      derived from PBD BEA category of FY2024-FY2027 budget authority.
+- account_id: 089-5227
+  title: Nuclear Waste Disposal
+  agency_code: 089
+  institution_id: doe
+  budget_function: 271 Energy supply
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-5227-0-2-271. program_map.csv map_ids: PM0102.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 408, 409 (089-5227-0-2-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 5227
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-5369
+  title: Northeast Home Heating Oil Reserve
+  agency_code: 089
+  institution_id: doe
+  budget_function: 274 Emergency energy preparedness
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-5369-0-2-274. program_map.csv map_ids: PM0082.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 408 (089-5369-0-2-274)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 5369
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-5523
+  title: Ultra-deepwater and Unconventional Natural Gas and Other Petroleum Research Fund
+  agency_code: 089
+  institution_id: doe_fecm
+  budget_function: 271 Energy supply
+  funding_type: mandatory
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-5523-0-2-271. program_map.csv map_ids: PM0107.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 407 (089-5523-0-2-271)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 5523
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 089-5615
+  title: Energy Security and Infrastructure Modernization Fund
+  agency_code: 089
+  institution_id: doe
+  budget_function: 274 Emergency energy preparedness
+  funding_type: discretionary
+  appropriations_bill: Energy and Water Development, and Related Agencies
+  house_subcommittee_id: hsap10
+  senate_subcommittee_id: ssap22
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 089-5615-0-2-274. program_map.csv map_ids: PM0081.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_doe
+      location: FY2027 Budget Appendix, PDF p. 405 (089-5615-0-2-274)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 089 and account code 5615
+    - source_id: pl_119_74
+      location: P.L. 119-74, Division B, Title III
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 097-0360
+  title: Defense Production Act Purchases
+  agency_code: 097
+  institution_id: dod_dpa_t3
+  budget_function: 051 Department of Defense-Military
+  funding_type: mixed
+  appropriations_bill: Department of Defense
+  house_subcommittee_id: hsap02
+  senate_subcommittee_id: ssap02
+  in_fedspend: true
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 097-0360-0-1-051, 097-0360-4-1-051. program_map.csv map_ids: PM0163. FY2026
+    Defense act provided $321,923,000 for DPA sections 108, 301, 302 and 303 (P.L. 119-75, Division A, Title III). DPA section
+    717(a) termination date was moved to 2026-12-11 by P.L. 119-103 sec. 2004; status after that date not confirmed.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dod
+      location: FY2027 Budget Appendix, PDF p. 299, 300 (097-0360-0-1-051, 097-0360-4-1-051)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 097 and account code 0360
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division A
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 097-0361
+  title: Defense Production Act Program Account
+  agency_code: 097
+  institution_id: dod_dpa_t3
+  budget_function: 051 Department of Defense-Military
+  funding_type: mandatory
+  appropriations_bill: Department of Defense
+  house_subcommittee_id: hsap02
+  senate_subcommittee_id: ssap02
+  in_fedspend: true
+  credit_account_type: program
+  note: 'Verification 2026-12-13: present in outputs/federal_spending/file_b_lines.csv.gz (map_id PM0164, scope out); in_fedspend
+    corrected from false. FY2027 Appendix identification code(s): 097-0361-0-1-051. FCRA program account for DPA loans and
+    loan guarantees (title per OMB). Mandatory budget authority shown only for FY2022 in the PBD.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dod
+      location: FY2027 Budget Appendix, PDF p. 300 (097-0361-0-1-051)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 097 and account code 0361
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division A
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 097-0362
+  title: Defense Strategic Capital Credit Program
+  agency_code: 097
+  institution_id: dod_osc
+  budget_function: 051 Department of Defense-Military
+  funding_type: mixed
+  appropriations_bill: Department of Defense
+  house_subcommittee_id: hsap02
+  senate_subcommittee_id: ssap02
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FY2027 Appendix identification code(s): 097-0362-0-1-051, 097-0362-4-1-051. OMB title is "Defense Strategic Capital
+    Credit Program"; statute (P.L. 119-21 sec. 20004(d); P.L. 119-75 Div. A sec. 8134) calls it the "Department of Defense
+    Credit Program Account" under 10 U.S.C. 149(e). Office of Strategic Capital program account. P.L. 119-21 also appropriated
+    a further $1,000,000,000 to the same account in sec. 20005(b) (until 2029-09-30, same $100bn principal ceiling), in addition
+    to $500,000,000 in sec. 20004(d) for critical minerals.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dod
+      location: FY2027 Budget Appendix, PDF p. 300, 301 (097-0362-0-1-051, 097-0362-4-1-051)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 097 and account code 0362
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division A
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.
+- account_id: 097-4555
+  title: National Defense Stockpile Transaction Fund
+  agency_code: 097
+  institution_id: dla_sm
+  budget_function: 051 Department of Defense-Military
+  funding_type: mixed
+  appropriations_bill: Department of Defense
+  house_subcommittee_id: hsap02
+  senate_subcommittee_id: ssap02
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2027 Appendix identification code(s): 097-4555-0-3-051, 097-4555-4-3-051. Revolving fund (public enterprise fund
+    code 3). FY2026 discretionary appropriation $5,700,000 (P.L. 119-75 Div. A Title IV); P.L. 119-21 sec. 20004(a)(40) added
+    $2,000,000,000 for critical minerals stockpile activities, available until 2029-09-30.'
+  provenance:
+    sources:
+    - source_id: omb_appx_fy2027_dod
+      location: FY2027 Budget Appendix, PDF p. 328, 329 (097-4555-0-3-051, 097-4555-4-3-051)
+    - source_id: omb_pbd_fy2027_budauth
+      location: Budget authority table, rows with Treasury agency code 097 and account code 4555
+    - source_id: pl_119_75
+      location: P.L. 119-75, Division A
+    effective_date: '2026'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes account structure only; amounts noted are enacted figures from cited acts, not obligations. Subcommittee
+      assignment taken from the enacted FY2026 act division that carries the agency. funding_type derived from PBD BEA category
+      of FY2024-FY2027 budget authority.

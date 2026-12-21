@@ -89,7 +89,7 @@ function FrameworkCard() {
         </li>
         <li>
           <strong className="text-paper">Choice: what should the country do?</strong> The Secure tests come first (control-system risk, chokepoint risk, system resilience). At
-          Deployment &amp; Use, deployment need decides Accelerate ({pct(t?.deployment)} and above) or Watch, never Partner. At the producing stages need and the prize decide whether
+          Deployment &amp; Use, the security, demand and climate cases set the Deploy priority (High, Medium or Low), never Partner. At the producing stages need and the prize decide whether
           a step matters and Competitive Position decides the response: a strong position with a prize is Preserve; a weaker one is Catch Up only with a{' '}
           <Term id={POSTURE_TERMS.pathway}>credible pathway</Term> (a capability anchor to build from, corroborated by a signal of another kind); a high need without a domestic case
           is Partner; low need is Watch, with a low prize and also with a high prize where there is neither a strong position nor a credible pathway. A step missing need or prize is

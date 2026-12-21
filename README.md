@@ -143,6 +143,14 @@ Not part of the Explorer: the separate *Draw the Fence* site (`dashboard/fence/`
 technology x stage cards from the posture bundle (`scripts/41_export_fantasy_draft_cards.R`, re-run after
 `scripts/91`). The main repository's GitHub Pages site serves it.
 
+**Sub-national module** (`subnational/`, Python): the *AIZ Landscape Assessment* ranks places within a country as
+candidate AIZs. It includes the US national pilot (1,366 candidate regions screened, 479 shortlisted, 67 in
+Tier 1, with researched profiles) and a Europe Phase 1 prototype for eight EU countries (1,095 candidates built
+from functional urban areas). A technology x stage layer (`scripts/sector_fit.py`, batteries first) labels each
+US candidate for each supply-chain stage, linking OSI's nodes to local clusters; the Explorer shows it at
+`/countries/USA/places` ("Where in the US"). Data stays outside git (`AIZ_DATA_ROOT`).
+See [subnational/README.md](subnational/README.md).
+
 ## Data
 
 Every raw input, with its vintage, cadence and licence, is listed in [docs/sources.md](docs/sources.md) (generated
@@ -245,6 +253,7 @@ dashboard/    the Explorer (React, Vite, TypeScript); fence/ is Draw the Fence
 qc/results/   tracked QC outputs of the current review release
 outputs/      tracked side-project outputs (trade-fence explainer charts)
 fantasy-draft/ the Fantasy Draft game (static site + Firebase)
+subnational/  the sub-national AIZ Landscape Assessment (Python; US pilot + eu/ prototype)
 tests/        testthat suite
 ```
 

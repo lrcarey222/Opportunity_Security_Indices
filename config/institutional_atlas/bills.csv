@@ -1,0 +1,41 @@
+legislation_id,congress,bill_type,bill_number,short_name,expected_public_law,category,note
+hr3684-117,117,hr,3684,Infrastructure Investment and Jobs Act,117-58,enacted_major,
+hr5376-117,117,hr,5376,Inflation Reduction Act of 2022,117-169,enacted_major,
+hr4346-117,117,hr,4346,CHIPS and Science Act,117-167,enacted_major,
+hr1-119,119,hr,1,One Big Beautiful Bill Act (P.L. 119-21),119-21,enacted_major,Popular name; enacted title is An Act to provide for reconciliation pursuant to title II of H. Con. Res. 14
+s1605-117,117,s,1605,National Defense Authorization Act for Fiscal Year 2022,117-81,ndaa,
+hr7776-117,117,hr,7776,James M. Inhofe National Defense Authorization Act for Fiscal Year 2023,117-263,ndaa,
+hr2670-118,118,hr,2670,National Defense Authorization Act for Fiscal Year 2024,118-31,ndaa,
+hr5009-118,118,hr,5009,Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025,118-159,ndaa,
+hr2471-117,117,hr,2471,Consolidated Appropriations Act 2022,117-103,appropriations,
+hr2617-117,117,hr,2617,Consolidated Appropriations Act 2023,117-328,appropriations,
+hr4366-118,118,hr,4366,Consolidated Appropriations Act 2024,118-42,appropriations,
+hr2882-118,118,hr,2882,Further Consolidated Appropriations Act 2024,118-47,appropriations,
+hr1968-119,119,hr,1968,Full-Year Continuing Appropriations and Extensions Act 2025,119-4,appropriations,
+hr3746-118,118,hr,3746,Fiscal Responsibility Act of 2023,118-5,enacted_major,NEPA amendments and rescissions
+s870-118,118,s,870,Fire Grants and Safety Act (ADVANCE Act of 2024 in Division B),118-67,enacted_major,
+hr1865-116,116,hr,1865,Further Consolidated Appropriations Act 2020 (EXIM reauthorization in Division I),116-94,enacted_pre2021,Pre-2021 baseline authority
+hr302-115,115,hr,302,FAA Reauthorization Act of 2018 (BUILD Act in Division F),115-254,enacted_pre2021,Pre-2021 baseline authority
+hr5515-115,115,hr,5515,John S. McCain NDAA for FY2019 (ECRA and FIRRMA),115-232,enacted_pre2021,Pre-2021 baseline authority
+hr133-116,116,hr,133,Consolidated Appropriations Act 2021 (Energy Act of 2020 in Division Z),116-260,enacted_pre2021,Pre-2021 baseline authority
+hr6395-116,116,hr,6395,William M. (Mac) Thornberry NDAA for FY2021 (CHIPS for America Act Title XCIX),116-283,enacted_pre2021,Pre-2021 baseline authority
+s1260-117,117,s,1260,United States Innovation and Competition Act of 2021,,not_enacted,Superseded by CHIPS and Science Act
+hr4521-117,117,hr,4521,America COMPETES Act of 2022,,not_enacted,Superseded by CHIPS and Science Act
+s4753-118,118,s,4753,Energy Permitting Reform Act of 2024,,not_enacted,Permitting proposal
+s1071-119,119,s,1071,National Defense Authorization Act for Fiscal Year 2026,119-60,ndaa,Enacted 2025-12-18; includes COINS Act (div. H title LXXXV) and DFC reauthorization (div. H title LXXXVII)
+hr5371-119,119,hr,5371,"Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",119-37,appropriations,Enacted 2025-11-12; FY2026 CR to 2026-01-30
+hr6938-119,119,hr,6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",119-74,appropriations,Enacted 2026-01-23
+hr7148-119,119,hr,7148,"Consolidated Appropriations Act, 2026",119-75,appropriations,"Enacted 2026-02-03; Defense, Labor-HHS, THUD, FSGG, NSRP-State"
+hr6500-119,119,hr,6500,"Continuing Appropriations and Extensions Act, 2027",119-103,appropriations,Enacted 2026-09-02; DPA extension to 2026-12-11
+hr1520-119,119,hr,1520,"Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",,appropriations,Signed 2026-12-12 per White House; P.L. number not yet published; DPA to 2027-09-30
+hr8800-119,119,hr,8800,National Defense Authorization Act for Fiscal Year 2027,,ndaa,Passed House 2026-07-22; final FY2027 NDAA vehicle not confirmed
+s4784-119,119,s,4784,National Defense Authorization Act for Fiscal Year 2027 (Senate),,ndaa,Reported by SASC 2026-06-15
+s3772-119,119,s,3772,Export-Import Bank Reauthorization Act of 2026,,not_enacted,Proposal; EXIM charter to 2036
+hr7688-119,119,hr,7688,DPA Modernization Act of 2026,,not_enacted,Proposal; reported by House Financial Services
+hr7037-119,119,hr,7037,Developing Overseas Mineral Investments and New Allied Networks for Critical Energies Act,,not_enacted,Proposal; passed House 2026-06-08
+hr4776-119,119,hr,4776,SPEED Act,,not_enacted,Permitting proposal; passed House 2025-12-18
+hr735-119,119,hr,735,United States Reciprocal Trade Act,,not_enacted,Trade proposal
+s1272-119,119,s,1272,Trade Review Act of 2025,,not_enacted,Trade proposal
+hr6562-119,119,hr,6562,United States Development Finance Corporation Effectiveness Act,,not_enacted,DFC proposal
+hr3838-119,119,hr,3838,SPEED Act and National Defense Authorization Act for Fiscal Year 2026 (House),,not_enacted,House FY2026 NDAA; superseded by S. 1071
+s2296-119,119,s,2296,National Defense Authorization Act for Fiscal Year 2026 (Senate committee bill),,not_enacted,Passed Senate 2025-10-09; superseded by S. 1071

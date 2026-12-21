@@ -1,0 +1,13 @@
+# Python 3.12. Versions are the ones the November-December 2026 runs used.
+numpy>=2.4
+pandas>=3.0
+scipy>=1.17
+shapely>=2.2
+pyarrow>=26.0       # Overture GeoParquet reads (EU)
+pyyaml>=6.0
+requests>=2.32
+openpyxl>=3.1
+pyshp>=3.0          # shapefile reads (US)
+matplotlib>=3.10    # maps
+tabulate>=0.10      # markdown tables in summaries
+# Optional: QGIS's bundled Python for scripts/make_qgis_project.py

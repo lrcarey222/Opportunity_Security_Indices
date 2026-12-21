@@ -32,6 +32,32 @@ records:
     analyst_notes: "EU-level instrument."
     record_status: source_checked
 
+  - policy_id: EU-HYBRID-SAFEGUARD
+    country: FRA
+    policy_name: "EU provisional safeguard measure on imports of certain new hybrid vehicles (in force 1 Dec 2026; duty or quota and regulation to verify)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO entry 161984 (January 2027 extract)"]
+    eu_nipo_ids: [161984]
+    announcement_date: 2026-10-30
+    implementation_date: 2026-12-01
+    status: in_force
+    instrument_type_raw: "safeguard"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO entry 161984 (January 2027 extract)"}
+      targeted_constraints: {value: [import_price_competition], confidence: medium, source: "GTA NIPO entry 161984 (January 2027 extract)"}
+      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO entry 161984 (January 2027 extract)"}
+      coverage_band: {value: segment, confidence: low, source: "GTA NIPO entry 161984 (January 2027 extract)"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "GTA NIPO entry 161984 (January 2027 extract)"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "WTO Agreement on Safeguards: provisional measures last at most 200 days"}
+    spillovers:
+      - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of imported hybrid vehicles for buyers.", source: analyst}
+    analyst_notes: "EU-level instrument. Added 2026-12-18 from the GTA NIPO January 2027 extract (verify the implementing regulation, the measure's form and the product scope). Shares the trade-remedy mechanism with EU-BEV-CVD on the same cell, so it adds evidence but not coverage."
+    record_status: pilot_unreviewed
+
   - policy_id: EU-ADCVD-SOLAR-GLASS
     country: FRA
     policy_name: "EU AD/CVD on solar glass from China"
@@ -1156,7 +1182,7 @@ records:
     policy_name: "Critical metals call for projects and the strategic critical-metals investment fund (EUR 500m state anchor, InfraVia)"
     source_database: iea_pams
     source_ids: ["France 2030"]
-    nipo_ids: [157624, 157628]
+    nipo_ids: [157624, 157628, 161427]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity

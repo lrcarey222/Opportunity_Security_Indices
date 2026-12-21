@@ -6,12 +6,14 @@
 # A golden case pins CURRENT behaviour so that any change is deliberate and reviewed. It does not endorse the
 # output: where the current result looks doubtful the rationale says so plainly.
 #
-# expect.choice: canonical key (posture: secure, preserve, catch_up, partner, accelerate, watch, not_assessed;
+# expect.choice: canonical key (posture: secure, preserve, catch_up, partner, deploy_high, deploy_medium, deploy_low, watch, not_assessed;
 #   AIB node: the class string, e.g. BUILD; compact: sectoral | narrower | none, the strategic layer's
 #   materiality rule on the case's scenario: a material lead mission = sectoral, a targeted lead mission =
 #   narrower, no mission = none; R/aib/aib_strategic.R aib_strategic_missions).
 # expect.choice_in: the accepted set where more than one result is defensible (then exact: false).
-# expect.fence: high (Secure), medium (Preserve, Catch Up, Partner, Accelerate), low (Watch).
+# expect.fence: high (Secure), medium (Preserve, Catch Up, Partner, a High or Medium deployment priority), low (Watch, a Low
+#   deployment priority). Since 2026-12-11 the Deployment & Use choice is the deployment priority (security, demand and
+#   climate cases); GC_016 and GC_017 tested the former 0.6 deployment-need bar and are drafts pending NEIS re-approval.
 # expect.numeric: accepted [min, max] per snapshot fact id (posture: need, prize, cp, home_share; Deployment
 #   cells: deployment_need; AIB node: exposure, existing, dividend, residual; compact: lost_usd, exposure,
 #   coverage_coordinated). Tolerances are about +/-0.03 on scores and tighter where the case sits on a threshold;
@@ -40,6 +42,7 @@
 # 2026-12-11 (later): NEIS answers on GC_011 (Secure is right for a non-producing importer: re-approved, release
 #   rel-1e35982a6636) and GC_027 (downstream leeway on the prize bar added; Watch accepted by NEIS and re-approved).
 
+# 2026-12-15: NEIS approves the remaining drafts on rel-d266f4404c5c (all pass): GC_008, GC_010, GC_015, GC_016, GC_017, GC_019, GC_031.
 cases:
   # ---------------------------------------------------------------------------------------------- obvious_secure
   - id: GC_001
@@ -186,7 +189,7 @@ cases:
       2026-12-11 (method fixes of the NEIS decisions of 2026-12-10, release rel-52b840f35853): Partner and need
       unchanged; position 0.05 (was 0.00) because the shared battery-mineral basket changes the contender set.
       Previously approved 2026-12-10 on rel-966a771163d2; pending NEIS re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
 
   - id: GC_009
     category: import_dependent
@@ -231,7 +234,7 @@ cases:
       share of 0.145 (was missing, shown 0). The self-supply guard fires, so need falls from 0.85 to 0.60; still Watch
       through the large yard with a capability floor. Answers the NEIS question; the choice needs NEIS approval.
       Previously approved 2026-12-10 on rel-966a771163d2; pending NEIS re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
     neis_target: {answer: "to investigate", note: "NEIS 2026-12-10: investigate the zero world share for Indonesia battery mining."}
 
   # ---------------------------------------------------------------------------------------------- entrepot
@@ -332,37 +335,40 @@ cases:
       2026-12-11 (strict position bar): position exactly 0.750 is no longer top quarter, so Preserve becomes Catch Up
       (high prize, credible pathway). A consequence of the GC_027 decision, not a NEIS target. Previously approved
       2026-11-30 on rel-5a2cff95eea6; pending NEIS re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
 
   - id: GC_016
     category: near_threshold
     kind: posture_cell
     key: {iso3: USA, tech: Nuclear, stage: Deployment}
     expect:
-      choice: watch
-      fence: low
+      choice: deploy_high
+      fence: medium
       numeric: {deployment_need: [0.585, 0.599]}
     exact: true
     change_requires_review: true
     rationale: >-
-      US nuclear deployment: Watch at deployment need 0.597, 0.003 under the 0.6 bar, on two of three families (the
-      policy-gap family is not assessed for the US). The reason text rounds it to "Deployment need 0.60 is below
-      0.60", which reads as a contradiction. Review case CASE_012.
-    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+      US nuclear deployment. Was Watch at deployment need 0.597, 0.003 under the former 0.6 bar (approved 2026-12-10 on
+      rel-966a771163d2; review case CASE_012). Since the deployment priority replaced Accelerate / Watch (2026-12-11) the
+      bar no longer decides: the demand and climate cases are strong, so High. Deployment need is unchanged context.
+      Pending NEIS re-approval.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
 
   - id: GC_017
     category: near_threshold
     kind: posture_cell
     key: {iso3: CHN, tech: Electric Vehicles, stage: Deployment}
     expect:
-      choice: accelerate
+      choice: deploy_high
       fence: medium
       numeric: {deployment_need: [0.60, 0.615]}
     exact: true
     change_requires_review: true
     rationale: >-
-      China EV deployment: Accelerate at deployment need 0.604, 0.004 over the bar. The mirror image of GC_016.
-    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+      China EV deployment. Was Accelerate at deployment need 0.604, 0.004 over the former 0.6 bar (approved 2026-12-10 on
+      rel-966a771163d2; the mirror image of GC_016). Under the deployment priority (2026-12-11) the security and demand
+      cases are strong, so High. Pending NEIS re-approval.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
 
   - id: GC_018
     category: near_threshold
@@ -403,7 +409,7 @@ cases:
       2026-12-11 (near-complete listings): need 0.498 (was 0.434). The US inputs are unchanged; economies that were
       unlisted on the battery-mineral refining lists now hold 0 and enter the need ranking. Choice unchanged.
       Previously approved 2026-12-04 on rel-966a771163d2; pending NEIS re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
 
   - id: GC_020
     category: neis_central
@@ -631,7 +637,7 @@ cases:
       the exposure field). BUILD on a residual gap of 0.110 against the 0.10 bar: a close call. Answers the NEIS
       question; the choice needs NEIS approval. Previously approved 2026-12-10 on rel-966a771163d2; pending NEIS
       re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-15", release: "rel-d266f4404c5c"}
     neis_target: {answer: "to investigate", note: "NEIS 2026-12-10: check whether production data exist for polysilicon."}
 
   - id: GC_032

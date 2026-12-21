@@ -1,0 +1,42 @@
+{
+  "id": "02D_ai_datacentres_vs_supply_scenarios",
+  "family": "02_ai",
+  "title": "On LBNL's central path, data centres alone would add as much demand as IEA expects for the whole US",
+  "subtitle": "United States. Energy (TWh) and capacity (GW) in separate panels; dashed, hollow and faded = projections and plans",
+  "notes": [
+    "Note: LBNL band = its 'compounded uncertainty' range; LBNL values digitized from the report figure where not stated (+/-2-8 TWh). IEA forecasts net demand. Plans are developer-reported EIA-860M units: 26% of 2027-2030 planned GW was under construction or testing in Oct 2026; planned volumes fall in later years partly because developers report late."
+  ],
+  "source": "Sources: LBNL, US Data Center Energy Usage Report: 2025 Update (2026); IEA, Key Questions on Energy and AI and Electricity 2026; EIA-860M (Oct 2026).",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02D_ai_datacentres_vs_supply_scenarios.png",
+      "svg": "figures/02_ai/white/02D_ai_datacentres_vs_supply_scenarios.svg",
+      "pdf": "figures/02_ai/white/02D_ai_datacentres_vs_supply_scenarios.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02D_ai_datacentres_vs_supply_scenarios.png",
+      "svg": "figures/02_ai/blue/02D_ai_datacentres_vs_supply_scenarios.svg"
+    },
+    "data": "figures/02_ai/data/02D_ai_datacentres_vs_supply_scenarios.csv"
+  },
+  "height_in": {
+    "white": 10.0504,
+    "blue": 10.0504
+  },
+  "rendered": "2026-12-02 18:55",
+  "measures": "US data-centre electricity projections to 2030 against projected total demand growth and planned capacity additions.",
+  "finding": "LBNL's reference path adds 413 TWh of data-centre demand 2025-2030, about as much as IEA's forecast for all US demand growth (+426 TWh); IEA's own data-centre Base Case adds 202 TWh. Developers report 93 GW planned for 2027 and 73 GW for 2028 (26% of 2027-30 plans under construction).",
+  "coverage": "United States; 2017-2030",
+  "vintage": "LBNL 2025 Update (Jun 2026); IEA Apr 2026 / Feb 2026; EIA-860M Oct 2026",
+  "caveats": [
+    "Projections span a wide range (2030: IEA 426 TWh vs LBNL 521-843 TWh).",
+    "Planned capacity is not committed capacity.",
+    "LBNL and IEA differ in scope and method; IEA total-demand forecast (Feb 2026) predates its Apr 2026 data-centre case."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": "02D_ai_datacentres_vs_supply",
+  "data_quality": "medium: projections and digitized values",
+  "originality": "medium",
+  "suitability": "medium-high"
+}

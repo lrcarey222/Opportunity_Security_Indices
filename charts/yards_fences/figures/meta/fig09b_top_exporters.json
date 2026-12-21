@@ -1,0 +1,46 @@
+{
+  "id": "fig09b_top_exporters",
+  "figure": "fig09",
+  "title": "Japan topped all four products in 1995, two of them narrowly; China tops all four in 2024",
+  "subtitle": "Three largest exporters of each product and their share of world exports, selected years (%)",
+  "notes": [
+    "Note: * HS92 code broader than the technology (see Figure 9A). Square colour = today's OSI supplier group, applied to every year. One decimal shown where whole percentages would tie. Snapshot years hide intermediate leaders: the US led static converters in 1996-2001 and Korea led large transformers in 2007-12 and 2014 (Figure 9A). Export location is not firm nationality: Vietnam, Malaysia and Hungary host large foreign-owned (Chinese, Korean) plants."
+  ],
+  "source": "Source: Harvard Growth Lab, Atlas of Economic Complexity (HS92, 1995-2024); NEIS analysis.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig09b_top_exporters.png",
+      "svg": "figures/svg/fig09b_top_exporters.svg",
+      "pdf": "figures/pdf/fig09b_top_exporters.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig09b_top_exporters_blue.png",
+      "svg": "figures/svg/fig09b_top_exporters_blue.svg",
+      "pdf": "figures/pdf/fig09b_top_exporters_blue.pdf"
+    },
+    "data": "figures/data/fig09b_top_exporters.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 6.4337,
+    "blue": 6.4337
+  },
+  "rendered": "2026-12-09 14:46",
+  "headline": "Japan topped all four products in 1995, two of them narrowly; China tops all four in 2024",
+  "caption": "Top three exporters of four clean-energy products in 1995, 2005, 2015 and 2024 (Atlas HS92).",
+  "finding": "Japan was the top exporter of all four products in 1995, narrowly in large transformers (13.6% vs Germany 13.2%) and static converters (12.2% vs Germany 12.1%); it still led solar cells/modules in 2005 but China had overtaken it in batteries by then. China is the top exporter of all four in 2024, with Vietnam and Malaysia (solar), Hungary and Germany (batteries), Korea and Türkiye (transformers) and Germany and the US (static converters) behind it.",
+  "caveats": [
+    "Exports measure where goods are shipped from, not engineering capability, firm ownership or learning. Production by foreign-owned plants counts for the host economy (for example Korean-owned battery plants in Hungary and Poland, Chinese-owned solar plants in Southeast Asia); this is context, not something these data measure.",
+    "HS92 codes are broader than the technologies: 8541.40 also holds LEDs and photodiodes (PV cells and modules were 76% of its HS2022 successors' world exports in 2023, per the OSI basket note); 8507.80 holds NiMH and other non-lead, non-nickel-cadmium accumulators as well as Li-ion; 8504.40 is general-purpose power electronics.",
+    "Shares are ratios of current-dollar values in the same year, so general inflation cancels, but relative price differences between exporters and large price falls in some products (notably PV modules after 2010) mean a value share is not a volume or capacity share.",
+    "Atlas values reconcile exporter and importer reports; re-exports through hubs (Hong Kong, Singapore, Netherlands) are not removed and stay in the world total.",
+    "Wind is not shown: HS92 has no wind-turbine code (8502.31 exists only from HS1996 and maps back into 8502.30, other generating sets).",
+    "Trusted-partner and coercive labels are today's OSI classification applied to every year. Taiwan is outside the OSI 64-economy network in the canonical coalition table (tier none, bloc Nonaligned) and is shown as non-aligned.",
+    "Coverage check: 2024 Comtrade reporter exports of the narrow HS2022 PV codes 8541.42-43 equal 67% of Atlas world 8541.40 (the rest is LEDs/photodiodes plus reporter gaps); 2024 Comtrade reporter exports of Li-ion 8507.60 equal 104% of Atlas world 8507.80, so the Atlas reconciled values and raw reporter values differ by a few percent and Li-ion dominates the broad code.",
+    "Production shares (as opposed to export shares) are not shown: no consistent 1995-2024 production series is in the repository."
+  ],
+  "vintage": "Atlas of Economic Complexity HS92 6-digit (Harvard Dataverse doi:10.7910/DVN/T4CHWJ V18, released 2026-04-22), 1995-2024; trusted network = canonical coalition table (posture run c1bbb369, 2026-12-05)",
+  "status": "Exploratory or follow-up research",
+  "placement": "Appendix or companion to Figure 9A",
+  "version": "B"
+}

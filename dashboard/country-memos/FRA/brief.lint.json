@@ -1,27 +1,35 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "FRA",
-  "src_sha256": "bfc88bb0fe4cacb2ca166b88204bc2a7d87ce307d886dce33dccfa91e7de065f",
-  "facts_sha256": "d40b34d650bc517e22d94d86363e0f565a2160b64dbc2422c81db0bc221eb48a",
-  "claims_sha256": "3a06e783c5b6ee91d5273c98f2d2efabe6ea1303f285f3ea8702f92ad33cb3af",
-  "words": 2564,
-  "words_tables": 1751,
+  "src_sha256": "14cb6c3026a6da15a4507fb0fbe05c8cdb769f19b3eb042e7bd788ffd143a38d",
+  "facts_sha256": "cad90f7795c8cb81665936cc9767706c520e976d34e1730c002d2a2f216454d6",
+  "claims_sha256": "3d271dac78d53051b933b752785d9e8ff4bd615cddb053050d44509eecfbf619",
+  "words": 2583,
+  "words_tables": 1835,
   "words_sections": {
-    "1": 528,
+    "1": 544,
     "2": 754,
     "3": 302,
     "4": 465,
-    "5": 139,
-    "6": 107,
+    "5": 140,
+    "6": 109,
     "7": 269
   },
-  "n_claims": 1177,
+  "n_claims": 1171,
   "n_sentences": 1244,
   "n_errors": 0,
-  "n_warnings": 3,
+  "n_warnings": 9,
   "items": [
     {
       "id": "l1",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Push EV adoption and charging, a High deployment priority, and deploy more nuclear power, \"",
+      "section": 1,
+      "sentence_id": "s1.23"
+    },
+    {
+      "id": "l2",
       "severity": "warning",
       "check": "number_word",
       "detail": "'two' outside a token: \"7 partners receive French aid at a partnership's step, only under stage-wide codes that do\"",
@@ -29,7 +37,31 @@
       "sentence_id": "s4.78"
     },
     {
-      "id": "l2",
+      "id": "l3",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Wherever the equipment is made, the deployment priority reads three cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.1"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.7"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.7"
+    },
+    {
+      "id": "l6",
       "severity": "warning",
       "check": "long_sentence",
       "detail": "41 words: \"Qualify rare-earth metal and magnet supply from allies such as Australia, the United State\"",
@@ -37,7 +69,23 @@
       "sentence_id": "s7.5"
     },
     {
-      "id": "l3",
+      "id": "l7",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    },
+    {
+      "id": "l8",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"The high fence (Secure) protects what cannot be allowed to fail; the medium fence covers c\"",
+      "section": 0,
+      "sentence_id": "a.14"
+    },
+    {
+      "id": "l9",
       "severity": "warning",
       "check": "number_word",
       "detail": "'half' outside a token: \"Aid is called technology-coded only where codes naming the technology hold at least half o\"",

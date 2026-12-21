@@ -1,9 +1,9 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-1e35982a6636",
-  "built_at": "2026-12-11T00:00:00Z",
-  "app_commit": "4edc9111",
+  "data_release": "rel-9872ea79c1a0",
+  "built_at": "2026-12-16T00:00:00Z",
+  "app_commit": "e1df2b32",
   "layer": "bundle",
   "status": {
     "pass": 31,
@@ -18,7 +18,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "posture manifest and core stamped 2026-12-11T16:32:51Z @ 5ea6f5b1-dirty",
+      "detail": "posture manifest and core stamped 2026-12-16T14:41:38Z @ e1df2b32",
       "examples": []
     },
     {
@@ -36,11 +36,11 @@
       "area": "provenance",
       "status": "warn",
       "n": 3,
-      "detail": "AIB bundle created 2026-12-11T15:10:53Z; 3 of 4 AIB files carry no git commit (manifest, compacts and scenario documents)",
+      "detail": "AIB bundle created 2026-12-15T13:13:12Z; 3 of 4 AIB files carry no git commit (manifest, compacts and scenario documents)",
       "examples": [
-        "aib/compacts.c6f7b059.json",
-        "aib/scenario-managed.a4aadaf3.json",
-        "aib/scenario-baseline.26100974.json"
+        "aib/compacts.82f3bb30.json",
+        "aib/scenario-managed.5ebc524d.json",
+        "aib/scenario-baseline.364027e0.json"
       ]
     },
     {
@@ -52,13 +52,13 @@
       "detail": "14 partnership files read; none carries a git commit (per-memo generated_at only)",
       "examples": [
         "partnerships/manifest.json",
-        "partnerships/memo-JPN_KOR.183adff3.json",
-        "partnerships/memo-KOR_AUS.72c9b4f0.json",
-        "partnerships/memo-KOR_CAN.253c04cc.json",
-        "partnerships/memo-USA_AUS.1ba6c700.json",
-        "partnerships/memo-USA_CAN.b8fcd8ff.json",
-        "partnerships/memo-USA_DEU.e04b4dbf.json",
-        "partnerships/memo-USA_EUU.76aa61be.json"
+        "partnerships/memo-JPN_KOR.4e6f3f3d.json",
+        "partnerships/memo-KOR_AUS.f6bafca4.json",
+        "partnerships/memo-KOR_CAN.a93f69db.json",
+        "partnerships/memo-USA_AUS.43304d77.json",
+        "partnerships/memo-USA_CAN.d2e786cc.json",
+        "partnerships/memo-USA_DEU.04e31984.json",
+        "partnerships/memo-USA_EUU.720096cb.json"
       ]
     },
     {
@@ -67,7 +67,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "country 2026-10-31T15:58:15Z @ 4bb2adc, sector 2026-12-02T22:44:58Z @ 0c79f765, strategic 2026-10-30T21:17:20Z @ a54a9d3: all stamped",
+      "detail": "country 2026-10-31T15:58:15Z @ 4bb2adc, sector 2026-12-16T21:40:38Z @ e1df2b32, strategic 2026-10-30T21:17:20Z @ a54a9d3: all stamped",
       "examples": []
     },
     {
@@ -75,8 +75,8 @@
       "layer": "bundle",
       "area": "provenance",
       "status": "info",
-      "n": 4,
-      "detail": "the bundles come from 4 commits (5ea6f5b1-dirty, 4bb2adc, 0c79f765, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-11); only the data release ID ties them together",
+      "n": 3,
+      "detail": "the bundles come from 3 commits (e1df2b32, 4bb2adc, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-12-15, 2026-12-16); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-1e35982a6636: every bundle stamp present",
+      "detail": "data release rel-9872ea79c1a0: every bundle stamp present",
       "examples": []
     },
     {
@@ -166,7 +166,7 @@
       "area": "posture.completeness",
       "status": "pass",
       "n": 14124,
-      "detail": "manifest counts.choices equal the core: watch 6543, accelerate 514, not_assessed 4887, partner 1458, secure 228, preserve 116, catch_up 378",
+      "detail": "manifest counts.choices equal the core: watch 5374, not_assessed 4864, deploy_low 462, partner 1458, secure 228, deploy_medium 827, deploy_high 417, preserve 116, catch_up 378",
       "examples": []
     },
     {
@@ -175,7 +175,7 @@
       "area": "posture.invariants",
       "status": "pass",
       "n": 14124,
-      "detail": "Compete has a mode, Deploy a deploy mode, Secure a rationale; no Compete at Deployment, Accelerate only there; not assessed has no need; yards match the choice; core and detail choices agree",
+      "detail": "Compete has a mode, Deploy a deploy mode, Secure a rationale; no Compete at Deployment, the Deploy priority only there and no Watch there; not assessed has no need; yards match the choice; core and detail choices agree",
       "examples": []
     },
     {
@@ -229,7 +229,7 @@
       "area": "posture.reproduction",
       "status": "warn",
       "n": 2,
-      "detail": "2 of 14124 shipped choices are not reproduced by the rule port (rate 99.99%); categories ok 14122, rounding_on_threshold 2; by path triage 5188/5190, deployment 1683/1683, large_yard 2136/2136, not_assessed 4887/4887, secure_override 228/228. Secure (the engine override, 6 tests not shipped) and the large-yard case itself (its signals) are read from the trace, not recomputed; cp_high reads the trace's position word because the capability lower bound (t3_capability_lo) is not shipped. The test therefore verifies the rule's logic and the need / prize / deployment-need comparisons, not those three inputs.",
+      "detail": "2 of 14124 shipped choices are not reproduced by the rule port (rate 99.99%); categories ok 14122, rounding_on_threshold 2; by path triage 5188/5190, not_assessed 4864/4864, large_yard 2136/2136, deployment 1706/1706, secure_override 228/228. Secure (the engine override, 6 tests not shipped) and the large-yard case itself (its signals) are read from the trace, not recomputed; cp_high reads the trace's position word because the capability lower bound (t3_capability_lo) is not shipped. The test therefore verifies the rule's logic and the need / prize / deployment-need comparisons, not those three inputs.",
       "examples": [
         "JPN|Coal|Components: recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold",
         "JPN|Coal|Assembly: recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold"
@@ -240,8 +240,8 @@
       "layer": "bundle",
       "area": "posture.trace",
       "status": "pass",
-      "n": 12705,
-      "detail": "the borderline tags of need, prize and deployment need (which lower the published confidence) reproduce from the shipped values on all 12705 checkable tags (values within rounding of the band edge skipped)",
+      "n": 10357,
+      "detail": "the borderline tags of need, prize and deployment need (which lower the published confidence) reproduce from the shipped values on all 10357 checkable tags (values within rounding of the band edge skipped)",
       "examples": []
     },
     {
@@ -413,14 +413,14 @@
       "n": 13,
       "detail": "13 of 13 shipped memos are not independently verified (rule-generated; no claim-level provenance shipped)",
       "examples": [
-        "USA_JPN: verified false, generated 2026-11-18T00:54:02Z, as of 2026-11-17",
-        "JPN_KOR: verified false, generated 2026-11-18T01:16:35Z, as of 2026-11-17",
-        "USA_DEU: verified false, generated 2026-11-18T01:01:34Z, as of 2026-11-17",
-        "USA_KOR: verified false, generated 2026-11-18T00:59:24Z, as of 2026-11-17",
-        "USA_AUS: verified false, generated 2026-11-18T01:03:27Z, as of 2026-11-17",
-        "KOR_CAN: verified false, generated 2026-11-18T01:21:21Z, as of 2026-11-17",
-        "KOR_AUS: verified false, generated 2026-11-18T01:23:37Z, as of 2026-11-17",
-        "USA_IND: verified false, generated 2026-11-18T01:11:43Z, as of 2026-11-17"
+        "USA_JPN: verified false, generated 2026-12-16T21:48:19Z, as of 2026-12-16",
+        "JPN_KOR: verified false, generated 2026-12-16T17:05:46Z, as of 2026-12-16",
+        "USA_DEU: verified false, generated 2026-12-16T21:52:24Z, as of 2026-12-16",
+        "USA_KOR: verified false, generated 2026-12-16T21:48:57Z, as of 2026-12-16",
+        "USA_AUS: verified false, generated 2026-12-16T21:49:59Z, as of 2026-12-16",
+        "KOR_CAN: verified false, generated 2026-12-16T17:12:09Z, as of 2026-12-16",
+        "KOR_AUS: verified false, generated 2026-12-16T17:15:10Z, as of 2026-12-16",
+        "USA_IND: verified false, generated 2026-12-16T21:53:13Z, as of 2026-12-16"
       ]
     },
     {
@@ -437,16 +437,13 @@
       "area": "robustness",
       "status": "info",
       "n": 14124,
-      "detail": "posture cells under the bundle-layer specs: stable 7628, sensitive 437, fragile 944, not testable 5115; fence change 1233. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
+      "detail": "posture cells under the bundle-layer specs: stable 7950, sensitive 399, fragile 683, not testable 5092; fence change 940. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
       "examples": [
         "need_plus: 210 cells flip (+14 possible)",
         "need_minus: 206 cells flip (+4 possible)",
         "large_min4: 205 cells flip (+66 possible)",
         "prize_plus: 184 cells flip",
         "large_min6: 159 cells flip",
-        "deployment_minus: 153 cells flip (+4 possible)",
-        "deployment_fallback: 140 cells flip (+2 possible)",
-        "deployment_plus: 102 cells flip (+2 possible)",
         "prize_minus: 35 cells flip (+1 possible)",
         "cp_minus: 24 cells flip (+2 possible)",
         "cp_plus: 19 cells flip",
@@ -508,17 +505,17 @@
         "cells": 5190,
         "reproduced": 5188
       },
-      "deployment": {
-        "cells": 1683,
-        "reproduced": 1683
+      "not_assessed": {
+        "cells": 4864,
+        "reproduced": 4864
       },
       "large_yard": {
         "cells": 2136,
         "reproduced": 2136
       },
-      "not_assessed": {
-        "cells": 4887,
-        "reproduced": 4887
+      "deployment": {
+        "cells": 1706,
+        "reproduced": 1706
       },
       "secure_override": {
         "cells": 228,
@@ -557,18 +554,16 @@
     "posture": {
       "records": 14124,
       "by_class": {
-        "stable": 7628,
-        "sensitive": 437,
-        "fragile": 944,
-        "not_testable": 5115
+        "stable": 7950,
+        "sensitive": 399,
+        "fragile": 683,
+        "not_testable": 5092
       },
-      "fence_change": 1233,
+      "fence_change": 940,
       "by_driver": {
         "supply_chain_need": 434,
         "large_yard_min_signals": 430,
-        "deployment_need": 261,
         "strategic_industrial_value": 220,
-        "deployment_threshold_fallback": 142,
         "cp_contender_pct": 45,
         "position_first": 7,
         "cp_inclusive_rule": 6
@@ -578,10 +573,7 @@
         "need_plus": 210,
         "large_min4": 205,
         "large_min6": 159,
-        "deployment_minus": 153,
         "prize_plus": 184,
-        "deployment_plus": 102,
-        "deployment_fallback": 140,
         "prize_minus": 35,
         "cp_plus": 19,
         "position_first_off": 7,
@@ -591,15 +583,12 @@
       "indeterminate_by_spec": {
         "need_plus": 14,
         "large_min4": 66,
-        "deployment_minus": 4,
         "cp_minus": 2,
         "need_minus": 4,
-        "deployment_fallback": 2,
-        "prize_minus": 1,
-        "deployment_plus": 2
+        "prize_minus": 1
       },
       "not_testable_by_reason": {
-        "not assessed": 4887,
+        "not assessed": 4864,
         "Secure is the posture engine's security override": 228
       }
     },
@@ -906,8 +895,8 @@
         "id": "GC_016",
         "status": "pass",
         "observed": {
-          "choice": "watch",
-          "fence": "low",
+          "choice": "deploy_high",
+          "fence": "medium",
           "deployment_need": 0.597
         },
         "failures": []
@@ -916,7 +905,7 @@
         "id": "GC_017",
         "status": "pass",
         "observed": {
-          "choice": "accelerate",
+          "choice": "deploy_high",
           "fence": "medium",
           "deployment_need": 0.604
         },

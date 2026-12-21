@@ -1,0 +1,52 @@
+"node","label","family","value","contribution","strategic_choice","siv_score","strategic_industrial_value","siv_cap","siv_commons_n","siv_option_n"
+"Batteries | Assembly","Battery assembly","market",0.887012987012987,0.295670995670996,"preserve",0.795670995670996,0.87112645580006,,3,4
+"Batteries | Assembly","Battery assembly","commons",1,0.333333333333333,"preserve",0.795670995670996,0.87112645580006,,3,4
+"Batteries | Assembly","Battery assembly","option",0.5,0.166666666666667,"preserve",0.795670995670996,0.87112645580006,,3,4
+"Batteries | Extraction","Battery extraction","market",0.827922077922078,0.275974025974026,"partner",0.387085137085137,0.59,"market_only",3,0
+"Batteries | Extraction","Battery extraction","commons",0.333333333333333,0.111111111111111,"partner",0.387085137085137,0.59,"market_only",3,0
+"Batteries | Extraction","Battery extraction","option",0,0,"partner",0.387085137085137,0.59,"market_only",3,0
+"Batteries | Recovery","Battery recycling","market",0.936363636363636,0.312121212121212,"catch_up",0.478787878787879,0.671263247422188,,3,0
+"Batteries | Recovery","Battery recycling","commons",0.5,0.166666666666667,"catch_up",0.478787878787879,0.671263247422188,,3,0
+"Batteries | Recovery","Battery recycling","option",0,0,"catch_up",0.478787878787879,0.671263247422188,,3,0
+"Batteries | Refining","Battery refining","market",0.780762987012987,0.260254329004329,"secure",0.482476551226551,0.67358975164084,,3,0
+"Batteries | Refining","Battery refining","commons",0.666666666666667,0.222222222222222,"secure",0.482476551226551,0.67358975164084,,3,0
+"Batteries | Refining","Battery refining","option",0,0,"secure",0.482476551226551,0.67358975164084,,3,0
+"Electric Grid | Components","Grid components","market",0.463636363636364,0.154545454545455,"preserve",0.432323232323232,0.641957257851298,,3,0
+"Electric Grid | Components","Grid components","commons",0.833333333333333,0.277777777777778,"preserve",0.432323232323232,0.641957257851298,,3,0
+"Electric Grid | Components","Grid components","option",0,0,"preserve",0.432323232323232,0.641957257851298,,3,0
+"Electric Grid | Refining","Grid refining","option",0,0,"watch",0.336363636363636,0.551717282171082,,3,0
+"Electric Grid | Refining","Grid refining","market",0.509090909090909,0.16969696969697,"watch",0.336363636363636,0.551717282171082,,3,0
+"Electric Grid | Refining","Grid refining","commons",0.5,0.166666666666667,"watch",0.336363636363636,0.551717282171082,,3,0
+"Electric Vehicles | Components","EV components","option",0,0,"preserve",0.580526577247889,0.735431458371421,,3,0
+"Electric Vehicles | Components","EV components","commons",1,0.333333333333333,"preserve",0.580526577247889,0.735431458371421,,3,0
+"Electric Vehicles | Components","EV components","market",0.741579731743666,0.247193243914555,"preserve",0.580526577247889,0.735431458371421,,3,0
+"Electric Vehicles | Extraction","EV extraction","market",0.800670640834575,0.266890213611525,"partner",0.378001324722636,0.59,"market_only",3,0
+"Electric Vehicles | Extraction","EV extraction","commons",0.333333333333333,0.111111111111111,"partner",0.378001324722636,0.59,"market_only",3,0
+"Electric Vehicles | Extraction","EV extraction","option",0,0,"partner",0.378001324722636,0.59,"market_only",3,0
+"Electric Vehicles | Refining","EV refining","market",0.73646609538003,0.24548869846001,"secure",0.523266476237788,0.699316604375773,,3,0
+"Electric Vehicles | Refining","EV refining","commons",0.833333333333333,0.277777777777778,"secure",0.523266476237788,0.699316604375773,,3,0
+"Electric Vehicles | Refining","EV refining","option",0,0,"secure",0.523266476237788,0.699316604375773,,3,0
+"Nuclear | Assembly","Nuclear assembly","market",0.442131713171317,0.147377237723772,"preserve",0.605710571057106,0.751315402748096,,3,3
+"Nuclear | Assembly","Nuclear assembly","commons",1,0.333333333333333,"preserve",0.605710571057106,0.751315402748096,,3,3
+"Nuclear | Assembly","Nuclear assembly","option",0.375,0.125,"preserve",0.605710571057106,0.751315402748096,,3,3
+"Nuclear | Extraction","Nuclear extraction","market",0.46485898589859,0.15495299529953,"watch",0.266064106410641,0.436409141187492,"market_only",3,0
+"Nuclear | Extraction","Nuclear extraction","commons",0.333333333333333,0.111111111111111,"watch",0.266064106410641,0.436409141187492,"market_only",3,0
+"Nuclear | Extraction","Nuclear extraction","option",0,0,"watch",0.266064106410641,0.436409141187492,"market_only",3,0
+"Nuclear | Refining","Nuclear refining","market",0.46485898589859,0.15495299529953,"catch_up",0.432730773077308,0.64221430026951,,3,0
+"Nuclear | Refining","Nuclear refining","commons",0.833333333333333,0.277777777777778,"catch_up",0.432730773077308,0.64221430026951,,3,0
+"Nuclear | Refining","Nuclear refining","option",0,0,"catch_up",0.432730773077308,0.64221430026951,,3,0
+"Solar | Assembly","Solar assembly","market",0.853249555724803,0.284416518574934,"preserve",0.451083185241601,0.65378945773674,,3,0
+"Solar | Assembly","Solar assembly","commons",0.5,0.166666666666667,"preserve",0.451083185241601,0.65378945773674,,3,0
+"Solar | Assembly","Solar assembly","option",0,0,"preserve",0.451083185241601,0.65378945773674,,3,0
+"Solar | Components","Solar components","market",0.853249555724803,0.284416518574934,"watch",0.409416518574934,0.59,"market_only",0,3
+"Solar | Components","Solar components","commons",0,0,"watch",0.409416518574934,0.59,"market_only",0,3
+"Solar | Components","Solar components","option",0.375,0.125,"watch",0.409416518574934,0.59,"market_only",0,3
+"Solar | Refining","Solar refining","commons",0.5,0.166666666666667,"watch",0.342749851908268,0.562192211987317,,3,0
+"Solar | Refining","Solar refining","option",0,0,"watch",0.342749851908268,0.562192211987317,,3,0
+"Solar | Refining","Solar refining","market",0.528249555724803,0.176083185241601,"watch",0.342749851908268,0.562192211987317,,3,0
+"Wind | Components","Wind components","market",0.737083083308331,0.245694361102777,"preserve",0.523472138880555,0.69944631906689,,3,0
+"Wind | Components","Wind components","commons",0.833333333333333,0.277777777777778,"preserve",0.523472138880555,0.69944631906689,,3,0
+"Wind | Components","Wind components","option",0,0,"preserve",0.523472138880555,0.69944631906689,,3,0
+"Wind | Refining","Wind refining","market",0.582537628762876,0.194179209587625,"partner",0.360845876254292,0.591874045250342,,3,0
+"Wind | Refining","Wind refining","commons",0.5,0.166666666666667,"partner",0.360845876254292,0.591874045250342,,3,0
+"Wind | Refining","Wind refining","option",0,0,"partner",0.360845876254292,0.591874045250342,,3,0

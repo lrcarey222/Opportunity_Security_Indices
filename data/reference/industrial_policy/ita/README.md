@@ -10,9 +10,9 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Italy's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 53 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 53 Italy NIPO measures linked to these cells (December 2026 extract): 31 folded, 22 excluded. |
+| `nipo_screen.csv` | All 53 Italy NIPO measures linked to these cells (January 2027 extract): 31 folded, 22 excluded. |
 | `pams_screen.csv` | All 88 IEA PAMS candidates: 36 folded, 52 excluded. |
-| `eu_nipo_screen.csv` | All 2,278 EU-level (EUU) NIPO rows linked to these cells (December 2026 extract): 788 folded, 1490 excluded. |
+| `eu_nipo_screen.csv` | All 2,305 EU-level (EUU) NIPO rows linked to these cells (January 2027 extract): 815 folded, 1490 excluded. |
 | `eu_pams_screen.csv` | All 129 EU-level IEA PAMS candidates: 33 folded, 96 excluded. |
 
 EU-level instruments (records with ids starting EU-) are screened from the EU candidates in `eu_nipo_screen.csv` and `eu_pams_screen.csv` (shared logic in `scripts/utils/ips_eu_screen.py`); EU grants count only for projects in Italy (Enel 3Sun, Futurasun). The draft law on returning to nuclear power is scored as an announcement.

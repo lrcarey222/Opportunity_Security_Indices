@@ -153,9 +153,9 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     // colour alone: Accelerate and Watch at Deployment, Watch at a producing stage too, Preserve, Catch Up and Partner; no glyph in any cell
     const cell = (name: RegExp) => within(grid).getByRole('button', { name }) as HTMLElement;
     const fill = (b: HTMLElement) => [b.getAttribute('data-verb'), cssHex(b.style.background), b.textContent];
-    expect(fill(cell(/^Batteries Deployment & Use: Accelerate · Medium fence/))).toEqual(['accelerate', '#a3b63b', '']);
-    expect(cell(/^Batteries Deployment & Use/).getAttribute('data-mode')).toBe('accelerate');
-    expect(fill(cell(/^Solar Deployment & Use: Watch · Low fence/))).toEqual(['watch', '#4b5563', '']);
+    expect(fill(cell(/^Batteries Deployment & Use: High deployment priority · Medium fence/))).toEqual(['deploy_high', '#a3b63b', '']);
+    expect(cell(/^Batteries Deployment & Use/).getAttribute('data-mode')).toBe('deploy_high');
+    expect(fill(cell(/^Solar Deployment & Use: Low deployment priority · Low fence/))).toEqual(['deploy_low', '#4b5563', '']);
     expect(fill(cell(/^Solar Extraction: Watch · Low fence/))).toEqual(['watch', '#4b5563', '']);
     expect(fill(cell(/^Batteries Final Assembly & Equipment: Preserve · Medium fence/))).toEqual(['preserve', '#1889b0', '']);
     expect(fill(cell(/^Batteries Component Manufacturing: Catch Up · Medium fence/))).toEqual(['catch_up', '#b4e7fe', '']);
@@ -166,7 +166,7 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     for (const b of buttons.filter((x) => x.getAttribute('data-verb') !== 'not_assessed')) expect(cssHex(b.style.background)).toBe(VERB_COLOR[b.getAttribute('data-verb') as Verb]);
     // the Deployment & Use column: Accelerate or Watch only, never Secure
     const depVerbs = buttons.filter((b) => b.closest('[data-deployment="true"]')).map((b) => b.getAttribute('data-verb'));
-    expect(new Set(depVerbs)).toEqual(new Set(['accelerate', 'watch']));
+    expect(new Set(depVerbs)).toEqual(new Set(['deploy_high', 'deploy_low']));
     // the hatched not-assessed node, never a colour
     expect(cell(/^Batteries Recovery & Recycling: Not assessed/).getAttribute('data-verb')).toBe('not_assessed');
     expect(cell(/^Batteries Recovery & Recycling: Not assessed/).style.background).toContain('repeating-linear-gradient');
@@ -181,7 +181,7 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
       ['high', 'small', 'Small yard / High fence'], ['medium', 'medium', 'Medium yard / medium, permeable fence'], ['low', 'large', 'Large yard / Low fence'],
     ]);
     expect([...legend.querySelectorAll('li[data-verb]')].map((li) => li.textContent?.split(' — ')[0])).toEqual([
-      'Secure · 3 steps', 'Preserve · 2 steps', 'Catch Up · 1 step', 'Partner · 1 step', 'Accelerate · 1 step · Deployment & Use only', 'Watch · 3 steps', 'Not assessed · 1 step · no fence',
+      'Secure · 3 steps', 'Preserve · 2 steps', 'Catch Up · 1 step', 'Partner · 1 step', 'High deployment priority · 1 step · Deployment & Use only', 'Medium deployment priority · 0 steps · Deployment & Use only', 'Low deployment priority · 1 step · Deployment & Use only', 'Watch · 2 steps', 'Not assessed · 1 step · no fence',
     ]);
     expect(legend.textContent).toContain('Capabilities where foreign control or concentrated dependence could create an unacceptable security or resilience risk.');
     expect(legend.textContent).toContain('Secure · 3 steps — Protect what cannot be allowed to fail.');
@@ -228,8 +228,8 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     expect(sec('low-fence').textContent).toContain('Missing data never puts a step here: it is not assessed.');
     // each fence's legend: only its own choices, with the economy's counts
     expect(within(sec('high-fence')).getByTestId('posture-legend').textContent).toBe('High fence:Secure 3');
-    expect(within(sec('medium-fence')).getAllByTestId('posture-legend')[0].textContent).toBe('Medium fence:Preserve 2,Catch Up 1,Partner 1,Accelerate 1');
-    expect(within(sec('low-fence')).getByTestId('posture-legend').textContent).toBe('Low fence:Watch 3');
+    expect(within(sec('medium-fence')).getAllByTestId('posture-legend')[0].textContent).toBe('Medium fence:Preserve 2,Catch Up 1,Partner 1,High deployment priority 1,Medium deployment priority 0');
+    expect(within(sec('low-fence')).getByTestId('posture-legend').textContent).toBe('Low fence:Low deployment priority 1,Watch 2');
     // the old anchors: #need the High fence, #prize-position and #choices the Medium fence
     expect(document.getElementById('need')?.closest('section')?.id).toBe('high-fence');
     expect(document.getElementById('prize-position')?.closest('section')?.id).toBe('medium-fence');
@@ -284,12 +284,12 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
       (['preserve', 'catch_up', 'preserve', 'partner'] as Verb[]).map((v) => VERB_COLOR[v]),
     );
     const deploy = within(med).getByTestId('medium-top-deploy');
-    expect(within(deploy).getByRole('heading', { level: 3 }).textContent).toBe('Where deployment should speed up (Accelerate)');
+    expect(within(deploy).getByRole('heading', { level: 3 }).textContent).toBe('Where deployment should be pushed (high or medium deployment priority)');
     expect(topKeys(deploy)).toEqual(['Batteries|Deployment']);
-    expect(topVerbs(deploy)).toEqual(['accelerate']);
+    expect(topVerbs(deploy)).toEqual(['deploy_high']);
     expect(topValues(deploy)).toEqual(['85']);
     // the top deployment family, with its scenario and basis
-    await waitFor(() => expect(topWhy(deploy)).toEqual(['Accelerate · Top need: Demand adequacy 90 · Current policy · national data']), { timeout: 30_000 });
+    await waitFor(() => expect(topWhy(deploy)).toEqual(['High deployment priority · Top need: Demand adequacy 90 · Current policy · national data']), { timeout: 30_000 });
     // nothing of the other fences in the top lists
     expect(med.querySelectorAll('[data-testid^="medium-top"] li[data-verb="secure"], [data-testid^="medium-top"] li[data-verb="watch"]')).toHaveLength(0);
     // the Prize x Position chart comes next, on the quadrant-scatter look
@@ -317,7 +317,7 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     const subs = [...med.querySelectorAll('section[id^="medium-"]')].filter((x) => MEDIUM_SUBSECTIONS.some((m) => m.id === x.id));
     expect(subs.map((x) => x.id)).toEqual(['medium-prize', 'medium-position', 'medium-partner', 'medium-accelerate']);
     expect(subs.map((x) => x.querySelector('h3')?.textContent)).toEqual([
-      'Prize: is productive capability here worth having?', 'Position: how strong is the country today?', 'Partner: where should this country rely on allies?', 'Accelerate: where should deployment speed up?',
+      'Prize: is productive capability here worth having?', 'Position: how strong is the country today?', 'Partner: where should this country rely on allies?', 'High or medium deployment priority: where should deployment be pushed?',
     ]);
     expect(within(med).getByTestId('prize-position-scatter').compareDocumentPosition(subs[0]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
 
@@ -382,7 +382,7 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     const at = within(acc).getByTestId('medium-accelerate-table');
     // one choice in the table (Accelerate): no Choice column; the caption names it
     expect(heads(at)).toEqual(['Technology', 'Deployment need', 'Demand adequacy', 'Target / climate gap', 'System need', 'Climate-aligned (alternative)', 'Deployment trend']);
-    expect(at.querySelector('caption')?.textContent).toMatch(/the deployment need of the Accelerate technologies$/);
+    expect(at.querySelector('caption')?.textContent).toMatch(/the deployment need of the high and medium deployment priority technologies$/);
     await waitFor(
       () =>
         expect(rows(at)[0]).toEqual([
@@ -412,8 +412,8 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     const deploy = within(low).getByTestId('low-top-deploy');
     expect(topKeys(deploy)).toEqual(['Solar|Deployment']);
     expect(topValues(deploy)).toEqual(['40']);
-    expect(topWhy(deploy)).toEqual(['Watch · Deployment need below the acceleration bar']);
-    expect(new Set([...low.querySelectorAll('li[data-verb]')].map((li) => li.getAttribute('data-verb')))).toEqual(new Set(['watch']));
+    expect(topWhy(deploy)).toEqual(['Low deployment priority · No strong case; climate additionality not assessed']);
+    expect(new Set([...low.querySelectorAll('li[data-verb]')].map((li) => li.getAttribute('data-verb')))).toEqual(new Set(['watch', 'deploy_low']));
     // the drop-downs, closed: the producing-stage Watch nodes x prize, position and need; the deployment Watch nodes x the deployment variables
     const sf = await openFold('low-supply-all');
     const lp = within(sf).getByTestId('low-prize-table');
@@ -434,22 +434,23 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     const ld = within(df).getByTestId('low-deploy-table');
     expect(heads(ld)).toEqual(['Technology', 'Deployment need', 'Demand adequacy', 'Target / climate gap', 'System need', 'Climate-aligned (alternative)', 'Deployment trend', 'Why Watch']);
     expect(rows(ld)).toEqual([
-      ['Solar', '40', '40Current policy · observed trend', '30National commitments · national data', '50national data', 'not measured', '+8% a year', 'Deployment need below the acceleration bar'],
+      ['Solar', '40', '40Current policy · observed trend', '30National commitments · national data', '50national data', 'not measured', '+8% a year', 'No strong case; climate additionality not assessed'],
     ]);
   });
 
   it('a fence without a node says so in one line (no Secure node; no Accelerate node)', async () => {
     // Aland with its three Secure nodes and its Accelerate node turned Watch
     let core = fixtureCore();
-    for (const [t, s] of [[0, 1], [1, 1], [1, 2], [0, 4]] as const) core = withCell(core, 0, t, s, { p: 'D', v: 'deploy_watch', m: null, dm: 'watch', sec: null });
+    for (const [t, s] of [[0, 1], [1, 1], [1, 2]] as const) core = withCell(core, 0, t, s, { p: 'D', v: 'deploy_watch', m: null, dm: 'watch', sec: null });
+    core = withCell(core, 0, 0, 4, { p: 'D', v: 'deploy', m: null, dm: 'deploy_low', sec: null });
     setPostureStore(fixtureStore({ core, economies: { AAA: { iso3: 'USA', name: 'United States' } } }));
     await usa();
     const high = sec('high-fence');
     expect(within(high).getByTestId('fence-empty').textContent).toBe('No Secure steps: no vulnerability is acute enough to pass the Secure tests.');
     expect(document.getElementById('fold-high-all')).toBeNull();
-    expect(within(sec('medium-fence')).getByTestId('medium-top-deploy').textContent).toMatch(/No Accelerate choice: no technology's deployment need reaches the bar for acceleration \(67\)\./);
-    expect(sec('medium-accelerate').textContent).toMatch(/No Accelerate choice/);
-    expect(within(sec('low-fence')).getByTestId('posture-legend').textContent).toBe('Low fence:Watch 7');
+    expect(within(sec('medium-fence')).getByTestId('medium-top-deploy').textContent).toMatch(/No high or medium deployment priority: no technology has a strong security, demand or climate case for more deployment\./);
+    expect(sec('medium-accelerate').textContent).toMatch(/No high or medium deployment priority/);
+    expect(within(sec('low-fence')).getByTestId('posture-legend').textContent).toBe('Low fence:Low deployment priority 2,Watch 5');
   });
 
   it('Policy Alignment renders: node, recommendation, observed intensity, support, protection, momentum and alignment; the observed-policy evidence below', async () => {
@@ -592,7 +593,7 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     const usaOnly = { AAA: { iso3: 'USA', name: 'United States' } } as const;
     let fail = true;
     const files: Record<string, unknown> = {
-      'manifest.json': { schema: 'osi-posture', schema_version: 2, created: 'x', core: 'posture-core.1.json', details: { USA: 'posture-detail-USA.1.json' }, counts: {} },
+      'manifest.json': { schema: 'osi-posture', schema_version: 3, created: 'x', core: 'posture-core.1.json', details: { USA: 'posture-detail-USA.1.json' }, counts: {} },
       'posture-core.1.json': renameEconomies(fixtureCore(), usaOnly),
       'posture-detail-USA.1.json': renameEconomies(fixtureDetail(), usaOnly),
     };
@@ -610,7 +611,7 @@ describe.skipIf(!haveFixture())('Country page: the canonical framework (spec XXI
     for (const id of ['high-fence', 'medium-fence', 'low-fence']) expect(within(within(sec(id)).getByTestId('fence-detail-error')).getByRole('button', { name: 'Retry' }), id).toBeTruthy();
     // the Watch reasons are the engine's (the detail's): not recomputed from the thresholds while it is missing
     expect(topWhy(within(sec('low-fence')).getByTestId('low-top-supply'))).toEqual(['Watch · could not be loaded', 'Watch · could not be loaded']);
-    expect(topWhy(within(sec('medium-fence')).getByTestId('medium-top-deploy'))).toEqual(['Accelerate · could not be loaded']);
+    expect(topWhy(within(sec('medium-fence')).getByTestId('medium-top-deploy'))).toEqual(['High deployment priority · could not be loaded']);
     // the core's own values stay; every value of the detail says it could not be loaded
     const high = await openFold('high-all');
     expect(rows(within(high).getByTestId('high-table'))[0]).toEqual([
@@ -753,9 +754,9 @@ describe.skipIf(!haveFixture())('Country page: "What should [COUNTRY] do?" (exte
     // above the map, inside the Strategy section (the column's children stay the section ids)
     expect(block.compareDocumentPosition(within(strategy).getByRole('region', { name: 'Country Strategy Map' })) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     // the choices in the page's order; Watch is never a list
-    expect([...block.querySelectorAll('[data-verb]')].map((e) => e.getAttribute('data-verb'))).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'accelerate']);
+    expect([...block.querySelectorAll('[data-verb]')].map((e) => e.getAttribute('data-verb'))).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high']);
     // the counts agree with the map's legend (Secure 3, Preserve 2, Catch Up 1, Partner 1, Accelerate 1, Watch 3, Not assessed 1)
-    expect(within(block).getByTestId('bottom-line-synthesis').textContent).toMatch(/^Of 11 assessed steps, 3 need a high fence \(Secure\), 5 a medium fence \(Preserve, Catch Up, Partner or Accelerate\) and 3 can stay open \(Watch\)\./);
+    expect(within(block).getByTestId('bottom-line-synthesis').textContent).toMatch(/^Of 11 assessed steps, 3 need a high fence \(Secure\), 5 a medium fence \(Preserve, Catch Up, Partner or a high or medium deployment priority\) and 3 can stay open \(Watch or a low deployment priority\)\./);
     expect(within(block).getByTestId('bottom-line-watch').textContent).toBe('Keep open: 3 steps (buy competitively, do not force localization) · Not assessed: 1');
     // Secure lists its top three by need; the flagged Preserve step is counted, not offered as an answer
     expect(within(block).getByTestId('bottom-line-secure').querySelectorAll('li[data-key]')).toHaveLength(3);

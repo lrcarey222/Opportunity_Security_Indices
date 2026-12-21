@@ -1,0 +1,41 @@
+{
+  "id": "fig05b_component_yards_matrix",
+  "figure": "fig05",
+  "title": "The OSI engine finds at least two yards in every technology, but it agrees with the paper on only 9 of 19 component placements",
+  "subtitle": "Capability layers and stage remainders of six technologies on the supply chain, with digitally active control layers in their own band. Each unit: the paper's yard (left square) and the OSI engine's yard for the United States (right).",
+  "notes": [
+    "Note: 'Rest of stage' is the technology-stage cell after its listed layers (the paper does not place it). Hatched: not placed by the paper (or not assessed by the engine); outlined: the engine's choice is borderline. Engine yards map its choices: Secure = small; Preserve, Catch Up, Partner, Accelerate at deployment = medium; Watch = large. NdFeB magnets appear twice because the engine assesses them per technology. Recovery is omitted. Wind extraction is not assessed by the engine."
+  ],
+  "source": "Source: NEIS Center, Three Yards for Three Different Problems (discussion draft, Oct 2026), as curated in OSI yards_fences_assessments.csv; OSI strategic-position engine (layer units and stage rows), canonical run of Dec 5 2026.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig05b_component_yards_matrix.png",
+      "svg": "figures/svg/fig05b_component_yards_matrix.svg",
+      "pdf": "figures/pdf/fig05b_component_yards_matrix.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig05b_component_yards_matrix_blue.png",
+      "svg": "figures/svg/fig05b_component_yards_matrix_blue.svg",
+      "pdf": "figures/pdf/fig05b_component_yards_matrix_blue.pdf"
+    },
+    "data": "figures/data/fig05b_component_yards_matrix.csv"
+  },
+  "width_in": 9,
+  "height_in": {
+    "white": 9.7453,
+    "blue": 9.7453
+  },
+  "rendered": "2026-12-09 14:46",
+  "version": "B",
+  "headline": "The OSI engine finds at least two yards in every technology, but it agrees with the paper on only 9 of 19 component placements",
+  "caption": "Component-level yards for six technologies across five supply-chain stages and a cross-cutting band of digitally active control layers: the paper's placement beside the OSI engine's US yard.",
+  "finding": "Assessed component by component, every technology spans at least two yards in the engine's US results. The paper and the engine agree on 9 of 19 placements; they differ on 3 of 5 control layers (grid inverter firmware, grid control software, reactor control), on enrichment and rare-earth separation (paper small, engine medium) and on conventional modules and battery enclosures (paper large, engine medium).",
+  "caveats": [
+    "The engine's control-layer Secure test reads the coercive share of the country's imports of the carrying stage basket, not the installed base of inverters or controllers.",
+    "The engine's large yard is its Watch residual; a positive large-yard (commodity) case holds for only 4 of the 32 US layers shown.",
+    "Paper placements are judgement; engine yards are for the United States and change by country."
+  ],
+  "vintage": "Paper placements: NEIS discussion draft (Oct 2026) via data/reference/yards_fences_assessments.csv (main f300635d). Engine: canonical posture run c1bbb369 (PR #385, 2026-12-05; 2024 trade, 64-economy trusted network).",
+  "status": "Requires targeted validation",
+  "placement": "Appendix (component method), or technology scope section as a full-page exhibit"
+}

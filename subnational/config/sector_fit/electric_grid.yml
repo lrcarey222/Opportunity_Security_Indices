@@ -1,0 +1,84 @@
+# Electric grid equipment: technology x supply-chain stage -> local evidence for every US candidate geography
+# (scripts/sector_fit.py --tech electric_grid; method in docs/sector_fit.md).
+#
+# OSI nodes: electric-grid:extraction (copper ores, bauxite), :refining (refined copper and aluminium; GOES),
+# :components (poles, insulators, fittings), :assembly (transformers, switchgear, cables, power conversion,
+# meters), :deployment (T&D networks), :recovery.
+#
+# The Clean Investment Monitor does not track grid-equipment plants, so:
+#   - refining uses EPA GHGRP reporters (copper and other non-ferrous smelting, NAICS 331410; primary aluminium,
+#     331313). Grain-oriented electrical steel cannot be told apart from other steel mills (331110) and is left out;
+#   - components and assembly are judged on workforce (QCEW), neighbouring plants and sites only
+#     (plant_source: none): their labels never reach Established or Emerging;
+#   - deployment uses the high-voltage network already in place (OSM).
+
+technology: Electric Grid
+osi_tech: Electric Grid
+file_stem: electric_grid
+adjacency_miles: 150
+naics_min_emp: 500
+naics_lq_min: 1.25
+site_percentile: 0.5
+site_max_miles_hv: 3
+plant_match_miles: 1.0
+statuses:
+  operating: [Operating]
+  pipeline: [Under Construction, Announced]
+
+layers:
+  - {id: copper-mines,  stage: extraction, source: usgs, commodity: "(?i)copper", site_type: "^(?!plant)"}
+  - {id: bauxite-alumina, stage: extraction, source: usgs, commodity: "(?i)bauxite|alumin", site_type: "^(?!plant)"}
+  - {id: copper-nonferrous-smelting, stage: refining, source: ghgrp, naics: "^331410"}
+  - {id: primary-aluminium, stage: refining, source: ghgrp, naics: "^331313"}
+  - {id: copper-aluminium-rolling, stage: components, source: ghgrp, naics: "^(331420|331318|331315)"}
+
+stages:
+  - id: extraction
+    osi_stage: Extraction
+    name: Extraction (copper, bauxite)
+    osi_node: electric-grid:extraction:stage
+    site: false
+    note: "USGS. Established = a mine active in USGS's 2003 survey (old: it may have closed since).
+      Ready = known deposits (MRDS producers, past producers and prospects; records mostly before 2005)."
+  - id: refining
+    osi_stage: Refining
+    name: Refining (copper smelting, primary aluminium)
+    osi_node: electric-grid:refining:stage
+    naics: ["331"]
+    adjacent: [extraction, components]
+    note: "EPA GHGRP reporters only (operating, above the reporting threshold). GOES is not separable from
+      other steel mills."
+  - id: components
+    osi_stage: Components
+    name: Components (copper and aluminium rolling and drawing; poles, insulators)
+    osi_node: electric-grid:components:stage
+    naics: ["331", "332", "3359"]
+    adjacent: [refining]
+    note: "Plants: GHGRP rolling and drawing mills only; most component makers do not report to GHGRP."
+  - id: assembly
+    osi_stage: Assembly
+    name: Assembly (transformers, switchgear, cables, power conversion)
+    osi_node: electric-grid:assembly:stage
+    plant_source: none
+    naics: ["3353", "3359", "335"]
+    adjacent: [{stage: components, miles: 150}, {stage: refining, miles: 150}]
+    site_bar_acres: 50            # transformer and switchgear plants are mid-sized; no plant data to measure
+    note: "No plant data: labels rest on workforce (NAICS 3353 transformers and switchgear, 3359 wire and
+      cable), neighbouring metal plants and site size, so they never reach Established or Emerging."
+  - id: deployment
+    osi_stage: Deployment
+    name: Deployment (transmission and distribution networks)
+    osi_node: electric-grid:deployment:stage
+    plant_source: none
+    signals: [{metric: power_tx_km_ge345kv, min: 100, label: ">= 345 kV lines, km"}]
+    extra_metrics: [power_substations_ge345kv, power_tx_km_ge230kv]
+    site: false
+    note: "The high-voltage network already in place: km of lines >= 345 kV (EIA Energy Atlas transmission lines)
+      and substations (OSM and Overture, voltage from the line endpoints). Ready = at least 100 km of >= 345 kV
+      lines in the region. No plant data: it never reaches Established or Emerging."
+  - id: recovery
+    osi_stage: Recovery
+    name: Recovery (conductor and equipment recycling)
+    osi_node: electric-grid:recovery:stage
+    covered: false
+    note: "No plant source; the OSI posture does not assess this node for the US."

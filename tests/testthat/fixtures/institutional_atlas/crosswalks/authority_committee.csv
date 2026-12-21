@@ -1,0 +1,4 @@
+authority_id,committee_id,congress,jurisdiction_basis,rule_citation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+irc_45x,ssfi00,119,formal_rule,Senate Rule XXV 1(i),fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+irc_45x,hswm00,119,formal_rule,House Rule X 1(t),fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+exim_act_1945,hsba00,119,inferred,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,

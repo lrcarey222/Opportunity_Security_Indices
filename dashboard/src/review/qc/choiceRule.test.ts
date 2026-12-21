@@ -17,12 +17,12 @@ describe('spChoiceRule: every branch of R sp_choice_rule (decision_engine.R:160-
     expect(spChoiceRule(args({ secure: true, need: null, prize: null }), th)).toBe('secure');
     expect(spChoiceRule(args({ secure: true, stage: 'Deployment', dn: 0.9 }), th)).toBe('secure');
   });
-  it('Deployment: dn NA -> not_assessed, dn >= bar (inclusive) -> accelerate, else watch', () => {
+  it('Deployment: the Deploy priority decides (schema 3); none -> not_assessed; deployment need never decides', () => {
     expect(spChoiceRule(args({ stage: 'Deployment', dn: null }), th)).toBe('not_assessed');
-    expect(spChoiceRule(args({ stage: 'Deployment', dn: 0.6 }), th)).toBe('accelerate');
-    expect(spChoiceRule(args({ stage: 'Deployment', dn: 0.59 }), th)).toBe('watch');
+    expect(spChoiceRule(args({ stage: 'Deployment', dn: 0.9, dp: 'deploy_low' }), th)).toBe('deploy_low');
+    expect(spChoiceRule(args({ stage: 'Deployment', dn: 0.1, dp: 'deploy_high' }), th)).toBe('deploy_high');
     // need / prize / position are not read at Deployment
-    expect(spChoiceRule(args({ stage: 'Deployment', dn: 0.2, need: 0.99, prize: 0.99, cpHigh: true, large: true }), th)).toBe('watch');
+    expect(spChoiceRule(args({ stage: 'Deployment', dn: 0.2, dp: 'deploy_low', need: 0.99, prize: 0.99, cpHigh: true, large: true }), th)).toBe('deploy_low');
   });
   it('a missing need or prize is not_assessed before the large-yard case', () => {
     expect(spChoiceRule(args({ need: null, large: true }), th)).toBe('not_assessed');
@@ -72,7 +72,7 @@ describe('extractChoiceInputs: the rule inputs a shipped detail cell implies', (
     expect(at('not_top_quarter', 0.4).floorMet).toBeNull();
   });
   it('Deployment reads deployment need, not need or prize', () => {
-    const d = mkDetail({ stage: 'Deployment', choice: 'accelerate', need: 0.64, trace: [{ step: 'secure', test: 'secure_override', result: 'no' }, { step: 'need', test: 'deployment_need', value: 0.64, threshold: 0.6, result: 'high' }, { step: 'choice', test: 'choice', result: 'accelerate' }] });
+    const d = mkDetail({ stage: 'Deployment', choice: 'deploy_high', need: 0.64, trace: [{ step: 'secure', test: 'secure_override', result: 'no' }, { step: 'need', test: 'deploy_priority', value: 0.64, threshold: 0.6, result: 'high' }, { step: 'choice', test: 'choice', result: 'accelerate' }] });
     const i = extractChoiceInputs(d);
     expect(i).toMatchObject({ dn: 0.64, need: null, prize: null, large: undefined });
   });

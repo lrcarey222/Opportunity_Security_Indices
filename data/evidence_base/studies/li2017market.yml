@@ -1,0 +1,170 @@
+study:
+  study_id: li2017market
+  title: "The Market for Electric Vehicles: Indirect Network Effects and Policy Design"
+  authors: ["Li, Shanjun", "Tong, Lang", "Xing, Jianwei", "Zhou, Yiyi"]
+  year: 2017
+  journal_or_publisher: "Journal of the Association of Environmental and Resource Economists 4(1): 89-133"
+  doi: "10.1086/689702"
+  working_paper_id: "SSRN 2515037"
+  url: "https://doi.org/10.1086/689702"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper 2515037", url: "https://doi.org/10.2139/ssrn.2515037", relation: earlier_working_paper}
+  summary: >-
+    Models the US plug-in EV market as two-sided: EV buyers value charging stations and station investors value the
+    EV fleet, so each side's growth feeds the other. Using quarterly EV sales and charging station counts across 353
+    metro areas for 2011-2013, the authors estimate network effects on both sides and simulate policy counterfactuals.
+    According to the abstract, effects are stronger on the demand side, the federal purchase credit accounts for a
+    large share of early EV sales partly through feedback loops, and an equal-cost subsidy to charging stations would
+    have raised adoption by more than twice as much as the purchase credit. Only the abstract was read: the open SSRN
+    version could not be retrieved, so identification and magnitudes are not verified here.
+  research_designs: [structural_model]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [USA]
+  technologies: [electric_vehicles]
+  study_period: "2011-2013"
+  funding_conflicts: "Not reported in the material read (abstract only)."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.1086/689702"
+    - "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2515037.pdf?abstractid=2515037"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search. The journal version is paywalled; the SSRN open version returned HTTP 403 to automated access, so only the published abstract (via OpenAlex) was read. No effect estimates recorded. Design list is limited to what the abstract states (model plus counterfactual simulation); the IV strategy, if any, was not checked."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Identification of two-sided network effects not read; simultaneity between stations and sales is the key threat."}
+    identification_strategy: {rating: unclear, note: "Instruments or exclusion restrictions not verified from full text."}
+    measurement_quality: {rating: moderate, note: "Metro-quarter sales and station counts; station quality and charging speed may be coarse."}
+    counterfactual_credibility: {rating: unclear, note: "Policy comparisons are model simulations; assumptions not read."}
+    sample_coverage: {rating: moderate, note: "353 metro areas, but only the first three years of the mass EV market."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: low, note: "Very early market (2011-13) with few models and stations; network effects likely weaker today."}
+    transparency_reproducibility: {rating: unclear, note: "Not checked."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Directly compares consumer purchase subsidies with charging infrastructure support."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Station siting in metros with latent EV demand."}
+    policy_endogeneity: {level: unclear, note: "Local station subsidies may respond to EV uptake."}
+    reverse_causality: {level: high, note: "Inherent in the two-sided question; credibility depends on the unread identification strategy."}
+    omitted_variables: {level: unclear, note: "Local environmental preferences drive both sales and stations."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: unclear, note: "Forward-looking station investment not assessed."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: unclear, note: "Cross-metro charging spillovers possible."}
+    survivorship_bias: {level: low, note: "Market-level data."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Counterfactual policy rankings depend on the structural model and feedback-loop parameters."}
+  us_applicability: {rating: moderate, note: "US market and the federal $7,500 credit, but from the 2011-13 launch phase; NEVI-era charging and IRA credit design differ."}
+
+policy_cases:
+  - policy_case_id: li2017market-pc1
+    program: "Federal income tax credit for plug-in EV buyers (up to $7,500)"
+    instrument_ids: [consumer_subsidy]
+    objective: "Accelerate EV adoption."
+    rationales: [environmental_externalities, network_externalities]
+    rationale_evidence: "The study estimates the network externality it uses to justify intervention (abstract); environmental rationale assumed."
+    barriers: [demand_uncertainty, infrastructure_constraint]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2011-2013 (period studied)"
+    policy_intensity: "Up to $7,500 per vehicle (abstract)"
+    eligibility: "Buyers of qualifying plug-in EVs with tax liability."
+    conditionality: ""
+    design_features: [generosity, targeting_precision]
+    complementary_policies: "Charging station support was the counterfactual alternative."
+    institutional_arrangements: "IRS tax credit."
+  - policy_case_id: li2017market-pc2
+    program: "Counterfactual: equal-cost subsidy for charging station deployment"
+    instrument_ids: [charging_infrastructure]
+    objective: "Accelerate EV adoption by relaxing the charging constraint."
+    rationales: [network_externalities, coordination_failure]
+    rationale_evidence: "Simulated within the estimated model."
+    barriers: [infrastructure_constraint, coordination_failure]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Counterfactual for 2011-2013"
+    policy_intensity: "Same total spending as the purchase credit"
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: li2017market-f1
+    policy_case_id: li2017market-pc1
+    research_question: "Are there indirect network effects between EV adoption and charging infrastructure?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "The abstract reports network effects on both sides of the market, stronger on the EV demand side (buyers responding to stations) than on station investment."
+    mechanism: "Feedback loop between charging availability and EV sales."
+    conditions: "353 US metro areas, 2011-2013."
+    limitations: "Abstract only; identification of simultaneous effects not verified."
+    design_features_tested: []
+    source_location: "Abstract, JAERE 4(1), p. 89"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: confirmed against the JAERE abstract (OpenAlex); SSRN file is not a readable PDF, so status left at abstract_reviewed."
+  - finding_id: li2017market-f2
+    policy_case_id: li2017market-pc1
+    research_question: "How much did the federal purchase credit raise EV sales?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "The abstract attributes about 40 percent of 2011-13 EV sales to the federal credit, with feedback loops explaining about 40 percent of that increase."
+    mechanism: "Price reduction plus induced station entry."
+    conditions: "Early market with few models and stations."
+    limitations: "Model counterfactual; numbers from the abstract only and not recorded as estimates; no cost-per-vehicle or inframarginal analysis read."
+    design_features_tested: []
+    source_location: "Abstract, JAERE 4(1), p. 89"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: confirmed against the JAERE abstract (about 40 percent of 2011-13 sales; feedback loops 40 percent of that); status left at abstract_reviewed."
+  - finding_id: li2017market-f3
+    policy_case_id: li2017market-pc2
+    research_question: "Would spending the same money on charging stations have raised adoption more than purchase credits?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "The abstract reports that an equal-cost charging-station subsidy could have been more than twice as effective in raising EV adoption as the purchase credit."
+    mechanism: "Demand-side network effect is stronger, so relaxing the infrastructure constraint has more leverage per dollar."
+    conditions: "Launch phase with sparse charging; leverage likely falls as networks densify."
+    limitations: "Abstract only; simulation depends on estimated elasticities and station cost assumptions."
+    design_features_tested: [{feature: targeting_precision, result: "Targeting the infrastructure bottleneck beats a broad purchase subsidy per dollar in the early market."}]
+    source_location: "Abstract, JAERE 4(1), p. 89"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: abstract confirms the more-than-twice-as-effective station counterfactual; removed the clause calling the actual credit a comparatively inefficient design, which the abstract does not state. Status left at abstract_reviewed."
+effect_estimates: []

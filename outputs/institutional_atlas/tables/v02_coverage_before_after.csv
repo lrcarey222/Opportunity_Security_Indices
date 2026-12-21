@@ -1,0 +1,19 @@
+"sector","label","kind","v01_programs_any_basis","v01_programs_independent","v01_programs_ips_mapping","v02_formal_targeting","v02_observed","v02_indirect_potential","ips_mapping_programs"
+"critical_minerals","Critical minerals and rare earths","priority",47,7,40,29,15,0,40
+"batteries","Batteries and energy storage","priority",32,4,28,30,15,4,28
+"evs","Electric vehicles","priority",39,5,35,24,16,6,35
+"grid_equipment","Grid equipment and electrical infrastructure","priority",31,3,28,25,14,1,26
+"nuclear","Nuclear energy","priority",15,2,13,18,7,2,13
+"solar","Solar","priority",27,4,23,29,8,2,23
+"wind","Wind","priority",24,2,22,19,8,3,22
+"semiconductors","Power electronics and semiconductors","cross_cutting",6,6,0,12,6,0,0
+"power_electronics","Power electronics","cross_cutting",17,0,17,13,4,1,17
+"advanced_manufacturing","Advanced manufacturing","cross_cutting",2,2,0,11,2,0,0
+"industrial_infrastructure","Industrial electricity and infrastructure","cross_cutting",11,0,11,10,7,0,11
+"workforce","Workforce and engineering","cross_cutting",0,0,0,4,1,0,0
+"research_testing","Research and testing facilities","cross_cutting",2,2,0,3,0,5,0
+"clusters","Industrial clusters and shared infrastructure","cross_cutting",2,2,0,3,0,0,0
+"capital_mobilization","Public and private capital mobilization","cross_cutting",5,5,0,3,0,0,0
+"hydrogen","Hydrogen","other",10,2,8,17,6,0,8
+"geothermal","Geothermal","other",7,0,7,12,0,0,7
+"fossil","Oil gas and coal","other",23,0,23,27,9,0,23

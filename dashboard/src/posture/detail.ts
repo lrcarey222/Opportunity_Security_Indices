@@ -119,6 +119,30 @@ export interface DeploymentNeed {
   trend: string | number | null;
   /** why more deployment is needed (R deployment_need.R dn_cases): a descriptive tag; absent from older details */
   cases?: DeploymentCases | null;
+  /** the Deploy priority's three lenses (R posture_lens_string; schema 3); absent from older details */
+  lenses?: DeployLenses | null;
+}
+
+/** One Deploy priority lens: strong, weak, or not assessed (null; uncertainty, never weak). */
+export type LensReading = 'strong' | 'weak' | null;
+/** The Deploy priority lenses of a Deployment cell (R deploy_priority.R): security, demand, climate, and how the
+ * climate case is read (categorical only). */
+export interface DeployLenses {
+  security: LensReading;
+  demand: LensReading;
+  climate: LensReading;
+  climateBasis: string | null;
+}
+/** "s;w;na:bnef_national" -> lenses; null where empty or malformed. */
+export function parseDeployLenses(v: string | null): DeployLenses | null {
+  if (!v) return null;
+  const [codes, basis] = v.split(':');
+  const parts = codes.split(';');
+  if (parts.length !== 3) return null;
+  const one = (t: string): LensReading | undefined => (t === 's' ? 'strong' : t === 'w' ? 'weak' : t === 'na' ? null : undefined);
+  const r = parts.map(one);
+  if (r.some((x) => x === undefined)) return null;
+  return { security: r[0] ?? null, demand: r[1] ?? null, climate: r[2] ?? null, climateBasis: basis && basis.length ? basis : null };
 }
 
 /** One deployment case: its percentile within the technology, whether its absolute gate holds, and its status. */
@@ -390,7 +414,7 @@ const listOf = (v: unknown): string[] =>
   Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && x !== '') : typeof v === 'string' && v !== '' ? v.split(';').map((x) => x.trim()).filter(Boolean) : [];
 
 const MODES = new Set(['preserve', 'catch_up', 'partner']);
-const DEPLOY = new Set(['accelerate', 'watch']);
+const DEPLOY = new Set(['deploy_high', 'deploy_medium', 'deploy_low', 'watch']);
 const RATIONALES = new Set(['operational_control', 'coercive_chokepoint', 'systemic_resilience']);
 const PATHWAYS = new Set(['yes', 'no', 'unknown']);
 const ALIGN = new Set(['aligned', 'under_prioritized', 'over_prioritized', 'misaligned', 'deployment_gap', 'mixed', 'insufficient_data']);
@@ -503,6 +527,7 @@ export function nodeDetail(r: Raw): NodeDetail {
           system: family(r, 'dn_system'),
           alternative: r.dn_climate_aligned !== undefined && r.dn_climate_aligned !== null ? { ...family(r, 'dn_climate_aligned'), scenario: family(r, 'dn_climate_aligned').scenario ?? 'climate_aligned' } : null,
           trend: typeof r.deployment_trend === 'number' && Number.isFinite(r.deployment_trend) ? r.deployment_trend : str(r.deployment_trend),
+          lenses: parseDeployLenses(str(r.deploy_lenses)),
           cases: deploymentCases(r),
         }
       : null;
@@ -578,7 +603,7 @@ export function nodeDetail(r: Raw): NodeDetail {
 }
 
 const YARDS = new Set(['small', 'medium', 'large']);
-const VERBS = new Set(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed']);
+const VERBS = new Set(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed']);
 const indexes = (v: unknown): number[] => (Array.isArray(v) ? v.filter((x): x is number => typeof x === 'number' && Number.isInteger(x) && x >= 0) : []);
 
 /** The economy's own large-yard case (detail large_yard {case, n, s, u, floor, reason}); null when the document writes none. */

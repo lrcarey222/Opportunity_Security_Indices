@@ -104,13 +104,13 @@ competitive_position:
     - {pillar: EO, category: Cost Competitiveness, variable: Input Cost Index, reason: "country factor cost, nearly identical across technologies"}
     - {pillar: EO, category: Investment, variable: Pipeline Capacity Index, reason: "announced, not demonstrated"}
     - {pillar: EO, category: Investment, variable: Investment Momentum Index, reason: "trajectory; mostly zero-filled"}
-    - {pillar: EO, category: Foreign Dependency, variable: Overall Market Share, reason: "IEA ETP 2035 pipeline share, five entities"}
+    - {pillar: EO, category: Foreign Dependency, variable: Overall Market Share, reason: "GCIM 2025 current operating capacity share per product (IEA ETP 2026 for electrolysers); the same capacity enters through major_supplier_shares"}
     - {pillar: EO, category: Consumption, variable: elec_growth_index, reason: "projected deployment growth"}
     - {pillar: EO, category: Consumption, variable: installed_cap_index, reason: "BNEF regional broadcast"}
     - {pillar: EO, category: Production, variable: growth_abs, reason: "absolute change; rewards a small decline in declining technologies"}
     - {pillar: EO, category: Cost Competitiveness, variable: IEA Cost index, reason: "six regional values; EU scaled to 0"}
-    - {pillar: EO, category: Foreign Dependency, variable: production, reason: "IEA GEVO regional EV production (five regions)"}
-    - {pillar: EO, category: Foreign Dependency, variable: net_export, reason: "IEA GEVO regional EV net exports (five regions)"}
+    - {pillar: EO, category: Foreign Dependency, variable: production, reason: "IEA GEVO regional EV production (five regions), region-level context; each economy's own ZEV capacity is the GCIM Market Share row"}
+    - {pillar: EO, category: Foreign Dependency, variable: net_export, reason: "IEA GEVO regional EV net exports (five regions), region-level context"}
     - {pillar: EO, category: Energy Access, variable: "*", reason: "energy use per capita, demand context"}
   # Trade evidence of the export family (docs/strategic_position.md 2.2). market_share and rca are
   # replaced by the structural benchmark: Comtrade annual exports to the World averaged over

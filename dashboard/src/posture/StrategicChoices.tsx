@@ -17,10 +17,7 @@ import { POSTURE_TERMS, PostureBasisTag } from './basis.tsx';
 import type { PostureCell, PostureCore, PostureDetail, Verb } from './contract.ts';
 import { countryNames, pct, postureCsvText, postureProvenance, score100 } from './derive.ts';
 import type { Family, NodeDetail } from './detail.ts';
-import {
-  ALIGNMENT_LABEL, basisWords, choiceWord, deliveryWords, flagWords, PATHWAY_LABEL, pathwayEvidenceWords, RATIONALE_LABEL, stageDisplay, VERB_LONG, VERB_ORDER,
-  VERB_SUBTITLE,
-} from './grammar.ts';
+import { ALIGNMENT_LABEL, basisWords, choiceWord, deliveryWords, DEPLOY_MODE_LABEL, deployLensWords, flagWords, PATHWAY_LABEL, pathwayEvidenceWords, RATIONALE_LABEL, stageDisplay, VERB_LONG, VERB_ORDER, VERB_SUBTITLE } from './grammar.ts';
 import { networkOf, noEligibleWords, splitPartners } from './partnerEligibility.ts';
 import { Swatch } from './PostureLegend.tsx';
 import {
@@ -165,16 +162,19 @@ export function StrategicChoices({
           { label: 'AIB status', term: POSTURE_TERMS.partnerGap, words: aibStatusWords(a) },
         ];
       }
-      case 'accelerate': {
+      case 'deploy_high':
+      case 'deploy_medium':
+      case 'deploy_low': {
         const dn = d?.deployment;
         const m = manufacturingPriority(c.tech, cells);
         return [
+          { label: 'Deploy priority', words: DEPLOY_MODE_LABEL[v] },
+          { label: 'Cases', words: d ? (deployLensWords(dn?.lenses) ?? 'not shown') : '…' },
           { label: 'Deployment need', term: POSTURE_TERMS.deploymentNeed, words: pct(c.need) },
           { label: 'Demand need', words: dn ? familyWords(dn.demand, scen) : '…' },
           { label: 'Climate / target gap', words: dn ? familyWords(dn.policyGap, scen) : '…' },
           { label: 'System requirement', words: dn ? familyWords(dn.system, scen) : '…' },
           { label: 'Current deployment trend', words: dn ? trendWords(dn.trend) : '…' },
-          { label: 'Deployment priority', words: 'high' },
           { label: 'Domestic manufacturing priority', words: `${manufacturingPriorityWord(m)} (${m.words})` },
         ];
       }
@@ -215,7 +215,7 @@ export function StrategicChoices({
           prov,
         ),
       })}
-      notes={<p>Select a node for its five questions. Deploy · Watch is a deliberate conclusion: the node does not call for domestic industrial intervention.</p>}
+      notes={<p>Select a node for its five questions. Watch (and a Low deployment priority) is a deliberate conclusion: the node does not call for domestic industrial intervention.</p>}
     >
       <div className="grid gap-3 md:grid-cols-2" data-testid="strategic-choices">
         {VERB_ORDER.map((v) => {

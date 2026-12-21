@@ -185,173 +185,26 @@ foreign_dependency_build_mineral_supply <- function(critical,
     dplyr::rename(Country = country)
 }
 
-# Stage of each IEA ETP manufacturing-capacity technology (docs/supply_chain_stages.md). For
-# solar (modules), wind (nacelles), electrolysers and heat pumps ETP measures the end-product
-# step, which is final assembly. For batteries it measures cell capacity, and a cell is a
-# component of the pack. ETP has one figure per technology, so the per-technology rows are then
-# copied onto the other manufacturing stage (supply_chain_fill_manufacturing_pair()); the
-# coalition's supplier test keeps this primary stage only (COALITION_CLEANTECH_STAGES).
-foreign_dependency_cleantech_stage <- function(technology) {
-  dplyr::if_else(technology == "Batteries", "Components", "Assembly")
-}
-
+# Manufacturing-capacity Market Share (Midstream): each economy's share of world current
+# operational capacity per product from the Clean Investment Monitor (GCIM, Q4 2025 snapshot, Year
+# 2025), and Green Hydrogen Assembly from IEA ETP 2026 electrolysers. Built by
+# market_share_manufacturing_build_capacity() (R/categories/foreign_dependency/market_share_manufacturing.R,
+# which the caller sources), so both pillars read the same rows. Each product sits in its own stage
+# (investment_product_to_stage(); battery cells are Batteries Assembly), so no row is copied onto
+# the other manufacturing stage. The IEA ETP 2024 pipeline-to-2035 shares it replaces are retired.
 foreign_dependency_build_cleantech_midstream <- function(ei,
-                                                         cleantech_midstream,
-                                                         year = 2035,
+                                                         gcim_capacity,
+                                                         electrolyser_shares = NULL,
+                                                         year = "2025",
                                                          gamma = 0.5) {
-  # Reshape IEA clean tech midstream data into a long form with year tags. Row labels go
-  # through the same name standardization as the EI roster they are joined to ("US").
-  cleantech_long <- cleantech_midstream %>%
-    dplyr::rename(Country = X) %>%
-    dplyr::mutate(Country = standardize_country_names(Country)) %>%
-    tidyr::pivot_longer(
-      cols = -Country,
-      names_to = c("Technology", "Status"),
-      names_pattern = "(.*)\\.\\.\\.(Current|Pipeline)",
-      values_to = "Value"
-    ) %>%
-    dplyr::mutate(
-      Year = dplyr::if_else(Status == "Current", "2024", "2035"),
-      # "Heat.Pumps" is read.csv()'s name for the IEA header "Heat Pumps - Current".
-      Technology = csv_header_label(Technology),
-      # IEA reports electrolyser manufacturing capacity; in this pipeline that is Green
-      # Hydrogen Assembly, as market_share_manufacturing() already names it. Left as
-      # "Electrolyzers" it matched no index technology, so Green Hydrogen Assembly had no
-      # Energy Security reading and dropped out of the Strategic Index.
-      Technology = dplyr::if_else(Technology == "Electrolyzers", "Green Hydrogen", Technology)
-    )
-
-  # Map EU member countries into a shared "EU" entity to match legacy logic.
-  country_map <- ei %>%
-    dplyr::distinct(Country, EU) %>%
-    dplyr::mutate(
-      Country_clean = dplyr::if_else(Country == "Vietnam", "Viet Nam", Country),
-      country2 = dplyr::if_else(EU == 1, "EU", Country_clean)
-    ) %>%
-    dplyr::select(country2) %>%
-    dplyr::distinct()
-
-  # Compute global market shares per technology for the target year. The denominator is the
-  # IEA world total, including the table's "Other" row, which has no EI country and is dropped
-  # by the join (as in market_share_manufacturing_build_cleantech_midstream()).
-  world_totals <- cleantech_long %>%
-    dplyr::filter(Year == as.character(year)) %>%
-    dplyr::group_by(Technology) %>%
-    dplyr::summarize(world_total = sum(Value, na.rm = TRUE), .groups = "drop")
-
-  ct_ms <- country_map %>%
-    dplyr::left_join(cleantech_long, by = c("country2" = "Country")) %>%
-    dplyr::filter(Year == as.character(year)) %>%
-    dplyr::left_join(world_totals, by = "Technology") %>%
-    dplyr::mutate(market_share = Value / world_total) %>%
-    dplyr::select(Country = country2, Technology, market_share)
-
-  # Convert market shares into percentile-based indices.
-  ct_idx <- ct_ms %>%
-    dplyr::group_by(Technology) %>%
-    dplyr::mutate(
-      market_share_index = median_scurve(market_share, gamma = gamma)
-    ) %>%
-    dplyr::ungroup()
-
-  # Emit tech-level raw and indexed market shares in canonical form.
-  cleantech_clean <- ct_idx %>%
-    tidyr::pivot_longer(
-      cols = c(market_share, market_share_index),
-      names_to = "name",
-      values_to = "value"
-    ) %>%
-    dplyr::mutate(
-      tech = Technology,
-      supply_chain = foreign_dependency_cleantech_stage(Technology),
-      category = "Foreign Dependency",
-      variable = "Market Share",
-      data_type = dplyr::if_else(name == "market_share", "raw", "index"),
-      Year = as.character(year),
-      source = "IEA Energy Technology Perspectives 2024",
-      explanation = dplyr::case_when(
-        data_type == "raw" ~ stringr::str_glue(
-          "2035 market share for {tech} = Value ÷ global total for {tech}"
-        ),
-        data_type == "index" ~ stringr::str_glue(
-          "Percent-rank of {tech} market share across countries"
-        )
-      )
-    ) %>%
-    dplyr::select(
-      Country,
-      tech,
-      supply_chain,
-      category,
-      variable,
-      data_type,
-      value,
-      Year,
-      source,
-      explanation
-    ) %>%
-    supply_chain_fill_manufacturing_pair(by = c("Country", "tech", "variable", "data_type", "Year"))
-
-  # Build the composite clean-tech manufacturing index across technologies. It is one value per
-  # country, so it takes one stage: Assembly, the step four of its five inputs measure (solar,
-  # wind, electrolyser and heat-pump end-product capacity). The fifth, battery cell capacity, is
-  # scored in both manufacturing stages by its own per-technology rows. "Clean Tech Midstream" is
-  # not an index technology, so the composite scores no cell.
-  comp_ct <- ct_idx %>%
-    dplyr::group_by(Country) %>%
-    dplyr::summarize(
-      mean_idx = mean(market_share_index, na.rm = TRUE),
-      .groups = "drop"
-    ) %>%
-    dplyr::mutate(
-      composite_index = median_scurve(mean_idx, gamma = gamma),
-      tech = "Clean Tech Midstream",
-      supply_chain = "Assembly",
-      category = "Foreign Dependency",
-      variable = "Market Share",
-      data_type = "index",
-      Year = as.character(year),
-      source = "IEA Energy Technology Perspectives 2024",
-      explanation = paste(
-        "Percent-rank of the mean of the per-technology manufacturing-capacity indexes, filed under",
-        "Assembly: solar, wind, electrolyser and heat-pump capacity is end-product capacity, battery",
-        "capacity is cells (NB: All EU countries are given same market share)"
-      )
-    ) %>%
-    dplyr::select(
-      Country,
-      tech,
-      supply_chain,
-      category,
-      variable,
-      data_type,
-      value = composite_index,
-      Year,
-      source,
-      explanation
-    )
-
-  # Expand the EU rollup back to individual countries via EI mapping.
-  cleantech_final <- dplyr::bind_rows(
-    lapply(list(cleantech_clean, comp_ct), standardize_bind_rows_inputs)
+  market_share_manufacturing_build_capacity(
+    ei = ei,
+    gcim_capacity = gcim_capacity,
+    electrolyser_shares = electrolyser_shares,
+    year = as.integer(year),
+    gamma = gamma
   ) %>%
-    dplyr::mutate(Country = dplyr::if_else(Country == "US", "United States", Country))
-
-  ei %>%
-    dplyr::distinct(Country, EU) %>%
-    dplyr::mutate(
-      Country = dplyr::if_else(Country == "Vietnam", "Viet Nam", Country),
-      country2 = dplyr::if_else(EU == 1, "EU", Country),
-      country2 = dplyr::if_else(country2 == "US", "United States", country2)
-    ) %>%
-    dplyr::left_join(
-      cleantech_final,
-      by = c("country2" = "Country"),
-      relationship = "many-to-many"
-    ) %>%
-    dplyr::filter(!is.na(tech)) %>%
-    dplyr::select(-country2, -EU) %>%
-    dplyr::mutate(Country = dplyr::if_else(Country == "US", "United States", Country))
+    dplyr::mutate(Year = as.character(Year))
 }
 
 # The five regions of the IEA Global EV Outlook extract (data/raw/ev_Midstream_capacity.csv).
@@ -494,8 +347,9 @@ foreign_dependency_build_ev_midstream <- function(ei,
       category = "Foreign Dependency",
       data_type = dplyr::if_else(stringr::str_detect(variable, "_index$"), "index", "raw"),
       explanation = paste0(
-        unname(explanations[variable]), ". IEA region: ", Region,
-        " (the regional value is copied to each economy in it)"
+        unname(explanations[variable]), ". Region-level context, IEA region: ", Region,
+        " (the regional value is copied to each economy in it; the economy's own ZEV capacity is",
+        " the GCIM Market Share row)"
       ),
       variable = stringr::str_remove(variable, "_index$"),
       Year = as.character(year),
@@ -519,11 +373,12 @@ foreign_dependency_build_ev_midstream <- function(ei,
 foreign_dependency <- function(critical,
                                mineral_demand_clean,
                                ei,
-                               cleantech_midstream,
+                               gcim_capacity,
                                ev_midstream,
+                               electrolyser_shares = NULL,
                                year = list(
                                  minerals = iea_critical_minerals_base_year(critical),
-                                 cleantech = "2035",
+                                 capacity = "2025",
                                  ev = "2024"
                                ),
                                ei_year = "2025",
@@ -543,8 +398,9 @@ foreign_dependency <- function(critical,
 
   cleantech <- foreign_dependency_build_cleantech_midstream(
     ei = ei_countries,
-    cleantech_midstream = cleantech_midstream,
-    year = year$cleantech,
+    gcim_capacity = gcim_capacity,
+    electrolyser_shares = electrolyser_shares,
+    year = year[["capacity"]],
     gamma = gamma
   )
 

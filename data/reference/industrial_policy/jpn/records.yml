@@ -17,7 +17,7 @@ records:
     policy_name: "Economic Security Promotion Act supply-assurance subsidies for storage batteries and battery materials (specified critical materials; JPY 350bn+ rounds 2022-25)"
     source_database: gta_nipo
     source_ids: ["ESPA 2022", "GTA NIPO"]
-    nipo_ids: [139484, 139486, 139487, 139983, 122904, 122906, 121317, 158187, 122903, 122908, 122909, 122989, 122893, 142815]
+    nipo_ids: [121317, 122893, 122903, 122904, 122906, 122908, 122909, 122989, 139484, 139486, 139487, 139983, 142815, 158187, 163279, 163281]
     announcement_date: 2023-04-28
     status: awarded
     instrument_type_raw: "Financial grant"

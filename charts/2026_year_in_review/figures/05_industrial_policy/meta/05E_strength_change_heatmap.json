@@ -1,0 +1,43 @@
+{
+  "id": "05E_strength_change_heatmap",
+  "family": "05_industrial_policy",
+  "title": "Where 2026's recorded measures added strength",
+  "subtitle": "Change in mean strength (six stages) between the Dec 2025 and Dec 2026 record cutoffs, by country and technology",
+  "notes": [
+    "Note: Both years use the same methodology, ontology and cell contexts; only the record cutoff differs (latest of announcement and implementation dates on or before 1 Dec 2025 vs 1 Dec 2026). Undated records (458 of 670) count in both years. ADDITIONS ONLY: measures that expired or were repealed before the records were compiled (Nov 2026) are not in the record base, so 2026 lapses (e.g. US consumer EV and residential clean-energy credits ended in 2025) cannot be restored to the 2025 snapshot; strength in 2025 is understated where that happened."
+  ],
+  "source": "Source: NEIS Industrial Policy Strength module, methodology 0.9.0, rerun by NEIS on records filtered by date (project-level variant); NEIS analysis.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05E_strength_change_heatmap.png",
+      "svg": "figures/05_industrial_policy/white/05E_strength_change_heatmap.svg",
+      "pdf": "figures/05_industrial_policy/white/05E_strength_change_heatmap.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05E_strength_change_heatmap.png",
+      "svg": "figures/05_industrial_policy/blue/05E_strength_change_heatmap.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05E_strength_change_heatmap.csv"
+  },
+  "height_in": {
+    "white": 8.4729,
+    "blue": 8.4729
+  },
+  "rendered": "2026-12-02 19:01",
+  "coverage": "19 countries x 7 clean technologies x 6 stages",
+  "vintage": "IPS 0.9.0 config; records as of 2026-11-30; reruns 2026-12",
+  "caveats": [
+    "Additions-only reconstruction; lapses and repeals during 2026 are missing from the 2025 snapshot.",
+    "68% of records carry no date and are assumed to predate both cutoffs.",
+    "The big 2026 announcements are mostly strategies or proposals, which the index caps at 40 or has not yet recorded."
+  ],
+  "event_link": "Moment 5: did 2026's headline strategies move policy strength?",
+  "question_2027": "Will the Japan Growth Strategy, K-GX, the EU IAA and Korea's production tax credit become operational, recorded instruments in 2027?",
+  "data_quality": "low-medium: dating is sparse and lapses cannot be reconstructed",
+  "originality": "high",
+  "measures": "Country x technology change in strength between cutoffs.",
+  "finding": "Largest cell moves: Mexico Electric Vehicles Assembly +19.3; US Electric Grid Assembly +13.3; Mexico Electric Vehicles Components +13.2; Korea Oil Extraction +12.1; South Africa Electric Vehicles Components +11.9",
+  "publication": false,
+  "variant_of": "05E_strength_change_2025_2026",
+  "headline": "Where 2026's recorded measures added strength"
+}

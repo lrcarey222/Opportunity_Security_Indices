@@ -17,12 +17,12 @@ const cellsOf = (iso3: string) => countryCells(core, iso3);
 describe('the strategy sentence', () => {
   it("names Aland's pattern from its choices, in the order preserve, secure, catch up, partner, accelerate", () => {
     expect(strategySentence('Aland', cellsOf('AAA'), meta)).toBe(
-      'Aland should preserve its strongest positions in battery pack assembly and solar module assembly; secure battery materials refining (chokepoint risk), polysilicon refining (system resilience) and solar inverters (control-system risk); catch up in battery cell manufacturing; rely on partners for lithium and nickel mining; and accelerate deployment of battery storage.',
+      'Aland should preserve its strongest positions in battery pack assembly and solar module assembly; secure battery materials refining (chokepoint risk), polysilicon refining (system resilience) and solar inverters (control-system risk); catch up in battery cell manufacturing; rely on partners for lithium and nickel mining; and push deployment of battery storage.',
     );
   });
 
   it('drops every clause without a node behind it', () => {
-    expect(strategySentence('Bland', cellsOf('BBB'), meta)).toBe('Bland should catch up in battery cell manufacturing and accelerate deployment of battery storage.');
+    expect(strategySentence('Bland', cellsOf('BBB'), meta)).toBe('Bland should catch up in battery cell manufacturing and push deployment of battery storage.');
     expect(strategySentence('Cland', cellsOf('CCC'), meta)).toBe('Cland should rely on partners for battery cell manufacturing.');
     const watchOnly = cellsOf('BBB').filter((c) => c.deployMode === 'watch');
     expect(strategySentence('Bland', watchOnly, meta)).toBe(

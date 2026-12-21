@@ -1,0 +1,113 @@
+"year","family","n","provisional"
+2010,"Domestic subsidies",71,FALSE
+2011,"Domestic subsidies",39,FALSE
+2012,"Domestic subsidies",40,FALSE
+2013,"Domestic subsidies",57,FALSE
+2014,"Domestic subsidies",39,FALSE
+2015,"Domestic subsidies",57,FALSE
+2016,"Domestic subsidies",65,FALSE
+2017,"Domestic subsidies",32,FALSE
+2018,"Domestic subsidies",56,FALSE
+2019,"Domestic subsidies",77,FALSE
+2020,"Domestic subsidies",119,FALSE
+2021,"Domestic subsidies",163,FALSE
+2022,"Domestic subsidies",185,FALSE
+2023,"Domestic subsidies",316,FALSE
+2024,"Domestic subsidies",295,FALSE
+2025,"Domestic subsidies",317,TRUE
+2010,"Export incentives",72,FALSE
+2011,"Export incentives",62,FALSE
+2012,"Export incentives",62,FALSE
+2013,"Export incentives",73,FALSE
+2014,"Export incentives",70,FALSE
+2015,"Export incentives",73,FALSE
+2016,"Export incentives",73,FALSE
+2017,"Export incentives",30,FALSE
+2018,"Export incentives",32,FALSE
+2019,"Export incentives",47,FALSE
+2020,"Export incentives",45,FALSE
+2021,"Export incentives",48,FALSE
+2022,"Export incentives",55,FALSE
+2023,"Export incentives",63,FALSE
+2024,"Export incentives",40,FALSE
+2025,"Export incentives",45,TRUE
+2010,"Import tariffs and barriers",20,FALSE
+2011,"Import tariffs and barriers",36,FALSE
+2012,"Import tariffs and barriers",38,FALSE
+2013,"Import tariffs and barriers",55,FALSE
+2014,"Import tariffs and barriers",33,FALSE
+2015,"Import tariffs and barriers",44,FALSE
+2016,"Import tariffs and barriers",47,FALSE
+2017,"Import tariffs and barriers",51,FALSE
+2018,"Import tariffs and barriers",68,FALSE
+2019,"Import tariffs and barriers",31,FALSE
+2020,"Import tariffs and barriers",96,FALSE
+2021,"Import tariffs and barriers",60,FALSE
+2022,"Import tariffs and barriers",83,FALSE
+2023,"Import tariffs and barriers",76,FALSE
+2024,"Import tariffs and barriers",67,FALSE
+2025,"Import tariffs and barriers",156,TRUE
+2010,"Trade defence",30,FALSE
+2011,"Trade defence",34,FALSE
+2012,"Trade defence",33,FALSE
+2013,"Trade defence",42,FALSE
+2014,"Trade defence",31,FALSE
+2015,"Trade defence",34,FALSE
+2016,"Trade defence",34,FALSE
+2017,"Trade defence",34,FALSE
+2018,"Trade defence",44,FALSE
+2019,"Trade defence",21,FALSE
+2020,"Trade defence",51,FALSE
+2021,"Trade defence",18,FALSE
+2022,"Trade defence",7,FALSE
+2023,"Trade defence",21,FALSE
+2024,"Trade defence",41,FALSE
+2025,"Trade defence",47,TRUE
+2010,"Export restrictions",16,FALSE
+2011,"Export restrictions",18,FALSE
+2012,"Export restrictions",10,FALSE
+2013,"Export restrictions",9,FALSE
+2014,"Export restrictions",12,FALSE
+2015,"Export restrictions",7,FALSE
+2016,"Export restrictions",5,FALSE
+2017,"Export restrictions",13,FALSE
+2018,"Export restrictions",8,FALSE
+2019,"Export restrictions",5,FALSE
+2020,"Export restrictions",9,FALSE
+2021,"Export restrictions",18,FALSE
+2022,"Export restrictions",39,FALSE
+2023,"Export restrictions",28,FALSE
+2024,"Export restrictions",24,FALSE
+2025,"Export restrictions",52,TRUE
+2010,"Localisation, procurement and FDI rules",14,FALSE
+2011,"Localisation, procurement and FDI rules",13,FALSE
+2012,"Localisation, procurement and FDI rules",17,FALSE
+2013,"Localisation, procurement and FDI rules",13,FALSE
+2014,"Localisation, procurement and FDI rules",19,FALSE
+2015,"Localisation, procurement and FDI rules",20,FALSE
+2016,"Localisation, procurement and FDI rules",13,FALSE
+2017,"Localisation, procurement and FDI rules",21,FALSE
+2018,"Localisation, procurement and FDI rules",15,FALSE
+2019,"Localisation, procurement and FDI rules",36,FALSE
+2020,"Localisation, procurement and FDI rules",24,FALSE
+2021,"Localisation, procurement and FDI rules",20,FALSE
+2022,"Localisation, procurement and FDI rules",55,FALSE
+2023,"Localisation, procurement and FDI rules",31,FALSE
+2024,"Localisation, procurement and FDI rules",40,FALSE
+2025,"Localisation, procurement and FDI rules",53,TRUE
+2010,"Sanctions and other",0,FALSE
+2011,"Sanctions and other",1,FALSE
+2012,"Sanctions and other",2,FALSE
+2013,"Sanctions and other",4,FALSE
+2014,"Sanctions and other",2,FALSE
+2015,"Sanctions and other",3,FALSE
+2016,"Sanctions and other",3,FALSE
+2017,"Sanctions and other",5,FALSE
+2018,"Sanctions and other",10,FALSE
+2019,"Sanctions and other",0,FALSE
+2020,"Sanctions and other",3,FALSE
+2021,"Sanctions and other",8,FALSE
+2022,"Sanctions and other",120,FALSE
+2023,"Sanctions and other",54,FALSE
+2024,"Sanctions and other",55,FALSE
+2025,"Sanctions and other",91,TRUE

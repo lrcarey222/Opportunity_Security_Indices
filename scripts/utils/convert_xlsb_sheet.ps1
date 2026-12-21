@@ -87,12 +87,15 @@ try {
   # UpdateLinks:=0, ReadOnly:=$true - do not touch the staged source file.
   $book = $excel.Workbooks.Open($srcPath, 0, $true)
 
+  # Look the sheet up through Sheets by index: some vendor workbooks (BNEF NEO 2026 Data Viewer) report
+  # Worksheets.Count = 0 to COM, so enumerating Worksheets finds nothing.
   $ws = $null
-  foreach ($candidate in $book.Worksheets) {
+  for ($i = 1; $i -le $book.Sheets.Count; $i++) {
+    $candidate = $book.Sheets.Item($i)
     if ($candidate.Name -eq $Sheet) { $ws = $candidate; break }
   }
   if ($null -eq $ws) {
-    $names = ($book.Worksheets | ForEach-Object { $_.Name }) -join ', '
+    $names = (1..$book.Sheets.Count | ForEach-Object { $book.Sheets.Item($_).Name }) -join ', '
     throw "Sheet '$Sheet' not found in $srcPath. Available sheets: $names"
   }
 

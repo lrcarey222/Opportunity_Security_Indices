@@ -45,7 +45,7 @@ const SCATTER_VERBS: Verb[] = ['secure', 'preserve', 'catch_up', 'partner', 'wat
 /** The selection and focus ring: white, since signal orange is the Secure fill on this chart. */
 const SELECT_RING = '#ffffff';
 /** Drawing order: Watch first, Secure last (on top). */
-const DRAW_RANK: Record<Verb, number> = { watch: 0, partner: 1, catch_up: 2, preserve: 3, accelerate: 3, secure: 4 };
+const DRAW_RANK: Record<Verb, number> = { watch: 0, deploy_low: 0, partner: 1, catch_up: 2, preserve: 3, deploy_medium: 3, deploy_high: 3, secure: 4 };
 
 export interface PrizePositionScatterProps {
   core: PostureCore;

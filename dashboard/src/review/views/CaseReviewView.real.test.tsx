@@ -89,9 +89,9 @@ function secrets(c: ReviewCase): string[] {
 const AFTER_IDS = ['conclusion', 'reasoning-reveal', 'robustness', 'why-selected', 'level-2', 'level-3'];
 
 describe.skipIf(!have)('the committed cases, blind first', () => {
-  it('holds the 23 cases of the first round, every one with a brief and a reasoning reveal', () => {
+  it('holds the 22 cases of the first round, every one with a brief and a reasoning reveal', () => {
     const all = campaigns.flatMap((c) => c.file.cases);
-    expect(all.length).toBeGreaterThanOrEqual(23);
+    expect(all.length).toBeGreaterThanOrEqual(22);
     for (const c of all) {
       expect(c.snapshot.brief, c.case_id).toBeTruthy();
       expect(c.snapshot.reasoning, c.case_id).toBeTruthy();

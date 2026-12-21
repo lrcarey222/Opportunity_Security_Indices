@@ -37,20 +37,19 @@ const sec = (r = 'no'): Step => ({ step: 'secure', test: 'secure_override', resu
 describe('posture branches on synthetic cells', () => {
   const p = mkPosture([
     // Deployment Accelerate
-    { iso3: 'AAA', tech: 'Solar', stage: 'Deployment', choice: 'accelerate', need: 0.72, trace: [sec(), { step: 'need', test: 'deployment_need', value: 0.72, threshold: 0.6, result: 'high' }, { step: 'choice', test: 'choice', result: 'accelerate' }] },
+    { iso3: 'AAA', tech: 'Solar', stage: 'Deployment', choice: 'deploy_high', need: 0.72, trace: [sec(), { step: 'need', test: 'deploy_priority', value: 'security strong; demand strong; climate weak', result: 'high' }, { step: 'choice', test: 'choice', result: 'deploy_high' }] },
     // the large-yard Watch: the commodity test decides before need and value are read
     { iso3: 'BBB', tech: 'Solar', stage: 'Components', choice: 'watch', need: 0.8, prize: 0.7, cp: 0.4, share: 0.02, pathway: 'yes', trace: [sec(), { step: 'large_yard', test: 'large_yard_case', value: 6, threshold: 5, result: 'yes' }, { step: 'choice', test: 'choice', result: 'watch' }] },
     // not assessed: need missing
     { iso3: 'CCC', tech: 'Solar', stage: 'Components', choice: 'not_assessed', need: null, prize: 0.7, trace: [sec(), { step: 'need', test: 'supply_chain_need', value: null, threshold: 0.67, result: 'not_assessed' }, { step: 'choice', test: 'choice', result: 'not_assessed' }], extra: { not_assessed_reason: 'Supply-chain need is not measured for this node.' } },
   ]);
   const b = mkDecoded({ posture: p });
-  it('Deployment Accelerate: the deployment rule, Watch as the neighbour', () => {
+  it('Deployment: the Deploy priority rule; deployment need is context, so no threshold neighbour', () => {
     const r = reason('posture_cell', { iso3: 'AAA', tech: 'Solar', stage: 'Deployment' }, b);
-    expect(r.conclusion.value).toBe('accelerate');
-    expect(r.rule).toMatch(/Deployment & Use/);
+    expect(r.conclusion.value).toBe('deploy_high');
+    expect(r.rule).toMatch(/Deploy priority/);
     expect(r.steps.map((s) => s.id)).toContain('deployment');
-    expect(r.alternatives[0]).toMatchObject({ value: 'watch' });
-    expect(r.alternatives[0].margin).toMatch(/0\.720 vs bar 0\.6/);
+    expect(r.alternatives.find((a) => a.value === 'deploy_low' || a.value === 'watch')).toBeUndefined();
     wellFormed(r);
   });
   it('the large-yard Watch: the commodity rule, and the triage result without it', () => {
@@ -130,7 +129,7 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(m.alternatives[0]).toMatchObject({ value: 'watch' });
     expect(m.alternatives[0].margin).toMatch(/Commodity signals 4 of 5/);
   });
-  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and Deployment Watch (USA nuclear, 0.597 vs 0.6)', () => {
+  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and a High deployment priority (USA nuclear)', () => {
     // a strong position with low need and a low prize stays open (golden case GC_003)
     const w = post('NLD', 'Oil', 'Refining');
     expect(w.conclusion.value).toBe('watch');
@@ -143,7 +142,8 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(g.rule).toMatch(/High value and a top-quarter position/);
     wellFormed({ ...g, technical_path: '/x' });
     const d = post('USA', 'Nuclear', 'Deployment');
-    expect(d.alternatives[0]).toMatchObject({ value: 'accelerate', margin: 'Deployment need 0.597 vs bar 0.6 (−0.003)' });
+    expect(d.conclusion.value).toBe('deploy_high');
+    expect(d.alternatives[0]).toMatchObject({ value: 'deploy_medium', margin: 'One strong case fewer' });
   });
   it('AIB nodes: the class bars and the shipped variants', () => {
     const mag = reason('aib_node', { node: 'rare-earth-permanent-magnets', scenario: 'decoupling' }, decoded);

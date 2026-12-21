@@ -151,19 +151,23 @@ sector_cim_power <- function(pw, country_iso3) {
 # Refining, wafers, cells, blades and electrode active materials at Components, modules, nacelles
 # and ZEVs at Assembly; battery cells at Batteries Assembly and battery electrode active materials at
 # Batteries Refining (the HS basket's stages, since 2026-12-01). The critical-minerals plants are the Batteries Refining cell. A product the
-# rule does not stage stops (a new CIM product must be reviewed).
+# rule does not stage stops (a new CIM product must be reviewed). split_ramping = TRUE keeps CIM's
+# "operational yet to come online" apart as status "ramping" (the country shares of
+# sector_facts_cim_shares() read "current operational" alone, as the coalition supplier test does;
+# handbook update 2026-12-15); the shipped series and manufacturing.capacity_now use the default.
 SECTOR_CIM_CAPACITY_TECH <- c(Batteries = "batteries", Solar = "solar", Wind = "wind", `Zero Emission Vehicles` = "electric-vehicles",
                               `Critical Minerals` = "batteries")
-sector_cim_capacity <- function(cap, country_iso3, product_stage, year = 2025L) {
+sector_cim_capacity <- function(cap, country_iso3, product_stage, year = 2025L, split_ramping = FALSE) {
   tech <- SECTOR_CIM_CAPACITY_TECH[cap$Technology]
   x <- cap[!is.na(tech) & !is.na(cap$Value), , drop = FALSE]
   stage <- product_stage(x$Product, x$Technology)
   if (anyNA(stage)) stop("CIM capacity: products the stage rule does not know: ", paste(unique(paste(x$Technology, x$Product)[is.na(stage)]), collapse = ", "))
   x$cell <- paste0(unname(SECTOR_CIM_CAPACITY_TECH[x$Technology]), "-", tolower(stage))
   cat <- tolower(x$Category)
-  x$cap_status <- ifelse(grepl("^current operational", cat) | grepl("yet to come online", cat), "operational",
+  x$cap_status <- ifelse(grepl("^current operational", cat) | (!split_ramping & grepl("yet to come online", cat)), "operational",
+                  ifelse(grepl("yet to come online", cat), "ramping",
                   ifelse(grepl("under construction", cat), "construction", ifelse(grepl("^announced", cat), "announced",
-                  ifelse(grepl("^paused", cat), "paused", NA_character_))))
+                  ifelse(grepl("^paused", cat), "paused", NA_character_)))))
   if (anyNA(x$cap_status)) stop("CIM capacity: unknown categories ", paste(unique(x$Category[is.na(x$cap_status)]), collapse = ", "))
   x$year <- as.integer(year)
   unit <- ifelse(x$Technology %in% c("Solar", "Wind"), "GW",

@@ -1,0 +1,24 @@
+"actor_id","inst","fiscal_measure","amount_usd"
+"dod_dpa_t3","DPA Title III","obligated",250037692.03
+"doc_nist","NIST","obligated",1071384300.49
+"doe","DOE","obligated",1440645995.93
+"doe_gdo","GDO","obligated",1535437505.27
+"doe_arpa_e","ARPA-E","obligated",1623944473.83
+"dod","DoD","obligated",2793505019.79
+"doe_oced","OCED","obligated",5213425557.64
+"doi","DOI","obligated",5605114073.6
+"dot_fta","FTA","obligated",6115983069.88
+"doe_mesc","MDO","obligated",6209419802.01
+"doe_fecm","HGEO","obligated",6583258591.18
+"doe_ne","NE","obligated",6667912051.56
+"usda_rus","RUS","obligated",7456413184.04
+"doe_oe","OE","obligated",12236643613.78
+"treasury_irs","IRS","obligated",12546177132.63
+"doe_eere","CMEI","obligated",17123068941.58
+"dot_fhwa","FHWA","obligated",20634631274.67
+"doe_lpo","EDF","obligated",25342306803.45
+"doc_chips","CHIPS","obligated",31086820451.21
+"doe_oe","OE","loan_principal",3213328867.74
+"doe_gdo","GDO","loan_principal",10273620000
+"doe_lpo","EDF","loan_principal",58809135667.7
+"treasury_irs","IRS","tax_expenditure_revenue_loss",197131632833.698

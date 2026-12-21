@@ -356,11 +356,11 @@ tri_posture_verdict <- function(choice, tri_all, tri_trusted, tri_coercive, open
   reason[sec_none] <- paste0("Coercive suppliers pay ", f1(tri_coercive[sec_none]), "%: the high fence is not a tariff fence.")
   verdict[sec_part] <- "Partial fence"
   reason[sec_part] <- paste0("Coercive suppliers pay ", f1(tri_coercive[sec_part]), "%, below the high band.")
-  wat <- choice %in% "watch" & !is.na(tri_all)
+  wat <- choice %in% c("watch", "deploy_low") & !is.na(tri_all)
   verdict[wat] <- ifelse(tri_all[wat] < open, "In line", "Fence above recommendation")
   reason[wat] <- ifelse(tri_all[wat] < open, "Low fence and low tariffs.",
     paste0("Low fence recommended; the cell's TRI is ", f1(tri_all[wat]), "% (", band(tri_all[wat]), ")."))
-  gate <- choice %in% c("preserve", "catch_up", "partner", "accelerate") & !is.na(tri_all)
+  gate <- choice %in% c("preserve", "catch_up", "partner", "deploy_high", "deploy_medium") & !is.na(tri_all)
   verdict[gate] <- ifelse(tr[gate] < open, "In line", "Taxes trusted partners")
   reason[gate] <- ifelse(tr[gate] < open, paste0("Trusted partners pay ", f1(tr[gate]), "%; any fence falls on others."),
     paste0("Trusted partners pay ", f1(tr[gate]), "% (", band(tr[gate]), "); the posture keeps the gate open to them."))

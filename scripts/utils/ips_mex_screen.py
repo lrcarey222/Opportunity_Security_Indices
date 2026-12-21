@@ -38,6 +38,10 @@ pams.excl("Superseded by the 2013 reform or the 2025 electricity laws, or suspen
           [3784, 3466, 3464, 2803, 3467, 3461, 2442, 2441, 3460, 2440])
 pams.excl("Single project", [6122, 8278])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.excl("Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument", [162708])
+nipo.excl("Outside these cells (steel wire ropes)", [149675])
+
 if __name__ == "__main__":
     a = sys.argv
     nipo.run(a[1], "Entry ID", a[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")

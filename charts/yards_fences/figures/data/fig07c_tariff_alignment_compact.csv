@@ -1,0 +1,55 @@
+"alignment","tech","stage","choice_label","yard","tested_group","tested_tri","verdict_reason","category_cells","category_share"
+"Aligned","Batteries","Extraction","Partner","medium","trusted partners",2.03293879684366,"Trusted partners pay 2.0%; any fence falls on others.",12,0.260869565217391
+"Aligned","Oil","Recovery","Partner","medium","trusted partners",1.07429045936882,"Trusted partners pay 1.1%; any fence falls on others.",12,0.260869565217391
+"Aligned","Electric Vehicles","Extraction","Partner","medium","trusted partners",2.03293879684366,"Trusted partners pay 2.0%; any fence falls on others.",12,0.260869565217391
+"Aligned","Gas","Extraction","Watch","large","all suppliers",0,"Low fence and low tariffs.",12,0.260869565217391
+"Aligned","Oil","Extraction","Watch","large","all suppliers",0.0619091592114248,"Low fence and low tariffs.",12,0.260869565217391
+"Aligned","Nuclear","Extraction","Watch","large","all suppliers",0.0156940688245523,"Low fence and low tariffs.",12,0.260869565217391
+"Aligned","Batteries","Recovery","Catch Up","medium","trusted partners",0.391322298619435,"Trusted partners pay 0.4%; any fence falls on others.",12,0.260869565217391
+"Aligned","Nuclear","Refining","Catch Up","medium","trusted partners",0,"Trusted partners pay 0.0%; any fence falls on others.",12,0.260869565217391
+"Aligned","Gas","Refining","Watch","large","all suppliers",0.483886956592152,"Low fence and low tariffs.",12,0.260869565217391
+"Aligned","Coal","Extraction","Watch","large","all suppliers",0,"Low fence and low tariffs.",12,0.260869565217391
+"Aligned","Coal","Refining","Watch","large","all suppliers",0.545732932826986,"Low fence and low tariffs.",12,0.260869565217391
+"Aligned","Oil","Refining","Watch","large","all suppliers",0.878008498846207,"Low fence and low tariffs.",12,0.260869565217391
+"Fence above recommendation","Solar","Extraction","Watch","large","all suppliers",16.1019457725139,"Low fence recommended; the cell's TRI is 16.1% (high).",15,0.326086956521739
+"Fence above recommendation","Electric Grid","Refining","Watch","large","all suppliers",33.4260320159543,"Low fence recommended; the cell's TRI is 33.4% (high).",15,0.326086956521739
+"Fence above recommendation","Electric Grid","Extraction","Watch","large","all suppliers",12.3673515746741,"Low fence recommended; the cell's TRI is 12.4% (moderate).",15,0.326086956521739
+"Fence above recommendation","Solar","Deployment","Watch","large","all suppliers",39.0166149567747,"Low fence recommended; the cell's TRI is 39.0% (high).",15,0.326086956521739
+"Fence above recommendation","Solar","Refining","Watch","large","all suppliers",20.8198503738583,"Low fence recommended; the cell's TRI is 20.8% (high).",15,0.326086956521739
+"Fence above recommendation","Oil","Components","Watch","large","all suppliers",26.4832404190394,"Low fence recommended; the cell's TRI is 26.5% (high).",15,0.326086956521739
+"Fence above recommendation","Electric Grid","Deployment","Watch","large","all suppliers",18.3301767711635,"Low fence recommended; the cell's TRI is 18.3% (high).",15,0.326086956521739
+"Fence above recommendation","Oil","Deployment","Watch","large","all suppliers",34.2450252274583,"Low fence recommended; the cell's TRI is 34.2% (high).",15,0.326086956521739
+"Fence above recommendation","Nuclear","Deployment","Watch","large","all suppliers",11.4345514812669,"Low fence recommended; the cell's TRI is 11.4% (moderate).",15,0.326086956521739
+"Fence above recommendation","Wind","Deployment","Watch","large","all suppliers",24.2126538350339,"Low fence recommended; the cell's TRI is 24.2% (high).",15,0.326086956521739
+"Fence above recommendation","Electric Vehicles","Deployment","Watch","large","all suppliers",16.9059927463761,"Low fence recommended; the cell's TRI is 16.9% (high).",15,0.326086956521739
+"Fence above recommendation","Coal","Components","Watch","large","all suppliers",15.9340514309074,"Low fence recommended; the cell's TRI is 15.9% (high).",15,0.326086956521739
+"Fence above recommendation","Coal","Assembly","Watch","large","all suppliers",11.6423873531692,"Low fence recommended; the cell's TRI is 11.6% (moderate).",15,0.326086956521739
+"Fence above recommendation","Coal","Deployment","Watch","large","all suppliers",11.6423873531692,"Low fence recommended; the cell's TRI is 11.6% (moderate).",15,0.326086956521739
+"Fence above recommendation","Solar","Components","Watch","large","all suppliers",23.3068024350908,"Low fence recommended; the cell's TRI is 23.3% (high).",15,0.326086956521739
+"Fence below recommendation / missing","Electric Vehicles","Refining","Secure","small","coercive suppliers",2.90830620365726,"Coercive suppliers pay 2.9%: the high fence is not a tariff fence.",2,0.0434782608695652
+"Fence below recommendation / missing","Batteries","Refining","Secure","small","coercive suppliers",42.9028428184883,"Coercive suppliers pay 42.9%, below the high band.",2,0.0434782608695652
+"No traded goods","Solar","Recovery","Not assessed","none",,,,,
+"No traded goods","Coal","Recovery","Not assessed","none",,,,,
+"No traded goods","Gas","Recovery","Not assessed","none",,,,,
+"No traded goods","Electric Grid","Recovery","Not assessed","none",,,,,
+"No traded goods","Wind","Extraction","Not assessed","none",,,,,
+"No traded goods","Wind","Recovery","Not assessed","none",,,,,
+"No traded goods","Electric Vehicles","Recovery","Not assessed","none",,,,,
+"Not assessed","Nuclear","Recovery","Not assessed","none",,,"No posture for this cell.",,
+"Taxes trusted partners","Electric Grid","Components","Preserve","medium","trusted partners",20.4808522906106,"Trusted partners pay 20.5% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Electric Vehicles","Components","Preserve","medium","trusted partners",11.8158043038351,"Trusted partners pay 11.8% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Batteries","Components","Preserve","medium","trusted partners",7.17015999590749,"Trusted partners pay 7.2% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Gas","Components","Preserve","medium","trusted partners",11.9825262972441,"Trusted partners pay 12.0% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Batteries","Assembly","Preserve","medium","trusted partners",8.98699856860354,"Trusted partners pay 9.0% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Wind","Refining","Partner","medium","trusted partners",19.7124540679794,"Trusted partners pay 19.7% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Wind","Components","Preserve","medium","trusted partners",15.0131837953731,"Trusted partners pay 15.0% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Nuclear","Assembly","Preserve","medium","trusted partners",7.38436526740464,"Trusted partners pay 7.4% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Gas","Assembly","Preserve","medium","trusted partners",33.2455630686594,"Trusted partners pay 33.2% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Electric Grid","Assembly","Preserve","medium","trusted partners",12.0743121253504,"Trusted partners pay 12.1% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Solar","Assembly","Preserve","medium","trusted partners",18.499184681524,"Trusted partners pay 18.5% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Oil","Assembly","Preserve","medium","trusted partners",32.4826316812393,"Trusted partners pay 32.5% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Wind","Assembly","Preserve","medium","trusted partners",21.778941226213,"Trusted partners pay 21.8% (high); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Electric Vehicles","Assembly","Preserve","medium","trusted partners",13.6886365635962,"Trusted partners pay 13.7% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Nuclear","Components","Preserve","medium","trusted partners",12.1880654325424,"Trusted partners pay 12.2% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Batteries","Deployment","Accelerate","medium","trusted partners",8.98699856860354,"Trusted partners pay 9.0% (moderate); the posture keeps the gate open to them.",17,0.369565217391304
+"Taxes trusted partners","Gas","Deployment","Accelerate","medium","trusted partners",33.2455630686594,"Trusted partners pay 33.2% (high); the posture keeps the gate open to them.",17,0.369565217391304

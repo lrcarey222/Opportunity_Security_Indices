@@ -1,0 +1,141 @@
+"op_year","group","mw","type","gw","year_lab"
+2018,"Battery storage",222.3,"observed",0.2223,"2018"
+2019,"Battery storage",206.8,"observed",0.2068,"2019"
+2020,"Battery storage",577.2,"observed",0.5772,"2020"
+2021,"Battery storage",3428.6,"observed",3.4286,"2021"
+2022,"Battery storage",4291.7,"observed",4.2917,"2022"
+2023,"Battery storage",7151,"observed",7.151,"2023"
+2024,"Battery storage",10962.9,"observed",10.9629,"2024"
+2025,"Battery storage",16309.3,"observed",16.3093,"2025"
+2026,"Battery storage",13028.2,"partial",13.0282,"2026
+Jan-Oct"
+2020,"Coal",17,"observed",0.017,"2020"
+2025,"Coal",9,"observed",0.009,"2025"
+2018,"Gas",19293.6,"observed",19.2936,"2018"
+2019,"Gas",8036.2,"observed",8.0362,"2019"
+2020,"Gas",6433.4,"observed",6.4334,"2020"
+2021,"Gas",6685.1,"observed",6.6851,"2021"
+2022,"Gas",6271.8,"observed",6.2718,"2022"
+2023,"Gas",8859,"observed",8.859,"2023"
+2024,"Gas",2113.9,"observed",2.1139,"2024"
+2025,"Gas",4595.2,"observed",4.5952,"2025"
+2026,"Gas",4496.1,"partial",4.4961,"2026
+Jan-Oct"
+2018,"Geothermal",105.3,"observed",0.1053,"2018"
+2019,"Geothermal",20,"observed",0.02,"2019"
+2020,"Geothermal",31.8,"observed",0.0318,"2020"
+2021,"Geothermal",24.8,"observed",0.0248,"2021"
+2022,"Geothermal",96.6,"observed",0.0966,"2022"
+2023,"Geothermal",81,"observed",0.081,"2023"
+2024,"Geothermal",20,"observed",0.02,"2024"
+2025,"Geothermal",15.4,"observed",0.0154,"2025"
+2026,"Geothermal",30,"partial",0.03,"2026
+Jan-Oct"
+2018,"Hydro",137.1,"observed",0.1371,"2018"
+2019,"Hydro",18.3,"observed",0.0183,"2019"
+2020,"Hydro",152.3,"observed",0.1523,"2020"
+2021,"Hydro",77.2,"observed",0.0772,"2021"
+2022,"Hydro",17.7,"observed",0.0177,"2022"
+2023,"Hydro",24.4,"observed",0.0244,"2023"
+2024,"Hydro",1,"observed",0.001,"2024"
+2025,"Hydro",3.5,"observed",0.0035,"2025"
+2026,"Hydro",4,"partial",0.004,"2026
+Jan-Oct"
+2023,"Nuclear",1114,"observed",1.114,"2023"
+2024,"Nuclear",1114,"observed",1.114,"2024"
+2018,"Other",169.5,"observed",0.1695,"2018"
+2019,"Other",279.7,"observed",0.2797,"2019"
+2020,"Other",136.3,"observed",0.1363,"2020"
+2021,"Other",54.7,"observed",0.0547,"2021"
+2022,"Other",75.3,"observed",0.0753,"2022"
+2023,"Other",88.1,"observed",0.0881,"2023"
+2024,"Other",92.4,"observed",0.0924,"2024"
+2025,"Other",142.9,"observed",0.1429,"2025"
+2026,"Other",33.9,"partial",0.0339,"2026
+Jan-Oct"
+2018,"Solar",4938.9,"observed",4.9389,"2018"
+2019,"Solar",5848.5,"observed",5.8485,"2019"
+2020,"Solar",10654.1,"observed",10.6541,"2020"
+2021,"Solar",13716.6,"observed",13.7166,"2021"
+2022,"Solar",11295.4,"observed",11.2954,"2022"
+2023,"Solar",19515.9,"observed",19.5159,"2023"
+2024,"Solar",31042.6,"observed",31.0426,"2024"
+2025,"Solar",29522.6,"observed",29.5226,"2025"
+2026,"Solar",20510.4,"partial",20.5104,"2026
+Jan-Oct"
+2018,"Wind",7079.2,"observed",7.0792,"2018"
+2019,"Wind",8510.9,"observed",8.5109,"2019"
+2020,"Wind",14852.6,"observed",14.8526,"2020"
+2021,"Wind",13808.2,"observed",13.8082,"2021"
+2022,"Wind",9464.7,"observed",9.4647,"2022"
+2023,"Wind",6586.4,"observed",6.5864,"2023"
+2024,"Wind",5171.5,"observed",5.1715,"2024"
+2025,"Wind",6082,"observed",6.082,"2025"
+2026,"Wind",8271.9,"partial",8.2719,"2026
+Jan-Oct"
+2026,"Battery storage",7704.6,"planned",7.7046,"2026
+Nov-Dec plan"
+2027,"Battery storage",27959.9,"planned",27.9599,"2027
+plan"
+2028,"Battery storage",18297,"planned",18.297,"2028
+plan"
+2029,"Battery storage",9400,"planned",9.4,"2029
+plan"
+2030,"Battery storage",2382.5,"planned",2.3825,"2030
+plan"
+2026,"Gas",1252.6,"planned",1.2526,"2026
+Nov-Dec plan"
+2027,"Gas",9485.2,"planned",9.4852,"2027
+plan"
+2028,"Gas",18146.7,"planned",18.1467,"2028
+plan"
+2029,"Gas",14740.9,"planned",14.7409,"2029
+plan"
+2030,"Gas",17281.9,"planned",17.2819,"2030
+plan"
+2027,"Geothermal",79.5,"planned",0.0795,"2027
+plan"
+2028,"Geothermal",1.2,"planned",0.0012,"2028
+plan"
+2026,"Hydro",2.8,"planned",0.0028,"2026
+Nov-Dec plan"
+2027,"Hydro",32.2,"planned",0.0322,"2027
+plan"
+2028,"Hydro",138.6,"planned",0.1386,"2028
+plan"
+2029,"Hydro",84.1,"planned",0.0841,"2029
+plan"
+2030,"Hydro",50.8,"planned",0.0508,"2030
+plan"
+2030,"Nuclear",342.1,"planned",0.3421,"2030
+plan"
+2026,"Other",29,"planned",0.029,"2026
+Nov-Dec plan"
+2027,"Other",174.6,"planned",0.1746,"2027
+plan"
+2028,"Other",79.5,"planned",0.0795,"2028
+plan"
+2029,"Other",153.4,"planned",0.1534,"2029
+plan"
+2030,"Other",500,"planned",0.5,"2030
+plan"
+2026,"Solar",20243.1,"planned",20.2431,"2026
+Nov-Dec plan"
+2027,"Solar",45066.9,"planned",45.0669,"2027
+plan"
+2028,"Solar",33480.1,"planned",33.4801,"2028
+plan"
+2029,"Solar",16515.8,"planned",16.5158,"2029
+plan"
+2030,"Solar",4739.4,"planned",4.7394,"2030
+plan"
+2026,"Wind",2115.7,"planned",2.1157,"2026
+Nov-Dec plan"
+2027,"Wind",9777.6,"planned",9.7776,"2027
+plan"
+2028,"Wind",3166.5,"planned",3.1665,"2028
+plan"
+2029,"Wind",2162.1,"planned",2.1621,"2029
+plan"
+2030,"Wind",273.6,"planned",0.2736,"2030
+plan"

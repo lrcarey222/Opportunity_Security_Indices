@@ -183,7 +183,7 @@ words:
     aib_shortfall: "allied supply falls short"
     build: "allies need new capacity (BUILD)"
   signal_short: {partner: "Partner", secure_allied: "Secure with allied delivery", high_fence_untrusted: "few trusted alternatives", high_need: "high need", aib_shortfall: "allied supply falls short", build: "new allied capacity needed"}
-  choice: {secure: Secure, preserve: Preserve, catch_up: Catch Up, partner: Partner, accelerate: Accelerate, watch: Watch, not_assessed: Not assessed}
+  choice: {secure: Secure, preserve: Preserve, catch_up: Catch Up, partner: Partner, deploy_high: High deployment priority, deploy_medium: Medium deployment priority, deploy_low: Low deployment priority, watch: Watch, not_assessed: Not assessed}
   fence: {high: High, medium: Medium, low: Low}
   anchor:
     direct_supply_share: "a share of world supply"

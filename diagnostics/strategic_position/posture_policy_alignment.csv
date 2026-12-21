@@ -4,12 +4,12 @@
 "compete","misaligned",58
 "compete","mixed",104
 "compete","under_prioritized",215
-"deploy","aligned",4417
-"deploy","deployment_gap",182
-"deploy","insufficient_data",1654
+"deploy","aligned",4150
+"deploy","deployment_gap",498
+"deploy","insufficient_data",1656
 "deploy","mixed",128
-"deploy","over_prioritized",676
-"not_assessed","insufficient_data",4887
+"deploy","over_prioritized",648
+"not_assessed","insufficient_data",4864
 "secure","aligned",61
 "secure","insufficient_data",41
 "secure","mixed",13

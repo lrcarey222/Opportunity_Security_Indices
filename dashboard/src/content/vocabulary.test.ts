@@ -19,14 +19,14 @@ function strings(v: unknown): string[] {
 
 describe('the shared vocabulary', () => {
   it("keeps the user's wording: the six choice names, the three yards, the canonical AIB explainer", () => {
-    expect(VERB_ORDER.map((v) => V.CHOICE_NAME[v])).toEqual(['Secure', 'Preserve', 'Catch Up', 'Partner', 'Accelerate', 'Watch']);
+    expect(VERB_ORDER.map((v) => V.CHOICE_NAME[v])).toEqual(['Secure', 'Preserve', 'Catch Up', 'Partner', 'High deployment priority', 'Medium deployment priority', 'Low deployment priority', 'Watch']);
     expect(V.YARD_DEFINITION).toEqual({
       small: 'Capabilities where foreign control or concentrated dependence could create an unacceptable security or resilience risk.',
       medium: 'Capabilities worth building or preserving because they shape competitiveness, industrial learning or future technological leadership.',
       large: 'Capabilities where affordable and diversified access generally matters more than domestic production.',
     });
     expect(V.YARD_AND_FENCE).toEqual({ small: 'Small yard / High fence', medium: 'Medium yard / medium, permeable fence', large: 'Large yard / Low fence' });
-    expect(V.YARD_CHOICES.medium).toBe('Preserve, Catch Up, Partner, and Accelerate at Deployment & Use');
+    expect(V.YARD_CHOICES.medium).toBe('Preserve, Catch Up, Partner, and a High or Medium Deploy priority at Deployment & Use');
     expect(V.AIB_EXPLAINER).toMatch(/^The Allied Industrial Base is a strategy for managed interdependence\. No country should try to make everything\./);
     expect(V.AIB_EXPLAINER_SHORT).toBe('Build what matters. Specialize where allies are strongest. Keep enough redundancy that no single supplier can hold the system at risk.');
     expect(V.FRAMING.noCountryMakesEverything).toBe('No country needs to make everything.');

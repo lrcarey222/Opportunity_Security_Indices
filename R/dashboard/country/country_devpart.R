@@ -494,7 +494,7 @@ country_devpart_pairs <- function(steps, nodes, rel, cfg, name_of = NULL) {
     # deployment demand of the technology, context only (never in the tier, the route or the order)
     dep_of <- function(iso) { j <- match(paste(iso, r$tech, "Deployment"), paste(steps$iso3, steps$tech, steps$stage)); if (is.na(j)) c(NA, NA) else c(steps$choice[j], steps$conf[j]) }
     dd <- dep_of(d); dq <- dep_of(q)
-    acc <- function(v) identical(v[1], "accelerate") && !identical(v[2], "low")
+    acc <- function(v) isTRUE(v[1] %in% c("deploy_high", "deploy_medium")) && !identical(v[2], "low")
     demand_anchor <- if (acc(dd) && acc(dq)) "both" else if (acc(dd)) "allied" else if (acc(dq)) "local" else NA_character_
     tool <- country_devpart_tool_text(route, r$income_group_r, tl, cfg)
     rel_n <- sum(c(isTRUE(aid$oda > 0) || isTRUE(aid$recovery > 0), isTRUE(dip > 0), isTRUE(cm_n > 0), isTRUE(oci > 0), aib_pairing,

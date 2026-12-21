@@ -1,0 +1,41 @@
+{
+  "id": "02C_ai_datacentre_electricity_regions",
+  "family": "02_ai",
+  "title": "US data centres use about twice China's electricity and three times Europe's",
+  "subtitle": "Data-centre electricity consumption, TWh per year: IEA estimates 2023-2025 (filled) and 2030 Base Case (hollow)",
+  "notes": [
+    "Note: IEA 'Europe' region (not EU-27). Japan and Korea are not reported separately by the IEA, so they are omitted rather than estimated."
+  ],
+  "source": "Source: IEA, Key Questions on Energy and AI (Apr 2026), Annex A Table A.4 (CC BY-NC-SA 4.0).",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02C_ai_datacentre_electricity_regions.png",
+      "svg": "figures/02_ai/white/02C_ai_datacentre_electricity_regions.svg",
+      "pdf": "figures/02_ai/white/02C_ai_datacentre_electricity_regions.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02C_ai_datacentre_electricity_regions.png",
+      "svg": "figures/02_ai/blue/02C_ai_datacentre_electricity_regions.svg"
+    },
+    "data": "figures/02_ai/data/02C_ai_datacentre_electricity_regions.csv"
+  },
+  "height_in": {
+    "white": 5.5749,
+    "blue": 5.5749
+  },
+  "rendered": "2026-12-02 19:01",
+  "measures": "Data-centre electricity consumption by region, IEA estimates and 2030 Base Case.",
+  "finding": "US 154 -> 224 TWh (2023-25), China 84 -> 117, Europe 66 -> 72; IEA Base Case 2030: US 426, China 277, Europe 114.",
+  "coverage": "US, China, Europe; 2023-2025 and 2030",
+  "vintage": "IEA Key Questions on Energy and AI, 16 Apr 2026",
+  "caveats": [
+    "Modelled estimates, not metered data.",
+    "Annex licence CC BY-NC-SA 4.0 (non-commercial)."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "02C_ai_country_race",
+  "data_quality": "medium: modelled estimates",
+  "originality": "low",
+  "suitability": "medium"
+}

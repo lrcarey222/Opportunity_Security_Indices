@@ -1,0 +1,172 @@
+"program_id","authority_id","relation","source_id","source_location","effective_date","date_accessed","geography","verification_status","limitations"
+"US-DOE-LPO-1706","epact05_t17_1706","establishes","pl_117_169","sec. 50144 (adds EPAct sec. 1706)",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-LPO-1706","energy_dominance_financing_obbba","amends","pl_119_21","sec. 50403",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-LPO-1706","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","FCRA credit subsidy rules; not fetched."
+"US-DOE-ATVM","eisa07_136_atvm","establishes","pl_117_169","sec. 50142 (cites 42 U.S.C. 17013)",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-ATVM","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","Not fetched."
+"US-DOE-MESC-IRA-50143","ira_50143_mfg_conversion","establishes","pl_117_169","sec. 50143",,"2026-12-13","United States (federal)","source_checked","50143 appropriates for grants under EPAct 2005 sec. 712."
+"US-DOE-OFFICE-CRITICAL-MINERALS","energy_act_2020_critical_minerals","governs","agency_doe_eere_cmei_realignment_2026_01_28","release",,"2026-12-13","United States (federal)","ai_extracted","Link inferred from the office remit; the release cites no statute."
+"US-DOE-OFFICE-CRITICAL-MINERALS","iija_40207_battery","funds","agency_doe_eere_battery_round3_2026_08_20","release",,"2026-12-13","United States (federal)","ai_extracted","CMEI issued the third 40207 round; release cites no statute."
+"US-BIL-BATTERY-GRANTS","iija_40207_battery","establishes","pl_117_58","sec. 40207(b)-(c); Div. J EERE heading",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-2026-BATTERY-MATERIALS-GRANTS","iija_40207_battery","funds","agency_doe_eere_battery_round3_2026_08_20","release (program names)",,"2026-12-13","United States (federal)","ai_extracted","Program names match 40207(b)-(c); release cites no statute."
+"US-DOE-LOANS-BATT","eisa07_136_atvm","governs","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DOE-LOANS-BATT","epact05_t17_1703","governs","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DOE-LOANS-BATT","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","Not fetched."
+"US-DOE-MFG-GRANTS-OTHER","iija_40209_adv_mfg","establishes","pl_117_58","sec. 40209; Div. J EERE heading",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-MFG-GRANTS-OTHER","iija_40207_battery","funds","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DOE-LPO-SOLAR","epact05_t17_1703","governs","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted","1703 vs 1706 basis per guarantee not confirmed."
+"US-DOE-LPO-SOLAR","epact05_t17_1706","governs","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted","1703 vs 1706 basis per guarantee not confirmed."
+"US-ARPAE-HVDC","arpa_e_42usc16538","establishes","pl_119_74","Div. B ARPA-E heading",,"2026-12-13","United States (federal)","ai_extracted","Organic statute not fetched."
+"US-GRIP","iija_40101_grid_resilience","establishes","pl_117_58","sec. 40101; Div. J Electricity heading",,"2026-12-13","United States (federal)","source_checked",
+"US-GRIP","iija_40103_grid_innovation","establishes","pl_117_58","sec. 40103(b); Div. J OCED heading",,"2026-12-13","United States (federal)","source_checked",
+"US-TFP","iija_40106_tfp","establishes","pl_117_58","sec. 40106",,"2026-12-13","United States (federal)","source_checked",
+"US-FED-TRANSMISSION-SITING","fpa_216_siting","governs","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted","DOE permitting coordination under FPA 216(h) inferred; IRA 50152 has no master authority id."
+"US-FED-TRANSMISSION-LOANS","ira_50151_transmission_facilitation","establishes","pl_117_169","sec. 50151",,"2026-12-13","United States (federal)","source_checked","Id label says 'facilitation'; IRA 50151 is Transmission Facility Financing."
+"US-FED-TRANSMISSION-LOANS","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","Not fetched."
+"US-RURAL-TRIBAL-ENERGY-FINANCE","irc_tribal_energy_loan_guarantee","governs","pl_117_169","sec. 50145",,"2026-12-13","United States (federal)","ai_extracted","Master id prefix 'irc_' looks wrong: the program is Energy Policy Act of 1992 sec. 2602(c) (25 U.S.C. 3502(c)), as cited in P.L. 117-169 sec. 50145(a); see notes.md."
+"US-ENERGY-ACT-2020-MINERALS","energy_act_2020_critical_minerals","establishes","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted","Statute not fetched."
+"US-DOE-EV-MFG-GRANTS","ira_50143_mfg_conversion","establishes","pl_117_169","sec. 50143",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-LOANS-EV","eisa07_136_atvm","governs","pl_117_169","sec. 50142",,"2026-12-13","United States (federal)","ai_extracted","Borrower-level basis not confirmed."
+"US-DOE-LOANS-EV","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","Not fetched."
+"US-DOE-REE-GRANTS","energy_act_2020_critical_minerals","establishes","pl_117_58","Div. J FECM heading (sec. 7001(a))",,"2026-12-13","United States (federal)","ai_extracted","Appropriation proviso cites Energy Act 2020 sec. 7001; id scope assumed to include sec. 7001."
+"US-DOE-LEU-HALEU","ira_50173_haleu","funds","pl_117_169","sec. 50173",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-LPO-NUCLEAR","epact05_t17_1703","funds","pl_119_74","Div. B Title 17 heading, second paragraph",,"2026-12-13","United States (federal)","source_checked","$150m for guarantees under sec. 1703(b)(4)."
+"US-DOE-LPO-NUCLEAR","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","Not fetched."
+"US-DOE-202C-COAL-ORDERS","fpa_202c_emergency","establishes","agency_doe_ceser_202c_orders_2026","orders list",,"2026-12-13","United States (federal)","source_checked",
+"US-H2HUBS","iija_40314_h2hubs","establishes","pl_117_58","sec. 40314 (EPAct sec. 813)",,"2026-12-13","United States (federal)","source_checked",
+"US-DOE-H2-ELECTROLYSIS","iija_40314_h2hubs","establishes","pl_117_58","sec. 40314 (EPAct secs. 815-816)",,"2026-12-13","United States (federal)","source_checked","Sec. 40314 adds EPAct secs. 813-816; the master id name refers to hubs only."
+"US-DOE-LPO-H2","epact05_t17_1703","governs","repo_ips_us_pilot_records","records.yml",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DOE-LPO-H2","fcra_1990","governs","uscode_2_661c","2 U.S.C. 661c",,"2026-12-13","United States (federal)","ai_extracted","Not fetched."
+"US-DPA-T3-MATERIALS","dpa_title_iii","establishes","uscode_50_4533","50 U.S.C. 4533",,"2026-12-13","United States (federal)","source_checked",
+"US-DPA-T3-MATERIALS","dpa_title_iii","terminates","pl_119_103","Sec. 2004 (sunset 2026-12-11; extended to 2027-09-30 by H.R. 1520 div. E sec. 110)",,"2026-12-13","United States (federal)","source_checked","Sunset moved to 2027-09-30 by H.R. 1520 (119th) div. E sec. 110, signed 2026-12-12 per the White House, no public law number yet; possible lapse 2026-12-11/12 is an open legal question."
+"US-DPA-DETERMINATIONS","dpa_title_iii","establishes","uscode_50_4533","50 U.S.C. 4533",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DPA-DETERMINATIONS","dpa_title_iii","terminates","pl_119_103","Sec. 2004 (sunset 2026-12-11; extended to 2027-09-30 by H.R. 1520 div. E sec. 110)",,"2026-12-13","United States (federal)","source_checked","Sunset moved to 2027-09-30 by H.R. 1520 (119th) div. E sec. 110, signed 2026-12-12 per the White House, no public law number yet; possible lapse 2026-12-11/12 is an open legal question."
+"US-DPA-FOSSIL-2026","dpa_title_iii","establishes","uscode_50_4533","50 U.S.C. 4533",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DPA-FOSSIL-2026","dpa_title_iii","terminates","pl_119_103","Sec. 2004 (sunset 2026-12-11; extended to 2027-09-30 by H.R. 1520 div. E sec. 110)",,"2026-12-13","United States (federal)","source_checked","Sunset moved to 2027-09-30 by H.R. 1520 (119th) div. E sec. 110, signed 2026-12-12 per the White House, no public law number yet; possible lapse 2026-12-11/12 is an open legal question."
+"US-DOD-REE-MAGNETS","dpa_title_iii","establishes","ips_us_pilot_records","US-DOD-REE-MAGNETS",,"2026-12-13","United States (federal)","ai_extracted","IBAS/Industrial Base Fund (10 U.S.C. 4817) component has no master-list authority id."
+"US-DOD-MP-PRICE-FLOOR","dpa_title_iii","establishes","secondary_mp_materials_8k_2025_07","8-K",,"2026-12-13","United States (federal)","ai_extracted","Authority used for equity and price floor not confirmed."
+"US-DOD-MP-PRICE-FLOOR","osc_10usc149","funds","agency_dod_osc_loans","OSC first-loan release",,"2026-12-13","United States (federal)","ai_extracted",
+"US-REE-MAGNET-FINANCE","osc_10usc149","funds","agency_dod_osc_loans","Vulcan Elements/ReElement release",,"2026-12-13","United States (federal)","ai_extracted","Conditional commitment."
+"US-USG-EQUITY-MINERALS","chips_incentives_15usc4652","funds","ips_us_pilot_records","US-USG-EQUITY-MINERALS (Crucible CHIPS award)",,"2026-12-13","United States (federal)","ai_extracted","Other stakes: authority unknown."
+"US-BIS-BLACKMASS-EXPORTS","dpa_title_i","establishes","fr_2026_16078","Abstract (DPA sec. 101; 15 CFR part 700)",,"2026-12-13","United States (federal)","source_checked",
+"US-BIS-BLACKMASS-EXPORTS","dpa_title_i","terminates","pl_119_103","Sec. 2004 (sunset 2026-12-11; extended to 2027-09-30 by H.R. 1520 div. E sec. 110)",,"2026-12-13","United States (federal)","source_checked","Sunset moved to 2027-09-30 by H.R. 1520 (119th) div. E sec. 110, signed 2026-12-12 per the White House, no public law number yet; possible lapse 2026-12-11/12 is an open legal question. Effect on an order issued before the sunset is a legal question."
+"US-DFARS-MAGNET-RESTRICTION","magnets_10usc4872","establishes","ips_us_pilot_records","source_ids: 10 USC 4872",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-VAULT","exim_act_1945","establishes","uscode_12_635","12 U.S.C. 635",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-VAULT","exim_act_1945","terminates","uscode_12_635f","12 U.S.C. 635f (2026-12-31)",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-NUCLEAR","exim_act_1945","establishes","uscode_12_635","12 U.S.C. 635",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-NUCLEAR","exim_act_1945","terminates","uscode_12_635f","12 U.S.C. 635f (2026-12-31)",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-SCRI","exim_act_1945","establishes","uscode_12_635","12 U.S.C. 635",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-SCRI","exim_act_1945","terminates","uscode_12_635f","12 U.S.C. 635f (2026-12-31)",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-GENERAL","exim_act_1945","establishes","uscode_12_635","12 U.S.C. 635",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-GENERAL","exim_act_1945","terminates","uscode_12_635f","12 U.S.C. 635f (2026-12-31)",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-CTEP","exim_act_1945","establishes","uscode_12_635","12 U.S.C. 635",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-CTEP","exim_act_1945","terminates","uscode_12_635f","12 U.S.C. 635f (2026-12-31)",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-DFC-LNG","exim_act_1945","establishes","uscode_12_635","12 U.S.C. 635",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-DFC-LNG","exim_act_1945","terminates","uscode_12_635f","12 U.S.C. 635f (2026-12-31)",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-DFC-LNG","build_act_2018","establishes","uscode_22_9621","22 U.S.C. 9621",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-GENERAL","fcra_1990","governs","pl_119_75","Credit cost defined per sec. 502 of the Congressional Budget Act",,"2026-12-13","United States (federal)","source_checked",
+"US-EXIM-CTEP","fcra_1990","governs","pl_119_75","Credit cost defined per sec. 502 of the Congressional Budget Act",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EXIM-VAULT","fcra_1990","governs","pl_119_75","Credit cost defined per sec. 502 of the Congressional Budget Act",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DFC-FINANCE","fcra_1990","governs","pl_119_75","Credit cost defined per sec. 502 of the Congressional Budget Act",,"2026-12-13","United States (federal)","source_checked",
+"US-DOD-OSC-LOANS","fcra_1990","governs","pl_119_75","Credit cost defined per sec. 502 of the Congressional Budget Act",,"2026-12-13","United States (federal)","source_checked",
+"US-CHIPS-MFG-INCENTIVES","fcra_1990","governs","pl_117_167","Div. A sec. 102(a)(2)(B)(i)(I)",,"2026-12-13","United States (federal)","source_checked",
+"US-RUS-NEW-ERA","fcra_1990","governs","pl_119_75","Credit cost defined per sec. 502 of the Congressional Budget Act",,"2026-12-13","United States (federal)","ai_extracted",
+"US-DFC-FINANCE","build_act_2018","establishes","uscode_22_9621","22 U.S.C. 9621",,"2026-12-13","United States (federal)","source_checked",
+"US-DFC-FINANCE","build_act_2018","amends","pl_119_60","Title LXXXVII","2025-12-18","2026-12-13","United States (federal)","source_checked",
+"US-USTDA-GRANTS","ustda_faa_661","establishes","uscode_22_2421","22 U.S.C. 2421",,"2026-12-13","United States (federal)","source_checked",
+"US-SBA-CAPITAL","small_business_act_capital","establishes","uscode_15_681","15 U.S.C. 681",,"2026-12-13","United States (federal)","source_checked","Master id label says Small Business Act; SBIC authority is the Small Business Investment Act of 1958."
+"US-DOD-OSC-LOANS","osc_10usc149","establishes","uscode_10_149","10 U.S.C. 149(e)",,"2026-12-13","United States (federal)","source_checked",
+"US-DOD-OSC-LOANS","osc_10usc149","amends","pl_119_60","Sec. 906","2025-12-18","2026-12-13","United States (federal)","source_checked",
+"US-NDS-ACQUISITIONS","stockpiling_act","establishes","uscode_50_98h","50 U.S.C. 98h",,"2026-12-13","United States (federal)","source_checked",
+"US-CHIPS-MFG-INCENTIVES","chips_incentives_15usc4652","establishes","uscode_15_4652","15 U.S.C. 4652(a)",,"2026-12-13","United States (federal)","source_checked",
+"US-CHIPS-MFG-INCENTIVES","chips_incentives_15usc4652","funds","pl_117_167","Div. A sec. 102",,"2026-12-13","United States (federal)","source_checked",
+"US-CHIPS-RD","chips_rd_15usc4656","establishes","uscode_15_4656","15 U.S.C. 4656",,"2026-12-13","United States (federal)","source_checked",
+"US-CHIPS-RD","chips_rd_15usc4656","funds","pl_117_167","Div. A sec. 102(a)(2)",,"2026-12-13","United States (federal)","source_checked",
+"US-NIST-MFG-USA","nist_mfg_usa_15usc278s","establishes","uscode_15_278s","15 U.S.C. 278s",,"2026-12-13","United States (federal)","source_checked",
+"US-NIST-MEP","nist_mep_15usc278k","establishes","uscode_15_278k","15 U.S.C. 278k",,"2026-12-13","United States (federal)","source_checked",
+"US-EDA-TECH-HUBS","eda_tech_hubs_15usc3722a","establishes","uscode_15_3722a","15 U.S.C. 3722a",,"2026-12-13","United States (federal)","source_checked",
+"US-NSF-ENGINES","nsf_tip_chips_science","establishes","uscode_42_19108","42 U.S.C. 19108",,"2026-12-13","United States (federal)","source_checked",
+"US-BIS-EAR-CONTROLS","ecra_2018","establishes","uscode_50_4812","50 U.S.C. 4812",,"2026-12-13","United States (federal)","source_checked",
+"US-CFIUS-REVIEW","dpa_721_cfius","establishes","uscode_50_4565","50 U.S.C. 4565",,"2026-12-13","United States (federal)","source_checked",
+"US-CFIUS-REVIEW","dpa_721_cfius","amends","pl_119_60","Sec. 8102","2025-12-18","2026-12-13","United States (federal)","source_checked",
+"US-OUTBOUND-INVESTMENT","outbound_investment","establishes","pl_119_60","Sec. 8521 (DPA Title VIII)","2025-12-18","2026-12-13","United States (federal)","source_checked","Master id may denote EO 14105/31 CFR 850; COINS Act now provides statutory basis."
+"US-IRA-DPA-30001","ira_30001_dpa","funds","pl_117_169","Sec. 30001",,"2026-12-13","United States (federal)","source_checked",
+"US-IRA-DPA-30001","dpa_title_iii","governs","pl_117_169","Sec. 30001 ('to carry out the Defense Production Act')",,"2026-12-13","United States (federal)","ai_extracted","Title used by DOE not confirmed from source."
+"US-DLA-GOES-CONTRACT","stockpiling_act","funds","ips_us_pilot_records","US-DLA-GOES-CONTRACT",,"2026-12-13","United States (federal)","ai_extracted","Authority unverified; DLA could also have used other procurement or DPA authority."
+"US-IEEPA-TARIFFS","ieepa_tariffs","establishes","eo_14389","Sec. 1 (lists EOs ended)",,"2026-12-13","United States (federal)","source_checked",
+"US-IEEPA-TARIFFS","ieepa_tariffs","terminates","scotus_24_1287","Syllabus, Held: IEEPA does not authorize tariffs",,"2026-12-13","United States (federal)","source_checked",
+"US-201-SOLAR-SAFEGUARD","ta1974_201","establishes","fr_2026_05170","91 FR 12814 (sections 203, 204(d))",,"2026-12-13","United States (federal)","source_checked",
+"US-BABA","baba_iija","establishes","ecfr_2_184","2 CFR 184.1(a)",,"2026-12-13","United States (federal)","source_checked",
+"US-232-PROGRAM","tea1962_232","establishes","ecfr_15_705","15 CFR part 705 authority line",,"2026-12-13","United States (federal)","source_checked",
+"US-232-ALUMINIUM","tea1962_232","establishes","procl_11021","91 FR 18201",,"2026-12-13","United States (federal)","ai_extracted",
+"US-232-COPPER","tea1962_232","establishes","procl_11021","91 FR 18201",,"2026-12-13","United States (federal)","ai_extracted",
+"US-232-POLYSILICON","tea1962_232","establishes","repo_dec4_2026_policy_snapshot","legal_authority: Section 232 (19 USC 1862); Proclamation 11052",,"2026-12-13","United States (federal)","ai_extracted",
+"US-AUTO-232","tea1962_232","establishes","procl_10908","90 FR 14705",,"2026-12-13","United States (federal)","ai_extracted",
+"US-301-CHINA-BATT","ta1974_301","establishes","fr_2024_21217","89 FR 76581",,"2026-12-13","United States (federal)","ai_extracted",
+"US-301-CHINA-EV-MAGNETS","ta1974_301","establishes","fr_2024_21217","89 FR 76581",,"2026-12-13","United States (federal)","ai_extracted",
+"US-FORCED-LABOUR-EXCLUSIONS","tariff_act_1930_307","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1307",,"2026-12-13","United States (federal)","ai_extracted",
+"US-FORCED-LABOUR-EXCLUSIONS","uflpa_2021","establishes","ips_us_pilot_records","US-FORCED-LABOUR-EXCLUSIONS",,"2026-12-13","United States (federal)","ai_extracted",
+"US-BUY-AMERICAN-PV","buy_american_act","establishes","ecfr_48_25","48 CFR 25.101(a)",,"2026-12-13","United States (federal)","source_checked",
+"US-HEMLOCK-POLYSILICON","chips_incentives_15usc4652","funds","ips_us_pilot_records","US-HEMLOCK-POLYSILICON",,"2026-12-13","United States (federal)","ai_extracted",
+"US-RUSSIA-URANIUM-BAN","russian_uranium_ban_act","establishes","pl_118_62","Sec. 2(a)",,"2026-12-13","United States (federal)","source_checked",
+"US-FERC-1920","fpa_rates_205_206","governs","ips_us_pilot_records","US-FERC-1920",,"2026-12-13","United States (federal)","ai_extracted",
+"US-FERC-INTERCONNECTION","fpa_rates_205_206","governs","ips_us_pilot_records","US-FERC-INTERCONNECTION",,"2026-12-13","United States (federal)","ai_extracted",
+"US-PURPA","purpa_210","establishes","uscode_16_824a_3","16 U.S.C. 824a-3",,"2026-12-13","United States (federal)","ai_extracted",
+"US-FED-ENERGY-PERMITTING","nepa_1969","governs","ips_us_pilot_records","US-FED-ENERGY-PERMITTING",,"2026-12-13","United States (federal)","ai_extracted",
+"US-FED-ENERGY-PERMITTING","fast41","governs","ips_us_pilot_records","US-FED-ENERGY-PERMITTING",,"2026-12-13","United States (federal)","ai_extracted",
+"US-MINERALS-PERMITTING","fast41","governs","eo_14241","90 FR 13673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-MINERALS-PERMITTING","nepa_1969","governs","eo_14241","90 FR 13673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-PIPELINE-PERMITTING-2023-25","nepa_1969","amends","pl_119_21","Sec. 60026 (new NEPA sec. 112, 42 U.S.C. 4336f)",,"2026-12-13","United States (federal)","source_checked",
+"US-NRC-LICENSING-REFORM","advance_act_2024","establishes","ips_us_pilot_records","US-NRC-LICENSING-REFORM",,"2026-12-13","United States (federal)","ai_extracted",
+"US-NRC-LICENSING-REFORM","aea_1954_licensing","governs","ips_us_pilot_records","US-NRC-LICENSING-REFORM",,"2026-12-13","United States (federal)","ai_extracted",
+"US-EPA-OOOOB-METHANE","caa_111_methane","establishes","fr_2024_00366","89 FR 16820 (40 CFR part 60 subparts OOOOb/OOOOc)","2024-05-07","2026-12-13","United States (federal)","source_checked",
+"US-FOSSIL-LEASING-ROYALTY","mineral_leasing_act","governs","pl_119_21","Sec. 50101(b)",,"2026-12-13","United States (federal)","source_checked",
+"US-NEVI-CFI","iija_nevi_formula","establishes","repo_rmi_provisions","RMI22-066",,"2026-12-13","United States (federal)","ai_extracted",
+"US-NEVI-CFI","cfi_23usc151","establishes","repo_rmi_provisions","RMI22-031",,"2026-12-13","United States (federal)","ai_extracted",
+"US-NEVI-CFI","baba_iija","conditions","fr_2026_02825","91 FR 6721 (Buy America waiver for EV chargers)",,"2026-12-13","United States (federal)","ai_extracted",
+"US-FTA-LOW-NO","fta_low_no_49usc5339c","establishes","ips_us_pilot_records","US-FTA-LOW-NO (FTA-5339C)",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-ALUMINIUM-FOIL","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-EMD","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-SOLAR","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-SILICON-METAL","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-LPT-KOREA","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-AL-WIRE-CABLE","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-WIND-TOWERS","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-OCTG-PIPE","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-ADCVD-FOUNDRY-COKE","tariff_act_1930_adcvd","establishes","repo_dec4_2026_policy_snapshot","legal_authority: 19 USC 1671/1673",,"2026-12-13","United States (federal)","ai_extracted",
+"US-IRC-45X","irc_45x","establishes","pl_117_169","sec. 13502",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-48E","irc_48e","establishes","pl_117_169","sec. 13702",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-48E","irc_45y","establishes","pl_117_169","sec. 13701",,"2026-12-13","United States (federal)","source_checked",
+"US-48C-ALLOCATIONS","irc_48c","establishes","pl_117_169","sec. 13501 (48C(e))",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-48D","irc_48d","establishes","pl_117_167","Div. A sec. 107",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-30D","irc_30d","establishes","pl_117_169","sec. 13401",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-45W","irc_45w","establishes","pl_117_169","sec. 13403",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-30C","irc_30c","establishes","pl_117_169","sec. 13404",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-6417-6418","irc_6417","establishes","pl_117_169","sec. 13801(a)",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-6417-6418","irc_6418","establishes","pl_117_169","sec. 13801(b)",,"2026-12-13","United States (federal)","source_checked",
+"US-45U-NUCLEAR","irc_45u","establishes","pl_117_169","sec. 13105",,"2026-12-13","United States (federal)","source_checked",
+"US-45V","irc_45v","establishes","pl_117_169","sec. 13204",,"2026-12-13","United States (federal)","source_checked",
+"US-45Q","irc_45q","establishes","pl_117_169","sec. 13104 (extends and modifies)",,"2026-12-13","United States (federal)","source_checked",
+"US-FEOC-45X-BATT","irc_45x","conditions","pl_119_21","secs. 70513(b), 70514(c)",,"2026-12-13","United States (federal)","source_checked",
+"US-FEOC-45X-BATT","irc_48e","conditions","pl_119_21","secs. 70513(b), 70514(c)",,"2026-12-13","United States (federal)","source_checked",
+"US-FEOC-SOLAR","irc_45x","conditions","pl_119_21","secs. 70512(b), 70513(b), 70514(c)",,"2026-12-13","United States (federal)","source_checked",
+"US-FEOC-SOLAR","irc_45y","conditions","pl_119_21","secs. 70512(b), 70513(b), 70514(c)",,"2026-12-13","United States (federal)","source_checked",
+"US-FEOC-SOLAR","irc_48e","conditions","pl_119_21","secs. 70512(b), 70513(b), 70514(c)",,"2026-12-13","United States (federal)","source_checked",
+"US-232-ALUMINIUM-ONSHORING","tea1962_232","establishes","procl_11045","preamble para. 8 and clause (1)",,"2026-12-13","United States (federal)","source_checked",
+"US-232-POLY-ONSHORING","tea1962_232","establishes","procl_11052","clause (6)",,"2026-12-13","United States (federal)","source_checked",
+"US-NDAA-FY26-BATTERY-FEOC","ndaa26_battery_feoc_10usc4865","establishes","pl_119_60","sec. 842",,"2026-12-13","United States (federal)","source_checked",
+"US-IRC-45X","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-IRC-45X","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-IRC-48E","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-IRC-48E","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-48C-ALLOCATIONS","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-48C-ALLOCATIONS","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-45U-NUCLEAR","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-45U-NUCLEAR","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-45V","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-45V","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-45Q","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-45Q","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-IRC-45W","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-IRC-30C","irc_6417","funds","pl_117_169","sec. 13801(a) (6417(b))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
+"US-IRC-30C","irc_6418","funds","pl_117_169","sec. 13801 (6418(f)(1)(A))",,"2026-12-13","United States (federal)","ai_extracted","Credit lists in 6417(b)/6418(f)(1)(A) not re-read clause by clause."
