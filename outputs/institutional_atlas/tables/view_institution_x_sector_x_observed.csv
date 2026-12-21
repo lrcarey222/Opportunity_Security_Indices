@@ -1,4 +1,4 @@
-"institution_id","sector","measure","observed_amount_usd","program_id","note"
+"institution_id","sector","measure","observed_amount","program_id","note"
 "dod","batteries","obligated",83187055.8056,"US-DPA-T3-MATERIALS","Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each"
 "dod","critical_minerals","obligated",103983819.757,"US-DPA-T3-MATERIALS","Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each"
 "dod","evs","obligated",20796763.9514,"US-DPA-T3-MATERIALS","Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each"

@@ -1,0 +1,2430 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-20",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "AUS-ACCU-SCHEME",
+      "name": "Australian Carbon Credit Unit (ACCU) Scheme (formerly the Emissions Reduction Fund)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["carbon_pricing", "government_procurement"],
+      "financial_forms": ["procurement", "regulatory"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_cer", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_cer_act_2011",
+          "relation": "governs",
+          "citation": "Clean Energy Regulator Act 2011 (Cth) ss 11, 12, 13, 17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cca_act_2011",
+          "relation": "governs",
+          "citation": "Climate Change Authority Act 2011 (Cth) ss 10, 11, 12",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cfi_act_2011",
+          "relation": "establishes",
+          "citation": "Carbon Credits (Carbon Farming Initiative) Act 2011 (Cth) ss 3, 11, 20B-20H, 27, 106, 255",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act compilation, endnotes and budget papers read. Annual appropriations for carbon abatement contracts, contract volumes, the Chubb Review itself and the Carbon Abatement Integrity Committee's legal form were not read. The 'rescinded' row is a reallocation of uncommitted money shared with two other funds. Methodology determinations were not read, so no technology is recorded as explicitly eligible.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ADCVD-CABLES",
+      "name": "Anti-dumping measures on PVC flat electric cables from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Grid|Components"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_abf", "au_adc", "au_disr"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_customs_act_pt_xvb",
+          "relation": "establishes",
+          "citation": "Customs Act 1901 (Cth) Part XVB (ss 269SM-269ZZ), incl. ss 269SMB, 269TG, 269TJ, Div 6B (ss 269ZHGA-269ZHGK), 269ZL",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_act_pt_xvb",
+          "relation": "governs",
+          "citation": "Customs Act 1901 (Cth) Part XVB (ss 269SM-269ZZ), incl. ss 269SMB, 269TG, 269TJ, Div 6B (ss 269ZHGA-269ZHGK), 269ZL",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_tariff_ad_act_1975",
+          "relation": "establishes",
+          "citation": "Customs Tariff (Anti-Dumping) Act 1975 (Cth) ss 7-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_act_pt_xvb",
+          "relation": "amends",
+          "citation": "Customs Act 1901 (Cth) Part XVB (ss 269SM-269ZZ), incl. ss 269SMB, 269TG, 269TJ, Div 6B (ss 269ZHGA-269ZHGK), 269ZL",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "All case facts come from web-search result summaries of Anti-Dumping Commission / ATRC documents; industry.gov.au returned HTTP 403 so no notice was read. Expiry dates conflict between the register (14 May 2029, China) and the Guilin continuation notice (1 September 2027); both kept, the difference is probably exporter-specific scope but this is not confirmed. The IPS record calls the measure AD/CVD; CVD status not established. Outcome of inquiry 718 and of ADRP Review 160B not known as of 2026-12-20.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ADCVD-SILICON-METAL",
+      "name": "Anti-dumping and countervailing measures on silicon metal from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Solar|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_abf", "au_adc", "au_disr"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_customs_act_pt_xvb",
+          "relation": "establishes",
+          "citation": "Customs Act 1901 (Cth) Part XVB (ss 269SM-269ZZ), incl. ss 269SMB, 269TG, 269TJ, Div 6B (ss 269ZHGA-269ZHGK), 269ZL",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_act_pt_xvb",
+          "relation": "governs",
+          "citation": "Customs Act 1901 (Cth) Part XVB (ss 269SM-269ZZ), incl. ss 269SMB, 269TG, 269TJ, Div 6B (ss 269ZHGA-269ZHGK), 269ZL",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_tariff_ad_act_1975",
+          "relation": "establishes",
+          "citation": "Customs Tariff (Anti-Dumping) Act 1975 (Cth) ss 7-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_act_pt_xvb",
+          "relation": "amends",
+          "citation": "Customs Act 1901 (Cth) Part XVB (ss 269SM-269ZZ), incl. ss 269SMB, 269TG, 269TJ, Div 6B (ss 269ZHGA-269ZHGK), 269ZL",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Statutory framework (Part XVB, s 269TM five-year expiry, s 269ZHG continuation, ATRC rename) checked in the Customs Act compilation. Case facts (dates, ADN numbers, 2030 expiry) come from search-result summaries of Anti-Dumping Commission documents (industry.gov.au returned HTTP 403) and a secondary trade-press article; not read in the official record. Continuation inquiry case number for 2024-25 not confirmed (PDF filename suggests 651). The 3 vs 4 June 2025 start date differs between sources. Duty rates not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-AIFFP",
+      "name": "Australian Infrastructure Financing Facility for the Pacific (AIFFP)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["concessional_loan", "enabling_infrastructure"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_dfat_aiffp", "au_efa"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "funds",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "funds",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Legal basis for grants and EFA loan role checked. Establishment date (understood to be 2019), facility size and the split between grant and loan funding were not checked; snapshot statuses for 2021 and 2024 rely on the FF(SP) item and EFA statement and are ai inferences.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-AIP-PLANS",
+      "name": "Australian Industry Participation plans for major projects (Australian Jobs Act 2013)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["domestic_content_rule", "supplier_development_cluster"],
+      "financial_forms": ["regulatory", "domestic_preference"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_disr"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_australian_jobs_act_2013",
+          "relation": "establishes",
+          "citation": "Australian Jobs Act 2013 (Cth) ss 3, 8, 10, Pt 7 (ss 67-70), s 128",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_australian_jobs_act_2013",
+          "relation": "governs",
+          "citation": "Australian Jobs Act 2013 (Cth) ss 3, 8, 10, Pt 7 (ss 67-70), s 128",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act and 2026 Rules checked. Commencement date of the Act provisions (s 2) and the number of AIP plans lodged not checked. The AIP Authority is not in the master institution list; roles are recorded under au_disr. Funding type inferred (departmental).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ALUMINIUM-SUPPORT",
+      "name": "Aluminium smelter support (Portland Aluminium Smelter Program, Green Aluminium Production Credits, Boyne, Bell Bay and Tomago packages)",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_dcceew", "au_disr", "au_snowy", "au_sub_state_govts", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget papers and the Portland instrument read. The Tomago package value ($2.5bn in IPS) and the Queensland matching for Boyne were not confirmed from a primary source. Legal basis for Boyne, Bell Bay and Tomago payments (likely payments to states under the Federal Financial Relations framework, and a Snowy Hydro subsidiary) not confirmed. NEIS ledger rows tagged AUS-ALUMINIUM-SUPPORT include unrelated grants matched on the word aluminium (e.g. football goal posts); only GA162601-V1 is used here. Conflict flagged by the verifier (2026-12-21) - the Portland instrument ES caps payments at $19.2m a year for 2021-22 to 2024-25 ($76.8m), but the ledger grant GA162601-V1 is $84.48m; both values kept. Verifier re-read the Portland ES, BP2 2025-26 ($2.0bn GAPC), BP2 2026-27 (Boyne, Contingency Reserve), MYEFO 2026-27 (Bell Bay $87.5m + $12.5m, Tomago $8.9m) and the Budget security page (Queensland matching for Boyne). Harmonisation 2026-12-21 (h_registries). implementation_status and the 2026-12-20 snapshot changed from active to funded_not_launched, because no component was confirmed to be paying at 2026-12-20 and the Green Aluminium Production Credit is a Budget measure, not legislation. A web search on 2026-12-21 returned ministerial and department pages on design consultation (industry.gov.au and minister.industry.gov.au, both HTTP 403 to WebFetch) and a PBO 2025 election costing, but no bill or Act. The Federal Register of Legislation was not searched title by title, so a later instrument cannot be excluded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ARENA-RDD",
+      "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "public_data_information", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Deployment", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Geothermal|Deployment", "Green Hydrogen|Deployment", "Solar|Components", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_arena", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "establishes",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "governs",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act, regulations, GFS, ARP page and BP4 read in this session. GFS approval date 5 Sep 2026 confirmed by the verifier (instrument dated 5 Sep 2026; s 2 commencement on making; FRL registration 17 Sep 2026). ARENA's PBS program number and annual report outlays were not fetched. The split of the special appropriation between ARP and budget-measure programs is not stated.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ARENA-STORAGE",
+      "name": "ARENA Large Scale Battery Storage Funding Round (grid-forming inverter batteries)",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["au_arena"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Funding page read in this session. Grant agreement dates, payments and the reason the awards exceed the announced round size were not found. Verifier (2026-12-21): funding row with fiscal_measure authorized and no amount removed (the \"up to $100 million\" round is an ARENA allocation, not an authorization); the figure is kept in status_note.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ASCA",
+      "name": "Advanced Strategic Capabilities Accelerator (ASCA)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["government_procurement", "rd_grant_mission"],
+      "financial_forms": ["procurement", "grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_asca", "au_defence"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "No official source could be fetched (defence.gov.au and asca.gov.au did not respond). Launch date, funding and program structure come from trade-press summaries seen in search results. Financial forms are inferred.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-BATTERY-BREAKTHROUGH",
+      "name": "Battery Breakthrough Initiative (ARENA)",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_arena"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "ARENA page and budget papers read. ARENA page cites $500m at announcement; BP2 gives $523.2m (the difference is not explained). Award rows come from the NEIS ledger and were not checked against ARENA project pages. Launch day in August 2025 not stated (first of month used).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CCUS-HUBS",
+      "name": "Carbon Capture, Use and Storage Hubs and Technologies Program (and successor Carbon Capture Technologies Program)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Refining", "Gas|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_dcceew", "au_disr", "au_disr_ausindustry"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instruments and Explanatory Statements read. One record spans three IR&D Act instruments (2021 Development Program, 2021 Hubs and Technologies Program, 2023 Carbon Capture Technologies Program); the Atlas treats the 2023 program as the realigned successor on the strength of the October 2022 Budget wording, which may be split later. Hubs stream awards, current Hubs stream status and the 2026 amending instrument (F2026L00314, title only) not read. The DCCEEW PBS table text was not machine-readable, so no 2026-27 amount is recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CEFC",
+      "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+      "eligible_cells": ["Batteries|Deployment", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Green Hydrogen|Assembly", "Green Hydrogen|Components", "Green Hydrogen|Deployment", "Solar|Assembly", "Solar|Components", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["au_cefc", "au_dcceew", "au_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_cefc_act_2012",
+          "relation": "establishes",
+          "citation": "Clean Energy Finance Corporation Act 2012 (Cth) ss 3, 9, 45-54, 58-64, 69, 74",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "governs",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act, mandate, BP4 and CEFC page read. Mandate as made (2023); any later mandate variations not checked. Household Energy Upgrades Fund size ($1bn) is from the CEFC page; mandate s 16(4) amount not read. CEFC is a corporate Commonwealth entity lending and investing from appropriated capital credited to a special account held by DCCEEW (BP4).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CIS",
+      "name": "Capacity Investment Scheme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["price_floor_cfd"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_asl", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_cis_authority",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 33-35; Industry Research and Development (Capacity Investment Scheme Program) Instrument 2023 (F2023L01481) ss 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "governs",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_climate_change_act_2022",
+          "relation": "conditions",
+          "citation": "Climate Change Act 2022 (Cth) ss 10, 12, 14, 15, 15A; Part 4A (ss 15B-15D)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Objective, eligibility, legal basis and dates checked against the Instrument, Act No. 13, 2025 and the FFR NSW schedule (re-fetched by the verifier). Tender 7 and 9 figures from a mirrored DCCEEW release and pv magazine (secondary; re-fetched and confirmed by the verifier); Tender 1-6 and 8 figures from unfetched article titles only. DCCEEW and ASL (asl.org.au) pages returned 403. CIS tender guidelines, merit criteria (including any local content or First Nations criteria), CISA terms (floor/ceiling sharing) and the 40 GW split were not read. Funding_type left unknown: the DCCEEW Portfolio Budget Statements were not fetched and Commonwealth contributions are nfp. Dates harmonised 2026-12-21 (h_registries) from the as-made instrument (Word file, re-read 2026-12-21), which is dated 7 November 2023 and commences the day after registration (s 2); the Register details page gives registration on 8 November 2023 (and shows the as-made version in effect from that date). So 2023-11-07 is the making date, 2023-11-08 the registration date and 2023-11-09 the commencement date used for effective_date, valid_from and the 2024-01-01 snapshot. ASL pages (asl.org.au) were reachable on 2026-12-21; see au_asl.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CLEAN-ENERGY-WORKFORCE",
+      "name": "Clean energy workforce programs (New Energy Apprenticeships, New Energy Skills Program, Free TAFE places; state initiatives noted)",
+      "implementation_status": "unknown",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["workforce_skills"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["au_dewr", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "funds",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Budget and statute text read, but the program is a package: delivery start dates, current payment rules, Jobs and Skills Council (PowerSkills) role and state items were not checked; the link of NEA payments to FF(SP) item 554 is inferred. Free TAFE is a general VET measure; its clean energy share is unknown.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-COMMUNITY-ENERGY",
+      "name": "Community Batteries for Household Solar and Community Solar Banks",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_arena", "au_dcceew", "au_sub_state_govts", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "funds",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Budget paper, IR&D instruments and ARENA release read (those facts are source-checked); record marked ai_extracted because the Solar Banks legal basis, delivery by states and any later funding changes were not found (DCCEEW unreachable). Instrument commencement dates (9 Feb 2023; amendment 17 Sep 2026) checked by the verifier in the compilation endnotes; the earlier record used 18 Jan 2023 and 7 Sep 2026 in error. Ledger rows not checked against GrantConnect.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-COPPER-SMELTER-SUPPORT",
+      "name": "Mount Isa copper smelter and Townsville copper refinery support (Commonwealth and Queensland, up to $600m)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Extraction", "Electric Grid|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["au_disr", "au_sub_state_govts", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "Queensland statement and MYEFO read. Legal basis of the Commonwealth payment to Queensland (e.g. Federal Financial Relations Act 2009) and of Queensland’s contribution not checked. IPS financial_value_usd 386m not used.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CPR-PROCUREMENT",
+      "name": "Commonwealth Procurement Rules (including Australian-business invitation rule and economic-benefit test; Buy Australian Plan)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["domestic_content_rule", "government_procurement"],
+      "financial_forms": ["procurement", "domestic_preference"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "establishes",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "CPR text checked. Earlier CPR versions (2020, 2022, 2024) not read; snapshot notes for 2021 and 2024 rely on the existence of prior CPRs only. Buy Australian Plan and Future Made in Australia Office content not fetched (finance.gov.au and buyaustralian.gov.au did not respond). Geographic scope refers to the procuring Commonwealth entities; suppliers may be foreign subject to international agreements.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CRC",
+      "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Deployment", "Batteries|Recovery", "Batteries|Refining", "Coal|Extraction", "Electric Grid|Extraction", "Electric Grid|Refining", "Electric Vehicles|Deployment", "Electric Vehicles|Refining", "Gas|Extraction", "Green Hydrogen|Deployment", "Oil|Refining", "Solar|Assembly", "Solar|Components", "Solar|Deployment", "Solar|Recovery", "Wind|Deployment", "Wind|Recovery", "Wind|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_disr", "au_disr_ausindustry", "au_iisa"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "governs",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instruments and ES read; grant opportunity guidelines and the CRC Projects stream terms not read. The relation between the FF(SP) Schedule 1AA item and the IR&D Act instrument (which basis supports current payments) is not determined. The ledger label includes CRC Projects grants, which are not separated here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CRITICAL-MINERALS-FINANCE",
+      "name": "Critical Minerals Facility (Export Finance Australia, National Interest Account) and related public lending to critical-mineral projects",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["direct_loan", "equity"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Electric Vehicles|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_dfat", "au_efa", "au_naif"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "governs",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_naif_act_2016",
+          "relation": "governs",
+          "citation": "Northern Australia Infrastructure Facility Act 2016 (Cth) ss 3, 7-11, 41, 43",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2036-06-30; rule: The Facility must not decide after 30 June 2036 to provide financial assistance; decisions before that day to provide assistance later, and variations, remain permitted (s 8 as amended by No. 60, 2026).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget papers and EFA release checked; EFA web pages read through a summarising fetch. The 2023 increase was confirmed by the verifier from the PM release of 2023-10-24 ('$2 billion expansion', 'double the capacity'); that release does not name the administering entity. The EFIC Act Part 5 provisions (ss 27-29 as compiled) were not read; their existence is consistent with the amendments made by Act No. 21, 2026. Ledger amounts come from the NEIS ledger, not re-checked against EFA Gazette notices. The IPS record bundles NAIF and CEFC loans; this record does not restate them. Harmonised 2026-12-21 (h_registries). Facility size is a dated sequence ($2bn 2021-09-28; $4bn after the 2023-10-24 expansion; $5.0bn from MYEFO 2025-26, of which $1bn is drawn for Strategic Reserve transactions per the Budget 2026-27 security page re-fetched 2026-12-21), recorded the same way in au_efa and AUS-CRITICAL-MINERALS-RESERVE. The funding rows are successive limits and are never summed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+      "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Batteries|Refining", "Electric Vehicles|Refining", "Solar|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_disr", "au_disr_ausindustry"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "governs",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instruments and Explanatory Statements read. Award list from the NEIS ledger (GrantConnect-derived), not re-checked on GrantConnect. The IPS record also names Modern Manufacturing Initiative grants to minerals projects; MMI is a horizontal manufacturing program and its critical-minerals awards (e.g. Arafura $30m) are noted under AUS-CRITICAL-MINERALS-FINANCE award_information but not modelled as a separate program. Current round status not checked. Verifier (2026-12-21) corrected the Advancing R&D instrument date from 2020-07-28 to 2020-07-27 (FRL registration and in-force date) and confirmed the CMDP Explanatory Statement figures ($50m, $1m-$30m, up to half of costs, Program 1.3, AusIndustry delivery).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CRITICAL-MINERALS-PTI",
+      "name": "Critical Minerals Production Tax Incentive (ITAA 1997 Division 419)",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Refining", "Electric Vehicles|Refining", "Solar|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_ato", "au_disr", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_itaa97_critmin_pti",
+          "relation": "establishes",
+          "citation": "Income Tax Assessment Act 1997 (Cth) Div 419 (ss 419-1 to 419-145)",
+          "legal_status": "in_force",
+          "expiration": "date: 2040-06-30; rule: Entitlement only for income years ending on or before 30 June 2040 (s 419-5(1)(b)(ii)).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute and regulations read from Federal Register Word text on 2026-12-20. The ATO and DISR guidance pages (industry.gov.au, ato.gov.au) returned HTTP 403, so registration practice and any certificates issued were not checked. IPS text says up to 10 years per project between 2027-28 and 2039-40; the statute says income years ending on or before 2040-06-30, i.e. through 2039-40 (BP2 2024-25 described the incentive as running from 2027-28 to 2040-41). Verifier (2026-12-21) re-read Act No. 9, 2025 (assent 2025-02-14; Sch 2 commencement 2025-04-01; ss 419-5, 419-10, 419-50) and the 2025 Regulations; the FRL shows the amending Regulations (F2025L01509) as Repealed, which is the automatic repeal of a spent amending instrument, the prescribed activities now sitting in the Income Tax Assessment (1997 Act) Regulations 2021.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CRITICAL-MINERALS-RD-HUB",
+      "name": "Australian Critical Minerals Research and Development Hub",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_ansto", "au_csiro", "au_disr", "au_ga"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "Budget Paper, PBS and the ANSTO Hub page read; industry.gov.au did not respond and the CSIRO Hub pages returned 403, so the Hub's governance, hosting agency, legal basis and end date were not read. valid_from is the October 2022-23 Budget date (announcement reported for 21 October 2022 in search snippets, not read). Geographic scope domestic_and_foreign reflects the international-collaboration purpose. Status is inferred.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-CRITICAL-MINERALS-RESERVE",
+      "name": "Critical Minerals Strategic Reserve (Export Finance Australia Strategic Reserve function)",
+      "implementation_status": "unknown",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "long_term_offtake", "strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "procurement", "direct_loan", "loan_guarantee", "insurance", "equity"],
+      "eligible_cells": ["Batteries|Refining", "Electric Vehicles|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["au_dfat", "au_efa"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_crit_min_reserve_authority",
+          "relation": "establishes",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 3(1) (strategic material, SR arrangement), 7(1)(dh), 7(4), 8(7), 23BA, 25(1)(d), 27(4C)-(4D), 29(3A), 66AA, 90A",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "governs",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act read in full; budget papers read from Word files; EFA pages read through a summarising fetch (exact wording not captured). IPS splits the Reserve as $1bn offtake plus $150m stockpiling; the budget describes $1bn drawn from the Critical Minerals Facility for transactions, $150m stockpiling and $20.4m operation ($1.2bn headline on the EFA page). The PBO election costing (not fetched) and the DISR Reserve page (HTTP 403) were not read. The Critical Minerals List referenced in the strategic material definition was not fetched. Verifier (2026-12-21) re-read Act No. 21, 2026 (assent 2026-04-01, Sch 1 commences 2026-04-02; items 1, 8, 14, 18, 22, 26, 34), BP2 2026-27 ($150.0m stockpiling, Contingency Reserve note), MYEFO 2025-26 ($6.8m) and the Budget security page ($1bn drawn from the $5bn facility, $20.4m operations). The EFA page states the Bill was passed on 1 April 2026 (the Act records assent on the same day) and names no transaction. Harmonised 2026-12-21 (h_registries). The Budget 2026-27 security page, re-fetched 2026-12-21, states the Reserve 'will draw on $1 billion from the previously expanded $5 billion Critical Minerals Facility for transactions' and provides $150 million for selective stockpiling and $20.4 million for operation; it does not state $1.2bn. The $1.2bn on the EFA page is read as a headline for these components ($1bn + $150m + $20.4m, plus $6.8m establishment in MYEFO 2025-26), not as a conflicting figure. The $1bn is part of, not additional to, the $5bn facility (see AUS-CRITICAL-MINERALS-FINANCE and au_efa). The IPS label '$1bn offtake' is the IPS description of the same $1bn transaction allocation.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-DEFENCE-EXPORT-CONTROLS",
+      "name": "Defence and dual-use export controls (Defence Trade Controls Act 2012 and Customs (Prohibited Exports) Regulations 1958 reg 13E)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": ["All|All", "Nuclear|NA"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["au_defence", "au_defence_dec"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_dtca_2012",
+          "relation": "establishes",
+          "citation": "Defence Trade Controls Act 2012 (Cth) ss 5C, 10-11, 15, 15A; Part 3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_dtca_2012",
+          "relation": "amends",
+          "citation": "Defence Trade Controls Act 2012 (Cth) ss 5C, 10-11, 15, 15A; Part 3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_pe_regs_13e",
+          "relation": "establishes",
+          "citation": "Customs (Prohibited Exports) Regulations 1958 (Cth) regs 13E-13EG, made under Customs Act 1901 s 112",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "DTCA text checked. Customs (Prohibited Exports) Regulations 1958 reg 13E was not read (authority id au_customs_pe_regs_13e owned by another batch). Geographic scope is domestic_and_foreign because the DTCA reaches supplies within Australia to foreign persons and certain supplies outside Australia. Funding type annual_appropriation is the Defence departmental appropriation (inferred, not checked). Permit volumes not compiled.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-DEFENCE-INDUSTRY-GRANTS",
+      "name": "Defence industry grants (Defence Industry Development Grants and predecessor Sovereign Industrial Capability Priority, Capability Improvement and Defence Global Competitiveness grants)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["supplier_development_cluster", "workforce_skills"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_defence", "au_defence_odis"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "funds",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "FF(SP) item text and Budget measure checked, but the link between the current grant program and item 166, program start dates, administering division (Office of Defence Industry Support) and funding totals were not verified (defence.gov.au and business.gov.au did not respond). The Budget amounts relate to internships and strategic policy grants, not to capability grants. Snapshot statuses are inferences.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-DER-STANDARDS",
+      "name": "Technical standards for distributed energy resources (AS/NZS 4777.2:2020 inverter requirements)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["interconnection_access_rules", "standards_certification_testing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Components", "Solar|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_aemc", "au_aemo", "au_cer"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_nel",
+          "relation": "governs",
+          "citation": "National Electricity (South Australia) Act 1996 (SA) s 6 and Schedule (National Electricity Law) ss 7, 34, 88, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_ret_act_2000",
+          "relation": "conditions",
+          "citation": "Renewable Energy (Electricity) Act 2000 (Cth) ss 3, 4, 40, 40A; Part 2 Div 4; Part 2A",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "No certificates can be created, and no liability arises, for electricity generated on or after 2031-01-01 (s 4).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Only the RE(E) Regulations hook was read. The NER rule, its 2021-12-18 application date and the standard itself (AS/NZS 4777.2:2020, paywalled) were not read; valid_from is the reported NER application date. Which inverter-connected batteries fall under the STC condition was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-DRIVING-THE-NATION",
+      "name": "Driving the Nation Fund (ARENA Driving the Nation Program, National EV Charging Network with NRMA, Hydrogen Highways)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_arena", "au_dcceew", "au_ditrdca"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget amounts read from BP2; the BP2 year-by-year table extracted poorly and per-year amounts were not recorded. Legal basis for DCCEEW grants (NRMA, Hydrogen Highways) not established: no FF(SP) Schedule 1AB item naming the program was found. Effective date is the Budget date, not a program launch date.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ECONOMIC-ACCELERATOR",
+      "name": "Australia's Economic Accelerator (AEA)",
+      "implementation_status": "unknown",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_education"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "Act and guideline instruments read (as made); the current compilation of the Other Grants Guidelines (Research) 2017 (F2016L01603) was not read, so later changes to Chapter 5 are not reflected. Funding amounts not recorded (the 2026-27 saving is combined with other items). Administering department (Education) from the guideline references, not from an AAO. valid_from is the registration date of the Launch Program amendment; its commencement was not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-EFA-NATIONAL-INTEREST",
+      "name": "Export Finance Australia National Interest Account (Part 5 transactions)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "export_finance_promotion", "loan_guarantee", "price_floor_cfd", "public_equity", "strategic_stockpile"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+      "eligible_cells": ["All|All", "Oil|NA"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_dfat", "au_efa"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "establishes",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "amends",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_fmia_act_2024",
+          "relation": "conditions",
+          "citation": "Future Made in Australia Act 2024 (Cth) ss 3, 6-12, 15",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute, EFA pages, transaction registers and Budget measure checked. The phrase \"National Interest Account\" does not appear in the Act; the Act provides for Part 5 transactions and separate Commonwealth accounts (ss 65-66). Amounts in the register are facility amounts signed, not outlays or subsidy cost. Verifier (2026-12-21) re-downloaded the 2025-26 register and attributed per-customer amounts from a raw-order text extraction (rows sum to the A$3,862.78m total); Freedom Fuels Australia was missing from the researcher's customer list. Facility attribution of each row is not stated in the register. The EFIC Act definition of strategic material (s 3) covers listed fuels and any good vulnerable to supply disruption, so the fuel CfDs could also be SR arrangements; legal basis per row not established. Commencement of the Future Made in Australia NIA powers not traced to an amending Act.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-EMDG",
+      "name": "Export Market Development Grants (EMDG)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_finance_promotion"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_austrade", "au_dfat"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_emdg_act_1997",
+          "relation": "establishes",
+          "citation": "Export Market Development Grants Act 1997 (Cth) ss 3, 7-21, 105, 106, 106A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_emdg_act_1997",
+          "relation": "amends",
+          "citation": "Export Market Development Grants Act 1997 (Cth) ss 3, 7-21, 105, 106, 106A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act checked. Verifier (2026-12-21): the 2020 amending Act main amendments (Schedule 1) commenced 2021-06-17 (amending Act s 2 table and EMDG Act Endnote 3), not 1 July 2021 as first assumed; Schedule 2 commenced 2020-12-18. Grant tiers and annual appropriation amounts not read. Geographic scope is domestic_and_foreign: grantees are Australian, eligible expenses relate to foreign markets. Funding type inferred (Austrade administered appropriation).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER",
+      "name": "Australian Energy Infrastructure Commissioner (formerly National Wind Farm Commissioner)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform", "public_data_information"],
+      "financial_forms": ["coordination"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling"],
+      "implementing_institutions": ["au_aeic", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "aeic.gov.au and dcceew.gov.au returned 403; all facts from web search result summaries. valid_from uses the first of the month in which the first Commissioner started (November 2015); day not known. The instrument of appointment, terms of reference and funding line were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+      "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["foak_commercial_support", "supplier_development_cluster"],
+      "financial_forms": ["grant", "technical_assistance"],
+      "eligible_cells": ["Batteries|Assembly", "Electric Grid|Assembly", "Gas|NA", "Oil|NA", "Solar|Assembly", "Solar|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_disr", "au_iisa"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "governs",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "establishes",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The 2016 Direction, the 2025 revocation and budget documents were read, but the Programme Guidelines (not a legislative instrument), the program's start date and its legal basis were not found, and implementation status is inferred; the record as a whole stays ai_extracted. valid_from is the making date of the 2016 Direction (the earliest dated official text read), not the program start. Business Management and Innovation Connections elements are described from ledger program names only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-EPBC-APPROVALS",
+      "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Extraction", "Electric Grid|Deployment", "Gas|Extraction", "Nuclear|Extraction", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["au_dcceew", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_epbc_act_1999",
+          "relation": "establishes",
+          "citation": "Environment Protection and Biodiversity Conservation Act 1999 (Cth) s 3; Part 9 (incl. ss 130, 133); Ch 4 Part 9 Div 3 (ss 157H-157P)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_epbc_act_1999",
+          "relation": "amends",
+          "citation": "Environment Protection and Biodiversity Conservation Act 1999 (Cth) s 3; Part 9 (incl. ss 130, 133); Ch 4 Part 9 Div 3 (ss 157H-157P)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Provisions cited were read. valid_from 2000-07-16 is the EPBC Act commencement (s 2(2); EPBC endnote 3, confirmed by the verifier). The verifier corrected the earlier statement that the reform was still commencing in tranches at 2026-12-20; the default-commencement reading rests on EPR Act s 2(1) item 2 and the absence of a third proclamation on the Register, not on a compiled text (compilation 71 not yet registered). Which items commenced on which day beyond those named above, the division of decision-making between the Minister and the NEPA CEO, approval counts and decision timeframes for energy and mining projects, and bilateral agreements with states were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-EV-FBT-EXEMPTION",
+      "name": "Electric Car Discount: fringe benefits tax exemption for zero or low emissions cars (FBTAA s 8A)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_ato", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_fbtaa86_s8a_ev",
+          "relation": "establishes",
+          "citation": "Fringe Benefits Tax Assessment Act 1986 (Cth) s 8A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_customs_tariff_act_1995",
+          "relation": "conditions",
+          "citation": "Customs Tariff Act 1995 (Cth) s 15, Schedules 3 and 4 (items 19, 50); Customs Act 1901 (Cth) Part XVA (ss 269B-269SK)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Amount is the Budget ex ante estimate for the whole Electric Car Discount measure, which also included a customs duty exemption (Customs Tariff Proposal (No. 5) 2022, not read). The review report itself, the date of the Budget 2026-27 announcement and any bill giving effect to the proposed 25 percent discount were not checked. Tax Expenditures and Insights Statement estimates not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-FIRB-SCREENING",
+      "name": "Foreign investment screening under the Foreign Acquisitions and Takeovers Act 1975 (FIRB process)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_ato", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_fata_1975",
+          "relation": "establishes",
+          "citation": "Foreign Acquisitions and Takeovers Act 1975 (Cth) ss 47, 55B, 55D-55G, 66A, 67-79, 79A-79K",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_fata_1975",
+          "relation": "amends",
+          "citation": "Foreign Acquisitions and Takeovers Act 1975 (Cth) ss 47, 55B, 55D-55G, 66A, 67-79, 79A-79K",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_soci_act_2018",
+          "relation": "conditions",
+          "citation": "Security of Critical Infrastructure Act 2018 (Cth) s 3; Parts 2-3A, 6, 6A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Geographic scope refers to the location of the target Australian entity, business or land; investors are foreign persons. Commencement of the 2020 reforms (2021-01-01 for the main items) confirmed by the verifier in FATA Endnote 3 (2026-12-21); Sch 2 items 58-62 commenced 2021-09-01 and Sch 3 items 15-18 on 2023-07-01. Funding type left unknown: departmental appropriation and fee revenue not checked. Case statistics (FIRB annual reports) not compiled.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-FMIA-INNOVATION-FUND",
+      "name": "Future Made in Australia Innovation Fund (ARENA)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "foak_commercial_support"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Solar|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["au_arena"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Amount conflict: BP2 2024-25 and ARENA (May 2024) say $1.7bn; the ARENA program page says up to $1.5bn; both kept. Launch day not stated (first of month used). Guidelines PDF not read; no award data found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-FUEL-SECURITY-FACILITY",
+      "name": "Fuel and Fertiliser Security Facility (Export Finance Australia, Strategic Reserve function)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee", "strategic_stockpile"],
+      "financial_forms": ["loan_guarantee", "direct_loan", "insurance", "procurement"],
+      "eligible_cells": ["Oil|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_dfat", "au_efa"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "establishes",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_crit_min_reserve_authority",
+          "relation": "governs",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 3(1) (strategic material, SR arrangement), 7(1)(dh), 7(4), 8(7), 23BA, 25(1)(d), 27(4C)-(4D), 29(3A), 66AA, 90A",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The facility is an administrative arrangement on top of the EFIC Act Strategic Reserve function; the Ministerial direction or approval under Part 5 that created it was not found. The April 2026 request date has month precision only (recorded as 2026-04-01). Facility size is an announcement. IPS also folds in NIPO zero-interest loans (NRF Economic Resilience Program), not covered here. EFA page (FAQ) names DCCEEW as initial point of contact for fuel-related and DAFF for fertiliser-related Strategic Reserve proposals. Verifier removed the three program_appropriations rows and the Finance 'financier' role that tied the fuel-security Advances to the Finance Minister to this facility, because no source links them.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-GAS-RESERVATION",
+      "name": "Domestic gas reservation scheme (Domestic Gas Reservation Act 2026)",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demand_mandate", "export_investment_controls"],
+      "financial_forms": ["export_control", "regulatory"],
+      "eligible_cells": ["Gas|Deployment", "Gas|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_accc", "au_aer", "au_disr"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_dgr_act_2026",
+          "relation": "establishes",
+          "citation": "Domestic Gas Reservation Act 2026 (Cth) ss 2-4, 12-14; Domestic Gas Reservation Levy Act 2026 (Cth); Domestic Gas Reservation (Consequential Amendments) Act 2026 (Cth)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cca_2010",
+          "relation": "conditions",
+          "citation": "Competition and Consumer Act 2010 (Cth) Part IVBB (ss 53-53ZO), s 44AE, s 95ZE",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_adgsm",
+          "relation": "terminates",
+          "citation": "Customs (Prohibited Exports) Regulations 1958 (Cth) regs 13GB-13GH, made under Customs Act 1901 s 112",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Division 6 is repealed on 2030-01-01 (reg 13GH). A review during 2025 was required (reg 13GG).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act text read for scope and dates only; licence conditions, demand calibration, exemptions (s 48), change-of-control consent (s 58) and penalties not recorded. Levy amount depends on regulations not yet found. Implementation status uses funded_not_launched for a legislated scheme commencing on a future date. Consistency check 2026-12-21 (h_registries). Name, status, snapshots and links agree. The name follows the enacted Act; implementation_status funded_not_launched is the vocab value for a scheme legislated to start on a future date (enacted 2026-12-02, operative provisions from 2027-01-01, export licences from 2028-01-01), so no status change was needed. The 2026-12-20 snapshot says enacted, the 2021 and 2024 snapshots not_yet_in_force. program_authority links the program to authority au_dgr_act_2026, which now exists in authorities.yml (legislation id au-domestic-gas-reservation-act-2026). funding_type stays none because the scheme pays nothing to participants; the $4.947m 2026-27 row is DISR departmental funding for administration.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-GAS-SUPPLY-INTERVENTIONS",
+      "name": "Domestic gas supply interventions (Australian Domestic Gas Security Mechanism, Gas Market Code reasonable price, gas supply grants)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "export_investment_controls", "market_design_reform"],
+      "financial_forms": ["export_control", "regulatory", "grant"],
+      "eligible_cells": ["Gas|Deployment", "Gas|Extraction", "Gas|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_accc", "au_dcceew", "au_disr", "au_treasury"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_adgsm",
+          "relation": "establishes",
+          "citation": "Customs (Prohibited Exports) Regulations 1958 (Cth) regs 13GB-13GH, made under Customs Act 1901 s 112",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Division 6 is repealed on 2030-01-01 (reg 13GH). A review during 2025 was required (reg 13GG).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cca_2010",
+          "relation": "establishes",
+          "citation": "Competition and Consumer Act 2010 (Cth) Part IVBB (ss 53-53ZO), s 44AE, s 95ZE",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Package record: legal texts read for ADGSM and the Code's reasonable price; grant program guidelines and legal bases not read. Whether any domestic shortfall quarter was ever determined was not checked. Mandatory Code conduct obligations beyond s 29 not recorded. Verifier corrected the ADGSM end date from 2030-01-01 (reg 13GH, as shown in the 2026-11-30 compilation) to 2028-01-01 (repeal by Act No. 121, 2026 Sch 3); the Budget 2026-27 page also said the reservation would supersede the ADGSM. Gas Market Code s 29 read from the as-made 2023 text; later amendments (incl. Act No. 121, 2026 Sch 2) not read. Ledger years (2018; 2021-2022) are award years; financial years approximate.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-GUARANTEE-OF-ORIGIN",
+      "name": "Guarantee of Origin scheme (REGO and PGO certificates)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_data_information", "standards_certification_testing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Green Hydrogen|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_cer", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_go_act_2024",
+          "relation": "establishes",
+          "citation": "Future Made in Australia (Guarantee of Origin) Act 2024 (Cth) ss 3, 4; Parts 3-5",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cer_act_2011",
+          "relation": "governs",
+          "citation": "Clean Energy Regulator Act 2011 (Cth) ss 11, 12, 13, 17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act as made read for commencement, objects, outline and Regulator definition; instruments identified from FRL metadata only (contents not read). Assent date (10 Dec 2024) and Proclamation commencement (3 Nov 2025) confirmed in the Act text by the verifier; F2025N00832 is the GO Commencement Proclamation 2025 (FRL).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-H2-HUBS",
+      "name": "Regional Hydrogen Hubs program (incl. Townsville Hydrogen Hub)",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "supplier_development_cluster"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "funds",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Budget papers read, but no program-specific page (DCCEEW timed out) or guidelines were read; total program size not established; legal basis item not confirmed. Awards come from the NEIS ledger and were not checked against GrantConnect. Hub locations not stated in the ledger rows read. Verifier: FF(SP) Regulations Sch 1AB Pt 4 item 453 (Hydrogen Export Hub Program) exists in compilation C280, but the date it was inserted was not established; if it predates 2021 an earlier hydrogen-hub measure may have been operating at the 2021-01-01 snapshot.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-HOME-BATTERIES",
+      "name": "Cheaper Home Batteries Program (battery STCs under the Small-scale Renewable Energy Scheme)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demand_mandate"],
+      "financial_forms": ["procurement", "regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["au_cer", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "funds",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_ret_act_2000",
+          "relation": "governs",
+          "citation": "Renewable Energy (Electricity) Act 2000 (Cth) ss 3, 4, 40, 40A; Part 2 Div 4; Part 2A",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "No certificates can be created, and no liability arises, for electricity generated on or after 2031-01-01 (s 4).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instruments, compiled regulations and budget papers read. The 2025 PEFO measure (original cost) was not read. IPS record also covers SA and Victorian state battery schemes, which are not part of this Commonwealth program record. MYEFO setting changes are decisions, not yet law at the compilation read (1 Oct 2026).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-HYDROGEN-HEADSTART",
+      "name": "Hydrogen Headstart (ARENA): 10-year production credits for large-scale renewable hydrogen projects",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["price_floor_cfd", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_arena", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_itaa97_hydrogen_pti",
+          "relation": "conditions",
+          "citation": "Income Tax Assessment Act 1997 (Cth) Div 421 (ss 421-1 to 421-70 and following), s 67-23 item 29",
+          "legal_status": "in_force",
+          "expiration": "date: 2040-06-30; rule: Entitlement only for income years ending before 1 July 2040 (s 421-5(1)(a)(ii)); offset start dates before 1 July 2040 (s 421-30(2)(c)).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Round 2 page still states \"up to $2 billion\" after the Budget cut to $1.0bn (stale page; both kept). Round 2 decisions after September 2026 not found. Guidelines PDFs not read; the legal vehicle (ARENA Act s 8 financial assistance vs. other) is assumed from ARENA delivery and GFS listing. Funding agreements not seen. Verifier: PTC Act disclosure provision is in Sch 1 Part 1 (item 6), not Part 3 as first recorded; corrected.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-HYDROGEN-PTI",
+      "name": "Hydrogen Production Tax Incentive (ITAA 1997 Division 421 hydrogen production tax offset)",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_ato", "au_cer", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_itaa97_hydrogen_pti",
+          "relation": "establishes",
+          "citation": "Income Tax Assessment Act 1997 (Cth) Div 421 (ss 421-1 to 421-70 and following), s 67-23 item 29",
+          "legal_status": "in_force",
+          "expiration": "date: 2040-06-30; rule: Entitlement only for income years ending before 1 July 2040 (s 421-5(1)(a)(ii)); offset start dates before 1 July 2040 (s 421-30(2)(c)).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_go_act_2024",
+          "relation": "conditions",
+          "citation": "Future Made in Australia (Guarantee of Origin) Act 2024 (Cth) ss 3, 4; Parts 3-5",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act as made and grid-matching instrument read; compiled ITAA 1997 not checked for later amendments. F2026L01000 registered 30 July 2026 (FRL versions API, checked by verifier); commencement 31 July 2026 follows from its s 2 (day after registration). The Treasury Tax Expenditures and Insights Statement was not consulted. Verifier re-read the PTC Act as made: Division 421 heading, $2/kg, 0.6 kg CO2-e threshold, 1 July 2027-30 June 2040 window, 10-year offset period, and s 2 item 2 (Sch 1 Pt 1 commences on the first quarter-day after GO Act commencement, i.e. 1 Jan 2026) confirmed. The ATO 2027-28 $500.0m line (BP2 p. 67) may also include the Critical Minerals Production Tax Incentive, which starts the same year.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-INDUSTRY-GROWTH-PROGRAM",
+      "name": "Industry Growth Program (advisory services and commercialisation grants for SMEs in NRF priority areas)",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["foak_commercial_support", "supplier_development_cluster"],
+      "financial_forms": ["grant", "technical_assistance"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_disr", "au_disr_ausindustry", "au_iisa"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instrument, ES and MYEFO read. Notifiable instruments known by title and Register status history only. Verifier (2026-12-21) found the program instrument F2023L01432 is still shown In Force on the Federal Register (registered 2023-10-30; automatic sunset 2034-04-01); how existing grants are administered was not checked. Status review 2026-12-21 (h_registries). MYEFO 2026-27 Appendix A was re-read from the Word file ('$89.1 million over four years from 2026-27 (and $69.0 million per year ongoing) by ceasing the Industry Growth program'), and the business.gov.au page states the grant is closed to applications. closed_to_new_awards is therefore kept and is now supported by an official statement, not only inferred. The page does not state a closing date.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-INTL-PARTNERSHIPS-CRITICAL-MINERALS",
+      "name": "International Partnerships in Critical Minerals Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Refining", "Electric Vehicles|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_disr"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "Only the PBS component lines and ledger awards were read. Objective, eligibility, partner countries, start date, legal basis and total funding are not sourced; the objective is a description from names only. Ledger rows under 'Critical Minerals International Partnership' are assumed to be the same program.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-KURRI-KURRI",
+      "name": "Hunter Power Project (Kurri Kurri Power Station, Snowy Hydro Limited)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["government_procurement", "public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["au_dcceew", "au_snowy"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_snowy_act_1997",
+          "relation": "governs",
+          "citation": "Snowy Hydro Corporatisation Act 1997 (Cth) ss 3, 7-9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "governs",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Verifier re-fetched the project page, news listing and Annual Report FY26 on 2026-12-20; capacity, fuel, commissioning milestones and cost statements confirmed there. Program kept ai_extracted because the Commonwealth decision and any project-specific equity are not sourced. The conflicting cost figures ($950m in 2023, about $1.3bn from 2024) are company statements at different dates, both kept. The Commonwealth decision, equity subscription and its amount (commonly reported as up to $600m in 2021) were not found in BP2 2021-22 and are not recorded. Start date not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+      "name": "Modern Manufacturing Initiative (MMI)",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "supplier_development_cluster"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Deployment", "Batteries|Refining", "Electric Grid|Extraction", "Electric Grid|Refining", "Electric Vehicles|Assembly", "Electric Vehicles|Deployment", "Electric Vehicles|Refining", "Green Hydrogen|Assembly", "Green Hydrogen|Deployment", "Solar|Deployment", "Wind|Deployment", "Wind|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_disr", "au_iisa"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instrument and Explanatory Statement read on the Federal Register of Legislation (API documents endpoint). The six National Manufacturing Priorities and the stream guidelines (business.gov.au) were not read, so no sector is recorded as explicitly targeted. The PBS was read from this session's copy of the archived official DISR file (agency site blocked). Implementation status after 2022 is inferred from budget documents; the ledger label 'Modern Manufacturing Initiative and other manufacturing grants' also covers the Manufacturing Modernisation Fund, Supply Chain Resilience Initiative and others, which are excluded here by the ledger 'program' field. 21 ledger MMI rows carry the IPS policy_id AUS-CRITICAL-MINERALS-GRANTS.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-NAIF-LOANS",
+      "name": "Northern Australia Infrastructure Facility financial assistance",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "enabling_infrastructure"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+      "eligible_cells": ["All|All", "Batteries|Components", "Batteries|Deployment", "Batteries|Extraction", "Coal|Extraction", "Gas|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_ditrdca", "au_efa", "au_finance", "au_naif"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_naif_act_2016",
+          "relation": "establishes",
+          "citation": "Northern Australia Infrastructure Facility Act 2016 (Cth) ss 3, 7-11, 41, 43",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2036-06-30; rule: The Facility must not decide after 30 June 2036 to provide financial assistance; decisions before that day to provide assistance later, and variations, remain permitted (s 8 as amended by No. 60, 2026).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_naif_act_2016",
+          "relation": "funds",
+          "citation": "Northern Australia Infrastructure Facility Act 2016 (Cth) ss 3, 7-11, 41, 43",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2036-06-30; rule: The Facility must not decide after 30 June 2036 to provide financial assistance; decisions before that day to provide assistance later, and variations, remain permitted (s 8 as amended by No. 60, 2026).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_naif_act_2016",
+          "relation": "amends",
+          "citation": "Northern Australia Infrastructure Facility Act 2016 (Cth) ss 3, 7-11, 41, 43",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2036-06-30; rule: The Facility must not decide after 30 June 2036 to provide financial assistance; decisions before that day to provide assistance later, and variations, remain permitted (s 8 as amended by No. 60, 2026).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutory facts checked. The 2021 extension to 30 June 2026 is inferred from the 2026 amendment omitting \"30 June 2026\" and from Endnote 4 (s 8 am No 41, 2021); the 2021 Act text was not read. Ledger amounts are face values from the NEIS ledger, not re-checked against NAIF disclosures. Verifier (2026-12-21) confirmed s 41 (A$7 billion), s 8 (30 June 2036) and the definition of responsible Ministers (Finance Minister and Minister for Northern Australia) in Compilation No. 4; the FRL API lists the Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts as administering the Act. The s 41 amount is recorded as fiscal_measure authorized (statutory ceiling of a special appropriation, as for other AU-SPAPP accounts), changed from appropriated.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-NEM-MARKET-RULES",
+      "name": "National Electricity Rules changes for demand response and storage (wholesale demand response mechanism; integrated resource provider)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["interconnection_access_rules", "market_design_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_aemc", "au_aemo", "au_aer"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_nel",
+          "relation": "establishes",
+          "citation": "National Electricity (South Australia) Act 1996 (SA) s 6 and Schedule (National Electricity Law) ss 7, 34, 88, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_aem_act_2004",
+          "relation": "governs",
+          "citation": "Australian Energy Market Act 2004 (Cth) Part 2 (ss 6-12)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "AEMC rule pages returned 403; rule names and commencement dates are from agent background knowledge and the IPS record and were not checked. The NEL/NER text was not read. Only the two rule changes named in the IPS record are covered; other NER changes (e.g. connections, ISP) are out of scope.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-NRFC",
+      "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Electric Grid|Components", "Electric Grid|Deployment", "Electric Vehicles|Refining", "Solar|Components", "Wind|Components", "Wind|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_disr", "au_finance", "au_nrfc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_nrfc_act_2023",
+          "relation": "establishes",
+          "citation": "National Reconstruction Fund Corporation Act 2023 (Cth) ss 3, 6, 12, 51-56, 63-76, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "governs",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act compilation No. 1, 2026 instruments and MYEFO read. nrf.gov.au and transparency.gov.au annual reports were not reachable, so the full investment list, amounts drawn from the Special Account and s 52(2) determinations were not checked; awards come from the NEIS ledger. Verifier (2026-12-21) found Act as made re-read (assent 2023-04-11; s 52(1)(a) $5bn on commencement; s 52(4) $10bn by determinations before 2029-07-02); commencement 2023-09-18 confirmed from the Proclamation (F2023N00275); a Federal Register title search for 'National Reconstruction Fund' returned no s 52(2) credit determination (it may exist under another title, so this is not evidence that none was made); the 2023 Priority Areas Declaration (F2023L00716) and Investment Mandate (F2023L01564) show as Repealed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-NUCLEAR-PROHIBITION",
+      "name": "Commonwealth prohibitions on nuclear power and fuel-cycle installations (EPBC Act s 140A; ARPANS Act s 10) and state bans",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Nuclear|Components", "Nuclear|Deployment", "Nuclear|Extraction", "Nuclear|Recovery", "Nuclear|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_annpsr", "au_arpansa", "au_dcceew", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_epbc_s140a",
+          "relation": "establishes",
+          "citation": "Environment Protection and Biodiversity Conservation Act 1999 (Cth) s 140A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_arpans_act_1998",
+          "relation": "establishes",
+          "citation": "Australian Radiation Protection and Nuclear Safety Act 1998 (Cth) ss 3, 10, 32",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_epbc_act_1999",
+          "relation": "governs",
+          "citation": "Environment Protection and Biodiversity Conservation Act 1999 (Cth) s 3; Part 9 (incl. ss 130, 133); Ch 4 Part 9 Div 3 (ss 157H-157P)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Commonwealth provisions read. valid_from is the EPBC Act commencement (2000-07-16, EPBC endnote 3); the ARPANS Act commenced 1999-02-05 (ARPANS endnote 3); both confirmed by the verifier. The amending Act No. 48, 2023 was identified from the EPBC and ARPANS endnote tables; its own text was not read. State bans and their current status not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-NVES",
+      "name": "New Vehicle Efficiency Standard",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Oil|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_cer", "au_ditrdca"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_nves_act_2024",
+          "relation": "establishes",
+          "citation": "New Vehicle Efficiency Standard Act 2024 (Cth) ss 3, 21, 22; Parts 2-5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act text read from the compilation registered 2025-03-03. Penalty amounts beyond s 17 and unit trading rules not recorded. Review status under s 93 not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-OFFSHORE-WIND-ACT",
+      "name": "Offshore Electricity Infrastructure Act 2021: declared areas and offshore renewable energy licensing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_dcceew", "au_oir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_oei_act_2021",
+          "relation": "establishes",
+          "citation": "Offshore Electricity Infrastructure Act 2021 (Cth) s 3; Ch 2 Part 2 (ss 16-27); Ch 3; Ch 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act, declarations and licence surrender titles checked on the Federal Register. Region names of declared areas, the number of feasibility licences granted and project withdrawals named in the IPS record were not checked (DCCEEW pages returned 403). Licence terms and levies not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-POWERING-THE-REGIONS",
+      "name": "Powering the Regions Fund (Safeguard Transformation, Industrial Transformation and Critical Inputs to Clean Energy Industries streams)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "government_procurement"],
+      "financial_forms": ["grant", "procurement"],
+      "eligible_cells": ["Batteries|Deployment", "Coal|Extraction", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_arena", "au_cer", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "funds",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_nger_act_2007",
+          "relation": "conditions",
+          "citation": "National Greenhouse and Energy Reporting Act 2007 (Cth) s 3; Part 3H (ss 22XD-22XS)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget papers, FF(SP) items and GFS read. Awards from the NEIS ledger not checked against GrantConnect. Stream-level guidelines (DCCEEW, unreachable) not read. Which entity administers the Critical Inputs stream (DCCEEW vs DISR) not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-PRECOMPETITIVE-GEOSCIENCE",
+      "name": "Geoscience Australia precompetitive geoscience (Exploring for the Future, Resourcing Australia’s Prosperity)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_data_information"],
+      "financial_forms": ["coordination"],
+      "eligible_cells": ["Gas|Extraction", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_disr", "au_ga"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instruments, ES and Budget measure read. Exploring for the Future phase 1 (2016-2020) and any bridging funding between 2023-24 and 2024-25 not checked; GA annual reports not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-QLD-MANUFACTURING",
+      "name": "Queensland critical minerals and battery manufacturing support (Critical Minerals and Battery Technology Fund, Industry Partnership Program awards, flow-battery purchases)",
+      "implementation_status": "unknown",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "government_procurement", "public_equity"],
+      "financial_forms": ["grant", "equity", "procurement"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_sub_investment_vehicles", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "Three Queensland statements read through a summarising fetch; they confirm the elements listed, but the IPS headline (Net Zero Manufacturing Initiative, AUD 275m) was not found, the fund size conflict ($100m at launch vs $170m later) is unresolved, and 2026 status is unknown, so the record as a whole stays ai_extracted.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-QLD-NORTH-WEST-ENERGY-FUND",
+      "name": "Queensland North West Energy Fund ($200m, QIC)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Batteries|Deployment", "Gas|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_sub_investment_vehicles", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "Statements read through a summarising fetch. Announcement date (IPS 2025-10-10) and QIC investment guidelines not checked; instrument form (equity, loans) not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-RDTI",
+      "name": "Research and Development Tax Incentive (ITAA 1997 Division 355)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_ato", "au_disr_ausindustry", "au_iisa", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_itaa97_div355_rdti",
+          "relation": "establishes",
+          "citation": "Income Tax Assessment Act 1997 (Cth) Div 355 (ss 355-1 to 355-750); Industry Research and Development Act 1986 Pt III",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "governs",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Budget measures read. ITAA 1997 Division 355, the Tax Laws Amendment (Research and Development) Act 2011, IR&D Act registration provisions, offset rates and Tax Expenditures and Insights Statement estimates were not fetched; the 2011-07-01 start date and the administration split are from knowledge. Verifier (2026-12-21) found Act No. 93, 2011 assent date from Federal Register metadata; a Register title search found no 2026 Act with 'Research and Development' in its title, consistent with the 2028 reforms being proposed; BP2 2026-27 measure text (seven reform elements from 2028-07-01, $910.0m receipts / $1.6bn payments) re-read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-REFINERY-PRODUCTION-PAYMENT",
+      "name": "Fuel Security Services Payment and minimum stockholding obligation (Fuel Security Act 2021)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["production_incentive", "strategic_stockpile"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_fuel_security_act_2021",
+          "relation": "establishes",
+          "citation": "Fuel Security Act 2021 (Cth) ss 3, 4; Part 2 (MSO); Part 3 (FSSP) incl. ss 44, 58",
+          "legal_status": "in_force_amended",
+          "expiration": "FSSP appropriation covers quarters ending on or before 2030-06-30; commitment periods may not end before 2027-06-30 (s 40). MSO has no sunset in the text read.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act and Rule read as compiled; FSSP payments actually made (s 46 publication) not retrieved. MSO Rules and temporary reduction instruments not read (titles only). Administering department (DCCEEW since the 2022 machinery-of-government change) taken from IPS, not from an AAO.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-RET",
+      "name": "Renewable Energy Target: large-scale generation certificates and small-scale technology certificates",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demand_mandate", "standards_certification_testing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_cer", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_ret_act_2000",
+          "relation": "establishes",
+          "citation": "Renewable Energy (Electricity) Act 2000 (Cth) ss 3, 4, 40, 40A; Part 2 Div 4; Part 2A",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "No certificates can be created, and no liability arises, for electricity generated on or after 2031-01-01 (s 4).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cer_act_2011",
+          "relation": "governs",
+          "citation": "Clean Energy Regulator Act 2011 (Cth) ss 11, 12, 13, 17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act (compilation 34) and Regulations (compilation 91) read for the cited provisions. effective_date 2001-04-01 is the first date small generation units could earn certificates (s 23A(1): small generation units installed on or after 1 April 2001) and is not the commencement of every provision. Verifier read the Regulations endnote 3: F2025L00765 commenced 2025-06-28 and F2026L01232 commenced 2026-10-01 (history dates below are registration dates). Small-scale technology percentages, LGC/STC volumes and any post-2030 arrangements not recorded. CER scheme pages (cer.gov.au) not fetched.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-REWIRING-THE-NATION",
+      "name": "Rewiring the Nation (CEFC Rewiring the Nation Fund and Rewiring the Nation Special Account)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "enabling_infrastructure", "public_equity"],
+      "financial_forms": ["direct_loan", "equity"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["au_cefc", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_cefc_act_2012",
+          "relation": "funds",
+          "citation": "Clean Energy Finance Corporation Act 2012 (Cth) ss 3, 9, 45-54, 58-64, 69, 74",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_pgpa_act_2013",
+          "relation": "funds",
+          "citation": "Public Governance, Performance and Accountability Act 2013 (Cth) ss 105B, 105C",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget, mandate, special account determination, BP4 and CEFC page read. The $20bn (BP2) vs $19bn (mandate) difference is not reconciled in the sources (RTN SA likely holds part; not confirmed). RTN SA commencement date inferred from s 2 (PGPA s 79(5)(a) day not checked). Ledger awards not checked against CEFC releases. Several projects' cost and schedule changes (IPS note) not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-SAFEGUARD-MECHANISM",
+      "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["carbon_pricing", "performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Refining", "Coal|Deployment", "Coal|Extraction", "Gas|Deployment", "Gas|Extraction", "Gas|Refining", "Green Hydrogen|Refining", "Oil|Extraction", "Solar|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_cer", "au_dcceew"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_nger_act_2007",
+          "relation": "establishes",
+          "citation": "National Greenhouse and Energy Reporting Act 2007 (Cth) s 3; Part 3H (ss 22XD-22XS)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_climate_change_act_2022",
+          "relation": "conditions",
+          "citation": "Climate Change Act 2022 (Cth) ss 10, 12, 14, 15, 15A; Part 4A (ss 15B-15D)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_cer_act_2011",
+          "relation": "governs",
+          "citation": "Clean Energy Regulator Act 2011 (Cth) ss 11, 12, 13, 17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act as made and Rule compilation 13 read for the cited provisions. valid_from 2016-07-01 is the Rule commencement (Endnote 3, confirmed by the verifier 2026-12-21). Default decline rate 0.049 for FY beginning 1 July 2023 to 1 July 2029, then 0.03285 from 1 July 2030 (Rule s 32 table). Several production variables were added after 2016 (e.g. silicon, copper anode and nickel items by F2020L01275; lithium hydroxide by F2023L01364; lithium ore and hydrogen by F2024L00478; rare earth processing by F2024L01063), per the Rule amendment history. The NGER Act compilation was not downloaded, so the current text of s 22XS and s 22XJ is inferred from the amending Act and the Rule. The 2026-27 statutory review, sectoral electricity baseline, trade-exposed baseline-adjusted determinations and SMC issuance data were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-SEA-IFF",
+      "name": "Southeast Asia Investment Financing Facility (SEAIFF)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "equity", "insurance"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_dfat", "au_efa", "au_pmc"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_efic_act_1991",
+          "relation": "establishes",
+          "citation": "Export Finance and Insurance Corporation Act 1991 (Cth) ss 7, 9, 23B, 23C, Pt 5 (ss 24-31), ss 64-66AA, 68-69, 90A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Announcement and NIA placement checked. Legal vehicle is EFIC Act Part 5 (inferred from NIA placement). Commitments to date not compiled; trade-press reports of a A$75m FAST-P equity investment and a US$50m Plenary fund investment were seen only in search summaries and are not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-SNOWY-2-EQUITY",
+      "name": "Commonwealth equity and loans to Snowy Hydro Limited for Snowy 2.0",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["au_dcceew", "au_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_ffsp_act_1997",
+          "relation": "funds",
+          "citation": "Financial Framework (Supplementary Powers) Act 1997 (Cth) ss 32B-32D; Financial Framework (Supplementary Powers) Regulations 1997 Sch 1AB",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_snowy_act_1997",
+          "relation": "governs",
+          "citation": "Snowy Hydro Corporatisation Act 1997 (Cth) ss 3, 7-9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget papers and FF(SP) item read. The appropriation vehicle for equity injections (Appropriation Act No. 2 or other) and actual amounts paid were not found; ANAO audits (anao.gov.au 403) and the 2019 Finance release (403) not read. Whether the 2019 equity was fully paid is not established. Project cost figures not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-SOCI-REGIME",
+      "name": "Security of Critical Infrastructure regime (register, risk management programs, incident reporting, directions and government assistance)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls", "performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment", "Gas|Deployment", "Gas|Refining", "Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_cisc", "au_homeaffairs"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_soci_act_2018",
+          "relation": "establishes",
+          "citation": "Security of Critical Infrastructure Act 2018 (Cth) s 3; Parts 2-3A, 6, 6A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_soci_act_2018",
+          "relation": "amends",
+          "citation": "Security of Critical Infrastructure Act 2018 (Cth) s 3; Parts 2-3A, 6, 6A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute checked. Commencement of individual Part 2A rules (risk management program rules) not read. Role of the CISC taken from general knowledge of the Home Affairs portfolio, not from the Act. Funding type is departmental appropriation (inferred, not checked).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-SOLAR-SUNSHOT",
+      "name": "Solar Sunshot Program (ARENA): solar PV manufacturing support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "foak_commercial_support", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Solar|Assembly", "Solar|Components", "Solar|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["au_arena"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_arena_act_2011",
+          "relation": "funds",
+          "citation": "Australian Renewable Energy Agency Act 2011 (Cth) ss 3, 8, 11-12, 19-25, 64-67, 70",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Program size conflict: ARENA funding page (Oct 2026) states a Total Funding Allocation of up to $850m while ARENA releases (May 2024-Aug 2025) say $1 billion; BP2 2024-25 gives $835.6m over ten years plus $200.4m in 2034-37. Both kept. Program guidelines (PDF) not read; legal form of grants assumed to be ARENA Act s 8 financial assistance.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-STATE-ENERGY-AGREEMENTS",
+      "name": "Commonwealth-state energy agreements and FFA Environment schedules for transmission, interconnectors and firming",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["enabling_infrastructure", "price_floor_cfd"],
+      "financial_forms": ["grant", "coordination"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["au_dcceew", "au_sub_state_govts", "au_treasury"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "au_cis_authority",
+          "relation": "funds",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 33-35; Industry Research and Development (Capacity Investment Scheme Program) Instrument 2023 (F2023L01481) ss 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "FFR agreement pages and BP3 tables read; schedule PDFs for Tas and Vic not read, so milestones and conditions are not recorded. The 2020 NSW, SA and Tas Energy and Emissions Reduction Agreements (IPS source) were not fetched. Whether other energy schedules exist under other FFA types was not searched. Payments made under each schedule (Appendix B publications) not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-STATE-H2",
+      "name": "State and territory hydrogen measures (South Australia Hydrogen and Renewable Energy Act 2023; WA and NT measures)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant", "permitting_reform"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "Only the SA legislation title page was read (Act text, objects and licence classes not read; Act number 2023 No. 37 inferred from a file name). WA and NT measures rest on the IPS record only. 2023-11-23 is the start of the earliest version shown, assumed to be commencement.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-STATE-RENEWABLE-AUCTIONS",
+      "name": "State renewable energy reverse auctions and long-term contracts (ACT auctions, Victorian VRET auctions, NSW LTESAs)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["price_floor_cfd"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_asl", "au_dcceew", "au_sub_energy_agencies", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "au_cis_authority",
+          "relation": "funds",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 33-35; Industry Research and Development (Capacity Investment Scheme Program) Instrument 2023 (F2023L01481) ss 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Only the Commonwealth NSW schedule and the Victorian Act version page were read. NSW and ACT legislation sites returned 403 or did not respond; auction rounds, volumes, contract terms and state agencies (e.g. the NSW Consumer Trustee and VicGrid) were not verified. valid_from not set because commencement of the earliest scheme (ACT, reportedly 2012) was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-SUPPLY-CHAIN-RESILIENCE",
+      "name": "Supply Chain Resilience Initiative",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_disr"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instrument and ES read. Sovereign Manufacturing Capability Plan product list, grant outcomes and any later funding not checked; 2021-01-01 and 2026 statuses are inferences from the funding period.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-TARIFF-CONCESSIONS",
+      "name": "Tariff Concession System (Tariff Concession Orders)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure", "tax_other"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["au_abf"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_customs_act_pt_xva",
+          "relation": "establishes",
+          "citation": "Customs Act 1901 (Cth) Part XVA, ss 269B-269SK; Customs Tariff Act 1995 (Cth) s 8 and Schedule 4",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "au_customs_tariff_act_1995",
+          "relation": "governs",
+          "citation": "Customs Tariff Act 1995 (Cth) s 15, Schedules 3 and 4 (items 19, 50); Customs Act 1901 (Cth) Part XVA (ss 269B-269SK)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Customs Act Part XVA and ABF description checked. Geographic scope follows the Atlas convention for measures on imported goods; beneficiaries are Australian importers. Revenue forgone (tax expenditure) not checked; funding type left unknown. Concession rate and Schedule 4 item not verified.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-UNGI",
+      "name": "Underwriting New Generation Investments (UNGI)",
+      "implementation_status": "terminated",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "price_floor_cfd"],
+      "financial_forms": ["procurement", "grant", "direct_loan"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["au_disr"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "establishes",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "au_irda_1986",
+          "relation": "terminates",
+          "citation": "Industry Research and Development Act 1986 (Cth) ss 3, 6-7, Pt III (ss 26-32C), Pt IV (ss 33-35)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Instrument, repeal instrument, disallowance notice and ES read. The 2018 announcement date is as stated in the ES. Whether any arrangement was entered into before repeal, and how shortlisted projects were later supported, were not checked. Financial forms follow s 5(2) (revenue underwriting recorded as procurement).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "AUS-WA-LITHIUM-SUPPORT",
+      "name": "Western Australia Lithium Industry Support Program (fee waivers and interest-free loans)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["concessional_loan", "production_incentive"],
+      "financial_forms": ["tax_other", "direct_loan"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["au_sub_energy_agencies", "au_sub_state_govts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "WA media statements read through a summarising fetch. Program guidelines and the loan facility guidelines (December 2024) not read; take-up and loans advanced not checked. IPS describes AUD 140m with royalty relief; the statements give up to $150m and mention no royalty relief. Verifier (2026-12-21) re-fetched both statements, which give components $90m + $9.37m + $50m; GTEs DevelopmentWA, Synergy and Water Corporation; loan interest-free until spodumene exceeds US$1,100/t for two successive quarters or 2026-06-30; the 2026 statement gives no funding years, so the fiscal_year previously recorded for the $30m (2026-27 to 2027-28) was removed.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

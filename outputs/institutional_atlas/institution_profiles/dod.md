@@ -17,7 +17,7 @@ Executive department established by 10 U.S.C. 111 and headed by the Secretary of
 | specialty_metals_10usc4863 | Requirement to buy strategic materials critical to national security from American sources (specialty metals) | 10 U.S.C. 4863 | decision_maker | in_force | ai_extracted |
 | magnets_10usc4872 | Acquisition of sensitive materials from non-allied foreign nations: prohibition (magnets, tungsten, tantalum) | 10 U.S.C. 4872 | decision_maker | in_force_amended | source_checked |
 | ndaa26_battery_feoc_10usc4865 | Prohibition on acquisition of advanced batteries composed of materials from certain foreign sources (10 U.S.C. 4865) | 10 U.S.C. 4865 | decision_maker | in_force | source_checked |
-| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act |  | delegated_implementer | expired | ai_extracted |
+| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | P.L. 117-169 sec. 30001 (uncodified) | delegated_implementer | expired | ai_extracted |
 | darpa_organic | Defense Advanced Research Projects Agency: organic authority | 10 U.S.C. 191; 10 U.S.C. 4001 | decision_maker | in_force | ai_extracted |
 | tea1962_232 | Trade Expansion Act of 1962 sec. 232: Safeguarding national security | 19 U.S.C. 1862 | consulted_party | in_force_amended | source_checked |
 | ecra_2018 | Export Control Reform Act of 2018 | 50 U.S.C. 4801 et seq. | consulted_party | in_force | source_checked |

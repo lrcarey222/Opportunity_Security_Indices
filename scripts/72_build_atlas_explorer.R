@@ -1,11 +1,11 @@
-# US Industrial Policy Institutional Atlas: offline explorer (docs/institutional_atlas/README.md).
+# Industrial Policy Institutional Atlas: offline explorer (US default; --country aus) (docs/institutional_atlas/README.md).
 #
 # Embeds outputs/institutional_atlas/atlas_bundle.json (from scripts/71) into the self-contained template
 # scripts/utils/atlas_explorer_template.html and writes outputs/institutional_atlas/explorer.html. Opens with no network.
 # Views: coverage and verification overview, institutions, authorities, programs, committees, matrices (click a cell
 # for the programs and authorities behind it), preset queries.
 #
-# Usage: Rscript scripts/72_build_atlas_explorer.R
+# Usage: Rscript scripts/72_build_atlas_explorer.R [--country aus]
 
 local({
   fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -13,6 +13,7 @@ local({
   source(file.path(here, "utils", "institutional_atlas_io.R"), local = FALSE)
 })
 repo_root <- ia_find_root()
+ia_apply_country_arg(commandArgs(trailingOnly = TRUE))
 paths <- ia_paths(repo_root)
 json_path <- file.path(paths$out, "atlas_bundle.json")
 if (!file.exists(json_path)) stop("Run scripts/71_build_institutional_atlas.R first (", json_path, " missing).")

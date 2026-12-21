@@ -50,11 +50,11 @@ ia_build_views <- function(comp, fiscal, observed) {
   inst_d <- inst_i[inst_i$role %in% IA_DELIVERY_ROLES, ]
   pi <- xw$program_instrument[c("program_id", "instrument_id", "primacy", "source_id")]
   sect_all <- comp$program_sector_all
-  sect_all$observed_amount_usd <- NA_real_
+  sect_all$observed_amount <- NA_real_
   if (nrow(observed)) {
     obs <- observed[names(observed) %in% names(sect_all)]
     for (c in setdiff(names(sect_all), names(obs))) obs[[c]] <- NA
-    obs$observed_amount_usd <- observed$observed_amount_usd
+    obs$observed_amount <- observed$observed_amount
     sect_all <- rbind(sect_all, obs[names(sect_all)])
   }
   sect <- ia_explode_sectors(sect_all, comp$sectors)
@@ -102,23 +102,23 @@ ia_build_views <- function(comp, fiscal, observed) {
   # program x sector x funding: eligibility rows joined to tracker totals by program (FY2022-FY2025, not summed across measures)
   ft <- if (nrow(fiscal)) {
     f <- fiscal[as.integer(fiscal$fiscal_year) >= 2022 & as.integer(fiscal$fiscal_year) <= 2025, ]
-    if (nrow(f)) ia_agg(amount_usd ~ program_id + fiscal_measure + shared, data = f, FUN = sum) else NULL
+    if (nrow(f)) ia_agg(amount ~ program_id + fiscal_measure + shared, data = f, FUN = sum) else NULL
   } else NULL
   ps <- unique(elig[!is.na(elig$sector), c("program_id", "sector", "basis")])
   if (!is.null(ft) && nrow(ft)) {
     pf <- merge(ps, ft, by = "program_id", all.x = TRUE)
-  } else { pf <- ps; pf$fiscal_measure <- NA_character_; pf$amount_usd <- NA_real_; pf$shared <- NA }
-  names(pf)[names(pf) == "amount_usd"] <- "program_total_fy2022_2025_usd"
+  } else { pf <- ps; pf$fiscal_measure <- NA_character_; pf$amount <- NA_real_; pf$shared <- NA }
+  names(pf)[names(pf) == "amount"] <- "program_total_fy2022_2025"
   pf$note <- "Program-level tracker total (not split by sector); never add across measures or across programs flagged shared"
   v$program_x_sector_x_funding <- pf[order(pf$sector, pf$program_id), ]
 
   # institution x sector x observed investment (tracker money attributed to cells)
   if (nrow(obsd)) {
     e <- merge(inst_d[inst_d$role %in% c("financier", "administrator", "allocator"), c("institution_id", "program_id")],
-               obsd[c("program_id", "sector", "tech", "stage", "observed_amount_usd", "source_location")], by = "program_id")
+               obsd[c("program_id", "sector", "tech", "stage", "observed_amount", "source_location")], by = "program_id")
     e$measure <- sub(".*\\((.*)\\).*", "\\1", e$source_location)
     if (nrow(e) && any(!is.na(e$sector))) {
-      agg <- ia_agg(observed_amount_usd ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = sum)
+      agg <- ia_agg(observed_amount ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = sum)
       progs <- ia_agg(program_id ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = ia_collapse)
       if (nrow(agg)) v$institution_x_sector_x_observed <- merge(agg, progs, by = c("institution_id", "sector", "measure"))
       v$institution_x_sector_x_observed$note <- "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each"

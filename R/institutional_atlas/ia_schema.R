@@ -18,7 +18,7 @@ IA_XW_COLS <- list(
   legislation_committee = c("legislation_id", "committee_id", "activity", "activity_date"),
   provision_authority = c("provision_id", "authority_id", "effect"),
   program_appropriations = c("program_id", "account_id", "fiscal_year", "legislation_id", "fiscal_measure",
-                             "amount_usd", "funding_type", "house_subcommittee_id", "senate_subcommittee_id",
+                             "amount", "funding_type", "house_subcommittee_id", "senate_subcommittee_id",
                              "availability", "note"),
   program_evidence = c("program_id", "evidence_ref_type", "evidence_ref", "evidence_class", "theme", "note"),
   institution_evidence = c("institution_id", "evidence_ref_type", "evidence_ref", "evidence_class", "theme", "note"),
@@ -73,3 +73,56 @@ IA_BASIS_GROUPS <- list(
 IA_BASIS_GROUP_LABEL <- c(formal_targeting = "Formal eligibility and explicit targeting",
                           observed = "Observed program activity and investment",
                           indirect_potential = "Indirect enabling support and potential applicability")
+
+# ---------------------------------------------------------------------------------------------
+# Country layer (v0.3): one engine, one data folder per country. The US Atlas is the default; another country
+# supplies config/institutional_atlas/<iso>/vocab.yml with a `country:` block (labels, currency, benchmarks, l10n).
+# ---------------------------------------------------------------------------------------------
+IA_COUNTRY_DEFAULTS <- list(
+  iso3 = "USA", name = "United States", atlas_title = "US Industrial Policy Institutional Atlas",
+  government_label = "federal", government_adjective = "Federal", geography_default = "United States (federal)",
+  currency = "USD", currency_symbol = "$", legislature = "Congress", session_label = "Congress",
+  ips_source_id = "neis_ips_us_pilot", fiscal_source_id = "neis_federal_spending_tracker",
+  fiscal_label = "NEIS federal spending tracker", l10n = list())
+
+ia_country <- function(vocab) {
+  c <- vocab[["country"]] %||% list()
+  out <- IA_COUNTRY_DEFAULTS
+  for (k in names(c)) out[[k]] <- c[[k]]
+  out
+}
+
+ia_is_us <- function(vocab) identical(ia_country(vocab)$iso3, "USA")
+
+# Benchmark records (brief section 16): the US ten, or the country's list in vocab country$benchmarks.
+ia_benchmarks <- function(vocab = NULL) {
+  b <- if (is.null(vocab)) NULL else vocab[["country"]][["benchmarks"]]
+  if (is.null(b) || !length(b)) return(IA_BENCHMARKS)
+  data.frame(benchmark = vapply(b, function(x) as.character(x$benchmark), ""),
+             authority_id = vapply(b, function(x) as.character(x$authority_id), ""),
+             program_id = vapply(b, function(x) as.character(x$program_id), ""), stringsAsFactors = FALSE)
+}
+
+# Record-level amount: amount, amount_usd or amount_aud (exact names; `$` would partially match).
+ia_amt <- function(rec, default = NA_real_) {
+  for (k in c("amount", "amount_usd", "amount_aud")) {
+    v <- rec[[k]]
+    if (!is.null(v) && length(v)) return(suppressWarnings(as.numeric(v[[1]])))
+  }
+  default
+}
+
+# Money label in the country's currency (scripts set options(ia.currency_symbol = ...)).
+ia_fmt_money <- function(x, sym = getOption("ia.currency_symbol", "$")) {
+  ifelse(is.na(x), "", ifelse(abs(x) >= 1e9, sprintf("%s%.2fbn", sym, x / 1e9),
+         ifelse(abs(x) >= 1e6, sprintf("%s%.1fm", sym, x / 1e6), sprintf("%s%s", sym, format(round(x), big.mark = ",")))))
+}
+
+# Country wording for generated text (charts, profiles, Handbook): ordered literal replacements from
+# vocab country$l10n (list of {from, to}). The US has none, so US output is unchanged.
+ia_l10n <- function(text, vocab = NULL) {
+  rep <- if (is.null(vocab)) getOption("ia.l10n", list()) else ia_country(vocab)$l10n
+  if (is.null(text) || !length(rep)) return(text)
+  for (r in rep) text <- gsub(r$from, r$to, text, fixed = TRUE)
+  text
+}

@@ -63,8 +63,12 @@ ia_flatten_registry <- function(recs, id_field) {
 # Crosswalk: guarantee the documented columns exist and trim values.
 ia_normalize_xw <- function(df, name) {
   cols <- c(IA_XW_COLS[[name]], IA_PROV_COLS)
-  if (is.null(df)) df <- data.frame(matrix(character(), 0, length(cols)), stringsAsFactors = FALSE)
-  if (!nrow(df) && !ncol(df)) df <- data.frame(matrix(character(), 0, length(cols)), stringsAsFactors = FALSE)
+  empty <- function() as.data.frame(stats::setNames(replicate(length(cols), character(), simplify = FALSE), cols), stringsAsFactors = FALSE)
+  if (is.null(df) || (!nrow(df) && !ncol(df))) df <- empty()
+  if ("amount" %in% cols && !"amount" %in% names(df)) {   # country files carry amount_usd / amount_aud
+    src <- intersect(c("amount_usd", "amount_aud"), names(df))
+    if (length(src)) names(df)[names(df) == src[1]] <- "amount"
+  }
   for (c in cols) if (!c %in% names(df)) df[[c]] <- rep(NA_character_, nrow(df))
   for (c in names(df)) if (is.character(df[[c]])) {
     v <- trimws(df[[c]]); v[v == ""] <- NA_character_; df[[c]] <- v
@@ -103,7 +107,7 @@ ia_program_ips_ids <- function(programs) {
 
 # IPS mappings -> program_sector_node rows (basis ips_mapping). The IPS rows are analyst judgements
 # (record_status pilot_unreviewed); they are labelled as such and never counted as observed use.
-ia_ips_sector_rows <- function(prog_ips, ips_records) {
+ia_ips_sector_rows <- function(prog_ips, ips_records, country = IA_COUNTRY_DEFAULTS) {
   if (!nrow(prog_ips)) return(ia_normalize_xw(NULL, "program_sector_node"))
   idx <- setNames(seq_along(ips_records), vapply(ips_records, function(r) r[["policy_id"]] %||% NA_character_, ""))
   rows <- list()
@@ -118,9 +122,9 @@ ia_ips_sector_rows <- function(prog_ips, ips_records) {
         sector_id = NA_character_, node_id = NA_character_,
         coverage_type = if (identical(reach, "direct")) "explicit_sector" else "indirect_enabling",
         basis = "ips_mapping", reach = reach,
-        source_id = "neis_ips_us_pilot", source_location = paste0("records.yml ", r[["policy_id"]], " mappings"),
+        source_id = country$ips_source_id, source_location = paste0("records.yml ", r[["policy_id"]], " mappings"),
         effective_date = r$implementation_date %||% r$announcement_date %||% NA_character_,
-        date_accessed = NA_character_, geography = "United States",
+        date_accessed = NA_character_, geography = country$name,
         verification_status = "ai_extracted",
         limitations = paste0("IPS analyst mapping (record_status ", r[["record_status"]] %||% "unknown",
                              ", confidence ", m$confidence %||% "unknown", "); not evidence of use"),
@@ -157,13 +161,19 @@ ia_compile <- function(inp) {
   reg$legislation <- ensure(reg$legislation, c("legislation_id", "legislative_status", "public_law", "category"))
   reg$provisions <- ensure(reg$provisions, c("provision_id", "legislation_id", "effect", "sectors_affected",
                                              "institutions_affected", "instruments"))
-  reg$arrangements <- ensure(reg$arrangements, c("arrangement_id", "international_functions", "us_institution_ids"))
+  reg$arrangements <- ensure(reg$arrangements, c("arrangement_id", "international_functions", "us_institution_ids", "institution_ids"))
+  # country-neutral columns: one citation field; one institution list on arrangements
+  coalesce <- function(...) { v <- list(...); out <- v[[1]]; for (x in v[-1]) out <- ifelse(is.na(out), x, out); out }
+  reg$authorities <- ensure(reg$authorities, c("citation", "citation_other"))
+  reg$authorities$citation <- coalesce(reg$authorities$usc_citation, reg$authorities$citation, reg$authorities$citation_other)
+  reg$arrangements$institution_ids <- coalesce(reg$arrangements$institution_ids, reg$arrangements$us_institution_ids)
+  country <- ia_country(inp$vocab)
 
   xw <- lapply(names(IA_XW_COLS), function(n) ia_normalize_xw(inp$xw[[n]], n))
   names(xw) <- names(IA_XW_COLS)
 
   prog_ips <- ia_program_ips_ids(reg$programs)
-  ips_rows <- ia_ips_sector_rows(prog_ips, inp$ips_records)
+  ips_rows <- ia_ips_sector_rows(prog_ips, inp$ips_records, country)
   manual_sector <- xw$program_sector_node
   manual_sector$basis[manual_sector$basis %in% "stated_targeting"] <- "explicit_targeting"   # v0.1 name
   manual_sector$ips_policy_id <- rep(NA_character_, nrow(manual_sector))
@@ -175,7 +185,7 @@ ia_compile <- function(inp) {
 
   list(registries = reg, xw = xw, prog_ips = prog_ips, program_sector_all = sector_all, ips_sector_rows = ips_cmp,
        sectors = inp$sectors, technologies = inp$technologies, instruments = inp$instruments, vocab = inp$vocab,
-       sources = inp$sources)
+       sources = inp$sources, country = country)
 }
 
 # Explode a sector-node table to one row per (program, sector) using explicit sector_id or the tech x stage map.

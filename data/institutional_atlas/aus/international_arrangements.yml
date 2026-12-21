@@ -1,0 +1,1769 @@
+# Australian Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-AIFFP
+  name: Australian Infrastructure Financing Facility for the Pacific (AIFFP) as an international financing arrangement
+  arrangement_type: plurilateral
+  partners:
+  - Pacific Island Forum countries
+  - TLS
+  international_functions:
+  - development_finance
+  institution_ids:
+  - au_dfat_aiffp
+  - au_dfat
+  - au_efa
+  foreign_counterparts:
+  - Partner governments and state-owned enterprises in the Pacific and Timor-Leste
+  authority_ids:
+  - au_efic_act_1991
+  legal_form: statutory_program
+  status: operating
+  sectors:
+  - capital_mobilization
+  description: Australian facility administered by DFAT that combines grants and loans for infrastructure (including energy
+    and renewables) in Pacific island countries and Timor-Leste. EFA announced on 1 Jul 2019 that the A$2 billion facility
+    was open for business and that EFA had received an extra A$1 billion in callable capital and new powers to finance overseas
+    infrastructure. Named in the Oct 2026 Japan-Australia Joint Strategic Financing MoC as an Australian strategic financing
+    agency. Program record AUS-AIFFP is held by another batch.
+  status_note: 'Not a negotiated agreement: recorded as an institutional arrangement because it finances foreign projects.
+    Later changes to the A$2 billion size, the grant and loan split, and the legal basis of EFA''s loan role (search leads
+    say loans are issued by EFA through the National Interest Account under the EFIC Act) were not checked: aiffp.gov.au,
+    dfat.gov.au and finance.gov.au returned 403.'
+  provenance:
+    sources:
+    - source_id: au_efa_aiffp_2019
+      location: EFA newsroom release, 1 Jul 2019 (whole release)
+    - source_id: au_mof_jp_stratfin_moc_2026
+      location: footnote 1 (AIFFP listed as a strategic financing agency)
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Opening date, A$2bn size, Pacific and Timor-Leste coverage and EFA callable capital checked in the EFA 2019
+      release; MoC listing checked. EFA loan role and legal basis not checked; record stays ai_extracted.
+    effective_date: '2019-07-01'
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-AUKUS
+  name: AUKUS enhanced trilateral security partnership (Pillar I submarines and industrial base; Pillar II advanced capabilities)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - GBR
+  international_functions:
+  - technology_partnership
+  - export_controls
+  - international_procurement
+  institution_ids:
+  - au_defence
+  - au_asa
+  - au_defence_dec
+  foreign_counterparts:
+  - US Department of Defense and Department of State
+  - UK Ministry of Defence
+  authority_ids:
+  - au_dtca_2012
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021-09-15'
+  sectors:
+  - nuclear
+  - advanced_manufacturing
+  - semiconductors
+  description: Leaders' partnership announced 15 Sep 2021 (US time; 16 Sep 2021 in Australia). Pillar I covers the Optimal
+    Pathway for conventionally armed nuclear-powered submarines, including Australian contributions to the US submarine industrial
+    base (repository row USAU-21), and the bilateral UK-Australia Nuclear-Powered Submarine Partnership and Collaboration
+    Agreement (Geelong Treaty), done at Geelong on 26 Jul 2025 and in force from 19 Dec 2025. Pillar II covers advanced capabilities.
+    The Defence Trade Controls Amendment Act 2024 (No. 21, 2024) amended the Defence Trade Controls Act 2012; the amended
+    compilation applies from 1 Sep 2024; Defence describes the resulting AUKUS licence-free environment (search lead, not
+    read).
+  status_note: Leaders' statement not fetched; Pillar I contribution amounts not checked. The Act number and the 1 Sep 2024
+    compilation date are from the Federal Register of Legislation version list; the Act's register date is 8 Apr 2024 (assent
+    date reported as 8 Apr 2024 by a law-firm note, not checked); the content of the licence-free exemptions was not read.
+  provenance:
+    sources:
+    - source_id: repo_partnership_policy_evidence
+      location: row USAU-21
+    - source_id: au_uk_ts7_2026_geelong
+      location: UK Treaty Series No. 7 (2026), cover page (place, date, entry into force)
+    - source_id: au_frl_dtca_versions
+      location: Defence Trade Controls Act 2012 version list (compilations C07-C09)
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Geelong Treaty dates and the DTCA amending Act number checked (verifier, 2026-12-21); the leaders' statement,
+      Pillar I amounts and the Australian agencies' roles were not checked, so the record stays ai_extracted.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-AUKUS-NNPA
+  name: AUKUS Agreement for Cooperation related to Naval Nuclear Propulsion (Australia, United Kingdom, United States)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - GBR
+  international_functions:
+  - technology_partnership
+  - export_controls
+  institution_ids:
+  - au_asa
+  - au_defence
+  - au_annpsr
+  foreign_counterparts:
+  - Government of the United States
+  - Government of the United Kingdom
+  authority_ids:
+  - au_annps_act_2024
+  legal_form: treaty
+  status: in_force
+  signed_date: '2024-08-05'
+  valid_from: '2025-01-17'
+  valid_to: '2075-12-31'
+  sectors:
+  - nuclear
+  - advanced_manufacturing
+  description: Signed at Washington on 5 Aug 2024; entered into force 17 Jan 2025; remains in force until 31 Dec 2075. On
+    entry into force it superseded the 2021 Exchange of Naval Nuclear Propulsion Information Agreement (ENNPIA, in force 8
+    Feb 2022). Provides the treaty basis for transfer of naval nuclear propulsion information, material and equipment for
+    Australia's conventionally armed nuclear-powered submarine program (AUKUS Pillar I).
+  status_note: 'Australian implementing agencies are inferred: Australian Submarine Agency (program), Defence, and the Australian
+    Naval Nuclear Power Safety Regulator under the 2024 Act. The [2025] ATS citation is from a parliamentary tabling document
+    seen only in search results.'
+  provenance:
+    sources:
+    - source_id: au_uk_ts36_2026_aukus_nnpa
+      location: 'UK Treaty Series No. 36 (2026): cover note (entry into force), final article (supersession, term to 2075),
+        testimonium'
+    effective_date: '2025-01-17'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Dates and term checked in the published treaty text (UK Treaty Series edition); Australian institutional
+      roles not stated in the treaty and are inferred.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-CEM
+  name: Clean Energy Ministerial (CEM)
+  arrangement_type: multilateral
+  partners:
+  - CEM members (28 governments and the European Commission)
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - au_dcceew
+  foreign_counterparts:
+  - CEM Secretariat
+  - Energy ministries of CEM member governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors: []
+  description: Global implementation platform on clean energy that convenes an annual ministerial meeting with year-round
+    technical work through initiatives and campaigns. Its membership is 28 governments and the European Commission; Australia
+    is listed among the members on the CEM website.
+  status_note: 'No sector tag: the CEM covers clean energy generally. Year of establishment, Australia''s initiative and campaign
+    participation and the Australian lead department were not stated on the pages read; DCCEEW (the energy portfolio) is inferred.
+    Australia did not appear among the initiatives or campaigns on the home page.'
+  provenance:
+    sources:
+    - source_id: cem_website_members
+      location: CEM home page, Members list (Australia) and About/members page (28 governments and the European Commission)
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Membership checked on the CEM website. Lead department inferred; establishment date not checked.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-DEU-HYDROGEN
+  name: Australia-Germany Hydrogen Accord and the German-Australian Hydrogen Innovation and Technology Incubator (HyGATE)
+  arrangement_type: bilateral
+  partners:
+  - DEU
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - au_arena
+  - au_dcceew
+  foreign_counterparts:
+  - German Federal Ministry of Education and Research (BMBF)
+  - Project Management Juelich (PtJ)
+  authority_ids:
+  - au_arena_act_2011
+  legal_form: joint_statement
+  status: operating
+  signed_date: 2021-06
+  sectors:
+  - hydrogen
+  - solar
+  description: 'The Accord was announced in June 2021. HyGATE opened in March 2022; Australia (through ARENA) and Germany
+    committed up to A$50 million and EUR 50 million respectively; on 27 Jan 2023 ARENA and PtJ announced four joint projects
+    with A$50.0 million from ARENA and EUR 40.2 million from BMBF: ScaleH2 (ATCO / Fraunhofer IST, A$0.8m), Hysata capillary-fed
+    electrolyser pilot (Fraunhofer IPT, A$8.98m), Edify Green Hydrogen Project (Siemens Energy, A$20.74m), and Vast Solar
+    Solar Methanol (Fichtner, A$19.48m).'
+  status_note: ARENA amounts are conditional funding offers as announced, not payments. Other Accord strands (e.g. H2Global
+    joint tender) not checked. Accord signing instrument and Australian signatory department not checked.
+  provenance:
+    sources:
+    - source_id: au_arena_hygate_recipients_2023
+      location: ARENA news release, 27 Jan 2023 (project table)
+    effective_date: 2021-06
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: HyGATE commitments and awards checked in the ARENA release; the Accord itself (June 2021) only as described
+      there.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-EU-CRITMIN
+  name: EU-Australia Strategic Partnership on Sustainable Critical and Strategic Minerals (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - au_disr
+  - au_dfat
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-05-28'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: EU-CRM-AUS-2024
+  external_refs:
+  - EU-CRM-AUS-2024
+  description: Signed for Australia by Madeleine King (Minister for Resources and Northern Australia) and Don Farrell (Minister
+    for Trade and Tourism). Covers integration of sustainable raw materials value chains (joint projects, business models,
+    trade and investment links), research and innovation along the value chain, and high ESG standards with policy alignment.
+    The partners were to develop a roadmap with concrete actions within six months.
+  status_note: Whether the roadmap was adopted, and the MoU text, not checked (MoU text not readable by the repository either).
+  provenance:
+    sources:
+    - source_id: au_ec_eu_aus_crm_mou_2024
+      location: European Commission press release IP/24/2904 (press-corner documents API)
+    - source_id: repo_partnership_agreements
+      location: row EU-CRM-AUS-2024
+    effective_date: '2024-05-28'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signatories, areas and roadmap commitment checked in the Commission release; MoU text and implementation
+      not checked.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-GBR-CRITMIN
+  name: Joint Statement of Intent between Australia and the United Kingdom on collaboration on critical minerals
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - au_disr
+  - au_disr_cmo
+  - au_dfat
+  foreign_counterparts:
+  - UK Foreign, Commonwealth and Development Office (Minister for the Indo-Pacific)
+  - UK departments in the joint working group (not checked)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-04-04'
+  sectors:
+  - critical_minerals
+  description: Signed in Perth on 4 Apr 2023 by Madeleine King (Australian Minister for Resources) and Anne-Marie Trevelyan
+    (UK Minister for the Indo-Pacific); the UK release calls it a joint pledge to secure supplies of critical minerals and
+    to work together on high environmental, social and governance standards. Search summaries of the statement text add investment
+    in critical minerals projects, downstream processing and manufacturing, recycling value chains and skills exchange, with
+    priorities set by an Australia-United Kingdom joint working group (Australian side reported as the DISR Critical Minerals
+    Office and DFAT).
+  status_note: Later activity of the working group and any 2025-26 update not checked.
+  provenance:
+    sources:
+    - source_id: au_gov_uk_critmin_jsi_2023
+      location: GOV.UK press release, 4 Apr 2023 (date, place, signatories, photo captions)
+    - source_id: au_disr_uk_critmin_jsi_2023
+      location: 'Joint Statement of Intent PDF (not fetched: HTTP 403)'
+    - source_id: au_websearch_leads_2026_12_20
+      location: search result summaries for the minister's release, 4 Apr 2023
+    effective_date: '2023-04-04'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Date, place and signatories checked in the UK Government release (verifier, 2026-12-21). The statement text
+      (industry.gov.au, HTTP 403) was not read, so the scope list and working-group membership are search leads; record kept
+      ai_extracted.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-GBR-FTA
+  name: Australia-United Kingdom Free Trade Agreement (A-UKFTA)
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - au_dfat
+  - au_homeaffairs
+  foreign_counterparts:
+  - Government of the United Kingdom (Department for Business and Trade; FCDO as treaty depositary in the UK)
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2021-12-17'
+  valid_from: '2023-05-31'
+  sectors:
+  - advanced_manufacturing
+  - industrial_infrastructure
+  description: 'Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and Australia, done
+    at London on 16 December and Adelaide on 17 December 2021; entered into force for Australia on 31 May 2023 (Customs (Australia-United
+    Kingdom Free Trade Agreement Implementation) Notice 2023, made by the Minister for Home Affairs). Energy and climate content
+    recorded here: Chapter 22 (Environment) Article 22.5 (Climate Change) affirms both Parties'' commitments under the UNFCCC
+    and the Paris Agreement and lists cooperation topics including development and acceleration of low and zero emissions
+    technologies, clean and renewable energy sources and supporting infrastructure, and energy efficiency; Article 22.6 (Environmental
+    Goods and Services) provides that each Party shall facilitate and promote trade and investment in environmental goods
+    and services, including environmental and low emissions technologies. The table of contents has no chapter on energy,
+    critical minerals or raw materials. Implemented domestically by the Customs Amendment (Australia-United Kingdom Free Trade
+    Agreement Implementation) Act 2022 (No. 59, 2022; assent 23 Nov 2022; Sch 1 commences on the later of assent and entry
+    into force) and a companion Customs Tariff Amendment Act (No. 58, 2022, seen only in search results).'
+  status_note: Sector tags are Atlas cross-cutting tags for a general goods and services agreement, not a finding that the
+    agreement targets these sectors. Tariff schedules (e.g. lithium-ion accumulators, HS 8507.60) were seen in the UK Command
+    Paper volumes but tariff treatment by product was not recorded. DFAT lead is inferred (dfat.gov.au returned 403). No authority
+    record exists for the Customs Act 1901 rules-of-origin provisions or the Customs Tariff Act schedules amended for the
+    A-UKFTA; see notes.md.
+  provenance:
+    sources:
+    - source_id: au_frl_ukfta_eif_notice_2023
+      location: Customs (A-UKFTA Implementation) Notice 2023, whole instrument (entry into force 31 May 2023)
+    - source_id: au_frl_ukfta_customs_act_2022
+      location: 'Act No. 59, 2022: title page (assent 23 Nov 2022) and s 2 commencement table item 2'
+    - source_id: uk_cp689_aukfta_vol1
+      location: Volume I cover (place and dates of signature) and table of contents (chapters 1-32)
+    - source_id: uk_cp689_aukfta_vol5
+      location: Chapter 22, Articles 22.5 (Climate Change) and 22.6 (Environmental Goods and Services), PDF pp. 351-352
+    effective_date: '2023-05-31'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signature places and dates, entry into force for Australia, the Customs Amendment Act number, assent and
+      commencement, and the Chapter 22 text checked in the fetched instruments. DFAT and Home Affairs roles beyond the Minister
+      for Home Affairs making the entry-into-force notice are inferred. Companion Customs Tariff Amendment Act (No. 58, 2022)
+      not fetched.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-IDN-EV
+  name: Australia-Indonesia Electric Vehicle collaboration mechanism (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - IDN
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  institution_ids:
+  - au_disr
+  foreign_counterparts:
+  - Indonesian Coordinating Ministry for Maritime and Investment Affairs (2023 signatory)
+  - Indonesian Coordinating Ministry for Economic Affairs (co-chair, 2026 Senior Officials Meeting)
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2023-11-23'
+  sectors:
+  - evs
+  - batteries
+  - critical_minerals
+  description: MoU establishing an EV collaboration mechanism, signed in Jakarta by Ed Husic (Minister for Industry and Science)
+    and Erick Thohir (Acting Coordinating Minister for Maritime and Investment Affairs) in 2023; a secondary source gives
+    23 Nov 2023. The first Senior Officials Meeting was held in Canberra on 9 Aug 2024. The second was held in Jakarta on
+    19 May 2026, co-chaired by the Indonesian Coordinating Ministry for Economic Affairs and DISR (International Strategy
+    and National Security Division); topics included a KONEKSI study on bus decarbonisation, a study on red mud (bauxite residue)
+    and EV ecosystem links (Indonesia the second largest market for Australian spodumene in 2025). The embassy describes the
+    mechanism as a leader-level commitment.
+  status_note: MoU text not read (minister.industry.gov.au HTTP 403). Signatories and year from the Australian Embassy release
+    of 9 Aug 2024; the exact day (23 Nov 2023) from ASEAN Briefing only.
+  provenance:
+    sources:
+    - source_id: au_embassy_idn_ev_som_2026
+      location: Australian Embassy Jakarta media release MR26_030, 22 May 2026
+    - source_id: au_embassy_idn_ev_som_2024
+      location: Australian Embassy Jakarta media release MR24_070, 9 Aug 2024 (signatories, first SOM)
+    - source_id: au_aseanbriefing_idn_ev_2023
+      location: ASEAN Briefing news item (signing date and place)
+    effective_date: '2023-11-23'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'Signatories, year, both Senior Officials Meetings and the DISR co-chair checked in Australian Embassy releases
+      (verifier, 2026-12-21); the exact signing day is from a secondary source, so the record stays ai_extracted. Correction:
+      the draft gave the signing as July 2023 following a leaders'' meeting (search lead); no source fetched supports that,
+      and it was replaced.'
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-IND-CMIP
+  name: Australia-India Critical Minerals Investment Partnership (KABIL - Critical Minerals Office) and Geoscience Australia
+    - Geological Survey of India MoU
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - au_disr_cmo
+  - au_ga
+  foreign_counterparts:
+  - Khanij Bidesh India Ltd (KABIL), Ministry of Mines
+  - Geological Survey of India
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2022-03-29'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: 'Repository: a March 2022 MoU between KABIL and the Critical Minerals Facilitation Office (now the Critical
+    Minerals Office) on jointly funded due diligence (about US$6 million, 50:50) for lithium and cobalt targets; five target
+    projects named in March 2023; no Indian investment had closed by Nov 2026. On 9 Jul 2026 the leaders backed a refreshed
+    MoU between Geoscience Australia and the Geological Survey of India on resource mapping and mineral exploration science
+    exchange.'
+  status_note: The 9 Jul 2026 leaders' releases fetched do not mention the Investment Partnership or KABIL; its current activity
+    is from the repository.
+  history:
+  - date: '2026-07-09'
+    change: Refreshed GA-GSI MoU backed by leaders
+    source_id: au_pm_ind_energy_resources_2026
+    location: PM release, critical minerals paragraph
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row INAU-M2
+    - source_id: repo_partnership_policy_evidence
+      location: rows INAU-08, INAU-09, INAU-10, INAU-11
+    - source_id: au_pm_ind_energy_resources_2026
+      location: PM media release, 9 Jul 2026 (critical minerals paragraph)
+    effective_date: '2022-03-29'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: GA-GSI MoU checked in the PM release; the 2022 KABIL MoU (PIB release, HTTP 403) and the 2023 target list
+      (minister.industry.gov.au, HTTP 403) not fetched.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-IND-ECTA
+  name: Australia-India Economic Cooperation and Trade Agreement (AI-ECTA)
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - trade_negotiation
+  - investment_screening
+  institution_ids:
+  - au_dfat
+  - au_treasury
+  - au_homeaffairs
+  foreign_counterparts:
+  - Government of India (Ministry of Commerce and Industry)
+  authority_ids:
+  - au_fata_1975
+  legal_form: treaty
+  status: in_force
+  signed_date: '2022-04-02'
+  valid_from: '2022-12-29'
+  sectors:
+  - advanced_manufacturing
+  description: Australia-India Economic Cooperation and Trade Agreement, done at Melbourne and New Delhi on 2 April 2022.
+    Under Article 14.7 it enters into force 30 days after an exchange of written notifications certifying completion of domestic
+    requirements; the exchange occurred on 29 November 2022 and the Agreement entered into force on 29 December 2022 (Treasury
+    Laws (Announcement of Australia-India Economic Cooperation and Trade Agreement Entry into Force) Instrument 2022). That
+    instrument is made under the Treasury Laws Amendment (Australia-India Economic Cooperation and Trade Agreement Implementation)
+    Act 2022 and the Foreign Acquisitions and Takeovers Amendment (India Free Trade Agreement) Regulations 2022, so the Agreement
+    is also implemented through the foreign investment screening framework. A Customs Amendment (India-Australia Economic
+    Cooperation and Trade Agreement Implementation) Act 2022 implements the goods provisions (seen in search results only).
+  status_note: 'Critical-minerals and energy content of the AI-ECTA text (tariff commitments on minerals and energy goods)
+    was not checked: dfat.gov.au and austlii returned 403. The sector tag is an Atlas cross-cutting tag. Negotiations for
+    a Comprehensive Economic Cooperation Agreement (CECA) building on AI-ECTA are a separate, proposed arrangement and are
+    not recorded here. The link to au_fata_1975 rests on the Treasury instrument''s authority clause naming FATA amendment
+    regulations; which FATA provisions changed was not checked.'
+  provenance:
+    sources:
+    - source_id: au_frl_aiecta_eif_instrument_2022
+      location: 'F2022N00329: s 3 (authority), s 4 (definition of Agreement: Melbourne and New Delhi, 2 Apr 2022), s 5 and
+        note (entry into force 29 Dec 2022; Article 14.7; notifications exchanged 29 Nov 2022)'
+    - source_id: au_websearch_leads_r2_intl_2026_12_20
+      location: 'search summary: Customs (India-Australia ECTA Implementation) Notice 2022 (F2022N00291) and Customs Amendment
+        Act'
+    effective_date: '2022-12-29'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signature, entry into force and Article 14.7 rule checked in the Treasury instrument. DFAT lead and Home
+      Affairs customs role inferred; Customs notice and Act seen only in search results; treaty text not fetched.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-IND-REP
+  name: India-Australia Renewable Energy Partnership
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - au_dcceew
+  foreign_counterparts:
+  - Government of India (Ministry of New and Renewable Energy, inferred)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2024-11-20'
+  sectors:
+  - solar
+  - batteries
+  - hydrogen
+  - critical_minerals
+  description: Launched by the two Prime Ministers at Rio de Janeiro to boost two-way investment in renewable energy, with
+    focus areas of solar PV manufacturing, battery and mineral processing, green hydrogen and green iron, and workforce skills;
+    early project an India-Australia Rooftop Solar Academy to train 2,000 Indian technicians. Leaders recognised progress,
+    including the Academy, on 9 Jul 2026.
+  status_note: Lead departments not named in the releases; DCCEEW is inferred (repository reports DCCEEW funding for the Academy,
+    amount unstated).
+  provenance:
+    sources:
+    - source_id: au_pm_rio_2024
+      location: PM media statements, Rio de Janeiro, 20 Nov 2024
+    - source_id: au_pm_ind_joint_statement_2026
+      location: Australia-India Joint Statement, 9 Jul 2026, paras 12-13
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row INAU-M3
+    effective_date: '2024-11-20'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Launch, focus areas and 2026 progress note checked in PM releases; Australian lead agency inferred.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-IPHE
+  name: International Partnership for Hydrogen and Fuel Cells in the Economy (IPHE)
+  arrangement_type: multilateral
+  partners:
+  - IPHE members (29 countries and the European Commission)
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - au_dcceew
+  foreign_counterparts:
+  - IPHE Secretariat
+  - Member government energy ministries
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - hydrogen
+  description: Partnership of 29 member countries and the European Commission whose members work to strengthen international
+    cooperation and exchange knowledge and best practices to advance the deployment of hydrogen and fuel cell technologies.
+    IPHE maintains an Australia country page (updated May 2022) with hydrogen deployment data.
+  status_note: Australian membership is inferred from the existence of an Australia country page; the membership page does
+    not list members by name. Date of Australia's joining and IPHE's establishment (reported elsewhere as 2003) were not stated
+    on the pages read. Australian representative department not named; DCCEEW (energy portfolio) inferred.
+  provenance:
+    sources:
+    - source_id: iphe_membership
+      location: IPHE membership page (29 members and the European Commission; purpose)
+    - source_id: iphe_country_australia
+      location: IPHE Australia country page (updated May 2022)
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Membership count and purpose checked; Australian membership inferred from the country page, not from a member
+      list; lead department inferred.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-JPN-CRITMIN
+  name: Japan-Australia Critical Minerals Partnership (2022), elevated by the Joint Statement on Elevated Critical Minerals
+    Cooperation (2026)
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - critical_minerals_agreement
+  - export_finance
+  institution_ids:
+  - au_disr
+  - au_dfat
+  - au_efa
+  foreign_counterparts:
+  - Ministry of Economy, Trade and Industry (METI)
+  - JOGMEC
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2022-10-22'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - batteries
+  description: Critical Minerals Partnership signed on 22 Oct 2022 during Prime Minister Kishida's visit to Australia by Madeleine
+    King (Minister for Resources and Northern Australia) and Hirohide Hirai (METI Vice-Minister for International Affairs),
+    to establish a framework for secure critical minerals supply chains and promote information sharing and collaboration
+    on research, investment and commercial arrangements (no amounts). The 4 May 2026 Japan-Australia Joint Statement on Elevated
+    Critical Minerals Cooperation names six projects (Lynas rare earths, Alcoa gallium recovery, Magnium magnesium, Tivan
+    Speewah fluorite, RZ Resources Copi mineral sands, Ardea Kalgoorlie Nickel), states up to A$1.3 billion of Australian
+    support through the Critical Minerals Facility and Export Finance Australia (including non-binding Letters of Support)
+    and about A$370 million of JOGMEC investments and grants, and commits to information sharing on the Critical Minerals
+    Strategic Reserve.
+  status_note: Up to A$1.3 billion is a ceiling of intended support, partly non-binding; amounts committed per project not
+    checked.
+  history:
+  - date: '2026-05-04'
+    change: Elevated by joint statement with six-project list
+    source_id: au_worldjpn_jpn_aus_critmin_2026
+    location: Joint statement text
+  provenance:
+    sources:
+    - source_id: au_pm_jpn_critmin_2022
+      location: PM media release, 22 Oct 2022 (signatories and purpose)
+    - source_id: au_worldjpn_jpn_aus_critmin_2026
+      location: Joint Statement on Elevated Critical Minerals Cooperation, 4 May 2026 (reproduction)
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M2
+    - source_id: repo_partnership_policy_evidence
+      location: rows JPAU-02, JPAU-05
+    effective_date: '2022-10-22'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 2022 signing, signatories and purpose checked in the PM release (verifier, 2026-12-21; also on PM Transcripts
+      node 40239). The 2026 statement was read only in an academic reproduction of the Japanese MOFA text (World and Japan
+      database), so the record stays ai_extracted. DFAT participation is from the repository. legal_form joint_statement is
+      kept from the draft; search summaries of METI material describe the 2022 document as a signed, non-binding partnership
+      (an mou-type instrument), not checked.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-JPN-DECARB-TECH
+  name: Japan-Australia Partnership on Decarbonisation through Technology (and Energy and Resources Dialogue)
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - au_dcceew
+  foreign_counterparts:
+  - METI
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: 2021-06
+  sectors:
+  - hydrogen
+  - fossil
+  description: 'Repository: 2021 partnership on low-emissions technologies including clean hydrogen and ammonia, CCUS and
+    low-emission steel, alongside the Energy and Resources Dialogue and a 2026 joint statement on energy security. The flagship
+    Hydrogen Energy Supply Chain (HESC) commercial phase has stalled (repository).'
+  status_note: Signed by the then energy minister (DISER portfolio); current Australian lead assumed DCCEEW after the July
+    2022 machinery change. Date to month only.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M5
+    - source_id: repo_partnership_policy_evidence
+      location: rows JPAU-03, JPAU-06, JPAU-18
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Repository (IEA policy database lead); no Australian or Japanese primary text fetched.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-JPN-ECONSEC
+  name: Japan-Australia Joint Declaration on Economic Security Cooperation
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trusted_sourcing
+  - investment_screening
+  - critical_minerals_agreement
+  institution_ids:
+  - au_dfat
+  foreign_counterparts:
+  - Government of Japan
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-05-04'
+  sectors:
+  - critical_minerals
+  - advanced_manufacturing
+  description: 'Repository: commits both governments to consult on economic-security contingencies (coercion, export restrictions),
+    align policy through the Economic Security Dialogue and Ministerial Economic Dialogue (sixth held 19 May 2026), and coordinate
+    investment screening and defence-industry links. Referenced as the frame for the Oct 2026 Joint Strategic Financing MoC.'
+  status_note: Text not fetched in this session; Australian lead agency inferred (DFAT).
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M3
+    - source_id: repo_partnership_policy_evidence
+      location: rows JPAU-04, JPAU-07
+    - source_id: au_mof_jp_stratfin_moc_2026
+      location: preamble (reference to the Joint Declaration)
+    effective_date: '2026-05-04'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Repository only for content; existence corroborated by the MoC preamble.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-JPN-EPA
+  name: 'Agreement between Australia and Japan for an Economic Partnership (JAEPA): energy and mineral resources content'
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  institution_ids:
+  - au_dfat
+  - au_disr
+  foreign_counterparts:
+  - Government of Japan (Ministry of Foreign Affairs; Ministry of Economy, Trade and Industry)
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2014-07-08'
+  valid_from: '2015-01-15'
+  sectors:
+  - critical_minerals
+  - fossil
+  description: 'Signed at Canberra on 8 July 2014; entered into force on 15 January 2015 in accordance with Article 20 (UN
+    Treaty Series No. 53784, registered by Japan on 27 July 2016). Only energy and minerals content is recorded here: the
+    Agreement has a chapter on Energy and Mineral Resources (Chapter 8) with articles reported as including energy and mineral
+    resource regulatory measures (Article 8.6), cooperation (Article 8.7) and a Sub-Committee on Energy and Mineral Resources
+    (Article 8.8), and an annex listing energy and mineral resource goods (Annex 5).'
+  status_note: Chapter 8 article titles and Annex 5 are from search-result summaries of the MOFA and DFAT texts; mofa.go.jp
+    and dfat.gov.au returned 403 and the UNTS English text (vol. 3134) is a scanned image without text. Whether the Sub-Committee
+    meets, and which Australian department attends, was not checked; DFAT and DISR roles are inferred. The critical_minerals_agreement
+    function tag reflects the minerals chapter only.
+  provenance:
+    sources:
+    - source_id: un_unts_3135_jaepa
+      location: Vol. 3135, No. 53784 cover note (place and date of signature, entry into force 15 Jan 2015, Article 20)
+    - source_id: au_websearch_leads_r2_intl_2026_12_20
+      location: search summary of MOFA PDF 000044322 (Chapter 8 article titles, Annex 5)
+    effective_date: '2015-01-15'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Dates checked in the UNTS cover note. Chapter 8 content and Australian institutional roles not checked in
+      an official text read in this session; record stays ai_extracted.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-JPN-STRATFIN-MOC
+  name: Japan-Australia Joint Strategic Financing Memorandum of Cooperation
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - export_finance
+  - development_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - au_finance
+  - au_dfat
+  - au_efa
+  - au_arena
+  - au_dfat_aiffp
+  - au_nrfc
+  foreign_counterparts:
+  - Ministry of Finance, Ministry of Foreign Affairs and METI (participants)
+  - JBIC
+  - JICA
+  - JOGMEC
+  - NEXI
+  authority_ids:
+  - au_efic_act_1991
+  legal_form: mou
+  status: signed
+  signed_date: '2026-10-02'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  description: 'Signed at the Australian Embassy, Tokyo. The Government of Australia is represented by the Department of Finance
+    and DFAT; the ''strategic financing agencies'' listed are JBIC, JICA, JOGMEC, NEXI, Export Finance Australia, ARENA, the
+    AIFFP and the National Reconstruction Fund Corporation, plus others designated. Areas: the Japan-Australia Strategic Investment
+    Networking Forum, joint business outreach, use of Japan''s Overseas Economic Security Arrangement (OESA) Account at JBIC
+    and Australia''s National Interest Account administered by EFA, early joint discussion of co-investment projects, regular
+    meetings of policy and financing agencies, and information sharing. States it does not create legally binding rights or
+    obligations; continues until discontinued on six months'' notice.'
+  status_note: No amounts or project list. Joint transactions (e.g. EFA with JBIC on Rincon lithium) are from the repository
+    and not checked.
+  provenance:
+    sources:
+    - source_id: au_mof_jp_stratfin_moc_2026
+      location: 'MoC text: preamble and footnote 1; Areas of Cooperation 1-5; Status of Instrument; Term'
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M4
+    effective_date: '2026-10-02'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Participants, agencies, NIA link, status and term checked in the MoC text (Japanese MoF PDF, fetched 2026-12-20).
+      authority_ids gives the EFIC Act as the basis of the National Interest Account it refers to; the MoC creates no authority.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-KOR-CLEANTECH-CRITMIN
+  name: Australia-Republic of Korea Low and Zero Emissions Technology Partnership and critical minerals partnership (Comprehensive
+    Strategic Partnership, 2021)
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  institution_ids:
+  - au_disr
+  - au_dcceew
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2021-12-13'
+  sectors:
+  - critical_minerals
+  - hydrogen
+  description: 'Announced during the 2021 state visit (Comprehensive Strategic Partnership). Australia made an initial commitment
+    of A$50 million to the Low and Zero Emissions Technology Partnership, with Korea to match subject to its domestic processes,
+    aiming at up to A$100 million in total; initial focus on clean hydrogen and derivatives, low-emissions iron ore and steel,
+    and carbon capture and storage. A separate critical minerals partnership with agreed work plans complements it. Repository:
+    a Critical Minerals Working Group meets, with no published project list.'
+  status_note: The release names ministers (Taylor, Price), not agencies; in 2021 both portfolios sat in the then Department
+    of Industry, Science, Energy and Resources. Agency ids are the successor departments (DISR for minerals, DCCEEW for energy
+    technology) and are inferred. Whether Korea matched and what was spent not checked.
+  provenance:
+    sources:
+    - source_id: au_pmt_kor_2021
+      location: PM Transcripts release, 13 Dec 2021
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row KRAU-M2
+    effective_date: '2021-12-13'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Date, amounts and focus areas checked in the PM&C transcripts archive; agency assignment inferred, so record
+      kept ai_extracted.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-KOR-EFA-KEXIM
+  name: Export Finance Australia - Export-Import Bank of Korea Memorandum of Understanding (2023)
+  arrangement_type: institutional_mou
+  partners:
+  - KOR
+  international_functions:
+  - export_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - au_efa
+  foreign_counterparts:
+  - Export-Import Bank of Korea (KEXIM)
+  authority_ids:
+  - au_efic_act_1991
+  legal_form: mou
+  status: signed
+  signed_date: 2023-09
+  sectors:
+  - critical_minerals
+  description: 'MoU signed by EFA chief executive John Hopkins and KEXIM chairman and president Hee-Sung Yoon during the EFA
+    chief executive''s visit to Korea (EFA release of 7 Sep 2023), aimed at deeper organisational links and joint financings
+    in shared priority sectors: supply chain resilience, critical minerals and renewable energy. No amounts. Repository: visible
+    related uses are KEXIM''s US$150 million letter of interest for Arafura and Korean state-bank debt for the POSCO-Pilbara
+    plant; no project pipeline published.'
+  status_note: Exact signing day not stated (release dated 7 Sep 2023; recorded to month). Related transactions are from the
+    repository and not checked.
+  provenance:
+    sources:
+    - source_id: au_efa_kexim_mou_2023
+      location: EFA newsroom release, 7 Sep 2023 (whole release)
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row KRAU-M3
+    - source_id: repo_partnership_policy_evidence
+      location: rows KRAU-05, KRAU-12, KRAU-22
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Instrument, signatories, purpose and sectors checked in the EFA release (verifier, 2026-12-21); the MoU text
+      and the related transactions (repository) were not checked. Earlier draft drew on a secondary source and listed batteries
+      as a sector; the release names supply chain resilience, critical minerals and renewable energy.
+    effective_date: '2023-09-07'
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-MI
+  name: Mission Innovation (MI 1.0 from 2015; MI 2.0 from 2021)
+  arrangement_type: multilateral
+  partners:
+  - Mission Innovation members
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - au_dcceew
+  - au_arena
+  foreign_counterparts:
+  - Mission Innovation Secretariat
+  - Member government energy and innovation ministries
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - hydrogen
+  - research_testing
+  - advanced_manufacturing
+  description: Australia is a Mission Innovation member. Its MI member page names the Minister for Climate Change and Energy
+    and a DCCEEW branch head as representatives and links ARENA. Australia co-leads the Clean Hydrogen Mission and the Carbon
+    Dioxide Removal Mission, is a core member of the Green Powered Futures, Net-Zero Industries and Zero-Emission Shipping
+    Missions, sits on the Steering Committee, chairs the Technical Advisory Group and participates in Innovation Community
+    IC7 (affordable heating and cooling of buildings). Under MI 1.0 Australia reported a 2015 baseline of A$108 million (US$80
+    million) in clean energy R&D (excluding demonstration) and a 2020 doubling target of A$208 million (US$156 million), as
+    printed. Australia joined the launch of MI 2.0 in June 2021.
+  status_note: Amounts are MI reporting figures for public clean energy R&D, not appropriations; the A$208m doubling figure
+    is recorded as printed (it is not exactly double A$108m). No MI 2.0 funding commitment is listed. The 2015 launch (COP21,
+    Paris) was not checked on the pages read.
+  provenance:
+    sources:
+    - source_id: mi_member_australia
+      location: MI Australia member page (representatives, missions, MI 1.0 figures, MI 2.0 launch)
+    - source_id: mi_members_list
+      location: MI Our Members page (Australia listed)
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Membership, roles in missions and MI 1.0 figures checked on the MI website (member page). Page date not stated;
+      roles may have changed since publication. Verification re-read (2026-12-20) found that the same page also quotes the
+      Minister calling Australia a co-lead of the Clean Hydrogen and Net Zero Industries Mission, while its role list shows
+      Net-Zero Industries as core membership; both values kept, conflict flagged.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-PARIS
+  name: Paris Agreement and Australia's nationally determined contribution (reference of the Climate Change Act 2022 s 10
+    targets)
+  arrangement_type: multilateral
+  partners:
+  - Parties to the Paris Agreement
+  international_functions: []
+  institution_ids:
+  - au_dcceew
+  - au_cca
+  foreign_counterparts:
+  - UNFCCC secretariat
+  - Parties to the Paris Agreement
+  authority_ids:
+  - au_climate_change_act_2022
+  legal_form: treaty
+  status: in_force
+  signed_date: '2016-04-22'
+  valid_from: '2016-12-09'
+  sectors: []
+  description: Paris Agreement, done at Paris on 12 December 2015 ([2016] ATS 24 as cited in the Climate Change Act 2022).
+    Australia signed on 22 April 2016 and ratified on 9 November 2016; the Agreement entered into force generally on 4 November
+    2016. The Climate Change Act 2022 s 10(1) sets Australia's targets (43% below 2005 levels by 2030 as a point target and
+    a 2021-2030 emissions budget; net zero by 2050); s 10(2) requires s 10(1) to be interpreted consistently with the Paris
+    Agreement and Australia's nationally determined contribution; s 10(4) preserves Commonwealth executive power to prepare,
+    communicate or adjust an NDC under Article 4; s 10(5) requires a new NDC to represent a progression beyond the current
+    one. Section 5 defines "nationally determined contribution" by reference to Article 4. The Climate Change Authority advises
+    on targets for a new or adjusted NDC (s 15).
+  status_note: 'valid_from 2016-12-09 is derived, not read: Article 21(3) gives entry into force for a later-ratifying Party
+    on the thirtieth day after deposit, and 9 Nov 2016 + 30 days = 9 Dec 2016; the UN page read did not show Article 21(3)
+    or a per-Party entry-into-force date. NDC contents (2022 updated NDC; 2035 target) were not checked in this batch and
+    are not written into s 10. No international_functions value in the vocabulary fits a climate treaty; left empty. No sector
+    tag: economy-wide.'
+  provenance:
+    sources:
+    - source_id: un_untc_paris_status
+      location: 'UNTC status table, chapter XXVII-7-d (Australia: signature 22 Apr 2016, ratification 9 Nov 2016; entry into
+        force 4 Nov 2016)'
+    - source_id: au_act_cc_2022
+      location: 'Climate Change Act 2022 as made: s 5 (definitions of Paris Agreement and nationally determined contribution),
+        s 10(1)-(5)'
+    effective_date: '2016-11-09'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signature, ratification, general entry into force and the Act text checked. Entry into force for Australia
+      derived from Article 21(3) (not read in this session).
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-SCMA
+  name: Sustainable Critical Minerals Alliance
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - JPN
+  - GBR
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - au_disr
+  foreign_counterparts:
+  - Natural Resources Canada (lead proponent)
+  - Partner minerals and resources ministries
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2022-12-12'
+  sectors:
+  - critical_minerals
+  description: Launched on 12 December 2022 in Montreal at COP15 by Canada, Australia, France, Germany, Japan, the United
+    Kingdom and the United States. Members will voluntarily work toward environmentally sustainable, socially inclusive and
+    responsible mining, processing and recycling and responsible critical minerals supply chains, under headings on nature,
+    communities, climate (including net zero no later than 2050), ecosystem restoration, circular economy and corporate ethics
+    (sustainability reporting and supply-chain due diligence).
+  status_note: Voluntary alliance; legal_form framework because members committed to shared principles without treaty obligations.
+    Current activity not checked. Australian ministerial release (Minister for Resources, minister.industry.gov.au) timed
+    out; DISR lead is inferred from that release title. A Canadian 2024 Critical Minerals Strategy annual report reportedly
+    gives the launch as December 2020 and adds Sweden (search lead, not read); the 2022 NRCan release is used here and that
+    conflict is not flagged because the secondary report was not read.
+  provenance:
+    sources:
+    - source_id: ca_nrcan_scma_2022
+      location: NRCan news release, 12 Dec 2022 (members, date, place, six commitment areas, voluntary)
+    - source_id: au_disr_minres_scma_2022
+      location: Minister for Resources media release (title only seen in search results)
+    effective_date: '2022-12-12'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Membership, date and commitments checked in the NRCan release. Australian lead agency and signatory not checked.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-SEAIFF
+  name: Southeast Asia Investment Financing Facility (SEAIFF)
+  arrangement_type: plurilateral
+  partners:
+  - ASEAN members
+  - TLS
+  international_functions:
+  - development_finance
+  - export_finance
+  institution_ids:
+  - au_efa
+  - au_dfat
+  foreign_counterparts:
+  - Singapore Government (FAST-P investment)
+  - Project sponsors in Southeast Asia
+  authority_ids:
+  - au_efic_act_1991
+  legal_form: statutory_program
+  status: operating
+  signed_date: '2024-03-05'
+  sectors:
+  - capital_mobilization
+  - solar
+  description: 'A$2 billion facility announced 5 Mar 2024 at the ASEAN-Australia Special Summit, managed by Export Finance
+    Australia, offering loans, guarantees, equity and insurance for projects that boost Australian trade and investment in
+    Southeast Asia, focused on the clean energy transition and infrastructure; responds to ''Invested: Australia''s Southeast
+    Asia Economic Strategy to 2040''. On 3 Dec 2024 the Government approved a A$75 million (US$50 million) equity investment
+    in Singapore''s Financing Asia''s Transition Partnership (FAST-P). Program record AUS-SEA-IFF is held by another batch.'
+  status_note: A$2 billion is an announced facility size, not an appropriation; whether it sits in EFA's National Interest
+    Account was not stated in the pages read. Secondary sources give A$77 million for FAST-P (DFAT) versus A$75 million (EFA);
+    the EFA figure is kept.
+  provenance:
+    sources:
+    - source_id: au_pm_seaiff_2024
+      location: PM media release, 5 Mar 2024
+    - source_id: au_efa_seaiff_fastp_2024
+      location: EFA newsroom, 3 Dec 2024
+    effective_date: '2024-03-05'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Facility size, manager, instruments and FAST-P investment checked in PM and EFA releases; legal basis (EFIC
+      Act account) not checked.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-SGP-GEA
+  name: Singapore-Australia Green Economy Agreement
+  arrangement_type: bilateral
+  partners:
+  - SGP
+  international_functions:
+  - standards_cooperation
+  - trade_negotiation
+  - technology_partnership
+  institution_ids:
+  - au_dfat
+  foreign_counterparts:
+  - Singapore Ministry of Trade and Industry
+  - Singapore Ministry of Sustainability and the Environment
+  authority_ids: []
+  status: operating
+  signed_date: '2022-10-18'
+  sectors:
+  - hydrogen
+  - capital_mobilization
+  description: Signed at the 7th Singapore-Australia Leaders' Meeting, Canberra (Australian signatory reported as the Minister
+    for Trade and Tourism). Framework for cooperation on trade and investment in green goods and services (including non-tariff
+    barriers), business collaboration in green growth sectors, and harmonised standards and conformance; initial Australian
+    investment of A$19.6 million over four years.
+  status_note: 'legal_form omitted: the PM release calls it a ''bilateral agreement'' establishing a ''framework'' and does
+    not state binding status or entry into force; DFAT text returned 403. Implementation progress page exists on DFAT (Oct
+    2025, not read).'
+  provenance:
+    sources:
+    - source_id: au_pm_sgp_gea_2022
+      location: PM media release, 18 Oct 2022
+    - source_id: au_websearch_leads_2026_12_20
+      location: search summary naming signatories (Farrell, Gan Kim Yong)
+    effective_date: '2022-10-18'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Date, areas and A$19.6m checked in the PM release; signatories, legal status and DFAT lead not checked in
+      an official source.
+  as_of: '2026-12-20'
+- arrangement_id: AUS-ARR-TRI-INFRA
+  name: Trilateral Partnership for Infrastructure Investment in the Indo-Pacific (Australia, Japan, United States)
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - USA
+  international_functions:
+  - development_finance
+  - export_finance
+  institution_ids:
+  - au_dfat
+  - au_efa
+  foreign_counterparts:
+  - Japan Bank for International Cooperation (JBIC)
+  - US Overseas Private Investment Corporation (OPIC), succeeded by the US International Development Finance Corporation (DFC)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2018-11-12'
+  sectors:
+  - capital_mobilization
+  - industrial_infrastructure
+  - critical_minerals
+  description: Announced in Washington, D.C. on 30 July 2018. On 12 November 2018 DFAT and the Export Finance and Insurance
+    Corporation (Efic, now Export Finance Australia), JBIC and OPIC signed a Trilateral Memorandum of Understanding to operationalise
+    it; through the MOU the partners intend to mobilise and support private investment to deliver infrastructure projects
+    and enhance digital connectivity and energy infrastructure in the Indo-Pacific (joint statement of 17 Nov 2018). On 14
+    October 2022 JBIC, DFC, DFAT and EFA signed a new MOU building on the 2018 MOU; JBIC reports that it adds sectors including
+    telecommunications and ICT, ports, airports, financial services, critical minerals, resilient supply chains and pandemic
+    response to the infrastructure, energy and natural resources sectors of the 2018 MOU.
+  status_note: Status recorded as signed (2022 MOU); current activity, projects financed and the term of the 2022 MOU were
+    not checked. EFA's legal basis for its role (EFIC Act 1991, commercial or National Interest Account) is not stated in
+    the sources, so no authority is linked. Relationship to AIFFP (AUS-ARR-AIFFP) not established in the sources read.
+  history:
+  - date: '2018-07-30'
+    change: Partnership announced in Washington, D.C.
+    source_id: au_efa_tri_infra_2018
+    location: EFA newsroom release, 30 Jul 2018
+  - date: '2019-06-25'
+    change: Senior officials joint statement on implementation
+    source_id: au_efa_tri_infra_2019
+    location: EFA newsroom release, 25 Jun 2019
+  - date: '2022-10-14'
+    change: New MOU signed by JBIC, DFC, DFAT and EFA building on the 2018 MOU; sectors extended (incl. critical minerals)
+    source_id: jbic_tri_infra_mou_2022
+    location: JBIC press release, 17 Oct 2022
+  provenance:
+    sources:
+    - source_id: au_pm_tri_infra_2018
+      location: Joint statement, 17 Nov 2018, first and second paragraphs
+    - source_id: jbic_tri_infra_mou_2022
+      location: JBIC press release, 17 Oct 2022 (signatories, sectors)
+    - source_id: au_efa_tri_infra_2018
+      location: EFA release, 30 Jul 2018
+    effective_date: '2018-11-12'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: MOU signatories, dates and stated purposes checked in the 2018 joint statement (Australian embassy copy of
+      the PM media release), the EFA releases and the JBIC release. 2022 MOU text not read; sector list is as reported by
+      JBIC.
+  as_of: '2026-12-20'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership (MSP)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - KOR
+  - CAN
+  - DEU
+  - FRA
+  - GBR
+  - IND
+  - EUU
+  - other MSP members
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  institution_ids:
+  - au_dfat
+  foreign_counterparts:
+  - US Department of State (convenor)
+  - Partner foreign and resources ministries
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: '2022-06-14'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: Australia is a founding MSP partner (launched June 2022). The repository reports relaunch as FORGE at the 4
+    Feb 2026 Washington Critical Minerals Ministerial and a Korean chair to June 2026.
+  status_note: Australian lead department (DFAT and/or DISR Critical Minerals Office) not confirmed; relaunch not checked
+    against a primary source. Name aligned 2026-12-21 (h_registries) to the US Atlas record (was 'Minerals Security Partnership
+    (MSP), relaunched as the Forum on Resource Geostrategic Engagement (FORGE)'); no Australian source giving a different
+    official name was read.
+  history:
+  - date: '2026-02-04'
+    change: MSP relaunched as FORGE (reported)
+    source_id: repo_partnership_plurilateral_mechanisms
+    location: row CCRM-M1
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M1
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Repository only; Australian membership and lead agency not checked against an Australian source.
+  as_of: '2026-12-20'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (endorsed by Australia)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  - EUU
+  - IND
+  - KOR
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  institution_ids:
+  - au_pmc
+  foreign_counterparts:
+  - G7 leaders (Canadian presidency)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: G7 leaders' plan adopted at Kananaskis. Australia is not a G7 member; the statement welcomes 'the endorsement
+    of the G7 Critical Minerals Action Plan by the Leaders of Australia, India, and the Republic of Korea'.
+  status_note: Australia's participation in the Canada-led Critical Minerals Production Alliance rounds (repository) not checked.
+    Id reused from the US Atlas (not in the batch master list). Name aligned 2026-12-21 (h_registries) to the US Atlas record
+    (was 'G7 Critical Minerals Action Plan (endorsed by Australia)'); the name includes the Production Alliance as in the
+    US record, but Australian participation in the Alliance is not established here. Partners differ from the US record by
+    design, namely this record lists the G7 members including the USA plus IND and KOR, which the G7 statement names with
+    Australia as endorsing leaders; the US record lists G7 members and the EU only.
+  provenance:
+    sources:
+    - source_id: au_pm_ca_g7_cmap_2025
+      location: G7 statement, 17 Jun 2025 (closing paragraph on endorsements)
+    - source_id: au_g7rg_cmap_2025
+      location: G7 Research Group reproduction of the same statement
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Australian endorsement checked on the Prime Minister of Canada site; which Australian agency follows up is
+      not stated (PM&C recorded for the leader-level endorsement).
+  as_of: '2026-12-20'
+- arrangement_id: CCRM-M5
+  name: IEA Critical Minerals Security Programme
+  arrangement_type: multilateral
+  partners:
+  - IEA members
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - au_dcceew
+  - au_disr
+  foreign_counterparts:
+  - International Energy Agency Secretariat
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M5
+  description: IEA programme of voluntary cooperation on critical minerals security (market monitoring, emergency-response
+    exercises, diversification workshops and guidance to members establishing or expanding stockpiling systems). Search leads
+    from iea.org state it was first established at the 2022 IEA Ministerial and that ministers endorsed an expanded phase
+    at the 2026 IEA Ministerial in Paris (2026 Ministerial Declaration Supporting the IEA's Work on Critical Minerals Security).
+    Australia is an IEA member country.
+  status_note: 'Id reused from the US Atlas (same arrangement). iea.org returned 403 to both WebFetch and curl, so the 2022
+    establishment, the 2026 declaration and Australian participation in specific exercises were not checked. Australian institutions
+    are inferred: DCCEEW as the energy department that represents Australia at the IEA and DISR for critical minerals policy
+    (Critical Minerals Strategic Reserve). US record date of ministerial elevation is Feb 2026; the search lead gives the
+    2026 Ministerial without a day.'
+  provenance:
+    sources:
+    - source_id: us_atlas_arrangements
+      location: record CCRM-M5
+    - source_id: au_websearch_leads_r2_intl_2026_12_20
+      location: search summary of iea.org programme page and 2026 Ministerial Declaration
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: No IEA page could be fetched; facts from search summaries and the US Atlas record. Australian membership
+      of the IEA and lead agencies not checked in an official source.
+  as_of: '2026-12-20'
+- arrangement_id: CSOL-M1
+  name: Quad Clean Energy Supply Chains Initiative and Quad Clean Energy Supply Chain Diversification Program
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - IND
+  international_functions:
+  - trusted_sourcing
+  - development_finance
+  institution_ids:
+  - au_dcceew
+  - au_disr
+  foreign_counterparts:
+  - Quad partner governments (India, Japan and the United States may join projects as additional partners)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-05-20'
+  sectors:
+  - solar
+  - batteries
+  - hydrogen
+  bilateral_mechanism_id: CSOL-M1
+  description: 'Leaders'' initiative (Hiroshima, May 2023) with Clean Energy Supply Chain Principles. Australia funds the
+    Diversification Program: grants for joint Australian and Indo-Pacific R&D projects and feasibility studies in solar PV,
+    hydrogen electrolysers and batteries (raw material processing, component manufacture, assembly and recycling). The policy
+    department is DCCEEW (Renewable Energy Superpower Branch); the Business Grants Hub in DISR delivers it. Grants of A$100,000
+    to A$2.5 million covering up to 95% of eligible expenditure; Round 1 closed 10 Feb 2025. Repository: A$50 million program,
+    A$24.3 million to 12 projects in Oct 2025.'
+  status_note: Name kept, 2026-12-21 (h_registries). The US Atlas names this arrangement 'Quad Clean Energy Supply Chains
+    Initiative and Diversification Program'; the Australian program page (business.gov.au, re-fetched 2026-12-21) gives the
+    program's official name as 'Quad Clean Energy Supply Chain Diversification Program', so both names are noted and the Australian
+    program name is kept in this record. business.gov.au gives the per-grant range and states the grant is closed to applications;
+    the A$50 million program commitment and the round cap of up to A$25 million are stated in the information-session transcript
+    on the same page (verifier re-fetch 2026-12-21); the Oct 2025 awards are from the repository; legal basis (FF(SP) Regulations
+    item) not stated on the page.
+  provenance:
+    sources:
+    - source_id: au_bga_quad_diversification
+      location: business.gov.au program page (overview, eligibility, 'who delivers')
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CSOL-M1
+    - source_id: repo_partnership_policy_evidence
+      location: rows CSOL-34, CSOL-35, QUAD-13
+    effective_date: '2023-05-20'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Delivery arrangement, technologies, grant range, A$50m commitment and closed status checked on business.gov.au
+      (fetched 2026-12-20, re-fetched 2026-12-21); Round 1 awards and the 2023 leaders' initiative text not checked.
+  as_of: '2026-12-20'
+- arrangement_id: IA-IPEF-SUPPLY-CHAIN
+  name: Indo-Pacific Economic Framework for Prosperity Agreement Relating to Supply Chain Resilience
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - BRN
+  - FJI
+  - IND
+  - IDN
+  - JPN
+  - KOR
+  - MYS
+  - NZL
+  - PHL
+  - SGP
+  - THA
+  - VNM
+  international_functions:
+  - trusted_sourcing
+  - trade_negotiation
+  institution_ids:
+  - au_dfat
+  foreign_counterparts:
+  - IPEF partner trade and economy ministries
+  - US Department of Commerce (ITA) on the Supply Chain Council
+  authority_ids: []
+  legal_form: executive_agreement
+  status: unknown
+  signed_date: '2023-11-14'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - advanced_manufacturing
+  bilateral_mechanism_id: IA-IPEF-SUPPLY-CHAIN
+  description: Establishes an IPEF Supply Chain Council, a Supply Chain Crisis Response Network and a Labor Rights Advisory
+    Board. Signed 14 Nov 2023; entered into force 24 Feb 2024 for the first five parties (US Atlas, from an ITA Federal Register
+    notice). Australia is a signatory.
+  status_note: 'For Australia the agreement is a treaty requiring domestic treaty-making steps; the date it entered into force
+    for Australia and Australia''s representative on the Council were not checked (legal_form kept from the US record). Treated
+    as status unknown. Search leads (not checked, verifier 2026-12-21): Australia ratified on 12 Sep 2024 after review by
+    the Joint Standing Committee on Treaties; one summary gives Australia''s signature as 16 Nov 2023 (vs 14 Nov 2023 in the
+    US record). For Australia the instrument went through treaty processes, so legal_form treaty may be more apt; dfat.gov.au,
+    aph.gov.au and the NZ treaty database could not be reached.'
+  provenance:
+    sources:
+    - source_id: us_atlas_arrangements
+      location: 'record IA-IPEF-SUPPLY-CHAIN (provenance: ITA notice 89 FR 47537)'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Facts copied from the US Atlas record; no Australian treaty source (DFAT, ATS, JSCOT) fetched; DFAT lead
+      inferred.
+  as_of: '2026-12-20'
+- arrangement_id: QUAD-M3
+  name: Quad export credit agencies Memorandum of Cooperation (EXIM, EFA, ECGC, NEXI)
+  arrangement_type: institutional_mou
+  partners:
+  - USA
+  - IND
+  - JPN
+  international_functions:
+  - export_finance
+  institution_ids:
+  - au_efa
+  foreign_counterparts:
+  - Export-Import Bank of the United States
+  - ECGC Limited (India)
+  - Nippon Export and Investment Insurance (NEXI)
+  authority_ids:
+  - au_efic_act_1991
+  legal_form: mou
+  status: operating
+  signed_date: '2024-04-23'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: QUAD-M3
+  description: Signed in Oslo at the Berne Union Spring meetings; EFA signed through its Chief Risk Officer. The four ECAs
+    commit to cooperate on supply chain resilience, critical and emerging technologies, and climate, energy and infrastructure
+    (including renewable energy, low- to zero-carbon technologies, critical minerals and green financing), with an annual
+    meeting of agency heads and periodic officials' coordination.
+  status_note: Name aligned 2026-12-21 (h_registries) to the US Atlas order of agencies (was '(EFA, EXIM, ECGC, NEXI)'); no
+    Australian source giving a different official name was read. Repository reports a Quad ECA meeting in Tokyo on 18 Nov
+    2026 (not checked). No joint Australian transaction recorded under the MoC.
+  provenance:
+    sources:
+    - source_id: au_exim_quad_eca_moc_2024
+      location: EXIM joint statement, 23 Apr 2024 (signatories and commitments)
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row QUAD-M3
+    effective_date: '2024-04-23'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked against the EXIM release naming the EFA signatory (fetched 2026-12-20); no EFA-side publication read.
+      authority_ids records EFA's enabling Act as the basis of EFA's participation, not a power created by the MoC.
+  as_of: '2026-12-20'
+- arrangement_id: QUAD-M6
+  name: Quad Semiconductor Supply Chains Contingency Network Memorandum of Cooperation
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - IND
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - au_disr
+  foreign_counterparts:
+  - Quad partner governments
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-09-21'
+  sectors:
+  - semiconductors
+  bilateral_mechanism_id: QUAD-M6
+  description: 'Information-sharing contingency network on semiconductor supply-chain risks (Wilmington leaders'' summit).
+    Repository: in Oct 2026 the partners agreed to identify chip and AI-hardware chokepoints.'
+  status_note: Australian signatory department not confirmed; DISR is inferred from its semiconductor and supply-chain policy
+    role.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row QUAD-M6
+    - source_id: repo_partnership_policy_evidence
+      location: rows QUAD-19, QUAD-20
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Repository only; Australian signatory inferred.
+  as_of: '2026-12-20'
+- arrangement_id: QUAD-M7
+  name: Quad Critical Minerals Initiative (Jul 2025) and Quad Critical Minerals Initiative Framework (May 2026)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - IND
+  international_functions:
+  - critical_minerals_agreement
+  - investment_screening
+  - development_finance
+  institution_ids:
+  - au_dfat
+  foreign_counterparts:
+  - Foreign ministries of the United States, Japan and India
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2026-05-26'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: QUAD-M7
+  external_refs:
+  - QUAD-CRM-2026
+  description: 'Framework released at the New Delhi Quad Foreign Ministers'' Meeting with three pillars: investment and project
+    development (projects with a ''Quad nexus''), regulatory alignment (permitting, review of transactions that threaten national
+    security, geological mapping, responses to non-market practices) and recycling and recovery; partners intend to mobilise
+    up to US$20 billion of public and private support, including through export credit agencies and DFIs (repository).'
+  status_note: Initiative launched at the 1 Jul 2025 foreign ministers' meeting. Text uses 'intend'; repository records legal
+    status unknown.
+  provenance:
+    sources:
+    - source_id: repo_partnership_agreements
+      location: row QUAD-CRM-2026
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row QUAD-M7
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Framework text not fetched in this session; which Australian agencies (EFA, FIRB/Treasury, Geoscience Australia)
+      act under each pillar not established.
+  as_of: '2026-12-20'
+- arrangement_id: USAU-M2
+  name: United States-Australia Framework for Securing of Supply in the Mining and Processing of Critical Minerals and Rare
+    Earths
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - export_finance
+  institution_ids:
+  - au_disr
+  - au_efa
+  foreign_counterparts:
+  - US Secretary of Energy (co-lead, Supply Security Response Group)
+  - US Export-Import Bank
+  - US Department of Defense (styled Department of War)
+  - DoD Office of Strategic Capital
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2025-10-20'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  bilateral_mechanism_id: USAU-M2
+  external_refs:
+  - US-CRM-AUS-2025
+  description: 'Signed by the Prime Minister and the US President at the White House. Each country is to provide at least
+    US$1 billion toward a US$8.5 billion pipeline of priority critical minerals projects over six months. Australian side
+    as stated in the Prime Minister''s release: up to US$200 million in concessional equity finance for the Alcoa-Sojitz Gallium
+    Recovery Project (Wagerup, WA) with a right of offtake for the Australian Government, and a US$100 million equity investment
+    in Arafura''s Nolans project (NT). Establishes a US-Australia Critical Minerals Supply Security Response Group led by
+    the US Secretary of Energy and the Australian Minister for Resources. The framework text states it creates no legally
+    binding obligations (repository quote).'
+  status_note: The Prime Minister's release names only 'the Australian Government' as financier, not an agency; the EFA role
+    is from repository research (bilateral_mechanisms row USAU-M2; policy_evidence USAU-08, USAU-15, USAU-16) and is not checked.
+    Announced amounts are commitments of intent, not appropriations or executed agreements.
+  provenance:
+    sources:
+    - source_id: au_pm_us_cm_framework_2025
+      location: Prime Minister of Australia media release, 21 Oct 2025 (whole release)
+    - source_id: repo_partnership_agreements
+      location: row US-CRM-AUS-2025 (legal_status_note quote of framework text)
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USAU-M2
+    effective_date: '2025-10-20'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'Date harmonised 2026-12-21 (h_registries). signed_date 2025-10-20 is kept in this file as the Australian
+      Atlas date; it is the signing day at the White House in Washington (US Eastern time), which was 21 October 2025 in Australian
+      Eastern Daylight Time, the date of the Prime Minister''s release and of the US Atlas record (2025-10-21). The two dates
+      describe the same signing and differ only by time zone, so conflict was reset from conflict_flagged to none; the US
+      Atlas file was not edited. Signing, amounts, projects and Response Group leads checked against the Australian PM release
+      (fetched 2026-12-20); the framework text itself and EFA delivery were not checked, so the record stays ai_extracted.
+      Date conflict: the PM release is dated 21 Oct 2025 (Australian time) and the US Atlas records 2025-10-21; the repository
+      agreement row and the Atlas brief give 20 Oct 2025 (Washington signing day). Both kept: signed_date 2025-10-20, release
+      2025-10-21. Verifier re-fetch 2026-12-21: the release, dated Tuesday 21 October 2025, says the framework was signed
+      "today" at the White House and names no Australian agency or vehicle.'
+  as_of: '2026-12-20'
+- arrangement_id: USAU-M3
+  name: Australia-United States Climate, Critical Minerals and Clean Energy Transformation Compact
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  institution_ids:
+  - au_dcceew
+  - au_disr
+  foreign_counterparts:
+  - US National Security Council (co-lead of forum and taskforce)
+  - US Secretary of Energy (ministerial dialogue)
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2023-05-20'
+  sectors:
+  - critical_minerals
+  - batteries
+  - hydrogen
+  bilateral_mechanism_id: USAU-M3
+  description: 'Leaders'' joint statement making climate and clean energy a third pillar of the alliance. Establishes a dedicated
+    forum on Clean Energy Industrial Transformation (Australian lead: Department of Climate Change, Energy, the Environment
+    and Water, with the US National Security Council), a ministerial-level Australia-United States Taskforce on Critical Minerals
+    reporting to leaders (Australian lead: Department of Industry, Science and Resources, co-led with the US NSC), and a ministerial
+    dialogue between Australia''s Minister for Climate Change and Energy and the US Secretary of Energy. Refers to the Inflation
+    Reduction Act and the Powering Australia Plan. No amounts.'
+  status_note: An action plan was due by end 2023; whether it was published and whether the forum and taskforce still meet
+    after the Oct 2025 framework was not checked. No formal termination found.
+  provenance:
+    sources:
+    - source_id: au_pm_us_compact_2023
+      location: Prime Minister of Australia joint statement, 20 May 2023 (sections on the forum, taskforce and dialogue)
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USAU-M3
+    effective_date: '2023-05-20'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bodies, Australian lead departments and date checked in the PM release; current activity not checked.
+  as_of: '2026-12-20'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - ARG
+  - CAN
+  - EUU
+  - FRA
+  - DEU
+  - IND
+  - ITA
+  - JPN
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - au_dfat
+  foreign_counterparts:
+  - Office of the US Trade Representative (convenor)
+  - Trade ministers of the other signatory economies
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: Australia is one of 14 economies that signed, on the margins of the OECD Trade Committee, a statement committing
+    to work in dedicated sectoral platforms on structural excess capacity. Sector list (autos/EVs, batteries, chemicals, foundational
+    semiconductors, solar) is from the repository.
+  status_note: Australian signatory assumed to be the Minister for Trade and Tourism (DFAT portfolio); not checked. Statement
+    of intent; no finance or binding commitments.
+  provenance:
+    sources:
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USAU-M7
+    - source_id: repo_partnership_policy_evidence
+      location: row USAU-25
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-20'
+    geography: Australia and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Facts copied from the US Atlas record and repository; no Australian source fetched; Australian lead agency
+      inferred.
+  as_of: '2026-12-20'

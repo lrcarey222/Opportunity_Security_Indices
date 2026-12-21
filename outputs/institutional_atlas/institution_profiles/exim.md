@@ -10,7 +10,7 @@ Independent agency and export credit agency chartered by the Export-Import Bank 
 | Authority | Title | Citation | Relation | Legal status | Verification |
 |---|---|---|---|---|---|
 | exim_act_1945 | Export-Import Bank Act of 1945 | 12 U.S.C. 635 et seq. | decision_maker | in_force_phasing_out | source_checked |
-| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund |  | delegated_implementer | in_force | source_checked |
+| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund | P.L. 117-167 div. A sec. 102(c) | delegated_implementer | in_force | source_checked |
 
 ## Organization and governance
 - **Structure.** Board of Directors chaired by the Bank President; Secretary of Commerce and USTR are ex officio non-voting members per CRS; staff may approve transactions below $25 million.

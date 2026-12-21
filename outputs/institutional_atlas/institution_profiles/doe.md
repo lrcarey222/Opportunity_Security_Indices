@@ -17,7 +17,7 @@ Executive department established by the Department of Energy Organization Act (4
 | dpa_title_i | Defense Production Act of 1950 Title I: priorities and allocations | 50 U.S.C. 4511-4518 | delegated_implementer | in_force_amended | source_checked |
 | dpa_title_iii | Defense Production Act of 1950 Title III: expansion of productive capacity and supply | 50 U.S.C. 4531-4534 (principally 4533) | delegated_implementer | in_force_amended | source_checked |
 | dpa_title_vii | Defense Production Act of 1950 Title VII: general provisions (incl. voluntary agreements, definitions, sunset) | 50 U.S.C. 4551-4568 | delegated_implementer | in_force_amended | source_checked |
-| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act |  | delegated_implementer | expired | ai_extracted |
+| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | P.L. 117-169 sec. 30001 (uncodified) | delegated_implementer | expired | ai_extracted |
 | arpa_e_42usc16538 | Advanced Research Projects Agency-Energy (America COMPETES Act sec. 5012) | 42 U.S.C. 16538 | decision_maker | in_force | ai_extracted |
 | irc_48c | Qualifying advanced energy project credit | 26 U.S.C. 48C | consulted_party | in_force_amended | source_checked |
 | irc_48 | Energy credit (energy investment tax credit) | 26 U.S.C. 48 | consulted_party | in_force_phasing_out | source_checked |

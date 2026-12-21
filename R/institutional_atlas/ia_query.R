@@ -59,11 +59,11 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       tr <- unique(c(cells$program_id, nodes$program_id[grepl("transformer|goes|electrical-steel", nodes$node_id %||% "", ignore.case = TRUE)]))
       pa <- comp$xw$program_authority[comp$xw$program_authority$program_id %in% tr, ]
       if (!nrow(pa)) return(data.frame())
-      a <- comp$registries$authorities[c("authority_id", "title", "usc_citation", "legal_status", "authority_type")]
+      a <- comp$registries$authorities[c("authority_id", "title", "citation", "legal_status", "authority_type")]
       bas <- unique(cells[c("program_id", "basis")])
       m <- merge(merge(pa[c("program_id", "authority_id")], a, by = "authority_id", all.x = TRUE), bas, by = "program_id", all.x = TRUE)
       do.call(rbind, lapply(split(m, m$authority_id), function(d) data.frame(
-        authority_id = d$authority_id[1], title = d$title[1], usc_citation = d$usc_citation[1], legal_status = d$legal_status[1],
+        authority_id = d$authority_id[1], title = d$title[1], citation = d$citation[1], legal_status = d$legal_status[1],
         authority_type = d$authority_type[1], programs = ia_collapse(d$program_id), bases = ia_collapse(d$basis), stringsAsFactors = FALSE)))
     },
     ev_demand_side = {
@@ -111,13 +111,13 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       act <- P$program_id[P$implementation_status %in% c("active", "closed_to_new_awards", "funded_not_launched")]
       f <- fiscal[fiscal$program_id %in% act & !fiscal$shared, ]
       approp <- comp$registry_funding
-      ap <- if (!is.null(approp) && nrow(approp)) ia_agg(amount_usd ~ program_id, data = approp[approp$fiscal_measure == "appropriated" & !is.na(approp$amount_usd), ], FUN = sum) else data.frame(program_id = character(), amount_usd = numeric())
+      ap <- if (!is.null(approp) && nrow(approp)) ia_agg(amount ~ program_id, data = approp[approp$fiscal_measure == "appropriated" & !is.na(approp$amount), ], FUN = sum) else data.frame(program_id = character(), amount = numeric())
       names(ap)[2] <- "appropriated_registry_usd"
-      ob <- if (nrow(f)) ia_agg(amount_usd ~ program_id + fiscal_measure, data = f[f$fiscal_measure %in% c("obligated", "outlaid"), ], FUN = sum) else NULL
+      ob <- if (nrow(f)) ia_agg(amount ~ program_id + fiscal_measure, data = f[f$fiscal_measure %in% c("obligated", "outlaid"), ], FUN = sum) else NULL
       ob_w <- if (!is.null(ob) && nrow(ob)) stats::reshape(ob, idvar = "program_id", timevar = "fiscal_measure", direction = "wide") else data.frame(program_id = character())
       m <- merge(ap, ob_w, by = "program_id", all.x = TRUE)
-      for (c in c("amount_usd.obligated", "amount_usd.outlaid")) if (!c %in% names(m)) m[[c]] <- NA_real_
-      m$outlay_to_appropriation <- round(m$amount_usd.outlaid / m$appropriated_registry_usd, 3)
+      for (c in c("amount.obligated", "amount.outlaid")) if (!c %in% names(m)) m[[c]] <- NA_real_
+      m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
       m$note <- "Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"
       m[order(m$outlay_to_appropriation), ]
     },
