@@ -86,7 +86,7 @@ The six Delivery & discipline dimensions follow the Evidence Base: payment for m
 while sourcing and need conditions do not, and conditions bind only when enforced and durable (claim C11);
 administrative capacity constrains feasible design and political durability is a separate constraint (C12); review and
 exit are argued, not tested (Instrument Effectiveness Review section 3), so they keep the sibling weight and are not
-weighted up. The 0.9.0 bundle sub-score (observed on 7 of 706 records) is replaced by the cell-level coherence
+weighted up. The 0.9.0 bundle sub-score (observed on 7 of 709 records) is replaced by the cell-level coherence
 assessment (section 8b). Enforcement is a new evidence field, unknown until recorded, so it moves no current score.
 
 **Binding-constraint fit** is the most important sub-score. For the cell's need vector *w* and an instrument

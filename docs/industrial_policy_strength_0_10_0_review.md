@@ -29,12 +29,12 @@ with its basis. Section 6 compares the two methodologies on all 19 country sets.
 | Instrument x constraint fit | 106 of 832 pairs rated (0-3); unrated = unknown | 6 accepted, 96 draft, 4 proposed |
 | Instrument x maturity, x position, x stage fit | 32 x 6, 32 x 5, 32 x 6, complete | Maturity 3 accepted / 29 draft; position all proposed; stage 1 accepted |
 | Sequencing | 5 before/after rules (handbook B.2; GABRIEL "prove before scale"); flags only | Expert priors |
-| Delivery evidence actually observed | Of 706 records: bundle design 7, monitoring 12, additionality 4, durability 57, conditionality 70, implementation capacity 74, exit logic 93, reversal risk 100 | Most Delivery sub-scores are unknown, so they drop out of the observed maximum |
+| Delivery evidence actually observed | Of 709 records: bundle design 7, monitoring 12, additionality 4, durability 57, conditionality 70, implementation capacity 74, exit logic 96, reversal risk 100 | Most Delivery sub-scores are unknown, so they drop out of the observed maximum |
 | Support intensity, policy gap, competitiveness gap | Reported beside strength | Expert judgement (normative levels) |
 
 Two audit findings matter for everything that follows:
 
-1. **Delivery scores rest on very little evidence.** Bundle design is observed on 7 of 706 records and monitoring on
+1. **Delivery scores rest on very little evidence.** Bundle design is observed on 7 of 709 records and monitoring on
    12. Restructuring Delivery therefore changes what the module can say once the evidence is collected. It moves
    current scores only where those fields are observed.
 2. **Maturity enters the score three times.** In 0.9.0 an instrument's maturity (or position) fit is a Fit sub-score
@@ -130,6 +130,12 @@ and unknown until recorded.
 Run on 2026-12-13/14 with `scripts/61_compare_ips_methodologies.R`: the 0.9.0 baseline is a fresh scripts/44 run of
 main (dea51163) on all 19 sets; the 0.10.0 runs use the same records, contexts and AIB need table. 1,254 cells, 663 with
 policy records. Variants switch the 0.10.0 elements on one at a time, so each change is measured on its own.
+
+Re-run on 2026-12-21 after merging main (21f2b7b6, GTA NIPO January 2027 extract, #439) against a fresh 0.9.0 run on
+the same records: every cell score, country mean and rank below is unchanged. The one new record (EU-HYBRID-SAFEGUARD,
+in the DEU, FRA and ITA sets) shares the trade-remedy mechanism with EU-BEV-CVD on EV Assembly, so it adds evidence but
+no coverage. It adds three records with observed exit logic (section 1.1) and moves the evidence-layer shares in
+section 6.3 by less than 0.1 points.
 
 ### 6.1 Country means
 
