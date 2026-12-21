@@ -600,3 +600,8 @@
 2026-12-17T09:21:16	oecd_stan	wrote 858834 observations to oecd_stan.csv.gz
 2026-12-17T09:22:12	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
 2026-12-17T09:22:12	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-21T14:03:39	census_trade_hs	validated 690707 observations, 0 issues
+2026-12-21T14:04:07	census_trade_hs	wrote 690707 observations to census_trade_hs.csv.gz
+2026-12-21T14:09:15	census_trade_naics	validated 265107 observations, 0 issues
+2026-12-21T14:09:38	census_trade_naics	wrote 265107 observations to census_trade_naics.csv.gz
+2026-12-21T14:09:38	census_trade_hs	fetch_trade.R finished steps: hs,naics

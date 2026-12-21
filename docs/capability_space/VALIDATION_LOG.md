@@ -20,6 +20,14 @@ Spot checks of module observations against independently published figures, made
 | 14 | `oecd_stan` | USA value added, ISIC C29, 2017 and 2022 (current USD) | $147.7bn; $154.3bn | Module `bea_gdp_by_industry` 3361MV: $159.1bn; $166.6bn | documented difference: STAN is about 7% lower in both years, and 2017–2022 growth agrees (+4.5% vs +4.7%). The gap is in compensation (−$6.5bn in 2017) and gross operating surplus (−$4.5bn); net production taxes differ by only $0.4bn, so valuation is not the explanation. This fits the C29 vs NAICS 3361–3363 boundary (`concordances/isic4_naics_stan.csv`) and the OECD's earlier national-accounts vintage. Use STAN for cross-country ratios and BEA for US levels |
 | 15 | `oecd_stan` | Korea, manufacturing (C) value added and employment, 2022 | KRW 616tn; 4.50M persons | Order of magnitude against Korea's GDP (manufacturing about a quarter) | plausibility only: no independent KOSIS figure checked (KOSIS not acquired) |
 
+## 2026-12-21: Census country concordance
+
+`data/capability_space/concordances/trade_census_cty_iso3.csv` had the literal string `NA` as the ISO3 code for 29 territories that the World Bank WDI list used for matching omits. They included Taiwan (5830), Kosovo, Gaza and the West Bank, and the French overseas departments. Their Census trade rows were dropped as missing, so Taiwan never appeared as a US trade partner (found by the grid-pilot work, where Taiwan showed 0% of US imports).
+
+ISO3 codes now come from ISO2 via `countrycode`, with Kosovo as XKX and Gaza and the West Bank as PSE. Namibia's ISO2 is "NA" and is correctly kept as NAM. The trade observations were rebuilt from the 2026-12-18 cache with no new API calls. Check: Taiwan now has 7,512 HS6 rows (US general imports of 850440 static converters from Taiwan: $1.48bn in 2025), and no HS or NAICS observation has a missing partner.
+
+The auto pilot's diagnostics are unaffected: G1 and G2 use Census world totals, so these territories sat in the "Other" residual. No diagnostic reads the partner-level shares or HHI that were affected.
+
 ## Structural validation (every build)
 
 `scripts/66_build_capability_space.R` validates each table against `config/capability_space/schema.yml` (types, required fields, vocabularies, foreign keys, primary keys) and checks every observation file for mixed units within an indicator, status/value agreement (a `reported` cell must have a value; a suppressed cell must not), period format, implausible negatives and unregistered indicators. Build of 2026-12-16: 0 errors, 5 warnings (see `COVERAGE_AND_QUALITY.md`).
