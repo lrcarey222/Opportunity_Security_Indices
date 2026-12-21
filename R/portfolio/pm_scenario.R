@@ -209,7 +209,7 @@ pm_profile <- function(r, t, sc, k = 1) {
     investment = pm_num0(r$investment) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
     investment_private = pm_num0(r$investment_private) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
     afford_pv = pm_num0(r$afford_pv) * mult,
-    competitive = r$gross_capacity * addl * pm_num0(r$competitive_share) * lm * decay * sgn,
+    competitive = r$gross_capacity * addl * (if (isTRUE(!is.na(r$competitive_by_tranche) & nzchar(r$competitive_by_tranche))) pm_tranche_mult(r$competitive_by_tranche, k) else pm_num0(r$competitive_share)) * lm * decay * sgn,
     partner_benefit = pm_num0(r$partner_benefit_pv) * decay,
     partner_fiscal = pm_num0(r$partner_fiscal_pv) * decay,
     active = years >= t & years < t + max(1, L) + life,

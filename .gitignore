@@ -83,3 +83,6 @@ paper/notes/
 qc/private/
 **/review_submissions/
 outputs/portfolio/pilot_us/battery_chain/research/_work/
+
+# portfolio long-run checkpoints (scripts/63, 64, 65)
+outputs/portfolio/pilot_us/battery_chain/_runs/

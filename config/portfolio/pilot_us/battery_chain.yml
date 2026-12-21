@@ -4,15 +4,19 @@
 # Units in the model: kt/yr (materials), GWh/yr (cells), US$m. Plant configs: t/yr or GWh/yr and US$ per t or per GWh.
 # Research notes behind every number: outputs/portfolio/pilot_us/battery_chain/research/*.md (each with a Verification section).
 
-# ---- driver: US cell demand in two segments (IEA GEVO 2026 STEPS US cell output 340 GWh 2030 / 410 GWh 2035 includes
-# stationary storage [D/J], Annex C p.271; storage from SEIA/Benchmark, Wood Mackenzie and BNEF [D/J]; research/pcam_lfp.md)
+# ---- driver: US cell demand in two segments. EV = cells for US-ASSEMBLED EVs incl. exports (user decision 2026-12-18; imported
+# EVs bring their own packs): GWh = [LDV sales x EV share x (1 - import share) + exports] x kWh, BEV and PHEV, + MHDV (research/ev_demand_basis.md).
+# Central 2030: 15.8M x (12.5% BEV x 0.75 + 125k exports) x 85 kWh + PHEV + MHDV 8 = 150; 2035: 16.0M x 20% BEV x 0.72 + 200k exports at
+# 80 kWh + PHEV + MHDV 15 = 230 (EIA AEO2026 Table 38, BNEF EVO 2026, IEA GEVO 2026 STEPS; BEV import share 32% in 2025, ~24% Jan-Sep 2026,
+# Comtrade). `export` = central with the high case's export opportunity (BEV exports 300k / 500k). Before the rebase (US sales basis):
+# 160/220/300/450 (2030), 200/270/380/1200 (2035). Storage: SEIA/Benchmark, Wood Mackenzie and BNEF [D/J]; research/data_gaps_2026_12.md.
 segments:
-  ev:      {gwh: {"2030": {low: 160, central: 220, high: 300, net_zero: 450}, "2035": {low: 200, central: 270, high: 380, net_zero: 1200}},
-            lfp_share: {"2030": {default: 0.20, net_zero: 0.30}, "2035": {default: 0.30, net_zero: 0.45}}}   # LFP share [J] (0.10-0.35; net zero 0.15-0.60)
-  storage: {gwh: {"2030": {low: 90,  central: 120, high: 150, net_zero: 160}, "2035": {low: 100, central: 140, high: 200, net_zero: 230}}, lfp_share: {"2030": 0.95, "2035": 0.95}}   # [S/J] LFP >90% of storage
-# net_zero [D/J] (research/net_zero_demand.md): a delayed-start US path consistent with net zero by 2050. EV 2030 = 15.5 M LDV x 40% EV x 69 kWh
-# + MHDV ~40 GWh; EV 2035 = 95% LDV EV x 72 kWh + MHDV ~120 GWh (IEA GEVO 2026 global NZE ~9 TWh in 2035 x 12-15% US share = 1.1-1.35 TWh;
-# 2035 Report >1.3 TWh). Storage ~40 GW x 4 h (2030), ~50 GW x 4.5 h (2035), within NREL 100%-clean-by-2035 install rates. Ranges: EV 300-700 /
+  ev:      {gwh: {"2030": {low: 65, central: 150, high: 270, net_zero: 370, export: 165}, "2035": {low: 75, central: 230, high: 460, net_zero: 810, export: 257}},
+            lfp_share: {"2030": {default: 0.15, net_zero: 0.30}, "2035": {default: 0.30, net_zero: 0.45}}}   # LFP share [D/J] 2030 0.15 (0.08-0.25: Ford Marshall ~20 GWh, Spring Hill LFP to ESS), 2035 0.30 (0.15-0.45); net zero 0.15-0.60 (research/data_gaps_2026_12.md)
+  storage: {gwh: {"2030": {low: 95,  central: 130, high: 165, net_zero: 160, export: 130}, "2035": {low: 100, central: 150, high: 220, net_zero: 230, export: 150}}, lfp_share: {"2030": 0.95, "2035": 0.92}}   # [S/D/J] 2030 SEIA/Benchmark ESMO Q4 2026 >129 GWh; 2035 ~37 GW x 4 h (BNEF Oct 2026); LFP 0.95 / 0.92 (sodium-ion entry) (research/data_gaps_2026_12.md)
+# net_zero [D/J] (research/net_zero_demand.md, rebased in research/ev_demand_basis.md): a delayed-start US path consistent with net zero by 2050.
+# EV 2030 = 15.8M LDV x 40% EV, BEV import share 30%, + MHDV 40 GWh = 370; 2035 = 95% EV, imports converge toward the ~38-45% all-LDV import
+# share, + MHDV 120 GWh = 810 (sales basis was 450 / 1,200; IEA GEVO 2026 global NZE ~9 TWh in 2035 x 12-15% US share = 1.1-1.35 TWh). Storage ~40 GW x 4 h (2030), ~50 GW x 4.5 h (2035), within NREL 100%-clean-by-2035 install rates. Ranges: EV 300-700 /
 # 900-1,400; storage 120-200 / 150-350. No US-specific net-zero battery GWh source exists; global scaling and 2020-22 US pathways.
 
 # ---- intensities (BatPaC 6.0 designs incl. yields 0.941 x 0.95 = 1.119; research/pcam_lfp.md)
@@ -56,11 +60,11 @@ baseline:
   central:
     lithium:   {dom: {"2030": 80,  "2035": 122.6}, par: {"2030": 16, "2035": 16}}   # [D] kt LCE; partner = 2024 US imports Chile/Argentina, <0.1 kt from China
     pcam:      {dom: {"2030": 0,   "2035": 1.0}, par: {"2030": 85, "2035": 110}}  # [D] dom; [J] partner = non-China pCAM inside US-bound CAM (KOR ~40, JPN ~45)
-    cam_nmc:   {dom: {"2030": 73.9, "2035": 96.2}, par: {"2030": 140, "2035": 170}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
+    cam_nmc:   {dom: {"2030": 73.9, "2035": 96.2}, par: {"2030": 136, "2035": 166}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
     cam_lfp:   {dom: {"2030": 8.8, "2035": 10.5}, par: {"2030": 65, "2035": 100}}   # [D] dom; [J] partner = Korean LFP CAM ~50% to US
-    graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 73.8, "2035": 73.8}} # [D] dom; [D] partner = 2024 non-China imports
-    cells_nmc: {dom_share: 0.90, par_share: 0.05, pipeline_dom: {"2030": 224, "2035": 246.6}}   # [D/J] pipeline trusted NMC output 224 GWh exceeds the 182 GWh NMC demand; capped at 90%
-    cells_lfp: {dom: {"2030": 92.9, "2035": 102.2}, par: {"2030": 5, "2035": 5}}   # [D] dom (Chinese-licensed lines at 0.5); [J] partner
+    graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 84.3, "2035": 84.3}} # [D] dom; [D] partner = 2024 non-China imports
+    cells_nmc: {dom_share: 0.90, par_share: 0.06, pipeline_dom: {"2030": 224, "2035": 246.6}}   # [D/J] pipeline trusted NMC output 224 GWh far exceeds NMC demand (128 GWh 2030 / 173 GWh 2035 on the US-assembled basis); capped at 90%
+    cells_lfp: {dom: {"2030": 92.9, "2035": 102.2}, par: {"2030": 7.2, "2035": 7.2}}   # [D] dom (Chinese-licensed lines at 0.5); [J] partner
   slip:
     lithium:   {dom: {"2030": 28,  "2035": 60.3}}
     pcam:      {dom: {"2030": 0,   "2035": 0}}
@@ -143,6 +147,24 @@ plants:
     cost_of_equity: 0.13
     loan_tenor: 15
     external_benefit_per_unit: 0
+  cells_nmc_us:
+    label: "US NMC/NCA EV cell plant (25 GWh)"
+    capacity: 25           # GWh/yr [J]
+    capex: 3.0e+9          # [D] $120m/GWh (written as a float: 3000000000 overflows YAML int -> NA) (80-150): Panasonic De Soto $125m (2025), HL-GA $143m (2023); Ultium 2021 ~$52m is pre-inflation
+    build_years: 3         # [D] Lordstown ~2, De Soto 2.7, HL-GA slipped to 2026
+    life: 15
+    utilization: 0.70      # [D/J] LGES 57%, SK On 36% (2026) fleet; committed-offtake plant better
+    var_cost: 70000000     # [D/J] $70/kWh ex-capex: materials ~$57 (NMC CAM ~$40), labour ~$5, energy/scrap ~$8
+    fixed_opex: 60000000   # [J] 2% of capex
+    price: 90000000        # [D] untariffed US market price (plant prices exclude US duties): Korean NCx $93-100 (SNE 2026-04, 2025 prices) + freight, 90% weight, and Chinese ex-works ~$70, 10% (trade.price_setting_share.cells_nmc)
+    price_cv: 0.20         # [J] metal-indexed contracts
+    tax_rate: 0.25
+    dep_years: 10
+    debt_share: 0.5
+    cost_of_debt: 0.08
+    cost_of_equity: 0.13
+    loan_tenor: 12
+    external_benefit_per_unit: 0
   cells_lfp_us:
     label: "US LFP storage cell plant (10 GWh)"
     capacity: 10           # GWh/yr
@@ -197,6 +219,7 @@ programmes:   # CfD programmes (strike at 90% investment probability), domestic 
   CAMN_DOM_CFD: {plant: cathode_us,     capability: US_CAM_NMC,  pol: loan_eam,   cf: counterfactual_eam,   kind: materials, max_plants: 10, unit_div: 1000}
   CAML_DOM_CFD: {plant: cathode_lfp_us, capability: US_CAM_LFP,  pol: loan_eam,   cf: counterfactual_eam,   kind: materials, max_plants: 12, unit_div: 1000}
   CELLL_DOM_CFD: {plant: cells_lfp_us,  capability: US_CELLS_LFP, pol: loan_cells, cf: counterfactual_cells, kind: cells,     max_plants: 10, unit_div: 1}
+  CELLN_DOM_CFD: {plant: cells_nmc_us,  capability: US_CELLS_NMC, pol: loan_cells, cf: counterfactual_cells, kind: cells,     max_plants: 6,  unit_div: 1}   # scenario lever: pipeline exceeds central NMC demand
 
 allied:       # [J] unless stated
   LI_ALLY_OFFTAKE:    {capability: US_LI_CHEM, cap: 30, tranche: 10, premium_per_unit: 1000, partner: CHL, label: "Lithium chemicals offtake (Chile/Argentina, trusted owners), first 30 kt"}
@@ -224,6 +247,7 @@ outcomes:
   # direct operating jobs per unit of nameplate capacity (per GWh/yr or per kt/yr), applied to expected plants (x p_invest x
   # additionality) and a realisation factor for announced vs actual hiring [J]. US plants only; allied plants, offtake and stockpiles 0.
   jobs_per_unit:
+    US_CELLS_NMC: 60     # [D] ICCT 2024 cells-only 50; Panasonic De Soto 125, Spring Hill ~24 per GWh (range 30-125; research/data_gaps_2026_12.md)
     US_CELLS_LFP: 60     # [D/J] Ford Marshall 85, LGES Holland ~60, Gotion ~65, ONE 106 per GWh (announced, mostly cells+packs); ICCT cells-only 50 (range 40-105)
     US_CAM_LFP: 6        # [S/D] ICL St Louis ~150 FTE / 30 kt (DOE EA-2229) = 5.0; ICCT component average ~7 (range 4.5-12)
     US_CAM_NMC: 7.2      # [D] Ultium CAM 200/30 kt; LG Chem Clarksville, EcoPro Becancour (snippets) (range 6-14)
@@ -235,6 +259,7 @@ outcomes:
   construction_job_years_per_usd_m: 2.0   # [D/J] direct construction job-years per $m capex (EPI/BLS ERM; range 0.8-3.5)
   # production-location emissions: China minus US cradle-to-gate, own step only, average of 2030 and 2035 grids (kt CO2e per unit-year)
   production_delta_kt_per_unit:
+    US_CELLS_NMC: 1.3    # [J] cell-step delta assumed equal to LFP (drying and formation energy per kWh are similar); added 2026-12-18 with the NMC cell option
     US_CELLS_LFP: 1.3    # [D] 1.6 (2030) / 1.0 (2035) kg/kWh = kt/GWh (range 0.2-6.5); CATL green-power claims would make it negative (market basis)
     US_CAM_LFP: 0.38     # [D] 0.44 / 0.32 t/t on the US-average grid; a plant on the Missouri grid is -0.40 (dirtier than China)
     US_CAM_NMC: 0.36     # [D] 0.48 / 0.24 t/t (range 0.15-1.0)
@@ -244,9 +269,9 @@ outcomes:
     GRA_SYN: 3.4         # [D] average of 3.5 (2030, checker-corrected from 4.4) and 3.3 (2035); graphitisation 13-14 kWh/kg (range 1.5-9)
   # deployment kept going in a cutoff (transition potential): lifetime avoided Mt CO2e per GWh of cells deployed, and the forgone share
   # (lost + deferred x delay / 15-yr life) by cutoff length
-  deploy_avoided_mt_per_gwh:
-    US_CELLS_NMC: 0.58   # [D/J] 96.5% EV at 0.60 t/kWh (ICCT 2024 US LDV inputs, net of battery manufacture; range 0.30-0.85) + storage 0.10
-    US_CELLS_LFP: 0.27   # [D/J] 33% EV (LFP packs 0.75 t/kWh) + 67% storage (0.10 t/kWh; range -0.40 to 0.45, sign depends on dispatch); range -0.15 to 0.68
+  # deploy_avoided_mt_per_unit is DERIVED by scripts/61 (since 2026-12-18): the 2035 EV/storage mix of each cell stage x
+  # trade.avoided_mt_per_gwh (EV NMC 0.60, EV LFP 0.75, storage 0.10), so it follows the demand basis. Before the rebase it was
+  # fixed at NMC 0.58 (96.5% EV) and LFP 0.27 (33% EV).
   forgone_share:
     "1": {US_CELLS_NMC: 0.39, US_CELLS_LFP: 0.35}   # [J/D] effective shares EV 0.39, storage 0.21 (lost + deferred x delay/life); weighted by avoided emissions: LFP (0.2475 x 0.39 + 0.067 x 0.21) / 0.3145
     "3": {US_CELLS_NMC: 0.63, US_CELLS_LFP: 0.60}   # [J/D] EV 0.63, storage 0.50 (lost 0.55 / 0.40, mean delay 2.5 yr), same weighting
@@ -259,6 +284,22 @@ outcomes:
     benefit_years: 20
     benefit_discount: 0.03
 
+# ---- EV assembly value at risk: a valued outcome, not a floor (user decision 2026-12-18; docs/portfolio/EV_ASSEMBLY_DESIGN.md;
+# research/ev_cutoff_value.md, ev_vehicles.md). Cells reach US vehicle lines in proportion to demand, so a cell shortfall stops the
+# EV share of it; packs are not modelled separately (cheap, captive, not binding; research/ev_packs.md).
+vehicles:
+  kwh_per_vehicle: {US_CELLS_NMC: 75, US_CELLS_LFP: 70}   # [D/J] unit-weighted pack per US-assembled EV: central 2035 BEV 80 / PHEV 35 kWh -> LDV average ~73 kWh (research/ev_demand_basis.md); LFP trims smaller. MHDV GWh counted as LDV-equivalents [J]
+  value_added_usd: 19100      # [D] FRED USMVEHMANNGSP 2024 $190.9bn / ~10M US light vehicles; assembly + domestic parts, an upper bound (range 12-19k)
+  lost_share: {"1": 0.53, "3": 0.68}     # [J] lost US vehicles per vehicle-equivalent of cell shortfall: 0.75 reaches output (0.6-0.9; chip-shortage reallocation to high-margin trims) x (1 - catch-up 0.3 / 0.1). Catch-up is netted HERE only.
+  social_share: {"1": 0.85, "3": 0.5}    # [J] share of the lost vehicles' value added that is a real loss = 1 - share of labour and plant redeployed (taxes, layoffs and multipliers are transfers or secondary). Excludes catch-up, so lost x social = 0.45 / 0.34 matches research/ev_cutoff_value.md's 0.6 / 0.45 (which nets catch-up) x 0.75 reaching output
+  expected_from_year: 2031    # [J] the expected-value weight (EVVALUE_EXPECTED) counts cutoffs from the first year new or committed capacity can exist, not from 2027
+
+# ---- competitiveness: a supported US plant counts as competitive capacity if, after learning, it could stand alone (no CfD,
+# loan or 45X) at the market price it faces: break-even price (project NPV at WACC = 0) <= (1 + margin) x market price. Under
+# --trade the market price includes the duty pass-through, so tariff protection counts; the untariffed run gives the strict test.
+competitiveness:
+  margin: 0.10   # [user decision 2026-12-16]
+
 # ---- trade regimes (--trade=<regime>): US duties on Chinese supply -> US prices -> EV and storage deployment, buyer cost,
 # certain deployment emissions and tariff revenue (docs/portfolio/PRICE_DEPLOYMENT_DESIGN.md; research/price_deployment_*).
 # Without --trade the model prices Chinese supply untariffed (all plant `price` values exclude US duties) and demand is fixed.
@@ -266,15 +307,19 @@ trade:
   regimes:   # ad valorem duty on Chinese supply by stage, relative to the untariffed base [S/D]
     none:            {lithium: 0, pcam: 0, cam_nmc: 0, cam_lfp: 0, aam: 0, cells_nmc: 0, cells_lfp: 0}   # untariffed comparator
     mfn:             {lithium: 0.037, pcam: 0.037, cam_nmc: 0.037, cam_lfp: 0.037, aam: 0.037, cells_nmc: 0.034, cells_lfp: 0.034}
-    current:         {lithium: 0.287, pcam: 0.287, cam_nmc: 0.287, cam_lfp: 0.412, aam: 0.412, cells_nmc: 0.306, cells_lfp: 0.284}   # Dec 2026: MFN + 301 25% (+ forced-labour 301 12.5% on LFP CAM and AAM, inferred from collected rates; under CIT challenge); IEEPA ended 2026-02-24; no AD/CVD on AAM
-    excess_capacity: {lithium: 0.487, pcam: 0.487, cam_nmc: 0.487, cam_lfp: 0.612, aam: 0.612, cells_nmc: 0.506, cells_lfp: 0.484}   # current + pending 25 Nov 2026 excess-capacity 301 (+20%) [scenario]
+    current:         {lithium: 0.287, pcam: 0.287, cam_nmc: 0.287, cam_lfp: 0.412, aam: 0.412, cells_nmc: 0.306, cells_lfp: 0.409}   # Dec 2026: MFN + 301 25% (+ forced-labour 301 12.5% on LFP CAM and AAM, inferred from collected rates; under CIT challenge); IEEPA ended 2026-02-24; no AD/CVD on AAM. cells_lfp corrected 2026-12-20 from 0.284: the CBP forced-labour HTS list (23 Jul 2026) puts 8507.60 outside the general exemption 9903.05.86, so storage/other Li-ion (.0030/.0090) pay 3.4 + 25 + 12.5 = 40.9% (research/ev_packs.md Verification). cells_nmc kept at the 30.6% collected rate (EV .0010 is 232-covered: 53.4% statutory, 28.4% with a USMCA claim; FL 301 excluded)
+    current_no_fl:   {lithium: 0.287, pcam: 0.287, cam_nmc: 0.287, cam_lfp: 0.287, aam: 0.287, cells_nmc: 0.306, cells_lfp: 0.284}   # current without the forced-labour 301 (CIT challenge)
+    cells_only:      {lithium: 0.037, pcam: 0.037, cam_nmc: 0.037, cam_lfp: 0.037, aam: 0.037, cells_nmc: 0.306, cells_lfp: 0.409}   # protect assembly only
+    materials_only:  {lithium: 0.287, pcam: 0.287, cam_nmc: 0.287, cam_lfp: 0.412, aam: 0.412, cells_nmc: 0.034, cells_lfp: 0.034}   # protect upstream only (raises US cell costs)
+    storage_lfp:     {lithium: 0.037, pcam: 0.037, cam_nmc: 0.037, cam_lfp: 0.412, aam: 0.037, cells_nmc: 0.034, cells_lfp: 0.409}   # LFP cells and LFP CAM only
+    excess_capacity: {lithium: 0.487, pcam: 0.487, cam_nmc: 0.487, cam_lfp: 0.487, aam: 0.487, cells_nmc: 0.306, cells_lfp: 0.484}   # current + pending 25 Nov 2026 excess-capacity 301 [scenario]. Corrected 2026-12-20: the proposal is a COMBINED rate of up to 20% that includes the 12.5% forced-labour 301, so lines already paying FL (LFP CAM, AAM, LFP cells) rise by 7.5 points; lines exempt from FL (lithium, pCAM, NMC CAM) get the full 20 [J, annex not read]; 232-covered EV cells (NMC) are excluded, as from FL [J]
   china_price:   # untariffed Chinese price, $/t (materials) or $/kWh (cells); consistent with the plant `price` values above
     lithium: 15000     # [D] battery-grade carbonate (plants.lithium_us.price)
     pcam: 12000        # [D/J] China 8-series ~$12k (plants.pcam_us note)
     cam_nmc: 25000     # [S] NCM622 China DDP (plants.cathode_us.price)
     cam_lfp: 8000      # [D/J] plants.cathode_lfp_us.price
     aam: 4000          # [D] graphite_plants.yml china_parity
-    cells_nmc: 65      # [J] China NMC cell; BNEF 2026 BEV cell average $78, China lower
+    cells_nmc: 70      # [D] China NCx ex-works $60-83 (TrendForce Nov 2025; SNE 2026-04), research/data_gaps_2026_12.md
     cells_lfp: 50      # [S/D] plants.cells_lfp_us.price
   price_setting_share:   # share of the US market price set by Chinese supply at the margin (m); the rest is US/allied supply whose cost moves only through its own tariffed inputs [J]
     lithium: 0.1       # US imports are Chile/Argentina carbonate (research/lithium_ownership.md)
@@ -291,6 +336,10 @@ trade:
     mfn: pilot_graphite_china_parity_learn-central_allied-central
     current: pilot_graphite_tariff_current_learn-central_allied-central
     excess_capacity: pilot_graphite_tariff_excess_learn-central_allied-central
+    current_no_fl: pilot_graphite_tariff_nofl_learn-central_allied-central
+    cells_only: pilot_graphite_china_parity_learn-central_allied-central
+    materials_only: pilot_graphite_tariff_current_learn-central_allied-central
+    storage_lfp: pilot_graphite_china_parity_learn-central_allied-central
   avoided_mt_per_gwh:           # lifetime avoided Mt CO2e per GWh by segment (research/deployment_emissions.md; outcomes block blends these by chemistry)
     ev_nmc: 0.60                # [D/J] ICCT 2024 US LDV, net of battery manufacture
     ev_lfp: 0.75                # [D/J] LFP packs
@@ -306,3 +355,81 @@ trade:
   harberger: 0.5                # consumer surplus loss on forgone units = 0.5 x forgone GWh x price rise
   pv: {first_year: 2027, last_year: 2052, base_year: 2027, discount: 0.03}   # same horizon as the model's fiscal PV: 2030 values before 2030, linear 2030->2035, flat after
   cutoff_probability_annual: 0.05   # [J] for an expected-value view of transition potential (Mt per year) next to certain deployment emissions
+  market_response_scale: 1         # [J] multiplies the market response (sensitivity: 0 = none, 2 = double)
+  choice:        # phase 2, tariffs as a choice (scripts/65_portfolio_trade_choice.R; docs/portfolio/PRICE_DEPLOYMENT_DESIGN.md)
+    regimes: [none, mfn, current, current_no_fl, cells_only, materials_only, storage_lfp, excess_capacity]
+    scenarios: [CELLS50_2035, CELLS80_2035, B0_2035, B1000_2035, B2000_2035]
+    pick_scenarios: [CELLS50_2035, CELLS80_2035]   # picks only where security is a floor; budget runs differ in coverage too
+    mcpf: 0.2                         # marginal cost of public funds on net federal cost (as the model's scenarios)
+    buyer_cost_max_pv: [.inf, 50000, 25000]   # epsilon limits on buyer cost, $m PV
+    emissions_max_mt_2035: [.inf, 4, 2]       # epsilon limits on certain deployment emissions, Mt per year of 2035 deployment
+    carbon_price_usd_t: null          # weighted pick (normative) only if set
+  sensitivity:   # one-at-a-time cases for scripts/63 (scripts/61 --trade-case=<name>); low/high from research/price_deployment_parameters.csv
+    regimes: [none, current]
+    scenarios: [CELLS80_2035, CELLS50_2035, B0_2035]
+    cases:
+      ev_elasticity_low:        {ev.elasticity: -0.9}
+      ev_elasticity_high:       {ev.elasticity: -2.8}
+      ev_pass_through_low:      {ev.pass_through: 0.5}
+      ev_pass_through_high:     {ev.pass_through: 1.0}
+      storage_elasticity_low:   {storage.elasticity.2030: -0.3, storage.elasticity.2035: -0.8}
+      storage_elasticity_high:  {storage.elasticity.2030: -1.5, storage.elasticity.2035: -3.0}
+      border_pass_through_low:  {border_pass_through: 0.8}
+      border_pass_through_high: {border_pass_through: 1.0}
+      price_setting_low:        {price_setting_share.lithium: 0.05, price_setting_share.pcam: 0.1, price_setting_share.cam_nmc: 0.1, price_setting_share.cam_lfp: 0.5, price_setting_share.aam: 0.4, price_setting_share.cells_nmc: 0.05, price_setting_share.cells_lfp: 0.5}
+      price_setting_high:       {price_setting_share.lithium: 0.2, price_setting_share.pcam: 0.4, price_setting_share.cam_nmc: 0.4, price_setting_share.cam_lfp: 1.0, price_setting_share.aam: 0.9, price_setting_share.cells_nmc: 0.25, price_setting_share.cells_lfp: 1.0}
+      market_response_none:     {market_response_scale: 0}
+      market_response_double:   {market_response_scale: 2}
+      china_cell_price_low:     {china_price.cells_lfp: 40, china_price.cells_nmc: 60}   # NMC 60-83 around 70 (research/data_gaps_2026_12.md)
+      china_cell_price_high:    {china_price.cells_lfp: 60, china_price.cells_nmc: 83}
+      no_forced_labour_301:     {regimes.current.cam_lfp: 0.287, regimes.current.aam: 0.287}   # if the CIT strikes the forced-labour action (graphite options keep the tariff_current price)
+
+# ---- joint uncertainty (scripts/64_portfolio_uncertainty.R): independent draws of the judgement-heavy inputs, rebuilt and
+# solved under each regime. dist tri = triangular(low, mode, high); params sharing a `group` use the same quantile (perfectly
+# correlated, ordered low -> high). `mult: true` multiplies the configured value. Ranges from the research notes [J].
+uncertainty:
+  n_draws: 100
+  seed: 20261216
+  regimes: [none, current]
+  scenarios: [CELLS80_2035, CELLS50_2035, B0_2035]
+  params:
+    - {path: segments.ev.gwh.2030.central, low: 65, mode: 150, high: 270, group: ev_demand}    # US-assembled basis (research/ev_demand_basis.md)
+    - {path: segments.ev.gwh.2035.central, low: 75, mode: 230, high: 460, group: ev_demand}
+    - {path: segments.storage.gwh.2030.central, low: 95, mode: 130, high: 165, group: storage_demand}
+    - {path: segments.storage.gwh.2035.central, low: 100, mode: 150, high: 220, group: storage_demand}
+    - {path: segments.ev.lfp_share.2030, low: 0.08, mode: 0.15, high: 0.25, group: ev_lfp}
+    - {path: segments.ev.lfp_share.2035, low: 0.15, mode: 0.30, high: 0.45, group: ev_lfp}
+    - {path: plants.cells_lfp_us.capex, low: 0.75, mode: 1, high: 1.25, mult: true, group: cell_cost}
+    - {path: plants.cells_lfp_us.var_cost, low: 0.85, mode: 1, high: 1.15, mult: true, group: cell_cost}
+    - {path: plants.cells_nmc_us.capex, low: 0.75, mode: 1, high: 1.25, mult: true, group: cell_cost}
+    - {path: plants.cells_nmc_us.var_cost, low: 0.85, mode: 1, high: 1.15, mult: true, group: cell_cost}
+    - {path: plants.cells_nmc_us.price, low: 0.9, mode: 1, high: 1.1, mult: true}   # Korean/Japanese landed NMC price ($90/kWh untariffed)
+    - {path: plants.cathode_lfp_us.capex, low: 0.75, mode: 1, high: 1.25, mult: true, group: lfp_cam_cost}
+    - {path: plants.cathode_lfp_us.var_cost, low: 0.85, mode: 1, high: 1.15, mult: true, group: lfp_cam_cost}
+    - {path: plants.cathode_us.capex, low: 0.75, mode: 1, high: 1.25, mult: true, group: nmc_cam_cost}
+    - {path: plants.cathode_us.var_cost, low: 0.85, mode: 1, high: 1.15, mult: true, group: nmc_cam_cost}
+    - {path: plants.cells_lfp_us.price, low: 40000000, mode: 50000000, high: 60000000, group: china_price}
+    - {path: trade.china_price.cells_lfp, low: 40, mode: 50, high: 60, group: china_price}
+    - {path: trade.china_price.cells_nmc, low: 60, mode: 70, high: 83, group: china_price}
+    - {path: crisis_survival_partner, low: 0.75, mode: 0.9, high: 1.0}
+    - {path: pcam_partner_survival.1, low: 0.65, mode: 0.8, high: 0.95}
+    - {path: partner_china_share.1.cells_nmc_cam, low: 0.55, mode: 0.70, high: 0.85, group: partner_china}
+    - {path: partner_china_share.1.cells_lfp_cam, low: 0.75, mode: 0.90, high: 1.0, group: partner_china}
+    - {path: partner_china_share.1.cells_aam, low: 0.60, mode: 0.75, high: 0.90, group: partner_china}
+    - {path: baseline.central.cam_nmc.dom.2030, low: 56.9, mode: 73.9, high: 73.9, group: tesla_cam}     # Tesla Austin cathode 16 kt vs GCIM 100 kt
+    - {path: baseline.central.cam_nmc.dom.2035, low: 79.2, mode: 96.2, high: 96.2, group: tesla_cam}
+    - {path: baseline.central.cells_lfp.dom.2030, low: 80, mode: 92.9, high: 100, group: lfp_pipeline}
+    - {path: baseline.central.cells_lfp.dom.2035, low: 89, mode: 102.2, high: 110, group: lfp_pipeline}
+    - {path: trade.ev.elasticity, low: -2.8, mode: -2.0, high: -0.9}
+    - {path: trade.ev.pass_through, low: 0.5, mode: 0.9, high: 1.0}
+    - {path: trade.storage.elasticity.2030, low: -1.5, mode: -0.8, high: -0.3, group: storage_elasticity}
+    - {path: trade.storage.elasticity.2035, low: -3.0, mode: -1.5, high: -0.8, group: storage_elasticity}
+    - {path: trade.border_pass_through, low: 0.8, mode: 0.94, high: 1.0}
+    - {path: trade.price_setting_share.lithium, low: 0.05, mode: 0.1, high: 0.2, group: price_setting}
+    - {path: trade.price_setting_share.pcam, low: 0.1, mode: 0.2, high: 0.4, group: price_setting}
+    - {path: trade.price_setting_share.cam_nmc, low: 0.1, mode: 0.2, high: 0.4, group: price_setting}
+    - {path: trade.price_setting_share.cam_lfp, low: 0.5, mode: 0.8, high: 1.0, group: price_setting}
+    - {path: trade.price_setting_share.aam, low: 0.4, mode: 0.7, high: 0.9, group: price_setting}
+    - {path: trade.price_setting_share.cells_nmc, low: 0.05, mode: 0.1, high: 0.25, group: price_setting}
+    - {path: trade.price_setting_share.cells_lfp, low: 0.5, mode: 0.8, high: 1.0, group: price_setting}
+    - {path: trade.market_response_scale, low: 0, mode: 1, high: 2}

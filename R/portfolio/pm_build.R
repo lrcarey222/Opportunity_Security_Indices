@@ -55,7 +55,7 @@ pm_row <- function(id, label, n, ctx, extra = list()) utils::modifyList(list(
   equity_recovery_rate = 0, loan_face = n$loan, credit_subsidy_rate = n$d$credit_subsidy_rate, guarantee_exposure = 0, expected_loss_rate = 0,
   production_incentive_annual = 0, price_floor_expected_annual = 0, price_floor_tail_annual = 0, tax_expenditure_annual = n$tax,
   procurement_incremental_annual = n$cfd, admin_annual = 1, tariff_revenue_annual = 0, econ_benefit_pv = 0, resource_cost_pv = n$res, emissions_mt = 0,
-  jobs = 0, afford_pv = 0, competitive_share = 0, partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
+  jobs = 0, afford_pv = 0, competitive_share = 0, competitive_by_tranche = "", breakeven_price = "", partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
   n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "", tax_years = n$tax_years %||% NA,
   investment = n$inv %||% 0, investment_private = n$inv_private %||% 0, investment_mult = "",
   p_invest = n$d$p_invest_policy, strike_usd_t = n$strike), extra)
@@ -72,7 +72,12 @@ pm_cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, ctx
     l <- lpo_fun(p); cfp <- cfp_fun(p)
     if (!us_45x) { l$production_incentive <- 0; cfp <- list(production_incentive = 0) }
     s <- pm_cfd_strike(p, l, cfp, ctx)
-    pm_plant_numbers(p, utils::modifyList(l, list(offtake_share = 1, offtake_price = s, floor_years = 15)), cfp, ctx, us_share, offtake_share, us_45x)
+    n <- pm_plant_numbers(p, utils::modifyList(l, list(offtake_share = 1, offtake_price = s, floor_years = 15)), cfp, ctx, us_share, offtake_share, us_45x)
+    # competitiveness (US plants only): can this (learned) plant stand alone -- no CfD, loan or 45X -- at the market price it faces, within a margin?
+    # break-even price = merchant price at which project NPV (WACC) is zero; competitive if <= (1 + margin) x market [ctx$competitive_margin]
+    n$breakeven <- if (!is.null(ctx$competitive_margin)) pm_breakeven_price(utils::modifyList(p, list(price = ctx$market)), list()) else NA_real_
+    n$competitive <- if (is.null(ctx$competitive_margin) || !us_45x) 0 else as.numeric(is.finite(n$breakeven) && n$breakeven <= (1 + ctx$competitive_margin) * ctx$market)
+    n
   })
   mult <- vapply(ns, function(x) if (ns[[1]]$pv > 0) x$pv / ns[[1]]$pv else 1, numeric(1))
   imult <- vapply(ns, function(x) if (ns[[1]]$inv > 0) x$inv / ns[[1]]$inv else 1, numeric(1))
@@ -80,12 +85,16 @@ pm_cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, ctx
   pm_row(id, sprintf(label_fmt, format(signif(ns[[1]]$strike, 4), big.mark = ",")), ns[[1]], ctx, utils::modifyList(list(
     instruments = "loan;contract_for_difference;production_incentive", authority_status = "incremental", lead_time_years = plant0$build_years,
     n_tranches = n_max, tranche_cost_mult = if (lc$b != 0 && cross && n_max > 1) paste(sprintf("%.4f", mult), collapse = ";") else "",
-    investment_mult = if (n_max > 1 && any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else ""), extra))
+    investment_mult = if (n_max > 1 && any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else "",
+    competitive_share = ns[[1]]$competitive,
+    competitive_by_tranche = if (n_max > 1) paste(vapply(ns, function(x) sprintf("%g", x$competitive), character(1)), collapse = ";") else "",
+    breakeven_price = paste(vapply(ns, function(x) sprintf("%.6g", x$breakeven), character(1)), collapse = ";")), extra))
 }
 
 pm_rows_to_df <- function(rows) {
   iv <- do.call(rbind, lapply(rows, function(r) as.data.frame(r, stringsAsFactors = FALSE)))
-  list(interventions = iv[, setdiff(names(iv), c("p_invest", "strike_usd_t"))],
+  list(interventions = iv[, setdiff(names(iv), c("p_invest", "strike_usd_t", "breakeven_price"))],
        detail = iv[, intersect(c("intervention_id", "capability_id", "label", "p_invest", "strike_usd_t", "gross_capacity", "loan_face", "procurement_incremental_annual",
-                                 "tax_expenditure_annual", "equity_gross", "resource_cost_pv", "n_tranches", "investment", "investment_private", "jobs", "emissions_mt"), names(iv))])
+                                 "tax_expenditure_annual", "equity_gross", "resource_cost_pv", "n_tranches", "investment", "investment_private", "jobs", "emissions_mt",
+                                 "breakeven_price", "competitive_share", "competitive_by_tranche"), names(iv))])
 }

@@ -7,7 +7,8 @@
 # Graphite options are taken from the graphite pilot dataset. Config: config/portfolio/pilot_us/battery_chain.yml.
 #
 # Usage: Rscript scripts/61_build_portfolio_battery_chain.R [--demand=low|central|high|net_zero] [--disruption-years=1|3]
-#          [--pipeline=central|slip] [--links=on|off] [--programme-scale=1] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
+#          [--pipeline=central|slip] [--links=on|off] [--programme-scale=1] [--trade=<regime>] [--trade-case=<case>]
+#          [--override=<draw.yml>] [--tag=<suffix>] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
 # Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks]/ (GENERATED),
 #        config/portfolio/scenarios_<that name>.yml (GENERATED from pilot_us/battery_chain_scenarios.yml) and
 #        outputs/portfolio/pilot_us/battery_chain/chain_packages_<name>.csv
@@ -26,10 +27,18 @@ opt <- function(name, default) { a <- grep(paste0("^--", name, "="), commandArgs
 case <- opt("demand", "central"); dy <- opt("disruption-years", "1"); pipe <- opt("pipeline", "central"); links_on <- opt("links", "on") == "on"
 gds <- opt("graphite-dataset", "pilot_graphite_china_parity_learn-central_allied-central")
 trade <- opt("trade", "")   # trade regime (battery_chain.yml trade$regimes); empty = untariffed Chinese prices, fixed demand
+tcase <- opt("trade-case", "")   # sensitivity case (battery_chain.yml trade$sensitivity$cases)
+ovr <- opt("override", "")       # YAML file of dotted config paths -> values (joint-uncertainty draws, scripts/64)
+tag <- opt("tag", "")            # dataset name suffix for override runs
 psk <- as.numeric(opt("programme-scale", "1"))   # multiplies every option size cap (plants, offtake, stockpile, graphite tranches)
 stopifnot(dy %in% c("1", "3"), pipe %in% c("central", "slip"))
 cfg_dir <- file.path(repo_root, "config", "portfolio")
 bc <- yaml::read_yaml(file.path(cfg_dir, "pilot_us", "battery_chain.yml"))
+if (nzchar(ovr)) { ov <- yaml::read_yaml(ovr); for (pth in names(ov)) bc <- pm_set_path(bc, pth, ov[[pth]]) }
+if (nzchar(tcase)) {
+  cs <- bc$trade$sensitivity$cases[[tcase]]; if (is.null(cs)) stop("unknown --trade-case: ", tcase)
+  bc$trade <- pm_trade_case(bc$trade, cs)
+}
 max_plants_cfg <- vapply(bc$programmes, function(pg) as.numeric(pg$max_plants), numeric(1))   # before --programme-scale
 if (nzchar(trade) && !any(grepl("^--graphite-dataset=", commandArgs(trailingOnly = TRUE))) && !is.null(bc$trade$graphite_dataset[[trade]]))
   gds <- bc$trade$graphite_dataset[[trade]]   # graphite options priced at the regime's US AAM price
@@ -42,7 +51,7 @@ if (psk != 1) {
 }
 if (!case %in% names(bc$segments$ev$gwh[["2030"]])) stop("--demand must be one of: ", paste(names(bc$segments$ev$gwh[["2030"]]), collapse = ", "))
 name <- paste0("pilot_battery_chain", if (case != "central") paste0("_demand-", case) else "", if (dy != "1") paste0("_dy", dy) else "",
-               if (pipe != "central") paste0("_", pipe) else "", if (!links_on) "_nolinks" else "", if (psk != 1) paste0("_progx", psk) else "", if (nzchar(trade)) paste0("_trade-", trade) else "")
+               if (pipe != "central") paste0("_", pipe) else "", if (!links_on) "_nolinks" else "", if (psk != 1) paste0("_progx", psk) else "", if (nzchar(trade)) paste0("_trade-", trade) else "", if (nzchar(tcase)) paste0("_case-", tcase) else "", if (nzchar(tag)) paste0("_", tag) else "")
 out_dir <- file.path(cfg_dir, name); dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 od <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "battery_chain"); dir.create(od, recursive = TRUE, showWarnings = FALSE)
 
@@ -66,7 +75,7 @@ if (nzchar(trade)) {
     s <- trade_tab$segment[q]; yr <- as.character(trade_tab$year[q])
     bc$segments[[s]]$gwh[[yr]][[case]] <- trade_tab$gwh_after[q]
   }
-  plant_stage <- c(lithium_us = "lithium", pcam_us = "pcam", cathode_us = "cam_nmc", cathode_lfp_us = "cam_lfp", cells_lfp_us = "cells_lfp")
+  plant_stage <- c(lithium_us = "lithium", pcam_us = "pcam", cathode_us = "cam_nmc", cathode_lfp_us = "cam_lfp", cells_lfp_us = "cells_lfp", cells_nmc_us = "cells_nmc")
   plants_base <- bc$plants   # untariffed plant set, for the market response below
   for (pn in intersect(names(plant_stage), names(bc$plants))) {
     s <- plant_stage[[pn]]; k <- if (grepl("^cells", s)) 1e6 else 1   # $/kWh -> $/GWh
@@ -79,6 +88,7 @@ if (nzchar(trade)) {
   for (id in names(bc$allied)) { a <- bc$allied[[id]]
     if (is.null(a$plant) && !is.null(a$premium_per_unit) && a$capability %in% names(cap_stage)) {
       s <- cap_stage[[a$capability]]; k <- if (grepl("^cells", s)) 1e6 else 1
+      bc$allied[[id]]$premium_social <- max(a$premium_per_unit, dp[[s]] * k)   # real cost per unit paid abroad: the larger of premium and price rise
       bc$allied[[id]]$premium_per_unit <- max(0, a$premium_per_unit - dp[[s]] * k)
     } }
   message(sprintf("Trade regime %s: cell price +$%.1f/kWh (NMC) +$%.1f/kWh (LFP); 2035 EV GWh x%.3f, storage GWh x%.3f", trade,
@@ -140,7 +150,7 @@ if (!links_on) links <- links[0, ]
 
 # --- programmes ---------------------------------------------------------------------------------------------------------
 rows <- list(); au <- bc$authority
-ctx_for <- function(pl, capid, unit_div) list(market = pl$price, social = pl$price_social %||% pl$price, resp = bc$response, learning = bc$learning, credit_rate = bc$credit_rate,
+ctx_for <- function(pl, capid, unit_div) list(market = pl$price, social = pl$price_social %||% pl$price, competitive_margin = bc$competitiveness$margin, resp = bc$response, learning = bc$learning, credit_rate = bc$credit_rate,
                                               capability_id = capid, unit_div = unit_div, scale = 1e6)
 auth <- function(k) list(institution = au[[k]]$institution, authority = au[[k]]$authority, authority_status = au[[k]]$status)
 for (id in names(bc$programmes)) {
@@ -161,7 +171,8 @@ for (id in names(bc$allied)) {
   } else {                                          # offtake of existing allied output
     ctx <- list(capability_id = a$capability)
     ann <- a$tranche * a$premium_per_unit / (if (grepl("^US_CELLS", a$capability)) 1e6 else 1e3)   # $m per year per tranche
-    rows[[length(rows) + 1]] <- pm_row(id, a$label, pm_fixed_numbers(a$tranche, annual = ann, res = ann * 8), ctx,
+    ann_res <- a$tranche * (a$premium_social %||% a$premium_per_unit) / (if (grepl("^US_CELLS", a$capability)) 1e6 else 1e3)
+    rows[[length(rows) + 1]] <- pm_row(id, a$label, pm_fixed_numbers(a$tranche, annual = ann, res = ann_res * 8), ctx,
       c(list(delivery = "sourcing", partner_country = a$partner, instruments = "offtake", lead_time_years = 1, ramp_years = 1,
              life_years = 10, support_years = 10, n_tranches = max(1, ceiling(a$cap / a$tranche)), learning = FALSE, param_status = "illustrative"), auth("offtake")))
   }
@@ -174,9 +185,9 @@ for (id in names(bc$stockpiles)) {
            life_years = 25, support_years = 25, n_tranches = s$max_tranches, learning = FALSE, param_status = "illustrative"), auth("stockpile")))
 }
 # Committed 2031-35 additions from the pipeline (zero additional cost; online from 2031, so 2030 runs cannot use them).
-committed <- function(id, capid, add, delivery, partner = "", label = NULL, src = SRC_P) if (add > 1e-6)
+committed <- function(id, capid, add, delivery, partner = "", label = NULL, src = SRC_P, res = 0) if (add > 1e-6)
   rows[[length(rows) + 1]] <<- pm_row(id, label %||% sprintf("Pipeline additions %s 2030 -> 2035 (%s) [existing policy, zero additional cost]", capid, delivery),
-    pm_fixed_numbers(add), list(capability_id = capid),
+    pm_fixed_numbers(add, res = res), list(capability_id = capid),
     list(instruments = "existing_policy", institution = "existing", authority = "existing", delivery = delivery, partner_country = partner,
          earliest_start = 2031, lead_time_years = 0, ramp_years = 1, admin_annual = 0, institution_load = 0, learning = FALSE,
          param_status = "estimated", source_ids = src))
@@ -197,19 +208,23 @@ if (nzchar(trade)) {
     pg <- bc$programmes[[id]]; pl <- plants[[pg$plant]]; ctx <- ctx_for(pl, pg$capability, pg$unit_div)
     r <- pm_cfd_programme(id, "%s", pl, pg$max_plants, function(p) pm_package_policy(bc$packages[[pg$pol]], p),
                           function(p) pm_package_policy(bc$packages[[pg$cf]], p), ctx)
-    # expected market-built capacity over the configured candidate plants (not --programme-scale), model units
-    as.numeric(r$gross_capacity) * (1 - as.numeric(r$additionality)) * max_plants_cfg[[id]]
+    # expected market-built capacity over the configured candidate plants (not --programme-scale), model units, and the social
+    # loss per unit of built capacity (resource cost at untariffed prices per unit of additional capacity of the CfD plant)
+    g <- as.numeric(r$gross_capacity); a <- as.numeric(r$additionality)
+    list(cap = g * (1 - a) * max_plants_cfg[[id]], res_unit = if (g * a > 1e-9) as.numeric(r$resource_cost_pv) / (g * a) else 0)
   }
   cap_key <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_CELLS_LFP = "cells_lfp")
-  gap35 <- function(cid) max(0, d35[[cid]] - dom(cap_key[[cid]], "2035") - par(cap_key[[cid]], "2035"))   # untrusted (import) gap the market can displace
+  gap35 <- function(cid) if (cid == "US_CELLS_NMC") max(0, d35[[cid]] * (1 - bl$cells_nmc$par_share) - nmc_dom("2035")) else
+    max(0, d35[[cid]] - dom(cap_key[[cid]], "2035") - par(cap_key[[cid]], "2035"))   # untrusted (import) gap the market can displace
   market_tab <- do.call(rbind, lapply(names(bc$programmes), function(id) {
-    cid <- bc$programmes[[id]]$capability; m1 <- mk(bc$plants, id); m0 <- mk(plants_base, id)
+    cid <- bc$programmes[[id]]$capability; k1 <- mk(bc$plants, id); m1 <- k1$cap; m0 <- mk(plants_base, id)$cap
+    mr <- min(max(0, m1 - m0) * (bc$trade$market_response_scale %||% 1), gap35(cid))
     data.frame(programme = id, capability_id = cid, market_base = m0, market_trade = m1, import_gap_2035 = gap35(cid),
-               market_response = min(max(0, m1 - m0), gap35(cid)))
+               market_response = mr, resource_cost_pv = mr * k1$res_unit)
   }))
   for (q in seq_len(nrow(market_tab))) committed(paste0("MARKET_", market_tab$programme[q]), market_tab$capability_id[q], market_tab$market_response[q], "domestic",
     label = sprintf("Market response to trade regime %s: %s built without new support, 2031+ [J, investment response]", trade, market_tab$capability_id[q]),
-    src = "EV-PRICE-DEPLOYMENT-2026")
+    src = "EV-PRICE-DEPLOYMENT-2026", res = market_tab$resource_cost_pv[q])
 }
 new <- pm_rows_to_df(rows)
 
@@ -234,12 +249,27 @@ newcap <- iv$delivery == "domestic" & iv$instruments != "existing_policy" & okey
 num <- function(x) suppressWarnings(as.numeric(x))
 g <- num(iv$gross_capacity); a <- num(iv$additionality); a[is.na(a)] <- 1; life <- num(iv$life_years)
 iv$jobs <- 0; iv$emissions_mt <- 0
-iv$jobs[newcap] <- round(unlist(oc$jobs_per_unit[okey[newcap]]) * g[newcap] / util[okey[newcap]] * a[newcap] * oc$realisation_factor, 1)
-iv$emissions_mt[newcap] <- signif(unlist(oc$production_delta_kt_per_unit[okey[newcap]]) * g[newcap] * a[newcap] * life[newcap] / 1000, 4)
+iv$jobs[newcap] <- round(vapply(okey[newcap], function(k) as.numeric(oc$jobs_per_unit[[k]]), numeric(1)) * g[newcap] / util[okey[newcap]] * a[newcap] * oc$realisation_factor, 1)
+pdk <- vapply(okey[newcap], function(k) as.numeric(oc$production_delta_kt_per_unit[[k]] %||% 0), numeric(1))   # missing stage = 0 (unlist() would misalign)
+iv$emissions_mt[newcap] <- signif(pdk * g[newcap] * a[newcap] * life[newcap] / 1000, 4)
 fs <- oc$forgone_share[[dy]]
+# segment mix of each cell stage (after any trade response): EV vs storage GWh by chemistry, 2030 and 2035
+seg_mix <- function(yr) {
+  g <- function(s) bc$segments[[s]]$gwh[[yr]][[case]]; l <- function(s) seg_lfp(s, yr)
+  list(US_CELLS_NMC = c(ev = g("ev") * (1 - l("ev")), storage = g("storage") * (1 - l("storage"))),
+       US_CELLS_LFP = c(ev = g("ev") * l("ev"), storage = g("storage") * l("storage")))
+}
+# deployment emissions per GWh blended by the 2035 segment mix (the EV share moves with the demand basis)
+avs <- bc$trade$avoided_mt_per_gwh
+dav_of <- function(yr) { mx <- seg_mix(yr)
+  c(US_CELLS_NMC = sum(mx$US_CELLS_NMC * c(avs$ev_nmc, avs$storage)) / sum(mx$US_CELLS_NMC),
+    US_CELLS_LFP = sum(mx$US_CELLS_LFP * c(avs$ev_lfp, avs$storage)) / sum(mx$US_CELLS_LFP)) }
+dav <- dav_of("2035"); dav30 <- dav_of("2030")
 outcome_params <- rbind(
-  data.frame(key = "deploy_avoided_mt_per_unit", capability_id = names(oc$deploy_avoided_mt_per_gwh), value = unlist(oc$deploy_avoided_mt_per_gwh),
-             note = "lifetime avoided Mt CO2e per GWh of cells deployed (research/deployment_emissions.md) [D/J]"),
+  data.frame(key = "deploy_avoided_mt_per_unit", capability_id = names(dav), value = round(unname(dav), 4),
+             note = "lifetime avoided Mt CO2e per GWh of cells deployed, 2035 EV/storage mix x trade.avoided_mt_per_gwh (research/deployment_emissions.md) [D/J]"),
+  data.frame(key = "deploy_avoided_mt_per_unit_2030", capability_id = names(dav30), value = round(unname(dav30), 4),
+             note = "as above, 2030 EV/storage mix (used for 2030 resilience years) [D/J]"),
   data.frame(key = "forgone_share", capability_id = names(fs), value = unlist(fs),
              note = sprintf("lost + deferred x delay / life, %s-year cutoff [J]", dy)),
   data.frame(key = c("disruption_years", "construction_job_years_per_usd_m"), capability_id = "*",
@@ -251,6 +281,23 @@ outcome_params <- rbind(outcome_params, data.frame(
   capability_id = "*",
   value = c(unlist(ja$local_multiplier), unlist(ja$national_net_job_share)[c(1, 2, 3)], ja$wage_usd, unlist(ja$earnings_share), ja$benefit_years, ja$benefit_discount),
   note = "Bartik job accounting (research/bartik_jobs.md) [S/J]"))
+# EV assembly value at risk (docs/portfolio/EV_ASSEMBLY_DESIGN.md): thousand US-assembled vehicles per GWh of each cell stage's
+# trusted supply (EV share of the stage's demand x 1000 / kWh per vehicle), value added per thousand vehicles, lost and social shares
+vh <- bc$vehicles
+if (!is.null(vh)) {
+  vk <- do.call(rbind, lapply(c("2030", "2035"), function(yr) { m <- seg_mix(yr)
+    do.call(rbind, lapply(names(m), function(cid) data.frame(key = paste0("vehicles_k_per_unit_", yr), capability_id = cid,
+      value = signif(m[[cid]][["ev"]] / sum(m[[cid]]) * 1000 / vh$kwh_per_vehicle[[cid]], 5),
+      note = sprintf("EV share %.3f of %s demand x 1000 / %g kWh per vehicle [D]", m[[cid]][["ev"]] / sum(m[[cid]]), yr, vh$kwh_per_vehicle[[cid]])))) }))
+  outcome_params <- rbind(outcome_params, vk, data.frame(
+    key = c("vehicle_value_usd_m_per_k", "vehicle_lost_share", "vehicle_social_share"), capability_id = "*",
+    value = c(vh$value_added_usd / 1000, vh$lost_share[[dy]], vh$social_share[[dy]]),
+    note = c("value added per thousand vehicles, assembly + domestic parts (research/ev_cutoff_value.md) [D]",
+             sprintf("share of the vehicle-equivalent cell shortfall lost, net of catch-up, %s-year cutoff [J]", dy),
+             sprintf("real-loss share of value added (idle labour and plant), %s-year cutoff [J]", dy))))
+  if (is.null(trade_tab)) outcome_params <- rbind(outcome_params, data.frame(key = "cutoff_probability_annual", capability_id = "*",
+    value = bc$trade$cutoff_probability_annual %||% NA_real_, note = "annual probability of the cutoff [J]"))
+}
 if (!is.null(trade_tab)) {
   # tariff revenue on Chinese supply still imported (baseline adversary volume, 2035 scaled by demand growth)
   stg <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_GRAPHITE = "aam", US_CELLS_NMC = "cells_nmc", US_CELLS_LFP = "cells_lfp")
@@ -273,6 +320,16 @@ if (!is.null(trade_tab)) {
   }
   vol30 <- adv("2030"); vol35 <- adv("2035")
   rev30 <- pm_trade_revenue(bc$trade, trade, direct_imports(vol30)); rev35 <- pm_trade_revenue(bc$trade, trade, direct_imports(vol35))
+  # foreign rent: the price rise US buyers pay on partner (allied) supply, which leaves the US ($m/yr; domestic producer rents
+  # and tariff revenue are transfers within the US). Volumes are the dataset's partner baselines by stage.
+  dpc <- c(lithium = dp[["lithium"]], pcam = dp[["pcam"]], cam_nmc = dp[["cam_nmc"]], cam_lfp = dp[["cam_lfp"]], aam = dp[["aam"]],
+           cells_nmc = dp[["cells_nmc"]], cells_lfp = dp[["cells_lfp"]])
+  par_vol <- function(yr) {
+    D <- if (yr == "2030") d30 else d35
+    c(lithium = par("lithium", yr), pcam = par("pcam", yr), cam_nmc = par("cam_nmc", yr), cam_lfp = par("cam_lfp", yr), aam = par("graphite", yr),
+      cells_nmc = bl$cells_nmc$par_share * D[["US_CELLS_NMC"]], cells_lfp = par("cells_lfp", yr))
+  }
+  rent <- function(yr) { v <- par_vol(yr); sum(dpc * v * ifelse(grepl("^cells", names(v)), 1, 1e-3)) }   # $/kWh x GWh = $m; $/t x kt / 1e3 = $m
   yr_sum <- function(col, y) sum(trade_tab[[col]][trade_tab$year == y])
   pv <- bc$trade$pv
   tv <- c(trade_cell_price_rise_nmc_usd_kwh = dp[["cells_nmc"]], trade_cell_price_rise_lfp_usd_kwh = dp[["cells_lfp"]],
@@ -281,6 +338,11 @@ if (!is.null(trade_tab)) {
           trade_buyer_cost_pv_usd_m = pm_trade_pv(yr_sum("buyer_cost_usd_m", 2030), yr_sum("buyer_cost_usd_m", 2035), pv),
           trade_deadweight_pv_usd_m = pm_trade_pv(yr_sum("deadweight_usd_m", 2030), yr_sum("deadweight_usd_m", 2035), pv),
           trade_revenue_pv_usd_m = pm_trade_pv(rev30, rev35, pv),
+          trade_revenue_2035_cells_lfp = pm_trade_revenue(bc$trade, trade, direct_imports(vol35)["cells_lfp"]),
+          trade_revenue_2035_cells_nmc = pm_trade_revenue(bc$trade, trade, direct_imports(vol35)["cells_nmc"]),
+          trade_revenue_2035_cam_lfp = pm_trade_revenue(bc$trade, trade, direct_imports(vol35)["cam_lfp"]),
+          trade_revenue_2035_aam = pm_trade_revenue(bc$trade, trade, direct_imports(vol35)["aam"]),
+          trade_foreign_rent_pv_usd_m = pm_trade_pv(rent("2030"), rent("2035"), pv),
           trade_deployment_emissions_mt_2035 = yr_sum("deployment_emissions_mt", 2035),
           trade_deployment_emissions_mt_cum = pm_trade_pv(yr_sum("deployment_emissions_mt", 2030), yr_sum("deployment_emissions_mt", 2035),
                                                           utils::modifyList(pv, list(discount = 0))))
@@ -320,6 +382,17 @@ tpl$dataset <- name
 tpl$dimensions$economic$demand_2035$demand_mult <- as.list(demand_mult_2035)
 yrs <- seq(tpl$base$horizon$start, tpl$base$horizon$end); eb <- bc$existing_budget_by_year
 tpl$dimensions$fiscal$existing_budget$budget <- vapply(yrs, function(y) as.numeric(eb[[as.character(y)]] %||% eb$default), numeric(1))
+# expected-value weight on EV assembly value kept: annual cutoff probability x PV annuity over the fiscal horizon, so $1 of value
+# kept in a cutoff is worth p x sum of discount factors of federal PV
+# from the first year new or committed capacity can exist (vehicles$expected_from_year), not the start of the fiscal horizon
+uses_veh <- function(z) !is.null(z$objective$weights$vehicle_value) || !is.null(z$objective$epsilon$vehicle_loss_max_share) || !is.null(z$objective$epsilon$vehicle_loss_max)
+if (is.null(vh)) tpl$scenarios <- tpl$scenarios[!vapply(tpl$scenarios, uses_veh, logical(1))] else {
+  pc <- bc$trade$cutoff_probability_annual
+  if (is.null(pc) || is.na(as.numeric(pc))) stop("trade.cutoff_probability_annual is needed for the AUTO vehicle_value weight")
+  pvc <- bc$trade$pv; y0 <- max(pvc$first_year, as.numeric(vh$expected_from_year %||% pvc$first_year))
+  ew <- as.numeric(pc) * sum((1 + pvc$discount)^-(seq(y0, pvc$last_year) - pvc$base_year))
+  for (s in names(tpl$scenarios)) if (identical(tpl$scenarios[[s]]$objective$weights$vehicle_value, "AUTO")) tpl$scenarios[[s]]$objective$weights$vehicle_value <- round(ew, 4)
+}
 hdr <- paste0("# GENERATED by scripts/61_build_portfolio_battery_chain.R from config/portfolio/pilot_us/battery_chain_scenarios.yml - do not edit.\n",
               "# Dataset ", name, ". 2035 demand multipliers by stage come from the two-segment driver.\n")
 writeLines(c(hdr, yaml::as.yaml(tpl)), file.path(cfg_dir, paste0("scenarios_", name, ".yml")))

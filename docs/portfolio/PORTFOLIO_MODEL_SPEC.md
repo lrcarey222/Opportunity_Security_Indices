@@ -24,7 +24,7 @@ It is a downstream consumer of the AIB Explorer. It does not change AIB scoring.
 1. **Strategic capability assessment**: `capabilities` table. For the pilot it is built from the US memo facts by `pm_pilot_capabilities()`.
 2. **Barrier and instrument diagnosis**: curated intervention packages, with instruments drawn from `config/industrial_policy/instruments.csv` and `config/partnership_instruments.csv`.
 3. **Project economics and investment response**: `R/portfolio/pm_econ.R`. It turns a representative plant plus a package into expected fiscal cost and additional capacity.
-4. **Portfolio optimisation**: `pm_build_model()` and `pm_solve_model()`, a multi-period mixed-integer linear program solved with GLPK.
+4. **Portfolio optimisation**: `pm_build_model()` and `pm_solve_model()`, a multi-period mixed-integer linear program solved with HiGHS (the `highs` package; relative MIP gap 10⁻⁶), or GLPK (`Rglpk`) when HiGHS is not installed. `options(pm.solver = "highs" | "glpk")` or the `OPSI_PM_SOLVER` environment variable in scripts forces one. On the battery chain datasets the two give the same portfolios and costs. The exception is `STAGES80_2035` under current duties, where GLPK stops at its 300 s limit and HiGHS proves a solution 0.8% cheaper (2026-12-16).
 5. **Institutional and international feasibility**: `pm_eligibility()`, institution rows, compacts and partner participation.
 6. **Evaluation, uncertainty and learning**: `R/portfolio/pm_analysis.R` (frontiers, dividend, robustness, marginal values), the evidence register and the review/exit conditions on every intervention.
 
@@ -75,7 +75,8 @@ The decision unit is a **policy intervention or package applied to one capabilit
     Robustness comes from requiring the floor under every listed disruption. No probabilities are used.
 11. Compacts. A member must start if its compact is adopted: Σ_t z_{it1} ≥ c_m. A joint-delivery package needs an adopted compact. Partner participation: Σ (partner benefit − partner fiscal) z ≥ partner outside option × c_m.
 12. Interaction linearisation: w ≤ active_a, w ≤ active_b, w ≥ active_a + active_b − 1. Conflicts are therefore charged whenever both members are chosen.
-13. Epsilon constraints, all optional: net value ≥ ε, fiscal PV ≤ ε, emissions ≥ ε, affordability cost ≤ ε, jobs ≥ ε, competitive capacity ≥ ε.
+13. Competitive capacity (batteries and graphite, 2026-12-18) is the expected additional capacity from supported US plants that, after learning, could stand alone. Standing alone means no CfD, loan or 45X, at the market price the plant faces, with an unsupported break-even (project NPV at WACC = 0) within 10% of that price (`competitiveness.margin`). It is set per tranche (`competitive_by_tranche`). Under `--trade`, the market price includes duty pass-through, so protection counts; the untariffed regime gives the strict test.
+14. Epsilon constraints, all optional: net value ≥ ε, fiscal PV ≤ ε, emissions ≥ ε, affordability cost ≤ ε, jobs ≥ ε, competitive capacity ≥ ε.
 14. Supply-chain links (optional table `chain_links`: downstream c, input u, intensity a, partner China share h). For each linked c, disruption d and resilience year, continuous variables replace c's supply in constraint 10:
     - e_c ≤ surviving domestic supply of c;
     - y_c ≤ surviving partner and sourcing supply P_c;
@@ -100,7 +101,7 @@ The decision unit is a **policy intervention or package applied to one capabilit
 - **Trade-off surface:** `pm_frontier_transition()` returns the minimum fiscal cost for each pair of (common cell floor, transition floor). It writes `frontier_cost_transition.csv` when a scenario file has `frontiers.cost_transition`.
 - **Caveat:** the potential is conditional on the disruption occurring; it is not probability-weighted.
 
-Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins. `max_resilience` is solved lexicographically: maximise m, then minimise fiscal PV with m held at its optimum. A tie-break weight alone falls below GLPK's tolerance.
+Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins. `max_resilience` is solved lexicographically: maximise m, then minimise fiscal PV with m held at its optimum. A tie-break weight alone falls below the solvers' tolerance.
 
 `demand_mult` may be one number or a list by capability (with `default`), for stages growing at different rates.
 
@@ -215,7 +216,7 @@ The forced regime can show a negative dividend: a binding reciprocal commitment 
 | Reproducibility | Identical scenarios give identical outputs |
 | Pure functions | Validation, fiscal profiles (loan face never scored), NPV/IRR, credit subsidy cost, price floor, separation of project and equity cash flows |
 
-Solver tests need Rglpk, which is not in CI's package list, so they skip in CI. The pure tests run everywhere.
+Solver tests need a MILP solver (`highs` or `Rglpk`). CI installs `highs` (r-tests.yml), so they run there. Without a solver they skip, and the pure tests run everywhere.
 
 ## 11. Known methodological limitations
 

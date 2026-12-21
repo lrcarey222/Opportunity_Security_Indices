@@ -18,10 +18,11 @@ A constrained resource-allocation model. It chooses which policy interventions t
 
 ## Setup
 
-- R ≥ 4.4 with `yaml`, `jsonlite`, `ggplot2`, `slam` and **`Rglpk`** (the GLPK MILP solver).
-  - Install with `install.packages(c("Rglpk", "slam"))`.
-  - GLPK is bundled in the Windows and macOS binaries. On Linux, install `libglpk-dev` first.
-- No Python is needed. The repo's convention is R. Pyomo and HiGHS were considered, but they would have added a second toolchain. The solver call sits in one function (`pm_solve_model()`), so a HiGHS backend can be added there.
+- R ≥ 4.4 with `yaml`, `jsonlite`, `ggplot2` and a MILP solver.
+  - **HiGHS (preferred):** `install.packages("highs")`. It is a Linux binary on Posit Package Manager; on Windows it compiles from source, which takes about 30 minutes with Rtools.
+  - **GLPK (fallback):** `install.packages(c("Rglpk", "slam"))`. It is bundled in the Windows and macOS binaries; on Linux, install `libglpk-dev` first.
+  - `pm_solve_model()` uses HiGHS when it is installed. Set `OPSI_PM_SOLVER=glpk` to force GLPK.
+- No Python is needed.
 
 ## Commands
 
@@ -41,6 +42,11 @@ Rscript scripts/55_build_portfolio_model.R pilot_magnets                        
 Rscript scripts/61_build_portfolio_battery_chain.R [--disruption-years=1|3] [--pipeline=central|slip] [--links=on|off] [--demand=]  # battery chain dataset + its scenario file
 Rscript scripts/55_build_portfolio_model.R pilot_battery_chain                          # (or _dy3, _slip, _nolinks)
 Rscript scripts/61_build_portfolio_battery_chain.R --trade=none|current|excess_capacity   # trade regime datasets (prices, deployment, buyer cost)
+Rscript scripts/63_portfolio_trade_sensitivity.R [--workers=4] [--keep]   # one-at-a-time sensitivity of the trade regimes (about 1 hour)
+Rscript scripts/64_portfolio_uncertainty.R [--n=100] [--workers=4]   # joint uncertainty: draws of demand, costs, survival and trade parameters (about 1.5 h)
+Rscript scripts/65_portfolio_trade_choice.R [--workers=4] [--fresh]   # tariffs as a choice: the regime menu and national cost (about 5-10 min with HiGHS)
+Rscript scripts/66_build_political_geo.R            # political profile step 1: plant and EV-plant districts, members' party (docs/portfolio/POLITICAL_PROFILE.md)
+Rscript scripts/67_portfolio_political_profile.R    # political profile step 2: who gains, who pays, who is exposed, by state and district
 Rscript scripts/62_naatbatt_crosscheck.R   # NAATBatt cross-check of the battery plant pipeline (workbook path: OPSI_NAATBATT_XLSX)
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```
@@ -54,7 +60,7 @@ Outputs go to `outputs/portfolio/<dataset>/` (override with `OPSI_PM_OUT_DIR`). 
 | `R/portfolio/pm_data.R` | Table schema, type coercion, validation |
 | `R/portfolio/pm_scenario.R` | Scenario composition from YAML dimensions, eligibility, per-intervention fiscal and capacity profiles, institutional table |
 | `R/portfolio/pm_model.R` | MILP construction |
-| `R/portfolio/pm_solve.R` | GLPK solve, extraction, infeasibility diagnosis, constraint report with LP duals, exhaustive enumerator |
+| `R/portfolio/pm_solve.R` | HiGHS/GLPK solve, extraction, infeasibility diagnosis, constraint report with LP duals, exhaustive enumerator |
 | `R/portfolio/pm_econ.R` | Project and equity cash flows, NPV/IRR, credit subsidy cost, price floors, investment response |
 | `R/portfolio/pm_analysis.R` | Frontiers, interoperability dividend, robustness, marginal values |
 | `R/portfolio/pm_charts.R` | ggplot builders |
@@ -85,4 +91,4 @@ These are in brief; see spec §11.
 - Legal feasibility entries are provisional.
 - Literature citations are recalled and await verification.
 - Investment-response parameters are illustrative.
-- Rglpk is not in CI's package list, so the solver tests skip in CI.
+- CI installs `highs`, so the solver tests run there (r-tests.yml).

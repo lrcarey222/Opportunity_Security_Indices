@@ -78,3 +78,76 @@ pm_trade_pv <- function(a30, a35, pv) {
   v <- ifelse(yrs <= 2030, a30, ifelse(yrs <= 2035, a30 + (a35 - a30) * (yrs - 2030) / 5, a35))
   sum(v * (1 + pv$discount)^-(yrs - pv$base_year))
 }
+
+# Set a value at a dotted path in a nested list (e.g. "storage.elasticity.2035"); used for sensitivity cases.
+pm_set_path <- function(x, path, value) {
+  k <- strsplit(path, ".", fixed = TRUE)[[1]]
+  if (length(k) == 1) { x[[k]] <- value; return(x) }
+  x[[k[1]]] <- pm_set_path(x[[k[1]]] %||% list(), paste(k[-1], collapse = "."), value)
+  x
+}
+
+# Apply a sensitivity case (named list path -> value) to the trade block.
+pm_trade_case <- function(tr, case) {
+  for (p in names(case)) tr <- pm_set_path(tr, p, case[[p]])
+  tr
+}
+
+# Triangular quantile function.
+pm_qtri <- function(u, a, m, b) ifelse(u < (m - a) / (b - a), a + sqrt(u * (b - a) * (m - a)), b - sqrt((1 - u) * (b - a) * (b - m)))
+
+# Joint-uncertainty draws: one row per draw, one column per parameter path. Parameters sharing a group use the same
+# uniform quantile; `mult` parameters return a multiplier (applied to the configured value by pm_apply_draw).
+pm_uncertainty_draws <- function(params, n, seed) {
+  set.seed(seed)
+  grp <- vapply(params, function(p) p$group %||% p$path, character(1))
+  u <- matrix(stats::runif(n * length(unique(grp))), n, dimnames = list(NULL, unique(grp)))
+  out <- as.data.frame(lapply(params, function(p) {
+    a <- as.numeric(p$low); b <- as.numeric(p$high); m <- if (is.null(p$mode)) (a + b) / 2 else as.numeric(p$mode)
+    if (b <= a) return(rep(m, n))
+    pm_qtri(u[, p$group %||% p$path], a, m, b)
+  }), check.names = FALSE)
+  names(out) <- vapply(params, function(p) p$path, character(1))
+  cbind(draw = seq_len(n), out)
+}
+
+# Apply one draw (named numeric: path -> value) to a configuration list; `mult` paths multiply the configured value.
+pm_apply_draw <- function(cfg, draw, params) {
+  for (p in params) {
+    v <- as.numeric(draw[[p$path]])
+    if (isTRUE(p$mult)) {
+      k <- strsplit(p$path, ".", fixed = TRUE)[[1]]; cur <- cfg
+      for (kk in k) cur <- cur[[kk]]
+      v <- as.numeric(cur) * v
+    }
+    cfg <- pm_set_path(cfg, p$path, v)
+  }
+  cfg
+}
+
+# National cost of a (regime, portfolio) pair, $m PV. Real costs only: the portfolio's resource cost net of economic benefit
+# and the excess burden of net public funds (both from net_value_pv = econ - resource - mcpf x fiscal), less the excess
+# burden avoided by tariff revenue, plus the deadweight loss on forgone deployment and the rent paid to foreign suppliers.
+# Tariff revenue itself and domestic producer rents are transfers within the US.
+pm_trade_national_cost <- function(net_value_pv, revenue_pv, deadweight_pv, foreign_rent_pv, mcpf = 0.2)
+  -net_value_pv - mcpf * revenue_pv + deadweight_pv + foreign_rent_pv
+
+# Regime choice for one security floor (rows = regimes, feasible only). Pareto set on national cost, net federal cost, buyer
+# cost and deployment emissions (all minimised); epsilon picks = lowest national cost within each pair of limits; a weighted
+# pick only when a carbon price is given (normative: national cost + carbon price x lifetime emissions of deployment lost 2027-2052).
+pm_trade_choice <- function(d, buyer_max = Inf, emis_max = Inf, carbon_price = NULL) {
+  crit <- c("national_cost_pv", "net_federal_pv", "buyer_cost_pv", "emissions_mt_2035")
+  m <- as.matrix(d[, crit]); n <- nrow(m)
+  d$pareto <- vapply(seq_len(n), function(i) !any(vapply(seq_len(n), function(j) j != i && all(m[j, ] <= m[i, ] + 1e-9) && any(m[j, ] < m[i, ] - 1e-9), logical(1))), logical(1))
+  picks <- do.call(rbind, lapply(buyer_max, function(b) do.call(rbind, lapply(emis_max, function(e) {
+    ok <- d$buyer_cost_pv <= b + 1e-9 & d$emissions_mt_2035 <= e + 1e-9
+    data.frame(buyer_cost_max_pv = b, emissions_max_mt_2035 = e,
+               regime = if (any(ok)) d$regime[ok][which.min(d$national_cost_pv[ok])] else NA_character_)
+  }))))
+  if (!is.null(carbon_price)) {
+    em <- if ("emissions_mt_cum" %in% names(d)) d$emissions_mt_cum else d$emissions_mt_2035   # cumulative over the horizon, to match PV costs
+    w <- d$national_cost_pv + carbon_price * em   # $m: $/t x Mt
+    picks <- rbind(picks, data.frame(buyer_cost_max_pv = NA, emissions_max_mt_2035 = NA, regime = d$regime[which.min(w)]))
+  }
+  list(table = d, picks = picks)
+}

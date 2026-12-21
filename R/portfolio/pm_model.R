@@ -268,10 +268,26 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   tp_y <- as.integer(sc$objective$climate_year %||% (if (length(ryears)) max(ryears) else NA))
   tpv <- list(vars = integer(0), coefs = numeric(0), const = 0, disruption = tp_d, year = tp_y)
   if (length(dcaps) && tp_d %in% dis && isTRUE(tp_y %in% ryears)) for (cid in dcaps) {
-    k <- pm_tp_coef(data, cid); if (is.na(k) || k == 0) next
+    k <- pm_tp_coef(data, cid, tp_y); if (is.na(k) || k == 0) next
     e <- stage_expr(cid, tp_d, tp_y)
     tpv$vars <- c(tpv$vars, e$vars); tpv$coefs <- c(tpv$coefs, k * e$coefs); tpv$const <- tpv$const + k * e$const
   }
+  # EV assembly value kept (docs/portfolio/EV_ASSEMBLY_DESIGN.md): value-weighted trusted cells up to demand, in the climate
+  # disruption and year. Built whenever the dataset has vehicles_k_per_unit outcome_params (continuous kept variables with no
+  # cost, so the optimum is unchanged unless the objective or an epsilon row uses them); pm_flow_max "vehicle" reports from it.
+  # value lost = vvv$at_risk - value kept; vehicles lost = vvv$vehicles_at_risk - sum(vvv$veh x kept).
+  vvv <- list(vars = integer(0), coefs = numeric(0), veh = numeric(0), const = 0, at_risk = 0, vehicles_at_risk = 0, disruption = tp_d, year = tp_y)
+  eps0 <- sc$objective$epsilon %||% list()
+  v_used <- !is.null(eps0$vehicle_loss_max) || !is.null(eps0$vehicle_loss_max_share) || (obj_type == "weighted" && !is.null(sc$objective$weights$vehicle_value))
+  if (tp_d %in% dis && isTRUE(tp_y %in% ryears)) for (cid in capt$capability_id) {
+    k <- pm_vehicle_coef(data, cid, tp_y); if (is.na(k[["value"]]) || k[["value"]] == 0) next
+    e <- stage_expr(cid, tp_d, tp_y); D <- demand[[cid]]
+    kv <- addvar(sprintf("vkept[%s,%s,%d]", cid, tp_d, tp_y), "C", 0, D)   # cells reaching vehicle lines count up to demand only
+    addrow(sprintf("vehicle_cap[%s,%s,%d]", cid, tp_d, tp_y), "chain", c(kv, e$vars), c(1, -e$coefs), "<=", e$const)
+    vvv$vars <- c(vvv$vars, kv); vvv$coefs <- c(vvv$coefs, k[["value"]]); vvv$veh <- c(vvv$veh, k[["vehicles"]])
+    vvv$at_risk <- vvv$at_risk + k[["value"]] * D; vvv$vehicles_at_risk <- vvv$vehicles_at_risk + k[["vehicles"]] * D
+  }
+  if (v_used && !length(vvv$vars)) stop("the vehicle value term needs vehicles_k_per_unit_<year> outcome_params and the climate disruption/year among the scenario's disruptions and resilience years")
   # material balance: what domestic makers and backfill draw from an input cannot exceed the input's trusted supply
   for (key in names(pool)) {
     pl <- pool[[key]]; e <- stage_cov[[key]]$expr
@@ -325,6 +341,10 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     tb <- as.numeric(eps$transition_baseline_mt %||% 0)
     addrow("eps_transition_min", "epsilon", tpv$vars, tpv$coefs, ">=", eps$transition_min + tb - tpv$const, req = TRUE, scale = abs(eps$transition_min) + 1)
   }
+  # EV assembly value lost ($m, whole cutoff) <= max  <=>  value kept >= at_risk - max; _share is max as a share of at_risk
+  vmax <- if (!is.null(eps$vehicle_loss_max_share)) eps$vehicle_loss_max_share * vvv$at_risk else eps$vehicle_loss_max
+  if (!is.null(vmax))
+    addrow("eps_vehicle_loss_max", "epsilon", vvv$vars, vvv$coefs, ">=", vvv$at_risk - vmax, req = TRUE, scale = abs(vmax) + 1)
 
   # ---- objective ----
   nv <- length(vn); obj <- numeric(nv); maximize <- TRUE
@@ -343,6 +363,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     if (!is.null(wt$competitive)) acc(compv, wt$competitive / s("competitive"))
     if (!is.null(wt$fiscal)) acc(fisv, -wt$fiscal / s("fiscal"))
     if (!is.null(wt$transition)) acc(tpv, wt$transition / s("transition"))
+    if (!is.null(wt$vehicle_value)) acc(vvv, wt$vehicle_value / s("vehicle_value"))   # $ of EV value kept per $ of the other terms
     acc(fisv, -1e-6)
   } else stop("Unknown objective type: ", obj_type)
 
@@ -366,7 +387,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     metrics = list(fiscal_pv = sc_fiscal_pv, exposure = sc_exposure, econ_pv = sc_econ, resource_pv = sc_res, emissions = sc_em,
                    jobs = sc_jobs, afford_pv = sc_aff, competitive = sc_comp, partner_benefit = sc_pben, partner_fiscal = sc_pfis,
                    investment = sc_inv, investment_private = sc_invp),
-    expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv, transition = tpv),
+    expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv, transition = tpv, vehicle_value = vvv),
     var = data.frame(name = vn, type = vt, lb = vlb, ub = vub),
     row = data.frame(name = rn, group = rg, dir = rdir, rhs = rrhs, requirement = rreq, scale = rscale),
     A = list(i = ri, j = ci, v = vv, nrow = length(rn), ncol = nv), obj = obj, maximize = maximize, mvar = mvar, stage_cov = stage_cov, flow_vars = flow_vars,

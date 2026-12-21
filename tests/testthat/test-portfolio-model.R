@@ -1,5 +1,5 @@
 # Portfolio allocation model (R/portfolio/): validation tests. Spec: docs/portfolio/PORTFOLIO_MODEL_SPEC.md s10.
-# Solver tests need Rglpk (not in CI's package list), so they skip there; pure tests always run.
+# Solver tests need a MILP solver (highs, preferred, or Rglpk); they skip without one; pure tests always run.
 
 pm_root <- function() normalizePath(test_path("..", ".."), winslash = "/", mustWork = TRUE)
 for (f in sort(list.files(file.path(pm_root(), "R", "portfolio"), "\\.R$", full.names = TRUE))) source(f, local = FALSE)
@@ -85,7 +85,7 @@ test_that("infeasible-requirement diagnosis and eligibility reasons are explicit
 
 # ---- solver tests ----
 test_that("hand-calculated knapsack benchmark", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   d <- pm_tiny(list(pm_tiny_iv("A", grant = 60, econ_benefit_pv = 50), pm_tiny_iv("B", grant = 50, econ_benefit_pv = 45),
                     pm_tiny_iv("C", grant = 40, econ_benefit_pv = 30)))
   r <- pm_run(d, pm_sc(budget = 100))
@@ -97,7 +97,7 @@ test_that("hand-calculated knapsack benchmark", {
 })
 
 test_that("MILP matches exhaustive enumeration on a multi-year instance with prerequisites, substitutes and resources", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   ivs <- list(
     pm_tiny_iv("A", grant = 50, econ_benefit_pv = 70, lead_time_years = 1),
     pm_tiny_iv("B", grant = 40, econ_benefit_pv = 55, project_id = "P1"),
@@ -117,7 +117,7 @@ test_that("MILP matches exhaustive enumeration on a multi-year instance with pre
 })
 
 test_that("no intervention is selected when nothing adds value or there is no money", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   d <- pm_tiny(list(pm_tiny_iv("A", grant = 10, econ_benefit_pv = 5, resource_cost_pv = 6), pm_tiny_iv("B", grant = 10, econ_benefit_pv = 0)))
   r <- pm_run(d, pm_sc(budget = 1000)); expect_equal(r$status, "optimal"); expect_equal(nrow(r$results$portfolio), 0)
   d2 <- pm_tiny(list(pm_tiny_iv("A", grant = 10, econ_benefit_pv = 50)))
@@ -125,7 +125,7 @@ test_that("no intervention is selected when nothing adds value or there is no mo
 })
 
 test_that("monotonicity: less budget never helps; tighter floors never cost less or expand feasibility", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   dir <- file.path(pm_root(), "config", "portfolio", "synthetic"); fs <- list.files(dir, "\\.csv$", full.names = TRUE)
   d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
   cfg <- yaml::read_yaml(file.path(pm_root(), "config", "portfolio", "scenarios_synthetic.yml"))
@@ -142,7 +142,7 @@ test_that("monotonicity: less budget never helps; tighter floors never cost less
 })
 
 test_that("prerequisites, sequencing, gateways, substitutes and project de-duplication hold in solutions", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   dir <- file.path(pm_root(), "config", "portfolio", "synthetic"); fs <- list.files(dir, "\\.csv$", full.names = TRUE)
   d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
   cfg <- yaml::read_yaml(file.path(pm_root(), "config", "portfolio", "scenarios_synthetic.yml"))
@@ -168,7 +168,7 @@ test_that("prerequisites, sequencing, gateways, substitutes and project de-dupli
 })
 
 test_that("gateway: a gated restriction cannot start before trusted capacity reaches its threshold", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   d <- pm_tiny(list(pm_tiny_iv("BUILD", grant = 10, econ_benefit_pv = 1, gross_capacity = 50, lead_time_years = 2),
                     pm_tiny_iv("TARIFF", econ_benefit_pv = 100)),
                gateways = data.frame(intervention_id = "TARIFF", capability_id = "C1", note = "", min_trusted_share = 0.5))
@@ -179,7 +179,7 @@ test_that("gateway: a gated restriction cannot start before trusted capacity rea
 })
 
 test_that("conflicts are charged whenever both interventions are chosen; complements only when both are", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   ix <- data.frame(interaction_id = "X", a = "A", b = "B", type = "conflict", capability_id = "C1", evidence_quality = "none",
                    param_status = "synthetic", note = "", d_capacity = 0, d_econ_pv = -25, d_emissions = 0, d_afford_pv = 0)
   d <- pm_tiny(list(pm_tiny_iv("A", grant = 1, econ_benefit_pv = 20), pm_tiny_iv("B", grant = 1, econ_benefit_pv = 20)), interactions = ix)
@@ -189,7 +189,7 @@ test_that("conflicts are charged whenever both interventions are chosen; complem
 })
 
 test_that("infeasible floors are reported with the unmet requirement, never silently relaxed", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   d <- pm_tiny(list(pm_tiny_iv("A", grant = 50, econ_benefit_pv = 10, gross_capacity = 20)),
                disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
   sc <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, C1 = 0.6)))
@@ -200,7 +200,7 @@ test_that("infeasible floors are reported with the unmet requirement, never sile
 })
 
 test_that("partner participation: a forced compact the partner would reject is infeasible", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   d <- pm_tiny(list(pm_tiny_iv("J", delivery = "joint", partner_country = "P", grant = 10, econ_benefit_pv = 30, partner_benefit_pv = 40, partner_fiscal_pv = 0, partner_outside_pv = 0)),
                compacts = data.frame(compact_id = "CP", partner_country = "P", members = "J", note = "", coordination_cost_pv = 0, coordination_fiscal_annual = 0, partner_outside_pv = 100))
   sc <- pm_sc(budget = 100, international = list(compacts = list(CP = "forced")))
@@ -210,7 +210,7 @@ test_that("partner participation: a forced compact the partner would reject is i
 })
 
 test_that("identical scenarios give identical outputs", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   dir <- file.path(pm_root(), "config", "portfolio", "synthetic"); fs <- list.files(dir, "\\.csv$", full.names = TRUE)
   d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
   cfg <- yaml::read_yaml(file.path(pm_root(), "config", "portfolio", "scenarios_synthetic.yml"))
@@ -219,7 +219,7 @@ test_that("identical scenarios give identical outputs", {
 })
 
 test_that("learning: per-plant cost multipliers apply in order and plants are whole", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   # 3-plant programme; each plant gives 10 units for a grant of 100, but with learning plants 2 and 3 cost 60 and 40.
   iv <- pm_tiny_iv("P", grant = 100, gross_capacity = 10, n_tranches = 3, tranche_decay = 1, lead_time_years = 0)
   d <- pm_tiny(list(iv), disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
@@ -238,7 +238,7 @@ test_that("learning: per-plant cost multipliers apply in order and plants are wh
 })
 
 test_that("share-based baselines scale with demand; absolute ones do not", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   d <- pm_tiny(list(pm_tiny_iv("A", grant = 10, gross_capacity = 100, econ_benefit_pv = 0)),
                disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
   d$capabilities$demand_sensitive <- TRUE
@@ -251,7 +251,7 @@ test_that("share-based baselines scale with demand; absolute ones do not", {
 })
 
 test_that("chain links: domestic output is limited by trusted inputs; partner output loses its China-sourced inputs unless backfilled", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
                                                  unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
                                                  baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
@@ -289,7 +289,7 @@ test_that("chain links: domestic output is limited by trusted inputs; partner ou
 })
 
 test_that("chain links: an 'embedded' disruption row lets partners keep their adversary-sourced inputs", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
                                                  unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
                                                  baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
@@ -304,7 +304,7 @@ test_that("chain links: an 'embedded' disruption row lets partners keep their ad
 })
 
 test_that("outcomes: investment, baseline supply and transition potential against the no-new-policy baseline", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
                                                  unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
                                                  baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
@@ -345,8 +345,62 @@ test_that("outcomes: investment, baseline supply and transition potential agains
   expect_equal(nrow(pm_run(d, scw, duals = FALSE)$results$portfolio), 0)
 })
 
+test_that("deployment emissions per unit: a year-specific value takes precedence", {
+  d <- list(outcome_params = data.frame(key = c("deploy_avoided_mt_per_unit", "deploy_avoided_mt_per_unit_2030", "forgone_share", "disruption_years"),
+                                        capability_id = c("CELL", "CELL", "*", "*"), value = c(0.3, 0.2, 0.5, 2), note = ""))
+  expect_equal(pm_deploy_avoided(d, "CELL", 2030), 0.2); expect_equal(pm_deploy_avoided(d, "CELL", 2035), 0.3)
+  expect_equal(pm_deploy_avoided(d, "CELL"), 0.3); expect_equal(pm_tp_coef(d, "CELL", 2030), 2 * 0.5 * 0.2)
+  expect_true(is.na(pm_tp_coef(d, "CAM", 2030)))
+})
+
+test_that("EV assembly value term: reporting, epsilon caps and weighted objective", {
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
+  cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
+                                                 unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
+                                                 baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
+  iv <- pm_tiny_iv("CAMPLANT", cap = "CAM", grant = 10, gross_capacity = 40)
+  # per unit of CELL shortfall: vehicles = 2 yrs x 0.5 lost x 10 k/unit = 10 k; value = 10 x $2m x 0.5 social = $10m
+  op <- data.frame(key = c("vehicles_k_per_unit_2030", "vehicle_value_usd_m_per_k", "vehicle_lost_share", "vehicle_social_share", "disruption_years"),
+                   capability_id = c("CELL", "*", "*", "*", "*"), value = c(10, 2, 0.5, 0.5, 2), note = "")
+  d <- pm_tiny(list(iv), caps = rbind(cap("CELL", 80, 20, 0), cap("CAM", 0, 50, 50)),
+               disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0),
+               chain_links = data.frame(link_id = "L1", downstream = "CELL", input = "CAM", note = "", intensity = 1, partner_china_share = 0.5),
+               outcome_params = op)
+  k <- pm_vehicle_coef(d, "CELL", 2027)      # nearest configured year
+  expect_equal(unname(k), c(10, 10))
+  expect_true(all(is.na(pm_vehicle_coef(d, "CAM", 2027))))
+  # with a 90% cell floor the plant is bought: no shortfall; with no new policy the shortfall is 40 (supply 60)
+  sc <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, CELL = 0.9)), objective = list(type = "min_fiscal"))
+  o <- pm_run(d, sc, duals = FALSE)$results$outcomes
+  expect_equal(o$ev_value_lost_usd_m, 0, tolerance = 1e-6); expect_equal(o$ev_vehicles_lost_baseline_k, 400, tolerance = 1e-6)
+  expect_equal(o$ev_value_lost_baseline_usd_m, 400, tolerance = 1e-6); expect_equal(o$ev_value_protected_usd_m, 400, tolerance = 1e-6)
+  # no floor and no value term in the objective: kept variables exist (for reporting) but cost nothing, so nothing is bought
+  sc0 <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0)), objective = list(type = "min_fiscal"))
+  expect_length(pm_build_model(d, sc0)$expr$vehicle_value$vars, 1)
+  r0 <- pm_run(d, sc0, duals = FALSE)
+  expect_equal(nrow(r0$results$portfolio), 0); expect_equal(r0$results$outcomes$ev_value_lost_usd_m, 400, tolerance = 1e-6)
+  expect_equal(r0$results$outcomes$ev_value_at_risk_usd_m, 1000)
+  # epsilon: at risk = $10m x 100 = $1,000m; a 30% cap needs supply >= 70 (buys the plant); a 50% cap is met by the baseline (60)
+  s3 <- sc0; s3$objective$epsilon <- list(vehicle_loss_max_share = 0.3)
+  r3 <- pm_run(d, s3, duals = FALSE)
+  expect_equal(r3$status, "optimal"); expect_true("CAMPLANT" %in% r3$results$portfolio$intervention_id)
+  expect_lte(r3$results$outcomes$ev_value_lost_usd_m, 300 + 1e-6)
+  s5 <- sc0; s5$objective$epsilon <- list(vehicle_loss_max_share = 0.5)
+  expect_equal(nrow(pm_run(d, s5, duals = FALSE)$results$portfolio), 0)
+  sa <- sc0; sa$objective$epsilon <- list(vehicle_loss_max = 0)
+  expect_true("CAMPLANT" %in% pm_run(d, sa, duals = FALSE)$results$portfolio$intervention_id)
+  # supply above demand adds no value: kept value is capped at demand
+  m <- pm_build_model(d, sa); expect_equal(m$expr$vehicle_value$at_risk, 1000)
+  expect_equal(m$var$ub[m$expr$vehicle_value$vars], 100)
+  # weighted: $400m kept outweighs the grant at weight 1, not at 1e-4
+  sw <- sc0; sw$objective <- list(type = "weighted", weights = list(fiscal = 1, vehicle_value = 1))
+  expect_true("CAMPLANT" %in% pm_run(d, sw, duals = FALSE)$results$portfolio$intervention_id)
+  sw$objective$weights$vehicle_value <- 1e-4
+  expect_equal(nrow(pm_run(d, sw, duals = FALSE)$results$portfolio), 0)
+})
+
 test_that("climate term: reported transition potential meets the net floor (signed weights, shared inputs)", {
-  skip_if_not_installed("Rglpk")
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
   cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
     unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
     baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
@@ -370,4 +424,19 @@ test_that("climate term: reported transition potential meets the net floor (sign
   s2 <- sc; s2$objective$epsilon <- list(transition_min = 0.39)
   rB <- pm_run(dB, s2, duals = FALSE)
   expect_equal(rB$status, "optimal"); expect_gte(rB$results$outcomes$transition_potential_mt, 0.39 - 1e-6)
+})
+
+test_that("solver backends: LP duals and statuses agree on a hand-made LP", {
+  mk <- function(maxi) list(var = data.frame(name = c("x", "y"), type = "C", lb = 0, ub = Inf),
+    row = data.frame(name = c("r1", "r2", "r3"), group = "g", dir = c("<=", "<=", ">="), rhs = c(4, 6, 1), requirement = FALSE, scale = 1),
+    A = list(i = c(1, 1, 2, 2, 3), j = c(1, 2, 1, 2, 2), v = c(1, 1, 1, 3, 1), nrow = 3, ncol = 2), obj = if (maxi) c(3, 2) else c(1, 2), maximize = maxi)
+  for (b in c("glpk", "highs")) {
+    skip_if_not_installed(if (b == "highs") "highs" else "Rglpk")
+    old <- options(pm.solver = b); on.exit(options(old), add = TRUE)
+    s <- pm_solve_model(mk(TRUE))
+    expect_equal(s$status, "optimal"); expect_equal(s$objective, 11); expect_equal(s$duals, c(0, 3, -7))
+    expect_equal(pm_solve_model(mk(FALSE))$duals, c(0, 0, 2))
+    inf <- mk(TRUE); inf$row$rhs[3] <- 10                      # y >= 10 but x + 3y <= 6
+    expect_equal(as.character(pm_solve_model(inf)$status), "infeasible")
+  }
 })

@@ -83,6 +83,8 @@ pm_coerce <- function(data) {
     if (tb == "interventions") d$tax_years <- if ("tax_years" %in% names(d)) suppressWarnings(as.numeric(d$tax_years)) else rep(NA_real_, nrow(d))   # optional: years of tax expenditure
     if (tb == "interventions") for (cc in c("investment", "investment_private")) d[[cc]] <- if (cc %in% names(d)) suppressWarnings(as.numeric(d[[cc]])) else rep(NA_real_, nrow(d))   # optional: expected capex ($m) per tranche
     if (tb == "interventions" && !"investment_mult" %in% names(d)) d$investment_mult <- ""   # optional: per-tranche capex multipliers (learning)
+    if (tb == "interventions" && !"competitive_by_tranche" %in% names(d)) d$competitive_by_tranche <- ""   # optional: per-tranche competitive share
+    if (tb == "interventions") d$competitive_by_tranche[is.na(d$competitive_by_tranche)] <- ""
     if (tb == "capabilities") d$baseline_scales_with_demand <- if ("baseline_scales_with_demand" %in% names(d))
       toupper(as.character(d$baseline_scales_with_demand)) %in% c("TRUE", "T", "1") else rep(FALSE, nrow(d))   # optional column
     s <- sch[[tb]]

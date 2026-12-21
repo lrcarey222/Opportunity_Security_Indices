@@ -24,7 +24,7 @@ The model's plant economics price competing Chinese supply **without US duties**
 - LFP cells: $50/kWh;
 - LFP cathode: $8,000/t, "excludes US duties".
 
-Under December 2026 duties, a Chinese LFP storage cell lands at about **$64/kWh**: $48 ex-works × (1 + 28.4% × 0.94 pass-through) + freight [D]. That is about the model's $64.7 CfD strike price. So:
+Under December 2026 duties, a Chinese LFP storage cell lands at about **$64/kWh**: $48 ex-works × (1 + 28.4% × 0.94 pass-through) + freight [D]. (With the corrected 40.9% duty it lands at about $70/kWh.) That is about the model's $64.7 CfD strike price. So:
 
 - **The headline cost is the "no tariffs" case.** The $14.8bn federal cost of 80% trusted cells, about $13bn of it LFP, is what taxpayers would pay if buyers faced untariffed Chinese prices.
 - **Under today's duties, buyers already pay most of the LFP premium.** The federal CfD cost for LFP cells would fall close to zero. The cost has not gone away: buyers now carry it, and deployment falls.
@@ -39,11 +39,20 @@ A new scenario dimension, `trade`, sets the US duty on Chinese supply at each st
 | Stage | `none` (MFN only) | `current` (Dec 2026) | `excess_capacity` (pending 25 Nov 301) |
 |---|---|---|---|
 | Lithium carbonate/hydroxide | 3.7% | 28.7% | 48.7% |
-| LFP CAM | 3.7% | 41.2% [D] | 61.2% |
+| LFP CAM | 3.7% | 41.2% [D] | 48.7% |
 | NMC CAM / pCAM | MFN | 301 25% + MFN | +20% |
-| Anode graphite (AAM) | 3.7% | 41.2% [D]; no AD/CVD order | 61.2% |
-| LFP storage cells (8507.60.0020) | 3.4% | 28.4% | 48.4% |
-| EV cells (8507.60.0010) | 3.4% | 30.6% collected (53.4% if 232 applies) | 50.6% |
+| Anode graphite (AAM) | 3.7% | 41.2% [D]; no AD/CVD order | 48.7% |
+| LFP storage cells (8507.60.0030) | 3.4% | **40.9%** | 48.4% |
+| EV cells (8507.60.0010) | 3.4% | 30.6% collected (53.4% if 232 applies) | 30.6% (232-covered, excluded) |
+
+**Corrected 2026-12-20** (`research/ev_packs.md`, Verification):
+
+| What changed | Was | Now | Why |
+|---|---|---|---|
+| `current`, LFP storage cells | 28.4% | 40.9% (3.4 + 25 + 12.5) | The CBP forced-labour HTS list (23 Jul 2026) does not put 8507.60 in the general exemption (9903.05.86), so the 12.5% forced-labour 301 applies to storage and other Li-ion. |
+| `excess_capacity`, lines already paying the forced-labour 301 | about +20 points | +7.5 points | The 25 Nov 2026 proposal is a combined rate of up to 20% that *includes* the 12.5% forced-labour 301. |
+| `excess_capacity`, lines exempt from the forced-labour 301 | +20 | +20 [J] | Unchanged; the proposal's annexes have not been read. |
+| `excess_capacity`, 232-covered EV cells | +20 | excluded [J] | Treated like the forced-labour 301, which excludes 232-covered goods. |
 
 Two other inputs sit alongside the duties:
 - **FEOC/MACR sourcing rules for 45X and 48E** (P.L. 119-21: 60→85% for components, 55→75% for storage) are a separate switch. They raise the cost of credit-eligible supply. The 48E ITC absorbs up to $125/kWh of the non-FEOC premium while it lasts.
@@ -87,13 +96,107 @@ For a given security floor, the model can compare:
 
 Each comes with federal cost, buyer cost, deployment lost, certain emissions and cutoff insurance side by side.
 
-## Phase 2 (later)
+## Phase 2: tariffs as a choice (design 2026-12-16, built 2026-12-18)
 
-Make tariff levels decision variables:
-- discrete levels per stage, with linearised price, deployment and CfD interactions;
-- the optimiser chooses the mix of budget and buyer funding under epsilon limits on affordability and emissions.
+**Status: built** (`scripts/65_portfolio_trade_choice.R`; `pm_trade_national_cost`, `pm_trade_choice`). Decisions: the proposed menu, MCPF 0.2, no weighted pick (`carbon_price_usd_t: null`). Results are in BATTERY_CHAIN.md, "Tariffs as a choice".
 
-This needs care: a tariff changes the market price that every CfD is costed against, so it interacts with every CfD. Phase 1 shows whether the effect is large enough to justify it.
+**Changes from the design, after review:**
+- **National cost includes the portfolio's real resource cost.** It is computed from `net_value_pv`, not only 0.2 × net federal cost: `national = −net_value − 0.2 × revenue + deadweight + foreign rent`, where `net_value = econ − resource − 0.2 × fiscal`. A no-credit variant drops the 0.2 on both fiscal cost and revenue.
+- **Plants the market builds because of the duty carry their social loss.** That is the resource cost per unit at untariffed prices. Before this fix they were free, which made narrow tariffs look better than no tariffs.
+- **Allied offtake keeps its real cost**, the larger of the premium and the price rise, even though the federal premium shrinks by the price rise.
+- **Tariff revenue is net of the imports the portfolio displaces**, with materials inside displaced cells netted out.
+- **Picks are made only for the floor scenarios.** Budget runs differ in coverage, so they are reported but not ranked.
+- **Checkpoints:**
+  - the input hash covers scripts/59 and 61, the scenario template and the graphite datasets;
+  - failed jobs are never checkpointed.
+- **Competitive capacity:** a missing per-tranche value no longer counts as competitive. Before this fix, committed and partner rows counted as 100% competitive.
+
+### The question
+
+For a given security floor, which mix of budget funding (CfDs, loans, offtake, stockpiles) and buyer funding (duties, sourcing rules) is best?
+- Phase 1 fixes the trade regime and optimises the budget portfolio inside it.
+- Phase 2 lets the model choose the regime too, and reports the trade-offs between federal cost, buyer cost and deployment emissions.
+
+### Why not make duty levels continuous variables in the MILP
+
+The effects that matter are not linear in the duty:
+- **CfD cost.** Each CfD's strike price and additionality come from the investment-response model, a logistic function of project NPV. Every plant's market price moves with the duty on its own stage and, through input costs, on the stages upstream.
+- **Buyer cost.** Price rise × GWh still bought is price × quantity. Both depend on the duties.
+- **Tariff revenue.** Duty × import volume, and imports depend on the portfolio chosen.
+
+Linearising all of this inside the MILP would be approximate where precision matters most: the CfD cost, which drives the federal-cost headline.
+
+### Proposed formulation: a regime menu, solved by enumeration
+
+1. **The menu.** Define a menu R of complete trade regimes (a duty vector by stage, plus sourcing-rule settings). Each regime is built exactly as in phase 1: prices, demand, CfD economics, offtake premiums, market response and graphite pricing.
+2. **The choice.** The joint problem picks exactly one regime r and a portfolio x feasible under r. Its optimum is min over r of [the best portfolio given r], so enumerating the menu gives the exact joint optimum. That makes a joint MILP with regime binaries unnecessary.
+3. **Proposed menu, about 8 regimes**, chosen to separate the levers:
+
+| Regime | Duties | Question it answers |
+|---|---|---|
+| `none` | 0 | untariffed comparator |
+| `mfn` | MFN only | normal trade |
+| `current` | Dec 2026 stack | status quo |
+| `current_no_fl` | current without the forced-labour 301 | the court challenge |
+| `cells_only` | current on cells; MFN on materials | protect the assembly step only |
+| `materials_only` | current on CAM, AAM, lithium; MFN on cells | protect the upstream only (raises US cell costs) |
+| `storage_lfp` | current on LFP cells and LFP CAM only | target the exposed segment |
+| `excess_capacity` | current + pending 301 | escalation |
+
+4. **Sourcing rules.** FEOC/MACR rules for 45X and 48E become a regime attribute when they are added (phase 3). The menu then crosses duty structures with rule settings.
+
+### What each (regime, floor) pair reports
+
+| Measure | Definition | Status |
+|---|---|---|
+| Federal cost | fiscal PV of the portfolio | have |
+| Net federal cost | fiscal PV − tariff revenue PV | new: subtraction |
+| Buyer cost | price rise × units bought, PV | have |
+| Deadweight loss | Harberger triangle on forgone units | have |
+| Foreign rent | price rise paid on allied/partner supply (US buyers' money leaving the US) | new: Δp × partner volume by stage |
+| National cost | MCPF × net federal cost + deadweight + foreign rent. Domestic producer rents and revenue are transfers. | new: combination |
+| Deployment emissions | certain, per year and cumulative | have |
+| Transition potential | insurance, per cutoff and per year at a stated probability | have |
+| Competitive capacity | US plants that stand alone within 10% of the market price | built 2026-12-16 |
+
+### Selection: no single "best" without a stated value
+
+- **Pareto set.** For each floor, keep the regimes not beaten on all of national cost, net federal cost, buyer cost and deployment emissions.
+- **Epsilon selection.** The cheapest national-cost regime subject to:
+  - buyer cost ≤ a stated limit (affordability);
+  - deployment emissions ≤ a stated limit (climate).
+- **Weighted selection, labelled normative:** a user-stated $ per tonne CO2e and a weight on buyer cost.
+- **Outputs:**
+  - `trade_choice.csv`: one row per (regime, floor).
+  - `trade_choice_frontier.csv`: the Pareto set.
+  - A short table in BATTERY_CHAIN.md.
+
+### Cost and build effort
+
+- **Compute.** About 8 regimes × the security floors (50% and 80% cells, plus a budget curve). With HiGHS, roughly 20 minutes per regime dataset, about 3 hours in parallel. The trade sensitivity runner (`scripts/63`) already does builds plus targeted solves, so the menu reuses it.
+- **Code:**
+  - regime definitions in config: stage-level duties, so `cells_only` etc. need no new code;
+  - foreign rent and national cost in pm_trade.R (pure);
+  - a selection function (Pareto + epsilon), pure;
+  - a runner script (scripts/65), a doc section and tests.
+- **Estimate:** about a day, plus run time.
+
+### Phase 3, if the menu proves too coarse
+
+Independent duty levels by stage (3^7 combinations) would make enumeration impractical. Phase 3 would add:
+- regime binaries per stage level;
+- per-stage price changes, which are linear in the duties;
+- demand responses, which are linear in price;
+- precomputed CfD rows for each level of the plant's own-stage price and its input-cost change, gated by those binaries;
+- buyer cost and revenue linearised at baseline volumes, with the error reported against an exact rebuild of the chosen regime.
+
+Build this only if the menu shows that the best regime mixes stage levels in ways the menu misses.
+
+### Decisions needed before building
+
+1. **The menu.** Is the table above the right set? Should anything be added, such as an EV-cells-only or a lithium-only regime?
+2. **The MCPF on net federal cost.** The model's scenarios use 0.2.
+3. **Whether to report a weighted pick at all**, and if so the default $/t CO2e. The alternative is to report only the Pareto and epsilon views.
 
 ## Weak points to carry into results
 

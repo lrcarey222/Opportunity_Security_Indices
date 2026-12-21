@@ -49,3 +49,57 @@ test_that("tariff revenue and PV", {
   expect_equal(pm_trade_pv(100, 200, tr$pv), 100 + 120)        # 2030 = 100, 2031 = 100 + 100/5, no discount
   expect_equal(pm_trade_pv(100, 200, list(first_year = 2028, last_year = 2029, base_year = 2028, discount = 0)), 200)   # flat before 2030
 })
+
+test_that("sensitivity cases set nested trade parameters", {
+  t2 <- pm_trade_case(tr, list("ev.elasticity" = -0.9, "storage.elasticity.2035" = -3, "price_setting_share.cells_lfp" = 1))
+  expect_equal(t2$ev$elasticity, -0.9); expect_equal(t2$storage$elasticity[["2035"]], -3); expect_equal(t2$storage$elasticity[["2030"]], -1)
+  expect_equal(t2$price_setting_share$cells_lfp, 1); expect_equal(t2$ev$pack_kwh, 100)
+})
+
+test_that("uncertainty draws: triangular quantiles, shared groups, multipliers", {
+  expect_equal(pm_qtri(c(0, 0.5, 1), 0, 1, 2), c(0, 1, 2))
+  ps <- list(list(path = "a.x", low = 0, mode = 1, high = 2, group = "g"), list(path = "a.y", low = 10, mode = 20, high = 30, group = "g"),
+             list(path = "b", low = 0.5, mode = 1, high = 1.5, mult = TRUE), list(path = "c", low = 3, mode = 3, high = 3))
+  d <- pm_uncertainty_draws(ps, 200, 1)
+  expect_equal(nrow(d), 200); expect_true(all(d[["a.x"]] >= 0 & d[["a.x"]] <= 2))
+  expect_equal(d[["a.y"]], 10 + 10 * d[["a.x"]])          # same quantile in a group (symmetric triangles)
+  expect_true(all(d[["c"]] == 3))
+  cfg <- pm_apply_draw(list(a = list(x = 9, y = 9), b = 4, c = 0), d[1, ], ps)
+  expect_equal(cfg$b, 4 * d[["b"]][1]); expect_equal(cfg$a$x, d[["a.x"]][1]); expect_equal(cfg$c, 3)
+  expect_identical(pm_uncertainty_draws(ps, 5, 7), pm_uncertainty_draws(ps, 5, 7))
+})
+
+test_that("competitiveness: US plants count when their unsupported break-even is within the margin of the market price", {
+  bc <- yaml::read_yaml(file.path(root, "config", "portfolio", "pilot_us", "battery_chain.yml"))
+  pl <- bc$plants$cathode_us
+  ctx <- function(mkt, margin) list(market = mkt, social = mkt, competitive_margin = margin, resp = bc$response, learning = list(b = 0),
+                                    credit_rate = bc$credit_rate, capability_id = "X", unit_div = 1000, scale = 1e6)
+  pol <- function(p) pm_package_policy(bc$packages[[bc$programmes$CAMN_DOM_CFD$pol]], p)
+  cf <- function(p) pm_package_policy(bc$packages[[bc$programmes$CAMN_DOM_CFD$cf]], p)
+  be <- pm_breakeven_price(utils::modifyList(pl, list(price = pl$price)), list())
+  hi <- pm_cfd_programme("A", "%s", pl, 2, pol, cf, ctx(be * 1.05, 0.10))       # break-even 5% above market: inside a 10% margin
+  lo <- pm_cfd_programme("B", "%s", pl, 2, pol, cf, ctx(be / 1.2, 0.10))        # 20% above: outside
+  expect_equal(hi$competitive_share, 1); expect_equal(hi$competitive_by_tranche, "1;1")
+  expect_equal(lo$competitive_share, 0)
+  expect_equal(pm_cfd_programme("C", "%s", pl, 1, pol, cf, ctx(be * 1.05, NULL))$competitive_share, 0)            # no margin set: off
+  expect_equal(pm_cfd_programme("D", "%s", pl, 1, pol, cf, ctx(be * 1.05, 0.10), us_45x = FALSE)$competitive_share, 0)   # abroad: not US capacity
+})
+
+test_that("trade choice: national cost, Pareto set and epsilon picks", {
+  expect_equal(pm_trade_national_cost(-1000, 500, 20, 30, 0.2), 1000 - 100 + 20 + 30)
+  d <- data.frame(regime = c("a", "b", "c", "d"), national_cost_pv = c(10, 8, 12, 9), net_federal_pv = c(5, 6, 4, 6),
+                  buyer_cost_pv = c(0, 40, 10, 50), emissions_mt_2035 = c(0, 4, 1, 5))
+  ch <- pm_trade_choice(d, buyer_max = c(Inf, 20), emis_max = c(Inf, 0.5))
+  expect_equal(ch$table$pareto, c(TRUE, TRUE, TRUE, FALSE))   # d is beaten by b on every criterion
+  pk <- ch$picks
+  expect_equal(pk$regime[pk$buyer_cost_max_pv == Inf & pk$emissions_max_mt_2035 == Inf], "b")
+  expect_equal(pk$regime[pk$buyer_cost_max_pv == 20 & pk$emissions_max_mt_2035 == Inf], "a")
+  expect_equal(pk$regime[pk$buyer_cost_max_pv == Inf & pk$emissions_max_mt_2035 == 0.5], "a")
+  w <- pm_trade_choice(d, carbon_price = 1)$picks
+  expect_equal(tail(w$regime, 1), "a")                          # 10 + 0 < 8 + 4
+})
+
+test_that("competitive_by_tranche: missing (NA) values count as not set", {
+  d <- pm_coerce(list(interventions = data.frame(intervention_id = c("a", "b"), competitive_by_tranche = c(NA, "1;0"), stringsAsFactors = FALSE)))
+  expect_equal(d$interventions$competitive_by_tranche, c("", "1;0"))
+})

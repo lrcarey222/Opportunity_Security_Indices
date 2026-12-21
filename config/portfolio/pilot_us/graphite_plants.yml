@@ -81,12 +81,15 @@ packages:
 # National value is computed at this price: a protected US premium is a transfer from domestic buyers, not a gain.
 social_price_scenario: china_parity
 
+competitiveness: {margin: 0.10}    # unsupported break-even within 10% of the market price counts as competitive capacity [user decision 2026-12-16]
+
 price_scenarios:                   # [J] US delivered price for domestic AAM; no public US price exists
   china_parity: 4000
   protected_premium: 6000          # with AD/CVD + FEOC rules shifting buyers
   high_premium: 8000
   tariff_current: 5084             # [D] china_parity + duty pass-through under battery_chain.yml trade regime "current": 0.7 x 0.94 x 41.2% x 4,000
-  tariff_excess: 5611              # [D] as above, regime "excess_capacity" (61.2%)
+  tariff_excess: 5282             # [D] regime "excess_capacity" (48.7%, corrected 2026-12-20 from 61.2%): 0.7 x 0.94 x 48.7% x 4,000
+  tariff_nofl: 4755                # [D] regime "current_no_fl" (28.7%): 0.7 x 0.94 x 28.7% x 4,000
 
 response:                          # [J] illustrative behavioural parameters (evidence register EV-RESP-LOGIT)
   theta: 0.05

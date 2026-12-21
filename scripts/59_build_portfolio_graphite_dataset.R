@@ -35,6 +35,9 @@ gd <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "graphite")
 dem <- utils::read.csv(file.path(gd, "graphite_demand_paths.csv"))
 cand <- utils::read.csv(file.path(gd, "us_graphite_import_split_2024.csv"))
 market <- pc$price_scenarios[[price_scn]]; social <- pc$price_scenarios[[pc$social_price_scenario]]
+# competitiveness: a US plant counts if its unsupported break-even (project NPV at WACC = 0) is within the margin of the market price
+comp_margin <- pc$competitiveness$margin %||% NA_real_
+comp_of <- function(p) if (is.na(comp_margin)) 0 else { be <- pm_breakeven_price(p, list()); as.numeric(is.finite(be) && be <= (1 + comp_margin) * market) }
 suffix <- paste0(if (nat_max_plants != 4) paste0("_nat", nat_max_plants) else "", if (learn_case != "none") paste0("_learn-", learn_case) else "",
                  if (allied_case != "none") paste0("_allied-", allied_case) else "")
 out_dir <- file.path(repo_root, "config", "portfolio", paste0("pilot_graphite_", price_scn, suffix))
@@ -92,7 +95,7 @@ row_from <- function(id, label, n, extra = list()) {
     grant = n$grant, equity_gross = 0, equity_recovery_rate = 0, loan_face = n$loan_face, credit_subsidy_rate = n$credit_subsidy_rate,
     guarantee_exposure = 0, expected_loss_rate = 0, production_incentive_annual = 0, price_floor_expected_annual = 0, price_floor_tail_annual = 0,
     tax_expenditure_annual = n$tax, procurement_incremental_annual = n$cfd, admin_annual = 1, tariff_revenue_annual = 0,
-    econ_benefit_pv = 0, resource_cost_pv = n$resource, emissions_mt = 0, jobs = 0, afford_pv = 0, competitive_share = 0,
+    econ_benefit_pv = 0, resource_cost_pv = n$resource, emissions_mt = 0, jobs = 0, afford_pv = 0, competitive_share = 0, competitive_by_tranche = "",
     partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
     n_tranches = 15, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "",
     tax_years = pc$packages$counterfactual$incentive_years,   # 45X runs for its own years, not the CfD's 15
@@ -110,13 +113,15 @@ cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, us_sha
                   credit = list(observed_rate = 0.078), us_share = us_share, offtake_share = offtake_share, us_45x = us_45x)
   })
   n1 <- nums[[1]]
+  comp <- if (us_45x) vapply(seq_len(n_max), function(k) comp_of(utils::modifyList(with_learning(plant0, k, cross_plant), list(price = market))), numeric(1)) else rep(0, n_max)
   mult <- vapply(nums, function(x) x$fiscal_pv_proxy / n1$fiscal_pv_proxy, numeric(1))
   imult <- vapply(nums, function(x) if (n1$inv > 0) x$inv / n1$inv else 1, numeric(1))
   row_from(id, sprintf(label_fmt, format(round(n1$strike), big.mark = ","), if (n_max > 1) sprintf("; plant %d strike $%s/t", n_max, format(round(nums[[n_max]]$strike), big.mark = ",")) else ""),
            n1, utils::modifyList(list(instruments = "loan;contract_for_difference;production_incentive", authority_status = "incremental",
                                       lead_time_years = plant0$build_years, life_years = plant0$life, support_years = 15, n_tranches = n_max,
                                       tranche_cost_mult = if (lc$b != 0 && cross_plant) paste(sprintf("%.4f", mult), collapse = ";") else "",
-                                      investment_mult = if (any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else ""), extra))
+                                      investment_mult = if (any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else "",
+                                      competitive_share = comp[1], competitive_by_tranche = if (n_max > 1) paste(sprintf("%g", comp), collapse = ";") else ""), extra))
 }
 
 rows <- list()
@@ -127,10 +132,12 @@ for (pl in c("synthetic_us", "natural_us")) {
   p1 <- utils::modifyList(plant, list(price = market))
   rows[[length(rows) + 1]] <- row_from(paste0("GRA_", short, "_LPO"), paste(plant$label, "- DOE loan + 45X"),
                                        plant_numbers(p1, lpo_fun(p1), cfp_fun(p1), credit = list(observed_rate = 0.078)),
-                                       list(instruments = "loan;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years))
+                                       list(instruments = "loan;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years,
+                                            competitive_share = comp_of(p1)))
   rows[[length(rows) + 1]] <- row_from(paste0("GRA_", short, "_GRANT"), paste(plant$label, "- 30% grant + 45X"),
                                        plant_numbers(p1, pm_package_policy(pc$packages$US_GRA_GRANT, p1), cfp_fun(p1)),
-                                       list(instruments = "grant;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years))
+                                       list(instruments = "grant;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years,
+                                            competitive_share = comp_of(p1)))
   rows[[length(rows) + 1]] <- cfd_programme(paste0("GRA_", short, "_CFD"), paste(plant$label, "- DOE loan + 15-yr CfD at $%s/t + 45X%s"),
                                             pc$plants[[pl]], if (pl == "natural_us") nat_max_plants else 15, lpo_fun, cfp_fun,
                                             extra = list(exclusive_group = paste0("graphite_", pl)))
@@ -144,7 +151,7 @@ offtake_row <- function(id, cap_kt, earliest, label) utils::modifyList(rows[[1]]
   earliest_start = earliest, lead_time_years = 1, ramp_years = 1, life_years = 10, support_years = 10,
   gross_capacity = min(10, cap_kt), additionality = 1, grant = 0, loan_face = 0, credit_subsidy_rate = 0, tax_expenditure_annual = 0,
   procurement_incremental_annual = min(10, cap_kt) * ad$offtake_premium / 1000, resource_cost_pv = min(10, cap_kt) * ad$offtake_premium / 1000 * 8,
-  investment = 0, investment_private = 0, investment_mult = "", jobs = 0, emissions_mt = 0,
+  investment = 0, investment_private = 0, investment_mult = "", jobs = 0, emissions_mt = 0, competitive_share = 0, competitive_by_tranche = "",
   n_tranches = max(1, ceiling(cap_kt / 10)), tranche_decay = 1, learning = FALSE, tranche_cost_mult = "", source_ids = "EV-IEA-CM2026;EV-ALLIED-BAL;EV-NMG-2025",
   param_status = if (allied_case == "none") "illustrative" else "estimated", p_invest = 1, p_invest_counterfactual = 0, strike_usd_t = NA,
   review_exit = "allied surplus: outputs/portfolio/pilot_us/graphite/allied_graphite_balance.csv"))
