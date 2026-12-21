@@ -5,7 +5,6 @@ entry_id,decision,record_id,reason
 83605,excluded,,Import licensing of nuclear materials (safeguards); not support for the cell
 83776,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 86530,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
-100153,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
 100858,excluded,,Britishvolt entered administration (2023); project abandoned
 103118,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 103145,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
@@ -113,3 +112,7 @@ entry_id,decision,record_id,reason
 159976,programme,UK-NATIONAL-WEALTH-FUND,
 160489,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
 161823,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
+162810,programme,UK-NATIONAL-WEALTH-FUND,
+163401,programme,UK-UKEF-AUTO,
+163402,programme,UK-UKEF-AUTO,
+163413,programme,UK-UKEF-ENERGY-EXPORTS,

@@ -25,7 +25,6 @@ entry_id,decision,record_id,reason
 85431,excluded,,"Building and structural products sharing HS codes (wall modules, steel grating, steel racks)"
 85432,programme,CAN-ADCVD-OCTG-PIPE,
 88301,programme,CAN-ADCVD-OCTG-PIPE,
-100808,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 101852,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
 101854,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
 103090,programme,CAN-SIF-EV-SUPPLY-CHAIN,
@@ -41,20 +40,15 @@ entry_id,decision,record_id,reason
 112539,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 112943,programme,CAN-EDC-OIL-GAS,
 112952,programme,CAN-PIPELINE-SUPPORT,
-112980,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 112996,programme,CAN-EDC-OIL-GAS,
-113000,programme,CAN-EDC-OIL-GAS,
 113038,programme,CAN-EDC-OIL-GAS,
 113047,programme,CAN-EDC-OIL-GAS,
 113271,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 113310,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113424,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113428,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113474,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113515,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 113548,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113551,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113568,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113612,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113695,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 114388,programme,CAN-SIF-EV-SUPPLY-CHAIN,
@@ -192,3 +186,6 @@ entry_id,decision,record_id,reason
 162686,programme,CAN-LNG-SUPPORT,
 162687,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 162688,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+162940,excluded,,"Federal and Ontario support for Ford's Oakville Assembly Complex, retooled for Super Duty pickups since 2024; not EV production (verify)"
+162941,excluded,,"Federal and Ontario support for Ford's Oakville Assembly Complex, retooled for Super Duty pickups since 2024; not EV production (verify)"
+163399,programme,CAN-CIB,

@@ -143,7 +143,7 @@ records:
     policy_name: "Western Australia lithium industry support (AUD 140m, 2024): royalty and power-cost relief for lithium processors"
     source_database: gta_nipo
     source_ids: ["Government of Western Australia"]
-    nipo_ids: [141141, 141142]
+    nipo_ids: [141142]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant

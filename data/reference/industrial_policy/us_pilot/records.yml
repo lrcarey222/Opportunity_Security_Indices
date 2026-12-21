@@ -571,7 +571,7 @@ records:
     policy_name: "Section 232 polysilicon action: minimum import prices and 15% duty on derivatives"
     source_database: neis_policy_evidence
     source_ids: [CSOL-01, CSOL-03, USEU-06]
-    nipo_ids: [160211, 160212]
+    nipo_ids: [146770, 158358, 158360, 158362]
     source_url: https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/
     announcement_date: 2026-08-06
     implementation_date: 2026-12-04

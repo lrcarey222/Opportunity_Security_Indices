@@ -83,3 +83,6 @@ NIPO-USA-USDA-AGRICULTURAL-EXPORT-PROMOTION-FUNDING,USDA agricultural export pro
 NIPO-USA-USDA-DISASTER-ASSISTANCE-GRANTS-FOR-FARMERS,USDA disaster assistance grants for farmers,exclude,,Agriculture
 NIPO-USA-USDA-HAZARDOUS-FUELS-TRANSPORT-FUNDING,USDA hazardous fuels transport funding,exclude,,Forestry (wildfire fuels); not one of the 11 technologies
 NIPO-USA-USDA-HURRICANE-HELENE-DISASTER-GRANTS,USDA Hurricane Helene disaster grants,exclude,,Agriculture
+NIPO-USA-BILL-TO-BAN-VEHICLES-SOFTWARE-AND-HARDWARE-FROM-,"Bill to ban vehicles, software and hardware from covered countries",exclude,,"Bill, not enacted"
+NIPO-USA-SECTION-232-INVESTIGATION-BATTERIES,Section 232 investigation: batteries,exclude,,Investigation without a measure yet (initiated December 2026)
+NIPO-USA-CONNECTED-VEHICLE-SOFTWARE-AND-HARDWARE-BAN-BIS,Connected-vehicle software and hardware ban (BIS),review,,"BIS connected-vehicle rule bars Chinese- and Russian-linked vehicle software (model year 2027) and hardware (2030), in effect a market barrier for Chinese EVs; a new Electric Vehicles Assembly restriction record needs fact-checking before it is scored"

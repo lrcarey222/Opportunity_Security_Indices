@@ -135,7 +135,6 @@ entry_id,decision,record_id,reason
 140515,programme,AUS-DRIVING-THE-NATION,
 140926,excluded,,"Building or structural steel and aluminium products sharing HS codes (extrusions, hollow sections, framing, studs, racking, wire rope)"
 140927,excluded,,"Building or structural steel and aluminium products sharing HS codes (extrusions, hollow sections, framing, studs, racking, wire rope)"
-141141,programme,AUS-WA-LITHIUM-SUPPORT,
 141142,programme,AUS-WA-LITHIUM-SUPPORT,
 141186,programme,AUS-CRITICAL-MINERALS-FINANCE,
 141550,excluded,,Investment screening or divestment order; not a support instrument
@@ -235,3 +234,4 @@ entry_id,decision,record_id,reason
 159107,excluded,,"Tariff Concession Order: removes duty where no Australian substitute is made; a liberalising measure, not support for the cell"
 159109,excluded,,"Tariff Concession Order: removes duty where no Australian substitute is made; a liberalising measure, not support for the cell"
 162510,excluded,,"Tariff Concession Order: removes duty where no Australian substitute is made; a liberalising measure, not support for the cell"
+163617,excluded,,"Tariff Concession Order: removes duty where no Australian substitute is made; a liberalising measure, not support for the cell"

@@ -580,7 +580,7 @@ is thin before 2025; GSP partnership documents (92-171 a year, 2015-2020) show p
 
 ## 5. Industrial policy strength, spending and strategic prioritization
 
-30 charts. Index:
+31 charts. Index:
 
 | Chart | Version | Title | Principal finding |
 |---|---|---|---|
@@ -614,6 +614,7 @@ is thin before 2025; GSP partnership documents (92-171 a year, 2015-2020) show p
 | [`05G_portfolio_shares`](figures/05_industrial_policy/white/05G_portfolio_shares.png) | analytical | Policy design is spread evenly; money goes to deployment-heavy technologies | EVs take the largest spending share in 3 of 11 economies; solar in 4. |
 | [`05G_portfolio_similarity`](figures/05_industrial_policy/white/05G_portfolio_similarity.png) | publication | Most major economies rank their technologies alike; Japan and Italy are the outliers | Most similar pairs: Canada-Korea 0.92, Canada-UK 0.92, Australia-Germany 0.89. Least similar: Canada-Italy -0.02, Italy-Japan -0.13, UK-Italy -0.22. Lowest average similarity to the other ten: Japan 0.30, Italy 0.37. Mean off-diagonal 0.47 (all 19 countries). |
 | [`05G_portfolio_similarity_analytical`](figures/05_industrial_policy/white/05G_portfolio_similarity_analytical.png) | analytical | Portfolio similarity, all 19 countries | Mean similarity 0.47. |
+| [`05H_policy_moments_timeline`](figures/05_industrial_policy/white/05H_policy_moments_timeline.png) | publication | Electro-industrial policy in 2026: 1,107 new industrial policy measures by mid-December, ahead of 2025's pace | 1,107 distortive electro-industrial measures announced 1 Jan-14 Dec 2026 against 941 in the same window of 2025 (1,037 for all of 2025). Excluding India, whose local-content tenders GTA now tracks (9 to 94), 2026 is +6% above 2025. March was the busiest month (163). Twelve curated moments are numbered on the line. |
 
 ### Chart catalogue
 
@@ -786,5 +787,37 @@ Common fields for all 5B-5G charts:
   - concentration: "Countries spread policy design widely but concentrate their money".
   - shares: "Policy design is spread evenly; money goes to deployment-heavy technologies".
 
+#### 05H_policy_moments_timeline
 
-
+- **Data quality:** medium. Counts are robust to the scope rules but sensitive to GTA's coverage drives and to late
+  back-filling. This chart does not use IPS judgements, so the 5B-5G data-quality note does not apply.
+- **What it shows:** a running total, by day of year, of GTA NIPO interventions announced in 2026 that GTA assesses
+  as distortive and that name electro-industrial HS6 codes, with 2025 as a dashed comparison line.
+  - Scope: the same rules as the trade-fence explainer chart 00e (`R/trade_fence_explainer/nipo_timeseries.R`):
+    economy-wide lists and multilateral banks excluded, at most 500 HS codes per intervention.
+  - Twelve numbered markers call out curated moments, keyed by GTA state act in
+    `data/raw/05_industrial_policy/manual/policy_moments_2026.csv`. The script stops if a state act is missing or its
+    announcement date disagrees with GTA.
+  - Marker colour: blue where GTA flags a tariff, trade-defence, export-control, localisation or sanctions
+    instrument; orange for subsidies, tax credits and strategies.
+  - The key under the chart gives each moment's date and our own short description. GTA entry titles are not
+    reproduced.
+- **Finding:**
+  - 1,107 measures to 14 December 2026, against 941 in the same window of 2025.
+  - Monthly 2026: Jan 55, Feb 95, Mar 163, Apr 117, May 82, Jun 88, Jul 106, Aug 116, Sep 73, Oct 117, Nov 80,
+    Dec 15 (partial).
+  - India's local-content tenders (9 in 2025, 94 in 2026) explain much of the rise. Excluding India, 2026 (957) is
+    +6% above 2025 (903) over the same window, but below 2025's full year (999). The headline therefore claims a
+    faster pace, not a higher annual total; the script checks both conditions before writing "ahead of".
+  - Subsidies are the largest family (477), then localisation (187) and import tariffs (104).
+- **Why it matters:** it puts 2026's industrial-policy moments in the context of the steady flow of measures around
+  them.
+- **2027 question:** does the 2026 count settle above 2025 once GTA back-fills? 2025 grew from 682 in the February
+  2026 extract to 1,037 in the January 2027 extract.
+- **Originality:** medium-high. **Suitability:** high; a single line with callouts.
+- **Limitations:**
+  - Counts, not weighted by trade or money.
+  - Recent weeks are incomplete until GTA back-fills.
+  - The moments are an editorial selection.
+- **Run:** `OPSI_RAW_DIR=<repo>/data/raw Rscript scripts/59_policy_timeline.R` from this folder (about 4 minutes; reads
+  the newest and the earliest 2026 NIPO extract). `YIR_NIPO_XLSX` overrides the newest extract.
