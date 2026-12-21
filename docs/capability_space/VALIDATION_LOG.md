@@ -23,6 +23,14 @@ Spot checks of module observations against independently published figures, made
 | 17 | `nsf_berd` | Autos' rank bounds on domestic R&D performed, 2013/2015/2021/2024 | 4-5; 7; 6-7; 7-8 | Hand check against published parent and total rows (residual = parent minus published sub-rows) | pass after fix 2026-12-21: the first version ignored parent residuals and gave 4-9, 7-12, 6-16, 7-9 |
 | 18 | `census_aces_robotics` | Symbol pairing between value (2a) and RSE (2b) tables, 2019-2022 | 2020-2022 value Z / RSE X; 2019 value X / RSE Z | Downloaded tables (no symbol key printed) | documented: 2019 X noted as likely rounds-to-zero; status suppressed and value NA either way |
 
+## 2026-12-21: Census country concordance
+
+`data/capability_space/concordances/trade_census_cty_iso3.csv` had the literal string `NA` as the ISO3 code for 29 territories that the World Bank WDI list used for matching omits. They included Taiwan (5830), Kosovo, Gaza and the West Bank, and the French overseas departments. Their Census trade rows were dropped as missing, so Taiwan never appeared as a US trade partner (found by the grid-pilot work, where Taiwan showed 0% of US imports).
+
+ISO3 codes now come from ISO2 via `countrycode`, with Kosovo as XKX and Gaza and the West Bank as PSE. Namibia's ISO2 is "NA" and is correctly kept as NAM. The trade observations were rebuilt from the 2026-12-18 cache with no new API calls. Check: Taiwan now has 7,512 HS6 rows (US general imports of 850440 static converters from Taiwan: $1.48bn in 2025), and no HS or NAICS observation has a missing partner.
+
+The auto pilot's diagnostics are unaffected: G1 and G2 use Census world totals, so these territories sat in the "Other" residual. No diagnostic reads the partner-level shares or HHI that were affected.
+
 ## Structural validation (every build)
 
 `scripts/66_build_capability_space.R` validates each table against `config/capability_space/schema.yml` (types, required fields, vocabularies, foreign keys, primary keys) and checks every observation file for mixed units within an indicator, status/value agreement (a `reported` cell must have a value; a suppressed cell must not), period format, implausible negatives and unregistered indicators. Build of 2026-12-16: 0 errors, 5 warnings (see `COVERAGE_AND_QUALITY.md`).

@@ -992,3 +992,8 @@
 2026-12-21T16:09:00	census_aces_robotics	2021: 152 industry lines; symbols Z=21
 2026-12-21T16:09:01	census_aces_robotics	2022: 152 industry lines; symbols D=3, Z=14
 2026-12-21T16:09:01	census_aces_robotics	wrote 607 observations to census_aces_robotics.csv.gz
+2026-12-21T14:03:39	census_trade_hs	validated 690707 observations, 0 issues
+2026-12-21T14:04:07	census_trade_hs	wrote 690707 observations to census_trade_hs.csv.gz
+2026-12-21T14:09:15	census_trade_naics	validated 265107 observations, 0 issues
+2026-12-21T14:09:38	census_trade_naics	wrote 265107 observations to census_trade_naics.csv.gz
+2026-12-21T14:09:38	census_trade_hs	fetch_trade.R finished steps: hs,naics
