@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Turkiye's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 19 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 76 Turkiye NIPO measures linked to these cells (December 2026 extract): 57 folded, 19 excluded. |
+| `nipo_screen.csv` | All 76 Turkiye NIPO measures linked to these cells (January 2027 extract): 57 folded, 19 excluded. |
 | `pams_screen.csv` | All 41 IEA PAMS candidates: 10 folded, 31 excluded. |
 
 Project-based incentives and the HIT-30 calls carry the factory cells; YEKA auctions add manufacturing commitments; import licensing and EV duties protect assembly.

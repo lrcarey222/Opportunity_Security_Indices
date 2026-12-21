@@ -75,6 +75,10 @@ pams.excl("Old, superseded or ended programme (RPS law replaced by the FIT in 20
           "green investment tax)", [2370, 2472, 3436, 2372, 2369, 167])
 pams.excl("Prefectural pilot exchange; a trial, not an instrument", [12364])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("JPN-ECONSEC-BATTERY", [163281, 163279])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [162724, 163102, 162728])
+
 if __name__ == "__main__":
     nipo.run(sys.argv[1], "Entry ID", sys.argv[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")
     pams.run(sys.argv[2], "policy_id", sys.argv[3] + "/pams_screen.csv", "policy_id", title_col="title")

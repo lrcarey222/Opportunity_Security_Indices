@@ -67,6 +67,15 @@ Screened so far (2026-12-08): Australia, Japan, Korea, the UK, Canada and the US
 layer (whose records sit in the France and Germany sets) wait for the review of those sets; the 83 policies of EU
 members without an IPS set are not screened.
 
+**January 2027 NIPO extract (2026-12-18).** The register was rebuilt on the January 2027 extract (entries announced to
+14 December 2026): 1,127 entries in scope give 525 policies, 419 of them new (was 1,063 / 505 / 400 on the December
+extract). The 22 new groupings have reviewed names in `nipo_policy_names.csv` (the Section 301 excess-capacity investigation
+now shares a state act with the proposed tariffs and keeps its name); the chromium trioxide case left the scope because
+GTA no longer flags it. In the screened sets, six new policies were decided: five excluded (investigations without a
+measure, a bill, an export-control list update, an energy-cost relief scheme) and the BIS connected-vehicle rule marked
+`review` (a possible US Electric Vehicles Assembly restriction record, to be fact-checked before scoring). Funding totals
+do not change (the ledgers end in 2025).
+
 `ips_granularity_worklist.csv` lists the `part_of` and `contains` cases: IPS records to split (bundles) or to treat as
 a package. Splitting records changes IPS scores, so it needs NEIS review.
 

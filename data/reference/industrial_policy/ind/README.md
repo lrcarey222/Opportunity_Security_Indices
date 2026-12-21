@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of India's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 40 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 268 India NIPO measures linked to these cells (December 2026 extract): 104 folded, 164 excluded. |
+| `nipo_screen.csv` | All 267 India NIPO measures linked to these cells (January 2027 extract): 104 folded, 163 excluded. |
 | `pams_screen.csv` | All 102 IEA PAMS candidates: 51 folded, 51 excluded. |
 
 About 50 railway and metro tenders with local-content preferences are excluded (rail works, not these cells), as are semiconductor and defence measures. India's coal cells are called mature, not transition: output and new coal plants are still growing.

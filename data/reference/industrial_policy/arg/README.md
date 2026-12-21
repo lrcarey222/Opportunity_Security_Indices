@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Argentina's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 13 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 46 Argentina NIPO measures linked to these cells (December 2026 extract): 24 folded, 22 excluded. |
+| `nipo_screen.csv` | All 47 Argentina NIPO measures linked to these cells (January 2027 extract): 25 folded, 22 excluded. |
 | `pams_screen.csv` | All 27 IEA PAMS candidates: 6 folded, 21 excluded. |
 
 No IEA PAMS records for Argentina are in force beyond those listed; most current support runs through the 2024 RIGI large-investment regime and the mining investment law. CAREM construction was halted in 2024.

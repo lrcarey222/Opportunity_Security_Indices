@@ -188,7 +188,6 @@ entry_id,decision,record_id,reason,register_policy_id
 151791,programme,US-NDAA-FY26-BATTERY-FEOC,Sec. 842 battery FEOC procurement ban; sec. 848 extends the DFARS covered materials,NIPO-USA-NATIONAL-DEFENSE-AUTHORIZATION-ACT-FY2026
 151792,programme,US-NDAA-FY26-BATTERY-FEOC,Sec. 842 battery FEOC procurement ban; sec. 848 extends the DFARS covered materials,NIPO-USA-NATIONAL-DEFENSE-AUTHORIZATION-ACT-FY2026
 151793,programme,US-NDAA-FY26-BATTERY-FEOC,Sec. 842 battery FEOC procurement ban; sec. 848 extends the DFARS covered materials,NIPO-USA-NATIONAL-DEFENSE-AUTHORIZATION-ACT-FY2026
-151795,excluded,,Chemical; not one of the 11 technologies,NIPO-USA-TRADE-DEFENCE-CASE-CHROMIUM-TRIOXIDE
 151882,excluded,,Customs classification of unrelated goods,NIPO-USA-CBP-TARIFF-RECLASSIFICATION-RULINGS
 152087,excluded,,Bill introduced; not enacted,NIPO-USA-SECURE-MINERALS-ACT-OF-2026
 152160,excluded,,Strategy implemented through instruments recorded elsewhere,NIPO-USA-NATIONAL-DEFENSE-STRATEGY-2026
@@ -250,3 +249,26 @@ entry_id,decision,record_id,reason,register_policy_id
 162153,excluded,,General small-business research funding; not specific to the cells,NIPO-USA-DOE-SBIR-STTR-PHASE-I-FUNDING
 162683,excluded,,Not one of the 11 technologies,NIPO-USA-TRADE-DEFENCE-CASE-RAILWAY-TANK-CARS
 162684,excluded,,Not one of the 11 technologies,NIPO-USA-TRADE-DEFENCE-CASE-RAILWAY-TANK-CARS
+163002,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163003,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163004,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163005,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163006,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163007,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163008,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163009,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163010,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163011,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163012,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163013,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163014,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163015,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163592,excluded,,"Bill, not enacted",NIPO-USA-BILL-TO-BAN-VEHICLES-SOFTWARE-AND-HARDWARE-FROM-
+163593,excluded,,"Bill, not enacted",NIPO-USA-BILL-TO-BAN-VEHICLES-SOFTWARE-AND-HARDWARE-FROM-
+163594,excluded,,"Bill, not enacted",NIPO-USA-BILL-TO-BAN-VEHICLES-SOFTWARE-AND-HARDWARE-FROM-
+163604,review,,"BIS connected-vehicle rule bars Chinese- and Russian-linked vehicle software (model year 2027) and hardware (2030), in effect a market barrier for Chinese EVs; a new Electric Vehicles Assembly restriction record needs fact-checking before it is scored",NIPO-USA-CONNECTED-VEHICLE-SOFTWARE-AND-HARDWARE-BAN-BIS
+163605,review,,"BIS connected-vehicle rule bars Chinese- and Russian-linked vehicle software (model year 2027) and hardware (2030), in effect a market barrier for Chinese EVs; a new Electric Vehicles Assembly restriction record needs fact-checking before it is scored",NIPO-USA-CONNECTED-VEHICLE-SOFTWARE-AND-HARDWARE-BAN-BIS
+163606,review,,"BIS connected-vehicle rule bars Chinese- and Russian-linked vehicle software (model year 2027) and hardware (2030), in effect a market barrier for Chinese EVs; a new Electric Vehicles Assembly restriction record needs fact-checking before it is scored",NIPO-USA-CONNECTED-VEHICLE-SOFTWARE-AND-HARDWARE-BAN-BIS
+163838,excluded,,Investigation without a measure yet,NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES
+163839,excluded,,Investigation without a measure yet (initiated December 2026),NIPO-USA-SECTION-232-INVESTIGATION-BATTERIES
+163840,excluded,,Investigation without a measure yet (initiated December 2026),NIPO-USA-SECTION-232-INVESTIGATION-BATTERIES

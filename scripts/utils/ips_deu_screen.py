@@ -57,6 +57,10 @@ pams.excl("Horizontal, old or ended measure (critical entities, SPRIN-D, energy 
           "Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, "
           "heat market incentive programme)", [11135, 11390, 1210, 2340, 966, 2945, 1326, 2334, 2457, 3588, 11654, 8132, 6554, 7780, 2390, 9602])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("DEU-EMOBILITY-BATTERY-RD", [163169, 163176])
+nipo.fold("DEU-EXPORT-CREDIT-ENERGY", [163034, 163228, 163035, 163431])
+
 if __name__ == "__main__":
     a = sys.argv
     nipo.run(a[1], "Entry ID", a[5] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")

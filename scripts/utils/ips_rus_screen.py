@@ -41,6 +41,11 @@ pams.excl("Strategy or guidelines", [6114, 12159, 2700])
 pams.excl("Trade agreement", [9883, 9971, 9947])
 pams.excl("Energy-efficiency, metering or environmental-fee measure", [5903, 131, 337, 1124, 858, 741, 4180])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("RUS-PROCUREMENT-LOCALISATION", [161666])
+nipo.excl("Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells", [163097])
+nipo.excl("Industry Development Fund loan to a machinery maker (DST-Ural); not these cells", [163062])
+
 if __name__ == "__main__":
     a = sys.argv
     nipo.run(a[1], "Entry ID", a[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")

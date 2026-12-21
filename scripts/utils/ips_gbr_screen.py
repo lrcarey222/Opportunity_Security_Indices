@@ -66,6 +66,11 @@ pams.excl("Energy-efficiency, buildings, heat, smart-meter, permitting or safety
 pams.excl("Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy "
           "grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)", [2916, 2401, 1485, 2293, 2132, 189, 143, 1084])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("UK-NATIONAL-WEALTH-FUND", [162810])
+nipo.fold("UK-UKEF-AUTO", [163401, 163402])
+nipo.fold("UK-UKEF-ENERGY-EXPORTS", [163413])
+
 if __name__ == "__main__":
     nipo.run(sys.argv[1], "Entry ID", sys.argv[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")
     pams.run(sys.argv[2], "policy_id", sys.argv[3] + "/pams_screen.csv", "policy_id", title_col="title")

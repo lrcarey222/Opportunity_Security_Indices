@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Australia's capability, not the technology, all low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 44 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 236 Australia NIPO measures linked to these cells (December 2026 extract): 127 folded, 109 excluded. |
+| `nipo_screen.csv` | All 236 Australia NIPO measures linked to these cells (January 2027 extract): 126 folded, 110 excluded. |
 | `pams_screen.csv` | All 130 IEA PAMS candidates: 53 folded, 77 excluded. |
 
 Tariff Concession Orders (removing duty where no Australian substitute exists) are excluded as liberalising; old CEFC project loans are folded into one CEFC record. Nuclear power is prohibited: recorded as a no-mapping record with negative spillovers.
