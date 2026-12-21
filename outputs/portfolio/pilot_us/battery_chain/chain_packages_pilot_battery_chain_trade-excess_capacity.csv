@@ -1,29 +1,30 @@
-"intervention_id","capability_id","label","p_invest","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","equity_gross","resource_cost_pv","n_tranches","investment","investment_private","jobs","emissions_mt"
-"LI_DOM_CFD","US_LI_CHEM","US integrated lithium chemicals plant (DLE/brine, South West Arkansas scale) - loan + 15-yr CfD at 19,910 + 45X",0.899997337076168,19906.8128669152,17.2124490715817,913.49729713231,72.6389941715767,9.1769893470045,0,0,8,1304.99613876044,391.498841628133,0,0
-"PCAM_DOM_CFD","US_PCAM","US NMC precursor (pCAM) plant - loan + 15-yr CfD at 15,720 + 45X",0.899748923438237,15720.0633868524,21.5939741625177,302.315638275248,35.0122837150194,25.12998743163,0,187.534432190714,8,431.879483250354,129.563844975106,0,0
-"CAMN_DOM_CFD","US_CAM_NMC","US NMC cathode active material plant (Ultium CAM scale) - loan + 15-yr CfD at 28,350 + 45X",0.943611983465391,28354.2822384,22.6466876031694,475.580439666557,0,49.2061834327213,0,0,10,679.400628095082,203.820188428525,0,0
-"CAML_DOM_CFD","US_CAM_LFP","US LFP cathode plant (ICL St Louis scale) - loan + 15-yr CfD at 11,870 + 45X",0.899875418562028,11867.2087904063,21.5970100454887,311.176919738749,3.3044713934958,16.3690161113681,0,306.977078630665,12,444.538456769642,133.361537030892,0,0
-"CELLL_DOM_CFD","US_CELLS_LFP","US LFP storage cell plant (10 GWh) - loan + 15-yr CfD at 73,460,000 + 45X",0.900094025764992,73459651.97223,7.65079921900244,630.065818035495,25.511232310492,234.30572608195,0,1195.2759499265,10,900.094025764992,270.028207729498,0,0
-"LI_ALLY_OFFTAKE","US_LI_CHEM","Lithium chemicals offtake (Chile/Argentina, trusted owners), first 30 kt",1,,10,0,3.1333,0,0,25.0664,3,0,0,0,0
-"LI_ALLY_OFFTAKE_2","US_LI_CHEM","Lithium chemicals offtake, next 15 kt (pulled from other contracts)",1,,5,0,11.56665,0,0,92.5332,3,0,0,0,0
-"PCAM_ALLY_OFFTAKE","US_PCAM","Korean/Japanese pCAM offtake for US CAM plants",1,,10,0,0,0,0,0,4,0,0,0,0
-"CAMN_ALLY_OFFTAKE","US_CAM_NMC","Korean/Japanese NMC CAM offtake beyond baseline",1,,10,0,0,0,0,0,6,0,0,0,0
-"CAML_ALLY_OFFTAKE","US_CAM_LFP","Korean LFP CAM offtake beyond baseline",1,,10,0,0,0,0,0,6,0,0,0,0
-"CELLN_ALLY_OFFTAKE","US_CELLS_NMC","Korean/Japanese NMC cell offtake ($10/kWh premium)",1,,10,0,13.4291056829952,0,0,107.432845463962,3,0,0,0,0
-"CELLL_ALLY_OFFTAKE","US_CELLS_LFP","Korean LFP cell offtake ($10/kWh premium)",1,,10,0,0,0,0,0,2,0,0,0,0
-"CAMN_ALLY_JV","US_CAM_NMC","Korean NMC CAM plant, US co-funded - co-funded CfD at 28,350",0.99999999266967,28354.2822384,11.999999912036,83.1599993904097,0,0,0,0,4,0,0,0,0
-"LI_STOCKPILE","US_LI_CHEM","NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches); covers a 1-year disruption",1,,5,0,2.25,0,75,41.25,12,0,0,0,0
-"GRA_STOCKPILE","US_GRAPHITE","NDS stockpile of anode graphite (10 kt tranches); covers a 1-year disruption",1,,10,0,1.8,0,60,33,15,0,0,0,0
-"LITHIUM_COMMITTED_DOM","US_LI_CHEM","Pipeline additions US_LI_CHEM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,42.6,0,0,0,0,0,1,0,0,0,0
-"PCAM_COMMITTED_DOM","US_PCAM","Pipeline additions US_PCAM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,1,0,0,0,0,0,1,0,0,0,0
-"PCAM_COMMITTED_PAR","US_PCAM","Pipeline additions US_PCAM 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,25,0,0,0,0,0,1,0,0,0,0
-"CAM_NMC_COMMITTED_DOM","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,22.3,0,0,0,0,0,1,0,0,0,0
-"CAM_NMC_COMMITTED_PAR","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,30,0,0,0,0,0,1,0,0,0,0
-"CAM_LFP_COMMITTED_DOM","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,1.7,0,0,0,0,0,1,0,0,0,0
-"CAM_LFP_COMMITTED_PAR","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,35,0,0,0,0,0,1,0,0,0,0
-"GRAPHITE_COMMITTED_DOM","US_GRAPHITE","Pipeline additions US_GRAPHITE 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,15.7,0,0,0,0,0,1,0,0,0,0
-"CELLS_LFP_COMMITTED_DOM","US_CELLS_LFP","Pipeline additions US_CELLS_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,9.3,0,0,0,0,0,1,0,0,0,0
-"MARKET_LI_DOM_CFD","US_LI_CHEM","Market response to trade regime excess_capacity: US_LI_CHEM built without new support, 2031+ [J, investment response]",1,,1.88087626872035,0,0,0,0,0,1,0,0,0,0
-"MARKET_CAMN_DOM_CFD","US_CAM_NMC","Market response to trade regime excess_capacity: US_CAM_NMC built without new support, 2031+ [J, investment response]",1,,5.52787938390873,0,0,0,0,0,1,0,0,0,0
-"MARKET_CAML_DOM_CFD","US_CAM_LFP","Market response to trade regime excess_capacity: US_CAM_LFP built without new support, 2031+ [J, investment response]",1,,72.045449736533,0,0,0,0,0,1,0,0,0,0
-"MARKET_CELLL_DOM_CFD","US_CELLS_LFP","Market response to trade regime excess_capacity: US_CELLS_LFP built without new support, 2031+ [J, investment response]",1,,13.9716652689768,0,0,0,0,0,1,0,0,0,0
+"intervention_id","capability_id","label","p_invest","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","equity_gross","resource_cost_pv","n_tranches","investment","investment_private","jobs","emissions_mt","breakeven_price","competitive_share","competitive_by_tranche"
+"LI_DOM_CFD","US_LI_CHEM","US integrated lithium chemicals plant (DLE/brine, South West Arkansas scale) - loan + 15-yr CfD at 19,910 + 45X",0.899997337076168,19906.8128669152,17.2124490715817,913.49729713231,72.6389941715767,9.1769893470045,0,0,8,1304.99613876044,391.498841628133,0,0,"15882.9;14686.3;14028.6;13579.9;13241.8;12971.8;12747.8;12556.9",1,"1;1;1;1;1;1;1;1"
+"PCAM_DOM_CFD","US_PCAM","US NMC precursor (pCAM) plant - loan + 15-yr CfD at 15,720 + 45X",0.899748923438237,15720.0633868524,21.5939741625177,302.315638275248,35.0122837150194,25.12998743163,0,187.534432190714,8,431.879483250354,129.563844975106,0,0,"15300.5;14185.5;13572.6;13154.5;12839.4;12587.8;12379;12201.1",1,"1;1;1;1;1;1;1;1"
+"CAMN_DOM_CFD","US_CAM_NMC","US NMC cathode active material plant (Ultium CAM scale) - loan + 15-yr CfD at 28,350 + 45X",0.943611983465391,28354.2822384,22.6466876031694,475.580439666557,0,49.2061834327213,0,0,10,679.400628095082,203.820188428525,0,0,"27440.7;25436.1;24334.3;23582.7;23016.2;22563.9;22188.6;21868.8;21590.7;21345",1,"1;1;1;1;1;1;1;1;1;1"
+"CAML_DOM_CFD","US_CAM_LFP","US LFP cathode plant (ICL St Louis scale) - loan + 15-yr CfD at 11,870 + 45X",0.900222585667501,11869.3842172171,21.60534205602,311.296970123822,19.5999643073118,16.3753311899063,0,387.919922345034,12,444.709957319746,133.412987195924,0,0,"11202.7;10396.4;9953.19;9650.82;9422.97;9241.02;9090.07;8961.43;8849.56;8750.74;8662.36;8582.5",1,"1;1;1;1;1;1;1;1;1;1;1;1"
+"CELLL_DOM_CFD","US_CELLS_LFP","US LFP storage cell plant (10 GWh) - loan + 15-yr CfD at 71,660,000 + 45X",0.899415603460197,71664194.157315,7.64503262941168,629.590922422138,14.7525967877032,234.129124275733,0,1039.73565024234,10,899.415603460197,269.824681038059,0,0,"8.24899e+07;7.64083e+07;7.30655e+07;7.07849e+07;6.90663e+07;6.76939e+07;6.65555e+07;6.55852e+07;6.47414e+07;6.3996e+07",0,"0;1;1;1;1;1;1;1;1;1"
+"CELLN_DOM_CFD","US_CELLS_NMC","US NMC/NCA EV cell plant (25 GWh) - loan + 15-yr CfD at 97,310,000 + 45X",0.971020249690789,97310346.7317005,16.9928543695888,2039.14252435066,0,520.406165068657,0,0,6,2913.06074907237,873.918224721711,0,0,"9.9355e+07;9.21282e+07;8.81559e+07;8.54459e+07;8.34036e+07;8.17728e+07",1,"1;1;1;1;1;1"
+"LI_ALLY_OFFTAKE","US_LI_CHEM","Lithium chemicals offtake (Chile/Argentina, trusted owners), first 30 kt",1,,10,0,3.1333,0,0,80,3,0,0,0,0,"",0,""
+"LI_ALLY_OFFTAKE_2","US_LI_CHEM","Lithium chemicals offtake, next 15 kt (pulled from other contracts)",1,,5,0,11.56665,0,0,120,3,0,0,0,0,"",0,""
+"PCAM_ALLY_OFFTAKE","US_PCAM","Korean/Japanese pCAM offtake for US CAM plants",1,,10,0,0,0,0,87.89376,4,0,0,0,0,"",0,""
+"CAMN_ALLY_OFFTAKE","US_CAM_NMC","Korean/Japanese NMC CAM offtake beyond baseline",1,,10,0,0,0,0,268.342579072,6,0,0,0,0,"",0,""
+"CAML_ALLY_OFFTAKE","US_CAM_LFP","Korean LFP CAM offtake beyond baseline",1,,10,0,0,0,0,236.97622592,6,0,0,0,0,"",0,""
+"CELLN_ALLY_OFFTAKE","US_CELLS_NMC","Korean/Japanese NMC cell offtake ($10/kWh premium)",1,,10,0,26.8965326829952,0,0,800,3,0,0,0,0,"",0,""
+"CELLL_ALLY_OFFTAKE","US_CELLS_LFP","Korean LFP cell offtake ($10/kWh premium)",1,,10,0,0,0,0,1578.75976988723,2,0,0,0,0,"",0,""
+"CAMN_ALLY_JV","US_CAM_NMC","Korean NMC CAM plant, US co-funded - co-funded CfD at 28,350",0.99999999266967,28354.2822384,11.999999912036,83.1599993904097,0,0,0,0,4,0,0,0,0,"23903.9;23903.9;23903.9;23903.9",0,"0;0;0;0"
+"LI_STOCKPILE","US_LI_CHEM","NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches); covers a 1-year disruption",1,,5,0,2.25,0,75,41.25,12,0,0,0,0,"",0,""
+"GRA_STOCKPILE","US_GRAPHITE","NDS stockpile of anode graphite (10 kt tranches); covers a 1-year disruption",1,,10,0,1.8,0,60,33,15,0,0,0,0,"",0,""
+"LITHIUM_COMMITTED_DOM","US_LI_CHEM","Pipeline additions US_LI_CHEM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,42.6,0,0,0,0,0,1,0,0,0,0,"",0,""
+"PCAM_COMMITTED_DOM","US_PCAM","Pipeline additions US_PCAM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,1,0,0,0,0,0,1,0,0,0,0,"",0,""
+"PCAM_COMMITTED_PAR","US_PCAM","Pipeline additions US_PCAM 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,25,0,0,0,0,0,1,0,0,0,0,"",0,""
+"CAM_NMC_COMMITTED_DOM","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,22.3,0,0,0,0,0,1,0,0,0,0,"",0,""
+"CAM_NMC_COMMITTED_PAR","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,30,0,0,0,0,0,1,0,0,0,0,"",0,""
+"CAM_LFP_COMMITTED_DOM","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,1.7,0,0,0,0,0,1,0,0,0,0,"",0,""
+"CAM_LFP_COMMITTED_PAR","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,35,0,0,0,0,0,1,0,0,0,0,"",0,""
+"GRAPHITE_COMMITTED_DOM","US_GRAPHITE","Pipeline additions US_GRAPHITE 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,15.7,0,0,0,0,0,1,0,0,0,0,"",0,""
+"CELLS_LFP_COMMITTED_DOM","US_CELLS_LFP","Pipeline additions US_CELLS_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,9.3,0,0,0,0,0,1,0,0,0,0,"",0,""
+"MARKET_LI_DOM_CFD","US_LI_CHEM","Market response to trade regime excess_capacity: US_LI_CHEM built without new support, 2031+ [J, investment response]",1,,1.88087626872035,0,0,0,0,0,1,0,0,0,0,"",0,""
+"MARKET_CAML_DOM_CFD","US_CAM_LFP","Market response to trade regime excess_capacity: US_CAM_LFP built without new support, 2031+ [J, investment response]",1,,22.8217344759571,0,0,0,0,449.420325710654,1,0,0,0,0,"",0,""
+"MARKET_CELLL_DOM_CFD","US_CELLS_LFP","Market response to trade regime excess_capacity: US_CELLS_LFP built without new support, 2031+ [J, investment response]",1,,22.0332960903121,0,0,0,0,4220.88956256374,1,0,0,0,0,"",0,""
+"MARKET_CELLN_DOM_CFD","US_CELLS_NMC","Market response to trade regime excess_capacity: US_CELLS_NMC built without new support, 2031+ [J, investment response]",1,,6.86765219702113,0,0,0,0,0,1,0,0,0,0,"",0,""

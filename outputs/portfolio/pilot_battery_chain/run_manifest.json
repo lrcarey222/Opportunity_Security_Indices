@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_battery_chain",
   "data_status": "pilot",
-  "inputs_checksum": "071baa5502cc9257000acf1c017aa9970002a3bf0003b767000dcfc849800ec3073a6f460004f35000017a4d000176401018bceb",
-  "git_commit": "d33889b8",
-  "solver": "GLPK via Rglpk 0.6.5.1",
+  "inputs_checksum": "0719a54d02cc9257000acf1c017aa9970002a3bf0003b767000dcfc8351782f615518ecb0004f35000017a4d00017640420885da",
+  "git_commit": "6effd515",
+  "solver": "HiGHS via highs 1.15.1.2",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
   "quick": false,
-  "runtime_seconds": 1003.4,
+  "runtime_seconds": 1561.8,
   "note": "Pilot: see data_gaps.csv"
 }

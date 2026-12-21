@@ -9,4 +9,4 @@
 "LITHIUM_COMMITTED_DOM",2031,0,0,0,0,0,0,0,0,0,0,0,0,1,"Pipeline additions US_LI_CHEM 2030 -> 2035 (domestic) [existing policy, zero additional cost]","US_LI_CHEM","existing_policy","domestic","","existing","existing","low","estimated",0
 "PCAM_COMMITTED_DOM",2031,0,0,0,0,0,0,0,0,0,0,0,0,1,"Pipeline additions US_PCAM 2030 -> 2035 (domestic) [existing policy, zero additional cost]","US_PCAM","existing_policy","domestic","","existing","existing","low","estimated",0
 "PCAM_COMMITTED_PAR",2031,0,0,0,0,0,0,0,0,0,0,0,0,1,"Pipeline additions US_PCAM 2030 -> 2035 (sourcing) [existing policy, zero additional cost]","US_PCAM","existing_policy","sourcing","KOR","existing","existing","low","estimated",0
-"CELLL_ALLY_OFFTAKE",2033,1444.7449061012,0,0,1339.97481069385,0,0,0,0,0,0,0,0,2,"Korean LFP cell offtake ($10/kWh premium)","US_CELLS_LFP","offtake","sourcing","KOR","DOD_DPA","existing","low","illustrative",-1628.92379191409
+"CELLL_ALLY_OFFTAKE",2033,1444.74489114818,0,0,1339.97479682519,0,0,0,0,0,0,0,0,1.99999997930012,"Korean LFP cell offtake ($10/kWh premium)","US_CELLS_LFP","offtake","sourcing","KOR","DOD_DPA","existing","low","illustrative",-1628.92377505483
