@@ -79,3 +79,37 @@ test_that("baseline engine rerun reproduces production exactly", {
   r <- read.csv(pp("ips_variants", "reproduction_check.csv"))
   expect_lt(r$max_abs_diff_strength, 1e-6); expect_equal(r$matched, r$cells)
 })
+
+# ---- chart 5H: policy moments timeline (R/policy_timeline.R) ----
+source(file.path(yd, "R", "policy_timeline.R"))
+
+test_that("daily cumulative counts fold 29 February, cut the as-of year and draw on the plot-year calendar", {
+  e <- data.frame(announced = as.Date(c("2024-02-29", "2024-02-28", "2024-12-31", "2025-01-01", "2025-03-02", "2025-03-05", NA)),
+                  year = c(2024, 2024, 2024, 2025, 2025, 2025, 2025))
+  cum <- pt_daily_cumulative(e, years = c(2024, 2025), as_of = "2025-03-03")
+  y24 <- cum[cum$year == 2024, ]; y25 <- cum[cum$year == 2025, ]
+  expect_equal(nrow(y24), 365)
+  expect_equal(y24$n_day[y24$date == as.Date("2025-02-28")], 2)
+  expect_equal(max(y24$cum), 3)
+  expect_equal(max(y25$date), as.Date("2025-03-03"))
+  expect_equal(max(y25$cum), 2)   # 5 March is after as_of; NA dates are dropped
+})
+
+test_that("moments take class and running count from GTA and stop on a missing act or a date mismatch", {
+  e <- data.frame(state_act_id = c(1, 1, 2), year = 2026, announced = as.Date(c("2026-02-05", "2026-02-05", "2026-03-04")),
+                  family = c("Domestic subsidies", "Trade defence", "Domestic subsidies"))
+  cum <- pt_daily_cumulative(e, years = 2026, as_of = "2026-12-14")
+  m <- data.frame(n = 1:2, state_act_id = c(1, 2), announced = c("2026-02-05", "2026-03-04"), actor = "X", label = "y")
+  out <- pt_moments(m, e, cum, 2026)
+  expect_equal(out$class, c("restrict", "support"))
+  expect_equal(out$n_interventions, c(2L, 1L))
+  expect_equal(out$cum, c(2, 3))
+  expect_error(pt_moments(transform(m, state_act_id = c(1, 9)), e, cum, 2026), "no in-scope")
+  expect_error(pt_moments(transform(m, announced = c("2026-02-06", "2026-03-04")), e, cum, 2026), "differs from GTA")
+})
+
+test_that("markers within the minimum gap stack into higher lanes", {
+  m <- data.frame(date = as.Date(c("2026-03-01", "2026-03-10", "2026-03-20", "2026-06-01")), cum = 100)
+  out <- pt_marker_lanes(m, lift = 10, step = 5, min_gap = 14)
+  expect_equal(out$y_marker, c(110, 115, 120, 110))
+})
