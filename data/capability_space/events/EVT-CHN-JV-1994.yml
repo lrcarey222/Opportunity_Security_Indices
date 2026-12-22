@@ -1,0 +1,49 @@
+event_id: EVT-CHN-JV-1994
+name: "China's automotive joint-venture requirement and 50 percent foreign-equity cap (1994 policy)"
+geo_ids: [CHN]
+counterpart_geo_ids: [DEU, USA, JPN, KOR, FRA]
+event_types: [joint_venture_mandate, fdi_requirement, technology_licensing]
+policy_or_market_change: >-
+  China's 1994 Policies for the Automobile Industry required foreign automakers producing vehicles in China to do
+  so through joint ventures with Chinese firms, with foreign equity capped at 50 percent (Holmes, McGrattan and
+  Prescott 2015; Bai et al. 2025 describe the cap), and prohibited a foreign company from establishing more than
+  two vehicle-manufacturing joint ventures (Toyota corporate history). The policy is the canonical 'technology
+  for market access' (quid pro quo) regime; its effect on Chinese capability is contested.
+start_date: "1994"
+end_date: "2022"
+key_dates:
+  - {date: "1994", what: "Policies for the Automobile Industry announced; two-JV limit", source: "Toyota 75-year history, chapter 4 section 4"}
+  - {date: "2018-04-17", what: "NDRC timetable to lift the caps (see EVT-CHN-JVL-2018)", source: "Xinhua via China Daily, 2018-04-17"}
+affected_industries:
+  - {system: ISIC, version: "Rev.4", codes: ["2910"]}
+affected_products:
+  - {system: HS, version: "n/a", description: "Complete vehicles produced in China"}
+affected_firms: [SAIC, FAW, Dongfeng, GAC, Changan, BAIC, Volkswagen, General Motors, Toyota, Honda, Nissan, Hyundai, Ford, PSA]
+competition_measures:
+  - "No competition-measure series curated. Bai et al. (2025) and Holmes et al. (2015) contain the relevant quantitative evidence; Bai et al. full text not read (abstract only in Evidence Base)."
+data_available:
+  - {dataset: "Model-level Chinese car sales and quality data (as in Bai et al. 2025)", coverage: "2001-2014 study period", pre_event: "no", post_event: "yes", source_id_or_url: "licensed / replication package", in_module: "no"}
+  - {dataset: "Patents by Chinese JV partners and foreign parents (USPTO; CNIPA not in module)", coverage: "USPTO 1976-2025", pre_event: "yes", post_event: "yes", source_id_or_url: uspto_patentsview, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral trade (Chinese vehicle exports)", coverage: "1995-2024", pre_event: "no", post_event: "yes", source_id_or_url: atlas_hs92, in_module: "yes"}
+treatment_groups: ["Chinese firms with foreign JV partners", "Car models produced by JVs"]
+comparison_groups: ["Chinese independent brands without JVs (Geely, Chery, BYD) - imperfect, self-selected", "JV partners' own-brand models (Bai et al. design)"]
+potential_identification:
+  - {strategy: "Within-Chinese-firm comparison of own-brand quality by JV exposure (Bai et al. 2025)", why_might_fail: "JV partner assignment not random; state ownership correlates with JV access and subsidies."}
+  - {strategy: "Structural/quantitative model of technology capital transfer (Holmes et al. 2015)", why_might_fail: "Identifies an aggregate transfer via model assumptions; not specific to autos."}
+  - {strategy: "Synthetic control against other emerging auto industries (India, Brazil)", why_might_fail: "Different market sizes and policy bundles; policy in place for the whole sample - no pre-period."}
+confounders: ["Market size and demand growth", "State ownership and soft budget constraints", "Local protectionism", "WTO accession tariff cuts (EVT-CHN-WTO-2001)", "NEV policies from 2009 (EVT-CHN-NEV-2009)"]
+capability_mechanisms:
+  - {family: CAP-PRO, mechanism: "Process and production-engineering knowledge transferred to JV partners through co-production; Chinese partners may accumulate capability or may become dependent (contested)."}
+  - {family: CAP-DES, mechanism: "Design capability for own brands - the key outcome in Bai et al.; transfer could be limited because foreign partners retain design."}
+  - {family: CAP-SCN, mechanism: "JV-driven localisation of supplier networks in China."}
+existing_studies:
+  - {citation: "Holmes, T. J., McGrattan, E. R. and Prescott, E. C. (2015). Quid Pro Quo: Technology Capital Transfers for Market Access in China. Review of Economic Studies 82(3): 1154-1193.", study_id: holmes2015quid}
+  - {citation: "Bai, J., Barwick, P. J., Cao, S. and Li, S. (2025). Quid Pro Quo, Knowledge Spillovers, and Industrial Quality Upgrading: Evidence from the Chinese Auto Industry. American Economic Review 115(11): 3825-3852.", study_id: bai2025quid}
+suitability: causal_candidate
+suitability_reason: >-
+  Within-China variation in JV exposure supports quasi-experimental designs (Bai et al.), but the policy has no
+  pre-period, JV access is endogenous to state ownership, and the 2018-2022 removal (EVT-CHN-JVL-2018) is too
+  recent and coincides with the EV transition. Not a clean natural experiment.
+sources:
+  - {citation: "Toyota Motor Corporation. 75 Years of Toyota: Four parts manufacturing joint ventures established (chapter 4, section 4).", url: "https://www.toyota-global.com/company/history_of_toyota/75years/text/leaping_forward_as_a_global_corporation/chapter4/section4/item1.html", accessed: "2026-12-15"}
+  - {citation: "OSI Evidence Base study records holmes2015quid and bai2025quid.", url: "data/evidence_base/studies/", accessed: "2026-12-15"}

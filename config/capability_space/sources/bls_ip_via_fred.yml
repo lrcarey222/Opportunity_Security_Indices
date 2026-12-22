@@ -1,0 +1,453 @@
+# BLS detailed-industry labor productivity, costs and total factor productivity, via FRED (productivity workstream).
+source:
+  source_id: bls_ip_via_fred
+  name: "BLS Productivity and Costs by Industry and Total Factor Productivity for Detailed Industries (FRED mirror)"
+  publisher: "US Bureau of Labor Statistics (Office of Productivity and Technology); distributed by Federal Reserve Bank of St. Louis (FRED)"
+  url: "https://fred.stlouisfed.org/graph/fredgraph.csv"
+  access: open_bulk
+  licence: "Public domain (US Government work); FRED terms of use for the mirror"
+  redistribution: open
+  citation: "US Bureau of Labor Statistics, Labor Productivity and Costs / Total Factor Productivity for Detailed Industries, retrieved from FRED, Federal Reserve Bank of St. Louis, series IPUEN<naics><measure>0000000. Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_productivity.R
+  coverage: "USA national; annual; NAICS 2017 industries at 3- to 6-digit that BLS publishes (candidates probed: every 3/4/5-digit manufacturing prefix of the Census 2017 6-digit code list plus every module.yml industry); see normalized/bls_ip_via_fred/industry_titles for the list found."
+  workstream: "WS1 industrial structure and productivity"
+  status: acquired
+  notes: >-
+    download.bls.gov / www.bls.gov bulk files (ip.*, pr.*) return HTTP 403 to scripted clients and were not used;
+    the BLS API does not carry the IP survey under the module's call budget, so FRED's keyless mirror is used, one
+    CSV per series (batched by measure group where all ids exist). FRED id = IPUEN + NAICS + 3-character
+    BLS measure code + duration digit ('0' = level/index; '1' = annual percent change, not fetched) + '000000'.
+    Measure meanings were confirmed from the FRED series-page titles for NAICS 3361 on 2026-12-15 (e.g. L00
+    Labor Productivity, M00 Total Factor Productivity, C00 Capital Productivity, P00 Intermediate Inputs
+    Productivity, U10 Unit Labor Costs, W00 Output per Worker, L01/L20 Hours Worked index/level, W01/W20
+    Employment index/level, T01 Real Sectoral Output, T30 Sectoral Output in current dollars); per-industry
+    titles and FRED units text are saved in normalized/bls_ip_via_fred/. Indexes are 2017=100. The labor group is
+    published for 171 industries (21 3-digit, 86 4-digit, 62 5-digit, 2 6-digit: 333514, 334413); the TFP (KLEMS)
+    group for 124 (2 3-digit, 84 4-digit, 38 5-digit). BLS does not publish 336111, 336112, 33612/336120, 33633,
+    33634, 33636, 33637, 33639 or 335911 (probed, absent). Not fetched: percent-change (duration 1) variants.
+    Technical note: R's bundled libcurl gets no response from FRED with the module user agent, so the fetcher
+    calls the system curl executable with the same user agent (no spoofing).
+indicators:
+  - indicator_id: bls_ip.labor_productivity
+    name: Labor Productivity (BLS detailed industry productivity)
+    measures: BLS 'Labor Productivity' for a NAICS 2017 industry, FRED id IPUEN<naics>L000000000.
+    does_not_measure: 'Capability, technology level or efficiency of plants: it is
+      real output per hour and moves with capacity utilization, product mix, outsourcing
+      of parts and vertical integration.'
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Real output uses BLS/BEA deflators with quality adjustment; outsourcing
+      of components to 3363 or imports raises 3361 measured labor productivity without
+      any capability change.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.hours_index
+    name: Hours Worked (BLS detailed industry productivity)
+    measures: BLS 'Hours Worked' for a NAICS 2017 industry, FRED id IPUEN<naics>L010000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.hours
+    name: Hours Worked (BLS detailed industry productivity)
+    measures: BLS 'Hours Worked' for a NAICS 2017 industry, FRED id IPUEN<naics>L200000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million hours
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.labor_compensation
+    name: Labor Compensation (BLS detailed industry productivity)
+    measures: BLS 'Labor Compensation' for a NAICS 2017 industry, FRED id IPUEN<naics>L020000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.labor_share
+    name: Labor Share (BLS detailed industry productivity)
+    measures: BLS 'Labor Share' for a NAICS 2017 industry, FRED id IPUEN<naics>L030000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.real_output_index
+    name: Real Sectoral Output (BLS detailed industry productivity)
+    measures: BLS 'Real Sectoral Output' for a NAICS 2017 industry, FRED id IPUEN<naics>T010000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.sectoral_output
+    name: Sectoral Output (BLS detailed industry productivity)
+    measures: BLS 'Sectoral Output' for a NAICS 2017 industry, FRED id IPUEN<naics>T300000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.unit_labor_costs
+    name: Unit Labor Costs (BLS detailed industry productivity)
+    measures: BLS 'Unit Labor Costs' for a NAICS 2017 industry, FRED id IPUEN<naics>U100000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.labor_compensation_index
+    name: Labor Compensation (BLS detailed industry productivity)
+    measures: BLS 'Labor Compensation' for a NAICS 2017 industry, FRED id IPUEN<naics>U110000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.hourly_compensation_index
+    name: Hourly Compensation (BLS detailed industry productivity)
+    measures: BLS 'Hourly Compensation' for a NAICS 2017 industry, FRED id IPUEN<naics>U120000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.output_per_worker
+    name: Output per Worker (BLS detailed industry productivity)
+    measures: BLS 'Output per Worker' for a NAICS 2017 industry, FRED id IPUEN<naics>W000000000.
+    does_not_measure: Hourly productivity (ignores changes in hours per worker).
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.employment_index
+    name: Employment (BLS detailed industry productivity)
+    measures: BLS 'Employment' for a NAICS 2017 industry, FRED id IPUEN<naics>W010000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.employment
+    name: Employment (BLS detailed industry productivity)
+    measures: BLS 'Employment' for a NAICS 2017 industry, FRED id IPUEN<naics>W200000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand jobs
+    geo_coverage: USA national
+    time_coverage: 1987-2025 (171 industries; start and end year vary by industry)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.tfp
+    name: Total Factor Productivity (BLS detailed industry productivity)
+    measures: BLS 'Total Factor Productivity' for a NAICS 2017 industry, FRED id IPUEN<naics>M000000000.
+    does_not_measure: 'Pure technical progress: it is a residual that also absorbs
+      utilization, markups, quality-adjustment error and input mismeasurement.'
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Capital services from BLS capital measures; residual measure; annual
+      and revised.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.combined_inputs_index
+    name: Combined Inputs (BLS detailed industry productivity)
+    measures: BLS 'Combined Inputs' for a NAICS 2017 industry, FRED id IPUEN<naics>M010000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.combined_inputs_costs
+    name: Combined Inputs Costs (BLS detailed industry productivity)
+    measures: BLS 'Combined Inputs Costs' for a NAICS 2017 industry, FRED id IPUEN<naics>M020000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.capital_productivity
+    name: Capital Productivity (BLS detailed industry productivity)
+    measures: BLS 'Capital Productivity' for a NAICS 2017 industry, FRED id IPUEN<naics>C000000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.capital_input_index
+    name: Capital Input (BLS detailed industry productivity)
+    measures: BLS 'Capital Input' for a NAICS 2017 industry, FRED id IPUEN<naics>C010000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.capital_costs
+    name: Capital Costs (BLS detailed industry productivity)
+    measures: BLS 'Capital Costs' for a NAICS 2017 industry, FRED id IPUEN<naics>C020000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.capital_share
+    name: Capital Share (BLS detailed industry productivity)
+    measures: BLS 'Capital Share' for a NAICS 2017 industry, FRED id IPUEN<naics>C030000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.intermediate_productivity
+    name: Intermediate Inputs Productivity (BLS detailed industry productivity)
+    measures: BLS 'Intermediate Inputs Productivity' for a NAICS 2017 industry, FRED
+      id IPUEN<naics>P000000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.intermediate_inputs_index
+    name: Intermediate Inputs (BLS detailed industry productivity)
+    measures: BLS 'Intermediate Inputs' for a NAICS 2017 industry, FRED id IPUEN<naics>P010000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: index 2017=100
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.intermediate_inputs_costs
+    name: Intermediate Inputs Costs (BLS detailed industry productivity)
+    measures: BLS 'Intermediate Inputs Costs' for a NAICS 2017 industry, FRED id IPUEN<naics>P020000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+  - indicator_id: bls_ip.intermediate_inputs_share
+    name: Intermediate Inputs Share (BLS detailed industry productivity)
+    measures: BLS 'Intermediate Inputs Share' for a NAICS 2017 industry, FRED id IPUEN<naics>P030000000.
+    does_not_measure: Capability or technology level; it is an accounting aggregate
+      for the whole industry.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA national
+    time_coverage: 1987-2024 (TFP measures cover only the industries BLS publishes
+      KLEMS-type data for)
+    method: As published by BLS (Office of Productivity and Technology) and mirrored
+      by FRED; level/index (duration code 0) series only.
+    known_biases: Industry assignment by primary activity of establishments; annual
+      revisions; nominal values are current dollars.
+    intl_comparability: BLS concepts follow sectoral output (excludes intra-industry
+      shipments); comparable in spirit to EU KLEMS / OECD STAN but not identical.
+    evidence_type: observed
+

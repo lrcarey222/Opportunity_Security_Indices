@@ -1,0 +1,375 @@
+classification_code,industry,measure,year,index_2017,source_id,indicator_id,classification_system,classification_version
+3361,3361 Motor vehicles,Capital input,1987,70.852,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1988,70.747,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1989,69.869,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1990,70.808,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1991,71.996,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1992,72.192,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1993,72.962,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1994,74.611,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1995,76.742,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1996,78.566,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1997,81.013,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1998,83.799,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,1999,85.419,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2000,85.871,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2001,85.299,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2002,85.534,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2003,86.881,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2004,88.094,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2005,87.818,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2006,86.821,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2007,84.655,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2008,80.903,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2009,76.822,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2010,79.201,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2011,83.814,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2012,87.88,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2013,92.936,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2014,97.791,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2015,103.089,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2016,103.532,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2017,100,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2018,99.64,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2019,100.278,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2020,98.263,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2021,97.171,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2022,102.903,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input,2023,108.505,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1987,87.722,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1988,89.578,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1989,89.03,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1990,91.025,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1991,93.021,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1992,93.456,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1993,94.623,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1994,98.115,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1995,102.811,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1996,106.977,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1997,110.839,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1998,116.516,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,1999,121.528,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2000,122.787,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2001,121.264,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2002,119.975,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2003,119.253,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2004,116.856,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2005,112.522,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2006,109.111,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2007,106.816,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2008,101.274,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2009,92.399,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2010,86.403,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2011,85.247,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2012,88.201,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2013,93.032,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2014,96.153,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2015,98.041,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2016,98.838,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2017,100,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2018,99.575,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2019,94.721,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2020,89.828,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2021,85.841,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2022,83.369,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3363,3363 Parts,Capital input,2023,80.34,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1987,82.016,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1988,85.956,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1989,91.416,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1990,81.715,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1991,73.301,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1992,79.325,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1993,82.886,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1994,92.061,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1995,90.266,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1996,87.055,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1997,93.662,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1998,95.404,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,1999,108.036,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2000,95.824,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2001,89.169,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2002,99.576,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2003,107.224,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2004,103.819,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2005,104.94,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2006,108.8,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2007,109.253,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2008,90.631,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2009,66.589,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2010,90.225,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2011,95.145,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2012,98.041,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2013,99.828,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2014,103.43,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2015,103.15,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2016,103.729,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2017,100,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2018,106.957,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2019,104.942,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2020,93.841,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2021,98.631,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2022,109.315,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Capital productivity,2023,123.025,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1987,52.164,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1988,55.497,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1989,54.017,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1990,48.827,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1991,46.034,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1992,53.074,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1993,59.454,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1994,66.173,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1995,66.578,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1996,65.798,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1997,68.88,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1998,68.214,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,1999,71.912,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2000,71.921,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2001,66.076,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2002,73.37,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2003,73.417,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2004,74.921,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2005,78.496,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2006,78.094,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2007,79.274,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2008,69.71,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2009,57.908,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2010,79.164,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2011,86.477,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2012,95.73,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2013,94.612,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2014,99.19,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2015,101.013,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2016,101.252,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2017,100,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2018,103.061,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2019,103.62,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2020,93.872,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2021,104.024,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2022,117.153,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3363,3363 Parts,Capital productivity,2023,125,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1987,44.887,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1988,48.402,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1989,51.269,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1990,50.717,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1991,48.544,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1992,53.848,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1993,52.569,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1994,52.665,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1995,52.087,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1996,53.598,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1997,58.85,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1998,66.586,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,1999,72.079,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2000,64.613,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2001,64.745,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2002,73.801,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2003,82.639,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2004,84.041,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2005,88.523,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2006,97.305,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2007,100.513,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2008,91.927,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2009,85.66,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2010,107.968,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2011,117.268,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2012,117.262,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2013,114.771,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2014,117.433,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2015,119.202,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2016,109.717,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2017,100,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2018,101.046,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2019,99.197,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2020,106.941,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2021,90.187,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2022,89.287,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2023,102.88,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2024,98.325,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Labor productivity,2025,100.975,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1987,44.952,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1988,45.716,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1989,44.208,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1990,43.659,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1991,42.884,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1992,47.394,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1993,50.557,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1994,52.436,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1995,53.01,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1996,53.54,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1997,57.404,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1998,60.138,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,1999,63.214,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2000,64.083,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2001,65.497,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2002,73.973,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2003,78.023,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2004,79.45,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2005,83.36,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2006,82.522,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2007,87.205,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2008,82.799,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2009,85.318,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2010,97.912,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2011,99.096,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2012,102.875,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2013,101.04,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2014,104.522,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2015,103.25,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2016,100.942,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2017,100,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2018,99.945,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2019,100.265,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2020,97.633,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2021,99.809,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2022,105.736,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2023,106.073,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2024,107.933,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3363,3363 Parts,Labor productivity,2025,112.895,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1987,91.199,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1988,93.714,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1989,98.078,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1990,91.976,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1991,93.06,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1992,89.294,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1993,86.976,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1994,86.061,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1995,88.176,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1996,87.805,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1997,93.644,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1998,91.864,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,1999,93.898,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2000,88.936,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2001,88.355,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2002,97.812,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2003,100.638,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2004,97.764,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2005,99.807,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2006,104.732,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2007,109.381,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2008,103.919,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2009,99.946,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2010,112.681,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2011,107.02,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2012,106.06,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2013,105.457,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2014,104.785,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2015,102.886,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2016,102.237,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2017,100,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2018,100.833,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2019,100.459,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2020,99.3,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2021,100.999,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2022,106.371,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Total factor productivity,2023,109.508,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1987,65.056,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1988,66.322,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1989,64.884,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1990,63.607,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1991,66.678,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1992,66.362,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1993,69.825,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1994,73.517,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1995,74.411,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1996,74.578,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1997,75.468,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1998,76.568,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,1999,78.407,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2000,79.194,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2001,77.587,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2002,83.007,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2003,84.877,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2004,87.788,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2005,89.71,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2006,92.029,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2007,90.994,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2008,91.606,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2009,92.416,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2010,98.362,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2011,98.427,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2012,97.609,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2013,98.065,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2014,98.833,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2015,97.742,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2016,97.629,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2017,100,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2018,101.12,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2019,99.051,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2020,97.001,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2021,105.587,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2022,109.025,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3363,3363 Parts,Total factor productivity,2023,105.056,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1987,54.7297192911987,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1988,56.3101927760709,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1989,56.0822905211787,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1990,62.0654593902845,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1991,66.2257503702409,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1992,67.882161562403,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1993,63.423157162726,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1994,57.2060571209507,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1995,57.7037889212214,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1996,61.5687227189731,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1997,62.8319476329342,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1998,69.792950661292,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),1999,66.7169145213697,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2000,67.4291323125246,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2001,72.6097245394804,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2002,74.1150883395288,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2003,77.0720413033257,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2004,80.9494054729568,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2005,84.3560285867978,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2006,89.4342693504193,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2007,91.9993044763468,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2008,101.43050575462,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2009,128.639126576132,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2010,119.666087482058,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2011,123.25225728655,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2012,119.605307927867,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2013,114.968578356178,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2014,113.538836642285,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2015,115.561559070477,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2016,105.773337011269,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2017,100,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2018,94.473257544871,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2019,94.5251965386573,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2020,113.959826502447,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2021,91.4387074311417,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2022,81.6781229660439,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3361,3361 Motor vehicles,Capital input per hour (derived),2023,83.6249152228867,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1987,86.1734628721868,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1988,82.3758770679492,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1989,81.841831903882,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1990,89.4146422923154,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1991,93.1570092334809,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1992,89.2991256987244,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1993,85.0360371695095,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1994,79.2400258439671,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1995,79.6212971926428,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1996,81.3705132008306,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1997,83.3388472007098,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1998,88.1621658431761,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),1999,87.9045207956601,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2000,89.1026385300862,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2001,99.1237248234371,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2002,100.822716729974,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2003,106.274729975404,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2004,106.044738872,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2005,106.196911925705,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2006,105.670372665995,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2007,110.00391341064,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2008,118.775582009031,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2009,147.333928628376,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2010,123.681988004409,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2011,114.593163151457,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2012,107.463904964971,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2013,106.794623075775,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2014,105.375460284061,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2015,102.214414545909,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2016,99.6933691069375,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2017,100,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2018,96.9760420724581,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2019,96.7617043446282,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2020,104.006113375324,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2021,95.9481814320524,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2022,90.2545171103485,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3363,3363 Parts,Capital input per hour (derived),2023,84.8587272247161,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017

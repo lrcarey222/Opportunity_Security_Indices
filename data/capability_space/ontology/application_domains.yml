@@ -1,0 +1,37 @@
+# Application domains used in capabilities.yml `applications`. A domain is where a capability is applied;
+# it links to OSI technologies (energy_hs6_master `tech`) where one exists and to NAICS groups for the
+# cross-sector diagnostics (module.yml comparator_sectors). `cross_cutting` = used in essentially all
+# manufacturing; it is excluded from transferability counts.
+domains:
+  automotive: {label: "Automotive (ICE and electric vehicles)", osi_tech: ["Electric Vehicles"], naics: ["3361", "3362", "3363"]}
+  aerospace: {label: Aerospace, osi_tech: [], naics: ["3364"]}
+  stationary_storage: {label: "Stationary battery storage", osi_tech: ["Batteries"], naics: ["335911"]}
+  industrial_machinery: {label: "Industrial machinery", osi_tech: [], naics: ["3332", "3339", "3336"]}
+  consumer_electronics: {label: "Consumer electronics", osi_tech: [], naics: ["3341", "3342", "3343"]}
+  heavy_equipment: {label: "Construction, mining and agricultural equipment", osi_tech: [], naics: ["3331"]}
+  grid_equipment: {label: "Electricity grid equipment", osi_tech: ["Electric Grid"], naics: ["3353", "335311", "335313"]}
+  defense: {label: "Defense", osi_tech: [], naics: ["336992", "332992", "3364"]}
+  semiconductors: {label: Semiconductors, osi_tech: ["Semiconductors"], naics: ["334413", "3344"]}
+  rail: {label: "Rail rolling stock", osi_tech: [], naics: ["3365"]}
+  robotics: {label: "Industrial robotics", osi_tech: [], naics: ["333249"]}
+  appliances: {label: "Household appliances", osi_tech: [], naics: ["3352"]}
+  medical_devices: {label: "Medical devices", osi_tech: [], naics: ["3391", "334510"]}
+  energy_equipment: {label: "Energy equipment (turbines, boilers, oil & gas equipment)", osi_tech: [], naics: ["3336", "3324", "333132"]}
+  data_center_equipment: {label: "Data-centre equipment", osi_tech: [], naics: ["3341", "3353"]}
+  solar: {label: "Solar PV manufacturing", osi_tech: ["Solar"], naics: ["334413"]}
+  wind: {label: "Wind turbines", osi_tech: ["Wind"], naics: ["333611"]}
+  shipbuilding: {label: Shipbuilding, osi_tech: [], naics: ["3366"]}
+  marine: {label: "Marine propulsion", osi_tech: [], naics: ["3366", "333618"]}
+  renewable_inverters: {label: "PV and storage inverters", osi_tech: ["Solar", "Batteries", "Electric Grid"], naics: ["335999"]}
+  nuclear_components: {label: "Nuclear components", osi_tech: ["Nuclear"], naics: ["3324", "332410"]}
+  critical_minerals: {label: "Critical minerals processing", osi_tech: ["Batteries"], naics: ["3313", "3314", "325180"]}
+  power_generation_engines: {label: "Generator sets and stationary engines", osi_tech: [], naics: ["333618", "335312"]}
+  power_electronics: {label: "Power electronics (general)", osi_tech: ["Electric Grid"], naics: ["335999", "334419"]}
+  packaging: {label: Packaging, osi_tech: [], naics: ["3222", "3261"]}
+  films_and_packaging: {label: "Films, tapes and packaging", osi_tech: [], naics: ["3222", "326113"]}
+  logistics: {label: "Logistics and warehousing", osi_tech: [], naics: ["4931"]}
+  hydrogen_equipment: {label: "Electrolysers and fuel cells", osi_tech: [], naics: ["335999"]}
+  hvac_heat_pumps: {label: "HVAC and heat pumps", osi_tech: [], naics: ["3334"]}
+  food_processing: {label: "Food processing", osi_tech: [], naics: ["311"]}
+  chemicals: {label: "Chemicals", osi_tech: [], naics: ["325"]}
+  cross_cutting: {label: "Used across essentially all manufacturing", osi_tech: [], naics: ["31-33"]}

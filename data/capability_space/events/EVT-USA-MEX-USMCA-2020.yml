@@ -1,0 +1,47 @@
+event_id: EVT-USA-MEX-USMCA-2020
+name: "USMCA automotive rules of origin (2020)"
+geo_ids: [USA, MEX, CAN]
+counterpart_geo_ids: [MEX, CAN]
+event_types: [trade_agreement, regulatory_change]
+policy_or_market_change: >-
+  USMCA entered into force on 1 July 2020 with stricter automotive rules of origin: the regional value content
+  requirement for cars rises from NAFTA's 62.5 percent to 75 percent, phased in over 2020-2023 (Head, Mayer and
+  Melitz 2024). Non-compliant cars pay MFN duties instead. The rule also carries labour-value and steel/aluminium
+  requirements not modelled in the studies recorded here.
+start_date: "2020-07-01"
+end_date: ""
+key_dates:
+  - {date: "2020-07-01", what: "USMCA enters into force", source: "USTR USMCA page"}
+  - {date: "2019", what: "Regional content requirement 62.5 percent; car preference use 99.4 percent", source: "head2024laffer (Evidence Base)"}
+  - {date: "2021", what: "Requirement at 69 percent during phase-in; preference use for cars fell, most for Mexican cars", source: "head2024laffer (Evidence Base)"}
+  - {date: "2023", what: "End of phase-in to 75 percent", source: "head2024laffer (Evidence Base)"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["3361", "3363"]}
+affected_products:
+  - {system: HS, version: "HS2017", description: "8703 passenger vehicles, 8704 light trucks, core parts (engines, transmissions, batteries)"}
+affected_firms: ["All North American assemblers", "Parts suppliers in Asia and Europe facing displacement"]
+competition_measures:
+  - "Car preference use fell as the requirement rose from 62.5 percent (2019, use 99.4 percent) to 69 percent (2021) (head2024laffer record)."
+data_available:
+  - {dataset: "Census trade by HS (US imports from MEX/CAN; HS10 8703 unit values)", coverage: "2013-2025", pre_event: "2013-2019", post_event: "2020-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Census trade by NAICS", coverage: "2013-2025", pre_event: "2013-2019", post_event: "2020-2025", source_id_or_url: census_trade_naics, in_module: "yes"}
+  - {dataset: "US imports for consumption by rate provision (preference use)", coverage: "not checked", pre_event: "yes", post_event: "yes", source_id_or_url: "USITC DataWeb", in_module: "no"}
+  - {dataset: "NHTSA AALA content labels (carline US/Canada parts content)", coverage: "annual model years", pre_event: "yes", post_event: "yes", source_id_or_url: "NHTSA American Automobile Labeling Act reports (URL not verified)", in_module: "no"}
+treatment_groups: ["Carlines below 75 percent regional content in 2019", "Mexican-assembled cars"]
+comparison_groups: ["Carlines already above 75 percent", "Light trucks (25 percent US MFN penalty, per head2024laffer record)"]
+potential_identification:
+  - {strategy: "Carline-level DiD by pre-period content gap", why_might_fail: "COVID-19 shutdowns and 2021-22 chip shortage coincide with the phase-in; content labels are coarse."}
+  - {strategy: "Structural rules-of-origin model (Head-Mayer-Melitz)", why_might_fail: "Results sensitive to model scope (relocation margin changes employment sign)."}
+confounders: ["COVID-19 2020 shutdowns", "Semiconductor shortage 2021-22", "Section 232 steel/aluminium tariffs", "IRA 30D North American assembly rule (2022)", "EV transition"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Stricter content rules may re-shore parts sourcing into North America (accumulation of regional supplier capability) or push producers to pay MFN and source globally (no accumulation)."}
+existing_studies:
+  - {citation: "Head, K., Mayer, T. and Melitz, M. J. (2024). The Laffer curve for rules of origin. Journal of International Economics 150: 103911.", study_id: head2024laffer}
+  - {citation: "Freund, C., Mattoo, A., Mulabdic, A. and Ruta, M. (2024). Is US trade policy reshaping global supply chains? Journal of International Economics 152: 104011.", study_id: freund2024us}
+suitability: causal_candidate
+suitability_reason: >-
+  Known phase-in schedule and carline content variation give a dose-response design, but COVID-19, the chip
+  shortage and the IRA overlap the phase-in, and post-period data are short.
+sources:
+  - {citation: "USTR. United States-Mexico-Canada Agreement.", url: "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement", accessed: "2026-12-15"}
+  - {citation: "OSI Evidence Base study record head2024laffer.", url: "data/evidence_base/studies/head2024laffer.yml", accessed: "2026-12-15"}

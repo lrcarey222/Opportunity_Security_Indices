@@ -1,0 +1,142 @@
+study:
+  study_id: benkard2000learning
+  title: 'Learning and Forgetting: The Dynamics of Aircraft Production'
+  authors:
+  - Benkard, C. Lanier
+  year: 2000
+  journal_or_publisher: 'American Economic Review 90(4): 1034-1054'
+  doi: 10.1257/aer.90.4.1034
+  working_paper_id: NBER Working Paper 7127
+  url: https://ideas.repec.org/a/aea/aecrev/v90y2000i4p1034-1054.html
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: NBER Working Paper 7127 (1999)
+    url: https://ideas.repec.org/p/nbr/nberwo/7127.html
+    relation: earlier_working_paper
+  summary: Uses newly available production cost data for a commercial aircraft programme to test learning by doing. Per the
+    abstract, the simple learning model, in which unit labour requirements fall with cumulative output, does not fit; a model
+    with organisational forgetting, in which accumulated experience depreciates, fits well, and only part of experience carries
+    over to a new aircraft generation. Full text was not accessible (NBER and author pages blocked), so no depreciation rates
+    are recorded. A later study (Kleiner, Nickelsburg and Pilarski, ILR Review) reportedly attributes much of the apparent
+    forgetting to omitted factors such as parts shortages and strikes.
+  research_designs:
+  - observational_regression
+  primary_design: observational_regression
+  pillars:
+  - sectors
+  themes:
+  - resilience
+  countries:
+  - USA
+  technologies:
+  - aerospace_defence
+  study_period: Not verified (full text not read)
+  funding_conflicts: Not verified.
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+  - https://ideas.repec.org/p/nbr/nberwo/7127.html
+  - https://api.crossref.org/works/10.1257/aer.90.4.1034
+  - https://minneapolisfed.org/article/2011/is-forgetting-a-problem
+  review_status: abstract_reviewed
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: AER paywalled; NBER WP and Stanford GSB copies returned 403/HTML to automated requests. Abstract read via RePEc.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: unclear
+      note: Full text not read.
+    identification_strategy:
+      rating: unclear
+      note: Full text not read.
+    measurement_quality:
+      rating: unclear
+      note: Full text not read.
+    counterfactual_credibility:
+      rating: unclear
+      note: Full text not read.
+    sample_coverage:
+      rating: unclear
+      note: Full text not read.
+    statistical_uncertainty:
+      rating: unclear
+      note: Full text not read.
+    robustness:
+      rating: unclear
+      note: Full text not read.
+    external_validity:
+      rating: low
+      note: One aircraft programme.
+    transparency_reproducibility:
+      rating: unclear
+      note: Not read.
+    conflicts_of_interest:
+      rating: unclear
+      note: Not checked.
+    neis_relevance:
+      rating: high
+      note: Capability depreciation after production gaps is central to the module.
+  bias_risks:
+    selection_bias:
+      level: unclear
+      note: Not read.
+    policy_endogeneity:
+      level: not_applicable
+      note: No policy.
+    reverse_causality:
+      level: unclear
+      note: Not read.
+    omitted_variables:
+      level: some_concerns
+      note: A later study argues omitted parts shortages and strikes explain apparent forgetting.
+    pre_trend_violation:
+      level: not_applicable
+      note: Not applicable.
+    anticipation_effects:
+      level: not_applicable
+      note: Not applicable.
+    treatment_heterogeneity:
+      level: unclear
+      note: Not read.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Not applicable.
+    survivorship_bias:
+      level: not_applicable
+      note: Not applicable.
+    publication_bias:
+      level: unclear
+      note: Not read.
+    model_dependence:
+      level: some_concerns
+      note: Forgetting parameter identified from a single cost series (abstract-level; not verified).
+  us_applicability:
+    rating: moderate
+    note: Low-volume, labour-intensive assembly; relevance to high-volume auto/battery production is uncertain but the depreciation
+      question (capability loss after exit or pauses) is central.
+policy_cases: []
+findings:
+- finding_id: benkard2000learning-f1
+  policy_case_id: ''
+  research_question: Does production experience depreciate?
+  pillar: sectors
+  outcome_id: learning
+  effect_sign: decrease
+  assessment: adverse
+  causal_designation: associational
+  principal_result: 'Per the abstract, the data reject pure cumulative-output learning and support organisational forgetting:
+    accumulated experience depreciates, and only part transfers to a new model generation.'
+  mechanism: Worker turnover, layoffs and lost routines erode know-how when production slows.
+  conditions: Single commercial aircraft programme.
+  limitations: Abstract only; magnitudes not read. Contested by a later study attributing apparent forgetting to omitted parts
+    shortages and strikes.
+  design_features_tested: []
+  source_location: Abstract (RePEc)
+  strategic_choices:
+  - preserve
+  relevance: high
+  verification_status: abstract_reviewed
+effect_estimates: []

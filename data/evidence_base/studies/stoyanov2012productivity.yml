@@ -1,0 +1,260 @@
+study:
+  study_id: stoyanov2012productivity
+  title: Productivity Spillovers Across Firms through Worker Mobility
+  authors:
+  - Stoyanov, Andrey
+  - Zubanov, Nikolay
+  year: 2012
+  journal_or_publisher: 'American Economic Journal: Applied Economics 4(2): 168-198'
+  doi: 10.1257/app.4.2.168
+  working_paper_id: ''
+  url: https://kops.uni-konstanz.de/entities/publication/977b29bc-ef74-45d2-b021-c44cc02e39db
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: IZA DP 7702 (2013), follow-up 'Money on the Table?' on how the gains split between firms and workers (different
+      paper)
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/124280
+    relation: related_work
+  summary: Uses Danish matched employer-employee data for manufacturing (1995-2007) to ask whether firms that hire workers
+    from more productive firms become more productive. The key regressor is the productivity gap between sending and receiving
+    firms, weighted by the share of new hires, in a dynamic productivity regression with five lags, industry-year effects
+    and controls for receiving-firm, incumbent-worker and new-hire characteristics. Hiring from more productive firms is followed
+    by a productivity gain the next year; hiring from less productive firms shows no detectable loss, an asymmetry the authors
+    read as consistent with knowledge spillovers rather than pure human capital. Gains rise with education, tenure and skill
+    of new hires and fade after about four years. The authors acknowledge that unobserved hiring choices correlated with anticipated
+    productivity shocks are a major limitation, so the estimates are best read as conditional associations that probably overstate
+    the spillover.
+  research_designs:
+  - observational_regression
+  primary_design: observational_regression
+  pillars:
+  - sectors
+  themes:
+  - complementarity
+  countries:
+  - DNK
+  technologies:
+  - manufacturing_general
+  study_period: 1995-2007
+  funding_conflicts: Data provided by Statistics Denmark; no funding conflicts disclosed in the sections read.
+  full_text_availability: open_access
+  sources_consulted:
+  - https://kops.uni-konstanz.de/entities/publication/977b29bc-ef74-45d2-b021-c44cc02e39db
+  - https://api.crossref.org/works/10.1257/app.4.2.168
+  review_status: draft_extraction
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: 'Read the published AEJ:Applied version deposited in the Konstanz repository (KOPS): introduction, Section II,
+      Tables 5-6.'
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: moderate
+      note: Rich controls and lagged productivity, but hiring is a firm choice that may anticipate productivity shocks.
+    identification_strategy:
+      rating: low
+      note: No instrument or experiment; authors say so explicitly (Section I).
+    measurement_quality:
+      rating: moderate
+      note: Value added per worker from registers; productivity gap a constructed proxy for spillover exposure.
+    counterfactual_credibility:
+      rating: low
+      note: Comparison is observationally similar firms hiring at different gaps.
+    sample_coverage:
+      rating: high
+      note: Near-universe of Danish manufacturing firms.
+    statistical_uncertainty:
+      rating: high
+      note: Firm-clustered SEs; key coefficients precise.
+    robustness:
+      rating: moderate
+      note: Robust to controls, firm-size splits and alternative productivity measures (authors' account).
+    external_validity:
+      rating: moderate
+      note: Small, flexible labour market with low dismissal costs; non-compete enforcement differs from US states.
+    transparency_reproducibility:
+      rating: moderate
+      note: Register data accessible only through Statistics Denmark.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Direct evidence on worker mobility as a diffusion channel for production know-how.
+  bias_risks:
+    selection_bias:
+      level: high
+      note: Firms choose whom to hire; authors flag unobserved hiring preferences as a major limitation.
+    policy_endogeneity:
+      level: not_applicable
+      note: No policy evaluated.
+    reverse_causality:
+      level: some_concerns
+      note: Firms expecting growth may poach from productive firms.
+    omitted_variables:
+      level: some_concerns
+      note: Time-varying firm shocks not fully controlled.
+    pre_trend_violation:
+      level: not_applicable
+      note: Not an event design.
+    anticipation_effects:
+      level: not_applicable
+      note: Not applicable.
+    treatment_heterogeneity:
+      level: some_concerns
+      note: Effects differ by skill, tenure and firm size.
+    spillovers_to_controls:
+      level: not_applicable
+      note: No control group.
+    survivorship_bias:
+      level: some_concerns
+      note: Requires surviving firms with five productivity lags.
+    publication_bias:
+      level: unclear
+      note: Single study.
+    model_dependence:
+      level: some_concerns
+      note: Dynamic panel with lagged dependent variable.
+  us_applicability:
+    rating: moderate
+    note: Mechanism transfers plausibly to US auto/EV labour markets (e.g. hiring from incumbent OEMs or Asian battery makers),
+      but magnitudes are Danish and associational; US non-compete law and plant scale differ.
+policy_cases: []
+findings:
+- finding_id: stoyanov2012productivity-f1
+  policy_case_id: ''
+  research_question: Does hiring workers from more productive firms raise the hiring firm's productivity?
+  pillar: sectors
+  outcome_id: productivity
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: associational
+  principal_result: Firms hiring from more productive firms show higher productivity the next year; the authors translate
+    the positive-gap coefficient into a gain of about 0.35 percent for a firm hiring at the mean positive gap.
+  mechanism: New hires carry production and organisational know-how from the sending firm.
+  conditions: Danish manufacturing, 1995-2007; gains larger for educated, high-skill, long-tenure hires; detectable for about
+    four years.
+  limitations: Associational; authors state that unobserved hiring preferences prevent interpreting the estimates as pure
+    spillovers and that the magnitude is probably overstated.
+  design_features_tested: []
+  source_location: Table 6, col. 1, p. 180; text pp. 170-171 and pp. 179-181
+  strategic_choices:
+  - catch_up
+  - partner
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: stoyanov2012productivity-f2
+  policy_case_id: ''
+  research_question: Does hiring from less productive firms lower productivity?
+  pillar: sectors
+  outcome_id: productivity
+  effect_sign: no_detectable_effect
+  assessment: 'null'
+  causal_designation: associational
+  principal_result: The coefficient on the negative productivity gap is near zero and insignificant, and significantly smaller
+    than the positive-gap coefficient (Wald p = 0.011), which the authors read as inconsistent with a pure human-capital explanation.
+  mechanism: 'Asymmetry: knowledge flows only from more to less productive firms.'
+  conditions: Same sample and specification as f1.
+  limitations: Same identification limits as f1.
+  design_features_tested: []
+  source_location: Table 6, col. 1, p. 180; text p. 179
+  strategic_choices:
+  - catch_up
+  relevance: medium
+  verification_status: draft_extraction
+- finding_id: stoyanov2012productivity-f3
+  policy_case_id: ''
+  research_question: Do productivity gains from hiring persist?
+  pillar: sectors
+  outcome_id: productivity
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: associational
+  principal_result: The gain linked to hiring from more productive firms is statistically detectable for four years and then
+    fades; the authors report a cumulative gain of 1.64 percent for an average firm hiring at the average gap for four consecutive
+    years.
+  mechanism: Diffusion of know-how is gradual and requires continued inflow of experienced workers.
+  conditions: Danish manufacturing.
+  limitations: Associational; cumulative figure is the authors' illustrative calculation.
+  design_features_tested: []
+  source_location: Introduction, p. 171
+  strategic_choices:
+  - catch_up
+  relevance: medium
+  verification_status: draft_extraction
+effect_estimates:
+- estimate_id: stoyanov2012productivity-e1
+  finding_id: stoyanov2012productivity-f1
+  outcome_measure: log value added per worker (receiving firm, t+1)
+  treatment_measure: positive productivity gap (hire-share weighted)
+  estimate: 0.28
+  unit: coefficient on positive gap
+  estimate_type: observed_associational
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 0.09
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: p_lt_0.01
+  sample_size: 61,112 firm-years
+  estimation_method: OLS dynamic productivity regression, five lags, industry-year FE, firm-clustered SEs
+  specification: All firms; controls for receiving-firm, incumbent and new-hire characteristics
+  time_horizon: One year after hiring
+  baseline: Mean positive gap 0.0125 (Table 3)
+  geography: DNK
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 6, col. 1, p. 180
+  verification_status: draft_extraction
+- estimate_id: stoyanov2012productivity-e2
+  finding_id: stoyanov2012productivity-f2
+  outcome_measure: log value added per worker (receiving firm, t+1)
+  treatment_measure: negative productivity gap (hire-share weighted)
+  estimate: -0.011
+  unit: coefficient on negative gap
+  estimate_type: observed_associational
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 0.078
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_significant
+  sample_size: 61,112 firm-years
+  estimation_method: OLS dynamic productivity regression
+  specification: All firms; full controls
+  time_horizon: One year after hiring
+  baseline: ''
+  geography: DNK
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 6, col. 1, p. 180
+  verification_status: draft_extraction
+- estimate_id: stoyanov2012productivity-e3
+  finding_id: stoyanov2012productivity-f1
+  outcome_measure: log value added per worker (receiving firm, t+1)
+  treatment_measure: overall productivity gap (hire-share weighted)
+  estimate: 0.125
+  unit: coefficient on gap
+  estimate_type: observed_associational
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 0.039
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: p_lt_0.01
+  sample_size: 61,112 firm-years
+  estimation_method: OLS dynamic productivity regression
+  specification: Full controls incl. new-worker human capital
+  time_horizon: One year after hiring
+  baseline: ''
+  geography: DNK
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 5, col. 4, p. 179
+  verification_status: draft_extraction

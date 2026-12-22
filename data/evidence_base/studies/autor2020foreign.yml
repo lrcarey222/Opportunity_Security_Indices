@@ -1,0 +1,220 @@
+study:
+  study_id: autor2020foreign
+  title: "Foreign Competition and Domestic Innovation: Evidence from US Patents"
+  authors: ["Autor, David", "Dorn, David", "Hanson, Gordon H.", "Pisano, Gary", "Shu, Pian"]
+  year: 2020
+  journal_or_publisher: "American Economic Review: Insights 2(3): 357-374"
+  doi: "10.1257/aeri.20180481"
+  working_paper_id: "NBER w22879; IZA DP 12638"
+  url: "https://epflicht.ulb.uni-bonn.de/download/pdf/522962"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 22879 (2016)", url: "https://www.nber.org/papers/w22879", relation: earlier_working_paper}
+    - {label: "IZA Discussion Paper 12638 (September 2019), version read", url: "https://epflicht.ulb.uni-bonn.de/download/pdf/522962", relation: earlier_working_paper}
+  summary: "Links USPTO patents (applications 1975-2007) to Compustat firms and asks how the surge in Chinese import competition after 1991 affected US corporate innovation. Import exposure is instrumented with Chinese imports into eight other high-income countries, and checked with the PNTR tariff-gap and MFA quota-removal shocks. Exposed firms show lower global sales, employment, capital, firm value and R&D spending. Once sectoral patenting trends (notably computers and chemicals) are controlled, firm patenting falls with import exposure, while pre-period (1975-1991) regressions show opposite-signed pre-trends that would bias naive estimates upward. Technology classes more exposed to imports see falling corporate patents but not falling university or government patents. Declines are concentrated in initially less profitable and less capital-intensive firms. The authors note the contrast with European evidence and that the result is not a welfare analysis."
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [sectors]
+  themes: []
+  countries: [USA, CHN]
+  technologies: [manufacturing_general]
+  study_period: "1975-2007"
+  funding_conflicts: "Not reviewed in the sections read; academic authors."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://epflicht.ulb.uni-bonn.de/download/pdf/522962"
+    - "https://api.crossref.org/works/10.1257/aeri.20180481"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read IZA DP 12638 (Sept 2019), the near-final version; the AER: Insights article itself was not read, so table numbering and values may differ slightly. Page numbers are PDF pages of the IZA version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Shift-share IV with explicit pre-trend falsification; sign depends on sector controls."}
+    identification_strategy: {rating: moderate, note: "Other-country imports, PNTR gap and MFA quotas give similar answers."}
+    measurement_quality: {rating: moderate, note: "Patents by US inventors of Compustat firms; industry mapping of multi-industry firms."}
+    counterfactual_credibility: {rating: moderate, note: "Pre-period tests show confounding trends that must be absorbed."}
+    sample_coverage: {rating: moderate, note: "Compustat firms account for most corporate patents; private firms covered only at technology-class level."}
+    statistical_uncertainty: {rating: moderate, note: "Some specifications only significant at 5-10 percent."}
+    robustness: {rating: moderate, note: "Robust across weights, patent windows and instruments once sector trends included; not without them."}
+    external_validity: {rating: moderate, note: "US manufacturing 1991-2007; general, not autos-specific."}
+    transparency_reproducibility: {rating: moderate, note: "Public patent and trade data; Compustat licensed."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "The main US firm-level evidence on China competition and innovation."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Listed firms."}
+    policy_endogeneity: {level: low, note: "Shock driven by Chinese supply."}
+    reverse_causality: {level: low, note: "Instrumented."}
+    omitted_variables: {level: high, note: "Results flip sign without computer/chemical sector controls (Table 2 rows a-d)."}
+    pre_trend_violation: {level: some_concerns, note: "Pre-trends documented; handled by sector dummies and differences."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Weaker firms hit hardest."}
+    spillovers_to_controls: {level: some_concerns, note: "Input-cost and downstream effects not modelled."}
+    survivorship_bias: {level: some_concerns, note: "Firm exits may truncate patents."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Choice of sector controls drives sign."}
+  us_applicability: {rating: high, note: "US firms; motor vehicles were not a major China-import industry in 1991-2007, so extrapolation to EVs is indirect."}
+
+policy_cases: []
+
+findings:
+  - finding_id: autor2020foreign-f1
+    policy_case_id: ""
+    research_question: "Does Chinese import competition change US firm patenting?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "With sector dummies, industry and firm controls and technology mix, a one percentage point rise in Chinese import penetration reduces the relative change in firm patents by about 1.2 points (stacked 1991-2007, 2SLS). A one-SD rise in each instrument (other-country imports, PNTR gap, MFA quotas) reduces patenting by 10-15 log points."
+    mechanism: "Schumpeterian: lower expected rents and shrinking scale reduce innovation."
+    conditions: "US Compustat firms with patents, 1991-2007."
+    limitations: "Without sector controls the 2SLS 1991-2007 estimate is small and insignificant; IZA version read, not AER:I."
+    design_features_tested: []
+    source_location: "Table 2 row h col. 3, PDF p. 12; Table 3 and text, PDF pp. 13-15"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: autor2020foreign-f2
+    policy_case_id: ""
+    research_question: "Does import competition reduce innovation inputs and firm scale?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Exposed firms' R&D investment falls roughly one-for-one with import exposure, and global sales, workers, capital and book and market value also fall; pre-period regressions show insignificant, opposite-signed coefficients in seven of eight cases."
+    mechanism: "Scale contraction lowers innovation inputs."
+    conditions: "Compustat firms 1991-2007."
+    limitations: "US sales effect imprecise."
+    design_features_tested: []
+    source_location: "Table 1 and text, PDF pp. 7-8"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: autor2020foreign-f3
+    policy_case_id: ""
+    research_question: "Are naive China-shock patent estimates biased by sector trends?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Without sector controls, future import exposure is positively related to patent growth in 1975-1991 (pre-period), reflecting fast pre-existing patent growth in computers and chemicals; the 1991-2007 minus pre-period difference is negative. Adding computer and chemical sector dummies removes most of the pre-trend."
+    mechanism: "Confounding sectoral technology booms correlated with later China exposure."
+    conditions: "Pre-period falsification."
+    limitations: "Illustrates model dependence; relevant to reading positive estimates elsewhere."
+    design_features_tested: []
+    source_location: "Table 2 rows a-d, cols. 4-7, PDF p. 12"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: autor2020foreign-f4
+    policy_case_id: ""
+    research_question: "Which firms' innovation is most hurt by import competition?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Splits by sales per worker, capital per worker, profitability and leverage all point to larger patent declines for initially weaker firms; the difference is statistically significant for capital intensity. For weaker firms patents fall relative to sales and employment, not only with scale."
+    mechanism: "Weaker incumbents lose rents; competition may reallocate to stronger firms."
+    conditions: "Within-industry sample splits."
+    limitations: "Only one split significantly different; Table A9 not read."
+    design_features_tested: []
+    source_location: "Table 4 and Section 3.4 text, PDF pp. 15-16"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: autor2020foreign-f5
+    policy_case_id: ""
+    research_question: "Is the decline in patenting specific to private-sector innovation?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Technology classes with larger import-exposure growth saw relative declines in total corporate patents, but no comparable decline in patents by universities and government, which the authors read as evidence against a spurious fall in technological opportunity."
+    mechanism: "Market-driven corporate response."
+    conditions: "Technology-class level, all corporate patents including non-Compustat firms."
+    limitations: "Appendix Table A7 not read; no magnitudes recorded."
+    design_features_tested: []
+    source_location: "Text, PDF p. 15 (refers to Appendix Table A7)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: autor2020foreign-e1
+    finding_id: autor2020foreign-f1
+    outcome_measure: "Change in corporate patents by US inventors, percent of mid-period patents"
+    treatment_measure: "Change in US Chinese import penetration (pp), instrumented by other high-income countries' imports"
+    estimate: -1.17
+    unit: "pp change in relative patents per pp of import penetration"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.48
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "8,271 firm-period observations"
+    estimation_method: "2SLS, stacked first differences 1991-1999 and 1999-2007, weighted by patents"
+    specification: "Row h: 11 sector dummies, industry and firm controls, technology mix. Row b (no controls): -0.26 (0.40)"
+    time_horizon: "Eight-year differences"
+    baseline: "Mean outcome 24.42"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 2, row h, col. 3, PDF p. 12 (IZA DP 12638)"
+    verification_status: draft_extraction
+  - estimate_id: autor2020foreign-e2
+    finding_id: autor2020foreign-f2
+    outcome_measure: "Change in firm R&D investment, percent of mid-period level"
+    treatment_measure: "US industry exposure to Chinese imports (pp)"
+    estimate: -0.95
+    unit: "pp change per pp of import penetration"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.39
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "2,279 observations"
+    estimation_method: "2SLS, 1991-2007"
+    specification: "Table 1 panel I col. 7"
+    time_horizon: "1991-2007"
+    baseline: "Mean outcome 50.77"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 1, panel I, col. 7, PDF p. 8"
+    verification_status: draft_extraction
+  - estimate_id: autor2020foreign-e3
+    finding_id: autor2020foreign-f3
+    outcome_measure: "Change in corporate patents, pre-period 1975-1991"
+    treatment_measure: "Future (1991-2007) change in Chinese import penetration"
+    estimate: 1.02
+    unit: "pp change in relative patents per pp of future import penetration"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.45
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "5,472 observations"
+    estimation_method: "OLS, no controls, stacked pre-period differences"
+    specification: "Row a col. 6; with two sector dummies (row c) 0.00 (0.38)"
+    time_horizon: "1975-1991"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 2, row a, col. 6, PDF p. 12"
+    verification_status: draft_extraction

@@ -1,0 +1,11 @@
+sector_id,native_system,native_code,mapping_quality,note
+auto_vehicles,NAICS2012_CBP_county,3361,exact,
+auto_bodies,NAICS2012_CBP_county,3362,exact,
+auto_parts,NAICS2012_CBP_county,3363,exact,
+batteries,NAICS2012_CBP_county,335911,exact,
+motors_generators,NAICS2012_CBP_county,335312,exact,
+semiconductors,NAICS2012_CBP_county,334413,exact,
+grid_equipment,NAICS2012_CBP_county,3353,exact,
+aerospace,NAICS2012_CBP_county,3364,exact,
+metalworking_machinery,NAICS2012_CBP_county,333511,partial,Only molds (333511) and special dies/tools (333514) of 3335 are at county level
+metalworking_machinery,NAICS2012_CBP_county,333514,partial,Only molds (333511) and special dies/tools (333514) of 3335 are at county level

@@ -1,0 +1,60 @@
+event_id: EVT-CHN-NEV-2009
+name: "China's new-energy-vehicle policy: Ten Cities pilots (2009), purchase subsidies (2010s) and dual-credit mandate (2017/2018)"
+geo_ids: [CHN]
+counterpart_geo_ids: []
+event_types: [subsidy_program, regulatory_change, market_entry]
+policy_or_market_change: >-
+  In 2009 China launched the Ten Cities, Thousand Vehicles programme of NEV pilots (at least 1,000 vehicles per
+  city, initially in public fleets), later expanded to more cities and to consumers in five cities from June 2010,
+  with central purchase subsidies of RMB 60,000 per BEV and RMB 50,000 per PHEV plus local top-ups (World Bank
+  2011). MIIT finalised a dual-credit (CAFC plus NEV credit) mandate on 27 September 2017, effective 1 April 2018,
+  with NEV credit targets of 10 percent (2019) and 12 percent (2020) for makers above 30,000 conventional cars
+  (ICCT 2018). Chinese EV makers (BYD, NIO, Li Auto, Xpeng and others) emerged under this regime.
+start_date: "2009"
+end_date: ""
+key_dates:
+  - {date: "2009", what: "Ten Cities, Thousand Vehicles programme initiated", source: "World Bank (2011), section 3.1.2"}
+  - {date: "2010-06", what: "Programme extended to consumers in Shanghai, Changchun, Shenzhen, Hangzhou and Hefei; central subsidies RMB 60,000 BEV / 50,000 PHEV", source: "World Bank (2011), section 3.1.2"}
+  - {date: "2016-09-22", what: "MIIT interim dual-credit proposal", source: "ICCT (2018), text following the summary box"}
+  - {date: "2017-09-27", what: "MIIT finalises the NEV mandate (dual-credit) policy", source: "ICCT (2018), p. 1"}
+  - {date: "2018-04-01", what: "Dual-credit policy formally takes effect; NEV credit requirement starts 2019", source: "ICCT (2018), p. 1"}
+affected_industries:
+  - {system: ISIC, version: "Rev.4", codes: ["2910", "2720"]}
+affected_products:
+  - {system: HS, version: "HS2017", description: "8703.80 BEVs, 8703.60/70 PHEVs, 8507.60 lithium-ion batteries"}
+affected_firms: [BYD, SAIC, Geely, NIO, "Li Auto", Xpeng, CATL, Tesla]
+competition_measures:
+  - "Chinese motor-vehicle production 25.75 million (2019) to 31.28 million (2024) [OICA, curated]; NEV-specific production and export series not collected."
+  - "NEV credit targets 10 percent (2019), 12 percent (2020); ICCT estimate of about 4 percent NEV sales share in 2020 if each NEV earns three credits [ICCT 2018, p. 1]."
+  - "EU imports of Chinese-made BEVs reached 22.8 percent of EU BEV consumption in the 2022-Q4 to 2023-Q3 period [Regulation (EU) 2024/2754 Table 2]."
+data_available:
+  - {dataset: "OICA production (CHN)", coverage: "curated 2011-2012, 2015-2024", pre_event: "no", post_event: "partial", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral trade (CHN exports 8703, 8507)", coverage: "1995-2024", pre_event: "1995-2008", post_event: "2009-2024", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "USPTO PatentsView (Chinese assignees, battery/EV CPC)", coverage: "1976-2025", pre_event: "yes", post_event: "yes", source_id_or_url: uspto_patentsview, in_module: "yes"}
+  - {dataset: "City-level NEV registrations and subsidy schedules", coverage: "used in Li et al. 2017 and Barwick et al. studies", pre_event: "limited", post_event: "yes", source_id_or_url: "licensed / replication packages", in_module: "no"}
+  - {dataset: "CAAM production and export statistics", coverage: "not checked (not accessed)", pre_event: "unknown", post_event: "unknown", source_id_or_url: "http://www.caam.org.cn (not accessed)", in_module: "no"}
+treatment_groups: ["Pilot cities (staggered entry 2009-2010 onward)", "Firms with NEV credit obligations after 2018"]
+comparison_groups: ["Non-pilot cities before their entry", "Firms below the 30,000-unit threshold (exempt)"]
+potential_identification:
+  - {strategy: "Staggered DiD across pilot cities", why_might_fail: "Cities selected for industrial base and local OEMs; local protectionism (subsidies favouring local brands) confounds."}
+  - {strategy: "Regression discontinuity at the 30,000-unit dual-credit threshold", why_might_fail: "Few firms near the threshold; firms can manipulate volume or group structure."}
+  - {strategy: "Structural learning-by-doing model (Barwick et al. 2025)", why_might_fail: "Identifies learning rates under model assumptions; separating policy-induced scale from global battery cost declines is hard."}
+confounders: ["Global battery cost decline", "Local protectionism and licence-plate policies", "JV ownership rules and their removal", "Fuel-economy standards", "Subsidy phase-downs and enforcement changes"]
+capability_mechanisms:
+  - {family: CAP-SCL, mechanism: "Demand-side policy creates scale; hypothesized learning-by-doing and accumulation of build-and-ramp capability in Chinese EV and battery makers."}
+  - {family: CAP-SCN, mechanism: "Co-located battery and EV supply chain formation (CATL, BYD vertical integration)."}
+  - {family: CAP-SFT, mechanism: "Entry of new EV firms with software-centric architectures (hypothesis; not measured here)."}
+  - {family: CAP-DES, mechanism: "Possible misallocation: subsidies may have supported low-quality entrants (contested)."}
+existing_studies:
+  - {citation: "Li, S., Tong, L., Xing, J. and Zhou, Y. (2017). The Market for Electric Vehicles: Indirect Network Effects and Policy Design. JAERE 4(1): 89-133.", study_id: li2017market}
+  - {citation: "Barwick, P. J., Kwon, H., Li, S. and Zahur, N. B. (2025). Drive Down the Cost: Learning by Doing and Government Policies in the Global EV Battery Industry. NBER / BFI working paper.", study_id: barwick2025drive}
+  - {citation: "Barwick, P. J., Kwon, H.-S. and Li, S. (2024). Attribute-based Subsidies and Market Power: an Application to Electric Vehicles. NBER Working Paper 32264.", study_id: barwick2024attributebased}
+suitability: causal_candidate
+suitability_reason: >-
+  Staggered city pilots, subsidy schedule changes and the dual-credit threshold create usable variation for
+  adoption and learning studies, but policies were bundled and city selection was endogenous; effects on
+  capability (rather than sales) need firm-level cost and quality data that the module lacks.
+sources:
+  - {citation: "World Bank (2011). The China New Energy Vehicles Program: Challenges and Opportunities. Report 61259, April 2011.", url: "https://documents1.worldbank.org/curated/en/333531468216944327/text/612590WP0PRTM01BOX358342B01PUBLIC11.txt", accessed: "2026-12-15"}
+  - {citation: "ICCT (2018). China's New Energy Vehicle Mandate Policy (Final Rule). Policy Update, January 2018.", url: "https://theicct.org/wp-content/uploads/2021/06/China_NEV_mandate_PolicyUpdate-_20180525.pdf", accessed: "2026-12-15"}
+  - {citation: "European Commission (2024). Commission Implementing Regulation (EU) 2024/2754.", url: "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj", accessed: "2026-12-15"}

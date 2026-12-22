@@ -1,0 +1,55 @@
+event_id: EVT-EUU-CHN-CVD-2023
+name: "EU exposure to Chinese BEV imports and EU countervailing duties (investigation 2023, definitive duties 2024)"
+geo_ids: [EUU, DEU, FRA, ITA, ESP]
+counterpart_geo_ids: [CHN]
+event_types: [import_surge, trade_restriction, tariff_change]
+policy_or_market_change: >-
+  Imports of battery electric vehicles from China reached 345,888 registrations and a 22.8 percent share of EU
+  BEV consumption in the investigation period (2022-Q4 to 2023-Q3), with registrations at 18.27 times their 2020
+  level (index 1,827). The Commission opened an ex officio anti-subsidy investigation on 4 October 2023, imposed
+  provisional duties from 4 July 2024 and definitive five-year countervailing duties by Regulation (EU) 2024/2754
+  of 29 October 2024: BYD 17.0%, Geely 18.8%, SAIC 35.3%, other cooperating 20.7%, Tesla (Shanghai) 7.8%, all
+  others 35.3%.
+start_date: "2023-10-04"
+end_date: ""
+key_dates:
+  - {date: "2023-09-13", what: "Investigation announced by Commission President von der Leyen in State of the Union", source: "European Commission press release IP/24/5589"}
+  - {date: "2023-10-04", what: "Ex officio anti-subsidy investigation initiated", source: "Regulation (EU) 2024/2754, recital (1); IP/24/3231"}
+  - {date: "2024-06-12", what: "Pre-disclosure of provisional duties (BYD 17.4%, Geely 20%, SAIC 38.1%, cooperating 21%, others 38.1%)", source: "European Commission press release IP/24/3231"}
+  - {date: "2024-07-04", what: "Provisional duties imposed (later not collected)", source: "IP/24/5589"}
+  - {date: "2024-10-29", what: "Definitive countervailing duties for five years", source: "Regulation (EU) 2024/2754; IP/24/5589"}
+affected_industries:
+  - {system: NACE, version: "Rev.2", codes: ["29.10"]}
+affected_products:
+  - {system: CN, version: "2024", description: "ex 8703 80 10 (TARIC 8703 80 10 10): new BEVs for transport of nine or fewer persons, including with range extender"}
+affected_firms: [BYD, Geely, SAIC, Tesla, "EU-brand vehicles built in China (e.g. SAIC Volkswagen is listed in the SAIC group)", "EU BEV producers"]
+competition_measures:
+  - "Registrations following importation from China: 345,888 in the IP; index 1,827 (2020 = 100); market share 22.8%, index 649 (2020 = 100) [Reg. 2024/2754 Table 2]."
+  - "Customs-basis imports by quarter: 109,065 (2022-Q4), 98,423 (2023-Q1), 116,115 (2023-Q2), 88,822 (2023-Q3), 109,711 (2023-Q4), 93,751 (2024-Q1); market shares 25.6%, 26.4%, 26.8%, 21.1%, 25.4%, 26.1% [Reg. 2024/2754 Table 7a]."
+  - "Apparent EU BEV consumption 1,652,107 in the IP, index 300 (2020 = 100) [Table 1]."
+data_available:
+  - {dataset: "curated_auto_history (EU BEV consumption and imports from China, IP)", coverage: "investigation period", pre_event: "index only", post_event: "no", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "Eurostat Comext (CN8 8703 80 10 imports by partner, monthly)", coverage: "not checked", pre_event: "yes", post_event: "yes", source_id_or_url: "https://ec.europa.eu/eurostat/comext (not accessed)", in_module: "no"}
+  - {dataset: "EEA CO2 monitoring of new passenger cars (registrations by make, model, country)", coverage: "annual", pre_event: "yes", post_event: "yes", source_id_or_url: "EEA (not accessed)", in_module: "no"}
+  - {dataset: "Atlas HS92 bilateral trade (CHN to EU members, 8703)", coverage: "1995-2024", pre_event: "yes", post_event: "2024 only", source_id_or_url: atlas_hs92, in_module: "yes"}
+treatment_groups: ["Chinese exporters with high duty rates (SAIC, non-cooperating)", "EU markets with high Chinese BEV shares"]
+comparison_groups: ["Tesla Shanghai and BYD (lower rates) - dose-response", "PHEVs and HEVs from China (not covered by the duty)", "BEVs from other third countries"]
+potential_identification:
+  - {strategy: "Firm-specific duty-rate DiD (dose-response across exporters)", why_might_fail: "Rates set by subsidy findings correlated with firm characteristics; exporters shifted to PHEVs and planned EU assembly."}
+  - {strategy: "Product-scope DiD (BEV covered vs PHEV not covered)", why_might_fail: "Substitution into PHEVs is itself the treatment response; PHEV demand shaped by separate national incentives."}
+  - {strategy: "Event study on EU producers' outcomes", why_might_fail: "Short post-period; national subsidy changes and EU CO2 target steps coincide; Red Sea shipping disruption Nov 2023 - Mar 2024 (Reg. recital 947)."}
+confounders: ["National BEV purchase-subsidy changes", "EU CO2 fleet targets", "Red Sea shipping attacks (recital 947)", "Price-undertaking negotiations", "Chinese investment in EU assembly plants"]
+capability_mechanisms:
+  - {family: CAP-SCL, mechanism: "Union industry argued that losing volume prevents reaching economies of scale (Reg. recital on threat of injury); protection may support EU scale-up or reduce pressure to cut costs (contested)."}
+  - {family: CAP-SCN, mechanism: "Duties may induce Chinese firms to localise assembly and batteries in the EU (tariff-jumping FDI) with possible supplier spillovers."}
+  - {family: CAP-PRO, mechanism: "Competitive pressure from lower-cost Chinese BEVs on EU incumbents' process and cost capability (direction unknown)."}
+existing_studies: []
+suitability: causal_candidate
+suitability_reason: >-
+  Firm-specific duty rates and a sharp product scope (BEV only) provide unusual cross-sectional variation, and
+  provisional and definitive dates are precise. Post-period is short, responses (PHEV substitution, EU
+  assembly) are part of the treatment, and many concurrent subsidy and CO2-target changes complicate inference.
+sources:
+  - {citation: "European Commission (2024). Commission Implementing Regulation (EU) 2024/2754 of 29 October 2024 imposing a definitive countervailing duty on imports of new battery electric vehicles designed for the transport of persons originating in the People's Republic of China. OJ L, 2024/2754.", url: "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj", accessed: "2026-12-15"}
+  - {citation: "European Commission (2024-06-12). Commission investigation provisionally concludes that electric vehicle value chains in China benefit from unfair subsidies. Press release IP/24/3231.", url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_3231", accessed: "2026-12-15"}
+  - {citation: "European Commission (2024-10-29). EU imposes duties on unfairly subsidised electric vehicles from China while discussions on price undertakings continue. Press release IP/24/5589.", url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_5589", accessed: "2026-12-15"}

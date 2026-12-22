@@ -1,0 +1,692 @@
+# NBER-CES Manufacturing Industry Database (productivity workstream). NOT ACQUIRED in vintage 2026-12-15.
+source:
+  source_id: nber_ces
+  name: "NBER-CES Manufacturing Industry Database (5818 v1, 1958-2018)"
+  publisher: "National Bureau of Economic Research and US Census Bureau Center for Economic Studies"
+  url: "https://www.nber.org/research/data/nber-ces-manufacturing-industry-database"
+  access: open_bulk
+  licence: "Free for research use with citation (Becker, Gray and Marvakov 2021)"
+  redistribution: cite_only
+  citation: "Becker, R. A., Gray, W. B. and Marvakov, J. (2021). NBER-CES Manufacturing Industry Database (1958-2018, version 2021a). National Bureau of Economic Research."
+  acquisition_script: scripts/capability_space/fetch_productivity.R
+  coverage: "USA national; 1958-2018 annual; all 6-digit manufacturing industries (about 360 on NAICS 2012, about 470 on NAICS 1997; counts to confirm on acquisition)."
+  workstream: "WS1 industrial structure and productivity"
+  status: documented_not_acquired
+  notes: >-
+    Not acquired on 2026-12-15: the file host data.nber.org did not accept connections (TCP timeout on 443 and 80
+    from this network, repeated) and www.nber.org returns HTTP 403 to scripted clients, so the current file links
+    could not even be confirmed. The fetcher is ready: it requests nberces5818v1_n2012.csv and
+    nberces5818v1_n1997.csv (+ technical notes and the NAICS97-12 concordance) from
+    https://data.nber.org/nberces/nberces5818v1/ and writes both classification versions as separate
+    observations (classification_version 2012 / 1997; 1997-basis indicators carry the prefix nber_ces.n1997_).
+    Re-run `Rscript scripts/capability_space/fetch_productivity.R nber` when the host is reachable, or place the
+    two CSVs manually in data/raw/capability_space/nber_ces/<vintage>/ (the fetcher uses cached files).
+    Spot-check to do once acquired: 336111 vadd in 2018.
+indicators:
+  - indicator_id: nber_ces.employment
+    name: NBER-CES emp (NAICS 2012 basis)
+    measures: NBER-CES variable 'emp' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand employees
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.payroll
+    name: NBER-CES pay (NAICS 2012 basis)
+    measures: NBER-CES variable 'pay' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.production_workers
+    name: NBER-CES prode (NAICS 2012 basis)
+    measures: NBER-CES variable 'prode' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand employees
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.production_hours
+    name: NBER-CES prodh (NAICS 2012 basis)
+    measures: NBER-CES variable 'prodh' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million hours
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.production_wages
+    name: NBER-CES prodw (NAICS 2012 basis)
+    measures: NBER-CES variable 'prodw' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.shipments
+    name: NBER-CES vship (NAICS 2012 basis)
+    measures: NBER-CES variable 'vship' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.material_cost
+    name: NBER-CES matcost (NAICS 2012 basis)
+    measures: NBER-CES variable 'matcost' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.value_added
+    name: NBER-CES vadd (NAICS 2012 basis)
+    measures: NBER-CES variable 'vadd' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Profit or productivity; Census value added includes purchased
+      services and is not national-accounts value added.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.investment
+    name: NBER-CES invest (NAICS 2012 basis)
+    measures: NBER-CES variable 'invest' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.inventories
+    name: NBER-CES invent (NAICS 2012 basis)
+    measures: NBER-CES variable 'invent' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.energy_cost
+    name: NBER-CES energy (NAICS 2012 basis)
+    measures: NBER-CES variable 'energy' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.capital_stock_real
+    name: NBER-CES cap (NAICS 2012 basis)
+    measures: NBER-CES variable 'cap' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: USD millions (2012 dollars)
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.equipment_stock_real
+    name: NBER-CES equip (NAICS 2012 basis)
+    measures: NBER-CES variable 'equip' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: USD millions (2012 dollars)
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.plant_stock_real
+    name: NBER-CES plant (NAICS 2012 basis)
+    measures: NBER-CES variable 'plant' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: USD millions (2012 dollars)
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.price_shipments
+    name: NBER-CES piship (NAICS 2012 basis)
+    measures: NBER-CES variable 'piship' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.price_materials
+    name: NBER-CES pimat (NAICS 2012 basis)
+    measures: NBER-CES variable 'pimat' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.price_investment
+    name: NBER-CES piinv (NAICS 2012 basis)
+    measures: NBER-CES variable 'piinv' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.price_energy
+    name: NBER-CES pien (NAICS 2012 basis)
+    measures: NBER-CES variable 'pien' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.tfp5_growth
+    name: NBER-CES dtfp5 (NAICS 2012 basis)
+    measures: NBER-CES variable 'dtfp5' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: log change
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.tfp5_index
+    name: NBER-CES tfp5 (NAICS 2012 basis)
+    measures: NBER-CES variable 'tfp5' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Technical progress only; residual includes utilization and measurement
+      error.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.tfp4_growth
+    name: NBER-CES dtfp4 (NAICS 2012 basis)
+    measures: NBER-CES variable 'dtfp4' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: log change
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.tfp4_index
+    name: NBER-CES tfp4 (NAICS 2012 basis)
+    measures: NBER-CES variable 'tfp4' for a 6-digit NAICS 2012 manufacturing industry,
+      annual.
+    does_not_measure: Technical progress only; residual includes utilization and measurement
+      error.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_employment
+    name: NBER-CES emp (NAICS 1997 basis)
+    measures: NBER-CES variable 'emp' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand employees
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_payroll
+    name: NBER-CES pay (NAICS 1997 basis)
+    measures: NBER-CES variable 'pay' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_production_workers
+    name: NBER-CES prode (NAICS 1997 basis)
+    measures: NBER-CES variable 'prode' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: thousand employees
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_production_hours
+    name: NBER-CES prodh (NAICS 1997 basis)
+    measures: NBER-CES variable 'prodh' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: million hours
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_production_wages
+    name: NBER-CES prodw (NAICS 1997 basis)
+    measures: NBER-CES variable 'prodw' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_shipments
+    name: NBER-CES vship (NAICS 1997 basis)
+    measures: NBER-CES variable 'vship' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_material_cost
+    name: NBER-CES matcost (NAICS 1997 basis)
+    measures: NBER-CES variable 'matcost' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_value_added
+    name: NBER-CES vadd (NAICS 1997 basis)
+    measures: NBER-CES variable 'vadd' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Profit or productivity; Census value added includes purchased
+      services and is not national-accounts value added.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_investment
+    name: NBER-CES invest (NAICS 1997 basis)
+    measures: NBER-CES variable 'invest' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_inventories
+    name: NBER-CES invent (NAICS 1997 basis)
+    measures: NBER-CES variable 'invent' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_energy_cost
+    name: NBER-CES energy (NAICS 1997 basis)
+    measures: NBER-CES variable 'energy' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD millions
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_capital_stock_real
+    name: NBER-CES cap (NAICS 1997 basis)
+    measures: NBER-CES variable 'cap' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: USD millions (2012 dollars)
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_equipment_stock_real
+    name: NBER-CES equip (NAICS 1997 basis)
+    measures: NBER-CES variable 'equip' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: USD millions (2012 dollars)
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_plant_stock_real
+    name: NBER-CES plant (NAICS 1997 basis)
+    measures: NBER-CES variable 'plant' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: USD millions (2012 dollars)
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_price_shipments
+    name: NBER-CES piship (NAICS 1997 basis)
+    measures: NBER-CES variable 'piship' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_price_materials
+    name: NBER-CES pimat (NAICS 1997 basis)
+    measures: NBER-CES variable 'pimat' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_price_investment
+    name: NBER-CES piinv (NAICS 1997 basis)
+    measures: NBER-CES variable 'piinv' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_price_energy
+    name: NBER-CES pien (NAICS 1997 basis)
+    measures: NBER-CES variable 'pien' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_tfp5_growth
+    name: NBER-CES dtfp5 (NAICS 1997 basis)
+    measures: NBER-CES variable 'dtfp5' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: log change
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_tfp5_index
+    name: NBER-CES tfp5 (NAICS 1997 basis)
+    measures: NBER-CES variable 'tfp5' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Technical progress only; residual includes utilization and measurement
+      error.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_tfp4_growth
+    name: NBER-CES dtfp4 (NAICS 1997 basis)
+    measures: NBER-CES variable 'dtfp4' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Capability; establishment-based aggregate of the Census ASM/CMF.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: log change
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+  - indicator_id: nber_ces.n1997_tfp4_index
+    name: NBER-CES tfp4 (NAICS 1997 basis)
+    measures: NBER-CES variable 'tfp4' for a 6-digit NAICS 1997 manufacturing industry,
+      annual.
+    does_not_measure: Technical progress only; residual includes utilization and measurement
+      error.
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: index 2012=1
+    geo_coverage: USA national
+    time_coverage: 1958-2018
+    method: As published (NBER-CES 5818 v1); not acquired in this vintage.
+    known_biases: Census ASM-based with NBER imputation for non-Census years and concordance
+      splits across NAICS revisions.
+    intl_comparability: US only; no direct international equivalent at 6-digit.
+    evidence_type: observed
+
