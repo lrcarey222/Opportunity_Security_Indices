@@ -93,3 +93,6 @@ docs/handbook_research_pack/BRIEF_*.txt
 data/institutional_atlas/aus/_staging/
 # Japanese Institutional Atlas research staging (notes archived in data/institutional_atlas/jpn/review_queue/batch_notes)
 data/institutional_atlas/jpn/_staging/
+
+# portfolio long-run checkpoints (scripts/63, 64, 65)
+outputs/portfolio/pilot_us/battery_chain/_runs/

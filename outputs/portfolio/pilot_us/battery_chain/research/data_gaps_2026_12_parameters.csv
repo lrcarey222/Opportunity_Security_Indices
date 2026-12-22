@@ -1,0 +1,25 @@
+parameter,central,low,high,unit,source,tag
+cells_nmc_us.capex,3000000000,2000000000,3750000000,$ per 25 GWh plant ($120/80/150m per GWh),"Panasonic De Soto $125m/GWh (2025-07-14), HL-GA $143m (2023-05-26); Ultium 2021 ~$52m as floor",D
+cells_nmc_us.fixed_opex,60000000,40000000,75000000,$/yr,2% of capex,J
+cells_nmc_us.var_cost,70000000,62000000,80000000,$/GWh,Bottom-up (unchanged; consistent with SNE KR price $93-100),D/J
+cells_nmc_us.price,95000000,85000000,110000000,$/GWh,"SNE Research 2026-04-13 (as of 2025): KR NCx pouch $93.2, prismatic $99.8 + 3.4% MFN + freight",D
+china_landed_nmc_cell,94,82,112,$/kWh (current 30.6% tariff),China ex-works $60-83: TrendForce Nov 2025 CNY0.48-0.50/Wh (VAT basis unstated) and SNE (KR 20-30% above CN NCx); x1.306 + $3,D
+cells_nmc_us.LCOP_no45X,96.6,85,115,$/kWh,"CRF 0.135, util 0.70, capex $120m/GWh",D
+cells_nmc_us.CfD_strike,106,95,118,$/kWh,LCOP x 1.10; reference Korean landed price,D
+cells_nmc_us.utilization,0.70,0.50,0.90,share,Unchanged; central demand already covered by pipeline_dom 224 > 182 GWh,D/J
+can.cells_lfp NextStar 2030,12,8,20,GWh/yr,naatbatt_verification N4079 LFP ~10-15 GWh industry estimate,J
+can.cells_lfp us_bound,0.6,0.3,0.8,share,LGES US ESS lines compete; replaces config par cells_lfp 5 GWh,J
+can.cells_nmc NextStar 2030,10,5,25,GWh/yr,Windsor repositioned as ESS hub (stellantis.com 2026-02-06),J
+can.cells_nmc us_bound,0.7,0.4,0.9,share,Shrinking Canadian Stellantis EV assembly; replaces par_share 0.05,J
+can.cells PowerCo 2030,5,0,15,GWh/yr,"SOP 2029, electrive 2026-09-25",D
+can.cam_nmc Ultium CAM 2030,18,10,20,kt/yr,"Korea Herald 10597156 (phase 1 20 kt, late Oct 2026, single source); REPLACES the Becancour slice in baseline.par.cam_nmc",S/J
+can.cam_nmc EcoPro Becancour 2030,0,0,20,kt/yr,Construction paused Jun 2025 after two 2024 halts; BlueOval SK dissolved Dec 2025,S/J
+can.lithium Nemaska 2030 / 2035,14 / 28,8 / 20,28 / 28,kt LCE/yr,Matches lithium_ownership.md Canada 14/28; Rio Tinto 2026-03-13,S/J
+can.lithium us_bound (Canada lever),0,0,0.3,share,Already in LI_ALLY_OFFTAKE trusted surplus pool; Canada need 15/25 kt,D
+can.aam Vianode 2030,15,5,30,kt/yr,"Unchanged; 2028 start, 150 kt full build",J
+crisis_survival_canada,0.85,0.60,0.95,share,Unchanged,J
+segments.ev.lfp_share.2030,0.15,0.08,0.25,share,Ford Marshall ~20 GWh (pipeline C18; 35 superseded 2024); Spring Hill LFP to ESS (Just Auto 2026-03-18); IEA US ~5% 2025,D/J
+segments.ev.lfp_share.2035,0.30,0.15,0.45,share,Unchanged; LMR caps upside,J
+segments.storage.gwh.2030,130,95,165,GWh/yr,SEIA/Benchmark ESMO Q4 2026 >129 GWh (pv magazine USA 2026-11-30),S
+segments.storage.gwh.2035,150,100,220,GWh/yr,BNEF Oct 2026 snippet 37 GW/yr x 4 h,D/J
+segments.storage.lfp_share.2030 / 2035,0.95 / 0.92,0.92 / 0.85,0.98 / 0.97,share,Unchanged,S/J

@@ -82,7 +82,15 @@ pm_coerce <- function(data) {
     if (tb == "interventions" && !"tranche_cost_mult" %in% names(d)) d$tranche_cost_mult <- ""   # optional column
     if (tb == "interventions") d$tax_years <- if ("tax_years" %in% names(d)) suppressWarnings(as.numeric(d$tax_years)) else rep(NA_real_, nrow(d))   # optional: years of tax expenditure
     if (tb == "interventions") for (cc in c("investment", "investment_private")) d[[cc]] <- if (cc %in% names(d)) suppressWarnings(as.numeric(d[[cc]])) else rep(NA_real_, nrow(d))   # optional: expected capex ($m) per tranche
+    # optional: second wave of a programme (pm_follow_on_rows): base intervention, plants it must have finished, plant limit for both
+    if (tb == "interventions" && !"by_start" %in% names(d)) d$by_start <- ""   # optional: values that change with the start year
+    if (tb == "interventions") d$by_start[is.na(d$by_start)] <- ""
+    if (tb == "interventions" && !"follows" %in% names(d)) d$follows <- ""
+    if (tb == "interventions") d$follows[is.na(d$follows)] <- ""
+    if (tb == "interventions") for (cc in c("follows_min_plants", "follows_max_total")) d[[cc]] <- if (cc %in% names(d)) suppressWarnings(as.numeric(d[[cc]])) else rep(NA_real_, nrow(d))
     if (tb == "interventions" && !"investment_mult" %in% names(d)) d$investment_mult <- ""   # optional: per-tranche capex multipliers (learning)
+    if (tb == "interventions" && !"competitive_by_tranche" %in% names(d)) d$competitive_by_tranche <- ""   # optional: per-tranche competitive share
+    if (tb == "interventions") d$competitive_by_tranche[is.na(d$competitive_by_tranche)] <- ""
     if (tb == "capabilities") d$baseline_scales_with_demand <- if ("baseline_scales_with_demand" %in% names(d))
       toupper(as.character(d$baseline_scales_with_demand)) %in% c("TRUE", "T", "1") else rep(FALSE, nrow(d))   # optional column
     s <- sch[[tb]]
@@ -123,6 +131,8 @@ pm_validate <- function(data, require_complete = TRUE) {
     for (i in which(!d$evidence_quality %in% pm_quality_levels)) add(tb, d[[idc]][i], paste("bad evidence_quality", d$evidence_quality[i]))
   }
   ids <- iv$intervention_id
+  fo <- if (is.null(iv$follows)) integer(0) else which(nzchar(iv$follows))
+  for (i in fo) if (!iv$follows[i] %in% ids || is.na(iv$follows_min_plants[i]) || is.na(iv$follows_max_total[i])) add("interventions", iv$intervention_id[i], "follows needs a known intervention, follows_min_plants and follows_max_total")
   chk_ref <- function(tb, col) {
     d <- data[[tb]]
     for (i in seq_len(nrow(d))) for (x in strsplit(d[[col]][i], ";", fixed = TRUE)[[1]]) {
