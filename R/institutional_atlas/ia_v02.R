@@ -156,6 +156,9 @@ ia_congress_layers <- function(comp, legis_cmte = NULL) {
   rel_layer <- c(oversight = "oversight", authorizing = "formal_jurisdiction", subject_allocation = "formal_jurisdiction",
                  statutory_oversight = "oversight", inquiry = "oversight", estimates_allocation = "appropriations")
   ci <- xw$committee_institution[xw$committee_institution$relationship %in% names(rel_layer), c("committee_id", "institution_id", "relationship")]
+  # Where the rules name the matters each committee handles (country option), formal jurisdiction comes from the
+  # authority-committee links only; an institution's allocation is not passed on to every Act that institution touches.
+  if (identical(comp$country$formal_jurisdiction_source, "authority_committee")) ci <- ci[!ci$relationship %in% c("subject_allocation", "authorizing"), ]
   ia <- merge(ci, xw$institution_authority[c("institution_id", "authority_id")], by = "institution_id")
   if (nrow(ia)) out[[3]] <- data.frame(committee_id = ia$committee_id, authority_id = ia$authority_id,
                                       layer = unname(rel_layer[ia$relationship]), stringsAsFactors = FALSE)

@@ -9,9 +9,9 @@ IA_THEME_LABEL <- c(administrative_capacity = "Administrative capacity", staffin
   interagency_coordination = "Interagency coordination", procurement = "Procurement",
   conditionality_enforcement = "Conditionality and enforcement", political_durability = "Political durability",
   institutional_capture = "Institutional capture", international_cooperation = "International cooperation")
-IA_CLASS_ORDER <- c("causal_research", "modelled_result", "descriptive_audit", "administrative_record", "qualitative_institutional", "statutory_fact")
+IA_CLASS_ORDER <- c("causal_research", "modelled_result", "descriptive_audit", "associational_research", "administrative_record", "qualitative_institutional", "statutory_fact")
 IA_CLASS_LABEL <- c(causal_research = "causal research", modelled_result = "modelled result", descriptive_audit = "descriptive or audit evidence",
-  administrative_record = "administrative record", qualitative_institutional = "qualitative institutional evidence", statutory_fact = "statutory fact")
+  associational_research = "descriptive or associational research", administrative_record = "administrative record", qualitative_institutional = "qualitative institutional evidence", statutory_fact = "statutory fact")
 IA_KIND <- c(fact = "Documented facts", finding = "Empirical findings", class = "Analyst classification", open = "Unresolved questions")
 
 ia_hum <- function(x) { x <- gsub("_", " ", as.character(x)); ifelse(is.na(x), "", paste0(toupper(substr(x, 1, 1)), substr(x, 2, nchar(x)))) }
@@ -20,7 +20,7 @@ ia_kind <- function(k) sprintf("\n*%s.*\n\n", IA_KIND[[k]])
 ia_trunc <- function(x, n = 220) ifelse(is.na(x), "", ifelse(nchar(x) > n, paste0(substr(x, 1, n - 1), "…"), x))
 ia_tab_counts <- function(x, head) { t <- sort(table(x), decreasing = TRUE); data.frame(a = ia_hum(names(t)), b = as.integer(t), stringsAsFactors = FALSE) |> stats::setNames(head) }
 
-ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings, rq, as_of, legis, v02 = list()) {
+ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings, rq, as_of, legis, v02 = list(), inst_cases = NULL) {
   R <- comp$registries; xw <- comp$xw
   n <- function(x) if (is.null(x)) 0 else NROW(x)
   I <- R$institutions; A <- R$authorities; P <- R$programs; C <- R$committees
@@ -49,7 +49,8 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     # non-US atlases link findings on comparable instruments abroad; mark them wherever they are quoted
     xn <- c(xw$program_evidence$note, xw$institution_evidence$note); xr <- c(xw$program_evidence$evidence_ref, xw$institution_evidence$evidence_ref)
     abroad <- if (us) character() else unique(xr[grepl("^Comparable instrument outside", xn %||% "")])
-    tag <- function(ref) ifelse(ref %in% abroad, paste0("[comparable instrument outside ", L$name, "] "), "")
+    pooled <- if (us) character() else setdiff(unique(xr[grepl("^(Pooled|Structural (estimate across|model of the global)|Same model|Review:|Calibrated model|[0-9]+-country panel)", xn %||% "")]), abroad)
+    tag <- function(ref) ifelse(ref %in% abroad, paste0("[comparable instrument outside ", L$name, "] "), ifelse(ref %in% pooled, "[cross-country finding] ", ""))
     f <- findings
     out <- c(out, ia_kind("finding"),
       sprintf(tx("evidence_intro", "The Atlas links %d Evidence Base records to %d programs and institutions. Most US institutional evidence comes from audits by the Government Accountability Office, inspectors general and the Treasury Inspector General for Tax Administration. Audits document what happened and whether procedures were followed; they are not causal estimates of effectiveness and do not show that another institutional design would have performed better.\n"),
@@ -69,7 +70,7 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
       e <- e[!is.na(e$result), ]
       e <- e[order(-(e$vs %in% "source_checked"), match(e$cls, IA_CLASS_ORDER)), ]
       ex <- utils::head(e, 2)
-      if (length(abroad)) ex$result <- paste0(tag(ex$ref), ex$result)
+      if (length(c(abroad, pooled))) ex$result <- paste0(tag(ex$ref), ex$result)
       out <- c(out, sprintf("\n### %s.%d %s\n", ch(7), k, IA_THEME_LABEL[[th]]),
                sprintf("%d linked findings (%s).", nrow(unique(ev[ev$theme == th, c("ref", "cls")])),
                        paste(sprintf("%d %s", as.integer(cls), IA_CLASS_LABEL[names(cls)]), collapse = ", ")),
@@ -131,7 +132,8 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
   }
   if (!is.null(ic) && nrow(ic)) {
     t1 <- table(ic$comparison); t2 <- table(ic$verdict)
-    out <- c(out, sprintf("\nOf %d inherited Industrial Policy Strength mappings, %s. Reviewer verdicts: %s. Recommended corrections to the inventory are listed separately in the implementation report; its scoring method is unchanged.\n",
+    out <- c(out, sprintf(if (us) "\nOf %d inherited Industrial Policy Strength mappings, %s. Reviewer verdicts: %s. Recommended corrections to the inventory are listed separately in the implementation report; its scoring method is unchanged.\n" else
+        paste0("\nOf %d inherited Industrial Policy Strength mappings, %s. Verdicts of the AI mapping review: %s. Suggested corrections to the inventory are listed in docs/institutional_atlas/", tolower(L$iso3), "/IPS_CORRECTIONS_RECOMMENDED.md; its scoring method is unchanged.\n"),
              nrow(ic), paste(sprintf("%d %s", as.integer(t1), gsub("_", " ", names(t1))), collapse = ", "),
              paste(sprintf("%d %s", as.integer(t2), gsub("_", " ", names(t2))), collapse = ", ")))
   }
@@ -203,12 +205,14 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     pick <- function(d, m) if (nrow(d) && any(d$fiscal_measure == m)) ia_fmt_money(sum(as.numeric(d$amount[d$fiscal_measure == m]), na.rm = TRUE)) else ""
     data.frame(benchmark = bm$benchmark[i], statutory_lines = if (nrow(f)) sprintf("%d (Appendix F)", nrow(f)) else "none recorded",
                obligated = pick(fs, "obligated"), outlaid = pick(fs, "outlaid"),
-               loan_principal = pick(fs, "loan_principal"), tax_expenditure = pick(fs, "tax_expenditure_revenue_loss"), stringsAsFactors = FALSE)
+               loan_principal = pick(fs, "loan_principal"), equity = pick(fs, "equity_exposure"), guarantees = pick(fs, "guarantee_exposure"), tax_expenditure = pick(fs, "tax_expenditure_revenue_loss"), stringsAsFactors = FALSE)
   })
   out <- c(out, "\n### ", ch(10), ".1 Authorization, appropriation, obligation and outlay for benchmark programs\n", ia_kind("fact"),
            tx("benchmark_intro", "Statutory authorizations, appropriations, rescissions and loan authority are listed line by line in Appendix F, because lines for one program often differ in account, period and law and cannot be summed. Obligations, outlays, loan principal and tax expenditures are spending-tracker sums for FY2022-FY2025. Blank means not recorded, not zero. Columns are different measures and are not added.\n\n"),
-           ia_md_table(do.call(rbind, rows), c("benchmark", "statutory_lines", "obligated", "outlaid", "loan_principal", "tax_expenditure"),
-                       c("Benchmark", "Statutory and appropriation lines", "Obligated", "Outlaid", "Loan principal", "Tax expenditure")),
+           if (us) ia_md_table(do.call(rbind, rows), c("benchmark", "statutory_lines", "obligated", "outlaid", "loan_principal", "tax_expenditure"),
+                       c("Benchmark", "Statutory and appropriation lines", "Obligated", "Outlaid", "Loan principal", "Tax expenditure")) else
+             ia_md_table(do.call(rbind, rows), c("benchmark", "statutory_lines", "obligated", "outlaid", "loan_principal", "equity", "guarantees", "tax_expenditure"),
+                       c("Benchmark", "Statutory and appropriation lines", "Obligated", "Outlaid", "Loan principal", "Equity", "Guarantees", "Tax expenditure")),
            "\nFull committee list with formal jurisdiction: Appendix E.\n")
 
   # ======================= coverage =======================
@@ -222,8 +226,12 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     a <- unique(ev[c("ref", "cls", "theme")])
     a$theme_l <- IA_THEME_LABEL[a$theme]; a$cls_l <- IA_CLASS_LABEL[a$cls]
     if (!is.null(findings) && nrow(findings)) { a$result <- ia_trunc(findings$principal_result[match(a$ref, findings$finding_id)], 300); a$vs <- ia_hum(findings$verification_status[match(a$ref, findings$finding_id)]) } else { a$result <- ""; a$vs <- "" }
+    if (!is.null(inst_cases) && nrow(inst_cases)) {
+      ic1 <- match(a$ref, inst_cases$case_id); fill <- !is.na(ic1) & !nzchar(a$result %||% "")
+      a$result[fill] <- ia_trunc(paste0(inst_cases$arrangement[ic1[fill]], " (", inst_cases$country[ic1[fill]], ")"), 300); a$vs[fill] <- "Curated institutional case"
+    }
     a <- a[order(a$theme_l, match(a$cls, IA_CLASS_ORDER)), ]
-    a$scope <- ifelse(a$ref %in% abroad, "Comparable instrument abroad", L$name)
+    a$scope <- ifelse(a$ref %in% abroad, "Comparable instrument abroad", ifelse(a$ref %in% pooled, "Several countries", L$name))
     out <- c(out, "\n## Appendix A. Evidence Base findings linked to the Atlas\n\n", if (us) ia_md_table(a, c("theme_l", "cls_l", "ref", "result", "vs"), c("Theme", "Evidence class", "Finding", "Documented finding", "Extraction status"), 400) else
       ia_md_table(a, c("theme_l", "cls_l", "ref", "scope", "result", "vs"), c("Theme", "Evidence class", "Finding", "Evidence about", "Documented finding", "Extraction status"), 400))
   }
@@ -246,9 +254,18 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     fl$measure <- ia_hum(fl$fiscal_measure); fl$amount <- ia_fmt_money(fl$amount)
     fl$law_l <- { L <- R$legislation; v <- L$title[match(fl$law, L$legislation_id)]; ifelse(is.na(v), ifelse(is.na(fl$law), "", fl$law), v) }
     fl <- fl[order(fl$benchmark, fl$fiscal_measure, fl$period), ]
-    out <- c(out, "\n## Appendix F. Statutory and appropriation lines for benchmark programs\n\nEach line is a separate statutory amount; lines differ in measure, account and period and are not summed.\n\n",
+    if (!us) {
+      # say what each line covers: whole-agency, whole-fund and overlapping lines would mislead without it
+      g <- fl$fiscal_measure %in% "loan_authority" & grepl("guarantee", paste(fl$account_id, fl$note), ignore.case = TRUE)
+      fl$measure[g] <- "Guarantee ceiling"
+      fl$account_l <- { v <- R$accounts$title[match(fl$account_id, R$accounts$account_id)]; ifelse(is.na(v), "", v) }
+      fl$scope <- ia_trunc(trimws(paste(ifelse(is.na(fl$note), "", fl$note), ifelse(is.na(fl$limitations), "", fl$limitations))), 480)
+    }
+    out <- c(out, if (!us) c("\n## Appendix F. Statutory and budget lines for benchmark programs\n\nEach line is one recorded amount: an enacted budget line, a ceiling, an estimate or an announced envelope, as shown under Measure. Some lines cover a whole agency, fund or budget item and contain other lines in this table; the last column says so. Lines are never summed.\n\n",
+             ia_md_table(fl, c("benchmark", "measure", "amount", "period", "law_l", "account_l", "scope"),
+                         c("Benchmark", "Measure", "Amount", "Period", "Law", "Account", "What the line covers"), 490)) else c("\n## Appendix F. Statutory and appropriation lines for benchmark programs\n\nEach line is a separate statutory amount; lines differ in measure, account and period and are not summed.\n\n",
              ia_md_table(fl, c("benchmark", "measure", "amount", "period", "law_l", "account_id", "location"),
-                         c("Benchmark", "Measure", "Amount", "Period", "Law", "Account", "Location"), 200))
+                         c("Benchmark", "Measure", "Amount", "Period", "Law", "Account", "Location"), 200)))
   }
   out <- paste(out, collapse = "")
   if (!us) out <- ia_l10n(out, comp$vocab)

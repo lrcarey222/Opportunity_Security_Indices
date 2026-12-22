@@ -208,13 +208,14 @@ ia_registry_funding <- function(inp_programs, xw_approps) {
       amount = ia_amt(f), period = as.character(f$period %||% NA),
       law = as.character(f$law %||% NA), account_id = as.character(f$account_id %||% NA),
       source_id = as.character(f$source_id %||% NA), location = as.character(f$location %||% NA),
-      note = as.character(f$note %||% NA), origin = "programs.yml", stringsAsFactors = FALSE)
+      note = as.character(f$note %||% NA), limitations = as.character(f$limitations %||% NA), origin = "programs.yml",
+      stringsAsFactors = FALSE)
   }
   if (!is.null(xw_approps) && nrow(xw_approps)) rows[[length(rows) + 1]] <- data.frame(
     program_id = xw_approps$program_id, fiscal_measure = xw_approps$fiscal_measure,
     amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]] %||% xw_approps[["amount_jpy"]])), period = xw_approps$fiscal_year,
     law = xw_approps$legislation_id, account_id = xw_approps$account_id, source_id = xw_approps$source_id,
-    location = xw_approps$source_location, note = xw_approps$note, origin = "program_appropriations.csv",
+    location = xw_approps$source_location, note = xw_approps$note, limitations = as.character(xw_approps[["limitations"]] %||% rep(NA, nrow(xw_approps))), origin = "program_appropriations.csv",
     stringsAsFactors = FALSE)
   if (!length(rows)) return(data.frame())
   out <- do.call(rbind, rows)

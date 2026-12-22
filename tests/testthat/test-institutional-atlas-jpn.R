@@ -23,9 +23,10 @@ test_that("Japanese vocabulary carries a complete country block", {
   txt <- paste(unlist(lapply(c(cty$l10n, cty$l10n_ui), function(r) r$to)), collapse = " ")
   expect_false(grepl("Commonwealth|Australia|Parliament|Senate", txt))
   u <- yaml::read_yaml(file.path(ia_repo, "config", "institutional_atlas", "vocab.yml"))
+  extra <- c("associational_research", "paid_in_capital", "paid_in_to_funds", "guarantee_ceiling")   # Japan-only additions
   for (k in c("coverage_bases", "roles", "financial_forms", "evidence_classes", "evidence_themes", "verification_statuses",
               "ips_review_verdicts", "financial_position_measures", "international_functions", "geographic_scopes"))
-    expect_setequal(names(v[[k]]) %||% unlist(v[[k]]), names(u[[k]]) %||% unlist(u[[k]]))
+    expect_setequal(setdiff(names(v[[k]]) %||% unlist(v[[k]]), extra), names(u[[k]]) %||% unlist(u[[k]]))
 })
 
 test_that("ordinals and JPY ledger columns are handled", {
@@ -66,6 +67,19 @@ test_that("the real Japanese Atlas dataset compiles without validation errors", 
   bm <- ia_benchmarks(inp$vocab)
   expect_true(all(bm$authority_id %in% comp$registries$authorities$authority_id))
   expect_true(all(bm$program_id %in% comp$registries$programs$program_id))
+
+  # formal jurisdiction comes from the House Rules links only, not from every Act an allocated institution touches
+  lay <- ia_congress_layers(comp); lay <- lay[lay$layer == "formal_jurisdiction", ]
+  formal <- unique(unlist(Map(paste, lay$committee_id, strsplit(lay$authority_ids, "; ", fixed = TRUE))))
+  ac <- comp$xw$authority_committee
+  expect_setequal(formal, unique(paste(ac$committee_id, ac$authority_id)[ac$jurisdiction_basis %in% c("formal_rule", "rule_interpretation")]))
+
+  # an institution with two delivery roles on a program (JBIC: financier and allocator) counts the money once
+  obs <- data.frame(program_id = "JPN-JBIC-NEXI-ENERGY-EXPORTS", tech = "Wind", stage = "Deployment", sector_id = NA_character_, node_id = NA_character_,
+                    basis = "observed_use", source_id = "x", source_location = "test (loan_principal)", observed_amount = 100, observed_measure = "loan_principal",
+                    stringsAsFactors = FALSE)
+  vw <- ia_build_views(comp, comp$fiscal %||% data.frame(), obs)$institution_x_sector_x_observed
+  expect_equal(unique(vw$observed_amount[vw$institution_id == "jp_jbic"]), 100)
 })
 
 test_that("financial positions keep staff counts and US-dollar amounts out of the yen format", {

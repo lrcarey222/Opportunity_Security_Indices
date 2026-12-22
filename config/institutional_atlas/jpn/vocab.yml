@@ -27,6 +27,7 @@ country:
   currency: JPY
   currency_symbol: "¥"
   legislature: National Diet
+  formal_jurisdiction_source: authority_committee   # formal committee jurisdiction only from the House Rules links, not from institution allocations
   session_label: Diet session
   tab_label: Diet
   review_legal_question: "Check citation, amendments, legal status, decision maker and limits against the current text on e-Gov Laws (and the official translation where used)."
@@ -99,7 +100,10 @@ country:
     - {from: "Congressional jurisdictions by sector", to: "Diet committees by sector"}
     - {from: "Congressional jurisdictions", to: "Diet committees, legislation and budgets"}
     - {from: "each committee's jurisdiction (formal rule, interpretation or inferred", to: "each committee's jurisdiction under the House Rules (formal rule, interpretation or inferred"}
-    - {from: "for congressional review", to: "for Diet review"}
+    - {from: "await congressional review", to: "await review by a researcher"}
+    - {from: "for congressional review", to: "for researcher review"}
+    - {from: "reported or markup", to: "examined or reported by the committee"}
+    - {from: "(GovInfo BILLSTATUS, Atlas bill list)", to: "(Diet bill records, Atlas bill list)"}
     - {from: "## Congressional committee jurisdictions", to: "## Diet committees"}
     - {from: "## Congressional jurisdiction", to: "## Diet committees"}
     - {from: "Authorization, appropriation, obligation and outlay for benchmark programs", to: "Legislation, appropriation, commitment and payment for benchmark programs"}
@@ -371,6 +375,9 @@ financial_position_measures:   # institution resources; never add across measure
   - annual_appropriation
   - credit_subsidy_available
   - staffing
+  - paid_in_capital            # capital contributed to the institution by the government or shareholders; not money deployed to businesses
+  - paid_in_to_funds           # cumulative amounts paid into investee funds, within commitments already recorded
+  - guarantee_ceiling          # total frame for guarantees, including guarantees already outstanding
   - budget_request             # President's budget request or legislative proposal: not enacted, never an appropriation or ceiling
 # ---------------------------------------------------------------------------------------------
 # National Diet (field names kept from the US schema: congress = Diet session number, chamber = House of Representatives / House of Councillors)
@@ -399,6 +406,7 @@ provision_effects: [establishes, amends, extends, appropriates, rescinds, repeal
 evidence_classes:
   statutory_fact:          "From statute or regulation"
   administrative_record:   "Agency records, award data, fiscal data"
+  associational_research:  "Descriptive or associational research (including regressions without a causal design); not an official record"
   descriptive_audit:       "Board of Audit / Administrative Evaluation Bureau / Diet Library descriptive or audit evidence (not causal)"
   causal_research:         "Research design that supports a causal claim"
   modelled_result:         "Model or simulation output"

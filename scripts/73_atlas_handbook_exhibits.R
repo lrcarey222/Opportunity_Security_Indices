@@ -82,6 +82,7 @@ save_ex(ia_chart_coverage(coverage, as_of, FAM), "ex10_coverage", "Exhibit 10")
 legis <- comp$xw$legislation_committee
 if (!nrow(legis) && !is.null(inp$congress$bill_committees)) legis <- inp$congress$bill_committees
 v02 <- ia_v02_tables(comp, inp, legis)
-md <- ia_handbook_part3(comp, views, fiscal, observed, coverage, ev$findings, rq, as_of, legis, v02)
+md <- ia_handbook_part3(comp, views, fiscal, observed, coverage, ev$findings, rq, as_of, legis, v02,
+                         inst_cases = if (comp$country$iso3 != "USA") ev$institutional_cases)
 writeLines(md, file.path(paths$out, "HANDBOOK_PART_III_DRAFT.md"), useBytes = TRUE)
 cat("Wrote ", file.path(paths$out, "HANDBOOK_PART_III_DRAFT.md"), "\n", sep = "")

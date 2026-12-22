@@ -337,7 +337,7 @@ ia_validate <- function(comp, inp, refs) {
   if (nrow(sn)) {
     b <- which(is.na(sn$basis) | is.na(sn$coverage_type) & sn$basis != "observed_use")
     if (length(b)) add(ia_issue("error", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis/coverage_type", "sector row without basis or coverage type"))
-    b <- which(sn$basis == "observed_use" & !grepl("award|usaspending|federal_spending|subsidy_ledger|grantconnect|recipient|announcement|selection|project|investment|portfolio|ledger|news|release|media", paste(sn$source_id, sn$source_location), ignore.case = TRUE))
+    b <- which(sn$basis == "observed_use" & !grepl("award|usaspending|federal_spending|subsidy_ledger|grantconnect|recipient|announcement|selection|project|investment|portfolio|ledger|news|release|media|_payees|_winners|_adoption|ltda_results|supply_chain_results|critical_grant_page|ctb_alloc", paste(sn$source_id, sn$source_location), ignore.case = TRUE))
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis", "observed_use row not citing award/fiscal data"))
     b <- which(sn$coverage_type == "horizontal" & sn$basis == "stated_targeting")
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "coverage_type", "horizontal coverage cannot be stated targeting"))

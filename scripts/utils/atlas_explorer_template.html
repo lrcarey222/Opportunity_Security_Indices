@@ -149,7 +149,7 @@ const VALUE = {
   oversight_body: 'Oversight body', export_finance: 'Export finance', development_finance: 'Development finance', critical_minerals_agreement: 'Critical minerals agreement',
   appropriations_subcommittee: 'Appropriations subcommittee', signed_awaiting_public_law: 'Signed, awaiting public law number',
   passed_one_chamber: 'Passed one chamber', passed_both_chambers: 'Passed both chambers', budget_approved: 'Budget approved by the legislature', descriptive_audit: 'Descriptive or audit evidence',
-  causal_research: 'Causal research', modelled_result: 'Modelled result', qualitative_institutional: 'Qualitative institutional evidence'
+  causal_research: 'Causal research', modelled_result: 'Modelled result', qualitative_institutional: 'Qualitative institutional evidence', associational_research: 'Descriptive or associational research'
 };
 const FIELD = {
   name: 'Name', title: 'Title', acronym: 'Short form', institution_type: 'Type of institution', functional_group: 'Function', parent_id: 'Part of',
@@ -172,7 +172,7 @@ const FIELD = {
   valid_to: 'Until', count: 'Count', as_of: 'As of', basis: 'Basis', institution_id: 'Institution', institution_name: 'Institution', committee_id: 'Committee',
   committee: 'Committee', program_id: 'Program', program_ids: 'Programs', programs: 'Programs', authority_id: 'Authority', authorities: 'Authorities',
   instruments: 'Instruments', bases: 'Basis', roles: 'Roles', n_programs: 'Number of programs', n_stages: 'Number of stages', stages: 'Stages',
-  usc: 'Citation', foreign_eligible_programs: 'Programs open to foreign projects', appropriated_registry_usd: 'Appropriated (recorded)',
+  usc: 'Citation', foreign_eligible_programs: 'Programs open to foreign projects', appropriated_registry_usd: 'Appropriated (recorded)', appropriated_registry: 'Appropriated (recorded)',
   'amount_usd.obligated': 'Obligated (spending data)', 'amount_usd.outlaid': 'Outlaid (spending data)', outlay_to_appropriation: 'Outlays as a share of appropriations',
   jurisdiction_basis: 'Basis of jurisdiction', relation: 'Relation', role: 'Role', actor_type: 'Type', primacy: 'Primary or secondary', financial_form: 'Form of support'
 };
@@ -180,7 +180,7 @@ const fieldLabel = k => FIELD[k] || sentence(k);
 
 const INST = by(D.institutions, 'institution_id'), AUTH = by(D.authorities, 'authority_id'), PROG = by(D.programs, 'program_id');
 const CMTE = by(D.committees, 'committee_id'), INSTR = by(D.instruments, 'instrument_id'), SECT = by(D.sectors, 'sector_id'), SRC = by(D.sources, 'source_id');
-const CHAMBER = id => id && id[0] === 'h' ? 'House' : id && id[0] === 's' ? 'Senate' : id && id[0] === 'j' ? 'Joint' : '';
+const CHAMBER = id => /^jp_hr_/.test(id || '') ? 'House of Representatives' : /^jp_hc_/.test(id || '') ? 'House of Councillors' : /^(jp|aus?\d*)_/.test(id || '') ? '' : id && id[0] === 'h' ? 'House' : id && id[0] === 's' ? 'Senate' : id && id[0] === 'j' ? 'Joint' : '';
 function cmteName(id) {
   const c = CMTE[id]; if (!c) return id;
   let nm = String(c.name || id).replace(/ Committee$/, '');
@@ -204,6 +204,7 @@ function nameOf(id) {
 function valLabel(v) {
   if (v === null || v === undefined) return '';
   const s = String(v);
+  if (s === 'federal' && CTRY.iso3 !== 'USA' && CTRY.iso3 !== 'AUS') return 'National';
   if (VALUE[s]) return VALUE[s];
   if (/^[a-z0-9]+(_[a-z0-9]+)+$/.test(s) || /^[a-z]+$/.test(s)) return sentence(expand(s));
   return s.replace(/_/g, ' ');

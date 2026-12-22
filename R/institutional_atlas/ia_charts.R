@@ -315,13 +315,13 @@ ia_chart_evidence <- function(comp, as_of, family = "") {
   d$theme_label <- stats::reorder(d$theme_label, d$Freq, sum)
   cls <- c(descriptive_audit = "Descriptive / audit", causal_research = "Causal research", modelled_result = "Modelled result",
            qualitative_institutional = "Qualitative institutional", administrative_record = "Administrative record",
-           statutory_fact = "Statutory fact")
+           associational_research = "Associational research", statutory_fact = "Statutory fact")
   d$class_label <- factor(cls[d$evidence_class], levels = cls)
   p <- ggplot2::ggplot(d, ggplot2::aes(Freq, theme_label, fill = class_label)) +
     ggplot2::geom_col(width = 0.68, colour = IA_INK[["surface"]], linewidth = 0.25) +
     ggplot2::scale_fill_manual(values = c(`Descriptive / audit` = IA_NEIS[["blue"]], `Causal research` = IA_NEIS[["navy"]],
                                           `Modelled result` = IA_NEIS[["green"]], `Qualitative institutional` = IA_NEIS[["orange"]],
-                                          `Administrative record` = IA_NEIS[["grey"]], `Statutory fact` = IA_NEIS[["purple"]])) +
+                                          `Administrative record` = IA_NEIS[["grey"]], `Associational research` = IA_NEIS[["grey"]], `Statutory fact` = IA_NEIS[["purple"]])) +
     ggplot2::scale_x_continuous(expand = ggplot2::expansion(mult = c(0, 0.05))) +
     ggplot2::guides(fill = ggplot2::guide_legend(nrow = 2)) +
     ggplot2::labs(x = "Linked findings", y = NULL) + ia_theme(9.5, family, "x")

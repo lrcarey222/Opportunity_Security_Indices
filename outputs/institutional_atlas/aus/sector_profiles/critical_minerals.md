@@ -81,9 +81,12 @@ Ledger attribution, award years 2018-2026: commitments (`obligated`), loan princ
 |---|---|---|---|---|
 | AUS-CRITICAL-MINERALS-FINANCE | Electric Vehicles | Refining | loan_principal | A$862.5m |
 | AUS-CRITICAL-MINERALS-FINANCE | Wind | Refining | loan_principal | A$862.5m |
+| AUS-CRITICAL-MINERALS-FINANCE | Critical minerals (other) | Extraction | loan_principal | A$310.0m |
 | AUS-CRITICAL-MINERALS-FINANCE | Batteries | Extraction | loan_principal | A$307.6m |
+| AUS-CRITICAL-MINERALS-FINANCE | Critical minerals (other) | Refining | loan_principal | A$280.0m |
 | AUS-CRITICAL-MINERALS-GRANTS | Batteries | Refining | obligated | A$256.8m |
 | AUS-ALUMINIUM-SUPPORT | Electric Grid | Refining | obligated | A$136.4m |
+| AUS-CEFC | Critical minerals (other) | Extraction | equity_exposure | A$114.5m |
 | AUS-CEFC | Batteries | Extraction | loan_principal | A$110.0m |
 | AUS-POWERING-THE-REGIONS | Electric Grid | Refining | obligated | A$109.4m |
 | AUS-NRFC | Electric Vehicles | Refining | loan_principal | A$100.0m |
@@ -91,6 +94,8 @@ Ledger attribution, award years 2018-2026: commitments (`obligated`), loan princ
 | AUS-CRITICAL-MINERALS-FINANCE | Batteries | Refining | loan_principal | A$62.6m |
 | AUS-CRITICAL-MINERALS-GRANTS | Electric Vehicles | Refining | obligated | A$59.4m |
 | AUS-CRITICAL-MINERALS-GRANTS | Wind | Refining | obligated | A$59.4m |
+| AUS-CRITICAL-MINERALS-GRANTS | Critical minerals (other) | Refining | obligated | A$54.6m |
+| AUS-NRFC | Critical minerals (other) | Refining | equity_exposure | A$52.5m |
 | AUS-NRFC | Batteries | Extraction | equity_exposure | A$50.0m |
 | AUS-BATTERY-BREAKTHROUGH | Batteries | Refining | obligated | A$47.0m |
 | AUS-ARENA-RDD | Batteries | Refining | obligated | A$42.5m |
@@ -99,6 +104,7 @@ Ledger attribution, award years 2018-2026: commitments (`obligated`), loan princ
 | AUS-ARENA-RDD | Electric Grid | Extraction | obligated | A$9.5m |
 | AUS-CEFC | Batteries | Refining | equity_exposure | A$3.2m |
 | AUS-ARENA-RDD | Batteries | Recovery | obligated | A$2.1m |
+| AUS-ARENA-RDD | Critical minerals (other) | Refining | obligated | A$2.0m |
 | AUS-CRITICAL-MINERALS-GRANTS | Solar | Refining | obligated | A$1.3m |
 | AUS-CEFC | Batteries | Recovery | equity_exposure | A$1.3m |
 
