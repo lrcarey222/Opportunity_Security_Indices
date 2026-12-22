@@ -54,7 +54,7 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | iija_40106_tfp | 42 U.S.C. 18713 | in_force | US-TFP |
 | iija_40207_battery | 42 U.S.C. 18741 | in_force | US-DOE-MFG-GRANTS-OTHER |
 | iija_40209_adv_mfg | 42 U.S.C. 18742 | in_force | US-DOE-MFG-GRANTS-OTHER |
-| ira_30001_dpa |  | expired | US-IRA-DPA-30001 |
+| ira_30001_dpa | P.L. 117-169 sec. 30001 (uncodified) | expired | US-IRA-DPA-30001 |
 | ira_50151_transmission_facilitation | 42 U.S.C. 18715 | in_force | US-FED-TRANSMISSION-LOANS |
 | irc_45x | 26 U.S.C. 45X | in_force_phasing_out | US-IRC-45X |
 | irc_48c | 26 U.S.C. 48C | in_force_amended | US-48C-ALLOCATIONS |

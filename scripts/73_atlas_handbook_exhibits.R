@@ -1,4 +1,5 @@
-# US Industrial Policy Institutional Atlas: Handbook Part III exhibits and draft chapters.
+# Industrial Policy Institutional Atlas: Handbook exhibits and draft chapters (US Part III default; --country aus
+# writes the Australian companion chapters to outputs/institutional_atlas/aus/).
 #
 # Rebuilds the compiled Atlas in memory (same inputs as scripts/71), then writes
 #   outputs/institutional_atlas/figures/ex01..ex10*.png (+ the CSV behind each figure)
@@ -9,7 +10,7 @@
 # Figures are NEIS cards (orange bar, logo, Roboto headline, source footer): set OPSI_FONT_DIR to a folder with
 # Roboto-{Regular,Bold,Italic,Medium}.ttf (Arial otherwise). PNG (300 dpi) + SVG; data behind each in figures/data/.
 #
-# Usage: Rscript scripts/73_atlas_handbook_exhibits.R  (run scripts/71 first for the review queue)
+# Usage: Rscript scripts/73_atlas_handbook_exhibits.R [--country aus]  (run scripts/71 first for the review queue)
 
 for (p in c("yaml", "jsonlite", "ggplot2")) if (!requireNamespace(p, quietly = TRUE)) stop("Package '", p, "' is required.")
 local({
@@ -19,14 +20,16 @@ local({
 })
 repo_root <- ia_find_root()
 ia_source_engine(repo_root)
+ia_apply_country_arg(commandArgs(trailingOnly = TRUE))
 paths <- ia_paths(repo_root)
 inp <- ia_read_inputs(repo_root)
+ia_set_country_options(inp$vocab)
 ev <- ia_read_evidence_index(repo_root)
 comp <- ia_compile(inp)
 comp$registry_funding <- ia_registry_funding(inp$programs, comp$xw$program_appropriations)
 as_of <- inp$vocab$as_of
-fiscal <- ia_program_fiscal(comp, inp$fedspend)
-observed <- ia_observed_cells(fiscal)
+fiscal <- ia_program_fiscal(comp, inp$fedspend, inp$ledger)
+observed <- ia_observed_cells(fiscal, comp$country)
 views <- ia_build_views(comp, fiscal, observed)
 coverage <- ia_coverage_stats(comp, inp, fiscal)
 rq_path <- file.path(paths$review, "review_queue.csv")
@@ -42,7 +45,7 @@ FAM <- fonts[["family"]]
 fig_dir <- file.path(paths$out, "figures")
 dir.create(file.path(fig_dir, "data"), recursive = TRUE, showWarnings = FALSE)
 unlink(list.files(fig_dir, pattern = "\\.csv$", full.names = TRUE))   # data now lives in figures/data/
-EYEBROW <- "US Industrial Policy Handbook 2027 | Part III"
+EYEBROW <- comp$country$handbook_eyebrow %||% "US Industrial Policy Handbook 2027 | Part III"
 save_ex <- function(x, name, label) {
   if (is.null(x)) { message("  ", name, ": no data, skipped"); return(invisible()) }
   spec <- COD_CARD; spec$width <- x$width

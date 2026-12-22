@@ -12,9 +12,6 @@ ia_md_table <- function(df, cols = names(df), headers = cols, max_rows = 60) {
   paste0(h, paste(body, collapse = "\n"), "\n", more)
 }
 
-ia_fmt_usd <- function(x) {
-  ifelse(is.na(x), "", ifelse(abs(x) >= 1e9, sprintf("$%.2fbn", x / 1e9), ifelse(abs(x) >= 1e6, sprintf("$%.1fm", x / 1e6), sprintf("$%s", format(round(x), big.mark = ",")))))
-}
 
 ia_get <- function(df, id_col, id, field) { v <- df[[field]][match(id, df[[id_col]])]; if (is.null(v) || !length(v)) NA_character_ else v }
 
@@ -31,6 +28,8 @@ ia_evidence_block <- function(ev, findings, max_rows = 25) {
     ev$study <- findings$study_label[match(ev$evidence_ref, findings$finding_id)]
   } else ev$study <- NA_character_
   ev$detail <- ifelse(is.na(ev$detail), ev$note, ev$detail)
+  abroad <- grepl("^Comparable instrument outside", ev$note %||% "")
+  ev$detail <- ifelse(abroad, paste0("[comparable instrument abroad: ", sub("^Comparable instrument outside [^(]*\\(([^)]*)\\).*$", "\\1", ev$note), "] ", ev$detail), ev$detail)
   ev <- ev[order(ev$theme, ev$evidence_ref), ]
   ia_md_table(ev, c("theme", "evidence_class", "evidence_ref", "study", "detail"),
               c("Theme", "Evidence class", "Ref", "Study", "What it documents"), max_rows)
@@ -51,7 +50,7 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
   if (nrow(ia_a)) {
     A <- comp$registries$authorities
     ia_a$title <- A$title[match(ia_a$authority_id, A$authority_id)]
-    ia_a$citation <- A$usc_citation[match(ia_a$authority_id, A$authority_id)]
+    ia_a$citation <- A$citation[match(ia_a$authority_id, A$authority_id)]
     ia_a$status <- A$legal_status[match(ia_a$authority_id, A$authority_id)]
   }
   out <- c(out, "\n## Legal authorities\n", ia_md_table(ia_a, c("authority_id", "title", "citation", "relation", "status", "verification_status"),
@@ -75,9 +74,9 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
   fin <- if (nrow(roles) && nrow(fiscal)) {
     f <- fiscal[fiscal$program_id %in% roles$program_id[roles$role %in% c("financier", "administrator", "allocator")] &
                   fiscal$fiscal_year == "2025", ]
-    if (nrow(f)) ia_agg(amount_usd ~ program_id + fiscal_measure + shared, data = f, FUN = sum) else NULL
+    if (nrow(f)) ia_agg(amount ~ program_id + fiscal_measure + shared, data = f, FUN = sum) else NULL
   } else NULL
-  if (!is.null(fin) && nrow(fin)) fin$amount <- ia_fmt_usd(fin$amount_usd)
+  if (!is.null(fin) && nrow(fin)) fin$amount <- ia_fmt_money(fin$amount)
   out <- c(out, "\n## Financial resources and authorities\n",
            paste0("- **Budget resources (registry).** ", ia_md_escape(ifelse(is.na(g("budget_resources")), "not recorded", g("budget_resources"))), "\n"),
            paste0("- **Financial authorities.** ", ia_md_escape(ifelse(is.na(g("financial_authorities")), "not recorded", g("financial_authorities"))), "\n"),
@@ -85,7 +84,7 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
            ia_md_table(fin, c("program_id", "fiscal_measure", "amount", "shared"), c("Program", "Measure", "Amount", "Shared")))
   if (!is.null(fin_pos) && nrow(fin_pos) && any(fin_pos$institution_id == id)) {
     fp <- fin_pos[fin_pos$institution_id == id, ]
-    fp$amount <- ia_fmt_usd(fp$amount_usd); fp$measure_l <- gsub("_", " ", fp$measure)
+    fp$amount <- ia_fmt_money(fp$amount); fp$measure_l <- gsub("_", " ", fp$measure)
     out <- c(out, "\n### Financial position (measures are not additive)\n",
              ia_md_table(fp, c("measure_l", "program_or_authority", "amount", "as_of", "basis", "source_id"),
                          c("Measure", "Program or authority", "Amount", "As of", "Basis", "Source")))
@@ -138,7 +137,7 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
   as <- views$authority_x_sector[views$authority_x_sector$sector %in% sids, ]
   if (nrow(as)) {
     A <- comp$registries$authorities
-    as$citation <- A$usc_citation[match(as$authority_id, A$authority_id)]
+    as$citation <- A$citation[match(as$authority_id, A$authority_id)]
     as$status <- A$legal_status[match(as$authority_id, A$authority_id)]
     as <- as[!duplicated(as$authority_id), ]
   }
@@ -151,9 +150,9 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
   ob <- if (!is.null(observed) && nrow(observed)) {
     o <- ia_explode_sectors(observed[names(observed) != "observed_measure" | TRUE, ], S)
     o <- o[o$sector %in% sids, ]
-    if (nrow(o)) ia_agg(observed_amount_usd ~ program_id + tech + stage + observed_measure, data = o, FUN = sum) else NULL
+    if (nrow(o)) ia_agg(observed_amount ~ program_id + tech + stage + observed_measure, data = o, FUN = sum) else NULL
   } else NULL
-  if (!is.null(ob) && nrow(ob)) { ob$amount <- ia_fmt_usd(ob$observed_amount_usd); ob <- ob[order(-ob$observed_amount_usd), ] }
+  if (!is.null(ob) && nrow(ob)) { ob$amount <- ia_fmt_money(ob$observed_amount); ob <- ob[order(-ob$observed_amount), ] }
   out <- c(out, "\n## Available expenditure data (observed use)\n",
            "Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions. Measures are not additive.\n\n",
            ia_md_table(ob, c("program_id", "tech", "stage", "observed_measure", "amount"), c("Program", "Technology", "Stage", "Measure", "Amount"), 40))

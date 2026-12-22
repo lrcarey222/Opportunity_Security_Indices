@@ -20,7 +20,7 @@ IA_VS_COL <- c(ai_extracted = "#d1d5db", source_checked = "#1889b0", researcher_
 IA_CARD_STD <- 6.5
 IA_CARD_WIDE <- 10
 
-IA_SOURCE <- "Source: NEIS US Industrial Policy Institutional Atlas v0.1 (AI-provisional; not researcher-verified), as of %s."
+IA_SOURCE <- "Source: NEIS %s v0.1 (AI-provisional; not researcher-verified), as of %s."
 
 ia_pt <- function(x) x / ggplot2::.pt
 
@@ -45,8 +45,10 @@ ia_theme <- function(base = 9.5, family = "", grid = c("none", "x", "y", "both")
 }
 
 ia_card <- function(plot, data, body_h, width, title, subtitle, as_of, notes = character()) {
+  title <- ia_l10n(title); subtitle <- ia_l10n(subtitle); notes <- ia_l10n(notes)
+  if (!is.null(plot$labels$x)) plot$labels$x <- ia_l10n(plot$labels$x)
   list(plot = plot, data = data, body_h = body_h, width = width, title = title, subtitle = subtitle,
-       notes = c(notes, sprintf(IA_SOURCE, as_of)))
+       notes = c(notes, sprintf(IA_SOURCE, getOption("ia.atlas_title", "US Industrial Policy Institutional Atlas"), as_of)))
 }
 
 ia_inst_label <- function(comp, ids) {
@@ -93,7 +95,7 @@ ia_chart_architecture <- function(comp, as_of, family = "") {
            infrastructure_regulation_deployment = "Infrastructure, regulation & deployment",
            innovation_workforce_regional = "Innovation, workforce & regional", evaluation_oversight = "Evaluation & oversight")
   I$group <- factor(grp[I$functional_group], levels = grp)
-  I$label <- ifelse(is.na(I$acronym), I$name, paste0(I$acronym, ": ", I$name))
+  I$label <- ifelse(is.na(I$acronym) | startsWith(I$name, I$acronym), I$name, paste0(I$acronym, ": ", I$name))
   I$label <- ifelse(nchar(I$label) > 40, paste0(trimws(substr(I$label, 1, 38)), "\u2026"), I$label)
   same <- !is.na(I$parent_id) & I$parent_id %in% I$institution_id &
     I$functional_group == I$functional_group[match(I$parent_id, I$institution_id)]
@@ -186,33 +188,35 @@ ia_chart_financial <- function(comp, fiscal, as_of, family = "") {
   if (is.null(fiscal) || !nrow(fiscal)) return(NULL)
   r <- comp$xw$institution_program_role
   r <- r[r$actor_type == "institution" & r$role %in% c("financier", "administrator", "allocator"), c("actor_id", "program_id", "role")]
-  f <- fiscal[as.integer(fiscal$fiscal_year) %in% 2022:2025 & fiscal$fiscal_measure %in% c("obligated", "loan_principal", "tax_expenditure_revenue_loss"), ]
+  f <- fiscal[as.integer(fiscal$fiscal_year) %in% 2022:2025 & fiscal$fiscal_measure %in% c("obligated", "loan_principal", "equity_exposure", "tax_expenditure_revenue_loss"), ]
   if (!nrow(f)) return(NULL)
-  pf <- ia_agg(amount_usd ~ program_id + fiscal_measure, data = f, FUN = sum)
+  pf <- ia_agg(amount ~ program_id + fiscal_measure, data = f, FUN = sum)
   # attribute each program to ONE institution (financier, else administrator, else allocator; ties alphabetical)
   r <- r[order(r$program_id, match(r$role, c("financier", "administrator", "allocator")), r$actor_id), ]
   first <- r[!duplicated(r$program_id), ]
   d <- merge(pf, first, by = "program_id")
-  d <- ia_agg(amount_usd ~ actor_id + fiscal_measure, data = d, FUN = sum)
+  d <- ia_agg(amount ~ actor_id + fiscal_measure, data = d, FUN = sum)
   d$inst <- ia_inst_label(comp, d$actor_id)
-  d$measure <- factor(d$fiscal_measure, levels = c("obligated", "loan_principal", "tax_expenditure_revenue_loss"),
-                      labels = c("Obligations (spending)", "Loan principal (exposure, not spending)", "Tax expenditure (revenue loss)"))
-  d <- d[d$amount_usd > 0, ]
-  d <- d[order(d$measure, d$amount_usd), ]
+  lv <- c("obligated", "loan_principal", "equity_exposure", "tax_expenditure_revenue_loss")
+  lb <- c("Obligations (spending)", "Loan principal (exposure, not spending)", "Equity (exposure, not spending)", "Tax expenditure (revenue loss)")
+  keep <- lv %in% d$fiscal_measure
+  d$measure <- factor(d$fiscal_measure, levels = lv[keep], labels = ia_l10n(lb[keep]))
+  d <- d[d$amount > 0, ]
+  d <- d[order(d$measure, d$amount), ]
   d$key <- factor(paste(d$inst, d$measure, sep = "___"), levels = unique(paste(d$inst, d$measure, sep = "___")))
-  d$lab <- ifelse(d$amount_usd >= 1e9, sprintf("$%.1fbn", d$amount_usd / 1e9), sprintf("$%.0fm", d$amount_usd / 1e6))
-  mcol <- c(`Obligations (spending)` = IA_NEIS[["blue"]], `Loan principal (exposure, not spending)` = IA_NEIS[["orange"]],
-            `Tax expenditure (revenue loss)` = IA_NEIS[["green"]])
-  p <- ggplot2::ggplot(d, ggplot2::aes(amount_usd / 1e9, key, fill = measure)) +
+  sym <- getOption("ia.currency_symbol", "$")
+  d$lab <- ifelse(d$amount >= 1e9, sprintf("%s%.1fbn", sym, d$amount / 1e9), sprintf("%s%.0fm", sym, d$amount / 1e6))
+  mcol <- stats::setNames(c(IA_NEIS[["blue"]], IA_NEIS[["orange"]], IA_NEIS[["teal"]], IA_NEIS[["green"]])[keep], ia_l10n(lb[keep]))
+  p <- ggplot2::ggplot(d, ggplot2::aes(amount / 1e9, key, fill = measure)) +
     ggplot2::geom_col(width = 0.68) +
     ggplot2::geom_text(ggplot2::aes(label = lab), hjust = -0.12, size = ia_pt(7), family = family, colour = IA_INK[["secondary"]]) +
-    ggplot2::facet_wrap(~measure, scales = "free", ncol = 3) +
+    ggplot2::facet_wrap(~measure, scales = "free", ncol = sum(keep)) +
     ggplot2::scale_y_discrete(labels = function(x) sub("___.*$", "", x)) +
     ggplot2::scale_x_continuous(expand = ggplot2::expansion(mult = c(0, 0.28))) +
     ggplot2::scale_fill_manual(values = mcol, guide = "none") +
     ggplot2::labs(x = "US$ billion (nominal, sum FY2022-FY2025)", y = NULL) +
     ia_theme(9, family, "x")
-  ia_card(p, d[c("actor_id", "inst", "fiscal_measure", "amount_usd")], body_h = 0.17 * max(table(d$measure)) + 1.1,
+  ia_card(p, d[c("actor_id", "inst", "fiscal_measure", "amount")], body_h = 0.17 * max(table(d$measure)) + 1.1,
           width = IA_CARD_WIDE, title = "Federal financial resources by institution, FY2022-FY2025",
           subtitle = "NEIS federal spending tracker attributed to Atlas programs (each program counted once, under its financier or administrator); panels are different measures and must not be added",
           as_of = as_of, notes = "Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.")
@@ -264,12 +268,14 @@ ia_chart_sector_map <- function(comp, profile_id, as_of, family = "") {
 
 ia_committee_labels <- function(comp, ids) {
   C <- comp$registries$committees
-  short <- function(x) sub("^Committee on (the )?", "", sub(" Committee$", "", x))
+  short <- function(x) sub("^(Senate |House )?Standing Committee (on|for) (the )?", "", sub("^Committee on (the )?", "", sub(" Committee$", "", x)))
   nm <- short(C$name[match(ids, C$committee_id)])
   par <- C$parent_id[match(ids, C$committee_id)]
   pn <- short(C$name[match(par, C$committee_id)])
   nm <- ifelse(!is.na(par) & !is.na(pn), paste0(pn, ": ", sub("^Subcommittee on ", "", nm)), nm)
-  paste0(ifelse(is.na(nm), ids, nm), " (", toupper(substr(ids, 1, 1)), ")")
+  ch <- C$chamber[match(ids, C$committee_id)]
+  letter <- ifelse(is.na(ch), toupper(substr(ids, 1, 1)), toupper(substr(ch, 1, 1)))   # House / Senate / Joint
+  paste0(ifelse(is.na(nm), ids, nm), " (", letter, ")")
 }
 
 ia_chart_committee <- function(comp, views, what, as_of, family = "") {

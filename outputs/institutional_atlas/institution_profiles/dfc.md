@@ -11,7 +11,7 @@ Wholly owned Government corporation, under the foreign policy guidance of the Se
 |---|---|---|---|---|---|
 | build_act_2018 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | 22 U.S.C. 9601 et seq. | decision_maker | in_force_amended | source_checked |
 | dpa_title_iii | Defense Production Act of 1950 Title III: expansion of productive capacity and supply | 50 U.S.C. 4531-4534 (principally 4533) | delegated_implementer | in_force_amended | source_checked |
-| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund |  | delegated_implementer | in_force | source_checked |
+| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund | P.L. 117-167 div. A sec. 102(c) | delegated_implementer | in_force | source_checked |
 
 ## Organization and governance
 - **Structure.** Board of Directors; Chief Executive Officer, Deputy CEO, Chief Risk Officer, Chief Development Officer, Chief Strategic Officer (22 U.S.C. 9613(a)).

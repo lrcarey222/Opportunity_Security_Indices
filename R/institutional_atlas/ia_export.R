@@ -16,7 +16,7 @@ ia_pam_export <- function(comp, fiscal, as_of) {
     auth <- lapply(seq_len(nrow(pa)), function(k) {
       a <- A[A$authority_id == pa$authority_id[k], ]
       list(authority_id = pa$authority_id[k], relation = pa$relation[k],
-           citation = if (nrow(a)) a$usc_citation[1] else NA, legal_status = if (nrow(a)) a$legal_status[1] else NA,
+           citation = if (nrow(a)) a$citation[1] else NA, legal_status = if (nrow(a)) a$legal_status[1] else NA,
            expiration = if (nrow(a) && "expiration" %in% names(a)) a$expiration[1] else NA,
            verification_status = if (nrow(a)) a$verification_status[1] else NA)
     })
@@ -91,7 +91,10 @@ ia_explorer_bundle <- function(comp, views, queries, coverage, as_of, raw = NULL
   pick <- function(n) if (!is.null(raw[[n]]) && length(raw[[n]])) raw[[n]] else df_rows(comp$registries[[n]])
   list(
     meta = list(schema = "neis-institutional-atlas-explorer/0.1.0", as_of = as_of,
-                status = "AI-provisional: not researcher-verified", baseline_congress = comp$vocab$baseline_congress),
+                status = "AI-provisional: not researcher-verified", baseline_congress = comp$vocab$baseline_congress,
+                country = { cc <- ia_country(comp$vocab); list(iso3 = cc$iso3, name = cc$name, atlas_title = cc$atlas_title,
+                  session_label = cc$session_label, currency = cc$currency, currency_symbol = cc$currency_symbol,
+                  l10n_ui = cc$l10n_ui %||% list()) }),
     institutions = pick("institutions"), authorities = pick("authorities"), programs = pick("programs"),
     committees = pick("committees"), legislation = pick("legislation"), provisions = pick("provisions"),
     accounts = pick("accounts"), arrangements = pick("arrangements"),

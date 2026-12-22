@@ -48,7 +48,7 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | fcra_1990 | 2 U.S.C. 661-661f | in_force | US-DOD-OSC-LOANS; US-EXIM-CTEP; US-EXIM-GENERAL; US-RUS-NEW-ERA |
 | iija_40207_battery | 42 U.S.C. 18741 | in_force | US-DOE-MFG-GRANTS-OTHER |
 | iija_40209_adv_mfg | 42 U.S.C. 18742 | in_force | US-DOE-MFG-GRANTS-OTHER |
-| ira_30001_dpa |  | expired | US-IRA-DPA-30001 |
+| ira_30001_dpa | P.L. 117-169 sec. 30001 (uncodified) | expired | US-IRA-DPA-30001 |
 | irc_45x | 26 U.S.C. 45X | in_force_phasing_out | US-FEOC-SOLAR; US-IRC-45X |
 | irc_45y | 26 U.S.C. 45Y | in_force_phasing_out | US-FEOC-SOLAR; US-IRC-48E |
 | irc_48c | 26 U.S.C. 48C | in_force_amended | US-48C-ALLOCATIONS |

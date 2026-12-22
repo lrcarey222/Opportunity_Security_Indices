@@ -1,4 +1,4 @@
-# US Industrial Policy Institutional Atlas build (docs/institutional_atlas/INSTITUTIONAL_ATLAS_ARCHITECTURE.md).
+# Industrial Policy Institutional Atlas build (US default; --country aus for Australia) (docs/institutional_atlas/INSTITUTIONAL_ATLAS_ARCHITECTURE.md).
 #
 # Reads the registries (data/institutional_atlas/*.yml), crosswalks (data/institutional_atlas/crosswalks/*.csv),
 # congressional source tables (data/institutional_atlas/sources/congress/), the IPS US records, the federal spending
@@ -14,7 +14,8 @@
 #     validation_report.csv, coverage.json, views_fingerprint.txt
 #   data/institutional_atlas/review_queue/review_queue.csv   (versioned)
 #
-# Usage: Rscript scripts/71_build_institutional_atlas.R [--check] [--no-fiscal]
+# Usage: Rscript scripts/71_build_institutional_atlas.R [--country aus] [--check] [--no-fiscal]
+#   --country    country folder (default usa = the root folders; aus = */institutional_atlas/aus)
 #   --check      compile + validate only, print issues, write nothing; exit 1 on any error
 #   --no-fiscal  skip the federal spending join (faster; fiscal views empty)
 # Environment: OPSI_IA_DATA, OPSI_IA_OUT, OPSI_FS_OUT_DIR (see scripts/utils/institutional_atlas_io.R)
@@ -28,19 +29,21 @@ local({
 repo_root <- ia_find_root()
 ia_source_engine(repo_root)
 args <- commandArgs(trailingOnly = TRUE)
+ia_apply_country_arg(args)
 check_only <- "--check" %in% args
 paths <- ia_paths(repo_root)
 
 t0 <- Sys.time()
 inp <- ia_read_inputs(repo_root)
-if ("--no-fiscal" %in% args) inp$fedspend[c("file_b", "awards", "tax")] <- list(NULL)
+if ("--no-fiscal" %in% args) { inp$fedspend[c("file_b", "awards", "tax")] <- list(NULL); inp$ledger <- NULL }
+ia_set_country_options(inp$vocab)
 ev <- ia_read_evidence_index(repo_root)
 comp <- ia_compile(inp)
 comp$registry_funding <- ia_registry_funding(inp$programs, comp$xw$program_appropriations)
 as_of <- inp$vocab$as_of
 
-fiscal <- ia_program_fiscal(comp, inp$fedspend)
-observed <- ia_observed_cells(fiscal)
+fiscal <- ia_program_fiscal(comp, inp$fedspend, inp$ledger)
+observed <- ia_observed_cells(fiscal, comp$country)
 fb_total <- if (!is.null(inp$fedspend$file_b)) sum(ia_num(inp$fedspend$file_b$obligations)) else NULL
 
 evidence_ids <- unique(c(ev$findings$finding_id, ev$studies$study_id, ev$cases$policy_case_id, ev$institutional_cases$case_id))
@@ -69,6 +72,8 @@ ia_write_csv(comp$registry_funding, file.path(out, "tables", "program_registry_f
 
 # ---- views ----
 views <- ia_build_views(comp, fiscal, observed)
+l10n_df <- function(d) { if (is.data.frame(d)) for (c in names(d)) if (is.character(d[[c]])) d[[c]] <- ia_l10n(d[[c]]); d }
+views <- lapply(views, l10n_df)
 for (n in names(views)) ia_write_csv(views[[n]], file.path(out, "tables", paste0("view_", n, ".csv")))
 wide <- ia_wide_views(views)
 for (n in names(wide)) ia_write_csv(wide[[n]], file.path(out, "tables", paste0("matrix_", n, ".csv")))
@@ -87,24 +92,25 @@ cat(sprintf("v0.2 tables: %s\n", paste(sprintf("%s %d", names(v02), vapply(v02, 
 queries <- list()
 for (q in names(IA_QUERY_PRESETS)) {
   res <- tryCatch(ia_query_preset(q, comp, observed, fiscal), error = function(e) { message("query ", q, ": ", conditionMessage(e)); data.frame() })
+  res <- l10n_df(res)
   ia_write_csv(res, file.path(out, "queries", paste0(q, ".csv")))
-  queries[[q]] <- list(question = unname(IA_QUERY_PRESETS[q]), n = nrow(res), rows = if (nrow(res)) res else list())
+  queries[[q]] <- list(question = ia_l10n(unname(IA_QUERY_PRESETS[q])), n = nrow(res), rows = if (nrow(res)) res else list())
   cat(sprintf("  query %-38s %4d rows\n", q, nrow(res)))
 }
 
 # ---- profiles ----
 for (id in comp$registries$institutions$institution_id) {
   md <- ia_institution_profile(id, comp, views, fiscal, ev$findings, v02$financial_positions)
-  if (!is.null(md)) writeLines(md, file.path(out, "institution_profiles", paste0(id, ".md")), useBytes = TRUE)
+  if (!is.null(md)) writeLines(ia_l10n(md), file.path(out, "institution_profiles", paste0(id, ".md")), useBytes = TRUE)
 }
 for (pid in unique(stats::na.omit(comp$sectors$profile_id))) {
   md <- ia_sector_profile(pid, comp, views, fiscal, observed, ev$findings)
-  if (!is.null(md)) writeLines(md, file.path(out, "sector_profiles", paste0(pid, ".md")), useBytes = TRUE)
+  if (!is.null(md)) writeLines(ia_l10n(md), file.path(out, "sector_profiles", paste0(pid, ".md")), useBytes = TRUE)
 }
 cm <- comp$registries$committees
 for (id in unique(cm$committee_id[is.na(cm$parent_id) | cm$committee_kind %in% c("appropriations_subcommittee")])) {
   md <- ia_committee_profile(id, comp, views, legis_cmte)
-  if (!is.null(md)) writeLines(md, file.path(out, "congressional_profiles", paste0(id, ".md")), useBytes = TRUE)
+  if (!is.null(md)) writeLines(ia_l10n(md), file.path(out, "congressional_profiles", paste0(id, ".md")), useBytes = TRUE)
 }
 
 # ---- review queue, coverage, exports ----

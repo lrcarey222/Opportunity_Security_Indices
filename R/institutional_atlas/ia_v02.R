@@ -108,7 +108,7 @@ ia_financial_positions <- function(inp_institutions) {
   for (r in inp_institutions) for (f in r[["financial_position"]] %||% list()) {
     rows[[length(rows) + 1]] <- data.frame(institution_id = r[["institution_id"]], name = r[["name"]],
       measure = as.character(f[["measure"]] %||% NA), program_or_authority = as.character(f[["program_or_authority"]] %||% NA),
-      amount_usd = suppressWarnings(as.numeric(f[["amount_usd"]] %||% NA)), as_of = as.character(f[["as_of"]] %||% NA),
+      amount = ia_amt(f), as_of = as.character(f[["as_of"]] %||% NA),
       period = as.character(f[["period"]] %||% NA), basis = as.character(f[["basis"]] %||% NA),
       source_id = as.character(f[["source_id"]] %||% NA), location = as.character(f[["location"]] %||% NA),
       note = as.character(f[["note"]] %||% NA), stringsAsFactors = FALSE)
@@ -148,13 +148,16 @@ ia_congress_layers <- function(comp, legis_cmte = NULL) {
       data.frame(committee_id = pa$senate_subcommittee_id, authority_id = pa$authority_id, layer = "appropriations", stringsAsFactors = FALSE))
   }
   # oversight: committee -> institution (oversight relationship) -> institution's authorities
-  ci <- xw$committee_institution[xw$committee_institution$relationship %in% c("oversight", "authorizing"), c("committee_id", "institution_id", "relationship")]
+  # (Parliament: subject allocation = formal jurisdiction; estimates allocation = the appropriations-scrutiny layer)
+  rel_layer <- c(oversight = "oversight", authorizing = "formal_jurisdiction", subject_allocation = "formal_jurisdiction",
+                 statutory_oversight = "oversight", inquiry = "oversight", estimates_allocation = "appropriations")
+  ci <- xw$committee_institution[xw$committee_institution$relationship %in% names(rel_layer), c("committee_id", "institution_id", "relationship")]
   ia <- merge(ci, xw$institution_authority[c("institution_id", "authority_id")], by = "institution_id")
   if (nrow(ia)) out[[3]] <- data.frame(committee_id = ia$committee_id, authority_id = ia$authority_id,
-                                      layer = ifelse(ia$relationship == "oversight", "oversight", "formal_jurisdiction"), stringsAsFactors = FALSE)
+                                      layer = unname(rel_layer[ia$relationship]), stringsAsFactors = FALSE)
   # actual legislative activity: committees that reported / marked up bills whose provisions touch an authority
   if (!is.null(legis_cmte) && nrow(legis_cmte)) {
-    act <- legis_cmte[grepl("report|markup", tolower(legis_cmte$activity)), c("legislation_id", "committee_id")]
+    act <- legis_cmte[grepl("report|markup|inquir", tolower(legis_cmte$activity)), c("legislation_id", "committee_id")]
     pr <- merge(comp$registries$provisions[c("provision_id", "legislation_id")], xw$provision_authority[c("provision_id", "authority_id")], by = "provision_id")
     la <- merge(act, pr, by = "legislation_id")
     if (nrow(la)) out[[4]] <- data.frame(committee_id = la$committee_id, authority_id = la$authority_id, layer = "legislative_activity", stringsAsFactors = FALSE)

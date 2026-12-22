@@ -1,4 +1,4 @@
-"program_id","fiscal_year","tech","stage","account_id","legislation","fiscal_measure","amount_usd","source","shared","basis"
+"program_id","fiscal_year","tech","stage","account_id","legislation","fiscal_measure","amount","source","shared","basis"
 "US-RURAL-TRIBAL-ENERGY-FINANCE","2018","Out of scope","All","012-1230","Base","obligated",77943690.39,"federal_spending:file_b_lines",FALSE,"account_line"
 "US-RURAL-TRIBAL-ENERGY-FINANCE","2019","Out of scope","All","012-1230","Base","obligated",483119527.9995,"federal_spending:file_b_lines",FALSE,"account_line"
 "US-RURAL-TRIBAL-ENERGY-FINANCE","2020","Out of scope","All","012-1230","Base","obligated",137517291.852,"federal_spending:file_b_lines",FALSE,"account_line"

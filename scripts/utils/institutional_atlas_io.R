@@ -1,5 +1,10 @@
-# US Industrial Policy Institutional Atlas: IO helpers (the R/institutional_atlas/ engine is pure).
+# Industrial Policy Institutional Atlas: IO helpers (the R/institutional_atlas/ engine is pure).
 # Used by scripts/70-74 and tests/testthat/test-institutional-atlas.R.
+#
+# Country (v0.3): the US Atlas is the default. `--country aus` on scripts 71-74 (or OPSI_IA_COUNTRY=aus) reads
+# config/institutional_atlas/aus, data/institutional_atlas/aus and the IPS set data/reference/industrial_policy/aus,
+# writes outputs/institutional_atlas/aus, and takes fiscal data from the country's NEIS subsidy-value ledger
+# (OPSI_IA_LEDGER, default data/processed/<iso>_subsidies/<iso>_subsidy_records.csv; OPSI_AUS_OUT_DIR also honoured).
 #
 # Environment overrides:
 #   OPSI_IA_DATA   alternative data/institutional_atlas directory (tests)
@@ -31,19 +36,40 @@ ia_source_engine <- function(repo_root) {
   invisible(TRUE)
 }
 
-ia_paths <- function(repo_root) {
-  data <- Sys.getenv("OPSI_IA_DATA", file.path(repo_root, "data", "institutional_atlas"))
+ia_country_code <- function() tolower(Sys.getenv("OPSI_IA_COUNTRY", "usa"))
+
+# Scripts call this with commandArgs(trailingOnly = TRUE) before ia_paths(): `--country aus` sets OPSI_IA_COUNTRY.
+ia_apply_country_arg <- function(args) {
+  i <- match("--country", args)
+  if (!is.na(i) && length(args) > i) Sys.setenv(OPSI_IA_COUNTRY = tolower(args[i + 1]))
+  invisible(ia_country_code())
+}
+
+# Global display options for the engine's text helpers (currency symbol, country wording).
+ia_set_country_options <- function(vocab) {
+  cty <- ia_country(vocab)
+  options(ia.currency_symbol = cty$currency_symbol, ia.l10n = cty$l10n, ia.atlas_title = cty$atlas_title)
+  invisible(cty)
+}
+
+ia_paths <- function(repo_root, country = ia_country_code()) {
+  us <- country %in% c("usa", "us", "")
+  sub <- function(...) if (us) file.path(...) else file.path(..., country)
+  data <- Sys.getenv("OPSI_IA_DATA", sub(repo_root, "data", "institutional_atlas"))
+  ledger_dir <- Sys.getenv("OPSI_AUS_OUT_DIR", file.path(repo_root, "data", "processed", "aus_subsidies"))
+  if (!identical(country, "aus")) ledger_dir <- file.path(repo_root, "data", "processed", paste0(country, "_subsidies"))
   list(
-    root = repo_root,
-    config = file.path(repo_root, "config", "institutional_atlas"),
+    root = repo_root, country = if (us) "usa" else country, is_us = us,
+    config = sub(repo_root, "config", "institutional_atlas"),
     data = data,
     crosswalks = file.path(data, "crosswalks"),
     sources = file.path(data, "sources"),
     review = file.path(data, "review_queue"),
     cache = Sys.getenv("OPSI_IA_CACHE", file.path(data, "sources", "cache")),
-    out = Sys.getenv("OPSI_IA_OUT", file.path(repo_root, "outputs", "institutional_atlas")),
+    out = Sys.getenv("OPSI_IA_OUT", sub(repo_root, "outputs", "institutional_atlas")),
     ips_config = file.path(repo_root, "config", "industrial_policy"),
-    ips_us = file.path(repo_root, "data", "reference", "industrial_policy", "us_pilot"),
+    ips_us = file.path(repo_root, "data", "reference", "industrial_policy", if (us) "us_pilot" else country),
+    ledger = Sys.getenv("OPSI_IA_LEDGER", file.path(ledger_dir, paste0(country, "_subsidy_records.csv"))),
     fs_config = file.path(repo_root, "config", "federal_spending"),
     fs_out = Sys.getenv("OPSI_FS_OUT_DIR", file.path(repo_root, "outputs", "federal_spending")),
     eb_studies = file.path(repo_root, "data", "evidence_base", "studies"),
@@ -124,7 +150,8 @@ ia_read_inputs <- function(repo_root) {
       bill_committees = opt(file.path(p$sources, "congress", "bill_committees.csv")),
       committees_api = opt(file.path(p$sources, "congress", "committees_api.csv"))
     ),
-    fedspend = list(
+    ledger = if (!p$is_us && file.exists(p$ledger)) ia_read_csv(p$ledger) else NULL,
+    fedspend = if (!p$is_us) list() else list(
       program_map = ia_read_csv(file.path(p$fs_config, "program_map.csv")),
       provisions = ia_read_csv(file.path(p$fs_config, "legislation_provisions.csv")),
       te_map = opt(file.path(repo_root, "data", "reference", "policy_register", "us_tax_expenditure_map.csv")),

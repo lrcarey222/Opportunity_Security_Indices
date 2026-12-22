@@ -10,7 +10,8 @@ crosswalk CSV fragments named like the final files, and sources.csv. This script
   * unions sources.csv by source_id (first wins; differing URLs are logged);
   * with --append, merges into the existing canonical files instead of replacing them (existing records win).
 
-Usage: python -I scripts/utils/ia_merge_staging.py <repo_root> [--append] [--batches a,b,c]
+Usage: python -I scripts/utils/ia_merge_staging.py <repo_root> [--country aus] [--append] [--batches a,b,c]
+  --country aus  merges data/institutional_atlas/aus/_staging into data/institutional_atlas/aus (amounts in amount_aud)
 """
 import csv
 import os
@@ -40,10 +41,11 @@ XW = {
     "program_evidence": ["program_id", "evidence_ref_type", "evidence_ref", "evidence_class", "theme", "note"],
     "institution_evidence": ["institution_id", "evidence_ref_type", "evidence_ref", "evidence_class", "theme", "note"],
     "arrangement_institution": ["arrangement_id", "institution_id", "role"],
+    "ips_mapping_review": ["program_id", "ips_policy_id", "tech", "stage", "ips_reach", "verdict", "atlas_basis", "note"],
 }
 SRC_COLS = ["source_id", "title", "publisher", "source_type", "url", "date_published", "date_accessed", "licence", "note"]
 RANK = {"researcher_verified": 3, "source_checked": 2, "ai_extracted": 1}
-HEADER = ("# US Industrial Policy Institutional Atlas: {key}. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.\n"
+HEADER = ("# {title}: {key}. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.\n"
           "# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).\n")
 
 
@@ -72,9 +74,13 @@ def main():
     only = None
     if "--batches" in sys.argv:
         only = set(sys.argv[sys.argv.index("--batches") + 1].split(","))
-    data = os.path.join(root, "data", "institutional_atlas")
+    country = sys.argv[sys.argv.index("--country") + 1].lower() if "--country" in sys.argv else "usa"
+    data = os.path.join(root, "data", "institutional_atlas") if country == "usa" else os.path.join(root, "data", "institutional_atlas", country)
+    title = "US Industrial Policy Institutional Atlas" if country == "usa" else "Australian Industrial Policy Institutional Atlas" if country == "aus" else f"{country.upper()} Industrial Policy Institutional Atlas"
+    if country != "usa":  # local-currency amount column in program_appropriations
+        XW["program_appropriations"] = [("amount_" + {"aus": "aud"}.get(country, "lcu") if c == "amount_usd" else c) for c in XW["program_appropriations"]]
     stg = os.path.join(data, "_staging")
-    batches = sorted(d for d in os.listdir(stg) if os.path.isdir(os.path.join(stg, d)) and (only is None or d in only))
+    batches = sorted(d for d in os.listdir(stg) if not d.startswith("_") if os.path.isdir(os.path.join(stg, d)) and (only is None or d in only))
     log = []
     recs = {k: {} for k in REG}
     origin = {k: {} for k in REG}
@@ -116,7 +122,7 @@ def main():
         files.setdefault(fn, {})[key] = sorted(recs[key].values(), key=lambda r: (str(r.get(idf)), str(r.get("congress", ""))))
     for fn, content in files.items():
         with open(os.path.join(data, fn), "w", encoding="utf-8") as f:
-            f.write(HEADER.format(key=", ".join(content)))
+            f.write(HEADER.format(title=title, key=", ".join(content)))
             yaml.safe_dump(content, f, sort_keys=False, allow_unicode=True, width=120, default_flow_style=False)
     # crosswalks
     for name, cols in XW.items():

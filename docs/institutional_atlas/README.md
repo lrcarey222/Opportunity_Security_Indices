@@ -13,6 +13,7 @@ Status: v0.1.0 (2026-12-13), AI-provisional; nothing is researcher-verified yet.
 | [EXPORT_SPECIFICATIONS.md](EXPORT_SPECIFICATIONS.md) | PAM and Sector Roadmap exports |
 | [COVERAGE_AND_LIMITATIONS.md](COVERAGE_AND_LIMITATIONS.md) | Coverage achieved, known gaps, how to read the data |
 | [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built, verification results, priorities |
+| [aus/README.md](aus/README.md) | Australian Atlas (engine v0.3 country layer: `--country aus`) |
 
 Data: `data/institutional_atlas/` (registries `*.yml`, `crosswalks/`, `sources/`, `review_queue/`).
 Outputs (versioned): `outputs/institutional_atlas/` (tables, queries, profiles, exports, figures,

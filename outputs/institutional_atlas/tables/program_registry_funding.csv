@@ -1,4 +1,4 @@
-"program_id","fiscal_measure","amount_usd","period","law","account_id","source_id","location","note","origin"
+"program_id","fiscal_measure","amount","period","law","account_id","source_id","location","note","origin"
 "US-45Q","score_estimate",3.229e+09,"FY2022-FY2031","P.L. 117-169 sec. 13104",,"repo_rmi_legislation_provisions","RMI22-081","JCT ex ante estimate at enactment of P.L. 117-169 (FY2022-FY2031) as compiled in the RMI provisions table; not re-checked against JCX-18-22; predates P.L. 119-21.","programs.yml"
 "US-45U-NUCLEAR","score_estimate",3.0001e+10,"FY2022-FY2031","P.L. 117-169 sec. 13105",,"repo_rmi_legislation_provisions","RMI22-082","JCT ex ante estimate at enactment of P.L. 117-169 (FY2022-FY2031) as compiled in the RMI provisions table; not re-checked against JCX-18-22; predates P.L. 119-21.","programs.yml"
 "US-45V","score_estimate",1.3166e+10,"FY2022-FY2031","P.L. 117-169 sec. 13204",,"repo_rmi_legislation_provisions","RMI22-105","JCT ex ante estimate at enactment of P.L. 117-169 (FY2022-FY2031) as compiled in the RMI provisions table; not re-checked against JCX-18-22; predates P.L. 119-21.","programs.yml"
