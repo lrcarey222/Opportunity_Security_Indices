@@ -62,7 +62,7 @@ IA_EXPOSURE_MEASURES <- c("loan_authority", "loan_principal", "guarantee_exposur
 IA_SPENDING_MEASURES <- c("appropriated", "obligated", "outlaid", "loan_subsidy_cost", "rescinded")
 IA_TAX_MEASURES <- c("tax_expenditure_revenue_loss", "tax_expenditure_outlays")
 
-IA_ENACTED_STATUSES <- c("enacted", "signed_awaiting_public_law")
+IA_ENACTED_STATUSES <- c("enacted", "signed_awaiting_public_law", "budget_approved")  # budget_approved: a Diet-approved budget (Japan), in force without being an Act
 
 # v0.2 coverage bases: only these count as Atlas sector coverage (IPS mappings are kept for comparison only).
 IA_COVERAGE_BASES <- c("formal_eligibility", "explicit_targeting", "observed_use", "indirect_enabling", "potential_applicability")
@@ -92,6 +92,10 @@ ia_country <- function(vocab) {
   out
 }
 
+ia_ordinal <- function(n) {
+  n <- as.integer(n); k <- n %% 100; s <- ifelse(k %in% 11:13, "th", c("th", "st", "nd", "rd", rep("th", 6))[n %% 10 + 1]); paste0(n, s)
+}
+
 ia_is_us <- function(vocab) identical(ia_country(vocab)$iso3, "USA")
 
 # Benchmark records (brief section 16): the US ten, or the country's list in vocab country$benchmarks.
@@ -105,7 +109,7 @@ ia_benchmarks <- function(vocab = NULL) {
 
 # Record-level amount: amount, amount_usd or amount_aud (exact names; `$` would partially match).
 ia_amt <- function(rec, default = NA_real_) {
-  for (k in c("amount", "amount_usd", "amount_aud")) {
+  for (k in c("amount", "amount_aud", "amount_jpy", "amount_usd")) {   # local currency first; US dollars only when nothing else is given
     v <- rec[[k]]
     if (!is.null(v) && length(v)) return(suppressWarnings(as.numeric(v[[1]])))
   }
@@ -114,8 +118,20 @@ ia_amt <- function(rec, default = NA_real_) {
 
 # Money label in the country's currency (scripts set options(ia.currency_symbol = ...)).
 ia_fmt_money <- function(x, sym = getOption("ia.currency_symbol", "$")) {
-  ifelse(is.na(x), "", ifelse(abs(x) >= 1e9, sprintf("%s%.2fbn", sym, x / 1e9),
-         ifelse(abs(x) >= 1e6, sprintf("%s%.1fm", sym, x / 1e6), sprintf("%s%s", sym, format(round(x), big.mark = ",")))))
+  yen <- identical(sym, "\u00a5")   # yen amounts reach trillions
+  ifelse(is.na(x), "", ifelse(yen & abs(x) >= 1e12, sprintf("%s%.2ftn", sym, x / 1e12), ifelse(abs(x) >= 1e9, sprintf("%s%.2fbn", sym, x / 1e9),
+         ifelse(abs(x) >= 1e6, sprintf("%s%.1fm", sym, x / 1e6), sprintf("%s%s", sym, format(round(x), big.mark = ",", trim = TRUE, scientific = FALSE))))))
+}
+
+# Financial-position amounts: staffing is a head count, and some sources state US dollars only.
+ia_fmt_position <- function(fp) {
+  out <- ia_fmt_money(fp$amount)
+  if (!is.null(fp$unit)) {
+    usd <- fp$unit %in% "USD"; ppl <- fp$unit %in% "staff"
+    out[usd] <- ia_fmt_money(fp$amount[usd], sym = "US$")
+    out[ppl] <- paste(format(round(fp$amount[ppl]), big.mark = ",", trim = TRUE, scientific = FALSE), "staff")
+  }
+  out
 }
 
 # Country wording for generated text (charts, profiles, Handbook): ordered literal replacements from

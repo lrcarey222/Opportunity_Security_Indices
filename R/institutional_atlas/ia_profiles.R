@@ -84,7 +84,7 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
            ia_md_table(fin, c("program_id", "fiscal_measure", "amount", "shared"), c("Program", "Measure", "Amount", "Shared")))
   if (!is.null(fin_pos) && nrow(fin_pos) && any(fin_pos$institution_id == id)) {
     fp <- fin_pos[fin_pos$institution_id == id, ]
-    fp$amount <- ia_fmt_money(fp$amount); fp$measure_l <- gsub("_", " ", fp$measure)
+    fp$amount <- ia_fmt_position(fp); fp$measure_l <- gsub("_", " ", fp$measure)
     out <- c(out, "\n### Financial position (measures are not additive)\n",
              ia_md_table(fp, c("measure_l", "program_or_authority", "amount", "as_of", "basis", "source_id"),
                          c("Measure", "Program or authority", "Amount", "As of", "Basis", "Source")))

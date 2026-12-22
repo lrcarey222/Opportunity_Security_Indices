@@ -108,13 +108,17 @@ ia_financial_positions <- function(inp_institutions) {
   for (r in inp_institutions) for (f in r[["financial_position"]] %||% list()) {
     rows[[length(rows) + 1]] <- data.frame(institution_id = r[["institution_id"]], name = r[["name"]],
       measure = as.character(f[["measure"]] %||% NA), program_or_authority = as.character(f[["program_or_authority"]] %||% NA),
-      amount = ia_amt(f), as_of = as.character(f[["as_of"]] %||% NA),
+      amount = ia_amt(f), unit = if (identical(f[["measure"]], "staffing")) "staff" else
+        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]])) "USD" else "local",
+      as_of = as.character(f[["as_of"]] %||% NA),
       period = as.character(f[["period"]] %||% NA), basis = as.character(f[["basis"]] %||% NA),
       source_id = as.character(f[["source_id"]] %||% NA), location = as.character(f[["location"]] %||% NA),
       note = as.character(f[["note"]] %||% NA), stringsAsFactors = FALSE)
   }
   if (!length(rows)) return(data.frame())
-  do.call(rbind, rows)
+  out <- do.call(rbind, rows)
+  if (!any(out$unit == "local")) out$unit <- NULL   # US Atlas: every amount is in dollars
+  out
 }
 
 # ---- congressional maps by policy function and layer -----------------------------------------------------------------

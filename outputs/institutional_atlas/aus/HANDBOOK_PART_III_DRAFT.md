@@ -10,7 +10,7 @@ _Generated 2026-12-20 from the NEIS Australian Industrial Policy Institutional A
 *Empirical findings.*
 
 The Atlas links 42 Evidence Base records to 17 programs and institutions. The Evidence Base holds few Australia-specific studies, so most linked findings are cross-country or international studies of comparable institutions (for example public green investment banks). Performance audits by the Australian National Audit Office are not yet in the Evidence Base; candidate reports are listed in the review notes for extraction. Audits document what happened and whether procedures were followed; they are not causal estimates of effectiveness and do not show that another institutional design would have performed better.
-36 of the 42 linked records concern a comparable instrument outside Australia (for example US, European or Japanese programs of the same type). They are marked below and in Appendix A; they describe that instrument elsewhere and are not evidence about the Commonwealth program.
+36 of the 42 linked records concern a comparable instrument outside Australia (programs of the same type in other countries). They are marked below and in Appendix A; they describe that instrument elsewhere and are not evidence about the Commonwealth program.
 
 **Exhibit 9. Evidence on institutional design and implementation**
 
@@ -105,7 +105,7 @@ Statutory funding, available funding, outstanding commitments and historical dep
 | Australian Renewable Energy Agency | Remaining authority | Future section 64 funding | A$7.50bn | 2026-06-30 | annual report |
 | Australian Research Council | Annual appropriation | Appropriation Act (No. 1) 2026-2027, administered item | A$1.09bn | 2026-06-30 | Appropriation Act |
 | Australian Taxation Office | Annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$4.72bn | 2026-06-30 | Appropriation Act |
-| Australian Taxation Office | Staffing | Average staffing level | A$        21,410 | 2026-05 | budget paper |
+| Australian Taxation Office | Staffing | Average staffing level | 21,410 staff | 2026-05 | budget paper |
 | Clean Energy Finance Corporation | Statutory ceiling | CEFC Act s 46(1)(a)-(e): amounts to be credited to the CEFC Special Account, 1 July 2013 to 1 July 2017 | A$10.00bn | 2023-06-24 | statute |
 | Clean Energy Finance Corporation | Statutory ceiling | CEFC Act s 46(1)(ea): additional credit | A$11.50bn | 2023-06-24 | statute |
 | Clean Energy Finance Corporation | Available funding | Drawing rights against the CEFC Special Account | A$33.15bn | 2026-06-30 | annual report |
@@ -119,15 +119,15 @@ Statutory funding, available funding, outstanding commitments and historical dep
 | Department of Finance | Annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$619.3m | 2026-06-30 | Appropriation Act |
 | Department of Industry, Science and Resources | Annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$659.9m | 2026-06-30 | Appropriation Act |
 | Department of Industry, Science and Resources | Annual appropriation | Appropriation Act (No. 1) 2026-2027, administered item | A$806.2m | 2026-06-30 | Appropriation Act |
-| Department of Industry, Science and Resources | Staffing | Average staffing level | A$         3,296 | 2026-05 | budget paper |
+| Department of Industry, Science and Resources | Staffing | Average staffing level | 3,296 staff | 2026-05 | budget paper |
 | Department of the Prime Minister and Cabinet | Annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$265.9m | 2026-06-30 | Appropriation Act |
-| Department of the Prime Minister and Cabinet | Staffing | Average staffing level | A$         1,154 | 2026-05 | budget paper |
+| Department of the Prime Minister and Cabinet | Staffing | Average staffing level | 1,154 staff | 2026-05 | budget paper |
 | Department of the Treasury | Annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$390.2m | 2026-06-30 | Appropriation Act |
-| Department of the Treasury | Staffing | Average staffing level | A$         1,648 | 2026-05 | budget paper |
+| Department of the Treasury | Staffing | Average staffing level | 1,648 staff | 2026-05 | budget paper |
 | Export Finance and Insurance Corporation (operating as Export Finance Australia) | Available funding | Critical Minerals Facility (NIA facility limit) | A$5.00bn | 2026-06-30 | agency report |
 | Export Finance and Insurance Corporation (operating as Export Finance Australia) | Available funding | Australian Infrastructure Financing Facility for the Pacific finance (NIA facility limit, Pacific only) | A$3.00bn | 2026-06-30 | agency report |
 | Export Finance and Insurance Corporation (operating as Export Finance Australia) | Available funding | Southeast Asia Investment Financing Facility (NIA facility limit) | A$2.00bn | 2026-06-30 | agency report |
-| Export Finance and Insurance Corporation (operating as Export Finance Australia) | Available funding | Defence Industry Growth Facility (formerly Defence Export Facility) (NIA facility limit) | A$3.00bn | 2026-06-30 | agency report |
+| Export Finance and Insurance Corporation (operating as Export Finance Australia) | Available funding | Defence Industry Growth Facility (formerly Defence Export Facility) (NIA facility limit) | US$3.00bn | 2026-06-30 | agency report |
 | Export Finance and Insurance Corporation (operating as Export Finance Australia) | Available funding | Fuel and Fertiliser Security Facility (Strategic Reserve, NIA facility limit) | A$7.50bn | 2026-06-30 | agency report |
 | Export Finance and Insurance Corporation (operating as Export Finance Australia) | Outstanding commitments | Commercial Account total exposure (loans, bonds and guarantees) | A$2.87bn | 2026-06-30 | agency report |
 | Export Finance and Insurance Corporation (operating as Export Finance Australia) | Outstanding commitments | National Interest Account total exposure | A$4.19bn | 2026-06-30 | agency report |
@@ -342,7 +342,7 @@ Full committee list with formal jurisdiction: Appendix E.
 
 ![Exhibit 10](figures/ex10_coverage.png)
 
-Source-checked means an AI agent fetched the cited primary source and it confirmed the recorded value; it is not researcher verification. The human verification queue holds 244 items, 46 of them priority 1, led by the records behind the exhibits above.
+Source-checked means an AI agent fetched the cited primary source and it confirmed the recorded value; it is not researcher verification. The human verification queue holds 254 items, 52 of them priority 1, led by the records behind the exhibits above.
 
 ---
 
@@ -721,7 +721,7 @@ Each line is a separate statutory amount; lines differ in measure, account and p
 | Clean Energy Finance Corporation (incl. Rewiring the Nation) | Budget estimate | A$4.33bn | 2026-27 |  | AU-SA-CEFC | CEFC Special Account row |
 | Clean Energy Finance Corporation (incl. Rewiring the Nation) | Forward estimate |  |  |  |  | Part 3 Table 3.8 |
 | Clean Energy Finance Corporation (incl. Rewiring the Nation) | Obligated | A$27.10bn |  |  |  | Driving Australia's decarbonisation journey |
-| Critical Minerals Production Tax Incentive | Budget estimate | A$             0 | 2025-26 | Future Made in Australia (Production Tax Credits and Other Measures) Act 2025 | AU-ATO-1.21 | ATO Table 2.1.1, Program 1.21 |
+| Critical Minerals Production Tax Incentive | Budget estimate | A$0 | 2025-26 | Future Made in Australia (Production Tax Credits and Other Measures) Act 2025 | AU-ATO-1.21 | ATO Table 2.1.1, Program 1.21 |
 | Critical Minerals Production Tax Incentive | Forward estimate | A$300.0m | 2027-28 | Future Made in Australia (Production Tax Credits and Other Measures) Act 2025 | AU-ATO-1.21 | ATO Table 2.1.1, Program 1.21 |
 | Critical Minerals Production Tax Incentive | Score estimate | A$7.00bn |  |  |  | Part 2, measure Future Made in Australia - Making Australia a Renewable Energy Superpower |
 | Critical Minerals Production Tax Incentive | Score estimate | A$11.9m |  |  |  | Appendix A, Future Made in Australia measure (Treasury/Industry portfolio) |
@@ -729,7 +729,7 @@ Each line is a separate statutory amount; lines differ in measure, account and p
 | Export Finance Australia National Interest Account (Critical Minerals Facility) | Loan authority | A$2.00bn |  |  |  | Release text |
 | Export Finance Australia National Interest Account (Critical Minerals Facility) | Loan authority | A$2.00bn |  |  |  | Release text |
 | Export Finance Australia National Interest Account (Critical Minerals Facility) | Loan authority | A$5.00bn |  |  |  | Appendix A, Investing in Australia’s Critical Minerals (final paragraphs) |
-| Hydrogen Production Tax Incentive | Budget estimate | A$             0 | 2025-26 | Future Made in Australia (Production Tax Credits and Other Measures) Act 2025 | AU-ATO-1.20 | ATO Table 2.1.1, Program 1.20 |
+| Hydrogen Production Tax Incentive | Budget estimate | A$0 | 2025-26 | Future Made in Australia (Production Tax Credits and Other Measures) Act 2025 | AU-ATO-1.20 | ATO Table 2.1.1, Program 1.20 |
 | Hydrogen Production Tax Incentive | Forward estimate | A$1.7m | 2027-28 | Future Made in Australia (Production Tax Credits and Other Measures) Act 2025 | AU-ATO-1.20 | ATO Table 2.1.1, Program 1.20 |
 | Hydrogen Production Tax Incentive | Score estimate | A$6.70bn |  |  |  | p. 68, hydrogen sub-bullet |
 | Hydrogen Production Tax Incentive | Score estimate | A$500.0m |  |  |  | p. 67 table, Australian Taxation Office row |

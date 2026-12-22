@@ -44,7 +44,7 @@ _No records._
 | Measure | Program or authority | Amount | As of | Basis | Source |
 |---|---|---|---|---|---|
 | annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$265.9m | 2026-06-30 | Appropriation Act | au_app_act_1_2026_27 |
-| staffing | Average staffing level | A$      1,154 | 2026-05 | budget paper | au_bp4_2026_27 |
+| staffing | Average staffing level | 1,154 staff | 2026-05 | budget paper | au_bp4_2026_27 |
 
 ## Sector coverage
 Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.

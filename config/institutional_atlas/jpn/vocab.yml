@@ -1,0 +1,435 @@
+# Japanese Industrial Policy Institutional Atlas: controlled vocabularies (country = jpn).
+#
+# Same engine and same descriptive rules as the US Atlas (config/institutional_atlas/vocab.yml). Only the
+# country-specific vocabularies differ: Japanese ministries, external agencies, incorporated administrative agencies
+# and statutory corporations; the National Diet instead of Congress; general account, special accounts, FILP and
+# multi-year funds instead of federal budget accounts; JPY amounts; Japanese source types.
+# None of these vocabularies scores, ranks or recommends.
+#
+# Reused taxonomies (never redefined here): IPS instruments (config/industrial_policy/instruments.csv), the six stages,
+# the 11 technologies and sectors (exact copies, enforced by a test), AIB chain nodes, Evidence Base ids,
+# programs = IPS policy_id (data/reference/industrial_policy/jpn/records.yml) plus Atlas-minted JPN- ids,
+# fiscal = NEIS Japan subsidy-value ledger (scripts/52 --country jpn, data/processed/jpn_subsidies),
+# accounts = JP-GA-* general account items, JP-SA-* special accounts, JP-FILP-* FILP lines, JP-FUND-* multi-year funds,
+# committees = jp_<hr|hc>_<slug>, arrangements = ids shared with the US and Australian Atlases where the same arrangement exists.
+
+schema_version: "0.1.0"
+as_of: "2026-12-21"
+baseline_congress: 222        # field name kept from the US schema: here the National Diet session number (set from research)
+
+country:
+  iso3: JPN
+  name: Japan
+  atlas_title: Japanese Industrial Policy Institutional Atlas
+  government_label: national government
+  government_adjective: Japanese government
+  geography_default: Japan (national)
+  currency: JPY
+  currency_symbol: "¥"
+  legislature: National Diet
+  session_label: Diet session
+  tab_label: Diet
+  review_legal_question: "Check citation, amendments, legal status, decision maker and limits against the current text on e-Gov Laws (and the official translation where used)."
+  review_committee_question: "Confirm against the House of Representatives Rules art. 92, House of Councillors Rules art. 74 and actual referral practice."
+  chambers: [House of Representatives, House of Councillors]
+  appropriations_label: General account, special accounts and FILP
+  appropriations_committee_label: Budget Committee (each House)
+  fiscal_year_label: fiscal year (1 April to 31 March)
+  ips_set: jpn
+  fiscal_source: jpn_subsidy_ledger
+  ips_source_id: neis_ips_jpn
+  fiscal_source_id: neis_jpn_subsidy_ledger
+  fiscal_label: NEIS Japan subsidy ledger
+  handbook_eyebrow: "Japanese Industrial Policy Institutional Atlas | Companion to Handbook Part III"
+  handbook_first_chapter: 1
+  handbook:
+    title: "# Japan: institutions, authorities and Diet jurisdictions (draft v0.1, companion to the US Industrial Policy Handbook 2027 Part III)\n"
+    evidence_intro: "The Atlas links %d Evidence Base records to %d programs and institutions. Many linked findings are cross-country or concern comparable instruments outside Japan; they are labelled where quoted. Board of Audit reports and administrative project reviews are not yet in the Evidence Base; candidate material is listed in the review notes for extraction. Audits document what happened and whether procedures were followed; they are not causal estimates of effectiveness and do not show that another institutional design would have performed better.\n"
+    landscape: "The Atlas records %d national institutions and offices across eight functions and general categories of prefectural and municipal institutions. %d are recorded as operating after a reorganisation or renaming, or as terminated, among them %s.\n"
+    finance_intro: "Statutory ceilings, available funding, outstanding commitments and historical deployment are different measures. They are reported side by side and never added. Loan principal, equity and guarantees are exposure, not spending; the policy cost reported for fiscal investment and loans is the budget-relevant cost. Multi-year funds held by agencies are recorded at the year their money was appropriated, not again when it is spent.\n"
+    fig4: "Japanese government financial commitments by institution, award years 2022-2025 (NEIS Japan subsidy ledger)"
+    congress_intro: "The Diet layer is a baseline for Diet session %d. Each House has standing committees whose jurisdiction is set by the Diet Act (art. 41) and the House Rules (House of Representatives Rules art. 92, House of Councillors Rules art. 74), largely following ministries. Bills are referred to a committee by the Speaker or President of the House; referral does not establish exclusive jurisdiction. The Budget Committee of each House examines the whole budget, including supplementary budgets and special accounts; settlements are examined by the audit and oversight committees. The layers recorded are formal jurisdiction under the House Rules, budget examination, audit and oversight, and actual bill referrals and votes.\n"
+    congress_contested: "- Open readings (for example how programs funded from multi-year funds at NEDO and JOGMEC relate to the year of appropriation, and which Act each Cabinet-decided strategy rests on) are recorded with the readings found and flagged for review.\n"
+    benchmark_intro: "Statutory amounts, budget lines and announced envelopes are listed line by line in Appendix F, because lines for one program differ in measure, year and instrument and cannot be summed. Commitments, loan principal and equity are sums of award years 2022-2025 from the NEIS Japan subsidy ledger, which records grants at award value and loans and equity at face value. Blank means not recorded, not zero. Columns are different measures and are not added.\n\n"
+  l10n_ui:   # explorer wording (text-node replacements in the browser); longest first
+    - {from: "US Industrial Policy Institutional Atlas", to: "Japanese Industrial Policy Institutional Atlas"}
+    - {from: "The Atlas links federal institutions, the statutes that empower them, the programs they run, the money behind those programs and the congressional committees that oversee them", to: "The Atlas links Japanese government institutions, the Acts that empower them, the programs they run, the money behind those programs and the Diet committees that examine them"}
+    - {from: "Institutions, Authorities, Programs and Congress list", to: "Institutions, Authorities, Programs and Diet list"}
+    - {from: "Federal departments, offices, independent agencies, government corporations, legislative-branch agencies and general categories of state institutions.", to: "Cabinet bodies, ministries, external agencies, incorporated administrative agencies, policy finance institutions, regulators, audit bodies and general categories of prefectural and municipal institutions."}
+    - {from: "permit federal industrial policy action", to: "permit Japanese government industrial policy action"}
+    - {from: "Formal jurisdiction from House Rule X and Senate Rule XXV, with the statutory authorities each committee oversees.", to: "Jurisdiction from the Diet Act (art. 41) and the House of Representatives and House of Councillors Rules, with the authorities linked to each committee."}
+    - {from: "Congressional committees", to: "Diet committees"}
+    - {from: "Congressional jurisdiction", to: "Diet committees"}
+    - {from: "United States Code citation", to: "Legal citation"}
+    - {from: "Legislative branch agency", to: "Diet body"}
+    - {from: "Federal regional commission", to: "Regional body"}
+    - {from: "State institutions (general category)", to: "Prefectural and municipal institutions (general category)"}
+    - {from: "Federal and state", to: "National and prefectural"}
+    - {from: "the federal spending tracker program map", to: "the NEIS subsidy ledger"}
+    - {from: "Obligated (spending data)", to: "Committed (subsidy ledger)"}
+    - {from: "Outlaid (spending data)", to: "Paid (subsidy ledger)"}
+    - {from: "Which federal institutions", to: "Which Japanese government institutions"}
+    - {from: "Which congressional committees", to: "Which Diet committees"}
+  l10n:   # ordered literal replacements applied to generated text (charts, profiles, chapters); longest first
+    - {from: "NEIS US Industrial Policy Institutional Atlas v0.2", to: "NEIS Japanese Industrial Policy Institutional Atlas v0.1"}
+    - {from: "**How to read Part III.**", to: "**How to read these chapters.**"}
+    - {from: "`scripts/73_atlas_handbook_exhibits.R`", to: "`scripts/73_atlas_handbook_exhibits.R --country jpn`"}
+    - {from: "what Congress has authorized and appropriated", to: "what the Diet has legislated and budgeted"}
+    - {from: "committee and subcommittee records for the", to: "Diet committee records for the"}
+    - {from: "appropriations accounts and", to: "budget accounts (general account, special accounts, FILP and funds) and"}
+    - {from: "US institutions, mandates and authorities", to: "Japanese institutions, mandates and authorities"}
+    - {from: "Themes with no linked US finding", to: "Themes with no linked finding"}
+    - {from: "US industrial policy institutional architecture", to: "Japanese industrial policy institutional architecture"}
+    - {from: "Federal industrial policy instruments", to: "Japanese government industrial policy instruments"}
+    - {from: "Federal institutions in the Atlas", to: "National institutions in the Atlas"}
+    - {from: "restructured covers 2025-26 renamings and reorganisations", to: "restructured covers machinery-of-government changes and renamings"}
+    - {from: "Federal financial resources by institution, FY2022-FY2025", to: "Japanese government financial commitments by institution, award years 2022-2025"}
+    - {from: "NEIS federal spending tracker attributed to Atlas programs", to: "NEIS Japan subsidy ledger awards attributed to Atlas programs"}
+    - {from: "US$ billion (nominal, sum FY2022-FY2025)", to: "¥ billion (nominal, sum of award years 2022-2025)"}
+    - {from: "Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.", to: "Note: Loan principal and equity are face value committed (exposure), not spending. Grants and funding agreements are commitments at award value."}
+    - {from: "Obligations (spending)", to: "Grant commitments (spending)"}
+    - {from: "Loan principal (exposure, not spending)", to: "Loan principal (exposure)"}
+    - {from: "Equity (exposure, not spending)", to: "Equity (exposure)"}
+    - {from: "\nFY2025 amounts attributed by the NEIS federal spending tracker", to: "\nAward-year 2025 amounts attributed by the NEIS Japan subsidy ledger"}
+    - {from: "observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls)", to: "observed use is limited to awards in the NEIS Japan subsidy ledger that carry an IPS policy id (METI certifications, NEDO, JOGMEC, JBIC and NEXI commitments) and to awards the research batches documented"}
+    - {from: "Award data, announcements, spending tracker", to: "Award data, announcements, subsidy ledger"}
+    - {from: "award data, announcements, spending tracker", to: "award data, announcements, subsidy ledger"}
+    - {from: "H = House, S = Senate, J = Joint", to: "HR = House of Representatives, HC = House of Councillors"}
+    - {from: "Congressional jurisdictions by policy instrument", to: "Diet committees by policy instrument"}
+    - {from: "Congressional jurisdictions by sector", to: "Diet committees by sector"}
+    - {from: "Congressional jurisdictions", to: "Diet committees, legislation and budgets"}
+    - {from: "each committee's jurisdiction (formal rule, interpretation or inferred", to: "each committee's jurisdiction under the House Rules (formal rule, interpretation or inferred"}
+    - {from: "for congressional review", to: "for Diet review"}
+    - {from: "## Congressional committee jurisdictions", to: "## Diet committees"}
+    - {from: "## Congressional jurisdiction", to: "## Diet committees"}
+    - {from: "Authorization, appropriation, obligation and outlay for benchmark programs", to: "Legislation, appropriation, commitment and payment for benchmark programs"}
+    - {from: "| Obligated | Outlaid |", to: "| Committed | Paid |"}
+    - {from: "Appendix E. Committees and formal jurisdiction", to: "Appendix E. Diet committees and jurisdiction"}
+    - {from: "State programs are recorded at a general level only.", to: "Prefectural and municipal programs are recorded at a general level only."}
+    - {from: "Federal programs", to: "national programs"}
+    - {from: "federal programs", to: "national programs"}
+    - {from: "federal institutions", to: "national institutions"}
+    - {from: "Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program)", to: "Descriptive ratio of ledger payments (award years 2018-2026, ledger awards linked to the program)"}
+    - {from: "Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions.", to: "Ledger attribution, award years 2018-2026: commitments (`obligated`), loan principal and equity at face value, and paid production or underwriting payments (`outlaid`); cell shares rest on the ledger's classification rules."}
+    - {from: "Program-level tracker total", to: "Program-level ledger total"}
+    - {from: "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal)", to: "Ledger commitments for award years 2018-2026 (obligated), or loan and equity face value"}
+    - {from: "spending tracker", to: "subsidy ledger"}
+    - {from: "tracker", to: "ledger"}
+    - {from: "outputs/institutional_atlas/", to: "outputs/institutional_atlas/jpn/"}
+    - {from: "th Congress", to: "th Diet session"}
+    - {from: "st Congress", to: "st Diet session"}
+    - {from: "nd Congress", to: "nd Diet session"}
+    - {from: "rd Congress", to: "rd Diet session"}
+    - {from: "222 Congress)", to: "222nd Diet session)"}
+    - {from: "Congressional", to: "Diet"}
+    - {from: "congressional", to: "Diet"}
+  benchmarks:
+    - {benchmark: GX Promotion Act (Climate Transition Bonds and GX investment support), authority_id: jp_gx_promotion_act_2023, program_id: JPN-GX-BONDS}
+    - {benchmark: Economic Security Promotion Act supply assurance (batteries), authority_id: jp_espa_2022, program_id: JPN-ECONSEC-BATTERY}
+    - {benchmark: Hydrogen Society Promotion Act price-gap support, authority_id: jp_hydrogen_society_act_2024, program_id: JPN-H2-CFD}
+    - {benchmark: Strategic sectors domestic production tax credit, authority_id: jp_stma_strategic_production_credit, program_id: JPN-STRATEGIC-PRODUCTION-TAX}
+    - {benchmark: Green Innovation Fund (NEDO), authority_id: jp_nedo_act_2002, program_id: JPN-GI-HYDROGEN}
+    - {benchmark: JOGMEC risk money for critical minerals, authority_id: jp_jogmec_act_2002, program_id: JPN-JOGMEC-MINERALS}
+    - {benchmark: JBIC and NEXI export and overseas investment finance, authority_id: jp_jbic_act_2011, program_id: JPN-JBIC-NEXI-ENERGY-EXPORTS}
+    - {benchmark: Long-Term Decarbonisation Power Source Auction, authority_id: jp_electricity_business_act_1964, program_id: JPN-LTDA}
+    - {benchmark: Feed-in tariff and feed-in premium, authority_id: jp_re_special_measures_act_2011, program_id: JPN-FIT-FIP}
+    - {benchmark: Foreign investment screening (FEFTA), authority_id: jp_fefta_1949, program_id: JPN-FEFTA-INWARD-SCREENING}
+
+# ---------------------------------------------------------------------------------------------
+# Provenance (every material record and relationship)
+# ---------------------------------------------------------------------------------------------
+verification_statuses:
+  # ordered from weakest to strongest. Only a named person may set researcher_verified.
+  - ai_extracted        # drafted by an AI agent from knowledge or secondary text; not checked against a primary source
+  - source_checked      # an agent fetched the cited primary/official source and confirmed the field values
+  - researcher_verified # a named NEIS researcher confirmed it (verified_by required)
+conflict_flag_values: [none, conflict_flagged]  # sources disagree; both values kept, see review_queue
+
+source_types:
+  - statute             # Act as in force (e-Gov Laws, laws.e-gov.go.jp; official English translation where it exists)
+  - regulation          # Cabinet Order, ministerial ordinance, public notice, basic policy made under an Act
+  - executive_action    # Cabinet decision, PM or ministerial decision, council decision (GX Implementation Council etc.)
+  - congressional_rule  # (Diet) Diet Act, House of Representatives Rules, House of Councillors Rules, committee jurisdiction
+  - congressional_record # (Diet) bill progress pages (shugiin.go.jp, sangiin.go.jp), committee minutes, Diet Library research
+  - budget_document     # MOF budget documents, budget explanations, special account and FILP plans, supplementary budgets
+  - fiscal_data         # administrative project review sheets (RS system), settlement documents, tax expenditure reports
+  - agency_document     # ministry or agency website, guidelines, public-offering results, annual report narrative
+  - audit_evaluation    # Board of Audit, Administrative Evaluation Bureau, Diet Library research (analysis, not authority)
+  - reference_manual    # organisation charts, government directories
+  - secondary           # press, think tank; allowed only for status leads, never as sole source of a legal fact
+  - repository          # an existing NEIS dataset in this repository
+
+# ---------------------------------------------------------------------------------------------
+# Institutions
+# ---------------------------------------------------------------------------------------------
+institution_types:
+  - executive_office_component     # Cabinet, Cabinet Secretariat, Cabinet Office councils and headquarters (GX Implementation Council, CEFP, CSTI)
+  - executive_department           # ministry (府省): METI, MOF, MOE, MLIT, MOFA, MEXT, MOD ...
+  - sub_agency_office              # external bureau or agency (外局: ANRE, SME Agency) or bureau inside a ministry
+  - independent_agency             # other national administrative organ (e.g. National Tax Agency is an external agency: use sub_agency_office)
+  - government_corporation         # incorporated administrative agency (独立行政法人: NEDO, JOGMEC, AIST, JETRO, JICA, JAEA) or special company (JBIC, NEXI, DBJ, JFC, JIC)
+  - commonwealth_company           # (not used for Japan)
+  - independent_regulatory_commission # Article 3 commission or independent council (Nuclear Regulation Authority, JFTC, Electricity and Gas Market Surveillance Commission)
+  - statutory_office_holder        # (rarely used)
+  - federal_laboratory_system      # national research institutes recorded as a system
+  - interagency_body               # interministerial bodies and authorized corporations with coordinating roles (OCCTO, GX Promotion Organization when recorded as such)
+  - intergovernmental_body         # national-local bodies
+  - legislative_branch_agency      # Diet bodies (National Diet Library research)
+  - inspector_general              # Board of Audit, Administrative Evaluation Bureau
+  - subnational_category           # generic categories of prefectural and municipal institutions
+
+functional_groups:                 # the brief's eight groupings, used for display only
+  - executive_coordination
+  - industrial_energy_policy
+  - economic_national_security
+  - trade
+  - public_finance
+  - infrastructure_regulation_deployment
+  - innovation_workforce_regional
+  - evaluation_oversight
+  - subnational
+
+operational_statuses:
+  - active
+  - active_restructured   # operating under a machinery-of-government change, renaming or reduced remit (state the change)
+  - suspended
+  - terminated
+  - proposed              # created by pending legislation or announced but not yet established
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Statutory authorities
+# ---------------------------------------------------------------------------------------------
+authority_types:
+  - organic_mandate          # establishes or empowers an institution (enabling Act)
+  - tax_provision            # tax offset, concession or exemption (ITAA 1997, FBTAA 1986 ...)
+  - credit_authority         # loan / guarantee / insurance authority
+  - equity_authority
+  - grant_authority          # grant power (incl. FF(SP) Regulations Schedule 1AB items, IR&D Act instruments)
+  - procurement_authority    # purchase, offtake, underwriting, contracting authority
+  - priorities_allocations   # directions or reserve powers over supply (e.g. fuel security, gas export controls)
+  - stockpile_authority
+  - trade_authority          # tariffs, anti-dumping and countervailing duties, tariff concessions
+  - export_control_authority
+  - investment_screening_authority
+  - domestic_preference      # procurement rules, local-content conditions (e.g. offshore wind domestic procurement criteria)
+  - regulatory_authority     # market rules, emissions schemes, standards, approvals and licensing
+  - coordination_authority   # councils, intergovernmental agreements, strategy and statement requirements
+  - appropriation_authority  # a provision that itself appropriates money (special appropriation)
+  - research_authority       # R&D, demonstration, testbed authority
+
+legal_statuses:
+  - in_force
+  - in_force_amended         # in force as amended (list the amendments)
+  - in_force_phasing_out     # in force, but the law sets a termination / phase-down date that has not passed
+  - expired                  # sunset passed (may still administer legacy commitments)
+  - repealed
+  - terminated
+  - enjoined_or_litigated    # in force on paper but subject to a court decision or disallowance affecting use
+  - proposed                 # bill, exposure draft or announcement only; never treat as authority
+  - unknown
+
+authority_institution_relations:
+  - decision_maker           # official named in the Act (the Minister, the Board, the Commissioner)
+  - delegated_implementer    # receives the power by delegation or Administrative Arrangements Order (cite)
+  - administrator
+  - regulator
+  - consulted_party
+  - reviewer                 # e.g. FIRB advising the Treasurer, Anti-Dumping Review Panel
+  - oversight_body
+
+# ---------------------------------------------------------------------------------------------
+# Programs
+# ---------------------------------------------------------------------------------------------
+program_origins:
+  - ips_record               # one IPS record = one program
+  - ips_package              # program assembled from several IPS records; slices kept in ips_policy_ids
+  - atlas                    # program not (yet) in IPS; minted by the Atlas with the same AUS- id style
+
+jurisdiction_levels: [federal, federal_state, state, regional, local]   # 'federal' = national government; 'state' = prefecture
+
+implementation_statuses:
+  - active
+  - active_legacy_only
+  - closed_to_new_awards
+  - funding_exhausted
+  - suspended
+  - terminated
+  - expired
+  - authorized_not_funded    # legislated, no appropriation or funding made available
+  - funded_not_launched      # funded or legislated to start on a future date; no awards or claims yet
+  - proposed                 # announced or in a bill only
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Financial form: what the government actually provides. Kept apart from the IPS instrument (what the
+# policy does economically). A program can have several.
+financial_forms:
+  - grant                    # grant / cooperative agreement / cost-share
+  - tax_credit               # tax expenditure (credit), incl. elective pay / transferability
+  - tax_other                # deduction, exclusion, depreciation, exemption
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  - equity                   # equity, warrants, convertible instruments
+  - procurement              # government purchase, contract, offtake, price floor contract
+  - stockpile_purchase
+  - capacity_contract        # e.g. DOE capacity contracts (TFP)
+  - technical_assistance
+  - regulatory               # rule, standard, permit, licence, market design
+  - trade_measure            # tariff, quota, remedy, import ban
+  - export_control
+  - investment_screening
+  - domestic_preference
+  - coordination             # strategy, council, convening, information
+  - none                     # e.g. a determination with no funds attached
+
+# Fiscal measure types. NEVER add across types.
+fiscal_measures:
+  - authorized               # a statutory or Cabinet-decided ceiling that is not itself an appropriation (e.g. bond issuance ceilings, FILP plan limits, guarantee ceilings)
+  - appropriated             # amount appropriated by an Appropriation Act or credited under a special appropriation / special account
+  - budget_estimate          # (Japan) budget figure for a year whose budget is enacted only in part, or an estimate shown in budget explanations
+  - forward_estimate         # Budget / MYEFO forward-estimate year or announced measure: not appropriated, never summed with appropriated
+  - rescinded
+  - obligated                # committed: contracts, grant agreements or funding agreements executed
+  - outlaid                  # paid / expensed (annual report, financial statements)
+  - tax_expenditure_revenue_loss
+  - tax_expenditure_outlays  # (rarely used for Japan)
+  - score_estimate           # cost estimate at announcement (tax reform outline, budget request)
+  - loan_authority           # loan or guarantee commitment authority (principal ceiling)
+  - loan_principal           # face value committed/closed (exposure, not spending)
+  - loan_subsidy_cost        # policy cost (財政投融資の政策コスト) or concessional cost reported for the lending
+  - guarantee_exposure
+  - equity_exposure
+
+funding_types:
+  - annual_appropriation     # general account, initial budget
+  - supplementary_budget     # general account or special account, supplementary budget (補正予算)
+  - special_account          # special account (e.g. Energy Measures Special Account, incl. the GX / energy transition account)
+  - special_appropriation    # (not used for Japan)
+  - filp                     # Fiscal Investment and Loan Program (FILP agency bonds, fiscal loans, industrial investment)
+  - multi_year_fund          # fund established at an agency (基金: NEDO Green Innovation Fund, ESPA funds) from earlier appropriations
+  - own_source               # statutory corporation lending or investing from its own balance sheet
+  - national_interest_account # (not used for Japan)
+  - tax_expenditure
+  - levy_funded              # surcharge or levy collected under an Act (FIT/FIP surcharge, reprocessing contributions)
+  - mixed
+  - none
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Institution x program roles (the brief's minimum list). Several roles != duplication.
+# ---------------------------------------------------------------------------------------------
+roles:
+  authorizer:     "The Diet enacting the program's Act; recorded against the standing committee that examined the bill"
+  appropriator:   "The Diet providing the money (budget, supplementary budget, special account budget); recorded against the Budget Committee of each House"
+  policymaker:    "Sets program policy, rules, program guidelines or legislative instruments (e.g. the responsible Minister's department)"
+  administrator:  "Runs day-to-day operation (applications, registrations, certificates, claims processing)"
+  allocator:      "Selects recipients or allocates a capped amount (e.g. NEDO or JOGMEC public offerings, LTDA auctions)"
+  financier:      "Provides or commits the money / credit / equity (incl. statutory corporations lending or investing from their own balance sheet)"
+  purchaser:      "Buys goods or services, holds offtake, underwriting or stockpile contracts"
+  regulator:      "Issues or enforces binding rules that define program eligibility or market conditions"
+  coordinator:    "Coordinates across agencies or governments (Cabinet councils and headquarters, interministerial bodies)"
+  evaluator:      "Produces performance or program evaluation (administrative project review, Administrative Evaluation Bureau, Board of Audit when evaluating)"
+  oversight_body: "Audits or oversees (Board of Audit, Diet committees in audit or oversight role)"
+
+# ---------------------------------------------------------------------------------------------
+# Sector / supply-chain coverage
+# ---------------------------------------------------------------------------------------------
+coverage_types:
+  explicit_sector:       "Statute/rules name the technology or sector"
+  explicit_node:         "Statute/rules name a supply-chain stage or component (e.g. electrode active materials)"
+  multi_sector:          "Eligibility lists several named sectors"
+  horizontal:            "Eligibility is economy-wide or sector-neutral; sector cells shown only where eligible"
+  indirect_enabling:     "Supports an enabling input (workforce, infrastructure, R&D) used by the sector"
+  regulatory:            "Binding rule that covers the sector (no funds)"
+coverage_bases:
+  # v0.2: five independently sourced bases. Only these count as Atlas coverage.
+  formal_eligibility:    "Statute, regulations or solicitations make the sector or node eligible. Never evidence of use."
+  explicit_targeting:    "Statute, rules or program documents name the sector or node as a purpose or priority"
+  observed_use:          "Documented awards, obligations, loans or claims in the sector (award data, agency announcements, NEIS subsidy ledger)"
+  indirect_enabling:     "Supports an input the sector depends on (workforce, infrastructure, R&D, permitting) without targeting it"
+  potential_applicability: "Broadly available instrument that could apply on its terms; no targeting and no documented use"
+  # Legacy / comparison values (not coverage):
+  stated_targeting:      "v0.1 name for explicit_targeting (kept so old rows validate; migrated in v0.2)"
+  ips_mapping:           "Imported from the IPS record mapping; analyst judgement, kept for comparison only, not independently verified"
+ips_review_verdicts:     # outcome of comparing an IPS mapping with independently sourced evidence
+  - confirmed            # an independent basis supports the same tech x stage
+  - reclassified         # supported, but as indirect_enabling / potential_applicability rather than direct coverage
+  - too_broad            # IPS maps more cells than the evidence supports
+  - outdated             # was supported, no longer (terminated, expired, restricted)
+  - unsupported          # no evidence found for the cell
+  - not_reviewed
+snapshot_changes: [new, expanded, unchanged, restricted, suspended, discontinued, not_yet_in_force, not_applicable, unknown]
+snapshot_dates: ["2021-01-01", "2024-01-01", "2026-12-21"]
+financial_position_measures:   # institution resources; never add across measures
+  - statutory_ceiling          # exposure / lending / commitment ceiling set in statute
+  - available_funding          # appropriated or credit-subsidy budget authority available for new commitments
+  - outstanding_commitments    # portfolio exposure: loans, guarantees, insurance, equity outstanding
+  - remaining_authority        # unused commitment authority
+  - historical_deployment      # cumulative commitments or disbursements over a stated period
+  - annual_appropriation
+  - credit_subsidy_available
+  - staffing
+  - budget_request             # President's budget request or legislative proposal: not enacted, never an appropriation or ceiling
+# ---------------------------------------------------------------------------------------------
+# National Diet (field names kept from the US schema: congress = Diet session number, chamber = House of Representatives / House of Councillors)
+# ---------------------------------------------------------------------------------------------
+committee_kinds: [authorizing, appropriations, appropriations_subcommittee, budget, tax, oversight, joint, select, subcommittee,
+                  standing_committee, special_committee, research_committee]
+# standing_committee: Diet Act art. 41 standing committees; jurisdiction in House of Representatives Rules art. 92 and House of
+#   Councillors Rules art. 74. The Budget Committee of each House examines the whole budget: program_appropriations.house_subcommittee_id
+#   = jp_hr_budget and senate_subcommittee_id = jp_hc_budget. Settlement and audit: jp_hr_audit_oversight, jp_hc_audit, jp_hc_oversight.
+# special_committee: set up by a House for a session; research_committee: House of Councillors research committees.
+jurisdiction_bases:
+  formal_rule:         "Diet Act art. 41 and the House Rules article listing the committee's jurisdiction (cite)"
+  rule_interpretation: "Practice or committee resolution establishing a special committee's remit (cite)"
+  referral:            "Bill was referred to the committee (bill progress page). Not exclusive jurisdiction."
+  reported_or_markup:  "Committee deliberated, voted on or reported the bill"
+  appropriations_allocation: "The budget item is examined by the Budget Committee (all budget items) or the settlement by the audit committees"
+  inferred:            "AI inference from rule text; needs review (always in review_queue)"
+legislative_statuses: [enacted, signed_awaiting_public_law, passed_both_chambers, budget_approved, passed_one_chamber, reported, introduced, vetoed, failed, proposed_draft, lapsed]
+# enacted = promulgated Act (public_law holds "Act No. 32 of 2023"); passed_both_chambers = passed, awaiting promulgation; budget_approved = budget approved by the Diet (in force; a budget is not an Act);
+# lapsed = 審議未了 (not carried over); failed = rejected or withdrawn; proposed_draft = outline or Cabinet decision only.
+provision_effects: [establishes, amends, extends, appropriates, rescinds, repeals, terminates, phases_out, conditions, directs_study, proposed_amendment]
+
+# ---------------------------------------------------------------------------------------------
+# Evidence (Industrial Policy Evidence Base)
+# ---------------------------------------------------------------------------------------------
+evidence_classes:
+  statutory_fact:          "From statute or regulation"
+  administrative_record:   "Agency records, award data, fiscal data"
+  descriptive_audit:       "Board of Audit / Administrative Evaluation Bureau / Diet Library descriptive or audit evidence (not causal)"
+  causal_research:         "Research design that supports a causal claim"
+  modelled_result:         "Model or simulation output"
+  qualitative_institutional: "Case study, interviews, institutional analysis"
+evidence_themes:
+  - administrative_capacity
+  - staffing
+  - program_implementation
+  - disbursement_delivery
+  - public_finance_performance
+  - monitoring_evaluation
+  - interagency_coordination
+  - procurement
+  - conditionality_enforcement
+  - political_durability
+  - institutional_capture
+  - international_cooperation
+
+# ---------------------------------------------------------------------------------------------
+# International functions (section 7 of the brief)
+# ---------------------------------------------------------------------------------------------
+international_functions:
+  - export_finance
+  - development_finance
+  - international_procurement
+  - trade_negotiation
+  - export_controls
+  - technology_partnership
+  - research_collaboration
+  - critical_minerals_agreement
+  - investment_screening
+  - trusted_sourcing
+  - standards_cooperation
+geographic_scopes: [domestic_only, domestic_and_foreign, foreign_only, unknown]

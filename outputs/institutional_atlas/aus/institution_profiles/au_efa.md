@@ -64,7 +64,7 @@ _No records._
 | available funding | Critical Minerals Facility (NIA facility limit) | A$5.00bn | 2026-06-30 | agency report | au_efa_ar_2025_26 |
 | available funding | Australian Infrastructure Financing Facility for the Pacific finance (NIA facility limit, Pacific only) | A$3.00bn | 2026-06-30 | agency report | au_efa_ar_2025_26 |
 | available funding | Southeast Asia Investment Financing Facility (NIA facility limit) | A$2.00bn | 2026-06-30 | agency report | au_efa_ar_2025_26 |
-| available funding | Defence Industry Growth Facility (formerly Defence Export Facility) (NIA facility limit) | A$3.00bn | 2026-06-30 | agency report | au_efa_ar_2025_26 |
+| available funding | Defence Industry Growth Facility (formerly Defence Export Facility) (NIA facility limit) | US$3.00bn | 2026-06-30 | agency report | au_efa_ar_2025_26 |
 | available funding | Fuel and Fertiliser Security Facility (Strategic Reserve, NIA facility limit) | A$7.50bn | 2026-06-30 | agency report | au_efa_ar_2025_26 |
 
 ## Sector coverage

@@ -166,7 +166,12 @@ ia_chart_authorities <- function(comp, views, as_of, family = "") {
   w$basis <- factor(w$basis, levels = c("statutory_permission", "program_use", "program_use+statutory_permission"),
                     labels = c("Permitted by statute", "Used by a program (not listed as permitted)", "Permitted and used"))
   A <- comp$registries$authorities
-  w$auth <- paste0(w$authority_id, " [", A$legal_status[match(w$authority_id, A$authority_id)], "]")
+  k <- match(w$authority_id, A$authority_id)
+  w$auth <- if (is.null(comp$vocab[["country"]])) paste0(w$authority_id, " [", A$legal_status[k], "]") else {
+    ttl <- ifelse(is.na(A$title[k]), w$authority_id, A$title[k])   # country Atlases: Act titles, not ids
+    ttl <- ifelse(nchar(ttl) > 62, paste0(substr(ttl, 1, 60), "\u2026"), ttl)
+    paste0(ttl, " [", gsub("_", " ", A$legal_status[k]), "]")
+  }
   w$instrument <- ia_instr_label(comp, w$instrument_id)
   w$auth <- factor(w$auth, levels = rev(sort(unique(w$auth))))
   p <- ggplot2::ggplot(w, ggplot2::aes(instrument, auth, fill = basis)) +
@@ -275,6 +280,8 @@ ia_committee_labels <- function(comp, ids) {
   nm <- ifelse(!is.na(par) & !is.na(pn), paste0(pn, ": ", sub("^Subcommittee on ", "", nm)), nm)
   ch <- C$chamber[match(ids, C$committee_id)]
   letter <- ifelse(is.na(ch), toupper(substr(ids, 1, 1)), toupper(substr(ch, 1, 1)))   # House / Senate / Joint
+  if (any(C$chamber %in% "House of Councillors"))   # Japan: both Houses start with "H"
+    letter <- ifelse(ch %in% "House of Councillors", "HC", ifelse(ch %in% "House of Representatives", "HR", letter))
   paste0(ifelse(is.na(nm), ids, nm), " (", letter, ")")
 }
 

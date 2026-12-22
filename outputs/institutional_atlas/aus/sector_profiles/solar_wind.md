@@ -101,8 +101,8 @@ Ledger attribution, award years 2018-2026: commitments (`obligated`), loan princ
 | AUS-ARENA-RDD | Wind | Deployment | obligated | A$9.2m |
 | AUS-CEFC | Solar | Components | equity_exposure | A$7.0m |
 | AUS-CRITICAL-MINERALS-GRANTS | Solar | Refining | obligated | A$1.3m |
-| AUS-ARENA-RDD | Solar | Assembly | obligated | A$    865,750 |
-| AUS-ARENA-RDD | Solar | Components | obligated | A$    865,750 |
+| AUS-ARENA-RDD | Solar | Assembly | obligated | A$865,750 |
+| AUS-ARENA-RDD | Solar | Components | obligated | A$865,750 |
 
 ## Parliamentary committees
 Committees with jurisdiction over the authorities behind the sector's programs (basis: formal rule, rule interpretation, or inferred - inferred rows are in the review queue).

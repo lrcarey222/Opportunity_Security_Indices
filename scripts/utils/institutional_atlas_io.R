@@ -150,7 +150,11 @@ ia_read_inputs <- function(repo_root) {
       bill_committees = opt(file.path(p$sources, "congress", "bill_committees.csv")),
       committees_api = opt(file.path(p$sources, "congress", "committees_api.csv"))
     ),
-    ledger = if (!p$is_us && file.exists(p$ledger)) ia_read_csv(p$ledger) else NULL,
+    ledger = if (!p$is_us && file.exists(p$ledger)) {
+      lg <- ia_read_csv(p$ledger)
+      attr(lg, "overrides") <- opt(file.path(p$data, "ledger_overrides.csv"))
+      lg
+    } else NULL,
     fedspend = if (!p$is_us) list() else list(
       program_map = ia_read_csv(file.path(p$fs_config, "program_map.csv")),
       provisions = ia_read_csv(file.path(p$fs_config, "legislation_provisions.csv")),
