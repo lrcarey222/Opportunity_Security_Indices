@@ -34,6 +34,7 @@ psk <- as.numeric(opt("programme-scale", "1"))   # multiplies every option size 
 stopifnot(dy %in% c("1", "3"), pipe %in% c("central", "slip"))
 cfg_dir <- file.path(repo_root, "config", "portfolio")
 bc <- yaml::read_yaml(file.path(cfg_dir, "pilot_us", "battery_chain.yml"))
+bc_ref <- bc   # the configured world (no overrides, no duties): what the plant pipeline already reflects
 if (nzchar(ovr)) { ov <- yaml::read_yaml(ovr); for (pth in names(ov)) bc <- pm_set_path(bc, pth, ov[[pth]]) }
 if (nzchar(tcase)) {
   cs <- bc$trade$sensitivity$cases[[tcase]]; if (is.null(cs)) stop("unknown --trade-case: ", tcase)
@@ -76,7 +77,6 @@ if (nzchar(trade)) {
     bc$segments[[s]]$gwh[[yr]][[case]] <- trade_tab$gwh_after[q]
   }
   plant_stage <- c(lithium_us = "lithium", pcam_us = "pcam", cathode_us = "cam_nmc", cathode_lfp_us = "cam_lfp", cells_lfp_us = "cells_lfp", cells_nmc_us = "cells_nmc")
-  plants_base <- bc$plants   # untariffed plant set, for the market response below
   for (pn in intersect(names(plant_stage), names(bc$plants))) {
     s <- plant_stage[[pn]]; k <- if (grepl("^cells", s)) 1e6 else 1   # $/kWh -> $/GWh
     bc$plants[[pn]]$price_social <- bc$plants[[pn]]$price            # a duty is a transfer: social value stays at the untariffed price
@@ -150,14 +150,22 @@ if (!links_on) links <- links[0, ]
 
 # --- programmes ---------------------------------------------------------------------------------------------------------
 rows <- list(); au <- bc$authority
-ctx_for <- function(pl, capid, unit_div) list(market = pl$price, social = pl$price_social %||% pl$price, competitive_margin = bc$competitiveness$margin, resp = bc$response, learning = bc$learning, credit_rate = bc$credit_rate,
+ctx_for <- function(pl, capid, unit_div, bc = get("bc", envir = globalenv())) list(market = pl$price, social = pl$price_social %||% pl$price, competitive_margin = bc$competitiveness$margin, resp = bc$response, learning = bc$learning, credit_rate = bc$credit_rate,
                                               capability_id = capid, unit_div = unit_div, scale = 1e6)
+# probability that the market builds a first plant of programme id with 45X only, decided in 2027, under config b
+p0_of <- function(b, id) {
+  pg <- b$programmes[[id]]; pl <- b$plants[[pg$plant]]; cx <- ctx_for(pl, pg$capability, pg$unit_div, b); p <- pm_ctx_learning(pl, cx, 1)
+  pm_unsupported_prob(p, pm_package_policy(b$packages[[pg$cf]], p), cx)
+}
 auth <- function(k) list(institution = au[[k]]$institution, authority = au[[k]]$authority, authority_status = au[[k]]$status)
 for (id in names(bc$programmes)) {
   pg <- bc$programmes[[id]]; pl <- bc$plants[[pg$plant]]; ctx <- ctx_for(pl, pg$capability, pg$unit_div)
-  pol_fun <- function(p) pm_package_policy(bc$packages[[pg$pol]], p); cfp_fun <- function(p) pm_package_policy(bc$packages[[pg$cf]], p)
-  rows[[length(rows) + 1]] <- pm_cfd_programme(id, paste(pl$label, "- loan + 15-yr CfD at %s + 45X"), pl, pg$max_plants, pol_fun, cfp_fun, ctx,
-                                               extra = c(list(exclusive_group = id, ramp_years = 3, life_years = pl$life, source_ids = "EV-PCAM-LFP;EV-BAT-PLANTS-2026;EV-CURRENT-LAW-2026"), auth(pg$kind)))
+  pol_fun <- function(p, y) pm_package_policy(bc$packages[[pg$pol]], p, y); cfp_fun <- function(p, y) pm_package_policy(bc$packages[[pg$cf]], p, y)
+  # plants the configured world would build anyway are already in the baseline: a case that lowers P0 does not hand them to the programme
+  if (nzchar(trade) || nzchar(ovr)) ctx$p0_ref <- p0_of(bc_ref, id)
+  ex <- c(list(ramp_years = 3, life_years = pl$life, source_ids = "EV-PCAM-LFP;EV-BAT-PLANTS-2026;EV-CURRENT-LAW-2026"), auth(pg$kind))
+  b1 <- pm_cfd_programme(id, paste(pl$label, "- loan + 15-yr CfD at %s + 45X"), pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = c(list(exclusive_group = id), ex))
+  rows <- c(rows, list(b1), pm_follow_on_rows(b1, pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = ex))   # second wave learns from finished plants
 }
 for (id in names(bc$allied)) {
   a <- bc$allied[[id]]
@@ -199,31 +207,33 @@ if (nmc_capped) {
   committed("CELLS_NMC_COMMITTED_DOM", "US_CELLS_NMC", nmc_dom("2035") - nmc_dom("2030"), "domestic")
   committed("CELLS_NMC_COMMITTED_PAR", "US_CELLS_NMC", bl$cells_nmc$par_share * (nmc_dem("2035") - nmc_dem("2030")), "sourcing", "KOR")
 }
-# Trade regime: plants the market now builds without support. The investment response gives each candidate plant a
-# counterfactual probability P0 (additionality = (P1 - P0) / P1); the increase in P0 x capacity over the untariffed base,
-# summed over the programme's candidate plants, is added as committed capacity at zero federal cost from 2031 [D/J].
+# Plants the market now builds without new support. The investment response gives each candidate plant a counterfactual
+# probability P0, and supported plants count only for P1 - P0. Whatever raises P0 above the configured world (duties, a better
+# 45X, cheaper US plants, higher Chinese prices, a different investment response) must therefore also add the plants it brings:
+# the increase in P0 x capacity over bc_ref, summed over the programme's candidate plants, is committed capacity at no new
+# federal cost from 2031 [D/J]. Any extra 45X paid under changed credit terms is reported as credit_change_pv_usd_m. A fall in
+# P0 is not subtracted: the pipeline baseline is judged plant by plant (use --pipeline=slip).
 market_tab <- NULL
-if (nzchar(trade)) {
-  mk <- function(plants, id) {
-    pg <- bc$programmes[[id]]; pl <- plants[[pg$plant]]; ctx <- ctx_for(pl, pg$capability, pg$unit_div)
-    r <- pm_cfd_programme(id, "%s", pl, pg$max_plants, function(p) pm_package_policy(bc$packages[[pg$pol]], p),
-                          function(p) pm_package_policy(bc$packages[[pg$cf]], p), ctx)
-    # expected market-built capacity over the configured candidate plants (not --programme-scale), model units, and the social
-    # loss per unit of built capacity (resource cost at untariffed prices per unit of additional capacity of the CfD plant)
-    g <- as.numeric(r$gross_capacity); a <- as.numeric(r$additionality)
-    list(cap = g * (1 - a) * max_plants_cfg[[id]], res_unit = if (g * a > 1e-9) as.numeric(r$resource_cost_pv) / (g * a) else 0)
+if (nzchar(trade) || nzchar(ovr)) {
+  # expected market-built capacity over the configured candidate plants (not --programme-scale), model units, for plants opening
+  # in 2031 (when it is counted), and the social loss per unit of it (resource cost at untariffed prices)
+  mk <- function(b, id) {
+    pg <- b$programmes[[id]]; pl <- b$plants[[pg$plant]]; cx <- ctx_for(pl, pg$capability, pg$unit_div, b); p <- pm_ctx_learning(pl, cx, 1)
+    cfp <- pm_package_policy(b$packages[[pg$cf]], p, 2031); q <- pm_project_cashflows(p, cfp)$output / pg$unit_div
+    d <- pm_derive_intervention(p, cfp, list(), resp = b$response, credit = list(observed_rate = b$credit_rate), social_price = cx$social)
+    list(cap = q * d$p_invest_policy * max_plants_cfg[[id]], res_unit = max(0, -d$social_npv_per_plant) / 1e6 / q)
   }
   cap_key <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_CELLS_LFP = "cells_lfp")
   gap35 <- function(cid) if (cid == "US_CELLS_NMC") max(0, d35[[cid]] * (1 - bl$cells_nmc$par_share) - nmc_dom("2035")) else
     max(0, d35[[cid]] - dom(cap_key[[cid]], "2035") - par(cap_key[[cid]], "2035"))   # untrusted (import) gap the market can displace
   market_tab <- do.call(rbind, lapply(names(bc$programmes), function(id) {
-    cid <- bc$programmes[[id]]$capability; k1 <- mk(bc$plants, id); m1 <- k1$cap; m0 <- mk(plants_base, id)$cap
+    cid <- bc$programmes[[id]]$capability; k1 <- mk(bc, id); m1 <- k1$cap; m0 <- mk(bc_ref, id)$cap
     mr <- min(max(0, m1 - m0) * (bc$trade$market_response_scale %||% 1), gap35(cid))
     data.frame(programme = id, capability_id = cid, market_base = m0, market_trade = m1, import_gap_2035 = gap35(cid),
                market_response = mr, resource_cost_pv = mr * k1$res_unit)
   }))
   for (q in seq_len(nrow(market_tab))) committed(paste0("MARKET_", market_tab$programme[q]), market_tab$capability_id[q], market_tab$market_response[q], "domestic",
-    label = sprintf("Market response to trade regime %s: %s built without new support, 2031+ [J, investment response]", trade, market_tab$capability_id[q]),
+    label = sprintf("Market response to %s: %s built without new support, 2031+ [J, investment response]", if (nzchar(trade)) paste("trade regime", trade) else "changed plant economics or 45X terms", market_tab$capability_id[q]),
     src = "EV-PRICE-DEPLOYMENT-2026", res = market_tab$resource_cost_pv[q])
 }
 new <- pm_rows_to_df(rows)
@@ -235,7 +245,9 @@ gdis <- utils::read.csv(file.path(gdir, "disruptions.csv"), colClasses = "charac
 for (cc in setdiff(names(new$interventions), names(giv))) giv[[cc]] <- ""
 dom_g <- giv$delivery == "domestic" & giv$institution == "DOE_LPO"
 giv$institution[dom_g] <- au$materials$institution; giv$authority[dom_g] <- au$materials$authority; giv$authority_status[dom_g] <- au$materials$status
-if (psk != 1) { nt <- suppressWarnings(as.numeric(giv$n_tranches)); ok <- !is.na(nt); giv$n_tranches[ok] <- as.character(ceiling(nt[ok] * psk)) }
+if (psk != 1) { nt <- suppressWarnings(as.numeric(giv$n_tranches)); ok <- !is.na(nt); giv$n_tranches[ok] <- as.character(ceiling(nt[ok] * psk))
+  if ("follows_max_total" %in% names(giv)) { ft <- suppressWarnings(as.numeric(giv$follows_max_total)); fo <- !is.na(ft)
+    giv$follows_max_total[fo] <- as.character(ceiling(ft[fo] * psk)); giv$n_tranches[fo] <- as.character(ceiling(ft[fo] * psk) - as.numeric(giv$follows_min_plants[fo])) } }
 iv <- rbind(new$interventions, giv[, names(new$interventions)])
 
 # --- outcomes: US direct jobs and production-location emissions on domestic plant rows; outcome_params for pm_outcomes() ---
@@ -274,6 +286,26 @@ outcome_params <- rbind(
              note = sprintf("lost + deferred x delay / life, %s-year cutoff [J]", dy)),
   data.frame(key = c("disruption_years", "construction_job_years_per_usd_m"), capability_id = "*",
              value = c(as.numeric(dy), oc$construction_job_years_per_usd_m), note = c("cutoff length of this dataset", "research/jobs.md [D/J]")))
+# Extra 45X against the configured law and world: a change in the credit's terms on the trusted domestic pipeline (2030 output,
+# plus 2030-35 additions from 2033), and the whole credit of market-built plants added above (opening 2031). PV ($m, 3%, to base
+# year). The optimiser cannot avoid this cost, so it is reported beside fiscal_pv, not inside it. Zero in the central case.
+# No overlap with fiscal_pv: supported plants are charged only for the 45X beyond what their unsupported probability would claim.
+credit_change <- local({
+  pvc <- bc$trade$pv
+  sum(vapply(names(bc$programmes), function(id) {
+    pg <- bc$programmes[[id]]; p <- bc$plants[[pg$plant]]
+    k <- if (pg$unit_div == 1) 1e-6 else pg$unit_div / 1e6   # $ per plant unit -> $m per model unit
+    pv <- function(b, y0) { n <- pm_package_policy(b$packages[[pg$cf]], b$plants[[pg$plant]], y0); yy <- y0 + seq_len(n$incentive_years) - 1
+      k * n$production_incentive * sum((1 + pvc$discount)^-(yy - pvc$base_year)) }
+    same <- identical(bc$packages[[pg$cf]], bc_ref$packages[[pg$cf]])
+    st <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_CELLS_LFP = "cells_lfp")
+    v <- if (pg$capability == "US_CELLS_NMC") c(nmc_dom("2030"), nmc_dom("2035")) else c(dom(st[[pg$capability]], "2030"), dom(st[[pg$capability]], "2035"))
+    mr <- if (is.null(market_tab)) 0 else sum(market_tab$market_response[market_tab$programme == id])
+    (if (same) 0 else v[1] * (pv(bc, 2030) - pv(bc_ref, 2030)) + max(0, v[2] - v[1]) * (pv(bc, 2033) - pv(bc_ref, 2033))) + mr * pv(bc, 2031)
+  }, numeric(1)))
+})
+outcome_params <- rbind(outcome_params, data.frame(key = "credit_change_pv_usd_m", capability_id = "*", value = round(credit_change, 1),
+  note = "extra 45X on pipeline and market-built plants against the configured law; not in fiscal_pv [D/J]"))
 ja <- oc$jobs_accounting
 outcome_params <- rbind(outcome_params, data.frame(
   key = c("local_multiplier", "local_multiplier_low", "local_multiplier_high", "national_net_job_share", "national_net_job_share_low",
@@ -384,14 +416,17 @@ yrs <- seq(tpl$base$horizon$start, tpl$base$horizon$end); eb <- bc$existing_budg
 tpl$dimensions$fiscal$existing_budget$budget <- vapply(yrs, function(y) as.numeric(eb[[as.character(y)]] %||% eb$default), numeric(1))
 # expected-value weight on EV assembly value kept: annual cutoff probability x PV annuity over the fiscal horizon, so $1 of value
 # kept in a cutoff is worth p x sum of discount factors of federal PV
-# from the first year new or committed capacity can exist (vehicles$expected_from_year), not the start of the fiscal horizon
 uses_veh <- function(z) !is.null(z$objective$weights$vehicle_value) || !is.null(z$objective$epsilon$vehicle_loss_max_share) || !is.null(z$objective$epsilon$vehicle_loss_max)
 if (is.null(vh)) tpl$scenarios <- tpl$scenarios[!vapply(tpl$scenarios, uses_veh, logical(1))] else {
   pc <- bc$trade$cutoff_probability_annual
   if (is.null(pc) || is.na(as.numeric(pc))) stop("trade.cutoff_probability_annual is needed for the AUTO vehicle_value weight")
-  pvc <- bc$trade$pv; y0 <- max(pvc$first_year, as.numeric(vh$expected_from_year %||% pvc$first_year))
-  ew <- as.numeric(pc) * sum((1 + pvc$discount)^-(seq(y0, pvc$last_year) - pvc$base_year))
-  for (s in names(tpl$scenarios)) if (identical(tpl$scenarios[[s]]$objective$weights$vehicle_value, "AUTO")) tpl$scenarios[[s]]$objective$weights$vehicle_value <- round(ew, 4)
+  # by period: value kept is tested in each period's own year (vehicles$value_periods), so lapsed purchases stop earning it
+  pvc <- bc$trade$pv; vp <- vh$value_periods
+  ann <- vapply(vp, function(z) sum((1 + pvc$discount)^-(seq(z$from, z$to) - pvc$base_year)), numeric(1))
+  ew <- as.numeric(pc) * sum(ann)
+  periods <- lapply(seq_along(vp), function(q) list(year = as.integer(vp[[q]]$year), share = round(ann[q] / sum(ann), 6)))
+  for (s in names(tpl$scenarios)) if (identical(tpl$scenarios[[s]]$objective$weights$vehicle_value, "AUTO")) {
+    tpl$scenarios[[s]]$objective$weights$vehicle_value <- round(ew, 4); tpl$scenarios[[s]]$objective$vehicle_periods <- periods }
 }
 hdr <- paste0("# GENERATED by scripts/61_build_portfolio_battery_chain.R from config/portfolio/pilot_us/battery_chain_scenarios.yml - do not edit.\n",
               "# Dataset ", name, ". 2035 demand multipliers by stage come from the two-segment driver.\n")

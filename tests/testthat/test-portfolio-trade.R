@@ -79,7 +79,7 @@ test_that("competitiveness: US plants count when their unsupported break-even is
   be <- pm_breakeven_price(utils::modifyList(pl, list(price = pl$price)), list())
   hi <- pm_cfd_programme("A", "%s", pl, 2, pol, cf, ctx(be * 1.05, 0.10))       # break-even 5% above market: inside a 10% margin
   lo <- pm_cfd_programme("B", "%s", pl, 2, pol, cf, ctx(be / 1.2, 0.10))        # 20% above: outside
-  expect_equal(hi$competitive_share, 1); expect_equal(hi$competitive_by_tranche, "1;1")
+  expect_equal(hi$competitive_share, 1); expect_equal(hi$competitive_by_tranche, "")   # one value for every plant started together
   expect_equal(lo$competitive_share, 0)
   expect_equal(pm_cfd_programme("C", "%s", pl, 1, pol, cf, ctx(be * 1.05, NULL))$competitive_share, 0)            # no margin set: off
   expect_equal(pm_cfd_programme("D", "%s", pl, 1, pol, cf, ctx(be * 1.05, 0.10), us_45x = FALSE)$competitive_share, 0)   # abroad: not US capacity

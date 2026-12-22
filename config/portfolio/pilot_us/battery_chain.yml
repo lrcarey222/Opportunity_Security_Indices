@@ -186,16 +186,17 @@ plants:
 
 # ---- 45X under P.L. 119-21 (research/current_law.md, verified against the enrolled text). Cells $35/kWh and electrode
 # active materials 10% of costs: 100% to 2029, 75% 2030, 50% 2031, 25% 2032, 0 from 2033. Critical minerals (lithium
-# chemicals) 10% to 2030, then 75/50/25%, 0 from 2034. For first production in 2028-29 that is ~3.5 full-year equivalents
-# for cells/CAM/pCAM/AAM and ~4.5 for lithium: modelled as 4 (5) years at 0.875 (0.9) of the rate. Plants must meet the
+# chemicals) 10% to 2030, then 75/50/25%, 0 from 2034. credit_phase applies this
+# schedule from the year each plant first produces (decision year + build time), so a plant decided later gets less 45X and one
+# opening in 2033 (lithium 2034) or after gets none. Before 2026-12-22 every plant got 3.5 (4.5) full years. Plants must meet the
 # prohibited-foreign-entity material-assistance thresholds (60% in 2026 rising to 85% from 2030) to claim it.
 packages:
-  counterfactual_eam:  {label: "45X electrode active materials (10% of costs, phased down 2030-32)", production_incentive_share_of_var_cost: 0.0875, incentive_years: 4}
-  counterfactual_li:   {label: "45X critical minerals (10% of costs, phased down 2031-33)", production_incentive_share_of_var_cost: 0.09, incentive_years: 5}
-  loan_eam:  {label: "OSC loan + 45X EAM", production_incentive_share_of_var_cost: 0.0875, incentive_years: 4, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 15}
-  loan_li:   {label: "OSC loan + 45X critical minerals", production_incentive_share_of_var_cost: 0.09, incentive_years: 5, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 15}
-  counterfactual_cells: {label: "45X cells $35/kWh, phased down 2030-32 (~3.5 full years)", production_incentive: 30625000, incentive_years: 4}
-  loan_cells: {label: "OSC loan + 45X cells", production_incentive: 30625000, incentive_years: 4, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 12}
+  counterfactual_eam:  {label: "45X electrode active materials (10% of costs, phased down 2030-32)", production_incentive_share_of_var_cost: 0.10, credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}}
+  counterfactual_li:   {label: "45X critical minerals (10% of costs, phased down 2031-33)", production_incentive_share_of_var_cost: 0.10, credit_phase: {2031: 0.75, 2032: 0.5, 2033: 0.25, 2034: 0}}
+  loan_eam:  {label: "OSC loan + 45X EAM", production_incentive_share_of_var_cost: 0.10, credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 15}
+  loan_li:   {label: "OSC loan + 45X critical minerals", production_incentive_share_of_var_cost: 0.10, credit_phase: {2031: 0.75, 2032: 0.5, 2033: 0.25, 2034: 0}, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 15}
+  counterfactual_cells: {label: "45X cells $35/kWh, phased down 2030-32", production_incentive: 35000000, credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}}
+  loan_cells: {label: "OSC loan + 45X cells", production_incentive: 35000000, credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 12}
 
 # ---- authorities (research/current_law.md). Materials CfDs/offtake: existing DoD authority (Industrial Base Fund critical
 # minerals $5bn and DPA Title III purchase commitments; MP Materials price-floor precedent) with OSC loans (sec 20004(d) and
@@ -237,7 +238,7 @@ stockpiles:   # value per model unit; cover = tranche / disruption_years
   GRA_STOCKPILE: {capability: US_GRAPHITE, tranche: 10, value_per_unit: 6000000, net_cost_share: 0.10, carry_rate: 0.03, max_tranches: 15, label: "NDS stockpile of anode graphite (10 kt tranches)"}
 
 response: {theta: 0.05, sigma: 0.1, risk_premium: 0.5}
-learning: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5}
+learning: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5, follow_on_sizes: [1, 2, 4, 8]}   # follow_on_sizes: first-wave sizes at which a second wave's cost is set; plants started together do not learn from each other (pm_follow_on_rows)
 credit_rate: 0.078
 
 # ---- outcomes (R/portfolio/pm_outcomes.R). Research notes with checker verification: research/jobs.md,
@@ -292,7 +293,12 @@ vehicles:
   value_added_usd: 19100      # [D] FRED USMVEHMANNGSP 2024 $190.9bn / ~10M US light vehicles; assembly + domestic parts, an upper bound (range 12-19k)
   lost_share: {"1": 0.53, "3": 0.68}     # [J] lost US vehicles per vehicle-equivalent of cell shortfall: 0.75 reaches output (0.6-0.9; chip-shortage reallocation to high-margin trims) x (1 - catch-up 0.3 / 0.1). Catch-up is netted HERE only.
   social_share: {"1": 0.85, "3": 0.5}    # [J] share of the lost vehicles' value added that is a real loss = 1 - share of labour and plant redeployed (taxes, layoffs and multipliers are transfers or secondary). Excludes catch-up, so lost x social = 0.45 / 0.34 matches research/ev_cutoff_value.md's 0.6 / 0.45 (which nets catch-up) x 0.75 reaching output
-  expected_from_year: 2031    # [J] the expected-value weight (EVVALUE_EXPECTED) counts cutoffs from the first year new or committed capacity can exist, not from 2027
+  # the expected-value weight (EVVALUE_EXPECTED) by period: value kept is tested in `year` and counted over from..to. Offtake
+  # and stockpiles start by 2033 and deliver from 2034; ten-year purchases lapse after 2043, so the second test year is after
+  # that. Protection before 2034 (early plants only) is left out. [D from the scenario horizon and offtake life]
+  value_periods:
+    - {year: 2035, from: 2034, to: 2043}
+    - {year: 2045, from: 2044, to: 2052}
 
 # ---- competitiveness: a supported US plant counts as competitive capacity if, after learning, it could stand alone (no CfD,
 # loan or 45X) at the market price it faces: break-even price (project NPV at WACC = 0) <= (1 + margin) x market price. Under

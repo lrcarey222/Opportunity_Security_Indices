@@ -292,7 +292,8 @@ pm_extract <- function(model, x, x_cov = x, x_clim = NULL, x_base = NULL) {
   } else data.frame(interaction_id = character(0), type = character(0), active = logical(0))
   compacts_on <- if (length(model$Cv)) data.frame(compact_id = model$compacts$compact_id, adopted = x[model$Cv] > 0.5) else data.frame(compact_id = character(0), adopted = logical(0))
   # trusted supply by stage under each disruption and resilience year (after chain material balance, if any)
-  cov <- if (length(model$stage_cov)) do.call(rbind, lapply(model$stage_cov, function(sc) {
+  # (stages built only for a later vehicle_periods test year are not reported)
+  cov <- if (length(model$stage_reported)) do.call(rbind, lapply(model$stage_cov[model$stage_reported], function(sc) {
     at <- function(xx) if (is.null(xx)) NA_real_ else sum(sc$expr$coefs * xx[sc$expr$vars]) + sc$expr$const
     v <- at(if (is.null(x_cov)) x else x_cov)
     data.frame(capability_id = sc$capability_id, disruption = sc$disruption, year = sc$year, trusted_supply = v, demand = sc$demand,

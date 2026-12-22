@@ -37,7 +37,7 @@ Rscript scripts/57_build_portfolio_graphite_inputs.R       # graphite candidate 
 Rscript scripts/58_build_portfolio_graphite_economics.R    # graphite plant economics under candidate packages
 Rscript scripts/59_build_portfolio_graphite_dataset.R [china_parity|protected_premium] [nat_max_plants]  # graphite model dataset
 Rscript scripts/55_build_portfolio_model.R pilot_graphite_china_parity                  # graphite floor scenarios
-Rscript scripts/60_build_portfolio_magnets_dataset.R [--basis=direct|consumption] [--demand=] [--completion=]  # magnets dataset
+Rscript scripts/60_build_portfolio_magnets_dataset.R [--basis=direct|consumption] [--demand=] [--completion=] [--credit=none|mineral]  # magnets dataset
 Rscript scripts/55_build_portfolio_model.R pilot_magnets                                # magnets floor scenarios
 Rscript scripts/61_build_portfolio_battery_chain.R [--disruption-years=1|3] [--pipeline=central|slip] [--links=on|off] [--demand=]  # battery chain dataset + its scenario file
 Rscript scripts/55_build_portfolio_model.R pilot_battery_chain                          # (or _dy3, _slip, _nolinks)

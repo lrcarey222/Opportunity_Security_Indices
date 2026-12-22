@@ -60,23 +60,19 @@ with_learning <- function(plant, k = 1, cross_plant = TRUE) {
   utils::modifyList(plant, list(capex = plant$capex * m, var_cost = plant$var_cost * m,
                                 opex_learning_annual = lc$opex_learning_annual, opex_learning_years = lc$opex_learning_years))
 }
-cfd_strike <- function(p, lpo, cfp) {
-  pfun <- function(s) pm_derive_intervention(p, utils::modifyList(lpo, list(offtake_share = 1, offtake_price = s, floor_years = 15)), cfp,
-                                             resp = pc$response, credit = list(observed_rate = 0.078), social_price = social)$p_invest_policy - 0.9
-  stats::uniroot(pfun, c(market, 4 * p$var_cost + 20000), tol = 1)$root
-}
 # One plant's numbers under a policy. us_share scales the federal cost (co-funded plants), offtake_share the US-secured output.
 plant_numbers <- function(p, pol, cf_pol, credit = list(), us_share = 1, offtake_share = 1, us_45x = TRUE) {
   d <- pm_derive_intervention(p, pol, cf_pol, social_rate = 0.03, resp = pc$response, credit = credit, social_price = social)
   out_t <- pm_project_cashflows(p, pol)$output
   off <- pol$offtake_share %||% 0; strike <- pol$offtake_price %||% 0
   cfd_m <- if (off > 0) max(0, strike - market) * out_t * off * d$p_invest_policy / 1e6 else 0
-  tax_m <- if (us_45x) (pol$production_incentive %||% 0) * out_t * d$p_invest_policy / 1e6 else 0   # 45X rate from the package (current law)
-  disc15 <- sum(1.03^-(1:15)); disc6 <- sum(1.03^-seq_len(pc$packages$counterfactual$incentive_years))
+  # 45X beyond what plants the market builds anyway would claim (rate and years from the package's phase-down)
+  tax_m <- if (us_45x) max(0, (pol$production_incentive %||% 0) * d$p_invest_policy - (cf_pol$production_incentive %||% 0) * min(d$p_invest_counterfactual, d$p_invest_policy)) * out_t / 1e6 else 0
+  disc15 <- sum(1.03^-(1:15)); ty <- if (us_45x) pol$incentive_years %||% 0 else 0; disc6 <- sum(1.03^-seq_len(ty))
   list(d = d, out_t = out_t, strike = if (off > 0) strike else NA,
        gross_capacity = out_t * d$p_invest_policy * offtake_share / 1000,
        grant = us_share * d$grant / 1e6, loan_face = us_share * d$loan_face / 1e6, credit_subsidy_rate = d$credit_subsidy_rate,
-       cfd = us_share * cfd_m, tax = us_share * tax_m,
+       cfd = us_share * cfd_m, tax = us_share * tax_m, tax_years = ty,
        resource = us_share * max(0, -d$net_national_value_pv) / 1e6,
        inv = if (us_45x) d$p_invest_policy * p$capex / 1e6 else 0,                                   # expected US plant investment ($m)
        inv_private = if (us_45x) max(0, d$p_invest_policy * p$capex - d$loan_face - d$grant) / 1e6 else 0,
@@ -98,37 +94,29 @@ row_from <- function(id, label, n, extra = list()) {
     econ_benefit_pv = 0, resource_cost_pv = n$resource, emissions_mt = 0, jobs = 0, afford_pv = 0, competitive_share = 0, competitive_by_tranche = "",
     partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
     n_tranches = 15, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "",
-    tax_years = pc$packages$counterfactual$incentive_years,   # 45X runs for its own years, not the CfD's 15
+    tax_years = n$tax_years, by_start = "",                    # 45X runs for the years left when the plant opens, not the CfD's 15
     investment = n$inv %||% 0, investment_private = n$inv_private %||% 0, investment_mult = "",
     p_invest = n$d$p_invest_policy, p_invest_counterfactual = n$d$p_invest_counterfactual, strike_usd_t = n$strike)
   utils::modifyList(row, extra)
 }
-# CfD programme with learning across its plants: strike and costs recomputed for each plant k.
+# CfD programme, from the shared builder (R/portfolio/pm_build.R): plants started together all cost what the first does; a US
+# programme also gets second-wave rows, which learn from the plants the first wave has finished (pm_follow_on_rows).
+graphite_ctx <- list(market = market, social = social, resp = pc$response, learning = lc, credit_rate = 0.078, capability_id = "US_GRAPHITE",
+                     unit_div = 1000, scale = 1e6, competitive_margin = if (is.na(comp_margin)) NULL else comp_margin)
 cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, us_share = 1, offtake_share = 1, us_45x = TRUE, extra = list(),
                           cross_plant = TRUE) {
-  nums <- lapply(seq_len(n_max), function(k) {
-    p <- utils::modifyList(with_learning(plant0, k, cross_plant), list(price = market))
-    lpo <- lpo_fun(p); cfp <- cfp_fun(p); s <- cfd_strike(p, lpo, cfp)
-    plant_numbers(p, utils::modifyList(lpo, list(offtake_share = 1, offtake_price = s, floor_years = 15)), cfp,
-                  credit = list(observed_rate = 0.078), us_share = us_share, offtake_share = offtake_share, us_45x = us_45x)
-  })
-  n1 <- nums[[1]]
-  comp <- if (us_45x) vapply(seq_len(n_max), function(k) comp_of(utils::modifyList(with_learning(plant0, k, cross_plant), list(price = market))), numeric(1)) else rep(0, n_max)
-  mult <- vapply(nums, function(x) x$fiscal_pv_proxy / n1$fiscal_pv_proxy, numeric(1))
-  imult <- vapply(nums, function(x) if (n1$inv > 0) x$inv / n1$inv else 1, numeric(1))
-  row_from(id, sprintf(label_fmt, format(round(n1$strike), big.mark = ","), if (n_max > 1) sprintf("; plant %d strike $%s/t", n_max, format(round(nums[[n_max]]$strike), big.mark = ",")) else ""),
-           n1, utils::modifyList(list(instruments = "loan;contract_for_difference;production_incentive", authority_status = "incremental",
-                                      lead_time_years = plant0$build_years, life_years = plant0$life, support_years = 15, n_tranches = n_max,
-                                      tranche_cost_mult = if (lc$b != 0 && cross_plant) paste(sprintf("%.4f", mult), collapse = ";") else "",
-                                      investment_mult = if (any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else "",
-                                      competitive_share = comp[1], competitive_by_tranche = if (n_max > 1) paste(sprintf("%g", comp), collapse = ";") else ""), extra))
+  ex <- utils::modifyList(list(source_ids = "EV-NVX-2024;EV-SYR-VIDALIA;EV-JUDG-GRAPLANT", barrier = "unit-cost gap vs China (break-even above import parity)",
+                               authority = "Title 17 / ATVM loan; CfD needs new authority (verify)", review_exit = "exit when unsupported break-even falls below import parity",
+                               life_years = plant0$life), extra)
+  b <- pm_cfd_programme(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, graphite_ctx, us_share, offtake_share, us_45x, cross = cross_plant, extra = ex)
+  c(list(b), if (cross_plant && us_45x) pm_follow_on_rows(b, plant0, n_max, lpo_fun, cfp_fun, graphite_ctx, extra = ex[setdiff(names(ex), "exclusive_group")]))
 }
 
 rows <- list()
 for (pl in c("synthetic_us", "natural_us")) {
   plant <- with_learning(pc$plants[[pl]], 1); short <- if (pl == "synthetic_us") "SYN" else "NAT"
-  cfp_fun <- function(p) pm_package_policy(pc$packages$counterfactual, p)
-  lpo_fun <- function(p) pm_package_policy(pc$packages$US_GRA_LPO, p)
+  cfp_fun <- function(p, y = NULL) pm_package_policy(pc$packages$counterfactual, p, y)
+  lpo_fun <- function(p, y = NULL) pm_package_policy(pc$packages$US_GRA_LPO, p, y)   # loan-only and grant-only rows: 45X of a plant decided in 2027
   p1 <- utils::modifyList(plant, list(price = market))
   rows[[length(rows) + 1]] <- row_from(paste0("GRA_", short, "_LPO"), paste(plant$label, "- DOE loan + 45X"),
                                        plant_numbers(p1, lpo_fun(p1), cfp_fun(p1), credit = list(observed_rate = 0.078)),
@@ -138,9 +126,9 @@ for (pl in c("synthetic_us", "natural_us")) {
                                        plant_numbers(p1, pm_package_policy(pc$packages$US_GRA_GRANT, p1), cfp_fun(p1)),
                                        list(instruments = "grant;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years,
                                             competitive_share = comp_of(p1)))
-  rows[[length(rows) + 1]] <- cfd_programme(paste0("GRA_", short, "_CFD"), paste(plant$label, "- DOE loan + 15-yr CfD at $%s/t + 45X%s"),
+  rows <- c(rows, cfd_programme(paste0("GRA_", short, "_CFD"), paste(plant$label, "- DOE loan + 15-yr CfD at $%s/t + 45X"),
                                             pc$plants[[pl]], if (pl == "natural_us") nat_max_plants else 15, lpo_fun, cfp_fun,
-                                            extra = list(exclusive_group = paste0("graphite_", pl)))
+                                            extra = list(exclusive_group = paste0("graphite_", pl))))
 }
 # Allied offtake of existing partner output. Base (--allied=none): 80 kt at $1,500/t [J, original assumption]. With an
 # access case: cap and premium from allied_graphite_balance.csv-based config; a late tranche becomes available from 2032.
@@ -168,20 +156,22 @@ if (allied_case != "none") {
     plant0 <- utils::modifyList(base, list(capex = base$capex * jp$capex_mult, var_cost = base$var_cost * jp$var_cost_mult, build_years = jp$build_years, label = jp$label))
     nolocal <- function(p) list(production_incentive = 0)                         # no US 45X abroad
     lpo_abroad <- function(p) { x <- pm_package_policy(pc$packages$US_GRA_LPO, p); x$production_incentive <- 0; x$incentive_years <- 0; x }
-    rows[[length(rows) + 1]] <- cfd_programme(paste0("GRA_ALLY_JV_", if (grepl("synthetic", nm)) "SYN" else "NAT"),
-      paste(jp$label, "- partner-financed loan + 15-yr CfD at $%s/t (US share of support and output)%s"), plant0, jp$max_plants, lpo_abroad, nolocal,
+    rows <- c(rows, cfd_programme(paste0("GRA_ALLY_JV_", if (grepl("synthetic", nm)) "SYN" else "NAT"),
+      paste(jp$label, "- partner-financed loan + 15-yr CfD at $%s/t (US share of support and output)"), plant0, jp$max_plants, lpo_abroad, nolocal,
       us_share = aj$us_funding_share, offtake_share = ad$us_offtake_share, us_45x = FALSE, cross_plant = FALSE,
       extra = list(delivery = "partner", partner_country = jp$partner, institution = "DOS_DFC", authority = "DFC equity/loan + co-funded CfD (new authority, verify)",
                    authority_status = "incremental", exclusive_group = paste0("graphite_jv_", nm), param_status = "illustrative",
-                   source_ids = "EV-JUDG-GRAPLANT", geography = jp$partner))
+                   source_ids = "EV-JUDG-GRAPLANT", geography = jp$partner)))
     disr <- rbind(disr, data.frame(disruption_id = "ADV_CUTOFF", capability_id = "*", source_class = paste0("partner:", jp$partner),
                                    survival = aj$crisis_survival, note = "share of US-contracted allied output delivered in a crisis [J]"))
   }
 }
-iv <- do.call(rbind, lapply(rows, as.data.frame))
+cols <- unique(unlist(lapply(rows, names)))   # plant rows and shared-builder rows carry slightly different report-only fields
+iv <- do.call(rbind, lapply(rows, function(r) as.data.frame(utils::modifyList(stats::setNames(as.list(rep(NA, length(cols))), cols), r)[cols])))
+iv$follows[is.na(iv$follows)] <- ""
 detail <- iv[, c("intervention_id", "label", "p_invest", "p_invest_counterfactual", "strike_usd_t", "gross_capacity", "loan_face",
                  "procurement_incremental_annual", "tax_expenditure_annual", "resource_cost_pv", "n_tranches", "tranche_cost_mult")]
-iv <- iv[, setdiff(names(iv), c("p_invest", "p_invest_counterfactual", "strike_usd_t"))]
+iv <- iv[, setdiff(names(iv), c("p_invest", "p_invest_counterfactual", "strike_usd_t", "breakeven_price"))]
 
 tabs <- list(
   capabilities = caps, interventions = iv, disruptions = disr,

@@ -1,0 +1,11 @@
+{
+  "dataset": "pilot_magnets_basis-consumption_credit-mineral",
+  "data_status": "pilot",
+  "inputs_checksum": "0085d31a000acf1c016321990002a3bf0002a3e7000dcfc84545191f0004f35000017a4d000176403947811a",
+  "git_commit": "11afa2d9",
+  "solver": "HiGHS via highs 1.15.1.2",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": false,
+  "runtime_seconds": 35.6,
+  "note": "Pilot: see data_gaps.csv"
+}

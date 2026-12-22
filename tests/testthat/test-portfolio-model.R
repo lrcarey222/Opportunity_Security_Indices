@@ -440,3 +440,41 @@ test_that("solver backends: LP duals and statuses agree on a hand-made LP", {
     expect_equal(as.character(pm_solve_model(inf)$status), "infeasible")
   }
 })
+
+test_that("second wave starts only after the first wave's plants are finished, within the shared plant limit", {
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
+  # first plants cost 100 each and take 2 years; after 2 are finished, further plants cost 10. Limit 4 plants, 10 units each.
+  a <- pm_tiny_iv("P", grant = 100, gross_capacity = 10, n_tranches = 4, tranche_decay = 1, lead_time_years = 2)
+  b <- pm_tiny_iv("P_F2", grant = 10, gross_capacity = 10, n_tranches = 2, tranche_decay = 1, lead_time_years = 2)
+  d <- pm_tiny(list(a, b), disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
+  d$interventions$tranche_cost_mult <- "1"; d$interventions$follows <- c("", "P"); d$interventions$follows_min_plants <- c(NA, 2); d$interventions$follows_max_total <- c(NA, 4)
+  expect_equal(nrow(pm_validate(d)), 0)
+  sc <- function(floor, yr, end = 2033) pm_sc(budget = 1e4, end = end, security = list(disruptions = "CUT", resilience_years = yr, floors = list(default = 0, C1 = floor)), objective = list(type = "min_fiscal"))
+  r <- pm_run(d, sc(0.5, 2031), duals = FALSE)                     # 40 more units by 2031: 2 first plants (2027-29), 2 learned (2029-31)
+  expect_equal(r$status, "optimal"); expect_equal(r$results$totals$fiscal_pv, 220, tolerance = 1e-6)
+  s <- r$results$portfolio; expect_gte(s$start_year[s$intervention_id == "P_F2"] - s$start_year[s$intervention_id == "P"], 2)
+  expect_equal(pm_run(d, sc(0.5, 2030), duals = FALSE)$results$totals$fiscal_pv, 400, tolerance = 1e-6)   # too early to learn
+  expect_equal(pm_run(d, sc(0.6, 2031), duals = FALSE)$status, "infeasible")                              # five plants: over the limit
+  bad <- d; bad$interventions$follows[2] <- "NOPE"; expect_true(any(grepl("follows needs", pm_validate(bad)$problem)))
+  only <- d; only$interventions <- only$interventions[2, ]                                                # first wave removed: no second wave
+  expect_equal(pm_run(only, sc(0.2, 2031), duals = FALSE)$status, "infeasible")
+})
+
+test_that("vehicle_periods: a source that lapses earns nothing in later periods", {
+  skip_if_not(pm_solver_available(), "no MILP solver (highs or Rglpk)")
+  cap <- data.frame(capability_id = "CELL", label = "", family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "", unit = "u", evidence_quality = "none",
+                    param_status = "synthetic", source_ids = "", demand_target = 100, baseline_domestic = 50, baseline_partner = 0, baseline_adversary = 50, demand_sensitive = FALSE)
+  op <- data.frame(key = c("vehicles_k_per_unit_2030", "vehicle_value_usd_m_per_k", "vehicle_lost_share", "vehicle_social_share", "disruption_years"),
+                   capability_id = c("CELL", "*", "*", "*", "*"), value = c(1, 1, 1, 1, 1), note = "")   # $1m per unit kept
+  mk <- function(life) pm_tiny(list(pm_tiny_iv("BUY", cap = "CELL", grant = 30, gross_capacity = 50, life_years = life)), caps = cap, outcome_params = op,
+                               disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
+  sc <- pm_sc(budget = 100, end = 2036, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0)),
+              objective = list(type = "weighted", weights = list(fiscal = 1, vehicle_value = 1), vehicle_periods = list(list(year = 2027, share = 0.5), list(year = 2035, share = 0.5))))
+  sc$horizon$last_start <- 2027
+  long <- pm_run(mk(20), sc, duals = FALSE); short <- pm_run(mk(5), sc, duals = FALSE)
+  expect_equal(long$results$portfolio$intervention_id, "BUY")      # keeps $50m in both periods > $30m
+  expect_equal(nrow(short$results$portfolio), 0)                   # keeps it in one: $25m < $30m
+  expect_equal(unique(long$results$coverage$year), 2027)           # the later test year is not reported as coverage
+  sc$objective$vehicle_periods <- NULL
+  expect_equal(pm_run(mk(5), sc, duals = FALSE)$results$portfolio$intervention_id, "BUY")   # whole weight on one year, as before
+})

@@ -42,8 +42,8 @@ There is no separate vehicle or pack stage. The value term sits on the two cell 
   - This allocation can differ from `stage_coverage.csv`, which weights every flow equally. The climate report works the same way.
 - **Scenarios** (template):
   - `EVVALUE_EXPECTED_2035`: weighted objective with fiscal 1 and vehicle value AUTO.
-    - AUTO = annual cutoff probability (0.05) × the PV annuity from `expected_from_year` 2031 to 2052 at 3%, which is 0.73.
-    - Cutoffs before 2031 are not counted, because new capacity cannot exist yet.
+    - AUTO = annual cutoff probability (0.05) × the PV annuity over 2034–2052 at 3%, which is 0.60. The value kept is tested in 2035 for cutoffs in 2034–43 and in 2045 for 2044–52 (`vehicles.value_periods`), because allied purchases and stockpiles arrive in 2034 and ten-year purchases lapse after 2043.
+    - Until 2026-12-22 the weight ran from 2031 (0.73) on the 2035 result alone, which credited protection before it existed and after purchases had lapsed.
   - `EVLOSS30/20/10_2035`: least federal cost with value lost ≤ 30 / 20 / 10% of value at risk.
 - **Related changes:**
   - `deploy_avoided_mt_per_unit` (the climate term) is now derived from each year's EV/storage mix (`_2030` keys), instead of being fixed at the old EV shares.

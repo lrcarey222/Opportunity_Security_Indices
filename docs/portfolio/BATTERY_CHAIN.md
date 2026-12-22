@@ -94,7 +94,7 @@ The 2031–35 additions are committed capacity at zero additional cost. They are
 - **45X (P.L. 119-21):**
   - Cells ($35/kWh) and electrode active materials (10% of costs): full rate to 2029, 75/50/25% in 2030–32, nothing from 2033.
   - Lithium chemicals: 10% to 2030, nothing from 2034.
-  - Modelled as about 3.5 and 4.5 full-year equivalents. Tax cost now runs only for those years, not for the 15-year CfD period; this is an engine fix (`tax_years`).
+  - Applied from the year each plant first produces (`credit_phase`), so a cell plant decided in 2027 gets 2.5 full-year equivalents and a plant opening in 2033 gets none (lithium 2034). Until 2026-12-22 every plant got 3.5 (lithium 4.5), whenever it opened.
 - **Materials CfDs and offtake are existing DoD authority:** Industrial Base Fund critical minerals ($5bn) and DPA Title III, with OSC loans ($1.5bn credit subsidy).
 - **Cell CfDs and allied JVs need new authority.**
 - **Stockpiles:** National Defense Stockpile Transaction Fund ($2bn to FY2029).
@@ -109,6 +109,55 @@ The 2031–35 additions are committed capacity at zero additional cost. They are
 | LFP CAM | ICL-scale plant CfD ($494m, EA-2229; strike $11.7k vs $8k/t); Korean offtake |
 | Graphite | From the graphite pilot (learning, data-based allied access) |
 | Cells | 10 GWh LFP plant CfD (strike $64.7 vs $50/kWh); Korean/Japanese NMC and LFP cell offtake |
+
+## Corrections of 2026-12-22
+
+The PAM battery memo exposed four faults, and checking the fixes found a fifth. **The tables from "Results" onward predate these fixes unless this section gives a newer figure.** Current central figures are in `outputs/portfolio/pilot_battery_chain/`, duty regimes in `trade_choice.csv` and joint uncertainty in `uncertainty_summary.csv`.
+
+| Fault | Fix |
+|---|---|
+| Plants the market would build under a better 45X, cheaper US plants or higher Chinese prices were not added to supply (only duties did this) | `scripts/61` adds them under `--override` too, for plants opening in 2031. Extra 45X is reported as `credit_change_pv_usd_m`, beside federal cost and not inside it. A case that lowers the chance of unsupported investment no longer lets support claim those plants |
+| Plants started together shared learning, and later plants counted as fully due to policy | Second-wave rows (`_F`, `_U`) that start only when earlier plants are finished, measured against no programme (`pm_follow_on_rows()`) |
+| Sponsors were paid the contract price for the plant's life while taxpayers were charged for 15 years | Contract price for 15 years, then the market price with its risk (`pm_project_cashflows()`) |
+| The expected-value weight counted protection from 2031, on the 2035 result alone | `vehicles.value_periods`: 2034–43 on the 2035 result, 2044–52 on the 2045 result |
+| Every new plant got about 3.5 years of 45X, whenever it opened | Year-by-year phase-down from the opening year (`credit_phase`, `by_start`) |
+
+Federal cost, PV, untariffed:
+
+| Scenario | Before ($bn) | After ($bn) |
+|---|---|---|
+| Cells 50% by 2030 | 2.9 | 3.7 |
+| Cells 50% by 2035 | 2.6 | 3.1 |
+| Cells 80% by 2035 | 12.8 | 17.9 |
+| Cells 80%, no stockpile | 17.0 | 22.8 |
+| EV loss ≤ 30% | 0.2 | 0.2 |
+| EV loss ≤ 20% | 1.7 | 1.7 |
+| EV loss ≤ 10% | 10.0 | 12.1 |
+| EV value weighed at 5% a year | 1.0 | 0.4 |
+
+| Annual budget | Coverage before | Coverage after |
+|---|---|---|
+| $250m | 48% | 48% |
+| $500m | 59% | 56% |
+| $1,000m | 73% | 67% |
+| $2,000m | 97% | 85% |
+
+Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets ($bn PV). These replace the 2026-12-20 table under "Joint uncertainty":
+
+| | No tariffs, before | No tariffs, after | Current duties, before | Current duties, after |
+|---|---|---|---|---|
+| 80% cells: draws where the floor can be reached | 67 | 68 | 84 | 77 |
+| 80% cells: federal cost, where reachable | 8.0–25.5 (15.7) | 10.3–35.4 (22.2) | 1.0–11.7 (5.9) | 2.2–17.0 (7.9) |
+| 50% cells: federal cost | 1.6–14.0 (4.1) | 1.8–18.7 (4.9) | 0.1–4.4 (0.9) | 0.1–5.9 (1.0) |
+
+- **The central run is on the low side.** Untariffed, 80% cells cost $17.9bn at central values and $22.2bn in the median draw.
+- **Duties still save the government far less than they cost buyers.** In the same draw they save $7.0–20.6bn (median $14.5bn) on 80% cells; buyers pay $49–106bn (median $75bn).
+- **Demand is the largest driver** of cost and of whether 80% can be reached: storage demand most of all for the latter.
+- **What to buy first is unchanged:** LFP cathode and graphite, then LFP cells.
+- **A ten-year 45X at full rate** cuts the other support needed for 80% cells to $8.3bn, but adds about $78bn in credits, mostly to plants already coming.
+- **Not rebuilt:** the `_dy3`, `_slip`, `_nolinks`, `_demand-*` and `_progx4` datasets and outputs, the per-regime folders `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv`, and the political profile.
+- **Magnets pilot:** its builder (`scripts/60`) had the same learning, contract and 45X faults. It was fixed and rerun on the same day; see [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md).
+- **Remaining limits:** learning counts from the first supported plant, although US LFP cell plants are already being built. Material plants last 20 years, so the few started in 2027 are credited slightly past their retirement in the 2045 test.
 
 ## Results: minimum additional federal cost (PV, $bn)
 
