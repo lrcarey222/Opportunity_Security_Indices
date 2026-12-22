@@ -36,7 +36,7 @@ jobs:
       # Verify every package is loadable and fail here instead.
       - name: Install dependencies
         run: |
-          Rscript -e 'packages <- c("testthat","yaml","dplyr","tibble","stringr","tidyr","purrr","shiny","bslib","scales","countrycode","readr","curl","jsonlite","readxl","writexl","withr","ggplot2","glue","rlang","rprojroot","WDI","comtradr","magrittr","progress","lubridate"); if (file.exists("DESCRIPTION")) packages <- c(packages, "devtools"); packages <- unique(packages); install.packages(packages, repos = Sys.getenv("RSPM", "https://cloud.r-project.org")); missing <- packages[!vapply(packages, requireNamespace, logical(1), quietly = TRUE)]; if (length(missing) > 0) stop("dependency install failed for: ", paste(missing, collapse = ", "))'
+          Rscript -e 'packages <- c("testthat","yaml","dplyr","tibble","stringr","tidyr","purrr","shiny","bslib","scales","countrycode","readr","curl","jsonlite","readxl","writexl","withr","ggplot2","glue","rlang","rprojroot","WDI","comtradr","magrittr","progress","lubridate","xml2","commonmark"); if (file.exists("DESCRIPTION")) packages <- c(packages, "devtools"); packages <- unique(packages); install.packages(packages, repos = Sys.getenv("RSPM", "https://cloud.r-project.org")); missing <- packages[!vapply(packages, requireNamespace, logical(1), quietly = TRUE)]; if (length(missing) > 0) stop("dependency install failed for: ", paste(missing, collapse = ", "))'
 
       # tests/testthat/test-bootstrap-smoke.R and test-comtrade-unification.R source
       # scripts/utils/bootstrap.R, which loads the core packages above and reads
