@@ -1,0 +1,40 @@
+program_id,name,implementation_status,appropriation_status,jurisdiction,financial_forms,battery_stages
+US-232-ALUMINIUM,Section 232 aluminium tariffs and aluminium import licensing,active,not_recorded,federal,trade_measure,Components
+US-301-CHINA-BATT,"Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite",active,not_recorded,federal,trade_measure,Assembly;Components;Extraction
+US-301-CHINA-EV-MAGNETS,"Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals",active,not_recorded,federal,trade_measure,Extraction
+US-48C-ALLOCATIONS,Qualifying advanced energy project credit (IRC 48C(e)) allocation program,funding_exhausted,tax_expenditure_no_appropriation_required,federal,tax_credit,All;Assembly;Components;Recovery;Refining
+US-ADCVD-ALUMINIUM-FOIL,Anti-dumping and countervailing duty orders on aluminium foil,active,not_recorded,federal,trade_measure,Components
+US-ADCVD-EMD,Anti-dumping order on electrolytic manganese dioxide from China,active,not_recorded,federal,trade_measure,Refining
+US-ARC-POWER,POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities,active,not_recorded,federal_state,grant,Components
+US-AUTO-232,"Section 232 tariffs on automobiles, light trucks, parts and medium/heavy trucks",active,not_recorded,federal,trade_measure,Assembly
+US-BIL-BATTERY-GRANTS,DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207),active,recorded,federal,grant,All;Assembly;Components;Recovery;Refining
+US-BIS-BLACKMASS-EXPORTS,DPAS directive allocation order on black mass and tungsten waste and scrap,active,not_recorded,federal,regulatory;export_control,Recovery
+US-BPS-EQUIPMENT-EO,Executive order declaring a national emergency to secure the bulk-power system,unknown,not_recorded,federal,regulatory,Deployment
+US-CA-SGIP,California Self-Generation Incentive Program,active,not_recorded,state,grant,Deployment
+US-DOD-OSC-LOANS,Office of Strategic Capital capital assistance program (loans and loan guarantees),active,recorded,federal,direct_loan;loan_guarantee;technical_assistance,All
+US-DOE-2026-BATTERY-MATERIALS-GRANTS,"DOE 2026 battery materials grants (third round, IIJA battery programs)",closed_to_new_awards,not_recorded,federal,grant,Assembly;Components;Recovery;Refining
+US-DOE-ATVM,Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136),active_legacy_only,recorded,federal,direct_loan,Assembly;Components
+US-DOE-BATTERY-WORKFORCE,DOE lithium-battery workforce initiative,unknown,not_recorded,federal,grant,All
+US-DOE-LOANS-BATT,DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17),active_legacy_only,not_recorded,federal,direct_loan;loan_guarantee,Assembly;Components;Extraction;Refining
+US-DOE-LPO-1706,Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees),active,recorded,federal,loan_guarantee,Deployment
+US-DOE-MFG-GRANTS-OTHER,Other DOE manufacturing grants (IIJA sec. 40207/40209 and related),unknown,recorded,federal,grant,All
+US-DOE-OFFICE-CRITICAL-MINERALS,"DOE Office of Critical Minerals and Energy Innovation: Office of Critical Minerals, Materials, and Manufacturing (CM3) portfolio",active,not_recorded,federal,grant;technical_assistance,All;Refining
+US-DOE-STORAGE-RDD,DOE and ARPA-E battery and storage RD&D and demonstrations,unknown,not_recorded,federal,grant,Components;Deployment
+US-DOE-VTO-RDD,DOE Vehicle Technologies Office RD&D and Clean Cities,unknown,recorded,federal,grant,Components
+US-DPA-T3-MATERIALS,Defense Production Act Title III awards for battery and grid materials,active,recorded,federal,grant,Extraction;Refining
+US-EXIM-CTEP,EXIM Program on China and Transformational Exports,active,not_recorded,federal,direct_loan;loan_guarantee;insurance,All
+US-EXIM-GENERAL,"Export-Import Bank of the United States: general export finance (loans, guarantees, insurance)",active,recorded,federal,direct_loan;loan_guarantee;insurance,All
+US-EXIM-SCRI,EXIM Supply Chain Resiliency Initiative (critical minerals),active,not_recorded,federal,direct_loan;loan_guarantee,Assembly
+US-FEOC-45X-BATT,Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage,active,tax_expenditure_no_appropriation_required,federal,tax_credit;domestic_preference,Assembly;Components;Deployment;Refining
+US-FERC-INTERCONNECTION,FERC small generator interconnection procedures and agreement (up to 20 MW),active,not_recorded,federal,regulatory,Deployment
+US-FORCED-LABOUR-EXCLUSIONS,Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders,active,not_recorded,federal,trade_measure,Components;Refining
+US-IRA-DPA-30001,IRA sec. 30001 appropriation for enhanced use of the Defense Production Act,active_legacy_only,recorded,federal,grant,Extraction
+US-IRC-30D,Clean vehicle credit (IRC 30D),terminated,tax_expenditure_no_appropriation_required,federal,tax_credit,Components;Extraction;Recovery;Refining
+US-IRC-45X,Advanced manufacturing production credit (IRC 45X),active,tax_expenditure_no_appropriation_required,federal,tax_credit,Assembly;Components;Refining
+US-IRC-48E,Clean electricity investment and production credits (IRC 48E / 45Y),active,tax_expenditure_no_appropriation_required,federal,tax_credit,Components;Deployment
+US-NDAA-FY26-BATTERY-FEOC,DoD prohibition on acquiring advanced batteries from foreign entities of concern (10 U.S.C. 4865),unknown,not_recorded,federal,domestic_preference;procurement,Assembly;Components
+US-NSF-ENGINES,NSF Regional Innovation Engines,active,not_recorded,regional,grant,All
+US-RURAL-TRIBAL-ENERGY-FINANCE,Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing),active,recorded,federal,loan_guarantee;direct_loan;grant,Deployment
+US-RUS-NEW-ERA,USDA Empowering Rural America (New ERA) program,unknown,recorded,federal,grant;direct_loan,Deployment
+US-STATE-BATTERY-INCENTIVES,State incentive packages for battery plants,unknown,tax_expenditure_no_appropriation_required,state,grant;tax_other,Components
+US-USG-EQUITY-MINERALS,"US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter)",active,not_recorded,federal,equity;grant,Extraction
