@@ -114,7 +114,8 @@ ia_build_views <- function(comp, fiscal, observed) {
 
   # institution x sector x observed investment (tracker money attributed to cells)
   if (nrow(obsd)) {
-    e <- merge(inst_d[inst_d$role %in% c("financier", "administrator", "allocator"), c("institution_id", "program_id")],
+    # one row per institution and program: an institution holding two of these roles must not count the money twice
+    e <- merge(unique(inst_d[inst_d$role %in% c("financier", "administrator", "allocator"), c("institution_id", "program_id")]),
                obsd[c("program_id", "sector", "tech", "stage", "observed_amount", "source_location")], by = "program_id")
     e$measure <- sub(".*\\((.*)\\).*", "\\1", e$source_location)
     if (nrow(e) && any(!is.na(e$sector))) {

@@ -138,7 +138,7 @@ Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value 
 | US-DPA-T3-MATERIALS | Batteries | Extraction | obligated | $41.6m |
 | US-DPA-T3-MATERIALS | Batteries | Refining | obligated | $41.6m |
 | US-DPA-T3-MATERIALS | Electric Grid | Refining | obligated | $20.8m |
-| US-DOE-LOANS-BATT | Batteries | Recovery | loan_principal | $            1 |
+| US-DOE-LOANS-BATT | Batteries | Recovery | loan_principal | $1 |
 
 ## Congressional committee jurisdictions
 Committees with jurisdiction over the authorities behind the sector's programs (basis: formal rule, rule interpretation, or inferred - inferred rows are in the review queue).

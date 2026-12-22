@@ -108,13 +108,17 @@ ia_financial_positions <- function(inp_institutions) {
   for (r in inp_institutions) for (f in r[["financial_position"]] %||% list()) {
     rows[[length(rows) + 1]] <- data.frame(institution_id = r[["institution_id"]], name = r[["name"]],
       measure = as.character(f[["measure"]] %||% NA), program_or_authority = as.character(f[["program_or_authority"]] %||% NA),
-      amount = ia_amt(f), as_of = as.character(f[["as_of"]] %||% NA),
+      amount = ia_amt(f), unit = if (identical(f[["measure"]], "staffing")) "staff" else
+        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]])) "USD" else "local",
+      as_of = as.character(f[["as_of"]] %||% NA),
       period = as.character(f[["period"]] %||% NA), basis = as.character(f[["basis"]] %||% NA),
       source_id = as.character(f[["source_id"]] %||% NA), location = as.character(f[["location"]] %||% NA),
       note = as.character(f[["note"]] %||% NA), stringsAsFactors = FALSE)
   }
   if (!length(rows)) return(data.frame())
-  do.call(rbind, rows)
+  out <- do.call(rbind, rows)
+  if (!any(out$unit == "local")) out$unit <- NULL   # US Atlas: every amount is in dollars
+  out
 }
 
 # ---- congressional maps by policy function and layer -----------------------------------------------------------------
@@ -152,6 +156,9 @@ ia_congress_layers <- function(comp, legis_cmte = NULL) {
   rel_layer <- c(oversight = "oversight", authorizing = "formal_jurisdiction", subject_allocation = "formal_jurisdiction",
                  statutory_oversight = "oversight", inquiry = "oversight", estimates_allocation = "appropriations")
   ci <- xw$committee_institution[xw$committee_institution$relationship %in% names(rel_layer), c("committee_id", "institution_id", "relationship")]
+  # Where the rules name the matters each committee handles (country option), formal jurisdiction comes from the
+  # authority-committee links only; an institution's allocation is not passed on to every Act that institution touches.
+  if (identical(comp$country$formal_jurisdiction_source, "authority_committee")) ci <- ci[!ci$relationship %in% c("subject_allocation", "authorizing"), ]
   ia <- merge(ci, xw$institution_authority[c("institution_id", "authority_id")], by = "institution_id")
   if (nrow(ia)) out[[3]] <- data.frame(committee_id = ia$committee_id, authority_id = ia$authority_id,
                                       layer = unname(rel_layer[ia$relationship]), stringsAsFactors = FALSE)

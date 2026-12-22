@@ -148,8 +148,8 @@ const VALUE = {
   legislative_branch_agency: 'Legislative branch agency', federal_regional_commission: 'Federal regional commission', subnational_category: 'State institutions (general category)',
   oversight_body: 'Oversight body', export_finance: 'Export finance', development_finance: 'Development finance', critical_minerals_agreement: 'Critical minerals agreement',
   appropriations_subcommittee: 'Appropriations subcommittee', signed_awaiting_public_law: 'Signed, awaiting public law number',
-  passed_one_chamber: 'Passed one chamber', passed_both_chambers: 'Passed both chambers', descriptive_audit: 'Descriptive or audit evidence',
-  causal_research: 'Causal research', modelled_result: 'Modelled result', qualitative_institutional: 'Qualitative institutional evidence'
+  passed_one_chamber: 'Passed one chamber', passed_both_chambers: 'Passed both chambers', budget_approved: 'Budget approved by the legislature', descriptive_audit: 'Descriptive or audit evidence',
+  causal_research: 'Causal research', modelled_result: 'Modelled result', qualitative_institutional: 'Qualitative institutional evidence', associational_research: 'Descriptive or associational research'
 };
 const FIELD = {
   name: 'Name', title: 'Title', acronym: 'Short form', institution_type: 'Type of institution', functional_group: 'Function', parent_id: 'Part of',
@@ -168,11 +168,11 @@ const FIELD = {
   effective_date: 'In effect from', expiration_date: 'Expires', award_information: 'Awards', chamber: 'Chamber', committee_kind: 'Kind of committee',
   formal_jurisdiction: 'Formal jurisdiction', rule_citation: 'Rule', congress: 'Congress', relevant_policy_functions: 'Relevant policy functions',
   public_law: 'Public law', section: 'Section', date: 'Date', summary: 'Summary', legislation_id: 'Bill', rule: 'Rule', fiscal_measure: 'Measure',
-  amount_usd: 'Amount', period: 'Period', law: 'Law', account_id: 'Account', note: 'Note', source_id: 'Source', location: 'Location', change: 'Change',
+  amount_usd: 'Amount', amount_aud: 'Amount', amount_jpy: 'Amount', period: 'Period', law: 'Law', account_id: 'Account', note: 'Note', source_id: 'Source', location: 'Location', change: 'Change',
   valid_to: 'Until', count: 'Count', as_of: 'As of', basis: 'Basis', institution_id: 'Institution', institution_name: 'Institution', committee_id: 'Committee',
   committee: 'Committee', program_id: 'Program', program_ids: 'Programs', programs: 'Programs', authority_id: 'Authority', authorities: 'Authorities',
   instruments: 'Instruments', bases: 'Basis', roles: 'Roles', n_programs: 'Number of programs', n_stages: 'Number of stages', stages: 'Stages',
-  usc: 'Citation', foreign_eligible_programs: 'Programs open to foreign projects', appropriated_registry_usd: 'Appropriated (recorded)',
+  usc: 'Citation', foreign_eligible_programs: 'Programs open to foreign projects', appropriated_registry_usd: 'Appropriated (recorded)', appropriated_registry: 'Appropriated (recorded)',
   'amount_usd.obligated': 'Obligated (spending data)', 'amount_usd.outlaid': 'Outlaid (spending data)', outlay_to_appropriation: 'Outlays as a share of appropriations',
   jurisdiction_basis: 'Basis of jurisdiction', relation: 'Relation', role: 'Role', actor_type: 'Type', primacy: 'Primary or secondary', financial_form: 'Form of support'
 };
@@ -180,7 +180,7 @@ const fieldLabel = k => FIELD[k] || sentence(k);
 
 const INST = by(D.institutions, 'institution_id'), AUTH = by(D.authorities, 'authority_id'), PROG = by(D.programs, 'program_id');
 const CMTE = by(D.committees, 'committee_id'), INSTR = by(D.instruments, 'instrument_id'), SECT = by(D.sectors, 'sector_id'), SRC = by(D.sources, 'source_id');
-const CHAMBER = id => id && id[0] === 'h' ? 'House' : id && id[0] === 's' ? 'Senate' : id && id[0] === 'j' ? 'Joint' : '';
+const CHAMBER = id => /^jp_hr_/.test(id || '') ? 'House of Representatives' : /^jp_hc_/.test(id || '') ? 'House of Councillors' : /^(jp|aus?\d*)_/.test(id || '') ? '' : id && id[0] === 'h' ? 'House' : id && id[0] === 's' ? 'Senate' : id && id[0] === 'j' ? 'Joint' : '';
 function cmteName(id) {
   const c = CMTE[id]; if (!c) return id;
   let nm = String(c.name || id).replace(/ Committee$/, '');
@@ -204,6 +204,7 @@ function nameOf(id) {
 function valLabel(v) {
   if (v === null || v === undefined) return '';
   const s = String(v);
+  if (s === 'federal' && CTRY.iso3 !== 'USA' && CTRY.iso3 !== 'AUS') return 'National';
   if (VALUE[s]) return VALUE[s];
   if (/^[a-z0-9]+(_[a-z0-9]+)+$/.test(s) || /^[a-z]+$/.test(s)) return sentence(expand(s));
   return s.replace(/_/g, ' ');
@@ -214,8 +215,9 @@ const fmtDate = s => { const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})$/); i
 // country (v0.3): D.meta.country carries labels, currency and UI wording replacements (empty for the US Atlas)
 const CTRY = Object.assign({iso3: 'USA', atlas_title: 'US Industrial Policy Institutional Atlas', session_label: 'Congress', currency_symbol: '$', l10n_ui: []}, (D.meta && D.meta.country) || {});
 const SYM = CTRY.currency_symbol;
+const ORD = n => { const k = +n % 100, d = +n % 10; return n + ((k >= 11 && k <= 13) ? 'th' : d === 1 ? 'st' : d === 2 ? 'nd' : d === 3 ? 'rd' : 'th'); };
 const fmtUsd = x => { const n = +x; if (!isFinite(n)) return x; const a = Math.abs(n);
-  return a >= 1e9 ? `${SYM}${(n / 1e9).toFixed(a >= 1e10 ? 0 : 1)} billion` : a >= 1e6 ? `${SYM}${(n / 1e6).toFixed(0)} million` : `${SYM}${n.toLocaleString('en-US')}`; };
+  return SYM === '\u00a5' && a >= 1e12 ? `${SYM}${(n / 1e12).toFixed(2)} trillion` : a >= 1e9 ? `${SYM}${(n / 1e9).toFixed(a >= 1e10 ? 0 : 1)} billion` : a >= 1e6 ? `${SYM}${(n / 1e6).toFixed(0)} million` : `${SYM}${n.toLocaleString('en-US')}`; };
 // replace country wording in rendered text nodes (no-op for the US)
 const L10N = Array.isArray(CTRY.l10n_ui) ? CTRY.l10n_ui : [];
 function l10nNode(root) {
@@ -238,6 +240,7 @@ function show(v, key) {
     return `<ul>${v.map(x => `<li>${show(x, key)}</li>`).join('')}</ul>`;
   }
   if (typeof v === 'object') {
+    if (v.measure === 'staffing') { const k = ['amount', 'amount_aud', 'amount_jpy'].find(q => typeof v[q] === 'number'); if (k) v = { ...v, [k]: `${v[k].toLocaleString('en-US')} staff` }; }
     return Object.entries(v).filter(([, x]) => x !== null && x !== '' && !(Array.isArray(x) && !x.length))
       .map(([k, x]) => `<span class="note">${esc(fieldLabel(k))}:</span> ${typeof x === 'object' ? show(x, k) : esc(scalar(x, k))}`).join('; ');
   }
@@ -245,7 +248,8 @@ function show(v, key) {
 }
 function scalar(x, key) {
   if (typeof x === 'boolean') return x ? 'Yes' : 'No';
-  if (key === 'amount' || key === 'amount_usd' || key === 'amount_aud' || /_usd$/.test(key || '')) return fmtUsd(x);
+  if (typeof x === 'number' && /_usd$/.test(key || '') && SYM !== '$') return 'US$' + String(fmtUsd(x)).slice(SYM.length);
+  if (typeof x === 'number' && (key === 'amount' || /^amount_(usd|aud|jpy)$/.test(key || '') || /_usd$/.test(key || ''))) return fmtUsd(x);
   const s = String(x);
   if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return fmtDate(s);
   if (key === 'source_id' && SRC[s]) return clean(SRC[s].title || s);
@@ -397,7 +401,7 @@ const PAGES = {
       } });
   },
   Congress() {
-    listDetail({ eyebrow: `${D.meta.baseline_congress}th ${CTRY.session_label}`, title: 'Congressional committees', lead: 'Formal jurisdiction from House Rule X and Senate Rule XXV, with the statutory authorities each committee oversees. Referral of a bill does not establish exclusive jurisdiction.',
+    listDetail({ eyebrow: `${ORD(D.meta.baseline_congress)} ${CTRY.session_label}`, title: 'Congressional committees', lead: 'Formal jurisdiction from House Rule X and Senate Rule XXV, with the statutory authorities each committee oversees. Referral of a bill does not establish exclusive jurisdiction.',
       rows: arr(D.committees).slice().sort((a, b) => cmteName(a.committee_id).localeCompare(cmteName(b.committee_id))), label: r => cmteName(r.committee_id),
       search: r => cmteName(r.committee_id), group: r => r.chamber, groupLabel: 'Chamber', sub: r => esc(valLabel(r.committee_kind)),
       render: r => {
@@ -460,12 +464,12 @@ const PAGES = {
   }
 };
 
-const LABELS = {Overview: 'Overview', Institutions: 'Institutions', Authorities: 'Authorities', Programs: 'Programs', Congress: CTRY.session_label === 'Parliament' ? 'Parliament' : 'Congress', Matrices: 'Matrices', Questions: 'Questions'};
+const LABELS = {Overview: 'Overview', Institutions: 'Institutions', Authorities: 'Authorities', Programs: 'Programs', Congress: CTRY.tab_label || (CTRY.session_label === 'Parliament' ? 'Parliament' : 'Congress'), Matrices: 'Matrices', Questions: 'Questions'};
 const tabs = $('#tabs');
 Object.keys(PAGES).forEach((k, i) => { const b = document.createElement('button'); b.textContent = LABELS[k]; b.setAttribute('aria-current', 'false');
   b.onclick = () => { tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-current', 'false')); b.setAttribute('aria-current', 'true'); PAGES[k](); window.scrollTo(0, 0); };
   tabs.appendChild(b); if (!i) b.click(); });
-$('#meta').textContent = `As of ${fmtDate(D.meta.as_of)} · ${D.meta.baseline_congress}th ${CTRY.session_label} baseline · Extracted by AI; nothing yet verified by a researcher`;
+$('#meta').textContent = `As of ${fmtDate(D.meta.as_of)} · ${ORD(D.meta.baseline_congress)} ${CTRY.session_label} baseline · Extracted by AI; nothing yet verified by a researcher`;
 $('#foot').innerHTML = `NEIS Center · ${esc(CTRY.atlas_title)}, version 0.1 · As of ${esc(fmtDate(D.meta.as_of))}. A descriptive reference: no scores, rankings or recommendations. Records are extracted by AI and checked against primary sources where marked; none is yet verified by a researcher.`;
 if (L10N.length) {
   document.title = CTRY.atlas_title;

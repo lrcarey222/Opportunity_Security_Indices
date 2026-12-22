@@ -166,7 +166,12 @@ ia_chart_authorities <- function(comp, views, as_of, family = "") {
   w$basis <- factor(w$basis, levels = c("statutory_permission", "program_use", "program_use+statutory_permission"),
                     labels = c("Permitted by statute", "Used by a program (not listed as permitted)", "Permitted and used"))
   A <- comp$registries$authorities
-  w$auth <- paste0(w$authority_id, " [", A$legal_status[match(w$authority_id, A$authority_id)], "]")
+  k <- match(w$authority_id, A$authority_id)
+  w$auth <- if (is.null(comp$vocab[["country"]])) paste0(w$authority_id, " [", A$legal_status[k], "]") else {
+    ttl <- ifelse(is.na(A$title[k]), w$authority_id, A$title[k])   # country Atlases: Act titles, not ids
+    ttl <- ifelse(nchar(ttl) > 62, paste0(substr(ttl, 1, 60), "\u2026"), ttl)
+    paste0(ttl, " [", gsub("_", " ", A$legal_status[k]), "]")
+  }
   w$instrument <- ia_instr_label(comp, w$instrument_id)
   w$auth <- factor(w$auth, levels = rev(sort(unique(w$auth))))
   p <- ggplot2::ggplot(w, ggplot2::aes(instrument, auth, fill = basis)) +
@@ -275,6 +280,8 @@ ia_committee_labels <- function(comp, ids) {
   nm <- ifelse(!is.na(par) & !is.na(pn), paste0(pn, ": ", sub("^Subcommittee on ", "", nm)), nm)
   ch <- C$chamber[match(ids, C$committee_id)]
   letter <- ifelse(is.na(ch), toupper(substr(ids, 1, 1)), toupper(substr(ch, 1, 1)))   # House / Senate / Joint
+  if (any(C$chamber %in% "House of Councillors"))   # Japan: both Houses start with "H"
+    letter <- ifelse(ch %in% "House of Councillors", "HC", ifelse(ch %in% "House of Representatives", "HR", letter))
   paste0(ifelse(is.na(nm), ids, nm), " (", letter, ")")
 }
 
@@ -308,13 +315,13 @@ ia_chart_evidence <- function(comp, as_of, family = "") {
   d$theme_label <- stats::reorder(d$theme_label, d$Freq, sum)
   cls <- c(descriptive_audit = "Descriptive / audit", causal_research = "Causal research", modelled_result = "Modelled result",
            qualitative_institutional = "Qualitative institutional", administrative_record = "Administrative record",
-           statutory_fact = "Statutory fact")
+           associational_research = "Associational research", statutory_fact = "Statutory fact")
   d$class_label <- factor(cls[d$evidence_class], levels = cls)
   p <- ggplot2::ggplot(d, ggplot2::aes(Freq, theme_label, fill = class_label)) +
     ggplot2::geom_col(width = 0.68, colour = IA_INK[["surface"]], linewidth = 0.25) +
     ggplot2::scale_fill_manual(values = c(`Descriptive / audit` = IA_NEIS[["blue"]], `Causal research` = IA_NEIS[["navy"]],
                                           `Modelled result` = IA_NEIS[["green"]], `Qualitative institutional` = IA_NEIS[["orange"]],
-                                          `Administrative record` = IA_NEIS[["grey"]], `Statutory fact` = IA_NEIS[["purple"]])) +
+                                          `Administrative record` = IA_NEIS[["grey"]], `Associational research` = IA_NEIS[["grey"]], `Statutory fact` = IA_NEIS[["purple"]])) +
     ggplot2::scale_x_continuous(expand = ggplot2::expansion(mult = c(0, 0.05))) +
     ggplot2::guides(fill = ggplot2::guide_legend(nrow = 2)) +
     ggplot2::labs(x = "Linked findings", y = NULL) + ia_theme(9.5, family, "x")

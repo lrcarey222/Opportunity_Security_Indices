@@ -97,6 +97,12 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       if (!is.null(rf) && nrow(rf)) {
         au <- unique(rf$program_id[rf$fiscal_measure == "authorized"])
         apx <- unique(rf$program_id[rf$fiscal_measure %in% c("appropriated", "loan_authority")])
+        # a program paid from a multi-year fund is funded when that fund's appropriation is recorded under any program
+        pb <- comp$xw$program_budget_account; ac <- comp$registries$accounts
+        if (!is.null(pb) && nrow(pb) && !is.null(ac) && nrow(ac)) {
+          fund <- intersect(ac$account_id[ac$funding_type %in% "multi_year_fund"], rf$account_id[rf$fiscal_measure == "appropriated"])
+          apx <- union(apx, pb$program_id[pb$account_id %in% fund])
+        }
         extra <- setdiff(setdiff(au, apx), st$program_id)
         if (length(extra)) {
           e <- P[P$program_id %in% extra, c("program_id", "name", "implementation_status", "status_note")]
@@ -119,6 +125,7 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       for (c in c("amount.obligated", "amount.outlaid")) if (!c %in% names(m)) m[[c]] <- NA_real_
       m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
       m$note <- "Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"
+      if (!identical((comp$country %||% list(iso3 = "USA"))$iso3, "USA")) names(m)[names(m) == "appropriated_registry_usd"] <- "appropriated_registry"
       m[order(m$outlay_to_appropriation), ]
     },
     battery_multi_stage_agencies = {

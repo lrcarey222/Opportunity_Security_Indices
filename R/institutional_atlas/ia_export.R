@@ -93,7 +93,7 @@ ia_explorer_bundle <- function(comp, views, queries, coverage, as_of, raw = NULL
     meta = list(schema = "neis-institutional-atlas-explorer/0.1.0", as_of = as_of,
                 status = "AI-provisional: not researcher-verified", baseline_congress = comp$vocab$baseline_congress,
                 country = { cc <- ia_country(comp$vocab); list(iso3 = cc$iso3, name = cc$name, atlas_title = cc$atlas_title,
-                  session_label = cc$session_label, currency = cc$currency, currency_symbol = cc$currency_symbol,
+                  session_label = cc$session_label, tab_label = cc$tab_label %||% NULL, currency = cc$currency, currency_symbol = cc$currency_symbol,
                   l10n_ui = cc$l10n_ui %||% list()) }),
     institutions = pick("institutions"), authorities = pick("authorities"), programs = pick("programs"),
     committees = pick("committees"), legislation = pick("legislation"), provisions = pick("provisions"),

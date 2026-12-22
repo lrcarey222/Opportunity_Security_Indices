@@ -1,0 +1,1607 @@
+# Japanese Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: jp_hc_audit
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Audit
+  name_ja: 決算委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 14 (決算委員会, 30 members), translated: settlement of accounts; matters concerning
+    approval of expenditures from the reserve fund; matters concerning approval of transfers from the Settlement Adjustment
+    Fund to revenue; the general statement of obligations to be borne by the national treasury; the general statements of
+    increase, decrease and present value of national property and of free loans; matters concerning the audit of accounts.
+    Art. 74-3: a standing committee may investigate matters within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 14
+  relevant_policy_functions:
+  - Settlement of accounts and Board of Audit matters
+  members: 30
+  chair: ISHII Hiroo
+  chair_ja: 石井浩郎
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 14
+    - source_id: jp_hc_jurisdiction_page
+      location: 決算委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0028_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_budget
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Budget
+  name_ja: 予算委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 13 (予算委員会, 45 members), translated: the budget. Art. 74-3: a standing committee
+    may investigate matters within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 13
+  relevant_policy_functions:
+  - Examines the whole budget; HoC Rules art. 74-4 allows it to commission other committees to examine the parts of the general
+    budget within their jurisdiction (委嘱審査) within a time limit; art. 75 allows subcommittees
+  - 'Appropriator layer of the Atlas: every program_appropriations row carries senate_subcommittee_id jp_hc_budget'
+  members: 45
+  chair: ARIMURA Haruko
+  chair_ja: 有村治子
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 13
+    - source_id: jp_hc_jurisdiction_page
+      location: 予算委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0027_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas''s AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+      Rule numbering: in HoC Rules art. 74 the Budget Committee is item 13 (item 12 is Fundamental National Policies).'
+- committee_id: jp_hc_cabinet
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Cabinet
+  name_ja: 内閣委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 1 (内閣委員会, 22 members), translated: matters under the jurisdiction of the Cabinet
+    and the Cabinet Office (excluding matters under the jurisdiction of the Committee on Foreign Affairs and Defense, the
+    Committee on Financial Affairs and the Committee on Economy and Industry); matters under the jurisdiction of the National
+    Personnel Authority; matters under the jurisdiction of the Imperial Household Agency; matters under the jurisdiction of
+    the National Public Safety Commission. Art. 74-3: a standing committee may investigate matters within its jurisdiction
+    in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 1
+  relevant_policy_functions:
+  - Cabinet, Cabinet Secretariat and Cabinet Office matters (economic security, councils) not allocated elsewhere
+  - 'Bill examined: 208th Diet Cabinet bill No. 37 (経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律案), referred in the House of Councillors
+    2022-04-13; promulgated 2022-05-18 as Act No. 43 of 2022'
+  - 'Bill examined: 213th Diet Cabinet bill No. 25 (経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律の一部を改正する法律案), referred in the House of
+    Councillors 2024-04-17; promulgated 2024-05-17 as Act No. 28 of 2024'
+  - 'Bill examined: 217th Diet Cabinet bill No. 46 (海洋再生可能エネルギー発電設備の整備に係る海域の利用の促進に関する法律の一部を改正する法律案), referred in the House
+    of Councillors 2025-04-07; promulgated 2025-06-11 as Act No. 59 of 2025'
+  - 'Bill examined: 221st Diet Cabinet bill No. 30 (経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律及び株式会社国際協力銀行法の一部を改正する法律案), referred in
+    the House of Councillors 2026-05-27; promulgated 2026-06-17 as Act No. 38 of 2026'
+  members: 22
+  chair: WATANABE Takeyuki
+  chair_ja: 渡辺猛之
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_bill_208_cabinet_37_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_25_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_shugiin_bill_217_46
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_221_cabinet_30_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 1
+    - source_id: jp_hc_jurisdiction_page
+      location: 内閣委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0063_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_economy_industry
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Economy and Industry
+  name_ja: 経済産業委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 9 (経済産業委員会, 21 members), translated: matters under the jurisdiction of the
+    Ministry of Economy, Trade and Industry; matters under the jurisdiction of the Japan Fair Trade Commission. Art. 74-3:
+    a standing committee may investigate matters within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 9
+  relevant_policy_functions:
+  - METI matters, incl. ANRE, the SME Agency and METI-supervised agencies and corporations
+  - 'Bill examined: 211th Diet Cabinet bill No. 12 (脱炭素成長型経済構造への円滑な移行の推進に関する法律案), referred in the House of Councillors 2023-04-14;
+    promulgated 2023-05-19 as Act No. 32 of 2023'
+  - 'Bill examined: 211th Diet Cabinet bill No. 26 (脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律案), referred in the House of
+    Councillors 2023-05-10; promulgated 2023-06-07 as Act No. 44 of 2023'
+  - 'Bill examined: 213th Diet Cabinet bill No. 16 (脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律案), referred in the House of
+    Councillors 2024-04-24; promulgated 2024-05-24 as Act No. 37 of 2024'
+  - 'Bill examined: 213th Diet Cabinet bill No. 17 (二酸化炭素の貯留事業に関する法律案), referred in the House of Councillors 2024-04-24; promulgated
+    2024-05-24 as Act No. 38 of 2024'
+  - 'Bill examined: 217th Diet Cabinet bill No. 11 (情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律案), referred in the House of Councillors
+    2025-04-16; promulgated 2025-05-14 as Act No. 30 of 2025'
+  - 'Bill examined: 217th Diet Cabinet bill No. 28 (脱炭素成長型経済構造への円滑な移行の推進に関する法律及び資源の有効な利用の促進に関する法律の一部を改正する法律案), referred in
+    the House of Councillors 2025-05-19; promulgated 2025-06-04 as Act No. 52 of 2025'
+  members: 21
+  chair: KAWAI Takanori
+  chair_ja: 川合孝典
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_bill_211_cabinet_12_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_shugiin_bill_211_26
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_16_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_17_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_217_cabinet_11_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_217_cabinet_28_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 9
+    - source_id: jp_hc_jurisdiction_page
+      location: 経済産業委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0071_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_education_science
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Education, Culture and Science
+  name_ja: 文教科学委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 6 (文教科学委員会, 21 members), translated: matters under the jurisdiction of the
+    Ministry of Education, Culture, Sports, Science and Technology. Art. 74-3: a standing committee may investigate matters
+    within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 6
+  relevant_policy_functions:
+  - MEXT matters, incl. science and technology research agencies under MEXT
+  members: 21
+  chair: SHIOMURA Ayaka
+  chair_ja: 塩村あやか
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 6
+    - source_id: jp_hc_jurisdiction_page
+      location: 文教科学委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0068_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_environment
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Environment
+  name_ja: 環境委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 11 (環境委員会, 21 members), translated: matters under the jurisdiction of the Ministry
+    of the Environment; matters under the jurisdiction of the Environmental Dispute Coordination Commission. Art. 74-3: a
+    standing committee may investigate matters within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 11
+  relevant_policy_functions:
+  - Ministry of the Environment matters, incl. the Nuclear Regulation Authority (external bureau of the Ministry of the Environment)
+  members: 21
+  chair: INOGUCHI Kuniko
+  chair_ja: 猪口邦子
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 11
+    - source_id: jp_hc_jurisdiction_page
+      location: 環境委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0073_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_financial_affairs
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Financial Affairs
+  name_ja: 財政金融委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 5 (財政金融委員会, 25 members), translated: matters under the jurisdiction of the
+    Ministry of Finance (excluding matters under the jurisdiction of the Committee on Budget and the Committee on Audit);
+    matters under the jurisdiction of the Financial Services Agency. Art. 74-3: a standing committee may investigate matters
+    within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 5
+  relevant_policy_functions:
+  - Ministry of Finance matters other than the budget and the settlement (taxation, customs, FILP, JBIC, DBJ)
+  - 'Bill examined: 211th Diet Cabinet bill No. 14 (株式会社国際協力銀行法の一部を改正する法律案), referred in the House of Councillors 2023-04-03;
+    promulgated 2023-04-14 as Act No. 11 of 2023'
+  - 'Bill examined: 213th Diet Cabinet bill No. 1 (所得税法等の一部を改正する法律案), referred in the House of Councillors 2024-03-08; promulgated
+    2024-03-30 as Act No. 8 of 2024'
+  - 'Bill examined: 217th Diet Cabinet bill No. 24 (株式会社日本政策投資銀行法の一部を改正する法律案), referred in the House of Councillors 2025-04-16;
+    promulgated 2025-05-16 as Act No. 36 of 2025'
+  members: 25
+  chair: ADACHI Masashi
+  chair_ja: 阿達雅志
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_bill_211_cabinet_14_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_1_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_217_cabinet_24_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 5
+    - source_id: jp_hc_jurisdiction_page
+      location: 財政金融委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0067_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_foreign_affairs_defense
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Foreign Affairs and Defense
+  name_ja: 外交防衛委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 4 (外交防衛委員会, 21 members), translated: matters under the jurisdiction of the
+    Ministry of Foreign Affairs; matters under the jurisdiction of the Ministry of Defense; matters under the jurisdiction
+    of the National Security Council. Art. 74-3: a standing committee may investigate matters within its jurisdiction in addition
+    to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 4
+  relevant_policy_functions:
+  - Foreign affairs, defence and National Security Council matters
+  members: 21
+  chair: MIURA Nobuhiro
+  chair_ja: 三浦信祐
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 4
+    - source_id: jp_hc_jurisdiction_page
+      location: 外交防衛委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0066_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_fundamental_policies
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Fundamental National Policies
+  name_ja: 国家基本政策委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 12 (国家基本政策委員会, 20 members), translated: matters concerning fundamental national
+    policies. Art. 74-3: a standing committee may investigate matters within its jurisdiction in addition to matters referred
+    to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 12
+  relevant_policy_functions:
+  - Fundamental national policies; joint review sessions with the HoR committee
+  members: 20
+  chair: ASADA Hitoshi
+  chair_ja: 浅田均
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 12
+    - source_id: jp_hc_jurisdiction_page
+      location: 国家基本政策委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0062_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_general_affairs
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on General Affairs
+  name_ja: 総務委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 2 (総務委員会, 25 members), translated: matters under the jurisdiction of the Ministry
+    of Internal Affairs and Communications (excluding matters under the jurisdiction of the Committee on Environment). Art.
+    74-3: a standing committee may investigate matters within its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 2
+  relevant_policy_functions:
+  - Ministry of Internal Affairs and Communications matters (local government, communications)
+  members: 25
+  chair: SUGIO Hideya
+  chair_ja: 杉尾秀哉
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 2
+    - source_id: jp_hc_jurisdiction_page
+      location: 総務委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0064_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+      Unlike HoR Rules art. 92 item 2, HoC Rules art. 74 item 2 does not list "matters concerning local public entities" separately.
+- committee_id: jp_hc_health_labour
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Health, Welfare and Labour
+  name_ja: 厚生労働委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 7 (厚生労働委員会, 25 members), translated: matters under the jurisdiction of the
+    Ministry of Health, Labour and Welfare. Art. 74-3: a standing committee may investigate matters within its jurisdiction
+    in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 7
+  relevant_policy_functions:
+  - Ministry of Health, Labour and Welfare matters (labour and workforce programmes)
+  members: 25
+  chair: JIMI Hanako
+  chair_ja: 自見はなこ
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 7
+    - source_id: jp_hc_jurisdiction_page
+      location: 厚生労働委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0069_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+      No master institution of the Japanese Atlas is under MHLW, so the committee has no committee_institution rows.
+- committee_id: jp_hc_land_transport
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Land and Transport
+  name_ja: 国土交通委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 10 (国土交通委員会, 25 members), translated: matters under the jurisdiction of the
+    Ministry of Land, Infrastructure, Transport and Tourism. Art. 74-3: a standing committee may investigate matters within
+    its jurisdiction in addition to matters referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 10
+  relevant_policy_functions:
+  - MLIT matters (ports, buildings, transport)
+  members: 25
+  chair: KOGA Yukihito
+  chair_ja: 古賀之士
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 10
+    - source_id: jp_hc_jurisdiction_page
+      location: 国土交通委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0072_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_oversight
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Oversight of Administration
+  name_ja: 行政監視委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 15 (行政監視委員会, 35 members), translated: matters concerning administrative oversight
+    (including recommendations based on it); matters concerning administrative evaluation; matters concerning complaints about
+    administration. Art. 74-3: a standing committee may investigate matters within its jurisdiction in addition to matters
+    referred to it.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 15
+  relevant_policy_functions:
+  - Administrative oversight, administrative evaluation and complaints; art. 74-5 requires it to report to the House at least
+    once a year on the state of its oversight (incl. any need for recommendations)
+  members: 35
+  chair: TAMURA Mami
+  chair_ja: 田村まみ
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 15
+    - source_id: jp_hc_jurisdiction_page
+      location: 行政監視委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0061_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 as published on sangiin.go.jp. English rendering of the Japanese
+      rule text is the Atlas's AI translation; the official English translation of the House Rules (if any) was not read.
+      English committee name and romanised chair name from the HoC English officers page (as of 2026-11-04); chair confirmed
+      on the Japanese member list as of 2026-12-21. Standing committee members serve for their term (Diet Act art. 42(1));
+      the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read from HoR bill
+      progress pages (which also record the HoC committee); not a complete list; a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hc_rc_national_life_economy
+  congress: 222
+  chamber: House of Councillors
+  name: Research Commission on National Life and Economy
+  name_ja: 国民生活・経済に関する調査会
+  committee_kind: research_committee
+  formal_jurisdiction: 'Established by the House on 2025-10-21, translated: "to conduct long-term and comprehensive research
+    on national life and the economy", 20 members. Diet Act art. 54-2(1).'
+  rule_citation: Diet Act arts 54-2 to 54-4; HoC Rules arts 80-2 to 80-8; HoC resolution of 2025-10-21
+  relevant_policy_functions:
+  - Long-term research on national life and the economy; report for 2026 published (kokumin2026.pdf, not read)
+  members: 20
+  chair: NOGAMI Kotaro
+  chair_ja: 野上浩太郎
+  chair_as_of: '2026-12-21'
+  effective_date: '2025-10-21'
+  valid_from: '2025-10-21'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_plenary_219_01_text
+      location: speeches 12-13
+    - source_id: jp_hc_jurisdiction_page
+      location: 国民生活・経済に関する調査会
+    - source_id: jp_diet_act_text
+      location: art. 54-2
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Research Committees
+    - source_id: jp_hc_roster_l0805_page
+      location: member list, 会長 row (as of 2026-12-21)
+    effective_date: '2025-10-21'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Research commissions are established under Diet Act art. 54-2 and exist until the expiry of the term of half
+      of the members of the House of Councillors (Diet Act art. 54-2(2), read 2026-12-22, a research commission lasts until
+      the term of half the members of the House of Councillors expires; for the half elected in 2022 that is July 2028, exact
+      date not checked); HoC Rules art. 80-2 says they are set up in the first Diet convened after an ordinary election, but
+      the plenary minutes show these were set up on 2025-10-21 in the 219th Diet, after the 218th Diet (2025-08-01 to 2025-08-05)
+      - the reason was not checked. Purpose translated by AI. Chair (会長) from the Japanese member list and the HoC officers
+      page. A research commission may recommend that a committee submit a bill (HoC Rules art. 80-6) but does not examine
+      bills referred by the House.
+- committee_id: jp_hc_rc_resources_energy
+  congress: 222
+  chamber: House of Councillors
+  name: Research Commission on Natural Resources and Energy, and a Sustainable Society
+  name_ja: 資源エネルギー・持続可能社会に関する調査会
+  committee_kind: research_committee
+  formal_jurisdiction: 'Established by the House on 2025-10-21, translated: "to conduct long-term and comprehensive research
+    on nuclear and other energy, resources, and a sustainable society", 20 members. Diet Act art. 54-2(1): the House of Councillors
+    may establish research commissions to conduct long-term and comprehensive research on basic matters of national policy.'
+  rule_citation: Diet Act arts 54-2 to 54-4; HoC Rules arts 80-2 to 80-8; HoC resolution of 2025-10-21
+  relevant_policy_functions:
+  - Long-term research on energy (incl. nuclear), resources and a sustainable society; report for 2026 published (shigen2026.pdf,
+    not read)
+  members: 20
+  chair: YOSHIDA Tadatomo
+  chair_ja: 吉田忠智
+  chair_as_of: '2026-12-21'
+  effective_date: '2025-10-21'
+  valid_from: '2025-10-21'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_plenary_219_01_text
+      location: speeches 12-13
+    - source_id: jp_hc_jurisdiction_page
+      location: 資源エネルギー・持続可能社会に関する調査会
+    - source_id: jp_diet_act_text
+      location: art. 54-2
+    - source_id: jp_hc_research_commissions_222_page
+      location: 資源エネルギー・持続可能社会に関する調査会
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Research Committees
+    - source_id: jp_hc_roster_l0821_page
+      location: member list, 会長 row (as of 2026-12-21)
+    effective_date: '2025-10-21'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Research commissions are established under Diet Act art. 54-2 and exist until the expiry of the term of half
+      of the members of the House of Councillors (Diet Act art. 54-2(2), read 2026-12-22, a research commission lasts until
+      the term of half the members of the House of Councillors expires; for the half elected in 2022 that is July 2028, exact
+      date not checked); HoC Rules art. 80-2 says they are set up in the first Diet convened after an ordinary election, but
+      the plenary minutes show these were set up on 2025-10-21 in the 219th Diet, after the 218th Diet (2025-08-01 to 2025-08-05)
+      - the reason was not checked. Purpose translated by AI. Chair (会長) from the Japanese member list and the HoC officers
+      page. A research commission may recommend that a committee submit a bill (HoC Rules art. 80-6) but does not examine
+      bills referred by the House.
+- committee_id: jp_hc_rules_administration
+  congress: 222
+  chamber: House of Councillors
+  name: Committee on Rules and Administration
+  name_ja: 議院運営委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoC Rules art. 74 item 16 (議院運営委員会, 25 members), translated: matters concerning the operation of the
+    House; the Diet Act and other rules of the House; the operation of the National Diet Library; the Judge Impeachment Court
+    and the Judge Indictment Committee. Art. 74-6: the committee may meet at any time during the session on the operation
+    of the House and of the National Diet Library.'
+  rule_citation: Diet Act art. 41(3); HoC Rules art. 74 item 16, art. 74-6
+  relevant_policy_functions:
+  - Operation of the House (schedule of plenary sittings and referral practice)
+  - National Diet Library (research and legislative reference services)
+  members: 25
+  chair: FUJIKAWA Masahito
+  chair_ja: 藤川政人
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_rules_text
+      location: art. 74 item 16; art. 74-6
+    - source_id: jp_hc_jurisdiction_page
+      location: 議院運営委員会
+    - source_id: jp_diet_act_text
+      location: art. 41(3)
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Standing Committees
+    - source_id: jp_hc_roster_l0029_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    - source_id: jp_ndl_act_text
+      location: arts 4, 5, 11, 26, 28
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoC Rules art. 74 by AI. English committee name and romanised chair name from
+      the HoC English officers page (as of 2026-11-04); chair confirmed on the Japanese member list as of 2026-12-21. The
+      second policy function is a description of the Library written by AI.
+- committee_id: jp_hc_sp_digital_ai
+  congress: 222
+  chamber: House of Councillors
+  name: Special Committee on the Formation of a Digital Society, Utilization of Artificial Intelligence and Related Matters
+  name_ja: デジタル社会の形成及び人工知能の活用等に関する特別委員会
+  committee_kind: special_committee
+  formal_jurisdiction: 'Established by the House on 2026-10-05, translated: "to formulate comprehensive measures concerning
+    the formation of a digital society, the utilisation of artificial intelligence and related science and technology", 20
+    members. Diet Act art. 45.'
+  rule_citation: Diet Act art. 45; HoC resolution of 2026-10-05
+  relevant_policy_functions:
+  - 'Bill examined: 221st Diet Cabinet bill No. 53 (情報通信技術を活用した行政の推進等に関する法律及び情報処理の促進に関する法律の一部を改正する法律案), referred in the House
+    of Councillors 2026-06-12; promulgated 2026-07-17 as Act No. 57 of 2026 (examined by the special committee of the same
+    name in the 221st Diet)'
+  members: 20
+  chair: SAKURAI Mitsuru
+  chair_ja: 櫻井充
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_plenary_222_01_text
+      location: speech 6
+    - source_id: jp_hc_jurisdiction_page
+      location: デジタル社会の形成及び人工知能の活用等に関する特別委員会
+    - source_id: jp_hr_bill_221_cabinet_53_page
+      location: 参議院付託年月日／参議院付託委員会
+    - source_id: jp_hc_roster_l0439_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Included because the 2026 amendment of the Information-technology Promotion Act was examined by the special
+      committee of this name in the 221st Diet; the 222nd-session committee is a new establishment under the same name (one
+      id). Purpose translated by AI. Expected to cease at the close of the 222nd Diet unless continued.
+- committee_id: jp_hc_sp_oda
+  congress: 222
+  chamber: House of Councillors
+  name: Special Committee on Official Development Assistance, International Cooperation, Humanitarian Assistance and Related
+    Matters
+  name_ja: 政府開発援助及び国際協力・人道支援等に関する特別委員会
+  committee_kind: special_committee
+  formal_jurisdiction: 'Established by the House on 2026-10-05 (standing vote), translated: "to investigate various issues
+    concerning official development assistance, international cooperation, humanitarian assistance and related matters", 20
+    members. Diet Act art. 45.'
+  rule_citation: Diet Act art. 45; HoC resolution of 2026-10-05
+  relevant_policy_functions:
+  - Investigation of ODA (JICA, development finance) and international cooperation
+  members: 20
+  chair: MAKINO Takao
+  chair_ja: 牧野たかお
+  chair_as_of: '2026-12-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hc_plenary_222_01_text
+      location: speeches 6 and 8-9
+    - source_id: jp_hc_jurisdiction_page
+      location: 政府開発援助及び国際協力・人道支援等に関する特別委員会
+    - source_id: jp_hc_officers_en_page
+      location: Chairmen of the Special Committees
+    - source_id: jp_hc_roster_l0438_page
+      location: member list, 委員長 row (as of 2026-12-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Purpose translated by AI from the plenary minutes and the HoC jurisdiction page; English name from the HoC
+      officers page. Special committees are set up per session; expected to cease at the close of the 222nd Diet unless continued.
+- committee_id: jp_hr_audit_oversight
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Audit and Oversight of Administration
+  name_ja: 決算行政監視委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 15 (決算行政監視委員会, 35 members), translated: (1) settlement of accounts; (2) matters
+    concerning approval of expenditures from the reserve fund; (3) matters concerning approval of transfers from the Settlement
+    Adjustment Fund to revenue; (4) the general statement of obligations to be borne by the national treasury; (5) the general
+    statements of increase, decrease and present value of national property and of free loans; (6) other matters under the
+    jurisdiction of the Board of Audit; (7) matters concerning investigation of the results of audits by the Board of Audit
+    and of evaluations and inspections by the Ministry of Internal Affairs and Communications and investigations it carries
+    out in connection with them; (8) matters concerning the handling of complaints from the public about administration; (9)
+    administrative oversight relating to items 1 to 8 and recommendations based on it. Art. 92 proviso: the House may by resolution
+    change the number of members or the jurisdiction. Art. 94: a standing committee may, during the session and with the Speaker''s
+    approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 15
+  relevant_policy_functions:
+  - Settlement of accounts and Board of Audit reports; Administrative Evaluation Bureau evaluation and inspection results;
+    administrative oversight and recommendations
+  members: 35
+  chair: ITO Yoshitaka
+  chair_ja: 伊東良孝
+  chair_as_of: '2026-12-18'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 15
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0150_page
+      location: member list, 委員長 row (as of 2026-12-18)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_budget
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Budget
+  name_ja: 予算委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 14 (予算委員会, 50 members), translated: (1) the budget. Art. 92 proviso: the House
+    may by resolution change the number of members or the jurisdiction. Art. 94: a standing committee may, during the session
+    and with the Speaker''s approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 14
+  relevant_policy_functions:
+  - Examines the whole budget (initial and supplementary budgets, incl. special account budgets and government-affiliated
+    agency budgets) before the plenary vote; HoR Rules art. 97 allows it to divide into subcommittees (分科会)
+  - 'Appropriator layer of the Atlas: every program_appropriations row carries house_subcommittee_id jp_hr_budget'
+  members: 50
+  chair: SAITO Ken
+  chair_ja: 齋藤健
+  chair_as_of: '2026-10-28'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 14
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0140_page
+      location: member list, 委員長 row (as of 2026-10-28)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction. The
+      HoR top page lists an item "令和８年度補正予算議決" dated 2026-06-04 (FY2026 supplementary budget vote; not read further).
+- committee_id: jp_hr_cabinet
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Cabinet
+  name_ja: 内閣委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 1 (内閣委員会, 35 members), translated: (1) matters under the jurisdiction of the
+    Cabinet (excluding matters under the jurisdiction of the National Security Council); (2) matters under the jurisdiction
+    of the National Personnel Authority; (3) matters under the jurisdiction of the Imperial Household Agency; (4) matters
+    under the jurisdiction of the Public Safety Commission; (5) matters under the jurisdiction of the Cabinet Office not under
+    the jurisdiction of another standing committee. Art. 92 proviso: the House may by resolution change the number of members
+    or the jurisdiction. Art. 94: a standing committee may, during the session and with the Speaker''s approval, investigate
+    matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 1
+  relevant_policy_functions:
+  - Cabinet, Cabinet Secretariat and Cabinet Office matters (economic security, science and technology policy councils, GX
+    secretariat) not allocated to another standing committee
+  - 'Bill examined: 208th Diet Cabinet bill No. 37 (経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律案), referred 2022-03-17; examination
+    completed 2022-04-06 (可決 (passed)); promulgated 2022-05-18 as Act No. 43 of 2022'
+  - 'Bill examined: 213th Diet Cabinet bill No. 25 (経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律の一部を改正する法律案), referred 2024-03-19; examination
+    completed 2024-04-05 (可決 (passed)); promulgated 2024-05-17 as Act No. 28 of 2024'
+  - 'Bill examined: 217th Diet Cabinet bill No. 46 (海洋再生可能エネルギー発電設備の整備に係る海域の利用の促進に関する法律の一部を改正する法律案), referred 2025-05-27;
+    promulgated 2025-06-11 as Act No. 59 of 2025'
+  - 'Bill examined: 221st Diet Cabinet bill No. 30 (経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律及び株式会社国際協力銀行法の一部を改正する法律案), referred 2026-04-28;
+    examination completed 2026-05-15 (修正 (amended)); promulgated 2026-06-17 as Act No. 38 of 2026'
+  members: 35
+  chair: IDE Yosei
+  chair_ja: 井出庸生
+  chair_as_of: '2026-11-02'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_bill_208_cabinet_37_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_25_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_shugiin_bill_217_46
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_221_cabinet_30_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 1
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0010_page
+      location: member list, 委員長 row (as of 2026-11-02)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction. For
+      217th Diet Cabinet bill No. 46 (offshore wind amendment) the HoR referral date shown (2025-05-27) is later than the
+      HoC referral (2025-04-07) because the bill was introduced in the House of Councillors first (per the bill page, HoC
+      received 2025-03-07, passed 2025-04-11; HoR received 2025-04-11). The page lists it as a 217th Diet submission; it was
+      not carried over.
+- committee_id: jp_hr_economy_trade_industry
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Economy, Trade and Industry
+  name_ja: 経済産業委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 9 (経済産業委員会, 35 members), translated: (1) matters under the jurisdiction of
+    the Ministry of Economy, Trade and Industry; (2) matters under the jurisdiction of the Japan Fair Trade Commission; (3)
+    matters under the jurisdiction of the Environmental Dispute Coordination Commission (limited to matters concerning land
+    use relating to mining and similar activities). Art. 92 proviso: the House may by resolution change the number of members
+    or the jurisdiction. Art. 94: a standing committee may, during the session and with the Speaker''s approval, investigate
+    matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 9
+  relevant_policy_functions:
+  - METI matters, incl. the Agency for Natural Resources and Energy and the SME Agency, and METI-supervised agencies and corporations
+    (NEDO, JOGMEC, NEXI, JETRO, IPA)
+  - 'Bill examined: 211th Diet Cabinet bill No. 12 (脱炭素成長型経済構造への円滑な移行の推進に関する法律案), referred 2023-03-09; examination completed
+    2023-03-29 (修正 (amended)); promulgated 2023-05-19 as Act No. 32 of 2023'
+  - 'Bill examined: 211th Diet Cabinet bill No. 26 (脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律案), referred 2023-03-30; examination
+    completed 2023-04-26 (修正 (amended)); promulgated 2023-06-07 as Act No. 44 of 2023'
+  - 'Bill examined: 213th Diet Cabinet bill No. 16 (脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律案), referred 2024-03-12; examination
+    completed 2024-04-05 (可決 (passed)); promulgated 2024-05-24 as Act No. 37 of 2024'
+  - 'Bill examined: 213th Diet Cabinet bill No. 17 (二酸化炭素の貯留事業に関する法律案), referred 2024-03-12; examination completed 2024-04-05
+    (可決 (passed)); promulgated 2024-05-24 as Act No. 38 of 2024'
+  - 'Bill examined: 217th Diet Cabinet bill No. 11 (情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律案), referred 2025-03-25; promulgated
+    2025-05-14 as Act No. 30 of 2025'
+  - 'Bill examined: 217th Diet Cabinet bill No. 28 (脱炭素成長型経済構造への円滑な移行の推進に関する法律及び資源の有効な利用の促進に関する法律の一部を改正する法律案), referred 2025-04-22;
+    promulgated 2025-06-04 as Act No. 52 of 2025'
+  members: 35
+  chair: IWATA Kazuchika
+  chair_ja: 岩田和親
+  chair_as_of: '2026-10-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_bill_211_cabinet_12_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_shugiin_bill_211_26
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_16_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_17_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_217_cabinet_11_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_217_cabinet_28_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 9
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0090_page
+      location: member list, 委員長 row (as of 2026-10-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_education_science
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Education, Culture, Sports, Science and Technology
+  name_ja: 文部科学委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 6 (文部科学委員会, 35 members), translated: (1) matters under the jurisdiction of
+    the Ministry of Education, Culture, Sports, Science and Technology; (2) matters under the jurisdiction of boards of education.
+    Art. 92 proviso: the House may by resolution change the number of members or the jurisdiction. Art. 94: a standing committee
+    may, during the session and with the Speaker''s approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 6
+  relevant_policy_functions:
+  - MEXT matters, incl. science and technology research agencies under MEXT (JST, JAEA in part)
+  members: 35
+  chair: SUZUKI Norikazu
+  chair_ja: 鈴木憲和
+  chair_as_of: '2026-12-01'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 6
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0060_page
+      location: member list, 委員長 row (as of 2026-12-01)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_environment
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Environment
+  name_ja: 環境委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 11 (環境委員会, 30 members), translated: (1) matters under the jurisdiction of the
+    Ministry of the Environment; (2) matters under the jurisdiction of the Environmental Dispute Coordination Commission (excluding
+    matters under the jurisdiction of the Committee on Economy, Trade and Industry). Art. 92 proviso: the House may by resolution
+    change the number of members or the jurisdiction. Art. 94: a standing committee may, during the session and with the Speaker''s
+    approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 11
+  relevant_policy_functions:
+  - Ministry of the Environment matters, incl. the Nuclear Regulation Authority, established as an external bureau of the
+    Ministry of the Environment (NRA Establishment Act art. 2)
+  members: 30
+  chair: KANKE Ichiro
+  chair_ja: 菅家一郎
+  chair_as_of: '2026-10-23'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 11
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0110_page
+      location: member list, 委員長 row (as of 2026-10-23)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_financial_affairs
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Financial Affairs
+  name_ja: 財務金融委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 5 (財務金融委員会, 35 members), translated: (1) matters under the jurisdiction of
+    the Ministry of Finance (excluding matters under the jurisdiction of the Committee on Budget and the Committee on Audit
+    and Oversight of Administration); (2) matters under the jurisdiction of the Financial Services Agency. Art. 92 proviso:
+    the House may by resolution change the number of members or the jurisdiction. Art. 94: a standing committee may, during
+    the session and with the Speaker''s approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 5
+  relevant_policy_functions:
+  - 'Ministry of Finance matters other than the budget and the settlement: taxation (incl. the Act on Special Measures Concerning
+    Taxation), customs tariffs, FILP, JBIC, DBJ'
+  - 'Bill examined: 211th Diet Cabinet bill No. 14 (株式会社国際協力銀行法の一部を改正する法律案), referred 2023-03-15; examination completed 2023-03-22
+    (可決 (passed)); promulgated 2023-04-14 as Act No. 11 of 2023'
+  - 'Bill examined: 213th Diet Cabinet bill No. 1 (所得税法等の一部を改正する法律案), referred 2024-02-13; promulgated 2024-03-30 as Act No.
+    8 of 2024'
+  - 'Bill examined: 217th Diet Cabinet bill No. 24 (株式会社日本政策投資銀行法の一部を改正する法律案), referred 2025-04-08; promulgated 2025-05-16
+    as Act No. 36 of 2025'
+  members: 35
+  chair: NEMOTO Yukinori
+  chair_ja: 根本幸典
+  chair_as_of: '2026-10-28'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_bill_211_cabinet_14_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_213_cabinet_1_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_bill_217_cabinet_24_page
+      location: bill progress page (referral committee, examination result, promulgation; read 2026-12-22)
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 5
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0050_page
+      location: member list, 委員長 row (as of 2026-10-28)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_foreign_affairs
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Foreign Affairs
+  name_ja: 外務委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 4 (外務委員会, 30 members), translated: (1) matters under the jurisdiction of the
+    Ministry of Foreign Affairs. Art. 92 proviso: the House may by resolution change the number of members or the jurisdiction.
+    Art. 94: a standing committee may, during the session and with the Speaker''s approval, investigate matters within its
+    jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 4
+  relevant_policy_functions:
+  - Ministry of Foreign Affairs matters, incl. JICA as an incorporated administrative agency under the Minister for Foreign
+    Affairs
+  members: 30
+  chair: YAMADA Kenji
+  chair_ja: 山田賢司
+  chair_as_of: '2026-11-02'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 4
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0040_page
+      location: member list, 委員長 row (as of 2026-11-02)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_fundamental_policies
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Fundamental National Policies
+  name_ja: 国家基本政策委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 13 (国家基本政策委員会, 30 members), translated: (1) matters concerning fundamental
+    national policies. Art. 92 proviso: the House may by resolution change the number of members or the jurisdiction. Art.
+    94: a standing committee may, during the session and with the Speaker''s approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 13
+  relevant_policy_functions:
+  - Fundamental national policies; holds joint review sessions with the HoC committee (party leaders' debates were held in
+    the 221st Diet per the HoR top page)
+  members: 30
+  chair: NISHIME Kosaburo
+  chair_ja: 西銘恒三郎
+  chair_as_of: '2026-10-06'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 13
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0130_page
+      location: member list, 委員長 row (as of 2026-10-06)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_health_labour
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Health, Labour and Welfare
+  name_ja: 厚生労働委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 7 (厚生労働委員会, 40 members), translated: (1) matters under the jurisdiction of
+    the Ministry of Health, Labour and Welfare. Art. 92 proviso: the House may by resolution change the number of members
+    or the jurisdiction. Art. 94: a standing committee may, during the session and with the Speaker''s approval, investigate
+    matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 7
+  relevant_policy_functions:
+  - Ministry of Health, Labour and Welfare matters (labour and workforce programmes)
+  members: 40
+  chair: SETO Takakazu
+  chair_ja: 瀬戸隆一
+  chair_as_of: '2026-10-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 7
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0070_page
+      location: member list, 委員長 row (as of 2026-10-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction. No
+      master institution of the Japanese Atlas is under MHLW, so the committee has no committee_institution rows.
+- committee_id: jp_hr_internal_affairs
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Internal Affairs and Communications
+  name_ja: 総務委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 2 (総務委員会, 35 members), translated: (1) matters under the jurisdiction of the
+    Ministry of Internal Affairs and Communications (excluding matters under the jurisdiction of the Committee on Economy,
+    Trade and Industry and the Committee on Environment); (2) matters concerning local public entities. Art. 92 proviso: the
+    House may by resolution change the number of members or the jurisdiction. Art. 94: a standing committee may, during the
+    session and with the Speaker''s approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 2
+  relevant_policy_functions:
+  - Ministry of Internal Affairs and Communications matters (incl. the Administrative Evaluation Bureau as part of the ministry)
+    and local government
+  members: 35
+  chair: TADOKORO Yoshinori
+  chair_ja: 田所嘉徳
+  chair_as_of: '2026-10-22'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 2
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0020_page
+      location: member list, 委員長 row (as of 2026-10-22)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_land_infrastructure
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Land, Infrastructure, Transport and Tourism
+  name_ja: 国土交通委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 10 (国土交通委員会, 40 members), translated: (1) matters under the jurisdiction of
+    the Ministry of Land, Infrastructure, Transport and Tourism. Art. 92 proviso: the House may by resolution change the number
+    of members or the jurisdiction. Art. 94: a standing committee may, during the session and with the Speaker''s approval,
+    investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 10
+  relevant_policy_functions:
+  - MLIT matters (ports, buildings, transport, incl. MLIT roles under the offshore wind and hydrogen Acts)
+  members: 40
+  chair: TAKEI Shunsuke
+  chair_ja: 武井俊輔
+  chair_as_of: '2026-10-21'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 10
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0100_page
+      location: member list, 委員長 row (as of 2026-10-21)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_rules_administration
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Rules and Administration
+  name_ja: 議院運営委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 16 (議院運営委員会, 25 members), translated: (1) matters concerning the operation
+    of the House; (2) matters concerning the Diet Act and the rules of the House; (3) matters on which the Speaker consults;
+    (4) matters concerning the Judge Impeachment Court and the Judge Indictment Committee; (5) matters concerning the National
+    Diet Library.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 16
+  relevant_policy_functions:
+  - Operation of the House (schedule of plenary sittings and referral practice)
+  - National Diet Library (research and legislative reference services)
+  members: 25
+  chair: SAKAMOTO Tetsushi
+  chair_ja: 坂本哲志
+  chair_as_of: '2026-10-06'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 16
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0160_page
+      location: member list, 委員長 row (as of 2026-10-06)
+    - source_id: jp_ndl_act_text
+      location: arts 4, 5, 11, 26, 28
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 by AI. The English committee name follows the House of Councillors
+      English officers page. The chair name is romanised from the kana on the member list; a later change of chair after 2026-10-06
+      would not be seen. The second policy function is a description of the Library written by AI.
+- committee_id: jp_hr_security
+  congress: 222
+  chamber: House of Representatives
+  name: Committee on Security
+  name_ja: 安全保障委員会
+  committee_kind: standing_committee
+  formal_jurisdiction: 'HoR Rules art. 92 item 12 (安全保障委員会, 30 members), translated: (1) matters under the jurisdiction of
+    the Ministry of Defense; (2) matters under the jurisdiction of the National Security Council. Art. 92 proviso: the House
+    may by resolution change the number of members or the jurisdiction. Art. 94: a standing committee may, during the session
+    and with the Speaker''s approval, investigate matters within its jurisdiction.'
+  rule_citation: Diet Act art. 41(2); HoR Rules art. 92 item 12
+  relevant_policy_functions:
+  - Ministry of Defense (incl. ATLA) and National Security Council matters
+  members: 30
+  chair: TSUJI Kiyoto
+  chair_ja: 辻清人
+  chair_as_of: '2026-10-22'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_rules_text
+      location: art. 92 item 12
+    - source_id: jp_diet_act_text
+      location: art. 41(2)
+    - source_id: jp_hr_roster_j0120_page
+      location: member list, 委員長 row (as of 2026-10-22)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction translated from HoR Rules art. 92 as published on shugiin.go.jp (latest amendment 2026-02-18).
+      English rendering of the Japanese rule text is the Atlas's AI translation; the official English translation of the House
+      Rules (if any) was not read. English committee name is the commonly used translation, not checked against an official
+      HoR English list (the HoR English pages fetched do not list committees). Chair romanised from the furigana on the member
+      list. Standing committee members are appointed at the start of the session and serve for their term as members (Diet
+      Act art. 42(1)); the record is versioned for the 222nd Diet (2026-10-05 to 2026-12-23). Bills listed are examples read
+      from bill progress pages; they are not a complete list and a referral does not establish exclusive jurisdiction.
+- committee_id: jp_hr_sp_reconstruction_nuclear
+  congress: 222
+  chamber: House of Representatives
+  name: Special Committee on Reconstruction from the Great East Japan Earthquake and Investigation of Nuclear Power Issues
+  name_ja: 東日本大震災復興及び原子力問題調査特別委員会
+  committee_kind: special_committee
+  formal_jurisdiction: 'Established by the House on 2026-10-05 (Speaker''s motion, no objection), translated: "to formulate
+    comprehensive measures concerning reconstruction from the Great East Japan Earthquake and to investigate various issues
+    concerning nuclear power", 40 members. Diet Act art. 45(1): a House may establish a special committee to examine matters
+    it deems particularly necessary or specific matters not within the jurisdiction of a standing committee; HoR Rules art.
+    100.'
+  rule_citation: Diet Act art. 45; HoR Rules arts 33, 100; HoR resolution of 2026-10-05
+  relevant_policy_functions:
+  - Investigation of nuclear power issues (nuclear regulation, nuclear policy) alongside earthquake reconstruction
+  members: 40
+  chair: MUTO Yoji
+  chair_ja: 武藤容治
+  chair_as_of: '2026-10-06'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_plenary_222_01_text
+      location: speech 15 (特別委員会設置の件)
+    - source_id: jp_hr_committee_rosters_page
+      location: 【特別委員会】
+    - source_id: jp_hr_roster_t5210_page
+      location: member list, 委員長 row (as of 2026-10-06)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Purpose quoted from the plenary minutes and translated by AI. Special committee members serve until the matters
+      referred are decided by the House (Diet Act art. 45(2)); special committees are set up per session, so valid_to is expected
+      to be the close of the 222nd Diet (2026-12-23) unless continued; not recorded until it happens. Bills referred to it
+      in earlier sessions were not checked; the remit statement "investigate issues concerning nuclear power" is not a statutory
+      allocation of any Act. Chair romanised from furigana.
+- committee_id: jp_hr_sp_regional_children_digital
+  congress: 222
+  chamber: House of Representatives
+  name: Special Committee on Regional Revitalisation, Children Policy and the Formation of a Digital Society
+  name_ja: 地域活性化・こども政策・デジタル社会形成に関する特別委員会
+  committee_kind: special_committee
+  formal_jurisdiction: 'Established by the House on 2026-10-05, translated: "to formulate comprehensive measures concerning
+    regional revitalisation, children policy and the formation of a digital society", 35 members. Diet Act art. 45; HoR Rules
+    art. 100.'
+  rule_citation: Diet Act art. 45; HoR Rules arts 33, 100; HoR resolution of 2026-10-05
+  relevant_policy_functions:
+  - 'Bill examined: 221st Diet Cabinet bill No. 53 (情報通信技術を活用した行政の推進等に関する法律及び情報処理の促進に関する法律の一部を改正する法律案), referred 2026-04-21;
+    examination completed 2026-05-21 (可決 (passed)); promulgated 2026-07-17 as Act No. 57 of 2026 (bill examined by the committee
+    of the same name in the 221st Diet)'
+  members: 35
+  chair: TANAKA Ryosei
+  chair_ja: 田中良生
+  chair_as_of: '2026-11-02'
+  effective_date: '2026-10-05'
+  valid_from: '2026-10-05'
+  valid_to: ''
+  as_of: '2026-12-21'
+  provenance:
+    sources:
+    - source_id: jp_hr_plenary_222_01_text
+      location: speech 15 (特別委員会設置の件)
+    - source_id: jp_hr_bill_221_cabinet_53_page
+      location: 衆議院付託年月日／衆議院付託委員会
+    - source_id: jp_hr_roster_t5240_page
+      location: member list, 委員長 row (as of 2026-11-02)
+    effective_date: '2026-10-05'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Included because the 2026 amendment of the Information-technology Promotion Act was examined by the special
+      committee of this name in the 221st Diet; the 221st-session committee ceased at the close of that session and the 222nd-session
+      committee is a new establishment under the same name (recorded here under one id). Purpose translated by AI. Expected
+      to cease at the close of the 222nd Diet unless continued. Chair romanised from furigana.

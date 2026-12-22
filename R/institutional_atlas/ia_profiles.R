@@ -84,7 +84,7 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
            ia_md_table(fin, c("program_id", "fiscal_measure", "amount", "shared"), c("Program", "Measure", "Amount", "Shared")))
   if (!is.null(fin_pos) && nrow(fin_pos) && any(fin_pos$institution_id == id)) {
     fp <- fin_pos[fin_pos$institution_id == id, ]
-    fp$amount <- ia_fmt_money(fp$amount); fp$measure_l <- gsub("_", " ", fp$measure)
+    fp$amount <- ia_fmt_position(fp); fp$measure_l <- gsub("_", " ", fp$measure)
     out <- c(out, "\n### Financial position (measures are not additive)\n",
              ia_md_table(fp, c("measure_l", "program_or_authority", "amount", "as_of", "basis", "source_id"),
                          c("Measure", "Program or authority", "Amount", "As of", "Basis", "Source")))
@@ -148,8 +148,15 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
   out <- c(out, "\n## Federal programs\n", ia_md_table(pr, c("program_id", "name", "implementation_status", "financial_forms", "basis"),
                                                       c("Program", "Name", "Status", "Financial form", "Coverage basis"), 80))
   ob <- if (!is.null(observed) && nrow(observed)) {
+    observed$row_id_tmp <- seq_len(nrow(observed))
     o <- ia_explode_sectors(observed[names(observed) != "observed_measure" | TRUE, ], S)
-    o <- o[o$sector %in% sids, ]
+    keep <- o$sector %in% sids
+    # ledger technology labels with no cell in the taxonomy (for example other critical minerals) belong to the sector too
+    if (!identical((comp$country %||% list(iso3 = "USA"))$iso3, "USA") && "fedspend_techs" %in% names(S)) {
+      ft <- unlist(strsplit(S$fedspend_techs[S$sector_id %in% sids & !is.na(S$fedspend_techs)], ";", fixed = TRUE))
+      keep <- keep | o$tech %in% ft
+    }
+    o <- o[keep, ]; o <- o[!duplicated(o$row_id_tmp), ]
     if (nrow(o)) ia_agg(observed_amount ~ program_id + tech + stage + observed_measure, data = o, FUN = sum) else NULL
   } else NULL
   if (!is.null(ob) && nrow(ob)) { ob$amount <- ia_fmt_money(ob$observed_amount); ob <- ob[order(-ob$observed_amount), ] }

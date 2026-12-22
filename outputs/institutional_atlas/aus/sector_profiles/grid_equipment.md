@@ -74,7 +74,7 @@ Ledger attribution, award years 2018-2026: commitments (`obligated`), loan princ
 | AUS-NRFC | Electric Grid | Deployment | loan_principal | A$100.0m |
 | AUS-ARENA-RDD | Electric Grid | Refining | obligated | A$19.0m |
 | AUS-REWIRING-THE-NATION | Electric Grid | Deployment | obligated | A$9.8m |
-| AUS-ARENA-RDD | Electric Grid | Assembly | obligated | A$      451,167 |
+| AUS-ARENA-RDD | Electric Grid | Assembly | obligated | A$451,167 |
 
 ## Parliamentary committees
 Committees with jurisdiction over the authorities behind the sector's programs (basis: formal rule, rule interpretation, or inferred - inferred rows are in the review queue).

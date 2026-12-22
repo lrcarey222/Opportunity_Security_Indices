@@ -122,25 +122,35 @@ ia_fiscal_tax <- function(tax, keys) {
 # ledger's concessional cost as loan_subsidy_cost; equity and guarantees are exposure; paid production / underwriting
 # payments are outlaid. Rows without a policy_id are not attributed (no program link is guessed).
 IA_LEDGER_MEASURE <- c(grant = "obligated", loan = "loan_principal", convertible_note = "loan_principal",
-                       equity = "equity_exposure", guarantee = "guarantee_exposure", production_payment_paid = "outlaid")
+                       equity = "equity_exposure", guarantee = "guarantee_exposure", production_payment_paid = "outlaid",
+                       production_payment = "obligated")   # awarded production / price-gap contract (not yet paid)
 
-ia_fiscal_ledger <- function(ledger, keys) {
+# `overrides` (optional; record_id, program_id, fiscal_measure, reason) re-files single ledger records for the Atlas only;
+# the ledger itself is never changed. `label` names the ledger in the source column.
+ia_fiscal_ledger <- function(ledger, keys, overrides = NULL, label = "aus_subsidy_ledger") {
   if (is.null(ledger) || !nrow(ledger) || !nrow(keys)) return(NULL)
   ik <- keys[keys$key_type == "ips", ]
+  if (!is.null(overrides) && nrow(overrides)) {
+    ledger$override_measure <- overrides$fiscal_measure[match(ledger$record_id, overrides$record_id)]
+    to <- overrides$program_id[match(ledger$record_id, overrides$record_id)]
+    ledger$policy_id <- ifelse(is.na(to), ledger$policy_id, to)
+  }
   d <- ledger[!is.na(ledger$policy_id) & nzchar(ledger$policy_id) & !ledger$tech %in% c("Out of scope", NA), ]
   d <- merge(d, ik, by.x = "policy_id", by.y = "key")
   if (!nrow(d)) return(NULL)
-  d$face <- ia_num(d$face_value_aud); d$sub <- ia_num(d$subsidy_aud)
+  lcu <- function(stem) { k <- intersect(paste0(stem, c("_aud", "_jpy", "_lcu")), names(d)); if (length(k)) d[[k[1]]] else NA }
+  d$face <- ia_num(lcu("face_value")); d$sub <- ia_num(lcu("subsidy"))
   d$measure <- unname(IA_LEDGER_MEASURE[d$instrument])
+  if (!is.null(d$override_measure)) d$measure <- ifelse(is.na(d$override_measure) | !nzchar(d$override_measure), d$measure, d$override_measure)
   d <- d[!is.na(d$measure), ]
   out <- data.frame(program_id = d$program_id, fiscal_year = d$year, tech = d$tech, stage = d$stage, account_id = NA_character_,
                     legislation = NA_character_, fiscal_measure = d$measure, amount = d$face,
-                    source = paste0("aus_subsidy_ledger:", d$source), shared = FALSE,
+                    source = paste0(label, ":", d$source), shared = FALSE,
                     basis = paste0("ledger_", d$instrument, "_", d$status), stringsAsFactors = FALSE)
   ln <- d$instrument %in% c("loan", "convertible_note") & d$sub > 0 & d$subsidy_known %in% c("TRUE", "true")
   if (any(ln)) out <- rbind(out, data.frame(program_id = d$program_id[ln], fiscal_year = d$year[ln], tech = d$tech[ln],
     stage = d$stage[ln], account_id = NA_character_, legislation = NA_character_, fiscal_measure = "loan_subsidy_cost",
-    amount = d$sub[ln], source = paste0("aus_subsidy_ledger:", d$source[ln]), shared = FALSE,
+    amount = d$sub[ln], source = paste0(label, ":", d$source[ln]), shared = FALSE,
     basis = paste0("ledger_concessional_cost_", d$ratio_basis[ln]), stringsAsFactors = FALSE))
   ia_agg(amount ~ program_id + fiscal_year + tech + stage + fiscal_measure + source + basis, data = out, FUN = sum)
 }
@@ -175,7 +185,8 @@ ia_program_fiscal <- function(comp, fedspend, ledger = NULL) {
     account_id = NA_character_, legislation = "Tax code", fiscal_measure = tx$fiscal_measure, amount = tx$amount,
     source = paste0("federal_spending:tax_expenditures:", tx$provision), shared = FALSE, basis = tx$basis,
     stringsAsFactors = FALSE)
-  lg <- ia_fiscal_ledger(ledger, keys)
+  lg <- ia_fiscal_ledger(ledger, keys, overrides = attr(ledger, "overrides"),
+                         label = comp$country$fiscal_source %||% "aus_subsidy_ledger")
   if (!is.null(lg) && nrow(lg)) out[[length(out) + 1]] <- data.frame(
     program_id = lg$program_id, fiscal_year = lg$fiscal_year, tech = lg$tech, stage = lg$stage, account_id = NA_character_,
     legislation = NA_character_, fiscal_measure = lg$fiscal_measure, amount = lg$amount, source = lg$source, shared = FALSE,
@@ -197,13 +208,14 @@ ia_registry_funding <- function(inp_programs, xw_approps) {
       amount = ia_amt(f), period = as.character(f$period %||% NA),
       law = as.character(f$law %||% NA), account_id = as.character(f$account_id %||% NA),
       source_id = as.character(f$source_id %||% NA), location = as.character(f$location %||% NA),
-      note = as.character(f$note %||% NA), origin = "programs.yml", stringsAsFactors = FALSE)
+      note = as.character(f$note %||% NA), limitations = as.character(f$limitations %||% NA), origin = "programs.yml",
+      stringsAsFactors = FALSE)
   }
   if (!is.null(xw_approps) && nrow(xw_approps)) rows[[length(rows) + 1]] <- data.frame(
     program_id = xw_approps$program_id, fiscal_measure = xw_approps$fiscal_measure,
-    amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]])), period = xw_approps$fiscal_year,
+    amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]] %||% xw_approps[["amount_jpy"]])), period = xw_approps$fiscal_year,
     law = xw_approps$legislation_id, account_id = xw_approps$account_id, source_id = xw_approps$source_id,
-    location = xw_approps$source_location, note = xw_approps$note, origin = "program_appropriations.csv",
+    location = xw_approps$source_location, note = xw_approps$note, limitations = as.character(xw_approps[["limitations"]] %||% rep(NA, nrow(xw_approps))), origin = "program_appropriations.csv",
     stringsAsFactors = FALSE)
   if (!length(rows)) return(data.frame())
   out <- do.call(rbind, rows)
@@ -230,7 +242,7 @@ ia_observed_cells <- function(fiscal, country = IA_COUNTRY_DEFAULTS) {
     program_id = a$program_id, tech = a$tech, stage = a$stage, sector_id = NA_character_, node_id = NA_character_,
     coverage_type = NA_character_, basis = "observed_use", reach = NA_character_,
     source_id = country$fiscal_source_id,
-    source_location = paste0(if (identical(country$iso3, "USA")) "outputs/federal_spending (" else "data/processed/aus_subsidies/aus_subsidy_records.csv (", a$fiscal_measure, ")"),
+    source_location = paste0(if (identical(country$iso3, "USA")) "outputs/federal_spending (" else sprintf("data/processed/%1$s_subsidies/%1$s_subsidy_records.csv (", tolower(country$iso3)), a$fiscal_measure, ")"),
     effective_date = NA_character_, date_accessed = NA_character_, geography = country$name,
     verification_status = "source_checked",
     limitations = if (identical(country$iso3, "USA")) "Tracker attribution of account lines/awards to tech x stage uses program_map shares (often assumptions)" else

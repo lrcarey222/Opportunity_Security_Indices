@@ -1,0 +1,6 @@
+"institution_id","institution_name","roles","n_programs","programs","bases"
+"jp_meti","Ministry of Economy, Trade and Industry","financier; policymaker",4,"JPN-CEV-SUBSIDY [active]; JPN-EV-CHARGING [active]; JPN-GI-AUTO [active]; JPN-GX-BONDS [active]","explicit_targeting; indirect_enabling; observed_use"
+"jp_mof","Ministry of Finance","administrator; policymaker",2,"JPN-ECO-CAR-TAX [active]; JPN-GX-BONDS [active]","formal_eligibility; observed_use"
+"jp_mlit","Ministry of Land, Infrastructure, Transport and Tourism","administrator",1,"JPN-ECO-CAR-TAX [active]","formal_eligibility"
+"jp_nedo","New Energy and Industrial Technology Development Organization","administrator; financier",1,"JPN-GI-AUTO [active]","explicit_targeting; observed_use"
+"jp_sub_prefectures","Prefectural governments (generic category)","administrator",1,"JPN-ECO-CAR-TAX [active]","formal_eligibility"

@@ -72,7 +72,7 @@ Award-year 2025 amounts attributed by the NEIS Commonwealth subsidy ledger to pr
 | Measure | Program or authority | Amount | As of | Basis | Source |
 |---|---|---|---|---|---|
 | annual appropriation | Appropriation Act (No. 1) 2026-2027, departmental item | A$390.2m | 2026-06-30 | Appropriation Act | au_app_act_1_2026_27 |
-| staffing | Average staffing level | A$      1,648 | 2026-05 | budget paper | au_treasury_pbs_2026_27 |
+| staffing | Average staffing level | 1,648 staff | 2026-05 | budget paper | au_treasury_pbs_2026_27 |
 
 ## Sector coverage
 Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.

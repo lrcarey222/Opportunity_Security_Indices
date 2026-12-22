@@ -1,0 +1,24 @@
+"instrument_id","All|All","Batteries|Assembly","Batteries|Components","Batteries|Recovery","Batteries|Refining","Coal|Deployment","Coal|Extraction","Electric Grid|Deployment","Electric Vehicles|Assembly","Electric Vehicles|Components","Electric Vehicles|Deployment","Gas|Deployment","Gas|Extraction","Gas|Refining","Geothermal|Deployment","Geothermal|Extraction","Green Hydrogen|Components","Green Hydrogen|Deployment","Nuclear|Assembly","Nuclear|Components","Nuclear|Deployment","Nuclear|NA","Nuclear|Recovery","Nuclear|Refining","Oil|Extraction","Oil|Refining","Solar|Deployment","Wind|Assembly","Wind|Components","Wind|Deployment"
+"capital_grant",0,2,1,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,2,0,1,0
+"carbon_pricing",1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"circularity_mandate",0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+"concessional_loan",2,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1
+"demand_mandate",0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+"demonstration_funding",1,2,1,1,0,1,0,0,0,2,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,1,1,1
+"enabling_infrastructure",0,0,0,0,0,0,0,2,0,0,1,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+"export_finance_promotion",2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"export_investment_controls",1,0,1,0,1,1,0,2,0,1,0,2,1,0,0,0,0,0,0,0,1,1,0,0,1,2,0,0,1,1
+"investment_tax_credit",1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"loan_guarantee",2,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"market_design_reform",0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
+"performance_standard",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"permitting_reform",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,1
+"price_floor_cfd",0,0,0,0,0,0,0,1,0,0,0,0,0,0,2,0,0,1,0,0,0,0,0,0,0,0,2,0,0,3
+"production_incentive",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+"public_data_information",0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+"public_equity",5,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+"rd_grant_mission",1,2,2,1,0,1,0,0,0,1,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,2,1,0,1
+"strategic_stockpile",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+"strategy_or_announcement",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0
+"supplier_development_cluster",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+"trade_remedy",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

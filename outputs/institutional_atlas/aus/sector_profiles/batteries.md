@@ -112,8 +112,8 @@ Ledger attribution, award years 2018-2026: commitments (`obligated`), loan princ
 | AUS-CEFC | Batteries | Refining | equity_exposure | A$3.2m |
 | AUS-ARENA-RDD | Batteries | Recovery | obligated | A$2.1m |
 | AUS-CEFC | Batteries | Recovery | equity_exposure | A$1.3m |
-| AUS-BATTERY-BREAKTHROUGH | Batteries | Assembly | obligated | A$    849,584 |
-| AUS-CRITICAL-MINERALS-GRANTS | Batteries | Components | obligated | A$     10,306 |
+| AUS-BATTERY-BREAKTHROUGH | Batteries | Assembly | obligated | A$849,584 |
+| AUS-CRITICAL-MINERALS-GRANTS | Batteries | Components | obligated | A$10,306 |
 
 ## Parliamentary committees
 Committees with jurisdiction over the authorities behind the sector's programs (basis: formal rule, rule interpretation, or inferred - inferred rows are in the review queue).

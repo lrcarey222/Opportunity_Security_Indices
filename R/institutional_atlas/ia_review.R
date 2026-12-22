@@ -8,14 +8,14 @@ ia_review_queue <- function(comp, inp, issues) {
                                      status = "open", stringsAsFactors = FALSE)
   }
   bm <- ia_benchmarks(comp$vocab); bm_a <- bm$authority_id; bm_p <- bm$program_id
-  us <- ia_is_us(comp$vocab)
+  us <- ia_is_us(comp$vocab); cq <- ia_country(comp$vocab)
   A <- comp$registries$authorities; P <- comp$registries$programs
   for (id in bm_a) {
     vs <- A$verification_status[A$authority_id == id]
     if (!length(vs)) next
     if (!identical(vs, "researcher_verified")) add(1, "authorities", id, "*", "benchmark authority not researcher-verified",
       if (us) "Check citation, amendments (incl. P.L. 119-21), legal status, decision maker and limits against the U.S. Code." else
-        "Check citation, amendments, legal status, decision maker and limits against the compiled Act on the Federal Register of Legislation.", "legal")
+        cq$review_legal_question %||% "Check citation, amendments, legal status, decision maker and limits against the compiled Act on the Federal Register of Legislation.", "legal")
   }
   for (id in bm_p) {
     vs <- P$verification_status[P$program_id == id]
@@ -33,7 +33,7 @@ ia_review_queue <- function(comp, inp, issues) {
   inf <- ac[ac$jurisdiction_basis %in% "inferred", ]
   for (i in seq_len(nrow(inf))) add(2, "authority_committee", paste(inf$authority_id[i], inf$committee_id[i], sep = " -> "), "jurisdiction_basis",
                                     "inferred committee jurisdiction", if (us) "Confirm against House Rule X / Senate Rule XXV and referral precedent." else
-                                    "Confirm against the Senate allocation of portfolios to committees, House standing order 215 and committee practice.", "congressional")
+                                    cq$review_committee_question %||% "Confirm against the Senate allocation of portfolios to committees, House standing order 215 and committee practice.", "congressional")
   st <- comp$registries$institutions
   for (i in which(st$operational_status %in% c("unknown", "active_restructured")))
     add(2, "institutions", st$institution_id[i], "operational_status", paste0("status ", st$operational_status[i]),
