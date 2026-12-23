@@ -2,28 +2,28 @@
   "schema": "neis-integration-links/0.2.0",
   "contract_version": "0.2.0",
   "status": "draft",
-  "inputs_id": "ni-d85475ed09b2",
+  "inputs_id": "ni-e5d1a4d6ba8d",
   "inputs": [
     {
       "id": "aib_brief",
       "module": "aib",
       "path": "dashboard/country-memos/USA/brief.facts.json",
-      "vintage": "2026-12-16T14:41:38Z",
-      "md5": "md5:a8c0b7d5ca28e6622ee0f2feb930c2c1"
+      "vintage": "2026-12-23T17:53:57Z",
+      "md5": "md5:2426dbb589263b0f3d150abe52b333a8"
     },
     {
       "id": "aib_posture",
       "module": "aib",
       "path": "dashboard/public/data/posture/manifest.json",
-      "vintage": "2026-12-16T14:41:38Z",
-      "md5": "md5:cab3c452fdbdecb9186d35fd25dd2635"
+      "vintage": "2026-12-23T17:53:57Z",
+      "md5": "md5:d71472923ca27a268e383c377ba4eed6"
     },
     {
       "id": "aib_partners",
       "module": "aib",
       "path": "diagnostics/strategic_position/partner_recs_review.csv",
-      "vintage": "2026-12-11T12:21:10-05:00",
-      "md5": "md5:a41cefb2589c3c6bf82ed4805cb1af6e"
+      "vintage": "2026-12-23T16:07:27-05:00",
+      "md5": "md5:e7903046d5cf9e831c301e56df6e1b52"
     },
     {
       "id": "cap_mapping",
@@ -57,7 +57,7 @@
       "id": "cap_patents",
       "module": "capability",
       "path": "data/neis_integration/snapshots/us_patent_share_by_step.csv",
-      "vintage": "2026-12-23T01:08:32-05:00",
+      "vintage": "2026-12-23T08:20:50-05:00",
       "md5": "md5:33b2c715bb42ad61f9b165187018161f"
     },
     {
@@ -190,7 +190,7 @@
   "tables": [
     {
       "file": "capability_links.csv",
-      "md5": "md5:8ee2bf3e05239bff6109a555f27fbf8c"
+      "md5": "md5:c581fce993661aa919d1a9962a211d07"
     },
     {
       "file": "requirement_links.csv",

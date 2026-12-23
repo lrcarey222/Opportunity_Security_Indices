@@ -1,12 +1,12 @@
 {
   "schema": "neis-pam-feedback/0.2.0",
-  "release_id": "fb-2ca7c42c6cae",
-  "inputs_id": "ni-d85475ed09b2",
+  "release_id": "fb-b73f6f36a335",
+  "inputs_id": "ni-e5d1a4d6ba8d",
   "status": "descriptive_unreviewed",
   "country": "USA",
   "technology": "Batteries",
   "usage_rules": ["Show beside a module's own findings. Do not feed into a score, a strategic choice or a PAM input.", "Coverage targets are test levels, not targets set by the Explorer.", "Costs are 2027 present values at 3%, in $ million, unless stated.", "Legal findings have not been reviewed by a lawyer."],
-  "explorer_release": "2026-12-16T14:41:38Z",
+  "explorer_release": "2026-12-23T17:53:57Z",
   "capabilities": [
     {
       "pam_capability": "US_LI_CHEM",
