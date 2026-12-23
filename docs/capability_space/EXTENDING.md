@@ -18,7 +18,7 @@ The module was built so that expansion is mostly a mapping exercise, not new acq
 1. **Check internationally harmonised sources first.** These already hold every country:
    - Atlas HS92 trade (`atlas_hs92`).
    - Patents by inventor country (`uspto_patentsview`; US grants only, so expect home bias).
-   - OECD sources, as they are added.
+   - OECD STAN (`fetch_oecd_stan.R --countries=...`): ISIC Rev. 4 industry accounts for OECD members (not China or India). Compare within-country ratios; levels need PPPs.
 2. **Write a country adapter.** National statistics need one adapter per source family: `scripts/capability_space/fetch_<source>_<iso3>.R`, writing the same `observations` schema with the national classification kept (`classification_system` KSIC, JSIC, WZ and so on, plus version). Add a system-to-system concordance to ISIC/NAICS in `concordances` with a `mapping_quality`. Never relabel national codes as NAICS.
 3. **Make the comparability calls explicit:**
    - PPP vs market exchange rates (keep native currency and record the conversion method in the derived indicator).

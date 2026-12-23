@@ -1,6 +1,6 @@
 # Coverage and quality assessment
 
-Build of 2026-12-16 (`scripts/66`): 28 registered sources (25 with observations, 1 curated table source without observations (`curated_ownership`), 2 documented but not acquired), 436 indicators, 12,387,680 observations, 17 events, 117 literature links. **Validation: 0 errors, 5 warnings.** Per-source counts are in `outputs/capability_space/qa/coverage_by_source.csv`, per-indicator counts in `qa/coverage.csv`, the source index in `SOURCE_INVENTORY.md`, spot checks against published figures in `VALIDATION_LOG.md`.
+Build of 2026-12-18 (`scripts/66`): 30 registered sources (26 with observations, 1 curated table source without observations (`curated_ownership`), 3 documented but not acquired), 453 indicators, 13,246,514 observations, 17 events, 117 literature links. **Validation: 0 errors, 5 warnings.** Per-source counts are in `outputs/capability_space/qa/coverage_by_source.csv`, per-indicator counts in `qa/coverage.csv`, the source index in `SOURCE_INVENTORY.md`, spot checks against published figures in `VALIDATION_LOG.md`.
 
 ## Status semantics hold
 
@@ -43,4 +43,8 @@ Every observation carries a `status`. Zero, missing, suppressed and withheld are
 
 ## International comparability
 
-Only Atlas HS92 trade and USPTO patents are used across countries. Both are internally consistent across countries but measure exports and US patenting, not production or capability. National statistics for any second country need their own adapter with the classification kept (`EXTENDING.md`).
+Three sources are used across countries.
+- Atlas HS92 trade and USPTO patents are internally consistent across countries but measure exports and US patenting, not production or capability.
+- OECD STAN (15 OECD members) adds industry value added, employment, compensation and investment. It is in national currency with no PPPs, so the module compares only within-country ratios and volume growth. STAN does not publish C29 volumes for Korea or Japan or GFCF by activity for Korea, and about a third of its kept values are OECD estimates (`X_extensibility/stan_ratio_coverage.csv`).
+
+China and India are in none of the industry-accounts sources. National statistics for any second country need their own adapter with the classification kept (`EXTENDING.md`).

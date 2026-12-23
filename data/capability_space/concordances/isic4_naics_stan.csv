@@ -1,0 +1,9 @@
+concordance_id,from_system,from_version,from_code,to_system,to_version,to_code,mapping_quality,weight,method,source_id,note
+isic4-naics-C,ISIC,Rev.4,C,NAICS,2017,31-33,partial,,official_classification_text,oecd_stan,"Manufacturing. ISIC C and NAICS 31-33 differ at the margins: NAICS puts publishing and some repair in other sectors, and ISIC C33 (repair and installation) is partly NAICS 811."
+isic4-naics-C29,ISIC,Rev.4,C29,NAICS,2017,3361,partial,,official_classification_text,oecd_stan,"ISIC 2910 motor vehicles corresponds to NAICS 3361 (light and heavy vehicles)."
+isic4-naics-C29-3362,ISIC,Rev.4,C29,NAICS,2017,3362,partial,,official_classification_text,oecd_stan,ISIC 2920 bodies and trailers corresponds to NAICS 3362.
+isic4-naics-C29-3363,ISIC,Rev.4,C29,NAICS,2017,3363,partial,,official_classification_text,oecd_stan,"ISIC 2930 parts corresponds to most of NAICS 3363. Some vehicle electrical equipment and engines sit elsewhere in each system, so C29 approximates NAICS 3361-3363 rather than matching it."
+isic4-naics-C27,ISIC,Rev.4,C27,NAICS,2017,335,partial,,official_classification_text,oecd_stan,"Electrical equipment. Includes batteries (ISIC 2720, NAICS 335911/335912) and the transformers and switchgear of the grid power-electronics extension; NAICS 335 also holds household appliances, as does ISIC 2750."
+isic4-naics-C26,ISIC,Rev.4,C26,NAICS,2017,334,partial,,official_classification_text,oecd_stan,Computer and electronic products. Includes the semiconductors and power-electronic devices (ISIC 2610).
+isic4-naics-C28,ISIC,Rev.4,C28,NAICS,2017,333,partial,,official_classification_text,oecd_stan,Machinery and equipment n.e.c. Includes machine tools and production equipment (CAP-EQP context).
+isic4-naics-C29_30,ISIC,Rev.4,C29_30,NAICS,2017,336,partial,,official_classification_text,oecd_stan,STAN aggregate of motor vehicles and other transport equipment; equivalent to NAICS 336.
