@@ -33,7 +33,12 @@ const STEPS = [
 const doc = (over: Record<string, unknown> = {}) => ({ schema: FEEDBACK_SCHEMA, release_id: 'fb-test', status: 'descriptive_unreviewed', iso3: 'USA', technology: 'Batteries', steps: STEPS, ...over });
 
 const fetchMock = vi.fn<(url: string) => Promise<Response>>();
-const serve = (body: string, status = 200) => fetchMock.mockImplementation(async () => new Response(body, { status }));
+const FEEDBACK_RE = /data\/portfolio-feedback\//;
+// The drawer also asks for other documents (the change layer's "since" panel); only the feedback file is served here,
+// and only requests for it are counted.
+const serve = (body: string, status = 200) =>
+  fetchMock.mockImplementation(async (url) => (FEEDBACK_RE.test(String(url)) ? new Response(body, { status }) : new Response('', { status: 404 })));
+const feedbackCalls = () => fetchMock.mock.calls.filter(([url]) => FEEDBACK_RE.test(String(url)));
 beforeEach(() => {
   clearFeedbackCache();
   fetchMock.mockReset();
@@ -93,7 +98,7 @@ describe('the drawer section', () => {
     serve(JSON.stringify(doc()));
     const d = await drawer('Batteries|Refining');
     const sec = await within(d).findByTestId('drawer-build-here');
-    expect(String(fetchMock.mock.calls[0][0])).toMatch(/data\/portfolio-feedback\/usa-batteries\.json$/);
+    expect(String(feedbackCalls()[0][0])).toMatch(/data\/portfolio-feedback\/usa-batteries\.json$/);
     expect(d.lastElementChild).toBe(sec);
     expect(within(d).getAllByTestId('drawer-question')).toHaveLength(DRAWER_QUESTIONS.length);
     expect(sec.querySelector('details')?.open).toBe(false);
@@ -128,7 +133,7 @@ describe('the drawer section', () => {
     const li = await within(e).findByTestId('build-here-step');
     expect(rows(li).slice(0, 2)).toEqual(['9% below the market price before tariffs$81.6 against $90 per kWh', 'Yes, and the next plant needs no support, on measured cost declines alone98% chance that the price covers its running cost']);
     expect(li.textContent).toContain('no legal basis shown in the sources read');
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(feedbackCalls()).toHaveLength(1);
   });
 
   it('a plant whose running cost is barely below the price is not a plain yes', async () => {
@@ -143,10 +148,10 @@ describe('the drawer section', () => {
     expect(within(await drawer('Batteries|Refining', 'BBB')).queryByTestId('drawer-build-here')).toBeNull();
     cleanup();
     expect(within(await drawer('Solar|Refining')).queryByTestId('drawer-build-here')).toBeNull();
-    expect(fetchMock).not.toHaveBeenCalled();
+    expect(feedbackCalls()).toHaveLength(0);
     cleanup();
     const d = await drawer('Batteries|Deployment');
-    await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(1));
+    await waitFor(() => expect(feedbackCalls()).toHaveLength(1));
     await settle();
     expect(within(d).queryByTestId('drawer-build-here')).toBeNull();
   });
@@ -160,7 +165,7 @@ describe('the drawer section', () => {
   ])('a file that is %s leaves the drawer as it was', async (_what, body, status) => {
     serve(body, status);
     const d = await drawer('Batteries|Refining');
-    await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(1));
+    await waitFor(() => expect(feedbackCalls()).toHaveLength(1));
     await settle();
     expect(within(d).queryByTestId('drawer-build-here')).toBeNull();
     expect(d.textContent).not.toMatch(/could not be loaded/);
