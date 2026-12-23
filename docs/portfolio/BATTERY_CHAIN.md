@@ -167,6 +167,8 @@ Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets
 - **80% NMC cells now cost $1.7bn, not nothing.** 80% of both cell types costs $19.6bn, not $17.9bn.
 - **50% cells and coverage with no new money are unchanged:** $3.1bn and 25%. LFP sets both.
 
+**Stockpile costs changed again the same day:** a stockpile now costs about 71% of its price, not 10%, which adds $0.1-0.5bn to portfolios that hold one. See [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md).
+
 Every table before and after, and why each figure moved: [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md). **It overrides the 2026-12-22 tables above and the tables below.**
 
 ## Results: minimum additional federal cost (PV, $bn)

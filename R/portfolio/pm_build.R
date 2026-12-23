@@ -182,3 +182,11 @@ pm_rows_to_df <- function(rows) {
                                  "tax_expenditure_annual", "equity_gross", "resource_cost_pv", "n_tranches", "investment", "investment_private", "jobs", "emissions_mt",
                                  "breakeven_price", "competitive_share", "competitive_by_tranche"), names(iv))])
 }
+
+# Share of a stockpile's purchase price that is a net federal cost: the price less what a later sale is worth today. `resale_share` is the
+# real sale price over the purchase price; the sale comes `hold_years` after the purchase. Holding costs are charged separately.
+pm_stockpile_net_share <- function(resale_share, hold_years, discount) {
+  x <- c(resale_share, hold_years, discount)
+  if (length(x) != 3 || anyNA(x) || resale_share < 0 || hold_years < 0 || discount < 0) stop("a stockpile needs resale_share, hold_years and a discount rate, none negative")
+  1 - resale_share * (1 + discount)^-hold_years
+}

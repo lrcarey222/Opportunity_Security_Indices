@@ -113,3 +113,13 @@ test_that("a named settings case changes settings that exist, and the dataset ho
   off <- names(Filter(function(a) identical(a$enabled, FALSE), bc$allied)); iv <- utils::read.csv(file.path(root, "config", "portfolio", "pilot_battery_chain", "interventions.csv"))
   expect_false(any(off %in% iv$intervention_id)); expect_true(all(setdiff(names(bc$allied), off) %in% sub("_[FU][0-9]+$", "", iv$intervention_id)))
 })
+
+test_that("a stockpile's resale money is worth less the later it comes", {
+  expect_equal(pm_stockpile_net_share(0.9, 0, 0.03), 0.1); expect_equal(pm_stockpile_net_share(0, 19, 0.03), 1)
+  expect_equal(pm_stockpile_net_share(0.5, 19, 0.03), 1 - 0.5 / 1.03^19); expect_equal(round(pm_stockpile_net_share(0.5, 19, 0.03), 2), 0.71)
+  expect_error(pm_stockpile_net_share(NULL, 19, 0.03)); expect_error(pm_stockpile_net_share(0.5, NA, 0.03))
+  root <- normalizePath(file.path(testthat::test_path(), "..", "..")); iv <- utils::read.csv(file.path(root, "config", "portfolio", "pilot_battery_chain", "interventions.csv"))
+  bc <- yaml::read_yaml(file.path(root, "config", "portfolio", "pilot_us", "battery_chain.yml"))
+  for (id in names(bc$stockpiles)) { s <- bc$stockpiles[[id]]
+    expect_equal(1 - iv$equity_recovery_rate[iv$intervention_id == id], pm_stockpile_net_share(s$resale_share, s$hold_years, bc$trade$pv$discount), tolerance = 1e-4) }
+})
