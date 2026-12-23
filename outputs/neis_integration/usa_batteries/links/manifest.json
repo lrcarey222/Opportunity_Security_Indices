@@ -2,7 +2,7 @@
   "schema": "neis-integration-links/0.2.0",
   "contract_version": "0.2.0",
   "status": "draft",
-  "inputs_id": "ni-40878e3b40bc",
+  "inputs_id": "ni-d85475ed09b2",
   "inputs": [
     {
       "id": "aib_brief",
@@ -28,16 +28,16 @@
     {
       "id": "cap_mapping",
       "module": "capability",
-      "path": "data/neis_integration/snapshots/capability_battery_activities.yml",
-      "vintage": "2026-12-23T01:08:32-05:00",
-      "md5": "md5:3c6dec24b6fc1a6a52531242c899ffaf"
+      "path": "data/capability_space/mappings/extension_battery_supply_chain.yml",
+      "vintage": "2026-12-23T06:57:52-05:00",
+      "md5": "md5:6ea1f4519fee0701e9753dd3d382f24c"
     },
     {
       "id": "cap_pilot",
       "module": "capability",
       "path": "data/capability_space/mappings/pilot_activities.yml",
-      "vintage": "2026-12-16T15:46:36-05:00",
-      "md5": "md5:2c202335466c764835247a21580ecb6b"
+      "vintage": "2026-12-23T06:57:52-05:00",
+      "md5": "md5:ce05e8a01a0e3aea1488c628c0317319"
     },
     {
       "id": "cap_cells",
@@ -58,7 +58,7 @@
       "module": "capability",
       "path": "data/neis_integration/snapshots/us_patent_share_by_step.csv",
       "vintage": "2026-12-23T01:08:32-05:00",
-      "md5": "md5:db890d4c39f93655e5a580ab6a127ab5"
+      "md5": "md5:33b2c715bb42ad61f9b165187018161f"
     },
     {
       "id": "evidence_params",
@@ -155,14 +155,14 @@
       "id": "chain",
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/chain.yml",
-      "vintage": "2026-12-23T01:08:32-05:00",
+      "vintage": "2026-12-23T07:58:37-05:00",
       "md5": "md5:260df3cc706bac80a60aa77ebf6e8759"
     },
     {
       "id": "instruments",
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/instruments.yml",
-      "vintage": "2026-12-23T01:08:32-05:00",
+      "vintage": "2026-12-23T07:58:37-05:00",
       "md5": "md5:69b7915c8abb71cdd4a5c98c21052ecf"
     },
     {
@@ -176,14 +176,14 @@
       "id": "portfolios",
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/portfolios.yml",
-      "vintage": "2026-12-23T01:08:32-05:00",
+      "vintage": "2026-12-23T07:58:37-05:00",
       "md5": "md5:84d32c10774ad04368ac6e7c1d41e3e2"
     },
     {
       "id": "supply_ladder",
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/supply_ladder.csv",
-      "vintage": "2026-12-23T01:08:32-05:00",
+      "vintage": "2026-12-23T07:58:37-05:00",
       "md5": "md5:aba635a18c5f8e2f9ac2f2e8d628aa0c"
     }
   ],
@@ -194,7 +194,7 @@
     },
     {
       "file": "requirement_links.csv",
-      "md5": "md5:ccd2903ce834f9a7cde3cff01d4b6b1f"
+      "md5": "md5:b34e4b49e6eb03917515a6e1850c91b6"
     },
     {
       "file": "us_base.csv",

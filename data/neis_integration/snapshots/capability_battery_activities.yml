@@ -1,6 +1,6 @@
 # Pinned copy of the four Capability activities the US battery demonstration needs (lithium, purified graphite, cathode, anode).
-# The full file is still uncommitted work in another session, so this copy keeps the integration reproducible. When the module's
-# own file lands in this repository the loader reads that instead, and a test fails if the two disagree (ni_capability_source()).
+# The module's own file has been on main since 23 December 2026 and is the one read (ni_capability_file()). This copy is what the
+# integration was first built on. A test fails if the two disagree, so that a change to these needs is noticed and reviewed.
 snapshot_of: data/capability_space/mappings/extension_battery_supply_chain.yml
 snapshot_date: '2026-12-23'
 source_sha256: d893be19706b223b4cbd3755bcef29cf412b08c0b66371a56bd6be8e05037250
