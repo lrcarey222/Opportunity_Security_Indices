@@ -66,7 +66,7 @@ ia_normalize_xw <- function(df, name) {
   empty <- function() as.data.frame(stats::setNames(replicate(length(cols), character(), simplify = FALSE), cols), stringsAsFactors = FALSE)
   if (is.null(df) || (!nrow(df) && !ncol(df))) df <- empty()
   if ("amount" %in% cols && !"amount" %in% names(df)) {   # country files carry amount_usd / amount_aud
-    src <- intersect(c("amount_usd", "amount_aud", "amount_jpy", "amount_krw"), names(df))
+    src <- intersect(c("amount_usd", "amount_aud", "amount_jpy", "amount_krw", "amount_eur"), names(df))
     if (length(src)) names(df)[names(df) == src[1]] <- "amount"
   }
   for (c in cols) if (!c %in% names(df)) df[[c]] <- rep(NA_character_, nrow(df))
@@ -206,4 +206,65 @@ ia_agg <- function(x, ...) {
   tryCatch(stats::aggregate(x, ...), error = function(e) {
     if (grepl("no rows to aggregate", conditionMessage(e))) data.frame() else stop(e)
   })
+}
+
+# EU-level IPS records appear in several member state sets with the same policy_id. Keep the first copy and add technology x
+# stage mappings found only in the other sets (a grant counts there only where the project is).
+ia_merge_member_ips <- function(sets, prefix = "^EU-") {
+  out <- list()
+  key <- function(m) paste(m[["tech"]], m[["stage"]], sep = "|")
+  for (recs in sets) for (r in recs) {
+    id <- r[["policy_id"]]
+    if (is.null(id) || !grepl(prefix, id)) next
+    if (is.null(out[[id]])) { r$country <- "EU"; out[[id]] <- r; next }
+    have <- vapply(out[[id]]$mappings, key, "")
+    for (m in r$mappings) if (!key(m) %in% have) out[[id]]$mappings <- c(out[[id]]$mappings, list(m))
+  }
+  unname(out)
+}
+
+# Findings of official audit reports that are not in the Evidence Base (evidence_ref_type = audit_report). The crosswalk note
+# holds the finding and the source row names the report, so each row is read as one finding in the shape of the Evidence Base
+# findings table. NULL when an Atlas has none.
+# Proposed programs are not law. Where vocab country$separate_proposals is set, sector counts and exhibits leave them out
+# and name them in a note; registries, profiles and tables keep them with their status.
+ia_without_proposals <- function(comp) {
+  if (!isTRUE(comp$country$separate_proposals)) return(comp)
+  P <- comp$registries$programs; pp <- P$program_id[P$implementation_status %in% "proposed"]
+  comp$program_sector_with_proposals <- comp$program_sector_all
+  comp$program_sector_all <- comp$program_sector_all[!comp$program_sector_all$program_id %in% pp, ]
+  comp$xw$program_instrument <- comp$xw$program_instrument[!comp$xw$program_instrument$program_id %in% pp, ]
+  comp$proposal_names <- sub(" \\(proposal\\)$", "", P$name[P$program_id %in% pp])
+  comp
+}
+
+# Evidence text for records whose crosswalk note already states the finding with its author (vocab
+# country$evidence_note_pattern, for example audit reports): the note replaces the shorter Evidence Base text.
+ia_evidence_note_lead <- function(x) sub("^(Comparable instrument outside [^:]*|Cross-country finding[^:]*|Member state finding \\([^)]*\\)): *", "", x)
+ia_evidence_note_text <- function(xw, country) {
+  p <- country$evidence_note_pattern
+  d <- rbind(xw$program_evidence[c("evidence_ref", "note")], xw$institution_evidence[c("evidence_ref", "note")])
+  if (is.null(p) || !NROW(d)) return(stats::setNames(character(), character()))
+  d <- d[grepl(p, d$evidence_ref) & !is.na(d$note), ]; d <- d[!duplicated(d$evidence_ref), ]
+  t <- ia_evidence_note_lead(d$note)
+  stats::setNames(paste0(toupper(substr(t, 1, 1)), substr(t, 2, nchar(t))), d$evidence_ref)
+}
+ia_findings_from_notes <- function(findings, xw, country) {
+  t <- ia_evidence_note_text(xw, country); i <- match(findings$finding_id, names(t)); k <- !is.na(i)
+  if (any(k)) findings$principal_result[k] <- unname(t[i[k]])
+  findings
+}
+
+ia_audit_findings <- function(xw, sources) {
+  rows <- lapply(xw[c("program_evidence", "institution_evidence")], function(d) {
+    d <- d[d$evidence_ref_type %in% "audit_report", ]
+    if (NROW(d)) d[c("evidence_ref", "note", "source_id", "source_location", "verification_status")] else NULL
+  })
+  d <- do.call(rbind, rows)
+  if (is.null(d)) return(NULL)
+  d <- d[!duplicated(d$evidence_ref), ]
+  s <- match(d$source_id, sources$source_id)
+  data.frame(finding_id = d$evidence_ref, study_id = sub("-f[0-9]+$", "", d$evidence_ref), policy_case_id = NA_character_, principal_result = d$note,
+             assessment = NA_character_, causal_designation = "descriptive", primary_design = "audit", verification_status = d$verification_status,
+             source_location = d$source_location, study_label = sources$title[s], stringsAsFactors = FALSE, row.names = NULL)
 }

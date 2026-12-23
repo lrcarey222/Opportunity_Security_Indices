@@ -139,6 +139,7 @@ ia_build_views <- function(comp, fiscal, observed, by_inst = NULL) {
       if (nrow(agg)) v$institution_x_sector_x_observed <- merge(agg, progs, by = c("institution_id", "sector", "measure"))
       v$institution_x_sector_x_observed$note <- if (is.null(by_inst)) "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each" else
         "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); money goes to the body the ledger names, and otherwise appears under each institution that finances, administers or allocates the program (do not add across institutions)"
+      if (!is.null(comp$country$observed_view_note)) v$institution_x_sector_x_observed$note <- paste0(v$institution_x_sector_x_observed$note, ". ", comp$country$observed_view_note)
     }
   }
   if (is.null(v$institution_x_sector_x_observed)) v$institution_x_sector_x_observed <- data.frame()

@@ -149,7 +149,11 @@ ia_validate <- function(comp, inp, refs) {
   for (xn in c("program_evidence", "institution_evidence")) {
     d <- xw[[xn]]
     if (!nrow(d) || is.null(refs$evidence_ids)) next
-    bad <- which(!d$evidence_ref %in% refs$evidence_ids)
+    audit <- d$evidence_ref_type %in% "audit_report"   # cites an official audit report directly instead of an Evidence Base record
+    ast <- comp$sources$source_type[match(d$source_id, comp$sources$source_id)]
+    bad <- which(audit & !ast %in% "audit_evaluation")
+    if (length(bad)) add(ia_issue("error", "referential_integrity", xn, paste0("row ", bad + 1), "evidence_ref", paste0("audit_report without an audit_evaluation source: ", d$evidence_ref[bad])))
+    bad <- which(!audit & !d$evidence_ref %in% refs$evidence_ids)
     if (length(bad)) add(ia_issue("error", "referential_integrity", xn, paste0("row ", bad + 1), "evidence_ref", paste0("not in Evidence Base: ", d$evidence_ref[bad])))
     chk <- function(col, allowed) { b <- which(!is.na(d[[col]]) & !d[[col]] %in% allowed)
       if (length(b)) add(ia_issue("error", "invalid_vocabulary", xn, paste0("row ", b + 1), col, paste0("not in vocab: ", d[[col]][b]))) }
@@ -337,7 +341,8 @@ ia_validate <- function(comp, inp, refs) {
   if (nrow(sn)) {
     b <- which(is.na(sn$basis) | is.na(sn$coverage_type) & sn$basis != "observed_use")
     if (length(b)) add(ia_issue("error", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis/coverage_type", "sector row without basis or coverage type"))
-    b <- which(sn$basis == "observed_use" & !grepl("award|usaspending|federal_spending|subsidy_ledger|grantconnect|recipient|approval|announcement|selection|project|investment|portfolio|ledger|news|release|media|_payees|_winners|_adoption|ltda_results|supply_chain_results|critical_grant_page|ctb_alloc", paste(sn$source_id, sn$source_location), ignore.case = TRUE))
+    extra <- if (length(comp$country$award_source_pattern)) paste0("|", comp$country$award_source_pattern) else ""   # award notices named differently in a country's sources
+    b <- which(sn$basis == "observed_use" & !grepl(paste0("award|usaspending|federal_spending|subsidy_ledger|grantconnect|recipient|approval|announcement|selection|project|investment|portfolio|ledger|news|release|media|_payees|_winners|_adoption|ltda_results|supply_chain_results|critical_grant_page|ctb_alloc", extra), paste(sn$source_id, sn$source_location), ignore.case = TRUE))
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis", "observed_use row not citing award/fiscal data"))
     b <- which(sn$coverage_type == "horizontal" & sn$basis == "stated_targeting")
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "coverage_type", "horizontal coverage cannot be stated targeting"))

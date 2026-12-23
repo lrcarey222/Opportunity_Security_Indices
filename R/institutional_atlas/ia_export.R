@@ -23,11 +23,15 @@ ia_pam_export <- function(comp, fiscal, as_of) {
     st <- vapply(auth, function(x) as.character(x[["legal_status"]] %||% NA), "")
     existing <- if (!length(st)) "unknown" else if (any(st %in% c("in_force", "in_force_amended", "in_force_phasing_out"))) "yes" else
       if (all(st %in% "proposed")) "no_proposed_only" else if (all(st %in% c("proposed", "enacted_not_in_force"))) "enacted_not_in_force" else if (any(st %in% c("expired", "repealed", "terminated"))) "lapsed" else "unknown"
+    # separate_proposals: a program proposed in a draft act has no law of its own yet, although its treaty basis is in force
+    proposed <- isTRUE(comp$country$separate_proposals) && P$implementation_status[i] %in% "proposed"
+    if (proposed) existing <- "no_proposed_only"
     rf <- comp$registry_funding
     rf <- if (!is.null(rf) && nrow(rf)) rf[rf$program_id == pid, ] else data.frame()
     measures <- unique(rf$fiscal_measure)
     approp <- if (!length(measures)) "not_recorded" else if (any(measures %in% c("appropriated", "loan_authority", "tax_expenditure_revenue_loss", "score_estimate"))) "recorded" else "authorization_only"
     if (grepl("tax_credit|tax_other", P$financial_forms[i] %||% "")) approp <- "tax_expenditure_no_appropriation_required"
+    if (proposed) approp <- if (length(measures)) "proposed_amounts_only" else "not_recorded"
     roles <- xw$institution_program_role[xw$institution_program_role$program_id == pid & xw$institution_program_role$actor_type == "institution", ]
     cells <- comp$program_sector_all[comp$program_sector_all$program_id == pid, ]
     list(
@@ -92,9 +96,9 @@ ia_explorer_bundle <- function(comp, views, queries, coverage, as_of, raw = NULL
   list(
     meta = list(schema = "neis-institutional-atlas-explorer/0.1.0", as_of = as_of,
                 status = "AI-provisional: not researcher-verified", baseline_congress = comp$vocab$baseline_congress,
-                country = { cc <- ia_country(comp$vocab); list(iso3 = cc$iso3, name = cc$name, atlas_title = cc$atlas_title,
+                country = { cc <- ia_country(comp$vocab); c(list(iso3 = cc$iso3, name = cc$name, atlas_title = cc$atlas_title,
                   session_label = cc$session_label, tab_label = cc$tab_label %||% NULL, currency = cc$currency, currency_symbol = cc$currency_symbol,
-                  l10n_ui = cc$l10n_ui %||% list()) }),
+                  l10n_ui = cc$l10n_ui %||% list()), if (length(cc$value_labels)) list(value_labels = cc$value_labels), if (length(cc$name_in_text)) list(name_in_text = cc$name_in_text)) }),
     institutions = pick("institutions"), authorities = pick("authorities"), programs = pick("programs"),
     committees = pick("committees"), legislation = pick("legislation"), provisions = pick("provisions"),
     accounts = pick("accounts"), arrangements = pick("arrangements"),

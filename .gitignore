@@ -111,3 +111,5 @@ data/institutional_atlas/jpn/_staging/
 outputs/portfolio/pilot_us/battery_chain/_runs/
 # Korean Institutional Atlas research staging (notes archived in data/institutional_atlas/kor/review_queue/batch_notes)
 data/institutional_atlas/kor/_staging/
+# EU Institutional Atlas research staging (notes archived in data/institutional_atlas/eu/review_queue/batch_notes)
+data/institutional_atlas/eu/_staging/
