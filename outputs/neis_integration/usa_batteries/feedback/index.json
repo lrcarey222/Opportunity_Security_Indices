@@ -1,10 +1,21 @@
 {
-  "current": "fb-2c59bb17545f",
+  "current": "fb-27d97fb41cd6",
+  "made_from": {
+    "outputs/neis_integration/usa_batteries/assessment/manifest.json": "md5:959b54070316f1f74e7fbd7bdb0cca08",
+    "config/neis_integration/usa_batteries/feedback_requests.yml": "md5:3b3210a6e26cca857cb2f2125450ed03",
+    "R/neis_integration/ni_feedback.R": "md5:5d48122e0bca7b45304fb55e265975c4",
+    "scripts/neis_integration/04_feedback.R": "md5:aa41cb04f48dcdfdd7bcb4e747d63a61"
+  },
   "releases": [
     {
-      "release_id": "fb-2c59bb17545f",
-      "inputs_id": "ni-b8ba08c47616",
-      "md5": "5639dbec988dd4e19c114ee3484a4f05"
+      "release_id": "fb-6d668d678634",
+      "inputs_id": "ni-40878e3b40bc",
+      "md5": "md5:9ce54b91586965eafc8dd6c701de8664"
+    },
+    {
+      "release_id": "fb-27d97fb41cd6",
+      "inputs_id": "ni-40878e3b40bc",
+      "md5": "md5:aa6d17ee6d276a442ee26e4cef6ce671"
     }
   ]
 }

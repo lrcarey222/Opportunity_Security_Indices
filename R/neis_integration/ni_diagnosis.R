@@ -31,14 +31,21 @@ ni_capability_links <- function(chain, brief, partner_recs) {
   }))
 }
 
+# US-assembled cell demand by chemistry in one year (GWh), from PAM's demand segments
+ni_cell_demand <- function(bc, year = "2035", case = "central") {
+  s <- lapply(bc$segments, function(x) { l <- x$lfp_share[[year]]; if (is.list(l)) l <- ni_or(l[[case]], l$default); c(nmc = x$gwh[[year]][[case]] * (1 - l), lfp = x$gwh[[year]][[case]] * l) }); Reduce(`+`, s)
+}
+
 # Supply ladder: from gross allied capacity to supply shown to be qualified and contracted. Computed rungs are filled here;
-# a rung nobody has measured stays blank and says so.
-ni_supply_ladder <- function(ladder, graphite_trade, graphite_world, price_floor = 4000, makers = c("KOR", "JPN"), year = 2035) {
+# a rung nobody has measured stays blank and says so. PAM's own rung is read from PAM's baseline, never typed.
+ni_supply_ladder <- function(ladder, graphite_trade, graphite_world, pam_baseline, demand_nmc_cells, price_floor = 4000, makers = c("KOR", "JPN"), year = 2035) {
   # graphite_trade: one row per origin and HS code (iso3, cmd_code, tonnes, usd, partner)
   p <- graphite_trade[graphite_trade$partner, ]; uv <- p$usd / p$tonnes
-  w <- graphite_world[graphite_world$year == year, ]; gross <- sum(w$supply_kt[!w$country %in% c("China", "United States", "Total", "Indonesia")])
-  set <- function(rung, v) { i <- which(ladder$pam_capability == "US_GRAPHITE" & ladder$rung == rung); stopifnot(length(i) == 1); ladder$value_2035[i] <<- round(v, 1) }
-  set("Gross allied capacity", gross)
+  w <- graphite_world[graphite_world$year == year, ]; gross <- sum(w$supply_kt[!w$country %in% c("China", "United States", "Total")])
+  set <- function(rung, v, id = "US_GRAPHITE") { i <- which(ladder$pam_capability == id & ladder$rung == rung); stopifnot(length(i) == 1); ladder$value_2035[i] <<- round(v, 1) }
+  set("Gross capacity outside China", gross)
+  key <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_GRAPHITE = "graphite", US_CELLS_NMC = "cells_nmc", US_CELLS_LFP = "cells_lfp")
+  for (id in names(key)) { b <- pam_baseline[[key[[id]]]]; set("Counted by PAM as partner supply", if (is.null(b[["par"]])) b[["par_share"]] * demand_nmc_cells else b[["par"]][[as.character(year)]], id) }
   set("Reaching the United States", sum(p$tonnes) / 1000)
   set("Priced like anode material", sum(p$tonnes[uv >= price_floor]) / 1000)
   set("From known anode makers", sum(p$tonnes[p$iso3 %in% makers]) / 1000)

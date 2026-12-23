@@ -49,10 +49,32 @@ ni_check_chain <- function(chain, pam_capabilities, brief, activities, aib_node_
 }
 
 # Drift: recorded input hashes against the hashes of the files now.
-ni_check_hashes <- function(recorded, current) {
+ni_check_hashes <- function(recorded, current, what = "changed since the links were built: rerun scripts/neis_integration/01_build_links.R") {
   ids <- names(recorded); now <- unlist(current)[ids]; then <- unlist(recorded)
   bad <- ids[is.na(now) | now != then]
-  if (length(bad)) ni_problem("inputs", bad, "changed since the links were built: rerun scripts/neis_integration/01_build_links.R") else ni_no_problems()
+  if (length(bad)) ni_problem("inputs", bad, what) else ni_no_problems()
+}
+
+# The legal limits used in the runs and the policy matrix (portfolios.yml) must equal those recorded with their source (instruments.yml).
+ni_check_law_limits <- function(law, instruments) {
+  pw <- unlist(lapply(instruments$families, function(f) c(f$powers, f$top_up)), recursive = FALSE)
+  y <- unique(unlist(lapply(pw, function(p) p$contract_years_max))); s <- unique(unlist(lapply(pw, function(p) if (identical(p$atlas_authority, "osc_10usc149")) p$loan_share_max)))
+  open <- vapply(pw, function(p) isTRUE(p$power %in% c("price_contract", "offtake")) && is.null(p$contract_years_max), logical(1))
+  ni_bind(if (any(open)) ni_problem("law_limits", vapply(pw[open], function(p) p$name, character(1)), "a purchase power has no contract limit in instruments.yml"),
+          if (!identical(as.numeric(y), as.numeric(law$contract_years))) ni_problem("law_limits", "contract_years", paste("portfolios.yml has", law$contract_years, "and instruments.yml has", paste(y, collapse = ", "))),
+          if (!identical(as.numeric(s), as.numeric(law$matching_loan_share))) ni_problem("law_limits", "loan_share_max", paste("portfolios.yml has", law$matching_loan_share, "and instruments.yml has", paste(s, collapse = ", "))))
+}
+
+# Numbers typed in the integration's settings that another module owns must equal the owner's value now.
+#   parameters: parameters.yml; estimates: Evidence Base parameters, by id; learning: PAM's learning block; value_test: portfolios.yml
+ni_check_owned_values <- function(parameters, estimates, learning, cutoff_odds, value_test, car_value) {
+  out <- ni_no_problems(); bad <- function(id, what, typed, owner) if (!isTRUE(all.equal(ni_num(typed), ni_num(owner)))) out <<- ni_bind(out, ni_problem("owned_values", id, sprintf("%s is typed as %s; the owner has %s", what, ni_or(typed, "blank"), ni_or(owner, "blank"))))
+  p <- stats::setNames(parameters$parameters, vapply(parameters$parameters, function(x) x$id, character(1))); e <- estimates[["P-learning_rate"]]
+  bad("learning_cells", "the estimate", p$learning_cells$evidence_value, e$central_estimate); bad("learning_cells", "the low end", p$learning_cells$low, e$lower_bound); bad("learning_cells", "the high end", p$learning_cells$high, e$upper_bound)
+  for (k in c("learning_cells", "learning_materials")) bad(k, "PAM's rate", p[[k]]$pam_value, learning$b)
+  bad("within_plant_learning", "PAM's yearly fall", p$within_plant_learning$pam_value, learning$opex_learning_annual)
+  lc <- parameters$learning_cases; bad("model_central", "the cell rate", lc$model_central$cells_b, learning$b); bad("model_central", "the yearly fall", lc$model_central$opex, learning$opex_learning_annual)
+  bad("evidence_only", "the cell rate", lc$evidence_only$cells_b, e$central_estimate); bad("value_test", "PAM's cutoff odds", value_test$pam_cutoff_odds, cutoff_odds); bad("value_test", "PAM's car value", value_test$car_value_usd$used, car_value); out
 }
 
 # The Explorer's current release and the brief it was read from must be the same release.

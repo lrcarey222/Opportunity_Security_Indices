@@ -1,0 +1,42 @@
+{
+  "legacy_commit": "11afa2d9",
+  "solves": 58,
+  "tables": [
+    {
+      "file": "states.csv",
+      "md5": "md5:d45580868fa49471b6e493dc27fc0791"
+    },
+    {
+      "file": "attribution.csv",
+      "md5": "md5:e6a3fad198ed97fe02820305a2b87c58"
+    },
+    {
+      "file": "timing.csv",
+      "md5": "md5:62c88da893e4eebcffcf3f2445650961"
+    },
+    {
+      "file": "market.csv",
+      "md5": "md5:b434be8a2f86cbfee9cfe76e479181d4"
+    }
+  ],
+  "engine": {
+    "R/portfolio/pm_analysis.R": "md5:b1bd6cc1d98b5554e4c90567ae86dee3",
+    "R/portfolio/pm_build.R": "md5:134f5399f99ca5c33a65e2e89f9ebc6d",
+    "R/portfolio/pm_charts.R": "md5:bfcc08f0bf9a45421a98f02a23756018",
+    "R/portfolio/pm_data.R": "md5:d23f2111004ecaa0cc2c0cbc81e07bdc",
+    "R/portfolio/pm_econ.R": "md5:becf147d1d7f4c8177e951f7fd223c1c",
+    "R/portfolio/pm_inputs.R": "md5:f1b6fc98e8b1b6dda1e452be21719e1d",
+    "R/portfolio/pm_model.R": "md5:f12f2b85f21d38f0fdd4402fbb942861",
+    "R/portfolio/pm_naatbatt.R": "md5:cc14c50d2453f114ee02e16a221238ac",
+    "R/portfolio/pm_outcomes.R": "md5:08cfabd5cee10288d086dd2a14c3a51f",
+    "R/portfolio/pm_pilot.R": "md5:0e6a99e8907417867668ab1c820ed288",
+    "R/portfolio/pm_scenario.R": "md5:430b4f4b32d03e38ae067bdca57ff42a",
+    "R/portfolio/pm_solve.R": "md5:316b0836e69ae3f7e6c5cda883cb2a92",
+    "R/portfolio/pm_trade.R": "md5:29391141a289a782c6a155b047b1e091",
+    "scripts/59_build_portfolio_graphite_dataset.R": "md5:feff85ad79aac65de250cfe14d4c64c6",
+    "scripts/61_build_portfolio_battery_chain.R": "md5:53483d77eb5ef149f142c7b747273eac",
+    "config/portfolio/pilot_us/battery_chain_scenarios.yml": "md5:4b211e12e29af5532826da170e33d3cc",
+    "outputs/portfolio/pilot_us/graphite/graphite_demand_paths.csv": "md5:b2d51718b5f6998a7b2e9cd64f92505c",
+    "outputs/portfolio/pilot_us/graphite/us_graphite_import_split_2024.csv": "md5:b114340e2d777c6a2ee6e5c4582bfcbd"
+  }
+}

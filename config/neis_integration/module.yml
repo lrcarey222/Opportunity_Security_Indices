@@ -2,10 +2,10 @@
 # Model (PAM) read each other. This folder holds mappings and rules only. It is not a fifth model: every number is owned by one
 # of the four modules (authoritative_sources.csv) and every result comes from PAM's own engine.
 module: neis-integration
-contract_version: 0.1.0
+contract_version: 0.2.0
 status: draft                # mappings and legal findings have not been reviewed by a person
-link_schema: neis-integration-links/0.1.0
-feedback_schema: neis-pam-feedback/0.1.0
+link_schema: neis-integration-links/0.2.0
+feedback_schema: neis-pam-feedback/0.2.0
 
 # Allowed flows, in order. An input a later step writes can never be read by an earlier step (ni_check_edges(), tested).
 steps: [upstream, links, pam_dataset, pam_runs, assessment, feedback]
@@ -31,14 +31,29 @@ sources:
   evidence_params: {module: evidence_base, step: upstream, path: data/evidence_base/curated/parameters.yml, vintage: {git: true}, holds: "learning rate and additionality estimates, with usage restrictions"}
   atlas_export:    {module: atlas,      step: upstream, path: outputs/institutional_atlas/exports/pam_institutional_export.json, vintage: {json: as_of}, holds: "programs, authorities, expiry dates"}
   atlas_money:     {module: atlas,      step: upstream, path: outputs/institutional_atlas/tables/v02_financial_positions.csv, vintage: {git: true}, holds: "balances, appropriations and ceilings, kept apart by measure type"}
+  atlas_law:       {module: atlas,      step: upstream, path: data/institutional_atlas/legislation.yml, vintage: {git: true}, holds: "appropriations by provision, for funds with no balance on record"}
   pam_config:      {module: pam,        step: upstream, path: config/portfolio/pilot_us/battery_chain.yml, vintage: {git: true}, holds: "demand, plants, baselines, learning, contract terms"}
   pam_graphite:    {module: pam,        step: upstream, path: config/portfolio/pilot_us/graphite_plants.yml, vintage: {git: true}, holds: "graphite plants"}
   pam_pipeline:    {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/battery_chain/research/pipeline_plants.csv, vintage: {git: true}, holds: "the plant register; the capability module's facility list is copied from it"}
   graphite_trade:  {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/graphite/us_graphite_imports_by_origin_2024.csv, vintage: {git: true}, holds: "US graphite imports by origin and HS code, 2024"}
   graphite_world:  {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/graphite/iea_battery_grade_graphite_supply.csv, vintage: {git: true}, holds: "battery-grade graphite supply by country"}
+  # stored PAM results the assessment quotes beside its own runs (read by 03_assess.R only)
+  pam_uncertainty: {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/battery_chain/uncertainty_summary.csv, vintage: {git: true}, holds: "100 draws of 40 inputs on the corrected model (commit 11ae8eaf)"}
+  pam_trade:       {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/battery_chain/trade_choice.csv, vintage: {git: true}, holds: "federal cost and buyer cost under today's duties, on the corrected model"}
+  memo_support:    {module: pam,        step: upstream, path: docs/portfolio/pam_battery_memo/data/economics_minimum_support.csv, vintage: {git: true}, holds: "support that gives one plant even odds, by tool"}
+  memo_layers:     {module: pam,        step: upstream, path: docs/portfolio/pam_battery_memo/data/economics_layers.csv, vintage: {git: true}, holds: "chance of building one plant as each policy is added"}
+
+# PAM's settings when it made the four stored results above (commit 11ae8eaf). Comments are left out of the hash, so a note can be
+# added without a rerun. Step 1 stops if a setting has changed since.
+stored_results_made_with:
+  config/portfolio/pilot_us/battery_chain.yml: "md5:12393cf0aa7d29274bc26aa66f7e56db"
+  config/portfolio/pilot_us/graphite_plants.yml: "md5:9845274937d463467fdbaba2b93d5654"
+# PAM's engine when those results were last confirmed (23 December 2026). Commit 277b4122 added options to it that are off by default.
+# The central case and both duty results still come out the same. Step 1 stops if the engine changes again.
+stored_results_engine: "md5:3cd486fc124e0ead652ebad7db364e42"
 
 # Things that look like independent evidence and are not. The assessment must not count them twice (tested).
 not_independent:
   - {file: "data/capability_space/curated/us_battery_chain_facilities.csv", of: pam_pipeline, why: "85 of 135 rows are copied from PAM's plant register"}
   - {file: "data/capability_space/curated/us_battery_cell_plants_ownership.csv", of: pam_pipeline, why: "plant list and capacity come from PAM; only ownership and technology source are new"}
-  - {file: "baseline.central.pcam.par in battery_chain.yml", of: "baseline.central.cam_nmc.par", why: "partner precursor is already inside partner cathode"}
+  - {file: "baseline.central.pcam.par in battery_chain.yml", of: "baseline.central.cam_nmc.par", why: "partner precursor is already inside partner cathode. PAM still credits it to US cathode plants; the precursor_once case takes it out"}

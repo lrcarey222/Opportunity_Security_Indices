@@ -4,7 +4,7 @@
 gaps:
   - {id: EG-01, topic: "Qualified allied graphite", owner: aib, questions: [1, 5], capabilities: [US_GRAPHITE], priority: high,
      gap: "No public record shows how much allied graphite is battery grade, qualified and under contract to US buyers.",
-     effect: "The Explorer has no US-available figure. PAM's count is above recorded trade, and trade includes other grades.",
+     effect: "The Explorer has no US-available figure. PAM's count is above recorded trade, and trade includes other grades and flake for a US plant.",
      tested: {case: graphite_low, portfolio: high_cover, metric: fiscal_pv}, closes_with: "Supplier and buyer interviews. Imports by consignee."}
   - {id: EG-02, topic: "Learning in material plants", owner: evidence_base, questions: [2, 3], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE], priority: high,
      gap: "No estimate exists for cathode, precursor, anode or lithium plants.",
@@ -23,29 +23,29 @@ gaps:
      effect: "PAM starts sales on a ramp schedule. A slower approval would push coverage past 2035.",
      closes_with: "Interviews with cell makers. Offtake contract terms."}
   - {id: EG-06, topic: "Chinese technology in LFP cells", owner: capability, questions: [1, 2, 6], capabilities: [US_CELLS_LFP, US_CAM_LFP], priority: high,
-     gap: "About 40 GWh of running LFP lines have a Chinese owner, licence or equipment link. What would still run in a cutoff is unknown.",
-     effect: "PAM counts these lines as US supply that keeps running.",
-     closes_with: "Licence terms, equipment service contracts and foreign-entity rulings, plant by plant."}
+     gap: "About 40 GWh of running LFP lines have a Chinese owner, license or equipment link. What would still run in a cutoff is unknown.",
+     effect: "PAM counts Chinese-licensed lines at half and Chinese-owned plants at zero. Both are judgments.",
+     closes_with: "License terms, equipment service contracts and foreign-entity rulings, plant by plant."}
   - {id: EG-07, topic: "Steps outside PAM", owner: pam, questions: [1, 3, 5], capabilities: [US_CELLS_NMC, US_CELLS_LFP], priority: high,
      gap: "Electrolyte, separators, foils, mined inputs, nickel and cobalt refining, and equipment are not modelled.",
      effect: "Losing any one of them stops cells too, so PAM's coverage is an upper bound.",
      closes_with: "Add the steps with a Secure or Compete choice in the Explorer first."}
   - {id: EG-08, topic: "Industrial Base Fund", owner: atlas, questions: [4, 6], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE], priority: high,
-     gap: "The Atlas has no record of the one power that matches PAM's price contract, and no balance for it.",
-     effect: "The most important instrument in the assessment rests on a statute read for this work, not on a reviewed record.",
-     closes_with: "An Atlas record for 10 U.S.C. 4817, with appropriations and awards to date."}
+     gap: "The Atlas records $8.3bn appropriated to this fund, but has no authority or program record for it and no balance.",
+     effect: "The most important tool in the assessment rests on a statute read for this work, not on a reviewed record.",
+     closes_with: "An Atlas record for 10 U.S.C. 4817, with awards to date and the balance left."}
   - {id: EG-09, topic: "Legal reach of existing powers", owner: atlas, questions: [4, 6], capabilities: [US_CELLS_NMC, US_CELLS_LFP, US_CAM_LFP, US_GRAPHITE], priority: high,
-     gap: "No lawyer has reviewed whether these powers cover commercial cells or purchases from allied plants.",
-     effect: "PAM labels allied purchases as existing law. The record does not show it.",
-     tested: {case: existing_law_atlas, portfolio: existing_law_funded, metric: coverage_cells_min}, closes_with: "A written legal opinion on each of the five instrument families."}
+     gap: "The fund's powers are tied to defense supply chains. No lawyer has said whether plants or purchases that mainly serve car and grid buyers qualify.",
+     effect: "Every tool with an existing legal basis depends on the answer.",
+     tested: {from: law_all, case: law_stockpile, portfolio: existing_law_funded, metric: coverage_cells_min}, closes_with: "A written legal opinion on each instrument family, starting with commercial volumes."}
   - {id: EG-10, topic: "How investors respond", owner: pam, questions: [3, 4], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP], priority: medium,
-     gap: "The link from project returns to the chance of building is a judgement.",
+     gap: "The link from project returns to the chance of building is a judgment.",
      effect: "It moves the price a contract must pay. The battery memo tested steep and flat versions.",
      closes_with: "Announced, delayed and cancelled US battery projects since 2022, with their economics."}
   - {id: EG-11, topic: "Value of security beyond cars", owner: pam, questions: [5], capabilities: [US_CELLS_LFP], priority: high,
-     gap: "PAM values lost electric car output only. Storage, grid and defence losses have no value.",
+     gap: "PAM values lost electric car output only. Storage, grid and defense losses have no value.",
      effect: "The case for LFP cells is understated, because most LFP demand is for storage.",
-     closes_with: "A cost of unserved storage demand, and defence demand by chemistry."}
+     closes_with: "A cost of unserved storage demand, and defense demand by chemistry."}
   - {id: EG-12, topic: "LFP and nickel in one choice", owner: aib, questions: [1], capabilities: [US_CAM_LFP, US_CAM_NMC, US_CELLS_LFP, US_CELLS_NMC], priority: medium,
      gap: "The Explorer gives both chemistries one choice for cathode and one for cells.",
      effect: "Preserve fits nickel cells, which are established. Most US LFP lines opened after 2024.",
@@ -58,11 +58,27 @@ gaps:
      gap: "The largest allied purchases PAM allows rest on an old demand forecast and no supplier offers.",
      effect: "They cap how much of the target can be met without US plants.",
      closes_with: "Capacity open for contract, by supplier."}
-  - {id: EG-15, topic: "Side runs not refreshed", owner: pam, questions: [5], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP], priority: medium,
-     gap: "PAM's stored uncertainty draws, tariff sensitivities and demand cases predate the corrected model.",
-     effect: "They are not used here, so this assessment has cases but no probability range.",
-     closes_with: "Rerun scripts 62 to 64 on the corrected dataset."}
+  - {id: EG-15, topic: "Some side runs not refreshed", owner: pam, questions: [5], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP], priority: medium,
+     gap: "PAM's stored tariff sensitivities, demand cases, one-year delay cases and political profile predate the corrected model.",
+     effect: "They are not used here. The 100-draw uncertainty run and the duty comparison were redone and are used.",
+     closes_with: "Rerun them on the corrected dataset."}
   - {id: EG-16, topic: "Workforce", owner: capability, questions: [2, 3], capabilities: [US_CAM_LFP, US_CELLS_LFP, US_GRAPHITE], priority: low,
      gap: "No record of process engineers and technicians needed or available for each step.",
      effect: "PAM caps plant starts by agency, not by skilled people.",
      closes_with: "Staffing plans in award documents. State training programs."}
+  - {id: EG-17, topic: "Partner precursor counted twice", owner: pam, questions: [1, 5], capabilities: [US_PCAM, US_CAM_NMC], priority: high,
+     gap: "PAM lets US cathode plants use 110 kt of partner precursor that is already inside partner cathode, and buy 40 kt more from the same plants. How much they could really buy is not recorded.",
+     effect: "Without it, 1% of precursor need is met in a cutoff, not 95%, and 52% of nickel cathode need, not 89%. A graphite stockpile alone then protects little car output. The cheapest route also needs US precursor plants and allied cathode.",
+     tested: {case: precursor_once, portfolio: car_output, metric: fiscal_pv}, closes_with: "Contracts between US cathode plants and Korean or Japanese precursor makers."}
+  - {id: EG-18, topic: "When the ten-year limit starts", owner: atlas, questions: [4, 6], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP], priority: medium,
+     gap: "The statute counts ten years from when the purchase was initially made. That could mean the first delivery or the signing.",
+     effect: "If it is the signing, building time uses up two to four of the ten years and the guaranteed price must be higher.",
+     closes_with: "The legal opinion above, or past contract terms."}
+  - {id: EG-19, topic: "Value of a lost car, and the odds of a cutoff", owner: pam, questions: [5], capabilities: [US_GRAPHITE, US_CAM_NMC, US_CELLS_NMC], priority: high,
+     gap: "PAM values a lost US car at $19,100, the top of its own range of $12,000 to $19,000. Its 5% yearly chance of a cutoff is a judgment.",
+     effect: "At $12,000 every break-even chance is 59% higher. Protecting car output still passes in the central case. With precursor counted once it is borderline.",
+     closes_with: "Carmakers' losses in past stoppages, and a stated basis for the cutoff odds."}
+  - {id: EG-20, topic: "What a stockpile can be sold for", owner: pam, questions: [5, 6], capabilities: [US_GRAPHITE], priority: medium,
+     gap: "PAM charges a graphite stockpile 10% of its purchase price plus 3% a year to hold it. The other 90% is assumed to come back on resale. No source is given for either share.",
+     effect: "If nothing came back, protecting car output would cost $523m, not $244m, and break even at 1.3% to 2.2%. Half of cells would cost $3.4bn, not $3.1bn. The full price must also be appropriated when the graphite is bought.",
+     closes_with: "Prices from past stockpile sales, and how long anode graphite keeps in storage."}

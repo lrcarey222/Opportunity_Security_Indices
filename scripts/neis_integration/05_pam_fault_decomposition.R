@@ -12,7 +12,7 @@
 #   timing     cutoff protection counted from 2031 (EVVALUE_EXPECTED scenario only)
 #   market     plants the market builds under a better 45X were not added (only when the credit is changed, --override)
 #
-# Writes outputs/neis_integration/usa_batteries/pam_faults/: states.csv (every solve), attribution.csv (Shapley shares), timing.csv, market.csv.
+# Writes outputs/neis_integration/usa_batteries/pam_faults/: states.csv (every solve), attribution.csv (Shapley shares), timing.csv, market.csv, manifest.json.
 # Usage: Rscript scripts/neis_integration/05_pam_fault_decomposition.R [--workers=5] [--part=factorial|timing|market|all]
 
 repo_root <- local({
@@ -171,3 +171,5 @@ if (nrow(fa) == 16 * length(scen)) {
 }
 print(d[!bad & d$kind != "factorial", c("kind", "state", "old_rule", "scenario", "status", "fiscal_pv", "coverage_min", "credit_change_pv")], digits = 5, row.names = FALSE)
 cat("max minutes per job:", max(d$minutes, na.rm = TRUE), "\n")
+if (part == "all" && !any(bad)) { source(file.path(repo_root, "scripts/neis_integration/_common.R"))   # what the tables were made with; step 3 stops if it has changed
+  writeLines(jsonlite::toJSON(list(legacy_commit = legacy, solves = nrow(d), tables = ni_table_hashes(out_dir, c("states.csv", "attribution.csv", "timing.csv", "market.csv")), engine = ni_engine_hashes()), auto_unbox = TRUE, pretty = TRUE), file.path(out_dir, "manifest.json"), useBytes = TRUE) }

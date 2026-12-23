@@ -1,80 +1,110 @@
 # What the law and the money allow for each PAM instrument family, 2026-12-23. NOT legally reviewed.
 # Dates and program status are read from the Atlas export (outputs/institutional_atlas); this file maps PAM's families to Atlas
-# ids and holds limits the export leaves out (contract length, loan share), each with its source.
-#   legal_finding: existing | existing_with_limits | not_shown | new_law | new_money
+# ids and holds limits the export leaves out (contract length, loan share, end of a power), each with its source.
+#   legal_finding: existing | existing_with_limits | existing_unsettled | not_shown | new_law | new_money
 #     existing              an authority in force covers it, no limit found that PAM's design breaks
-#     existing_with_limits  an authority in force covers part of it, on tighter terms than PAM assumes
+#     existing_with_limits  an authority in force covers it on tighter terms than PAM assumes
+#     existing_unsettled    an authority in force names the item, on tighter terms, but no source read settles whether it reaches
+#                           plants that sell mostly to commercial buyers
 #     not_shown             no source read shows that an authority covers it. Not the same as "no"
 #     new_law / new_money   needs a statute / needs an appropriation or credit subsidy first
-#   powers: the separate legal powers the family needs at once; the family can sign only while all of them last
-#   money_end: last year the recorded appropriation can be committed (fiscal years end 30 September)
+#   powers: the separate legal powers the family needs at once. Two end dates are kept apart:
+#     power_end   last year the power itself can be used (from the statute, or read from the Atlas export)
+#     money_end   last year the recorded appropriation can be committed (fiscal years end 30 September)
+#   top_up: a power that improves the deal but is not needed for it
 reviewed_by: null
 sources:
-  usc_4817:  {title: "10 U.S.C. 4817, Industrial Base Fund", url: "https://www.law.cornell.edu/uscode/text/10/4817", read: 2026-12-22}
-  usc_149:   {title: "10 U.S.C. 149, Office of Strategic Capital", url: "https://www.law.cornell.edu/uscode/text/10/149", read: 2026-12-22}
+  usc_4817:  {title: "10 U.S.C. 4817, Industrial Base Fund", url: "https://www.law.cornell.edu/uscode/text/10/4817", read: 2026-12-23}
+  usc_149:   {title: "10 U.S.C. 149, Office of Strategic Capital", url: "https://www.law.cornell.edu/uscode/text/10/149", read: 2026-12-23}
+  usc_4552:  {title: "50 U.S.C. 4552(7), domestic source", url: "https://www.law.cornell.edu/uscode/text/50/4552", read: 2026-12-23}
+  pl_119_21: {title: "P.L. 119-21, sec. 20004(b) and (c), Atlas provisions hr1-119:s20004b and s20004c", path: "data/institutional_atlas/legislation.yml"}
   atlas:     {title: "NEIS Institutional Atlas, as of 13 December 2026", path: "data/institutional_atlas/authorities.yml"}
-  osc_terms: {title: "Atlas record of the Office of Strategic Capital's published loan terms", path: "data/institutional_atlas/programs.yml"}
+# The one power most of the assessment rests on. 4817(g): defense supply chains, a list that names critical minerals, materials and
+# chemicals (E) and batteries (O); any other purpose needs a determination and a 30-day report to Congress; no activity in a covered
+# country (China, Russia, North Korea, Iran, Cuba, Venezuela). (h): contracts, grants and other awards. (i)(1): purchase commitments.
+# (i)(2)(A): not beyond 10 years from the date the purchase was initially made. (i)(2)(B): above the market price only if supply could
+# not be raised on better terms or the purchase is needed to assure overseas supplies. (i)(3)(B): subsidy payments for material from
+# outside covered countries. (i)(4): equipment, construction and expansion of private plants. (g) to (m) are repealed on 31 December 2035.
+open_question: "Use is tied to defense supply chains. Whether that covers plants selling mostly to car and grid buyers is unsettled."
 families:
   materials:
-    label: "Loan plus price contract for US material plants"
+    label: "Price contract for US material plants"
     pam_status: existing
     pam_institution: DOD_IBF
-    legal_finding: existing_with_limits
+    legal_finding: existing_unsettled
     powers:
-      - {power: price_contract, name: "Purchase commitment, Industrial Base Fund", atlas_institution: dod_ibp, atlas_program: null, atlas_authority: null, money_end: 2029, contract_years_max: 10, source: usc_4817, note: "Critical minerals, materials and chemicals, and batteries, are listed. Commitments may not exceed 10 years. The Atlas has no record of this fund."}
-      - {power: loan, name: "Direct loan, Office of Strategic Capital", atlas_institution: dod_osc, atlas_program: US-DOD-OSC-LOANS, atlas_authority: osc_10usc149, loan_share_max: 0.2, source: usc_149, note: "At least 80% of a project's capital must come from non-federal sources. PAM assumes a 70% federal loan."}
+      - {power: price_contract, name: "Purchase commitment, Industrial Base Fund", atlas_institution: dod_ibp, power_end: 2035, money_end: 2029, contract_years_max: 10, source: usc_4817, money_source: pl_119_21,
+         note: "Critical minerals, materials and chemicals are listed. Contracts may not exceed 10 years. Paying above the market price needs a finding."}
+    top_up:
+      - {power: loan, name: "Direct loan, Office of Strategic Capital", atlas_institution: dod_osc, atlas_program: US-DOD-OSC-LOANS, atlas_authority: osc_10usc149, loan_share_max: 0.2, source: usc_149, note: "At least 80% of capital must come from non-federal sources when the support is a direct loan. PAM assumes a 70% federal loan. The section also authorizes guarantees."}
+      - {power: loan, name: "DOE section 1706 guarantee", atlas_program: US-DOE-LPO-1706, atlas_authority: epact05_t17_1706, source: atlas, note: "Covers processing and refining of critical minerals until September 2028. May fit lithium and graphite. Cathode is unclear."}
     alternatives:
-      - {name: "DPA Title III purchase commitment", atlas_program: US-DPA-T3-MATERIALS, atlas_authority: dpa_title_iii, contract_years_max: 10}
-    change_needed: "Contracts longer than 10 years, loans above 20% of project cost and awards after 2028 need Congress."
+      - {name: "DPA Title III purchase commitment", atlas_institution: dod_dpa_t3, atlas_program: US-DPA-T3-MATERIALS, atlas_authority: dpa_title_iii, contract_years_max: 10}
+    change_needed: "A ruling that commercial volumes qualify, and a finding that supply could not be raised more cheaply. Contracts longer than 10 years need Congress. New money is needed after September 2029."
   cells:
-    label: "Loan plus price contract for US cell plants"
+    label: "Price contract for US cell plants"
     pam_status: incremental
     pam_institution: DOE_LPO
-    legal_finding: not_shown
+    legal_finding: existing_unsettled
     powers:
-      - {power: price_contract, name: "Purchase commitment, Industrial Base Fund", atlas_institution: dod_ibp, atlas_program: null, atlas_authority: null, money_end: 2029, contract_years_max: 10, source: usc_4817, note: "The statute lists batteries. Whether it covers commercial volumes for cars and the grid is a legal question."}
+      - {power: price_contract, name: "Purchase commitment, Industrial Base Fund", atlas_institution: dod_ibp, power_end: 2035, money_end: 2029, contract_years_max: 10, source: usc_4817, money_source: pl_119_21,
+         note: "Batteries are listed. No price contract for cells is on record, and PAM treats one as new authority."}
+    top_up:
       - {power: loan, name: "Direct loan, Office of Strategic Capital", atlas_institution: dod_osc, atlas_program: US-DOD-OSC-LOANS, atlas_authority: osc_10usc149, loan_share_max: 0.2, source: usc_149, note: "PAM codes this row DOE_LPO, but its own text names an Office of Strategic Capital loan."}
     alternatives: []
-    change_needed: "A statute that lets an agency pay the price gap on commercial battery cells."
+    change_needed: "A ruling that commercial cells qualify, and a finding that supply could not be raised more cheaply. Contracts longer than 10 years need Congress. New money is needed after September 2029."
   offtake:
     label: "Purchases from existing allied plants"
     pam_status: existing
     pam_institution: DOD_DPA
-    legal_finding: not_shown
+    legal_finding: existing_unsettled
     powers:
-      - {power: offtake, name: "DPA Title III purchase commitment", atlas_institution: dod_dpa_t3, atlas_program: US-DPA-T3-MATERIALS, atlas_authority: dpa_title_iii, contract_years_max: 10, source: atlas, note: "The Atlas records the program as domestic only. The domestic-source definition has not been read. One foreign offtake precedent (Serra Verde) has no authority on record."}
+      - {power: offtake, name: "Purchase commitment, Industrial Base Fund", atlas_institution: dod_ibp, power_end: 2035, money_end: 2029, contract_years_max: 10, source: usc_4817, money_source: pl_119_21,
+         note: "Prices above the market are allowed where needed to assure overseas supplies. Resale is by the federal government."}
     alternatives:
+      - {name: "DPA Title III purchase commitment", atlas_institution: dod_dpa_t3, atlas_program: US-DPA-T3-MATERIALS, atlas_authority: dpa_title_iii, note: "Domestic sources are US and Canadian firms, and Australian and UK firms in limited cases (50 U.S.C. 4552(7)). South Korea and Japan are not included."}
       - {name: "Stockpile purchase abroad", atlas_program: US-NDS-ACQUISITIONS, atlas_authority: stockpiling_act}
       - {name: "EXIM supply-chain loan tied to a US manufacturer", atlas_program: US-EXIM-SCRI, atlas_authority: exim_act_1945}
-    change_needed: "Confirmation that an existing power reaches allied cathode and cells for commercial use, or a new one."
+    change_needed: "A ruling that commercial volumes from allied plants qualify, and a finding that the purchase is needed to assure overseas supplies. New money is needed after September 2029."
   allied_jv:
     label: "Co-funded plants in allied countries"
     pam_status: incremental
     pam_institution: DOS_DFC
-    legal_finding: new_law
+    legal_finding: existing_unsettled
     powers:
       - {power: loan, name: "DFC loan or equity", atlas_institution: dfc, atlas_program: US-DFC-FINANCE, atlas_authority: build_act_2018, loan_share_max: 0.25, source: atlas, note: "In high-income countries: certification, 25% of project cost, and 10% of the exposure cap in total."}
-      - {power: price_contract, name: "Price contract for a foreign plant", atlas_institution: null, atlas_program: null, atlas_authority: null, source: atlas, note: "No authority on record."}
+      - {power: price_contract, name: "Purchase commitment, Industrial Base Fund", atlas_institution: dod_ibp, power_end: 2035, money_end: 2029, contract_years_max: 10, source: usc_4817, money_source: pl_119_21, note: "Used for overseas supplies. No contract that also co-funds a foreign plant is on record."}
     alternatives: []
-    change_needed: "A price-contract power for plants abroad. DFC loans alone are available until 2031."
+    change_needed: "A ruling that the two powers can be joined for a plant abroad."
   stockpile:
     label: "Government stockpile"
     pam_status: existing
     pam_institution: DLA
     legal_finding: existing_with_limits
     powers:
-      - {power: stockpile, name: "National Defense Stockpile purchase", atlas_institution: dla_sm, atlas_program: US-NDS-ACQUISITIONS, atlas_authority: stockpiling_act, money_end: 2029, source: atlas, note: "$2bn appropriated for all materials, available to 30 September 2029; the balance left is not recorded. Whether anode graphite is a listed shortfall material is not shown. A lithium tender was cancelled in August 2026."}
+      - {power: stockpile, name: "National Defense Stockpile purchase", atlas_institution: dla_sm, atlas_program: US-NDS-ACQUISITIONS, atlas_authority: stockpiling_act, money_end: 2029, source: atlas, note: "$2bn appropriated for critical minerals, available to 30 September 2029; the balance left is not recorded. No source read shows whether anode graphite may be bought. A shortfall finding is not a condition: it is a second route that needs no authorization of funds (50 U.S.C. 98d(a)(3)). A lithium tender was cancelled in August 2026."}
     alternatives: []
-    change_needed: "A finding that anode graphite is a shortfall material. New money after September 2029."
+    change_needed: "Confirmation that the material may be bought, which no source read shows for anode graphite. New money after September 2029."
 # policy options outside PAM's intervention rows, for the matching matrix
 other_policies:
   credit_45x:
-    {label: "Production tax credit (45X) as enacted", legal_finding: existing, atlas_program: US-IRC-45X, atlas_authority: irc_45x, atlas_institution: treasury_irs, note: "In PAM's baseline. Falls to 75%, 50% and 25% in 2030 to 2032, then ends for cells and electrode materials."}
+    {label: "Production tax credit (45X) as enacted", legal_finding: existing, atlas_program: US-IRC-45X, atlas_authority: irc_45x, atlas_institution: treasury_irs, last_year: 2032, note: "In PAM's baseline. Falls to 75%, 50% and 25% in 2030 to 2032, then ends for cells and electrode materials.",
+     by_capability: {US_LI_CHEM: {last_year: 2033, note: "In PAM's baseline. Falls to 75%, 50% and 25% in 2031 to 2033, then ends for critical minerals."}}}
   credit_45x_longer:
     {label: "Longer production tax credit", legal_finding: new_law, atlas_program: US-IRC-45X, atlas_authority: irc_45x, atlas_institution: treasury_irs, note: "Needs an amendment to 26 U.S.C. 45X(b)(3). It also pays plants that are already coming."}
   grant:
-    {label: "Capital grant", legal_finding: new_money, atlas_program: US-BIL-BATTERY-GRANTS, atlas_authority: iija_40207_battery, atlas_institution: doe_eere, note: "The authority is in force; the authorization period ended on 30 September 2026. The balance left is not recorded."}
+    {label: "Capital grant", legal_finding: existing_unsettled, atlas_program: null, atlas_institution: dod_ibp, last_year: 2029, note: "The Industrial Base Fund may make grants and fund construction of private plants, from the same money as price contracts. The DOE battery grant program is a second route; its authorization period ended on 30 September 2026."}
   loan_only:
-    {label: "Federal loan alone", legal_finding: existing_with_limits, atlas_program: US-DOD-OSC-LOANS, atlas_authority: osc_10usc149, atlas_institution: dod_osc, note: "New loans end on 1 October 2028. At most 20% of project capital if the 80% rule applies."}
+    {label: "Federal loan alone", legal_finding: existing_with_limits, atlas_program: US-DOD-OSC-LOANS, atlas_authority: osc_10usc149, atlas_institution: dod_osc, note: "New loans end on 1 October 2028. At most 20% of project capital for a direct loan. Nearly all credit subsidy was expected to be used by the end of fiscal 2026."}
   tariff:
-    {label: "Tariffs on Chinese batteries and materials", legal_finding: existing, atlas_program: US-301-CHINA-BATT, atlas_authority: ta1974_301, atlas_institution: ustr, note: "No appropriation. US buyers pay."}
+    {label: "Tariffs on Chinese batteries and materials", legal_finding: existing, atlas_program: US-301-CHINA-BATT, atlas_authority: ta1974_301, atlas_institution: ustr, note: "No appropriation. US buyers pay.",
+     atlas_covers: [US_CELLS_NMC, US_CELLS_LFP, natural_us], not_covered_note: "Not in the Atlas record. PAM applies general China duties and a 12.5% forced-labor duty that is being challenged in court."}
+# appropriations the Atlas records without a balance. Amounts are read from data/institutional_atlas/legislation.yml
+appropriations:
+  - {atlas_institution: dod_ibp, provision_id: "hr1-119:s20004b", available_to: "2029-09-30"}
+  - {atlas_institution: dod_ibp, provision_id: "hr1-119:s20004c", available_to: "2029-09-30"}
+  - {atlas_institution: dla_sm, provision_id: "hr1-119:s20004a40", available_to: "2029-09-30"}
+# balances that look spendable in the Atlas table and are not, with the reason (from the Atlas's own notes)
+not_spendable:
+  - {atlas_institution: dod_osc, account: "097-0362 unobligated balance", why: "Fifteen months old. The agency expected to use $1,760m in fiscal 2026, leaving $7m."}
+  - {atlas_institution: dod_dpa_t3, account: "DPA Program Account (097-0361) unobligated balance", why: "For reestimates and administration only."}

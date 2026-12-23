@@ -18,7 +18,7 @@ capabilities:
   US_LI_CHEM:
     {label: "Lithium chemicals", aib_cell: batteries-refining, aib_layer: li-chemicals, aib_nodes: [lithium-chemicals], activities: [BSC-04],
      atlas_cells: ["Batteries|Refining"], register_stage: lithium, plants: [lithium_us], programmes: [LI_DOM_CFD], chemistry: both, unit: "kt", unit_long: "kt of lithium carbonate equivalent a year",
-     aib_basis: exact, capability_basis: partial, atlas_basis: broader, mapping_review: draft, note: "PAM's plant also extracts the brine (BSC-01)."}
+     aib_basis: broader, capability_basis: partial, atlas_basis: broader, mapping_review: draft, note: "The Explorer's node also covers lithium metal. PAM's plant also extracts the brine (BSC-01)."}
   US_PCAM:
     {label: "Nickel cathode precursor", aib_cell: batteries-refining, aib_layer: bess-cathode, aib_nodes: [cathode-materials-and-precursors], activities: [BSC-08],
      atlas_cells: ["Batteries|Refining"], register_stage: pcam, plants: [pcam_us], programmes: [PCAM_DOM_CFD], chemistry: nmc, unit: "kt", unit_long: "kt of precursor a year",
@@ -34,7 +34,7 @@ capabilities:
   US_GRAPHITE:
     {label: "Anode graphite", aib_cell: batteries-refining, aib_layer: bess-anode, aib_nodes: [synthetic-graphite-anode-grade, natural-graphite], activities: [BSC-09, BSC-07],
      atlas_cells: ["Batteries|Refining"], register_stage: anode, plants: [natural_us, synthetic_us], programmes: [GRA_NAT_CFD, GRA_SYN_CFD], chemistry: both, unit: "kt", unit_long: "kt of anode material a year",
-     aib_basis: exact, capability_basis: partial, atlas_basis: partial, mapping_review: draft, note: "Purified natural graphite sits under Extraction in the Explorer's trade nodes."}
+     aib_basis: partial, capability_basis: partial, atlas_basis: partial, mapping_review: draft, note: "The layer is the anode layer, but the trade code behind it also covers other graphite. Purified natural graphite sits under Extraction in the Explorer's trade nodes."}
   US_CELLS_NMC:
     {label: "Nickel-based cells", aib_cell: batteries-assembly, aib_layer: bess-cells, aib_nodes: [li-ion-cells-and-packs], activities: [ACT-09],
      atlas_cells: ["Batteries|Assembly", "Batteries|Components"], register_stage: cells, plants: [cells_nmc_us], programmes: [CELLN_DOM_CFD], chemistry: nmc, unit: "GWh", unit_long: "GWh of cells a year",

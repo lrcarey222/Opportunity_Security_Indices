@@ -21,7 +21,7 @@ ni_us_base <- function(chain, plants, cells) {
   org <- ifelse(d$stage != "cells", NA, ifelse(!is.na(link) & link != "none", "Chinese link", ifelse(grepl("LG|SK On|Samsung|Panasonic|Toyota", tech), "Korean or Japanese", "US or other")))
   do.call(rbind, lapply(names(chain$capabilities), function(id) {
     x <- chain$capabilities[[id]]; k <- d[d$stage == x$register_stage & (x$chemistry == "both" | is.na(d$chem) | d$chem == x$chemistry), ]
-    live <- k$status %in% c("operating", "ramping"); s <- function(i) sum(k$nameplate_model[i], na.rm = TRUE)
+    live <- k$status %in% c("operating", "ramping"); s <- function(i) if (sum(i, na.rm = TRUE) == 1) NA_real_ else sum(k$nameplate_model[i], na.rm = TRUE)   # one plant's size is left blank: some sources allow totals only
     o <- org[match(k$plant_id, d$plant_id)]
     data.frame(pam_capability = id, unit = x$unit, plants_running = sum(live), capacity_running = s(live), plants_building = sum(k$status == "under_construction"), capacity_building = s(k$status == "under_construction"),
                plants_announced = sum(k$status %in% c("announced", "pre_fid")), capacity_announced = s(k$status %in% c("announced", "pre_fid")),
@@ -32,13 +32,13 @@ ni_us_base <- function(chain, plants, cells) {
   }))
 }
 
-# One row per battery plant, with its id in each module, so a project can be followed from one to the next.
+# One row per battery plant: its id in each module and the shared step it belongs to, so a project can be followed from one module to
+# the next. Ids and joins only. Names, capacity and status stay in PAM's plant register, which carries the sources' terms.
 ni_project_links <- function(chain, plants, cells) {
   chem <- c(lfp = "lfp", nmc = "nmc", nmc_nca = "nmc", na = "both"); cp <- chain$capabilities; k <- match(plants$plant_id, cells$pipeline_plant_id)
   id <- vapply(seq_len(nrow(plants)), function(i) { ch <- ni_or(unname(chem[plants$chem_group[i]]), "both"); hit <- names(cp)[vapply(cp, function(x) x$register_stage == plants$stage[i] && (x$chemistry == "both" || ch == "both" || x$chemistry == ch), logical(1))]; if (length(hit)) paste(hit, collapse = ";") else NA_character_ }, character(1))
   first <- sub(";.*", "", id); cell <- function(f) vapply(first, function(x) if (is.na(x)) NA_character_ else ni_chr(cp[[x]][[f]]), character(1))
-  data.frame(pam_plant_id = plants$plant_id, company = plants$company, state = plants$state, status = plants$status, online_year = plants$online_year, pam_capability = id, capacity = as.numeric(plants$nameplate_model), unit = plants$model_unit, owner_country = plants$owner_country, chinese_link = plants$chinese_link,
-             capability_plant_id = cells$plant_id[k], ownership_type = cells$ownership_type[k], technology_source = cells$technology_source[k], aib_cell = unname(cell("aib_cell")), aib_nodes = unname(cell("aib_nodes")), activities = unname(cell("activities")), stringsAsFactors = FALSE)
+  data.frame(pam_plant_id = plants$plant_id, pam_capability = id, capability_plant_id = cells$plant_id[k], aib_cell = unname(cell("aib_cell")), aib_nodes = unname(cell("aib_nodes")), activities = unname(cell("activities")), stringsAsFactors = FALSE)
 }
 
 # PAM learning parameters for one capability under one learning case
@@ -49,6 +49,12 @@ ni_learning_override <- function(case, capability_ids) {
   o <- list("learning.b" = case$cells_b, "learning.opex_learning_annual" = case$opex, "learning.opex_learning_years" = if (case$opex > 0) 5 else 0)
   for (id in capability_ids) if (!grepl("^US_CELLS", id)) o[[paste0("learning.by_capability.", id, ".b")]] <- case$materials_b
   o
+}
+
+# US supply PAM already counts in 2035, by step: its own baseline, before any new policy
+ni_us_supply_2035 <- function(baseline, demand_2035, year = "2035") {
+  key <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_GRAPHITE = "graphite", US_CELLS_NMC = "cells_nmc", US_CELLS_LFP = "cells_lfp")
+  lapply(key, function(k) { b <- baseline[[k]]; if (is.null(b[["dom"]])) min(b[["dom_share"]] * demand_2035[[names(key)[key == k]]], b[["pipeline_dom"]][[year]]) else b[["dom"]][[year]] })
 }
 
 # After support ends. k = finished US plants including this one (cost falls by k^b).
@@ -74,19 +80,20 @@ ni_plants_to_parity <- function(plant, market, learning, margin = 0, k_max = 409
 }
 
 # Competitiveness and taper table: one row per plant, price basis and learning case.
-#   room = how many plants of this size US demand in 2035 could absorb if every one were American
-ni_competitiveness <- function(plants, learning_cases, bases, demand_2035, running = list(), ks = c(1, 2, 4, 8, 16, 32), contract_years = 15, margin = 0.10) {
+#   room = how many more plants of this size US demand in 2035 could absorb, after the US supply PAM already counts (plants running,
+#   being built, and the share of announced ones PAM expects). Parity after k new plants means something only if k plants fit.
+ni_competitiveness <- function(plants, learning_cases, bases, demand_2035, us_supply_2035, running = list(), ks = c(1, 2, 4, 8, 16, 32), contract_years = 15, margin = 0.10) {
   out <- list()
   for (pl in plants) for (b in names(bases)) for (cs in names(learning_cases)) {
     p <- pl$plant; u <- pl$unit_scale; dp <- bases[[b]][[pl$price_key]]; p$price <- p$price + ni_or(dp$price, 0) * u; p$var_cost <- p$var_cost + ni_or(dp$input, 0) * u
     lc <- ni_learning(learning_cases[[cs]], pl$capability); q <- p$capacity * p$utilization; n0 <- if (isTRUE(learning_cases[[cs]]$count_existing)) ni_or(running[[pl$capability]], 0) else 0
-    room <- floor(demand_2035[[pl$capability]] * pl$model_div / q)
+    room <- max(0, floor((demand_2035[[pl$capability]] - us_supply_2035[[pl$capability]]) * pl$model_div / q))
     a <- do.call(rbind, lapply(ks, function(k) ni_after_support(p, p$price, lc, k, contract_years, margin, n0)))
     par <- ni_plants_to_parity(p, p$price, lc, base = n0); near <- ni_plants_to_parity(p, p$price, lc, margin, base = n0)
     dur <- ni_durability(a$keeps_running, a$rebuildable); at <- function(k) which(a$k == k)
     out[[length(out) + 1]] <- data.frame(pam_capability = pl$capability, plant = pl$id, plant_label = pl$label, price_basis = b, learning_case = cs, unit = pl$unit, market = p$price / u,
       full_cost_first = a$full_cost[1] / u, running_cost_first = a$running_cost[1] / u, chance_running_first = a$chance_running[1], after_support_first = dur[1], after_support_8th = dur[at(8)],
-      full_cost_4th = a$full_cost[at(4)] / u, full_cost_8th = a$full_cost[at(8)] / u, running_cost_8th = a$running_cost[at(8)] / u, plants_to_near_market = near, plants_to_parity = par, us_room_plants = room,
+      full_cost_4th = a$full_cost[at(4)] / u, full_cost_8th = a$full_cost[at(8)] / u, running_cost_8th = a$running_cost[at(8)] / u, plants_to_near_market = near, plants_to_parity = par, us_room_new_plants = room,
       verdict = ni_verdict(a, par, near, room), stringsAsFactors = FALSE)
   }
   do.call(rbind, out)

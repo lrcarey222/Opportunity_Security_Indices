@@ -1,6 +1,6 @@
 # Connecting the four NEIS modules
 
-This folder explains how the AIB Explorer, Industrial Capability Space, Institutional Atlas and Portfolio Allocation Model (PAM) read each other. US batteries are the worked example. The findings are in [US_BATTERY_ASSESSMENT.md](US_BATTERY_ASSESSMENT.md).
+This folder explains how the AIB Explorer, Industrial Capability Space, Institutional Atlas and Portfolio Allocation Model (PAM) read each other. US batteries are the worked example. The findings are in the [US battery assessment](us_battery_assessment/index.html).
 
 It is not a fifth model. Each number has one owner among the modules, and every result comes from PAM's own solver.
 
@@ -19,10 +19,11 @@ Information moves forward only. The feedback is a read-only export. No module ma
 |---|---|---|
 | 1. Links | `scripts/neis_integration/01_build_links.R` | `links/`: identifiers, US base, legal limits, money, allied supply ladder, input hashes |
 | 2. PAM dataset | `scripts/59_…R`, `scripts/61_…R` | `config/portfolio/pilot_battery_chain/` (labels and legal end dates now come from step 1) |
-| 3. Portfolios | `scripts/neis_integration/02_run_portfolios.R` | `portfolios/`: nine portfolios across seven evidence cases |
+| 3. Portfolios | `scripts/neis_integration/02_run_portfolios.R` | `portfolios/`: every portfolio and case in `portfolios.yml`, 91 runs |
 | 4. Assessment | `scripts/neis_integration/03_assess.R` | `assessment/`: the tables behind the six answers |
-| 5. Feedback | `scripts/neis_integration/04_feedback.R` | `feedback/`: `current.json` and every past release |
-| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the four known model faults, one at a time |
+| 5. Feedback | `scripts/neis_integration/04_feedback.R` | `feedback/`: `current.json` and every past release. Also the short file the Explorer shows beside a battery cell |
+| 6. Page | `scripts/neis_integration/06_build_page.py` | `docs/integration/us_battery_assessment/index.html` |
+| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Three were removed in every order, two were tested alone |
 
 Rebuild everything:
 
@@ -41,10 +42,15 @@ Rscript -e "testthat::test_file('tests/testthat/test-neis-integration.R')"
 - **One owner per variable.** `config/neis_integration/authoritative_sources.csv` lists them.
 - **Shared identifiers.** `config/neis_integration/usa_batteries/chain.yml` maps each PAM step to the Explorer cell and layer, the capability activities, the Atlas cells and the plants. Each mapping says whether it is exact, broader or partial. Do not join modules on technology and stage. They file cathode and anode material under different stages.
 - **Strategic choices are not targets.** Secure, Compete and Deploy label PAM's steps. No code turns them into a coverage number. The 50% and 80% levels are test levels.
-- **Unknown stays unknown.** A blank allied capacity is "not measured". "Not shown" in the legal findings means no source read shows the power. It does not mean "no".
+- **Unknown stays unknown.** A blank allied capacity is "not measured". "Not shown" in the legal findings means no source read shows the power. It does not mean "no". "Existing, reach unsettled" means a power names the item, but nobody has said whether it covers plants that sell mostly to commercial buyers.
 - **Money types are never added.** A statutory ceiling, a request and past spending are not a budget.
 - **Copies are declared.** Some capability tables are copied from PAM's plant register. `module.yml` lists them, so that agreement between the two is not read as confirmation.
-- **Every input is hashed.** If a source changes, a test fails until the links are rebuilt.
+- **Inputs, code and results are hashed.** If a source, PAM's engine, the run set-up or a result table changes, the next step stops, names what changed and says which step to rerun. A test fails too. The page records what it was built from, so an old page is caught as well. A feedback release is named after a hash of its whole content, so any change gives a new release.
+- **Copied numbers are checked.** Step 1 stops if a learning rate or cutoff chance typed here differs from its owner's value. Partner supply is read from PAM, not typed.
+
+## Known problem in PAM's inputs
+
+PAM lets US cathode plants use 110 kt of Korean and Japanese precursor that is already inside the cathode those countries ship, and buy 40 kt more from the same plants. The central case keeps this, so results stay comparable with the battery memo. The `precursor_once` case takes both out. It leaves the cost of keeping half of cells unchanged, but raises the cost of protecting car output about tenfold. PAM should be corrected before the central case is quoted for that goal.
 
 ## What changed inside PAM
 
@@ -63,6 +69,10 @@ Defaults are the same, and the central dataset's numbers are identical. The addi
 4. Have a person review `chain.yml` and `instruments.yml` before the results are used.
 
 Allied countries already have Atlas records for Australia and Japan. Neither has a PAM dataset.
+
+## Sources and credits
+
+US plants come from PAM's register. It draws on the Clean Investment Monitor (Rhodium Group and MIT CEEPR), the NAATBatt battery supply chain database (credit: DOE/NLR/Alliance/NAATBatt) and company statements. `links/project_links.csv` holds identifiers only. The [assessment page](us_battery_assessment/index.html) cites the statutes read.
 
 ## Status
 
