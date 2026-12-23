@@ -30,7 +30,8 @@ comp$registry_funding <- ia_registry_funding(inp$programs, comp$xw$program_appro
 as_of <- inp$vocab$as_of
 fiscal <- ia_program_fiscal(comp, inp$fedspend, inp$ledger)
 observed <- ia_observed_cells(fiscal, comp$country)
-views <- ia_build_views(comp, fiscal, observed)
+by_inst <- ia_ledger_by_institution(comp, inp$ledger)
+views <- ia_build_views(comp, fiscal, observed, by_inst)
 coverage <- ia_coverage_stats(comp, inp, fiscal)
 rq_path <- file.path(paths$review, "review_queue.csv")
 rq <- if (file.exists(rq_path)) ia_read_csv(rq_path) else data.frame()
@@ -66,7 +67,7 @@ save_ex <- function(x, name, label) {
 save_ex(ia_chart_architecture(comp, as_of, FAM), "ex01_architecture", "Exhibit 1")
 save_ex(ia_chart_instruments_by_institution(comp, views, as_of, FAM), "ex02_instruments_by_institution", "Exhibit 2")
 save_ex(ia_chart_authorities(comp, views, as_of, FAM), "ex03_authorities", "Exhibit 3")
-save_ex(ia_chart_financial(comp, fiscal, as_of, FAM), "ex04_financial", "Exhibit 4")
+save_ex(ia_chart_financial(comp, fiscal, as_of, FAM, by_inst), "ex04_financial", "Exhibit 4")
 unlink(file.path(fig_dir, c("ex05_stack.png", "ex05_stack.svg", "data/ex05_stack.csv")))   # replaced by 5a-c in v0.2
 save_ex(ia_chart_coverage_group(comp, views, "formal_targeting", as_of, FAM), "ex05a_coverage_formal", "Exhibit 5a")
 save_ex(ia_chart_coverage_group(comp, views, "observed", as_of, FAM), "ex05b_coverage_observed", "Exhibit 5b")

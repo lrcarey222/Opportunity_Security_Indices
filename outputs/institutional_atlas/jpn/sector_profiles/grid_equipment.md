@@ -35,7 +35,7 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | jp_re_special_measures_act_2011 | Act No. 108 of 2011 arts 1, 2-2, 2-6, 2-7, 4, 7, 9, 15-2, 15-5, 31, 36, 37, 43 | in_force_amended | JPN-FIT-FIP; JPN-OCCTO-MASTER-PLAN |
 | jp_special_accounts_act | Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88 | in_force_amended | JPN-OCCTO-MASTER-PLAN |
 
-## national programs
+## National programs
 | Program | Name | Status | Financial form | Coverage basis |
 |---|---|---|---|---|
 | JPN-ESPA-INFRA-SCREENING | Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses) | active | regulatory | explicit_targeting |
@@ -58,12 +58,12 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
 | jp_hc_cabinet | Committee on Cabinet | 1 | formal_rule |
-| jp_hc_economy_industry | Committee on Economy and Industry | 5 | formal_rule; inferred; reported_or_markup |
+| jp_hc_economy_industry | Committee on Economy and Industry | 5 | formal_rule; inferred |
 | jp_hc_environment | Committee on Environment | 4 | formal_rule |
 | jp_hc_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
 | jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society | 4 | inferred |
 | jp_hr_cabinet | Committee on Cabinet | 1 | formal_rule |
-| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 5 | formal_rule; inferred; reported_or_markup |
+| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 5 | formal_rule; inferred |
 | jp_hr_environment | Committee on Environment | 4 | formal_rule |
 | jp_hr_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
 
@@ -74,13 +74,13 @@ _No records._
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
 | interagency_coordination | qualitative_institutional | INST-035 |  | [comparable instrument abroad: Germany] Comparable instrument outside Japan (Germany): Curated institutional case on deployment support without sectoral coordination (EEG feed-in tariffs, KfW loans, regional grants) and the collapse of German solar manufacturing. |
-| international_cooperation | causal_research | gerarden2023demanding-f3 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | Most of the additional adoption induced by German-subsidy innovation occurs outside Germany; the author argues these cross-border innovation spillovers may lead national governments to underinvest, strengthening the case for international coordination. |
+| international_cooperation | causal_research | gerarden2023demanding-f3 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | [cross-country finding] Most of the additional adoption induced by German-subsidy innovation occurs outside Germany; the author argues these cross-border innovation spillovers may lead national governments to underinvest, strengthening the case for international coordination. |
 | political_durability | associational_research | ergen2026industrial-f4 | ergen2026industrial: Politics and Governance (2026) | [comparable instrument abroad: Germany] Installations ran two to three times above plan in 2008-2012, building an estimated EUR 100 billion in surcharge obligations; the resulting rate cuts added price pressure and import penetration while eroding the sector's legitimacy. |
-| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
-| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
-| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
-| program_implementation | causal_research | gerarden2023demanding-f1 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | Holding production costs fixed, subsidies raised global solar panel adoption by about 49 percent over 2010-2015; German subsidies account for over a third of the increase. |
-| public_finance_performance | associational_research | deleidi2020neither-f2 | deleidi2020neither: Energy Policy 140, 111195 (2020) | Feed-in tariffs are positively associated with private investment but less so than public investment, and turn insignificant in the first-differenced GMM model. The diesel-tax carbon proxy is positive in three models and insignificant in three. |
+| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
+| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
+| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
+| program_implementation | causal_research | gerarden2023demanding-f1 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | [cross-country finding] Holding production costs fixed, subsidies raised global solar panel adoption by about 49 percent over 2010-2015; German subsidies account for over a third of the increase. |
+| public_finance_performance | associational_research | deleidi2020neither-f2 | deleidi2020neither: Energy Policy 140, 111195 (2020) | [cross-country finding] Feed-in tariffs are positively associated with private investment but less so than public investment, and turn insignificant in the first-differenced GMM model. The diesel-tax carbon proxy is positive in three models and insignificant in three. |
 
 ## Coverage bases and data limitations
 - Programs by basis: 5 formal eligibility or explicit targeting, 1 observed use, 0 indirect enabling or potential applicability (independently sourced). For comparison, 3 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).

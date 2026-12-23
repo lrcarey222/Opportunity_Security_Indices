@@ -12,13 +12,12 @@ _Diet Act art. 41(2); HoR Rules art. 92 item 1_
 | capital_grant | 3 | jp_espa_2022 | formal_rule |
 | concessional_loan | 1 | jp_espa_2022 | formal_rule |
 | demonstration_funding | 2 | jp_atomic_energy_basic_act; jp_espa_2022 | formal_rule; inferred |
-| export_finance_promotion | 2 | jp_espa_2022; jp_jbic_act_2011 | formal_rule; reported_or_markup |
+| export_finance_promotion | 1 | jp_espa_2022 | formal_rule |
 | export_investment_controls | 1 | jp_espa_2022 | formal_rule |
-| loan_guarantee | 1 | jp_espa_2022; jp_jbic_act_2011 | formal_rule; reported_or_markup |
-| permitting_reform | 3 | jp_atomic_energy_basic_act; jp_offshore_wind_act_2018 | inferred; reported_or_markup |
-| price_floor_cfd | 1 | jp_offshore_wind_act_2018 | reported_or_markup |
+| loan_guarantee | 1 | jp_espa_2022 | formal_rule |
+| permitting_reform | 2 | jp_atomic_energy_basic_act | inferred |
 | public_data_information | 2 | jp_atomic_energy_basic_act | inferred |
-| public_equity | 2 | jp_espa_2022; jp_jbic_act_2011 | formal_rule; reported_or_markup |
+| public_equity | 1 | jp_espa_2022 | formal_rule |
 | rd_grant_mission | 3 | jp_atomic_energy_basic_act; jp_espa_2022 | formal_rule; inferred |
 | strategic_stockpile | 1 | jp_espa_2022 | formal_rule |
 | supplier_development_cluster | 2 | jp_atomic_energy_basic_act | inferred |
@@ -52,13 +51,12 @@ _Diet Act art. 41(2); HoR Rules art. 92 item 1_
 | Sector | Programs | Basis |
 |---|---|---|
 | batteries | 1 | formal_rule |
-| critical_minerals | 2 | formal_rule; reported_or_markup |
+| critical_minerals | 1 | formal_rule |
 | evs | 1 | formal_rule |
-| fossil | 3 | formal_rule; reported_or_markup |
+| fossil | 2 | formal_rule |
 | grid_equipment | 1 | formal_rule |
 | nuclear | 5 | formal_rule; inferred |
-| semiconductors | 1 | reported_or_markup |
-| wind | 3 | formal_rule; reported_or_markup |
+| wind | 2 | formal_rule |
 
 ## Recent legislative activity (Diet bill records, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

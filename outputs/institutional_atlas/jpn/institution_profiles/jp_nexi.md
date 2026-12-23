@@ -61,8 +61,8 @@ Formal eligibility and explicit targeting, independently sourced; observed use a
 ## Diet committees
 | Committee | Name | Relationship | Basis |
 |---|---|---|---|
-| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | subject_allocation | HoR Rules art. 92 item 9(1) |
-| jp_hc_economy_industry | Committee on Economy and Industry | subject_allocation | HoC Rules art. 74 item 9 |
+| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | subject_allocation | HoR Rules art. 92 item 9(1) (inferred: the rule does not name this body) |
+| jp_hc_economy_industry | Committee on Economy and Industry | subject_allocation | HoC Rules art. 74 item 9 (inferred: the rule does not name this body) |
 
 ## International functions
 - **Functions.** export_finance; trusted_sourcing

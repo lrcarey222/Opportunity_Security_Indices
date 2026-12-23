@@ -49,7 +49,7 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     # non-US atlases link findings on comparable instruments abroad; mark them wherever they are quoted
     xn <- c(xw$program_evidence$note, xw$institution_evidence$note); xr <- c(xw$program_evidence$evidence_ref, xw$institution_evidence$evidence_ref)
     abroad <- if (us) character() else unique(xr[grepl("^Comparable instrument outside", xn %||% "")])
-    pooled <- if (us) character() else setdiff(unique(xr[grepl("^(Pooled|Structural (estimate across|model of the global)|Same model|Review:|Calibrated model|[0-9]+-country panel)", xn %||% "")]), abroad)
+    pooled <- if (us) character() else setdiff(unique(xr[grepl(IA_POOLED_NOTE, xn %||% "")]), abroad)
     tag <- function(ref) ifelse(ref %in% abroad, paste0("[comparable instrument outside ", L$name, "] "), ifelse(ref %in% pooled, "[cross-country finding] ", ""))
     f <- findings
     out <- c(out, ia_kind("finding"),
@@ -97,11 +97,11 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     ia_fig("1", "ex01_architecture", "US industrial policy institutional architecture"),
     "Statutory mandates are recorded separately from current operational functions; a renamed office keeps its identifier and its history. Full institution list: Appendix B.\n")
   ls <- table(A$legal_status)
-  phasing <- A[A$legal_status %in% c("in_force_phasing_out", "terminated", "expired", "repealed", "enjoined_or_litigated"), ]
+  phasing <- A[A$legal_status %in% c("in_force_phasing_out", "enacted_not_in_force", "terminated", "expired", "repealed", "enjoined_or_litigated"), ]
   out <- c(out, "\n### ", ch(8), ".2 Statutory authorities\n", ia_kind("fact"),
     sprintf("The authority registry holds %d authorities: %s. Authority is recorded only from statute, regulation or executive instruments, never inferred from agency activity.\n",
             nrow(A), paste(sprintf("%d %s", as.integer(ls), tolower(ia_hum(names(ls)))), collapse = ", ")),
-    sprintf("Authorities that have ended, are phasing out or are in litigation include: %s.\n",
+    sprintf("Authorities that have ended, are phasing out%s or are in litigation include: %s.\n", if (any(A$legal_status %in% "enacted_not_in_force")) ", are not yet in force" else "",
             paste(sprintf("%s (%s)", phasing$title, tolower(ia_hum(phasing$legal_status))), collapse = "; ")),
     ia_fig("3", "ex03_authorities", "Principal statutory authorities and permitted instruments"),
     "Full authority list with citations and decision makers: Appendix C.\n")
@@ -203,16 +203,21 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     f <- if (!is.null(rf) && nrow(rf)) rf[rf$program_id == pid, ] else data.frame()
     fs <- if (!is.null(fiscal) && nrow(fiscal)) fiscal[fiscal$program_id == pid & as.integer(fiscal$fiscal_year) %in% 2022:2025, ] else data.frame()
     pick <- function(d, m) if (nrow(d) && any(d$fiscal_measure == m)) ia_fmt_money(sum(as.numeric(d$amount[d$fiscal_measure == m]), na.rm = TRUE)) else ""
-    data.frame(benchmark = bm$benchmark[i], statutory_lines = if (nrow(f)) sprintf("%d (Appendix F)", nrow(f)) else "none recorded",
+    nt <- if (us || !nrow(f)) 0 else sum(grepl("^tax_expenditure", f$fiscal_measure))   # shown in their own column outside the US Atlas
+    later <- !us && !is.null(fiscal) && nrow(fiscal) && any(as.integer(fiscal$fiscal_year[fiscal$program_id == pid]) > 2025) && !nrow(fs)
+    data.frame(benchmark = bm$benchmark[i], later = later, statutory_lines = if (nrow(f) - nt > 0) sprintf("%d (Appendix F)", nrow(f) - nt) else "none recorded",
                obligated = pick(fs, "obligated"), outlaid = pick(fs, "outlaid"),
-               loan_principal = pick(fs, "loan_principal"), equity = pick(fs, "equity_exposure"), guarantees = pick(fs, "guarantee_exposure"), tax_expenditure = pick(fs, "tax_expenditure_revenue_loss"), stringsAsFactors = FALSE)
+               loan_principal = pick(fs, "loan_principal"), equity = pick(fs, "equity_exposure"), guarantees = pick(fs, "guarantee_exposure"), 
+               tax_expenditure = if (nt > 0 && !any(fs$fiscal_measure %in% "tax_expenditure_revenue_loss")) sprintf("%d %s (Appendix F)", nt, if (nt == 1) "line" else "lines") else pick(fs, "tax_expenditure_revenue_loss"), stringsAsFactors = FALSE)
   })
   out <- c(out, "\n### ", ch(10), ".1 Authorization, appropriation, obligation and outlay for benchmark programs\n", ia_kind("fact"),
            tx("benchmark_intro", "Statutory authorizations, appropriations, rescissions and loan authority are listed line by line in Appendix F, because lines for one program often differ in account, period and law and cannot be summed. Obligations, outlays, loan principal and tax expenditures are spending-tracker sums for FY2022-FY2025. Blank means not recorded, not zero. Columns are different measures and are not added.\n\n"),
            if (us) ia_md_table(do.call(rbind, rows), c("benchmark", "statutory_lines", "obligated", "outlaid", "loan_principal", "tax_expenditure"),
                        c("Benchmark", "Statutory and appropriation lines", "Obligated", "Outlaid", "Loan principal", "Tax expenditure")) else
              ia_md_table(do.call(rbind, rows), c("benchmark", "statutory_lines", "obligated", "outlaid", "loan_principal", "equity", "guarantees", "tax_expenditure"),
-                       c("Benchmark", "Statutory and appropriation lines", "Obligated", "Outlaid", "Loan principal", "Equity", "Guarantees", "Tax expenditure")),
+                       c("Benchmark", "Recorded amount lines (budgets, ceilings, estimates, envelopes)", "Obligated", "Outlaid", "Loan principal", "Equity", "Guarantees", "Tax expenditure")),
+           if (!us && any(vapply(rows, function(r) r$later, logical(1)))) sprintf("\nThe ledger dates awards under these programs after 2025, outside the years summed here: %s.\n",
+             paste(vapply(rows[vapply(rows, function(r) r$later, logical(1))], function(r) r$benchmark, ""), collapse = "; ")) else "",
            "\nFull committee list with formal jurisdiction: Appendix E.\n")
 
   # ======================= coverage =======================

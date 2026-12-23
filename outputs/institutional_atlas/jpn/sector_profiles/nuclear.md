@@ -46,7 +46,7 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | jp_reprocessing_act_2016 | Act No. 48 of 2005 arts 1, 5, 10, 11, 49, 54, 55 | in_force_amended | JPN-GX-POWER-SUPPLY-ACT; JPN-REPROCESSING-FUND |
 | jp_special_accounts_act | Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88 | in_force_amended | JPN-NEXTGEN-REACTOR-RDD |
 
-## national programs
+## National programs
 | Program | Name | Status | Financial form | Coverage basis |
 |---|---|---|---|---|
 | JPN-ECONSEC-MINERALS | Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO) | active | grant | observed_use |
@@ -77,12 +77,12 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
 | jp_hc_cabinet | Committee on Cabinet | 5 | formal_rule; inferred |
-| jp_hc_economy_industry | Committee on Economy and Industry | 8 | formal_rule; inferred; reported_or_markup |
+| jp_hc_economy_industry | Committee on Economy and Industry | 8 | formal_rule; inferred |
 | jp_hc_environment | Committee on Environment | 3 | formal_rule |
 | jp_hc_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
 | jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society | 3 | inferred |
 | jp_hr_cabinet | Committee on Cabinet | 5 | formal_rule; inferred |
-| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 8 | formal_rule; inferred; reported_or_markup |
+| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 8 | formal_rule; inferred |
 | jp_hr_environment | Committee on Environment | 3 | formal_rule |
 | jp_hr_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
 | jp_hr_sp_reconstruction_nuclear | Special Committee on Reconstruction from the Great East Japan Earthquake and Investigation of Nuclear Power Issues | 1 | inferred |
@@ -97,11 +97,11 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 |---|---|---|---|---|
 | administrative_capacity | qualitative_institutional | geddes2018multiple-f1 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | [comparable instrument abroad: Australia, United Kingdom and Germany] Across the three banks, interviewees describe roles beyond capital and de-risking: training their own staff and the financial sector, signalling project quality so private lenders join, and funding first-of-a-kind projects to give later projects a track record. |
 | administrative_capacity | qualitative_institutional | INST-043 |  | [comparable instrument abroad: Germany, United Kingdom, Australia] Comparable instrument outside Japan (Germany, United Kingdom, Australia): Curated institutional case on public green investment banks as builders of private-sector capacity; the documented warning is the exit problem. |
-| international_cooperation | qualitative_institutional | bown2024semiconductors-f3 | bown2024semiconductors: Journal of Economic Perspectives 38(4): 81-110 (2024) | Early US controls on chips for Huawei failed because the chips were made in Taiwan or Korea, outside US jurisdiction; controls became binding only through the foreign direct product rule and, for equipment, Dutch and Japanese alignment in 2023. Controls also gave Chinese buyers an incentive to switch to domestic chips and pushed Chinese firms toward legacy nodes. |
+| international_cooperation | qualitative_institutional | bown2024semiconductors-f3 | bown2024semiconductors: Journal of Economic Perspectives 38(4): 81-110 (2024) | [cross-country finding] Early US controls on chips for Huawei failed because the chips were made in Taiwan or Korea, outside US jurisdiction; controls became binding only through the foreign direct product rule and, for equipment, Dutch and Japanese alignment in 2023. Controls also gave Chinese buyers an incentive to switch to domestic chips and pushed Chinese firms toward legacy nodes. |
 | program_implementation | qualitative_institutional | bown2020united-f5 | bown2020united: East Asian Economic Review 24(4), 349-388 (2020) | Japan's 2019 controls on three chemicals, of which it supplied over 90 percent of Korea's imports of two, were not ultimately enforced to cut supply, but prompted Korean calls for subsidies and a WTO case; by 2020 an SK-group firm was producing etching gas and preparing photoresist output, eroding Japan's leverage. |
-| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
-| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
-| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
+| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
+| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
+| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
 
 ## Coverage bases and data limitations
 - Programs by basis: 8 formal eligibility or explicit targeting, 7 observed use, 3 indirect enabling or potential applicability (independently sourced). For comparison, 8 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).

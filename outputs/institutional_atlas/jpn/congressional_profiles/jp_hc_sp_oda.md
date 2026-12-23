@@ -15,8 +15,8 @@ _No records._
 ## Executive institutions
 | Institution | Relationship | Basis |
 |---|---|---|
-| jp_jica | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 |
-| jp_mofa | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 |
+| jp_jica | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 (inferred: the rule does not name this body) |
+| jp_mofa | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 (inferred: the rule does not name this body) |
 
 ## Relevant sectors
 _No records._

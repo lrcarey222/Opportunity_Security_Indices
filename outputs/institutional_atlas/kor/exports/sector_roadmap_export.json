@@ -1,0 +1,1776 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-22",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "All|All",
+      "tech": "All",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-CREDIT-GUARANTEE-GREEN",
+          "name": "KODIT and KIBO credit guarantees, including the Green Transition Guarantee",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-FDI-SCREENING",
+          "name": "National security review of foreign investment",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-CLIMATE-RESPONSE-FUND",
+          "name": "Climate Response Fund",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "equity", "loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-DOMESTIC-PRODUCTION-TAX-CREDIT",
+          "name": "Domestic production tax credit",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility", "potential_applicability"]
+        },
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INDUSTRY-ACT",
+          "name": "National Advanced Strategic Industry Act: strategic technologies and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "regulatory", "export_control", "coordination"],
+          "basis": ["explicit_targeting", "formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INVESTMENT-GRANT",
+          "name": "Investment grant for materials, parts and equipment firms in strategic industries",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "KOR-MPE-RDD",
+          "name": "Materials, parts and equipment research and development and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance", "coordination"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-OFFSHORE-WIND-ACT",
+          "name": "Offshore Wind Special Act: government-led siting, zone designation and developer tenders",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+          "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-SMR-RDD",
+          "name": "Small modular reactor development: innovative SMR (i-SMR) R&D, manufacturing R&D and the SMR Act",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_foreign_investment_committee", "kr_fsc", "kr_keco", "kr_kepco", "kr_kexim", "kr_kiat", "kr_kibo", "kr_kodit", "kr_komir", "kr_ksure", "kr_mcee", "kr_mof_oceans", "kr_mofe", "kr_mofe_tax", "kr_motir", "kr_motir_trade", "kr_mpb", "kr_mpe_committee", "kr_msit", "kr_mss", "kr_nts", "kr_nuclear_promotion_commission", "kr_offshore_wind_committee", "kr_power_grid_committee", "kr_strategic_industry_committee", "kr_sub_provinces"],
+      "authorities": ["kr_carbon_neutrality_act_2021", "kr_electricity_business_act", "kr_ets_act_2012", "kr_fdi_promotion_act", "kr_future_response_fund_act_2026", "kr_kexim_act", "kr_kibo_act", "kr_kodit_act", "kr_komir_act", "kr_ksure_act", "kr_mpe_act", "kr_national_finance_act", "kr_offshore_wind_act_2025", "kr_overseas_resources_act", "kr_power_grid_act_2025", "kr_resource_security_act_2024", "kr_rsta_art24_investment_credit", "kr_rsta_other", "kr_smr_act_2026", "kr_strategic_industry_act_2022", "kr_supply_chain_act_2023", "kr_tech_protection_act"],
+      "committees": ["kr_na_budget", "kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_science_ict", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "enabling_infrastructure", "export_finance_promotion", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "permitting_reform", "production_incentive", "public_equity", "rd_grant_mission", "standards_certification_testing", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "All|NA",
+      "tech": "All",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "KOR-ENERGY-EFFICIENCY-LOANS",
+          "name": "Loans for energy-saving equipment",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-RESHORING-SUPPORT",
+          "name": "Support for companies returning production to Korea (reshoring)",
+          "status": "active",
+          "financial_forms": ["grant", "tax_other", "technical_assistance"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "KOR-PPS-STOCKPILE",
+          "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_ibk", "kr_kdb", "kr_kea", "kr_kotra", "kr_mcee", "kr_mofe", "kr_motir", "kr_nabo", "kr_pps", "kr_sub_municipalities", "kr_sub_provinces"],
+      "authorities": ["kr_energy_special_account_act", "kr_energy_use_rationalization_act", "kr_government_procurement_act", "kr_reshoring_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "investment_tax_credit", "strategic_stockpile"]
+    },
+    {
+      "cell": "Batteries|All",
+      "tech": "Batteries",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "KOR-DOMESTIC-PRODUCTION-TAX-CREDIT",
+          "name": "Domestic production tax credit",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INVESTMENT-GRANT",
+          "name": "Investment grant for materials, parts and equipment firms in strategic industries",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kiat", "kr_mofe", "kr_mofe_tax", "kr_motir", "kr_nts", "kr_strategic_industry_committee", "kr_sub_provinces"],
+      "authorities": ["kr_rsta_art24_investment_credit", "kr_rsta_other", "kr_strategic_industry_act_2022"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "domestic_content_rule", "production_incentive"]
+    },
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-TECH-PROTECTION-ACT",
+          "name": "Protection of national core technologies",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control", "investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-ITEMS-EXPORT-CONTROL",
+          "name": "Export control of strategic items",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-TRADE-REMEDIES",
+          "name": "Trade remedies: anti-dumping, countervailing and safeguard duties, and unfair trade investigations",
+          "status": "active",
+          "financial_forms": ["trade_measure", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-BATTERY-POLICY-FINANCE",
+          "name": "Policy finance for the battery industry",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "KOR-BATTERY-RDD",
+          "name": "Next-generation battery research and development programs",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-EV-PURCHASE-SUBSIDY",
+          "name": "Electric vehicle purchase subsidy",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INDUSTRY-ACT",
+          "name": "National Advanced Strategic Industry Act: strategic technologies and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "regulatory", "export_control", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-BESS-AUCTION",
+          "name": "Central contract market for battery and other energy storage (ESS)",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_erc", "kr_fsc", "kr_ibk", "kr_kcs", "kr_kdb", "kr_keco", "kr_keit", "kr_kexim", "kr_kibo", "kr_kodit", "kr_kosti", "kr_kpx", "kr_ksure", "kr_ktc", "kr_mcee", "kr_mofe", "kr_mofe_tax", "kr_motir", "kr_motir_resources", "kr_nts", "kr_strategic_industry_committee", "kr_sub_municipalities", "kr_sub_provinces", "kr_tech_protection_committee"],
+      "authorities": ["kr_clean_air_act", "kr_customs_act", "kr_ecofriendly_vehicle_act", "kr_electricity_business_act", "kr_foreign_trade_act", "kr_future_response_fund_act_2026", "kr_ibk_act", "kr_industrial_technology_innovation_act", "kr_kdb_act", "kr_kexim_act", "kr_kibo_act", "kr_kodit_act", "kr_ksure_act", "kr_rsta_art24_investment_credit", "kr_strategic_industry_act_2022", "kr_subsidy_management_act", "kr_tech_protection_act", "kr_unfair_trade_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "enabling_infrastructure", "export_finance_promotion", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "permitting_reform", "public_equity", "rd_grant_mission", "supplier_development_cluster", "trade_remedy"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-BATTERY-POLICY-FINANCE",
+          "name": "Policy finance for the battery industry",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-BATTERY-RDD",
+          "name": "Next-generation battery research and development programs",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INDUSTRY-ACT",
+          "name": "National Advanced Strategic Industry Act: strategic technologies and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "regulatory", "export_control", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INVESTMENT-GRANT",
+          "name": "Investment grant for materials, parts and equipment firms in strategic industries",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-MPE-RDD",
+          "name": "Materials, parts and equipment research and development and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_fsc", "kr_ibk", "kr_kdb", "kr_keit", "kr_kexim", "kr_kiat", "kr_kibo", "kr_kodit", "kr_ksure", "kr_mofe", "kr_mofe_tax", "kr_motir", "kr_mpe_committee", "kr_nts", "kr_strategic_industry_committee", "kr_sub_provinces"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_ibk_act", "kr_industrial_technology_innovation_act", "kr_kdb_act", "kr_kexim_act", "kr_kibo_act", "kr_kodit_act", "kr_ksure_act", "kr_mpe_act", "kr_rsta_art24_investment_credit", "kr_strategic_industry_act_2022", "kr_tech_protection_act"],
+      "committees": ["kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "enabling_infrastructure", "export_finance_promotion", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "permitting_reform", "rd_grant_mission", "standards_certification_testing", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-NET-METERING",
+          "name": "Net metering and small-scale renewable power trading with KEPCO",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-BESS-AUCTION",
+          "name": "Central contract market for battery and other energy storage (ESS)",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-GRID-INVESTMENT",
+          "name": "Public investment in the power grid and grid storage",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_erc", "kr_kepco", "kr_kpx", "kr_mcee", "kr_mpb", "kr_sub_provinces"],
+      "authorities": ["kr_distributed_energy_act_2023", "kr_electricity_business_act", "kr_future_response_fund_act_2026"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["enabling_infrastructure", "long_term_offtake", "market_design_reform", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_komir", "kr_motir"],
+      "authorities": ["kr_komir_act", "kr_overseas_resources_act", "kr_resource_security_act_2024", "kr_supply_chain_act_2023"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Batteries|NA",
+      "tech": "Batteries",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "KOR-SUPPLY-CHAIN-STABILIZATION-FUND",
+          "name": "Supply Chain Stabilization Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kexim", "kr_mofe", "kr_mofe_econsec", "kr_motir", "kr_supply_chain_committee"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_kexim_act", "kr_supply_chain_act_2023"],
+      "committees": ["kr_na_finance_economy"],
+      "instruments": ["concessional_loan", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-BATTERY-RECYCLING",
+          "name": "Used battery management and recycling",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INDUSTRY-ACT",
+          "name": "National Advanced Strategic Industry Act: strategic technologies and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "regulatory", "export_control", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kibo", "kr_kodit", "kr_komir", "kr_mcee", "kr_mofe", "kr_mofe_tax", "kr_motir", "kr_nts", "kr_strategic_industry_committee", "kr_sub_municipalities"],
+      "authorities": ["kr_clean_air_act", "kr_eee_vehicle_recycling_act", "kr_future_response_fund_act_2026", "kr_komir_act", "kr_overseas_resources_act", "kr_resource_recycling_act", "kr_resource_security_act_2024", "kr_rsta_art24_investment_credit", "kr_strategic_industry_act_2022", "kr_supply_chain_act_2023", "kr_tech_protection_act", "kr_used_battery_act_2026"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "circularity_mandate", "concessional_loan", "enabling_infrastructure", "export_investment_controls", "investment_tax_credit", "permitting_reform", "public_data_information", "public_equity", "standards_certification_testing", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-SUPPLY-CHAIN-STABILIZATION-FUND",
+          "name": "Supply Chain Stabilization Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-TECH-PROTECTION-ACT",
+          "name": "Protection of national core technologies",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control", "investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-BATTERY-POLICY-FINANCE",
+          "name": "Policy finance for the battery industry",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-INDUSTRY-ACT",
+          "name": "National Advanced Strategic Industry Act: strategic technologies and specialised complexes",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "regulatory", "export_control", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-PPS-STOCKPILE",
+          "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_fsc", "kr_ibk", "kr_kdb", "kr_kexim", "kr_kibo", "kr_kodit", "kr_komir", "kr_ksure", "kr_mofe", "kr_mofe_econsec", "kr_mofe_tax", "kr_motir", "kr_nabo", "kr_nts", "kr_pps", "kr_strategic_industry_committee", "kr_supply_chain_committee", "kr_tech_protection_committee"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_government_procurement_act", "kr_ibk_act", "kr_kdb_act", "kr_kexim_act", "kr_kibo_act", "kr_kodit_act", "kr_komir_act", "kr_ksure_act", "kr_overseas_resources_act", "kr_resource_security_act_2024", "kr_rsta_art24_investment_credit", "kr_strategic_industry_act_2022", "kr_supply_chain_act_2023", "kr_tech_protection_act"],
+      "committees": ["kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "enabling_infrastructure", "export_finance_promotion", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "permitting_reform", "public_equity", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-COAL-PHASEDOWN",
+          "name": "Coal power phase-down: seasonal limits for fine dust, closures under the electricity plans, and support law for closure regions",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-K-ETS",
+          "name": "Korea Emissions Trading Scheme (K-ETS)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-H2-BIDDING-MARKET",
+          "name": "Hydrogen power bidding market (general and clean hydrogen auctions) and clean hydrogen certification",
+          "status": "active",
+          "financial_forms": ["procurement", "regulatory"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["kr_carbon_neutrality_committee", "kr_ets_allocation_committee", "kr_kea", "kr_keco", "kr_kepco", "kr_kpx", "kr_mcee", "kr_mcee_climate", "kr_mpb"],
+      "authorities": ["kr_carbon_neutrality_act_2021", "kr_coal_closure_support_act_2026", "kr_electricity_business_act", "kr_ets_act_2012", "kr_fine_dust_act", "kr_hydrogen_act_2020"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy"],
+      "instruments": ["carbon_pricing", "demand_mandate", "long_term_offtake", "performance_standard", "standards_certification_testing", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Coal|Extraction",
+      "tech": "Coal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "KOR-RESOURCE-SECURITY-ACT",
+          "name": "Special Act on National Resource Security: core resource plans, stockholding, alerts, emergency orders and the Resource Security Fund",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kea", "kr_knoc", "kr_kogas", "kr_komir", "kr_motir", "kr_motir_resources"],
+      "authorities": ["kr_resource_security_act_2024"],
+      "committees": ["kr_na_trade_industry"],
+      "instruments": ["capital_grant", "public_data_information", "strategic_stockpile"]
+    },
+    {
+      "cell": "Coal|Recovery",
+      "tech": "Coal",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "KOR-COAL-PHASEDOWN",
+          "name": "Coal power phase-down: seasonal limits for fine dust, closures under the electricity plans, and support law for closure regions",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "KOR-MINE-REHAB",
+          "name": "Mine damage prevention and restoration: national plan, grants and works by KOMIR",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_komir", "kr_mcee", "kr_motir"],
+      "authorities": ["kr_coal_closure_support_act_2026", "kr_electricity_business_act", "kr_energy_special_account_act", "kr_fine_dust_act", "kr_komir_act", "kr_mine_damage_act", "kr_resource_security_act_2024"],
+      "committees": ["kr_na_climate_energy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "performance_standard", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Electric Grid|Assembly",
+      "tech": "Electric Grid",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_fsc", "kr_kdb", "kr_kexim", "kr_ksure", "kr_mofe", "kr_motir"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_kdb_act", "kr_kexim_act", "kr_ksure_act", "kr_strategic_industry_act_2022"],
+      "committees": ["kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "export_finance_promotion", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Electric Grid|Components",
+      "tech": "Electric Grid",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+          "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_fsc", "kr_kdb", "kr_kepco", "kr_kexim", "kr_ksure", "kr_mcee", "kr_mofe", "kr_motir", "kr_power_grid_committee"],
+      "authorities": ["kr_electricity_business_act", "kr_future_response_fund_act_2026", "kr_kdb_act", "kr_kexim_act", "kr_ksure_act", "kr_power_grid_act_2025", "kr_strategic_industry_act_2022"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "enabling_infrastructure", "export_finance_promotion", "loan_guarantee", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-SEMICONDUCTOR-ACT",
+          "name": "Semiconductor industry special act",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-OFFSHORE-WIND-ACT",
+          "name": "Offshore Wind Special Act: government-led siting, zone designation and developer tenders",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-BESS-AUCTION",
+          "name": "Central contract market for battery and other energy storage (ESS)",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+          "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-GRID-INVESTMENT",
+          "name": "Public investment in the power grid and grid storage",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_erc", "kr_kepco", "kr_kiat", "kr_kibo", "kr_kodit", "kr_kpx", "kr_mcee", "kr_mof_oceans", "kr_motir", "kr_mpb", "kr_offshore_wind_committee", "kr_power_grid_committee", "kr_president_office", "kr_semiconductor_committee", "kr_sub_provinces"],
+      "authorities": ["kr_distributed_energy_act_2023", "kr_electricity_business_act", "kr_future_response_fund_act_2026", "kr_offshore_wind_act_2025", "kr_power_grid_act_2025", "kr_semiconductor_act_2026"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["enabling_infrastructure", "loan_guarantee", "long_term_offtake", "market_design_reform", "permitting_reform", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Grid|Refining",
+      "tech": "Electric Grid",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-PPS-STOCKPILE",
+          "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kexim", "kr_ksure", "kr_mofe", "kr_motir", "kr_nabo", "kr_pps"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_government_procurement_act", "kr_kexim_act", "kr_ksure_act"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["export_finance_promotion", "loan_guarantee", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Electric Vehicles|All",
+      "tech": "Electric Vehicles",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "KOR-DOMESTIC-PRODUCTION-TAX-CREDIT",
+          "name": "Domestic production tax credit",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_mofe", "kr_mofe_tax", "kr_nts"],
+      "authorities": ["kr_rsta_art24_investment_credit", "kr_rsta_other"],
+      "committees": ["kr_na_finance_economy"],
+      "instruments": ["domestic_content_rule", "production_incentive"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-TRADE-REMEDIES",
+          "name": "Trade remedies: anti-dumping, countervailing and safeguard duties, and unfair trade investigations",
+          "status": "active",
+          "financial_forms": ["trade_measure", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-ECO-VEHICLE-MANDATE",
+          "name": "Clean vehicle purchase and supply requirements",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_kcs", "kr_kea", "kr_keco", "kr_ktc", "kr_mcee", "kr_mofe", "kr_motir"],
+      "authorities": ["kr_clean_air_act", "kr_customs_act", "kr_ecofriendly_vehicle_act", "kr_unfair_trade_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["demand_mandate", "government_procurement", "trade_remedy"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-BATTERY-RDD",
+          "name": "Next-generation battery research and development programs",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-EV-PURCHASE-SUBSIDY",
+          "name": "Electric vehicle purchase subsidy",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-RESHORING-SUPPORT",
+          "name": "Support for companies returning production to Korea (reshoring)",
+          "status": "active",
+          "financial_forms": ["grant", "tax_other", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_fsc", "kr_kdb", "kr_keco", "kr_keit", "kr_kotra", "kr_mcee", "kr_mofe", "kr_mofe_tax", "kr_motir", "kr_nabo", "kr_nts", "kr_sub_municipalities", "kr_sub_provinces"],
+      "authorities": ["kr_clean_air_act", "kr_ecofriendly_vehicle_act", "kr_future_response_fund_act_2026", "kr_industrial_technology_innovation_act", "kr_kdb_act", "kr_reshoring_act", "kr_rsta_art24_investment_credit", "kr_strategic_industry_act_2022", "kr_subsidy_management_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "investment_tax_credit", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-EV-PURCHASE-SUBSIDY",
+          "name": "Electric vehicle purchase subsidy",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "KOR-EV-TAX",
+          "name": "Tax relief for buying electric and hydrogen vehicles",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-ECO-VEHICLE-MANDATE",
+          "name": "Clean vehicle purchase and supply requirements",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "KOR-EV-CHARGING",
+          "name": "Electric vehicle charging support and installation duties",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "regulatory", "tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-NET-METERING",
+          "name": "Net metering and small-scale renewable power trading with KEPCO",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_erc", "kr_kea", "kr_keco", "kr_kepco", "kr_mcee", "kr_mofe", "kr_mofe_tax", "kr_mois", "kr_motir", "kr_nts", "kr_sub_municipalities", "kr_sub_provinces"],
+      "authorities": ["kr_clean_air_act", "kr_consumption_tax_act", "kr_distributed_energy_act_2023", "kr_ecofriendly_vehicle_act", "kr_electricity_business_act", "kr_local_tax_restriction_act", "kr_rsta_other", "kr_subsidy_management_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_public_administration", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "demand_mandate", "enabling_infrastructure", "government_procurement", "investment_tax_credit", "market_design_reform", "public_equity"]
+    },
+    {
+      "cell": "Electric Vehicles|Extraction",
+      "tech": "Electric Vehicles",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_komir", "kr_motir"],
+      "authorities": ["kr_komir_act", "kr_overseas_resources_act", "kr_resource_security_act_2024", "kr_supply_chain_act_2023"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Electric Vehicles|Recovery",
+      "tech": "Electric Vehicles",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-BATTERY-RECYCLING",
+          "name": "Used battery management and recycling",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_komir", "kr_mcee", "kr_mofe", "kr_motir", "kr_sub_municipalities"],
+      "authorities": ["kr_clean_air_act", "kr_eee_vehicle_recycling_act", "kr_komir_act", "kr_overseas_resources_act", "kr_resource_recycling_act", "kr_resource_security_act_2024", "kr_supply_chain_act_2023", "kr_used_battery_act_2026"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "circularity_mandate", "concessional_loan", "public_data_information", "public_equity", "standards_certification_testing", "strategic_stockpile"]
+    },
+    {
+      "cell": "Electric Vehicles|Refining",
+      "tech": "Electric Vehicles",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-MINERALS-SUPPLY",
+          "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-PPS-STOCKPILE",
+          "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_komir", "kr_mofe", "kr_motir", "kr_nabo", "kr_pps"],
+      "authorities": ["kr_government_procurement_act", "kr_komir_act", "kr_overseas_resources_act", "kr_resource_security_act_2024", "kr_supply_chain_act_2023"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Gas|Assembly",
+      "tech": "Gas",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-TECH-PROTECTION-ACT",
+          "name": "Protection of national core technologies",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control", "investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kexim", "kr_ksure", "kr_mofe", "kr_motir", "kr_tech_protection_committee"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_kexim_act", "kr_ksure_act", "kr_tech_protection_act"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["export_finance_promotion", "export_investment_controls", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Gas|Components",
+      "tech": "Gas",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-TECH-PROTECTION-ACT",
+          "name": "Protection of national core technologies",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control", "investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_motir", "kr_tech_protection_committee"],
+      "authorities": ["kr_tech_protection_act"],
+      "committees": ["kr_na_trade_industry"],
+      "instruments": ["export_investment_controls"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-US-STRATEGIC-INVESTMENT",
+          "name": "Korea-US strategic investment",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-KOGAS-LNG",
+          "name": "Korea Gas Corporation (KOGAS) as public LNG importer: long-term contracts, stockholding obligation and overseas gas projects",
+          "status": "active",
+          "financial_forms": ["regulatory", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-RESOURCE-SECURITY-ACT",
+          "name": "Special Act on National Resource Security: core resource plans, stockholding, alerts, emergency orders and the Resource Security Fund",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-K-ETS",
+          "name": "Korea Emissions Trading Scheme (K-ETS)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_carbon_neutrality_committee", "kr_ets_allocation_committee", "kr_kdb", "kr_kea", "kr_keco", "kr_kexim", "kr_knoc", "kr_kogas", "kr_komir", "kr_ksure", "kr_kusic", "kr_mcee", "kr_mcee_climate", "kr_mofe", "kr_motir", "kr_motir_resources", "kr_mpb", "kr_sub_provinces"],
+      "authorities": ["kr_carbon_neutrality_act_2021", "kr_distributed_energy_act_2023", "kr_ets_act_2012", "kr_fx_transactions_act", "kr_kogas_act", "kr_kus_investment_act_2026", "kr_national_finance_act", "kr_resource_security_act_2024", "kr_urban_gas_act"],
+      "committees": ["kr_na_budget", "kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "carbon_pricing", "export_finance_promotion", "loan_guarantee", "long_term_offtake", "market_design_reform", "public_data_information", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "KOR-KNOC-UPSTREAM",
+          "name": "State support for the Korea National Oil Corporation (KNOC): oil and gas exploration and development, and 2026 policy-bank credit lines",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-KOGAS-LNG",
+          "name": "Korea Gas Corporation (KOGAS) as public LNG importer: long-term contracts, stockholding obligation and overseas gas projects",
+          "status": "active",
+          "financial_forms": ["regulatory", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["kr_kdb", "kr_kexim", "kr_knoc", "kr_kogas", "kr_motir", "kr_nabo"],
+      "authorities": ["kr_energy_special_account_act", "kr_kdb_act", "kr_kexim_act", "kr_knoc_act", "kr_kogas_act", "kr_overseas_resources_act", "kr_resource_security_act_2024", "kr_urban_gas_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "long_term_offtake", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Gas|Refining",
+      "tech": "Gas",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-US-STRATEGIC-INVESTMENT",
+          "name": "Korea-US strategic investment",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "KOR-KOGAS-LNG",
+          "name": "Korea Gas Corporation (KOGAS) as public LNG importer: long-term contracts, stockholding obligation and overseas gas projects",
+          "status": "active",
+          "financial_forms": ["regulatory", "equity"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kdb", "kr_kexim", "kr_kogas", "kr_ksure", "kr_kusic", "kr_mofe", "kr_motir"],
+      "authorities": ["kr_fx_transactions_act", "kr_kogas_act", "kr_kus_investment_act_2026", "kr_national_finance_act", "kr_resource_security_act_2024", "kr_urban_gas_act"],
+      "committees": ["kr_na_budget", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["export_finance_promotion", "loan_guarantee", "long_term_offtake", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-RPS",
+          "name": "Renewable Portfolio Standard (RPS) with renewable energy certificates (RECs)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-PUBLIC-BUILDING-RE",
+          "name": "Mandatory renewable installations at public buildings and public car parks",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-RE-FINANCE-SUPPORT",
+          "name": "Renewable energy financial support (loans) and deployment support (installation subsidies)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kea", "kr_kepco", "kr_kodit", "kr_kpx", "kr_mcee"],
+      "authorities": ["kr_electricity_business_act", "kr_renewable_energy_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-H2-HUBS",
+          "name": "Hydrogen specialised complexes (hydrogen clusters) and hydrogen cities",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+          "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_fsc", "kr_kdb", "kr_mcee", "kr_mofe", "kr_mofe_tax", "kr_molit", "kr_motir", "kr_nts", "kr_sub_municipalities", "kr_sub_provinces"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_hydrogen_act_2020", "kr_kdb_act", "kr_rsta_art24_investment_credit", "kr_strategic_industry_act_2022"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "enabling_infrastructure", "investment_tax_credit", "loan_guarantee", "public_equity", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-RESOURCE-SECURITY-ACT",
+          "name": "Special Act on National Resource Security: core resource plans, stockholding, alerts, emergency orders and the Resource Security Fund",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-K-ETS",
+          "name": "Korea Emissions Trading Scheme (K-ETS)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "KOR-H2-BIDDING-MARKET",
+          "name": "Hydrogen power bidding market (general and clean hydrogen auctions) and clean hydrogen certification",
+          "status": "active",
+          "financial_forms": ["procurement", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-H2-HUBS",
+          "name": "Hydrogen specialised complexes (hydrogen clusters) and hydrogen cities",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-STEEL-ACT",
+          "name": "Special Act on Strengthening the Competitiveness of the Steel Industry and Transition to Carbon Neutrality",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_carbon_neutrality_committee", "kr_ets_allocation_committee", "kr_kea", "kr_keco", "kr_kepco", "kr_kftc", "kr_knoc", "kr_kogas", "kr_komir", "kr_kpx", "kr_mcee", "kr_mcee_climate", "kr_molit", "kr_motir", "kr_motir_resources", "kr_mpb", "kr_opc", "kr_steel_committee", "kr_sub_municipalities", "kr_sub_provinces"],
+      "authorities": ["kr_carbon_neutrality_act_2021", "kr_distributed_energy_act_2023", "kr_ets_act_2012", "kr_hydrogen_act_2020", "kr_resource_security_act_2024", "kr_steel_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "carbon_pricing", "demand_mandate", "demonstration_funding", "enabling_infrastructure", "government_procurement", "long_term_offtake", "market_design_reform", "public_data_information", "standards_certification_testing", "strategic_stockpile", "strategy_or_announcement", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Nuclear|Assembly",
+      "tech": "Nuclear",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-SMR-RDD",
+          "name": "Small modular reactor development: innovative SMR (i-SMR) R&D, manufacturing R&D and the SMR Act",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kexim", "kr_ksure", "kr_mcee", "kr_mofe", "kr_motir", "kr_msit", "kr_nuclear_promotion_commission"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_kexim_act", "kr_ksure_act", "kr_smr_act_2026"],
+      "committees": ["kr_na_finance_economy", "kr_na_science_ict", "kr_na_trade_industry"],
+      "instruments": ["demonstration_funding", "export_finance_promotion", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|Components",
+      "tech": "Nuclear",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-TECH-PROTECTION-ACT",
+          "name": "Protection of national core technologies",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control", "investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-BASIC-PLAN-NUCLEAR",
+          "name": "Basic Plan for electricity: new nuclear plants (11th Plan) and preparation of the 12th Plan",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-NUCLEAR-ECOSYSTEM",
+          "name": "Nuclear supply-chain support: low-interest loans for small and mid-sized suppliers",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-SMR-RDD",
+          "name": "Small modular reactor development: innovative SMR (i-SMR) R&D, manufacturing R&D and the SMR Act",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_ibk", "kr_kdb", "kr_ketep", "kr_khnp", "kr_mcee", "kr_motir", "kr_msit", "kr_nssc", "kr_nuclear_promotion_commission", "kr_tech_protection_committee"],
+      "authorities": ["kr_electricity_business_act", "kr_future_response_fund_act_2026", "kr_ibk_act", "kr_national_finance_act", "kr_nuclear_safety_act", "kr_power_source_development_act", "kr_smr_act_2026", "kr_tech_protection_act"],
+      "committees": ["kr_na_budget", "kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_science_ict", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "demonstration_funding", "export_investment_controls", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-US-STRATEGIC-INVESTMENT",
+          "name": "Korea-US strategic investment",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+          "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-BASIC-PLAN-NUCLEAR",
+          "name": "Basic Plan for electricity: new nuclear plants (11th Plan) and preparation of the 12th Plan",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-SMR-RDD",
+          "name": "Small modular reactor development: innovative SMR (i-SMR) R&D, manufacturing R&D and the SMR Act",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kdb", "kr_kepco", "kr_kexim", "kr_khnp", "kr_ksure", "kr_kusic", "kr_mcee", "kr_mofe", "kr_motir", "kr_msit", "kr_nssc", "kr_nuclear_promotion_commission", "kr_power_grid_committee", "kr_sub_provinces"],
+      "authorities": ["kr_distributed_energy_act_2023", "kr_electricity_business_act", "kr_future_response_fund_act_2026", "kr_fx_transactions_act", "kr_kus_investment_act_2026", "kr_national_finance_act", "kr_nuclear_safety_act", "kr_power_grid_act_2025", "kr_power_source_development_act", "kr_smr_act_2026"],
+      "committees": ["kr_na_budget", "kr_na_climate_energy", "kr_na_finance_economy", "kr_na_science_ict", "kr_na_trade_industry"],
+      "instruments": ["demonstration_funding", "enabling_infrastructure", "export_finance_promotion", "loan_guarantee", "market_design_reform", "permitting_reform", "public_equity", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Nuclear|Extraction",
+      "tech": "Nuclear",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "KOR-RESOURCE-SECURITY-ACT",
+          "name": "Special Act on National Resource Security: core resource plans, stockholding, alerts, emergency orders and the Resource Security Fund",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kea", "kr_knoc", "kr_kogas", "kr_komir", "kr_motir", "kr_motir_resources"],
+      "authorities": ["kr_resource_security_act_2024"],
+      "committees": ["kr_na_trade_industry"],
+      "instruments": ["capital_grant", "public_data_information", "strategic_stockpile"]
+    },
+    {
+      "cell": "Nuclear|NA",
+      "tech": "Nuclear",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "KOR-SUPPLY-CHAIN-STABILIZATION-FUND",
+          "name": "Supply Chain Stabilization Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kexim", "kr_mofe", "kr_mofe_econsec", "kr_motir", "kr_supply_chain_committee"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_kexim_act", "kr_supply_chain_act_2023"],
+      "committees": ["kr_na_finance_economy"],
+      "instruments": ["concessional_loan", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "KOR-HLW-ACT",
+          "name": "High-level radioactive waste management: site selection, storage and disposal under the special Act",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_hlw_committee", "kr_korad", "kr_mcee", "kr_nssc", "kr_sub_municipalities"],
+      "authorities": ["kr_hlw_act_2025", "kr_nuclear_promotion_act", "kr_radwaste_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_science_ict", "kr_na_trade_industry"],
+      "instruments": ["enabling_infrastructure"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-TECH-PROTECTION-ACT",
+          "name": "Protection of national core technologies",
+          "status": "active",
+          "financial_forms": ["regulatory", "export_control", "investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_motir", "kr_tech_protection_committee"],
+      "authorities": ["kr_tech_protection_act"],
+      "committees": ["kr_na_trade_industry"],
+      "instruments": ["export_investment_controls"]
+    },
+    {
+      "cell": "Oil|Assembly",
+      "tech": "Oil",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-EXPORT-FINANCE",
+          "name": "Export finance by KEXIM and K-SURE",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["kr_kexim", "kr_ksure", "kr_mofe", "kr_motir"],
+      "authorities": ["kr_future_response_fund_act_2026", "kr_kexim_act", "kr_ksure_act"],
+      "committees": ["kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-OIL-STOCKPILE",
+          "name": "Oil stockpiling: government stockpile held by KNOC and stockholding obligation of refiners and importers",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "regulatory"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_knoc", "kr_motir", "kr_nabo"],
+      "authorities": ["kr_energy_special_account_act", "kr_knoc_act", "kr_petroleum_business_act", "kr_resource_security_act_2024"],
+      "committees": ["kr_na_climate_energy", "kr_na_trade_industry"],
+      "instruments": ["performance_standard", "strategic_stockpile"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "KOR-KNOC-UPSTREAM",
+          "name": "State support for the Korea National Oil Corporation (KNOC): oil and gas exploration and development, and 2026 policy-bank credit lines",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kdb", "kr_kexim", "kr_knoc", "kr_motir", "kr_nabo"],
+      "authorities": ["kr_energy_special_account_act", "kr_kdb_act", "kr_kexim_act", "kr_knoc_act", "kr_overseas_resources_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "public_equity"]
+    },
+    {
+      "cell": "Oil|Refining",
+      "tech": "Oil",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-SUPPLY-CHAIN-STABILIZATION-FUND",
+          "name": "Supply Chain Stabilization Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-KNOC-UPSTREAM",
+          "name": "State support for the Korea National Oil Corporation (KNOC): oil and gas exploration and development, and 2026 policy-bank credit lines",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-OIL-STOCKPILE",
+          "name": "Oil stockpiling: government stockpile held by KNOC and stockholding obligation of refiners and importers",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "equity", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-FUEL-EXPORT-RESTRICTIONS",
+          "name": "2026 limits on exports of petrol, diesel (automotive and marine) and kerosene, and naphtha export measures",
+          "status": "active",
+          "financial_forms": ["export_control", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-RESOURCE-SECURITY-ACT",
+          "name": "Special Act on National Resource Security: core resource plans, stockholding, alerts, emergency orders and the Resource Security Fund",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kdb", "kr_kea", "kr_kexim", "kr_knoc", "kr_kogas", "kr_komir", "kr_mofe", "kr_mofe_econsec", "kr_motir", "kr_motir_resources", "kr_nabo", "kr_supply_chain_committee"],
+      "authorities": ["kr_energy_special_account_act", "kr_future_response_fund_act_2026", "kr_kdb_act", "kr_kexim_act", "kr_knoc_act", "kr_mpe_act", "kr_overseas_resources_act", "kr_petroleum_business_act", "kr_resource_security_act_2024", "kr_supply_chain_act_2023"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "export_investment_controls", "loan_guarantee", "performance_standard", "public_data_information", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Solar|All",
+      "tech": "Solar",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "KOR-DOMESTIC-PRODUCTION-TAX-CREDIT",
+          "name": "Domestic production tax credit",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_mofe", "kr_mofe_tax", "kr_nts"],
+      "authorities": ["kr_rsta_art24_investment_credit", "kr_rsta_other"],
+      "committees": ["kr_na_finance_economy"],
+      "instruments": ["domestic_content_rule", "production_incentive"]
+    },
+    {
+      "cell": "Solar|Assembly",
+      "tech": "Solar",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-WIND-SOLAR-AUCTIONS",
+          "name": "Competitive auctions for long-term fixed-price contracts, wind and solar",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-RE-CERTIFICATION",
+          "name": "Renewable equipment certification and carbon-footprint verification of solar modules",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["kr_kea", "kr_mcee"],
+      "authorities": ["kr_renewable_energy_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_trade_industry"],
+      "instruments": ["long_term_offtake", "standards_certification_testing"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-RPS",
+          "name": "Renewable Portfolio Standard (RPS) with renewable energy certificates (RECs)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-WIND-SOLAR-AUCTIONS",
+          "name": "Competitive auctions for long-term fixed-price contracts, wind and solar",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-NET-METERING",
+          "name": "Net metering and small-scale renewable power trading with KEPCO",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-PUBLIC-BUILDING-RE",
+          "name": "Mandatory renewable installations at public buildings and public car parks",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-RE-FINANCE-SUPPORT",
+          "name": "Renewable energy financial support (loans) and deployment support (installation subsidies)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-FUTURE-ENERGY-FUND",
+          "name": "Future Energy Fund (Korea Development Bank and five commercial banks)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+          "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+          "name": "Special zones for distributed energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-GRID-INVESTMENT",
+          "name": "Public investment in the power grid and grid storage",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_erc", "kr_fsc", "kr_kdb", "kr_kea", "kr_kepco", "kr_kodit", "kr_kpx", "kr_mcee", "kr_mpb", "kr_power_grid_committee", "kr_sub_provinces"],
+      "authorities": ["kr_distributed_energy_act_2023", "kr_electricity_business_act", "kr_future_response_fund_act_2026", "kr_kdb_act", "kr_power_grid_act_2025", "kr_renewable_energy_act", "kr_strategic_industry_act_2022"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "enabling_infrastructure", "loan_guarantee", "long_term_offtake", "market_design_reform", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Solar|Refining",
+      "tech": "Solar",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-RE-CERTIFICATION",
+          "name": "Renewable equipment certification and carbon-footprint verification of solar modules",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-PPS-STOCKPILE",
+          "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kea", "kr_mcee", "kr_mofe", "kr_nabo", "kr_pps"],
+      "authorities": ["kr_government_procurement_act", "kr_renewable_energy_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_trade_industry"],
+      "instruments": ["standards_certification_testing", "strategic_stockpile"]
+    },
+    {
+      "cell": "Wind|All",
+      "tech": "Wind",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "KOR-DOMESTIC-PRODUCTION-TAX-CREDIT",
+          "name": "Domestic production tax credit",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_mofe", "kr_mofe_tax", "kr_nts"],
+      "authorities": ["kr_rsta_art24_investment_credit", "kr_rsta_other"],
+      "committees": ["kr_na_finance_economy"],
+      "instruments": ["domestic_content_rule", "production_incentive"]
+    },
+    {
+      "cell": "Wind|Assembly",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "KOR-RE-CERTIFICATION",
+          "name": "Renewable equipment certification and carbon-footprint verification of solar modules",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_kea", "kr_mcee"],
+      "authorities": ["kr_renewable_energy_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_trade_industry"],
+      "instruments": ["standards_certification_testing"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "KOR-TRADE-REMEDIES",
+          "name": "Trade remedies: anti-dumping, countervailing and safeguard duties, and unfair trade investigations",
+          "status": "active",
+          "financial_forms": ["trade_measure", "regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "KOR-WIND-SOLAR-AUCTIONS",
+          "name": "Competitive auctions for long-term fixed-price contracts, wind and solar",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-OFFSHORE-WIND-ACT",
+          "name": "Offshore Wind Special Act: government-led siting, zone designation and developer tenders",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-POLICY-BANK-CABLES",
+          "name": "Korea Development Bank finance for submarine and HVDC cable plants (Taihan Cable & Solution)",
+          "status": "unknown",
+          "financial_forms": ["direct_loan"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["kr_kcs", "kr_kdb", "kr_kea", "kr_ktc", "kr_mcee", "kr_mof_oceans", "kr_mofe", "kr_offshore_wind_committee"],
+      "authorities": ["kr_customs_act", "kr_future_response_fund_act_2026", "kr_kdb_act", "kr_offshore_wind_act_2025", "kr_renewable_energy_act", "kr_unfair_trade_act"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["concessional_loan", "enabling_infrastructure", "long_term_offtake", "permitting_reform", "trade_remedy"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "KOR-NATIONAL-GROWTH-FUND",
+          "name": "National Growth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-RPS",
+          "name": "Renewable Portfolio Standard (RPS) with renewable energy certificates (RECs)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-WIND-SOLAR-AUCTIONS",
+          "name": "Competitive auctions for long-term fixed-price contracts, wind and solar",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-OFFSHORE-WIND-ACT",
+          "name": "Offshore Wind Special Act: government-led siting, zone designation and developer tenders",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-NET-METERING",
+          "name": "Net metering and small-scale renewable power trading with KEPCO",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-PUBLIC-BUILDING-RE",
+          "name": "Mandatory renewable installations at public buildings and public car parks",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "KOR-RE-FINANCE-SUPPORT",
+          "name": "Renewable energy financial support (loans) and deployment support (installation subsidies)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-FUTURE-ENERGY-FUND",
+          "name": "Future Energy Fund (Korea Development Bank and five commercial banks)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+          "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "KOR-GRID-INVESTMENT",
+          "name": "Public investment in the power grid and grid storage",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["kr_erc", "kr_fsc", "kr_kdb", "kr_kea", "kr_kepco", "kr_kodit", "kr_kpx", "kr_mcee", "kr_mof_oceans", "kr_mpb", "kr_offshore_wind_committee", "kr_power_grid_committee"],
+      "authorities": ["kr_electricity_business_act", "kr_future_response_fund_act_2026", "kr_kdb_act", "kr_offshore_wind_act_2025", "kr_power_grid_act_2025", "kr_renewable_energy_act", "kr_strategic_industry_act_2022"],
+      "committees": ["kr_na_climate_energy", "kr_na_finance_economy", "kr_na_national_policy", "kr_na_trade_industry"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "enabling_infrastructure", "loan_guarantee", "long_term_offtake", "market_design_reform", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Wind|Refining",
+      "tech": "Wind",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "KOR-PPS-STOCKPILE",
+          "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["kr_mofe", "kr_nabo", "kr_pps"],
+      "authorities": ["kr_government_procurement_act"],
+      "committees": ["kr_na_finance_economy"],
+      "instruments": ["strategic_stockpile"]
+    }
+  ]
+}

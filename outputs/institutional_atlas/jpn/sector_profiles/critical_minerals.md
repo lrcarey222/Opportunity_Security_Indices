@@ -4,12 +4,12 @@ Sector ids: critical_minerals. Technologies and stages from `config/institutiona
 ## Supply chain and institutions
 Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).
 
-- **Extraction**: jp_meti (3), jp_jogmec (2), jp_meti_mib (1), jp_mof (1), jp_mof_ib (1), jp_nedo (1)
-- **Refining**: jp_meti (5), jp_jogmec (3), jp_jetro (1), jp_meti_mib (1), jp_mof (1), jp_mof_ib (1), jp_nedo (1)
+- **Extraction**: jp_meti (4), jp_jogmec (2), jp_mof (2), jp_cao (1), jp_jbic (1), jp_meti_mib (1), jp_mof_ib (1), jp_nedo (1), jp_nexi (1)
+- **Refining**: jp_meti (8), jp_jogmec (3), jp_mof (2), jp_nedo (2), jp_cao (1), jp_jbic (1), jp_jetro (1), jp_meti_commerce_info (1), jp_meti_mib (1), jp_mof_ib (1), jp_nexi (1)
 - **Components**: no mapped programs
 - **Assembly**: no mapped programs
 - **Deployment**: no mapped programs
-- **Recovery**: no mapped programs
+- **Recovery**: jp_meti (2), jp_jogmec (1), jp_meti_mib (1), jp_nedo (1)
 - **All**: no mapped programs
 
 ## Policy instruments
@@ -33,7 +33,7 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | jp_nedo_act_2002 | NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20 | in_force_amended | JPN-ECONSEC-MINERALS |
 | jp_nexi_act | Trade and Investment Insurance Act (Act No. 67 of 1950) arts 1, 3-4, 12, 16-2 to 16-4, 20-2, 28; Chapter 3 (arts 39-78) | in_force_amended | JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY |
 
-## national programs
+## National programs
 | Program | Name | Status | Financial form | Coverage basis |
 |---|---|---|---|---|
 | JPN-ECONSEC-MINERALS | Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO) | active | grant | formal_eligibility; observed_use |
@@ -73,10 +73,10 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
-| jp_hc_cabinet | Committee on Cabinet | 2 | formal_rule; reported_or_markup |
+| jp_hc_cabinet | Committee on Cabinet | 1 | formal_rule |
 | jp_hc_economy_industry | Committee on Economy and Industry | 5 | formal_rule; inferred |
 | jp_hc_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
-| jp_hr_cabinet | Committee on Cabinet | 2 | formal_rule; reported_or_markup |
+| jp_hr_cabinet | Committee on Cabinet | 1 | formal_rule |
 | jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 5 | formal_rule; inferred |
 | jp_hr_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
 
@@ -121,9 +121,9 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 |---|---|---|---|---|
 | administrative_capacity | descriptive_audit | gao2024national-f4 | gao2024national: U.S. Government Accountability Office, GAO-24-106959 (2024) | [comparable instrument abroad: United States] DOD lacked the data to model requirements for 115 materials, over 40 percent of those it intended to model in FY2023, because program offices were not required to supply demand data. |
 | administrative_capacity | qualitative_institutional | INST-009 |  | [comparable instrument abroad: United States] Comparable instrument outside Japan (United States): Curated institutional case on the National Defense Stockpile; the corpus has no causal evaluation of any stockpile. |
-| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
-| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
-| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
+| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
+| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
+| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
 | program_implementation | descriptive_audit | gao2024national-f1 | gao2024national: U.S. Government Accountability Office, GAO-24-106959 (2024) | [comparable instrument abroad: United States] The number of materials DOD identified in shortfall rose from 37 to 99 between the FY2019 and FY2023 reports, while the stockpile mainly held the same roughly 50 materials. |
 
 ## Coverage bases and data limitations

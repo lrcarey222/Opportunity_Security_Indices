@@ -22,7 +22,7 @@ ia_pam_export <- function(comp, fiscal, as_of) {
     })
     st <- vapply(auth, function(x) as.character(x[["legal_status"]] %||% NA), "")
     existing <- if (!length(st)) "unknown" else if (any(st %in% c("in_force", "in_force_amended", "in_force_phasing_out"))) "yes" else
-      if (all(st %in% "proposed")) "no_proposed_only" else if (any(st %in% c("expired", "repealed", "terminated"))) "lapsed" else "unknown"
+      if (all(st %in% "proposed")) "no_proposed_only" else if (all(st %in% c("proposed", "enacted_not_in_force"))) "enacted_not_in_force" else if (any(st %in% c("expired", "repealed", "terminated"))) "lapsed" else "unknown"
     rf <- comp$registry_funding
     rf <- if (!is.null(rf) && nrow(rf)) rf[rf$program_id == pid, ] else data.frame()
     measures <- unique(rf$fiscal_measure)

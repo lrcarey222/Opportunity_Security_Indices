@@ -5,7 +5,7 @@ Sector ids: evs. Technologies and stages from `config/institutional_atlas/sector
 Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).
 
 - **Extraction**: no mapped programs
-- **Refining**: no mapped programs
+- **Refining**: au_disr (2), au_dfat (1), au_disr_ausindustry (1), au_efa (1), au_finance (1), au_naif (1), au_nrfc (1)
 - **Components**: no mapped programs
 - **Assembly**: au_disr (1), au_iisa (1)
 - **Deployment**: au_dcceew (4), au_arena (3), au_cer (2), au_disr (2), au_ditrdca (2), au_iisa (2), au_ato (1), au_cefc (1), au_disr_ausindustry (1), au_finance (1), au_treasury (1)
@@ -92,11 +92,9 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
 | administrative_capacity | qualitative_institutional | geddes2018multiple-f1 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | Across the three banks, interviewees describe roles beyond capital and de-risking: training their own staff and the financial sector, signalling project quality so private lenders join, and funding first-of-a-kind projects to give later projects a track record. |
-| administrative_capacity | qualitative_institutional | geddes2018multiple-f1 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | Across the three banks, interviewees describe roles beyond capital and de-risking: training their own staff and the financial sector, signalling project quality so private lenders join, and funding first-of-a-kind projects to give later projects a track record. |
-| administrative_capacity | qualitative_institutional | INST-043 |  | Curated institutional case: Public green investment banks as builders of private-sector capacity (KfW, UK Green Investment Bank, Australia's CEFC); interview-based, no counterfactual; the documented warning is the exit problem. |
+| administrative_capacity | qualitative_institutional | INST-043 | Curated institutional case | Curated institutional case: Public green investment banks as builders of private-sector capacity (KfW, UK Green Investment Bank, Australia's CEFC); interview-based, no counterfactual; the documented warning is the exit problem. |
 | political_durability | qualitative_institutional | geddes2018multiple-f3 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | [comparable instrument abroad: Germany] German solar developers concede KfW's concessional rates are no longer essential and may crowd out private lenders; GIB offering equity to biomass sponsors who wanted debt is a further form of crowding out. The authors find no major crowding out in early phases and call for phase-out triggers. |
 | program_implementation | qualitative_institutional | geddes2018multiple-f2 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | [comparable instrument abroad: Germany] KfW's concessional fixed-rate debt via local banks, with standard risk profiles and due diligence, is credited by developers with familiarising German banks with solar risk; by 2013-16 debt and equity were plentiful and the market competitive. |
-| program_implementation | qualitative_institutional | geddes2018multiple-f4 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | The CEFC's long-term debt eased counterparty and fuel-supply risk but did not address technology risk or revenue uncertainty; waste-to-energy and biomass developers needed equity or subordinated debt the bank did not offer, and some saw it as less able than the GIB to assess these risks. |
 | program_implementation | qualitative_institutional | geddes2018multiple-f4 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | The CEFC's long-term debt eased counterparty and fuel-supply risk but did not address technology risk or revenue uncertainty; waste-to-energy and biomass developers needed equity or subordinated debt the bank did not offer, and some saw it as less able than the GIB to assess these risks. |
 
 ## Coverage bases and data limitations

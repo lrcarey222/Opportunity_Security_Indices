@@ -1,0 +1,2128 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-22",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "KOR-BASIC-PLAN-NUCLEAR",
+      "name": "Basic Plan for electricity: new nuclear plants (11th Plan) and preparation of the 12th Plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategy_or_announcement"],
+      "financial_forms": ["coordination"],
+      "eligible_cells": ["Nuclear|Components", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["kr_khnp", "kr_mcee", "kr_nssc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "establishes",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_power_source_development_act",
+          "relation": "governs",
+          "citation": "Electric Power Source Development Promotion Act (Act No. 3131) arts 1, 3-6, 5-3, 6-2, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_nuclear_safety_act",
+          "relation": "conditions",
+          "citation": "Nuclear Safety Act (Act No. 10911) arts 1, 3, 5, 6, 10, 12, 20, 23, 28, 35, 63, 100-2, 107, 111, 111-2, 111-4",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "A plan is not a permit, a budget or a contract. The timing of the 12th Plan and the candidate sites come from press reports only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-BATTERY-POLICY-FINANCE",
+      "name": "Policy finance for the battery industry",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "export_finance_promotion", "loan_guarantee"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["kr_ibk", "kr_kdb", "kr_kexim", "kr_kibo", "kr_kodit", "kr_ksure", "kr_mofe", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kdb_act",
+          "relation": "governs",
+          "citation": "Korea Development Bank Act (Act No. 302) arts. 5, 18, 23, 26, 29-7 to 29-11, 32, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kexim_act",
+          "relation": "governs",
+          "citation": "Export-Import Bank of Korea Act (Act No. 2122) arts. 4, 18, 19-2, 20, 20-2, 21, 23, 25, 37, 39",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ksure_act",
+          "relation": "governs",
+          "citation": "Trade Insurance Act (Act No. 2063) arts. 8, 30-37, 53, 59",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kodit_act",
+          "relation": "governs",
+          "citation": "Credit Guarantee Fund Act (Act No. 2695) arts. 6, 23, 23-4, 25, 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kibo_act",
+          "relation": "governs",
+          "citation": "Korea Technology Finance Corporation Act (Act No. 3866) arts 1, 12, 13, 17, 28, 28-2 to 28-4, 31, 32, 45-47",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ibk_act",
+          "relation": "governs",
+          "citation": "Industrial Bank of Korea Act (Act No. 641) arts 1, 5, 26, 33-35, 36-2, 36-5, 43, 46, 48",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Targets are announced supply, not appropriations, commitments or payments. Delivered amounts were not found. The January 2025 plan gives two figures for 2024 (KRW 5.9 trillion and KRW 6.0 trillion). The umbrella has no Act of its own.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-BATTERY-RDD",
+      "name": "Next-generation battery research and development programs",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["kr_keit", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_industrial_technology_innovation_act",
+          "relation": "governs",
+          "citation": "Industrial Technology Innovation Promotion Act (Act No. 4824) arts. 5, 11, 11-3, 12, 15, 19, 37-2, 38, 39, 42, 44",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The program is a group of budget projects without one founding Act. The end date is that of the main 2024 to 2028 project; later projects run beyond it.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-BATTERY-RECYCLING",
+      "name": "Used battery management and recycling",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["circularity_mandate", "public_data_information", "standards_certification_testing"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Batteries|Recovery", "Electric Vehicles|Recovery"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_mcee", "kr_motir", "kr_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_used_battery_act_2026",
+          "relation": "establishes",
+          "citation": "Act on the Management of Used Batteries and Fostering of the Industry (Act No. 21683) arts 1, 5, 6, 10, 14-18, 20-24, 26",
+          "legal_status": "enacted_not_in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_eee_vehicle_recycling_act",
+          "relation": "governs",
+          "citation": "Act on Resource Circulation of Electrical and Electronic Equipment and Vehicles (Act No. 8405) arts 1, 9, 15, 16, 20, 20-4, 21, 25, 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_clean_air_act",
+          "relation": "governs",
+          "citation": "Clean Air Conservation Act (Act No. 4262) arts 1, 46, 50-2, 58, 58-2, 58-4, 58-5, 58-12, 76-2, 76-5, 76-6, 81, 87",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_resource_recycling_act",
+          "relation": "conditions",
+          "citation": "Act on the Promotion of Saving and Recycling of Resources (Act No. 4538) arts 1, 12, 15-2, 16, 17, 19, 20, 27, 38",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Enforcement rules under the new Act were not found, so recycled content targets have no legal numbers yet. A ministry roadmap mentions figures aligned with EU rules as a plan.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-BESS-AUCTION",
+      "name": "Central contract market for battery and other energy storage (ESS)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["long_term_offtake"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Deployment", "Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["kr_erc", "kr_kpx", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "governs",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Day of month is set to the first where only the month is stated. The ministry numbers the rounds in two ways (the 2026 round is called both the third and, by count, the fourth). The legal basis is the power market rules; those rules are not covered here. Battery suppliers of selected projects are not recorded because only press reports were found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-CCUS-ACT",
+      "name": "Act on Carbon Dioxide Capture, Transport, Storage and Utilization (CCUS Act)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "permitting_reform", "standards_certification_testing"],
+      "financial_forms": ["regulatory", "grant", "direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["kr_mcee", "kr_mof_oceans", "kr_msit"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_ccus_act_2024",
+          "relation": "establishes",
+          "citation": "Act on the Capture, Transportation, Storage and Utilization of Carbon Dioxide (Act No. 20203) arts 1, 5-8, 13, 18, 29, 30, 33, 36-41, 44, 50",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ets_act_2012",
+          "relation": "conditions",
+          "citation": "Act on the Allocation and Trading of Greenhouse Gas Emission Permits (Act No. 11419) arts 1, 4-8, 12, 18, 22, 23, 28, 29, 33, 35, 40",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The budget lines are projects in the same field; the budget sources do not say that they are paid under article 39 of the Act. Whether a basic plan has been adopted was not established. Two official sources give different 2026 amounts for the carbon utilisation research project.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-CLIMATE-RESPONSE-FUND",
+      "name": "Climate Response Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "loan_guarantee", "rd_grant_mission"],
+      "financial_forms": ["grant", "direct_loan", "equity", "loan_guarantee"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_keco", "kr_kibo", "kr_kodit", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_carbon_neutrality_act_2021",
+          "relation": "establishes",
+          "citation": "Framework Act on Carbon Neutrality and Green Growth for Coping with Climate Crisis (Act No. 18469) arts 1, 8, 10, 15, 16, 25-27, 34, 54, 58, 69-72, 72-2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_national_finance_act",
+          "relation": "governs",
+          "citation": "National Finance Act (Act No. 8050) arts. 4, 5, 7, 38, 66-70, 89, 92, annexes 1-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ets_act_2012",
+          "relation": "funds",
+          "citation": "Act on the Allocation and Trading of Greenhouse Gas Emission Permits (Act No. 11419) arts 1, 4-8, 12, 18, 22, 23, 28, 29, 33, 35, 40",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kibo_act",
+          "relation": "governs",
+          "citation": "Korea Technology Finance Corporation Act (Act No. 3866) arts 1, 12, 13, 17, 28, 28-2 to 28-4, 31, 32, 45-47",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The legal framework was confirmed in the Acts. Expenditure totals for 2026 and 2027 come from the ministry; the total operating size for 2026 comes from a press report and is a wider measure. The exact start date in 2022 was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-COAL-PHASEDOWN",
+      "name": "Coal power phase-down: seasonal limits for fine dust, closures under the electricity plans, and support law for closure regions",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard", "strategy_or_announcement"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Coal|Deployment", "Coal|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "governs",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_fine_dust_act",
+          "relation": "establishes",
+          "citation": "Special Act on the Reduction and Management of Fine Dust (Act No. 15718) arts 1, 7, 9, 10, 12, 16, 18, 20, 21, 29, 31",
+          "legal_status": "in_force_amended",
+          "expiration": "The special committee and its planning office exist for 12 years from the start of the Act on 2019-02-15 (supplementary provisions art 2 of the original Act, as amended). The Act itself has no end date.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_coal_closure_support_act_2026",
+          "relation": "governs",
+          "citation": "Special Act on Support for Coal-Fired Power Plant Workers and Closure Areas (Act No. 21942) arts 1, 2, 5-14, 16, 17, 19, 20",
+          "legal_status": "enacted_not_in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Legal bases were confirmed in the Acts. Numbers of units, the 11th Basic Plan targets and the 2040 goal come from press reports; they were not confirmed in the plan documents. No single start date applies; the date shown for validity is the amendment that introduced the seasonal measures as marked in the current text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-CREDIT-GUARANTEE-GREEN",
+      "name": "KODIT and KIBO credit guarantees, including the Green Transition Guarantee",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee"],
+      "financial_forms": ["loan_guarantee"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_kibo", "kr_kodit", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kodit_act",
+          "relation": "establishes",
+          "citation": "Credit Guarantee Fund Act (Act No. 2695) arts. 6, 23, 23-4, 25, 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kibo_act",
+          "relation": "establishes",
+          "citation": "Korea Technology Finance Corporation Act (Act No. 3866) arts 1, 12, 13, 17, 28, 28-2 to 28-4, 31, 32, 45-47",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "General guarantees and green windows are recorded together. Volumes by technology are not published for these two institutions alone; the 2027 sector plan combines four institutions. The start date of the Green Transition Guarantee was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-DISTRIBUTED-ENERGY-ZONES",
+      "name": "Special zones for distributed energy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Gas|Deployment", "Green Hydrogen|Deployment", "Nuclear|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_distributed_energy_act_2023",
+          "relation": "establishes",
+          "citation": "Special Act on the Promotion of Distributed Energy (Act No. 19437) arts 1, 2, 5, 8, 13, 23, 24, 33-36, 43-48, 54, 55, 62",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Designation is not evidence that a project operates. A February 2026 release says implementation support was still being organised.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-DOMESTIC-PRODUCTION-TAX-CREDIT",
+      "name": "Domestic production tax credit",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["domestic_content_rule", "production_incentive"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["All|All", "Batteries|All", "Electric Vehicles|All", "Solar|All", "Wind|All"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["kr_mofe", "kr_mofe_tax", "kr_nts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_rsta_other",
+          "relation": "establishes",
+          "citation": "Restriction of Special Taxation Act (Act No. 1723) arts. 10, 13-3, 29 (from 2027-01-01), 91-28, 104-15, 104-36, 109",
+          "legal_status": "in_force_amended",
+          "expiration": "Research credit for strategic and new growth technology: 2029-12-31, or 2031-12-31 for semiconductors. Credit for acquiring foreign firms (art. 13-3(3)): 2028-12-31. Deduction of contributions to the Advanced Strategic Industry Fund (art. 104-36): 2028-12-31. The 9% dividend rate (art. 91-28) applies to accounts opened by 2030-12-31. Overseas resource credit: 2026-12-31, extended to 2031-12-31 by Act No. 22152. Car relief: 2026-12-31, extended to 2028-12-31 for electric and hydrogen cars; the text in force from 2027 has no extension for hybrids. Domestic production tax credit: tax years up to the one that includes 2036-12-31.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_rsta_art24_investment_credit",
+          "relation": "conditions",
+          "citation": "Restriction of Special Taxation Act (Act No. 1723) art. 24",
+          "legal_status": "in_force_amended",
+          "expiration": "The national strategic technology and semiconductor rates apply to investment made until 2029-12-31. Art. 24 sets no end date for the new growth technology and general rates.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Act names fields, not products or supply-chain stages. Eligible items, unit amounts, minimum tax treatment and carry-forward were not established. No revenue estimate was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-ECO-VEHICLE-MANDATE",
+      "name": "Clean vehicle purchase and supply requirements",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "government_procurement"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Vehicles|Assembly", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["kr_kea", "kr_keco", "kr_mcee", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_clean_air_act",
+          "relation": "establishes",
+          "citation": "Clean Air Conservation Act (Act No. 4262) arts 1, 46, 50-2, 58, 58-2, 58-4, 58-5, 58-12, 76-2, 76-5, 76-6, 81, 87",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ecofriendly_vehicle_act",
+          "relation": "establishes",
+          "citation": "Act on Promotion of Development and Distribution of Environment-Friendly Automobiles (Act No. 7238) arts 1, 3, 5-8, 8-2, 10, 10-2, 10-3, 11-2, 13, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Two Acts under two ministries. Current numeric targets for private fleets and vehicle sellers were not found, so they are not stated.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-ENERGY-EFFICIENCY-LOANS",
+      "name": "Loans for energy-saving equipment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["All|NA"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_ibk", "kr_kdb", "kr_kea", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_energy_use_rationalization_act",
+          "relation": "establishes",
+          "citation": "Energy Use Rationalization Act (Act No. 3181) arts 1, 4, 7, 9, 14, 15, 17, 17-2, 22, 25, 31, 32, 45, 57, 69",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_energy_special_account_act",
+          "relation": "governs",
+          "citation": "Act on the Special Accounts for Energy and Resources-Related Projects (Act No. 4752) arts. 1, 3-8",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Repealed from 2027-01-01.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The tables with interest rates, loan periods and caps could not be read, so those terms are not stated. The year the loans began was not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-EV-CHARGING",
+      "name": "Electric vehicle charging support and installation duties",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["demand_mandate", "enabling_infrastructure", "public_equity"],
+      "financial_forms": ["grant", "equity", "regulatory", "tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_mcee", "kr_motir", "kr_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_ecofriendly_vehicle_act",
+          "relation": "establishes",
+          "citation": "Act on Promotion of Development and Distribution of Environment-Friendly Automobiles (Act No. 7238) arts 1, 3, 5-8, 8-2, 10, 10-2, 10-3, 11-2, 13, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_clean_air_act",
+          "relation": "governs",
+          "citation": "Clean Air Conservation Act (Act No. 4262) arts 1, 46, 50-2, 58, 58-2, 58-4, 58-5, 58-12, 76-2, 76-5, 76-6, 81, 87",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_local_tax_restriction_act",
+          "relation": "governs",
+          "citation": "Restriction of Special Local Taxation Act (Act No. 10220) arts. 2-2, 4, 66, 70(4)",
+          "legal_status": "in_force_amended",
+          "expiration": "Electric cars: 2026-12-31. Hydrogen cars: 2027-12-31. Hydrogen trucks: 2028-12-31. Electric and hydrogen buses: 2027-12-31.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the grants was not established. The budget line covers electric chargers and hydrogen refuelling stations together; the 2027 line comes from the government budget data, not the ministry release.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-EV-PURCHASE-SUBSIDY",
+      "name": "Electric vehicle purchase subsidy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Batteries|Assembly", "Electric Vehicles|Components", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["kr_keco", "kr_mcee", "kr_sub_municipalities", "kr_sub_provinces"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_ecofriendly_vehicle_act",
+          "relation": "governs",
+          "citation": "Act on Promotion of Development and Distribution of Environment-Friendly Automobiles (Act No. 7238) arts 1, 3, 5-8, 8-2, 10, 10-2, 10-3, 11-2, 13, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_clean_air_act",
+          "relation": "governs",
+          "citation": "Clean Air Conservation Act (Act No. 4262) arts 1, 46, 50-2, 58, 58-2, 58-4, 58-5, 58-12, 76-2, 76-5, 76-6, 81, 87",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_subsidy_management_act",
+          "relation": "governs",
+          "citation": "Subsidy Management Act (Act No. 1431) arts 1, 4, 5, 7, 9, 10, 15-18, 22, 25, 26-2, 27, 30, 33, 35, 36",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the subsidy was not established. The ministry gives KRW 1,595.37 billion for the 2026 subsidy and KRW 1,761.4 billion as the 2026 base for the electric vehicle supply line in its 2027 budget release; the whole 2026 budget line, which also covers hydrogen vehicles, is KRW 2,284.5 billion before the supplementary budget. The three figures have different scopes.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-EV-TAX",
+      "name": "Tax relief for buying electric and hydrogen vehicles",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_mofe", "kr_mofe_tax", "kr_mois", "kr_nts", "kr_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_rsta_other",
+          "relation": "establishes",
+          "citation": "Restriction of Special Taxation Act (Act No. 1723) arts. 10, 13-3, 29 (from 2027-01-01), 91-28, 104-15, 104-36, 109",
+          "legal_status": "in_force_amended",
+          "expiration": "Research credit for strategic and new growth technology: 2029-12-31, or 2031-12-31 for semiconductors. Credit for acquiring foreign firms (art. 13-3(3)): 2028-12-31. Deduction of contributions to the Advanced Strategic Industry Fund (art. 104-36): 2028-12-31. The 9% dividend rate (art. 91-28) applies to accounts opened by 2030-12-31. Overseas resource credit: 2026-12-31, extended to 2031-12-31 by Act No. 22152. Car relief: 2026-12-31, extended to 2028-12-31 for electric and hydrogen cars; the text in force from 2027 has no extension for hybrids. Domestic production tax credit: tax years up to the one that includes 2036-12-31.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_rsta_other",
+          "relation": "amends",
+          "citation": "Restriction of Special Taxation Act (Act No. 1723) arts. 10, 13-3, 29 (from 2027-01-01), 91-28, 104-15, 104-36, 109",
+          "legal_status": "in_force_amended",
+          "expiration": "Research credit for strategic and new growth technology: 2029-12-31, or 2031-12-31 for semiconductors. Credit for acquiring foreign firms (art. 13-3(3)): 2028-12-31. Deduction of contributions to the Advanced Strategic Industry Fund (art. 104-36): 2028-12-31. The 9% dividend rate (art. 91-28) applies to accounts opened by 2030-12-31. Overseas resource credit: 2026-12-31, extended to 2031-12-31 by Act No. 22152. Car relief: 2026-12-31, extended to 2028-12-31 for electric and hydrogen cars; the text in force from 2027 has no extension for hybrids. Domestic production tax credit: tax years up to the one that includes 2036-12-31.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_local_tax_restriction_act",
+          "relation": "establishes",
+          "citation": "Restriction of Special Local Taxation Act (Act No. 10220) arts. 2-2, 4, 66, 70(4)",
+          "legal_status": "in_force_amended",
+          "expiration": "Electric cars: 2026-12-31. Hydrogen cars: 2027-12-31. Hydrogen trucks: 2028-12-31. Electric and hydrogen buses: 2027-12-31.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_consumption_tax_act",
+          "relation": "governs",
+          "citation": "Individual Consumption Tax Act (Act No. 2935) arts. 1, 18",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The end date shown is for the consumption tax relief; other parts end on other dates. The committee text on the acquisition tax is not covered here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-EXPORT-FINANCE",
+      "name": "Export finance by KEXIM and K-SURE",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+      "eligible_cells": ["All|All", "Batteries|Assembly", "Batteries|Refining", "Electric Grid|Assembly", "Electric Grid|Components", "Electric Grid|Refining", "Gas|Assembly", "Nuclear|Assembly", "Oil|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["kr_kexim", "kr_ksure", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kexim_act",
+          "relation": "establishes",
+          "citation": "Export-Import Bank of Korea Act (Act No. 2122) arts. 4, 18, 19-2, 20, 20-2, 21, 23, 25, 37, 39",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ksure_act",
+          "relation": "establishes",
+          "citation": "Trade Insurance Act (Act No. 2063) arts. 8, 30-37, 53, 59",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "funds",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Covers two institutions with separate laws and ministries. The KEXIM 2026 lending plan and the K-SURE annual ceiling were not found. No finance commitment for the Czech Dukovany nuclear project was found. A new Strategic Export Finance Fund receives KRW 5 billion in the 2027 finance ministry budget and is not covered here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-FDI-SCREENING",
+      "name": "National security review of foreign investment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_motir", "kr_motir_trade"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_fdi_promotion_act",
+          "relation": "establishes",
+          "citation": "Foreign Investment Promotion Act (Act No. 5559) arts 1, 4-6, 9, 14-2, 18, 21, 27, 28, 31",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_tech_protection_act",
+          "relation": "conditions",
+          "citation": "Act on Prevention of Divulgence and Protection of Industrial Technology (Act No. 8062) arts. 7, 9, 9-3, 11, 11-2, 11-3, 22-2, 36",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_strategic_industry_act_2022",
+          "relation": "conditions",
+          "citation": "National Advanced Strategic Industry Act (Act No. 18813) arts. 5, 9-13, 16-22, 25, 25-2, 27, 28, 32, 34, 50",
+          "legal_status": "in_force_amended",
+          "expiration": "The Act is valid until 2042-12-31 (supplementary provisions art. 2).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Case numbers and outcomes were not found. The start date shown is that of the Act, not of the security review.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-FUEL-EXPORT-RESTRICTIONS",
+      "name": "2026 limits on exports of petrol, diesel (automotive and marine) and kerosene, and naphtha export measures",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control", "regulatory"],
+      "eligible_cells": ["Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_petroleum_business_act",
+          "relation": "establishes",
+          "citation": "Petroleum and Alternative Fuel Business Act (Act No. 2183) arts 1, 5, 9, 15-18, 21-23, 25-2, 37-2, 43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_mpe_act",
+          "relation": "governs",
+          "citation": "Materials, Parts and Equipment Industry Act (Act No. 6418) arts. 8, 10, 12, 12-2, 13-16, 20, 21-2, 23-7, 24, 45-48, 68-73",
+          "legal_status": "in_force_amended",
+          "expiration": "The special account articles (arts. 68 onward) are valid until 2029-12-31.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_supply_chain_act_2023",
+          "relation": "governs",
+          "citation": "Framework Act on Supply Chain Stabilization Support for Economic Security (Act No. 19828) arts. 10, 13, 19, 22-27, 29-43-2",
+          "legal_status": "in_force_amended",
+          "expiration": "The Committee exists for five years from the start of the Act on 2024-06-27 (art. 10(6)). The rest of the Act has no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The exact day on which Notice 2026-27 was issued is not shown in the published text. The rules for months after December 2026 were still a proposal on 22 December 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-FUTURE-ENERGY-FUND",
+      "name": "Future Energy Fund (Korea Development Bank and five commercial banks)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_fsc", "kr_kdb"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kdb_act",
+          "relation": "governs",
+          "citation": "Korea Development Bank Act (Act No. 302) arts. 5, 18, 23, 26, 29-7 to 29-11, 32, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The policy record gives December 2023 and USD 313.7 million; the official release gives an agreement in April 2024 and a KRW 9 trillion target. Both are kept. The policy record also names storage and grid projects; the official release describes renewable power plants only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-GRID-INVESTMENT",
+      "name": "Public investment in the power grid and grid storage",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "public_equity"],
+      "financial_forms": ["grant", "equity"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["kr_kepco", "kr_mcee", "kr_mpb"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "governs",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "governs",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The grouping of budget lines is made for this atlas and is not an official program. Spending was not checked. The start date of each line was not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-H2-BIDDING-MARKET",
+      "name": "Hydrogen power bidding market (general and clean hydrogen auctions) and clean hydrogen certification",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demand_mandate", "long_term_offtake", "standards_certification_testing"],
+      "financial_forms": ["procurement", "regulatory"],
+      "eligible_cells": ["Coal|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["kr_kepco", "kr_kpx", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_hydrogen_act_2020",
+          "relation": "establishes",
+          "citation": "Hydrogen Economy Promotion and Hydrogen Safety Management Act (Act No. 16942) arts 1, 5-7, 7-2, 7-3, 9, 10, 16, 19, 22, 24, 25-2, 25-4, 25-6, 25-7, 33-36, 56",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The 2026 terms come from a law firm summary; they were not confirmed in the Korea Power Exchange notice. The start date is the date on which the main provisions of the 2022 amendment took effect; the first auctions opened in June 2023 and May 2024. Some provisions of that amendment take effect only on 31 May 2027.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-H2-HUBS",
+      "name": "Hydrogen specialised complexes (hydrogen clusters) and hydrogen cities",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "supplier_development_cluster"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["kr_mcee", "kr_molit", "kr_sub_municipalities", "kr_sub_provinces"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_hydrogen_act_2020",
+          "relation": "establishes",
+          "citation": "Hydrogen Economy Promotion and Hydrogen Safety Management Act (Act No. 16942) arts 1, 5-7, 7-2, 7-3, 9, 10, 16, 19, 22, 24, 25-2, 25-4, 25-6, 25-7, 33-36, 56",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Other hydrogen infrastructure lines of the climate ministry are not included in the amounts shown here. Fuel-purchase support for refuelling stations, named in the Industrial Policy Strength record, was not checked. The clusters support storage, transport and fuel cells and are not limited to hydrogen from renewable power.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-HLW-ACT",
+      "name": "High-level radioactive waste management: site selection, storage and disposal under the special Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["regulatory", "coordination", "grant"],
+      "eligible_cells": ["Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["kr_hlw_committee", "kr_korad", "kr_mcee", "kr_nssc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_hlw_act_2025",
+          "relation": "establishes",
+          "citation": "Special Act on the Management of High-Level Radioactive Waste (Act No. 20843) arts 1, 6-8, 17, 23, 28, 36, 38-40",
+          "legal_status": "in_force_amended",
+          "expiration": "The Committee exists for five years from 2025-09-26 (art 6). The Act itself has no end date.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_radwaste_act",
+          "relation": "funds",
+          "citation": "Radioactive Waste Control Act (Act No. 9016) arts 1, 6, 10, 14, 15, 17, 18, 21-2, 22, 28-31",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_nuclear_promotion_act",
+          "relation": "funds",
+          "citation": "Nuclear Energy Promotion Act (Act No. 483) arts 1, 3-5, 9, 12, 13, 17-19",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The basic plan is a draft and its measures are not adopted. The Fund also pays for low and intermediate-level waste, so its total is not an amount for this program.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-K-ETS",
+      "name": "Korea Emissions Trading Scheme (K-ETS)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["kr_kea", "kr_keco", "kr_mcee", "kr_mcee_climate"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_ets_act_2012",
+          "relation": "establishes",
+          "citation": "Act on the Allocation and Trading of Greenhouse Gas Emission Permits (Act No. 11419) arts 1, 4-8, 12, 18, 22, 23, 28, 29, 33, 35, 40",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_carbon_neutrality_act_2021",
+          "relation": "governs",
+          "citation": "Framework Act on Carbon Neutrality and Green Growth for Coping with Climate Crisis (Act No. 18469) arts 1, 8, 10, 15, 16, 25-27, 34, 54, 58, 69-72, 72-2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Industrial Policy Strength record describes the power share as rising from 15 to 50 per cent, which matches the 2026 to 2030 path; the share before 2026 was not checked. Permit prices were not checked. Amendments of April and September 2026 were not compared article by article.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-KNOC-UPSTREAM",
+      "name": "State support for the Korea National Oil Corporation (KNOC): oil and gas exploration and development, and 2026 policy-bank credit lines",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_kdb", "kr_kexim", "kr_knoc", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_knoc_act",
+          "relation": "establishes",
+          "citation": "Korea National Oil Corporation Act (Act No. 3132) arts 1, 4, 10, 12, 14-16",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_overseas_resources_act",
+          "relation": "governs",
+          "citation": "Overseas Resources Development Business Act (Act No. 3135) arts 1, 4, 5, 10-13, 13-8, 17, 19, 21, 23-2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_energy_special_account_act",
+          "relation": "funds",
+          "citation": "Act on the Special Accounts for Energy and Resources-Related Projects (Act No. 4752) arts. 1, 3-8",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Repealed from 2027-01-01.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kdb_act",
+          "relation": "governs",
+          "citation": "Korea Development Bank Act (Act No. 302) arts. 5, 18, 23, 26, 29-7 to 29-11, 32, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kexim_act",
+          "relation": "governs",
+          "citation": "Export-Import Bank of Korea Act (Act No. 2122) arts. 4, 18, 19-2, 20, 20-2, 21, 23, 25, 37, 39",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The legal mandate and the budget lines for oil field development were confirmed in official sources. The amounts of the policy-bank credit rest on press reports; no release of the banks themselves was found. The Industrial Policy Strength record treats the credit as upstream support, while the official description is crude supply liquidity; both readings are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-KOGAS-LNG",
+      "name": "Korea Gas Corporation (KOGAS) as public LNG importer: long-term contracts, stockholding obligation and overseas gas projects",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["long_term_offtake", "public_equity", "strategic_stockpile"],
+      "financial_forms": ["regulatory", "equity"],
+      "eligible_cells": ["Gas|Deployment", "Gas|Extraction", "Gas|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_kogas", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_urban_gas_act",
+          "relation": "governs",
+          "citation": "Urban Gas Business Act (Act No. 3133) arts 1, 3, 10-2, 10-5, 10-10, 18-2, 20, 24, 39-6, 39-9, 40, 45",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kogas_act",
+          "relation": "establishes",
+          "citation": "Korea Gas Corporation Act (Act No. 3639) arts 1, 5, 11, 12, 14, 16, 16-2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_resource_security_act_2024",
+          "relation": "conditions",
+          "citation": "Special Act on National Resource Security (Act No. 20196) arts. 2, 5-7, 12-18, 23-31, 35, 39-45 (from 2027-01-01), 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Legal duties and plan figures were confirmed in official texts. Contract terms come from press reports. The KOGAS equity shares abroad listed in the Industrial Policy Strength record (Prelude, GLNG, Mozambique Area 4, LNG Canada) were not confirmed in an official source. The current number of stockholding days notified by the minister was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-MINE-REHAB",
+      "name": "Mine damage prevention and restoration: national plan, grants and works by KOMIR",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Coal|Recovery"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_komir", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_komir_act",
+          "relation": "governs",
+          "citation": "Korea Mine Rehabilitation and Mineral Resources Corporation Act (Act No. 17919) arts 1, 4, 8, 11, 13, 15, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_energy_special_account_act",
+          "relation": "funds",
+          "citation": "Act on the Special Accounts for Energy and Resources-Related Projects (Act No. 4752) arts. 1, 3-8",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Repealed from 2027-01-01.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_resource_security_act_2024",
+          "relation": "funds",
+          "citation": "Special Act on National Resource Security (Act No. 20196) arts. 2, 5-7, 12-18, 23-31, 35, 39-45 (from 2027-01-01), 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_mine_damage_act",
+          "relation": "establishes",
+          "citation": "Mine Damage Prevention and Restoration Act (Act No. 7551) arts 1, 3, 6-8, 11, 12, 17, 22-24, 27, 29, 30, 46",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The plan period differs between the press report (2022-2026) and the Industrial Policy Strength record (2021-2025); the plan document was not found. The date of first enactment of the Mine Damage Prevention and Restoration Act was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-MINERALS-SUPPLY",
+      "name": "Critical minerals supply measures (stockpile, overseas development and recycling)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "public_equity", "strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "equity", "direct_loan", "grant"],
+      "eligible_cells": ["All|All", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Extraction", "Electric Vehicles|Recovery", "Electric Vehicles|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["kr_komir", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_resource_security_act_2024",
+          "relation": "governs",
+          "citation": "Special Act on National Resource Security (Act No. 20196) arts. 2, 5-7, 12-18, 23-31, 35, 39-45 (from 2027-01-01), 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_komir_act",
+          "relation": "governs",
+          "citation": "Korea Mine Rehabilitation and Mineral Resources Corporation Act (Act No. 17919) arts 1, 4, 8, 11, 13, 15, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_overseas_resources_act",
+          "relation": "governs",
+          "citation": "Overseas Resources Development Business Act (Act No. 3135) arts 1, 4, 5, 10-13, 13-8, 17, 19, 21, 23-2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_supply_chain_act_2023",
+          "relation": "governs",
+          "citation": "Framework Act on Supply Chain Stabilization Support for Economic Security (Act No. 19828) arts. 10, 13, 19, 22-27, 29-43-2",
+          "legal_status": "in_force_amended",
+          "expiration": "The Committee exists for five years from the start of the Act on 2024-06-27 (art. 10(6)). The rest of the Act has no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "A group of measures, not one legal program. Capital for the mineral corporation supports several activities, so the stockpile share is not separate. Two official sources give different scales for the new Resource Security Fund (about KRW 2.4 trillion in the text of the 2027 budget release and KRW 1,301.6 billion in its table), so no amount from that fund is assigned to minerals.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-MPE-RDD",
+      "name": "Materials, parts and equipment research and development and specialised complexes",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission", "standards_certification_testing", "supplier_development_cluster"],
+      "financial_forms": ["grant", "technical_assistance", "coordination"],
+      "eligible_cells": ["All|All", "Batteries|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_mpe_act",
+          "relation": "establishes",
+          "citation": "Materials, Parts and Equipment Industry Act (Act No. 6418) arts. 8, 10, 12, 12-2, 13-16, 20, 21-2, 23-7, 24, 45-48, 68-73",
+          "legal_status": "in_force_amended",
+          "expiration": "The special account articles (arts. 68 onward) are valid until 2029-12-31.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_mpe_act",
+          "relation": "funds",
+          "citation": "Materials, Parts and Equipment Industry Act (Act No. 6418) arts. 8, 10, 12, 12-2, 13-16, 20, 21-2, 23-7, 24, 45-48, 68-73",
+          "legal_status": "in_force_amended",
+          "expiration": "The special account articles (arts. 68 onward) are valid until 2029-12-31.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The dates shown are those of the special account. Budget lines cover all industries; amounts for energy technologies are not separate. The budget releases do not name the account for each line.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-NATIONAL-GROWTH-FUND",
+      "name": "National Growth Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Refining", "Electric Grid|Assembly", "Electric Grid|Components", "Electric Vehicles|Components", "Green Hydrogen|Components", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_fsc", "kr_kdb"],
+      "geographic_scope": "unknown",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kdb_act",
+          "relation": "establishes",
+          "citation": "Korea Development Bank Act (Act No. 302) arts. 5, 18, 23, 26, 29-7 to 29-11, 32, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_strategic_industry_act_2022",
+          "relation": "conditions",
+          "citation": "National Advanced Strategic Industry Act (Act No. 18813) arts. 5, 9-13, 16-22, 25, 25-2, 27, 28, 32, 34, 50",
+          "legal_status": "in_force_amended",
+          "expiration": "The Act is valid until 2042-12-31 (supplementary provisions art. 2).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "funds",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Totals mix public and private money and different counting rules. An approval is not a payment; payments to projects were not found. No location limit was found in the law; the approved projects found are in Korea, and support for overseas start-ups and critical minerals was still under review in December 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-NET-METERING",
+      "name": "Net metering and small-scale renewable power trading with KEPCO",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Vehicles|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_erc", "kr_kepco", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "governs",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The effective date is that of the earliest notice listed. Capacity limits applying in earlier years were not compared, so changes between the snapshot dates may be missing.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-NUCLEAR-ECOSYSTEM",
+      "name": "Nuclear supply-chain support: low-interest loans for small and mid-sized suppliers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["Nuclear|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["kr_ibk", "kr_kdb", "kr_ketep", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_national_finance_act",
+          "relation": "funds",
+          "citation": "National Finance Act (Act No. 8050) arts. 4, 5, 7, 38, 66-70, 89, 92, annexes 1-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_ibk_act",
+          "relation": "governs",
+          "citation": "Industrial Bank of Korea Act (Act No. 641) arts 1, 5, 26, 33-35, 36-2, 36-5, 43, 46, 48",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The policy record dates support from August 2022 and also covers early orders for suppliers (USD 114.1 million); neither was checked in an official source. The dates here are those of the loan scheme.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-OFFSHORE-WIND-ACT",
+      "name": "Offshore Wind Special Act: government-led siting, zone designation and developer tenders",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "permitting_reform"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["All|All", "Electric Grid|Deployment", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["kr_mcee", "kr_mof_oceans"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_offshore_wind_act_2025",
+          "relation": "establishes",
+          "citation": "Special Act on the Promotion of Offshore Wind Power Deployment and Industry Development (Act No. 20845) arts 1, 6, 7, 11, 14, 19, 20, 22, 24-27, 33, 36, 37, 41, 43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "funds",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Capacity figures are plans, not results. Whether the dedicated agency under art. 11 has been named was not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-OIL-STOCKPILE",
+      "name": "Oil stockpiling: government stockpile held by KNOC and stockholding obligation of refiners and importers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["performance_standard", "strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "equity", "regulatory"],
+      "eligible_cells": ["Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["kr_knoc", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_petroleum_business_act",
+          "relation": "establishes",
+          "citation": "Petroleum and Alternative Fuel Business Act (Act No. 2183) arts 1, 5, 9, 15-18, 21-23, 25-2, 37-2, 43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_knoc_act",
+          "relation": "governs",
+          "citation": "Korea National Oil Corporation Act (Act No. 3132) arts 1, 4, 10, 12, 14-16",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_resource_security_act_2024",
+          "relation": "conditions",
+          "citation": "Special Act on National Resource Security (Act No. 20196) arts. 2, 5-7, 12-18, 23-31, 35, 39-45 (from 2027-01-01), 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_energy_special_account_act",
+          "relation": "funds",
+          "citation": "Act on the Special Accounts for Energy and Resources-Related Projects (Act No. 4752) arts. 1, 3-8",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Repealed from 2027-01-01.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Details of the stockpiling plan are not public for national security reasons. Days of cover differ between sources because calculation methods differ (over 210 days in the ministry release, about 207 days in the Industrial Policy Strength record, about 124 days for government stocks on the International Energy Agency basis under the 2027 plan). The 2026 reduction of the private obligation rests on press reports.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-POLICY-BANK-CABLES",
+      "name": "Korea Development Bank finance for submarine and HVDC cable plants (Taihan Cable & Solution)",
+      "implementation_status": "unknown",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["concessional_loan"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["Wind|Components"],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["kr_kdb"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kdb_act",
+          "relation": "governs",
+          "citation": "Korea Development Bank Act (Act No. 302) arts. 5, 18, 23, 26, 29-7 to 29-11, 32, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Based on the policy record, which cites a commercial trade-policy database. Only the bank's general lending powers were checked in the law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-POWER-GRID-SPECIAL-ACT",
+      "name": "Power Grid Special Act: designation and fast permitting of national backbone lines",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "permitting_reform"],
+      "financial_forms": ["regulatory", "coordination", "grant"],
+      "eligible_cells": ["All|All", "Electric Grid|Components", "Electric Grid|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["kr_kepco", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_power_grid_act_2025",
+          "relation": "establishes",
+          "citation": "Special Act on the Expansion of the National Backbone Power Grid (Act No. 20844) arts 1-3, 6, 8, 9, 11, 13, 14, 21, 23-25, 27, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "conditions",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Designation is not construction. Progress of individual lines was not compiled.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-PPS-STOCKPILE",
+      "name": "Public Procurement Service stockpile of non-ferrous and rare metals",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase"],
+      "eligible_cells": ["All|NA", "Batteries|Refining", "Electric Grid|Refining", "Electric Vehicles|Refining", "Solar|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_mofe", "kr_pps"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_government_procurement_act",
+          "relation": "establishes",
+          "citation": "Government Procurement Act (Act No. 4697) arts 1-3, 5, 6, 11, 14, 16, 26-32",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Purchases by metal are not published in the sources read, and the names of economic security items are confidential. Whether the rare metals have all moved to the mineral resources corporation was not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-PUBLIC-BUILDING-RE",
+      "name": "Mandatory renewable installations at public buildings and public car parks",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_kea", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_renewable_energy_act",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of the Development, Use and Diffusion of Renewable Energy (Act No. 3990) arts 1, 2, 5, 8, 9, 12, 12-5 to 12-8, 12-13, 13, 17, 23-2, 27, 29, 31; enacted arts 12-14 to 12-20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The effective date is that of the earliest ministry notice listed; the duty itself may be older. The required share by year (a Decree annex) and the car park size threshold are not covered here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-RE-CERTIFICATION",
+      "name": "Renewable equipment certification and carbon-footprint verification of solar modules",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["standards_certification_testing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Solar|Assembly", "Solar|Refining", "Wind|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["kr_kea", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_renewable_energy_act",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of the Development, Use and Diffusion of Renewable Energy (Act No. 3990) arts 1, 2, 5, 8, 9, 12, 12-5 to 12-8, 12-13, 13, 17, 23-2, 27, 29, 31; enacted arts 12-14 to 12-20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start dates of both schemes were not established. The verification notice covers domestic and foreign manufacturers alike; it contains no rule limiting it to Korean modules or polysilicon.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-RE-FINANCE-SUPPORT",
+      "name": "Renewable energy financial support (loans) and deployment support (installation subsidies)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["direct_loan", "grant"],
+      "eligible_cells": ["Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_kea", "kr_kepco", "kr_kodit", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_renewable_energy_act",
+          "relation": "governs",
+          "citation": "Act on the Promotion of the Development, Use and Diffusion of Renewable Energy (Act No. 3990) arts 1, 2, 5, 8, 9, 12, 12-5 to 12-8, 12-13, 13, 17, 23-2, 27, 29, 31; enacted arts 12-14 to 12-20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_electricity_business_act",
+          "relation": "funds",
+          "citation": "Electric Utility Act (Act No. 2509) arts 1, 7, 15, 16, 16-5, 25, 29, 31, 32, 34, 35, 46, 48-53, 56, 98",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The effective date is that of the earliest notice listed; the support may be older. Loans carry repayment and are not equal to a subsidy. The 2026 supplementary and 2027 loan lines include interest support (KRW 6.0 billion and KRW 28.5 billion).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-RESHORING-SUPPORT",
+      "name": "Support for companies returning production to Korea (reshoring)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["capital_grant", "investment_tax_credit"],
+      "financial_forms": ["grant", "tax_other", "technical_assistance"],
+      "eligible_cells": ["All|NA", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_kotra", "kr_motir", "kr_sub_municipalities", "kr_sub_provinces"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_reshoring_act",
+          "relation": "establishes",
+          "citation": "Act on Support for the Return of Overseas Korean Companies (Act No. 12010) arts 1, 2, 5, 5-2, 6, 7, 9-17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The amount for returning companies within the 2026 and 2027 budgets was not found; it is part of a line that mostly supports foreign investors. Tax relief has no amount here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-RESOURCE-SECURITY-ACT",
+      "name": "Special Act on National Resource Security: core resource plans, stockholding, alerts, emergency orders and the Resource Security Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "public_data_information", "strategic_stockpile"],
+      "financial_forms": ["regulatory", "coordination", "grant", "direct_loan"],
+      "eligible_cells": ["Coal|Extraction", "Gas|Deployment", "Green Hydrogen|Deployment", "Nuclear|Extraction", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_kea", "kr_knoc", "kr_kogas", "kr_komir", "kr_motir", "kr_motir_resources"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_resource_security_act_2024",
+          "relation": "establishes",
+          "citation": "Special Act on National Resource Security (Act No. 20196) arts. 2, 5-7, 12-18, 23-31, 35, 39-45 (from 2027-01-01), 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Alert levels after July 2026 were not found. The minister's notices naming critical minerals, required stocks and additional obliged suppliers were not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-RPS",
+      "name": "Renewable Portfolio Standard (RPS) with renewable energy certificates (RECs)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_kea", "kr_kepco", "kr_kpx", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_renewable_energy_act",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of the Development, Use and Diffusion of Renewable Energy (Act No. 3990) arts 1, 2, 5, 8, 9, 12, 12-5 to 12-8, 12-13, 13, 17, 23-2, 27, 29, 31; enacted arts 12-14 to 12-20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is that of the Decree articles on the obligation; the original amending Act was not checked. Sources describe the change differently: the policy record says the RPS is abolished from 1 January 2027, while the amended Act keeps the supply obligation article in its text and the ministry describes a phased end. Both are kept. Yearly obligation ratios are set in a Decree annex and are not listed here; a ministry release gives 15% for 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-SEMICONDUCTOR-ACT",
+      "name": "Semiconductor industry special act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "loan_guarantee", "permitting_reform", "rd_grant_mission", "supplier_development_cluster"],
+      "financial_forms": ["grant", "loan_guarantee", "regulatory", "coordination"],
+      "eligible_cells": ["Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["kr_kiat", "kr_kibo", "kr_kodit", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_semiconductor_act_2026",
+          "relation": "establishes",
+          "citation": "Semiconductor Special Act (Act No. 21337) arts. 5, 9-11, 14-16, 18, 24-27, 31, 35-39",
+          "legal_status": "in_force_amended",
+          "expiration": "The special account articles are valid until 2036-12-31.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Whether the special committee has met was not found. The Act has no provision naming one of the 11 energy technologies as an object of support, except power supply for clusters.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-SMR-RDD",
+      "name": "Small modular reactor development: innovative SMR (i-SMR) R&D, manufacturing R&D and the SMR Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant", "coordination"],
+      "eligible_cells": ["All|All", "Nuclear|Assembly", "Nuclear|Components", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_mcee", "kr_msit"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_smr_act_2026",
+          "relation": "governs",
+          "citation": "Special Act on the Promotion of and Support for Small Modular Reactor Development (Act No. 21422) arts 1, 2, 5-8, 10-15, 17",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "funds",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Day of month is set to 1 January where only the year is stated. The start of the manufacturing program was described in November 2025 as planned for 2026; its launch was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-STEEL-ACT",
+      "name": "Special Act on Strengthening the Competitiveness of the Steel Industry and Transition to Carbon Neutrality",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "government_procurement", "strategy_or_announcement", "supplier_development_cluster"],
+      "financial_forms": ["regulatory", "coordination", "grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["kr_kftc", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_steel_act",
+          "relation": "establishes",
+          "citation": "Steel Industry Special Act (Act No. 21202) arts. 5, 9-11, 17, 22-26, 28, 29, 35, 37, 38",
+          "legal_status": "in_force_amended",
+          "expiration": "Arts. 37 and 38 are valid until 2028-12-31 and may be extended by up to three years after a review (supplementary provisions art. 2). The rest of the Act has no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The hydrogen steelmaking research budget is a related project; no source found says it is paid under the Act. Zone designation criteria were pre-announced in June 2026; the final notice was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-STRATEGIC-INDUSTRY-ACT",
+      "name": "National Advanced Strategic Industry Act: strategic technologies and specialised complexes",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "export_investment_controls", "permitting_reform", "supplier_development_cluster"],
+      "financial_forms": ["grant", "loan_guarantee", "regulatory", "export_control", "coordination"],
+      "eligible_cells": ["All|All", "Batteries|Assembly", "Batteries|Components", "Batteries|Recovery", "Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["kr_kibo", "kr_kodit", "kr_motir"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_strategic_industry_act_2022",
+          "relation": "establishes",
+          "citation": "National Advanced Strategic Industry Act (Act No. 18813) arts. 5, 9-13, 16-22, 25, 25-2, 27, 28, 32, 34, 50",
+          "legal_status": "in_force_amended",
+          "expiration": "The Act is valid until 2042-12-31 (supplementary provisions art. 2).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_strategic_industry_act_2022",
+          "relation": "amends",
+          "citation": "National Advanced Strategic Industry Act (Act No. 18813) arts. 5, 9-13, 16-22, 25, 25-2, 27, 28, 32, 34, 50",
+          "legal_status": "in_force_amended",
+          "expiration": "The Act is valid until 2042-12-31 (supplementary provisions art. 2).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_tech_protection_act",
+          "relation": "governs",
+          "citation": "Act on Prevention of Divulgence and Protection of Industrial Technology (Act No. 8062) arts. 7, 9, 9-3, 11, 11-2, 11-3, 22-2, 36",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "funds",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Private investment figures quoted for complexes are company plans, not public funding. Budget lines for complex infrastructure were not matched to an account.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-STRATEGIC-INVESTMENT-GRANT",
+      "name": "Investment grant for materials, parts and equipment firms in strategic industries",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["All|All", "Batteries|All", "Batteries|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["kr_kiat", "kr_motir", "kr_strategic_industry_committee", "kr_sub_provinces"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_strategic_industry_act_2022",
+          "relation": "establishes",
+          "citation": "National Advanced Strategic Industry Act (Act No. 18813) arts. 5, 9-13, 16-22, 25, 25-2, 27, 28, 32, 34, 50",
+          "legal_status": "in_force_amended",
+          "expiration": "The Act is valid until 2042-12-31 (supplementary provisions art. 2).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Official releases differ on the number of firms selected in 2025 (21 or 22). The budget law that carried the 2025 money was not confirmed; it was not in the original 2025 budget line shown by the ministry.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-STRATEGIC-ITEMS-EXPORT-CONTROL",
+      "name": "Export control of strategic items",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": ["Batteries|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["kr_kosti", "kr_motir", "kr_motir_resources"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_foreign_trade_act",
+          "relation": "establishes",
+          "citation": "Foreign Trade Act (Act No. 3895) arts 1, 5, 11, 19 to 19-6, 20, 25, 26, 30, 32-3, 33, 39, 52",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the full revision of 2007; earlier control rules were not checked. The full item list was not reviewed, so nuclear and other energy items are not mapped. Permit statistics were not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-STRATEGIC-TECH-TAX-CREDIT",
+      "name": "National strategic technology investment tax credit (integrated investment tax credit, strategic technology tier)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["All|All", "Batteries|Assembly", "Batteries|Components", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Components", "Green Hydrogen|Components"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["kr_mofe", "kr_mofe_tax", "kr_motir", "kr_nts"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_rsta_art24_investment_credit",
+          "relation": "establishes",
+          "citation": "Restriction of Special Taxation Act (Act No. 1723) art. 24",
+          "legal_status": "in_force_amended",
+          "expiration": "The national strategic technology and semiconductor rates apply to investment made until 2029-12-31. Art. 24 sets no end date for the new growth technology and general rates.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_rsta_art24_investment_credit",
+          "relation": "amends",
+          "citation": "Restriction of Special Taxation Act (Act No. 1723) art. 24",
+          "legal_status": "in_force_amended",
+          "expiration": "The national strategic technology and semiconductor rates apply to investment made until 2029-12-31. Art. 24 sets no end date for the new growth technology and general rates.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Older versions of article 24 were not checked in full, so earlier rates are not stated. Total credits claimed and any split by technology were not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-SUPPLY-CHAIN-STABILIZATION-FUND",
+      "name": "Supply Chain Stabilization Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+      "eligible_cells": ["Batteries|NA", "Batteries|Refining", "Nuclear|NA", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["kr_kexim", "kr_mofe", "kr_mofe_econsec", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_supply_chain_act_2023",
+          "relation": "establishes",
+          "citation": "Framework Act on Supply Chain Stabilization Support for Economic Security (Act No. 19828) arts. 10, 13, 19, 22-27, 29-43-2",
+          "legal_status": "in_force_amended",
+          "expiration": "The Committee exists for five years from the start of the Act on 2024-06-27 (art. 10(6)). The rest of the Act has no end date.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_kexim_act",
+          "relation": "conditions",
+          "citation": "Export-Import Bank of Korea Act (Act No. 2122) arts. 4, 18, 19-2, 20, 20-2, 21, 23, 25, 37, 39",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_future_response_fund_act_2026",
+          "relation": "funds",
+          "citation": "Act on the Establishment and Operation of the Future Response Fund (Act No. 22141) arts 1-10, 13-16",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Recipients and amounts by mineral or technology were not found in published releases. In 2026 crude oil purchase loans were a large part of the total, so the totals do not measure support for clean technology.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-TECH-PROTECTION-ACT",
+      "name": "Protection of national core technologies",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["regulatory", "export_control", "investment_screening"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Refining", "Gas|Assembly", "Gas|Components", "Nuclear|Components", "Nuclear|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_tech_protection_act",
+          "relation": "establishes",
+          "citation": "Act on Prevention of Divulgence and Protection of Industrial Technology (Act No. 8062) arts. 7, 9, 9-3, 11, 11-2, 11-3, 22-2, 36",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The list of technologies comes from the July 2024 release, not from the current notice; later changes to the list were not checked. The release shows only new, removed and changed items.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-TRADE-REMEDIES",
+      "name": "Trade remedies: anti-dumping, countervailing and safeguard duties, and unfair trade investigations",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure", "regulatory"],
+      "eligible_cells": ["Batteries|Assembly", "Electric Vehicles|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["kr_kcs", "kr_ktc", "kr_mofe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_customs_act",
+          "relation": "establishes",
+          "citation": "Customs Act (Act No. 67) arts 1, 51-56-2, 57-62, 63, 65-67-2, 69-71, 73, 76, 226, 235",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_unfair_trade_act",
+          "relation": "governs",
+          "citation": "Act on the Investigation of Unfair International Trade Practices and Remedy against Injury to Industry (Act No. 6417) arts 1, 4, 9, 10, 17, 19, 23-25, 25-2, 25-3, 27-29",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "A Commission decision is a recommendation; a duty applies only once the finance ministry issues its ordinance. For copper tube the announcement was found but not the final ordinance; for the other cases no ordinance was found. The record rests on press releases, so older measures still in force may be missing.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-US-STRATEGIC-INVESTMENT",
+      "name": "Korea-US strategic investment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"],
+      "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+      "eligible_cells": ["Gas|Deployment", "Gas|Refining", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use", "potential_applicability"],
+      "implementing_institutions": ["kr_kdb", "kr_kexim", "kr_ksure", "kr_kusic", "kr_mofe", "kr_motir"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_kus_investment_act_2026",
+          "relation": "establishes",
+          "citation": "Korea-US Strategic Investment Special Act (Act No. 21486) arts. 2, 3, 5-8, 14, 16, 19, 34, 35, 38-44, 50, 51",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_national_finance_act",
+          "relation": "conditions",
+          "citation": "National Finance Act (Act No. 8050) arts. 4, 5, 7, 38, 66-70, 89, 92, annexes 1-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "kr_fx_transactions_act",
+          "relation": "funds",
+          "citation": "Foreign Exchange Transactions Act (Act No. 5550) arts 1, 4, 6, 11, 11-2, 13, 14, 18, 20, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Dollar amounts are kept in dollars; no exchange rate is applied. Amounts committed, approved and sent are different things: only the first Project Star payment is reported as sent. Finance given so far under the USD 150 billion shipbuilding part was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "KOR-WIND-SOLAR-AUCTIONS",
+      "name": "Competitive auctions for long-term fixed-price contracts, wind and solar",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["long_term_offtake"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Solar|Assembly", "Solar|Deployment", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["kr_kea", "kr_mcee"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "kr_renewable_energy_act",
+          "relation": "governs",
+          "citation": "Act on the Promotion of the Development, Use and Diffusion of Renewable Energy (Act No. 3990) arts 1, 2, 5, 8, 9, 12, 12-5 to 12-8, 12-13, 13, 17, 23-2, 27, 29, 31; enacted arts 12-14 to 12-20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The effective date is the first year of offshore wind auctions, with 1 January used because only the year is stated; solar auctions may be older. Results of solar rounds were not compiled. Results show selection, not construction. Company names of selected projects are not recorded here.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

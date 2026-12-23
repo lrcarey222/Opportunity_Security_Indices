@@ -15,6 +15,7 @@ Status: v0.1.0 (2026-12-13), AI-provisional; nothing is researcher-verified yet.
 | [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built, verification results, priorities |
 | [aus/README.md](aus/README.md) | Australian Atlas (engine v0.3 country layer: `--country aus`) |
 | [jpn/README.md](jpn/README.md) | Japanese Atlas (same country layer: `--country jpn`) |
+| [kor/README.md](kor/README.md) | Korean Atlas (same country layer: `--country kor`) |
 
 Data: `data/institutional_atlas/` (registries `*.yml`, `crosswalks/`, `sources/`, `review_queue/`).
 Outputs (versioned): `outputs/institutional_atlas/` (tables, queries, profiles, exports, figures,

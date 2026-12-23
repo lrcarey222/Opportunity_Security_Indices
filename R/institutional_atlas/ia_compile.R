@@ -66,7 +66,7 @@ ia_normalize_xw <- function(df, name) {
   empty <- function() as.data.frame(stats::setNames(replicate(length(cols), character(), simplify = FALSE), cols), stringsAsFactors = FALSE)
   if (is.null(df) || (!nrow(df) && !ncol(df))) df <- empty()
   if ("amount" %in% cols && !"amount" %in% names(df)) {   # country files carry amount_usd / amount_aud
-    src <- intersect(c("amount_usd", "amount_aud", "amount_jpy"), names(df))
+    src <- intersect(c("amount_usd", "amount_aud", "amount_jpy", "amount_krw"), names(df))
     if (length(src)) names(df)[names(df) == src[1]] <- "amount"
   }
   for (c in cols) if (!c %in% names(df)) df[[c]] <- rep(NA_character_, nrow(df))

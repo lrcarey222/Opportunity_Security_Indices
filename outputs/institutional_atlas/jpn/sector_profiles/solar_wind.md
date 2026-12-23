@@ -4,8 +4,8 @@ Sector ids: solar, wind. Technologies and stages from `config/institutional_atla
 ## Supply chain and institutions
 Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).
 
-- **Extraction**: no mapped programs
-- **Refining**: no mapped programs
+- **Extraction**: jp_jogmec (1), jp_meti (1)
+- **Refining**: jp_jogmec (2), jp_meti (2), jp_meti_mib (1), jp_nedo (1)
 - **Components**: jp_meti (6), jp_nedo (3), jp_mof (2), jp_jogmec (1), jp_meti_anre (1), jp_meti_mib (1), jp_mof_ib (1)
 - **Assembly**: jp_meti (3), jp_meti_anre (2), jp_nedo (2), jp_moe (1)
 - **Deployment**: jp_meti (9), jp_occto (3), jp_cao (2), jp_meti_anre (2), jp_mof (2), jp_nedo (2), jp_cabinet (1), jp_jbic (1), jp_jfc (1), jp_mlit (1), jp_moe (1), jp_nexi (1)
@@ -49,7 +49,7 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | jp_re_special_measures_act_2011 | Act No. 108 of 2011 arts 1, 2-2, 2-6, 2-7, 4, 7, 9, 15-2, 15-5, 31, 36, 37, 43 | in_force_amended | JPN-FIT-FIP |
 | jp_special_accounts_act | Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88 | in_force_amended | JPN-GX-BONDS; JPN-PEROVSKITE-DEPLOYMENT |
 
-## national programs
+## National programs
 | Program | Name | Status | Financial form | Coverage basis |
 |---|---|---|---|---|
 | JPN-ECONSEC-MINERALS | Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO) | active | grant | explicit_targeting; observed_use |
@@ -91,26 +91,19 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
-| jp_hc_audit | Committee on Audit | 1 | formal_rule |
-| jp_hc_cabinet | Committee on Cabinet | 3 | formal_rule; reported_or_markup |
-| jp_hc_economy_industry | Committee on Economy and Industry | 6 | formal_rule; reported_or_markup |
-| jp_hc_economy_industry | Committee on Economy and Industry | 8 | formal_rule; inferred; reported_or_markup |
-| jp_hc_environment | Committee on Environment | 2 | formal_rule |
-| jp_hc_environment | Committee on Environment | 3 | formal_rule |
-| jp_hc_financial_affairs | Committee on Financial Affairs | 3 | formal_rule |
-| jp_hc_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
-| jp_hc_land_transport | Committee on Land and Transport | 1 | formal_rule |
-| jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society | 2 | inferred |
-| jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society | 3 | inferred |
-| jp_hr_audit_oversight | Committee on Audit and Oversight of Administration | 1 | formal_rule |
-| jp_hr_cabinet | Committee on Cabinet | 3 | formal_rule; reported_or_markup |
-| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 6 | formal_rule; reported_or_markup |
-| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 8 | formal_rule; inferred; reported_or_markup |
-| jp_hr_environment | Committee on Environment | 2 | formal_rule |
-| jp_hr_environment | Committee on Environment | 3 | formal_rule |
-| jp_hr_financial_affairs | Committee on Financial Affairs | 3 | formal_rule |
-| jp_hr_financial_affairs | Committee on Financial Affairs | 2 | formal_rule |
-| jp_hr_land_infrastructure | Committee on Land, Infrastructure, Transport and Tourism | 1 | formal_rule |
+| jp_hc_audit | Committee on Audit |  1 | formal_rule |
+| jp_hc_cabinet | Committee on Cabinet |  2 | formal_rule |
+| jp_hc_economy_industry | Committee on Economy and Industry | 11 | formal_rule; inferred |
+| jp_hc_environment | Committee on Environment |  3 | formal_rule |
+| jp_hc_financial_affairs | Committee on Financial Affairs |  4 | formal_rule |
+| jp_hc_land_transport | Committee on Land and Transport |  1 | formal_rule |
+| jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society |  3 | inferred |
+| jp_hr_audit_oversight | Committee on Audit and Oversight of Administration |  1 | formal_rule |
+| jp_hr_cabinet | Committee on Cabinet |  2 | formal_rule |
+| jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | 11 | formal_rule; inferred |
+| jp_hr_environment | Committee on Environment |  3 | formal_rule |
+| jp_hr_financial_affairs | Committee on Financial Affairs |  4 | formal_rule |
+| jp_hr_land_infrastructure | Committee on Land, Infrastructure, Transport and Tourism |  1 | formal_rule |
 
 ## International institutional relationships
 | Id | Arrangement | Partners | Status |
@@ -126,16 +119,16 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
 | interagency_coordination | qualitative_institutional | INST-035 |  | [comparable instrument abroad: Germany] Comparable instrument outside Japan (Germany): Curated institutional case on deployment support without sectoral coordination (EEG feed-in tariffs, KfW loans, regional grants) and the collapse of German solar manufacturing. |
-| international_cooperation | causal_research | gerarden2023demanding-f3 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | Most of the additional adoption induced by German-subsidy innovation occurs outside Germany; the author argues these cross-border innovation spillovers may lead national governments to underinvest, strengthening the case for international coordination. |
+| international_cooperation | causal_research | gerarden2023demanding-f3 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | [cross-country finding] Most of the additional adoption induced by German-subsidy innovation occurs outside Germany; the author argues these cross-border innovation spillovers may lead national governments to underinvest, strengthening the case for international coordination. |
 | political_durability | associational_research | ergen2026industrial-f4 | ergen2026industrial: Politics and Governance (2026) | [comparable instrument abroad: Germany] Installations ran two to three times above plan in 2008-2012, building an estimated EUR 100 billion in surcharge obligations; the resulting rate cuts added price pressure and import penetration while eroding the sector's legitimacy. |
 | political_durability | causal_research | kurban2022does-f1 | kurban2022does: SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04) (2022) | [comparable instrument abroad: United States] After the 2015 lapse, exports of the ten most ExIm-dependent industries fell on average about 2.2-2.6 percent relative to synthetic controls, which the author translates into roughly 55-56 cents of exports per dollar of lost ExIm support. |
-| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
-| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
-| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
+| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
+| program_implementation | causal_research | eichenauer2024mild-f2 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost. |
+| program_implementation | causal_research | eichenauer2024mild-f3 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant. |
 | program_implementation | qualitative_institutional | fleck2023achieving-f1 | fleck2023achieving: Energy Policy 173: 113357 (2023) | [comparable instrument abroad: 19 EU member states and the UK] Only six of the countries studied stated coherent objective sets; the rest combine at least one conflicting pair, such as support cost efficiency with actor diversity or security of supply, which cannot all be maximised by one auction design. |
-| program_implementation | causal_research | gerarden2023demanding-f1 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | Holding production costs fixed, subsidies raised global solar panel adoption by about 49 percent over 2010-2015; German subsidies account for over a third of the increase. |
+| program_implementation | causal_research | gerarden2023demanding-f1 | gerarden2023demanding: Management Science 69(12): 7799-7820 (2023) | [cross-country finding] Holding production costs fixed, subsidies raised global solar panel adoption by about 49 percent over 2010-2015; German subsidies account for over a third of the increase. |
 | program_implementation | associational_research | jansen2020offshore-f4 | jansen2020offshore: Nature Energy 5(8): 614-622 (2020) | [comparable instrument abroad: Germany] Some German zero bids leave more than five years between award and operation, giving developers time for costs to fall, and bids can act as options to build; the authors judge option bidding unlikely because some of the cheapest projects took FID quickly, but realisation is not measured. |
-| public_finance_performance | associational_research | deleidi2020neither-f2 | deleidi2020neither: Energy Policy 140, 111195 (2020) | Feed-in tariffs are positively associated with private investment but less so than public investment, and turn insignificant in the first-differenced GMM model. The diesel-tax carbon proxy is positive in three models and insignificant in three. |
+| public_finance_performance | associational_research | deleidi2020neither-f2 | deleidi2020neither: Energy Policy 140, 111195 (2020) | [cross-country finding] Feed-in tariffs are positively associated with private investment but less so than public investment, and turn insignificant in the first-differenced GMM model. The diesel-tax carbon proxy is positive in three models and insignificant in three. |
 | public_finance_performance | associational_research | heiland2021export-f4 | heiland2021export: International Economics and Economic Policy 18(1): 25-72 (2021) | [comparable instrument abroad: Germany] Over about 60 years the German scheme's premia and recoveries have exceeded its claims, so it has not been a net fiscal cost on the authors' account. |
 | public_finance_performance | associational_research | kurban2022does-f3 | kurban2022does: SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04) (2022) | [comparable instrument abroad: United States] Industries receiving the bulk of ExIm support were not significantly more financially constrained on five of six indicators (external finance dependence, Tobin's Q, leverage, ROA, interest burden); only lower asset tangibility predicted support. The author suggests market power, industrial policy or political capture may drive allocation. |
 
