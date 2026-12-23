@@ -14,7 +14,10 @@ IPS_EVIDENCE_FIELDS <- c(
   "objective_statement", "targeted_constraints", "legal_form", "duration_years", "reversal_risk",
   "materiality_gap_coverage", "materiality_price_wedge", "materiality_fiscal_intensity", "materiality_stringency_band",
   "market_share_covered", "coverage_band", "additionality", "owner", "implementation_capacity", "bundle_design",
-  "conditionality", "monitoring", "durability", "exit_logic"
+  "conditionality", "monitoring", "durability", "exit_logic",
+  # since 0.10.0, all optional: enforcement of conditions; whether trusted partners qualify (partner_inclusive /
+  # partner_exclusive) or whom a trade measure targets; stockpile prerequisites (yes / no)
+  "enforcement", "partner_treatment", "release_rules", "demand_data", "sustained_funding"
 )
 
 # An evidence item, or NULL when unknown. Accepts a bare value as shorthand (confidence "low").
