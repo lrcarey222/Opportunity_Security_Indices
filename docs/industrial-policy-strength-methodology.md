@@ -1,8 +1,34 @@
-# Industrial Policy Strength: methodology (version 0.9.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.10.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
 calibrated. A United States pilot (section 12) comes before any international use.*
+
+## What changed in 0.10.0
+
+Version 0.10.0 revises the method against the NEIS Industrial Policy Evidence Base (commit `14e8f039`). The audit, the
+evidence behind each decision, the uncertainties and the 19-set comparison with 0.9.0 are in
+`docs/industrial_policy_strength_0_10_0_review.md`. In brief:
+
+1. **Maturity, competitive position and geography inform the diagnosis, not the instrument choice** (section 6b). They
+   change which constraints bind in a cell. The instrument x maturity and x position tables are still reported, but
+   they no longer score, cap or scale a policy's contribution.
+2. **Fit and effectiveness are kept apart** (section 10). Fit stays the theoretical match of mechanism to barrier. An
+   evidence layer reports what the Evidence Base found for the same instrument x constraint pair, and how far that
+   evidence applies. It is never multiplied into strength, and a gap in the evidence never lowers a score.
+3. **Coherence, not comprehensiveness** (section 8b). Within one constraint only the best instrument counts, so stacking
+   instruments earns nothing. Interactions between the policies in a cell are reported: documented conflicts,
+   substitutes and overlaps. Positive complementarity is never assumed.
+4. **Conditional gateway requirements replace the sequencing rules** (section 8c). They state the commercial,
+   technological, infrastructure and institutional conditions an instrument needs to succeed.
+5. **Delivery and discipline cover six dimensions**: administrative capacity, political durability, performance
+   conditionality, additionality, evaluation and exit, and enforcement (section 3).
+6. **International interoperability** (section 8d) records where a country's policy may reinforce or undermine the
+   capabilities of trusted partners. It does not assume that coordination improves outcomes.
+
+Unchanged: strategic need, Yards & Fences, need profiles, demand base, the constraint and instrument taxonomies, the
+instrument x constraint matrix, materiality, the policy and competitiveness gaps, and support intensity. Records need
+no new fields.
 
 ## 1. Purpose
 
@@ -37,23 +63,31 @@ never enters Need, and need never enters Strength. The two meet only in the Poli
 
 ## 3. The 100-point policy score
 
-Each policy record is scored in each cell it reaches. Thirteen sub-scores in three pillars:
+Each policy record is scored in each cell it reaches. Since 0.10.0, twelve scored sub-scores in three pillars, plus
+the maturity fit, which is reported but not scored. The score is points over the observed maximum, shown on 0-100:
 
 | Pillar | Sub-score | Max | Reads |
 |---|---|---|---|
-| **Fit (60)** | Intervention rationale / objective fit | 10 | Whether the record states an objective; whether it matches the cell's objectives |
-| | **Binding-constraint fit** | **20** | The cell's need vector, the constraints the policy targets, the instrument x constraint matrix |
-| | Maturity and competitive-position fit | 15 | The cell's technology maturity and, for cost-gap instruments, its competitive position against the global frontier (section 4) |
+| **Fit (45)** | Intervention rationale / objective fit | 10 | Whether the record states an objective; whether it matches the cell's objectives |
+| | **Binding-constraint fit** | **20** | The cell's *diagnosed* need vector (section 6b), the constraints the policy targets, the instrument x constraint matrix |
 | | Supply-chain-stage fit | 15 | Whether the policy reaches the stage (directly or indirectly), the instrument x stage matrix |
-| **Force (20)** | Materiality | 8 | Size or stringency relative to the gap, the price or the market (not spending alone) |
+| | *Maturity and competitive-position fit* | *(15, reported)* | *The 0.9.0 instrument x maturity / position judgement, shown with a mismatch flag; since 0.10.0 maturity and position act through the diagnosis instead* |
+| **Force (16)** | Materiality | 8 | Size or stringency relative to the gap, the price or the market (not spending alone) |
 | | Reach / coverage | 4 | Share of the target market covered, or a coverage band |
-| | Additionality / risk transfer | 4 | Catalytic, partial or windfall |
-| | Certainty / investment horizon | 4 | Legal form x duration, less a reversal-risk penalty |
-| **Delivery & discipline (20)** | Implementation capacity / accountable owner | 4 | Half: an owner is identified; half: its capacity |
-| | Policy-bundle coherence / sequencing | 4 | Designed as a bundle, complementary, standalone or conflicting |
-| | Conditionality / reciprocal discipline | 4 | Performance-linked, eligibility only, none; not applicable to tariffs, standards and similar tools |
-| | Monitoring / adaptation | 4 | Metrics, review and adjustment |
-| | Durability + taper / exit logic | 4 | Half: durability; half: a scheduled taper, sunset or review |
+| | Legal certainty / investment horizon | 4 | Legal form x duration (reversal risk moved to political durability) |
+| **Delivery & discipline (24)** | Administrative capacity / accountable owner | 4 | Half: an owner is identified; half: its capacity |
+| | Political durability | 4 | Half: stability record (stable / cliff risk / fragile); half: reversal risk (low 1.0, medium 0.85, high 0.65 = 1 minus the 0.9.0 penalty) |
+| | Performance conditionality | 4 | Paid against measured performance, eligibility only, none; not applicable to tariffs, standards and similar tools |
+| | Additionality / screening | 4 | Catalytic, partial or windfall (moved from Force; position defaults as before) |
+| | Evaluation, review and exit | 4 | Half: metrics, review and adjustment; half: a scheduled taper, sunset or review |
+| | Enforcement | 4 | Conditions enforced (compliance verified, clawbacks or penalties applied), provisions only, none; not applicable where conditionality is |
+
+The six Delivery & discipline dimensions follow the Evidence Base: payment for measured performance has causal support
+while sourcing and need conditions do not, and conditions bind only when enforced and durable (claim C11);
+administrative capacity constrains feasible design and political durability is a separate constraint (C12); review and
+exit are argued, not tested (Instrument Effectiveness Review section 3), so they keep the sibling weight and are not
+weighted up. The 0.9.0 bundle sub-score (observed on 7 of 709 records) is replaced by the cell-level coherence
+assessment (section 8b). Enforcement is a new evidence field, unknown until recorded, so it moves no current score.
 
 **Binding-constraint fit** is the most important sub-score. For the cell's need vector *w* and an instrument
 with fit *f(c)* (0-3) to constraint *c*:
@@ -74,9 +108,9 @@ A large but badly targeted intervention must not score highly because it is larg
 
 | Condition | Cap |
 |---|---|
-| Clearly wrong maturity or position (maturity fit 0) | 50 |
+| Clearly wrong maturity or position (maturity fit 0): **0.9.0 only**; since 0.10.0 reported as a mismatch flag | 50 |
 | Clearly wrong supply-chain stage (stage fit 0, or the policy does not reach the stage) | 50 |
-| Both | 30 |
+| Both (0.9.0 only) | 30 |
 | Announcement or strategy without an operational instrument | 40 |
 | No identifiable objective, or no fit to any constraint the cell needs | 60 |
 
@@ -209,6 +243,36 @@ cost-gap constraint only when the industry is lagging or absent (a leader or con
 by 0.6 and keeps the gateway; blank leaves the global profile unchanged. The calls are per country and technology
 with stage overrides (EV Assembly is partial in Japan and the US, where home EV demand is weak).
 
+## 6b. Diagnosis: maturity, position and geography decide which constraints bind (since 0.10.0)
+
+Need profiles are global for a technology x stage. A cell's own conditions decide which of those constraints actually
+bind there. Since 0.10.0 three conditions act on the need vector, never on the instrument:
+
+- **Technology maturity.** Before a technology is commercial there is no production cost curve and nothing to protect,
+  so learning-curve cost, import price competition and plant capital cost bind less. These early-stage rules key on the
+  technology's **frontier maturity**, the most advanced maturity any assessed economy has reached in the cell, because
+  context maturity is the maturity of the capability *in the country*: a country starting a globally mature industry is
+  "research" or "FOAK" at home but faces the full import-competition and learning gap. A mature technology's performance
+  is proven, so technology performance risk and research underinvestment bind less (domestic maturity). A transition
+  technology is at the end of its learning curve. On the current 19 sets no early-stage rule fires, since every cell has
+  an assessed economy at scale-up or beyond; they matter for genuinely new technologies.
+- **Competitive position** (producing stages). A leader has no learning-curve or import-price gap with the frontier. A
+  declining industry is not catching up a learning curve.
+- **Industrial geography** (field `geography` in contexts; optional). Three candidate rules (no domestic supplier base,
+  remoteness from grid or port, resource endowment) are written but **inactive**: no geography calls exist yet.
+
+A rule makes a constraint *less binding*: its weight is multiplied by 0.25, the factor already used for an established
+demand base since 0.7.0. It also stops being a gateway. Weights are renormalised pro rata, and rules on the same
+constraint do not compound. The demand-base rule (section 6) is unchanged and is part of the diagnosis. The 15 active
+rules are in `config/industrial_policy/diagnostic_conditions.csv`, each with its basis (theory or expert judgement) and
+source. Every cell reports the rules that fired and the weights before and after.
+
+This replaces three uses of maturity in 0.9.0: the maturity sub-score, the maturity term in context fit, and the
+wrong-maturity cap. A production credit in a research-stage cell now scores low because the constraint it addresses
+does not bind there, not because a table says production credits are wrong at research stage. The Evidence Base rates
+the instrument x maturity table "mostly untested" and suggests labelling it "untested design guidance" (Instrument
+Effectiveness Review section 6; claim C06). The table is still shown beside each policy as the theoretical judgement.
+
 ## 7. Missing data is not zero
 
 Every sub-score carries `score`, `max`, `observed_max`, `confidence`, `evidence`, `reasoning`, `missing_fields`
@@ -262,6 +326,70 @@ spillovers from policies aimed elsewhere (a tariff raising deployment costs), an
 cell); a plain weighted sum of policy scores (rewards volume); a Shapley-style attribution (more defensible
 attribution, much harder to explain). The noisy-OR with mechanism groups is the simplest rule that passes tests
 G and H.
+
+**Since 0.10.0** two things change in aggregation. First, context fit is the stage fit alone, since maturity acts
+through the diagnosis. Second, within one constraint the coverage is the **best contribution, whatever its
+mechanism** (`revision.combine_within_constraint: max`). Two different instruments on the same constraint no longer
+add. Complementarity is credited only where instruments cover *different* constraints, through the need-weighted
+sum. Step 3 above is therefore 0.9.0 behaviour. The Evidence Base has no empirically established positive
+complementarity between two policies, and stacking on the same margin lowered returns in the one structural test
+(INT-003; claim C07; P-interaction_effects: "do not assume positive complementarity by default").
+
+## 8b. Coherence (since 0.10.0)
+
+Coherence is assessed at the cell, from the policies actually in it, and reported beside strength. No rule changes
+strength: no interaction effect has been measured (P-interaction_effects is a data gap). The rules are in
+`interaction_rules.csv`:
+
+| Rule | Type | Basis |
+|---|---|---|
+| Protection on an upstream stage of the same technology while this stage is supported | negative interaction | empirically established (INT-001, INT-005; IER query 5) |
+| Content rule in auction-procured deployment | negative interaction | empirically established (INT-006) |
+| Output subsidy with a tariff on the same product | negative interaction | hypothesis (INT-010) |
+| Export controls with support for the same suppliers | negative interaction | hypothesis (INT-034) |
+| Output support with upfront support | substitution | empirically established (INT-007) |
+| Several subsidies each covering at least 15% of one constraint | overlapping support | mechanism with evidence (INT-003, INT-039) |
+| Credits on top of a binding mandate | overlapping support | associational (INT-027) |
+| Feed-in tariff under a carbon cap | overlapping support | hypothesis (INT-028) |
+
+Each cell gets a class: documented conflict, possible conflict (hypothesis), overlapping or substitute support, no
+documented interaction, one record, or no records. Same-mechanism duplication is still flagged as in 0.9.0.
+
+## 8c. Gateway requirements (since 0.10.0)
+
+The five fixed before/after sequencing rules are replaced by conditions an instrument needs to work, checked for every
+record (`gateway_requirements.csv`). Each is met, unmet or unknown, carries the Evidence Base basis behind it, and is
+reported, not scored:
+
+| Requirement | Applies to | Met when | Basis |
+|---|---|---|---|
+| Protection needs demand | tariffs, trade remedies, content rules | demand base established or partial, or demand creation covered >= 25%, or not needed | necessary, not sufficient (SEQ-002) |
+| Protection needs learning potential | same | maturity pilot, FOAK or scale-up | one structural study per sector (SEQ-003); the literal order "learning before protection" is contradicted |
+| Restriction needs capacity | same + export / investment controls | an industry exists (not absent) or capital or production support is in the cell | structural (SEQ-008; C08) |
+| Deployment support needs network access | price floors, credits, mandates, procurement at Deployment | network coordination covered >= 25%, or not needed | implementation experience only (SEQ-017, SEQ-022); no corpus test |
+| Public credit needs verifiable revenue | concessional loans, guarantees, equity | demand creation or forward-market risk covered >= 25%, or demand base established, or not needed | descriptive audit (INT-012); reverses the old "credit before demand" |
+| Volume support needs a proven technology | production and investment support, procurement, mandates | maturity FOAK or later, or performance risk covered >= 25% | historical, contested (SEQ-005) |
+| Stockpile prerequisites | strategic stockpiles | release rules, demand data and sustained funding recorded | audit (INST-009) |
+
+The 25% threshold is the 0.9.0 sequencing threshold. The need-profile gateway cap (section 8, step 5) is unchanged.
+
+## 8d. International interoperability (since 0.10.0)
+
+For the 17 assessed economies in the AIB trusted network (all G20 sets except China and Russia), each cell reports
+where its policies may reinforce or undermine capabilities that trusted partners hold. A partner is "strong" in a
+cell if its competitive position there is leader or contender (`interop_rules.csv`):
+
+- a content rule that does not admit partners, where a partner is strong in the cell or upstream: *may undermine*
+  (IOP-018, causal; IOP-004, structural);
+- heavy support (intensity >= 40) for a lagging or absent industry where a partner is strong: *may undermine*, a
+  subsidy race risk (IOP-005, structural; IOP-019, descriptive);
+- deployment support without a content rule, where partners are strong upstream: *reinforces* partner suppliers
+  (IOP-003, IOP-002, structural);
+- export and investment controls: *alignment-dependent* (IOP-016, one causal study);
+- tariffs and trade remedies: *depends on target* until the record says whom they fall on.
+
+Nothing here assumes that coordination improves outcomes: the Evidence Base finds that untested (claims C13, C14,
+both low). The partner set is limited to the assessed economies, so strong partners outside the G20 are not seen.
 
 ## 9. Policy Gap
 
@@ -321,7 +449,25 @@ support there is. Support intensity shows that, beside strength and never mixed 
 Intensity is about breadth and legal weight, not money. It inherits the record base, so a country whose support is
 mostly unrecorded (land, credit and local-government equity in China) still reads low.
 
-## 10. Confidence
+## 10. Evidence layer: fit is not effectiveness (since 0.10.0)
+
+Fit is a theoretical claim: this mechanism addresses that barrier. The Evidence Base supports matching instruments to
+barriers in general (claim C05, moderate, the highest confidence of its 14 claims), but says little about which
+instrument works better for which barrier. Each record in a cell therefore reports, beside its fit:
+
+- the Evidence Base category for its instrument x the constraint where it contributes most (evidence gap, theoretical
+  only, adverse, null, mixed, conditional, supported), computed by the Evidence Base's own rule twice: over all
+  findings, and over single-instrument policy cases only (findings that can be attributed to the instrument);
+- the number of studies and causal or structural findings;
+- whether any finding was observed at the cell's maturity.
+
+The cell reports the share of its coverage resting on instruments whose evidence is favourable only, contested or
+negative, theory only, or absent. None of this enters strength. A gap means a gap in a purposive, AI-provisional
+corpus, not evidence of failure. No Evidence Base parameter is used (none of the 31 is approved for modelling). The
+snapshot is pinned to an Evidence Base commit (`data/reference/industrial_policy/evidence/evidence_meta.yml`) and rebuilt
+with `scripts/utils/ips_evidence_snapshot.R`.
+
+## 10a. Confidence
 
 Confidence travels with every number: per evidence item, per matrix judgement, per need weight, per sub-score
 (the lowest of its inputs), per policy (points-weighted) and per cell (the lower of the policies' and the need
@@ -367,7 +513,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.9.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.10.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.
