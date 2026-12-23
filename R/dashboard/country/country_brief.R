@@ -277,6 +277,13 @@ country_brief_high_fence <- function(units, groups) {
 
 # ---- Facts --------------------------------------------------------------------------------------------
 
+# The source keys of a step's world-supply shares: the trade data unless config share_sources names the
+# engine's measure for "<tech>|<stage>" (Green Hydrogen Assembly reads IEA ETP 2026; 2026-12-16 review).
+country_brief_share_src <- function(share_sources, tech, stage) {
+  s <- share_sources[[paste(tech, stage, sep = "|")]]
+  if (is.null(s) || !length(s)) "comtrade_matrix" else as.character(unlist(s))
+}
+
 # The facts of one step (cells.<key>).
 country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 0.67, prize = 0.6, cp = 0.75, deployment = 0.6)) {
   bar <- function(k) country_brief_round(100 * (th[[k]] %||% NA_real_))
@@ -316,7 +323,8 @@ country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 
     f$siv <- country_brief_score(row$prize, c(S, "iea_weo", "cim", "yf_attributes"), sprintf("Strategic Industrial Value of %s (0-100; high at %s or above)", cell, bar("prize")))
     f$market <- country_brief_score(row$io, c(S, "iea_weo", "cim"), sprintf("market prize of %s (0-100)", cell))
     if (row$stage != "Recovery") f$cp <- country_brief_score(row$cp, c(S, "comtrade_matrix"), sprintf("Competitive Position of %s among contenders (0-100; top quarter at %s)", cell, bar("cp")))
-    f$share <- country_brief_pct(row$share, c(S, "comtrade_matrix"), sprintf("the economy's share of world supply of %s", cell))
+    wsrc <- country_brief_share_src(cfg$share_sources, row$tech, row$stage)
+    f$share <- country_brief_pct(row$share, c(S, wsrc), sprintf("the economy's share of world supply of %s", cell))
     f$pathway <- country_brief_word(row$pw, list(yes = "credible", no = "not credible", unknown = "unknown"), S, sprintf("pathway to scale of %s", cell))
     basis <- country_brief_split(d[["pathway_basis"]])
     anch <- basis[basis %in% names(w$anchor)]
@@ -326,10 +334,10 @@ country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 
     f$import_dependence <- country_brief_score(d[["import_dependence"]], c(S, "comtrade_matrix"), sprintf("import dependence of %s (0-100, percentile among importers of the step: net imports against GDP)", cell))
     f$concentration <- country_brief_score(d[["import_hhi"]], c(S, "comtrade_matrix"), sprintf("supplier concentration of the economy's imports of %s (0-100 percentile)", cell))
     f$china_share <- country_brief_pct(d[["china_share"]], "comtrade_matrix", sprintf("China's share of the economy's imports of %s", cell))
-    f$trusted_share <- country_brief_pct(d[["trusted_share"]], "comtrade_matrix", sprintf("share of world supply of %s held by suppliers the economy trusts", cell))
+    f$trusted_share <- country_brief_pct(d[["trusted_share"]], wsrc, sprintf("share of world supply of %s held by suppliers the economy trusts", cell))
     if (!is.null(d[["coercive_top"]])) {
       f$coercive_top <- country_brief_fv(d[["coercive_top"]], name_of(d[["coercive_top"]]), "comtrade_matrix", sprintf("largest potentially coercive supplier of %s", cell))
-      f$coercive_top_share <- country_brief_pct(d[["coercive_top_share"]], "comtrade_matrix", sprintf("world supply share of the largest potentially coercive supplier of %s", cell))
+      f$coercive_top_share <- country_brief_pct(d[["coercive_top_share"]], wsrc, sprintf("world supply share of the largest potentially coercive supplier of %s", cell))
     }
     f$coercive_import_share <- country_brief_pct(d[["coercive_import_share"]], "comtrade_matrix", sprintf("share of the economy's imports of %s from potentially coercive suppliers", cell))
     if (!is.null(d[["top_supplier"]])) {
@@ -459,7 +467,7 @@ country_brief_lists <- function(tb, cfg) {
 # The facts of the country's place in the Allied Industrial Base (structural roles from the strategic layer;
 # workstreams and investment from the Decoupling and Managed Interdependence runs; the division of labor
 # and partner recommendations from the posture core).
-country_brief_aib_facts <- function(aib, managed, core, core_cells, iso3, name_of, tb, words = list()) {
+country_brief_aib_facts <- function(aib, managed, core, core_cells, iso3, name_of, tb, words = list(), share_sources = list()) {
   A <- "neis_aib"
   st <- aib$strategic
   me <- Filter(function(x) identical(x$iso3, iso3), st$countries)
@@ -539,9 +547,9 @@ country_brief_aib_facts <- function(aib, managed, core, core_cells, iso3, name_o
   if (nrow(dv)) {
     out$division <- stats::setNames(lapply(seq_len(nrow(dv)), function(i) Filter(Negate(is.null), list(
       name = country_brief_fv(dv$node[i], dv$name[i], A, "a step where the economy holds the largest allied supply"),
-      share = country_brief_pct(dv$share[i], c(A, "comtrade_matrix"), sprintf("the economy's share of world supply of %s (%s), the largest of any ally", dv$name[i],
+      share = country_brief_pct(dv$share[i], c(A, country_brief_share_src(share_sources, dv$tech[i], dv$stage[i])), sprintf("the economy's share of world supply of %s (%s), the largest of any ally", dv$name[i],
                                                                          if (identical(dv$source[i], "aib_position_share")) "world exports or production, the Allied Industrial Base measure" else "world supply")),
-      allied_part = if (!is.na(dv$allied_share[i]) && dv$allied_share[i] > 0 && dv$allied_share[i] <= 1) country_brief_pct(dv$share[i] / dv$allied_share[i], c(A, "comtrade_matrix"),
+      allied_part = if (!is.na(dv$allied_share[i]) && dv$allied_share[i] > 0 && dv$allied_share[i] <= 1) country_brief_pct(dv$share[i] / dv$allied_share[i], c(A, country_brief_share_src(share_sources, dv$tech[i], dv$stage[i])),
                                                                          sprintf("the economy's part of the supply of %s held by allied economies", dv$name[i])) else NULL,
       backups = country_brief_list(name_of(c(dv$backup_1[i], dv$backup_2[i])), A, sprintf("the next allied holders of %s", dv$name[i])),
       single_point = if (identical(dv$gap[i], "single_point_of_failure")) country_brief_fv(TRUE, "a single point of failure", A, sprintf("allied supply of %s rests on one holder", dv$name[i])) else NULL))),
@@ -699,7 +707,7 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
   lists$policy_gaps <- country_brief_list(gp$name, c(S, "gta_nipo", "iea_pams"), "the most consequential gaps between the choice and recorded policy (low-confidence choices left out)")
   lists$low_cases <- country_brief_list(lc$name, S, "producing steps left open (Watch) with a high value or a recorded policy priority, most valuable first")
   lists$deploy_rank <- country_brief_list(dr$name, S, "deployment steps by deployment priority (High first), then by deployment need")
-  aibf <- country_brief_aib_facts(aib, managed, core, core_cells, iso3, name_of, tb, cfg$words)
+  aibf <- country_brief_aib_facts(aib, managed, core, core_cells, iso3, name_of, tb, cfg$words, cfg$share_sources %||% list())
   aibf$network <- country_brief_network_facts(core, aib, iso3, treat_as_allied)
   mx <- country_brief_aib_matrix(aib, managed, tb, iso3, name_of, cfg, country_brief_division(core, iso3, tb))
   aibf$matrix <- country_brief_matrix_facts(mx, cfg)
@@ -722,7 +730,21 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
     sf <- country_brief_spend_facts(pol_in$spend, pol_in$te_proj, tb, cfg)
     if (!is.null(sf)) out$spend <- sf
   }
+  dc <- country_brief_data_caveats(cfg[["data_caveats"]][[iso3]])
+  if (!is.null(dc)) out$caveats <- dc
   out
+}
+
+# The dated data caveats of one economy (config data_caveats.<ISO3>.<id>: as_of, text, src), cited as
+# caveats.<id>; NULL when it has none.
+country_brief_data_caveats <- function(dc) {
+  if (!length(dc)) return(NULL)
+  out <- stats::setNames(lapply(names(dc), function(k) {
+    z <- dc[[k]]
+    country_brief_fv(z[["as_of"]] %||% k, z[["text"]], unlist(z[["src"]]) %||% "neis_strategy", sprintf("dated data caveat (checked %s)", z[["as_of"]] %||% "n/a"))
+  }), names(dc))
+  out <- Filter(Negate(is.null), out)
+  if (length(out)) out else NULL
 }
 
 # The configured instruments of a set of posture variants (config/posture_policy_design.csv: ";"-joined

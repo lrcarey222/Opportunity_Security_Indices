@@ -48,7 +48,8 @@ pilot:
 # Industries collected at full detail for the pilot and its comparators. NAICS 2017/2022 codes (the
 # 2017-2022 revision did not change 3361-3363 or the comparators below). `role` drives the diagnostics:
 # focal = the automotive industry; ev_adjacent = industries carrying EV-specific content that the
-# statistics cannot separate from other uses; comparator = cross-sector relatedness comparisons.
+# statistics cannot separate from other uses; comparator = cross-sector relatedness comparisons;
+# battery_chain = battery supply-chain industries (see the block at the end of the list).
 industries:
   - {naics: "3361",   label: "Motor vehicle manufacturing", role: focal, group: vehicles}
   - {naics: "336111", label: "Automobile manufacturing", role: focal, group: vehicles}
@@ -96,6 +97,54 @@ industries:
   - {naics: "3262",   label: "Rubber product manufacturing", role: comparator, group: materials}
   - {naics: "325",    label: "Chemical manufacturing", role: comparator, group: materials}
   - {naics: "31-33",  label: "Manufacturing", role: benchmark, group: total}
+  # Battery supply chain (added 2026-12-22). role battery_chain = the industries of the eight battery supply-chain
+  # stages (BSC-S1..S8, data/capability_space/mappings/extension_battery_supply_chain.yml) not already listed above;
+  # 335911 (ev_adjacent) and 333249 (comparator) keep their roles. group = the code's main stage; stages = every
+  # stage whose extension activities cite the code. Each code is BROADER than its battery activity (lithium
+  # mineral mining sits in 212393 with barite, fluorspar and sulphur; 325180 holds every other basic inorganic
+  # chemical), so a battery_chain row describes the whole industry, never the battery part of it. Listing a code
+  # here also: (1) keeps it in census_cbp and census_ecn observations although it is outside 31-33
+  # (fetch_census_structure.R, cs_census_structure_keep); (2) selects it in census_trade_naics (fetch_trade.R
+  # --only=naics); (3) adds it to the FRED productivity probes (fetch_productivity.R). Codes match exactly, so
+  # NAICS-revision predecessors and successors are listed where the observation stores need them.
+  # BSC-S1 mining_extraction
+  - {naics: "21223",  label: "Copper, nickel, lead and zinc mining (5-digit; continuous across NAICS 1997-2022)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212230", label: "Copper, nickel, lead and zinc mining (NAICS 2017/2022; = 212231+212234)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212234", label: "Copper ore and nickel ore mining (NAICS 1997-2012; CBP 1998-2016)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "21229",  label: "Other metal ore mining (5-digit; continuous across NAICS 1997-2022)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212299", label: "All other metal ore mining (NAICS 1997-2017; residual metal ores)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212290", label: "Other metal ore mining (NAICS 2022; = 212291+212299)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "21239",  label: "Other nonmetallic mineral mining and quarrying (5-digit; continuous across NAICS 1997-2022)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212393", label: "Other chemical and fertilizer mineral mining (NAICS 1997-2017; lithium minerals with barite, fluorspar, sulphur and others)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212399", label: "All other nonmetallic mineral mining (NAICS 1997-2017; natural graphite with other minerals)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "212390", label: "Other nonmetallic mineral mining and quarrying (NAICS 2022; = 212391+212392+212393+212399)", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "213114", label: "Support activities for metal mining", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  - {naics: "213115", label: "Support activities for nonmetallic minerals (except fuels) mining", role: battery_chain, group: mining_extraction, stages: [BSC-S1]}
+  # BSC-S2 refining_conversion
+  - {naics: "325180", label: "Other basic inorganic chemical manufacturing (NAICS 2012+; lithium, nickel, cobalt and manganese compounds among many)", role: battery_chain, group: refining_conversion, stages: [BSC-S2, BSC-S3, BSC-S7]}
+  - {naics: "331410", label: "Nonferrous metal (except aluminum) smelting and refining (NAICS 2012+)", role: battery_chain, group: refining_conversion, stages: [BSC-S2]}
+  - {naics: "327992", label: "Ground or treated mineral and earth manufacturing", role: battery_chain, group: refining_conversion, stages: [BSC-S2, BSC-S3]}
+  - {naics: "335991", label: "Carbon and graphite product manufacturing (graphite electrodes dominate; synthetic graphite)", role: battery_chain, group: refining_conversion, stages: [BSC-S2, BSC-S3]}
+  # BSC-S3 components_materials
+  - {naics: "325199", label: "All other basic organic chemical manufacturing (cited for electrolyte solvents)", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "325211", label: "Plastics material and resin manufacturing (cited for PVDF and other binders)", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "325998", label: "All other miscellaneous chemical product and preparation manufacturing", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "326113", label: "Unlaminated plastics film and sheet (except packaging) manufacturing (cited for separators)", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "331420", label: "Copper rolling, drawing, extruding and alloying (NAICS 2012+; incl. foil)", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "331315", label: "Aluminum sheet, plate and foil manufacturing", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "331318", label: "Other aluminum rolling, drawing and extruding (NAICS 2012+; listed beside 331315, not cited by the extension mapping)", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "332119", label: "Metal crown, closure and other metal stamping (except automotive) (NAICS 2012+; cited for cell cans and casings)", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  - {naics: "332439", label: "Other metal container manufacturing", role: battery_chain, group: components_materials, stages: [BSC-S3]}
+  # BSC-S4 cell_manufacturing (335911 is listed above as ev_adjacent)
+  - {naics: "335912", label: "Primary battery manufacturing (NAICS 1997-2017; boundary of 335911, merged into 335910 in 2022)", role: battery_chain, group: cell_manufacturing, stages: [BSC-S4]}
+  # BSC-S7 recycling_recovery
+  - {naics: "331492", label: "Secondary smelting, refining and alloying of nonferrous metal (except copper and aluminum)", role: battery_chain, group: recycling_recovery, stages: [BSC-S7]}
+  - {naics: "562920", label: "Materials recovery facilities", role: battery_chain, group: recycling_recovery, stages: [BSC-S7]}
+  - {naics: "423930", label: "Recyclable material merchant wholesalers (scrap collection and trading)", role: battery_chain, group: recycling_recovery, stages: [BSC-S7]}
+  # BSC-S8 production_equipment (333249 is listed above as comparator)
+  - {naics: "333994", label: "Industrial process furnace and oven manufacturing (cited for electrode dryers and kilns)", role: battery_chain, group: production_equipment, stages: [BSC-S8]}
+  - {naics: "334515", label: "Instrument manufacturing for measuring and testing electricity and electrical signals (cited for formation and test equipment)", role: battery_chain, group: production_equipment, stages: [BSC-S8]}
+  - {naics: "335999", label: "All other miscellaneous electrical equipment and component manufacturing", role: battery_chain, group: production_equipment, stages: [BSC-S8]}
 
 # Comparator sectors named in the brief, as NAICS groups for the relatedness diagnostics (Output E).
 comparator_sectors:

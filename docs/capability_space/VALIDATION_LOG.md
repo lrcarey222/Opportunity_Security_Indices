@@ -17,6 +17,23 @@ Spot checks of module observations against independently published figures, made
 | 11 | `cs_derived_bea_io` | Recomputed total requirements vs BEA-published, 2017 | a few percent lower | BEA 2026 total requirements table | documented difference: the recompute uses the 2024 make/use release (the one with a matching domestic table); vintages never mixed (`qa/bea_io_requirements_recompute.csv`, `F_production_network/F2_qa_recomputed_total_vs_api_2017.csv`) |
 | 12 | `bea_nipa_industry_employment` | NAICS 3361–3363 FTE vs SIC 1987 series, overlap years 1998–2000 | ratio 1.27–1.29 | Edition overlap (`A_industrial_transformation/A5_edition_overlaps.csv`) | documented: editions kept as separate segments, not spliced |
 | 13 | Diagnostics | Output decomposition residual (output − LP − hours) | < 1e-5 | identity | pass |
+| 14 | `oecd_stan` | USA value added, ISIC C29, 2017 and 2022 (current USD) | $147.7bn; $154.3bn | Module `bea_gdp_by_industry` 3361MV: $159.1bn; $166.6bn | documented difference: STAN is about 7% lower in both years, and 2017–2022 growth agrees (+4.5% vs +4.7%). The gap is in compensation (−$6.5bn in 2017) and gross operating surplus (−$4.5bn); net production taxes differ by only $0.4bn, so valuation is not the explanation. This fits the C29 vs NAICS 3361–3363 boundary (`concordances/isic4_naics_stan.csv`) and the OECD's earlier national-accounts vintage. Use STAN for cross-country ratios and BEA for US levels |
+| 15 | `oecd_stan` | Korea, manufacturing (C) value added and employment, 2022 | KRW 616tn; 4.50M persons | Order of magnitude against Korea's GDP (manufacturing about a quarter) | plausibility only: no independent KOSIS figure checked (KOSIS not acquired) |
+| 16 | `bea_capital_flow_1997` | Published Total vs sum of the 123 using-industry cells, every commodity row | 0 rows differ by more than $1m | identity | pass |
+| 17 | `nsf_berd` | Autos' rank bounds on domestic R&D performed, 2013/2015/2021/2024 | 4-5; 7; 6-7; 7-8 | Hand check against published parent and total rows (residual = parent minus published sub-rows) | pass after fix 2026-12-21: the first version ignored parent residuals and gave 4-9, 7-12, 6-16, 7-9 |
+| 18 | `census_aces_robotics` | Symbol pairing between value (2a) and RSE (2b) tables, 2019-2022 | 2020-2022 value Z / RSE X; 2019 value X / RSE Z | Downloaded tables (no symbol key printed) | documented: 2019 X noted as likely rounds-to-zero; status suppressed and value NA either way |
+| 19 | `usgs_mcs` | World mine production shares, 2025: cobalt COD, lithium AUS, nickel IDN, graphite CHN, manganese ZAF | 74.2%; 31.7%; 66.7%; 77.8%; 38.0% | Recomputed from the raw USGS CSV by an independent reviewer | pass |
+| 20 | `iea_critical_minerals` | Lithium refining CHN and total; battery-grade graphite US and total; cobalt mining COD and total (kt, 2025) | 235 of 319; 13.1 of 2,266; 210 of 320 | Read from the workbook by an independent reviewer | pass |
+| 21 | `census_trade_hs` | US imports of HS 850760, 2013 and 2025; sum of partner rows vs the world row for every battery-chain code and year | $1.67bn, $19.73bn; difference 0 | Recomputed from observations; identity | pass |
+| 22 | Battery extension | Observation counts of every pre-existing Census indicator after the industry filter was widened | identical | `qa/coverage.csv` at the previous commit | pass: the extension only adds rows |
+
+## 2026-12-21: Census country concordance
+
+`data/capability_space/concordances/trade_census_cty_iso3.csv` had the literal string `NA` as the ISO3 code for 29 territories that the World Bank WDI list used for matching omits. They included Taiwan (5830), Kosovo, Gaza and the West Bank, and the French overseas departments. Their Census trade rows were dropped as missing, so Taiwan never appeared as a US trade partner (found by the grid-pilot work, where Taiwan showed 0% of US imports).
+
+ISO3 codes now come from ISO2 via `countrycode`, with Kosovo as XKX and Gaza and the West Bank as PSE. Namibia's ISO2 is "NA" and is correctly kept as NAM. The trade observations were rebuilt from the 2026-12-18 cache with no new API calls. Check: Taiwan now has 7,512 HS6 rows (US general imports of 850440 static converters from Taiwan: $1.48bn in 2025), and no HS or NAICS observation has a missing partner.
+
+The auto pilot's diagnostics are unaffected: G1 and G2 use Census world totals, so these territories sat in the "Other" residual. No diagnostic reads the partner-level shares or HHI that were affected.
 
 ## Structural validation (every build)
 
@@ -34,4 +51,4 @@ The battery-cell plant rows in `data/capability_space/curated/us_battery_cell_pl
 
 ## Credential hygiene
 
-BEA echoes the API UserID in responses. The BEA fetchers scrub it before writing raw files, and about 23 early raw files were scrubbed after the fact. No key is written to any committed file; keys are read from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`) through `cs_key()`.
+BEA echoes the API UserID in responses. The BEA fetchers scrub it before writing raw files, and about 23 early raw files were scrubbed after the fact. Fifteen git-ignored API exploration responses from 2026-12-15 (`data/raw/capability_space/bea_explore/scratch/`) still held the UserID and were redacted on 2026-12-21; a scan of the raw tree then found no unredacted UserID. No key is written to any committed file; keys are read from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`) through `cs_key()`.

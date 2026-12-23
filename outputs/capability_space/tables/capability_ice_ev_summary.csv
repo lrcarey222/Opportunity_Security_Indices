@@ -2,11 +2,13 @@ capability_id,n_activities,relations,classification,name
 CAP-DES-008,2,ice_declining;shared,"mixed: declining in ICE uses, retained elsewhere",Mechanical driveline and transmission design
 CAP-PRO-005,4,ice_declining;shared,"mixed: declining in ICE uses, retained elsewhere",Precision machining process engineering
 CAP-TST-004,2,ice_declining;shared,"mixed: declining in ICE uses, retained elsewhere","Product validation, homologation and certification"
+CAP-DES-003,2,ev_new,newly required by EVs,Power electronics design
 CAP-DES-004,1,ev_new,newly required by EVs,Electric machine design
 CAP-EQP-004,2,ev_new,newly required by EVs,Battery manufacturing equipment design and building
 CAP-PRO-002,2,ev_new,newly required by EVs,High-volume precision coating and film processing
 CAP-PRO-003,1,ev_new,newly required by EVs,Electrochemical cell manufacturing process engineering
 CAP-PRO-004,1,ev_new,newly required by EVs,Metallurgical and chemical refining process engineering
+CAP-PRO-007,1,ev_new,newly required by EVs,Electric machine and magnetics manufacturing process engineering
 CAP-SCI-001,2,ev_new,newly required by EVs,Electrochemistry and electrochemical materials science
 CAP-SFT-002,1,ev_new,newly required by EVs,Battery management systems and energy-storage controls
 CAP-SYS-003,1,ev_new,newly required by EVs,High-voltage electrical system integration
@@ -16,7 +18,7 @@ CAP-EQP-001,2,shared,shared between ICE and EV,Machine tool design and building
 CAP-EQP-002,2,shared,shared between ICE and EV,"Precision tooling, dies and molds"
 CAP-EQP-003,1,shared,shared between ICE and EV,Industrial automation and robotics integration
 CAP-MFG-001,1,shared,shared between ICE and EV,High-volume sheet-metal forming and stamping operations
-CAP-MFG-004,2,not_vehicle_specific;shared,shared between ICE and EV,Manufacturing quality management
+CAP-MFG-004,1,shared,shared between ICE and EV,Manufacturing quality management
 CAP-MFG-005,1,shared,shared between ICE and EV,Painting and surface finishing operations
 CAP-OPS-001,1,shared,shared between ICE and EV,Industrial equipment maintenance and reliability engineering
 CAP-ORG-001,1,shared,shared between ICE and EV,Product development programme management
@@ -31,24 +33,22 @@ CAP-SFT-004,2,shared,shared between ICE and EV,Engineering simulation and virtua
 CAP-SYS-001,1,shared,shared between ICE and EV,Complex product integration
 CAP-TST-001,1,shared,shared between ICE and EV,Dimensional metrology and inspection
 CAP-DES-002,1,ev_new;shared,"shared, increasingly important in EVs",Vehicle architecture and platform engineering
-CAP-DES-003,3,ev_new;not_vehicle_specific,"shared, increasingly important in EVs",Power electronics design
 CAP-DES-005,1,ev_new;not_vehicle_specific,"shared, increasingly important in EVs",Battery cell and pack design
-CAP-DES-006,2,ev_increasing;not_vehicle_specific,"shared, increasingly important in EVs",Thermal systems design
+CAP-DES-006,1,ev_increasing,"shared, increasingly important in EVs",Thermal systems design
 CAP-MFG-002,2,ev_new;shared,"shared, increasingly important in EVs",High-volume assembly operations and production control
-CAP-MFG-003,2,ev_increasing;not_vehicle_specific,"shared, increasingly important in EVs",Electrical and electromechanical assembly
+CAP-MFG-003,1,ev_increasing,"shared, increasingly important in EVs",Electrical and electromechanical assembly
 CAP-OPS-002,1,ev_new;shared,"shared, increasingly important in EVs","Vehicle service, diagnostics and repair"
 CAP-OPS-003,1,ev_increasing,"shared, increasingly important in EVs","Remanufacturing, repurposing and recycling"
-CAP-PRO-006,2,ev_increasing;not_vehicle_specific,"shared, increasingly important in EVs",Semiconductor wafer and device process engineering
-CAP-PRO-007,2,ev_new;not_vehicle_specific,"shared, increasingly important in EVs",Electric machine and magnetics manufacturing process engineering
+CAP-PRO-006,1,ev_increasing,"shared, increasingly important in EVs",Semiconductor wafer and device process engineering
 CAP-PRO-008,1,ev_increasing;shared,"shared, increasingly important in EVs",Metal casting and die-casting process engineering
 CAP-PRO-009,2,ev_new;shared,"shared, increasingly important in EVs","Joining process engineering (welding, bonding, fastening)"
-CAP-SCI-002,3,ev_increasing;not_vehicle_specific,"shared, increasingly important in EVs","Materials science and engineering (metals, polymers, composites, magnetic materials)"
-CAP-SCI-003,2,ev_increasing;not_vehicle_specific,"shared, increasingly important in EVs",Power semiconductor device physics
+CAP-SCI-002,2,ev_increasing,"shared, increasingly important in EVs","Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-003,1,ev_increasing,"shared, increasingly important in EVs",Power semiconductor device physics
 CAP-SCI-004,1,ev_increasing,"shared, increasingly important in EVs",Applied research and technology absorption
 CAP-SCL-001,2,ev_new;shared,"shared, increasingly important in EVs",Industrial facility design and construction
 CAP-SCL-002,2,ev_new;shared,"shared, increasingly important in EVs",Production launch and ramp-up management
 CAP-SCL-003,1,ev_increasing,"shared, increasingly important in EVs",Plant replication and capacity scaling
-CAP-SFT-001,3,ev_increasing;not_vehicle_specific;shared,"shared, increasingly important in EVs",Embedded software and real-time controls
+CAP-SFT-001,2,ev_increasing;shared,"shared, increasingly important in EVs",Embedded software and real-time controls
 CAP-SYS-002,1,ev_increasing,"shared, increasingly important in EVs",Hardware-software and electrical/electronic architecture integration
-CAP-TST-002,5,ev_increasing;ev_new;not_vehicle_specific,"shared, increasingly important in EVs","Electrical, electrochemical and power-device testing"
+CAP-TST-002,3,ev_increasing;ev_new,"shared, increasingly important in EVs","Electrical, electrochemical and power-device testing"
 CAP-TST-003,3,ev_increasing;ev_new;shared,"shared, increasingly important in EVs",Safety assurance and abuse testing

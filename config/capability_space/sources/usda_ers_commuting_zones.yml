@@ -1,0 +1,20 @@
+# USDA ERS 2020 commuting zones: county -> labour-market crosswalk for the anchor-role diagnostics (J2, J4).
+source:
+  source_id: usda_ers_commuting_zones
+  name: "Commuting Zones and Labor Market Areas, 2020 commuting zones (USDA Economic Research Service)"
+  publisher: "USDA Economic Research Service"
+  url: "https://www.ers.usda.gov/data-products/commuting-zones-and-labor-market-areas"
+  access: open_bulk
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "USDA Economic Research Service (2026). Commuting Zones and Labor Market Areas: 2020 commuting zones (file collection updated 2026-01-09)."
+  acquisition_script: scripts/capability_space/fetch_commuting_zones.R
+  coverage: "3,222 US counties and county equivalents (incl. Puerto Rico; Connecticut planning regions) in 2020 commuting zones; plus 17 legacy county codes found in CBP 1998-2023."
+  workstream: "WS1 industrial structure (anchor role at labour-market level)"
+  status: acquired
+  notes: >-
+    Concordance only (no observations): data/capability_space/concordances/county_cz2020.csv. 2020 commuting zones are
+    applied to every year 1998-2023, so the labour-market boundaries are held fixed at their 2020 definition. Legacy
+    county codes map through documented Census changes; three Alaska splits straddle CZs and are marked partial. US
+    territories other than Puerto Rico are outside the ERS commuting-zone system and are not mapped.
+indicators: []

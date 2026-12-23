@@ -400,28 +400,81 @@ test_that("mineral, mineral-stage, fuel and commodity items link to the cells of
   expect_error(sector_item_links(ml, pt[c("sub_sector", "tech")], cm, cells, ms), "needs the processed prices' supply_chain")
 })
 
-test_that("IEA ETP shares ship on Components and Assembly with the note same_figure_pair", {
-  mss <- tibble::tibble(measure = "iea_manufacturing_capacity", iso3 = c("CHN", "USA", "CHN"), tech = c("Batteries", "Batteries", "Solar"),
-                        supply_chain = c("Components", "Components", "Assembly"), year = 2024L, world_share = c(0.8, 0.05, 0.8))
-  fd <- raw_tbl(iso3c = c("CHN", "CHN", "USA", "USA", "DEU", "FRA", "DEU", "FRA"), tech = "Batteries",
-                supply_chain = rep(c("Components", "Assembly"), 4), variable = "Market Share",
-                value = c(0.7, 0.7, 0.1, 0.1, 0.12, 0.12, 0.12, 0.12),
-                explanation = rep(c("IEA ETP pipeline", "IEA ETP pipeline; copied from Components: the source has no separate figure"), 4))
-  x <- sector_facts_mfg(fd, mss, eu_members = c("DEU", "FRA"))
-  now <- x$facts[x$facts$var == "manufacturing.share_now", ]
-  expect_setequal(paste(now$item_key, now$geo), c(paste("cell:batteries-components", c("E:iea_etp:china", "E:iea_etp:us")),
-                                                  paste("cell:batteries-assembly", c("E:iea_etp:china", "E:iea_etp:us")),
-                                                  "cell:solar-assembly E:iea_etp:china", "cell:solar-components E:iea_etp:china"))
-  expect_identical(now$value[now$item_key == "cell:batteries-assembly" & now$geo == "E:iea_etp:china"], 0.8)
-  p35 <- x$facts[x$facts$var == "manufacturing.share_2035", ]
-  expect_identical(sort(unique(p35$item_key)), c("cell:batteries-assembly", "cell:batteries-components"))
-  expect_identical(nrow(p35), 6L)
+test_that("IEA ETP electrolyser shares ship on Components and Assembly with the note same_figure_pair; other techs are left to CIM", {
+  mss <- tibble::tibble(measure = "iea_manufacturing_capacity",
+                        iso3 = c("CHN", "EUU", "USA", "ROW", "CHN", "USA"),
+                        tech = c(rep("Green Hydrogen", 4), "Batteries", "Solar"),
+                        supply_chain = "Assembly", year = 2024L, world_share = c(0.6, 0.16, 0.1, 0.14, 0.8, 0.05))
+  x <- sector_facts_mfg(mss, eu_members = c("DEU", "FRA"))
+  f <- x$facts
+  expect_identical(unique(f$var), "manufacturing.share_etp")
+  expect_setequal(paste(f$item_key, f$geo), c(paste("cell:green-hydrogen-assembly", c("E:iea_etp:china", "E:iea_etp:eu", "E:iea_etp:us")),
+                                              paste("cell:green-hydrogen-components", c("E:iea_etp:china", "E:iea_etp:eu", "E:iea_etp:us"))))
+  expect_identical(f$value[f$item_key == "cell:green-hydrogen-components" & f$geo == "E:iea_etp:china"], 0.6)
   expect_true(all(x$notes$note == "same_figure_pair"))
-  expect_identical(nrow(x$notes), nrow(x$facts))
-  expect_identical(x$excluded$n[grepl("EU member copies", x$excluded$reason)], 2L)
-  # A pair whose two stages differ stops.
-  fd$value[2] <- 0.71
-  expect_error(sector_facts_mfg(fd, mss, eu_members = c("DEU", "FRA")), "Components and Assembly differ")
+  expect_identical(nrow(x$notes), nrow(f))
+  expect_identical(x$world$value, c(1, 1))
+  # the residual and the GCIM-based rows of other technologies are counted, not shipped
+  expect_identical(x$excluded$n[grepl("residual", x$excluded$reason)], 1L)
+  expect_identical(x$excluded$n[grepl("other technologies", x$excluded$reason)], 2L)
+  # an EU member carrying the EU value collapses onto the EU entity
+  m2 <- dplyr::bind_rows(mss, tibble::tibble(measure = "iea_manufacturing_capacity", iso3 = "DEU", tech = "Green Hydrogen",
+                                             supply_chain = "Assembly", year = 2024L, world_share = 0.16))
+  expect_identical(nrow(sector_facts_mfg(m2, eu_members = c("DEU", "FRA"))$facts), nrow(f))
+  # an economy the entity map does not know stops; a pair whose two stages differ stops
+  bad <- mss
+  bad$iso3[2] <- "KOR"
+  expect_error(sector_facts_mfg(bad, eu_members = c("DEU", "FRA")), "unknown entities KOR")
+  two <- dplyr::bind_rows(mss[1, ], transform(mss[1, ], supply_chain = "Components", world_share = 0.61))
+  expect_error(sector_facts_mfg(two, eu_members = c("DEU", "FRA")), "Components and Assembly differ")
+  expect_error(sector_facts_mfg(mss[mss$tech != "Green Hydrogen", ], eu_members = "DEU"), "no electrolyser")
+})
+
+test_that("CIM country shares: one product per cell, current operational 2025 and the GCIM pipeline to 2030, no pair copies", {
+  cap <- tibble::tibble(
+    item_key = c(rep("cell:batteries-assembly", 7), "cell:batteries-assembly", rep("cell:wind-assembly", 2), "cell:electric-vehicles-assembly"),
+    product = c(rep("Cells", 7), "Modules", "Nacelles", "Nacelles", "ZEVs"),
+    unit = c(rep("GWh", 8), "GW", "GW", "vehicles"),
+    geo = c("CHN", "USA", "CHN", "USA", "KOR", "CHN", "USA", "CHN", "CHN", "DEU", "CHN"),
+    year = 2025L,
+    cap_status = c("operational", "operational", "construction", "announced", "announced", "paused", "ramping", "operational",
+                   "operational", "operational", "operational"),
+    value = c(3000, 200, 500, 250, 50, 1000, 300, 999, 80, 20, 1e7),
+    status = "obs")
+  prods <- c(`batteries-assembly` = "Cells", `wind-assembly` = "Nacelles", `electric-vehicles-assembly` = "ZEVs")
+  x <- sector_facts_cim_shares(cap, prods)
+  f <- x$facts
+  now <- f[f$var == "manufacturing.share_now" & f$item_key == "cell:batteries-assembly", ]
+  expect_identical(now$geo, c("CHN", "USA"))
+  expect_equal(now$value, c(3000, 200) / 3200)
+  expect_identical(unique(now$year), 2025L)
+  # current operational only: the US plant still ramping up is left out of share_now;
+  # pipeline: operational (current and ramping) + construction + announced; paused left out; modules never mixed with cells
+  p30 <- f[f$var == "manufacturing.share_2030" & f$item_key == "cell:batteries-assembly", ]
+  expect_identical(p30$geo, c("CHN", "KOR", "USA"))
+  expect_equal(p30$value, c(3500, 50, 750) / 4300)
+  expect_identical(unique(p30$year), 2030L)
+  expect_equal(f$value[f$var == "manufacturing.share_now" & f$item_key == "cell:wind-assembly"], c(0.8, 0.2))
+  expect_identical(f$value[f$item_key == "cell:electric-vehicles-assembly" & f$var == "manufacturing.share_now"], 1)
+  # each var x cell sums to 1; the world is 1 with basis one
+  sums <- stats::aggregate(f$value, list(f$var, f$item_key), sum)$x
+  expect_true(all(abs(sums - 1) < 1e-12))
+  expect_identical(nrow(x$world), 6L)
+  expect_true(all(x$world$value == 1 & x$world$basis == "one"))
+  expect_true(all(f$status == "obs"))
+  expect_error(sector_facts_cim_shares(cap[cap$product != "Nacelles", ], prods), "no Nacelles capacity at wind-assembly")
+  expect_error(sector_facts_cim_shares(cap[cap$cap_status != "ramping", ], prods), "split_ramping")
+  # sector_cim_capacity(split_ramping = TRUE) files "operational yet to come online" as ramping
+  raw <- tibble::tibble(Country = c("China", "China"), Technology = "Wind", Product = "Nacelles",
+                        Category = c("Current operational capacity", "Operational yet to come online"), Value = c(80, 5))
+  st <- function(product, technology) rep("Assembly", length(product))
+  iso <- function(x) rep("CHN", length(x))
+  expect_identical(sort(sector_cim_capacity(raw, iso, st, split_ramping = TRUE)$cap_status), c("operational", "ramping"))
+  expect_identical(sector_cim_capacity(raw, iso, st)$value, 85)
+  # the ETP 2026 cross-check (China) flags a gap above 10 points
+  xc <- sector_cim_share_crosscheck(tibble::tibble(var = "manufacturing.share_now", item_key = c("cell:solar-components", "cell:solar-assembly", "cell:batteries-assembly"),
+                                                   geo = "CHN", value = c(0.96, 0.82, 0.6)))
+  expect_identical(xc$ok, c(TRUE, TRUE, FALSE))
 })
 
 test_that("manufacturing capex shows on Components and Assembly, critical minerals on Refining; investment@1 counts once", {
@@ -505,7 +558,7 @@ test_that("CIM capacity facts: one product per sector, operational rows verbatim
                    "operational", "operational", "operational"),
     value = c(1771.6, 27, 6, 861.4, 1490, 1532, 107, 3668, 6290, 417),
     status = "obs")
-  x <- sector_facts_cim_capacity(cap)
+  x <- sector_facts_cim_capacity(cap, SECTOR_CIM_SHARE_PRODUCTS[1:4])
   f <- x$facts
   ref <- f[f$item_key == "cell:solar-refining", , drop = FALSE]
   # announced capacity is not operational; the economies in code order; values verbatim
@@ -519,7 +572,14 @@ test_that("CIM capacity facts: one product per sector, operational rows verbatim
   expect_false(any(f$item_key %in% c("cell:batteries-components", "cell:batteries-refining")))
   expect_identical(x$units$unit, c("gw", "gw", "gw", "gwh"))
   expect_identical(x$units$product, c("Polysilicon", "Wafers", "Modules", "Cells"))
+  # nacelles (Wind Assembly, GW) and ZEVs (Electric Vehicles Assembly, vehicles) are in the default products
+  expect_identical(unname(SECTOR_CIM_SHARE_PRODUCTS[c("wind-assembly", "electric-vehicles-assembly")]), c("Nacelles", "ZEVs"))
+  cap2 <- dplyr::bind_rows(cap, tibble::tibble(item_key = c("cell:wind-assembly", "cell:electric-vehicles-assembly"), product = c("Nacelles", "ZEVs"),
+                                               unit = c("GW", "vehicles"), geo = "CHN", year = 2025L, cap_status = "operational",
+                                               value = c(80, 1e7), status = "obs"))
+  x2 <- sector_facts_cim_capacity(cap2)
+  expect_identical(x2$units$unit[x2$units$item_key %in% c("cell:wind-assembly", "cell:electric-vehicles-assembly")], c("gw", "vehicles"))
   expect_true(all(f$status == "obs") && all(is.na(f$obs_year)))
   # a product missing at a cell stops (CIM renamed or dropped it)
-  expect_error(sector_facts_cim_capacity(cap[cap$product != "Wafers", ]), "no operational Wafers capacity at solar-components")
+  expect_error(sector_facts_cim_capacity(cap[cap$product != "Wafers", ], SECTOR_CIM_SHARE_PRODUCTS[1:4]), "no operational Wafers capacity at solar-components")
 })

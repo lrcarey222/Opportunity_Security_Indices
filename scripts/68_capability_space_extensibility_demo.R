@@ -7,6 +7,8 @@
 #   (Atlas HS92 exports, USPTO PatentsView inventor-country counts). Output: Korea vs the United States on
 #   export RCA for the pilot's product groups plus the grid power-electronics HS6 codes, and patent
 #   specialization in the CPC subclasses that the grid mapping and the auto pilot share.
+#   Plus OECD STAN (fetch_oecd_stan.R): labour productivity growth and the motor-vehicle industry's place in
+#   manufacturing, as within-country ratios against 14 OECD peers (no currency conversion).
 #
 # Writes outputs/capability_space/diagnostics/X_extensibility/. Run after scripts/66 and the trade and patent
 # fetchers: Rscript scripts/68_capability_space_extensibility_demo.R [--countries=KOR,USA]
@@ -27,7 +29,8 @@ note <- "Source: RMI NEIS Industrial Capability Space; Growth Lab Atlas (HS92); 
 # --- 1. Technology extension: capability reuse ----------------------------------------------------------
 apps <- read.csv(file.path(cs_path(cfg, "tables"), "capability_applications.csv"), colClasses = "character", na.strings = "")
 if (!any(startsWith(apps$activity_id, "GPE-"))) stop("No GPE activities in capability_applications.csv: rerun scripts/66 first.")
-reuse <- cs_capability_reuse(apps, "GPE-")
+# compared with the auto pilot (ACT-) only: the other extensions (BES, BSC, DGV, HPC, ROB) are not the pilot
+reuse <- cs_capability_reuse(apps[grepl("^(ACT|GPE)-", apps$activity_id), ], "GPE-")
 wcsv(reuse, "gpe_capability_reuse.csv")
 cat("Grid power electronics:", nrow(reuse), "requirements;", paste(names(table(reuse$reuse)), table(reuse$reuse), collapse = ", "), "\n")
 
@@ -41,6 +44,9 @@ read_obs <- function(source_id, keep) {
 cols <- c("indicator_id", "geo_id", "classification_code", "period", "value", "status")
 atlas <- read_obs("atlas_hs92", cols)
 auto_hs <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character")
+# The auto pilot's product groups only: the battery supply-chain extension adds battery_chain_* groups to the same
+# concordance (for the trade pull); they are not part of this demonstration.
+auto_hs <- auto_hs[!startsWith(auto_hs$product_group, "battery_chain_"), ]
 gpe <- yaml::read_yaml(file.path(root, "data", "capability_space", "mappings", "extension_grid_power_electronics.yml"))$activities
 groups <- rbind(unique(data.frame(code = auto_hs$hs92_code, group = auto_hs$product_group)),
                 data.frame(code = unique(unlist(lapply(gpe, `[[`, "hs6"))), group = "grid_power_electronics (GPE ext.)"))
@@ -93,4 +99,67 @@ p2 <- ggplot(spec_c, aes(period, specialization, colour = geo_id)) + geom_hline(
        x = "Filing year", y = "Specialization (1 = average)", colour = NULL, caption = note) +
   theme_minimal(base_size = 8)
 ggsave(file.path(d, "X2_patent_specialization.png"), p2, width = 12, height = 9, dpi = 150, bg = "white")
+
+# --- 4. Country extension: industry structure and productivity (OECD STAN) -----------------------------------
+# Within-country ratios only (STAN is in national currency; no PPP conversion). All STAN countries are drawn in
+# grey as context; the --countries are highlighted. Skipped with a message if the STAN fetcher has not run.
+stan_file <- file.path(cs_path(cfg, "observations"), "oecd_stan.csv.gz")
+if (!file.exists(stan_file)) {
+  message("OECD STAN observations missing: run scripts/capability_space/fetch_oecd_stan.R for X3/X4.")
+} else {
+  stan <- as.data.frame(read_obs("oecd_stan", c("indicator_id", "geo_id", "classification_code", "period", "value",
+                                                "status")))
+  stan$value <- suppressWarnings(as.numeric(stan$value))
+  acts <- c(C29 = "C29 Motor vehicles, trailers and semi-trailers",
+            C29_30 = "C29_30 Motor vehicles and other transport equipment",
+            C27 = "C27 Electrical equipment", C26 = "C26 Computer, electronic and optical products")
+  ratios <- cs_stan_ratios(stan, activities = names(acts), base_year = 2010)
+  ratios <- ratios[ratios$year >= 1995, ]
+  wcsv(ratios, "stan_ratios_by_country.csv")
+  # What STAN cannot produce is reported, not hidden: e.g. no C29 value-added volume for KOR or JPN (they publish it
+  # only for C29_30) and no GFCF by activity for KOR.
+  cov <- cs_stan_ratio_coverage(ratios, sort(unique(stan$geo_id)), names(acts))
+  wcsv(cov, "stan_ratio_coverage.csv")
+  gaps <- function(ratio, act) {
+    g <- cov$geo_id[cov$ratio == ratio & cov$activity == act & cov$n_years == 0]
+    if (length(g)) paste0(act, " ", ratio, " not published for ", paste(g, collapse = ", ")) else NULL
+  }
+  gap_note <- paste(c(unlist(lapply(names(acts), function(a) gaps("lp_index", a)))), collapse = "; ")
+  ratios$activity_label <- factor(unname(acts[ratios$activity]), levels = unname(acts))
+  lp <- ratios[ratios$ratio == "lp_index" & !is.na(ratios$value), ]
+  p3 <- ggplot(lp, aes(year, value, group = geo_id)) +
+    geom_hline(yintercept = 100, colour = "grey70") +
+    geom_line(data = lp[!lp$geo_id %in% countries, ], colour = "grey80", linewidth = 0.4) +
+    geom_line(data = lp[lp$geo_id %in% countries, ], aes(colour = geo_id), linewidth = 0.9) +
+    facet_wrap(~ activity_label, ncol = 2, scales = "free_y") +
+    labs(title = sprintf("Extensibility demo: labour productivity by industry, %s against OECD STAN peers",
+                         paste(countries, collapse = " and ")),
+         subtitle = paste0("Value-added volume per person employed, 2010 = 100 within each country (grey: other STAN countries). Growth, not levels: STAN has no currency conversion.\n",
+                           if (nzchar(gap_note)) paste0("Missing from a panel because STAN does not publish it: ", gap_note, ".") else ""),
+         x = NULL, y = "Index, 2010 = 100", colour = NULL,
+         caption = "Source: OECD STAN 2025 edition (ISIC Rev. 4). Many cells are OECD estimates (ingredient_status in stan_ratios_by_country.csv). Architecture demonstration.") +
+    theme_minimal(base_size = 9)
+  ggsave(file.path(d, "X3_stan_labour_productivity.png"), p3, width = 12, height = 8, dpi = 150, bg = "white")
+  # Drawn from 2000: SVK 1995-1998 (plant build-out on a small value-added base) reaches an investment rate of about
+  # 900% and a labour share near 150%, which flattens every other line. Those years stay in the CSV.
+  sh <- ratios[ratios$activity == "C29" & ratios$ratio != "lp_index" & !is.na(ratios$value) & ratios$year >= 2000, ]
+  sh$ratio_label <- c(va_share_mfg = "Share of manufacturing value added (%)", emp_share_mfg = "Share of manufacturing employment (%)",
+                      labour_share = "Labour share: compensation / value added (%)", invest_rate = "Investment rate: GFCF / value added (%)")[sh$ratio]
+  gap4 <- paste(unlist(lapply(c("va_share_mfg", "emp_share_mfg", "labour_share", "invest_rate"), gaps, act = "C29")),
+                collapse = "; ")
+  p4 <- ggplot(sh, aes(year, value, group = geo_id)) +
+    geom_line(data = sh[!sh$geo_id %in% countries, ], colour = "grey80", linewidth = 0.4) +
+    geom_line(data = sh[sh$geo_id %in% countries, ], aes(colour = geo_id), linewidth = 0.9) +
+    facet_wrap(~ ratio_label, ncol = 2, scales = "free_y") +
+    labs(title = "Extensibility demo: motor vehicles (ISIC C29) in each country's manufacturing",
+         subtitle = paste0("Within-country ratios, current prices or persons; grey: other STAN countries. Descriptive context, not a capability measure.\nDrawn from 2000; SVK 1995-98 (investment up to 9x value added during plant build-out) is in stan_ratios_by_country.csv.",
+                           if (nzchar(gap4)) paste0("\nNot published by STAN: ", gap4, ".") else ""),
+         x = NULL, y = NULL, colour = NULL,
+         caption = "Source: OECD STAN 2025 edition. C29 approximates NAICS 3361-3363 (data/capability_space/concordances/isic4_naics_stan.csv).") +
+    theme_minimal(base_size = 9)
+  ggsave(file.path(d, "X4_stan_motor_vehicles_structure.png"), p4, width = 11, height = 7.5, dpi = 150, bg = "white")
+  cat("STAN ratio coverage for the highlighted countries (years with a value):\n")
+  print(cov[cov$geo_id %in% countries & cov$activity %in% c("C29", "C29_30"),
+            c("geo_id", "activity", "ratio", "n_years", "first_year", "last_year", "share_estimated")], row.names = FALSE)
+}
 cat("Wrote", d, "\n")

@@ -139,6 +139,9 @@ normalize_raw_input_entry <- function(entry) {
     coverage = as_chr(entry$coverage),
     units = as_chr(entry$units),
     limitations = as_chr(entry$limitations),
+    # Register status override (integrated when absent): e.g. archived for a superseded input that
+    # the pipeline may still read until its replacement lands.
+    status = as_chr(entry$status),
     consumers = if (is.null(entry$consumers)) character() else as.character(unlist(entry$consumers)),
     notes = as_chr(entry$notes),
     optional = isTRUE(entry$optional),

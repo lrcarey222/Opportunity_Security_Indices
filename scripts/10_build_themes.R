@@ -158,7 +158,10 @@ critical_minerals_path <- resolve_versioned_raw_input(
   fallback = "IEA Critical Minerals Dataset 2026.xlsx",
   label = "IEA Critical Minerals Dataset"
 )
-cleantech_midstream_path <- file.path(raw_data_path, "iea_cleantech_Midstream.csv")
+# Electrolyser manufacturing capacity shares (IEA ETP 2026 p.345, CC BY 4.0) and the USGS mine-production
+# fill spec (U.S. nickel and cobalt), both curated in data/reference.
+electrolyser_shares_path <- file.path(raw_inputs_reference_dir(repo_root), "iea_etp2026_electrolyser_shares.csv")
+usgs_mine_fill_path <- file.path(raw_inputs_reference_dir(repo_root), "usgs_mine_production_fill.csv")
 iea_cleantech_guide_path <- resolve_versioned_raw_input(
   raw_data_path,
   # The 2026 public dataset ships under a new name and a new schema; the hand-built
@@ -309,7 +312,8 @@ missing_files <- c(
   reserves_excel_path,
   usgs_mcs_path,
   critical_minerals_path,
-  cleantech_midstream_path,
+  electrolyser_shares_path,
+  usgs_mine_fill_path,
   iea_cleantech_guide_path,
   ev_midstream_path,
   trade_codes_path,
@@ -462,13 +466,14 @@ country_info <- standardize_country_info(country_info)
 
   # The USGS table is Windows-1252 and prints "NA" as a value code ("not available"), so it is
   # read as text and every code is parsed explicitly by usgs_mcs_reserves().
-  usgs_reserves <- usgs_mcs_reserves(readr::read_csv(
+  usgs_mcs_raw <- readr::read_csv(
     usgs_mcs_path,
     col_types = readr::cols(.default = readr::col_character()),
     locale = readr::locale(encoding = "windows-1252"),
     na = character(),
     progress = FALSE
-  ))
+  )
+  usgs_reserves <- usgs_mcs_reserves(usgs_mcs_raw)
   usgs_unquantified <- usgs_mcs_unquantified(usgs_reserves)
   if (nrow(usgs_unquantified) > 0) {
     # Listed holders without a figure enter the theme as missing (imputed), not as zeros.
@@ -491,14 +496,26 @@ country_info <- standardize_country_info(country_info)
   reserves_tbl <- standardize_theme_types(reserves_tbl, country_info = country_info)
   write_processed_tbl(reserves_tbl, "reserves_tbl", processed_dir)
 
-  cleantech_midstream <- read.csv(cleantech_midstream_path)
+  # Manufacturing capacity per economy: GCIM current operational capacity (Q4 2025 snapshot), read
+  # from a temp copy of the shared workbook (OneDrive/Excel locks), and IEA ETP 2026 electrolysers.
+  # The IEA ETP 2024 pipeline-to-2035 shares (iea_cleantech_Midstream.csv) are no longer read.
+  gcim_tmp <- file.path(tempdir(), basename(investment_monitor_path))
+  if (!file.copy(investment_monitor_path, gcim_tmp, overwrite = TRUE)) stop("Could not copy ", investment_monitor_path, " to ", tempdir())
+  gcim_capacity <- investment_read_gcim_sheet(
+    gcim_tmp,
+    investment_resolve_gcim_sheet(readxl::excel_sheets(gcim_tmp), investment_gcim_sheet_patterns[["capacity"]], "manufacturing/industry capacity"),
+    c("Country", "Segment", "Technology", "Product", "Category", "Value"),
+    label = "manufacturing/industry capacity"
+  )
+  electrolyser_shares <- utils::read.csv(electrolyser_shares_path, stringsAsFactors = FALSE, na.strings = "", encoding = "UTF-8")
   ev_midstream <- read.csv(ev_midstream_path)
   foreign_dependency_tbl <- foreign_dependency(
     critical = critical,
     mineral_demand_clean = mineral_demand_clean,
     ei = ei,
-    cleantech_midstream = cleantech_midstream,
-    ev_midstream = ev_midstream
+    gcim_capacity = gcim_capacity,
+    ev_midstream = ev_midstream,
+    electrolyser_shares = electrolyser_shares
   )
   foreign_dependency_tbl <- standardize_theme_types(foreign_dependency_tbl, country_info = country_info)
   write_processed_tbl(foreign_dependency_tbl, "foreign_dependency_tbl", processed_dir)
@@ -506,8 +523,9 @@ country_info <- standardize_country_info(country_info)
   # Theme: Market share manufacturing (IEA midstream data).
   market_share_manufacturing_tbl <- market_share_manufacturing(
     ei = ei,
-    cleantech_midstream = cleantech_midstream,
-    ev_midstream = ev_midstream
+    gcim_capacity = gcim_capacity,
+    ev_midstream = ev_midstream,
+    electrolyser_shares = electrolyser_shares
   )
   market_share_manufacturing_tbl <- standardize_theme_types(
     market_share_manufacturing_tbl,
@@ -544,10 +562,18 @@ country_info <- standardize_country_info(country_info)
     spec$data <- readxl::read_excel(reserves_excel_path, sheet = spec$sheet, skip = spec$skip)
     spec
   })
+  # USGS MCS mine output fills the nickel and cobalt producers EI leaves out or prints as 0 (U.S. mine
+  # output); withheld figures stay NA (data/reference/usgs_mine_production_fill.csv).
+  usgs_mine_fill <- critical_minerals_production_usgs_mine_fill(
+    usgs_mcs_raw,
+    utils::read.csv(usgs_mine_fill_path, stringsAsFactors = FALSE),
+    year = critical_minerals_production_latest_year(critical_minerals_production_inputs)
+  )
   critical_minerals_production_tbl <- critical_minerals_production(
     production_inputs = critical_minerals_production_inputs,
     mineral_demand_clean = mineral_demand_clean,
-    country_reference = country_reference
+    country_reference = country_reference,
+    mine_fill = usgs_mine_fill
   )
   # Uranium mine production joins as "Nuclear Production", ranked like the EI minerals; this
   # is the Energy Security production theme. The Red Book lists every producer, so the zeros

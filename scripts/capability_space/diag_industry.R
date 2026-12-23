@@ -560,8 +560,10 @@ save_png(add_events(p, 2013, 2025, ev_us[ev_us$year >= 2013, ]) + labs(caption =
 
 # --- G3 Atlas world export shares and RCA ---------------------------------------------------------------------
 ctry <- c("USA", "CHN", "JPN", "KOR", "DEU", "MEX")
+# Automotive basket groups only: the battery supply-chain extension adds basket:battery_chain_* groups to the same
+# Atlas observations (Output K reads those); G3 keeps the auto pilot's groups.
 at <- read_obs("atlas_hs92", indicators = c("atlas_hs92.basket_world_export_share", "atlas_hs92.basket_rca"),
-               extra = quote(geo_id %in% ctry))
+               extra = quote(geo_id %in% ctry & !startsWith(classification_code, "basket:battery_chain_")))
 at[, year := as.integer(period)]
 at[, basket := sub("^basket:", "", classification_code)]
 write_tab(at[, .(geo_id, indicator_id, classification_system, classification_version, classification_code, basket, year, value,

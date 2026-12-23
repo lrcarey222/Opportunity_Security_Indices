@@ -11,9 +11,29 @@ All outputs are descriptive. None is a score, an index or a recommendation. Each
 | E. Relatedness | `E_relatedness/` | `diag_occupations.R`, `diag_networks.R` | Seven methods kept separate (OEWS and ACS occupational composition, O*NET knowledge profile, patent co-classification, patent citation, I-O input similarity, county co-location) plus a method-agreement table (Spearman on shared sectors). No combined relatedness score. |
 | F. Production network | `F_production_network/` | `diag_networks.R` | Upstream suppliers and import content of motor-vehicle manufacturing (detail 2017; summary 1997–2023), users of auto parts, industries' dependence on MV demand, Rasmussen backward linkages, industries sharing inputs with autos. |
 | G. Competitive exposure | `G_competitive_exposure/` | `diag_industry.R` | Import penetration (three denominators kept separate: ASM, Economic Census, BEA gross output), partner shares of US imports by product group, Atlas world export share and RCA, curated history (VERs, transplants, market shares; G4 is local only because its rows are Ward's-derived and git-ignored, and it is skipped on a clone), foreign-owned affiliate employment, events marked. |
-| H. Evidence inventory | `H_evidence_inventory/` | `diag_registry.R` | One row per literature relationship link (117 links, 50 studies) joined to the Evidence Base study, finding and estimate; summary by brief category × research design; conflicting findings flagged side by side. |
+| H. Evidence inventory | `H_evidence_inventory/` | `diag_registry.R` | One row per literature relationship link (136 links, 58 studies) joined to the Evidence Base study, finding and estimate; summary by brief category × research design; conflicting findings flagged side by side. |
 | I. Preservation matrix | `I_preservation_matrix/` | `diag_registry.R` | Capability × 10 dimensions, each cell an evidence status (measured / partially evidenced / contested / hypothesized / unknown) with its basis, links and studies. No scores; nothing summed across dimensions. |
-| Extensibility (Phase 6) | `X_extensibility/` | `scripts/68` | Grid power-electronics capability reuse; Korea vs US export RCA and patent specialization. Architecture validation only. |
+| J. Anchor role | `J_anchor_role/` | `diag_anchor_customers.R`, `diag_anchor_regions.R`, `diag_option_value.R`, `diag_anchor_events.R`, `diag_anchor_rd.R`, `diag_anchor_capex.R` | How much the wider economy leans on US auto manufacturing, channel by channel:
+- J1: supplier industries for which autos are the largest buyer of their intermediate sales (BEA 2017).
+- J2: counties and 2020 commuting zones where autos are certainly, possibly or unknowably a large share of manufacturing jobs. County employment is bounded from CBP size classes because it is withheld in plant counties; 1998-2011 and 2014-2016 only. A sensitivity excludes 3362 (RVs, trailers).
+- J3: overlap between other technologies' AI-drafted capability mappings and the auto pilot. This is largely built in, so read the unmapped needs.
+- J4: descriptive event study of county outcomes around 14 assembly-plant closures and 10 openings, under five comparison designs (same-state; pre-trend-matched national and within-region; commuting zones; CZ-clean events) with a size-matched placebo. Total county employment falls a few points after closures, beyond the placebo range; spillover to other manufacturers is not detectable with this many events.
+- J5: R&D anchor. Autos' share of US business R&D performed (NCSES BERD, 2008-2024, coverage break at 2018) and funded (BEA R&D investment, 1959-2025), kept apart; rank bounds among non-overlapping BERD rows, capped by published parent totals; R&D employment intensity.
+- J6: buyer of production equipment. Autos' share of investment in BEA's metalworking-machinery asset type (partly modelled detail, 1947-2025), the 1997 capital flow table by equipment commodity, and Census ACES robotic equipment (2019-2022), set against J1's intermediate-sales shares.
+
+No score; nothing causal. |
+| K. Battery supply chain | `K_battery_supply_chain/` | `diag_battery_chain.R` | The lithium-ion battery chain in eight stages: mining, refining, components, cells, packs, end uses, recycling and production equipment.
+- K0: what the module holds per stage (activities, capabilities, trade, industry and patent codes, facilities, minerals, events), with counts before the extension.
+- K1: country shares of mining and refining for lithium, nickel, cobalt, graphite and manganese (IEA, USGS). IEA projections are in separate files.
+- K2: US imports by stage, with the shares of China, the largest partners and FTA partners (Census, 2013-2025).
+- K3: export RCA by stage for 25 countries (Atlas HS92; only codes with a meaningful HS92 equivalent).
+- K4: US establishments, employment and shipments for battery-chain NAICS codes, all of them broader than their stage.
+- K5: 135 US facility records by stage, status and owner headquarters.
+- K6: US patent grants by stage and the US inventor share.
+- K7: policy and market events by stage.
+
+Packs and battery management have no trade or industry code of their own. Most trade codes are mixed or broad headings, so battery-specific codes are always shown separately. The stage tags are AI-drafted and unreviewed. |
+| Extensibility (Phase 6) | `X_extensibility/` | `scripts/68` | Grid power-electronics capability reuse. Korea vs US export RCA and patent specialization. OECD STAN labour-productivity growth (C29, C29_30, C27, C26) and motor vehicles' share of manufacturing, labour share and investment rate against 14 OECD peers, as within-country ratios with no currency conversion (X3, X4). STAN does not publish C29 volumes for KOR or JPN (use the C29_30 panel) or GFCF by activity for KOR. `stan_ratio_coverage.csv` lists the gaps, and `stan_ratios_by_country.csv` flags ratios built from OECD estimates (`ingredient_status`). Architecture validation only. |
 
 ## Output I derivation rules
 

@@ -108,6 +108,50 @@ cs_census_structure_is_mfg <- function(code, include_totals = TRUE) {
   m
 }
 
+# NAICS codes listed under `industries:` in config/capability_space/module.yml (a list of {naics, label, role,
+# group}), as written there ('31-33' stays a range).
+cs_census_structure_listed_codes <- function(industries) {
+  if (!length(industries)) return(character())
+  codes <- vapply(industries, function(z) if (is.null(z$naics)) NA_character_ else as.character(z$naics), "")
+  unique(codes[!is.na(codes) & nzchar(codes)])
+}
+
+# Codes kept as observations: manufacturing (cs_census_structure_is_mfg) plus every code listed in module.yml,
+# so battery-chain mining, waste-management and wholesale industries outside 31-33 are kept when listed. Listed
+# codes match exactly: listing 21223 does not bring in 212231 or 212234.
+cs_census_structure_keep <- function(code, listed = character(), include_totals = TRUE) {
+  cs_census_structure_is_mfg(code, include_totals) | as.character(code) %in% as.character(listed)
+}
+
+# Economic Census (ecnbasic) variables kept for listed codes outside manufacturing. ecnbasic offers one variable
+# list for every sector, and the API returns 0 for variables a sector's census does not collect. Checked against
+# the cached 2012, 2017 and 2022 national and state responses (2026-12-22): in mining (21) EMPAVPW, CEXBLD,
+# CEXMCH and DPRTOT are 0 in every row; in wholesale (42) and administrative, support and waste management (56)
+# only ESTAB, EMP, PAYANN, RCPTOT and (42 only) inventories are ever non-zero. RCPTOT is "sales, value of
+# shipments, or revenue": for mining it is the value of shipments and receipts and is kept under the shipments
+# indicator; for wholesale and services it is sales or revenue, a different concept, and is not kept. Sectors
+# not named here keep the three counts only.
+CS_CENSUS_ECN_SECTOR_VARS <- list(
+  "21" = c("ESTAB", "EMP", "PAYANN", "PAYANPW", "HOURS", "RCPTOT", "VALADD", "CSTMTOT", "CSTELEC", "ELECPCH",
+           "CEXTOT", "INVTOTB", "INVTOTE", "BENEFIT"),
+  other = c("ESTAB", "EMP", "PAYANN"))
+
+# Variable group of an ecnbasic code: "31-33" (manufacturing, all variables), a sector named in
+# CS_CENSUS_ECN_SECTOR_VARS, or "other".
+cs_census_structure_ecn_sector <- function(code) {
+  code <- as.character(code)
+  sec <- substr(code, 1, 2)
+  ifelse(cs_census_structure_is_mfg(code), "31-33",
+         ifelse(sec %in% setdiff(names(CS_CENSUS_ECN_SECTOR_VARS), "other"), sec, "other"))
+}
+
+# Rows of a variable map (CS_CENSUS_MFG_VARS) kept for one variable group.
+cs_census_structure_ecn_vars <- function(sector, vars = CS_CENSUS_MFG_VARS) {
+  if (identical(sector, "31-33")) return(vars)
+  keep <- CS_CENSUS_ECN_SECTOR_VARS[[if (sector %in% names(CS_CENSUS_ECN_SECTOR_VARS)) sector else "other"]]
+  vars[vars$var %in% keep, , drop = FALSE]
+}
+
 cs_census_structure_geo <- function(state = NA, county = NA) {
   state <- as.character(state); county <- as.character(county)
   has_st <- !is.na(state) & nzchar(state) & state != "00"
@@ -228,3 +272,17 @@ cs_census_structure_ratio <- function(long, num_id, den_id, new_id, unit, scale 
              evidence_type = "derived", quality_flag = "good",
              quality_note = NA_character_, stringsAsFactors = FALSE)
 }
+
+# CBP employment-size class codes (EMPSZES), verified against the Census Data API on 2026-12-20 (state and county
+# queries for 1998, 2002, 2005, 2010, 2016, 2017 and 2022). 212 is used before 2017 and 210 from 2017; county
+# queries in some years add the 262-273 breakdown of 1,000+.
+CS_CBP_EMPSZES <- data.frame(
+  empszes = c("001", "210", "212", "220", "230", "241", "242", "251", "252", "254", "260", "262", "263", "271", "273"),
+  size_label = c("All establishments", "Establishments with less than 5 employees", "Establishments with 1 to 4 employees",
+                 "Establishments with 5 to 9 employees", "Establishments with 10 to 19 employees",
+                 "Establishments with 20 to 49 employees", "Establishments with 50 to 99 employees",
+                 "Establishments with 100 to 249 employees", "Establishments with 250 to 499 employees",
+                 "Establishments with 500 to 999 employees", "Establishments with 1,000 employees or more",
+                 "Establishments with 1,000 to 1,499 employees", "Establishments with 1,500 to 2,499 employees",
+                 "Establishments with 2,500 to 4,999 employees", "Establishments with 5,000 employees or more"),
+  stringsAsFactors = FALSE)

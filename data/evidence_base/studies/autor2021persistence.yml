@@ -1,0 +1,119 @@
+study:
+  study_id: autor2021persistence
+  title: "On the Persistence of the China Shock"
+  authors: ["Autor, David", "Dorn, David", "Hanson, Gordon"]
+  year: 2021
+  journal_or_publisher: "Brookings Papers on Economic Activity, Fall 2021: 381-476"
+  doi: "10.1353/eca.2022.0005"
+  working_paper_id: "NBER w29401; IZA DP 14804"
+  url: "https://docs.iza.org/dp14804.pdf"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "IZA Discussion Paper 14804 (October 2021), the version read", url: "https://docs.iza.org/dp14804.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 29401 (2021), not read", url: "https://doi.org/10.3386/w29401", relation: same_working_paper_other_series}
+  summary: "Re-estimates the local labour-market effects of Chinese import competition across US commuting zones through 2019, nearly a decade after the shock plateaued around 2010, using the shift-share design that instruments US exposure with Chinese exports to other high-income countries. Manufacturing employment losses kept building after the shock stopped growing and had not reversed by 2019; most of the lost manufacturing employment showed up as lower overall employment rates rather than migration or re-employment in other sectors, and income per capita fell. Effects are concentrated in commuting zones that were more industrially specialised and had fewer college-educated workers, which the authors read as support for reverse-agglomeration and dearth-of-human-capital explanations, while calling the heterogeneity tentative. The coal decline since 1980 and the Great Recession show qualitatively similar persistence. This is import competition, not a single anchor closure, but it is the main US evidence that places losing manufacturing do not recover on their own within a decade."
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [sectors]
+  themes: [place_based, resilience]
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "2000-2019 (China shock); coal decline 1980 onwards; Great Recession 2007-2019"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://docs.iza.org/dp14804.pdf", "https://api.openalex.org/works?search=On%20the%20Persistence%20of%20the%20China%20Shock"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read IZA DP 14804 (prepared for BPEA Fall 2021): abstract, introduction (pp. 1-3), Section 4.4-4.5 (pp. 27-32). Page numbers are IZA DP printed pages. BPEA published version (with discussant comments) not read; numbers may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Shift-share IV widely used; recent econometric critiques of shift-share inference apply."}
+    identification_strategy: {rating: moderate, note: "Instruments with Chinese exports to other high-income countries."}
+    measurement_quality: {rating: high, note: "Multiple employment data sources; authors report the midpoint across sources."}
+    counterfactual_credibility: {rating: moderate, note: "Identifies relative, not absolute, impacts across commuting zones."}
+    sample_coverage: {rating: high, note: "All 722 commuting zones of the continental US."}
+    statistical_uncertainty: {rating: moderate, note: "Main effects precise; heterogeneity splits often not statistically distinguishable."}
+    robustness: {rating: moderate, note: "Consistent with earlier waves of the literature and with coal and Great Recession comparisons."}
+    external_validity: {rating: moderate, note: "One shock and period; labour-intensive industries more than autos."}
+    transparency_reproducibility: {rating: high, note: "Public data and replication tradition."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "US evidence on how long losses from manufacturing contraction persist and where."}
+  bias_risks:
+    selection_bias: {level: low, note: "Exposure driven by pre-existing industry mix."}
+    policy_endogeneity: {level: not_applicable, note: "No domestic policy evaluated."}
+    reverse_causality: {level: low, note: "Instrument uses other countries' imports."}
+    omitted_variables: {level: some_concerns, note: "Correlated industry trends (automation, demand) may load on exposure."}
+    pre_trend_violation: {level: some_concerns, note: "Pre-trend checks reported in earlier waves; not reviewed here."}
+    anticipation_effects: {level: low, note: "Not central."}
+    treatment_heterogeneity: {level: high, note: "Effects concentrated in specialised, low-college CZs."}
+    spillovers_to_controls: {level: some_concerns, note: "Relative design; national spillovers not identified."}
+    survivorship_bias: {level: low, note: "Area-level outcomes."}
+    publication_bias: {level: unclear, note: "Authors' own continuing literature."}
+    model_dependence: {level: some_concerns, note: "Shift-share inference."}
+  us_applicability: {rating: high, note: "US commuting zones; mechanism (persistence where industry is concentrated and skills are thin) is directly relevant to auto-dependent places, though the shock is import competition rather than plant exit."}
+
+policy_cases: []
+
+findings:
+  - finding_id: autor2021persistence-f1
+    policy_case_id: ""
+    research_question: "Do places that lose manufacturing employment to a large shock recover within a decade?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Adverse effects on manufacturing employment, overall employment-population ratios and income per capita in more exposed commuting zones were still present in 2019, nearly a decade after the shock plateaued; import competition implied a 1.54 percentage point fall in the manufacturing employment-population ratio, 86 percent of it absorbed by a lower overall employment rate."
+    mechanism: "Exit from work rather than out-migration or re-employment in other sectors; net out-migration only among the foreign-born and natives aged 25-39."
+    conditions: "US commuting zones, 2000-2019."
+    limitations: "Relative effects across places; 1.54 is a midpoint across data sources."
+    design_features_tested: []
+    source_location: "Abstract; Introduction p. 2"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: autor2021persistence-f2
+    policy_case_id: ""
+    research_question: "Which local characteristics make manufacturing losses more persistent?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Negative employment effects are driven mainly by smaller, more industrially specialised commuting zones and by those with fewer college-educated workers; in less specialised places effects on total employment are null. The authors call the specialisation contrast tentative because many split coefficients cannot be statistically distinguished."
+    mechanism: "Reverse agglomeration in specialised places and a dearth of human capital to redeploy workers."
+    conditions: "Sample splits at the population-weighted national median of HHI and college share in 2000."
+    limitations: "Split-sample differences often not significant."
+    design_features_tested: []
+    source_location: "Section 4.4, pp. 27-32; Figures 9-10; Section 4.5, p. 32"
+    strategic_choices: [preserve, watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: autor2021persistence-e1
+    finding_id: autor2021persistence-f1
+    outcome_measure: "Manufacturing employment-to-working-age-population ratio"
+    treatment_measure: "Implied effect of China import competition over the full study period"
+    estimate: -1.54
+    unit: "percentage points (midpoint across alternative data sources)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "722 commuting zones"
+    estimation_method: "Shift-share 2SLS; implied impact computed by the authors"
+    specification: "Full study period 2000-2019"
+    time_horizon: "2000-2019"
+    baseline: "Observed change in the ratio; implied effect equals 55 percent of it"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Import-competition shock, not anchor exit."
+    source_location: "Abstract; Introduction p. 2"
+    verification_status: draft_extraction

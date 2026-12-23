@@ -29,8 +29,9 @@ cs_compile_capabilities <- function(families, capabilities) {
         capability_id = m$id, level = "manifestation", name = m$name, definition = trimws(cs_chr(m$note)),
         parent_id = c$id, family_id = c$family,
         knowledge_skills = NA_character_, equipment_assets = NA_character_, processes = NA_character_,
-        applications = cs_chr(m$technology), transferability_evidence = NA_character_,
-        transferability_status = NA_character_,
+        # Optional per-manifestation transferability {status, note}; NA when the entry has none.
+        applications = cs_chr(m$technology), transferability_evidence = cs_chr(m$transferability$note),
+        transferability_status = cs_chr(m$transferability$status),
         granularity_note = paste0("Technology-specific manifestation (", cs_chr(m$technology), "); ice_ev_relation=", cs_chr(m$ice_ev_relation)),
         references = NA_character_, status = "draft", stringsAsFactors = FALSE)
     }
@@ -113,7 +114,11 @@ cs_capability_matrix <- function(applications, capabilities) {
 }
 
 # Capability-level summary of the ICE/EV relation across activities (shared / ev_* / ice_declining).
-cs_ice_ev_summary <- function(applications, capabilities) {
+# Only the auto pilot's activities (ids starting with pilot_prefix) count: the ICE-to-EV relation describes the auto
+# pilot, and extension technologies (grid power electronics, storage, robotics, ...) mark their rows
+# not_vehicle_specific, which would otherwise reclassify auto capabilities. NULL uses every activity.
+cs_ice_ev_summary <- function(applications, capabilities, pilot_prefix = "ACT-") {
+  if (!is.null(pilot_prefix)) applications <- applications[startsWith(applications$activity_id, pilot_prefix), , drop = FALSE]
   base_id <- sub("^(CAP-[A-Z]{3}-[0-9]{3}).*$", "\\1", applications$capability_id)
   s <- split(applications$ice_ev_relation, base_id)
   out <- data.frame(capability_id = names(s), stringsAsFactors = FALSE)

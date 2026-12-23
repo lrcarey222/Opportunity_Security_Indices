@@ -87,7 +87,7 @@ describe('the profile form', () => {
     expect(storage.loadProfile()?.reviewer_id).toBe(p?.reviewer_id);
   });
 
-  it('the first save goes to the rapid-fire round (even with the calibration read); a later save goes to the calibration, or to the cases once it has been read', async () => {
+  it('the first save goes to the cases through the calibration (rapid fire comes after the cases, owner decision 2026-12-16); a later save too, or straight to the cases once it has been read', async () => {
     const { storage } = useReviewFixture();
     const fill = () => {
       fireEvent.click(box('Batteries'));
@@ -99,8 +99,7 @@ describe('the profile form', () => {
     await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);
     fill();
     fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
-    await waitFor(() => expect(router.state.location.pathname).toBe('/review/rapid'));
-    expect(await screen.findByRole('heading', { level: 2, name: 'Rapid fire' }, T)).toBeTruthy();
+    await waitFor(() => expect(router.state.location.pathname).toBe('/review/start'));
     cleanup();
     // a later save (a profile exists) goes to the cases, through the calibration when it has not been read
     router = renderAt('/review/profile');
@@ -110,14 +109,14 @@ describe('the profile form', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/review/start'));
     cleanup();
-    // the first save goes to rapid fire even when the calibration was read
+    // with the calibration read, a first save goes straight to the cases (never to rapid fire, which comes after them)
     storage.clearProfile();
     storage.markCalibrationSeen('2026-11-20T00:00:00Z', CAMPAIGN_ID);
     router = renderAt('/review/profile');
     await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);
     fill();
     fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
-    await waitFor(() => expect(router.state.location.pathname).toBe('/review/rapid'));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/review/cases'));
     cleanup();
     router = renderAt('/review/profile');
     await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);

@@ -52,7 +52,7 @@ One refinement to the brief's list: "Production technology" is named "Production
 - **G3 (manifestation).** Create a technology-specific manifestation only when the technology-specific know-how matters for the pilot questions. That means it is newly required by EVs, tied to automotive scale, or relevant to a licensing or FDI scenario.
 - **G4 (activity is not capability).** Production activities (`pilot_activities.yml`) draw on capabilities. They are never capabilities themselves.
 
-These rules gave 55 capabilities. Each family has 3 to 9, so no family dominates and none is a single item.
+These rules gave 55 capabilities. Each family has 3 to 9, so no family dominates and none is a single item. The battery supply-chain extension (December 2026) added one, CAP-PRO-010 (mineral extraction and beneficiation), because no existing capability covered winning and concentrating ore, and seven sub-capabilities under CAP-PRO-002 and CAP-PRO-004: 56 capabilities and 20 sub-capabilities in all.
 
 ## 4. Fields per capability
 

@@ -39,6 +39,51 @@ sources:
       - data/raw/trade_war_tracker
     status: integrated
 
+  - source_id: iea_etp_2026
+    name: IEA, Energy Technology Perspectives 2026 (report figures and text, hand-curated extracts)
+    publisher: International Energy Agency
+    url: https://www.iea.org/reports/energy-technology-perspectives-2026
+    licence: CC BY 4.0 (stated on every report page); cite IEA (2026), Energy Technology Perspectives 2026
+    redistribution: open
+    published: December 2026 (project pipeline cut-off November 2025)
+    coverage: Manufacturing capacity by region and technology, 2024; electrolyser capacity shares (China, Europe, United States)
+    limitations: Values are read from the report PDF (status ai_extracted until a researcher checks them). Supersedes the ETP 2024 extracts (iea_cleantech_midstream, cut-off June 2024). ETP reports "Europe", not the EU.
+    consumers:
+      - script:10_build_themes.R
+      - script:13_build_coalition.R
+      - project:handbook_research_pack
+    # the full report extract (data/reference/handbook/iea_etp_2026_extract.csv) is on feat/handbook-research-pack only
+    location:
+      - data/reference/iea_etp2026_electrolyser_shares.csv
+    status: integrated
+
+  - source_id: institutional_atlas
+    name: US Institutional Atlas (Handbook Part III), registries of US institutions, programmes, authorities and congressional jurisdictions
+    publisher: This project (NEIS, RMI), compiled from public US government sources (Congress.gov, govinfo, agency and statute pages)
+    licence: Project-authored compilation; the underlying US government sources are public domain
+    coverage: 82 institutions, 151 programmes, 44 arrangements (December 2026 build)
+    limitations: Records carry ai_extracted or source_checked verification status per row; not yet shown in the Explorer.
+    consumers:
+      - script:70_pull_atlas_congress.R
+      - script:71_build_institutional_atlas.R
+      - script:72_build_atlas_explorer.R
+    location:
+      - data/institutional_atlas
+    status: integrated
+
+  - source_id: evidence_base
+    name: Industrial Policy Evidence Base, coded studies of industrial-policy instruments and outcomes
+    publisher: This project (NEIS, RMI), coded from published studies
+    licence: Project-authored coding; each study keeps its own copyright and is cited, not redistributed
+    coverage: 241 studies, 993 findings (December 2026 build)
+    limitations: Study coding is AI-assisted and partly reviewed; not yet shown in the Explorer.
+    consumers:
+      - script:50_build_evidence_base.R
+      - script:52_build_evidence_explorer.R
+    location:
+      - data/evidence_base
+    status: integrated
+
   # --- Read on main by chart modules only ---------------------------------------------------
 
   - source_id: comtrade_trade_timeseries
@@ -741,6 +786,190 @@ sources:
       - data/raw/capability_space/uspto_patentsview
     status: integrated
 
+  - source_id: census_cbp_county_totals
+    name: County Business Patterns, county totals ('00', '31-33') and county establishments by size class for NAICS 3361-3363
+    publisher: U.S. Census Bureau
+    url: https://api.census.gov/data/2022/cbp
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-20'
+    coverage: USA counties, 1998-2023 (size classes 1998-2011 and 2014-2023; none published for 2012-2013).
+    limitations: County manufacturing employment withheld in small counties before 2017 and noise-infused from 2007;
+      from 2017 county size classes are published only for disclosable cells.
+    consumers:
+      - script:capability_space/fetch_census_structure.R
+      - script:capability_space/diag_anchor_regions.R
+      - script:capability_space/diag_anchor_events.R
+    location:
+      - data/raw/capability_space/census_cbp_county_totals
+    status: integrated
+
+  - source_id: usda_ers_commuting_zones
+    name: USDA ERS Commuting Zones and Labor Market Areas, 2020 commuting zones
+    publisher: USDA Economic Research Service
+    url: https://www.ers.usda.gov/data-products/commuting-zones-and-labor-market-areas
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-20'
+    coverage: 3,222 US counties and county equivalents (incl. Puerto Rico; Connecticut planning regions) in 598 2020 commuting zones.
+    limitations: 2020 definitions applied to all years 1998-2023; three Alaska legacy splits are mapped partially; territories other than Puerto Rico are not covered.
+    consumers:
+      - script:capability_space/fetch_commuting_zones.R
+      - script:capability_space/diag_anchor_regions.R
+      - script:capability_space/diag_anchor_events.R
+    location:
+      - data/raw/capability_space/usda_ers_commuting_zones
+    status: integrated
+
+  - source_id: oecd_stan
+    name: OECD STAN Database for Structural Analysis, 2025 edition (ISIC Rev. 4)
+    publisher: OECD Directorate for Science, Technology and Innovation
+    url: https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_STAN@DF_STAN_2025,1.0
+    licence: CC BY 4.0 (OECD data published from July 2024)
+    redistribution: open
+    retrieved: '2026-12-16'
+    coverage: 15 OECD auto-producing members; about 150 ISIC Rev. 4 activities and STAN aggregates; annual from
+      1990 to the latest reported year.
+    limitations: National currency or persons, so cross-country levels need PPPs that STAN does not carry; about a
+      third of kept values are OECD estimates (status estimated_by_source).
+    consumers:
+      - script:capability_space/fetch_oecd_stan.R
+      - script:66_build_capability_space.R
+      - script:68_capability_space_extensibility_demo.R
+    location:
+      - data/raw/capability_space/oecd_stan
+    status: integrated
+
+  - source_id: nsf_berd
+    name: NCSES Business Enterprise Research and Development Survey (BERD) data tables
+    publisher: National Center for Science and Engineering Statistics (NSF)
+    url: https://ncses.nsf.gov/surveys/business-enterprise-research-development
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA business R&D by NAICS industry row; domestic R&D performed 2008-2024 (2024 release Table 58);
+      domestic and R&D employment and R&D per R&D employee for survey years 2015-2024 (each year's own release).
+    limitations: Coverage break before 2018 (not comparable with 2018+); company-level industry coding; autos
+      withheld 2010-2012 and published as ranges in 2016 and 2020; flag r (RSE above 50%) read from a page summary.
+    consumers:
+      - script:capability_space/fetch_rd.R
+      - script:capability_space/diag_anchor_rd.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/nsf_berd
+    status: integrated
+
+  - source_id: bea_nipa_rd_investment
+    name: BEA NIPA Table 5.6.5, private fixed investment in intellectual property products by type (R&D lines)
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://apps.bea.gov/api/data
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA, annual 1959-2025; R&D investment by funding industry group, current dollars.
+    limitations: Funder and owner basis (not where R&D is performed); never combined with BERD; key-based API (the
+      key is scrubbed from saved responses).
+    consumers:
+      - script:capability_space/fetch_rd.R
+      - script:capability_space/diag_anchor_rd.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bea_nipa_rd_investment
+    status: integrated
+
+  - source_id: bea_fixed_assets_detail
+    name: BEA Fixed Assets detailed estimates, investment in private nonresidential fixed assets by industry and asset type
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://apps.bea.gov/national/FA2004/Details/xls/
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA, 74 BEA Fixed Assets industries x about 100 asset types, annual 1947-2025 (current and fixed-cost
+      2017 dollars).
+    limitations: BEA does not publish this detail in its tables because its quality is lower than the aggregates;
+      every observation is quality caution; ownership basis (leased equipment under the lessor).
+    consumers:
+      - script:capability_space/fetch_capex.R
+      - script:capability_space/diag_anchor_capex.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bea_fixed_assets_detail
+    status: integrated
+
+  - source_id: bea_capital_flow_1997
+    name: BEA 1997 Capital Flow Table (180 commodities x 123 using industries)
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://apps.bea.gov/industry/xls/flow1997.xls
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA, 1997 benchmark only; equipment, software and structures investment by commodity and using industry.
+    limitations: Single benchmark year (BEA produced no later NAICS-basis table); 1997 commodity codes differ from 2017
+      I-O codes.
+    consumers:
+      - script:capability_space/fetch_capex.R
+      - script:capability_space/diag_anchor_capex.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bea_capital_flow_1997
+    status: integrated
+
+  - source_id: census_aces_robotics
+    name: Census Annual Capital Expenditures Survey (ACES), robotic equipment tables 2a and 2b
+    publisher: U.S. Census Bureau
+    url: https://www2.census.gov/programs-surveys/aces/visualizations/
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA employer companies, about 150 ACES industry lines, 2019-2022.
+    limitations: Four years only; autos line combines 3361-3363; 2019 symbol use differs from 2020-2022 (noted per
+      observation); RSE-based quality flags are a module rule.
+    consumers:
+      - script:capability_space/fetch_capex.R
+      - script:capability_space/diag_anchor_capex.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/census_aces_robotics
+    status: integrated
+
+  - source_id: usgs_mcs
+    name: USGS Mineral Commodity Summaries 2026 Data Release, world mine production
+    publisher: U.S. Geological Survey, National Minerals Information Center
+    url: https://doi.org/10.5066/P1WKQ63T
+    licence: CC0 1.0 (public domain dedication)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: Mine production by country, other countries and world, 2024-2025, for lithium, nickel, cobalt, natural
+      graphite and manganese.
+    limitations: Two years only; US lithium production withheld and excluded from the world total; 2025 values are
+      USGS estimates; reserves and other chapters not parsed.
+    consumers:
+      - script:capability_space/fetch_minerals.R
+      - script:capability_space/diag_battery_chain.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/usgs_mcs
+    status: integrated
+
+  - source_id: curated_battery_chain_facilities
+    name: Curated US battery supply-chain facilities (lithium chemicals, cathode and precursor, anode, electrolyte,
+      separator, foil, cells, recovery)
+    publisher: OSI curation from the battery-chain plant pipeline and NAATBatt Lithium-Ion Battery Supply Chain Database
+    url: data/capability_space/curated/us_battery_chain_facilities.csv
+    licence: Per input; NAATBatt rows free to use and copy with its notice; GCIM-linked fields keep the curated
+      ownership precedent and their redistribution terms are unsettled (flagged per row).
+    redistribution: cite_only
+    retrieved: '2026-12-21'
+    coverage: 135 US facility records across stages S2-S4 and S7 (no stand-alone mines, Ni/Co/Mn refineries, binder
+      or can plants in the tracked inputs).
+    limitations: Re-keyed from tracked repo files only; GCIM-derived capacities flagged; capacity only where published.
+    consumers:
+      - script:capability_space/diag_battery_chain.R
+      - script:66_build_capability_space.R
+    location:
+      - data/capability_space/curated/us_battery_chain_facilities.csv
+    status: integrated
+
   # --- Staged only on unmerged branches ----------------------------------------------------
 
   - source_id: wits_trains_tariffs
@@ -882,6 +1111,51 @@ sources:
       - data/raw/federal_spending/treasury_te
     status: branch_only
     branch: feat/federal-spending-tracker
+
+  - source_id: bnef_nacelle_db
+    name: BloombergNEF, Global Wind Turbine Nacelle Manufacturing Capacity 2026 (factory database)
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription; QC only, not shipped
+    redistribution: internal
+    published: May 2026
+    coverage: Nacelle manufacturing capacity by factory and year to 2030
+    limitations: Only aggregates are kept (data/reference/handbook/bnef_capacity_updates.csv, git-ignored); the raw tables stay in the RMI BNEF folder. Used to cross-check GCIM and ETP 2026 shares, never as an Explorer input.
+    consumers:
+      - project:handbook_research_pack
+    location:
+      - data/reference/handbook/bnef_capacity_updates.csv
+    status: branch_only
+    branch: feat/handbook-research-pack
+
+  - source_id: bnef_battery_outlook
+    name: BloombergNEF, Risk-Adjusted Battery Manufacturing Outlook
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription; QC only, not shipped
+    redistribution: internal
+    published: May 2025 (data as of 2025-04-16)
+    coverage: Battery cell manufacturing capacity by region; 2024 commissioned, 2025 onward risk-adjusted forecasts
+    limitations: Only aggregates are kept (data/reference/handbook/bnef_capacity_updates.csv, git-ignored). QC cross-check only.
+    consumers:
+      - project:handbook_research_pack
+    location:
+      - data/reference/handbook/bnef_capacity_updates.csv
+    status: branch_only
+    branch: feat/handbook-research-pack
+
+  - source_id: bnef_us_solar_capacity
+    name: BloombergNEF, US Favors Local Solar Manufacturers With Higher Tariffs (US operational solar manufacturing capacity)
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription; QC only, not shipped
+    redistribution: internal
+    published: August 2026
+    coverage: US operational crystalline-silicon capacity by component; no world total
+    limitations: A US share needs a cross-source denominator (ETP 2026 world capacity) and is indicative only. Only aggregates are kept (git-ignored). QC cross-check only.
+    consumers:
+      - project:handbook_research_pack
+    location:
+      - data/reference/handbook/bnef_capacity_updates.csv
+    status: branch_only
+    branch: feat/handbook-research-pack
 
   # --- Archived: kept on disk, read by no live code on main ------------------------------------
 
