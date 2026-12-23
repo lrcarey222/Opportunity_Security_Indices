@@ -11,7 +11,8 @@
   "files": {
     "white": {
       "png": "figures/05_industrial_policy/white/05G_concentration_vs_strength.png",
-      "svg": "figures/05_industrial_policy/white/05G_concentration_vs_strength.svg"
+      "svg": "figures/05_industrial_policy/white/05G_concentration_vs_strength.svg",
+      "pdf": "figures/05_industrial_policy/white/05G_concentration_vs_strength.pdf"
     },
     "blue": {
       "png": "figures/05_industrial_policy/blue/05G_concentration_vs_strength.png",
@@ -23,7 +24,7 @@
     "white": 9.715,
     "blue": 9.715
   },
-  "rendered": "2026-12-02 18:51",
+  "rendered": "2026-12-23 00:38",
   "measures": "Portfolio concentration (HHI) of strength and of spending vs mean strength.",
   "finding": "Strength HHI ranges 0.15-0.28 (effective number of technologies 3.6-6.5); spending HHI ranges 0.19-0.62. Spearman r between strength HHI and mean strength = -0.72.",
   "coverage": "19 countries x 7 technologies",
