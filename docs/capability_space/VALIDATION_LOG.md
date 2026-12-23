@@ -19,6 +19,9 @@ Spot checks of module observations against independently published figures, made
 | 13 | Diagnostics | Output decomposition residual (output − LP − hours) | < 1e-5 | identity | pass |
 | 14 | `oecd_stan` | USA value added, ISIC C29, 2017 and 2022 (current USD) | $147.7bn; $154.3bn | Module `bea_gdp_by_industry` 3361MV: $159.1bn; $166.6bn | documented difference: STAN is about 7% lower in both years, and 2017–2022 growth agrees (+4.5% vs +4.7%). The gap is in compensation (−$6.5bn in 2017) and gross operating surplus (−$4.5bn); net production taxes differ by only $0.4bn, so valuation is not the explanation. This fits the C29 vs NAICS 3361–3363 boundary (`concordances/isic4_naics_stan.csv`) and the OECD's earlier national-accounts vintage. Use STAN for cross-country ratios and BEA for US levels |
 | 15 | `oecd_stan` | Korea, manufacturing (C) value added and employment, 2022 | KRW 616tn; 4.50M persons | Order of magnitude against Korea's GDP (manufacturing about a quarter) | plausibility only: no independent KOSIS figure checked (KOSIS not acquired) |
+| 16 | `bea_capital_flow_1997` | Published Total vs sum of the 123 using-industry cells, every commodity row | 0 rows differ by more than $1m | identity | pass |
+| 17 | `nsf_berd` | Autos' rank bounds on domestic R&D performed, 2013/2015/2021/2024 | 4-5; 7; 6-7; 7-8 | Hand check against published parent and total rows (residual = parent minus published sub-rows) | pass after fix 2026-12-21: the first version ignored parent residuals and gave 4-9, 7-12, 6-16, 7-9 |
+| 18 | `census_aces_robotics` | Symbol pairing between value (2a) and RSE (2b) tables, 2019-2022 | 2020-2022 value Z / RSE X; 2019 value X / RSE Z | Downloaded tables (no symbol key printed) | documented: 2019 X noted as likely rounds-to-zero; status suppressed and value NA either way |
 
 ## 2026-12-21: Census country concordance
 
@@ -44,4 +47,4 @@ The battery-cell plant rows in `data/capability_space/curated/us_battery_cell_pl
 
 ## Credential hygiene
 
-BEA echoes the API UserID in responses. The BEA fetchers scrub it before writing raw files, and about 23 early raw files were scrubbed after the fact. No key is written to any committed file; keys are read from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`) through `cs_key()`.
+BEA echoes the API UserID in responses. The BEA fetchers scrub it before writing raw files, and about 23 early raw files were scrubbed after the fact. Fifteen git-ignored API exploration responses from 2026-12-15 (`data/raw/capability_space/bea_explore/scratch/`) still held the UserID and were redacted on 2026-12-21; a scan of the raw tree then found no unredacted UserID. No key is written to any committed file; keys are read from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`) through `cs_key()`.

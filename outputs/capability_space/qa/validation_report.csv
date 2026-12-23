@@ -1,6 +1,7 @@
 table,check,severity,detail
 capability_applications,weakly_supported_assignment,warning,"DGV-02__CAP-EQP-003, DGV-05__CAP-MFG-002, DGV-05__CAP-SCL-002, HPC-03__CAP-SYS-002, HPC-04__CAP-EQP-002, HPC-05__CAP-SCN-003, ROB-02__CAP-SYS-002, BES-02__CAP-SFT-003, BES-03__CAP-MFG-002, BES-04__CAP-SFT-003, BES-04__CAP-SCN-002, ACT-01__CAP-SCI-004, ACT-10__CAP-DES-005-stationary, ACT-19__CAP-SCL-003"
 observations,implausible_negative,warning,[bea_fixed_assets] 3 negative values in count/value units
+observations,implausible_negative,warning,[bea_fixed_assets_detail] 14 negative values in count/value units
 observations,implausible_negative,warning,[bea_gdp_by_industry] 41 negative values in count/value units
 observations,implausible_negative,warning,[bea_nipa_industry_employment] 320 negative values in count/value units
 observations,implausible_negative,warning,[bea_underlying_gdp_by_industry] 42 negative values in count/value units

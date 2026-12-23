@@ -8,6 +8,8 @@ How important are US auto manufacturing capabilities to the wider economy and to
 | J2 | Where is the auto industry a large share of a county's manufacturing jobs? | `J2_*` (below) | `scripts/capability_space/diag_anchor_regions.R` |
 | J3 | How many of the registry capabilities named by other technologies' mappings (AI-drafted, unreviewed) are also named by the auto pilot, and how many needs fall outside the registry? | `J3_*`, `README_J3.md` | `scripts/capability_space/diag_option_value.R` |
 | J4 | What happened in counties around assembly-plant openings and closures? | `J4_*` (below) | `scripts/capability_space/diag_anchor_events.R` |
+| J5 | How large a share of US business R&D does the auto industry perform and fund, and how R&D-intensive is it? | `J5_*`, `README_J5.md` | `scripts/capability_space/diag_anchor_rd.R` |
+| J6 | How large a buyer of production equipment (metalworking machinery, tooling, robots) is the auto industry? | `J6*`, `README_J6.md` | `scripts/capability_space/diag_anchor_capex.R` |
 
 The literature on anchor exit and the industrial commons is in the Evidence Base (eight studies added 2026-12-20; links in `data/capability_space/literature/links_anchor.csv`; Outputs H and I).
 
@@ -28,6 +30,14 @@ On the domestic basis (sales of US-produced output; BEA 2017 Use table minus BEA
 - carpets (51%).
 
 The other two are not supplier industries in the intended sense: a wholesale margin row (423100) and computers (334111), whose intermediate use is about 2% of their total use. On the all-origin basis the count is 16. Machine tools and special dies, jigs and fixtures go mostly into equipment investment (71-75% of their use), which the intermediate table does not attribute to buyers, so their intermediate shares (11-13%) understate autos' role as a customer. Details and limits are in `README_J1.md`.
+
+## J5 in one line
+
+On NCSES BERD, autos (NAICS 3361-63) performed $31.8 billion of domestic R&D in 2024: 4.2% of all industries' and 7.9% of manufacturing's (4.9-5.9% of all industries in 2013-2019, before and after the 2018 coverage break). Among 58 non-overlapping industry rows autos rank 7-8, bounded by withheld rows and the published parent totals. About 11.7 of every 100 auto employees work in R&D (all industries 9.2). BEA's separate funder-basis measure (R&D investment) gives motor vehicles 16.8% of business R&D investment in 1959 and 4.4% in 2025. The two measures are never combined. Details and limits are in `README_J5.md`.
+
+## J6 in one line
+
+Autos are the largest investing industry in BEA's metalworking-machinery asset type in every year since 1990 except 2007-2009, with 23.1% of all-industry investment in 2024. In the 1997 capital flow table (the only benchmark) autos bought 34.1% of metal-cutting machine tools and 23.8% of special dies, tools, jigs and fixtures. On Census ACES, autos bought 15-22% of all US robotic equipment in 2019-2022 (22-34% of manufacturing's), the largest manufacturing line each year. These are capital purchases that J1's intermediate-sales view does not see. BEA's industry-by-asset detail is partly modelled; details and limits are in `README_J6.md`.
 
 ## J2. Regional dependence (county auto employment, bounded)
 

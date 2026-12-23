@@ -970,6 +970,28 @@
 2026-12-20T13:04:33	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
 2026-12-20T13:04:33	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
 2026-12-20T13:41:40	usda_ers_commuting_zones	county_cz2020.csv: 3239 counties (17 legacy codes) in 598 commuting zones
+2026-12-21T15:16:09	nsf_berd	Table 58: 73 industry rows x 17 years
+2026-12-21T15:16:09	nsf_berd	autos rd_performed: 2008=NA, 2009=NA, 2010=D, 2011=D, 2012=D, 2013=16733, 2014=18518, 2015=19113, 2016=0 - 47,558, 2017=23542, 2018=25393, 2019=24223, 2020=23,516 - 23,521, 2021=30144, 2022=33720, 2023=32574, 2024=31812
+2026-12-21T15:16:09	nsf_berd	autos employees: 2015=899, 2016=1088, 2017=852, 2018=957, 2019=1040, 2020=832, 2021=889, 2022=896, 2023=918, 2024=946
+2026-12-21T15:16:09	nsf_berd	autos rd_employees: 2015=101, 2016=92, 2017=92, 2018=110, 2019=108, 2020=101, 2021=108, 2022=110, 2023=108, 2024=111
+2026-12-21T15:16:09	nsf_berd	autos rd_employee_share: 2015=11.3, 2016=8.5, 2017=10.8, 2018=11.5, 2019=10.4, 2020=12.1, 2021=12.1, 2022=12.3, 2023=11.8, 2024=11.7
+2026-12-21T15:16:09	nsf_berd	autos rd_per_rd_employee: 2015=188, 2016=238, 2017=260, 2018=233, 2019=223.2, 2020=229.3, 2021=244.8, 2022=297.6, 2023=301.8, 2024=286.4
+2026-12-21T15:16:11	nsf_berd	wrote 4141 observations to nsf_berd.csv.gz
+2026-12-21T15:16:11	bea_nipa_rd_investment	T50605 R&D block: 20 lines, years 1929-2025; motor vehicles line 13, 2025 = 36,187
+2026-12-21T15:16:11	bea_nipa_rd_investment	wrote 1118 observations to bea_nipa_rd_investment.csv.gz
+2026-12-21T15:16:48	bea_fixed_assets_detail	detailnonres_inv1.xlsx: 7326 series, 74 industries, 99 asset codes, years 1901-2025 (kept from 1947); Updated September 30, 2026
+2026-12-21T15:17:13	bea_fixed_assets_detail	detailnonres_inv2.xlsx: 7326 series, 74 industries, 99 asset codes, years 1901-2025 (kept from 1947); Updated September 30, 2026
+2026-12-21T15:17:42	bea_fixed_assets_detail	validation: warning implausible_negative 14 negative values in count/value units
+2026-12-21T15:17:54	bea_fixed_assets_detail	wrote 1157508 observations to bea_fixed_assets_detail.csv.gz
+2026-12-21T15:17:56	bea_capital_flow_1997	180 commodities x 123 using industries; 0 commodity rows where the published Total differs from the row sum by more than $1m
+2026-12-21T15:17:58	bea_capital_flow_1997	wrote 22320 observations to bea_capital_flow_1997.csv.gz
+2026-12-21T15:23:02	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-21T15:23:03	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-21T16:09:00	census_aces_robotics	2019: 151 industry lines; symbols D=11, X=17
+2026-12-21T16:09:00	census_aces_robotics	2020: 152 industry lines; symbols D=4, Z=8
+2026-12-21T16:09:00	census_aces_robotics	2021: 152 industry lines; symbols Z=21
+2026-12-21T16:09:01	census_aces_robotics	2022: 152 industry lines; symbols D=3, Z=14
+2026-12-21T16:09:01	census_aces_robotics	wrote 607 observations to census_aces_robotics.csv.gz
 2026-12-21T14:03:39	census_trade_hs	validated 690707 observations, 0 issues
 2026-12-21T14:04:07	census_trade_hs	wrote 690707 observations to census_trade_hs.csv.gz
 2026-12-21T14:09:15	census_trade_naics	validated 265107 observations, 0 issues

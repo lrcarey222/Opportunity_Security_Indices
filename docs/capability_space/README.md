@@ -40,6 +40,8 @@ Rscript scripts/capability_space/fetch_patents.R               # stages download
 Rscript scripts/capability_space/fetch_trade.R                 # --only=basket,hs,naics,atlas
 Rscript scripts/capability_space/fetch_epa_trends.R
 Rscript scripts/capability_space/fetch_oecd_stan.R             # 15 OECD countries; --countries=USA,KOR
+Rscript scripts/capability_space/fetch_rd.R                    # NCSES BERD tables + BEA NIPA T5.6.5 R&D lines; --only=berd|bea
+Rscript scripts/capability_space/fetch_capex.R                 # BEA detailed Fixed Assets, 1997 capital flow table, ACES robotics
 # 2. Evidence Base (new studies)
 Rscript scripts/50_build_evidence_base.R
 # 3. Compile and validate
@@ -47,14 +49,16 @@ Rscript scripts/66_build_capability_space.R --strict
 # 4. Diagnostics A-I, then the Phase 6 demo
 Rscript scripts/67_capability_space_diagnostics.R
 Rscript scripts/68_capability_space_extensibility_demo.R
-# 5. Anchor role of the auto industry (J1-J4)
+# 5. Anchor role of the auto industry (J1-J6)
 Rscript scripts/capability_space/diag_anchor_customers.R
 Rscript scripts/capability_space/diag_anchor_regions.R
 Rscript scripts/capability_space/diag_option_value.R
 Rscript scripts/capability_space/diag_anchor_events.R
+Rscript scripts/capability_space/diag_anchor_rd.R
+Rscript scripts/capability_space/diag_anchor_capex.R
 ```
 
-API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 13.8M observations in about 50 minutes.
+API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 14.9M observations in about 50 minutes.
 
 ## Deliverables
 
