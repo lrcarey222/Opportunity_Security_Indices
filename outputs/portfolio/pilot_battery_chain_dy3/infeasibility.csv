@@ -1,5 +1,5 @@
 "scenario","constraint","group","required","shortfall","share_unmet","note"
-"CELLS80_2030","resilience[US_CELLS_LFP,ADV_CUTOFF,2030]","resilience",116.8,3.41732391942836,0.0234063282152627,""
-"CELLS80_2035_existing_authority","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",165.59904,104.483306850543,0.504753200745818,""
+"CELLS80_2030","resilience[US_CELLS_LFP,ADV_CUTOFF,2030]","resilience",116.8,3.41055969916833,0.0233599979395091,""
+"CELLS80_2035_existing_authority","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",165.59904,104.543422181161,0.505043614654581,""
 "CELLS80_2035_existing_unlimited","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",165.59904,36.19904,0.174875603143593,""
-"CELLS80_2035_domestic_only","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",165.59904,6.93354434673938,0.0334955774948424,""
+"CELLS80_2035_domestic_only","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",165.59904,6.88471610611685,0.0332596909069852,""

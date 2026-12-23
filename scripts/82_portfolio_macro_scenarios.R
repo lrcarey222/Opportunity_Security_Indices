@@ -41,7 +41,7 @@ if (!length(only) || only == "labour") {
   worst <- function(cap) { s <- pol_site_shares(st, cap, "cluster"); o <- match(s$district, names(mc$labour$tiers)); s <- s[o == max(o), ]; s$share <- s$share / sum(s$share); s }
   rules <- list(cluster = function(cap) pol_site_shares(st, cap, "cluster"), most_distressed = worst)
   res <- list()
-  for (ds in "pilot_battery_chain") {   # other datasets predate the corrections of 2026-12-22 (see scripts/69)
+  for (ds in c("pilot_battery_chain", "pilot_battery_chain_dy3", "pilot_battery_chain_slip", "pilot_battery_chain_demand-export")) {
     iv <- utils::read.csv(file.path(cfg, ds, "interventions.csv"), stringsAsFactors = FALSE)
     for (s in unlist(mc$rates$scenarios)) { f <- file.path(outp, ds, paste0("portfolio_", s, ".csv")); if (!file.exists(f)) next
       pf <- utils::read.csv(f, stringsAsFactors = FALSE); ad <- pme_added_output(pf, pme_rows_at(pf, iv, pm_row_at))

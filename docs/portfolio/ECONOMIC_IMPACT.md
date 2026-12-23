@@ -2,7 +2,7 @@
 
 This layer estimates how much US GDP and how many jobs come from the US plants each solved battery portfolio funds, and what the portfolio does to the US battery trade balance. **It is reporting only:** nothing here feeds the optimiser.
 
-**Model version.** These results use the model as corrected on 2026-12-22 ([BATTERY_CHAIN.md](BATTERY_CHAIN.md), "Corrections of 2026-12-22"). The correction raised the federal cost of 80% cells from $12.8bn to $17.9bn but left the plants the same (5 cell, 9 cathode), so the economic effects barely moved. The scripts refuse datasets built before the correction: the 3-year-cutoff, pipeline-slip and export-demand cases must be rebuilt before they can be reported here.
+**Model version.** These results use the model as corrected on 2026-12-22 ([BATTERY_CHAIN.md](BATTERY_CHAIN.md), "Corrections of 2026-12-22"). The correction raised the federal cost of 80% cells from $12.8bn to $17.9bn but left the plants the same (5 cell, 9 cathode), so the economic effects barely moved. The 3-year-cutoff, pipeline-slip and export-demand cases were rebuilt on the corrected model on 2026-12-23. The scripts refuse any dataset built before the correction.
 
 ## Results: 80% cells by 2035, 1-year cutoff ($17.9bn federal PV)
 
@@ -28,6 +28,22 @@ This layer estimates how much US GDP and how many jobs come from the US plants e
   | Expected-value EV optimum | $0.4bn | 0 | 0 |
 
   The EV optimum buys a stockpile and allied offtake, so it funds no US plants.
+
+### Other cases: 80% cells by 2035
+
+| | Central | 3-year cutoff | Pipeline slips | More EV exports |
+|---|---|---|---|---|
+| Federal cost (PV) | $17.9bn | $20.5bn | $25.6bn | $20.2bn |
+| GDP per year | $1.04bn | $1.16bn | $1.51bn | $1.14bn |
+| Gross jobs | 6,000 | 6,700 | 9,000 | 6,700 |
+| … of which at the plants | 3,100 | 3,500 | 4,900 | 3,500 |
+| Net jobs, average economy, today's sites | 1,160 | 1,290 | 1,830 | 1,310 |
+| Change in battery trade balance per year | +$0.9bn | +$1.0bn | +$1.2bn | +$0.9bn |
+| Change in imports from China per year | −$3.6bn | −$3.9bn | −$5.9bn | −$3.9bn |
+| Equipment imports, one-off | $3.5bn | $3.8bn | $5.3bn | $3.9bn |
+
+- **The cases with the most jobs are the ones that cost most.** If the pipeline slips, federal support has to pay for plants the market was expected to build. More jobs in that case means more subsidised jobs, not a better outcome.
+- **The slip case starts from a worse position:** without new policy, imports from China are $11.6bn a year in 2035, against $6.8bn in the central case.
 
 ### What GDP at the plants depends on
 

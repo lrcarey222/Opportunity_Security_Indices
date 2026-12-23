@@ -26,7 +26,7 @@ repo_root <- local({
 source(file.path(repo_root, "R", "economy", "pm_economy.R")); source(file.path(repo_root, "R", "economy", "pm_trade_balance.R"))
 for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.names = TRUE))) source(f)
 a <- sub("^--datasets=", "", grep("^--datasets=", commandArgs(trailingOnly = TRUE), value = TRUE))
-datasets <- if (length(a)) strsplit(a, ",")[[1]] else "pilot_battery_chain"
+datasets <- if (length(a)) strsplit(a, ",")[[1]] else c("pilot_battery_chain", "pilot_battery_chain_dy3", "pilot_battery_chain_slip", "pilot_battery_chain_demand-export")
 # datasets built before the model corrections of 2026-12-22 have no second-wave rows; their costs and plants are not comparable
 for (ds in datasets) if (!"follows" %in% names(utils::read.csv(file.path(repo_root, "config", "portfolio", ds, "interventions.csv"), nrows = 1)))
   stop(ds, " was built before the corrections of 2026-12-22: rebuild it (scripts/61) and solve it again (scripts/55) first")
