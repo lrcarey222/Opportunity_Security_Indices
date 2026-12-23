@@ -144,7 +144,9 @@ if (run("usgs")) {
   file <- "MCS2026_Commodities_Data.csv"
   # File URL as listed on ScienceBase item 696a75d5d4be0228872d3bf8 (doi:10.5066/P1WKQ63T), read 2026-12-21.
   url <- "https://www.sciencebase.gov/catalog/file/get/696a75d5d4be0228872d3bf8?f=__disk__eb%2F4d%2Fd1%2Feb4dd129d4f08cfba010a8b11cbbd2d88bbefdcb"
-  md5_listed <- "36185ff3742087e1dd90c52fe634fe12"   # MD5 the item listed for this file on 2026-12-21
+  # public checksum the item listed for this file on 2026-12-21, kept with the source metadata
+  md5_listed <- yaml::read_yaml(file.path(cs_path(cfg, "sources"), paste0(SRC, ".yml")))$source$file_md5
+  if (!is.character(md5_listed) || nchar(md5_listed) != 32) stop("usgs_mcs.yml: source$file_md5 is missing or malformed")
   p <- cs_download(cfg, SRC, url, file, vintage = vintage, timeout = 300)
   if (is.na(p)) stop("USGS: download failed for ", file, "; see the acquisition log")
   md5 <- digest::digest(file = p, algo = "md5")
