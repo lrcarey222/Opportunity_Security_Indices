@@ -23,6 +23,9 @@ ia_verification_line <- function(statuses) {
 # Notes that open like this mark findings pooled over several countries (shared with the Handbook chapters).
 IA_POOLED_NOTE <- "^(Pooled|Cross-country finding|Structural (estimate across|model of the global)|Same model|Review:|Calibrated model|[0-9]+-country panel)"
 
+# Findings about one member state's own instrument (EU Atlas).
+IA_MEMBER_NOTE <- "^Member state finding *\\(([^)]*)\\).*$"
+
 ia_evidence_block <- function(ev, findings, max_rows = 25) {
   if (is.null(ev) || !nrow(ev)) return("_No linked Evidence Base records._\n")
   ev <- ev[!duplicated(ev[c("theme", "evidence_class", "evidence_ref")]), ]   # one row per finding, however many programs link to it
@@ -31,14 +34,36 @@ ia_evidence_block <- function(ev, findings, max_rows = 25) {
     ev$detail <- findings$principal_result[match(ev$evidence_ref, findings$finding_id)]
     ev$study <- findings$study_label[match(ev$evidence_ref, findings$finding_id)]
   } else ev$study <- NA_character_
-  ev$detail <- ifelse(is.na(ev$detail), ev$note, ev$detail)
+  ev$detail <- ifelse(is.na(ev$detail), if (is.null(getOption("ia.evidence_notes"))) ev$note else ia_evidence_note_lead(ev$note), ev$detail)
   abroad <- grepl("^Comparable instrument outside", ev$note %||% "")
   ev$detail <- ifelse(abroad, paste0("[comparable instrument abroad: ", sub("^Comparable instrument outside [^(]*\\(([^)]*)\\).*$", "\\1", ev$note), "] ", ev$detail), ev$detail)
   ev$detail <- ifelse(!abroad & grepl(IA_POOLED_NOTE, ev$note %||% ""), paste0("[cross-country finding] ", ev$detail), ev$detail)
+  member <- grepl(IA_MEMBER_NOTE, ev$note %||% "")
+  ev$detail <- ifelse(member, paste0("[member state finding: ", sub(IA_MEMBER_NOTE, "\\1", ev$note), "] ", ev$detail), ev$detail)
   ev$study <- ifelse(is.na(ev$study) & grepl("^Curated institutional case", ev$note %||% ""), "Curated institutional case", ev$study)
   ev <- ev[order(ev$theme, ev$evidence_ref), ]
   ia_md_table(ev, c("theme", "evidence_class", "evidence_ref", "study", "detail"),
               c("Theme", "Evidence class", "Ref", "Study", "What it documents"), max_rows)
+}
+
+# Structured amount lines (stored as a JSON list) as one readable sentence per line.
+ia_amount_lines <- function(x) {
+  if (is.na(x) || !grepl("^\\s*\\[\\{", x)) return(x)
+  d <- tryCatch(jsonlite::fromJSON(x, simplifyVector = FALSE), error = function(e) NULL)
+  if (is.null(d)) return(x)
+  paste(vapply(d, function(r) {
+    a <- r[[grep("^amount", names(r), value = TRUE)[1]]]
+    paste0(r[["period"]] %||% r[["fiscal_year"]] %||% "", ": ", if (is.numeric(a)) ia_fmt_money(a) else "", " ", gsub("_", " ", r[["fiscal_measure"]] %||% ""), if (!is.null(r[["note"]])) paste0(". ", sub("\\.$", "", r[["note"]])))
+  }, ""), collapse = "; ")
+}
+
+# Roles in the recorded international arrangements, for countries without a separate responsibilities text.
+ia_arrangement_lines <- function(id, comp) {
+  x <- comp$xw$arrangement_institution; x <- x[x$institution_id == id, ]
+  if (!nrow(x)) return("- **Recorded arrangements.** none recorded\n")
+  A <- comp$registries$arrangements; x$nm <- A$name[match(x$arrangement_id, A$arrangement_id)]
+  paste(vapply(split(x, x$role), function(d) sprintf("- **%s in %d recorded %s.** %s\n", ia_hum(d$role[1]), nrow(d), if (nrow(d) == 1) "arrangement" else "arrangements",
+    ia_md_escape(paste(sort(d$nm), collapse = "; "))), ""), collapse = "")
 }
 
 ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = NULL, by_inst = NULL) {
@@ -93,15 +118,19 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
       "yes: program total, listed under each institution", "no"))
   }
   if (!is.null(fin) && nrow(fin)) fin$amount <- ia_fmt_money(fin$amount)
+  br <- g("budget_resources"); if (isTRUE(comp$country$readable_amounts)) br <- ia_amount_lines(br)
   out <- c(out, "\n## Financial resources and authorities\n",
-           paste0("- **Budget resources (registry).** ", ia_md_escape(ifelse(is.na(g("budget_resources")), "not recorded", g("budget_resources"))), "\n"),
+           paste0("- **Budget resources (registry).** ", ia_md_escape(ifelse(is.na(br), "not recorded", br)), "\n"),
            paste0("- **Financial authorities.** ", ia_md_escape(ifelse(is.na(g("financial_authorities")), "not recorded", g("financial_authorities"))), "\n"),
            "\nFY2025 amounts attributed by the NEIS federal spending tracker to programs this institution administers or finances (measures are not additive; `shared` rows also appear under other programs):\n\n",
-           ia_md_table(fin, c("program_id", "fiscal_measure", "amount", "shared"), c("Program", "Measure", "Amount", "Shared")))
+           ia_md_table(fin, c("program_id", "fiscal_measure", "amount", "shared"), c("Program", "Measure", "Amount", "Shared")),
+           if (!is.null(comp$country$profile_money_note) && any(roles$program_id %in% unlist(comp$country$profile_money_programs))) paste0("\n", comp$country$profile_money_note, "\n") else "")
   if (!is.null(fin_pos) && nrow(fin_pos) && any(fin_pos$institution_id == id)) {
     fp <- fin_pos[fin_pos$institution_id == id, ]
     fp$amount <- ia_fmt_position(fp); fp$measure_l <- gsub("_", " ", fp$measure)
     out <- c(out, "\n### Financial position (measures are not additive)\n",
+             if (isTRUE(comp$country$position_notes)) ia_md_table(fp, c("measure_l", "program_or_authority", "amount", "as_of", "basis", "note", "source_id"),
+                         c("Measure", "Program or authority", "Amount", "As of", "Basis", "Note", "Source")) else
              ia_md_table(fp, c("measure_l", "program_or_authority", "amount", "as_of", "basis", "source_id"),
                          c("Measure", "Program or authority", "Amount", "As of", "Basis", "Source")))
   }
@@ -118,6 +147,7 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
                                                                 c("Committee", "Name", "Relationship", "Basis")))
   out <- c(out, "\n## International functions\n",
            paste0("- **Functions.** ", ia_md_escape(ifelse(is.na(g("international_functions")), "none recorded", g("international_functions"))), "\n"),
+           if (isTRUE(comp$country$responsibilities_from_arrangements) && is.na(g("international_responsibilities"))) ia_arrangement_lines(id, comp) else
            paste0("- **Responsibilities.** ", ia_md_escape(ifelse(is.na(g("international_responsibilities")), "none recorded", g("international_responsibilities"))), "\n"))
   ev <- xw$institution_evidence[xw$institution_evidence$institution_id == id, ]
   out <- c(out, "\n## Implementation evidence (Industrial Policy Evidence Base)\n",

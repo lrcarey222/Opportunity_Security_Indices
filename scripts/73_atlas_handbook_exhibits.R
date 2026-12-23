@@ -26,13 +26,15 @@ inp <- ia_read_inputs(repo_root)
 ia_set_country_options(inp$vocab)
 ev <- ia_read_evidence_index(repo_root)
 comp <- ia_compile(inp)
+ev$findings <- ia_findings_from_notes(rbind(ev$findings, ia_audit_findings(comp$xw, comp$sources)), comp$xw, comp$country)
 comp$registry_funding <- ia_registry_funding(inp$programs, comp$xw$program_appropriations)
+coverage_all <- comp; comp <- ia_without_proposals(comp)   # no-op unless the country separates proposals
 as_of <- inp$vocab$as_of
 fiscal <- ia_program_fiscal(comp, inp$fedspend, inp$ledger)
 observed <- ia_observed_cells(fiscal, comp$country)
 by_inst <- ia_ledger_by_institution(comp, inp$ledger)
 views <- ia_build_views(comp, fiscal, observed, by_inst)
-coverage <- ia_coverage_stats(comp, inp, fiscal)
+coverage <- ia_coverage_stats(coverage_all, inp, fiscal)
 rq_path <- file.path(paths$review, "review_queue.csv")
 rq <- if (file.exists(rq_path)) ia_read_csv(rq_path) else data.frame()
 if (nrow(rq)) rq$priority <- as.integer(rq$priority)
@@ -49,6 +51,7 @@ unlink(list.files(fig_dir, pattern = "\\.csv$", full.names = TRUE))   # data now
 EYEBROW <- comp$country$handbook_eyebrow %||% "US Industrial Policy Handbook 2027 | Part III"
 save_ex <- function(x, name, label) {
   if (is.null(x)) { message("  ", name, ": no data, skipped"); return(invisible()) }
+  if (length(comp$proposal_names) && grepl("^ex0[2567]|^ex08", name)) x$notes <- append(x$notes, sprintf("Proposals that are not law are left out: %s.", paste(comp$proposal_names, collapse = "; ")), length(x$notes) - 1)
   spec <- COD_CARD; spec$width <- x$width
   ragg::agg_capture(width = spec$width, height = 30, units = "in", res = 72)
   card <- tryCatch({

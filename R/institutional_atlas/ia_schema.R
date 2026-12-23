@@ -109,7 +109,7 @@ ia_benchmarks <- function(vocab = NULL) {
 
 # Record-level amount: amount, amount_usd or amount_aud (exact names; `$` would partially match).
 ia_amt <- function(rec, default = NA_real_) {
-  for (k in c("amount", "amount_aud", "amount_jpy", "amount_krw", "amount_usd")) {   # local currency first; US dollars only when nothing else is given
+  for (k in c("amount", "amount_aud", "amount_jpy", "amount_krw", "amount_eur", "amount_usd")) {   # local currency first; US dollars only when nothing else is given
     v <- rec[[k]]
     if (!is.null(v) && length(v)) return(suppressWarnings(as.numeric(v[[1]])))
   }

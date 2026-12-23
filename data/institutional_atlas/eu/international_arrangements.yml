@@ -1,0 +1,1932 @@
+# EU Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-EU-CRITMIN
+  name: EU-Australia Strategic Partnership on Sustainable Critical and Strategic Minerals (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Australia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-05-28'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: EU-CRM-AUS-2024
+  description: 'Partnership on critical and strategic minerals: joint projects along the value chain, research and innovation,
+    and high environmental, social and governance standards. Projects in third countries of mutual interest may also be explored.'
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: au_ec_eu_aus_crm_mou_2024
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2024-05-28'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: CBAT-M1
+  name: Lobito Corridor partnership (Memorandum of Understanding among the EU, the US, Angola, DRC and Zambia)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - AGO
+  - COD
+  - ZMB
+  international_functions:
+  - development_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - eu_commission
+  - eu_dg_intpa
+  foreign_counterparts:
+  - Governments of the United States, Angola, the Democratic Republic of the Congo and Zambia
+  - African Development Bank
+  - Africa Finance Corporation
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2023-10-26'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CBAT-M1
+  description: Memorandum on developing the transport corridor that links the south of the Democratic Republic of the Congo
+    and north-west Zambia to the port of Lobito in Angola.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_5303_text
+      location: Lobito Corridor
+    effective_date: '2023-10-26'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum was not read. EU financing amounts and present status are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - KOR
+  - AUS
+  - CAN
+  - GBR
+  - IND
+  - NOR
+  - NZL
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - eu_commission
+  foreign_counterparts:
+  - US Department of State
+  - FORGE partner governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2022-06
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: Grouping of governments that supports critical mineral projects along the supply chain. The US Secretary of
+    State announced it in February 2026 as the successor to the Minerals Security Partnership.
+  status_note: The date is the start of the Minerals Security Partnership. The United States took over the chair from Korea
+    on 10 July 2026.
+  provenance:
+    sources:
+    - source_id: dos_critical_minerals_ministerial_2026
+      location: FORGE paragraph
+    - source_id: eu_ip_26_862_text
+      location: international fora
+    - source_id: dos_forge_chair_2026_page
+      location: whole note
+    effective_date: 2022-06
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Formal EU membership of the forum was not confirmed. Member states of the EU that take part in their own
+      right are not listed as partners here. The partner list and the start date come from the US and Korean Atlases.
+  as_of: '2026-12-23'
+- arrangement_id: CCRM-M3
+  name: Agreement on Trade in Critical Minerals (ATCM) negotiations under Proclamation 11001
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - MEX
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  foreign_counterparts:
+  - US Trade Representative
+  - Governments of Japan and Mexico
+  authority_ids: []
+  legal_form: joint_statement
+  status: under_negotiation
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M3
+  description: The EU, the United States and Japan intend to develop action plans for critical minerals supply chains. The
+    Commission describes the EU-US plan as a path towards a possible trade initiative of several partners, which may include
+    price floors adjusted at the border.
+  status_note: EU sources speak of exploring a possible initiative, not of formal negotiations.
+  provenance:
+    sources:
+    - source_id: eu_statement_26_323_text
+      location: whole statement
+    - source_id: eu_ip_26_862_text
+      location: Action Plan
+    effective_date: '2026-02-04'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: No agreement text is public. The EU position was confirmed in the two EU sources. The name, the US legal
+      basis, the participation of Mexico and the status come from the US Atlas and have no EU source.
+  as_of: '2026-12-23'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (and Critical Minerals Production Alliance)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  institution_ids:
+  - eu_commission
+  - eu_european_council
+  foreign_counterparts:
+  - G7 governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: Plan of the G7 leaders on standards-based markets, investment and innovation for critical minerals.
+  status_note: The leaders of Australia, India and the Republic of Korea endorsed the plan. It asks ministers for a roadmap
+    on standards-based markets.
+  provenance:
+    sources:
+    - source_id: pm_ca_g7_cm_action_plan_2025
+      location: whole statement
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The statement does not mention the Critical Minerals Production Alliance; that part of the name comes from
+      the US Atlas. It does not set out the role of the EU institutions.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-ARG-CRM
+  name: EU-Argentina strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - ARG
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Argentina
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-06-13'
+  sectors:
+  - critical_minerals
+  description: Partnership on sustainable raw material value chains with five areas of cooperation.
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_3217_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2023-06-13'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-AUS-FTA
+  name: EU-Australia Free Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of Australia
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: announced
+  sectors: []
+  description: Free trade agreement on which negotiations concluded on 24 March 2026.
+  status_note: Not signed. The Commission proposed signature and conclusion to the Council on 17 December 2026.
+  provenance:
+    sources:
+    - source_id: eu_trade_aus-fta_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    effective_date: null
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read, so no tariff or raw materials provision is described.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-CAN-CRM
+  name: EU-Canada strategic partnership on raw materials
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Canada
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2021-06
+  sectors:
+  - critical_minerals
+  description: Partnership on linking raw material value chains, on science, technology and innovation, and on environmental,
+    social and governance standards. It was the first of the EU partnerships of this kind.
+  status_note: The Commission describes it as adopted after the EU-Canada summit of 15 June 2021. No signed memorandum is
+    mentioned, so the date is that of adoption.
+  provenance:
+    sources:
+    - source_id: eu_canada_raw_materials_2021_page
+      location: whole item
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: 2021-06
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-CAN-GREEN-ALLIANCE
+  name: EU-Canada Green Alliance
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_european_council
+  foreign_counterparts:
+  - Government of Canada
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-11-24'
+  sectors:
+  - hydrogen
+  - critical_minerals
+  description: Alliance set up at the EU-Canada summit of November 2023 to deepen cooperation on climate action, the environment
+    and a net-zero economy.
+  provenance:
+    sources:
+    - source_id: eu_statement_23_6054_text
+      location: paras 4 and 20
+    effective_date: '2023-11-24'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the summit statement was read. The date is that of the statement. Current activity was not checked.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-CETA
+  name: EU-Canada Comprehensive Economic and Trade Agreement (CETA)
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  - eu_ms_governments
+  foreign_counterparts:
+  - Government of Canada
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: signed
+  signed_date: '2016-10-30'
+  valid_from: '2017-09-21'
+  sectors:
+  - critical_minerals
+  description: Trade agreement between Canada and the EU and its member states. The Commission states that it removes duties
+    on 99% of tariff lines. It has chapters on subsidies and government procurement. Article 25.4 sets up a dialogue on raw
+    materials, which include minerals, metals and farm products with an industrial use.
+  status_note: Applied provisionally since 21 September 2017; not fully in force. Some provisions on investment, financial
+    services and other matters are left out. According to the Commission, 19 member states have ratified it. Belgium, Bulgaria,
+    Cyprus, France, Greece, Ireland, Italy and Poland still have to do so.
+  provenance:
+    sources:
+    - source_id: eu_celex_22017a0114_01
+      location: arts 7.1, 25.4, 26.1, 30.7; chapter 19
+    - source_id: eu_celex_22017x0916_02
+      location: whole notice
+    - source_id: eu_celex_32017d0038
+      location: art. 1
+    - source_id: eu_trade_ceta_page
+      location: key milestones and ratification
+    - source_id: eu_trade_agreements_overview_page
+      location: Canada row
+    effective_date: '2017-09-21'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the date of provisional application. The text speaks of raw materials, not of critical
+      minerals. The Commission page gives no date for the number of ratifications. The treaties database of the Council was
+      not consulted, so ratification dates are not recorded. A separate digital trade agreement was agreed in principle on
+      30 October 2026 and is not part of this record.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-CHL-CRM
+  name: EU-Chile strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - CHL
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Chile
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-07-18'
+  sectors:
+  - critical_minerals
+  description: Partnership on sustainable raw material value chains with five areas of cooperation. It is separate from the
+    EU-Chile trade agreement.
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_3897_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2023-07-18'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-CHL-ITA
+  name: EU-Chile Interim Trade Agreement and Advanced Framework Agreement
+  arrangement_type: bilateral
+  partners:
+  - CHL
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of Chile
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: in_force
+  signed_date: '2023-12-13'
+  valid_from: '2025-02-01'
+  sectors:
+  - critical_minerals
+  description: 'Two instruments update the association agreement of 2003: an Interim Trade Agreement and an Advanced Framework
+    Agreement. The trade agreement has a chapter on trade and sustainable development that covers climate change, energy and
+    raw materials.'
+  status_note: The Interim Trade Agreement is in force from 1 February 2025. The Advanced Framework Agreement is signed but
+    not in force; it will replace the interim agreement when it enters into force. The Parliament gave its consent to both
+    on 29 February 2024.
+  provenance:
+    sources:
+    - source_id: eu_trade_chl-ita_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    effective_date: '2025-02-01'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read, so no tariff or raw materials provision is described.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-COD-CRM
+  name: EU-Democratic Republic of the Congo strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - COD
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  - eu_dg_intpa
+  foreign_counterparts:
+  - Government of the Democratic Republic of the Congo
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-10-26'
+  sectors:
+  - critical_minerals
+  description: Partnership on critical and strategic raw material value chains with five areas of cooperation, signed at the
+    Global Gateway Forum in Brussels.
+  status_note: The announcement foresees a roadmap with joint actions to 2030; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_5303_text
+      location: memoranda with the DRC and Zambia
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2023-10-26'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-ENERGY-COMMUNITY
+  name: Treaty establishing the Energy Community
+  arrangement_type: multilateral
+  partners:
+  - ALB
+  - BIH
+  - XKX
+  - MKD
+  - MNE
+  - SRB
+  - GEO
+  - MDA
+  - UKR
+  international_functions:
+  - standards_cooperation
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_ener
+  foreign_counterparts:
+  - Contracting Parties
+  - Energy Community Secretariat
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2005-10
+  valid_from: 2006-07
+  sectors:
+  - industrial_infrastructure
+  - fossil
+  description: Nine neighbouring partners commit to adopt, apply and enforce EU rules on energy, the environment, climate,
+    competition and renewables.
+  status_note: In force from July 2006. Moldova joined in 2010, Ukraine in 2011 and Georgia in 2017.
+  provenance:
+    sources:
+    - source_id: eu_energy_community_page
+      location: treaty and Contracting Parties
+    effective_date: 2006-07
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Treaty was not read. The degree to which each party applies the rules is not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-GBR-ELECTRICITY
+  name: EU-UK electricity agreement (under negotiation)
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_council
+  foreign_counterparts:
+  - Government of the United Kingdom
+  authority_ids: []
+  legal_form: treaty
+  status: under_negotiation
+  sectors:
+  - industrial_infrastructure
+  description: Planned agreement on UK participation in the internal electricity market of the EU, with ongoing alignment
+    to the relevant EU rules on the electricity market and renewable energy.
+  status_note: No agreement exists. Exploratory talks ended in December 2025, the Council authorised negotiations on 30 March
+    2026, and negotiations started in May 2026. They are linked to talks on a UK financial contribution to EU cohesion. The
+    current electricity trading arrangements continue to apply.
+  provenance:
+    sources:
+    - source_id: eu_qanda_26_2511_text
+      location: electricity section
+    - source_id: eu_uk_electricity_exploratory_text
+      location: paras 1 to 9
+    effective_date: '2026-03-30'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The planned content comes from the outcome paper of the exploratory talks. The negotiating text was not read.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-GBR-ETS-LINK
+  name: EU-UK agreement on linking emissions trading systems (draft)
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_council
+  foreign_counterparts:
+  - Government of the United Kingdom
+  authority_ids:
+  - eu_ets_directive
+  - eu_cbam_regulation
+  legal_form: treaty
+  status: announced
+  sectors: []
+  description: Draft agreement to link the EU and UK emissions trading systems. Once it is in force, the UK can be added to
+    the list of countries whose goods are exempt from the EU Carbon Border Adjustment Mechanism.
+  status_note: Negotiations were announced as concluded on 20 November 2026. The agreement is not signed and not binding.
+    Both sides aim to apply it from 2028, after ratification. The exemption from the carbon border mechanism needs a separate
+    delegated act.
+  provenance:
+    sources:
+    - source_id: eu_uk_ets_link_2026_page
+      location: whole item
+    - source_id: eu_uk_summit_2026_page
+      location: draft agreement and disclaimer
+    effective_date: null
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published text is a draft and may change during legal revision. UK government pages also describe the
+      agreement as reached, not as in force.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-GBR-TCA
+  name: EU-UK Trade and Cooperation Agreement
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - research_collaboration
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  foreign_counterparts:
+  - Government of the United Kingdom
+  authority_ids:
+  - eu_uk_tca
+  legal_form: treaty
+  status: in_force
+  signed_date: '2020-12-30'
+  valid_from: '2021-05-01'
+  sectors:
+  - evs
+  - batteries
+  - industrial_infrastructure
+  description: Agreement on trade and cooperation, including duty-free trade in goods that meet the origin rules, an energy
+    title and subsidy control.
+  status_note: In force from 1 May 2021. It was applied provisionally before that.
+  provenance:
+    sources:
+    - source_id: eu_trade_gbr_page
+      location: signature and entry into force
+    effective_date: '2021-05-01'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Provisions and later decisions, including the origin rules for electric vehicles and batteries and the end
+      date of the energy title, are described in the authority record.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-GRL-CRM
+  name: EU-Greenland strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - GRL
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Greenland
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-11-30'
+  sectors:
+  - critical_minerals
+  description: Partnership on sustainable raw material value chains with five areas of cooperation.
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_6166_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2023-11-30'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-IDN-CEPA
+  name: EU-Indonesia Comprehensive Economic Partnership Agreement
+  arrangement_type: bilateral
+  partners:
+  - IDN
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of Indonesia
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: signed
+  signed_date: '2026-11-21'
+  sectors: []
+  description: Free trade agreement signed together with an investment protection agreement. Negotiations were finalised on
+    23 September 2025.
+  status_note: Signed, not in force.
+  provenance:
+    sources:
+    - source_id: eu_trade_idn-cepa_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    effective_date: '2026-11-21'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read, so no tariff or raw materials provision is described.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-IND-FTA
+  name: EU-India Free Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of India
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: signed
+  signed_date: '2026-12-16'
+  sectors: []
+  description: Free trade agreement concluded on 27 January 2026 and signed on 16 December 2026.
+  status_note: Signed, not in force. Separate agreements on investment protection and on geographical indications are still
+    being negotiated. The overview table of the Commission still shows the trade agreement as concluded.
+  provenance:
+    sources:
+    - source_id: eu_trade_ind-fta_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    effective_date: '2026-12-16'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: 'Two Commission pages differ: the India page gives the signature, the overview table still says concluded.
+      The more specific page is used. The agreement text was not read, so no tariff or raw materials provision is described.'
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-ITER
+  name: ITER Agreement
+  arrangement_type: multilateral
+  partners:
+  - CHN
+  - IND
+  - JPN
+  - KOR
+  - RUS
+  - USA
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - eu_commission
+  - eu_dg_ener
+  - eu_council
+  - eu_fusion_for_energy
+  foreign_counterparts:
+  - Government of the People's Republic of China
+  - Government of the Republic of India
+  - Government of Japan
+  - Government of the Republic of Korea
+  - Government of the Russian Federation
+  - Government of the United States of America
+  - ITER Organization
+  authority_ids:
+  - eu_euratom_treaty
+  - eu_fusion_for_energy_decision
+  legal_form: treaty
+  status: in_force
+  signed_date: '2006-11-21'
+  valid_from: '2007-10-24'
+  sectors:
+  - nuclear
+  description: Sets up the ITER Organization, which builds and runs an experimental fusion reactor at Saint-Paul-lez-Durance
+    in France. The aim is to show that fusion energy is feasible for peaceful purposes. Members contribute mostly in kind,
+    through components made under their domestic agencies.
+  status_note: In force since 24 October 2007 for an initial 35 years. Euratom is the party and the host; the EU is not a
+    party in its own name. The Commission puts the Euratom share at about 45% of construction costs and each other member
+    at about 9%. The host party may not withdraw.
+  provenance:
+    sources:
+    - source_id: eu_celex_22006a1216_03
+      location: arts 1-6, 8, 22, 24, 26; EUR-Lex record for signature and entry into force
+    - source_id: eu_celex_52026dc0528
+      location: introduction; relevance; notes
+    - source_id: eu_celex_32021d0281
+      location: recital 1
+    - source_id: eu_celex_32006d0943
+      location: sole article
+    effective_date: '2007-10-24'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The signature and entry into force dates come from the EUR-Lex record of the agreement; the text itself gives
+      only the rule. The depositary record and the website of the ITER Organization were not consulted.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-JETP
+  name: Just Energy Transition Partnerships with South Africa, Indonesia, Viet Nam and Senegal
+  arrangement_type: plurilateral
+  partners:
+  - ZAF
+  - IDN
+  - VNM
+  - SEN
+  international_functions:
+  - development_finance
+  - technology_partnership
+  institution_ids:
+  - eu_commission
+  - eu_eib
+  - eu_dg_intpa
+  foreign_counterparts:
+  - Governments of South Africa, Indonesia, Viet Nam and Senegal
+  - International Partners Group
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021-11-02'
+  sectors:
+  - grid_equipment
+  - solar
+  - wind
+  - fossil
+  description: 'Partnerships in which a group of donors supports the move away from fossil fuels. The announced totals cover
+    all partners and include private money: USD 8.5 billion for South Africa, USD 20 billion for Indonesia and USD 15.5 billion
+    for Viet Nam.'
+  status_note: Launched on 2 November 2021 (South Africa), 15 November 2022 (Indonesia) and 14 December 2022 (Viet Nam). The
+    launch date for Senegal was not checked. The United States withdrew from the partnership with South Africa in March 2025;
+    the other partners said they remain committed.
+  provenance:
+    sources:
+    - source_id: eu_ip_21_5768_text
+      location: initial commitment
+    - source_id: eu_ip_22_6926_text
+      location: financing
+    - source_id: eu_ip_22_7671_text
+      location: financing
+    - source_id: eu_jetp_joint_article_2025_page
+      location: four partnerships and progress
+    - source_id: eu_ipg_us_withdrawal_2025_page
+      location: whole statement
+    effective_date: '2021-11-02'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The totals are the pledges announced at the launch for the whole donor group, not EU money, and they include
+      US pledges. Whether the United States also left the other partnerships was not confirmed in an official EU source.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-KAZ-CRM
+  name: EU-Kazakhstan strategic partnership on raw materials, batteries and renewable hydrogen (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - KAZ
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Kazakhstan
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2022-11-07'
+  sectors:
+  - critical_minerals
+  - batteries
+  - hydrogen
+  description: Partnership on a secure and sustainable supply of raw and refined materials and on renewable hydrogen and battery
+    value chains.
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_kazakhstan_raw_materials_2022_page
+      location: whole item
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2022-11-07'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-KOR-FTA
+  name: EU-Korea Free Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: in_force
+  signed_date: '2010-10-06'
+  valid_from: '2015-12-13'
+  sectors: []
+  description: Trade agreement between Korea and the EU and its member states. It creates a free trade area for goods, services
+    and establishment and opens procurement markets further. Annexes cover electronics, motor vehicles and parts, and other
+    goods.
+  status_note: In force since 13 December 2015. It was applied provisionally from 1 July 2011. A separate digital trade agreement
+    was signed on 10 June 2026.
+  provenance:
+    sources:
+    - source_id: eu_celex_22011a0514_01
+      location: arts 1.1, 15.1, 15.10; chapter nine; annexes 2-B and 2-C
+    - source_id: eu_celex_22015x1125_01
+      location: whole notice
+    - source_id: eu_celex_22011x0628_01
+      location: whole notice
+    - source_id: eu_celex_32015d2169
+      location: recital 3
+    - source_id: eu_trade_kor_page
+      location: free trade agreement
+    - source_id: eu_trade_agreements_overview_page
+      location: South Korea row
+    effective_date: '2015-12-13'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No chapter or cooperation provision on raw materials or critical minerals was found in the text. The content
+      of the tariff schedules and annexes is not described. The treaties database of the Council was not consulted.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-MERCOSUR
+  name: EU-Mercosur Partnership Agreement and interim Trade Agreement
+  arrangement_type: plurilateral
+  partners:
+  - ARG
+  - BRA
+  - PRY
+  - URY
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Governments of Argentina, Brazil, Paraguay and Uruguay
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: signed
+  signed_date: '2026-01-17'
+  valid_from: '2026-05-01'
+  sectors: []
+  description: 'Two instruments: a partnership agreement and an interim trade agreement. The interim agreement will be replaced
+    by the partnership agreement when that enters into force.'
+  status_note: The interim Trade Agreement is applied provisionally from 1 May 2026; it is not yet in force. The Partnership
+    Agreement is signed and awaits ratification. The Council authorised signature on 9 January 2026. On 21 January 2026 the
+    European Parliament asked the Court of Justice for an opinion on whether both agreements are compatible with the Treaties.
+  provenance:
+    sources:
+    - source_id: eu_trade_mercosur_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    - source_id: eu_oeil_2026_2560_page
+      location: resolution of 21 January 2026
+    effective_date: '2026-05-01'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read, so no tariff or raw materials provision is described. No opinion of the
+      Court and no consent vote of the Parliament was found.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-MEX-MGA
+  name: EU-Mexico modernised Global Agreement and interim Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - MEX
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of Mexico
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: signed
+  signed_date: '2026-05-22'
+  sectors: []
+  description: Modernises the Global Agreement that has applied since 2000. An interim trade agreement will apply until the
+    modernised agreement enters into force.
+  status_note: Signed, not in force. The Commission lists the agreement as being adopted or ratified, and the existing Global
+    Agreement continues to apply.
+  provenance:
+    sources:
+    - source_id: eu_trade_mex-mga_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    effective_date: '2026-05-22'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read, so no tariff or raw materials provision is described.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-NAM-CRM
+  name: EU-Namibia strategic partnership on raw materials and renewable hydrogen (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - NAM
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Namibia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2022-11-08'
+  sectors:
+  - critical_minerals
+  - hydrogen
+  description: Partnership with six pillars on integrating raw material and renewable hydrogen value chains between the EU
+    and Namibia.
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_namibia_raw_materials_2022_page
+      location: whole item
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2022-11-08'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-NCL-CRM
+  name: EU-New Caledonia strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - NCL
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of New Caledonia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-10-20'
+  sectors:
+  - critical_minerals
+  description: Partnership on sustainable raw material value chains with five areas of cooperation.
+  status_note: The announcement foresees a roadmap; no adoption is recorded yet.
+  provenance:
+    sources:
+    - source_id: eu_ip_26_2205_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2026-10-20'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-NOR-CRM
+  name: EU-Norway strategic partnership on land-based raw materials and battery value chains (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - NOR
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Norway
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-03-21'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Partnership on land-based raw materials and battery value chains with five areas of cooperation. The Commission
+    presents it as a result of the EU-Norway Green Alliance.
+  status_note: A roadmap was to be carried out after signature.
+  provenance:
+    sources:
+    - source_id: eu_ip_24_1654_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2024-03-21'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-NOR-GREEN-ALLIANCE
+  name: EU-Norway Green Alliance
+  arrangement_type: bilateral
+  partners:
+  - NOR
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  foreign_counterparts:
+  - Government of Norway
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-04-24'
+  sectors:
+  - hydrogen
+  - wind
+  - critical_minerals
+  - batteries
+  description: Alliance on climate action, the environment, clean energy and the industrial transition. Priority areas include
+    carbon pricing, carbon capture and storage, hydrogen, offshore renewable energy and zero-emission transport.
+  status_note: A raw materials and battery partnership followed in March 2024.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_2391_text
+      location: whole release
+    effective_date: '2023-04-24'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the alliance was not read. Its legal nature and current activity were not checked.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-NZL-FTA
+  name: EU-New Zealand Free Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - NZL
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of New Zealand
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: in_force
+  signed_date: '2023-07-09'
+  valid_from: '2024-05-01'
+  sectors: []
+  description: Free trade agreement that removes tariffs on EU goods and has enforceable commitments on the Paris Agreement
+    and core labour rights.
+  status_note: In force from 1 May 2024.
+  provenance:
+    sources:
+    - source_id: eu_trade_nzl-fta_page
+      location: state of play
+    - source_id: eu_trade_agreements_overview_page
+      location: status table
+    effective_date: '2024-05-01'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read, so no tariff or raw materials provision is described.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-RWA-CRM
+  name: EU-Rwanda strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - RWA
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  - eu_dg_intpa
+  foreign_counterparts:
+  - Government of Rwanda
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-02-19'
+  sectors:
+  - critical_minerals
+  description: Cooperation on critical raw material value chains in five areas.
+  status_note: Under review. The Foreign Affairs Council decided on the review in February 2025. On 13 March 2026 the Commission
+    told the European Parliament that implementation had not started, that no roadmap had been developed and that the Council
+    had not yet decided on the end of the review.
+  provenance:
+    sources:
+    - source_id: eu_ip_24_822_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    - source_id: eu_ep_p_2025_004850_answer_text
+      location: whole answer
+    effective_date: '2024-02-19'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read. No decision
+      on the review after March 2026 was found.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-SRB-CRM
+  name: EU-Serbia strategic partnership on raw materials, battery value chains and electric vehicles (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - SRB
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Serbia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-07-19'
+  sectors:
+  - critical_minerals
+  - batteries
+  - evs
+  description: Partnership on raw materials, battery value chains and electric vehicles with five areas of cooperation.
+  status_note: It followed a letter of intent of 22 September 2023.
+  provenance:
+    sources:
+    - source_id: eu_ip_24_3922_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2024-07-19'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-UKR-CRM
+  name: EU-Ukraine strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - UKR
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Ukraine
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2021-07-13'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Partnership on closer integration of raw material and battery value chains, along primary and secondary critical
+    raw materials. The EIB and the EBRD were to mobilise financing instruments for actions under it.
+  status_note: The two sides endorsed a first roadmap for 2021 and 2022. Followed under the EU-Ukraine High Level Industrial
+    Dialogue, working group on raw materials.
+  provenance:
+    sources:
+    - source_id: eu_ukraine_raw_materials_2021_page
+      location: whole item
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2021-07-13'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-UZB-CRM
+  name: EU-Uzbekistan strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - UZB
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of Uzbekistan
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-04-05'
+  sectors:
+  - critical_minerals
+  description: Partnership on critical raw materials for the green and digital transitions.
+  status_note: The announcement foresees a roadmap of joint actions; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_24_1806_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2024-04-05'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-ZAF-CRM
+  name: EU-South Africa strategic partnership on minerals and metals value chains (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - ZAF
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  foreign_counterparts:
+  - Government of South Africa
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2025-11-20'
+  sectors:
+  - critical_minerals
+  description: Partnership on sustainable minerals and metals value chains, signed in Johannesburg on the same day as the
+    Clean Trade and Investment Partnership.
+  status_note: Results and any roadmap are not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_25_2755_text
+      location: minerals and metals partnership
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2025-11-20'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-ZAF-CTIP
+  name: EU-South Africa Clean Trade and Investment Partnership
+  arrangement_type: bilateral
+  partners:
+  - ZAF
+  international_functions:
+  - technology_partnership
+  - trade_negotiation
+  - critical_minerals_agreement
+  - development_finance
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_eib
+  foreign_counterparts:
+  - Government of South Africa
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2025-11-20'
+  sectors:
+  - critical_minerals
+  - grid_equipment
+  - hydrogen
+  - solar
+  - wind
+  description: 'First partnership of this type. It covers trade and investment in clean supply chains: renewable energy, the
+    electricity grid, clean fuels, raw materials and clean technologies.'
+  status_note: A business dialogue took place in March 2026 and the first government dialogue in July 2026.
+  provenance:
+    sources:
+    - source_id: eu_ip_25_2755_text
+      location: Clean Trade and Investment Partnership
+    - source_id: eu_ctip_south_africa_dialogue_2026_page
+      location: first dialogue
+    effective_date: '2025-11-20'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum was not read. No other partnership of this type was found up to December 2026.
+  as_of: '2026-12-23'
+- arrangement_id: EU-ARR-ZMB-CRM
+  name: EU-Zambia strategic partnership on raw materials (Memorandum of Understanding)
+  arrangement_type: bilateral
+  partners:
+  - ZMB
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  - eu_dg_intpa
+  foreign_counterparts:
+  - Government of Zambia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-10-26'
+  sectors:
+  - critical_minerals
+  description: Partnership on sustainable raw material value chains with five areas of cooperation, signed at the Global Gateway
+    Forum in Brussels.
+  status_note: The announcement foresees a roadmap with joint actions to 2030; whether it was adopted is not recorded here.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_5303_text
+      location: memoranda with the DRC and Zambia
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2023-10-26'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date and content come from the Commission announcement. The memorandum itself was not read, and results
+      of the partnership are not recorded.
+  as_of: '2026-12-23'
+- arrangement_id: JPN-ARR-EU-EPA
+  name: 'Japan-EU Economic Partnership Agreement: procurement, subsidies and state-owned enterprise chapters'
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  foreign_counterparts:
+  - Government of Japan
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: in_force
+  signed_date: '2018-07-17'
+  valid_from: '2019-02-01'
+  sectors: []
+  description: Trade agreement with chapters on goods, trade remedies, government procurement, subsidies, state-owned enterprises
+    and sustainable development.
+  provenance:
+    sources:
+    - source_id: eu_celex_22018a1227_01
+      location: chapters 5, 10, 12, 13 and 16; signature clause
+    - source_id: eu_trade_agreements_overview_page
+      location: Japan row
+    effective_date: '2019-02-01'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The content of the chapters is not described here.
+  as_of: '2026-12-23'
+- arrangement_id: JPN-ARR-EU-GREEN-ALLIANCE
+  name: Japan-EU Green Alliance
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - technology_partnership
+  - standards_cooperation
+  - research_collaboration
+  institution_ids:
+  - eu_commission
+  - eu_european_council
+  foreign_counterparts:
+  - Government of Japan
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021-05-27'
+  sectors:
+  - hydrogen
+  - solar
+  - wind
+  - batteries
+  description: Alliance launched at the EU-Japan summit to speed up the move to climate neutrality, with cooperation on low-carbon
+    energy technologies, regulation, research and sustainable finance.
+  provenance:
+    sources:
+    - source_id: jp_ec_eu_japan_green_alliance_2021
+      location: whole item
+    effective_date: '2021-05-27'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The launch was confirmed in the Commission announcement. That the alliance is still operating is taken from
+      the Japanese Atlas. The founding text was not read.
+  as_of: '2026-12-23'
+- arrangement_id: KOR-ARR-EU-DTA
+  name: Korea-EU Digital Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: treaty
+  status: signed
+  signed_date: '2026-06-10'
+  sectors: []
+  description: Agreement on digital trade rules that adds to the EU-Korea Free Trade Agreement.
+  status_note: Signed, not in force; each side has still to complete its ratification.
+  provenance:
+    sources:
+    - source_id: eu_ip_26_1317_text
+      location: whole release
+    - source_id: eu_trade_agreements_overview_page
+      location: agreements being adopted or ratified
+    effective_date: '2026-06-10'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read.
+  as_of: '2026-12-23'
+- arrangement_id: KOR-ARR-EU-GREEN
+  name: Korea-EU Green Partnership
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_clima
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-05-22'
+  sectors:
+  - hydrogen
+  - batteries
+  - wind
+  - solar
+  description: Partnership on climate action, environmental protection and the clean energy transition, launched at the summit
+    in Seoul.
+  status_note: Launched by the two sides at the summit. According to the Korean Atlas, the text creates no legal rights or
+    obligations and no financing commitment.
+  provenance:
+    sources:
+    - source_id: eu_ip_23_2816_text
+      location: whole release
+    effective_date: '2023-05-22'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Results are not recorded. The current level of activity was not checked.
+  as_of: '2026-12-23'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - ARG
+  - AUS
+  - CAN
+  - FRA
+  - DEU
+  - IND
+  - ITA
+  - JPN
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  - USA
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - eu_commission
+  foreign_counterparts:
+  - Trade ministers of the signatory economies
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: Trade ministers of 15 signatories, among them the EU, agree to work in sectoral platforms on structural excess
+    capacity, starting with cars and electric vehicles, batteries, chemicals, foundational semiconductors and solar panels.
+  provenance:
+    sources:
+    - source_id: agency_ustr_excess_capacity_jms_2026
+      location: release of 7 October 2026
+    - source_id: agency_ustr_excess_capacity_jms_2026_text
+      location: whole statement
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The statement sets no tariff or other measure. The work of the platforms since October 2026 was not checked.
+  as_of: '2026-12-23'
+- arrangement_id: USEU-M1
+  name: Joint Statement on a United States-European Union Framework Agreement on Reciprocal, Fair and Balanced Trade
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  - export_controls
+  - investment_screening
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  - eu_council
+  - eu_parliament
+  foreign_counterparts:
+  - Government of the United States
+  authority_ids:
+  - eu_tfeu_trade
+  legal_form: framework
+  status: operating
+  signed_date: '2025-08-21'
+  sectors:
+  - fossil
+  - nuclear
+  - semiconductors
+  - evs
+  bilateral_mechanism_id: USEU-M1
+  description: Political statement with a ceiling of 15 percent on most US tariffs on EU goods. The EU stated that it intends
+    to buy US energy products worth USD 750 billion through 2028 and at least USD 40 billion of US chips for artificial intelligence,
+    and to work with the United States against export restrictions on critical minerals.
+  status_note: The statement itself is not a treaty. The EU carries out its tariff part through Regulation (EU) 2026/1455,
+    which applies from 1 July 2026 to 31 December 2029, and Regulation (EU) 2026/1461, which applies from 1 August 2025 to
+    31 July 2030.
+  provenance:
+    sources:
+    - source_id: ec_us_eu_joint_statement_2025
+      location: whole statement
+    - source_id: eu_celex_32026r1455
+      location: arts 1, 2 and 8 and recitals
+    - source_id: eu_celex_32026r1461
+      location: title and final article
+    effective_date: '2025-08-21'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The purchase figures are statements of intent, not obligations or EU spending. The US legal basis and later
+      US changes are described in the US Atlas.
+  as_of: '2026-12-23'
+- arrangement_id: USEU-M2
+  name: US-EU steel, aluminium and overcapacity track (Section 232 metals, tariff-rate quota talks)
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  foreign_counterparts:
+  - Government of the United States
+  authority_ids: []
+  legal_form: joint_statement
+  status: under_negotiation
+  signed_date: '2025-08-21'
+  sectors:
+  - grid_equipment
+  - advanced_manufacturing
+  bilateral_mechanism_id: USEU-M2
+  description: In the statement of August 2025 both sides said they would consider protecting their markets together from
+    steel and aluminium overcapacity, including through tariff-rate quotas.
+  status_note: The tariff ceiling of 15 percent does not cover steel and aluminium. The EU regulation of June 2026 records
+    that US tariffs of 50 percent stayed in place. The Commission may suspend EU tariff cuts on US steel and aluminium goods
+    if US tariffs on derivative products from the EU are still above 15 percent on 31 December 2026.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026r1455
+      location: recital 12 and art. 3(2)
+    - source_id: ec_us_eu_joint_statement_2025
+      location: steel and aluminium paragraph
+    effective_date: '2025-08-21'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No agreed quota and no suspension decision was found. The report on this point that the Commission had to
+      give by 1 December 2026 was not found.
+  as_of: '2026-12-23'
+- arrangement_id: USEU-M3
+  name: 'US-EU critical minerals cooperation: Memorandum of Understanding on a strategic partnership and Action Plan for Critical
+    Minerals Supply Chain Resilience'
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - trade_negotiation
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - eu_commission
+  - eu_dg_grow
+  - eu_dg_trade
+  foreign_counterparts:
+  - US Department of State
+  - US Trade Representative
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-04-24'
+  sectors:
+  - critical_minerals
+  - batteries
+  bilateral_mechanism_id: USEU-M3
+  description: The memorandum covers cooperation along the whole value chain, from exploration to recycling. The Action Plan
+    sets out trade tools to explore, such as price floors adjusted at the border, price gap subsidies and offtake agreements.
+  provenance:
+    sources:
+    - source_id: eu_ip_26_862_text
+      location: whole release
+    - source_id: eu_raw_materials_diplomacy_page
+      location: list of partnerships and dates
+    effective_date: '2026-04-24'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The texts were not read. The measures in the Action Plan are to be explored; none is in force.
+  as_of: '2026-12-23'
+- arrangement_id: USEU-M7
+  name: EU-US Trade and Technology Council (TTC)
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - technology_partnership
+  - standards_cooperation
+  - export_controls
+  - investment_screening
+  institution_ids:
+  - eu_commission
+  - eu_dg_trade
+  foreign_counterparts:
+  - US Department of State
+  - US Department of Commerce
+  - US Trade Representative
+  authority_ids: []
+  legal_form: joint_statement
+  status: dormant
+  signed_date: '2021-06-15'
+  sectors:
+  - semiconductors
+  bilateral_mechanism_id: USEU-M7
+  description: Forum for coordinating trade, economic and technology policy, launched at the EU-US summit of 15 June 2021.
+  status_note: No ministerial meeting after April 2024 is recorded in the US Atlas. Dormant means that no meetings were found,
+    not a formal end.
+  provenance:
+    sources:
+    - source_id: eu_ip_21_2990_text
+      location: whole release
+    effective_date: '2021-06-15'
+    date_accessed: '2026-12-23'
+    geography: European Union and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The launch was checked in the Commission release. The status is carried over from the US Atlas.
+  as_of: '2026-12-23'

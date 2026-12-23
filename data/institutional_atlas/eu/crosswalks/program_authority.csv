@@ -1,0 +1,123 @@
+program_id,authority_id,relation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+EU-ETS,eu_ets_directive,establishes,eu_celex_02003l0087_20240301,whole act,2003-10-25,2026-12-23,European Union (EU level),source_checked,
+EU-ETS,eu_msr_decision,governs,eu_celex_02015d1814_20261117,art 1,2015-10-29,2026-12-23,European Union (EU level),source_checked,The reserve adjusts the number of allowances sold at auction. A change to the invalidation limit applies from 24 December 2026.
+EU-ETS,eu_cbam_regulation,conditions,eu_celex_02003l0087_20240301,art 10a(1a),2023-06-05,2026-12-23,European Union (EU level),source_checked,Free allocation falls as the border mechanism is phased in.
+EU-ETS,eu_climate_law,amends,eu_celex_32026r0667,art 2,2026-04-07,2026-12-23,European Union (EU level),source_checked,The act that amended the climate law also postpones trading for buildings and road transport.
+EU-CBAM,eu_cbam_regulation,establishes,eu_celex_02023r0956_20251020,whole act,2023-05-17,2026-12-23,European Union (EU level),source_checked,
+EU-CBAM,eu_ets_directive,conditions,eu_celex_02023r0956_20251020,"arts 21, 31",2023-05-17,2026-12-23,European Union (EU level),source_checked,"Certificate prices follow allowance auctions, and free allocation reduces the obligation."
+EU-RED-III,eu_red,establishes,eu_celex_02018l2001_20240716,whole act,2018-12-24,2026-12-23,European Union (EU level),source_checked,
+EU-RED-III,eu_electricity_market_acts,conditions,eu_celex_02018l2001_20240716,art 4(3),2024-07-16,2026-12-23,European Union (EU level),source_checked,Price support for the sources listed in the Electricity Regulation follows the rules on two-way contracts for difference.
+EU-ELECTRICITY-MARKET-DESIGN,eu_electricity_market_acts,establishes,eu_celex_02019r0943_20240716,whole act,2019-07-04,2026-12-23,European Union (EU level),source_checked,
+EU-ELECTRICITY-MARKET-DESIGN,eu_tfeu_state_aid,conditions,eu_celex_02019r0943_20240716,"arts 19d(3), 21(1)",2024-07-16,2026-12-23,European Union (EU level),source_checked,National schemes are assessed under the State aid rules.
+EU-HYDROGEN-GAS-PACKAGE,eu_hydrogen_gas_acts,establishes,eu_celex_32024r1789,whole act,2024-08-04,2026-12-23,European Union (EU level),source_checked,
+EU-HYDROGEN-GAS-PACKAGE,eu_red,conditions,eu_celex_32024l1788,art 9(1),2024-08-04,2026-12-23,European Union (EU level),source_checked,Renewable gas is certified under the Renewable Energy Directive.
+EU-GAS-SECURITY,eu_gas_security_regulation,establishes,eu_celex_02017r1938_20260622,whole act,2017-11-01,2026-12-23,European Union (EU level),source_checked,
+EU-GAS-SECURITY,eu_hydrogen_gas_acts,governs,eu_celex_32024r1789,arts 42-49,2025-01-01,2026-12-23,European Union (EU level),source_checked,Permanent legal basis for demand pooling and joint purchasing of gas.
+EU-GAS-SECURITY,eu_tfeu_crisis,governs,eu_celex_32022r2576,preamble,2022-12-19,2026-12-23,European Union (EU level),source_checked,"Treaty basis of the first, temporary joint purchasing rules."
+EU-GAS-SECURITY,eu_russian_gas_phaseout_regulation,amends,eu_celex_32026r0261,title,2026-02-03,2026-12-23,European Union (EU level),source_checked,
+EU-OIL-STOCKS,eu_oil_stocks_directive,establishes,eu_celex_02009l0119_20200101,whole act,2009-10-29,2026-12-23,European Union (EU level),source_checked,
+EU-METHANE-REGULATION,eu_methane_regulation,establishes,eu_celex_32024r1787,whole act,2024-08-04,2026-12-23,European Union (EU level),source_checked,
+EU-RUSSIAN-GAS-PHASEOUT,eu_russian_gas_phaseout_regulation,establishes,eu_celex_32026r0261,whole act,2026-02-03,2026-12-23,European Union (EU level),source_checked,
+EU-RUSSIAN-GAS-PHASEOUT,eu_tfeu_energy,governs,eu_celex_32026r0261,preamble (art 194(2) TFEU),2026-01-26,2026-12-23,European Union (EU level),source_checked,Treaty basis of the regulation.
+EU-RUSSIAN-GAS-PHASEOUT,eu_tfeu_trade,governs,eu_celex_32026r0261,preamble (art 207 TFEU),2026-01-26,2026-12-23,European Union (EU level),source_checked,Treaty basis of the regulation.
+EU-AFIR,eu_afir,establishes,eu_celex_02023r1804_20260108,whole act,2023-10-12,2026-12-23,European Union (EU level),source_checked,
+EU-AFIR,eu_cef_regulation,funds,eu_afif_call_2024_page,funding programme,2024-02-29,2026-12-23,European Union (EU level),source_checked,Pays the grants of the Alternative Fuels Infrastructure Facility.
+EU-CO2-CARS,eu_co2_cars_regulation,establishes,eu_celex_02019r0631_20250709,whole act,2019-05-15,2026-12-23,European Union (EU level),source_checked,
+EU-CLEAN-VEHICLE-PROCUREMENT,eu_clean_vehicles_directive,establishes,eu_celex_02009l0033_20240520,whole act,2009-06-04,2026-12-23,European Union (EU level),source_checked,
+EU-CLEAN-VEHICLE-PROCUREMENT,eu_public_procurement_directives,conditions,eu_celex_02009l0033_20240520,art 3(1),2019-08-01,2026-12-23,European Union (EU level),source_checked,The duty covers buyers and contracts under the procurement directives.
+EU-INNOVATION-FUND,eu_ets_directive,establishes,eu_celex_02003l0087_20240301,art. 10a(8),2024-03-01,2026-12-23,European Union (EU level),source_checked,
+EU-INNOVATION-FUND,eu_innovation_fund_regulation,governs,eu_celex_02019r0856_20231121,whole act,2023-11-21,2026-12-23,European Union (EU level),source_checked,
+EU-INNOVATION-FUND,eu_executive_agencies_regulation,governs,eu_celex_32021d0173,art. 6(1)(a),2021-02-12,2026-12-23,European Union (EU level),source_checked,
+EU-HYDROGEN-BANK,eu_ets_directive,establishes,eu_celex_02003l0087_20240301,art. 10a(8): competitive bidding,2024-03-01,2026-12-23,European Union (EU level),source_checked,
+EU-HYDROGEN-BANK,eu_innovation_fund_regulation,governs,eu_celex_02019r0856_20231121,rules on competitive bidding,2023-11-21,2026-12-23,European Union (EU level),source_checked,
+EU-HYDROGEN-BANK,eu_ceeag_2022,conditions,eu_ip_25_1059_text,legal basis of the Spanish scheme,2025-04-15,2026-12-23,European Union (EU level),source_checked,Applies only to national money added to an auction. The source covers the Spanish scheme of 2025; other schemes can rest on other State aid rules.
+EU-RRF,eu_rrf_regulation,establishes,eu_celex_02021r0241_20240301,whole act,2024-03-01,2026-12-23,European Union (member states),source_checked,
+EU-RRF,eu_euri_regulation,funds,eu_celex_02021r0241_20240301,art. 6,2024-03-01,2026-12-23,European Union (member states),source_checked,
+EU-RRF,eu_tfeu_cohesion,establishes,eu_celex_02021r0241_20240301,legal basis: art. 175 TFEU,2024-03-01,2026-12-23,European Union (member states),source_checked,
+EU-INVESTEU,eu_investeu_regulation,establishes,eu_celex_02021r0523_20251224,whole act,2025-12-24,2026-12-23,European Union (EU level),source_checked,
+EU-INVESTEU,eu_financial_regulation,governs,eu_celex_02021r0523_20251224,art. 6,2025-12-24,2026-12-23,European Union (EU level),ai_extracted,General rules on budget guarantees apply; the articles were not checked one by one.
+EU-MODERNISATION-FUND,eu_ets_directive,establishes,eu_celex_02003l0087_20240301,art. 10d,2024-03-01,2026-12-23,European Union (member states),source_checked,
+EU-MODERNISATION-FUND,eu_modernisation_fund_regulation,governs,eu_celex_02020r1001_20240101,whole act,2024-01-01,2026-12-23,European Union (member states),source_checked,
+EU-COHESION-ENERGY,eu_erdf_cf_regulation,establishes,eu_celex_02021r1058_20250920,whole act,2025-09-20,2026-12-23,European Union (member states),source_checked,
+EU-COHESION-ENERGY,eu_tfeu_cohesion,establishes,eu_celex_02021r1058_20250920,legal basis,2025-09-20,2026-12-23,European Union (member states),source_checked,
+EU-COHESION-ENERGY,eu_step_regulation,amends,eu_celex_02024r0795_20251223,changes to the cohesion rules,2025-12-23,2026-12-23,European Union (member states),source_checked,
+EU-JUST-TRANSITION-FUND,eu_jtf_regulation,establishes,eu_celex_02021r1056_20250920,whole act,2025-09-20,2026-12-23,European Union (member states),source_checked,
+EU-JUST-TRANSITION-FUND,eu_euri_regulation,funds,eu_celex_02021r1056_20250920,art. 4,2025-09-20,2026-12-23,European Union (member states),source_checked,
+EU-JUST-TRANSITION-FUND,eu_step_regulation,amends,eu_celex_02024r0795_20251223,changes to the cohesion rules,2025-12-23,2026-12-23,European Union (member states),source_checked,
+EU-LIFE-CET,eu_life_regulation,establishes,eu_celex_32021r0783,"arts 3, 4, 5",2021-04-29,2026-12-23,European Union (EU level),source_checked,
+EU-LIFE-CET,eu_executive_agencies_regulation,governs,eu_celex_32021d0173,art. 6,2021-02-12,2026-12-23,European Union (EU level),source_checked,
+EU-EIC,eu_horizon_regulation,establishes,eu_celex_02021r0695_20251224,art. 9,2025-12-24,2026-12-23,European Union (EU level),source_checked,
+EU-EIC,eu_tfeu_research,establishes,eu_celex_02021r0695_20251224,legal basis,2025-12-24,2026-12-23,European Union (EU level),source_checked,
+EU-EIC,eu_executive_agencies_regulation,governs,eu_celex_32021d0173,agency tasks,2021-02-12,2026-12-23,European Union (EU level),source_checked,
+EU-HORIZON-CLUSTER5,eu_horizon_regulation,establishes,eu_celex_02021r0695_20251224,whole act,2025-12-24,2026-12-23,European Union and partners (international),source_checked,
+EU-HORIZON-CLUSTER5,eu_tfeu_research,establishes,eu_celex_02021r0695_20251224,legal basis,2025-12-24,2026-12-23,European Union and partners (international),source_checked,
+EU-HORIZON-CLUSTER5,eu_executive_agencies_regulation,governs,eu_celex_32021d0173,art. 6,2021-02-12,2026-12-23,European Union and partners (international),source_checked,
+EU-CLEAN-HYDROGEN-JU,eu_single_basic_act,establishes,eu_celex_02021r2085_20230921,arts 73 to 81,2023-09-21,2026-12-23,European Union (EU level),source_checked,
+EU-CLEAN-HYDROGEN-JU,eu_horizon_regulation,funds,eu_celex_02021r0695_20251224,art. 10,2025-12-24,2026-12-23,European Union (EU level),source_checked,
+EU-CEF-ENERGY,eu_cef_regulation,establishes,eu_celex_02021r1153_20251224,whole act,2025-12-24,2026-12-23,European Union and partners (international),source_checked,
+EU-CEF-ENERGY,eu_ten_e_regulation,conditions,eu_celex_02022r0869_20260429,art. 18: only listed projects are eligible,2026-04-29,2026-12-23,European Union and partners (international),source_checked,
+EU-CEF-ENERGY,eu_executive_agencies_regulation,governs,eu_celex_32021d0173,art. 6,2021-02-12,2026-12-23,European Union and partners (international),source_checked,
+EU-EIB-CLEAN-ENERGY,eu_eib_statute,establishes,eu_eib_statute_2025_text,whole act,2025-03-15,2026-12-23,European Union and partners (international),source_checked,
+EU-EIB-CLEAN-ENERGY,eu_investeu_regulation,funds,eu_celex_02021r0523_20251224,art. 11,2025-12-24,2026-12-23,European Union and partners (international),source_checked,Only for operations backed by the EU guarantee.
+EU-GLOBAL-GATEWAY,eu_ndici_regulation,funds,eu_celex_02021r0947_20260524,whole act,2026-05-24,2026-12-23,European Union and partners (international),source_checked,
+EU-GLOBAL-GATEWAY,eu_crma_2024,conditions,eu_ip_26_2712_text,text on selection and support,2026-12-08,2026-12-23,European Union and partners (international),source_checked,Applies only to strategic raw material projects outside the EU.
+EU-EURATOM-RESEARCH,eu_euratom_treaty,establishes,eu_celex_32025r1304,legal basis: art. 7 of the Treaty,2025-06-23,2026-12-23,European Union and partners (international),source_checked,
+EU-EURATOM-RESEARCH,eu_horizon_regulation,conditions,eu_celex_32025r1304,art. 9,2025-06-23,2026-12-23,European Union and partners (international),source_checked,
+EU-EURATOM-RESEARCH,eu_fusion_for_energy_decision,establishes,eu_celex_02007d0198_20210101,arts 1 to 4,2021-01-01,2026-12-23,European Union and partners (international),source_checked,
+EU-NUCLEAR-SUPPLY,eu_euratom_treaty,establishes,eu_celex_12016a052,arts 52 to 76,2016-06-07,2026-12-23,European Union and partners (international),source_checked,
+EU-NUCLEAR-SUPPLY,eu_euratom_supply_agency_statutes,governs,eu_celex_02008d0114_20130701,whole act,2013-07-01,2026-12-23,European Union and partners (international),source_checked,
+EU-NZIA-PERMITTING,eu_nzia_2024,establishes,eu_celex_02024r1735_20250817,"arts 6-9, 13-18",2024-06-29,2026-12-23,European Union (member states),source_checked,
+EU-NZIA-RESILIENCE-CRITERIA,eu_nzia_2024,establishes,eu_celex_02024r1735_20250817,arts 25-28,2024-06-29,2026-12-23,European Union (member states),source_checked,
+EU-NZIA-RESILIENCE-CRITERIA,eu_public_procurement_directives,conditions,eu_celex_02024r1735_20250817,art 25,2024-06-29,2026-12-23,European Union (member states),source_checked,
+EU-CCS-NZIA-STORAGE,eu_nzia_2024,establishes,eu_celex_02024r1735_20250817,arts 20-24,2024-06-29,2026-12-23,European Union (member states),source_checked,
+EU-CCS-NZIA-STORAGE,eu_ccs_directive,conditions,eu_celex_02024r1735_20250817,arts 20-23,2024-06-29,2026-12-23,European Union (member states),source_checked,
+EU-CRMA,eu_crma_2024,establishes,eu_celex_02024r1252_20240503,arts 5-25,2024-05-23,2026-12-23,European Union (EU level),source_checked,
+EU-RESOURCEEU,eu_crma_2024,governs,eu_celex_02024r1252_20240503,art 25: matching and joint purchasing,2025-12-03,2026-12-23,European Union (EU level),source_checked,
+EU-RESOURCEEU,eu_innovation_fund_regulation,funds,eu_celex_52025dc0945,section on financing,2025-12-03,2026-12-23,European Union (EU level),ai_extracted,The plan names the Innovation Fund as one source. The fund rules decide each award.
+EU-BATTERY-REGULATION,eu_battery_regulation_2023,establishes,eu_celex_02023r1542_20261111,whole act,2023-08-17,2026-12-23,European Union (EU level),source_checked,
+EU-BATTERY-BOOSTER,eu_innovation_fund_regulation,governs,eu_celex_32026d1283,legal basis: arts 4 and 15 of the Delegated Regulation,2026-06-12,2026-12-23,European Union (EU level),source_checked,
+EU-BATTERY-BOOSTER,eu_ets_directive,funds,eu_celex_32026d1283,legal basis: art 10a(8) of the Directive,2026-06-12,2026-12-23,European Union (EU level),source_checked,
+EU-BATTERY-BOOSTER,eu_financial_regulation,governs,eu_celex_32026d1283,"legal basis: arts 110, 212 and 219",2026-06-12,2026-12-23,European Union (EU level),source_checked,
+EU-HORIZON-BATTERY-RDD,eu_horizon_regulation,governs,eu_celex_02021r0695_20251224,art 10 and rules for participation,2021-05-12,2026-12-23,European Union (EU level),source_checked,
+EU-WEEE,eu_weee_directive,establishes,eu_celex_02012l0019_20240408,whole act,2012-08-13,2026-12-23,European Union (member states),source_checked,
+EU-ECODESIGN,eu_ecodesign_regulation,establishes,eu_celex_02024r1781_20240628,whole act,2024-07-18,2026-12-23,European Union (EU level),source_checked,
+EU-IPCEI,eu_ipcei_communication_2021,governs,eu_celex_52021xc1230_02,whole Communication,2022-01-01,2026-12-23,European Union (member states),source_checked,
+EU-IPCEI,eu_tfeu_state_aid,establishes,eu_celex_12016e107,art 107(3)(b),2022-01-01,2026-12-23,European Union (member states),source_checked,
+EU-STATE-AID-FRAMEWORKS,eu_tfeu_state_aid,establishes,eu_celex_12016e107,arts 107-109,2014-07-01,2026-12-23,European Union (member states),source_checked,
+EU-STATE-AID-FRAMEWORKS,eu_gber,governs,eu_celex_02014r0651_20230701,whole act,2014-07-01,2026-12-23,European Union (member states),source_checked,
+EU-STATE-AID-FRAMEWORKS,eu_gber_2026,governs,eu_comp_gber_2027_text,whole act; applies from 1 January 2027,2014-07-01,2026-12-23,European Union (member states),source_checked,
+EU-STATE-AID-FRAMEWORKS,eu_ceeag_2022,governs,eu_celex_52022xc0218_03,whole communication,2014-07-01,2026-12-23,European Union (member states),source_checked,
+EU-STATE-AID-FRAMEWORKS,eu_cisaf_2025,governs,eu_celex_52025xc03602,whole communication,2014-07-01,2026-12-23,European Union (member states),source_checked,
+EU-STATE-AID-FRAMEWORKS,eu_tctf_2023,governs,eu_celex_52023xc0317_01,sections 2.1-2.8; ended in June 2025,2014-07-01,2026-12-23,European Union (member states),source_checked,
+EU-CHIPS-ACT,eu_chips_act_2023,establishes,eu_celex_32023r1781,whole act,2023-09-21,2026-12-23,European Union (EU level),source_checked,
+EU-CHIPS-ACT,eu_single_basic_act,governs,eu_celex_02021r2085_20230921,arts 126-129,2023-09-21,2026-12-23,European Union (EU level),source_checked,
+EU-CHIPS-ACT,eu_tfeu_state_aid,conditions,eu_celex_12016e107,art 107(3)(c),2023-09-21,2026-12-23,European Union (EU level),source_checked,
+EU-STEP,eu_step_regulation,establishes,eu_celex_02024r0795_20251223,whole act,2024-03-01,2026-12-23,European Union (EU level),source_checked,
+EU-STEP,eu_erdf_cf_regulation,funds,eu_celex_02024r0795_20251223,art 3 and amending provisions,2024-03-01,2026-12-23,European Union (EU level),ai_extracted,STEP uses regional funds under their own rules.
+EU-STEP,eu_innovation_fund_regulation,funds,eu_council_st_16988_2026_text,section on direct calls,2024-03-01,2026-12-23,European Union (EU level),ai_extracted,STEP uses Innovation Fund calls under their own rules.
+EU-STEP,eu_horizon_regulation,funds,eu_council_st_16988_2026_text,section on direct calls,2024-03-01,2026-12-23,European Union (EU level),ai_extracted,STEP uses Horizon Europe calls under their own rules.
+EU-INDUSTRIAL-ACCELERATOR-ACT,eu_tfeu_internal_market,governs,eu_celex_52026pc0100,legal basis,,2026-12-23,European Union (EU level),ai_extracted,"A Treaty basis for a proposal, not an act in force."
+EU-INDUSTRIAL-ACCELERATOR-ACT,eu_nzia_2024,amends,eu_celex_52026pc0100,amending provisions,,2026-12-23,European Union (EU level),ai_extracted,Proposed change only.
+EU-COMPETITIVENESS-FUND,eu_tfeu_industry,governs,eu_celex_52025pc0555,legal basis,,2026-12-23,European Union (EU level),ai_extracted,"A Treaty basis for a proposal, not an act in force."
+EU-BEV-CVD,eu_anti_subsidy_regulation,establishes,eu_celex_32024r2754,legal basis,2024-10-30,2026-12-23,European Union (EU level),source_checked,
+EU-BEV-CVD,eu_customs_code,governs,eu_celex_02024r2754_20260211,art. 1(4),2024-10-30,2026-12-23,European Union (EU level),source_checked,The regulation refers in general to the customs duty provisions in force.
+EU-HYBRID-SAFEGUARD,eu_safeguard_regulation,establishes,eu_celex_32026r2614,legal basis,2026-12-01,2026-12-23,European Union (EU level),source_checked,
+EU-HYBRID-SAFEGUARD,eu_customs_code,governs,eu_celex_32026r2614,"arts 2(1), 4(1)",2026-12-01,2026-12-23,European Union (EU level),source_checked,Quota management and origin follow the customs rules.
+EU-TRADE-REMEDIES,eu_anti_dumping_regulation,establishes,eu_celex_32021r2239,legal basis,2016-07-20,2026-12-23,European Union (EU level),source_checked,
+EU-TRADE-REMEDIES,eu_anti_subsidy_regulation,establishes,eu_celex_32021r2287,legal basis,2016-07-20,2026-12-23,European Union (EU level),source_checked,
+EU-TRADE-REMEDIES,eu_safeguard_regulation,establishes,eu_celex_32026r2133,legal basis,2026-09-25,2026-12-23,European Union (EU level),source_checked,"Applies to the safeguard on electrical steel, laminations and cores."
+EU-TRADE-REMEDIES,eu_customs_code,governs,eu_celex_32026r2133,"arts 1(4), 2",2026-09-25,2026-12-23,European Union (EU level),source_checked,Origin and quota management follow the customs rules.
+EU-STEEL-MEASURE,eu_steel_tariff_quota_regulation,establishes,eu_celex_32026r1384,whole act,2026-06-25,2026-12-23,European Union (EU level),source_checked,
+EU-STEEL-MEASURE,eu_customs_code,governs,eu_celex_32026r1384,art. 3(1),2026-06-25,2026-12-23,European Union (EU level),source_checked,Quota management follows the customs rules.
+EU-SOLAR-RULES-OF-ORIGIN,eu_customs_code,establishes,eu_celex_02015r2446_20261101,legal basis; Annex 22-01,2016-05-01,2026-12-23,European Union (EU level),source_checked,The rule sits in a delegated regulation under the code.
+EU-UK-EV-ROO,eu_uk_tca,establishes,eu_celex_22021a0430_01,Annexes 3 and 5,2021-01-01,2026-12-23,European Union and partners (international),source_checked,
+EU-FOREIGN-SUBSIDIES-REG,eu_foreign_subsidies_regulation,establishes,eu_celex_02022r2560_20221223,whole act,2023-01-12,2026-12-23,European Union (EU level),source_checked,
+EU-FDI-SCREENING,eu_fdi_screening_regulation,establishes,eu_celex_02019r0452_20261207,whole act,2019-04-10,2026-12-23,European Union (EU level),source_checked,
+EU-FDI-SCREENING,eu_crma_2024,conditions,eu_celex_32026r1386,art. 4 (strategic raw materials),2028-01-17,2026-12-23,European Union (EU level),source_checked,Applies from 17 January 2028: the list of strategic raw materials in this act defines part of the minimum scope.
+EU-FDI-SCREENING,eu_dual_use_regulation,conditions,eu_celex_32026r1386,art. 4 (dual-use items),2028-01-17,2026-12-23,European Union (EU level),source_checked,Applies from 17 January 2028: the dual-use list defines part of the minimum scope.
+EU-DUAL-USE-EXPORT-CONTROL,eu_dual_use_regulation,establishes,eu_celex_02021r0821_20260921,whole act,2021-09-09,2026-12-23,European Union (EU level),source_checked,
+EU-ANTI-COERCION,eu_anti_coercion_regulation,establishes,eu_celex_02023r2675_20231207,whole act,2023-12-27,2026-12-23,European Union (EU level),source_checked,
+EU-IPI,eu_ipi_regulation,establishes,eu_celex_32022r1031,whole act,2022-08-29,2026-12-23,European Union (EU level),source_checked,
+EU-IPI,eu_public_procurement_directives,governs,eu_celex_32025r1197,art. 2(2)(b),2025-06-30,2026-12-23,European Union (EU level),source_checked,The value of a contract is worked out under Directive 2014/24/EU.
+EU-SOCIAL-CLIMATE-FUND,eu_social_climate_fund_regulation,establishes,eu_celex_02023r0955_20240630,whole act,2024-06-30,2026-12-23,European Union (member states),source_checked,
+EU-SOCIAL-CLIMATE-FUND,eu_ets_directive,funds,eu_celex_02003l0087_20240301,art. 30d(3) and (4),2024-03-01,2026-12-23,European Union (member states),source_checked,

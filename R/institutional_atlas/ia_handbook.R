@@ -27,7 +27,10 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
   iname <- function(id) { v <- I$name[match(id, I$institution_id)]; ifelse(is.na(v), id, v) }
   pname <- function(id) { v <- P$name[match(id, P$program_id)]; ifelse(is.na(v), id, v) }
   aname <- function(id) { v <- A$title[match(id, A$authority_id)]; ifelse(is.na(v), id, v) }
-  cname <- function(id) { v <- C$name[match(id, C$committee_id)]; ch <- C$chamber[match(id, C$committee_id)]; ifelse(is.na(v), id, paste0(ch, " ", sub(" Committee$", "", v))) }
+  cname <- function(id) { v <- C$name[match(id, C$committee_id)]; ch <- C$chamber[match(id, C$committee_id)]; out <- ifelse(is.na(v), id, paste0(ch, " ", sub(" Committee$", "", v)))
+    if (!is.null(C$committee_kind)) { kd <- C$committee_kind[match(id, C$committee_id)]   # Council bodies already carry their name in full
+      out <- ifelse(kd %in% "council_configuration", v, ifelse(kd %in% "preparatory_body", ifelse(grepl("Council|Coreper", v), v, paste0(v, " (Council)")), out)) }
+    out }
   vs_line <- function(df) ia_verification_line(df$verification_status)
   L <- comp$country %||% ia_country(comp$vocab); us <- identical(L$iso3, "USA")
   tx <- function(key, us_text) if (us || is.null(L$handbook[[key]])) us_text else L$handbook[[key]]
@@ -50,13 +53,14 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     xn <- c(xw$program_evidence$note, xw$institution_evidence$note); xr <- c(xw$program_evidence$evidence_ref, xw$institution_evidence$evidence_ref)
     abroad <- if (us) character() else unique(xr[grepl("^Comparable instrument outside", xn %||% "")])
     pooled <- if (us) character() else setdiff(unique(xr[grepl(IA_POOLED_NOTE, xn %||% "")]), abroad)
-    tag <- function(ref) ifelse(ref %in% abroad, paste0("[comparable instrument outside ", L$name, "] "), ifelse(ref %in% pooled, "[cross-country finding] ", ""))
+    mn <- which(grepl(IA_MEMBER_NOTE, xn %||% "") & !xr %in% c(abroad, pooled)); mref <- stats::setNames(sub(IA_MEMBER_NOTE, "\\1", xn[mn]), xr[mn])
+    tag <- function(ref) ifelse(ref %in% names(mref), paste0("[member state finding: ", mref[ref], "] "), ifelse(ref %in% abroad, paste0("[comparable instrument outside ", L$name_in_text %||% L$name, "] "), ifelse(ref %in% pooled, "[cross-country finding] ", "")))
     f <- findings
     out <- c(out, ia_kind("finding"),
       sprintf(tx("evidence_intro", "The Atlas links %d Evidence Base records to %d programs and institutions. Most US institutional evidence comes from audits by the Government Accountability Office, inspectors general and the Treasury Inspector General for Tax Administration. Audits document what happened and whether procedures were followed; they are not causal estimates of effectiveness and do not show that another institutional design would have performed better.\n"),
               length(unique(ev$ref)), length(unique(ev$subject))),
       if (length(abroad)) sprintf("%d of the %d linked records concern a comparable instrument outside %s (programs of the same type in other countries). They are marked below and in Appendix A; they describe that instrument elsewhere and are not evidence about the %s program.\n",
-        length(unique(intersect(ev$ref, abroad))), length(unique(ev$ref)), L$name, L$government_adjective) else "",
+        length(unique(intersect(ev$ref, abroad))), length(unique(ev$ref)), L$name_in_text %||% L$name, L$government_adjective) else "",
       ia_fig("9", "ex09_evidence", "Evidence on institutional design and implementation"))
     k <- 0
     for (th in intersect(names(IA_THEME_LABEL), unique(ev$theme))) {
@@ -70,7 +74,7 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
       e <- e[!is.na(e$result), ]
       e <- e[order(-(e$vs %in% "source_checked"), match(e$cls, IA_CLASS_ORDER)), ]
       ex <- utils::head(e, 2)
-      if (length(c(abroad, pooled))) ex$result <- paste0(tag(ex$ref), ex$result)
+      if (length(c(abroad, pooled, mref))) ex$result <- paste0(tag(ex$ref), ex$result)
       out <- c(out, sprintf("\n### %s.%d %s\n", ch(7), k, IA_THEME_LABEL[[th]]),
                sprintf("%d linked findings (%s).", nrow(unique(ev[ev$theme == th, c("ref", "cls")])),
                        paste(sprintf("%d %s", as.integer(cls), IA_CLASS_LABEL[names(cls)]), collapse = ", ")),
@@ -78,12 +82,13 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     }
     missing <- setdiff(names(IA_THEME_LABEL), unique(ev$theme))
     nocausal <- setdiff(names(IA_THEME_LABEL), unique(ev$theme[ev$cls == "causal_research"]))
-    noev <- setdiff(P$program_id[P$jurisdiction_level %in% "federal"], xw$program_evidence$program_id)
+    ev_all <- isTRUE(L$evidence_gap_all_programs)   # count every program, whatever its level of government
+    noev <- setdiff(P$program_id[ev_all | P$jurisdiction_level %in% "federal"], xw$program_evidence$program_id)
     out <- c(out, ia_kind("open"),
              sprintf("- Themes with no linked US finding: %s.\n", if (length(missing)) paste(IA_THEME_LABEL[missing], collapse = ", ") else "none"),
              sprintf("- Themes with no linked causal research: %s.\n", if (length(nocausal)) paste(IA_THEME_LABEL[nocausal], collapse = ", ") else "none"),
              if (us) sprintf("- %d of %d federal programs have no linked Evidence Base record, including the Development Finance Corporation, the Trade and Development Agency, the Committee on Foreign Investment in the United States and the Manufacturing Extension Partnership.\n", length(noev), sum(P$jurisdiction_level %in% "federal")) else
-               sprintf("- %d of %d %s programs have no linked Evidence Base record, including %s.\n", length(noev), sum(P$jurisdiction_level %in% "federal"), L$government_label,
+               sprintf("- %d of %d %s programs have no linked Evidence Base record, including %s.\n", length(noev), if (ev_all) nrow(P) else sum(P$jurisdiction_level %in% "federal"), if (ev_all) "recorded" else L$government_label,
                        paste(utils::head(pname(sort(noev)), 4), collapse = "; ")),
              "- Findings marked draft in the Evidence Base have not been checked against their source text. The full list is in Appendix A.\n")
   }
@@ -111,7 +116,9 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
   if (!is.null(fp) && nrow(fp)) {
     fp$institution <- iname(fp$institution_id); fp$amount <- ia_fmt_position(fp); fp$measure_l <- ia_hum(fp$measure)
     fp <- fp[order(fp$institution, match(fp$measure, comp$vocab$financial_position_measures)), ]
-    out <- c(out, ia_md_table(fp, c("institution", "measure_l", "program_or_authority", "amount", "as_of", "basis"),
+    out <- c(out, if (isTRUE(L$position_notes)) ia_md_table(fp, c("institution", "measure_l", "program_or_authority", "amount", "as_of", "basis", "note"),
+                              c("Institution", "Measure", "Program or authority", "Amount", "As of", "Basis", "Note"), 60) else
+                            ia_md_table(fp, c("institution", "measure_l", "program_or_authority", "amount", "as_of", "basis"),
                               c("Institution", "Measure", "Program or authority", "Amount", "As of", "Basis"), 60))
   }
   out <- c(out, ia_fig("4", "ex04_financial", tx("fig4", "Federal financial resources by institution, FY2022-FY2025 (spending tracker)")))
@@ -121,6 +128,8 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
   ic <- v02$ips_comparison
   out <- c(out, "\n## Chapter ", ch(9), ". Institutions, tools and sectors\n", "\n### ", ch(9), ".1 How sector coverage is recorded\n", ia_kind("class"),
     "Each program is mapped to the AIB technology and supply-chain taxonomy on one of five bases, recorded separately: **formal eligibility** (statute, regulations or solicitations make the sector eligible), **explicit targeting** (statute or program documents name it as a purpose), **observed use** (documented awards, loans or obligations), **indirect enabling support** (support for an input the sector depends on) and **potential applicability** (a broadly available instrument that could apply on its terms). Horizontal programs are recorded once as horizontal rather than mapped to every sector. Mappings inherited from the NEIS Industrial Policy Strength inventory are kept for comparison only and are not counted as coverage.\n")
+  if (!is.null(L$observed_use_note)) out <- c(out, "\n", L$observed_use_note, "\n")
+  if (length(comp$proposal_names)) out <- c(out, sprintf("\nPrograms that exist only as proposals are not law and are left out of all counts and exhibits in this chapter: %s. They are listed in Appendix D with the status Proposed.\n", paste(comp$proposal_names, collapse = "; ")))
   if (!is.null(ba) && nrow(ba)) {
     pr <- ba[ba$kind == "priority", ]
     out <- c(out, if (us) c("\nPrograms per priority sector, before (v0.1) and after (v0.2) independent sourcing:\n\n",
@@ -234,9 +243,11 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
     if (!is.null(inst_cases) && nrow(inst_cases)) {
       ic1 <- match(a$ref, inst_cases$case_id); fill <- !is.na(ic1) & !nzchar(a$result %||% "")
       a$result[fill] <- ia_trunc(paste0(inst_cases$arrangement[ic1[fill]], " (", inst_cases$country[ic1[fill]], ")"), 300); a$vs[fill] <- "Curated institutional case"
+      nt <- ia_evidence_note_text(xw, L); fn <- match(a$ref, names(nt)); fill <- fill & !is.na(fn)
+      a$result[fill] <- ia_trunc(unname(nt[fn[fill]]), 300)
     }
     a <- a[order(a$theme_l, match(a$cls, IA_CLASS_ORDER)), ]
-    a$scope <- ifelse(a$ref %in% abroad, "Comparable instrument abroad", ifelse(a$ref %in% pooled, "Several countries", L$name))
+    a$scope <- ifelse(a$ref %in% abroad, "Comparable instrument abroad", ifelse(a$ref %in% pooled, "Several countries", ifelse(a$ref %in% names(mref), paste0("Member state: ", mref[a$ref]), L$name)))
     out <- c(out, "\n## Appendix A. Evidence Base findings linked to the Atlas\n\n", if (us) ia_md_table(a, c("theme_l", "cls_l", "ref", "result", "vs"), c("Theme", "Evidence class", "Finding", "Documented finding", "Extraction status"), 400) else
       ia_md_table(a, c("theme_l", "cls_l", "ref", "scope", "result", "vs"), c("Theme", "Evidence class", "Finding", "Evidence about", "Documented finding", "Extraction status"), 400))
   }
@@ -248,7 +259,9 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
   out <- c(out, "\n## Appendix C. Statutory authorities\n\n", ia_md_table(ab, c("title", "citation", "ty", "st", "decision_maker"), c("Authority", "Citation", "Type", "Legal status", "Decision maker"), 200))
   pb <- P[order(P$name), ]
   pb$st <- ia_hum(pb$implementation_status); pb$ff <- vapply(pb$financial_forms, function(x) paste(ia_hum(ia_vals(x)), collapse = ", "), "")
-  pb$bases <- vapply(pb$program_id, function(p) paste(ia_hum(sort(unique(comp$program_sector_all$basis[comp$program_sector_all$program_id == p]))), collapse = ", "), "")
+  sn <- unlist(L$support_notes); if (length(sn)) { i <- match(pb$program_id, names(sn)); pb$ff <- ifelse(is.na(i), pb$ff, paste0(pb$ff, " (", sn[i], ")")) }
+  ps_all <- comp$program_sector_with_proposals %||% comp$program_sector_all
+  pb$bases <- vapply(pb$program_id, function(p) paste(ia_hum(sort(unique(ps_all$basis[ps_all$program_id == p]))), collapse = ", "), "")
   out <- c(out, "\n## Appendix D. Programs\n\n", ia_md_table(pb, c("name", "st", "ff", "bases"), c("Program", "Implementation status", "Forms of support", "Coverage bases"), 200))
   cb <- C[is.na(C$parent_id) | C$committee_kind %in% "appropriations_subcommittee", ]
   cb$nm <- cname(cb$committee_id); cb$j <- ia_trunc(cb$formal_jurisdiction, 220)
@@ -264,11 +277,11 @@ ia_handbook_part3 <- function(comp, views, fiscal, observed, coverage, findings,
       g <- fl$fiscal_measure %in% "loan_authority" & grepl("guarantee", paste(fl$account_id, fl$note), ignore.case = TRUE)
       fl$measure[g] <- "Guarantee ceiling"
       fl$account_l <- { v <- R$accounts$title[match(fl$account_id, R$accounts$account_id)]; ifelse(is.na(v), "", v) }
-      fl$scope <- ia_trunc(trimws(paste(ifelse(is.na(fl$note), "", fl$note), ifelse(is.na(fl$limitations), "", fl$limitations))), 480)
+      fl$scope <- ia_trunc(trimws(paste(ifelse(is.na(fl$note), "", fl$note), ifelse(is.na(fl$limitations), "", fl$limitations))), if (is.null(L0 <- comp$country$line_note_length)) 480 else L0)
     }
     out <- c(out, if (!us) c("\n## Appendix F. Statutory and budget lines for benchmark programs\n\nEach line is one recorded amount: an enacted budget line, a ceiling, an estimate or an announced envelope, as shown under Measure. Some lines cover a whole agency, fund or budget item and contain other lines in this table; the last column says so. Lines are never summed.\n\n",
              ia_md_table(fl, c("benchmark", "measure", "amount", "period", "law_l", "account_l", "scope"),
-                         c("Benchmark", "Measure", "Amount", "Period", "Law", "Account", "What the line covers"), 490)) else c("\n## Appendix F. Statutory and appropriation lines for benchmark programs\n\nEach line is a separate statutory amount; lines differ in measure, account and period and are not summed.\n\n",
+                         c("Benchmark", "Measure", "Amount", "Period", "Law", "Account", "What the line covers"), max(490, comp$country$line_note_length + 10))) else c("\n## Appendix F. Statutory and appropriation lines for benchmark programs\n\nEach line is a separate statutory amount; lines differ in measure, account and period and are not summed.\n\n",
              ia_md_table(fl, c("benchmark", "measure", "amount", "period", "law_l", "account_id", "location"),
                          c("Benchmark", "Measure", "Amount", "Period", "Law", "Account", "Location"), 200)))
   }
