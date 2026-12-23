@@ -1,0 +1,47 @@
+"tech","stage","n"
+"Batteries","Assembly",4
+"Batteries","Components",10
+"Batteries","Deployment",6
+"Batteries","Extraction",1
+"Batteries","Recovery",4
+"Batteries","Refining",7
+"Coal","Deployment",1
+"Coal","Extraction",1
+"Coal","Recovery",1
+"Electric Grid","Assembly",4
+"Electric Grid","Components",4
+"Electric Grid","Deployment",10
+"Electric Grid","Refining",2
+"Electric Vehicles","Assembly",5
+"Electric Vehicles","Components",2
+"Electric Vehicles","Deployment",6
+"Electric Vehicles","Extraction",1
+"Electric Vehicles","Recovery",2
+"Electric Vehicles","Refining",1
+"Gas","Components",2
+"Gas","Deployment",7
+"Gas","Extraction",2
+"Gas","Recovery",1
+"Geothermal","Components",1
+"Geothermal","Deployment",3
+"Geothermal","Extraction",1
+"Green Hydrogen","Assembly",3
+"Green Hydrogen","Components",4
+"Green Hydrogen","Deployment",9
+"Nuclear","Assembly",2
+"Nuclear","Components",2
+"Nuclear","Deployment",1
+"Nuclear","Extraction",1
+"Nuclear","Recovery",2
+"Nuclear","Refining",2
+"Oil","Components",2
+"Oil","Extraction",2
+"Oil","Refining",3
+"Solar","Assembly",3
+"Solar","Components",5
+"Solar","Deployment",8
+"Solar","Recovery",1
+"Solar","Refining",1
+"Wind","Assembly",4
+"Wind","Components",4
+"Wind","Deployment",8

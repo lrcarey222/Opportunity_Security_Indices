@@ -103,6 +103,8 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
           fund <- intersect(ac$account_id[ac$funding_type %in% "multi_year_fund"], rf$account_id[rf$fiscal_measure == "appropriated"])
           apx <- union(apx, pb$program_id[pb$account_id %in% fund])
         }
+        # vocab country$account_link_means_funded: a linked budget line or fund pays for the program although no program amount is published
+        if (isTRUE(comp$country$account_link_means_funded) && !is.null(pb) && nrow(pb)) apx <- union(apx, pb$program_id[pb$relation %in% "funds"])
         extra <- setdiff(setdiff(au, apx), st$program_id)
         if (length(extra)) {
           e <- P[P$program_id %in% extra, c("program_id", "name", "implementation_status", "status_note")]
@@ -142,6 +144,7 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
         m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
         m <- m[c(setdiff(names(m), "note"), "note")]
         m$note <- sprintf("Budget lines recorded up to %d, net of recorded cuts, beside ledger awards for the same program. Budget lines, commitments, payments and exposure are different measures and are not added; blank means not recorded, not zero.", yr)
+        if (!is.null(comp$country$limited_query_note)) m$note <- paste(m$note, comp$country$limited_query_note)
         names(m)[names(m) == "appropriated_registry_usd"] <- "appropriated_registry"
       }
       m[order(m$outlay_to_appropriation), ]

@@ -4,6 +4,7 @@
 ips_source_engine <- function(repo_root) {
   for (f in c("R/utils/supply_chain_stages.R", "R/industrial_policy/ips_ontology.R", "R/industrial_policy/ips_position.R", "R/industrial_policy/ips_records.R",
               "R/industrial_policy/ips_score.R", "R/industrial_policy/ips_aggregate.R", "R/industrial_policy/ips_intensity.R",
+              "R/industrial_policy/ips_revision.R", "R/industrial_policy/ips_evidence.R",
               "R/industrial_policy/ips_pilot.R",
               "R/industrial_policy/ips_export.R")) {
     source(file.path(repo_root, f), local = FALSE)
@@ -34,6 +35,11 @@ ips_read_config <- function(repo_root) {
     fit_position = ips_read_csv(file.path(d, "fit_instrument_position.csv")),
     need_profiles = ips_read_csv(file.path(d, "need_profiles.csv")),
     sequencing = ips_read_csv(file.path(d, "sequencing_rules.csv")),
+    # since 0.10.0 (absent in earlier versions' configs)
+    diagnostic = if (file.exists(file.path(d, "diagnostic_conditions.csv"))) ips_read_csv(file.path(d, "diagnostic_conditions.csv")) else NULL,
+    gateways = if (file.exists(file.path(d, "gateway_requirements.csv"))) ips_read_csv(file.path(d, "gateway_requirements.csv")) else NULL,
+    interactions = if (file.exists(file.path(d, "interaction_rules.csv"))) ips_read_csv(file.path(d, "interaction_rules.csv")) else NULL,
+    interop = if (file.exists(file.path(d, "interop_rules.csv"))) ips_read_csv(file.path(d, "interop_rules.csv")) else NULL,
     nipo_map = ips_read_csv(file.path(d, "nipo_instrument_map.csv")),
     effectiveness = ips_read_csv(file.path(d, "effectiveness_metrics.csv")),
     # as text: an MD5 such as "1234e5..." would otherwise be read as a number
@@ -54,7 +60,34 @@ ips_read_config <- function(repo_root) {
   onto$instruments$conditionality_relevant <- as.logical(onto$instruments$conditionality_relevant)
   onto$instruments$operational <- as.logical(onto$instruments$operational)
   onto$nipo_map$instrument_id <- as.character(onto$nipo_map$instrument_id)
+  # Evidence layer snapshot (0.10.0): data, not methodology, so outside the version lock; reported, never scored.
+  snap <- onto$methodology$evidence_layer$snapshot
+  onto$evidence <- if (!is.null(snap) && file.exists(file.path(repo_root, snap))) ips_read_csv(file.path(repo_root, snap)) else NULL
+  if (!is.null(onto$evidence)) onto$evidence$ips_constraint_id[is.na(onto$evidence$ips_constraint_id)] <- "_any"
   onto
+}
+
+# Cross-set context for 0.10.0, read from every set's contexts.csv under `ref_dir`: for each context, (a) the competitive
+# positions of the other assessed economies in the trusted network (methodology interoperability$partner_set) for the
+# same technology, for the interoperability assessment, and (b) the technology's frontier maturity for the cell (the most
+# advanced maturity among all assessed economies), for the diagnosis.
+ips_attach_partners <- function(contexts, ref_dir, onto) {
+  ps <- unlist(onto$methodology$interoperability$partner_set)
+  files <- list.files(ref_dir, pattern = "^contexts\\.csv$", recursive = TRUE, full.names = TRUE)
+  files <- files[!grepl("illustrative|/pilot/", files)]
+  all_cx <- do.call(rbind, lapply(files, function(f) {
+    x <- ips_read_csv(f)
+    if (is.null(x$competitive_position)) x$competitive_position <- NA_character_
+    x[, c("country", "tech", "stage", "maturity", "competitive_position")]
+  }))
+  pos <- unique(all_cx[all_cx$country %in% ps & !is.na(all_cx$competitive_position), c("country", "tech", "stage", "competitive_position")])
+  fr <- tapply(all_cx$maturity, paste(all_cx$tech, all_cx$stage, sep = "|"), ips_frontier_maturity)
+  lapply(contexts, function(cx) {
+    cx$partners <- pos[pos$tech == cx$tech & pos$country != cx$country, , drop = FALSE]
+    k <- paste(cx$tech, cx$stage, sep = "|")
+    cx$frontier_maturity <- if (k %in% names(fr)) unname(fr[[k]]) else cx$maturity
+    cx
+  })
 }
 
 # MD5 of every methodology file (not versions.csv), line endings normalised, file names included.
@@ -119,7 +152,8 @@ ips_read_contexts <- function(path, onto, need_table = NULL) {
          need = ips_adjust_need_for_demand(ips_need_vector(onto, r$tech, r$stage, r$country), as.character(r$demand_base), r$stage,
                                            onto$methodology$demand_base,
                                            position = as.character(r$competitive_position)),
-         strategic_need = sn, strategic_need_source = sn_src)
+         strategic_need = sn, strategic_need_source = sn_src,
+         geography = if (is.null(r$geography)) NA_character_ else as.character(r$geography))
   })
 }
 

@@ -16,6 +16,11 @@
 #   Strength = 100 x sum_c w(c) C(c)                            (w = the cell's need vector, summing to 1)
 #              capped at gateway_cap while any gateway constraint is covered below gateway_min_coverage
 #
+# Since 0.10.0 (methodology `revision`): the need vector is first diagnosed (ips_diagnose_need: maturity, position and
+# geography make constraints less binding), context fit is the stage fit alone, and within a constraint the coverage is
+# the best contribution whatever its mechanism (combine_within_constraint = max). Coherence, gateway requirements,
+# interoperability and the evidence layer are reported beside strength (ips_revision.R, ips_evidence.R).
+#
 # Unknowns are carried as a range: `lower` treats every unknown factor as 0, `upper` as its maximum, and the
 # headline (`strength`) uses observed evidence only (an unknown factor drops that contribution).
 
@@ -69,6 +74,15 @@ ips_cell_records <- function(records, ctx) {
   Filter(function(r) r$country == ctx$country && any(r$mappings$tech == ctx$tech & r$mappings$stage == ctx$stage), records)
 }
 
+# Within one constraint: the best contribution (0.10.0, max) or substitutes by mechanism then noisy-OR (0.9.0).
+ips_combine_constraint <- function(e, mech, onto) {
+  if (identical(onto$methodology$revision$combine_within_constraint, "max")) {
+    ok <- !is.na(e) & e > 0
+    return(if (any(ok)) max(e[ok]) else 0)
+  }
+  ips_noisy_or(e, mech)
+}
+
 ips_contribution_rows <- function(rec, s, need, onto) {
   inst <- ips_instrument(onto, rec$instrument_archetype)
   mech <- if (is.null(inst)) "unknown" else inst$primary_mechanism
@@ -79,9 +93,16 @@ ips_contribution_rows <- function(rec, s, need, onto) {
   frac <- function(x) if (x$status == "observed") x$score / x$max else NA_real_
   m_f <- frac(sub$maturity); s_f <- frac(sub$supply_chain)
   wrong <- isTRUE(sub$maturity$flags$clearly_wrong) || isTRUE(sub$supply_chain$flags$clearly_wrong)
-  ctx_obs <- if (wrong) 0 else if (all(is.na(c(m_f, s_f)))) NA_real_ else mean(c(m_f, s_f), na.rm = TRUE)
-  ctx_lo <- if (wrong) 0 else mean(c(ifelse(is.na(m_f), 0, m_f), ifelse(is.na(s_f), 0, s_f)))
-  ctx_hi <- if (wrong) 0 else mean(c(ifelse(is.na(m_f), 1, m_f), ifelse(is.na(s_f), 1, s_f)))
+  if (identical(onto$methodology$revision$maturity_mode, "diagnosis")) {
+    # 0.10.0: maturity acts through the diagnosed need vector, so context fit is the stage fit alone
+    ctx_obs <- if (wrong) 0 else s_f
+    ctx_lo <- if (wrong) 0 else ifelse(is.na(s_f), 0, s_f)
+    ctx_hi <- if (wrong) 0 else ifelse(is.na(s_f), 1, s_f)
+  } else {
+    ctx_obs <- if (wrong) 0 else if (all(is.na(c(m_f, s_f)))) NA_real_ else mean(c(m_f, s_f), na.rm = TRUE)
+    ctx_lo <- if (wrong) 0 else mean(c(ifelse(is.na(m_f), 0, m_f), ifelse(is.na(s_f), 0, s_f)))
+    ctx_hi <- if (wrong) 0 else mean(c(ifelse(is.na(m_f), 1, m_f), ifelse(is.na(s_f), 1, s_f)))
+  }
   fd <- Filter(function(x) x$pillar %in% c("force", "delivery") && x$status != "not_applicable", sub)
   pts <- sum(vapply(fd, function(x) if (is.na(x$score)) 0 else x$score, numeric(1)))
   om <- sum(vapply(fd, `[[`, numeric(1), "observed_max")); am <- sum(vapply(fd, `[[`, numeric(1), "max"))
@@ -107,6 +128,8 @@ ips_contribution_rows <- function(rec, s, need, onto) {
 ips_score_cell <- function(ctx, records, onto) {
   m <- onto$methodology
   ag <- m$aggregation
+  diag <- if (identical(m$revision$maturity_mode, "diagnosis")) ips_diagnose_need(ctx$need, ctx, onto) else list(need = ctx$need, log = NULL)
+  ctx$need <- diag$need
   need <- ctx$need
   recs <- ips_cell_records(records, ctx)
   scores <- lapply(recs, ips_score_policy, ctx = ctx, onto = onto)
@@ -153,8 +176,8 @@ ips_score_cell <- function(ctx, records, onto) {
     eo <- ifelse(is.na(d$e), 0, d$e)
     best <- if (nrow(d) && any(eo > 0)) d$policy_id[which.max(eo)] else NA_character_
     data.frame(constraint_id = c_id, label = unname(label_of[c_id]), weight = w, gateway = isTRUE(g),
-               coverage = ips_noisy_or(eo, d$mechanism), coverage_lower = ips_noisy_or(d$e_lower, d$mechanism),
-               coverage_upper = ips_noisy_or(d$e_upper, d$mechanism),
+               coverage = ips_combine_constraint(eo, d$mechanism, onto), coverage_lower = ips_combine_constraint(d$e_lower, d$mechanism, onto),
+               coverage_upper = ips_combine_constraint(d$e_upper, d$mechanism, onto),
                n_policies = sum(eo > 0), n_unknown = sum(is.na(d$e) & d$fit_status != "not_targeted"),
                mechanisms = paste(sort(unique(d$mechanism[eo > 0])), collapse = ";"), best_policy = best,
                stringsAsFactors = FALSE)
@@ -235,15 +258,19 @@ ips_score_cell <- function(ctx, records, onto) {
     if (align < ag$off_need_max_alignment) flag("off_need", "medium", pid,
       sprintf("%s mostly addresses constraints this cell does not need (need-weighted fit %.2f).", pid, align))
   }
-  for (j in seq_len(nrow(onto$sequencing))) {
-    r <- onto$sequencing[j, ]
-    if (!(r$stages == "all" || ctx$stage %in% ips_split(r$stages))) next
-    bw <- w_of[r$before_constraint]; bc <- cov$coverage[cov$constraint_id == r$before_constraint]
-    after <- contrib[contrib$constraint_id == r$after_constraint & !is.na(contrib$e) & contrib$e > 0, , drop = FALSE]
-    if (!is.na(bw) && bw > 0 && length(bc) && bc < ag$sequencing_min_coverage && nrow(after)) {
-      flag("sequencing", "medium", r$rule_id, sprintf("%s addressed (%s) while %s is covered %.0f%%. %s",
-           r$after_constraint, paste(unique(after$policy_id), collapse = ", "), r$before_constraint, 100 * bc, r$rationale))
-    }
+  # 0.10.0 assessments, reported beside strength (none changes it)
+  country_recs <- Filter(function(r) r$country == ctx$country, records)
+  gw_req <- if (is.null(onto$gateways)) NULL else ips_gateways(ctx, recs, cov, onto, contrib)
+  coh <- if (is.null(onto$interactions)) NULL else ips_coherence(ctx, recs, country_recs, contrib, cov, onto)
+  iop <- if (is.null(onto$interop)) NULL else ips_interop(ctx, recs, intens$intensity, onto)
+  evl <- ips_cell_evidence(contrib, recs, onto$evidence, ctx)
+  if (!is.null(gw_req)) for (i in which(gw_req$requirements$status == "unmet")) {
+    g <- gw_req$requirements[i, ]
+    flag("gateway_requirement_unmet", "low", g$policy_id, sprintf("%s: %s is not met (%s; %s).", g$policy_id, g$label, g$basis, g$evidence_refs))
+  }
+  if (!is.null(coh)) for (i in which(coh$findings$interaction_type == "negative_interaction")) {
+    x <- coh$findings[i, ]
+    flag("policy_conflict", "medium", x$rule_id, sprintf("%s (%s).", x$message, x$basis))
   }
   for (i in seq_len(nrow(spill))) if (spill$direction[i] == "negative") {
     flag("negative_spillover", "medium", spill$policy_id[i], paste0(spill$policy_id[i], ": ", spill$mechanism[i]))
@@ -262,9 +289,11 @@ ips_score_cell <- function(ctx, records, onto) {
     strongest = strongest, flags = flags, spillovers_in = spill,
     summary = c(list(strength = s_obs, strength_lower = s_lo, strength_upper = s_hi, strength_before_gateway_cap = pre_gate,
                    gateway_capped = gate_hit, pillars = pillar_summary, completeness = comp, confidence = confidence,
-                   display_status = display, n_records = length(scores), methodology_version = m$methodology_version),
-                intensity_summary(s_obs)),
+                   display_status = display, n_records = length(scores), methodology_version = m$methodology_version,
+                   diagnosis_rules = paste(unique(diag$log$rule_id), collapse = ";")),
+                intensity_summary(s_obs), coh$summary, gw_req$summary, iop$summary, evl$summary),
     intensity = intens$contributions,
+    diagnosis = diag$log, coherence = coh$findings, gateways = gw_req$requirements, interop = iop$findings, evidence = evl$records,
     gap = cbind(ips_policy_gap(if (is.null(ctx$strategic_need)) NA_real_ else ctx$strategic_need, s_obs, onto),
                 ips_competitiveness_gap(s_obs, ips_cell_position(ctx, onto), ctx$aib_choice %||% NA_character_, ctx$stage, onto)),
     effectiveness = ips_effectiveness_placeholder(onto)
@@ -285,6 +314,17 @@ ips_cell_summary_row <- function(cell) {
              aib_choice = cell$cell$aib_choice %||% NA_character_, required_strength = cell$gap$required_strength %||% NA_real_,
              competitiveness_gap = cell$gap$competitiveness_gap %||% NA_real_,
              competitiveness_class = cell$gap$competitiveness_class %||% NA_character_,
+             diagnosis_rules = s$diagnosis_rules %||% NA_character_,
+             coherence_class = s$coherence_class %||% NA_character_, n_conflicts_documented = s$n_conflicts_documented %||% NA_integer_,
+             n_conflicts_hypothesised = s$n_conflicts_hypothesised %||% NA_integer_, n_overlaps = s$n_overlaps %||% NA_integer_,
+             gateway_requirements_unmet = s$n_unmet %||% NA_integer_, gateway_requirements_unknown = s$n_unknown %||% NA_integer_,
+             unmet_requirements = s$unmet %||% NA_character_,
+             interop_class = s$interop_class %||% NA_character_, interop_may_undermine = s$n_may_undermine %||% NA_integer_,
+             interop_may_reinforce = s$n_may_reinforce %||% NA_integer_, strong_partners = s$strong_partners %||% NA_character_,
+             evidence_share_favourable_only = s$coverage_share_favourable_only %||% NA_real_,
+             evidence_share_contested_or_negative = s$coverage_share_contested_or_negative %||% NA_real_,
+             evidence_share_theory_only = s$coverage_share_theory_only %||% NA_real_,
+             evidence_share_gap = s$coverage_share_evidence_gap %||% NA_real_,
              methodology_version = s$methodology_version %||% NA_character_, stringsAsFactors = FALSE)
 }
 

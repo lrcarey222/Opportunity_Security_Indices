@@ -1,0 +1,710 @@
+# EU Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: EU-BUD-CEF-ENERGY
+  title: 'EU budget: Connecting Europe Facility, Energy'
+  institution_id: eu_dg_ener
+  agency_code: European Commission
+  budget_function: Cross-border energy infrastructure and cross-border renewable energy projects.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 02 03 02, Connecting Europe Facility (CEF) — Energy. Support lines are 02 01 22 01 (Commission) and 02 01 22
+    74 (European Climate, Infrastructure and Environment Executive Agency). Energy grants made before 2021 are paid from line
+    02 03 99 02.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-CEF-TRANSPORT
+  title: 'EU budget: Connecting Europe Facility, Transport'
+  institution_id: eu_dg_move
+  agency_code: European Commission
+  budget_function: Trans-European transport network projects, including charging and hydrogen refuelling stations through
+    the Alternative Fuels Infrastructure Facility.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 02 03 01, Connecting Europe Facility (CEF) — Transport. The 2026 budget sets EUR 1,678,276,945 in commitments
+    for the whole line. The share for charging and refuelling stations is not shown, so no yearly amount is recorded for the
+    program.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, line 02 03 01
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The budget does not name the department in charge, so the link to a department rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-CHIPS-JU
+  title: 'EU budget: contributions to the Chips Joint Undertaking'
+  institution_id: eu_chips_ju
+  agency_code: European Commission
+  budget_function: Research, pilot lines, design platform and skills for semiconductors.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Two lines: 01 02 02 42 from Horizon Europe and 02 04 06 11 from the Digital Europe Programme. In the 2022 budget
+    line 01 02 02 42 was the contribution to the Key Digital Technologies Joint Undertaking, which later became the Chips
+    Joint Undertaking.'
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-CLEAN-HYDROGEN-JU
+  title: 'EU budget: contribution to the Clean Hydrogen Joint Undertaking'
+  institution_id: eu_clean_hydrogen_ju
+  agency_code: European Commission
+  budget_function: Research and innovation on clean hydrogen.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 01 02 02 54, Cluster ‘Climate, Energy and Mobility’ — Clean Hydrogen Joint Undertaking. The line first carries
+    an amount in 2022.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-COHESION-FUND
+  title: 'EU budget: Cohesion Fund'
+  institution_id: eu_dg_regio
+  agency_code: European Commission
+  budget_function: Environment and transport networks in member states with lower income per head.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 05 03 01, operational expenditure (EUR 5,997,737,209 in commitment appropriations for 2026).
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. The Fund covers far
+      more than energy, and the budget does not show that share. No program amount is recorded.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-DIGITAL-EUROPE
+  title: 'EU budget: Digital Europe Programme'
+  institution_id: eu_dg_cnect
+  agency_code: European Commission
+  budget_function: 'Digital capacity: computing, artificial intelligence, cybersecurity, skills and semiconductors.'
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Chapter 02 04, Digital Europe Programme. Line 02 04 06 10, Semiconductors – Chips Fund InvestEU, is the line recorded
+    for the Chips Act. It carried EUR 30,000,000 in 2026 and is a token entry in the budget for 2027.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. The other lines of
+      the chapter are not recorded.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-EIC
+  title: 'EU budget: Horizon Europe, European Innovation Council'
+  institution_id: eu_dg_rtd
+  agency_code: European Commission
+  budget_function: Grants and equity for breakthrough innovation and for the growth of small companies.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 01 02 03 01, European Innovation Council. NextGenerationEU added assigned revenue in 2021 to 2023.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-ERDF
+  title: 'EU budget: European Regional Development Fund'
+  institution_id: eu_dg_regio
+  agency_code: European Commission
+  budget_function: Regional development, including energy, innovation and small companies.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 05 02 01, operational expenditure (EUR 34,070,850,917 in commitment appropriations for 2026). Line 05 02 04 holds
+    the voluntary transfer to the Just Transition Fund.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. The Fund covers far
+      more than energy or industry, and the budget does not show those shares. Only the transfer to the Just Transition Fund
+      is recorded as a program amount.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-EURATOM-RESEARCH
+  title: 'EU budget: Euratom Research and Training Programme'
+  institution_id: eu_dg_rtd
+  agency_code: European Commission
+  budget_function: Fusion research, nuclear safety, radiation protection and nuclear work of the Joint Research Centre.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Lines 01 03 01 (fusion), 01 03 02 (fission, safety and radiation protection) and 01 03 03 (Joint Research Centre).
+    Support lines are in chapter 01 01 02.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-HORIZON-CLUSTER4
+  title: 'EU budget: Horizon Europe, cluster Digital, Industry and Space'
+  institution_id: eu_dg_rtd
+  agency_code: European Commission
+  budget_function: Research and innovation on digital technology, industry, materials and space.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 01 02 02 40, Cluster ‘Digital, Industry and Space’. Joint undertakings under this cluster have their own lines,
+    among them 01 02 02 42 for the Chips Joint Undertaking. NextGenerationEU added assigned revenue in 2021 to 2023.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. No program amount
+      is recorded for this account because the budget does not split it by technology.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-HORIZON-CLUSTER5
+  title: 'EU budget: Horizon Europe, cluster Climate, Energy and Mobility'
+  institution_id: eu_dg_rtd
+  agency_code: European Commission
+  budget_function: Research and innovation on climate science, energy and mobility.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 01 02 02 50, Cluster ‘Climate, Energy and Mobility’. Joint undertakings under this cluster have their own lines
+    01 02 02 51 to 01 02 02 54. NextGenerationEU added assigned revenue in 2021 to 2023.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-INVESTEU
+  title: 'EU budget: InvestEU Programme'
+  institution_id: eu_dg_grow
+  agency_code: European Commission
+  budget_function: Money set aside against losses on the EU guarantee, and advisory services.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: financing
+  note: Line 02 02 02 pays into the common provisioning fund. Line 02 02 03 pays for the InvestEU Advisory Hub, the InvestEU
+    Portal and accompanying measures. Line 02 02 01 is a token entry that would be used only if calls on the guarantee exceeded
+    the money set aside. The Directorate-General for Economic and Financial Affairs managed the programme until the units
+    moved by 1 February 2025.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    - source_id: eu_orgchart_grow_text
+      location: units C.3 and C.4
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. Provisioning is not
+      support paid to projects, and the guarantee is a ceiling on exposure.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-ITER
+  title: 'EU budget: ITER and fusion energy'
+  institution_id: eu_fusion_for_energy
+  agency_code: European Commission
+  budget_function: EU contribution to building and running the ITER fusion project.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 01 04 01, contribution to the European Joint Undertaking for ITER and the Development of Fusion Energy (Fusion
+    for Energy).
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. Contributions of member
+      states and other members to the undertaking are not included.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-JTF
+  title: 'EU budget: Just Transition Fund'
+  institution_id: eu_dg_regio
+  agency_code: European Commission
+  budget_function: Support for regions most affected by the move to a climate-neutral economy.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 09 03 01, operational expenditure, and line 09 03 02, operational technical assistance. Transfers from the European
+    Regional Development Fund are budgeted in line 05 02 04. NextGenerationEU added assigned revenue in 2021 to 2023.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-LIFE-CET
+  title: 'EU budget: LIFE, clean energy transition'
+  institution_id: eu_dg_ener
+  agency_code: European Commission
+  budget_function: Projects that help markets, public bodies and citizens take up energy efficiency and renewable energy.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Line 09 02 04, Clean energy transition. The other LIFE lines (09 02 01 to 09 02 03) cover nature, circular economy
+    and climate action.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject.
+  as_of: '2026-12-23'
+- account_id: EU-BUD-NDICI
+  title: 'EU budget: Neighbourhood, Development and International Cooperation Instrument, Global Europe'
+  institution_id: eu_dg_intpa
+  agency_code: European Commission
+  budget_function: Development and cooperation with partner countries.
+  funding_type: annual_appropriation
+  appropriations_bill: General budget of the European Union, Section III (Commission), adopted each year under article 314
+    of the Treaty on the Functioning of the European Union
+  house_subcommittee_id: eu_ep_budg
+  senate_subcommittee_id: eu_co_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Chapter 14 02. It has country and region lines, thematic lines and line 14 02 01 70, which pays into the common provisioning
+    fund for the External Action Guarantee (EUR 1,649,324,449 in commitment appropriations for 2026).
+  provenance:
+    sources:
+    - source_id: eu_celex_32026b0072
+      location: Section III, lines named in the note
+    - source_id: eu_council_st_15716_2026_add_3_text
+      location: same lines
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The budget
+      does not name the department in charge, so the link to a department or body rests on its subject. The lines are set
+      by region and theme. The share for energy, raw materials or Global Gateway is not shown, so no program amount is recorded.
+  as_of: '2026-12-23'
+- account_id: EU-EIB-OWN-RESOURCES
+  title: European Investment Bank own resources
+  institution_id: eu_eib
+  agency_code: European Investment Bank
+  budget_function: Loans, guarantees and equity for projects in line with EU policy.
+  funding_type: own_source
+  appropriations_bill: Protocol No 5 on the Statute of the European Investment Bank. Not part of the EU budget.
+  in_fedspend: false
+  credit_account_type: financing
+  note: The Bank borrows on capital markets and lends at its own risk. Subscribed capital is EUR 248,795,606,881, of which
+    a small part is paid in.
+  provenance:
+    sources:
+    - source_id: eu_eib_statute_2025_text
+      location: Statute arts 4, 5, 16
+    effective_date: '2025-03-15'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Loans are exposure, not spending. Operations backed by the InvestEU or external action guarantee are done
+      under a mandate and are not part of this account.
+  as_of: '2026-12-23'
+- account_id: EU-ETS-INNOVATION-FUND
+  title: Innovation Fund (emission allowance money)
+  institution_id: eu_dg_clima
+  agency_code: European Commission
+  budget_function: Demonstration and scale-up of low- and zero-carbon technologies.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Directive 2003/87/EC, article 10a(8): external assigned revenue, not voted as appropriations'
+  in_fedspend: false
+  credit_account_type: program
+  note: Paid for by the sale of emission allowances. Budget line 16 03 01 is a token entry in every budget from 2021 to 2026.
+    The European Investment Bank manages the revenue under a Commission decision of 2020. The budget for 2026 mentions planned
+    calls of about EUR 4,800,000,000 and about EUR 1,200,000,000 for a separate instrument. These are indicative.
+  provenance:
+    sources:
+    - source_id: eu_celex_02003l0087_20240301
+      location: art 10a(8)
+    - source_id: eu_celex_32026b0072
+      location: line 16 03 01, remarks
+    effective_date: '2024-03-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The value of the Fund depends on the allowance price. Planned call amounts are not commitments or payments.
+      No account total is recorded.
+  as_of: '2026-12-23'
+- account_id: EU-ETS-MODERNISATION-FUND
+  title: Modernisation Fund (emission allowance money)
+  institution_id: eu_dg_clima
+  agency_code: European Commission
+  budget_function: Energy systems and energy efficiency in lower-income member states.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Directive 2003/87/EC, articles 10(1) and 10d: money from the sale of allowances, outside the EU budget
+    vote'
+  in_fedspend: false
+  credit_account_type: program
+  note: Paid for by the sale of 2% of all allowances in 2021 to 2030 and a further 2.5% of all allowances in 2024 to 2030.
+    The European Investment Bank confirms priority investments and the Commission decides on payments to member states.
+  provenance:
+    sources:
+    - source_id: eu_celex_02003l0087_20240301
+      location: arts 10(1), 10d
+    - source_id: eu_celex_02020r1001_20240101
+      location: arts 4, 6 to 8
+    effective_date: '2024-03-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The value of the Fund depends on the allowance price. No account total is recorded.
+  as_of: '2026-12-23'
+- account_id: EU-ETS-SOCIAL-CLIMATE-FUND
+  title: Social Climate Fund (emission allowance money)
+  institution_id: eu_dg_clima
+  agency_code: European Commission
+  budget_function: Support for vulnerable households, small companies and transport users.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Regulation (EU) 2023/955 and Directive 2003/87/EC, article 30d: external assigned revenue'
+  in_fedspend: false
+  credit_account_type: program
+  note: Paid for by the sale of emission allowances. The maximum is EUR 54,600,000,000 for 2026 to 2032, because emissions
+    trading for buildings and road transport starts in 2028.
+  provenance:
+    sources:
+    - source_id: eu_celex_02023r0955_20240630
+      location: art 10(1)
+    - source_id: eu_celex_02003l0087_20240301
+      location: art 30d
+    - source_id: eu_celex_32026r0667
+      location: article on emissions trading for buildings and road transport
+    effective_date: '2024-06-30'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The amount is a maximum in law, not money spent.
+  as_of: '2026-12-23'
+- account_id: EU-NGEU-HORIZON
+  title: 'NextGenerationEU: Horizon Europe'
+  institution_id: eu_dg_rtd
+  agency_code: European Commission
+  budget_function: Extra money for research and innovation in 2021 to 2023.
+  funding_type: special_appropriation
+  appropriations_bill: 'Regulation (EU) 2020/2094, article 3(1): external assigned revenue, not voted as appropriations'
+  in_fedspend: false
+  credit_account_type: program
+  note: For the cluster Climate, Energy and Mobility the budgets expected EUR 441,171,763 (2021), EUR 440,044,081 (2022) and
+    EUR 452,975,495 (2023). For the European Innovation Council they expected EUR 441,171,763, EUR 436,816,081 and EUR 449,844,224.
+  provenance:
+    sources:
+    - source_id: eu_celex_32020r2094
+      location: arts 2, 3
+    - source_id: eu_celex_32021b0417
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32022b0182
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32023b0278
+      location: remarks to the lines named, proceeds from EURI
+    effective_date: '2020-12-23'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Figures are estimates of assigned revenue printed in the adopted budgets. They are not appropriations and
+      are not counted in any program total here.
+  as_of: '2026-12-23'
+- account_id: EU-NGEU-INVESTEU
+  title: 'NextGenerationEU: InvestEU'
+  institution_id: eu_dg_grow
+  agency_code: European Commission
+  budget_function: Extra money set aside for the EU guarantee, and advisory services, in 2021 to 2023.
+  funding_type: special_appropriation
+  appropriations_bill: 'Regulation (EU) 2020/2094, article 3(1): external assigned revenue, not voted as appropriations'
+  in_fedspend: false
+  credit_account_type: financing
+  note: For provisioning of the guarantee the budgets expected EUR 1,745,000,000 (2021), EUR 1,765,000,000 (2022) and EUR
+    2,420,000,000 (2023). For advisory services they expected EUR 37,500,000, EUR 52,500,000 and EUR 50,500,000. The Directorate-General
+    for Economic and Financial Affairs managed the programme until the units moved by 1 February 2025.
+  provenance:
+    sources:
+    - source_id: eu_celex_32020r2094
+      location: arts 2, 3
+    - source_id: eu_celex_32021b0417
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32022b0182
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32023b0278
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_orgchart_grow_text
+      location: units C.3 and C.4
+    effective_date: '2020-12-23'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Figures are estimates of assigned revenue printed in the adopted budgets. They are not appropriations and
+      are not counted in any program total here.
+  as_of: '2026-12-23'
+- account_id: EU-NGEU-JTF
+  title: 'NextGenerationEU: Just Transition Fund'
+  institution_id: eu_dg_regio
+  agency_code: European Commission
+  budget_function: Extra money for regions affected by the climate transition in 2021 to 2023.
+  funding_type: special_appropriation
+  appropriations_bill: 'Regulation (EU) 2020/2094, article 3(1): external assigned revenue, not voted as appropriations'
+  in_fedspend: false
+  credit_account_type: program
+  note: For operational expenditure the budgets expected EUR 2,111,676,576 (2021), EUR 4,307,820,215 (2022) and EUR 5,449,814,900
+    (2023). The law sets EUR 10,000,000,000 in 2018 prices for the whole period.
+  provenance:
+    sources:
+    - source_id: eu_celex_32020r2094
+      location: arts 2, 3
+    - source_id: eu_celex_02021r1056_20250920
+      location: art 4
+    - source_id: eu_celex_32021b0417
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32022b0182
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32023b0278
+      location: remarks to the lines named, proceeds from EURI
+    effective_date: '2020-12-23'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Figures are estimates of assigned revenue printed in the adopted budgets. They are not appropriations and
+      are not counted in any program total here.
+  as_of: '2026-12-23'
+- account_id: EU-NGEU-RRF
+  title: 'NextGenerationEU: Recovery and Resilience Facility'
+  institution_id: eu_sg_reform
+  agency_code: European Commission
+  budget_function: Grants and loans to member states for reforms and investments.
+  funding_type: special_appropriation
+  appropriations_bill: 'Regulation (EU) 2020/2094, article 3(1): external assigned revenue, not voted as appropriations'
+  in_fedspend: false
+  credit_account_type: program
+  note: Paid for by common borrowing. Budget line 06 02 01 is a token entry in every budget from 2021 to 2026. The budgets
+    expected EUR 116,062,600,000 (2021), EUR 118,380,200,000 (2022) and EUR 103,451,050,000 (2023) in borrowed money for grants.
+    Loans to member states are outside these figures. Grants for REPowerEU chapters also use money from emission allowances.
+  provenance:
+    sources:
+    - source_id: eu_celex_32020r2094
+      location: arts 2, 3
+    - source_id: eu_celex_02021r0241_20240301
+      location: arts 6, 21a
+    - source_id: eu_celex_32021b0417
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32022b0182
+      location: remarks to the lines named, proceeds from EURI
+    - source_id: eu_celex_32023b0278
+      location: remarks to the lines named, proceeds from EURI
+    effective_date: '2020-12-23'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Figures are estimates of assigned revenue printed in the adopted budgets. They are not appropriations and
+      are not counted in any program total here.
+  as_of: '2026-12-23'

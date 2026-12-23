@@ -39,6 +39,7 @@ if ("--no-fiscal" %in% args) { inp$fedspend[c("file_b", "awards", "tax")] <- lis
 ia_set_country_options(inp$vocab)
 ev <- ia_read_evidence_index(repo_root)
 comp <- ia_compile(inp)
+ev$findings <- ia_findings_from_notes(rbind(ev$findings, ia_audit_findings(comp$xw, comp$sources)), comp$xw, comp$country)
 comp$registry_funding <- ia_registry_funding(inp$programs, comp$xw$program_appropriations)
 as_of <- inp$vocab$as_of
 
