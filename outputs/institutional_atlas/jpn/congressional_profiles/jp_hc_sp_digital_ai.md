@@ -7,11 +7,7 @@ Established by the House on 2026-10-05, translated: "to formulate comprehensive 
 _Diet Act art. 45; HoC resolution of 2026-10-05_
 
 ## Associated industrial policy instruments
-| Instrument | Programs | Authorities | Basis |
-|---|---|---|---|
-| concessional_loan | 1 | jp_ipa_act | reported_or_markup |
-| loan_guarantee | 1 | jp_ipa_act | reported_or_markup |
-| public_equity | 1 | jp_ipa_act | reported_or_markup |
+_No records._
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
@@ -21,12 +17,10 @@ _Diet Act art. 45; HoC resolution of 2026-10-05_
 ## Executive institutions
 | Institution | Relationship | Basis |
 |---|---|---|
-| jp_ipa | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 |
+| jp_ipa | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 (inferred: the rule does not name this body) |
 
 ## Relevant sectors
-| Sector | Programs | Basis |
-|---|---|---|
-| semiconductors | 1 | reported_or_markup |
+_No records._
 
 ## Recent legislative activity (Diet bill records, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

@@ -47,7 +47,7 @@ _House of Representatives SO 215_
 ## Executive institutions
 | Institution | Relationship | Basis |
 |---|---|---|
-| au_dcceew | subject_allocation | House of Representatives SO 215 |
+| au_dcceew | subject_allocation | House of Representatives SO 215 (inferred: the rule does not name this body) |
 
 ## Relevant sectors
 | Sector | Programs | Basis |

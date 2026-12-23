@@ -27,8 +27,8 @@ _Diet Act arts 54-2 to 54-4; HoC Rules arts 80-2 to 80-8; HoC resolution of 2025
 ## Executive institutions
 | Institution | Relationship | Basis |
 |---|---|---|
-| jp_meti_anre | inquiry | Diet Act art. 54-2; HoC resolution of 2025-10-21 |
-| jp_nra | inquiry | Diet Act art. 54-2; HoC resolution of 2025-10-21 |
+| jp_meti_anre | inquiry | Diet Act art. 54-2; HoC resolution of 2025-10-21 (inferred: the rule does not name this body) |
+| jp_nra | inquiry | Diet Act art. 54-2; HoC resolution of 2025-10-21 (inferred: the rule does not name this body) |
 
 ## Relevant sectors
 | Sector | Programs | Basis |

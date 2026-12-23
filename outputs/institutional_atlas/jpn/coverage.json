@@ -219,49 +219,49 @@
     {
       "sector": "critical_minerals",
       "programs": 6,
-      "programs_formal_or_stated": 3,
+      "programs_formal_or_stated": 5,
       "programs_ips_mapping": 0
     },
     {
       "sector": "batteries",
       "programs": 15,
-      "programs_formal_or_stated": 1,
+      "programs_formal_or_stated": 6,
       "programs_ips_mapping": 0
     },
     {
       "sector": "evs",
       "programs": 11,
-      "programs_formal_or_stated": 2,
+      "programs_formal_or_stated": 7,
       "programs_ips_mapping": 0
     },
     {
       "sector": "grid_equipment",
       "programs": 6,
-      "programs_formal_or_stated": 0,
+      "programs_formal_or_stated": 5,
       "programs_ips_mapping": 0
     },
     {
       "sector": "nuclear",
       "programs": 14,
-      "programs_formal_or_stated": 4,
+      "programs_formal_or_stated": 8,
       "programs_ips_mapping": 0
     },
     {
       "sector": "solar",
       "programs": 8,
-      "programs_formal_or_stated": 1,
+      "programs_formal_or_stated": 6,
       "programs_ips_mapping": 0
     },
     {
       "sector": "wind",
       "programs": 13,
-      "programs_formal_or_stated": 2,
+      "programs_formal_or_stated": 9,
       "programs_ips_mapping": 0
     },
     {
       "sector": "semiconductors",
       "programs": 7,
-      "programs_formal_or_stated": 1,
+      "programs_formal_or_stated": 5,
       "programs_ips_mapping": 0
     },
     {
@@ -309,19 +309,19 @@
     {
       "sector": "hydrogen",
       "programs": 10,
-      "programs_formal_or_stated": 0,
+      "programs_formal_or_stated": 4,
       "programs_ips_mapping": 0
     },
     {
       "sector": "geothermal",
       "programs": 5,
-      "programs_formal_or_stated": 1,
+      "programs_formal_or_stated": 4,
       "programs_ips_mapping": 0
     },
     {
       "sector": "fossil",
       "programs": 13,
-      "programs_formal_or_stated": 3,
+      "programs_formal_or_stated": 9,
       "programs_ips_mapping": 0
     }
   ]

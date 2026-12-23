@@ -22,6 +22,8 @@ json <- gsub("</", "<\\/", json, fixed = TRUE)
 tpl <- paste(readLines(file.path(repo_root, "scripts", "utils", "atlas_explorer_template.html"), warn = FALSE,
                        encoding = "UTF-8"), collapse = "\n")
 parts <- strsplit(tpl, "__ATLAS_JSON__", fixed = TRUE)[[1]]
+ttl <- jsonlite::fromJSON(json_path, simplifyVector = FALSE)$meta$country$atlas_title
+if (length(ttl)) parts[1] <- sub("<title>[^<]*</title>", paste0("<title>", ttl, "</title>"), parts[1])
 if (length(parts) != 2) stop("Template must contain exactly one __ATLAS_JSON__ placeholder.")
 out <- file.path(paths$out, "explorer.html")
 con <- file(out, open = "w", encoding = "UTF-8")

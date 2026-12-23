@@ -138,7 +138,7 @@ ia_fiscal_ledger <- function(ledger, keys, overrides = NULL, label = "aus_subsid
   d <- ledger[!is.na(ledger$policy_id) & nzchar(ledger$policy_id) & !ledger$tech %in% c("Out of scope", NA), ]
   d <- merge(d, ik, by.x = "policy_id", by.y = "key")
   if (!nrow(d)) return(NULL)
-  lcu <- function(stem) { k <- intersect(paste0(stem, c("_aud", "_jpy", "_lcu")), names(d)); if (length(k)) d[[k[1]]] else NA }
+  lcu <- function(stem) { k <- intersect(paste0(stem, c("_aud", "_jpy", "_krw", "_lcu")), names(d)); if (length(k)) d[[k[1]]] else NA }
   d$face <- ia_num(lcu("face_value")); d$sub <- ia_num(lcu("subsidy"))
   d$measure <- unname(IA_LEDGER_MEASURE[d$instrument])
   if (!is.null(d$override_measure)) d$measure <- ifelse(is.na(d$override_measure) | !nzchar(d$override_measure), d$measure, d$override_measure)
@@ -153,6 +153,40 @@ ia_fiscal_ledger <- function(ledger, keys, overrides = NULL, label = "aus_subsid
     amount = d$sub[ln], source = paste0(label, ":", d$source[ln]), shared = FALSE,
     basis = paste0("ledger_concessional_cost_", d$ratio_basis[ln]), stringsAsFactors = FALSE))
   ia_agg(amount ~ program_id + fiscal_year + tech + stage + fiscal_measure + source + basis, data = out, FUN = sum)
+}
+
+# Ledger money by the institution that provided it, for programs run by several institutions. `ledger_agencies` in the
+# country block of vocab.yml maps a ledger agency label to an institution id (or to a plain label where the money passed through
+# several bodies and the ledger does not say which); unmapped labels are left out here and stay
+# with the program's lead institution. NULL when a country declares no map.
+ia_ledger_by_institution <- function(comp, ledger) {
+  map <- unlist(comp$country$ledger_agencies)
+  if (is.null(ledger) || !length(map) || !"agency" %in% names(ledger)) return(NULL)
+  keys <- ia_program_fiscal_keys(comp$registries$programs, comp$prog_ips)
+  ov <- attr(ledger, "overrides")
+  rows <- lapply(names(map), function(a) {
+    x <- ia_fiscal_ledger(ledger[ledger$agency %in% a, ], keys, overrides = ov)
+    if (is.null(x) || !nrow(x)) NULL else cbind(x[c("program_id", "fiscal_year", "tech", "stage", "fiscal_measure", "amount")], actor_id = map[[a]])
+  })
+  do.call(rbind, rows)
+}
+
+# Split money (program x keys, `amount`) between institutions: money whose provider the ledger names goes to that provider
+# only; the rest is listed under every institution holding a financing, administering or allocating role in the program.
+# `roles`: institution_id, program_id. Returns the rows with institution_id and named (TRUE when the ledger names the provider).
+ia_split_by_provider <- function(money, roles, by_inst, keys) {
+  money$named <- rep(FALSE, nrow(money))
+  if (!is.null(by_inst) && nrow(by_inst) && nrow(money)) {
+    k <- function(d) do.call(paste, c(lapply(d[keys], as.character), sep = "\u001f"))
+    taken <- tapply(by_inst$amount, k(by_inst), sum)
+    t0 <- as.numeric(taken[k(money)]); money$amount <- money$amount - ifelse(is.na(t0), 0, t0)
+    money <- money[money$amount > 1, ]
+    nm <- ia_agg(stats::as.formula(paste("amount ~ actor_id +", paste(keys, collapse = " + "))), data = by_inst, FUN = sum)
+    names(nm)[1] <- "institution_id"; nm$named <- TRUE
+  } else nm <- NULL
+  out <- merge(unique(roles[c("institution_id", "program_id")]), money[c(keys, "amount", "named")], by = "program_id")
+  out <- out[c("institution_id", keys, "amount", "named")]
+  rbind(out, if (!is.null(nm)) nm[names(out)])
 }
 
 # Long fiscal table: program x FY x measure, with source and shared flag. Never summed across measures.
@@ -213,7 +247,7 @@ ia_registry_funding <- function(inp_programs, xw_approps) {
   }
   if (!is.null(xw_approps) && nrow(xw_approps)) rows[[length(rows) + 1]] <- data.frame(
     program_id = xw_approps$program_id, fiscal_measure = xw_approps$fiscal_measure,
-    amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]] %||% xw_approps[["amount_jpy"]])), period = xw_approps$fiscal_year,
+    amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]] %||% xw_approps[["amount_jpy"]] %||% xw_approps[["amount_krw"]])), period = xw_approps$fiscal_year,
     law = xw_approps$legislation_id, account_id = xw_approps$account_id, source_id = xw_approps$source_id,
     location = xw_approps$source_location, note = xw_approps$note, limitations = as.character(xw_approps[["limitations"]] %||% rep(NA, nrow(xw_approps))), origin = "program_appropriations.csv",
     stringsAsFactors = FALSE)

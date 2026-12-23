@@ -94,7 +94,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
-| political_durability | qualitative_institutional | INST-036 |  | Curated institutional case: Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015). |
+| political_durability | qualitative_institutional | INST-036 | Curated institutional case | Curated institutional case: Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015). |
 | political_durability | causal_research | kurban2022does-f1 | kurban2022does: SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04) (2022) | After the 2015 lapse, exports of the ten most ExIm-dependent industries fell on average about 2.2-2.6 percent relative to synthetic controls, which the author translates into roughly 55-56 cents of exports per dollar of lost ExIm support. |
 | public_finance_performance | administrative_record | kurban2022does-f3 | kurban2022does: SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04) (2022) | Industries receiving the bulk of ExIm support were not significantly more financially constrained on five of six indicators (external finance dependence, Tobin's Q, leverage, ROA, interest burden); only lower asset tangibility predicted support. The author suggests market power, industrial policy or political capture may drive allocation. |
 

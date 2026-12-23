@@ -20,8 +20,12 @@ ia_verification_line <- function(statuses) {
   sprintf("Verification: %d AI-extracted, %d source-checked, %d researcher-verified.", t[1], t[2], t[3])
 }
 
+# Notes that open like this mark findings pooled over several countries (shared with the Handbook chapters).
+IA_POOLED_NOTE <- "^(Pooled|Cross-country finding|Structural (estimate across|model of the global)|Same model|Review:|Calibrated model|[0-9]+-country panel)"
+
 ia_evidence_block <- function(ev, findings, max_rows = 25) {
   if (is.null(ev) || !nrow(ev)) return("_No linked Evidence Base records._\n")
+  ev <- ev[!duplicated(ev[c("theme", "evidence_class", "evidence_ref")]), ]   # one row per finding, however many programs link to it
   ev$detail <- NA_character_
   if (!is.null(findings) && nrow(findings)) {
     ev$detail <- findings$principal_result[match(ev$evidence_ref, findings$finding_id)]
@@ -30,12 +34,14 @@ ia_evidence_block <- function(ev, findings, max_rows = 25) {
   ev$detail <- ifelse(is.na(ev$detail), ev$note, ev$detail)
   abroad <- grepl("^Comparable instrument outside", ev$note %||% "")
   ev$detail <- ifelse(abroad, paste0("[comparable instrument abroad: ", sub("^Comparable instrument outside [^(]*\\(([^)]*)\\).*$", "\\1", ev$note), "] ", ev$detail), ev$detail)
+  ev$detail <- ifelse(!abroad & grepl(IA_POOLED_NOTE, ev$note %||% ""), paste0("[cross-country finding] ", ev$detail), ev$detail)
+  ev$study <- ifelse(is.na(ev$study) & grepl("^Curated institutional case", ev$note %||% ""), "Curated institutional case", ev$study)
   ev <- ev[order(ev$theme, ev$evidence_ref), ]
   ia_md_table(ev, c("theme", "evidence_class", "evidence_ref", "study", "detail"),
               c("Theme", "Evidence class", "Ref", "Study", "What it documents"), max_rows)
 }
 
-ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = NULL) {
+ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = NULL, by_inst = NULL) {
   I <- comp$registries$institutions; xw <- comp$xw
   r <- I[I$institution_id == id, ]
   if (!nrow(r)) return(NULL)
@@ -76,6 +82,16 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
                   fiscal$fiscal_year == "2025", ]
     if (nrow(f)) ia_agg(amount ~ program_id + fiscal_measure + shared, data = f, FUN = sum) else NULL
   } else NULL
+  if (!is.null(by_inst) && nrow(by_inst)) {   # the ledger names who provided the money: show it under that body only
+    b <- by_inst[by_inst$fiscal_year == "2025", ]
+    r2 <- roles[roles$role %in% c("financier", "administrator", "allocator"), ]
+    m <- if (is.null(fin) || !nrow(fin)) data.frame(program_id = character(), fiscal_measure = character(), amount = numeric()) else fin[c("program_id", "fiscal_measure", "amount")]
+    s <- ia_split_by_provider(m, data.frame(institution_id = rep(id, nrow(r2)), program_id = r2$program_id), b, c("program_id", "fiscal_measure"))
+    fin <- s[s$institution_id == id, ]
+    fin$shared <- ifelse(fin$named, "no: the ledger names this body", ifelse(vapply(fin$program_id, function(p) length(unique(xw$institution_program_role$actor_id[
+      xw$institution_program_role$program_id == p & xw$institution_program_role$actor_type == "institution" & xw$institution_program_role$role %in% c("financier", "administrator", "allocator")])) > 1, logical(1)),
+      "yes: program total, listed under each institution", "no"))
+  }
   if (!is.null(fin) && nrow(fin)) fin$amount <- ia_fmt_money(fin$amount)
   out <- c(out, "\n## Financial resources and authorities\n",
            paste0("- **Budget resources (registry).** ", ia_md_escape(ifelse(is.na(g("budget_resources")), "not recorded", g("budget_resources"))), "\n"),
@@ -93,7 +109,11 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = 
   out <- c(out, "\n## Sector coverage\n", "Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.\n\n",
            ia_md_table(is, c("sector", "n_programs", "program_ids", "bases"), c("Sector", "Programs", "Program ids", "Basis")))
   ci <- xw$committee_institution[xw$committee_institution$institution_id == id, ]
-  if (nrow(ci)) ci$committee <- comp$registries$committees$name[match(ci$committee_id, comp$registries$committees$committee_id)]
+  if (nrow(ci)) {
+    ci$committee <- comp$registries$committees$name[match(ci$committee_id, comp$registries$committees$committee_id)]
+    inf <- grepl("inferred from", ci$limitations %||% rep("", nrow(ci)), fixed = TRUE)
+    ci$rule_citation[inf] <- paste0(ci$rule_citation[inf], " (inferred: the rule does not name this body)")
+  }
   out <- c(out, "\n## Congressional jurisdiction\n", ia_md_table(ci, c("committee_id", "committee", "relationship", "rule_citation"),
                                                                 c("Committee", "Name", "Relationship", "Basis")))
   out <- c(out, "\n## International functions\n",
@@ -121,6 +141,11 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
   r <- xw$institution_program_role
   r <- r[r$actor_type == "institution" & r$program_id %in% progs & r$role %in% IA_DELIVERY_ROLES, ]
   st <- merge(unique(cells[c("program_id", "stage", "basis")]), r[c("program_id", "actor_id", "role")], by = "program_id")
+  if (!identical((comp$country %||% list(iso3 = "USA"))$iso3, "USA") && !is.null(observed) && nrow(observed)) {   # stages known from ledger awards only
+    lo <- ia_explode_sectors(observed, S); lo <- lo[lo$sector %in% sids, ]
+    if (nrow(lo)) st <- unique(rbind(st, merge(unique(lo[c("program_id", "stage", "basis")]),
+      xw$institution_program_role[xw$institution_program_role$actor_type == "institution" & xw$institution_program_role$role %in% IA_DELIVERY_ROLES, c("program_id", "actor_id", "role")], by = "program_id")))
+  }
   stages <- c(SUPPLY_CHAIN_STAGES, "All")
   diag <- vapply(stages, function(s) {
     d <- st[st$stage == s, ]
@@ -164,6 +189,11 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
            "Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions. Measures are not additive.\n\n",
            ia_md_table(ob, c("program_id", "tech", "stage", "observed_measure", "amount"), c("Program", "Technology", "Stage", "Measure", "Amount"), 40))
   cs <- views$committee_x_sector[views$committee_x_sector$sector %in% sids, ]
+  if (nrow(cs) && anyDuplicated(cs$committee_id)) {   # two sectors in one profile: one row per committee
+    ids <- function(x) unique(unlist(strsplit(x[!is.na(x)], "; ", fixed = TRUE)))
+    cs <- do.call(rbind, lapply(split(cs, cs$committee_id), function(d) { r <- d[1, ]
+      r$program_ids <- paste(sort(ids(d$program_ids)), collapse = "; "); r$n_programs <- length(ids(d$program_ids)); r$bases <- paste(sort(ids(d$bases)), collapse = "; "); r }))
+  }
   if (nrow(cs)) cs$committee <- comp$registries$committees$name[match(cs$committee_id, comp$registries$committees$committee_id)]
   out <- c(out, "\n## Congressional committee jurisdictions\n", "Committees with jurisdiction over the authorities behind the sector's programs (basis: formal rule, rule interpretation, or inferred - inferred rows are in the review queue).\n\n",
            ia_md_table(cs, c("committee_id", "committee", "n_programs", "bases"), c("Committee", "Name", "Programs", "Basis")))
@@ -199,6 +229,8 @@ ia_committee_profile <- function(id, comp, views, legis_cmte) {
   if (nrow(ac)) ac$title <- comp$registries$authorities$title[match(ac$authority_id, comp$registries$authorities$authority_id)]
   out <- c(out, "\n## Statutory authorities\n", ia_md_table(ac, c("authority_id", "title", "jurisdiction_basis", "rule_citation"), c("Authority", "Title", "Basis", "Citation")))
   cin <- xw$committee_institution[xw$committee_institution$committee_id == id, ]
+  if (nrow(cin)) { inf <- grepl("inferred from", cin$limitations %||% rep("", nrow(cin)), fixed = TRUE)
+    cin$rule_citation[inf] <- paste0(cin$rule_citation[inf], " (inferred: the rule does not name this body)") }
   out <- c(out, "\n## Executive institutions\n", ia_md_table(cin, c("institution_id", "relationship", "rule_citation"), c("Institution", "Relationship", "Basis")))
   cs <- views$committee_x_sector[views$committee_x_sector$committee_id == id, ]
   out <- c(out, "\n## Relevant sectors\n", ia_md_table(cs, c("sector", "n_programs", "bases"), c("Sector", "Programs", "Basis")))

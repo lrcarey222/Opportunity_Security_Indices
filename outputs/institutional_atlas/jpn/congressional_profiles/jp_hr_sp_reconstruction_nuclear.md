@@ -19,8 +19,8 @@ _Diet Act art. 45; HoR Rules arts 33, 100; HoR resolution of 2026-10-05_
 ## Executive institutions
 | Institution | Relationship | Basis |
 |---|---|---|
-| jp_nra | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 |
-| jp_meti_anre | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 |
+| jp_nra | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 (inferred: the rule does not name this body) |
+| jp_meti_anre | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 (inferred: the rule does not name this body) |
 
 ## Relevant sectors
 | Sector | Programs | Basis |

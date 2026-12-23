@@ -48,7 +48,7 @@ _No records._
 | jp_hc_foreign_affairs_defense | Committee on Foreign Affairs and Defense | subject_allocation | HoC Rules art. 74 item 4 |
 | jp_hr_financial_affairs | Committee on Financial Affairs | subject_allocation | HoR Rules art. 92 item 5(1) |
 | jp_hc_financial_affairs | Committee on Financial Affairs | subject_allocation | HoC Rules art. 74 item 5 |
-| jp_hc_sp_oda | Special Committee on Official Development Assistance, International Cooperation, Humanitarian Assistance and Related Matters | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 |
+| jp_hc_sp_oda | Special Committee on Official Development Assistance, International Cooperation, Humanitarian Assistance and Related Matters | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 (inferred: the rule does not name this body) |
 
 ## International functions
 - **Functions.** development_finance

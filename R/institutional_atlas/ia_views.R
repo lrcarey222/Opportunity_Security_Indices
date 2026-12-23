@@ -42,7 +42,8 @@ ia_wide <- function(view, row, col, value = "n_programs") {
 }
 
 # Build all views. `fiscal` is ia_program_fiscal(); `observed` is ia_observed_cells().
-ia_build_views <- function(comp, fiscal, observed) {
+# `by_inst` (optional): ia_ledger_by_institution(), for ledgers that name the body providing the money.
+ia_build_views <- function(comp, fiscal, observed, by_inst = NULL) {
   reg <- comp$registries; xw <- comp$xw
   inst <- xw$institution_program_role
   inst_i <- inst[inst$actor_type == "institution", c("actor_id", "program_id", "role", "source_id")]
@@ -118,18 +119,34 @@ ia_build_views <- function(comp, fiscal, observed) {
     e <- merge(unique(inst_d[inst_d$role %in% c("financier", "administrator", "allocator"), c("institution_id", "program_id")]),
                obsd[c("program_id", "sector", "tech", "stage", "observed_amount", "source_location")], by = "program_id")
     e$measure <- sub(".*\\((.*)\\).*", "\\1", e$source_location)
+    if (!is.null(by_inst) && nrow(by_inst) && nrow(observed)) {
+      m <- data.frame(program_id = observed$program_id, tech = observed$tech, stage = observed$stage,
+                      measure = observed$observed_measure, amount = observed$observed_amount, stringsAsFactors = FALSE)
+      b <- by_inst; b$measure <- b$fiscal_measure
+      b <- b[paste(b$program_id, b$tech, b$stage, b$measure) %in% paste(m$program_id, m$tech, m$stage, m$measure), ]
+      e <- ia_split_by_provider(m, unique(inst_d[inst_d$role %in% c("financier", "administrator", "allocator"), c("institution_id", "program_id")]),
+                                b, c("program_id", "tech", "stage", "measure"))
+      e <- e[e$institution_id %in% reg$institutions$institution_id, ]
+      names(e)[names(e) == "amount"] <- "observed_amount"
+      e$sector_id <- NA_character_
+      for (i in which(!is.na(comp$sectors$fedspend_techs)))   # ledger labels without a taxonomy cell (other critical minerals)
+        e$sector_id[e$tech %in% strsplit(comp$sectors$fedspend_techs[i], ";", fixed = TRUE)[[1]]] <- comp$sectors$sector_id[i]
+      e <- ia_explode_sectors(e, comp$sectors)
+    }
     if (nrow(e) && any(!is.na(e$sector))) {
       agg <- ia_agg(observed_amount ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = sum)
       progs <- ia_agg(program_id ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = ia_collapse)
       if (nrow(agg)) v$institution_x_sector_x_observed <- merge(agg, progs, by = c("institution_id", "sector", "measure"))
-      v$institution_x_sector_x_observed$note <- "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each"
+      v$institution_x_sector_x_observed$note <- if (is.null(by_inst)) "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each" else
+        "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); money goes to the body the ledger names, and otherwise appears under each institution that finances, administers or allocates the program (do not add across institutions)"
     }
   }
   if (is.null(v$institution_x_sector_x_observed)) v$institution_x_sector_x_observed <- data.frame()
 
   # ---- congressional views: committee -> authority (formal/interpretation) -> program -> instrument / sector ----
   ac <- xw$authority_committee
-  ac <- ac[ac$jurisdiction_basis %in% c("formal_rule", "rule_interpretation", "inferred", "reported_or_markup"), c("authority_id", "committee_id", "jurisdiction_basis")]
+  jb <- c("formal_rule", "rule_interpretation", "inferred", if (!identical(comp$country$formal_jurisdiction_source, "authority_committee")) "reported_or_markup")
+  ac <- ac[ac$jurisdiction_basis %in% jb, c("authority_id", "committee_id", "jurisdiction_basis")]
   e <- merge(merge(ac, pa[c("program_id", "authority_id")], by = "authority_id"), pi[c("program_id", "instrument_id")], by = "program_id")
   names(e)[names(e) == "jurisdiction_basis"] <- "basis"
   v$committee_x_instrument <- ia_view(e, c("committee_id", "instrument_id"), "committee_x_instrument")

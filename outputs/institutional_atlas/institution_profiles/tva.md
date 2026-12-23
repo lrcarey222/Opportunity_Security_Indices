@@ -54,7 +54,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
 | political_durability | causal_research | kline2014local-f2 | kline2014local: Quarterly Journal of Economics 129(1): 275-331 (2014) | Large agricultural employment gains during the subsidy era reversed after federal transfers lapsed, leaving long-run agricultural employment growth below controls. |
-| program_implementation | qualitative_institutional | INST-007 |  | Curated institutional case: Federally owned regional development corporation (Tennessee Valley Authority). |
+| program_implementation | qualitative_institutional | INST-007 | Curated institutional case | Curated institutional case: Federally owned regional development corporation (Tennessee Valley Authority). |
 | program_implementation | causal_research | kline2014local-f1 | kline2014local: Quarterly Journal of Economics 129(1): 275-331 (2014) | Manufacturing employment grew about 5.9 percent per decade faster in TVA counties than comparable US counties over 1940-2000, and kept growing faster after federal transfers ended. |
 | public_finance_performance | causal_research | kline2014local-f5 | kline2014local: Quarterly Journal of Economics 129(1): 275-331 (2014) | Direct infrastructure effects raised national manufacturing productivity by about 0.3 percent; present-value benefits of $23.8-36.5 billion exceed $17.3 billion in federal transfers, entirely through the direct channel. |
 

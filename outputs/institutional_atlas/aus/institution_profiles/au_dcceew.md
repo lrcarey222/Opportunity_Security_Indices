@@ -159,8 +159,8 @@ Formal eligibility and explicit targeting, independently sourced; observed use a
 |---|---|---|---|
 | aus47_sen_ec_leg | Environment and Communications Legislation Committee | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 47th Parliament |
 | aus48_sen_ec_leg | Environment and Communications Legislation Committee | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
-| aus47_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | subject_allocation | House of Representatives SO 215 |
-| aus48_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | subject_allocation | House of Representatives SO 215 |
+| aus47_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | subject_allocation | House of Representatives SO 215 (inferred: the rule does not name this body) |
+| aus48_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | subject_allocation | House of Representatives SO 215 (inferred: the rule does not name this body) |
 
 ## International functions
 - **Functions.** none recorded

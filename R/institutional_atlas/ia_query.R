@@ -51,7 +51,7 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       cells <- ia_q_program_cells(comp, sector = "critical_minerals", stages = "Refining", include_observed = TRUE, observed = observed)
       fin <- unique(cells$program_id)
       fin <- fin[vapply(fin, function(p) any(ia_vals(forms_of(p)) %in% IA_FINANCING_FORMS), logical(1))]
-      ia_q_summarise(cells[cells$program_id %in% fin, ], ia_q_roles(comp, fin, c("financier", "administrator", "allocator", "purchaser")), comp)
+      ia_q_summarise(cells[cells$program_id %in% fin, ], ia_q_roles(comp, fin, comp$country$finance_query_roles %||% c("financier", "administrator", "allocator", "purchaser")), comp)
     },
     transformer_authorities = {
       cells <- ia_q_program_cells(comp, techs = "Electric Grid", stages = c("Refining", "Components", "Assembly"))
@@ -125,7 +125,25 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       for (c in c("amount.obligated", "amount.outlaid")) if (!c %in% names(m)) m[[c]] <- NA_real_
       m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
       m$note <- "Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"
-      if (!identical((comp$country %||% list(iso3 = "USA"))$iso3, "USA")) names(m)[names(m) == "appropriated_registry_usd"] <- "appropriated_registry"
+      if (!identical((comp$country %||% list(iso3 = "USA"))$iso3, "USA")) {
+        # country ledgers: later budget years have had no time to be used, rescissions reduce what was available, and much of
+        # the support is loans, equity or guarantees rather than payments; those are shown beside the budget, never added
+        yr <- as.integer(substr(comp$vocab$as_of, 1, 4))
+        fy <- suppressWarnings(as.integer(sub("^\\D*(\\d{4}).*$", "\\1", approp$period)))
+        use <- approp[!is.na(approp$amount) & (is.na(fy) | fy <= yr) & approp$fiscal_measure %in% c("appropriated", "rescinded"), ]
+        use$amount <- ifelse(use$fiscal_measure == "rescinded", -abs(use$amount), use$amount)
+        net <- if (nrow(use)) tapply(use$amount, use$program_id, sum) else numeric()
+        m$appropriated_registry_usd <- as.numeric(net[m$program_id])
+        m <- m[!is.na(m$appropriated_registry_usd), ]
+        for (x in c("loan_principal", "equity_exposure", "guarantee_exposure")) {
+          g <- f[f$fiscal_measure == x, ]; s <- if (nrow(g)) tapply(g$amount, g$program_id, sum) else numeric()
+          m[[x]] <- as.numeric(s[m$program_id]); if (!length(s)) m[[x]] <- NA_real_
+        }
+        m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
+        m <- m[c(setdiff(names(m), "note"), "note")]
+        m$note <- sprintf("Budget lines recorded up to %d, net of recorded cuts, beside ledger awards for the same program. Budget lines, commitments, payments and exposure are different measures and are not added; blank means not recorded, not zero.", yr)
+        names(m)[names(m) == "appropriated_registry_usd"] <- "appropriated_registry"
+      }
       m[order(m$outlay_to_appropriation), ]
     },
     battery_multi_stage_agencies = {
@@ -134,7 +152,7 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       m <- merge(r[c("actor_id", "program_id", "role")], unique(cells[c("program_id", "stage", "basis")]), by = "program_id")
       if (!nrow(m)) return(data.frame())
       out <- do.call(rbind, lapply(split(m, m$actor_id), function(d) data.frame(
-        institution_id = d$actor_id[1], n_stages = length(unique(d$stage[d$stage != "All"])),
+        institution_id = d$actor_id[1], n_stages = length(unique(d$stage[!is.na(d$stage) & d$stage != "All"])),
         stages = ia_collapse(d$stage), roles = ia_collapse(d$role), programs = ia_collapse(d$program_id),
         bases = ia_collapse(d$basis), stringsAsFactors = FALSE)))
       out[out$n_stages >= 2, ][order(-out$n_stages[out$n_stages >= 2]), ]

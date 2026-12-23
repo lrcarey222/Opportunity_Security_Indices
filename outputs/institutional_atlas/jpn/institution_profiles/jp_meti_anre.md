@@ -91,8 +91,8 @@ Formal eligibility and explicit targeting, independently sourced; observed use a
 |---|---|---|---|
 | jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | subject_allocation | HoR Rules art. 92 item 9(1) |
 | jp_hc_economy_industry | Committee on Economy and Industry | subject_allocation | HoC Rules art. 74 item 9 |
-| jp_hr_sp_reconstruction_nuclear | Special Committee on Reconstruction from the Great East Japan Earthquake and Investigation of Nuclear Power Issues | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 |
-| jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society | inquiry | Diet Act art. 54-2; HoC resolution of 2025-10-21 |
+| jp_hr_sp_reconstruction_nuclear | Special Committee on Reconstruction from the Great East Japan Earthquake and Investigation of Nuclear Power Issues | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 (inferred: the rule does not name this body) |
+| jp_hc_rc_resources_energy | Research Commission on Natural Resources and Energy, and a Sustainable Society | inquiry | Diet Act art. 54-2; HoC resolution of 2025-10-21 (inferred: the rule does not name this body) |
 
 ## International functions
 - **Functions.** none recorded

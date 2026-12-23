@@ -1,0 +1,332 @@
+{
+  "registries": [
+    {
+      "record_type": "institutions",
+      "n": 77,
+      "ai_extracted": 2,
+      "source_checked": 75,
+      "researcher_verified": 0,
+      "conflict_flagged": 1
+    },
+    {
+      "record_type": "authorities",
+      "n": 78,
+      "ai_extracted": 0,
+      "source_checked": 78,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "programs",
+      "n": 56,
+      "ai_extracted": 1,
+      "source_checked": 55,
+      "researcher_verified": 0,
+      "conflict_flagged": 13
+    },
+    {
+      "record_type": "committees",
+      "n": 16,
+      "ai_extracted": 1,
+      "source_checked": 15,
+      "researcher_verified": 0,
+      "conflict_flagged": 2
+    },
+    {
+      "record_type": "legislation",
+      "n": 89,
+      "ai_extracted": 0,
+      "source_checked": 89,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "provisions",
+      "n": 173,
+      "ai_extracted": 1,
+      "source_checked": 172,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "accounts",
+      "n": 23,
+      "ai_extracted": 0,
+      "source_checked": 23,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "arrangements",
+      "n": 42,
+      "ai_extracted": 5,
+      "source_checked": 37,
+      "researcher_verified": 0,
+      "conflict_flagged": 2
+    }
+  ],
+  "crosswalks": [
+    {
+      "record_type": "institution_authority",
+      "n": 320,
+      "ai_extracted": 20,
+      "source_checked": 300,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "institution_program_role",
+      "n": 308,
+      "ai_extracted": 76,
+      "source_checked": 232,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "program_authority",
+      "n": 125,
+      "ai_extracted": 30,
+      "source_checked": 95,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "program_instrument",
+      "n": 111,
+      "ai_extracted": 111,
+      "source_checked": 0,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "program_sector_node",
+      "n": 209,
+      "ai_extracted": 31,
+      "source_checked": 178,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "program_budget_account",
+      "n": 69,
+      "ai_extracted": 0,
+      "source_checked": 69,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "authority_committee",
+      "n": 93,
+      "ai_extracted": 1,
+      "source_checked": 92,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "committee_institution",
+      "n": 57,
+      "ai_extracted": 8,
+      "source_checked": 49,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "legislation_committee",
+      "n": 99,
+      "ai_extracted": 0,
+      "source_checked": 99,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "provision_authority",
+      "n": 136,
+      "ai_extracted": 1,
+      "source_checked": 135,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "program_appropriations",
+      "n": 289,
+      "ai_extracted": 0,
+      "source_checked": 289,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "program_evidence",
+      "n": 62,
+      "ai_extracted": 62,
+      "source_checked": 0,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "institution_evidence",
+      "n": 22,
+      "ai_extracted": 22,
+      "source_checked": 0,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "arrangement_institution",
+      "n": 77,
+      "ai_extracted": 24,
+      "source_checked": 53,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    },
+    {
+      "record_type": "ips_mapping_review",
+      "n": 97,
+      "ai_extracted": 19,
+      "source_checked": 78,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
+    }
+  ],
+  "ips_universe": [
+    {
+      "ips_us_records": 37,
+      "ips_federal_like": 37,
+      "covered_by_programs": 37
+    }
+  ],
+  "programs_by_origin": [
+    {
+      "origin": "atlas",
+      "Freq": 19
+    },
+    {
+      "origin": "ips_record",
+      "Freq": 37
+    }
+  ],
+  "programs_by_status": [
+    {
+      "status": "active",
+      "Freq": 54
+    },
+    {
+      "status": "funded_not_launched",
+      "Freq": 1
+    },
+    {
+      "status": "unknown",
+      "Freq": 1
+    }
+  ],
+  "programs_with_fiscal": 7,
+  "sector_coverage": [
+    {
+      "sector": "critical_minerals",
+      "programs": 12,
+      "programs_formal_or_stated": 9,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "batteries",
+      "programs": 19,
+      "programs_formal_or_stated": 17,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "evs",
+      "programs": 13,
+      "programs_formal_or_stated": 12,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "grid_equipment",
+      "programs": 8,
+      "programs_formal_or_stated": 4,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "nuclear",
+      "programs": 11,
+      "programs_formal_or_stated": 9,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "solar",
+      "programs": 12,
+      "programs_formal_or_stated": 10,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "wind",
+      "programs": 14,
+      "programs_formal_or_stated": 9,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "semiconductors",
+      "programs": 10,
+      "programs_formal_or_stated": 7,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "power_electronics",
+      "programs": 0,
+      "programs_formal_or_stated": 0,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "advanced_manufacturing",
+      "programs": 9,
+      "programs_formal_or_stated": 9,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "industrial_infrastructure",
+      "programs": 3,
+      "programs_formal_or_stated": 2,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "workforce",
+      "programs": 1,
+      "programs_formal_or_stated": 0,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "research_testing",
+      "programs": 2,
+      "programs_formal_or_stated": 2,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "clusters",
+      "programs": 4,
+      "programs_formal_or_stated": 3,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "capital_mobilization",
+      "programs": 2,
+      "programs_formal_or_stated": 1,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "hydrogen",
+      "programs": 9,
+      "programs_formal_or_stated": 7,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "geothermal",
+      "programs": 3,
+      "programs_formal_or_stated": 3,
+      "programs_ips_mapping": 0
+    },
+    {
+      "sector": "fossil",
+      "programs": 15,
+      "programs_formal_or_stated": 11,
+      "programs_ips_mapping": 0
+    }
+  ]
+}

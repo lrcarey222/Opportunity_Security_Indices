@@ -40,6 +40,7 @@ The repository overview is the [top-level README](../README.md). The Explorer's 
 | [institutional_atlas/README.md](institutional_atlas/README.md) | US Industrial Policy Institutional Atlas: institutions, authorities, programs, Congress (`scripts/70`-`74`) |
 | [institutional_atlas/aus/README.md](institutional_atlas/aus/README.md) | Australian Industrial Policy Institutional Atlas: same engine with `--country aus` (Parliament, Commonwealth Budget, subsidy ledger) |
 | [institutional_atlas/jpn/README.md](institutional_atlas/jpn/README.md) | Japanese Industrial Policy Institutional Atlas: same engine with `--country jpn` (Diet, national budget and FILP, subsidy ledger) |
+| [institutional_atlas/kor/README.md](institutional_atlas/kor/README.md) | Korean Industrial Policy Institutional Atlas: same engine with `--country kor` (National Assembly, national budget and public funds, subsidy ledger) |
 | [../subnational/README.md](../subnational/README.md) | Sub-national module: AIZ Landscape Assessment, US national pilot and Europe Phase 1 prototype (Python; method in `subnational/docs/methodology.md`) |
 
 Pilot records: [country_briefs_pilot_report.md](country_briefs_pilot_report.md),

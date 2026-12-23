@@ -88,9 +88,10 @@ country:
     - {from: "Federal financial resources by institution, FY2022-FY2025", to: "Commonwealth financial commitments by institution, award years 2022-2025"}
     - {from: "NEIS federal spending tracker attributed to Atlas programs", to: "NEIS Commonwealth subsidy ledger awards attributed to Atlas programs"}
     - {from: "US$ billion (nominal, sum FY2022-FY2025)", to: "A$ billion (nominal, sum of award years 2022-2025)"}
-    - {from: "Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.", to: "Note: Loan principal and equity are face value committed (exposure), not spending. Grants and funding agreements are commitments at award value."}
+    - {from: "Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.", to: "Note: Loan principal, equity and guarantees are face value committed (exposure), not spending. Grants and funding agreements are commitments at award value."}
     - {from: "Obligations (spending)", to: "Grant commitments (spending)"}
     - {from: "Loan principal (exposure, not spending)", to: "Loan principal (exposure)"}
+    - {from: "Guarantees (exposure, not spending)", to: "Guarantees (exposure)"}
     - {from: "Equity (exposure, not spending)", to: "Equity (exposure)"}
     - {from: "\nFY2025 amounts attributed by the NEIS federal spending tracker", to: "\nAward-year 2025 amounts attributed by the NEIS Commonwealth subsidy ledger"}
     - {from: "observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls)", to: "observed use is limited to awards in the NEIS Commonwealth subsidy ledger that carry an IPS policy id (GrantConnect grants and ARENA, CEFC, NRFC and EFA commitments) and to awards the research batches documented"}

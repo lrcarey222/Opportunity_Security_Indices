@@ -71,7 +71,8 @@ ia_write_csv(fiscal, file.path(out, "tables", "program_fiscal_attribution.csv"))
 ia_write_csv(comp$registry_funding, file.path(out, "tables", "program_registry_funding.csv"))
 
 # ---- views ----
-views <- ia_build_views(comp, fiscal, observed)
+by_inst <- ia_ledger_by_institution(comp, inp$ledger)
+views <- ia_build_views(comp, fiscal, observed, by_inst)
 l10n_df <- function(d) { if (is.data.frame(d)) for (c in names(d)) if (is.character(d[[c]])) d[[c]] <- ia_l10n(d[[c]]); d }
 views <- lapply(views, l10n_df)
 for (n in names(views)) ia_write_csv(views[[n]], file.path(out, "tables", paste0("view_", n, ".csv")))
@@ -100,7 +101,7 @@ for (q in names(IA_QUERY_PRESETS)) {
 
 # ---- profiles ----
 for (id in comp$registries$institutions$institution_id) {
-  md <- ia_institution_profile(id, comp, views, fiscal, ev$findings, v02$financial_positions)
+  md <- ia_institution_profile(id, comp, views, fiscal, ev$findings, v02$financial_positions, by_inst)
   if (!is.null(md)) writeLines(ia_l10n(md), file.path(out, "institution_profiles", paste0(id, ".md")), useBytes = TRUE)
 }
 for (pid in unique(stats::na.omit(comp$sectors$profile_id))) {

@@ -11,27 +11,26 @@ _Diet Act art. 41(3); HoC Rules art. 74 item 9_
 |---|---|---|---|
 | capital_grant | 10 | jp_5g_promotion_act; jp_espa_2022; jp_gx_promotion_act_2023; jp_jetro_act; jp_jogmec_act_2002; jp_nedo_act_2002 | formal_rule; inferred |
 | carbon_pricing |  1 | jp_gx_promotion_act_2023 | formal_rule |
-| circularity_mandate |  2 | jp_gx_power_supply_act_2023; jp_reprocessing_act_2016; jp_resource_effective_use_act | formal_rule; reported_or_markup |
-| concessional_loan |  6 | jp_5g_promotion_act; jp_electricity_business_act_1964; jp_espa_2022; jp_gx_power_supply_act_2023; jp_ipa_act; jp_jfc_act; jp_jogmec_act_2002; jp_nedo_act_2002; jp_oil_stockpiling_act; jp_re_special_measures_act_2011 | formal_rule; inferred; reported_or_markup |
-| demand_mandate |  1 | jp_electricity_business_act_1964; jp_gx_power_supply_act_2023; jp_re_special_measures_act_2011 | formal_rule; reported_or_markup |
-| demonstration_funding |  8 | jp_atomic_energy_basic_act; jp_espa_2022; jp_gx_promotion_act_2023; jp_jetro_act; jp_jogmec_act_2002; jp_nedo_act_2002 | formal_rule; inferred; reported_or_markup |
-| enabling_infrastructure |  3 | jp_electricity_business_act_1964; jp_gx_power_supply_act_2023; jp_hydrogen_society_act_2024; jp_jogmec_act_2002; jp_re_special_measures_act_2011 | formal_rule; reported_or_markup |
+| circularity_mandate |  2 | jp_reprocessing_act_2016; jp_resource_effective_use_act | formal_rule |
+| concessional_loan |  6 | jp_5g_promotion_act; jp_electricity_business_act_1964; jp_espa_2022; jp_ipa_act; jp_jfc_act; jp_jogmec_act_2002; jp_nedo_act_2002; jp_oil_stockpiling_act; jp_re_special_measures_act_2011 | formal_rule; inferred |
+| demand_mandate |  1 | jp_electricity_business_act_1964; jp_re_special_measures_act_2011 | formal_rule |
+| demonstration_funding |  8 | jp_espa_2022; jp_gx_promotion_act_2023; jp_jetro_act; jp_jogmec_act_2002; jp_nedo_act_2002 | formal_rule; inferred |
+| enabling_infrastructure |  3 | jp_electricity_business_act_1964; jp_hydrogen_society_act_2024; jp_jogmec_act_2002; jp_re_special_measures_act_2011 | formal_rule |
 | export_finance_promotion |  2 | jp_espa_2022; jp_nexi_act | formal_rule; inferred |
 | export_investment_controls |  3 | jp_electricity_business_act_1964; jp_espa_2022; jp_fefta_1949; jp_oil_stockpiling_act | formal_rule; inferred |
 | investment_tax_credit |  1 | jp_ice_act | formal_rule |
 | loan_guarantee |  6 | jp_espa_2022; jp_gx_promotion_act_2023; jp_ipa_act; jp_jogmec_act_2002; jp_nexi_act | formal_rule; inferred |
 | market_design_reform |  3 | jp_electricity_business_act_1964 | formal_rule |
 | performance_standard |  1 | jp_energy_conservation_act | formal_rule |
-| permitting_reform |  4 | jp_atomic_energy_basic_act; jp_ccs_business_act_2024; jp_electricity_business_act_1964; jp_final_disposal_act_2000; jp_gx_power_supply_act_2023; jp_jogmec_act_2002; jp_offshore_wind_act_2018; jp_re_special_measures_act_2011; jp_reprocessing_act_2016 | formal_rule; reported_or_markup |
-| price_floor_cfd |  4 | jp_electricity_business_act_1964; jp_gx_power_supply_act_2023; jp_gx_promotion_act_2023; jp_hydrogen_society_act_2024; jp_jogmec_act_2002; jp_offshore_wind_act_2018; jp_re_special_measures_act_2011 | formal_rule; reported_or_markup |
+| permitting_reform |  4 | jp_ccs_business_act_2024; jp_electricity_business_act_1964; jp_final_disposal_act_2000; jp_jogmec_act_2002; jp_offshore_wind_act_2018; jp_re_special_measures_act_2011; jp_reprocessing_act_2016 | formal_rule |
+| price_floor_cfd |  4 | jp_electricity_business_act_1964; jp_gx_promotion_act_2023; jp_hydrogen_society_act_2024; jp_jogmec_act_2002; jp_offshore_wind_act_2018; jp_re_special_measures_act_2011 | formal_rule |
 | production_incentive |  2 | jp_gx_promotion_act_2023; jp_ice_act | formal_rule |
-| public_data_information |  4 | jp_atomic_energy_basic_act; jp_final_disposal_act_2000; jp_jogmec_act_2002 | formal_rule; reported_or_markup |
+| public_data_information |  3 | jp_final_disposal_act_2000; jp_jogmec_act_2002 | formal_rule |
 | public_equity |  9 | jp_espa_2022; jp_gx_promotion_act_2023; jp_ipa_act; jp_jic_act; jp_jogmec_act_2002; jp_nexi_act | formal_rule; inferred |
-| rd_grant_mission | 10 | jp_5g_promotion_act; jp_atomic_energy_basic_act; jp_espa_2022; jp_gx_promotion_act_2023; jp_nedo_act_2002 | formal_rule; inferred; reported_or_markup |
+| rd_grant_mission | 10 | jp_5g_promotion_act; jp_espa_2022; jp_gx_promotion_act_2023; jp_nedo_act_2002 | formal_rule; inferred |
 | strategic_stockpile |  3 | jp_espa_2022; jp_jogmec_act_2002; jp_oil_stockpiling_act | formal_rule; inferred |
 | strategy_or_announcement |  1 | jp_gx_promotion_act_2023 | formal_rule |
-| supplier_development_cluster |  3 | jp_atomic_energy_basic_act; jp_gx_promotion_act_2023 | formal_rule; reported_or_markup |
-| workforce_skills |  1 | jp_atomic_energy_basic_act | reported_or_markup |
+| supplier_development_cluster |  2 | jp_gx_promotion_act_2023 | formal_rule |
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
@@ -85,7 +84,7 @@ _Diet Act art. 41(3); HoC Rules art. 74 item 9_
 | jp_jogmec | subject_allocation | HoC Rules art. 74 item 9 |
 | jp_jetro | subject_allocation | HoC Rules art. 74 item 9 |
 | jp_ipa | subject_allocation | HoC Rules art. 74 item 9 |
-| jp_nexi | subject_allocation | HoC Rules art. 74 item 9 |
+| jp_nexi | subject_allocation | HoC Rules art. 74 item 9 (inferred: the rule does not name this body) |
 | jp_aist | subject_allocation | HoC Rules art. 74 item 9 |
 | jp_jic | subject_allocation | HoC Rules art. 74 item 9 |
 | jp_gx_org | subject_allocation | HoC Rules art. 74 item 9 |
@@ -105,13 +104,13 @@ _Diet Act art. 41(3); HoC Rules art. 74 item 9_
 | critical_minerals | 5 | formal_rule; inferred |
 | evs | 4 | formal_rule; inferred |
 | fossil | 9 | formal_rule; inferred |
-| geothermal | 4 | formal_rule; reported_or_markup |
-| grid_equipment | 5 | formal_rule; inferred; reported_or_markup |
+| geothermal | 4 | formal_rule |
+| grid_equipment | 5 | formal_rule; inferred |
 | hydrogen | 3 | formal_rule |
-| nuclear | 8 | formal_rule; inferred; reported_or_markup |
+| nuclear | 8 | formal_rule; inferred |
 | semiconductors | 5 | formal_rule |
-| solar | 6 | formal_rule; reported_or_markup |
-| wind | 8 | formal_rule; inferred; reported_or_markup |
+| solar | 6 | formal_rule |
+| wind | 8 | formal_rule; inferred |
 
 ## Recent legislative activity (Diet bill records, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.
