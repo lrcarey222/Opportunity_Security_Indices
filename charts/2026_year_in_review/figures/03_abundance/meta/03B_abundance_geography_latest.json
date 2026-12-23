@@ -1,0 +1,40 @@
+{
+  "id": "03B_abundance_geography_latest",
+  "family": "03_abundance",
+  "title": "Latest data: the ranking of industrial power prices is unchanged",
+  "subtitle": "Generation per person vs industrial electricity price, latest available year for each economy",
+  "notes": [
+    "Note: Years differ by economy (label). Japan latest is FY2024 (Apr 2024-Mar 2025). MVA and electricity share are 2024 values. See Chart 3B for definitions."
+  ],
+  "source": "Sources: as Chart 3B.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03B_abundance_geography_latest.png",
+      "svg": "figures/03_abundance/white/03B_abundance_geography_latest.svg",
+      "pdf": "figures/03_abundance/white/03B_abundance_geography_latest.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03B_abundance_geography_latest.png",
+      "svg": "figures/03_abundance/blue/03B_abundance_geography_latest.svg"
+    },
+    "data": "figures/03_abundance/data/03B_abundance_geography_latest.csv"
+  },
+  "height_in": {
+    "white": 8.0715,
+    "blue": 8.0715
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "As 03B_abundance_geography, using each economy's latest price year.",
+  "finding": "US 2025: 13.2 MWh/person, $85/MWh; EU 2025: 6.2 MWh/person, $183/MWh; Japan FY2024: 8.2 MWh/person, $173/MWh; Korea 2025: 12.1 MWh/person, $128/MWh",
+  "coverage": "US 2025, EU 2025, Korea 2025, Japan FY2024",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "03B_abundance_geography",
+  "caveats": [
+    "Mixed years; do not read gaps between points as same-year differences."
+  ],
+  "data_quality": "medium",
+  "originality": "medium",
+  "suitability": "medium"
+}

@@ -11,7 +11,8 @@ shared phrase, add it there first.
 2. **Plain words in visible copy** (`TERMS`, table below). Technical words stay in tooltips (`InfoTip`, `Term` with
    a glossary id), drawers, Evidence & Methodology, methods pages and advanced views. Do not delete technical
    detail: move it there.
-3. **The six choice names do not change**: Secure, Preserve, Catch Up, Partner, Accelerate, Watch
+3. **The choice names change only by user decision**: Secure, Preserve, Catch Up, Partner, Watch, and at Deployment & Use
+   the Deploy priority (High, Medium, Low), which replaced Accelerate / Watch there (user decision 2026-12-11)
    (`CHOICE_NAME`; `posture/grammar.ts VERB_LABEL` reads it). Explain each as an action (`CHOICE_ACTION`,
    `CHOICE_DEFINITION`). In generated sentences use `CHOICE_PROSE` ("rely on partners for", "leave open"), and
    lead with the 2-4 most important conclusions; do not list every category. "Partner / Diversify"
@@ -20,7 +21,7 @@ shared phrase, add it there first.
    technology sits in one yard (`MIXED_YARD_NOTE`). Control layers are Small yard only where the data show
    coercive foreign control for that country (`CONTROL_LAYER_NOTE`). Fence section titles: `FENCE_TITLE`.
 5. **Framing.** No country needs to make everything (`FRAMING`). Dependence is not bad by default; Partner and
-   open, diversified supply are legitimate strategies, not failures. Deployment priorities (Accelerate) stay
+   open, diversified supply are legitimate strategies, not failures. Deployment priorities (the Deploy priority) stay
    separate from manufacturing priorities.
 6. **Allied Industrial Base.** Use `AIB_EXPLAINER` / `AIB_EXPLAINER_SHORT` / `AIB_OUTCOME`, and the words in
    `AIB_LANGUAGE` (division of labor, trusted capacity, best-placed producers, single points of failure,

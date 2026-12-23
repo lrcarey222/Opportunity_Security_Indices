@@ -1,0 +1,47 @@
+sector_id,native_system,native_code,mapping_quality,note
+auto_vehicles,CPC_subclass,B60K,inferred,Propulsion arrangements (ICE and EV)
+auto_vehicles,CPC_subclass,B60L,inferred,Electric propulsion and charging
+auto_vehicles,CPC_subclass,B60W,inferred,Conjoint vehicle control incl ADAS
+auto_vehicles,CPC_subclass,B62D,inferred,Bodies chassis steering; bodies sector (3362) not separable so B62D sits here
+auto_vehicles,CPC_subclass,B60R,inferred,Fittings and vehicle electrical circuits
+auto_vehicles,CPC_subclass,B60T,inferred,Brake control
+auto_vehicles,CPC_subclass,B60G,inferred,Suspension
+auto_parts,CPC_subclass,F02B,inferred,Combustion engines; includes stationary and marine engines
+auto_parts,CPC_subclass,F02D,inferred,Engine control
+auto_parts,CPC_subclass,F02F,inferred,Cylinders pistons casings
+auto_parts,CPC_subclass,F02M,inferred,Fuel supply and injection
+auto_parts,CPC_subclass,F01N,inferred,Exhaust aftertreatment
+auto_parts,CPC_subclass,F16H,ambiguous,Gearing; also non-automotive transmissions
+batteries,CPC_subclass,H01M,inferred,Batteries and fuel cells
+motors_generators,CPC_subclass,H02K,inferred,Electric machines
+motors_generators,CPC_subclass,H02P,inferred,Motor and generator control
+semiconductors,CPC_subclass,H01L,partial,Only H01L25 and H01L29 are in the patent scope; profile observed on in-scope patents
+semiconductors,CPC_subclass,H10D,inferred,2025 successor of H01L29 (retroactive reclassification)
+grid_equipment,CPC_subclass,H02J,partial,Only H02J3 and H02J7 in scope; H02J7 battery charging is not grid-specific
+grid_equipment,CPC_subclass,H01F,partial,Only H01F27 (transformer details) in scope
+instruments_controls,CPC_subclass,G05B,inferred,Control systems in general
+instruments_controls,CPC_subclass,G01R,inferred,Measuring electric variables
+instruments_controls,CPC_subclass,G01M,inferred,Testing machines and structures
+aerospace,CPC_subclass,B64B,inferred,
+aerospace,CPC_subclass,B64C,inferred,
+aerospace,CPC_subclass,B64D,inferred,
+aerospace,CPC_subclass,B64F,inferred,
+aerospace,CPC_subclass,B64G,inferred,
+aerospace,CPC_subclass,B64U,inferred,Unmanned aerial vehicles (created 2023; retroactive)
+industrial_machinery,CPC_subclass,B25J,inferred,Robots/manipulators only; rest of 3332 not represented
+metalworking_machinery,CPC_subclass,B23Q,inferred,Machine-tool details
+metalworking_machinery,CPC_subclass,B23P,ambiguous,Other metal working and assembling (process more than machinery)
+foundries,CPC_subclass,B22D,inferred,Casting of metals
+forging_stamping,CPC_subclass,B21D,inferred,Sheet-metal working and stamping
+forging_stamping,CPC_subclass,B21J,inferred,Forging
+iron_steel,CPC_subclass,C22C,ambiguous,Alloys incl. non-ferrous; no steelmaking subclass (C21) in scope
+chemicals,CPC_subclass,C01D,partial,Only C01D15 lithium compounds in scope
+chemicals,CPC_subclass,C01G,partial,Only C01G51/C01G53 cobalt and nickel compounds in scope
+boilers_nuclear_components,CPC_subclass,G21B,ambiguous,Nuclear engineering (G21*) is a proxy; NAICS 3324 is broader and not nuclear-specific
+boilers_nuclear_components,CPC_subclass,G21C,ambiguous,
+boilers_nuclear_components,CPC_subclass,G21D,ambiguous,
+boilers_nuclear_components,CPC_subclass,G21F,ambiguous,
+boilers_nuclear_components,CPC_subclass,G21G,ambiguous,
+boilers_nuclear_components,CPC_subclass,G21H,ambiguous,
+boilers_nuclear_components,CPC_subclass,G21J,ambiguous,
+boilers_nuclear_components,CPC_subclass,G21K,ambiguous,

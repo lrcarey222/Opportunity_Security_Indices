@@ -12,7 +12,8 @@
 # carries the strategic-value families, the large-yard case and the cell's yard, roll-up and child layers.
 
 POSTURE_SCHEMA <- "osi-posture"
-POSTURE_SCHEMA_VERSION <- 2L
+# 3 (2026-12-11): Deploy High / Medium / Low at Deployment & Use replaces Accelerate / Watch there
+POSTURE_SCHEMA_VERSION <- 3L
 POSTURE_CODE <- c(secure = "S", compete = "C", deploy = "D", not_assessed = "N")
 POSTURE_BUDGET_CORE <- 3 * 1024^2
 # 160 KiB (128 until 2026-10-30): the yard children, strategic-value families and large-yard case add about
@@ -161,9 +162,21 @@ posture_need <- function(x) {
   ifelse(x$supply_chain == "Deployment", dn, x$supply_chain_need)
 }
 
+# The Deploy priority lenses as one compact string (detail.ts parseDeployLenses): "s;w;na:bnef_national" for
+# security strong, demand weak, climate not assessed, with the climate basis. NULL off Deployment or without lenses.
+posture_lens_string <- function(r) {
+  code <- function(v) { v <- if (is.null(v) || length(v) == 0) NA_character_ else as.character(v)[1]
+                        if (is.na(v) || !nzchar(v)) "na" else if (v == "strong") "s" else if (v == "weak") "w" else "na" }
+  get <- function(nm) if (nm %in% names(r)) r[[nm]] else NA_character_
+  if (all(vapply(c("lens_security", "lens_demand", "lens_climate"), function(nm) is.na(get(nm)[1]), logical(1)))) return(NULL)
+  b <- get("climate_basis")[1]
+  paste0(code(get("lens_security")), ";", code(get("lens_demand")), ";", code(get("lens_climate")),
+         if (!is.na(b) && nzchar(b)) paste0(":", b) else "")
+}
+
 # Stop on a cell that breaks the framework's invariants (the app refuses such a core): Compete has a mode
 # and no deploy mode, Deploy a deploy mode and no mode, Secure / not assessed neither; no Compete at
-# Deployment; Accelerate only at Deployment.
+# Deployment; a Deploy priority (High / Medium / Low) only at Deployment.
 posture_check_invariants <- function(x) {
   p <- x$strategic_posture
   m <- x$compete_mode
@@ -174,10 +187,12 @@ posture_check_invariants <- function(x) {
     deploy_without_deploy_mode = sum(p %in% "deploy" & (is.na(dm) | !is.na(m))),
     secure_or_unassessed_with_mode = sum(p %in% c("secure", "not_assessed") & (!is.na(m) | !is.na(dm))),
     compete_at_deployment = sum(p %in% "compete" & dep),
-    accelerate_off_deployment = sum(dm %in% "accelerate" & !dep),
+    deploy_priority_off_deployment = sum(dm %in% c("deploy_high", "deploy_medium", "deploy_low") & !dep),
+    # Deployment cells are never Watch now (deploy_priority.R)
+    watch_at_deployment = sum(dm %in% "watch" & dep),
     # the deployment case tag only on Deploy cells at Deployment (decision_engine.R deploy_case)
     deploy_case_off_deployment = if ("deploy_case" %in% names(x)) sum(!is.na(x$deploy_case) & !(p %in% "deploy" & dep)) else 0L,
-    watch_kind_off_deployment_watch = if ("watch_kind" %in% names(x)) sum(!is.na(x$watch_kind) & !(dm %in% "watch" & dep)) else 0L,
+    watch_kind_off_deployment_low = if ("watch_kind" %in% names(x)) sum(!is.na(x$watch_kind) & !(dm %in% "deploy_low" & dep)) else 0L,
     unknown_posture = sum(!p %in% names(POSTURE_CODE))
   )
   if (any(bad > 0)) stop("posture bundle: cells break the framework invariants: ",
@@ -276,7 +291,8 @@ posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit 
       momentum_through = posture_through(col("trade_momentum_period")),
       momentum_band = momentum_band,
       thresholds = list(need = df$need_threshold %||% 0.67, prize = df$prize_threshold %||% 0.6, cp = df$cp_preserve_pct %||% 0.75,
-                        deployment = df$deployment_threshold %||% 0.6, borderline_band = df$borderline_band %||% 0.05),
+                        deployment = df$deployment_threshold %||% 0.6, borderline_band = df$borderline_band %||% 0.05,
+                        cp_strict = isTRUE(df$cp_preserve_strict)),
       # what cells.prize holds: strategic_value (strategic_industrial_value) or market (industrial_opportunity)
       prize_measure = posture_prize_measure(x),
       yard_codes = as.list(POSTURE_YARD_CODE),
@@ -441,7 +457,10 @@ posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL, git_com
       # percentile x 100 with "*" where it is not material, "na" not assessed, "nm" not measured for the
       # technology, "x" not applicable, empty where absent. A list of objects cost 59 KB gzipped over the
       # 214 drawers; detail.ts reads both forms
-      dn_cases = posture_case_string(r)
+      dn_cases = posture_case_string(r),
+      # the Deploy priority lenses (deploy_priority.R) as one compact string: security;demand;climate, each s strong,
+      # w weak or na, then the climate basis after a colon (categorical only: no BNEF value is exported)
+      deploy_lenses = posture_lens_string(r)
     ) else list(
       import_dependence = num(r, "sn_import_dependence"), import_hhi = num(r, "sn_supplier_concentration"),
       china_bloc = num(r, "sn_risky_supplier_exposure"), trusted_alternatives = num(r, "sn_trusted_alternatives"),

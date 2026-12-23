@@ -143,8 +143,8 @@ test_that("the shipped bundle comparison lists every difference", {
 
 test_that("labels come from the canonical TypeScript constants", {
   lb <- qa_labels()
-  expect_equal(unname(lb$choice_name[c("secure", "preserve", "catch_up", "partner", "accelerate", "watch")]),
-               c("Secure", "Preserve", "Catch Up", "Partner", "Accelerate", "Watch"))
+  expect_equal(unname(lb$choice_name[c("secure", "preserve", "catch_up", "partner", "deploy_high", "watch")]),
+               c("Secure", "Preserve", "Catch Up", "Partner", "High deployment priority", "Watch"))
   expect_equal(qc_audit_choice_label("not_assessed", lb), "Not assessed")
   a <- qc_audit_cell(qa_row(), peers = qa_peers(), cfg = qa_cfg(), manifest = qa_manifest(), labels = lb)
   rec <- a$sections[[10]]$items

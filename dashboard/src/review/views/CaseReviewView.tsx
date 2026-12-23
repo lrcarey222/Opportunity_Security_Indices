@@ -599,7 +599,12 @@ function CaseReview({ c }: { c: ReviewCase }) {
                 Next case: {ctx.caseById(nextCase.case_id)?.title ?? nextCase.case_id}
               </Link>
             )}
-            <Link className={nextCase ? 'btn btn-ghost' : 'btn btn-primary'} to={withQuery(REVIEW_PATH.summary, ctx.carry)}>
+            {!nextCase && ctx.rapidFire !== 'submitted' && (
+              <Link className="btn btn-primary" to={withQuery(REVIEW_PATH.rapid, ctx.carry)} data-testid="done-rapid">
+                Finish with rapid fire (optional, about 5 minutes)
+              </Link>
+            )}
+            <Link className={nextCase || ctx.rapidFire !== 'submitted' ? 'btn btn-ghost' : 'btn btn-primary'} to={withQuery(REVIEW_PATH.summary, ctx.carry)}>
               See your review summary
             </Link>
             <Link className="btn btn-ghost" to={`/review/cases${ctx.carry}`}>

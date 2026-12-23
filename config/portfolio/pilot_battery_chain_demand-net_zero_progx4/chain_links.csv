@@ -1,0 +1,8 @@
+"link_id","downstream","input","intensity","partner_china_share","note"
+"CELLN_CAM","US_CELLS_NMC","US_CAM_NMC",1.408,0.7,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"
+"CELLN_AAM","US_CELLS_NMC","US_GRAPHITE",0.907,0.75,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"
+"CELLL_CAM","US_CELLS_LFP","US_CAM_LFP",2.148,0.9,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"
+"CELLL_AAM","US_CELLS_LFP","US_GRAPHITE",1.028,0.75,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"
+"CAMN_PCAM","US_CAM_NMC","US_PCAM",0.969,0.25,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"
+"CAMN_LI","US_CAM_NMC","US_LI_CHEM",0.389,0.45,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"
+"CAML_LI","US_CAM_LFP","US_LI_CHEM",0.236,0.6,"BatPaC intensity; partner China share for a 1-year cutoff (research/china_content.md) [D/J]"

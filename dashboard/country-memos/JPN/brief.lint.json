@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "JPN",
-  "src_sha256": "5513090add008fdce0b6631d5b282a19d698271517068b163dad189ac34625c9",
-  "facts_sha256": "10051b157024c44a598203ad6208d9cfc64c1fb62ae7ce0a5d1d3e5b842e5cc5",
-  "claims_sha256": "f57b772ea4f0520c4fca2afedbceabc60507419257b28e2ff906061d4efa4b83",
-  "words": 2449,
-  "words_tables": 1901,
+  "src_sha256": "8bca1d29f4b41f6c696aa7c4ab6b69dcd8346efb88bdf81154d67ebfb3a30cb4",
+  "facts_sha256": "3747210b5fc7a3f21dbf8ea2b67e281789f4cf19885532eeeaa8c0669a9f5dfd",
+  "claims_sha256": "fe9fbb5b258ba6bb112d19a104bbba039a0eb6ac987fc1950ef13d8f9a3883b9",
+  "words": 2523,
+  "words_tables": 2049,
   "words_sections": {
-    "1": 471,
-    "2": 700,
-    "3": 317,
-    "4": 433,
-    "5": 182,
+    "1": 501,
+    "2": 708,
+    "3": 320,
+    "4": 419,
+    "5": 204,
     "6": 64,
-    "7": 282
+    "7": 307
   },
-  "n_claims": 1159,
-  "n_sentences": 1251,
+  "n_claims": 1181,
+  "n_sentences": 1274,
   "n_errors": 0,
-  "n_warnings": 2,
+  "n_warnings": 12,
   "items": [
     {
       "id": "l1",
@@ -30,6 +30,86 @@
     },
     {
       "id": "l2",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "43 words: \"The rare-earth chain from separation to magnets, where China holds 94% of world supply of \"",
+      "section": 1,
+      "sentence_id": "s1.9"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Push nuclear and solar power and EV adoption, a High deployment priority, and deploy more \"",
+      "section": 1,
+      "sentence_id": "s1.21"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "49 words: \"Trusted separation, metal and magnet capacity at home and with allies such as the United S\"",
+      "section": 2,
+      "sentence_id": "s2.14"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Wherever the equipment is made, the deployment priority reads three cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.1"
+    },
+    {
+      "id": "l6",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Nuclear power is High on all three; solar power and EV adoption and charging are High on s\"",
+      "section": 5,
+      "sentence_id": "s5.2"
+    },
+    {
+      "id": "l7",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.10"
+    },
+    {
+      "id": "l8",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.10"
+    },
+    {
+      "id": "l9",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    },
+    {
+      "id": "l10",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"The high fence (Secure) protects what cannot be allowed to fail; the medium fence covers c\"",
+      "section": 0,
+      "sentence_id": "a.14"
+    },
+    {
+      "id": "l11",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "43 words: \"Recorded policy ranks electrolyser stacks (98) and systems (99) near the top of Japan's ow\"",
+      "section": 0,
+      "sentence_id": "a.52"
+    },
+    {
+      "id": "l12",
       "severity": "warning",
       "check": "number_word",
       "detail": "'half' outside a token: \"Aid is called technology-coded only where codes naming the technology hold at least half o\"",

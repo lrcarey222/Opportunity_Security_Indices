@@ -1,0 +1,77 @@
+"country","tech","stage","strength","country_lab","stage_lab","facet"
+"ARG","Critical minerals","Extraction",9.33333333333333,"Argentina","Ext","Critical
+minerals"
+"AUS","Critical minerals","Extraction",10.2930348875661,"Australia","Ext","Critical
+minerals"
+"BRA","Critical minerals","Extraction",21.3862433862434,"Brazil","Ext","Critical
+minerals"
+"CAN","Critical minerals","Extraction",36.6666666666667,"Canada","Ext","Critical
+minerals"
+"CHN","Critical minerals","Extraction",5.79563492063493,"China","Ext","Critical
+minerals"
+"DEU","Critical minerals","Extraction",17.8367346938776,"  Germany","Ext","Critical
+minerals"
+"FRA","Critical minerals","Extraction",27.2824801587302,"  France","Ext","Critical
+minerals"
+"GBR","Critical minerals","Extraction",0,"UK","Ext","Critical
+minerals"
+"IDN","Critical minerals","Extraction",0,"Indonesia","Ext","Critical
+minerals"
+"IND","Critical minerals","Extraction",14.1650793650793,"India","Ext","Critical
+minerals"
+"ITA","Critical minerals","Extraction",0,"  Italy","Ext","Critical
+minerals"
+"JPN","Critical minerals","Extraction",25.3600823045267,"Japan","Ext","Critical
+minerals"
+"KOR","Critical minerals","Extraction",23.1623456790123,"Korea","Ext","Critical
+minerals"
+"MEX","Critical minerals","Extraction",10.2083333333333,"Mexico","Ext","Critical
+minerals"
+"RUS","Critical minerals","Extraction",9.8214285714286,"Russia","Ext","Critical
+minerals"
+"SAU","Critical minerals","Extraction",8.88888888888887,"Saudi Arabia","Ext","Critical
+minerals"
+"TUR","Critical minerals","Extraction",0,"Türkiye","Ext","Critical
+minerals"
+"USA","Critical minerals","Extraction",49.3467325498576,"US","Ext","Critical
+minerals"
+"ZAF","Critical minerals","Extraction",5.4563492063492,"South Africa","Ext","Critical
+minerals"
+"ARG","Critical minerals","Refining",6.86543209876544,"Argentina","Ref","Critical
+minerals"
+"AUS","Critical minerals","Refining",34.2903979051938,"Australia","Ref","Critical
+minerals"
+"BRA","Critical minerals","Refining",12.1031746031746,"Brazil","Ref","Critical
+minerals"
+"CAN","Critical minerals","Refining",21.1142857142857,"Canada","Ref","Critical
+minerals"
+"CHN","Critical minerals","Refining",18.8238624338624,"China","Ref","Critical
+minerals"
+"DEU","Critical minerals","Refining",25.8452672497571,"  Germany","Ref","Critical
+minerals"
+"FRA","Critical minerals","Refining",36.8593435096578,"  France","Ref","Critical
+minerals"
+"GBR","Critical minerals","Refining",18.4353741496599,"UK","Ref","Critical
+minerals"
+"IDN","Critical minerals","Refining",8.63015873015874,"Indonesia","Ref","Critical
+minerals"
+"IND","Critical minerals","Refining",30.0307890526581,"India","Ref","Critical
+minerals"
+"ITA","Critical minerals","Refining",6.01190476190477,"  Italy","Ref","Critical
+minerals"
+"JPN","Critical minerals","Refining",42.4330544124371,"Japan","Ref","Critical
+minerals"
+"KOR","Critical minerals","Refining",30.0499788359788,"Korea","Ref","Critical
+minerals"
+"MEX","Critical minerals","Refining",2.08333333333333,"Mexico","Ref","Critical
+minerals"
+"RUS","Critical minerals","Refining",5.15625,"Russia","Ref","Critical
+minerals"
+"SAU","Critical minerals","Refining",0,"Saudi Arabia","Ref","Critical
+minerals"
+"TUR","Critical minerals","Refining",2.08333333333333,"Türkiye","Ref","Critical
+minerals"
+"USA","Critical minerals","Refining",57.2213652360548,"US","Ref","Critical
+minerals"
+"ZAF","Critical minerals","Refining",11.3690476190476,"South Africa","Ref","Critical
+minerals"

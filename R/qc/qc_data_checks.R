@@ -558,8 +558,10 @@ qc_choice_recompute <- function(tbl, cfg = list()) {
   eng <- qc_col(tbl, "engine_posture", NA_character_)
   excluded <- !is.na(qc_col(tbl, "posture_exclusion", NA_character_)) | is.na(eng)
   inp <- sp_choice_inputs(tbl, cfg)
+  if (exists("sp_choice_apply_stored_leeway", mode = "function")) inp <- sp_choice_apply_stored_leeway(tbl, inp, th)
   cp_high <- sp_choice_high_cp(qc_col(tbl, "cp_contender_pct", NA_real_), qc_col(tbl, "cp_contender_basis", NA_character_),
-                               qc_col(tbl, "cp_is_contender", NA), qc_col(tbl, "t3_capability_lo", NA_character_), th$cp, th$floor)
+                               qc_col(tbl, "cp_is_contender", NA), sp_choice_floor_capability(tbl, th), th$cp, th$floor,
+                               strict = isTRUE(th$cp_strict))
   verb <- sp_choice_rule(tbl$supply_chain, eng %in% "secure", inp$need, inp$prize, cp_high, qc_col(tbl, "pathway_credible", NA_character_),
                          inp$dn, th, inp$large, inp$capped)
   verb[excluded] <- NA_character_
@@ -612,8 +614,10 @@ qc_cp_contender_reproduction <- function(tbl, cfg = list(), table = "strategic_p
   diff <- (is.na(r$cp_contender_pct) != is.na(old)) | (!is.na(d) & d > tol) |
     (dplyr::coalesce(r$cp_contender_basis, "") != dplyr::coalesce(as.character(qc_col(tbl, "cp_contender_basis", NA_character_)), ""))
   th <- if (exists("sp_choice_thresholds", mode = "function")) sp_choice_thresholds(cfg) else list(cp = 0.75, floor = c("moderate", "strong"))
-  hi_old <- sp_choice_high_cp(old, qc_col(tbl, "cp_contender_basis", NA_character_), qc_col(tbl, "cp_is_contender", NA), qc_col(tbl, "t3_capability_lo", NA_character_), th$cp, th$floor)
-  hi_new <- sp_choice_high_cp(r$cp_contender_pct, r$cp_contender_basis, r$cp_is_contender, qc_col(tbl, "t3_capability_lo", NA_character_), th$cp, th$floor)
+  cap_floor <- if (exists("sp_choice_floor_capability", mode = "function")) sp_choice_floor_capability(tbl, th) else qc_col(tbl, "t3_capability_lo", NA_character_)
+  hi_old <- sp_choice_high_cp(old, qc_col(tbl, "cp_contender_basis", NA_character_), qc_col(tbl, "cp_is_contender", NA), cap_floor, th$cp, th$floor,
+                              strict = isTRUE(th$cp_strict))
+  hi_new <- sp_choice_high_cp(r$cp_contender_pct, r$cp_contender_basis, r$cp_is_contender, cap_floor, th$cp, th$floor, strict = isTRUE(th$cp_strict))
   decided <- !is.na(qc_col(tbl, "strategic_choice", NA_character_)) & tbl$supply_chain != "Deployment"
   material <- which(diff & decided & hi_old != hi_new)
   x <- tbl[which(diff), c("iso3", "tech", "supply_chain"), drop = FALSE]
@@ -653,7 +657,8 @@ qc_posture_invariants_sp <- function(tbl, table = "strategic_position_tbl", verb
   dep <- t$supply_chain == "Deployment"
   secure <- ch == "secure"
   need_na <- is.na(qc_col(t, "supply_chain_need", NA_real_)) | is.na(qc_col(t, "strategic_industrial_value", NA_real_))
-  dn_na <- is.na(qc_col(t, "deployment_need", NA_real_))
+  # Deployment cells are not assessed exactly when the Deploy priority is (deploy_priority.R)
+  dn_na <- !(qc_col(t, "deploy_priority", NA_character_) %in% c("high", "medium", "low"))
   missing_input <- ifelse(dep, dn_na, need_na)
   rules <- list(
     posture_matches_choice = post != unname(verb_posture[ch]) | is.na(post),
@@ -661,7 +666,7 @@ qc_posture_invariants_sp <- function(tbl, table = "strategic_position_tbl", verb
     deploy_mode_alone = post %in% "deploy" & (is.na(dm) | dm != ch | !is.na(m)),
     secure_or_na_without_mode = post %in% c("secure", "not_assessed") & (!is.na(m) | !is.na(dm)),
     no_compete_at_deployment = dep & post %in% "compete",
-    accelerate_only_at_deployment = ch %in% "accelerate" & !dep,
+    deploy_priority_only_at_deployment = ch %in% c("deploy_high", "deploy_medium", "deploy_low") & !dep,
     not_assessed_iff_input_missing = !secure & (ch %in% "not_assessed") != missing_input
   )
   out <- lapply(names(rules), function(nm) {

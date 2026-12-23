@@ -1,0 +1,3 @@
+"scenario","constraint","group","required","shortfall","share_unmet","note"
+"CELLS80_2035_existing_authority","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",65.49904,56.19904,0.271494520741183,""
+"CELLS80_2035_existing_unlimited","resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",65.49904,36.19904,0.174875603143593,""

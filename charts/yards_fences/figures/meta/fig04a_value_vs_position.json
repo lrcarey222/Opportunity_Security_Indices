@@ -1,0 +1,43 @@
+{
+  "id": "fig04a_value_vs_position",
+  "figure": "fig04",
+  "title": "Eleven of twelve US clean-tech manufacturing nodes are Preserve; Catch Up, Partner and Secure sit in minerals, refining and recycling",
+  "subtitle": "US Strategic Industrial Value (the prize) against Competitive Position among each node's contenders; 24 assessed clean-energy producing-stage nodes, 7 not assessed (hollow)",
+  "notes": [
+    "Note: Each bubble is a US technology x supply-chain-stage node (clean-energy technologies; Deployment & Use and coal, oil and gas excluded, see methodology). Dashed lines are two of the rule's thresholds, not quadrant boundaries: the choice also reads supply-chain need (0.67), a credible-pathway test, the large-yard case, a market-only cap on the value (0.59), contender status and a capability floor. Secure is a security override decided before value and position.",
+    "Bubble area: world exports of the node's HS6 basket, 2022-24 average (a trade proxy for market size; baskets are broad and overlap across technologies). Orange ring: the stage itself is not Secure but contains a Secure component layer (small yard inside a larger one). Hollow grey: not assessed (supply-chain need not measured: geothermal, green hydrogen, wind extraction). Recovery & recycling nodes other than batteries have no position measure and no need score and are not shown."
+  ],
+  "source": "Source: NEIS Center analysis of the Opportunity & Security Indices strategic position run (Dec 2026): Competitive Position, Strategic Industrial Value (IEA WEO 2025, Clean Investment Monitor, curated node attributes) and UN Comtrade 2022-24 benchmark exports.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig04a_value_vs_position.png",
+      "svg": "figures/svg/fig04a_value_vs_position.svg",
+      "pdf": "figures/pdf/fig04a_value_vs_position.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig04a_value_vs_position_blue.png",
+      "svg": "figures/svg/fig04a_value_vs_position_blue.svg",
+      "pdf": "figures/pdf/fig04a_value_vs_position_blue.pdf"
+    },
+    "data": "figures/data/fig04a_value_vs_position.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 8.706,
+    "blue": 8.706
+  },
+  "rendered": "2026-12-09 15:07",
+  "headline": "Eleven of twelve US clean-tech manufacturing nodes are Preserve; Catch Up, Partner and Secure sit in minerals, refining and recycling",
+  "version": "A (comprehensive)",
+  "caption": "Every assessed US clean-energy producing-stage node by Competitive Position among contenders and Strategic Industrial Value; colour and shape give the stored strategic choice.",
+  "finding": "11 of 12 assessed US clean-energy component and assembly nodes are Preserve, each in the top quarter of contenders and above the prize bar; the exception (solar components) is also top quarter but its value is capped as market-only. Catch Up, Partner and Secure sit in minerals, refining and recycling, where position is weaker and need is mostly high.",
+  "caveats": [
+    "Thresholds drawn as reference lines; choices also depend on need, pathway, large-yard case, cap, contender status and capability floor.",
+    "Competitive Position is a cross-country percentile among contenders of broad HS6-based and capacity evidence; it does not isolate the strategically sensitive product inside a node (e.g. PV modules within Solar Assembly).",
+    "Industrial-commons and future-option families are curated ordinal attributes, not measured spillovers.",
+    "Bubble size is world exports of an overlapping HS6 basket, not a market-size estimate."
+  ],
+  "vintage": "OSI canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 trade, 2022-24 trade benchmark, IEA WEO 2025 STEPS demand growth, curated node attributes (data/reference/posture_node_attributes.csv)",
+  "status": "Requires targeted validation",
+  "placement": "Medium yard (appendix or online companion to Version B)"
+}

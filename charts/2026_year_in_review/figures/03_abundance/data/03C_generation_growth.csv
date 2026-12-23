@@ -1,0 +1,119 @@
+"panel","iso","tech","start","end","value"
+"A_twh","AUS","Bioenergy, geothermal & other",3.344,3.105,-0.239
+"A_twh","AUS","Fossil (unabated)",190.176,172.233,-17.943
+"A_twh","AUS","Hydro",15.943,12.611,-3.332
+"A_twh","AUS","Solar",31.194,58.381,27.187
+"A_twh","AUS","Wind",26.796,39.594,12.798
+"A_twh","BRA","Bioenergy, geothermal & other",56.011,61.596,5.58499999999999
+"A_twh","BRA","Fossil (unabated)",133.823,84.53,-49.293
+"A_twh","BRA","Hydro",362.818,397.896,35.078
+"A_twh","BRA","Nuclear",14.705,15.797,1.092
+"A_twh","BRA","Solar",16.752,88.016,71.264
+"A_twh","BRA","Wind",72.286,115.837,43.551
+"A_twh","CAN","Bioenergy, geothermal & other",10.549,9.957,-0.591999999999999
+"A_twh","CAN","Fossil (unabated)",125.03,155.304,30.274
+"A_twh","CAN","Hydro",382.429,348.474,-33.955
+"A_twh","CAN","Nuclear",91.985,84.826,-7.15900000000001
+"A_twh","CAN","Solar",5.114,9.036,3.922
+"A_twh","CAN","Wind",37.297,52.585,15.288
+"A_twh","CHN","Bioenergy, geothermal & other",103.085,136.642,33.557
+"A_twh","CHN","Fossil (unabated)",5701.864,6190.551,488.687000000001
+"A_twh","CHN","Hydro",1300.6,1392.157,91.557
+"A_twh","CHN","Nuclear",407.5,485.23,77.73
+"A_twh","CHN","Solar",327,1173.24,846.24
+"A_twh","CHN","Wind",655.8,1127.92,472.12
+"A_twh","EU","Bioenergy, geothermal & other",178.59,162.196,-16.394
+"A_twh","EU","Fossil (unabated)",1066.45,813.152,-253.298
+"A_twh","EU","Hydro",348.25,325.258,-22.992
+"A_twh","EU","Nuclear",731.71,652.009,-79.701
+"A_twh","EU","Solar",163.091,366.328,203.237
+"A_twh","EU","Wind",386.94,478.484,91.544
+"A_twh","IND","Bioenergy, geothermal & other",21.197,25.739,4.542
+"A_twh","IND","Fossil (unabated)",1319.345,1525.023,205.678
+"A_twh","IND","Hydro",160.565,178.202,17.637
+"A_twh","IND","Nuclear",43.918,53.815,9.897
+"A_twh","IND","Solar",75.516,206.101,130.585
+"A_twh","IND","Wind",68.094,104.007,35.913
+"A_twh","JPN","Bioenergy, geothermal & other",34.795,47.585,12.79
+"A_twh","JPN","Fossil (unabated)",765.301,687.825,-77.476
+"A_twh","JPN","Hydro",79.626,74.253,-5.373
+"A_twh","JPN","Nuclear",61.223,94.065,32.842
+"A_twh","JPN","Solar",84.18,110.787,26.607
+"A_twh","JPN","Wind",9.536,12.837,3.301
+"A_twh","KOR","Bioenergy, geothermal & other",17.153,20.302,3.149
+"A_twh","KOR","Fossil (unabated)",401.648,377.508,-24.14
+"A_twh","KOR","Hydro",3.055,3.805,0.75
+"A_twh","KOR","Nuclear",158.015,184.693,26.678
+"A_twh","KOR","Solar",24.718,37.861,13.143
+"A_twh","KOR","Wind",3.18,3.666,0.486
+"A_twh","USA","Bioenergy, geothermal & other",72.49,63.89,-8.59999999999999
+"A_twh","USA","Fossil (unabated)",2512.39,2576.21,63.8200000000002
+"A_twh","USA","Hydro",246.47,241.7,-4.77000000000001
+"A_twh","USA","Nuclear",779.65,784.78,5.13
+"A_twh","USA","Solar",164.42,388.82,224.4
+"A_twh","USA","Wind",378.2,464.39,86.19
+"A_twh","VNM","Bioenergy, geothermal & other",0.32,1.184,0.864
+"A_twh","VNM","Fossil (unabated)",145.13,177.531,32.401
+"A_twh","VNM","Hydro",78.673,101.826,23.153
+"A_twh","VNM","Nuclear",0,0,0
+"A_twh","VNM","Solar",27.516,33.848,6.332
+"A_twh","VNM","Wind",3.341,14.654,11.313
+"B_pct_of_2021","AUS","Bioenergy, geothermal & other",3.344,3.105,-0.0893614952907614
+"B_pct_of_2021","AUS","Fossil (unabated)",190.176,172.233,-6.70884230126415
+"B_pct_of_2021","AUS","Hydro",15.943,12.611,-1.24582636949296
+"B_pct_of_2021","AUS","Solar",31.194,58.381,10.1651505124265
+"B_pct_of_2021","AUS","Wind",26.796,39.594,4.78513981895885
+"B_pct_of_2021","BRA","Bioenergy, geothermal & other",56.011,61.596,0.850859619588813
+"B_pct_of_2021","BRA","Fossil (unabated)",133.823,84.53,-7.50965500955979
+"B_pct_of_2021","BRA","Hydro",362.818,397.896,5.34403826963947
+"B_pct_of_2021","BRA","Nuclear",14.705,15.797,0.166363241645655
+"B_pct_of_2021","BRA","Solar",16.752,88.016,10.8568773375787
+"B_pct_of_2021","BRA","Wind",72.286,115.837,6.63487686530214
+"B_pct_of_2021","CAN","Bioenergy, geothermal & other",10.549,9.957,-0.0907413197957092
+"B_pct_of_2021","CAN","Fossil (unabated)",125.03,155.304,4.64037620860694
+"B_pct_of_2021","CAN","Hydro",382.429,348.474,-5.2045971514583
+"B_pct_of_2021","CAN","Nuclear",91.985,84.826,-1.09732619665116
+"B_pct_of_2021","CAN","Solar",5.114,9.036,0.601161243646575
+"B_pct_of_2021","CAN","Wind",37.297,52.585,2.34333327202163
+"B_pct_of_2021","CHN","Bioenergy, geothermal & other",103.085,136.642,0.394981125488459
+"B_pct_of_2021","CHN","Fossil (unabated)",5701.864,6190.551,5.75206786278806
+"B_pct_of_2021","CHN","Hydro",1300.6,1392.157,1.07766745854358
+"B_pct_of_2021","CHN","Nuclear",407.5,485.23,0.914917390834041
+"B_pct_of_2021","CHN","Solar",327,1173.24,9.96062900835455
+"B_pct_of_2021","CHN","Wind",655.8,1127.92,5.55706675106867
+"B_pct_of_2021","EU","Bioenergy, geothermal & other",178.59,162.196,-0.570219938498054
+"B_pct_of_2021","EU","Fossil (unabated)",1066.45,813.152,-8.81027021969502
+"B_pct_of_2021","EU","Hydro",348.25,325.258,-0.799713116136835
+"B_pct_of_2021","EU","Nuclear",731.71,652.009,-2.77217880433289
+"B_pct_of_2021","EU","Solar",163.091,366.328,7.06903682082037
+"B_pct_of_2021","EU","Wind",386.94,478.484,3.18410479747871
+"B_pct_of_2021","IND","Bioenergy, geothermal & other",21.197,25.739,0.268974645201598
+"B_pct_of_2021","IND","Fossil (unabated)",1319.345,1525.023,12.1801336582506
+"B_pct_of_2021","IND","Hydro",160.565,178.202,1.04445306416129
+"B_pct_of_2021","IND","Nuclear",43.918,53.815,0.586094685944565
+"B_pct_of_2021","IND","Solar",75.516,206.101,7.73316909811771
+"B_pct_of_2021","IND","Wind",68.094,104.007,2.12674734326838
+"B_pct_of_2021","JPN","Bioenergy, geothermal & other",34.795,47.585,1.23615367738805
+"B_pct_of_2021","JPN","Fossil (unabated)",765.301,687.825,-7.4880564745361
+"B_pct_of_2021","JPN","Hydro",79.626,74.253,-0.519300524519625
+"B_pct_of_2021","JPN","Nuclear",61.223,94.065,3.17417975549479
+"B_pct_of_2021","JPN","Solar",84.18,110.787,2.57156691901985
+"B_pct_of_2021","JPN","Wind",9.536,12.837,0.319041695782483
+"B_pct_of_2021","KOR","Bioenergy, geothermal & other",17.153,20.302,0.518124484796033
+"B_pct_of_2021","KOR","Fossil (unabated)",401.648,377.508,-3.97190379897626
+"B_pct_of_2021","KOR","Hydro",3.055,3.805,0.123402147855517
+"B_pct_of_2021","KOR","Nuclear",158.015,184.693,4.38949666731933
+"B_pct_of_2021","KOR","Solar",24.718,37.861,2.16249923902009
+"B_pct_of_2021","KOR","Wind",3.18,3.666,0.0799645918103753
+"B_pct_of_2021","USA","Bioenergy, geothermal & other",72.49,63.89,-0.20704830966723
+"B_pct_of_2021","USA","Fossil (unabated)",2512.39,2576.21,1.53649106080961
+"B_pct_of_2021","USA","Hydro",246.47,241.7,-0.114839585710778
+"B_pct_of_2021","USA","Nuclear",779.65,784.78,0.123506724254987
+"B_pct_of_2021","USA","Solar",164.42,388.82,5.402516359224
+"B_pct_of_2021","USA","Wind",378.2,464.39,2.07505741979286
+"B_pct_of_2021","VNM","Bioenergy, geothermal & other",0.32,1.184,0.338850105890658
+"B_pct_of_2021","VNM","Fossil (unabated)",145.13,177.531,12.7072711585222
+"B_pct_of_2021","VNM","Hydro",78.673,101.826,9.08032002510001
+"B_pct_of_2021","VNM","Nuclear",0,0,0
+"B_pct_of_2021","VNM","Solar",27.516,33.848,2.48333202604126
+"B_pct_of_2021","VNM","Wind",3.341,14.654,4.4368185740058

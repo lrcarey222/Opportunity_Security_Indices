@@ -8,8 +8,10 @@
 #   - the group's pairs: the bilateral engine's joint bets and framework verdict for every pair of members.
 # The node reading is the compact engine's (pm_compact_assess) with the group as its members. Pure functions: no IO.
 
-PM_GROUP_CHOICE_LABEL <- c(secure = "Secure", accelerate = "Compete (accelerate)", catch_up = "Compete (catch up)",
-                           preserve = "Compete (preserve)", partner = "Partner", watch = "Watch")
+# Deployment cells carry a High / Medium / Low deployment priority (deploy_priority.R, 2026-12-11)
+PM_GROUP_CHOICE_LABEL <- c(secure = "Secure", catch_up = "Compete (catch up)", preserve = "Compete (preserve)", partner = "Partner",
+                           deploy_high = "High deployment priority", deploy_medium = "Medium deployment priority",
+                           deploy_low = "Low deployment priority", watch = "Watch")
 
 PM_ROLE_BRINGS <- c(CBH = "coordination across allied chains", CIA = "capital and outward investment", DMA = "demand and offtake",
                     DSP = "sites for development and scale-up", RPA = "resources and processing", SMI = "manufacturing at scale",
@@ -41,7 +43,7 @@ pm_group_members <- function(frame_g, dol, croles, members, names, cfg) {
 }
 
 # Each member's own priorities, one row per technology x stage cell with a decided choice (Deployment cells are
-# deployment priorities: accelerate where deployment need is high). `group_partners`: the engine's recommended
+# deployment priorities: High / Medium / Low from the security, demand and climate cases). `group_partners`: the engine's recommended
 # partners for the cell that are group members.
 pm_group_priorities <- function(sp, members) {
   x <- sp[sp$iso3 %in% members & sp$strategic_choice %in% names(PM_GROUP_CHOICE_LABEL), , drop = FALSE]
@@ -63,7 +65,7 @@ pm_group_priorities <- function(sp, members) {
 
 # Member x member: how many of A's Secure, Compete and Partner cells (producing stages) name B as a recommended partner.
 pm_group_partner_matrix <- function(pri, members) {
-  x <- pri[!pri$deployment & pri$choice %in% c("secure", "accelerate", "catch_up", "preserve", "partner"), , drop = FALSE]
+  x <- pri[!pri$deployment & pri$choice %in% c("secure", "catch_up", "preserve", "partner"), , drop = FALSE]
   m <- matrix(0L, length(members), length(members), dimnames = list(members, members))
   for (i in seq_len(nrow(x))) for (b in strsplit(x$group_partners[i], ";")[[1]]) if (nzchar(b)) m[x$iso3[i], b] <- m[x$iso3[i], b] + 1L
   m

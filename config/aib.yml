@@ -153,6 +153,11 @@ supply_constraint:
   min_physical_completeness: 0.80
   producer_min_share: 0.0
   divergence_threshold: 0.25
+  # Exposure on production (NEIS 2026-12-10, GC_031): under production_constrained, a node whose physical data are
+  # complete and diverge from trade by at least this much is classified on the larger of its trade exposure and the
+  # shocked economies' share of world production (polysilicon: China ~12% of allied traded demand, most of world
+  # production). Omit to measure exposure on trade everywhere.
+  exposure_on_production_divergence: 0.25
 
 # ---- Trade optimization ---------------------------------------------------------------------
 optimization:

@@ -1,0 +1,8 @@
+"committee_id","advanced_manufacturing","batteries","capital_mobilization","clusters","critical_minerals","evs","fossil","geothermal","grid_equipment","hydrogen","industrial_infrastructure","nuclear","research_testing","semiconductors","solar","wind"
+"kr_na_agriculture_oceans",1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+"kr_na_climate_energy",3,5,0,1,1,6,6,3,3,4,1,4,1,0,8,8
+"kr_na_finance_economy",4,8,1,0,7,5,4,0,2,2,1,3,2,4,1,2
+"kr_na_national_policy",2,2,1,0,2,0,2,0,0,1,0,0,1,0,1,0
+"kr_na_public_administration",0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+"kr_na_science_ict",1,0,0,0,0,0,0,0,0,0,0,3,2,0,0,0
+"kr_na_trade_industry",8,10,1,2,7,7,8,3,1,3,1,3,1,5,5,5

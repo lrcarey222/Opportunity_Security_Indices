@@ -1,0 +1,50 @@
+event_id: EVT-USA-MEX-NAFTA-1994
+name: "NAFTA and its automotive rules of origin (1994)"
+geo_ids: [USA, MEX, CAN]
+counterpart_geo_ids: [MEX, CAN]
+event_types: [trade_agreement, tariff_change]
+policy_or_market_change: >-
+  NAFTA (from 1994) phased out tariffs among the US, Mexico and Canada and set product-specific rules of origin;
+  for light vehicles a 62.5 percent regional value content requirement applied under NAFTA (as recorded in Head,
+  Mayer and Melitz 2024). Conconi et al. (2018) treat NAFTA's rules of origin as fixed in 1994 and show they
+  shifted sourcing of intermediates toward NAFTA members. The agreement enabled integrated North American
+  production with Mexico as a growing assembly location.
+start_date: "1994"
+end_date: "2020-06-30"
+key_dates:
+  - {date: "1994", what: "NAFTA rules of origin take effect (62.5 percent RVC for light vehicles)", source: "Evidence Base records conconi2018final and head2024laffer"}
+  - {date: "2020-07-01", what: "Replaced by USMCA (see EVT-USA-MEX-USMCA-2020)", source: "USTR USMCA page"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["3361", "3363"]}
+affected_products:
+  - {system: HS, version: "HS1992", description: "8703 passenger vehicles, 8704 light trucks, 8708 parts, 8407/8408 engines"}
+affected_firms: [General Motors, Ford, Chrysler, Volkswagen, Nissan, Toyota, Honda, "parts suppliers"]
+competition_measures:
+  - "Preference use for cars at 99.4 percent in 2019 under the 62.5 percent rule (Head, Mayer and Melitz 2024, as recorded in Evidence Base)."
+data_available:
+  - {dataset: "Atlas HS92 bilateral trade (USA-MEX-CAN autos and parts)", coverage: "1995-2024", pre_event: "no (starts 1995)", post_event: "1995-2019", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "Census CBP county x NAICS 3361/3363", coverage: "1998-2023", pre_event: "no", post_event: "yes", source_id_or_url: census_cbp, in_module: "yes"}
+  - {dataset: "BEA NIPA employment (SIC to 2000, NAICS from 1998)", coverage: "national", pre_event: "yes", post_event: "yes", source_id_or_url: bea_nipa_industry_employment, in_module: "yes"}
+  - {dataset: "US tariff schedules / NAFTA staging (product-level preference margins)", coverage: "not checked", pre_event: "unknown", post_event: "yes", source_id_or_url: "USITC DataWeb (not in module)", in_module: "no"}
+  - {dataset: "INEGI Mexican light-vehicle production statistics", coverage: "not checked", pre_event: "unknown", post_event: "unknown", source_id_or_url: "INEGI (URL not verified)", in_module: "no"}
+treatment_groups: ["Parts and assembly lines with large pre-NAFTA US tariffs on Mexican goods", "US commuting zones specialised in parts most exposed to Mexican competition"]
+comparison_groups: ["Lines with low pre-NAFTA tariffs", "Regions specialised in products where Mexico had no capacity"]
+potential_identification:
+  - {strategy: "Tariff-cut DiD across products/industries (Hakobyan-McLaren style)", why_might_fail: "Auto tariffs among NAFTA members were already low for many lines; the mid-1990s peso crisis hit at the same time."}
+  - {strategy: "Rules-of-origin bunching / DiD on intermediate sourcing (Conconi et al.)", why_might_fail: "Sourcing outcomes only; needs product-level origin data; capability outcomes not observed."}
+  - {strategy: "Shift-share regional exposure", why_might_fail: "Shares correlated with Big Three plant decisions and China shock after 2001."}
+confounders: ["mid-1990s peso crisis", "Canada-US Auto Pact and CUSFTA pre-history", "China WTO accession 2001", "Big Three restructuring", "Exchange rates"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Regional supply-chain integration: rules of origin bind sourcing to North America, potentially sustaining US parts capability or shifting labour-intensive stages to Mexico."}
+  - {family: CAP-MFG, mechanism: "Relocation of assembly and labour-intensive parts to Mexico - erosion of some US manufacturing execution capability alongside specialisation in other stages (contested)."}
+existing_studies:
+  - {citation: "Conconi, P., Garcia-Santana, M., Puccio, L. and Venturini, R. (2018). From Final Goods to Inputs: The Protectionist Effect of Rules of Origin. American Economic Review 108(8): 2335-2365.", study_id: conconi2018final}
+  - {citation: "Head, K., Mayer, T. and Melitz, M. J. (2024). The Laffer curve for rules of origin. Journal of International Economics 150: 103911.", study_id: head2024laffer}
+suitability: causal_candidate
+suitability_reason: >-
+  Product-level tariff and rules-of-origin variation supports DiD on trade and sourcing; capability outcomes
+  (productivity, innovation) are hard to attribute because of the peso crisis, the later China shock, and the
+  absence of pre-1995 bilateral HS data in the module.
+sources:
+  - {citation: "OSI Evidence Base study records conconi2018final and head2024laffer (facts as extracted from the papers).", url: "data/evidence_base/studies/", accessed: "2026-12-15"}
+  - {citation: "USTR. United States-Mexico-Canada Agreement.", url: "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement", accessed: "2026-12-15"}

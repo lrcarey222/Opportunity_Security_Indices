@@ -1,0 +1,42 @@
+{
+  "id": "fig06b_trusted_china_nonaligned",
+  "figure": "fig06",
+  "title": "China faces the most restrictive US tariffs in 9 of 11 steps, but trusted partners pay more than non-aligned suppliers in 3",
+  "subtitle": "Trade Restrictiveness Index (TRI, %): the uniform tariff with the same welfare cost as the actual tariffs on the step's imports, by supplier group. August 2026 observed duties + AD/CVD, 2024 import weights. Trusted partners vs China vs non-aligned suppliers (China is part of the coercive group in 6a).",
+  "notes": [
+    "Note: TRI is not a statutory rate, collected duty, consumer-price effect, effective protection or pass-through. Trusted = OSI trusted network; potentially coercive = China, Russia and the China-leaning bloc (OSI rule); non-aligned = neither (e.g. Mexico, Taiwan, India). Rows: the ten clean-energy steps named in the report brief plus Wind refining (the other Partner step with material imports); in each the US choice (OSI, 2026-12-05) keeps trusted supply open: Preserve and Partner (gate open to trusted producers), Watch (open to all), Secure (closed to coercive, open to trusted). Steps of this kind not shown (EV components and assembly, grid components, solar refining) also charge trusted partners 12-20%; trusted TRI under 5% is found mainly in fossil and mineral extraction and refining (Figure 7). Deployment omitted (same goods as Assembly)."
+  ],
+  "source": "Source: NEIS Center analysis of US Census imports and calculated duties (via Trade War Tracker, M. Waugh), Federal Register AD/CVD orders, and the OSI strategic position table (USA, 2026-12-05).",
+  "files": {
+    "white": {
+      "png": "figures/png/fig06b_trusted_china_nonaligned.png",
+      "svg": "figures/svg/fig06b_trusted_china_nonaligned.svg",
+      "pdf": "figures/pdf/fig06b_trusted_china_nonaligned.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig06b_trusted_china_nonaligned_blue.png",
+      "svg": "figures/svg/fig06b_trusted_china_nonaligned_blue.svg",
+      "pdf": "figures/pdf/fig06b_trusted_china_nonaligned_blue.pdf"
+    },
+    "data": "figures/data/fig06b_trusted_china_nonaligned.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 7.8471,
+    "blue": 7.8471
+  },
+  "rendered": "2026-12-09 14:57",
+  "vintage": "TRI: Census calculated duty, August 2026 (latest monthly Census in the tracker) + AD/CVD deposits in force 3 Nov 2026, 2024 import weights (Trade War Tracker method; scripts/28). US posture: canonical strategic_position_tbl.rds (2026-12-05 rebuild, main c1bbb369). Audit file: trade-fence explainer build (snapshot 2026-12-04; tri commit a9063f35).",
+  "placement": "Section 4: How far is this from what the United States already does?",
+  "headline": "China faces the most restrictive US tariffs in 9 of 11 steps, but trusted partners pay more than non-aligned suppliers in 3",
+  "version": "B",
+  "caption": "Tariff restrictiveness on US imports from trusted partners, China and non-aligned suppliers in the same 11 steps (Aug 2026 observed + AD/CVD).",
+  "finding": "China faces the highest TRI of the three groups in 9 of 11 steps and more than non-aligned suppliers in 10. Trusted partners pay more than non-aligned suppliers in 3 (Electric grid: refining, Wind: assembly, Wind: components); in the rest non-aligned suppliers pay as much or more.",
+  "caveats": [
+    "Non-aligned is not coercive and is not a partner group: it is the OSI residual (neither trusted nor coercive).",
+    "Non-aligned includes USMCA partner Mexico, whose USMCA-qualifying goods enter duty-free; it is a heterogeneous group.",
+    "China is part of the potentially coercive group in 6a; values are not additive across panels.",
+    "Same TRI definition and vintage as 6a."
+  ],
+  "status": "Requires targeted validation"
+}

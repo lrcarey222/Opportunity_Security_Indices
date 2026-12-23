@@ -1,0 +1,229 @@
+study:
+  study_id: siegloch2025spillover
+  title: "Spillover, Efficiency, and Equity Effects of Regional Firm Subsidies"
+  authors: ["Siegloch, Sebastian", "Wehrhöfer, Nils", "Etzel, Tobias"]
+  year: 2025
+  journal_or_publisher: "American Economic Journal: Economic Policy"
+  doi: "10.1257/pol.20220667"
+  working_paper_id: "ECONtribute Discussion Paper No. 210 (November 2022)"
+  url: "https://www.econtribute.de/RePEc/ajk/ajkdps/ECONtribute_210_2022.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "ECONtribute Discussion Paper No. 210 (November 2022), the version read", url: "https://www.econtribute.de/RePEc/ajk/ajkdps/ECONtribute_210_2022.pdf", relation: earlier_working_paper}
+    - {label: "EconStor copy of the working paper", url: "https://www.econstor.eu/bitstream/10419/278259/1/1828116408.pdf", relation: earlier_working_paper}
+  summary: "Evaluates Germany's GRW regional policy, which pays manufacturing plants in lagging (mostly East German) counties an investment grant of up to 50 percent of eligible costs. Identification comes from repeated 1997-2014 reforms that moved county maximum subsidy rates according to a composite performance indicator; event studies compare the 55 counties closest to the eligibility cutoffs. Lower subsidy rates cut subsidised and total investment and, with a lag, manufacturing employment, mostly in small plants and on the intensive margin; wages, population and commuting do not respond. The study also measures spillovers to untreated retail and construction, to trade-linked counties and to local tax rates, and uses them in a cost-per-job calculation that is lower once spillovers are counted. A simulation finds the place-based grant reduces regional inequality more than revenue-neutral place-blind transfers. Outcomes are activity and distribution, not plant productivity or competitiveness. Numbers come from the 2022 working paper and must be checked against the published AEJ version."
+  research_designs: [event_study, difference_in_differences, calibrated_model]
+  primary_design: event_study
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [DEU]
+  technologies: [manufacturing_general]
+  study_period: "Reforms 1997-2014; plant data 1996-2017"
+  funding_conflicts: "DFG (Germany's Excellence Strategy EXC 2126/1-390838866; grant 361846460) and Leibniz Association funding; two authors are Deutsche Bundesbank staff writing in a personal capacity (title page footnote). No commercial conflict identified."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.econtribute.de/RePEc/ajk/ajkdps/ECONtribute_210_2022.pdf", "https://api.openalex.org/works/doi:10.1257/pol.20220667"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 6 targeted discovery (manufacturing additionality). The EconStor link served a bot check, so read the identical ECONtribute DP 210 (Nov 2022) via pdftotext: abstract, introduction, Sections 4.2 (direct effects), 4.3 benchmarking, 6.1 (efficiency) and Figure 6. Page numbers are working-paper pages. The published AEJ: Policy 2025 version was not read; magnitudes may have changed in revision."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Reform-driven changes in subsidy rates near formula cutoffs; flat pre-trends in Figures 2-3."}
+    identification_strategy: {rating: high, note: "Indicator weights set at a higher level and changed across regimes, so hard for counties to manipulate (pp. 2, 9-11)."}
+    measurement_quality: {rating: high, note: "Universe of GRW cases plus administrative plant (BHP 50% sample) and worker (SIAB) data."}
+    counterfactual_credibility: {rating: moderate, note: "Compares counties close to the cutoff that keep a higher rate; identifies the effect of a one-point change in the rate, not of the programme versus no programme."}
+    sample_coverage: {rating: moderate, note: "East German counties near cutoffs (55 counties); investment data only for plants with 20+ employees."}
+    statistical_uncertainty: {rating: moderate, note: "County-clustered SEs; cost-per-job intervals from 9,999 bootstrap draws."}
+    robustness: {rating: high, note: "Section 4.4 sensitivity checks; symmetric effects of cuts and increases."}
+    external_validity: {rating: moderate, note: "Post-reunification East Germany with high unemployment and low mobility; the authors attribute low efficiency cost to that context."}
+    transparency_reproducibility: {rating: moderate, note: "Restricted administrative data (IAB, AFiD); code not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Rate-elasticity, spillovers and cost per job for a manufacturing investment grant."}
+  bias_risks:
+    selection_bias: {level: low, note: "Rate set by formula and reform timing, not by firm choice."}
+    policy_endogeneity: {level: some_concerns, note: "The indicator responds to past local conditions, mitigated by the near-cutoff sample and changing weights."}
+    reverse_causality: {level: low, note: "Event-study timing."}
+    omitted_variables: {level: some_concerns, note: "Other federal East German programmes could coincide with cutoffs."}
+    pre_trend_violation: {level: low, note: "Flat pre-trends reported."}
+    anticipation_effects: {level: some_concerns, note: "Reforms announced with budget periods; not discussed in sections read."}
+    treatment_heterogeneity: {level: some_concerns, note: "Small plants respond about twice as much as large plants."}
+    spillovers_to_controls: {level: some_concerns, note: "The paper finds trade spillovers to linked counties, which could contaminate comparisons."}
+    survivorship_bias: {level: low, note: "Plant panel includes exits; little extensive-margin effect found."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Cost per job depends on scaling the long-run coefficient and a 50% deadweight-loss assumption."}
+  us_applicability: {rating: moderate, note: "Close analogue of discretionary capital grants and place-based manufacturing incentives, but in a high-unemployment, low-mobility region where jobs come largely from unemployment."}
+
+policy_cases:
+  - policy_case_id: siegloch2025spillover-pc1
+    program: "GRW (Gemeinschaftsaufgabe Verbesserung der regionalen Wirtschaftsstruktur) investment grants to manufacturing plants in eligible East German counties"
+    legislation: []
+    instrument_ids: [capital_grant, place_based_incentive]
+    primary_instrument: capital_grant
+    objective: "Raise investment in lagging regions to create jobs and regional growth."
+    rationales: [distributional_regional]
+    rationale_evidence: "Assumes a redistributive rationale and tests it via an inequality simulation; agglomeration and human-capital spillovers are tested and found small."
+    barriers: [high_upfront_capital, limited_access_to_finance]
+    country: DEU
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Post-socialist regional economy rebuilding manufacturing after reunification."
+    implementation_period: "1990s-2017 (rate reforms 1997-2014)"
+    policy_intensity: "Maximum subsidy rate up to 50% of investment costs, varying by county and plant size (Table 1)."
+    eligibility: "Manufacturing plants in designated counties; rates differ for small, medium and large plants."
+    conditionality: "Restrictions on qualifying investment (p. 17); job conditions not evaluated."
+    design_features: [generosity, geographic_restriction, firm_size, eligibility]
+    complementary_policies: "Other post-reunification transfers; not separated."
+    institutional_arrangements: "Joint federal-state task; states administer awards."
+
+findings:
+  - finding_id: siegloch2025spillover-f1
+    policy_case_id: siegloch2025spillover-pc1
+    instrument_attribution: primary
+    research_question: "Do manufacturing investment grants raise investment and employment, and how much does the subsidy rate matter?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "A one-point cut in the maximum subsidy rate lowers subsidised investment by about 14.6% and total investment by about 7.4%, and lowers plant-level manufacturing employment by about 1% after ten years; cuts and increases act symmetrically."
+    mechanism: "Lower user cost of capital raises equipment investment, which raises labour demand; adjustment is on employment, not wages."
+    conditions: "Counties near the rate cutoffs; effects are long-run (ten-year) responses to the rate, not programme-versus-none."
+    limitations: "Working-paper numbers; investment effect measured only for plants with 20+ employees. Activity outcome, not productivity."
+    design_features_tested: [{feature: generosity, result: "Employment responds roughly linearly to the subsidy rate (about 1% per percentage point)."}, {feature: firm_size, result: "Employment effect about twice as large for plants under 20 employees (p = 0.037)."}]
+    source_location: "Introduction p. 3; Section 4.2 pp. 14-15; Figures 2-3; Appendix Tables C.1-C.3"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: siegloch2025spillover-f2
+    policy_case_id: siegloch2025spillover-pc1
+    instrument_attribution: primary
+    research_question: "Do investment grants raise wages or productivity-related outcomes, or create new plants?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Median manufacturing wages, for all skill groups, are essentially unaffected by changes in the subsidy rate, and there is little evidence of an effect on the number of plants (extensive margin)."
+    mechanism: "Slack labour market: jobs are filled largely from unemployment rather than by bidding up wages."
+    conditions: "High-unemployment East German counties."
+    limitations: "Plant productivity is not measured; null wage effect may reflect labour-market slack, not the instrument."
+    design_features_tested: []
+    source_location: "Section 4.2 pp. 15-16; Figure 4; Appendix Figures A.4, C.2-C.3"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: siegloch2025spillover-f3
+    policy_case_id: siegloch2025spillover-pc1
+    instrument_attribution: primary
+    research_question: "Do regional firm subsidies generate spillovers to untreated sectors, places and local policy?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "A one-point rate cut also lowers untreated retail and construction employment (about 0.26% and 0.47%), lowers manufacturing employment in trade-linked counties, and raises local business and property tax rates; there is no evidence of within-labour-market relocation, population or commuting responses."
+    mechanism: "Local demand multipliers, input-output linkages, and municipalities raising tax rates on a shrinking base."
+    conditions: "Spillovers measured in reduced form, ten-year horizon."
+    limitations: "Spillover magnitudes less precise than direct effects; working-paper numbers."
+    design_features_tested: []
+    source_location: "Introduction p. 3; Section 5.3; Figure 5"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: siegloch2025spillover-f4
+    policy_case_id: siegloch2025spillover-pc1
+    instrument_attribution: primary
+    research_question: "What does a manufacturing job created by an investment grant cost, and how much do spillovers change that?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Scaling the ten-year estimates, cost per job is about $28,000 counting only direct manufacturing jobs, falling to about $15,000 with sectoral and trade spillovers and firm-size heterogeneity, and about $23,000 with a 50% deadweight cost of taxation; the authors place this at the low end of comparable place-based programmes."
+    mechanism: "Spillover jobs and low location distortion lower the cost per job."
+    conditions: "Assumes a uniform one-point rate rise across East Germany and the long-run coefficient; 2010 dollars."
+    limitations: "Cost-effectiveness ratio built on estimated coefficients and assumptions (deadweight loss), not a welfare estimate; context of high unemployment flatters the ratio."
+    design_features_tested: []
+    source_location: "Section 6.1, pp. 25-26; Figure 6, p. 26"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: siegloch2025spillover-f5
+    policy_case_id: siegloch2025spillover-pc1
+    instrument_attribution: primary
+    research_question: "Are place-based firm subsidies better than place-blind transfers at reducing regional inequality?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "In a simulation built on the reduced-form estimates, the GRW reduces regional inequality more than revenue-neutral place-blind cash transfers."
+    mechanism: "Saving jobs in lagging regions shifts income there more than uniform transfers do."
+    conditions: "Simulation assumptions in Section 6.2; no population or wage response."
+    limitations: "Modelled counterfactual; outcome is spatial distribution, not efficiency."
+    design_features_tested: [{feature: geographic_restriction, result: "Place-targeting outperforms place-blind transfers on regional inequality in the simulation."}]
+    source_location: "Section 6.2, pp. 26-30; Figures 7-8"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: siegloch2025spillover-e1
+    finding_id: siegloch2025spillover-f1
+    outcome_measure: "Plant-level log manufacturing employment, ten years after reform"
+    treatment_measure: "One-percentage-point decrease in the county maximum GRW subsidy rate"
+    estimate: -1.0
+    unit: "percent change in manufacturing employment per percentage-point cut in the maximum subsidy rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "55 counties closest to cutoffs (M=30); BHP 50% plant sample"
+    estimation_method: "Event study on reform-induced rate changes, county-clustered SEs"
+    specification: "Baseline, last event-time coefficient (year 10)"
+    time_horizon: "10 years"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Rate elasticity in a high-unemployment region; rounded figure from the text; exact coefficient and significance level are in Appendix Table C.3, not read. Working-paper value."
+    source_location: "Section 4.2, p. 15 (text below Figure 3); Introduction p. 3"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in ECONtribute DP 210: text p. 15 and p. 3 (1% decrease after ten years per one-percentage-point cut); Figure 3 notes (55 counties, M=30, county-clustered SEs). Appendix Table C.3, p. 66 gives the year-10 coefficient -0.010 log points (SE 0.003, N 312,503 plant-years; t about 3.3, stars did not extract), so p_lt_0.05 is conservative. Working-paper values; AEJ: Policy 2025 version not checked."
+  - estimate_id: siegloch2025spillover-e2
+    finding_id: siegloch2025spillover-f4
+    outcome_measure: "Programme cost per manufacturing-plus-spillover job created"
+    treatment_measure: "One-percentage-point increase in the GRW rate for all East German counties"
+    estimate: 22667
+    unit: "2010 US dollars per job (incl. sectoral and trade spillovers, firm-size heterogeneity and a 50% deadweight cost of taxation)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Ratio of estimated subsidy cost to estimated jobs, using long-run event-study coefficients"
+    specification: "Full accounting; direct-effect-only figure is $28,064; spillovers without deadweight loss $15,112"
+    time_horizon: "10 years"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Cost per job falls with labour-market slack; likely understates cost in tight US labour markets. Working-paper value."
+    source_location: "Section 6.1, p. 26; Figure 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed in ECONtribute DP 210, Section 6.1, p. 26: $22,667 (EUR 19,935) with sectoral and trade spillovers, plant-size heterogeneity and 50% deadweight cost; direct-only $28,064; $15,112 before deadweight cost (after size heterogeneity). Computed from year-10 event-study coefficients for a one-percentage-point rate increase in all East German counties; a derived ratio, not a separately estimated parameter."

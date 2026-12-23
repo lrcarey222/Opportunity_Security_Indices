@@ -1,0 +1,2 @@
+"capability_id","label","family","tech_id","stage_id","aib_posture","strategic_choice","unit","evidence_quality","param_status","source_ids","demand_target","baseline_domestic","baseline_partner","baseline_adversary","demand_sensitive"
+"US_GRAPHITE","Battery-grade graphite (US cell-plant anode feedstock)","battery_materials","Batteries","Refining","secure","secure","kt/yr","medium","estimated","EV-BATPAC6;EV-GCIM-CAP;EV-COMTRADE-GRA;EV-IEA-CM2026",545.7,14.7,73.8,457.2,TRUE

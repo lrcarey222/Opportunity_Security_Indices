@@ -1,0 +1,5 @@
+buyer,intermediate_coef_total,imported,import_content_of_intermediates,source_id,classification,year
+336111 Automobiles,0.694823364812872,0.151151751361615,0.217539822372443,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+336112 Light trucks & utility vehicles,0.736471439444481,0.156375971359574,0.21233134509266,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+336120 Heavy trucks,0.783584653559839,0.197442259973277,0.251973107278574,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+3363xx Motor vehicle parts (aggregate),0.731048871467409,0.149072665672452,0.203916142259031,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017

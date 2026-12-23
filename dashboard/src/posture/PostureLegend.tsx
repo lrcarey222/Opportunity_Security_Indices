@@ -1,6 +1,6 @@
 // The choice legend and the trade freshness line, shared by the Country, Sector and AIB headline charts
 // (spec XX; the fence grouping of 2026-10-30): one colour per choice, grouped by fence ("High fence:
-// Secure", "Medium fence: Preserve, Catch Up, Partner, Accelerate", "Low fence: Watch"), then the hatched
+// Secure", "Medium fence: Preserve, Catch Up, Partner, a high or medium deployment priority", "Low fence: Watch"), then the hatched
 // "Not assessed"; each swatch can carry its node count. The legend is text (a list), not decoration, so a
 // screen reader hears the same grouping and counts. The Strategy Map adds "Mixed: this step's layers sit in
 // different yards" (2026-10-30, yards.ts) with a sample of its diagonal split.
@@ -8,7 +8,7 @@
 // its yard in the user's words, each choice with one plain line, Not assessed and Mixed (the split cell).
 
 import type { ReactNode } from 'react';
-import { CHOICE_ACTION, STATE, WATCH_DEPLOYMENT_DEFINITION, YARD_AND_FENCE, YARD_DEFINITION } from '../content/vocabulary.ts';
+import { CHOICE_ACTION, STATE, YARD_AND_FENCE, YARD_DEFINITION } from '../content/vocabulary.ts';
 import type { DeployCaseId, PostureCore, Verb, Yard } from './contract.ts';
 import { freshnessLine } from './derive.ts';
 import {
@@ -43,7 +43,7 @@ export function Swatch({ color, size = 18, hatched = false, verb }: { color?: st
         width: size,
         height: size,
         background: hatched ? NOT_ASSESSED_HATCH : fill,
-        border: hatched ? NOT_ASSESSED_BORDER : verb === 'watch' ? `1px solid ${VERB_OUTLINE.watch}` : undefined,
+        border: hatched ? NOT_ASSESSED_BORDER : verb === 'watch' || verb === 'deploy_low' ? `1px solid ${VERB_OUTLINE.watch}` : undefined,
       }}
       data-swatch={hatched ? 'not_assessed' : (verb ?? undefined)}
     />
@@ -118,12 +118,14 @@ export const NOT_ASSESSED_DEFINITION = cap1(STATE.notAssessed.replace(/^Not asse
 export const MIXED_NAME = 'Mixed';
 export const MIXED_DEFINITION = 'A cell split on the diagonal: parts of the step sit behind different fences. Hover over it, or tap it, to see which.';
 /** The Medium-fence choice that belongs to the Deployment & Use column only. */
-const DEPLOYMENT_ONLY: Partial<Record<Verb, string>> = { accelerate: 'Deployment & Use only' };
-/** Each choice's one line: its action (vocabulary CHOICE_ACTION); Watch adds what it means in the Deployment & Use column. */
-export const MAP_CHOICE_DEFINITION: Record<Verb, string> = {
-  ...(Object.fromEntries(Object.entries(CHOICE_ACTION).map(([v, a]) => [v, `${a}.`])) as Record<Verb, string>),
-  watch: `${CHOICE_ACTION.watch}. At Deployment & Use, ${WATCH_DEPLOYMENT_DEFINITION.split(':')[0].replace(/^D/, 'd')}.`,
+const DEPLOYMENT_ONLY: Partial<Record<Verb, string>> = {
+  deploy_high: 'Deployment & Use only', deploy_medium: 'Deployment & Use only', deploy_low: 'Deployment & Use only',
 };
+/** Each choice's one line: its action (vocabulary CHOICE_ACTION). Watch is a producing-stage choice only (schema 3):
+ *  the Deployment & Use column shows the deployment priority. */
+export const MAP_CHOICE_DEFINITION: Record<Verb, string> = Object.fromEntries(
+  Object.entries(CHOICE_ACTION).map(([v, a]) => [v, `${a}.`]),
+) as Record<Verb, string>;
 
 /** The fence group of each yard: High fence, medium (permeable) fence, Low fence. */
 const YARD_OF_FENCE: Record<Fence, Yard> = { high: 'small', medium: 'medium', low: 'large' };
@@ -205,7 +207,7 @@ export function StrategyMapLegend({ counts, mixed = null, cases = null, classNam
         <div className="min-w-0 border-t border-white/10 pt-2 lg:col-span-3" data-testid="legend-cases">
           <p className="font-medium text-paper">Deployment case: the strip along the foot of a Deployment &amp; Use cell</p>
           <p className="mt-0.5 text-paper-mute">
-            Why more of the technology is needed, beside Accelerate or Watch (it never changes the choice). Two segments: two cases of about equal strength. No strip: no single
+            Why more of the technology is needed, beside the Deploy priority (High, Medium or Low) (it never changes the choice). Two segments: two cases of about equal strength. No strip: no single
             case stands out, or it is not assessed.
           </p>
           <ul className="mt-1.5 grid gap-x-6 gap-y-1 sm:grid-cols-2" aria-label="Deployment cases">

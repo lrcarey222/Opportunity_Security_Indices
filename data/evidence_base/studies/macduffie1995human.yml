@@ -1,0 +1,85 @@
+study:
+  study_id: macduffie1995human
+  title: "Human Resource Bundles and Manufacturing Performance: Organizational Logic and Flexible Production Systems in the World Auto Industry"
+  authors: ["MacDuffie, John Paul"]
+  year: 1995
+  journal_or_publisher: "ILR Review 48(2): 197-221"
+  doi: "10.1177/001979399504800201"
+  working_paper_id: ""
+  url: "https://doi.org/10.1177/001979399504800201"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Uses the 1989-90 International Motor Vehicle Program survey of 62 auto assembly plants worldwide to test whether
+    human-resource practices raise plant productivity and quality as an internally consistent bundle integrated with
+    manufacturing policy ('flexible' or lean production), rather than practice by practice. Per the abstract, flexible
+    production plants combining team-based work, high-commitment HR practices and low inventory and repair buffers
+    consistently outperformed mass production plants, and interactions among the bundles predict performance better
+    than the bundles separately. The cross-section cannot separate the effect of practices from plant, product or
+    management differences. Full text was not read, so no coefficients are recorded.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: [complementarity]
+  countries: [WLD, USA, JPN]
+  technologies: [automotive]
+  study_period: "1989-1990 (survey)"
+  funding_conflicts: "Not read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://api.crossref.org/works/10.1177/001979399504800201"
+    - "https://api.openalex.org/works/doi:10.1177/001979399504800201"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "SAGE full text not accessed. Abstract read via OpenAlex. Krafcik (1988) 'Triumph of the Lean Production System' (Sloan Management Review), which reports hours-per-vehicle comparisons of transplants, was not located in an accessible version and is not recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cross-sectional associations across 62 plants."}
+    identification_strategy: {rating: low, note: "No exogenous variation in practices."}
+    measurement_quality: {rating: unclear, note: "IMVP standardised hours-per-vehicle and quality measures (not inspected)."}
+    counterfactual_credibility: {rating: low, note: "Comparison of plant types."}
+    sample_coverage: {rating: moderate, note: "62 plants across regions per abstract."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "Global assembly plants circa 1990; EV assembly retains the integration logic but plant technology differs."}
+    transparency_reproducibility: {rating: low, note: "Proprietary survey."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Organisational capability as a source of plant productivity differences, including transplants vs incumbents."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Plants self-selected into practices."}
+    policy_endogeneity: {level: not_applicable, note: "No policy."}
+    reverse_causality: {level: some_concerns, note: "Better-performing plants may adopt practices."}
+    omitted_variables: {level: high, note: "Product complexity, automation, plant age, management quality."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: moderate, note: "Bears on whether US EV plant productivity gaps reflect organisation rather than equipment."}
+
+policy_cases: []
+
+findings:
+  - finding_id: macduffie1995human-f1
+    policy_case_id: ""
+    research_question: "Do integrated HR and manufacturing practices explain auto assembly plant productivity and quality?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Per the abstract, plants combining team-based work, high-commitment HR practices (contingent pay, extensive training) and low inventory and repair buffers consistently outperformed mass production plants on productivity and quality, and two- and three-way interactions among practice bundles are better predictors than the bundles alone."
+    mechanism: "Complementarity: lean buffers expose problems, and trained, motivated teams solve them."
+    conditions: "World assembly plants, 1989-90."
+    limitations: "Abstract only; cross-sectional."
+    design_features_tested: []
+    source_location: "Abstract (via OpenAlex)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

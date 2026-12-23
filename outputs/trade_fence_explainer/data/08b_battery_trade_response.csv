@@ -1,8 +1,8 @@
-"origin","value_jan_aug_2024","value_jan_aug_2026","share_2024","share_2026","change_pct"
-"All other",1649288074,1689465621,0.130037689409142,0.153954906851491,2.43605393341371
-"China",9127428779,4331285265,0.719649749112091,0.394694399952107,-52.5464906944523
-"Japan",809049667,1969686790,0.063789310656178,0.179490451011114,143.456844535108
-"Korea",697959335,1486402475,0.0550304223111366,0.135450494960057,112.964051121975
-"Malaysia",214288953,763806952,0.0168955567879915,0.0696029719018953,256.437857064895
-"Thailand",1504046,330363538,0.000118586115844952,0.0301048373448488,21864.9889697523
-"Vietnam",183635403,402758598,0.014478685607616,0.0367019379784864,119.325136340948
+"origin","value_base","value_latest","base_period","latest_period","share_base","share_latest","change_pct","fdi_projects","fdi_chinese_parent","fdi_chinese_parent_share_capital","chinese_ownership"
+"All other",907308707,1689465621,"January-August 2022","January-August 2026",0.111031335827218,0.153954906851491,86.2062612168892,,,,"No project data"
+"China",5592089532,4331285265,"January-August 2022","January-August 2026",0.684328460658499,0.394694399952107,-22.5462103170061,,,,"Made in China by Chinese producers"
+"Japan",638524438,1969686790,"January-August 2022","January-August 2026",0.0781390289352351,0.179490451011114,208.474769762845,1,1,,"Mainly domestic (non-Chinese) producers; of inbound investment, 1 of 1 project has a Chinese parent"
+"Korea",764938558,1486402475,"January-August 2022","January-August 2026",0.0936088778441382,0.135450494960057,94.3165839209794,11,7,0.902285004158596,"Mainly domestic (non-Chinese) producers; of inbound investment, 7 of 11 projects have a Chinese parent (90% of disclosed capital)"
+"Malaysia",127364696,763806952,"January-August 2022","January-August 2026",0.0155861750526632,0.0696029719018953,499.700683146922,16,14,0.703730714008979,"14 of 16 battery-manufacturing FDI projects have a Chinese parent (70% of disclosed capital)"
+"Thailand",559142,330363538,"January-August 2022","January-August 2026",6.84246527098548e-05,0.0301048373448488,58984.0140787135,12,9,0.950431430145034,"9 of 12 battery-manufacturing FDI projects have a Chinese parent (95% of disclosed capital)"
+"Vietnam",140860348,402758598,"January-August 2022","January-August 2026",0.0172376970295368,0.0367019379784864,185.927589785594,4,3,1,"3 of 4 battery-manufacturing FDI projects have a Chinese parent (100% of disclosed capital)"

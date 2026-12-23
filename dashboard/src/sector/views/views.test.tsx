@@ -401,8 +401,9 @@ describe('Explore', () => {
     expect(await screen.findByText('A property of the technology, the same in every country.', {}, { timeout: 10_000 })).toBeTruthy();
     expect(await screen.findByRole('group', { name: /Technology readiness by technology and stage|by technology and stage/ }, { timeout: 10_000 })).toBeTruthy();
     cleanup();
-    renderAt('/sector/explore/manufacturing?tech=Batteries&stage=Assembly');
-    expect(await screen.findByRole('heading', { level: 3, name: /^Share of global manufacturing capacity/ }, { timeout: 10_000 })).toBeTruthy();
+    // entity layout: since 2026-12-15 the IEA entity shares are manufacturing.share_etp (share_now is GCIM country shares)
+    renderAt('/sector/explore/manufacturing?m=manufacturing.share_etp&tech=Batteries&stage=Assembly');
+    expect(await screen.findByRole('heading', { level: 3, name: /^Share of global electrolyser manufacturing capacity/ }, { timeout: 10_000 })).toBeTruthy();
     cleanup();
     renderAt('/sector/explore/production?m=production.ev_region');
     expect((await screen.findAllByText(/Reported for regions; countries in a region share its value/, {}, { timeout: 10_000 })).length).toBeGreaterThan(0);

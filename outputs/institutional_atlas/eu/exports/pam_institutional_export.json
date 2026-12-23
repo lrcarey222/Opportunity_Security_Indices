@@ -1,0 +1,2104 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-23",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "EU-AFIR",
+      "name": "Alternative fuels infrastructure: national charging and hydrogen station targets, and the Alternative Fuels Infrastructure Facility",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure", "standards_certification_testing"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_cinea", "eu_commission", "eu_dg_move", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_afir",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2023/1804 arts 3-4, 6, 14-15, 24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cef_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/1153 arts 3-5, 7-9, 14, 15, 20, 21",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 4).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The grant total since 2021 is a rounded Commission figure. Signature of all grants selected in November 2025 was not confirmed. Whether a 2026 call under the cohesion envelope also exists was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-ANTI-COERCION",
+      "name": "Anti-Coercion Instrument",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls", "import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure", "regulatory"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["eu_commission", "eu_council", "eu_dg_trade"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_anti_coercion_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2023/2675 arts 2, 5, 8, Annex I",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "That no use was found does not prove that no case was examined. Council documents were not searched in full.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-BATTERY-BOOSTER",
+      "name": "Battery Booster Facility: interest-free loans for battery cell factories",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "foak_commercial_support"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_clima", "eu_dg_grow"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_innovation_fund_regulation",
+          "relation": "governs",
+          "citation": "Delegated Regulation (EU) 2019/856 arts 1, 3-6, 8-10, 12, 17, 18, 20, 23, 24, 26, 27; Directive 2003/87/EC art 10a(8)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "funds",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_financial_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EU, Euratom) 2024/2509 arts 1, 6, 62, 63, 69, 136-138, 145, 183, 216, 223, 265, 278-280",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The result of the first call was not found. The two amounts, EUR 1.5 billion and EUR 1.8 billion, cover different things.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-BATTERY-REGULATION",
+      "name": "Batteries Regulation: sustainability, recycling and due diligence rules",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["circularity_mandate", "performance_standard", "standards_certification_testing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["eu_commission", "eu_dg_env", "eu_echa", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_battery_regulation_2023",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2023/1542 arts 7-8, 11, 47-53, 56, 59-61, 71, 76-77, 85-86, 95",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Collection and recycling results in the member states were not collected.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-BEV-CVD",
+      "name": "Countervailing duties on battery electric cars from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_trade", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_anti_subsidy_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2016/1037 arts 10-15, 18, 24, 31",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_customs_code",
+          "relation": "governs",
+          "citation": "Regulation (EU) No 952/2013 arts 56-57, 59-60, 64, 67",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2027-09-20; rule: Regulation (EU) 2026/2108 mainly applies from 2027-09-21. Some parts of the change come later.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The minimum price and the yearly volume limit are confidential. The outcome of the court cases was not checked. Definitive duties normally last five years unless renewed after a review.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CBAM",
+      "name": "Carbon Border Adjustment Mechanism (CBAM)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["carbon_pricing", "import_tariff_or_restriction"],
+      "financial_forms": ["regulatory", "trade_measure"],
+      "eligible_cells": ["Electric Grid|Components", "Electric Grid|Deployment", "Electric Grid|Refining", "Green Hydrogen|Deployment", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_taxud", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_cbam_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2023/956 arts 2a, 4-5, 11, 17, 19-22, 26-27, 31",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "conditions",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The number of authorised declarants and the cost for each good were not checked. Links from goods to technologies are made by the Atlas from customs codes.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CCS-NZIA-STORAGE",
+      "name": "Net-Zero Industry Act: obligation on oil and gas producers to build carbon dioxide storage",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["All|Deployment", "Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_ener", "eu_ms_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_nzia_2024",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1735 arts 5, 6, 9, 13-14, 16-20, 23, 25-28, 38, 42, 45",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ccs_directive",
+          "relation": "conditions",
+          "citation": "Directive 2009/31/EC arts 6, 8, 10, 18-21",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Injection capacity in operation was not established. Company plans were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CEF-ENERGY",
+      "name": "Connecting Europe Facility: Energy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Green Hydrogen|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_cinea", "eu_commission", "eu_dg_ener"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_cef_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/1153 arts 3-5, 7-9, 14, 15, 20, 21",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 4).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ten_e_regulation",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2022/869 arts 3, 5, 7-8, 10-11, 14, 16, 18",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_executive_agencies_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EC) No 58/2003 arts 3, 4, 6, 7, 11, 20, 25; Implementing Decision (EU) 2021/173 arts 1, 3, 4, 6, 11, 12",
+          "legal_status": "in_force",
+          "expiration": "rule: The Regulation has no end date. The mandate of the current agencies ends on 2028-12-31 (Implementing Decision (EU) 2021/173 art 3).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Award decisions are maximum amounts, not payments. Grants cover only part of project cost; the rest comes from operators and network users.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CHIPS-ACT",
+      "name": "European Chips Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["foak_commercial_support", "permitting_reform", "public_data_information", "rd_grant_mission"],
+      "financial_forms": ["grant", "regulatory", "coordination"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_chips_ju", "eu_commission", "eu_dg_cnect", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_chips_act_2023",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2023/1781 arts 3-4, 12-20, 23-28, 31, 33, 40",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_single_basic_act",
+          "relation": "governs",
+          "citation": "Regulation (EU) 2021/2085 arts 3, 5, 10, 11, 73-81, 126, 128, 129",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Joint undertakings end on 2031-12-31. Calls by 2027-12-31, in justified cases by 2028-12-31 (art 3).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The number of facilities with the special status is as of October 2025. Individual State aid decisions were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CLEAN-HYDROGEN-JU",
+      "name": "Clean Hydrogen Joint Undertaking",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_clean_hydrogen_ju", "eu_commission", "eu_dg_rtd"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_single_basic_act",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/2085 arts 3, 5, 10, 11, 73-81, 126, 128, 129",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Joint undertakings end on 2031-12-31. Calls by 2027-12-31, in justified cases by 2028-12-31 (art 3).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_horizon_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/695 arts 3, 7, 10, 12, 13, 48",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 12).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The EU contribution is a ceiling. It is part of the Horizon Europe amounts and is never added to them.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CLEAN-VEHICLE-PROCUREMENT",
+      "name": "Minimum shares of clean vehicles in public purchasing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "government_procurement"],
+      "financial_forms": ["procurement", "regulatory"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Gas|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_dg_move", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_clean_vehicles_directive",
+          "relation": "establishes",
+          "citation": "Directive 2009/33/EC arts 3, 5, Annex",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_public_procurement_directives",
+          "relation": "conditions",
+          "citation": "Directive 2014/24/EU arts 1, 4, 25, 57, 67-69, 92; Directive 2014/25/EU arts 15, 76, 82, 85, 86",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Results of the first period and national law were not checked. The Commission web page still lists the United Kingdom.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CO2-CARS",
+      "name": "CO2 emission standards for new cars and vans",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Vehicles|Assembly", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_clima", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_co2_cars_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2019/631 arts 1, 4, 6-8, 10, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Results by manufacturer and premiums imposed were not checked. A Commission web page describes the December 2025 proposal in the present tense; it is not law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-COHESION-ENERGY",
+      "name": "European Regional Development Fund and Cohesion Fund: clean energy investments",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure", "rd_grant_mission"],
+      "financial_forms": ["grant", "direct_loan", "equity", "loan_guarantee"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Gas|Deployment", "Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_regio", "eu_ms_governments", "eu_ms_managing_authorities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_erdf_cf_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/1058 arts 2-5, 7, 7a; Regulation (EU) 2021/1060 arts 63, 69, 71, 110, 112",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Spending is eligible until 2029-12-31 (Regulation (EU) 2021/1060 art 63). Programmes that moved at least 10% to the new priorities get one more year (art 7a).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_cohesion",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 174-178",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_step_regulation",
+          "relation": "amends",
+          "citation": "Regulation (EU) 2024/795 arts 1-6, 8, 9",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Planned amounts are not payments and change when programmes change. Data for cross-border programmes are not included. National co-financing is member state money and is not included. Subjects follow the EU field codes, so several clean technologies share one code.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-COMPETITIVENESS-FUND",
+      "name": "European Competitiveness Fund (proposal)",
+      "implementation_status": "proposed",
+      "existing_statutory_authority": "no_proposed_only",
+      "required_legislative_changes": "new or renewed authorization required (descriptive; see authorities)",
+      "appropriation_status": "proposed_amounts_only",
+      "eligible_instruments": ["capital_grant", "loan_guarantee", "strategic_stockpile"],
+      "financial_forms": ["grant", "loan_guarantee", "equity", "procurement"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_tfeu_industry",
+          "relation": "governs",
+          "citation": "Treaty on the Functioning of the European Union art 173",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Describes the proposal of the Commission only. Two of the four field amounts are listed. The outcome of the Council meeting of 16 June 2026 was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-CRMA",
+      "name": "Critical Raw Materials Act: strategic projects, benchmarks and stock coordination",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["circularity_mandate", "permitting_reform", "public_data_information", "strategic_stockpile", "strategy_or_announcement"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Extraction", "Electric Grid|Refining", "Electric Vehicles|Extraction", "Electric Vehicles|Recovery", "Electric Vehicles|Refining", "Solar|Recovery", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_dg_grow", "eu_ms_governments"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_crma_2024",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1252 arts 5-11, 16-17, 19-29, 35-37, 47",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Recognition is not funding and does not show that a project will be built. Many projects cover more than one stage. Stocks belong to companies and member states; the act provides for coordination and advice only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-DUAL-USE-EXPORT-CONTROL",
+      "name": "Export control of dual-use items",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": ["Batteries|Components", "Nuclear|Components", "Nuclear|Recovery", "Nuclear|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_trade", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_dual_use_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/821 arts 3-6, 9-10, 12, 17, 24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The full list was not reviewed, so other energy items may be missing. Licence statistics were not checked. The start date is that of the present regulation; EU rules existed before.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-ECODESIGN",
+      "name": "Ecodesign for sustainable products",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["circularity_mandate", "performance_standard", "standards_certification_testing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["All|All", "Electric Grid|Assembly", "Solar|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["eu_commission", "eu_dg_env", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_ecodesign_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1781 arts 4, 9, 18-19, 25, 65, 79",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Product rules already adopted under the older directive were not listed one by one.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-EIB-CLEAN-ENERGY",
+      "name": "European Investment Bank clean energy lending and guarantees",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "equity", "technical_assistance"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Deployment", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Components", "Electric Grid|Deployment", "Nuclear|Assembly", "Nuclear|Refining", "Solar|Components", "Solar|Deployment", "Wind|Assembly", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_eib", "eu_eif", "eu_ms_governments"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_eib_statute",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 308, 309; Protocol No 5 arts 4-7, 11, 16",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_investeu_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/523 arts 1, 3, 4, 7-10, 13, 14, 21, 28, 35",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Investment period to 2027-12-31; contracts with final recipients by 2028-12-31. For the part from the recovery instrument, contracts had to be signed by 2026-08-31 (arts 10, 13).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Bank labels its totals in different ways: EUR 33 billion for energy security in one text and EUR 11.6 billion for energy security on another page, where it seems to mean networks and storage. Signed amounts are not payments. Money for clean plants also appears in other totals of the Bank.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-EIC",
+      "name": "European Innovation Council",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "public_equity", "rd_grant_mission"],
+      "financial_forms": ["grant", "equity"],
+      "eligible_cells": ["Nuclear|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_dg_rtd", "eu_eismea"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_horizon_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/695 arts 3, 7, 10, 12, 13, 48",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 12).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_research",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 179-190",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_executive_agencies_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EC) No 58/2003 arts 3, 4, 6, 7, 11, 20, 25; Implementing Decision (EU) 2021/173 arts 1, 3, 4, 6, 11, 12",
+          "legal_status": "in_force",
+          "expiration": "rule: The Regulation has no end date. The mandate of the current agencies ends on 2028-12-31 (Implementing Decision (EU) 2021/173 art 3).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The law gives EUR 8,752 million before two additions: money from NextGenerationEU and a top-up of Horizon Europe. The Commission gives a total of over EUR 10 billion for 2021-2027. The two figures therefore measure different things. Awards by technology are not included.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-ELECTRICITY-MARKET-DESIGN",
+      "name": "Electricity market design: contracts for difference, power purchase agreements, capacity mechanisms and flexibility",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["interconnection_access_rules", "market_design_reform", "price_floor_cfd"],
+      "financial_forms": ["regulatory", "capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Gas|Deployment", "Geothermal|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["eu_commission", "eu_dg_comp", "eu_dg_ener", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_electricity_market_acts",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2019/943 arts 19a-19h, 21-23, 28-30, 48, 58-61; Directive (EU) 2019/944 arts 6a, 31, 51, 57-59, 66a",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "National schemes and their amounts were not listed. National law for the 2024 directive was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-ETS",
+      "name": "EU Emissions Trading System, with free allocation and carbon leakage rules",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment", "Green Hydrogen|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_clima", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "establishes",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_msr_decision",
+          "relation": "governs",
+          "citation": "Decision (EU) 2015/1814 arts 1, 1a",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cbam_regulation",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2023/956 arts 2a, 4-5, 11, 17, 19-22, 26-27, 31",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_climate_law",
+          "relation": "amends",
+          "citation": "Regulation (EU) 2021/1119 arts 2-4, 6-8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "A Commission web page gives 2038 as the end of free allocation for goods under the border mechanism; the directive in force gives 2034, which is used here. Allocations by site were not checked. National compensation for higher power prices is State aid paid by member states and is not part of this record.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-EURATOM-RESEARCH",
+      "name": "Euratom research, ITER and small modular reactors",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["government_procurement", "rd_grant_mission", "supplier_development_cluster"],
+      "financial_forms": ["grant", "procurement", "coordination"],
+      "eligible_cells": ["Nuclear|Assembly", "Nuclear|Components", "Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_dg_ener", "eu_dg_rtd", "eu_fusion_for_energy", "eu_jrc"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_euratom_treaty",
+          "relation": "establishes",
+          "citation": "Euratom Treaty arts 2, 40, 41, 43, 45, 46, 49, 52, 53, 172, 203",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_horizon_regulation",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2021/695 arts 3, 7, 10, 12, 13, 48",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 12).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_fusion_for_energy_decision",
+          "relation": "establishes",
+          "citation": "Decision 2007/198/Euratom arts 1-5; Annex arts 6, 8, 12",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Set up for 35 years from 2007-04-19 (art 1(1)).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Three separate lines of work are kept in one record: research, ITER and the alliance. Their amounts have different legal bases and are not added. ITER money is for a joint project with non-EU partners. Grants by project were not collected.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-FDI-SCREENING",
+      "name": "EU framework for screening foreign investment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening", "coordination"],
+      "eligible_cells": ["All|All", "Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_dg_trade", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_fdi_screening_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2019/452 arts 6-8; Regulation (EU) 2026/1386 arts 3-4, 19-20",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2028-01-17; rule: The 2019 regulation is repealed from this date by Regulation (EU) 2026/1386.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_crma_2024",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2024/1252 arts 5-11, 16-17, 19-29, 35-37, 47",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_dual_use_regulation",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2021/821 arts 3-6, 9-10, 12, 17, 24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Commission web page says the new regulation entered into force on 17 June 2026; the text of the regulation points to 16 July 2026, which is used here. The EU itself does not approve or block an investment under either regulation.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-FOREIGN-SUBSIDIES-REG",
+      "name": "Foreign Subsidies Regulation: review of subsidies from outside the EU",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls", "trade_remedy"],
+      "financial_forms": ["regulatory", "investment_screening"],
+      "eligible_cells": ["All|All", "Solar|Deployment", "Wind|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_comp", "eu_dg_grow", "eu_ms_governments"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_foreign_subsidies_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2022/2560 arts 7, 9-11, 17, 20, 28",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The two Commission review documents say the Romanian solar cases opened on 3 April 2025 and closed on 7 June 2024, which cannot both be right, so no opening or closing date is given here. The review report gives 13 January 2023 as the date of entry into force; the act gives 12 January. No later information on the Goldwind case was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-GAS-SECURITY",
+      "name": "Security of gas supply: storage targets, solidarity and joint purchasing (AggregateEU)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["public_data_information", "strategic_stockpile"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_dg_ener", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_gas_security_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2017/1938 arts 6a-6d, 11-13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_hydrogen_gas_acts",
+          "relation": "governs",
+          "citation": "Regulation (EU) 2024/1789 arts 42, 49, 52, 57-61, 88; Directive (EU) 2024/1788 arts 9, 35-37, 68",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_crisis",
+          "relation": "governs",
+          "citation": "Treaty on the Functioning of the European Union art 122",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_russian_gas_phaseout_regulation",
+          "relation": "amends",
+          "citation": "Regulation (EU) 2026/261 arts 3-5, 8-10",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The storage level of autumn 2026 and national financing of storage were not checked. Gas held in commercial storage is not a public reserve. Two Commission pages give different totals for matched volumes because they cover different periods.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-GLOBAL-GATEWAY",
+      "name": "Global Gateway",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "enabling_infrastructure", "loan_guarantee", "strategy_or_announcement"],
+      "financial_forms": ["grant", "direct_loan", "loan_guarantee", "technical_assistance", "coordination"],
+      "eligible_cells": ["Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_dg_intpa", "eu_eib", "eu_ms_governments", "eu_ms_promotional_banks"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_ndici_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/947 arts 1, 3, 6, 30-32, 35, 36, 38, 41, 42, 45",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The envelope covers 2021-01-01 to 2027-12-31. Guarantee agreements may be signed until 2027-12-31 (arts 6, 31).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_crma_2024",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2024/1252 arts 5-11, 16-17, 19-29, 35-37, 47",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "No total of EU money for energy was found. Selection as a strategic raw material project is a status, not a grant.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-HORIZON-BATTERY-RDD",
+      "name": "Batteries European Partnership (BATT4EU) under Horizon Europe",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Recovery", "Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["eu_cinea", "eu_dg_rtd"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_horizon_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EU) 2021/695 arts 3, 7, 10, 12, 13, 48",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 12).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is that of Horizon Europe; the date of the partnership agreement was not found. Amounts paid so far were not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-HORIZON-CLUSTER5",
+      "name": "Horizon Europe Cluster 5: Climate, Energy and Mobility",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Deployment", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Components", "Electric Grid|Deployment", "Electric Vehicles|Assembly", "Electric Vehicles|Components", "Geothermal|Extraction", "Solar|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_cinea", "eu_commission", "eu_dg_rtd"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_horizon_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/695 arts 3, 7, 10, 12, 13, 48",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 12).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_research",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 179-190",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_executive_agencies_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EC) No 58/2003 arts 3, 4, 6, 7, 11, 20, 25; Implementing Decision (EU) 2021/173 arts 1, 3, 4, 6, 11, 12",
+          "legal_status": "in_force",
+          "expiration": "rule: The Regulation has no end date. The mandate of the current agencies ends on 2028-12-31 (Implementing Decision (EU) 2021/173 art 3).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Topics show what can be funded, not what was funded. The amount in the law is indicative. Associated countries take part with their own contributions, which are not included.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-HYBRID-SAFEGUARD",
+      "name": "Provisional safeguard quotas on imports of new hybrid cars",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["import_tariff_or_restriction", "trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_trade", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_safeguard_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2015/478 arts 3, 5, 15-16, 19; Regulation (EU) 2015/755",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_customs_code",
+          "relation": "governs",
+          "citation": "Regulation (EU) No 952/2013 arts 56-57, 59-60, 64, 67",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2027-09-20; rule: Regulation (EU) 2026/2108 mainly applies from 2027-09-21. Some parts of the change come later.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Quota use was not checked. Full battery electric cars are not covered.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-HYDROGEN-BANK",
+      "name": "European Hydrogen Bank",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["price_floor_cfd", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["eu_cinea", "eu_commission", "eu_dg_clima", "eu_dg_comp", "eu_dg_ener", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "establishes",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_innovation_fund_regulation",
+          "relation": "governs",
+          "citation": "Delegated Regulation (EU) 2019/856 arts 1, 3-6, 8-10, 12, 17, 18, 20, 23, 24, 26, 27; Directive 2003/87/EC art 10a(8)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ceeag_2022",
+          "relation": "conditions",
+          "citation": "Commission Communication 2022/C 80/01 points 70, 76, 139-148, 177, 241-243, 466-468; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Hydrogen Bank has no law and no budget of its own: its auctions are Innovation Fund calls, and the amounts are part of that fund. Sources give two totals for the member state money added to the second auction, over EUR 700 million and up to EUR 836 million. Six projects of the first auction signed grants, and the Commission said in 2026 that five of them had started implementation. Whether the auction rules limit electrolyser stacks from China was not reviewed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-HYDROGEN-GAS-PACKAGE",
+      "name": "Hydrogen and decarbonised gas market package",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["interconnection_access_rules", "market_design_reform", "public_data_information"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Gas|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_ener", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_hydrogen_gas_acts",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1789 arts 42, 49, 52, 57-61, 88; Directive (EU) 2024/1788 arts 9, 35-37, 68",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_red",
+          "relation": "conditions",
+          "citation": "Directive (EU) 2018/2001 arts 3-4, 15c, 16a-16f, 22a, 25, 29a, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "National law was not checked, and results of the hydrogen mechanism were not found. The joint gas purchasing rules in the same Regulation are recorded under gas supply security.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-INDUSTRIAL-ACCELERATOR-ACT",
+      "name": "Industrial Accelerator Act (proposal)",
+      "implementation_status": "proposed",
+      "existing_statutory_authority": "no_proposed_only",
+      "required_legislative_changes": "new or renewed authorization required (descriptive; see authorities)",
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "domestic_content_rule", "export_investment_controls", "permitting_reform"],
+      "financial_forms": ["regulatory", "domestic_preference", "investment_screening"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Electric Vehicles|Assembly", "Electric Vehicles|Components", "Green Hydrogen|Assembly", "Nuclear|Assembly", "Solar|Components", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_tfeu_internal_market",
+          "relation": "governs",
+          "citation": "Treaty on the Functioning of the European Union art 114",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_nzia_2024",
+          "relation": "amends",
+          "citation": "Regulation (EU) 2024/1735 arts 5, 6, 9, 13-14, 16-20, 23, 25-28, 38, 42, 45",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Describes the proposal of the Commission only. Changes made by Parliament are not reflected.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-INNOVATION-FUND",
+      "name": "Innovation Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding", "foak_commercial_support"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Components", "Electric Vehicles|Components", "Geothermal|Deployment", "Green Hydrogen|Components", "Green Hydrogen|Deployment", "Nuclear|Deployment", "Solar|Components", "Solar|Deployment", "Solar|Recovery", "Wind|Assembly", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_cinea", "eu_commission", "eu_dg_clima", "eu_eib"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "establishes",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_innovation_fund_regulation",
+          "relation": "governs",
+          "citation": "Delegated Regulation (EU) 2019/856 arts 1, 3-6, 8-10, 12, 17, 18, 20, 23, 24, 26, 27; Directive 2003/87/EC art 10a(8)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_executive_agencies_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EC) No 58/2003 arts 3, 4, 6, 7, 11, 20, 25; Implementing Decision (EU) 2021/173 arts 1, 3, 4, 6, 11, 12",
+          "legal_status": "in_force",
+          "expiration": "rule: The Regulation has no end date. The mandate of the current agencies ends on 2028-12-31 (Implementing Decision (EU) 2021/173 art 3).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Totals include projects not yet signed and may fall when projects withdraw. The EUR 40 billion figure depends on the carbon price. Adding the call results to the cumulative total would count money twice. A proposal of 2026 to change the emissions trading rules was not law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-INVESTEU",
+      "name": "InvestEU programme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["loan_guarantee", "equity", "technical_assistance"],
+      "eligible_cells": ["Batteries|Components", "Nuclear|Assembly", "Solar|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_dg_grow", "eu_eib", "eu_eif", "eu_ms_promotional_banks"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_investeu_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/523 arts 1, 3, 4, 7-10, 13, 14, 21, 28, 35",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Investment period to 2027-12-31; contracts with final recipients by 2028-12-31. For the part from the recovery instrument, contracts had to be signed by 2026-08-31 (arts 10, 13).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_financial_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EU, Euratom) 2024/2509 arts 1, 6, 62, 63, 69, 136-138, 145, 183, 216, 223, 265, 278-280",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "No total by technology was found. Guarantee, provisioning and mobilised investment are different measures and are never added. Member states can add their own guarantee share, which is not included.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-IPCEI",
+      "name": "Important Projects of Common European Interest (IPCEI) in clean technology and chips",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "foak_commercial_support", "rd_grant_mission"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Components", "Green Hydrogen|Assembly", "Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_dg_comp", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_ipcei_communication_2021",
+          "relation": "governs",
+          "citation": "Commission Communication on important projects of common European interest (OJ C 528, 30.12.2021) points 16-22, 33-37, 53-55; Treaty on the Functioning of the European Union art 107(3)(b)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "For the second battery project the page gives EUR 8.8 billion of private investment and the press release EUR 9 billion; both are kept. Norway takes part in Hy2Use under a separate decision of the EFTA Surveillance Authority. Three approved projects outside clean technology and chips are not described.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-IPI",
+      "name": "International Procurement Instrument",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["government_procurement", "import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure", "procurement"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["eu_commission", "eu_dg_trade", "eu_ms_governments"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_ipi_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2022/1031 arts 5-6",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_public_procurement_directives",
+          "relation": "governs",
+          "citation": "Directive 2014/24/EU arts 1, 4, 25, 57, 67-69, 92; Directive 2014/25/EU arts 15, 76, 82, 85, 86",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Investigations opened after July 2025 were searched for by title only; none was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-JUST-TRANSITION-FUND",
+      "name": "Just Transition Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "rd_grant_mission", "workforce_skills"],
+      "financial_forms": ["grant", "direct_loan", "equity"],
+      "eligible_cells": ["Electric Grid|Deployment", "Electric Vehicles|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_regio", "eu_ms_governments", "eu_ms_managing_authorities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_jtf_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/1056 arts 1-4, 6, 8-11",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Spending is eligible until 2029-12-31, or until 2030-12-31 for programmes that moved at least 10% of their resources to the new priorities (Regulation (EU) 2021/1060 art 63; art 10).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_euri_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2020/2094 arts 1-4",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "rule: Legal commitments and loan decisions by 2023-12-31; payments by 2026-12-31, except technical assistance and cases where later payment is needed to honour legal obligations (art 3).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_step_regulation",
+          "relation": "amends",
+          "citation": "Regulation (EU) 2024/795 arts 1-6, 8, 9",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Planned amounts are not payments. National co-financing is not included. The two legal amounts and the planned total describe the same money in different prices and are never added.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-LIFE-CET",
+      "name": "LIFE Clean Energy Transition",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_data_information", "workforce_skills"],
+      "financial_forms": ["grant", "technical_assistance"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["indirect_enabling"],
+      "implementing_institutions": ["eu_cinea", "eu_dg_ener"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_life_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/783 arts 3-5, 8, 9, 18, 25",
+          "legal_status": "in_force",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 5).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_executive_agencies_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EC) No 58/2003 arts 3, 4, 6, 7, 11, 20, 25; Implementing Decision (EU) 2021/173 arts 1, 3, 4, 6, 11, 12",
+          "legal_status": "in_force",
+          "expiration": "rule: The Regulation has no end date. The mandate of the current agencies ends on 2028-12-31 (Implementing Decision (EU) 2021/173 art 3).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "No split by technology was found. Grants do not pay for building plants.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-METHANE-REGULATION",
+      "name": "Methane Regulation: leak detection, venting and flaring limits and import rules",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard", "public_data_information"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Extraction", "Coal|Recovery", "Gas|Deployment", "Gas|Extraction", "Gas|Recovery", "Oil|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_ener", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_methane_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1787 arts 4, 12, 14-15, 27-29, 33",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "National penalties and compliance were not checked. A single text that includes the December 2026 change was not yet available.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-MODERNISATION-FUND",
+      "name": "Modernisation Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "enabling_infrastructure"],
+      "financial_forms": ["grant", "direct_loan", "equity"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Gas|Deployment", "Geothermal|Deployment", "Green Hydrogen|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_dg_clima", "eu_eib", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "establishes",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_modernisation_fund_regulation",
+          "relation": "governs",
+          "citation": "Implementing Regulation (EU) 2020/1001 arts 1, 2, 4-9, 11-14; Directive 2003/87/EC arts 10(1), 10d",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The Fund is set up for 2021 to 2030 (Directive art 10d(1)).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "No total by technology was found. National use of the money after payment was not checked. The EUR 57 billion figure depends on the carbon price.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-NUCLEAR-SUPPLY",
+      "name": "Nuclear fuel supply policy and contracts (Euratom Supply Agency)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_data_information"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Nuclear|Components", "Nuclear|Extraction", "Nuclear|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["eu_dg_ener", "eu_euratom_supply_agency"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_euratom_treaty",
+          "relation": "establishes",
+          "citation": "Euratom Treaty arts 2, 40, 41, 43, 45, 46, 49, 52, 53, 172, 203",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_euratom_supply_agency_statutes",
+          "relation": "governs",
+          "citation": "Decision 2008/114/EC, Euratom, Annex arts 1-3, 5-7, 9-11, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Agency signs contracts but does not buy or store fuel for itself. Its report covers 2025; figures for 2026 were not published. Planned EU trade measures on Russian nuclear supply are not covered here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-NZIA-PERMITTING",
+      "name": "Net-Zero Industry Act: strategic projects and faster permits",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform", "supplier_development_cluster"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining", "Electric Grid|Assembly", "Electric Grid|Components", "Geothermal|Components", "Green Hydrogen|Assembly", "Green Hydrogen|Components", "Nuclear|Assembly", "Nuclear|Components", "Solar|Assembly", "Solar|Components", "Solar|Refining", "Wind|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_dg_grow", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_nzia_2024",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1735 arts 5, 6, 9, 13-14, 16-20, 23, 25-28, 38, 42, 45",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The catalogue gives two different project totals; both are kept. The list depends on what member states report. Whether permits were in fact faster was not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-NZIA-RESILIENCE-CRITERIA",
+      "name": "Net-Zero Industry Act: sustainability and resilience criteria in tenders, auctions and support schemes",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["domestic_content_rule", "government_procurement", "performance_standard"],
+      "financial_forms": ["regulatory", "domestic_preference"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining", "Green Hydrogen|Assembly", "Solar|Assembly", "Solar|Components", "Wind|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_grow", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_nzia_2024",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/1735 arts 5, 6, 9, 13-14, 16-20, 23, 25-28, 38, 42, 45",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_public_procurement_directives",
+          "relation": "conditions",
+          "citation": "Directive 2014/24/EU arts 1, 4, 25, 57, 67-69, 92; Directive 2014/25/EU arts 15, 76, 82, 85, 86",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The supply shares are those published in June 2025; a later update was not found. No share was published for electrolysers. How member states apply the criteria was not checked. A proposal to add Union origin rules is not law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-OIL-STOCKS",
+      "name": "Minimum stocks of crude oil and oil products",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "regulatory"],
+      "eligible_cells": ["Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["eu_dg_ener", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_oil_stocks_directive",
+          "relation": "establishes",
+          "citation": "Council Directive 2009/119/EC arts 3, 7, 9, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Current stock levels by country and volumes already released were not checked. The October 2026 commitment is a declaration, not a record of release. The declaration has no date in its text; the date used is that of the published document.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-RED-III",
+      "name": "Renewable Energy Directive: 2030 targets, acceleration areas and industry hydrogen targets",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Geothermal|Deployment", "Green Hydrogen|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["eu_commission", "eu_dg_ener", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_red",
+          "relation": "establishes",
+          "citation": "Directive (EU) 2018/2001 arts 3-4, 15c, 16a-16f, 22a, 25, 29a, 34",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_electricity_market_acts",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2019/943 arts 19a-19h, 21-23, 28-30, 48, 58-61; Directive (EU) 2019/944 arts 6a, 31, 51, 57-59, 66a",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "National law, national targets met and the number of acceleration areas were not checked. The 42.5% target binds the Union as a whole.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-RESOURCEEU",
+      "name": "RESourceEU action plan on critical raw materials",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["public_data_information", "strategic_stockpile", "strategy_or_announcement"],
+      "financial_forms": ["coordination"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_eib"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_crma_2024",
+          "relation": "governs",
+          "citation": "Regulation (EU) 2024/1252 arts 5-11, 16-17, 19-29, 35-37, 47",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_innovation_fund_regulation",
+          "relation": "funds",
+          "citation": "Delegated Regulation (EU) 2019/856 arts 1, 3-6, 8-10, 12, 17, 18, 20, 23, 24, 26, 27; Directive 2003/87/EC art 10a(8)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The plan is a policy document, not law. Announced amounts overlap with other programs. Delivery of most actions was not checked one by one.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-RRF",
+      "name": "Recovery and Resilience Facility",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "enabling_infrastructure"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_commission", "eu_council", "eu_ms_governments", "eu_sg_reform"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_rrf_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2021/241 arts 4, 6, 8, 11-14, 16, 18-20, 21a, 23, 24, 30-32",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "rule: Milestones and targets by 2026-08-31; payments by 2026-12-31 (arts 18, 20, 24). Amounts not paid by then are decommitted, subject to open obligations.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_euri_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2020/2094 arts 1-4",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "rule: Legal commitments and loan decisions by 2023-12-31; payments by 2026-12-31, except technical assistance and cases where later payment is needed to honour legal obligations (art 3).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_cohesion",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 174-178",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The climate share is reported by the Commission with fixed weights and is not spending on clean technology. Legal ceilings are in 2018 prices and plan amounts in current prices, so they cannot be compared directly. National spending of the money was not checked. Payments after 1 October 2026 are not included.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-RUSSIAN-GAS-PHASEOUT",
+      "name": "Phase-out of Russian natural gas imports",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure", "regulatory"],
+      "eligible_cells": ["Gas|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_dg_ener", "eu_ms_governments", "eu_ms_regulators"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_russian_gas_phaseout_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2026/261 arts 3-5, 8-10",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_energy",
+          "relation": "governs",
+          "citation": "Treaty on the Functioning of the European Union art 194",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_trade",
+          "relation": "governs",
+          "citation": "Treaty on the Functioning of the European Union arts 206, 207",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Volumes still imported under exemptions and national plans were not checked. Sanctions on Russia are separate and also restrict liquefied gas.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-SOCIAL-CLIMATE-FUND",
+      "name": "Social Climate Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_clima", "eu_dg_empl", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_social_climate_fund_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2023/955 arts 1, 3, 4, 8-11, 14-17, 20, 26",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Resources cover 2026-01-01 to 2032-12-31; all payments by 2033-12-31 (arts 10, 20).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "funds",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Absence of a payment is based on Commission pages read on 23 December 2026, not on accounts. No split by technology was found. COM(2025)565 would move the money for 2028 to 2032 into national and regional plans; it is a proposal and not law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-SOLAR-RULES-OF-ORIGIN",
+      "name": "Origin rule for solar modules: origin follows the cell",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["domestic_content_rule"],
+      "financial_forms": ["trade_measure", "regulatory"],
+      "eligible_cells": ["Solar|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_dg_taxud", "eu_ms_governments"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_customs_code",
+          "relation": "establishes",
+          "citation": "Regulation (EU) No 952/2013 arts 56-57, 59-60, 64, 67",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2027-09-20; rule: Regulation (EU) 2026/2108 mainly applies from 2027-09-21. Some parts of the change come later.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The rule was written for the duties on Chinese solar cells and modules that applied from 2013; those duties have since ended. Which other EU rules rely on it today was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-STATE-AID-FRAMEWORKS",
+      "name": "State aid rules for clean industry: block exemption, energy guidelines and Clean Industrial Deal framework",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "investment_tax_credit", "price_floor_cfd"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining", "Electric Grid|Assembly", "Electric Grid|Components", "Electric Grid|Deployment", "Green Hydrogen|Assembly", "Green Hydrogen|Components", "Green Hydrogen|Deployment", "Solar|Assembly", "Solar|Components", "Solar|Deployment", "Solar|Refining", "Wind|Assembly", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_dg_comp", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "establishes",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_gber",
+          "relation": "governs",
+          "citation": "Regulation (EU) No 651/2014 arts 1, 3, 4, 11, 13, 14, 25, 36, 41, 58, 59; from 2027-01-01 Regulation (EU) 2026/2814",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2026-12-31; rule: Last day of application (art 59). Schemes exempted under this Regulation may continue until 2027-06-30 (art 58(4)). Longer rules apply to Union funds under shared management for 2021 to 2027 and to certain InvestEU products.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_gber_2026",
+          "relation": "governs",
+          "citation": "Regulation (EU) 2026/2814 arts 1, 3, 4, 10-12, 13-18, 31, 50-68, 85-88, 92; Treaty on the Functioning of the European Union art 108(4)",
+          "legal_status": "enacted_not_in_force",
+          "expiration": "date: 2034-12-31; rule: Applies until 31 December 2034 (art 92). Exempted schemes stay exempt for six more months (art 88).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ceeag_2022",
+          "relation": "governs",
+          "citation": "Commission Communication 2022/C 80/01 points 70, 76, 139-148, 177, 241-243, 466-468; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cisaf_2025",
+          "relation": "governs",
+          "citation": "Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216; Annex II; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by then.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tctf_2023",
+          "relation": "governs",
+          "citation": "Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European Union art 107(3)(b), (c)",
+          "legal_status": "repealed",
+          "expiration": "date: 2025-06-25; rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The number of the new block exemption comes from a Commission page; the text read carries none. Approvals were taken from press releases, and more may exist. Aid paid under the schemes was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-STEEL-MEASURE",
+      "name": "Steel tariff quotas with a 50% duty above the quota",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["import_tariff_or_restriction", "trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Grid|Refining", "Electric Vehicles|Refining", "Gas|Components", "Oil|Components", "Wind|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["eu_commission", "eu_dg_trade", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_steel_tariff_quota_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2026/1384 arts 1-3, 5-7, 12, Annexes I-II",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_customs_code",
+          "relation": "governs",
+          "citation": "Regulation (EU) No 952/2013 arts 56-57, 59-60, 64, 67",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2027-09-20; rule: Regulation (EU) 2026/2108 mainly applies from 2027-09-21. Some parts of the change come later.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Quota use was not checked. Whether the scope assessment due by 31 December 2026 has been published was not found. Grain-oriented electrical steel is outside this measure and has its own safeguard.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-STEP",
+      "name": "Strategic Technologies for Europe Platform (STEP)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "public_data_information", "strategy_or_announcement"],
+      "financial_forms": ["coordination", "grant"],
+      "eligible_cells": ["All|All", "Batteries|Components", "Green Hydrogen|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "eu_ms_managing_authorities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_step_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2024/795 arts 1-6, 8, 9",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_erdf_cf_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/1058 arts 2-5, 7, 7a; Regulation (EU) 2021/1060 arts 63, 69, 71, 110, 112",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: Spending is eligible until 2029-12-31 (Regulation (EU) 2021/1060 art 63). Programmes that moved at least 10% to the new priorities get one more year (art 7a).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_innovation_fund_regulation",
+          "relation": "funds",
+          "citation": "Delegated Regulation (EU) 2019/856 arts 1, 3-6, 8-10, 12, 17, 18, 20, 23, 24, 26, 27; Directive 2003/87/EC art 10a(8)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_horizon_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/695 arts 3, 7, 10, 12, 13, 48",
+          "legal_status": "in_force_amended",
+          "expiration": "rule: The financial envelope covers 2021-01-01 to 2027-12-31 (art 12).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The amounts describe money steered or offered in calls, not money paid. Results for 2026 were not available.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-TRADE-REMEDIES",
+      "name": "Trade remedies on energy technology inputs: anti-dumping, countervailing and safeguard measures",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Refining", "Electric Grid|Assembly", "Electric Grid|Components", "Electric Grid|Refining", "Gas|Components", "Oil|Components", "Solar|Components", "Solar|Refining", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["eu_commission", "eu_dg_trade", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_anti_dumping_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2016/1036 arts 5-9, 11, 14, 21",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_anti_subsidy_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2016/1037 arts 10-15, 18, 24, 31",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_safeguard_regulation",
+          "relation": "establishes",
+          "citation": "Regulation (EU) 2015/478 arts 3, 5, 15-16, 19; Regulation (EU) 2015/755",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_customs_code",
+          "relation": "governs",
+          "citation": "Regulation (EU) No 952/2013 arts 56-57, 59-60, 64, 67",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "date: 2027-09-20; rule: Regulation (EU) 2026/2108 mainly applies from 2027-09-21. Some parts of the change come later.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is that of the present basic regulations; many measures are older. The electrical steel duty is due to expire on 18 January 2027 and the household foil duty on 11 March 2027 unless reviews are opened. Earlier duties on seamless pipes also covered Ukraine; the latest renewal covers Russia only, and no act ending the Ukraine part was found. Other EU trade remedies are outside this record.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-UK-EV-ROO",
+      "name": "EU-UK origin rules for electric vehicles and batteries",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["domestic_content_rule"],
+      "financial_forms": ["trade_measure", "domestic_preference"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining", "Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "eu_ms_governments"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_uk_tca",
+          "relation": "establishes",
+          "citation": "EU-UK Trade and Cooperation Agreement arts 7, 21, 37-39, 54, 299-331, 363-374, 411, 779",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "How much trade uses these rules was not checked. Shares are measured on the ex-works price. For hybrids that cannot be plugged in, the 45% limit applies without the battery pack condition.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "EU-WEEE",
+      "name": "Waste electrical and electronic equipment rules, including solar panels",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["circularity_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Recovery", "Solar|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["eu_commission", "eu_dg_env", "eu_ms_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "eu_weee_directive",
+          "relation": "establishes",
+          "citation": "Directive 2012/19/EU arts 7, 12, 24a, Annex V",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Collection and recycling results for solar panels were not collected.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

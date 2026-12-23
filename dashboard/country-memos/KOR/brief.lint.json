@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "KOR",
-  "src_sha256": "83ab3811f5e4c0f488882c323f16d745b247bd6fb242de52a3ee3441dabc0cfb",
-  "facts_sha256": "4ab7d4ed2022163eca045547433d421a42c9031121399a9799545e211df0e43e",
-  "claims_sha256": "ffa2f4a207be722e422aece24110add2855df205b97f19e7ad4df26937a02841",
-  "words": 2529,
-  "words_tables": 1872,
+  "src_sha256": "c0c55f54cc0b50552a6214f112a3910bf454b2e1acfb96f5894ed9b38be03a48",
+  "facts_sha256": "a85ab88ec816f8a8b46aacd1bcb77a72316b04bd4b5e3e878b30e310ab4c5a24",
+  "claims_sha256": "c4ff1e9e08d8c3cd9e5f909212327d6a2448738a8f0d2d163e8c6f38e834c325",
+  "words": 2635,
+  "words_tables": 2034,
   "words_sections": {
-    "1": 456,
-    "2": 690,
+    "1": 453,
+    "2": 742,
     "3": 283,
-    "4": 486,
-    "5": 145,
-    "6": 126,
-    "7": 343
+    "4": 468,
+    "5": 184,
+    "6": 133,
+    "7": 372
   },
-  "n_claims": 1166,
-  "n_sentences": 1269,
+  "n_claims": 1183,
+  "n_sentences": 1286,
   "n_errors": 0,
-  "n_warnings": 2,
+  "n_warnings": 12,
   "items": [
     {
       "id": "l1",
@@ -31,10 +31,90 @@
     {
       "id": "l2",
       "severity": "warning",
+      "check": "long_sentence",
+      "detail": "47 words: \"Imported oil, gas and coal; the rare-earth chain from separation to magnets, where China h\"",
+      "section": 1,
+      "sentence_id": "s1.12"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "56 words: \"Rare-earth and wind materials refining read Catch Up on a share of world exports alone and\"",
+      "section": 2,
+      "sentence_id": "s2.50"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Of the partners, 6 receive it at other steps and 3 at no supply-chain step; a partner with\"",
       "section": 4,
-      "sentence_id": "s4.83"
+      "sentence_id": "s4.84"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"The deployment priority reads three cases for deploying more: security, demand and climate\"",
+      "section": 5,
+      "sentence_id": "s5.2"
+    },
+    {
+      "id": "l6",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Nuclear power is High on all three, EV adoption on security and demand, and solar and wind\"",
+      "section": 5,
+      "sentence_id": "s5.3"
+    },
+    {
+      "id": "l7",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.6"
+    },
+    {
+      "id": "l8",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.6"
+    },
+    {
+      "id": "l9",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Geothermal power and heat is Medium on security alone; its climate case is not assessed an\"",
+      "section": 5,
+      "sentence_id": "s5.11"
+    },
+    {
+      "id": "l10",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    },
+    {
+      "id": "l11",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"The high fence (Secure) protects what cannot be allowed to fail; the medium fence covers c\"",
+      "section": 0,
+      "sentence_id": "a.14"
+    },
+    {
+      "id": "l12",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 2635 words (aim 1800-2600)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }

@@ -1,0 +1,249 @@
+study:
+  study_id: gathmann2020spillover
+  title: "Spillover Effects of Mass Layoffs"
+  authors: ["Gathmann, Christina", "Helm, Ines", "Schoenberg, Uta"]
+  year: 2020
+  journal_or_publisher: "Journal of the European Economic Association 18(1): 427-468"
+  doi: "10.1093/jeea/jvy045"
+  working_paper_id: ""
+  url: "https://discovery.ucl.ac.uk/10055494/1/DisplacementEffects_July2018_combined.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author accepted manuscript, draft of 11 July 2018 (UCL Discovery), the version read", url: "https://discovery.ucl.ac.uk/10055494/1/DisplacementEffects_July2018_combined.pdf", relation: accepted_manuscript}
+    - {label: "Correction to: Spillover Effects of Mass Layoffs, JEEA 18(1): 540 (2020), not read", url: "https://doi.org/10.1093/jeea/jvz078", relation: correction}
+  summary: "Uses German social-security records for all workers and plants, 1975-2008, to trace what happens to a district after a very large tradable-sector plant sheds at least 500 jobs (62 events, average event plant about 8,100 workers paying about 27 percent above the local average). Event districts are matched to control districts with a similar pre-event industry structure and compared in an event study. Total district employment falls by about twice the initial layoff within four years; about a third of the loss is in other plants, appears only from the year after the layoff, and is concentrated in plants in the same broad industry and in the tradable sector, while measured input-output links explain little. Wages do not fall. Workers already in the district lose far less than the district does, because younger workers move away and inflows shrink; losses fall on workers over 50. It is the closest available measure of anchor-plant exit spillovers, for German districts, over a four-year horizon."
+  research_designs: [event_study, difference_in_differences]
+  primary_design: event_study
+  pillars: [sectors]
+  themes: [place_based, resilience]
+  countries: [DEU]
+  technologies: [manufacturing_general]
+  study_period: "Mass layoffs 1981-2004; data 1975-2008; outcomes four years before to four years after each event"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://discovery.ucl.ac.uk/10055494/1/DisplacementEffects_July2018_combined.pdf", "https://api.openalex.org/works?search=Spillover%20Effects%20of%20Mass%20Layoffs"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read the author accepted manuscript dated 11 July 2018: abstract, introduction (pp. 1-7), Sections 5.2-5.3 (pp. 31-38) and Tables 3, 4, 7 (manuscript pp. 63-64, 67). Page numbers refer to the manuscript, not the JEEA typeset version. A published correction exists (jvz078) and was not read; check it before any status upgrade."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Flat pre-event coefficients; spillover losses begin only after the layoff (Table 3)."}
+    identification_strategy: {rating: moderate, note: "Matching on pre-event industry structure plus event study; the layoff itself is not randomly assigned (mismanagement and offshoring cited)."}
+    measurement_quality: {rating: high, note: "Administrative universe of covered workers and plants; spin-offs and mergers of the event plant excluded from 'other firms'."}
+    counterfactual_credibility: {rating: moderate, note: "Matched control districts; robust to 2- and 3-digit industry-by-year fixed effects."}
+    sample_coverage: {rating: moderate, note: "62 very large layoffs in West German districts; not typical closures."}
+    statistical_uncertainty: {rating: moderate, note: "Total effects precise; spillover coefficients significant at 5-10 percent with sizable standard errors."}
+    robustness: {rating: moderate, note: "Stable to finer industry trends; smaller with a 300-worker threshold (appendix, not read)."}
+    external_validity: {rating: moderate, note: "German labour-market institutions and four-year horizon; authors note spillovers may appear only above a size threshold."}
+    transparency_reproducibility: {rating: low, note: "Confidential IAB data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct evidence on what an anchor-plant contraction does to the surrounding industrial base."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firms that shed 500+ jobs may be located in districts with unobserved weaknesses."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: low, note: "Spillover losses lag the event."}
+    omitted_variables: {level: some_concerns, note: "Correlated industry shocks addressed with industry-by-year effects but not eliminated."}
+    pre_trend_violation: {level: low, note: "Pre-event coefficients small and insignificant (Table 3)."}
+    anticipation_effects: {level: low, note: "No pre-event decline."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects vary by layoff size and industry proximity."}
+    spillovers_to_controls: {level: some_concerns, note: "Neighbouring districts examined separately (Table 6, not extracted)."}
+    survivorship_bias: {level: low, note: "Full population of plants."}
+    publication_bias: {level: unclear, note: "Smaller-closure studies find no spillovers; selective emphasis possible."}
+    model_dependence: {level: some_concerns, note: "Agglomeration elasticity of 0.22 depends on the authors' model; reduced-form employment effects do not."}
+  us_applicability: {rating: moderate, note: "Mechanism transfers to US auto-plant closures; US workers are typically more mobile and German employment protection differs, so magnitudes are indicative only."}
+
+policy_cases: []
+
+findings:
+  - finding_id: gathmann2020spillover-f1
+    policy_case_id: ""
+    research_question: "How much employment does a region lose when a large tradable-sector plant contracts sharply?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "District employment, including the event plant, fell about 1.4 percent in the event year and about 3.7 percent four years later relative to matched controls, almost twice the initial layoff of about 1.9 percent of local jobs."
+    mechanism: "The initial layoff plus subsequent losses at other plants in the district."
+    conditions: "Layoffs of 500+ workers at very large, high-wage tradable-sector plants in Germany."
+    limitations: "Four-year horizon; results get smaller with a lower size threshold."
+    design_features_tested: []
+    source_location: "Table 3, col. 1 (manuscript p. 63); text pp. 31-32"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gathmann2020spillover-f2
+    policy_case_id: ""
+    research_question: "Does an anchor-plant contraction spill over to other plants in the region?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Employment at other plants in the district, excluding the event plant and its spin-offs, fell about 0.7 percent one year after the layoff and about 1.4 percent after four years; the decline starts only after the event, so about 35 percent of the district loss comes from spillovers."
+    mechanism: "Agglomeration losses (labour pooling, matching, knowledge) more than local demand multipliers."
+    conditions: "Same 62 events."
+    limitations: "Spillover coefficients significant at 5-10 percent only."
+    design_features_tested: []
+    source_location: "Table 3, col. 2 (manuscript p. 63); text p. 32; introduction pp. 3-4"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gathmann2020spillover-f3
+    policy_case_id: ""
+    research_question: "Which local firms lose most when an anchor plant contracts?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Four years on, employment fell about 5 percent in other plants in the same broad industry as the event plant versus about 2.4 percent in other tradable industries; tradable-sector losses (3.5 percent) exceeded non-tradable losses (1.4 percent), and measured input-output links did not explain the spillover."
+    mechanism: "Losses follow economic proximity (shared labour and know-how) rather than buyer-supplier links; implied local multiplier about 0.4 and agglomeration elasticity about 0.22 under the authors' model."
+    conditions: "Region-by-2-digit-industry panel; German and US input-output tables used for linkage tests."
+    limitations: "Industry affiliation is a coarse proxy for proximity; input-output measures are industry-level."
+    design_features_tested: []
+    source_location: "Table 4, cols. 1-2 and 5-6 (manuscript p. 64); Table 5 text p. 37; multiplier and elasticity pp. 37-38"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gathmann2020spillover-f4
+    policy_case_id: ""
+    research_question: "Do workers in the region bear the regional loss?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Employment of workers attached to the district before the event fell by only about 0.8 percentage points after four years, far less than the district's employment loss; losses concentrate among workers aged 51-65 while younger workers relocate and inflows to the district fall."
+    mechanism: "Geographic mobility of younger workers; reduced in-migration."
+    conditions: "Attached workers employed in event or control districts in the three pre-event years."
+    limitations: "The region's capability base still shrinks even when individuals are shielded."
+    design_features_tested: []
+    source_location: "Table 7, col. 1 and Table 8 (manuscript pp. 67-68); text pp. 35-36"
+    strategic_choices: [preserve, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gathmann2020spillover-e1
+    finding_id: gathmann2020spillover-f1
+    outcome_measure: "Log district employment including the event plant"
+    treatment_measure: "Mass layoff of 500+ workers at a tradable-sector plant, 4 years after the event"
+    estimate: -0.037
+    unit: "log points relative to matched control districts (base year t-1)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.008
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "62 events with matched control districts"
+    estimation_method: "Matching plus event-study regression, district and year fixed effects, weighted by pre-event employment"
+    specification: "Baseline, column 1"
+    time_horizon: "4 years after the layoff"
+    baseline: "Matched control districts"
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Very large plants; German institutions."
+    source_location: "Table 3, col. 1, row tau=+4 (manuscript p. 63)"
+    verification_status: draft_extraction
+  - estimate_id: gathmann2020spillover-e2
+    finding_id: gathmann2020spillover-f2
+    outcome_measure: "Log district employment excluding the event plant and its spin-offs"
+    treatment_measure: "Mass layoff, 4 years after the event"
+    estimate: -0.014
+    unit: "log points relative to matched control districts (base year = event year)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.007
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "62 events"
+    estimation_method: "Matching plus event-study regression"
+    specification: "Baseline spillover, column 2"
+    time_horizon: "4 years after the layoff"
+    baseline: "Matched control districts"
+    geography: DEU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, col. 2, row tau=+4 (manuscript p. 63)"
+    verification_status: draft_extraction
+  - estimate_id: gathmann2020spillover-e3
+    finding_id: gathmann2020spillover-f3
+    outcome_measure: "Log employment in other plants of the same broad industry as the event plant (tradable sector)"
+    treatment_measure: "Mass layoff, 4 years after the event"
+    estimate: -0.050
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.017
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Industry-district panel, 62 events"
+    estimation_method: "Event study at 2-digit industry x district level with district-industry and industry-year fixed effects"
+    specification: "Table 4, column 1"
+    time_horizon: "4 years after the layoff"
+    baseline: "Same industries in matched control districts"
+    geography: DEU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, col. 1, row tau=+4 (manuscript p. 64)"
+    verification_status: draft_extraction
+  - estimate_id: gathmann2020spillover-e4
+    finding_id: gathmann2020spillover-f3
+    outcome_measure: "Log employment in other plants in different broad industries (tradable sector)"
+    treatment_measure: "Mass layoff, 4 years after the event"
+    estimate: -0.024
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.012
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "Industry-district panel, 62 events"
+    estimation_method: "As e3"
+    specification: "Table 4, column 2"
+    time_horizon: "4 years after the layoff"
+    baseline: "Same industries in matched control districts"
+    geography: DEU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, col. 2, row tau=+4 (manuscript p. 64)"
+    verification_status: draft_extraction
+  - estimate_id: gathmann2020spillover-e5
+    finding_id: gathmann2020spillover-f4
+    outcome_measure: "Employment of workers attached to the district pre-event, share of pre-event attached employment"
+    treatment_measure: "Mass layoff, 4 years after the event"
+    estimate: -0.008
+    unit: "share (about 0.8 percentage points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.003
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "62 events"
+    estimation_method: "Event study at district level"
+    specification: "Table 7, column 1"
+    time_horizon: "4 years after the layoff"
+    baseline: "Attached workers in matched control districts"
+    geography: DEU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 7, col. 1, row tau=+4 (manuscript p. 67)"
+    verification_status: draft_extraction

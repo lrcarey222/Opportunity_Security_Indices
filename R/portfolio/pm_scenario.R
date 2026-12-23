@@ -93,6 +93,8 @@ pm_eligibility <- function(data, sc) {
     if (any(is.na(unlist(r[core])))) set(i, "missing core parameters (data gap)")
     if (r$action == "discontinue" && !isTRUE(sc$fiscal$allow_discontinue)) set(i, "baseline reallocation not allowed in this fiscal scenario")
     if (match(r$authority_status, pm_env_levels) > env_rank) set(i, paste0("needs ", r$authority_status, " institutional reform"))
+    if (isTRUE(sc$institutional$enforce_end_dates) && r$authority_status == "existing" && isTRUE(r$authority_ends < max(r$earliest_start, sc$horizon$start)))
+      set(i, sprintf("the legal power ends in %d, before the first possible start", as.integer(r$authority_ends)))
     if (!r$delivery %in% c(allowed, "baseline")) set(i, paste0("delivery mode '", r$delivery, "' not allowed in this international scenario"))
     if (r$delivery %in% c("partner", "joint")) {
       if (!is.na(r$partner_credibility) && r$partner_credibility < (sc$international$min_credibility %||% 0)) set(i, "partner commitment below credibility threshold")
@@ -117,6 +119,43 @@ pm_institutional_table <- function(data) {
     env = env, feasible = match(iv$authority_status, pm_env_levels) <= match(env, pm_env_levels))))
 }
 
+# Optional per-tranche cost multipliers ("1;0.93;0.89;..."): with learning-by-doing the k-th plant of a programme costs
+# less than the first. Missing or blank -> 1. Values past the end of the list repeat the last one.
+pm_tranche_cost_mult <- function(r, k) {
+  v <- if ("tranche_cost_mult" %in% names(r)) r$tranche_cost_mult else ""
+  if (is.null(v) || is.na(v) || !nzchar(v)) return(1)
+  m <- as.numeric(strsplit(v, ";", fixed = TRUE)[[1]])
+  m[min(k, length(m))]
+}
+
+# Generic per-tranche multiplier list ("1;0.92;0.88"); 1 when empty.
+pm_tranche_mult <- function(v, k) {
+  if (is.null(v) || length(v) == 0 || is.na(v) || !nzchar(v)) return(1)
+  m <- as.numeric(strsplit(v, ";", fixed = TRUE)[[1]])
+  m[min(k, length(m))]
+}
+
+pm_has_learning <- function(r) {
+  v <- if ("tranche_cost_mult" %in% names(r)) r$tranche_cost_mult else ""
+  !is.null(v) && !is.na(v) && nzchar(v)
+}
+
+# Row values for a decision in year t: by_start (optional, written by pm_by_start) holds "year:field*ratio,field=value;..." and the
+# latest entry at or before t applies. Jobs and production emissions follow expected additional capacity.
+pm_row_at <- function(r, t) {
+  v <- r$by_start; if (is.null(v) || is.na(v) || !nzchar(v)) return(r)
+  e <- strsplit(strsplit(v, ";", fixed = TRUE)[[1]], ":", fixed = TRUE); y <- as.numeric(vapply(e, `[`, "", 1))
+  if (!any(y <= t)) return(r)
+  g0 <- r$gross_capacity * r$additionality
+  for (x in strsplit(e[[max(which(y <= t))]][2], ",", fixed = TRUE)[[1]]) {
+    mult <- grepl("*", x, fixed = TRUE); kv <- strsplit(x, if (mult) "*" else "=", fixed = TRUE)[[1]]
+    r[[kv[1]]] <- if (mult) r[[kv[1]]] * as.numeric(kv[2]) else as.numeric(kv[2])
+  }
+  m <- if (isTRUE(g0 > 0)) r$gross_capacity * r$additionality / g0 else 1
+  r$jobs <- r$jobs * m; r$emissions_mt <- r$emissions_mt * m
+  r
+}
+
 # Commissioning/qualification delay for new capacity: economic (cost-side) plus security (delayed qualification).
 pm_delay <- function(sc) pm_num0(sc$economic$delay_years %||% 0) + pm_num0(sc$security$delay_years %||% 0)
 
@@ -124,6 +163,7 @@ pm_delay <- function(sc) pm_num0(sc$economic$delay_years %||% 0) + pm_num0(sc$se
 # category, exposure, and lifetime metrics discounted to the horizon start. Tranche k scales benefits by decay^(k-1)
 # while costs are unchanged (diminishing marginal returns to additional support).
 pm_profile <- function(r, t, sc, k = 1) {
+  r <- pm_row_at(r, t)
   years <- pm_years(sc); ec <- sc$economic
   n <- length(years)
   new_cap <- r$delivery %in% c("domestic", "partner", "joint")
@@ -131,6 +171,7 @@ pm_profile <- function(r, t, sc, k = 1) {
   R <- max(1, pm_num0(r$ramp_years)); life <- max(1, pm_num0(r$life_years))
   sup <- pm_num0(r$support_years)
   decay <- if (k > 1) (ifelse(is.na(r$tranche_decay), 1, r$tranche_decay))^(k - 1) else 1
+  cm <- pm_tranche_cost_mult(r, k)                # learning: cost of the k-th plant relative to the first
   op_age <- years - t - L                       # years since operation start
   ramp <- ifelse(op_age < 0, 0, pmin(1, (op_age + 1) / R))
   ramp[op_age >= life] <- 0
@@ -147,6 +188,9 @@ pm_profile <- function(r, t, sc, k = 1) {
   )
   supp_yr <- op_age >= 0 & op_age < sup
   pr <- ifelse(supp_yr, pmin(1, (op_age + 1) / R), 0)
+  # tax expenditure (e.g. 45X) runs for tax_years when set (optional column), not for the whole support period
+  ty <- suppressWarnings(as.numeric(r$tax_years %||% NA)); if (is.na(ty)) ty <- sup
+  pr_tax <- ifelse(op_age >= 0 & op_age < ty, pmin(1, (op_age + 1) / R), 0)
   ann <- c(
     production_incentive = pm_num0(r$production_incentive_annual),
     price_floor = pm_num0(r$price_floor_expected_annual) * pm_num0(ec$price_floor_mult %||% 1),
@@ -154,11 +198,9 @@ pm_profile <- function(r, t, sc, k = 1) {
     procurement_incremental = pm_num0(r$procurement_incremental_annual)
   )
   adm <- ifelse(years >= t & (years < t + max(1, L) + max(sup, 0) | (sup == 0 & years < t + max(1, L))), pm_num0(r$admin_annual), 0)
-  by_cat <- matrix(0, n, 0)
-  for (nm in names(up)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ifelse(build, up[[nm]] / nb_full, 0)), nm))
-  for (nm in names(ann)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ann[[nm]] * pr), nm))
-  by_cat <- cbind(by_cat, admin = adm)
-  by_cat <- as.matrix(by_cat)
+  by_cat <- cbind(matrix(vapply(up, function(u) ifelse(build, u / nb_full, 0), numeric(n)), nrow = n, dimnames = list(NULL, names(up))),
+                  matrix(vapply(names(ann), function(nm) ann[[nm]] * (if (nm == "tax_expenditure") pr_tax else pr), numeric(n)), nrow = n, dimnames = list(NULL, names(ann))))
+  by_cat <- cbind(by_cat * cm, admin = adm)
   sgn <- if (r$action == "discontinue") -1 else 1
   by_cat <- by_cat * sgn
   fiscal <- rowSums(by_cat)
@@ -172,14 +214,18 @@ pm_profile <- function(r, t, sc, k = 1) {
   exposure <- pm_num0(r$loan_face) + pm_num0(r$guarantee_exposure) + pm_num0(r$equity_gross) + pm_num0(r$price_floor_tail_annual) * sup
   list(
     capacity = cap, fiscal = fiscal, fiscal_by_cat = by_cat, tariff = tariff * sgn,
+    # budget-scored spending: fiscal minus categories the scenario keeps off the budget (e.g. uncapped 45X entitlement)
+    budget_fiscal = fiscal - rowSums(by_cat[, intersect(colnames(by_cat), unlist(sc$fiscal$budget_excludes)), drop = FALSE]),
     fiscal_pv = sum(fiscal * disc),
-    exposure = exposure * (if (k == 1) 1 else 0) * sgn,
+    exposure = exposure * decay * cm * sgn,            # each tranche is a further plant/programme step with its own financing
     econ_pv = pm_num0(r$econ_benefit_pv) * lm * mult,
-    resource_pv = pm_num0(r$resource_cost_pv) * pm_num0(ec$capex_mult %||% 1) * mult,
+    resource_pv = pm_num0(r$resource_cost_pv) * pm_num0(ec$capex_mult %||% 1) * mult * cm,
     emissions = pm_num0(r$emissions_mt) * decay * sgn,
     jobs = pm_num0(r$jobs) * decay * sgn,
+    investment = pm_num0(r$investment) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
+    investment_private = pm_num0(r$investment_private) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
     afford_pv = pm_num0(r$afford_pv) * mult,
-    competitive = r$gross_capacity * addl * pm_num0(r$competitive_share) * lm * decay * sgn,
+    competitive = r$gross_capacity * addl * (if (isTRUE(!is.na(r$competitive_by_tranche) & nzchar(r$competitive_by_tranche))) pm_tranche_mult(r$competitive_by_tranche, k) else pm_num0(r$competitive_share)) * lm * decay * sgn,
     partner_benefit = pm_num0(r$partner_benefit_pv) * decay,
     partner_fiscal = pm_num0(r$partner_fiscal_pv) * decay,
     active = years >= t & years < t + max(1, L) + life,

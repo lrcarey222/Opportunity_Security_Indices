@@ -1,0 +1,12 @@
+tech,slug,electro_industrial
+Batteries,batteries,TRUE
+Coal,coal,FALSE
+Electric Grid,electric-grid,TRUE
+Electric Vehicles,electric-vehicles,TRUE
+Gas,gas,FALSE
+Geothermal,geothermal,TRUE
+Green Hydrogen,green-hydrogen,TRUE
+Nuclear,nuclear,TRUE
+Oil,oil,FALSE
+Solar,solar,TRUE
+Wind,wind,TRUE

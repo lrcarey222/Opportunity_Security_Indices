@@ -2,3 +2,8 @@
 # the deployed site read the bytes as committed. Check them out unchanged on every platform so a Windows checkout
 # with core.autocrlf=true does not turn LF into CRLF and change the hashes.
 dashboard/public/data/** -text
+
+# The review config is hashed and parsed into shipped text: keep it LF on every platform so a Windows build
+# produces the same bytes as CI.
+config/review/** text eol=lf
+config/qc/** text eol=lf

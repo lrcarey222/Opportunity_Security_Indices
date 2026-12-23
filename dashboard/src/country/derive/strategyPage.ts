@@ -47,7 +47,7 @@ export const MEDIUM_SUBSECTIONS: readonly ProfileSection[] = [
   { id: 'medium-prize', label: 'Prize: is productive capability here worth having?', aliases: [] },
   { id: 'medium-position', label: 'Position: how strong is the country today?', aliases: [] },
   { id: 'medium-partner', label: 'Partner: where should this country rely on allies?', aliases: ['partnerships', 'partners', 'allied-partnerships'] },
-  { id: 'medium-accelerate', label: 'Accelerate: where should deployment speed up?', aliases: [] },
+  { id: 'medium-accelerate', label: 'High or medium deployment priority: where should deployment be pushed?', aliases: [] },
 ];
 
 /** The Legacy OSI sub-section of Evidence & Methodology and the old anchors of its blocks (#why is the Why section itself, inside its disclosure: hashPlan opens it). */
@@ -185,7 +185,7 @@ const DIFFERS: Record<LegacyCorner, string> = {
   legacy_upgrade: 'Catch Up needs a real prize and a credible pathway (a capability anchor to build from); low Energy Security there may be a vulnerability the Secure tests or Partner answer instead.',
   legacy_exposed: 'Partner needs a high supply-chain vulnerability with a weak domestic case; a low index can come from trade or reserves without a dependence problem.',
   legacy_stable:
-    'Watch is a positive conclusion of low need, with a low prize and also with a high prize where there is neither a strong position nor a credible pathway; at Deployment & Use the strategic choice reads deployment need instead and may say Accelerate.',
+    'Watch is a positive conclusion of low need, with a low prize and also with a high prize where there is neither a strong position nor a credible pathway; at Deployment & Use the choice is the Deploy priority (High, Medium or Low) instead.',
 };
 
 /** The Legacy OSI corners with their conceptual canonical choice (Grow ~ Preserve, Upgrade ~ Catch Up, Exposed ~ Partner, Stable ~ Watch). */

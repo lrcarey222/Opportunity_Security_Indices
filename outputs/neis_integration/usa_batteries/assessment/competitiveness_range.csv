@@ -1,0 +1,17 @@
+"pam_capability","plant","plant_label","price_basis","worst","best","firm"
+"US_CAM_LFP","cathode_lfp_us","LFP cathode material","duties","not within reach on this evidence","near the market price now",FALSE
+"US_CAM_NMC","cathode_us","Nickel cathode material","duties","near the market price now","competitive now",FALSE
+"US_CELLS_LFP","cells_lfp_us","LFP cells","duties","not within reach on this evidence","competitive after more US plants",FALSE
+"US_CELLS_NMC","cells_nmc_us","Nickel-based cells","duties","near the market price now","competitive now",FALSE
+"US_LI_CHEM","lithium_us","Lithium chemicals","duties","near the market price now","near the market price now",TRUE
+"US_GRAPHITE","natural_us","Anode graphite, natural","duties","not within reach on this evidence","competitive after more US plants",FALSE
+"US_PCAM","pcam_us","Nickel cathode precursor","duties","not within reach on this evidence","near the market price now",FALSE
+"US_GRAPHITE","synthetic_us","Anode graphite, synthetic","duties","not within reach on this evidence","not within reach on this evidence",TRUE
+"US_CAM_LFP","cathode_lfp_us","LFP cathode material","untariffed","not within reach on this evidence","competitive after more US plants",FALSE
+"US_CAM_NMC","cathode_us","Nickel cathode material","untariffed","not within reach on this evidence","competitive now",FALSE
+"US_CELLS_LFP","cells_lfp_us","LFP cells","untariffed","not within reach on this evidence","competitive after more US plants",FALSE
+"US_CELLS_NMC","cells_nmc_us","Nickel-based cells","untariffed","not within reach on this evidence","competitive now",FALSE
+"US_LI_CHEM","lithium_us","Lithium chemicals","untariffed","not within reach on this evidence","near the market price now",FALSE
+"US_GRAPHITE","natural_us","Anode graphite, natural","untariffed","not within reach on this evidence","near the market price after more US plants",FALSE
+"US_PCAM","pcam_us","Nickel cathode precursor","untariffed","not within reach on this evidence","competitive after more US plants",FALSE
+"US_GRAPHITE","synthetic_us","Anode graphite, synthetic","untariffed","not within reach on this evidence","not within reach on this evidence",TRUE

@@ -1,0 +1,149 @@
+study:
+  study_id: brander2010government
+  title: "Government Sponsored versus Private Venture Capital: Canadian Evidence"
+  authors: ["Brander, James A.", "Egan, Edward J.", "Hellmann, Thomas F."]
+  year: 2010
+  journal_or_publisher: "In J. Lerner and A. Schoar (eds.), International Differences in Entrepreneurship, University of Chicago Press (NBER), pp. 275-320"
+  doi: "10.7208/chicago/9780226473109.003.0010"
+  working_paper_id: "NBER w14029"
+  url: "https://www.nber.org/papers/w14029"
+  publication_status: book_chapter
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 14029 (May 2008)", url: "https://doi.org/10.3386/w14029", relation: earlier_working_paper}
+    - {label: "NBER chapter c8226 (published chapter PDF)", url: "https://www.nber.org/books-and-chapters/international-differences-entrepreneurship/government-sponsored-versus-private-venture-capital-canadian-evidence", relation: published_version}
+  summary: >-
+    Assembles a near-complete dataset of Canadian venture-backed enterprises, using web crawlers among other
+    collection methods, and compares firms backed by government-sponsored venture capitalists with firms backed by
+    private venture capitalists. Rather than investor returns, it looks at public objectives: value creation
+    (likelihood and size of IPOs and acquisitions), innovation (patents) and competition. Per the abstract,
+    government-backed enterprises underperform on both value creation and patenting. The authors try to separate
+    selection (private funds pick better firms) from treatment (subsidised funds crowd out private money and
+    mentor less well), and report suggestive evidence for crowding out and weaker treatment, while stating that a
+    full welfare analysis is not possible. Only the abstract was read for this record, so no magnitudes are
+    recorded. It is an adverse companion to the multi-country brander2015effects study already in the corpus.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [CAN]
+  technologies: [economy_wide]
+  study_period: "Not verified (abstract only)"
+  funding_conflicts: "Not reported in the abstract."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.3386/w14029"
+    - "https://api.crossref.org/works?query.bibliographic=Government+Sponsored+versus+Private+Venture+Capital+Canadian+Evidence+Brander"
+    - "https://api.semanticscholar.org/graph/v1/paper/DOI:10.3386/w14029"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 5 batch D5 (NR2-048). Located via OpenAlex/Crossref; published version is the 2010 NBER/University of Chicago Press chapter (Crossref DOI 10.7208/chicago/9780226473109.003.0010), WP is NBER w14029. Every free copy (NBER WP, NBER chapter c8226, users.nber.org 2007 draft) returned HTTP 403 or refused connection from this network and through the web fetcher; no other legal free copy found. Recorded from the WP abstract (via OpenAlex) only: abstract_reviewed, no effect estimates, design and quality ratings provisional and partly unclear."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Abstract only; authors themselves call the selection vs treatment evidence suggestive."}
+    identification_strategy: {rating: unclear, note: "Identification strategy not verified from full text."}
+    measurement_quality: {rating: moderate, note: "IPO/M&A outcomes and patents are standard, objective measures (per abstract)."}
+    counterfactual_credibility: {rating: low, note: "Comparison with privately backed firms confounds selection and treatment, as the abstract acknowledges."}
+    sample_coverage: {rating: high, note: "Described as near-comprehensive coverage of Canadian VC-backed enterprises."}
+    statistical_uncertainty: {rating: unclear, note: "Not seen."}
+    robustness: {rating: unclear, note: "Not seen."}
+    external_validity: {rating: moderate, note: "Canadian government-sponsored VC, notably tax-favoured funds; design-specific."}
+    transparency_reproducibility: {rating: low, note: "Hand- and crawler-assembled dataset; availability not known."}
+    conflicts_of_interest: {rating: high, note: "No concern identified from the abstract."}
+    neis_relevance: {rating: moderate, note: "Direct evidence on additionality of public VC as an industrial-policy instrument."}
+  bias_risks:
+    selection_bias: {level: high, note: "Private VCs may screen harder; authors cannot fully separate selection from treatment."}
+    policy_endogeneity: {level: unclear, note: "Not assessed."}
+    reverse_causality: {level: some_concerns, note: "Weaker firms may seek government-backed funds."}
+    omitted_variables: {level: high, note: "Firm quality unobserved."}
+    pre_trend_violation: {level: not_applicable, note: "Cross-sectional comparison per abstract."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to the design described."}
+    treatment_heterogeneity: {level: unclear, note: "Fund types likely differ; not seen."}
+    spillovers_to_controls: {level: some_concerns, note: "Crowding out of private VC would also affect the comparison group."}
+    survivorship_bias: {level: some_concerns, note: "Web-crawled data may over-represent surviving firms."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: unclear, note: "Not seen."}
+  us_applicability: {rating: moderate, note: "Relevant to US public VC and SSBCI-style programmes, but Canadian tax-favoured fund structures differ."}
+
+policy_cases:
+  - policy_case_id: brander2010government-pc1
+    program: "Government-sponsored venture capital funds in Canada (fund types not verified from full text)"
+    legislation: []
+    instrument_ids: [public_venture_capital]
+    objective: "Increase value creation, innovation and competition by financing young firms"
+    rationales: [financial_market_failure]
+    rationale_evidence: "Assumed; the paper tests outcomes and crowding out rather than establishing a financing gap."
+    barriers: [limited_access_to_finance]
+    country: CAN
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not verified (abstract only)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [risk_sharing]
+    complementary_policies: ""
+    institutional_arrangements: "Government-sponsored or subsidised VC funds operating alongside private VC"
+
+findings:
+  - finding_id: brander2010government-f1
+    policy_case_id: brander2010government-pc1
+    research_question: "Does public venture capital create value comparable to private venture capital?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Enterprises backed by government-sponsored VCs are less likely to reach IPOs or acquisitions, and those exits are smaller, than for privately backed enterprises."
+    mechanism: "Selection (lower quality threshold) and/or treatment (less effective mentoring)."
+    conditions: "Canadian VC-backed enterprises."
+    limitations: "Abstract only; selection and treatment not fully separated."
+    design_features_tested: []
+    source_location: "Abstract (NBER w14029, via OpenAlex)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: brander2010government-f2
+    policy_case_id: brander2010government-pc1
+    research_question: "Does public venture capital raise innovation in backed firms?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Government-backed enterprises underperform privately backed ones on patenting."
+    mechanism: ""
+    conditions: "Canadian VC-backed enterprises."
+    limitations: "Abstract only; magnitudes not seen."
+    design_features_tested: []
+    source_location: "Abstract (NBER w14029, via OpenAlex)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: brander2010government-f3
+    policy_case_id: brander2010government-pc1
+    research_question: "Is public venture capital additional, or does it crowd out private investment?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "The authors report suggestive evidence that government-backed VC crowds out private investment and adds less value through treatment, while stating the data do not allow a definitive welfare analysis."
+    mechanism: "Subsidised funds displace private funds and provide weaker mentoring and value-added services."
+    conditions: "Canadian VC market."
+    limitations: "Described by the authors as suggestive; abstract only."
+    design_features_tested: []
+    source_location: "Abstract (NBER w14029, via OpenAlex)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

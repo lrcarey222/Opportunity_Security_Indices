@@ -61,8 +61,8 @@ source_register_bind <- function(rows) {
 }
 
 # Manifest entries (already normalised by normalize_raw_input_entry()) to register rows.
-# The manifest describes pipeline files, so every row is `integrated` and consumed by the engine
-# scripts listed in required_by.
+# The manifest describes pipeline files, so a row is `integrated` (unless the entry sets `status`, e.g.
+# archived for a superseded input) and consumed by the engine scripts listed in required_by.
 source_register_from_manifest <- function(manifest) {
   rows <- lapply(manifest, function(e) {
     location <- if (!is.na(e$path)) {
@@ -89,7 +89,7 @@ source_register_from_manifest <- function(manifest) {
       limitations = e$limitations,
       consumers = consumers,
       location = location,
-      status = "integrated",
+      status = if (is.null(e$status) || is.na(e$status)) "integrated" else e$status,
       branch = NA_character_,
       origin = "config/raw_inputs_manifest.yml"
     ))

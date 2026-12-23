@@ -1,0 +1,25 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"jp_cabinet","Cabinet",,"active","JPN-NUMO-DISPOSAL"
+"jp_cao","Cabinet Office",,"active","JPN-JBIC-NEXI-ENERGY-EXPORTS"
+"jp_cao_econsec","Director-General for Policy (Economic Security), Cabinet Office","trusted_sourcing","active",
+"jp_customs_council","Customs, Foreign Exchange and Other Transactions Council","investment_screening","active",
+"jp_jaea","Japan Atomic Energy Agency",,"active","JPN-NEXTGEN-REACTOR-RDD"
+"jp_jbic","Japan Bank for International Cooperation","export_finance; development_finance; critical_minerals_agreement; trusted_sourcing","active_restructured","JPN-JBIC-NEXI-ENERGY-EXPORTS; JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY"
+"jp_jetro","Japan External Trade Organization","trusted_sourcing","active","JPN-JETRO-SUPPLY-CHAIN-DIVERSIFICATION"
+"jp_jic","Japan Investment Corporation",,"active_restructured","JPN-JIC-INVESTMENT"
+"jp_jica","Japan International Cooperation Agency","development_finance","active_restructured",
+"jp_jogmec","Japan Organization for Metals and Energy Security","critical_minerals_agreement; trusted_sourcing; technology_partnership","active_restructured","JPN-ECONSEC-MINERALS; JPN-H2-CFD; JPN-JOGMEC-GEOTHERMAL; JPN-JOGMEC-MINERALS; JPN-JOGMEC-UPSTREAM; JPN-NUCLEAR-SUPPLY-CHAIN"
+"jp_meti","Ministry of Economy, Trade and Industry","trade_negotiation; export_controls; investment_screening; export_finance; standards_cooperation","active_restructured","JPN-ECONSEC-MINERALS; JPN-FEFTA-EXPORT-CONTROLS; JPN-JBIC-NEXI-ENERGY-EXPORTS; JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY; JPN-JETRO-SUPPLY-CHAIN-DIVERSIFICATION; JPN-JIC-INVESTMENT; JPN-JOGMEC-GEOTHERMAL; JPN-JOGMEC-MINERALS; JPN-NEDO-RDD-GENERAL; JPN-NUMO-DISPOSAL; JPN-STRATEGIC-BUFFER-LNG"
+"jp_meti_anre","Agency for Natural Resources and Energy",,"active","JPN-H2-CFD; JPN-JOGMEC-UPSTREAM; JPN-NEXTGEN-REACTOR-RDD; JPN-NUCLEAR-SUPPLY-CHAIN"
+"jp_meti_mib","Manufacturing Industries Bureau, METI",,"active_restructured","JPN-ECONSEC-MINERALS"
+"jp_meti_tesb","Trade and Economic Security Bureau, METI","export_controls; investment_screening","active_restructured","JPN-FEFTA-EXPORT-CONTROLS"
+"jp_meti_tpb","Trade Policy Bureau, METI","trade_negotiation; export_finance","active_restructured",
+"jp_mlit","Ministry of Land, Infrastructure, Transport and Tourism",,"active","JPN-H2-CFD"
+"jp_mof","Ministry of Finance","investment_screening; development_finance; trade_negotiation","active","JPN-JBIC-NEXI-ENERGY-EXPORTS; JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY; JPN-NEXTGEN-REACTOR-RDD"
+"jp_mof_customs","Customs and Tariff Bureau, MOF","trade_negotiation","active","JPN-FEFTA-EXPORT-CONTROLS"
+"jp_mof_filp","Financial Bureau, MOF",,"active","JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY"
+"jp_mof_ib","International Bureau, MOF","investment_screening; development_finance","active",
+"jp_mofa","Ministry of Foreign Affairs","trade_negotiation; development_finance","active",
+"jp_nedo","New Energy and Industrial Technology Development Organization","research_collaboration; technology_partnership","active","JPN-ECONSEC-MINERALS; JPN-NEDO-RDD-GENERAL"
+"jp_nexi","Nippon Export and Investment Insurance","export_finance; trusted_sourcing","active_restructured","JPN-JBIC-NEXI-ENERGY-EXPORTS; JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY"
+"jp_numo","Nuclear Waste Management Organization of Japan",,"active","JPN-NUMO-DISPOSAL"

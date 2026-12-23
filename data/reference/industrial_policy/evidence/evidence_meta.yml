@@ -1,0 +1,27 @@
+source: NEIS Industrial Policy Evidence Base (branch feat/industrial-policy-evidence-base)
+evidence_base_commit: 14e8f0393984f225cfb4d0266a1a79a202339e26
+built: '2026-12-13'
+findings_total: 965
+findings_by_verification:
+  abstract_reviewed: 72
+  draft_extraction: 608
+  source_checked: 285
+policy_cases: 280
+multi_instrument_policy_cases: 189
+rows: 195
+pooled_mappings:
+- exact
+- narrower
+never_pooled: trade_liberalization
+caveats:
+- 'AI-provisional: no finding is researcher-verified.'
+- Counted findings are draft_extraction or above (the Evidence Base synthesis threshold);
+  abstract-only findings are excluded.
+- category_all files every finding of a multi-instrument policy case under every instrument
+  on it (package-level evidence).
+- category_attributable keeps single-instrument policy cases only.
+- A barrier cell records the barrier the case was tagged as addressing, not a test
+  that the barrier existed or was removed.
+- A category describes the corpus, not the instrument. Absence of evidence is absence
+  from a purposive corpus.
+- No value here enters a strength score.

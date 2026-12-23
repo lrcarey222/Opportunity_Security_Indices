@@ -1,0 +1,60 @@
+# County totals from County Business Patterns, for the anchor-role diagnostics (backlog: importance of auto capabilities).
+source:
+  source_id: census_cbp_county_totals
+  name: County Business Patterns, county totals for all industries ('00') and manufacturing ('31-33')
+  publisher: U.S. Census Bureau
+  url: https://api.census.gov/data/2022/cbp
+  access: api_key_free
+  licence: Public domain (US Government work)
+  redistribution: open
+  citation: U.S. Census Bureau (2026). County Business Patterns, 1998-2023, Census Data API (<year>/cbp), county totals.
+  acquisition_script: scripts/capability_space/fetch_census_structure.R
+  coverage: "USA counties; NAICS '00' (all industries) and '31-33' (manufacturing); 1998-2023 (NAICS vintage of each year)."
+  workstream: WS1 industrial structure (anchor role of the auto industry)
+  status: acquired
+  notes: >-
+    Kept as a separate source so the census_cbp store (national, state and county pilot codes) is not rewritten.
+    Denominators for county-level shares of auto employment in manufacturing and outcomes around assembly-plant
+    openings and closures. Statuses follow census_cbp: suppressed (pre-2017 D flags and ranges), withheld (2012+
+    zero-employment-zero-payroll cells) and reported stay distinct; county employment carries Census noise infusion from 2007 (with D suppression on top until 2016), so it is approximate. From 2017 cells with fewer than 3 establishments are not published.
+    Establishment counts are never suppressed and are the most reliable county outcome.
+indicators:
+  - indicator_id: cbp_cty.establishments
+    name: Establishments, county total (CBP)
+    measures: Number of employer establishments in the county, all industries or all manufacturing (mid-March).
+    does_not_measure: Firms; output; capability.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA counties
+    time_coverage: 1998-2023
+    method: As published (Census Data API, county:*).
+    known_biases: County boundary changes (e.g. Connecticut planning regions from 2022) break series.
+    intl_comparability: US-only.
+    evidence_type: observed
+  - indicator_id: cbp_cty.employment
+    name: Employment, county total (CBP)
+    measures: Paid employees in the pay period including March 12, all industries or all manufacturing.
+    does_not_measure: Self-employed; hours; skills.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA counties
+    time_coverage: 1998-2023
+    method: As published; suppressed cells keep status suppressed (never zero).
+    known_biases: Manufacturing employment suppressed in small counties before 2017; noise infusion from 2007.
+    intl_comparability: US-only.
+    evidence_type: observed
+  - indicator_id: cbp_cty.annual_payroll
+    name: Annual payroll, county total (CBP)
+    measures: Annual payroll of employer establishments, all industries or all manufacturing.
+    does_not_measure: Non-wage compensation; self-employment income.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA counties
+    time_coverage: 1998-2023
+    method: As published.
+    known_biases: As for employment.
+    intl_comparability: US-only.
+    evidence_type: observed

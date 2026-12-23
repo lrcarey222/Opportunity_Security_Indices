@@ -4,8 +4,8 @@
 "Electric Grid","Assembly","systemic_resilience","secure_resilience",24
 "Electric Vehicles","Refining","coercive_chokepoint","secure_input",18
 "Electric Vehicles","Refining","operational_control","secure_dual_use",2
-"Gas","Extraction","coercive_chokepoint","secure_input",11
-"Gas","Extraction","systemic_resilience","secure_resilience",30
+"Gas","Extraction","coercive_chokepoint","secure_input",12
+"Gas","Extraction","systemic_resilience","secure_resilience",29
 "Gas","Refining","systemic_resilience","secure_resilience",19
 "Nuclear","Components","systemic_resilience","secure_resilience",3
 "Nuclear","Refining","operational_control","secure_dual_use",2

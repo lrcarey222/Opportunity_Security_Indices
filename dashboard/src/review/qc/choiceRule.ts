@@ -20,7 +20,7 @@ import { cellKey } from './bundles.ts';
 
 export type Choice = Verb | 'not_assessed';
 /** R SP_CHOICES, in order. */
-export const CHOICES: readonly Choice[] = ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed'];
+export const CHOICES: readonly Choice[] = ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed'];
 
 /**
  * The rule's settings. need / prize / cp / deployment come from the core's meta.thresholds; largeMin is the
@@ -51,7 +51,7 @@ export function thresholdsFromCore(core: Pick<PostureCore, 'meta'>, over: Partia
     deployment: t.deployment,
     largeMin: CONFIG_ONLY_DEFAULTS.largeMin,
     positionFirst: CONFIG_ONLY_DEFAULTS.positionFirst,
-    cpStrict: CONFIG_ONLY_DEFAULTS.cpStrict,
+    cpStrict: t.cp_strict ?? CONFIG_ONLY_DEFAULTS.cpStrict,
     ...over,
   };
 }
@@ -70,6 +70,8 @@ export interface RuleArgs {
   cpHigh: boolean;
   pathway: string | null;
   dn: number | null;
+  /** the Deploy priority the trace states (Deployment only, schema 3): the rule reads it, not dn */
+  dp?: Choice | null;
   large: boolean;
   capped: boolean;
 }
@@ -79,7 +81,7 @@ export const prizeHigh = (prize: number | null, th: Pick<ChoiceThresholds, 'priz
 
 /**
  * R sp_choice_rule, line for line (dplyr::case_when, first match wins):
- * secure -> secure; Deployment: dn NA -> not_assessed, dn >= deployment -> accelerate, else watch; producing:
+ * secure -> secure; Deployment: the Deploy priority (deploy_high / deploy_medium / deploy_low), else not_assessed; producing:
  * need or prize NA -> not_assessed; large-yard case (unless position_first and a high position) -> watch;
  * hp & ch -> preserve; hp & pathway yes -> catch_up; hp & hn -> partner; hp -> watch; hn & ch -> preserve;
  * hn -> partner; else watch.
@@ -92,9 +94,7 @@ export function spChoiceRule(a: RuleArgs, th: Pick<ChoiceThresholds, 'need' | 'p
   const pw = a.pathway === 'yes';
   const ly = !dep && a.large === true && !(th.positionFirst && ch);
   if (a.secure) return 'secure';
-  if (dep && a.dn === null) return 'not_assessed';
-  if (dep && a.dn !== null && a.dn >= th.deployment) return 'accelerate';
-  if (dep) return 'watch';
+  if (dep) return a.dp ?? 'not_assessed';
   if (a.need === null || a.prize === null) return 'not_assessed';
   if (ly) return 'watch';
   if (hp && ch) return 'preserve';
@@ -128,10 +128,15 @@ export interface ChoiceInputs {
   need: number | null;
   /** the prize the rule reads (prize.value: the Strategic Industrial Value) */
   prize: number | null;
+  /** the downstream-linkage leeway the trace's prize step records (decision_framework.prize_leeway band): a prize this
+   * close under the bar counts as high; null where the step has none */
+  prizeLeeway?: number | null;
   /** the node's prize is capped as market-only (core meta.yf_nodes cap, else the reason's wording); null: unknown */
   capped: boolean | null;
-  /** deployment_need (Deployment only) */
+  /** deployment_need (Deployment only; context since schema 3) */
   dn: number | null;
+  /** the Deploy priority (Deployment only): from the trace's deploy_priority step, else the cell's deploy mode */
+  dp: Choice | null;
   /** Competitive Position among contenders */
   cp: number | null;
   /** a contender (measured world share >= contenders.min_share, or a node measuring no share); null: unknown */
@@ -175,7 +180,7 @@ export function extractChoiceInputs(cell: NodeDetail, stage: string = cell.stage
   const sPrize = stepOf(cell, 'strategic_industrial_value') ?? stepOf(cell, 'industrial_opportunity');
   const sCp = stepOf(cell, 'cp_contender_pct');
   const sPw = stepOf(cell, 'pathway_credible');
-  const sDn = stepOf(cell, 'deployment_need');
+  const sDn = stepOf(cell, 'deploy_priority') ?? stepOf(cell, 'deployment_need');
   const sCh = stepOf(cell, 'choice');
   const traced: TracedLevels = {
     secure: sSec?.result ?? null,
@@ -235,8 +240,13 @@ export function extractChoiceInputs(cell: NodeDetail, stage: string = cell.stage
     secure: traced.secure === 'yes',
     need,
     prize,
+    prizeLeeway: sPrize && typeof sPrize.leeway === 'number' ? sPrize.leeway : null,
     capped,
     dn,
+    dp: dep
+      ? sDn?.result === 'high' ? 'deploy_high' : sDn?.result === 'medium' ? 'deploy_medium' : sDn?.result === 'low' ? 'deploy_low'
+        : cell.deployMode === 'deploy_high' || cell.deployMode === 'deploy_medium' || cell.deployMode === 'deploy_low' ? cell.deployMode : null
+      : null,
     cp,
     contender,
     floorMet,
@@ -342,7 +352,8 @@ export function choiceRule(i: ChoiceInputs, th: ChoiceThresholds, opt: RuleOptio
   const ly0 = dep ? false : largeUnder(i, th.largeMin, opt);
   // the trace's levels stand in for the values at an unmoved threshold: express them as numbers the port compares
   const hn0 = levelAt(i.need, th.need, base?.need, i.traced.need, mode);
-  const hp0 = levelAt(i.prize, th.prize, base?.prize, i.traced.prize, mode);
+  // a prize within the recorded downstream leeway of the bar counts as high (R sp_choice_downstream_leeway)
+  const hp0 = i.prizeLeeway != null && i.prize !== null && i.prize >= th.prize - i.prizeLeeway - 1e-9 ? true : levelAt(i.prize, th.prize, base?.prize, i.traced.prize, mode);
   const dn0 = levelAt(i.dn, th.deployment, base?.deployment, i.traced.deployment, mode);
   const cap0: boolean | null = i.capped;
   const opts = (v: boolean | null): boolean[] => (v === null ? [true, false] : [v]);
@@ -364,6 +375,7 @@ export function choiceRule(i: ChoiceInputs, th: ChoiceThresholds, opt: RuleOptio
             cpHigh: ch,
             pathway: i.pathway,
             dn: dep ? (i.dn === null ? null : dnHigh ? 1 : 0) : null,
+            dp: i.dp,
             large: ly,
             capped: cap,
           },
@@ -443,10 +455,10 @@ function roundingNotes(i: ChoiceInputs, th: ChoiceThresholds): string[] {
     if (lv !== traced) out.push(`${name} ${r3(v)} (3 dp) reads ${lv} against ${t} but the trace says ${traced}: the unrounded value sits on the other side of the threshold`);
   };
   chk('supply_chain_need', i.need, th.need, i.traced.need);
-  chk('strategic_industrial_value', i.prize, th.prize, i.traced.prize);
+  chk('strategic_industrial_value', i.prize, th.prize - (i.prizeLeeway ?? 0), i.traced.prize);
   chk('deployment_need', i.dn, th.deployment, i.traced.deployment);
   if (i.cp !== null && i.traced.position !== null) {
-    const above = i.cp >= th.cp;
+    const above = th.cpStrict ? i.cp > th.cp : i.cp >= th.cp;
     const tracedAbove = i.traced.position === 'high' || i.traced.position === 'capability_floor_not_met' || i.traced.position === 'not_a_contender';
     if (above !== tracedAbove && i.traced.position !== 'unknown') {
       out.push(`cp_contender_pct ${r3(i.cp)} (3 dp) is ${above ? 'at or above' : 'below'} ${th.cp} but the trace says ${i.traced.position}: the unrounded value sits on the other side of the bar`);

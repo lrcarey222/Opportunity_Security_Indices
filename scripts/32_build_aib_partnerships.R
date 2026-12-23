@@ -271,7 +271,9 @@ use_ckpt <- arg_flag("--from-checkpoint") && file.exists(trade_ckpt)
 # and at the six supply-chain stages (a three-stage checkpoint has other stage shocks and partner scores).
 fingerprint <- list(demand = sort(demand_set$iso), partners = sort(partner_set$iso), semantics = semantics, constraints = constraints,
                     phys_nodes = sort(phys_nodes), nodes = sort(opt_nodes), shocks = cfg$shocks, scenarios = scenarios,
-                    optimization = opt, trade = cfg$trade, production_proxies = cfg$production_proxies, supply_constraint = sc_cfg,
+                    optimization = opt, trade = cfg$trade, production_proxies = cfg$production_proxies,
+                    # the exposure basis is read only by the classification, after the model: not part of the fingerprint
+                    supply_constraint = sc_cfg[setdiff(names(sc_cfg), "exposure_on_production_divergence")],
                     stages = aib_stage_levels())
 check_fingerprint <- function(ck_fp, fp, path) {
   if (is.null(ck_fp)) stop(path, " has no settings fingerprint; rerun without --from-checkpoint.")
@@ -442,6 +444,7 @@ partners_head <- pick_variant(partners_out)
 
 # Physical validation per node: data status and the divergence of physical from trade concentration.
 div_thr <- aib_or(sc_cfg$divergence_threshold, 0.25)
+exp_prod_div <- sc_cfg$exposure_on_production_divergence
 phys_status <- quality %>% dplyr::filter(is.na(aggregated_into)) %>%
   dplyr::select(node_id, dplyr::any_of(c("production_top", "production_top_share", "production_china_share", "production_source")),
                 top_exporter_share, china_export_share) %>%
@@ -796,6 +799,18 @@ classify_variant <- function(con, sc = headline_scenario, shk = headline_shock, 
     dplyr::left_join(quality %>% dplyr::filter(is.na(aggregated_into)) %>% dplyr::select(node_id, data_quality, optimize), by = "node_id") %>%
     dplyr::left_join(sm, by = "node_id") %>% dplyr::left_join(ml, by = "node_id") %>%
     dplyr::mutate(optimize = dplyr::coalesce(optimize, FALSE) & !is.na(shock_exposure))
+  # Exposure on production (supply_constraint.exposure_on_production_divergence; NEIS 2026-12-10, GC_031): under the
+  # production-constrained mode, a node with complete physical data that diverge from trade by at least the line is
+  # classified on the larger of trade and production exposure (aib_classify_nodes()).
+  # a supply removal only: a diversification cap (shock type diversify) removes no production
+  shk_type <- unique(targets$shock_type[targets$shock_id == shk])
+  if (identical(con, "production_constrained") && !is.null(exp_prod_div) && !any(shk_type %in% "diversify")) {
+    pe <- aib_production_exposure(dplyr::filter(nr, !is.na(shock_key)) %>% dplyr::select(node_id, shock_key), prod)
+    nr <- nr %>% dplyr::left_join(pe, by = c("node_id", "shock_key")) %>%
+      dplyr::left_join(phys_status %>% dplyr::select(node_id, .pd = physical_data, .pv = physical_divergence), by = "node_id") %>%
+      dplyr::mutate(exposure_on_production = .pd %in% "complete" & dplyr::coalesce(.pv >= exp_prod_div, FALSE)) %>%
+      dplyr::select(-.pd, -.pv)
+  }
   if (!is.null(only)) nr <- nr[nr$node_id %in% opt_nodes, , drop = FALSE]
   aib_classify_nodes(nr, cls)
 }
@@ -1366,7 +1381,7 @@ write_out(class_out %>% ids_cols() %>%
             dplyr::select(node_id, sub_sector, techs, supply_chain, in_strategic_scope, data_quality, node_classification, policy_needs,
                           classification_reason, classification_warning, physical_validation, physical_data, physical_divergence,
                           trade_share_without_physical_data,
-                          shock_exposure, static_coverage, existing_coverage, optimized_coverage, coordination_dividend, residual_gap,
+                          shock_exposure, dplyr::any_of(c("classification_exposure", "exposure_basis")), static_coverage, existing_coverage, optimized_coverage, coordination_dividend, residual_gap,
                           optimized_largest_supplier, optimized_largest_share, optimized_top3_share, coverage_loss_at_manage_cap,
                           optimized_n1_reoptimized_coverage, optimized_instantaneous_n1_retained_coverage, optimized_diversion,
                           priority_investment_hosts, specialty_hosts, development_hosts, best_marginal_gain,

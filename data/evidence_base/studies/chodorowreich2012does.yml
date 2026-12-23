@@ -1,0 +1,220 @@
+study:
+  study_id: chodorowreich2012does
+  title: "Does State Fiscal Relief During Recessions Increase Employment? Evidence from the American Recovery and Reinvestment Act"
+  authors: ["Chodorow-Reich, Gabriel", "Feiveson, Laura", "Liscow, Zachary", "Woolston, William Gui"]
+  year: 2012
+  journal_or_publisher: "American Economic Journal: Economic Policy 4(3): 118-145"
+  doi: "10.1257/pol.4.3.118"
+  working_paper_id: ""
+  url: "https://openyls.law.yale.edu/entities/publication/e87967c9-8240-4b23-a658-ef6685ae31a2"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN 1960632 (working paper)", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1960632", relation: earlier_working_paper}
+    - {label: "Online appendix (AEA)", url: "https://www.aeaweb.org/aej/pol/app/2010-0254_app.pdf", relation: companion_document}
+  summary: >-
+    Estimates the employment effect of the ARRA's $88 billion increase in the federal Medicaid match (FMAP), a fungible
+    transfer into state budgets. Because aid flowed disproportionately to states in worse shape, OLS understates the
+    effect; the authors instrument ARRA FMAP payouts with each state's pre-recession Medicaid spending, the component
+    of the formula fixed before the downturn. With region fixed effects and political and economic controls, IV
+    estimates are positive and precise, while OLS with controls is small and insignificant. Converting the monthly
+    coefficients into job-years under the assumption that effects end when funding stops gives about 3.8 job-years per
+    $100,000, most outside government, health and education, implying roughly $26,000 per job-year. Placebo regressions
+    on the pre-ARRA decade find no relationship, and states did not appear to bank the money in rainy-day funds. It is a
+    benchmark for cost-per-job claims of targeted programmes, not itself industrial policy, and the job-years are
+    temporary.
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [tools]
+  themes: [place_based]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "December 2008 - June 2010 (placebo tests on the prior decade)"
+  funding_conflicts: "Author support from the National Science Foundation, the Burch Center for Tax Policy and Public Finance, the Fisher Center for Real Estate and Urban Economics, and the Stanford Graduate Fellowship; no conflicts stated."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://openyls.law.yale.edu/server/api/core/bitstreams/5659c1b4-c6cd-4c00-af1e-8055f0352d0d/content"
+    - "https://api.openalex.org/works/doi:10.1257/pol.4.3.118"
+    - "https://api.crossref.org/works/10.1257/pol.4.3.118"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via Crossref/OpenAlex. SSRN and the Harvard author page were blocked (403); the published AEJ:Policy article (JSTOR-stamped copy) was read from the Yale Law School open repository (openyls). Read abstract, introduction, Tables 3-4, timing figures text, job-years calculation, transmission section and conclusion via pdftotext."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Formula-based IV with strong first stage, region fixed effects and falsification tests on pre-ARRA data."}
+    identification_strategy: {rating: moderate, note: "Pre-recession Medicaid generosity may correlate with state politics and structure; authors control for Kerry share, union share and more."}
+    measurement_quality: {rating: high, note: "Administrative FMAP payouts and BLS monthly state employment."}
+    counterfactual_credibility: {rating: moderate, note: "Cross-state relative effects; national general-equilibrium effects not identified."}
+    sample_coverage: {rating: high, note: "All 50 states and DC."}
+    statistical_uncertainty: {rating: moderate, note: "51 observations; IV estimates significant at 1 percent but intervals are wide."}
+    robustness: {rating: high, note: "Stable across controls, timing windows, non-seasonally adjusted data and alternative lags."}
+    external_validity: {rating: moderate, note: "Deep recession, zero lower bound and fungible transfers that avert cuts; not a model for capital subsidies."}
+    transparency_reproducibility: {rating: high, note: "Replication package on openICPSR (project 114788)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Cost-per-job benchmark against which targeted place-based and manufacturing subsidies can be compared."}
+  bias_risks:
+    selection_bias: {level: low, note: "Aid allocated by formula; instrument isolates pre-recession component."}
+    policy_endogeneity: {level: low, note: "Instrument predates the recession."}
+    reverse_causality: {level: low, note: "Addressed by the instrument."}
+    omitted_variables: {level: some_concerns, note: "Generous Medicaid states differ politically; controls and within-region variation mitigate."}
+    pre_trend_violation: {level: low, note: "Placebo regressions on prior decade show no relationship (Figure 5)."}
+    anticipation_effects: {level: low, note: "Effects appear from July 2009, after funds flowed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average across states; composition by sector reported."}
+    spillovers_to_controls: {level: some_concerns, note: "Cross-state demand spillovers bias relative estimates; direction ambiguous."}
+    survivorship_bias: {level: not_applicable, note: "State-level aggregates."}
+    publication_bias: {level: low, note: "Prominent prize-winning paper; later replications broadly consistent."}
+    model_dependence: {level: some_concerns, note: "Job-years and cost per job assume no employment effect beyond June 2010."}
+  us_applicability: {rating: moderate, note: "US federal-to-state transfers; relevant benchmark for SLFRF-style flexible aid, less so for industrial subsidies."}
+
+policy_cases:
+  - policy_case_id: chodorowreich2012does-pc1
+    program: "ARRA temporary increase in the federal Medicaid matching rate (FMAP) as state fiscal relief"
+    legislation: ["ARRA FMAP"]
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Prevent state budget cuts and tax increases and support employment during the recession."
+    rationales: [none_identified]
+    rationale_evidence: "Countercyclical stabilisation rationale; not an industrial-policy market failure."
+    barriers: [demand_uncertainty]
+    country: USA
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2010 (study window to June 2010)"
+    policy_intensity: "$88 billion total; $61.2 billion paid by June 2010; $103-$507 per person 16+ across states (p. 119)"
+    eligibility: "All states; extra match for states with large unemployment increases."
+    conditionality: "Maintenance-of-eligibility for Medicaid; money otherwise fungible."
+    design_features: [eligibility, duration, targeting_precision]
+    complementary_policies: "Rest of ARRA, including direct spending and tax cuts."
+    institutional_arrangements: "Routed through existing Medicaid reimbursement process, so funds flowed quickly."
+
+findings:
+  - finding_id: chodorowreich2012does-f1
+    policy_case_id: chodorowreich2012does-pc1
+    research_question: "What employment gain per dollar does flexible fiscal relief to states deliver, as a benchmark for targeted programmes?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Instrumented FMAP payouts significantly raised total nonfarm employment from December 2008 to July 2009; OLS with controls was small and insignificant, consistent with aid flowing to weaker states."
+    mechanism: "States used transfers to avoid layoffs and tax increases; induced household spending followed."
+    conditions: "Deep recession, balanced-budget constraints, accommodative monetary policy."
+    limitations: "Relative cross-state effect; national multiplier not identified."
+    design_features_tested: []
+    source_location: "Table 3, cols. 4-6, p. 130; text p. 131"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: chodorowreich2012does-f2
+    policy_case_id: chodorowreich2012does-pc1
+    research_question: "What is the cost per job of flexible state aid?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Integrating the monthly coefficients gives about 3.8 job-years per $100,000 of transfers (3.2 outside government, health and education), or roughly $26,000 per job-year."
+    mechanism: "Fungible aid enters the economy quickly without project selection."
+    conditions: "Assumes no employment effect beyond June 2010 and no effect of post-June 2010 transfers on earlier employment."
+    limitations: "Job-years are temporary; not comparable to permanent jobs claimed for capital subsidies without adjustment."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Untargeted, fungible transfers produced low cost per job-year in a recession."}
+    source_location: "Section VI.A, p. 137"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: chodorowreich2012does-f3
+    policy_case_id: chodorowreich2012does-pc1
+    research_question: "Where did the employment gains occur?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Government, health and education employment rose by less than half the total effect, so most of the gain was indirect, in other private sectors (excluding those sectors the coefficient is 1.86, 95 percent CI 0.32 to 3.41)."
+    mechanism: "Induced demand from avoided public layoffs and tax rises."
+    conditions: "As f1."
+    limitations: "Sector decomposition less precise."
+    design_features_tested: []
+    source_location: "Table 4, p. 131; text p. 132"
+    strategic_choices: [watch]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: chodorowreich2012does-f4
+    policy_case_id: chodorowreich2012does-pc1
+    research_question: "Did states bank the transfers?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: no_detectable_effect
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Transfers did not detectably raise rainy-day funds or end-of-year balances, but effects on expenditure were too noisy to say how much reduced budget cuts versus tax increases."
+    mechanism: "Balanced-budget rules push states to spend or cut taxes within the fiscal year."
+    conditions: "Fiscal years 2008-2010."
+    limitations: "Wide standard errors; null on balances is not proof of full pass-through."
+    design_features_tested: []
+    source_location: "Section VII, Table 6, p. 140-141"
+    strategic_choices: [watch]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: chodorowreich2012does-e1
+    finding_id: chodorowreich2012does-f1
+    outcome_measure: "Change in total nonfarm employment per person 16+, Dec 2008 to Jul 2009"
+    treatment_measure: "Total ARRA FMAP payout per person 16+ through June 2010 ($100,000), instrumented by pre-recession Medicaid spending"
+    estimate: 2.83
+    unit: "employment change per person 16+ per $100,000 FMAP per person 16+"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.01
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "51 (50 states + DC)"
+    estimation_method: "IV (2SLS)"
+    specification: "Table 3 col. 6: Kerry share, union share, GDP per person, manufacturing share, population, lagged employment change, region fixed effects; robust SE"
+    time_horizon: "December 2008 to July 2009"
+    baseline: "States with lower instrumented FMAP payouts"
+    geography: USA
+    technology: economy_wide
+    transferability: "Recession-era fungible transfer."
+    source_location: "Table 3, col. 6, p. 130"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 3, col. 6 (IV), p. 130 (2.83***, robust SE 1.01, N 51); text p. 131"
+  - estimate_id: chodorowreich2012does-e2
+    finding_id: chodorowreich2012does-f2
+    outcome_measure: "Job-years of total employment through June 2010"
+    treatment_measure: "Marginal $100,000 of FMAP outlays"
+    estimate: 3.8
+    unit: "job-years per $100,000"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "51"
+    estimation_method: "Integral of monthly IV coefficients (Figures 3-4) divided by 12; p = 0.018"
+    specification: "Preferred specification; implies about $26,000 per job-year; 3.2 job-years outside government, health and education (p = 0.010)"
+    time_horizon: "February 2009 - June 2010"
+    baseline: "As e1"
+    geography: USA
+    technology: economy_wide
+    transferability: "Lower bound if effects persist beyond June 2010; temporary job-years, not permanent jobs."
+    source_location: "Section VI.A, p. 137"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Section VI.A Job-Years, p. 137 (3.8 job-years, p = 0.018; 3.2 outside gov/health/educ, p = 0.010; $26,000 per job-year)"

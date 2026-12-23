@@ -25,6 +25,8 @@
 // - POLICY ALIGNMENT: observed policy intensity, support and protection, momentum (each a percentile rank
 //   within the country, never a share or a change; protection "none recorded" where the records hold none),
 //   sources, the alignment and its confidence; observed policy is a comparator, never an input.
+// Under the questions, collapsed and only where a file covers the step (US batteries, 2026-12-23): what it would take to
+// build it here, from the Portfolio Allocation Model (BuildHereSection.tsx). Shown, never read by the five answers.
 // The core cell gives the headline values at once; the detail document (fetched on first open) the rest.
 // A side panel on wide screens, a bottom sheet on phones; Escape or the close button dismisses it.
 // PostureNodeDrawer is the connected one the pages mount once, for every entry point (spec XIX).
@@ -38,20 +40,18 @@ import { Link, useSearchParams } from 'react-router';
 import { isProducingStage, stageDisplay } from '../lib/stages.ts';
 import { Term } from '../components/Term.tsx';
 import { CHOICE_DEFINITION, CONTROL_LAYER_NOTE, STRATEGY_STEP, WATCH_DEPLOYMENT_DEFINITION, WATCH_PROSE_LABEL } from '../content/vocabulary.ts';
+import { BNEF_DERIVED_NOTE } from '../content/licenceNotes.ts';
 import { POSTURE_TERMS } from './basis.tsx';
-import { DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
+import { cpClearsBar, DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
 import { cellKey, cellKeyParts, countryCells, countryNames, pct } from './derive.ts';
 import { plainReason, ratioVsCurrentWords, type DeploymentCases, type Family, type NodeDetail } from './detail.ts';
-import {
-  ALIGNMENT_CONFIDENCE_LABEL, ALIGNMENT_LABEL, DEPLOY_CASE_LABEL, deployCaseWords, ALIGNMENT_WORDS, alignmentFlagWords, basisWords, borderlineWords, choiceWord, deliveryWords, EVIDENCE_LABEL, flagWords, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE,
-  pathwayEvidenceWords, traceCodeWords, traceNumberWords, traceTestWords, FENCE_LABEL, MARKET_PRIZE_LABEL, nodeFence,
-  nodeFill, NOT_ASSESSED_BORDER, PATHWAY_LABEL, POLICY_SOURCE_LABEL, prizeLabel, RATIONALE_LABEL, RATIONALE_WORDS, VERB_LABEL, VERB_OUTLINE, verbOf,
-} from './grammar.ts';
+import { ALIGNMENT_CONFIDENCE_LABEL, ALIGNMENT_LABEL, ALIGNMENT_WORDS, alignmentFlagWords, basisWords, borderlineWords, choiceWord, deliveryWords, DEPLOY_CASE_LABEL, deployCaseWords, deployLensWords, EVIDENCE_LABEL, FENCE_LABEL, flagWords, MARKET_PRIZE_LABEL, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE, nodeFence, nodeFill, NOT_ASSESSED_BORDER, PATHWAY_LABEL, pathwayEvidenceWords, POLICY_SOURCE_LABEL, prizeLabel, RATIONALE_LABEL, RATIONALE_WORDS, traceCodeWords, traceNumberWords, traceTestWords, VERB_LABEL, VERB_OUTLINE, verbOf } from './grammar.ts';
 import { chinaShareWords, currentTradeSourceWords } from './currentTrade.ts';
 import { postureMomentum } from './momentum.ts';
 import { catchUpPositionWords, countryRankWords, manufacturingPriority, manufacturingPriorityWord, policyMomentumWords, protectionWords, remoteCommandWords, watchReasons } from './sections.ts';
 import { Swatch } from './PostureLegend.tsx';
 import { PartnerEligibilityList } from './PartnerEligibilityList.tsx';
+import { BuildHereSection } from './BuildHereSection.tsx';
 import { LAYER_KEY, NODE_KEY } from './selection.ts';
 import { usePostureCore, usePostureDetail } from './store.ts';
 import type { MetricRef } from '../review/model.ts';
@@ -126,7 +126,7 @@ function familyText(f: Family | null | undefined, scenarios: Record<string, stri
 
 /**
  * Why more deployment is needed (R deployment_need.R dn_cases): the main case, then each case's percentile within
- * the technology. A descriptive tag beside Accelerate or Watch, never the choice; a case with no data is "Not
+ * the technology. A descriptive tag beside the Deploy priority (High, Medium or Low), never the choice; a case with no data is "Not
  * assessed", never weak; fossil technologies have no climate-target case.
  */
 function DeploymentCaseRows({ cases }: { cases: DeploymentCases }) {
@@ -172,6 +172,8 @@ function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: No
           At Deployment &amp; Use, Need means how urgently the domestic energy system needs more of the technology (expected demand, policy and climate gaps, system
           requirements), not supply-chain vulnerability. The scenarios are not interchangeable.
         </p>
+        {/* once per drawer: the Position answer carries the note when Competitive Position families are shown */}
+        {!(d?.cpFamilies?.length) && <p className="mt-1 text-xs text-paper-mute" data-testid="drawer-bnef-note">{BNEF_DERIVED_NOTE}</p>}
       </>
     );
   }
@@ -237,10 +239,15 @@ function PrizeAnswer({ cell, d, core, cells, status }: { cell: PostureCell; d: N
   const f = sivFamilies(core.meta, cell, d);
   // the market prize's components: under the market family where the prize is the strategic value
   const sub = siv;
+  // the downstream-linkage leeway (decision_framework.prize_leeway): a prize just under the bar that counts as high
+  const lw = d?.trace.find((s) => s.step === 'prize' && s.leeway !== undefined);
+  const lwWords = lw && lw.downstreamStage
+    ? `; counts as high: within ${pct(lw.leeway as number)} of the bar, because of the downstream ${VERB_LABEL[(lw.downstreamChoice ?? 'preserve') as Verb] ?? lw.downstreamChoice} in ${stageDisplay(lw.downstreamStage)}`
+    : '';
   return (
     <>
       <dl data-testid="drawer-prize">
-        <Row k={<Term id={term}>{label}</Term>} v={`${pctOr(cell.prize)} (high at ${pct(core.meta.thresholds.prize)} or more)${siv && f.cap ? '; capped: market only' : ''}`} metric={metricOf(cell, 'prize', label, cell.prize, pctOr(cell.prize))} />
+        <Row k={<Term id={term}>{label}</Term>} v={`${pctOr(cell.prize)} (high at ${pct(core.meta.thresholds.prize)} or more)${siv && f.cap ? '; capped: market only' : ''}${lwWords}`} metric={metricOf(cell, 'prize', label, cell.prize, pctOr(cell.prize))} />
         {siv && <Row k={<Term id={POSTURE_TERMS.industrialOpportunity}>Market prize ({MARKET_PRIZE_LABEL})</Term>} v={pctOr(f.market)} />}
         {p && (
           <>
@@ -287,9 +294,9 @@ function PositionAnswer({ cell, d, core, status }: { cell: PostureCell; d: NodeD
         <Row
           k={<Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>}
           v={
-            cell.cp !== null && cell.cp >= meta.thresholds.cp && isProducingStage(cell.stage) && verbOf(cell) !== 'preserve' && verbOf(cell) !== 'secure'
+            cell.cp !== null && cpClearsBar(cell.cp, meta.thresholds) && isProducingStage(cell.stage) && verbOf(cell) !== 'preserve' && verbOf(cell) !== 'secure'
               ? `${pctOr(cell.cp)}: a top-quarter score, but not a main producer or below the capability floor, so not a strong position`
-              : `${pctOr(cell.cp)} (strong at ${pct(meta.thresholds.cp)} or more among the step's main producers)`
+              : `${pctOr(cell.cp)} (strong ${meta.thresholds.cp_strict ? `above ${pct(meta.thresholds.cp)}` : `at ${pct(meta.thresholds.cp)} or more`} among the step's main producers)`
           }
           metric={metricOf(cell, 'cp', 'Competitive Position', cell.cp, pctOr(cell.cp))}
         />
@@ -319,6 +326,7 @@ function PositionAnswer({ cell, d, core, status }: { cell: PostureCell; d: NodeD
         {cell.evidence && <Row k="Evidence" v={EVIDENCE_LABEL[cell.evidence]} />}
       </dl>
       {tr && meta.momentum_through && <p className="mt-1 text-xs text-paper-mute">Data through {meta.momentum_through}.</p>}
+      {(d?.cpFamilies?.length ?? 0) > 0 && <p className="mt-1 text-xs text-paper-mute" data-testid="drawer-bnef-note">{BNEF_DERIVED_NOTE}</p>}
       <Pending status={status} />
     </>
   );
@@ -376,9 +384,10 @@ function ChoiceAnswer({
           />
         </div>
       )}
-      {v === 'accelerate' && (
+      {(v === 'deploy_high' || v === 'deploy_medium' || v === 'deploy_low') && (
         <p className="mt-1 text-sm text-paper-dim">
-          {CHOICE_DEFINITION.accelerate} Domestic manufacturing priority, read at the producing stages, is{' '}
+          {CHOICE_DEFINITION[v]} {deployLensWords(d?.deployment?.lenses) ? `${deployLensWords(d?.deployment?.lenses)}. ` : ''}
+          Domestic manufacturing priority, read at the producing stages, is{' '}
           {manufacturingPriorityWord(manufacturingPriority(cell.tech, cells))} ({manufacturingPriority(cell.tech, cells).words}).
         </p>
       )}
@@ -733,7 +742,7 @@ export function CellDrawer({ cell, detail, detailStatus, detailError, country, c
           <p className="mt-1 inline-flex items-center gap-2 text-sm text-paper-dim">
             <span
               className="inline-block h-3 w-3 shrink-0 rounded-sm"
-              style={{ background: nodeFill(cell), border: na ? NOT_ASSESSED_BORDER : verbOf(cell) === 'watch' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }}
+              style={{ background: nodeFill(cell), border: na ? NOT_ASSESSED_BORDER : verbOf(cell) === 'watch' || verbOf(cell) === 'deploy_low' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }}
               data-testid="cell-drawer-chip"
               data-verb={verbOf(cell) ?? 'not_assessed'}
               aria-hidden="true"
@@ -773,6 +782,7 @@ export function CellDrawer({ cell, detail, detailStatus, detailError, country, c
       <Question q={DRAWER_QUESTIONS[4]}>
         <PolicyAnswer cell={cell} d={d} status={status} />
       </Question>
+      <BuildHereSection key={key} cell={cell} layer={layer} />
     </div>
   );
 }

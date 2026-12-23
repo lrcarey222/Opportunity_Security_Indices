@@ -582,7 +582,13 @@ roles are read from the pairs kept.
 `aib_classify_nodes()`, headline shock and scenario, thresholds in `classification`, in this order:
 
 1. **INSUFFICIENT DATA**: not optimized;
-2. **LOW INTERVENTION**: shock exposure below 15%;
+2. **LOW INTERVENTION**: shock exposure below 15%. Exposure is trade-based (the shock's lost share of allied traded
+   demand) except where the node's physical data are complete and diverge from trade by
+   `supply_constraint.exposure_on_production_divergence` (0.25) or more: under the production-constrained mode
+   the rule then reads the larger of trade exposure and the shocked economies' share of world production
+   (`classification_exposure`, `exposure_basis = production`; NEIS 2026-12-10, GC_031: polysilicon, China 11% of
+   allied traded demand and 97% of world production). The bundle keeps `exposure` on trade and adds
+   `classificationExposure` and `exposureBasis`;
 3. **BUILD**: residual gap >= 10% after optimized trade;
 4. **MANAGE SPECIALIZATION**: resilient, but the optimized solution's largest supplier holds >= 40%,
    or its three largest suppliers >= 75%, or diversifying to a 40% limit costs >= 5 points;

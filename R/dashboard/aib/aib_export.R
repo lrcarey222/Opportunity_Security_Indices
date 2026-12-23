@@ -236,6 +236,9 @@ aib_dash_nodes <- function(res, legacy_cells = NULL) {
       quality = if (nrow(qq)) qq$data_quality[1] else NA_character_,
       flags = if (nrow(qq) && !is.na(qq$flags[1]) && nzchar(qq$flags[1])) aib_dash_split(qq$flags[1], "; ") else aib_dash_arr(character()),
       exposure = aib_dash_round(r$shock_exposure),
+      # the exposure the class rests on where it is not the trade exposure (exposure measured on production, NEIS 2026-12-10)
+      classificationExposure = aib_dash_round(dplyr::coalesce(as.numeric(aib_dash_col(r, "classification_exposure")), r$shock_exposure)),
+      exposureBasis = aib_dash_chr(dplyr::coalesce(as.character(aib_dash_col(r, "exposure_basis")), if (is.na(r$shock_exposure)) NA_character_ else "trade")),
       static = aib_dash_round(r$static_coverage),
       existing = aib_dash_round(r$existing_coverage),
       optimized = aib_dash_round(r$optimized_coverage),

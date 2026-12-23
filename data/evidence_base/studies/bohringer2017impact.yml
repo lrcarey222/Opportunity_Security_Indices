@@ -1,0 +1,265 @@
+study:
+  study_id: bohringer2017impact
+  title: "The impact of the German feed-in tariff scheme on innovation: Evidence based on patent filings in renewable energy technologies"
+  authors: ["Böhringer, Christoph", "Cuntz, Alexander", "Harhoff, Dietmar", "Asane-Otoo, Emmanuel"]
+  year: 2017
+  journal_or_publisher: "Energy Economics 67, 545-553"
+  doi: "10.1016/j.eneco.2017.09.001"
+  working_paper_id: "Oldenburg Discussion Papers in Economics V-363-14"
+  url: "https://www.uni-oldenburg.de/fileadmin/user_upload/wire/fachgebiete/vwl/V-363-14.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Oldenburg Discussion Paper V-363-14 (dated January 2014 on the cover; revised text uses data to 2014) - version read", url: "https://www.uni-oldenburg.de/fileadmin/user_upload/wire/fachgebiete/vwl/V-363-14.pdf", relation: earlier_working_paper}
+  summary: >-
+    Asks whether Germany's feed-in tariffs (SEG 1991-1999, EEG from 2000) induced innovation, measured as EPO patent
+    filings by German-resident applicants in seven renewable technologies, 1990-2014. Fixed-effect negative binomial
+    panel regressions relate patent counts to installed capacity, EEG cost, the subsidy cost differential and
+    technology-specific tariff rates, with controls for public R&D, patent intensity and oil prices. At the aggregate
+    level, installed capacity and overall EEG cost are positively associated with patenting, but the switch to the EEG
+    regime adds nothing, and the subsidy top-up itself (cost differential) is insignificant. Technology-specific results
+    are mostly null or negative: even the generous solar PV tariffs show no significant association, and biogas and
+    geothermal subsidies are negatively related to patents. The authors caution against justifying the EEG on
+    innovation grounds. Associational time-series evidence with 7 technologies; patents are a narrow proxy.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [DEU]
+  technologies: [solar, wind, clean_energy_general]
+  study_period: "1990-2014"
+  funding_conflicts: "No funding statement in the discussion-paper version read. Co-author Cuntz was at the German Expert Commission for Research and Innovation (EFI)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.uni-oldenburg.de/fileadmin/user_upload/wire/fachgebiete/vwl/V-363-14.pdf", "https://api.crossref.org/works/10.1016/j.eneco.2017.09.001"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Bibliographic details verified via Crossref (Energy Economics 67, 545-553, 2017). Read the free Oldenburg discussion-paper version (V-363-14) linked in the batch list: abstract, sections 2-4, Tables 1-3 and 7. The published version was not read and its tables may differ; locations below are discussion-paper pages."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Policy variables trend with time and with global renewable patenting; a linear trend and oil price cannot isolate the FIT effect."}
+    identification_strategy: {rating: low, note: "No exogenous variation; identification from within-technology co-movement over 25 years."}
+    measurement_quality: {rating: moderate, note: "EPO priority-date patent counts by CPC Y02E class; patents capture only part of innovation and ignore quality."}
+    counterfactual_credibility: {rating: low, note: "No comparison country or group; authors note the post-2005 patent surge also occurred in countries without FITs."}
+    sample_coverage: {rating: moderate, note: "All German-resident EPO filings in seven technologies; 175 (1990-2014) or 105 (2000-2014) observations."}
+    statistical_uncertainty: {rating: moderate, note: "SEs reported; small samples."}
+    robustness: {rating: moderate, note: "Five alternative EEG policy measures and technology-specific variants; results differ across measures."}
+    external_validity: {rating: moderate, note: "German FIT with high tariffs and EU ETS cap; technology-differentiated deployment subsidies elsewhere may differ."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources (EPO, BMWi, IEA RD&D) listed."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Tests the deployment-to-innovation claim for the canonical FIT case."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Population of technologies, not a sample of treated units."}
+    policy_endogeneity: {level: some_concerns, note: "Tariff levels were revised in response to technology cost declines and installed capacity."}
+    reverse_causality: {level: some_concerns, note: "Innovation lowers costs and raises deployment and EEG cost."}
+    omitted_variables: {level: high, note: "Global demand (e.g. Chinese and other FIT markets) and global technology trends drive both deployment and patents."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD design."}
+    anticipation_effects: {level: unclear, note: "Not examined."}
+    treatment_heterogeneity: {level: high, note: "Aggregate positive association hides null or negative technology-specific associations."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Patent application counts, not grants."}
+    publication_bias: {level: low, note: "Reports largely null and negative technology results."}
+    model_dependence: {level: some_concerns, note: "Results change sign and significance across policy-variable definitions."}
+  us_applicability: {rating: moderate, note: "Bears on whether IRA deployment credits will induce US innovation; the German deployment market was globally open and much of the learning accrued abroad."}
+
+policy_cases:
+  - policy_case_id: bohringer2017impact-pc1
+    program: "German feed-in tariffs: Stromeinspeisungsgesetz (SEG, 1991-1999) and Erneuerbare-Energien-Gesetz (EEG, from 2000)"
+    legislation: []
+    instrument_ids: [feed_in_tariff]
+    objective: "Expand renewable power; one stated justification is inducing innovation in renewable technologies."
+    rationales: [learning_externalities, environmental_externalities]
+    rationale_evidence: "The innovation rationale is what the paper tests; it finds weak support. Authors argue the climate rationale has no bite under the EU ETS cap."
+    barriers: [operating_cost_disadvantage, demand_uncertainty]
+    country: DEU
+    geographic_scale: national
+    technologies: [solar, wind, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Germany was an early global deployment leader."
+    implementation_period: "1991-2014"
+    policy_intensity: "EEG cost over EUR 24 billion in 2014; surcharge above 6 cents/kWh (Conclusions, p. 24)"
+    eligibility: "Renewable generators, technology-differentiated tariffs"
+    conditionality: "Fixed tariffs for 20 years; priority grid access"
+    design_features: [generosity, duration, predictability, technology_neutrality]
+    complementary_policies: "Federal public energy R&D; EU ETS."
+    institutional_arrangements: "Grid operator purchase obligation; cost passed to consumers via EEG surcharge."
+  - policy_case_id: bohringer2017impact-pc2
+    program: "German federal public R&D funding for renewable energy technologies (control variable in the FIT regressions)"
+    legislation: []
+    instrument_ids: [applied_rd_grant]
+    objective: "Advance renewable technology development."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Assumed."
+    barriers: [technical_uncertainty]
+    country: DEU
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1990-2014"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Feed-in tariffs."
+    institutional_arrangements: "IEA RD&D statistics."
+
+findings:
+  - finding_id: bohringer2017impact-f1
+    policy_case_id: bohringer2017impact-pc1
+    research_question: "Is FIT-driven deployment associated with more renewable-energy patenting?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Across all seven technologies, installed capacity and overall EEG cost are positively and significantly associated with German renewable patent filings; onshore and offshore wind and hydro capacity drive this in the long panel."
+    mechanism: "Demand-pull: a large protected home market raises expected returns to inventing."
+    conditions: "Aggregate panel 1990-2014 and EEG-only panel 2000-2014."
+    limitations: "Associational; common time trends and global demand could produce the same co-movement."
+    design_features_tested: []
+    source_location: "Table 1 col. 1, p. 13; Table 3, p. 17; text pp. 11-12, 14-15"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bohringer2017impact-f2
+    policy_case_id: bohringer2017impact-pc1
+    research_question: "Did the more generous EEG regime or its subsidy top-up add innovation beyond market size?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The switch from SEG to EEG has no significant association with patenting, and the subsidy component (the cost differential paid above market value) is insignificant; the positive overall-cost result appears to come from the market-value component."
+    mechanism: "Above-market payments for 20 years did not translate into additional patenting beyond what market size alone predicts."
+    conditions: "EEG period 2000-2014."
+    limitations: "Seven technologies over 15 years leave little power; patents are a narrow outcome."
+    design_features_tested: [{feature: generosity, result: "Higher above-market subsidy payments were not associated with more patenting."}]
+    source_location: "Table 2 cols. 1-3, p. 14; Table 3, p. 17; text p. 15"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bohringer2017impact-f3
+    policy_case_id: bohringer2017impact-pc1
+    research_question: "Do technology-specific tariffs induce innovation in the supported technologies?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Technology-specific policy variables are mostly insignificant or negative: high solar PV tariffs show no significant association with patenting, wind tariffs are insignificant, biomass and biogas tariffs and biogas capacity are negatively related, and only hydro (and annual changes in biomass subsidies) are positive."
+    mechanism: "Production subsidies for mature or low-innovation technologies may lock in deployment of existing designs rather than reward invention."
+    conditions: "Technology-specific models, EEG 2000-2014."
+    limitations: "Small samples per technology; many coefficients imprecise."
+    design_features_tested: [{feature: technology_neutrality, result: "Technology-differentiated tariffs did not produce innovation in the most-favoured technology (solar PV)."}]
+    source_location: "Tables 4-8, pp. 17-21; Table 7, p. 20; text p. 22; Conclusions, p. 25"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bohringer2017impact-f4
+    policy_case_id: bohringer2017impact-pc2
+    research_question: "Is public renewable-energy R&D associated with more patenting?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Domestic public R&D funding for renewables is positive but significant in only one of five EEG-period models and insignificant in the aggregate long-panel models."
+    mechanism: "Authors suggest public R&D may matter mainly at earlier stages not captured by patent counts."
+    conditions: "Control variable in the FIT regressions."
+    limitations: "Not the focus of the design; aggregate RD&D budgets are a coarse measure."
+    design_features_tested: []
+    source_location: "Table 1, p. 13; Table 3, p. 17; text pp. 12 and 15"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bohringer2017impact-e1
+    finding_id: bohringer2017impact-f2
+    outcome_measure: "Renewable patent applications (EPO, German applicants)"
+    treatment_measure: "Installed capacity x EEG-period dummy"
+    estimate: 0.0087
+    unit: "negative binomial coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0218
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "175 technology-years, 7 technologies"
+    estimation_method: "Fixed-effect negative binomial with technology FE and time trend"
+    specification: "Table 2, model 3"
+    time_horizon: "1990-2014"
+    baseline: ""
+    geography: DEU
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 2, col. 3, p. 14 (discussion-paper version)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 2, col. 3, p. 14 of DP V-363-14 (0.0087, SE 0.0218; 175 obs.)"
+  - estimate_id: bohringer2017impact-e2
+    finding_id: bohringer2017impact-f2
+    outcome_measure: "Renewable patent applications"
+    treatment_measure: "EEG cost differential (subsidy payment above market value)"
+    estimate: 0.0620
+    unit: "negative binomial coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0461
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "105 technology-years, 7 technologies"
+    estimation_method: "Fixed-effect negative binomial with technology FE and time trend"
+    specification: "Table 3, 'Differential' column"
+    time_horizon: "2000-2014"
+    baseline: ""
+    geography: DEU
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 3, 'Differential' column, p. 17 (discussion-paper version)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 3, Differential column, p. 17 of DP V-363-14 (0.0620, SE 0.0461; 105 obs.)"
+  - estimate_id: bohringer2017impact-e3
+    finding_id: bohringer2017impact-f3
+    outcome_measure: "Renewable patent applications"
+    treatment_measure: "Solar PV feed-in tariff rate"
+    estimate: 0.5361
+    unit: "negative binomial coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.6034
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "105 technology-years"
+    estimation_method: "Fixed-effect negative binomial with technology FE and time trend"
+    specification: "Table 7, Solar column"
+    time_horizon: "2000-2014"
+    baseline: ""
+    geography: DEU
+    technology: solar
+    transferability: ""
+    source_location: "Table 7, Solar column, p. 20 (discussion-paper version)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 7, Solar column, p. 20 of DP V-363-14 (0.5361, SE 0.6034)"

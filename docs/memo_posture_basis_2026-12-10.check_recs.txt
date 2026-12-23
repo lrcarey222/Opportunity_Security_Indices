@@ -1,0 +1,49 @@
+COUNTRY FIG1 COUNTS (Secure/Preserve/CatchUp/Partner/Accelerate/Watch/na)
+AUS memo-AUS.f8692413.md memo 1/1/3/13/5/25/18 bundle 1/1/3/13/5/43/0 DIFF
+AUT memo-AUT.9114d94f.md memo none bundle 2/2/11/5/2/44/0 
+BEL memo-BEL.bb4361d8.md memo none bundle 3/0/8/6/2/47/0 
+BGR memo-BGR.e49714f0.md memo none bundle 3/0/0/11/3/49/0 
+CAN memo-CAN.53ce1d07.md memo 2/5/12/5/1/23/18 bundle 2/5/12/5/1/41/0 DIFF
+HRV memo-HRV.401f6156.md memo none bundle 2/0/1/4/7/52/0 
+CZE memo-CZE.91ea60a0.md memo none bundle 5/0/14/6/1/40/0 
+DNK memo-DNK.3afd4262.md memo none bundle 2/2/3/6/7/46/0 
+FIN memo-FIN.a986d92c.md memo none bundle 4/0/9/3/3/47/0 
+FRA memo-FRA.c6c6d9a5.md memo 4/7/7/3/2/25/18 bundle 4/7/7/3/2/43/0 DIFF
+DEU memo-DEU.f36b1bc6.md memo 4/7/10/3/4/20/18 bundle 4/7/10/3/4/38/0 DIFF
+GRC memo-GRC.36955784.md memo none bundle 2/1/0/12/4/47/0 
+HUN memo-HUN.e57e0b4d.md memo none bundle 3/3/7/10/3/40/0 
+IND memo-IND.f90c536e.md memo 1/11/6/5/9/16/18 bundle 1/11/6/5/9/34/0 DIFF
+IRL memo-IRL.468740ea.md memo none bundle 2/0/1/7/8/48/0 
+ISR memo-ISR.87b544bf.md memo none bundle 1/0/0/6/5/54/0 
+ITA memo-ITA.8ae25ea8.md memo none bundle 2/1/14/3/6/40/0 
+JPN memo-JPN.75727397.md memo 5/5/8/4/5/21/18 bundle 5/5/8/4/5/39/0 DIFF
+LUX memo-LUX.641fa038.md memo none bundle 1/0/1/7/2/55/0 
+NLD memo-NLD.3030a721.md memo none bundle 3/0/14/6/4/39/0 
+NZL memo-NZL.0773934e.md memo none bundle 1/0/0/8/0/57/0 
+NOR memo-NOR.95f15d00.md memo none bundle 1/0/3/5/0/57/0 
+POL memo-POL.7946b7a7.md memo none bundle 4/3/12/3/2/42/0 
+PRT memo-PRT.33ba44d9.md memo none bundle 2/0/3/10/7/44/0 
+ROU memo-ROU.032fb81a.md memo none bundle 1/0/8/7/0/50/0 
+SVK memo-SVK.300918a1.md memo none bundle 3/1/7/8/1/46/0 
+KOR memo-KOR.092f7e36.md memo 6/9/8/4/6/15/18 bundle 6/9/8/4/6/33/0 DIFF
+ESP memo-ESP.43ed44f9.md memo none bundle 2/4/13/4/7/36/0 
+SWE memo-SWE.7ecc6f10.md memo none bundle 3/0/12/6/2/43/0 
+UKR memo-UKR.0c914104.md memo none bundle 2/0/1/14/0/49/0 
+GBR memo-GBR.be0c799c.md memo 4/0/13/5/3/23/18 bundle 4/0/13/5/3/41/0 DIFF
+USA memo-USA.79326d3f.md memo 2/14/2/4/2/24/18 bundle 2/14/2/4/2/42/0 DIFF
+QUAD family counts
+  USA Secure memo 2 bundle 2
+  USA Compete memo 16 bundle 16
+  USA Partner memo 4 bundle 4
+  JPN Secure memo 5 bundle 5
+  JPN Compete memo 13 bundle 13
+  JPN Partner memo 4 bundle 4
+  IND Secure memo 1 bundle 1
+  IND Compete memo 17 bundle 17
+  IND Partner memo 5 bundle 5
+  AUS Secure memo 1 bundle 1
+  AUS Compete memo 4 bundle 4
+  AUS Partner memo 13 bundle 13
+claims checked 317 mismatches 0
+{}
+pair grid need codes checked 912 mismatches 0 pos S cells 406 S with cp<0.75 0

@@ -1,0 +1,255 @@
+panel,series,year,value,source_id,indicator_id,classification_code,unit
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1987,44.887,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1988,48.402,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1989,51.269,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1990,50.717,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1991,48.544,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1992,53.848,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1993,52.569,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1994,52.665,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1995,52.087,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1996,53.598,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1997,58.85,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1998,66.586,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,1999,72.079,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2000,64.613,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2001,64.745,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2002,73.801,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2003,82.639,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2004,84.041,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2005,88.523,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2006,97.305,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2007,100.513,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2008,91.927,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2009,85.66,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2010,107.968,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2011,117.268,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2012,117.262,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2013,114.771,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2014,117.433,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2015,119.202,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2016,109.717,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2017,100,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2018,101.046,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2019,99.197,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2020,106.941,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2021,90.187,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2022,89.287,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2023,102.88,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2024,98.325,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3361 Motor vehicles,2025,100.975,bls_ip_via_fred,bls_ip.labor_productivity,3361,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1987,44.952,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1988,45.716,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1989,44.208,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1990,43.659,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1991,42.884,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1992,47.394,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1993,50.557,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1994,52.436,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1995,53.01,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1996,53.54,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1997,57.404,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1998,60.138,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,1999,63.214,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2000,64.083,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2001,65.497,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2002,73.973,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2003,78.023,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2004,79.45,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2005,83.36,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2006,82.522,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2007,87.205,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2008,82.799,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2009,85.318,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2010,97.912,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2011,99.096,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2012,102.875,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2013,101.04,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2014,104.522,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2015,103.25,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2016,100.942,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2017,100,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2018,99.945,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2019,100.265,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2020,97.633,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2021,99.809,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2022,105.736,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2023,106.073,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2024,107.933,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"a. BLS labor productivity, index 2017=100",3363 Parts,2025,112.895,bls_ip_via_fred,bls_ip.labor_productivity,3363,index 2017=100
+"b. US-inventor share of US patent grants in domain, %",battery,1976,66.3060897435898,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1977,61.6372980910426,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1978,64.1734972677596,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1979,69.4355697550586,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1980,63.3408071748879,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1981,68.1889149102264,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1982,67.5156389633602,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1983,65.9593280282936,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1984,65.9214092140921,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1985,63.1599684791174,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1986,56.5152135352709,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1987,63.0847953216374,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1988,55.22030651341,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1989,57.0661512027492,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1990,51.469298245614,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1991,51.2544802867384,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1992,56.4868913857678,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1993,51.9372937293729,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1994,58.1,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1995,52.0994332818135,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1996,55.5223880597015,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1997,55.226134846462,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1998,48.8523657870792,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,1999,52.5334578275755,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2000,49.3424874570901,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2001,48.1604284510772,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2002,40.6915135348745,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2003,45.014484450659,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2004,38.6281731959924,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2005,42.9691405181601,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2006,40.0370563608705,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2007,38.786618853783,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2008,37.5799200799201,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2009,36.2578514701502,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2010,33.99003936627,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2011,33.0792210490668,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2012,29.2725382614445,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2013,30.2695347319655,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2014,29.4529344992853,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2015,27.5642693998196,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2016,28.8029370997858,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2017,27.6358347292888,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2018,29.108180694236,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2019,27.6594451934258,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2020,28.4296098226447,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2021,29.2843397017552,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2022,27.8766865884453,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2023,30.8999453065197,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2024,28.0189771746432,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",battery,2025,23.679231450948,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),battery,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1976,55.8323506289308,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1977,55.2362600536193,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1978,53.3676559660812,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1979,51.4332641770401,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1980,50.5175367216728,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1981,50.2321312469141,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1982,46.3479940516601,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1983,44.194680195344,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1984,40.5848747385584,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1985,40.0839142783372,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1986,37.5978756642606,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1987,36.4430399401498,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1988,36.6052588466579,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1989,40.0360451691025,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1990,39.1154754584761,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1991,39.7806535201493,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1992,40.5926668723645,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1993,42.8903587043357,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1994,47.7450153540072,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1995,48.6516086055681,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1996,48.7434521612263,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1997,44.6895104281143,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1998,43.5966034517359,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,1999,41.7970489374177,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2000,42.8114296971055,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2001,40.4441584863912,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2002,40.8104439159731,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2003,40.5535793090405,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2004,40.0934724116426,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2005,39.5399424810575,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2006,39.9969520138103,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2007,40.2539650850079,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2008,39.0609068289764,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2009,39.1314249871142,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2010,40.3306862391208,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2011,39.3785308402728,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2012,38.6686103883246,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2013,38.9125143245235,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2014,38.2413932372488,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2015,38.368331471178,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2016,40.2987060719212,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2017,38.784348554314,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2018,39.3258045171598,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2019,37.3975583820194,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2020,36.1812198979565,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2021,36.1346193428327,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2022,34.9645613349503,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2023,38.5397506123991,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2024,33.6035857201998,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",conventional_vehicle,2025,32.6937610852507,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),conventional_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1976,45.8333333333333,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1977,58.8235294117647,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1978,54.7413793103448,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1979,50.7462686567164,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1980,50,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1981,55.5555555555556,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1982,63.0841121495327,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1983,57.1428571428571,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1984,51.948051948052,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1985,61.2903225806452,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1986,64.0845070422535,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1987,50.1718213058419,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1988,46.2686567164179,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1989,37.7510040160643,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1990,44.2222222222222,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1991,51.3392857142857,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1992,40.0821596244132,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1993,48.8721804511278,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1994,55.7735426008969,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1995,42.6318027210884,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1996,44.5686900958467,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1997,43.2088744588745,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1998,38.5714285714286,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,1999,39.9143361048123,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2000,37.9781420765027,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2001,34.3551797040169,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2002,33.6293911007026,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2003,36.5015231681898,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2004,34.984984984985,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2005,38.6000336530372,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2006,38.6506772797095,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2007,43.2374079464597,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2008,40.1430272108844,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2009,41.1079304495335,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2010,41.1473540145985,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2011,39.6569088628359,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2012,40.1981678818471,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2013,37.851203654655,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2014,34.0355019084858,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2015,30.2591689927648,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2016,30.7949557845449,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2017,29.1396710608594,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2018,29.8150032337955,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2019,31.7395899478954,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2020,31.9002192155502,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2021,33.3226112673965,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2022,31.9838187040243,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2023,37.1561091293865,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2024,34.567893451031,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"b. US-inventor share of US patent grants in domain, %",electric_vehicle,2025,31.9496026912018,uspto_patentsview,uspto_pv.grants_frac (normalized counts_domain_grant_year: USA frac / all-country frac),electric_vehicle,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2013,44.3802239025949,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2014,43.951603153416,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2015,43.3707572029732,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2016,45.4549540870266,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2017,49.7127736955162,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2018,46.2321870550678,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2019,45.1353493368438,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2020,41.4881134019934,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2021,39.3365654859331,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2022,42.3347773035084,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2023,42.9308153936961,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2024,43.9851661204144,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3361 Motor vehicles,2025,39.2843003155733,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3361,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2013,34.3039912064067,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2014,33.9527004632566,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2015,33.5851551697933,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2016,33.2043119998042,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2017,33.6142764525031,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2018,34.8915937155875,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2019,35.2370211226689,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2020,34.9231747128997,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2021,36.0335491640759,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2022,37.1658384609364,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2023,37.7725248016581,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2024,37.9909493490574,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent
+"c. Import penetration (BEA gross output denominator), %",3363 Motor vehicle parts,2025,37.0257651119912,census_trade_naics; bea_underlying_gdp_by_industry,trade_naics.imports_consumption/(bea_ugdp.gross_output_detail-exports+imports),3363,percent

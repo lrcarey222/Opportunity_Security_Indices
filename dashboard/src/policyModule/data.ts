@@ -111,7 +111,7 @@ export const levelStyle = (v: number | null): { background: string; color: strin
   v == null ? { background: 'transparent', color: 'var(--color-paper-mute)' } : { background: `color-mix(in srgb, var(--color-brand-teal) ${Math.round(Math.min(100, Math.max(0, v)) * 0.75)}%, transparent)`, color: 'var(--color-paper)' };
 
 export const VERB_LABEL: Record<string, string> = {
-  secure: 'Secure', preserve: 'Preserve', catch_up: 'Catch Up', partner: 'Partner', accelerate: 'Accelerate', watch: 'Watch', not_assessed: 'Not assessed',
+  secure: 'Secure', preserve: 'Preserve', catch_up: 'Catch Up', partner: 'Partner', accelerate: 'Accelerate', deploy_high: 'High deployment priority', deploy_medium: 'Medium deployment priority', deploy_low: 'Low deployment priority', watch: 'Watch', not_assessed: 'Not assessed',
 };
 export const PATTERN_LABEL: Record<string, string> = {
   heavy_matched: 'Heavy support, covers the needs', heavy_unmatched: 'Heavy support, weak fit', light: 'Light support', none: 'No recorded support',

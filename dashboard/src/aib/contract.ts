@@ -754,7 +754,12 @@ export interface AibNode {
   baseline?: AibNodeBaseline;
   quality: string | null;
   flags: string[];
+  /** the shock's lost share of allied traded demand */
   exposure: number | null;
+  /** the exposure the class rests on: production where exposureBasis is "production" (complete physical data that
+   * diverge from trade; NEIS 2026-12-10), else equal to exposure (additive 2026-12-11; absent in an older bundle) */
+  classificationExposure?: number | null;
+  exposureBasis?: 'trade' | 'production' | null;
   static: number | null;
   existing: number | null;
   optimized: number | null;
@@ -1817,6 +1822,8 @@ function checkNode(p: Problems, n: unknown, at: string, classes: readonly string
   for (const k of ['specialtyHosts', 'developmentHosts']) p.optStrArr(n[k], `${at}.${k}`);
   checkLegacyCells(p, n, at);
   for (const k of ['exposure', 'static', 'existing', 'optimized', 'residual', 'baseLargestShare', 'largestShare', 'hhi']) p.num(n[k], `${at}.${k}`, SHARE);
+  if (n.classificationExposure !== undefined) p.num(n.classificationExposure, `${at}.classificationExposure`, SHARE);
+  if (n.exposureBasis !== undefined && n.exposureBasis !== null && n.exposureBasis !== 'trade' && n.exposureBasis !== 'production') p.add(`${at}.exposureBasis: expected trade or production`);
   // the dividend and the best marginal gain are differences of shares
   for (const k of ['dividend', 'bestGain']) p.num(n[k], `${at}.${k}`, { nullable: true, min: -1, max: 1 });
   for (const k of ['demandUsd', 'lostUsd']) p.num(n[k], `${at}.${k}`, { nullable: true, min: 0 });

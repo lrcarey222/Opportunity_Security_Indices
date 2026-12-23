@@ -1,0 +1,42 @@
+{
+  "id": "fig10b_battery_capacity_pipeline",
+  "figure": "fig10",
+  "title": "Allied firms are building US cell plants, but China's cell capacity, built and planned, is 2.4 times the allied total",
+  "subtitle": "Li-ion cell manufacturing capacity by status (2025 operating; pipeline to 2030) for China, the US and its trusted partners (the allied total), and the foreign capital behind US battery plants",
+  "notes": [
+    "Note: Capacity covers the 27 trusted partners, the US and China in which CIM tracks cell plants; CIM lists no plants in other potentially coercive or non-aligned economies, a coverage limit rather than a measured zero. Paused capacity excluded. Announced capacity (hollow) is not built and may not be. Capital = disclosed project capital x the foreign parent's ownership share (joint ventures with US partners count only the foreign share); 11 projects without disclosed capital are not counted. Built = completed or operational. Includes all battery-chain plants (mostly cells and packs)."
+  ],
+  "source": "Source: NEIS Center analysis of Rhodium Group/MIT CEEPR Clean Investment Monitor (Global, 2026 release) and the OSI critical-minerals FDI project table (company announcements).",
+  "files": {
+    "white": {
+      "png": "figures/png/fig10b_battery_capacity_pipeline.png",
+      "svg": "figures/svg/fig10b_battery_capacity_pipeline.svg",
+      "pdf": "figures/pdf/fig10b_battery_capacity_pipeline.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig10b_battery_capacity_pipeline_blue.png",
+      "svg": "figures/svg/fig10b_battery_capacity_pipeline_blue.svg",
+      "pdf": "figures/pdf/fig10b_battery_capacity_pipeline_blue.pdf"
+    },
+    "data": "figures/data/fig10b_battery_capacity_pipeline.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 7.7699,
+    "blue": 7.7699
+  },
+  "rendered": "2026-12-09 15:06",
+  "headline": "Allied firms are building US cell plants, but China's cell capacity, built and planned, is 2.4 times the allied total",
+  "caption": "Li-ion cell manufacturing capacity by status (2025 operating; pipeline to 2030) for China, the US and its trusted partners (the allied total), and the foreign capital behind US battery plants",
+  "finding": "Operating cell capacity in China is 5.3 times that of the US and trusted partners combined; counting every plant under construction or announced to 2030 the ratio falls to 2.4. Japanese and Korean parents account for 68% of the $69bn of foreign-attributed capital in US battery plants (50% already built).",
+  "caveats": [
+    "Capacity is nameplate, not output; pipeline capacity is announced or under construction and will not all be built.",
+    "CIM tracks a fixed set of economies: absence of other potentially coercive or non-aligned plants is a coverage limit, not zero.",
+    "Foreign-attributed capital counts only disclosed capital; ownership attribution follows the CM-FDI table's attribution_weight.",
+    "AESC is filed under China (its parent is Envision); Stellantis under the Netherlands."
+  ],
+  "vintage": "AIB inputs of the canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 Comtrade trade, IEA critical-minerals 2025 mine and refinery output, CIM Global 2026 release (Q4 2025 data) operating cell capacity; 64-economy trusted network; OSI strategic choices of the same run; CIM Global capacity pipeline to 2030; CM-FDI project table of the same run",
+  "status": "Exploratory or follow-up research",
+  "placement": "Medium-yard section (partner, not duplicate) or a box on the allied industrial base",
+  "version": "B"
+}

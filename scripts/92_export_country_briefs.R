@@ -130,7 +130,7 @@ fs_file <- function(name) {
 if (!is.null(pol_in) && iso3 == "USA" && nzchar(fs_dir) && nzchar(fs_file("file_b_lines.csv")) && nzchar(fs_file("tax_expenditures.csv"))) {
   step("reading the federal spending tracker (", fs_dir, ")")
   hdr <- names(utils::read.csv(fs_file("file_b_lines.csv"), nrows = 1, check.names = FALSE))
-  keep <- c("fiscal_year", "federal_account_symbol", "counts_as_support", "scope", "tech", "stage", "obligations")
+  keep <- c("fiscal_year", "federal_account_symbol", "program_activity_name", "counts_as_support", "scope", "tech", "stage", "obligations")
   b <- utils::read.csv(fs_file("file_b_lines.csv"), stringsAsFactors = FALSE, check.names = FALSE,
                        colClasses = ifelse(hdr %in% keep, "character", "NULL"))
   # support lines only, Treasury accounts left out (their credits are counted as tax expenditures), as scripts/53
@@ -138,8 +138,11 @@ if (!is.null(pol_in) && iso3 == "USA" && nzchar(fs_dir) && nzchar(fs_file("file_
   te <- utils::read.csv(fs_file("tax_expenditures.csv"), stringsAsFactors = FALSE)
   te <- te[te$scope == "in", , drop = FALSE]
   te1 <- te[as.character(te$first_year) == "TRUE", , drop = FALSE]
-  spend <- rbind(data.frame(year = as.integer(b$fiscal_year), tech = b$tech, stage = b$stage, kind = "spend", usd = as.numeric(b$obligations)),
-                 data.frame(year = as.integer(te1$fiscal_year), tech = te1$tech, stage = te1$stage, kind = "tax", usd = as.numeric(te1$amount)))
+  # account and program activity tell the lines of terminated programmes (config policy_module.terminated_lines)
+  spend <- rbind(data.frame(year = as.integer(b$fiscal_year), tech = b$tech, stage = b$stage, kind = "spend", usd = as.numeric(b$obligations),
+                            account = b$federal_account_symbol, activity = b$program_activity_name),
+                 data.frame(year = as.integer(te1$fiscal_year), tech = te1$tech, stage = te1$stage, kind = "tax", usd = as.numeric(te1$amount),
+                            account = rep(NA_character_, nrow(te1)), activity = rep(NA_character_, nrow(te1))))
   spend <- spend[!is.na(spend$usd) & !is.na(spend$year), , drop = FALSE]
   w <- cfg$policy_module$spend_windows %||% list(early = c(2018L, 2021L), late = c(2022L, 2025L))
   spend <- spend[spend$year >= w$early[1] & spend$year <= w$late[2], , drop = FALSE]
@@ -259,7 +262,9 @@ names(fig_files) <- fig_ids
 utc <- function(t) format(as.POSIXct(t, tz = "UTC"), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
 meta <- list(generated_at = utc(file.mtime(src_path)), verified_at = if (!is.null(verify$verified_at)) verify$verified_at else NULL,
              writer = verify$writer %||% "AI writer", verifier = verify$verifier %||% if (is.null(preview_dir)) "independent AI verifier" else "not verified (preview)",
-             src_sha256 = src_sha, claims_sha256 = claims_sha, facts_sha256 = facts_sha, as_of = format(brief_as_of))
+             src_sha256 = src_sha, claims_sha256 = claims_sha, facts_sha256 = facts_sha, as_of = format(brief_as_of),
+             # the posture bundle the brief reads (QC 2026-12-10, issue 1): its commit is printed in the label
+             posture_commit = pm$git_commit %||% NA_character_, posture_created = pm$created %||% NA_character_)
 doc <- country_brief_document(parsed, res, claims, facts, cfg, fill, meta, fig_files)
 font <- file.path(repo_root, "dashboard", "node_modules", "@fontsource-variable", "roboto", "files", "roboto-latin-wght-normal.woff2")
 font_b64 <- if (file.exists(font)) jsonlite::base64_enc(readBin(font, "raw", file.size(font))) else NULL
@@ -333,7 +338,8 @@ write_set <- function(dest) {
   stale <- setdiff(old, c(nm, figs))
   if (length(stale)) unlink(file.path(dest, stale))
   list(json = nm[["json"]], pdf = nm[["pdf"]], docx = nm[["docx"]], md = nm[["md"]], figures = I(figs), words = doc$words,
-       generated_at = doc$generated_at, verified_at = doc$verified_at, facts_sha256 = facts_sha, stale = FALSE, format = COUNTRY_BRIEF_FORMAT)
+       generated_at = doc$generated_at, verified_at = doc$verified_at, facts_sha256 = facts_sha, stale = FALSE, format = COUNTRY_BRIEF_FORMAT,
+       posture_commit = pm$git_commit %||% NULL, posture_created = pm$created %||% NULL)
 }
 if (!is.null(preview_dir)) {
   e <- write_set(preview_dir)

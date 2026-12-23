@@ -39,10 +39,23 @@ test_that("yearly growth comes from an arrowed trend with its years", {
   expect_true(is.na(country_brief_trend_growth("0 -> 5 GW (2020-2025)")))
 })
 
-test_that("the Figure 4 label gives the case, then a Watch kind other than low need", {
-  expect_equal(country_brief_deploy_label(list(deploy_case = "integration"), "accelerate", cfg), "grid integration")
-  expect_equal(country_brief_deploy_label(list(deploy_case = "climate", watch_reasons = "low_deployment_need;strong_momentum"), "watch", cfg),
-               "climate; already growing fast")
-  expect_equal(country_brief_deploy_label(list(deploy_case = "none", watch_reasons = "low_deployment_need;phase_down"), "watch", cfg), "phase-down")
-  expect_equal(country_brief_deploy_label(list(deploy_case = "none", watch_reasons = "low_deployment_need"), "watch", cfg), "low need")
+test_that("the Figure 4 label names the strong deployment-priority lenses", {
+  expect_equal(country_brief_deploy_label(list(deploy_lenses = "s;w;s:bnef_national"), "deploy_high", cfg), "strong: security, climate")
+  expect_equal(country_brief_deploy_label(list(deploy_lenses = "w;s;na"), "deploy_medium", cfg), "strong: demand")
+  expect_equal(country_brief_deploy_label(list(deploy_lenses = "w;w;w:phase_down"), "deploy_low", cfg), "no strong case")
+  expect_equal(country_brief_deploy_label(list(), "deploy_low", cfg), "no strong case")
+})
+
+test_that("the lens string reads as the Explorer reads it (detail.ts parseDeployLenses)", {
+  ln <- country_brief_lenses(list(deploy_lenses = "s;na;w:iea_world_fossil_share"))
+  expect_equal(ln$security, "strong")
+  expect_true(is.na(ln$demand))
+  expect_equal(ln$climate, "weak")
+  expect_equal(ln$basis, "iea_world_fossil_share")
+  expect_true(is.na(country_brief_lenses(list(deploy_lenses = "s;w"))$security))
+  f <- country_brief_lens_facts(list(deploy_lenses = "s;w;s:enabling"), "Solar deployment", cfg)
+  expect_equal(f$lens_security$d, "strong")
+  expect_equal(f$lens_demand$d, "weak")
+  expect_equal(f$strong_cases$d, "security and climate")
+  expect_equal(f$climate_basis$d, "enabling the strongest of solar and wind")
 })

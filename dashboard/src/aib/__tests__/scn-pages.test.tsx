@@ -175,9 +175,9 @@ describe('the Overview leads with the three scenarios', () => {
       expect(intro).toMatch(/It reads the country strategies, not the scenario chosen above: switching scenarios does not change it\./);
       expect(intro).toContain(AIB_SIDES.supply.question.toLowerCase());
       expect(intro).toContain(AIB_SIDES.demand.question.toLowerCase());
-      // partner demand is the canonical Partner choice; Accelerate is never counted (design section 5)
+      // partner demand is the canonical Partner choice; the deployment priority is never counted (design section 5)
       expect(within(division).getByTestId('division-demand').textContent).toBe(
-        'Partner demand counts the countries whose strategy relies on partners for a step (Partner); Secure demand, those that must secure it. Accelerate is a deployment priority, not a call on allied supply, so it is not counted.',
+        'Partner demand counts the countries whose strategy relies on partners for a step (Partner); Secure demand, those that must secure it. The Deploy priority is about deployment, not a call on allied supply, so it is not counted.',
       );
       // the three metrics as tiles, then the card (its heading an h3 inside the Section)
       expect(within(await within(division).findByTestId('aib-division-stats')).getAllByRole('listitem')).toHaveLength(3);

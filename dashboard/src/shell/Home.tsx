@@ -136,12 +136,12 @@ type GlyphCell = Verb | 'N';
 
 /** Three technology rows x the six stages of a made-up country (decorative): the Country Strategy Map in
  *  miniature (design section 5; colour alone since 2026-10-30): each cell one choice colour (grammar
- *  VERB_COLOR), a hatched node not assessed, and the Deployment & Use column (Accelerate or Watch) set apart
+ *  VERB_COLOR), a hatched node not assessed, and the Deployment & Use column (the Deploy priority) set apart
  *  as on the map. */
 export const STRATEGY_GLYPH: readonly (readonly GlyphCell[])[] = [
-  ['partner', 'secure', 'catch_up', 'preserve', 'accelerate', 'watch'],
-  ['watch', 'partner', 'preserve', 'secure', 'accelerate', 'N'],
-  ['watch', 'watch', 'catch_up', 'watch', 'watch', 'watch'],
+  ['partner', 'secure', 'catch_up', 'preserve', 'deploy_high', 'watch'],
+  ['watch', 'partner', 'preserve', 'secure', 'deploy_medium', 'N'],
+  ['watch', 'watch', 'catch_up', 'watch', 'deploy_low', 'watch'],
 ];
 
 function StrategyMapGlyph() {
@@ -157,7 +157,7 @@ function StrategyMapGlyph() {
               style={
                 v === 'N'
                   ? { background: NOT_ASSESSED_HATCH, border: NOT_ASSESSED_BORDER }
-                  : { background: VERB_COLOR[v], border: v === 'watch' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }
+                  : { background: VERB_COLOR[v], border: v === 'watch' || v === 'deploy_low' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }
               }
             />
           ))}
@@ -223,7 +223,7 @@ const COUNTRY_CARD: CardSpec = {
   title: 'Explore a Country',
   question: MODULE_QUESTION.country,
   action: 'Pick a country to see its recommended choice at each supply-chain step, and why.',
-  glyphNote: 'A six-stage strategy map: what to secure, preserve, catch up in, partner for, accelerate or leave open.',
+  glyphNote: 'A six-stage strategy map: what to secure, preserve, catch up in, partner for, push deployment of or leave open.',
   links: [
     { to: '/countries/JPN', label: 'Japan' },
     { to: '/countries/DEU', label: 'Germany' },

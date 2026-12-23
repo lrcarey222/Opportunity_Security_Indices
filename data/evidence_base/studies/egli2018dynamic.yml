@@ -1,0 +1,256 @@
+study:
+  study_id: egli2018dynamic
+  title: "A dynamic analysis of financing conditions for renewable energy technologies"
+  authors: ["Egli, Florian", "Steffen, Bjarne", "Schmidt, Tobias S."]
+  year: 2018
+  journal_or_publisher: "Nature Energy 3(12): 1084-1092"
+  doi: "10.1038/s41560-018-0277-y"
+  working_paper_id: ""
+  url: "https://doi.org/10.3929/ethz-b-000309636"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Accepted manuscript, ETH Research Collection", url: "https://doi.org/10.3929/ethz-b-000309636", relation: accepted_manuscript}
+  summary: "Using financing terms for 133 utility-scale solar PV and onshore wind project-finance deals in Germany (2000-2017), interviews with 41 investment professionals and an LCOE decomposition, the authors document a large fall in renewable cost of capital under the stable 20-year EEG feed-in tariff. They separate three channels: cheaper capex to finance, a lower general interest rate, and a financing experience effect estimated as an experience curve on debt margins. Lower financing costs account for roughly two-fifths of the LCOE decline for both technologies, but a substantial part of this came from macroeconomic interest-rate falls unrelated to energy policy. Interviewees credit deployment-driven track records and stable support for lower risk premia. The experience curve is a correlation with cumulative investment, not a causal estimate, and the sample is one country during a period of falling rates."
+  research_designs: [descriptive_statistics, observational_regression, qualitative, engineering_economic_model]
+  primary_design: descriptive_statistics
+  pillars: [tools, sectors]
+  themes: [complementarity]
+  countries: [DEU]
+  technologies: [solar, wind]
+  study_period: "2000-2017"
+  funding_conflicts: "ETH Library record lists EU-funded research project 'Innovation pathways, strategies and policies for the Low-Carbon Transition in Europe'; no conflicts noted in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1038/s41560-018-0277-y", "https://www.research-collection.ethz.ch/server/api/core/bitstreams/48417353-b4c5-41d3-9597-9aa3b4351016/content"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex; read the green OA accepted manuscript from the ETH Research Collection (via its DSpace API, the landing page has a bot check). Page numbers are the manuscript's printed page numbers. Read abstract, results text on cost of capital, drivers, experience rates and LCOE impact (Figures 1-6 captions), discussion and data section; Methods and supplementary tables not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Careful decomposition, but experience effect is identified only by co-movement with cumulative investment."}
+    identification_strategy: {rating: low, note: "Experience curves are associational; no exogenous variation in deployment or policy."}
+    measurement_quality: {rating: high, note: "Deal-level financing terms from lead arrangers covering 80-85% of investment; interest rate separated using benchmark yields."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual for financing conditions without the feed-in tariff."}
+    sample_coverage: {rating: high, note: "Representative of German utility-scale project finance for PV and onshore wind."}
+    statistical_uncertainty: {rating: moderate, note: "Experience rates reported with 95% confidence intervals that are wide (e.g. 11 plus/minus 7%)."}
+    robustness: {rating: moderate, note: "Sensitivities in supplementary material (not read)."}
+    external_validity: {rating: moderate, note: "One country, stable policy and a falling-rate era; authors call for other regions and technologies."}
+    transparency_reproducibility: {rating: moderate, note: "Deal data are confidential; method described."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic EU-funded research."}
+    neis_relevance: {rating: high, note: "Quantifies the financing-cost channel claimed for revenue guarantees and deployment support."}
+  bias_risks:
+    selection_bias: {level: low, note: "High coverage of project-finance deals."}
+    policy_endogeneity: {level: some_concerns, note: "Support persisted because costs fell; cannot isolate the tariff's role."}
+    reverse_causality: {level: some_concerns, note: "Lower financing costs also raise deployment, so cumulative investment and margins co-determine."}
+    omitted_variables: {level: high, note: "Bank competition, liquidity and technology maturity move with cumulative investment."}
+    pre_trend_violation: {level: not_applicable, note: "No treated/control panel."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Channels differ sharply between PV (capex) and wind (interest rate)."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Financed projects observed; unfinanced proposals not relevant to financing terms."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "LCOE shares depend on the LCOE model parameterisation (Supplementary Table 4)."}
+  us_applicability: {rating: moderate, note: "Mechanism (stable revenue lowers cost of capital) is relevant to US tax-credit and offtake design, but US credits deliver value via tax equity and transferability rather than a fixed tariff, and the post-2022 rate environment reverses the macro tailwind."}
+
+policy_cases:
+  - policy_case_id: egli2018dynamic-pc1
+    program: "German EEG 20-year feed-in tariff for utility-scale solar PV and onshore wind, financed via project finance"
+    legislation: []
+    instrument_ids: [feed_in_tariff]
+    objective: "Expand renewable generation by providing stable long-term revenues."
+    rationales: [financial_market_failure, learning_externalities, environmental_externalities]
+    rationale_evidence: "Partly established: interviews and data show risk premia fell as track records accumulated, consistent with an information-driven financing barrier; not causally tested."
+    barriers: [high_cost_of_capital, limited_access_to_finance, performance_risk]
+    country: DEU
+    geographic_scale: national
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Germany was a lead market, adding the most PV capacity worldwide in 13 of 17 years."
+    implementation_period: "2000-2017"
+    policy_intensity: "20-year fixed tariffs, never changed retroactively"
+    eligibility: "Grid-connected renewable generators"
+    conditionality: "None beyond generation"
+    design_features: [duration, predictability]
+    complementary_policies: "Expansive monetary policy after 2008 lowered the general interest rate."
+    institutional_arrangements: "Liberalised electricity market since 1998; mostly private investment."
+
+findings:
+  - finding_id: egli2018dynamic-f1
+    policy_case_id: egli2018dynamic-pc1
+    research_question: "Does stable revenue support coincide with falling cost of capital for new energy technologies?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "After-tax cost of capital fell by 69% for PV and 58% for onshore wind between 2000-2005 and 2017, to about 1.6-1.9%, with debt cost falling more than equity, longer loan tenors and leverage above 80%."
+    mechanism: "Predictable tariff cash flows supported high-leverage project finance; lenders' confidence rose with track record."
+    conditions: "Stable 20-year tariff never changed retroactively; falling general interest rates."
+    limitations: "Descriptive; does not separate the tariff's contribution from macro conditions."
+    design_features_tested: [{feature: predictability, result: "Stable support described by interviewees as a prerequisite for investment; not tested against a no-support case."}]
+    source_location: "Results, Figures 1-2, pp. 3-5 (accepted manuscript)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: egli2018dynamic-f2
+    policy_case_id: egli2018dynamic-pc1
+    research_question: "Does deployment create learning in the finance industry?"
+    pillar: tools
+    outcome_id: learning
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Debt margins fell by about 11% for each doubling of cumulative investment for both technologies; debt service coverage ratios also fell with experience; loan tenors lengthened slightly with experience (the wind tenor fit is not significant)."
+    mechanism: "Better risk assessment and data on performance and default as the finance industry learns by doing."
+    conditions: "Margins measured net of benchmark yields."
+    limitations: "Experience curve fit is a correlation with cumulative investment; confidence intervals are wide."
+    design_features_tested: []
+    source_location: "Results, Figure 4, pp. 9-10 (accepted manuscript)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: egli2018dynamic-f3
+    policy_case_id: egli2018dynamic-pc1
+    research_question: "How much of renewable cost decline reflects financing rather than technology learning?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Lower financing costs account for about 41% of the PV and 40% of the wind LCOE decline, but for wind the largest single channel was the general interest rate (about 20% of the LCOE decline) and for PV it was cheaper capex (about 36%); experience and interest-rate effects together are a much smaller share for PV than for wind."
+    mechanism: "LCOE falls through capex, macro interest rates and finance-industry experience; only the last is plausibly a policy-induced learning effect."
+    conditions: "German parameterisation; period of falling global rates."
+    limitations: "Decomposition, not causal; implies learning-curve studies that ignore financing overstate technology learning."
+    design_features_tested: []
+    source_location: "Results, Figure 6, p. 13 (accepted manuscript)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: egli2018dynamic-f4
+    policy_case_id: egli2018dynamic-pc1
+    research_question: "Can revenue support be withdrawn as technologies mature?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "Interviewees report that partial exposure to market prices is already showing in shorter tenors and higher coverage ratios, and the authors argue that rising interest rates could raise renewable LCOEs, so ending support could be premature."
+    mechanism: "Removing revenue stability and rising base rates both raise the cost of capital, which dominates LCOE for capital-intensive technologies."
+    conditions: "Capital-intensive mature technologies near grid parity."
+    limitations: "Forward-looking argument; not tested."
+    design_features_tested: [{feature: predictability, result: "Shift towards market exposure associated with tighter financing terms (descriptive)."}]
+    source_location: "Results, pp. 6-7; Discussion, pp. 14-15 (accepted manuscript)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: egli2018dynamic-e1
+    finding_id: egli2018dynamic-f1
+    outcome_measure: "Change in after-tax cost of capital, solar PV projects"
+    treatment_measure: "2000-2005 vs 2017"
+    estimate: -69
+    unit: "percent"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "133 projects (PV and wind)"
+    estimation_method: "Project-level averages"
+    specification: "After tax"
+    time_horizon: "2000-2005 to 2017"
+    baseline: "2000-2005 average"
+    geography: DEU
+    technology: solar
+    transferability: "Falling-rate era; one country."
+    source_location: "Results, p. 3, and Figure 2, p. 5 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Results p. 3 and Figure 2c, p. 5. Note: parent finding f1 codes this as private_finance_mobilized/increase, but the estimate measures a fall in cost of capital, not mobilised finance."
+  - estimate_id: egli2018dynamic-e2
+    finding_id: egli2018dynamic-f2
+    outcome_measure: "Experience rate of debt margin, solar PV"
+    treatment_measure: "Doubling of cumulative investment"
+    estimate: 11
+    unit: "percent reduction per doubling"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: ""
+    estimation_method: "Linear fit of log margin on log cumulative investment"
+    specification: "Figure 4 reports ER = 11 plus/minus 7% with a 95% confidence interval; wind 11 plus/minus 8%"
+    time_horizon: "2000-2017"
+    baseline: ""
+    geography: DEU
+    technology: solar
+    transferability: "Associational experience curve."
+    source_location: "Figure 4a and caption, p. 10 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Figure 4a and caption, p. 10."
+  - estimate_id: egli2018dynamic-e3
+    finding_id: egli2018dynamic-f3
+    outcome_measure: "Share of solar PV LCOE reduction due to lower financing costs"
+    treatment_measure: "Change in financing costs 2000-2005 to 2017"
+    estimate: 41
+    unit: "percent of LCOE reduction (USD 179 of USD 433/MWh)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "LCOE model parameterised for Germany"
+    specification: "Supplementary Table 4 parameters"
+    time_horizon: "2000-2005 to 2017"
+    baseline: ""
+    geography: DEU
+    technology: solar
+    transferability: "Model-based decomposition."
+    source_location: "Results, Figure 6, p. 13 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Results, Figure 6 text, p. 13."
+  - estimate_id: egli2018dynamic-e4
+    finding_id: egli2018dynamic-f3
+    outcome_measure: "Share of onshore wind LCOE reduction due to the general interest rate effect"
+    treatment_measure: "Fall in general interest rate 2000-2005 to 2017"
+    estimate: 20
+    unit: "percent of LCOE reduction"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "LCOE model parameterised for Germany"
+    specification: ""
+    time_horizon: "2000-2005 to 2017"
+    baseline: ""
+    geography: DEU
+    technology: wind
+    transferability: "Macro channel not attributable to energy policy; reverses when rates rise."
+    source_location: "Results, Figure 6 discussion, p. 14 (accepted manuscript)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected source_location page from p. 13 to p. 14 (the 20% general-interest-rate sentence is on printed p. 14); value confirmed."

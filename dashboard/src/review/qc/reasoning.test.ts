@@ -37,20 +37,19 @@ const sec = (r = 'no'): Step => ({ step: 'secure', test: 'secure_override', resu
 describe('posture branches on synthetic cells', () => {
   const p = mkPosture([
     // Deployment Accelerate
-    { iso3: 'AAA', tech: 'Solar', stage: 'Deployment', choice: 'accelerate', need: 0.72, trace: [sec(), { step: 'need', test: 'deployment_need', value: 0.72, threshold: 0.6, result: 'high' }, { step: 'choice', test: 'choice', result: 'accelerate' }] },
+    { iso3: 'AAA', tech: 'Solar', stage: 'Deployment', choice: 'deploy_high', need: 0.72, trace: [sec(), { step: 'need', test: 'deploy_priority', value: 'security strong; demand strong; climate weak', result: 'high' }, { step: 'choice', test: 'choice', result: 'deploy_high' }] },
     // the large-yard Watch: the commodity test decides before need and value are read
     { iso3: 'BBB', tech: 'Solar', stage: 'Components', choice: 'watch', need: 0.8, prize: 0.7, cp: 0.4, share: 0.02, pathway: 'yes', trace: [sec(), { step: 'large_yard', test: 'large_yard_case', value: 6, threshold: 5, result: 'yes' }, { step: 'choice', test: 'choice', result: 'watch' }] },
     // not assessed: need missing
     { iso3: 'CCC', tech: 'Solar', stage: 'Components', choice: 'not_assessed', need: null, prize: 0.7, trace: [sec(), { step: 'need', test: 'supply_chain_need', value: null, threshold: 0.67, result: 'not_assessed' }, { step: 'choice', test: 'choice', result: 'not_assessed' }], extra: { not_assessed_reason: 'Supply-chain need is not measured for this node.' } },
   ]);
   const b = mkDecoded({ posture: p });
-  it('Deployment Accelerate: the deployment rule, Watch as the neighbour', () => {
+  it('Deployment: the Deploy priority rule; deployment need is context, so no threshold neighbour', () => {
     const r = reason('posture_cell', { iso3: 'AAA', tech: 'Solar', stage: 'Deployment' }, b);
-    expect(r.conclusion.value).toBe('accelerate');
-    expect(r.rule).toMatch(/Deployment & Use/);
+    expect(r.conclusion.value).toBe('deploy_high');
+    expect(r.rule).toMatch(/Deploy priority/);
     expect(r.steps.map((s) => s.id)).toContain('deployment');
-    expect(r.alternatives[0]).toMatchObject({ value: 'watch' });
-    expect(r.alternatives[0].margin).toMatch(/0\.720 vs bar 0\.6/);
+    expect(r.alternatives.find((a) => a.value === 'deploy_low' || a.value === 'watch')).toBeUndefined();
     wellFormed(r);
   });
   it('the large-yard Watch: the commodity rule, and the triage result without it', () => {
@@ -121,15 +120,16 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(r.alternatives[0].value).toBe('catch_up');
     wellFormed(r);
   });
-  it('triage Partner (IND solar components) and the commodity neighbour (IND battery minerals)', () => {
+  it('triage Preserve (IND solar components) and the commodity neighbour (IND battery minerals)', () => {
+    // 2026-12-11: the capability floor reads the central estimate, so the 0.948 position is high (GC_026)
     const r = post('IND', 'Solar', 'Components');
-    expect(r.conclusion.value).toBe('partner');
-    expect(r.alternatives.map((a) => a.value)).toEqual(expect.arrayContaining(['preserve', 'catch_up']));
+    expect(r.conclusion.value).toBe('preserve');
+    expect(r.alternatives).toContainEqual(expect.objectContaining({ value: 'partner', margin: 'Position 0.948 vs bar 0.75 (+0.198)' }));
     const m = post('IND', 'Batteries', 'Extraction');
     expect(m.alternatives[0]).toMatchObject({ value: 'watch' });
     expect(m.alternatives[0].margin).toMatch(/Commodity signals 4 of 5/);
   });
-  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and Deployment Watch (USA nuclear, 0.597 vs 0.6)', () => {
+  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and a High deployment priority (USA nuclear)', () => {
     // a strong position with low need and a low prize stays open (golden case GC_003)
     const w = post('NLD', 'Oil', 'Refining');
     expect(w.conclusion.value).toBe('watch');
@@ -142,7 +142,8 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(g.rule).toMatch(/High value and a top-quarter position/);
     wellFormed({ ...g, technical_path: '/x' });
     const d = post('USA', 'Nuclear', 'Deployment');
-    expect(d.alternatives[0]).toMatchObject({ value: 'accelerate', margin: 'Deployment need 0.597 vs bar 0.6 (−0.003)' });
+    expect(d.conclusion.value).toBe('deploy_high');
+    expect(d.alternatives[0]).toMatchObject({ value: 'deploy_medium', margin: 'One strong case fewer' });
   });
   it('AIB nodes: the class bars and the shipped variants', () => {
     const mag = reason('aib_node', { node: 'rare-earth-permanent-magnets', scenario: 'decoupling' }, decoded);
@@ -153,10 +154,12 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     // 2026-11-25 demand scope = the 64-economy trusted network: graphite electrodes moved COORDINATE -> BUILD
     expect(gra.conclusion.value).toBe('BUILD');
     expect(gra.alternatives.map((a) => a.value)).toEqual(expect.arrayContaining(['LOW INTERVENTION']));
+    // 2026-12-11: polysilicon is classified on production exposure (complete GCIM data, divergence 0.87): BUILD on a
+    // gap of 11.0% against the 10% bar (GC_031); MANAGE SPECIALIZATION is the near alternative
     const poly = reason('aib_node', { node: 'polysilicon', scenario: 'decoupling' }, decoded);
-    expect(poly.alternatives[0]).toMatchObject({ value: 'BUILD' });
-    expect(poly.alternatives.map((a) => a.value)).toContain('MANAGE SPECIALIZATION');
-    expect(poly.steps.find((s) => s.id === 'physical')).toBeTruthy();
+    expect(poly.conclusion.value).toBe('BUILD');
+    expect(poly.alternatives[0]).toMatchObject({ value: 'MANAGE SPECIALIZATION' });
+    expect(poly.steps.find((s) => s.id === 'exposure')!.level).toBe('High');
     wellFormed({ ...poly, technical_path: '/x' });
   });
   it('compacts: the materiality rule, the US$ arm margin, and the post-reveal chain', () => {
@@ -191,13 +194,11 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(ly.drivers[0]).toBe('required signals that hold (all are needed; not counted): mature, passive');
     expect(ly.drivers[1]).toMatch(/^counted signals that hold \(4 of 5 needed\): /);
     expect(ly.drivers[1].split(', ')).toHaveLength(4);
-    // AUS holds 16% of world supply: the self-supply guard zeroes the import-composition families, so only import
-    // dependence can drive its need (supply_chain_need.R), and the composition ranks are marked as not scored
+    // 2026-12-11: on the shared battery-mineral basket Australia no longer holds 10% of world supply here, so the
+    // self-supply guard is off and its import mix is scored (GC_024): the composition ranks drive its need
     const ausNeed = aus.steps.find((s) => s.id === 'need')!;
-    expect(ausNeed.sentence).toMatch(/driven most by import dependence; its import mix is not scored/);
-    expect(ausNeed.sentence).not.toMatch(/concentration of its own suppliers/);
-    expect(ausNeed.drivers.find((d) => d.startsWith('concentration of its own suppliers'))).toMatch(/\(not scored: self-supply\)$/);
-    expect(ausNeed.drivers.find((d) => d.startsWith('import dependence'))).not.toMatch(/not scored/);
+    expect(ausNeed.sentence).toMatch(/driven most by concentration of its own suppliers/);
+    expect(ausNeed.drivers.find((d) => d.startsWith('concentration of its own suppliers'))).not.toMatch(/not scored/);
     // need 0.998 never reads "above 100% of economies"
     const jpn = post('JPN', 'Electric Vehicles', 'Refining');
     expect(jpn.steps.find((s) => s.id === 'need')!.sentence).toMatch(/ranks above 99% of economies/);

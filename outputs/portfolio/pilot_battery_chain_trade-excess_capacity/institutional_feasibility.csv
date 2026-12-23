@@ -1,0 +1,118 @@
+"intervention_id","institution","authority","authority_status","env","feasible"
+"LI_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"PCAM_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"CAMN_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"CAML_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"CELLL_DOM_CFD","DOE_LPO","cell CfD: new authority; OSC loan (sec 20005(b))","incremental","existing",FALSE
+"CELLN_DOM_CFD","DOE_LPO","cell CfD: new authority; OSC loan (sec 20005(b))","incremental","existing",FALSE
+"LI_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"LI_ALLY_OFFTAKE_2","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"PCAM_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"CAMN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"CAML_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"CELLN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"CELLL_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
+"CAMN_ALLY_JV","DOS_DFC","DFC equity/loan (reauthorised to 2031) + co-funded CfD (new authority)","incremental","existing",FALSE
+"LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","existing",TRUE
+"GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","existing",TRUE
+"LITHIUM_COMMITTED_DOM","existing","existing","existing","existing",TRUE
+"PCAM_COMMITTED_DOM","existing","existing","existing","existing",TRUE
+"PCAM_COMMITTED_PAR","existing","existing","existing","existing",TRUE
+"CAM_NMC_COMMITTED_DOM","existing","existing","existing","existing",TRUE
+"CAM_NMC_COMMITTED_PAR","existing","existing","existing","existing",TRUE
+"CAM_LFP_COMMITTED_DOM","existing","existing","existing","existing",TRUE
+"CAM_LFP_COMMITTED_PAR","existing","existing","existing","existing",TRUE
+"GRAPHITE_COMMITTED_DOM","existing","existing","existing","existing",TRUE
+"CELLS_LFP_COMMITTED_DOM","existing","existing","existing","existing",TRUE
+"MARKET_LI_DOM_CFD","existing","existing","existing","existing",TRUE
+"MARKET_CAML_DOM_CFD","existing","existing","existing","existing",TRUE
+"MARKET_CELLL_DOM_CFD","existing","existing","existing","existing",TRUE
+"MARKET_CELLN_DOM_CFD","existing","existing","existing","existing",TRUE
+"GRA_SYN_LPO","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"GRA_SYN_GRANT","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"GRA_SYN_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"GRA_NAT_LPO","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"GRA_NAT_GRANT","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"GRA_NAT_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","existing",TRUE
+"GRA_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","existing",TRUE
+"GRA_ALLY_OFFTAKE_LATE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","existing",TRUE
+"GRA_ALLY_JV_SYN","DOS_DFC","DFC equity/loan + co-funded CfD (new authority, verify)","incremental","existing",FALSE
+"GRA_ALLY_JV_NAT","DOS_DFC","DFC equity/loan + co-funded CfD (new authority, verify)","incremental","existing",FALSE
+"LI_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"PCAM_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"CAMN_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"CAML_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"CELLL_DOM_CFD","DOE_LPO","cell CfD: new authority; OSC loan (sec 20005(b))","incremental","incremental",TRUE
+"CELLN_DOM_CFD","DOE_LPO","cell CfD: new authority; OSC loan (sec 20005(b))","incremental","incremental",TRUE
+"LI_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"LI_ALLY_OFFTAKE_2","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"PCAM_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"CAMN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"CAML_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"CELLN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"CELLL_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
+"CAMN_ALLY_JV","DOS_DFC","DFC equity/loan (reauthorised to 2031) + co-funded CfD (new authority)","incremental","incremental",TRUE
+"LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","incremental",TRUE
+"GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","incremental",TRUE
+"LITHIUM_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
+"PCAM_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
+"PCAM_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
+"CAM_NMC_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
+"CAM_NMC_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
+"CAM_LFP_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
+"CAM_LFP_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
+"GRAPHITE_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
+"CELLS_LFP_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
+"MARKET_LI_DOM_CFD","existing","existing","existing","incremental",TRUE
+"MARKET_CAML_DOM_CFD","existing","existing","existing","incremental",TRUE
+"MARKET_CELLL_DOM_CFD","existing","existing","existing","incremental",TRUE
+"MARKET_CELLN_DOM_CFD","existing","existing","existing","incremental",TRUE
+"GRA_SYN_LPO","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"GRA_SYN_GRANT","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"GRA_SYN_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"GRA_NAT_LPO","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"GRA_NAT_GRANT","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"GRA_NAT_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","incremental",TRUE
+"GRA_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","incremental",TRUE
+"GRA_ALLY_OFFTAKE_LATE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","incremental",TRUE
+"GRA_ALLY_JV_SYN","DOS_DFC","DFC equity/loan + co-funded CfD (new authority, verify)","incremental","incremental",TRUE
+"GRA_ALLY_JV_NAT","DOS_DFC","DFC equity/loan + co-funded CfD (new authority, verify)","incremental","incremental",TRUE
+"LI_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"PCAM_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"CAMN_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"CAML_DOM_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"CELLL_DOM_CFD","DOE_LPO","cell CfD: new authority; OSC loan (sec 20005(b))","incremental","comprehensive",TRUE
+"CELLN_DOM_CFD","DOE_LPO","cell CfD: new authority; OSC loan (sec 20005(b))","incremental","comprehensive",TRUE
+"LI_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"LI_ALLY_OFFTAKE_2","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"PCAM_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"CAMN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"CAML_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"CELLN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"CELLL_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
+"CAMN_ALLY_JV","DOS_DFC","DFC equity/loan (reauthorised to 2031) + co-funded CfD (new authority)","incremental","comprehensive",TRUE
+"LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","comprehensive",TRUE
+"GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","comprehensive",TRUE
+"LITHIUM_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
+"PCAM_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
+"PCAM_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE
+"CAM_NMC_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
+"CAM_NMC_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE
+"CAM_LFP_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
+"CAM_LFP_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE
+"GRAPHITE_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
+"CELLS_LFP_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
+"MARKET_LI_DOM_CFD","existing","existing","existing","comprehensive",TRUE
+"MARKET_CAML_DOM_CFD","existing","existing","existing","comprehensive",TRUE
+"MARKET_CELLL_DOM_CFD","existing","existing","existing","comprehensive",TRUE
+"MARKET_CELLN_DOM_CFD","existing","existing","existing","comprehensive",TRUE
+"GRA_SYN_LPO","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"GRA_SYN_GRANT","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"GRA_SYN_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"GRA_NAT_LPO","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"GRA_NAT_GRANT","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"GRA_NAT_CFD","DOD_IBF","IBF critical minerals / DPA Title III purchase commitment + OSC loan (P.L. 119-21 secs 20004-20005)","existing","comprehensive",TRUE
+"GRA_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","comprehensive",TRUE
+"GRA_ALLY_OFFTAKE_LATE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","comprehensive",TRUE
+"GRA_ALLY_JV_SYN","DOS_DFC","DFC equity/loan + co-funded CfD (new authority, verify)","incremental","comprehensive",TRUE
+"GRA_ALLY_JV_NAT","DOS_DFC","DFC equity/loan + co-funded CfD (new authority, verify)","incremental","comprehensive",TRUE

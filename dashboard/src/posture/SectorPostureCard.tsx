@@ -5,7 +5,7 @@
 //   (?pnode=Tech|Stage), checked against the data (parsePostureNode): a value that is not used as written
 //   (a three-stage stage such as Batteries|Midstream, an unknown technology) is reported in an "Ignored in
 //   the link" notice above the card, unless the page lists it in its own notice (reportIgnored={false}).
-//   Deployment is not offered (its choice reads deployment need, Accelerate or Watch, and it has no prize to plot); it shows as a disabled choice.
+//   Deployment is not offered (its choice reads deployment need, the Deploy priority (High, Medium or Low), and it has no prize to plot); it shows as a disabled choice.
 // - a Sector profile (/sector/:tech/:stage): `node` fixes the card to that node (no selects, no URL key);
 //   Deployment is allowed there and says that every economy deploys.
 // Takeaway as the sub and the figure's summary; legend and notes in the card's slots; a table twin of the
@@ -147,14 +147,14 @@ export function SectorPostureCard({
           />
         )}
         csv={csv}
-        legend={<ChoiceLegend counts={countPostures(cells)} verbs={stage === DEPLOYMENT_STAGE ? ['accelerate', 'watch'] : ['secure', 'preserve', 'catch_up', 'partner', 'watch']} />}
+        legend={<ChoiceLegend counts={countPostures(cells)} verbs={stage === DEPLOYMENT_STAGE ? ['deploy_high', 'deploy_medium', 'deploy_low'] : ['secure', 'preserve', 'catch_up', 'partner', 'watch']} />}
         notes={
           <div className="space-y-1">
             <TradeFreshness meta={c.meta} />
             <p>
               Economies without a measured need or prize, or not assessed, are not plotted ({notPlotted} here; the table lists them).
               {stage === DEPLOYMENT_STAGE
-                ? ` At Deployment & Use the choice reads deployment need (Accelerate or Watch); the prize (${prizeLabel(c.meta)}) is read at the stages that make or supply the technology.`
+                ? ` At Deployment & Use the choice reads the Deploy priority (High, Medium or Low); the prize (${prizeLabel(c.meta)}) is read at the stages that make or supply the technology.`
                 : ''}
             </p>
           </div>

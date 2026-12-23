@@ -53,7 +53,7 @@ function Mark({ c }: { c: PostureCell | undefined }) {
     <span
       aria-hidden="true"
       className="inline-block h-5 w-5 shrink-0 rounded-[3px]"
-      style={{ background: nodeFill(c), border: na ? NOT_ASSESSED_BORDER : v === 'watch' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }}
+      style={{ background: nodeFill(c), border: na ? NOT_ASSESSED_BORDER : v === 'watch' || v === 'deploy_low' ? `1px solid ${VERB_OUTLINE.watch}` : undefined }}
       data-verb={v ?? 'not_assessed'}
     />
   );
@@ -224,7 +224,7 @@ export function NeedPanels({ core, cells, detail, name, selected = null, onOpen,
         notes={
           <p data-testid="deployment-scenarios">
             {scenarioNote.length ? `Scenarios: ${scenarioNote.join('; ')}. ` : ''}A climate-aligned value, where shown, is an alternative scenario and does not enter the choice.
-            Accelerate at {score100(t.deployment)} or more.
+            Deployment need is context: the choice is the Deploy priority from the security, demand and climate cases.
           </p>
         }
       >

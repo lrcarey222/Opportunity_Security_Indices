@@ -1,0 +1,11 @@
+"intervention_id","label","p_invest","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","equity_gross","resource_cost_pv","n_tranches"
+"MAG_COMMITTED_MP_DOD","MP Materials Independence expansion + 10X plant (DoD 2025 agreement; existing policy) [existing policy, zero additional cost]",1,,6.75,0,0,0,0,0,1
+"MAG_COMMITTED_EVAC","e-VAC Sumter (operating from late 2025) [existing policy, zero additional cost]",1,,1.35,0,0,0,0,0,1
+"MAG_DOM_LPO","New US NdFeB sintered magnet plant (10X scale) - loan",2.68033296199523e-05,,0.000107213318479809,0.0133963041440521,0,0,0,0.0226885302382193,8
+"MAG_DOM_CFD","New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD (conversion margin $62,870/t)",0.899993332038597,62870.561868233,3.59997332815439,449.816667352891,163.332812609017,0,0,1037.3586369007,8
+"MAG_DOM_CFD_F1","Second wave after 1 finished: New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD at 58,300",0.899999748151524,58296.7292944195,3.5999989926061,415.931919370161,146.868184361534,0,0,906.918918551861,7
+"MAG_DOM_CFD_F2","Second wave after 2 finished: New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD at 55,780",0.899995838010912,55782.2913843282,3.59998335204365,397.303189084262,137.815611661666,0,0,835.213148228845,6
+"MAG_DOM_CFD_F4","Second wave after 4 finished: New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD at 52,780",0.900067860717256,52777.5105702151,3.60027144286902,375.048899671216,127.008613881455,0,0,749.492711519337,4
+"MAG_STOCKPILE","NDS strategic stockpile of magnets / NdPr alloy (1 kt-per-year tranches)",1,,1,0,1.8,0,60,36,12
+"MAG_ALLY_OFFTAKE","Allied magnet offtake (Japan, Germany/VAC, Estonia/Neo), existing output beyond 2024 imports",1,,1,0,20,0,0,160,2
+"MAG_ALLY_JV","Allied magnet plant (Japan/Korea/EU maker), US co-funded - co-funded CfD (conversion margin $53,760/t)",0.899993181777314,53763.1588722119,1.79998636355463,191.172051707228,65.2731914693965,0,0,388.812685034154,3

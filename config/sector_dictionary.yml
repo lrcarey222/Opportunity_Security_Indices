@@ -169,6 +169,8 @@ item_units:
   - {var: manufacturing.capacity_now, axis: cell, item: solar-components, unit: gw}
   - {var: manufacturing.capacity_now, axis: cell, item: solar-assembly, unit: gw}
   - {var: manufacturing.capacity_now, axis: cell, item: batteries-assembly, unit: gwh}
+  - {var: manufacturing.capacity_now, axis: cell, item: wind-assembly, unit: gw}
+  - {var: manufacturing.capacity_now, axis: cell, item: electric-vehicles-assembly, unit: vehicles}
   - {var: production.fuels, axis: fuel, item: oil, unit: kbd}
   - {var: production.fuels, axis: fuel, item: gas, unit: ej}
   - {var: production.fuels, axis: fuel, item: coal, unit: ej}
@@ -310,15 +312,15 @@ sources:
     issues: "Names the six largest producers per mineral; refining graphite is battery grade."
   - id: iea_etp
     short: "IEA Energy Technology Perspectives"
-    citation: "IEA (2024), Energy Technology Perspectives 2024, manufacturing capacity by economy"
+    citation: "IEA (2026), Energy Technology Perspectives 2026, electrolyser manufacturing capacity by economy (Chapter 7, p. 345)"
     publisher: "International Energy Agency"
-    edition: "2024"
-    url: "https://www.iea.org/reports/energy-technology-perspectives-2024"
+    edition: "2026 (2024 data; cut-off November 2025)"
+    url: "https://www.iea.org/reports/energy-technology-perspectives-2026"
     licence: attribution
-    attribution: "Source: IEA (2024), Energy Technology Perspectives 2024."
-    accessed: "2026-08"
-    transform: "Current (2024) and announced 2035 shares over the world total including 'Other'."
-    issues: "A 0 means under 1% or not reported."
+    attribution: "Source: IEA (2026), Energy Technology Perspectives 2026, CC BY 4.0."
+    accessed: "2026-12"
+    transform: "Shares of global electrolyser manufacturing capacity in 2024 for China, Europe (filed as the EU) and the United States, read into major_supplier_shares_tbl (measure iea_manufacturing_capacity); the rest of the world is not attributed. The other technologies' manufacturing shares come from the Clean Investment Monitor."
+    issues: "Europe in the IEA text, shown as the EU. Values extracted from the report text: to be checked against the PDF."
   - id: iea_ev
     short: "IEA Global EV Outlook (regions)"
     citation: "IEA, Global EV Outlook, EV production and sales by region, 2021-2024"
@@ -348,10 +350,10 @@ sources:
     edition: "2025"
     url: "https://www.iea.org/reports/world-energy-outlook-2025"
     licence: attribution
-    attribution: "Source: IEA (2025), World Energy Outlook 2025."
+    attribution: "Source: IEA (2025), World Energy Outlook 2025, CC BY-NC-SA 4.0."
     accessed: "2026-09"
     transform: "World total energy supply by fuel, 2024 and 2035 (STEPS)."
-    issues: null
+    issues: "Licence CC BY-NC-SA 4.0 (the IEA dataset page for the Annex A free dataset): non-commercial use; adapted data shared under the same licence."
   - id: iea_ctg
     short: "IEA Clean Energy Technology Guide"
     citation: "IEA (2026), ETP Clean Energy Technology Guide, public dataset"
@@ -398,15 +400,15 @@ sources:
     issues: null
   - id: cim
     short: "Clean Investment Monitor"
-    citation: "Rhodium Group and MIT CEEPR, Clean Investment Monitor (global), Q4 2025 release"
+    citation: "Rhodium Group and MIT CEEPR, 2026 Global Clean Investment Monitor (Q4 2025 data), released March 2026"
     publisher: "Rhodium Group and MIT CEEPR"
-    edition: "2026 release (data to 2025)"
+    edition: "2026 Global CIM (Q4 2025 data), released March 2026"
     url: "https://www.cleaninvestmentmonitor.org/"
     licence: attribution
     attribution: "Source: Clean Investment Monitor, Rhodium Group and MIT CEEPR."
     accessed: "2026-03"
     transform: "investment_momentum (scripts/10): electric power and transport to Deployment; manufacturing capacity by product (polysilicon and critical-minerals chemicals to Refining, wafers, cells, blades and electrode materials to Components, modules, nacelles and vehicles to Assembly); manufacturing capex, which has no product detail, to both Components and Assembly (the same figure on each); critical minerals to Refining, split between Batteries and Electric Vehicles by IEA demand shares."
-    issues: "2025 includes estimated fourth-quarter values; Electric Vehicles Deployment is consumer purchases."
+    issues: "2025 includes estimated fourth-quarter values; Electric Vehicles Deployment is consumer purchases. The US-only CIM (2026-Q2) is a later vintage and differs from this global edition by 4-23% for 2025: the two are never mixed."
   - id: imf_pcps
     short: "IMF Primary Commodity Prices"
     citation: "IMF, Primary Commodity Price System (PCPS), monthly prices"
@@ -711,7 +713,11 @@ caveats:
   - {id: uranium_zero, text: "The Red Book lists every producer; other economies mined none."}
   - {id: ev_regions, text: "The IEA reports EV production and sales for five regions; countries in a region share its value and are not ranked."}
   - {id: iea_etp_zero, text: "In the IEA data a 0 means under 1% or not reported."}
-  - {id: projection_pipeline, text: "Pipeline shares are of announced capacity, over the world total including 'Other'. The IEA extract names no year (stored as 2035 by the pipeline): year to confirm."}
+  - {id: cim_pipeline_2030, text: "GCIM pipeline to 2030: the economy's share of the capacity the Clean Investment Monitor expects by 2030 if every plant is built (operational in 2025, under construction and announced; paused plants left out). A projection of announced plans, not a forecast."}
+  - {id: cim_share_basis, text: "Shares of the capacity of the sector's one product (see the capacity measure) over the economies the Clean Investment Monitor lists; it has no world total, so plants it does not track are not counted."}
+  - {id: etp_crosscheck, text: "Cross-check: IEA Energy Technology Perspectives 2026 puts China at about 95% of wafer, 80% of module and 85% of battery-cell manufacturing capacity in 2024."}
+  - {id: batteries_components_basket, text: "Batteries Components trade rests on one code, HS 8507.90 (parts of electric accumulators). In the Harvard Atlas export data, which the world supply share and the posture engine read, the United States holds about 30% of world exports of it (about 3% in the exporter-reported UN Comtrade exports shown on this page) but about 6% of the world's battery-cell manufacturing capacity (Clean Investment Monitor, 2025), so the Atlas-based position overstates US battery manufacturing. The basket is under review by NEIS."}
+  - {id: solar_generation_sources, text: "Solar sources differ: EI gives the generation shown here (scale), the IEA World Energy Outlook 2025 the base of the projections and Ember the observed capacity additions. Their US solar totals for 2024 and 2025 differ by 1-8%, so figures from different cards are not compared directly."}
   - {id: ev_net_export, text: "(Production - sales) / sales: positive means the region produces more EVs than it buys."}
   - {id: cim_estimate, text: "2025 includes estimated fourth-quarter values."}
   - {id: cim_ev_purchases, text: "Electric Vehicles Deployment investment is consumer purchases of zero-emission vehicles."}
@@ -751,7 +757,7 @@ caveats:
   - {id: ei_eu_row, text: "The EU row is EI's own European Union total."}
   - {id: cim_capacity_units, text: "Units differ by product; products are never summed."}
   - {id: cim_capacity_status, text: "Operational is the 2025 snapshot and includes plants still ramping up ('operational yet to come online'); under construction, announced and paused are capacity planned to 2030."}
-  - {id: cim_capacity_product, text: "One product per sector: polysilicon (Solar Refining, GW), wafers (Solar Components, GW; cells are under capacity by product), modules (Solar Assembly, GW), battery cells (Batteries Components, GWh) and battery modules (Batteries Assembly, GWh). Operational capacity in 2025, including plants still ramping up; shares are of the economies the Clean Investment Monitor lists, so plants it does not track are not counted."}
+  - {id: cim_capacity_product, text: "One product per sector: polysilicon (Solar Refining, GW), wafers (Solar Components, GW; cells are under capacity by product), modules (Solar Assembly, GW), battery cells (Batteries Assembly, GWh), nacelles (Wind Assembly, GW) and zero-emission vehicles (Electric Vehicles Assembly, vehicles a year). Operational capacity in 2025, including plants still ramping up; shares are of the economies the Clean Investment Monitor lists, so plants it does not track are not counted."}
   - {id: cim_power, text: "Capacity additions in the year, GW."}
   - {id: imf_monthly_coal, text: "Coal is the monthly mean of the Australian and South African benchmarks."}
   - {id: cmfdi_coverage, text: "Cross-border greenfield and expansion projects only (a parent investing outside its headquarters economy) in solar, wind, battery and EV manufacturing, announced {fdi_years}: domestic investment, including China's at home, is not in the dataset. {fdi_n_mfg} of the {fdi_n} projects are manufacturing; the rest are R&D, design, testing or logistics sites."}
@@ -776,7 +782,7 @@ themes:
   - {slug: production, label: "Production", order: 3, default_var: production.fuels, description: "Fuel, power, mineral and uranium production, and EV production by region."}
   - {slug: consumption, label: "Consumption & dependence", order: 4, default_var: consumption.per_capita, description: "Energy use per person, net balances, self-sufficiency, EV sales and the world outlook."}
   - {slug: investment, label: "Investment", order: 5, default_var: investment.annual, description: "Clean-technology investment by economy and sector, 2018-2025, power capacity additions, and cross-border manufacturing projects (CM-FDI)."}
-  - {slug: manufacturing, label: "Manufacturing capacity", order: 6, default_var: manufacturing.share_now, description: "Shares of global manufacturing capacity, now and announced for 2035, and capacity by product."}
+  - {slug: manufacturing, label: "Manufacturing capacity", order: 6, default_var: manufacturing.share_now, description: "Shares of global manufacturing capacity, operational in 2025 and in the GCIM pipeline to 2030, and capacity by product."}
   - {slug: prices, label: "Prices & costs", order: 7, default_var: prices.latest, description: "Commodity prices and volatility, wages, lending rates and producer-price inflation."}
   - {slug: technology, label: "Technology & outlook", order: 8, default_var: technology.trl, description: "Technology readiness of each sector, from the IEA Clean Energy Technology Guide."}
   - {slug: policy, label: "Policy", order: 9, default_var: policy.records, description: "Recorded energy policies by economy, technology and year, and Climate Action Tracker ratings."}
@@ -815,8 +821,8 @@ techs:
 cells:
   - {slug: batteries-extraction, cell_blurb: "Battery minerals as mined: lithium, nickel, cobalt, graphite and manganese ores and concentrates, their mining and their reserves."}
   - {slug: batteries-refining, cell_blurb: "Refined battery materials: lithium chemicals, nickel and cobalt refining, cathode and anode materials and their precursors, electrolytes, separators and foils; the refining of the battery minerals, lithium, nickel and cobalt chemicals capacity, and critical-minerals investment (split with Electric Vehicles Refining)."}
-  - {slug: batteries-components, cell_blurb: "Battery packs, parts and battery-management systems; the IEA's battery manufacturing-capacity shares and manufacturing investment (the same figures as Batteries Assembly)."}
-  - {slug: batteries-assembly, cell_blurb: "Battery cells and packs; battery-cell and module manufacturing capacity, manufacturing investment and the IEA's manufacturing-capacity shares (the same figures as Batteries Components)."}
+  - {slug: batteries-components, cell_blurb: "Battery packs, parts and battery-management systems; manufacturing investment (the same figure as Batteries Assembly).", caveats: [batteries_components_basket]}
+  - {slug: batteries-assembly, cell_blurb: "Battery cells and packs; battery-cell and module manufacturing capacity and the economies' shares of it, and manufacturing investment (the same figure as Batteries Components)."}
   - {slug: batteries-deployment, cell_blurb: "Stationary battery storage: deployment investment."}
   - {slug: batteries-recovery, cell_blurb: "Battery recycling: trade in battery waste and scrap and in materials recovered from them."}
   - {slug: coal-extraction, cell_blurb: "Coal mining, reserves and trade in coal and lignite."}
@@ -834,7 +840,7 @@ cells:
   - {slug: electric-vehicles-extraction, cell_blurb: "The battery minerals EVs use and the ore of the traction motor's magnet rare earths: trade in their ores and concentrates, and their mining.", caveats: [basket_ev_extraction]}
   - {slug: electric-vehicles-refining, cell_blurb: "Rare-earth compounds and metals for traction-motor magnets, the refining of the battery minerals, and critical-minerals investment (split with Batteries Refining).", caveats: [basket_ev_refining]}
   - {slug: electric-vehicles-components, cell_blurb: "Electric drive units and motors, permanent magnets, vehicle batteries and packs, wiring harnesses and charging-equipment parts; manufacturing investment (the same figures as Electric Vehicles Assembly).", caveats: [basket_magnets]}
-  - {slug: electric-vehicles-assembly, cell_blurb: "Electric and hybrid vehicles and charging equipment, EV production by region, vehicle manufacturing capacity and manufacturing investment (the same figures as Electric Vehicles Components)."}
+  - {slug: electric-vehicles-assembly, cell_blurb: "Electric and hybrid vehicles and charging equipment, EV production by region, zero-emission vehicle manufacturing capacity and the economies' shares of it, and manufacturing investment (the same figure as Electric Vehicles Components)."}
   - {slug: electric-vehicles-deployment, cell_blurb: "Electric-car sales, stock and sales share, EV sales by region, and consumer purchases of electric vehicles."}
   - {slug: electric-vehicles-recovery, cell_blurb: "Vehicle recycling: little country-level data exists; battery recycling is in Batteries Recovery."}
   - {slug: gas-extraction, cell_blurb: "Natural gas production, reserves and trade, including LNG."}
@@ -852,7 +858,7 @@ cells:
   - {slug: green-hydrogen-extraction, cell_blurb: "The minerals behind electrolysers as mined: nickel and platinum-group metals."}
   - {slug: green-hydrogen-refining, cell_blurb: "The refining of the electrolyser minerals: nickel and platinum-group metals."}
   - {slug: green-hydrogen-components, cell_blurb: "Electrolyser components: the IEA's electrolyser manufacturing-capacity shares (the same figures as Green Hydrogen Assembly)."}
-  - {slug: green-hydrogen-assembly, cell_blurb: "Electrolyser manufacturing capacity, reported by the IEA for five economies and the EU."}
+  - {slug: green-hydrogen-assembly, cell_blurb: "Electrolyser manufacturing capacity shares, reported by the IEA for China, Europe and the United States."}
   - {slug: green-hydrogen-deployment, cell_blurb: "Hydrogen use: little country-level data exists."}
   - {slug: green-hydrogen-recovery, cell_blurb: "Electrolyser recovery: no traded basket and little country-level data."}
   - {slug: nuclear-extraction, cell_blurb: "Uranium resources, mine production and trade in uranium ores, concentrates and yellowcake.", caveats: [basket_nuclear_extraction]}
@@ -870,13 +876,13 @@ cells:
   - {slug: solar-extraction, cell_blurb: "Quartz and silver ores, the mined inputs of silicon and of cell metallisation, and the mining and reserves of silver, copper and other solar minerals.", caveats: [basket_solar_extraction]}
   - {slug: solar-refining, cell_blurb: "Silicon metal and polysilicon, the feedstock of wafers, and cabling inputs; polysilicon manufacturing capacity and the refining of silicon, silver, copper and other solar minerals.", caveats: [basket_solar_refining]}
   - {slug: solar-components, cell_blurb: "Wafers, solar cells, inverters and power electronics, cabling, module inputs and cell-manufacturing equipment; wafer and cell manufacturing capacity and manufacturing investment (the same figures as Solar Assembly)."}
-  - {slug: solar-assembly, cell_blurb: "Solar modules, inverters, racking and trackers, transformers and cabling; module manufacturing capacity, the IEA's manufacturing-capacity shares and manufacturing investment (the same figures as Solar Components)."}
+  - {slug: solar-assembly, cell_blurb: "Solar modules, inverters, racking and trackers, transformers and cabling; module manufacturing capacity and the economies' shares of it, and manufacturing investment (the same figure as Solar Components)."}
   - {slug: solar-deployment, cell_blurb: "Solar generation, capacity additions, deployment investment and the solar resource."}
   - {slug: solar-recovery, cell_blurb: "Solar-panel recycling: no traded basket and little country-level data."}
   - {slug: wind-extraction, cell_blurb: "Monazite, the ore of the magnet rare earths, and the mining of rare earths, copper, zinc and other wind minerals.", caveats: [basket_wind_extraction]}
   - {slug: wind-refining, cell_blurb: "Rare-earth compounds and metals for generator magnets and array-cable inputs; the refining of the wind minerals.", caveats: [basket_wind_refining]}
   - {slug: wind-components, cell_blurb: "Blades, towers, nacelles and drivetrains, generators, permanent magnets, array cables and substation parts; blade manufacturing capacity and manufacturing investment (the same figures as Wind Assembly).", caveats: [basket_magnets]}
-  - {slug: wind-assembly, cell_blurb: "Wind turbines, substations, foundations and array cables; nacelle manufacturing capacity, the IEA's manufacturing-capacity shares and manufacturing investment (the same figures as Wind Components)."}
+  - {slug: wind-assembly, cell_blurb: "Wind turbines, substations, foundations and array cables; nacelle manufacturing capacity and the economies' shares of it, and manufacturing investment (the same figure as Wind Components)."}
   - {slug: wind-deployment, cell_blurb: "Wind generation, capacity additions, deployment investment and the wind resource."}
   - {slug: wind-recovery, cell_blurb: "Wind-turbine recycling: no traded basket and little country-level data."}
   - {slug: semiconductors-refining, cell_blurb: "Non-headline basket: unwrought gallium, germanium and indium (with niobium and vanadium), their powders and scrap, and semiconductor materials.", caveats: [basket_semis_refining]}
@@ -1607,7 +1613,7 @@ vars:
     source: ei
     roster: ei
     licence: attribution
-    caveats: [gross_generation, ei_residual]
+    caveats: [gross_generation, ei_residual, solar_generation_sources]
     primary_for: [nuclear-deployment, solar-deployment, wind-deployment]
     section: production
     link_stage: Deployment
@@ -1836,11 +1842,72 @@ vars:
   - id: manufacturing.share_now
     theme: manufacturing
     family: capacity
-    label: "Share of global manufacturing capacity"
+    label: "Share of global manufacturing capacity (current operational, 2025)"
     short: "Capacity share"
-    definition: "The economy's share of global manufacturing capacity for the technology, as reported by the IEA ('Current' in the IEA extract; the pipeline stores it as 2024)."
+    definition: "The economy's share of the current operational manufacturing capacity of the sector's one product in 2025 (polysilicon, wafers, modules, battery cells, nacelles or zero-emission vehicles; see the capacity measure), over the economies the Clean Investment Monitor lists. Plants still ramping up ('operational yet to come online') are left out, so the share can differ from the capacity measure, which counts them. Each stage has its own product, so Components and Assembly never share a figure. At Solar Components the product is wafers; the index's Market Share and the Country pages read solar cells there, and wind blades at Wind Components, which this measure does not cover."
     unit: share
-    data_year: "current (year to confirm)"
+    data_year: "2025 (current operational)"
+    years: [2025]
+    year_field: false
+    native_level: country
+    item_axis: cell
+    agg: sum
+    world_basis: one
+    norms: [value]
+    scale: linear
+    higher_is: neutral
+    sign_note: null
+    display_scale: 1
+    source: cim
+    roster: cim
+    licence: attribution
+    caveats: [cim_share_basis, etp_crosscheck]
+    primary_for: []
+    section: production
+    feeds: []
+    prov: X
+    prov_detail: "GCIM_Investment_Capacity_aggregated.xlsx, mfg_ind_capacity: the 'Current operational capacity' rows of the sector's product over their sum, one product per sector"
+    parity: {none: "derived from the CIM workbook read by scripts/87; the processed table keeps only mixed-unit stage sums"}
+    phase: "1"
+  - id: manufacturing.share_2030
+    theme: manufacturing
+    family: capacity
+    label: "Share of manufacturing capacity announced to 2030 (GCIM pipeline to 2030)"
+    short: "2030 pipeline share"
+    definition: "The economy's share of the manufacturing capacity of the sector's one product the Clean Investment Monitor expects by 2030 if every plant is built: operational in 2025 (including plants still ramping up) plus under construction plus announced (paused plants left out), over the economies the monitor lists."
+    unit: share
+    data_year: "announced to 2030 (GCIM pipeline)"
+    years: [2030]
+    projection_from: 2030
+    year_field: false
+    native_level: country
+    item_axis: cell
+    agg: sum
+    world_basis: one
+    norms: [value]
+    scale: linear
+    higher_is: neutral
+    sign_note: null
+    display_scale: 1
+    source: cim
+    roster: cim
+    licence: attribution
+    caveats: [cim_pipeline_2030, cim_share_basis]
+    primary_for: []
+    section: production
+    feeds: []
+    prov: X
+    prov_detail: "GCIM_Investment_Capacity_aggregated.xlsx, mfg_ind_capacity: operational, under-construction and announced rows of the sector's product over their sum"
+    parity: {none: "derived from the CIM workbook read by scripts/87; the processed table keeps only mixed-unit stage sums"}
+    phase: "1"
+  - id: manufacturing.share_etp
+    theme: manufacturing
+    family: capacity
+    label: "Share of global electrolyser manufacturing capacity (IEA)"
+    short: "Electrolyser share"
+    definition: "The economy's share of global electrolyser manufacturing capacity in 2024 as reported by IEA Energy Technology Perspectives, over the world total; the IEA names China, Europe and the United States. The Clean Investment Monitor has no electrolyser product, so Green Hydrogen keeps the IEA measure."
+    unit: share
+    data_year: "2024"
     years: [2024]
     year_field: false
     native_level: entity
@@ -1860,39 +1927,8 @@ vars:
     section: production
     feeds: []
     prov: P
-    prov_detail: "major_supplier_shares_tbl, measure iea_manufacturing_capacity"
+    prov_detail: "major_supplier_shares_tbl, measure iea_manufacturing_capacity, the Green Hydrogen rows"
     parity: {table: major_supplier_shares_tbl, variable: iea_manufacturing_capacity}
-    phase: "1"
-  - id: manufacturing.share_2035
-    theme: manufacturing
-    family: capacity
-    label: "Share of announced manufacturing capacity (pipeline)"
-    short: "Pipeline capacity share"
-    definition: "The economy's share of announced global manufacturing capacity (the IEA 'Pipeline'; the pipeline stores it as 2035), over the world total including 'Other'."
-    unit: share
-    data_year: "announced pipeline (year to confirm)"
-    years: [2035]
-    projection_from: 2035
-    year_field: false
-    native_level: entity
-    item_axis: cell
-    agg: sum
-    world_basis: one
-    norms: [value]
-    scale: linear
-    higher_is: neutral
-    sign_note: null
-    display_scale: 1
-    source: iea_etp
-    roster: iea_etp
-    licence: attribution
-    caveats: [projection_pipeline, iea_etp_zero, same_figure_pair]
-    primary_for: []
-    section: production
-    feeds: ["ES: Foreign Dependency", "EO: Foreign Dependency"]
-    prov: P
-    prov_detail: "foreign_dependency_tbl, variable Market Share (EU members carry the EU value; Electrolyzers = Green Hydrogen)"
-    parity: {table: foreign_dependency_tbl, variable: "Market Share"}
     phase: "1"
   - id: manufacturing.ev_net_export_ratio
     theme: manufacturing
@@ -1926,13 +1962,14 @@ vars:
     phase: "1"
   # Explorer usability pass 2026-11-25 (docs/EXPLORER_USABILITY_PASS.md issue 4): the country-level
   # capacity measure of Solar Refining (polysilicon), which led with export value before, and of the
-  # Solar and Batteries Components and Assembly stages, one product each (sector_facts_cim_capacity()).
+  # Solar and Batteries Components and Assembly stages, one product each (sector_facts_cim_capacity());
+  # Wind and Electric Vehicles Assembly (nacelles, ZEVs) added 2026-12-15 (handbook update S01/S08).
   - id: manufacturing.capacity_now
     theme: manufacturing
     family: capacity
     label: "Operational manufacturing capacity (one product per sector)"
     short: "Plant capacity"
-    definition: "The economy's operational manufacturing capacity of the sector's main product in 2025, in the product's unit: polysilicon at Solar Refining, wafers at Solar Components, modules at Solar Assembly, cells at Batteries Assembly (Batteries Components, HS 8507.90 parts, has no monitor product). Operational includes plants still ramping up ('operational yet to come online'). Shares are of the economies the Clean Investment Monitor lists."
+    definition: "The economy's operational manufacturing capacity of the sector's main product in 2025, in the product's unit: polysilicon at Solar Refining, wafers at Solar Components, modules at Solar Assembly, cells at Batteries Assembly (Batteries Components, HS 8507.90 parts, has no monitor product), nacelles at Wind Assembly and zero-emission vehicles at Electric Vehicles Assembly. Operational includes plants still ramping up ('operational yet to come online'). Shares are of the economies the Clean Investment Monitor lists."
     unit: native
     data_year: "2025 (operational)"
     years: [2025]

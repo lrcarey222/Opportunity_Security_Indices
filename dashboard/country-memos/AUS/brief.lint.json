@@ -1,35 +1,27 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "AUS",
-  "src_sha256": "20bc7360383434b259d786a99d055048e15ba9751ccabe2c27b3115548224b87",
-  "facts_sha256": "16cf8010d018d08e3fa2c99e7ffd1d87299236cca096114c6b1406102c9bcb7b",
-  "claims_sha256": "6b91c16841599b239425626a428ac297b89a98d3639a5c5d33ce357a7bb02935",
-  "words": 2570,
-  "words_tables": 1797,
+  "src_sha256": "3b3336a5ae990daf7c7fe56bb3c774a9d83303e10cabfd992a32987335fcb619",
+  "facts_sha256": "9b5f3d4a68590dc5b23a92a6b18a433e47de851ebe2ce0c3e9fdbbd032f39c0b",
+  "claims_sha256": "55bac43739e3cb1b26d60f3ae8e5d8503ff4362f7416db8197437bd62cd641d8",
+  "words": 2695,
+  "words_tables": 1800,
   "words_sections": {
-    "1": 477,
-    "2": 665,
-    "3": 313,
+    "1": 493,
+    "2": 691,
+    "3": 315,
     "4": 450,
-    "5": 239,
-    "6": 115,
+    "5": 314,
+    "6": 121,
     "7": 311
   },
-  "n_claims": 1136,
-  "n_sentences": 1275,
+  "n_claims": 1148,
+  "n_sentences": 1280,
   "n_errors": 0,
-  "n_warnings": 17,
+  "n_warnings": 26,
   "items": [
     {
       "id": "l1",
-      "severity": "warning",
-      "check": "number_word",
-      "detail": "'two' outside a token: \"That is an allied role first: nationally, those two mining steps read Watch and a low-conf\"",
-      "section": 1,
-      "sentence_id": "s1.2"
-    },
-    {
-      "id": "l2",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Its domestic industrial effort should go one step down from the mine, into battery materia\"",
@@ -37,7 +29,23 @@
       "sentence_id": "s1.3"
     },
     {
+      "id": "l2",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"The larger domestic task is deployment: EV adoption has a High priority and storage, wind \"",
+      "section": 1,
+      "sentence_id": "s1.6"
+    },
+    {
       "id": "l3",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Give EV adoption a High deployment priority and battery storage, wind and solar power a Me\"",
+      "section": 1,
+      "sentence_id": "s1.20"
+    },
+    {
+      "id": "l4",
       "severity": "warning",
       "check": "number_word",
       "detail": "'two' outside a token: \"The color sits in the first two columns, where Australia mines and refines, and in deploym\"",
@@ -45,7 +53,7 @@
       "sentence_id": "s1.24"
     },
     {
-      "id": "l4",
+      "id": "l5",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Each cell is one supply-chain step of a technology, colored by its strategic choice.\"",
@@ -53,7 +61,7 @@
       "sentence_id": "s1.28"
     },
     {
-      "id": "l5",
+      "id": "l6",
       "severity": "warning",
       "check": "number_word",
       "detail": "'two' outside a token: \"Two questions decide each step: is the capability worth having (Strategic Industrial Value\"",
@@ -61,31 +69,47 @@
       "sentence_id": "s2.33"
     },
     {
-      "id": "l6",
-      "severity": "warning",
-      "check": "number_word",
-      "detail": "'two' outside a token: \"The two mining steps sit just left of the bar because their value is capped where it rests\"",
-      "section": 2,
-      "sentence_id": "s2.68"
-    },
-    {
       "id": "l7",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'five' outside a token: \"Five cases stand out.\"",
+      "detail": "'one' outside a token: \"EV mineral mining and battery mineral mining read Preserve on a top-quarter Competitive Po\"",
       "section": 2,
-      "sentence_id": "s2.75"
+      "sentence_id": "s2.36"
     },
     {
       "id": "l8",
       "severity": "warning",
-      "check": "number_word",
-      "detail": "'one' outside a token: \"The one Catch Up layer, grain-oriented electrical steel, inherits the step's grid-metal ex\"",
+      "check": "long_sentence",
+      "detail": "52 words: \"EV mineral mining and battery mineral mining read Preserve on a top-quarter Competitive Po\"",
       "section": 2,
-      "sentence_id": "s2.80"
+      "sentence_id": "s2.36"
     },
     {
       "id": "l9",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'two' outside a token: \"The two mining steps sit just left of the bar because their value is capped where it rests\"",
+      "section": 2,
+      "sentence_id": "s2.64"
+    },
+    {
+      "id": "l10",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'five' outside a token: \"Five cases stand out.\"",
+      "section": 2,
+      "sentence_id": "s2.71"
+    },
+    {
+      "id": "l11",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"The one Catch Up layer, grain-oriented electrical steel, inherits the step's grid-metal ex\"",
+      "section": 2,
+      "sentence_id": "s2.76"
+    },
+    {
+      "id": "l12",
       "severity": "warning",
       "check": "number_word",
       "detail": "'four' outside a token: \"Four bargains turn that exchange into a specialization partners can count on.\"",
@@ -93,47 +117,71 @@
       "sentence_id": "s3.13"
     },
     {
-      "id": "l10",
-      "severity": "warning",
-      "check": "number_word",
-      "detail": "'three' outside a token: \"Battery storage, grid networks, wind and solar power all clear the Accelerate bar of 60, s\"",
-      "section": 5,
-      "sentence_id": "s5.2"
-    },
-    {
-      "id": "l11",
-      "severity": "warning",
-      "check": "number_word",
-      "detail": "'three' outside a token: \"Deployment need by technology, with the largest of its three measures: demand adequacy, th\"",
-      "section": 5,
-      "sentence_id": "s5.5"
-    },
-    {
-      "id": "l12",
-      "severity": "warning",
-      "check": "number_word",
-      "detail": "'three' outside a token: \"Government should change course in three places.\"",
-      "section": 6,
-      "sentence_id": "s6.43"
-    },
-    {
       "id": "l13",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'three', 'four' outside a token: \"Second, deployment policy lags for grid, wind and solar, three of the four technologies th\"",
-      "section": 6,
-      "sentence_id": "s6.45"
+      "detail": "'three' outside a token: \"The deployment priority reads three cases for deploying more: security, demand and climate\"",
+      "section": 5,
+      "sentence_id": "s5.2"
     },
     {
       "id": "l14",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'third' outside a token: \"Third, measures run ahead of the case in nuclear fuel and reactor parts, gas components an\"",
-      "section": 6,
-      "sentence_id": "s6.46"
+      "detail": "'one' outside a token: \"EV adoption and charging is the one High priority, with strong security and demand cases.\"",
+      "section": 5,
+      "sentence_id": "s5.3"
     },
     {
       "id": "l15",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.8"
+    },
+    {
+      "id": "l16",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.8"
+    },
+    {
+      "id": "l17",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "44 words: \"Oil use also reads Medium on its demand case, but on a single indicator of low confidence,\"",
+      "section": 5,
+      "sentence_id": "s5.13"
+    },
+    {
+      "id": "l18",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Government should change course in three places.\"",
+      "section": 6,
+      "sentence_id": "s6.39"
+    },
+    {
+      "id": "l19",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'two', 'four' outside a token: \"Second, deployment policy lags for wind and solar, two of the four technologies with a Hig\"",
+      "section": 6,
+      "sentence_id": "s6.41"
+    },
+    {
+      "id": "l20",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'third' outside a token: \"Third, measures run ahead of the case in nuclear fuel and reactor parts, gas components an\"",
+      "section": 6,
+      "sentence_id": "s6.42"
+    },
+    {
+      "id": "l21",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"This is the one place where a chokepoint meets an Australian capability.\"",
@@ -141,7 +189,7 @@
       "sentence_id": "s7.4"
     },
     {
-      "id": "l16",
+      "id": "l22",
       "severity": "warning",
       "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
@@ -149,12 +197,36 @@
       "sentence_id": "a.4"
     },
     {
-      "id": "l17",
+      "id": "l23",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.6"
+    },
+    {
+      "id": "l24",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"The high fence (Secure) protects what cannot be allowed to fail; the medium fence covers c\"",
+      "section": 0,
+      "sentence_id": "a.15"
+    },
+    {
+      "id": "l25",
       "severity": "warning",
       "check": "number_word",
       "detail": "'half' outside a token: \"Aid is called technology-coded only where codes naming the technology hold at least half o\"",
       "section": 0,
-      "sentence_id": "a.62"
+      "sentence_id": "a.65"
+    },
+    {
+      "id": "l26",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 2695 words (aim 1800-2600)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }

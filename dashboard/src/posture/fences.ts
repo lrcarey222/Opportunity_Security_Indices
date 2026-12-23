@@ -22,7 +22,7 @@ import { isProducingStage, stageRank } from '../lib/stages.ts';
 import type { PostureCell, PostureCore, PostureDetail, PostureMeta, PostureThresholds, Verb, Yard } from './contract.ts';
 import { pct, score100 } from './derive.ts';
 import { ratioVsCurrentWords, type Family, type NodeDetail } from './detail.ts';
-import { basisWords, deployCaseWords, EVIDENCE_LABEL, MOMENTUM_LABEL, nodeFence, PATHWAY_LABEL, pathwayEvidenceWords, RATIONALE_LABEL, verbOf } from './grammar.ts';
+import { basisWords, deployCaseWords, deployLensWords, EVIDENCE_LABEL, MOMENTUM_LABEL, nodeFence, PATHWAY_LABEL, pathwayEvidenceWords, RATIONALE_LABEL, verbOf } from './grammar.ts';
 import { postureMomentum } from './momentum.ts';
 import { cellKeyOf, detailByKey, watchReasons } from './sections.ts';
 import { networkOf, partnerLead, partnerLeadWords } from './partnerEligibility.ts';
@@ -342,9 +342,13 @@ export function fenceReason(n: FenceNode, core: Pick<PostureCore, 'meta' | 'coun
       const lead = partnerLead(d ? d.partners : null, c.partner1, !!(c.partnerGap || d?.partnerGap), networkOf(core.countries));
       return partnerLeadWords(lead, names);
     }
-    case 'accelerate': {
-      // the engine's deployment case (R deployment_need.R dn_cases) where the core carries it; an older core
-      // without cells.dc falls back to the highest family
+    case 'deploy_high':
+    case 'deploy_medium':
+    case 'deploy_low': {
+      // the Deploy priority's lenses (detail deploy_lenses, schema 3); before the detail loads, the engine's
+      // deployment case (R deployment_need.R dn_cases) where the core carries it, else the highest family
+      const lens = deployLensWords(d?.deployment?.lenses);
+      if (lens) return lens;
       if (c.deployCase !== undefined) {
         const w = deployCaseWords(c.deployCase);
         return w ? `Main case: ${w}` : c.deployCase === 'none' ? 'No single case stands out' : 'Case not assessed';

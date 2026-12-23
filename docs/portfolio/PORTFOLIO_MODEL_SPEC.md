@@ -1,7 +1,7 @@
 # US industrial strategy portfolio allocation model: technical specification
 
 Status: prototype v0.1 (2026-12-09). The engine is working and validated on synthetic data. The US pilot is assembled from repo outputs, but no calibrated optimisation has been run, because its core parameters are data gaps.
-Code: `R/portfolio/` (pure functions), `scripts/50_build_portfolio_model.R`, `scripts/51_build_portfolio_pilot_us.R`.
+Code: `R/portfolio/` (pure functions), `scripts/55_build_portfolio_model.R`, `scripts/56_build_portfolio_pilot_us.R`.
 Tests: `tests/testthat/test-portfolio-model.R`.
 
 ## 1. Purpose and scope
@@ -24,7 +24,7 @@ It is a downstream consumer of the AIB Explorer. It does not change AIB scoring.
 1. **Strategic capability assessment**: `capabilities` table. For the pilot it is built from the US memo facts by `pm_pilot_capabilities()`.
 2. **Barrier and instrument diagnosis**: curated intervention packages, with instruments drawn from `config/industrial_policy/instruments.csv` and `config/partnership_instruments.csv`.
 3. **Project economics and investment response**: `R/portfolio/pm_econ.R`. It turns a representative plant plus a package into expected fiscal cost and additional capacity.
-4. **Portfolio optimisation**: `pm_build_model()` and `pm_solve_model()`, a multi-period mixed-integer linear program solved with GLPK.
+4. **Portfolio optimisation**: `pm_build_model()` and `pm_solve_model()`, a multi-period mixed-integer linear program solved with HiGHS (the `highs` package; relative MIP gap 10⁻⁶), or GLPK (`Rglpk`) when HiGHS is not installed. `options(pm.solver = "highs" | "glpk")` or the `OPSI_PM_SOLVER` environment variable in scripts forces one. On the battery chain datasets the two give the same portfolios and costs. The exception is `STAGES80_2035` under current duties, where GLPK stops at its 300 s limit and HiGHS proves a solution 0.8% cheaper (2026-12-16).
 5. **Institutional and international feasibility**: `pm_eligibility()`, institution rows, compacts and partner participation.
 6. **Evaluation, uncertainty and learning**: `R/portfolio/pm_analysis.R` (frontiers, dividend, robustness, marginal values), the evidence register and the review/exit conditions on every intervention.
 
@@ -75,7 +75,17 @@ The decision unit is a **policy intervention or package applied to one capabilit
     Robustness comes from requiring the floor under every listed disruption. No probabilities are used.
 11. Compacts. A member must start if its compact is adopted: Σ_t z_{it1} ≥ c_m. A joint-delivery package needs an adopted compact. Partner participation: Σ (partner benefit − partner fiscal) z ≥ partner outside option × c_m.
 12. Interaction linearisation: w ≤ active_a, w ≤ active_b, w ≥ active_a + active_b − 1. Conflicts are therefore charged whenever both members are chosen.
-13. Epsilon constraints, all optional: net value ≥ ε, fiscal PV ≤ ε, emissions ≥ ε, affordability cost ≤ ε, jobs ≥ ε, competitive capacity ≥ ε.
+13. Competitive capacity (batteries and graphite, 2026-12-18) is the expected additional capacity from supported US plants that, after learning, could stand alone. Standing alone means no CfD, loan or 45X, at the market price the plant faces, with an unsupported break-even (project NPV at WACC = 0) within 10% of that price (`competitiveness.margin`). It is set per intervention (`competitive_share`; `competitive_by_tranche` remains available for programmes whose tranches differ). Under `--trade`, the market price includes duty pass-through, so protection counts; the untariffed regime gives the strict test.
+    **Second waves (batteries and graphite, 2026-12-22).** Plants of a programme started together all cost what the first does. Plants that learn are separate rows (`<id>_F<n>` supported, `<id>_U<n>` left to the market with 45X only; columns `follows`, `follows_min_plants`, `follows_max_total`). They can start only once n first-wave plants are finished, and the two waves share the programme's plant limit. Both are measured against the unsupported probability of a first plant with no programme.
+14. Epsilon constraints, all optional: net value ≥ ε, fiscal PV ≤ ε, emissions ≥ ε, affordability cost ≤ ε, jobs ≥ ε, competitive capacity ≥ ε.
+14. Supply-chain links (optional table `chain_links`: downstream c, input u, intensity a, partner China share h). For each linked c, disruption d and resilience year, continuous variables replace c's supply in constraint 10:
+    - e_c ≤ surviving domestic supply of c;
+    - y_c ≤ surviving partner and sourcing supply P_c;
+    - for each input u: a·y_c − x_{c,u} ≤ a·(1 − h·(1 − s_d(u, embedded)))·P_c, where x is US backfill of partners;
+    - material balance on each input: Σ_c a·e_c + Σ_c x_{c,u} ≤ trusted supply of u (itself built the same way if u has inputs).
+    - Trusted supply of c is then e_c + y_c + stockpile and other direct supply.
+    Without backfill, partner output is limited by its most China-dependent input (min-over-inputs). The `embedded` source class sets the survival of partners' Chinese inputs separately from the adversary's direct supply; for example, survival 1 when China cuts off the US only. Reported stage coverage (`stage_coverage.csv`) comes from a second LP that holds the chosen portfolio fixed and maximises e and y.
+15. Committed capacity: an intervention with instruments `existing_policy` is not a choice. It gets one start at its earliest year, fixed on.
 
 **Objectives.** These are alternatives, never mixed silently:
 - `max_net_value`: maximise Σ V z + interaction value − compact coordination cost.
@@ -83,7 +93,18 @@ The decision unit is a **policy intervention or package applied to one capabilit
 - `max_resilience`: maximise m, where m × demand_c ≤ available supply for every required c, d and y (a maximin coverage).
 - `weighted`: user weights over normalised metrics. Labelled **normative** in configuration and outputs.
 
-Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins.
+**Climate term (transition potential).** The emissions avoided because deployment continues during a disruption can enter the optimiser, not just the outputs.
+- **Expression:** Σ over stages with a deployment-emissions value of k_c × trusted supply_c, for one disruption and year. The defaults are the scenario's first disruption and last resilience year (`objective.climate_disruption`, `objective.climate_year`).
+- **Weight:** k_c = `pm_tp_coef()` = disruption years × forgone share × avoided Mt per unit, floored at 0. The same weights drive the climate and baseline reporting LPs and `transition_potential_mt`, so the optimiser and the report agree.
+- **Two uses:**
+  - `weights.transition` in the weighted objective;
+  - `epsilon.transition_min`, a floor on *net* potential in Mt over the no-new-policy baseline. `pm_run` solves the baseline LP once, stores it as `epsilon.transition_baseline_mt`, and adds it to the row.
+- **Trade-off surface:** `pm_frontier_transition()` returns the minimum fiscal cost for each pair of (common cell floor, transition floor). It writes `frontier_cost_transition.csv` when a scenario file has `frontiers.cost_transition`.
+- **Caveat:** the potential is conditional on the disruption occurring; it is not probability-weighted.
+
+Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins. `max_resilience` is solved lexicographically: maximise m, then minimise fiscal PV with m held at its optimum. A tie-break weight alone falls below the solvers' tolerance.
+
+`demand_mult` may be one number or a list by capability (with `default`), for stages growing at different rates.
 
 **Pareto exploration** uses the epsilon-constraint method: `pm_frontier_epsilon()`, the cost-of-resilience curve `pm_frontier_resilience()` and the budget-value curve `pm_frontier_budget()`. No single weight vector is privileged.
 
@@ -95,7 +116,10 @@ Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal va
 
 Budget-scored cost per year (`pm_profile()`):
 - Upfront, spread over build years: grant + gross equity × (1 − expected recovery) + loan face × credit subsidy rate + guarantee exposure × expected loss rate.
-- Annual, during the support period and scaled by ramp-up: production incentive + expected price-floor payments + tax expenditure + incremental procurement cost.
+- Annual, during the support period and scaled by ramp-up: production incentive + expected price-floor payments + incremental procurement cost. Tax expenditure (45X) runs for `tax_years` when that optional column is set, not for the whole support period. The 2026-12-12 fix stopped 45X being counted for the 15 years of a CfD.
+- A scenario can keep categories off the budget rows with `fiscal: {budget_excludes: [tax_expenditure]}`. 45X is an uncapped entitlement, not appropriated money. Excluded categories are still counted in fiscal PV.
+- A price contract is paid for its term only (`floor_years`, 15 years). The sponsor sells at the uncertain market price afterwards, and the strike reflects that (`pm_project_cashflows()`, 2026-12-22).
+- 45X follows the calendar phase-down from the year a plant first produces (`credit_phase` in the packages, `pm_package_policy()`). Values that depend on the start year sit in the optional column `by_start` and are applied by `pm_row_at()` (2026-12-22). Supported plants are charged for 45X only beyond what their unsupported probability would claim.
 - Administration, from the start year through the support period.
 
 Reported separately and never added to budget cost: loan face value, guarantee exposure, gross equity, price-floor tail liability (p95), and tariff revenue. Tariff revenue nets against cost only if `count_tariff_revenue: true`.
@@ -105,6 +129,22 @@ The model keeps five categories apart: (1) federal fiscal expenditure (budget-sc
 `pm_credit_subsidy_rate()` implements the FCRA logic: 1 − PV of expected repayments ÷ face value, discounted at the Treasury rate. `pm_price_floor()` gives the expected and p95 payment on a deterministic lognormal price grid.
 
 The existing-policy baseline for the pilot is `policy_baseline.csv`, built from the federal spending tracker's five ledgers by tech × stage. The tracker's rule that ledgers are never summed carries over. Tagging lines as legally committed or reformable is still a gap (`legally_committed`, `reformable` columns).
+
+### Outcomes beyond cost and coverage (`pm_outcomes.R`, `outcomes.csv`)
+
+These are reported per feasible scenario and never enter the objective. Method and sources: [OUTCOMES.md](OUTCOMES.md).
+
+- **Investment.** Optional intervention columns: `investment` and `investment_private` (expected $m per tranche) and `investment_mult` (per-tranche multipliers for learning). Public finance = investment − private. Only US plants count as US investment.
+- **Jobs (after Bartik).** `jobs` holds additional direct operating jobs: expected plants × additionality × a realisation factor. The other measures are derived from it and are never summed:
+  - total local jobs, using a commuting-zone multiplier;
+  - a national net-jobs range;
+  - construction job-years, from investment;
+  - earnings gains to original residents for booming, average and distressed sites;
+  - fiscal PV per direct job, as a descriptor only.
+- **Emissions: two channels, never summed.**
+  - *Production location.* `emissions_mt` holds lifetime emissions avoided by producing in the US rather than importing from China.
+  - *Transition potential.* Deployment kept going in a disruption relative to the no-new-policy baseline: signed Δ trusted supply × disruption years × forgone share × avoided Mt per unit. Transition efficiency is that potential per $bn of investment and per $bn of federal cost. This follows the method, not the numbers, of a transition-acceleration framework.
+  - *Baseline and allocation.* The baseline is a reporting LP: every choice off, committed capacity on, floors relaxed. Scenario and baseline allocate shared inputs by the same rule, weighting flows by avoided emissions per unit.
 
 ## 7. Project economics and investment response (`pm_econ.R`)
 
@@ -179,7 +219,7 @@ The forced regime can show a negative dividend: a binding reciprocal commitment 
 | Reproducibility | Identical scenarios give identical outputs |
 | Pure functions | Validation, fiscal profiles (loan face never scored), NPV/IRR, credit subsidy cost, price floor, separation of project and equity cash flows |
 
-Solver tests need Rglpk, which is not in CI's package list, so they skip in CI. The pure tests run everywhere.
+Solver tests need a MILP solver (`highs` or `Rglpk`). CI installs `highs` (r-tests.yml), so they run there. Without a solver they skip, and the pure tests run everywhere.
 
 ## 11. Known methodological limitations
 

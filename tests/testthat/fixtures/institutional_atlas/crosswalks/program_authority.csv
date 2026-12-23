@@ -1,0 +1,4 @@
+program_id,authority_id,relation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+US-IRC-45X,irc_45x,establishes,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+US-DOE-LPO-1706,epact05_t17_1706,establishes,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+US-EXIM-GENERAL,exim_act_1945,establishes,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,

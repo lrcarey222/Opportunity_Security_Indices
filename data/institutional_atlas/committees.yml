@@ -1,0 +1,2662 @@
+# US Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: hlzs00
+  congress: 119
+  chamber: House
+  name: Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+  committee_kind: select
+  formal_jurisdiction: Established by H.Res. 11 (118th), continued for the 119th by H.Res. 5, sec. 4(a). Has no legislative
+    jurisdiction and no authority to take legislative action on any bill or resolution; investigative jurisdiction in the
+    119th Congress consists of policy recommendations on countering the economic, technological, security, and ideological
+    threats of the Chinese Communist Party to the United States and allies and partners. Reports and recommendations to standing
+    committees due not later than 2026-12-31.
+  rule_citation: H.Res. 5 (119th), sec. 4(a); H.Res. 11 (118th), sec. 1(b)
+  relevant_policy_functions:
+  - Investigations and policy recommendations on China-related economic and technology competition (no legislative jurisdiction)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: govinfo_bills_119hres5eh
+      location: Sec. 4(a)
+    - source_id: govinfo_bills_118hres11eh
+      location: Sec. 1(b)(1)-(2), 1(e)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Select committee with no legislative jurisdiction; not in Rule X. Its 119th-Congress reporting deadline is
+      2026-12-31; whether it is re-established in the 120th Congress depends on the 120th rules resolution (unknown as of
+      2026-12-13).
+- committee_id: hsag00
+  congress: 119
+  chamber: House
+  name: Committee on Agriculture
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(a) includes: (2) agriculture generally; (5) agricultural economics and research; (13)
+    extension of farm credit and farm security; (15) forestry in general and forest reserves other than those created from
+    the public domain; (18) rural electrification; (19) rural development.'
+  rule_citation: House Rule X, cl. 1(a)
+  relevant_policy_functions:
+  - Rural electrification and rural energy programs (USDA Rural Utilities Service)
+  - Rural development
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(a), p. 5
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsap00
+  congress: 119
+  chamber: House
+  name: Committee on Appropriations
+  committee_kind: appropriations
+  formal_jurisdiction: 'Rule X cl. 1(b): (1) appropriation of the revenue for the support of the Government; (2) rescissions
+    of appropriations contained in appropriation Acts; (3) transfers of unexpended balances; (4) bills providing new entitlement
+    authority referred under cl. 4(a)(2); (5) bills providing new budget authority, limitation on the use of funds, or other
+    authority relating to new direct loan obligations and new loan guarantee commitments referencing section 504(b) of the
+    Congressional Budget Act of 1974. Cl. 3(a): studies of the organization and operation of executive agencies (including
+    majority government-owned corporations). Rule X cl. 5(d)(2)(C) allows up to 13 subcommittees; 12 were organised for the
+    119th Congress.'
+  rule_citation: House Rule X, cl. 1(b); cl. 3(a); cl. 4(a)
+  relevant_policy_functions:
+  - Annual discretionary appropriations
+  - Rescissions
+  - Credit subsidy budget authority and loan limitations (FCRA sec. 504(b))
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(b), pp. 5-6; clause 3(a), p. 9; clause 5(d)(2)(C), p. 10
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: Subcommittee list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsap01
+  congress: 119
+  chamber: House
+  name: Subcommittee on Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of Agriculture (except Forest
+    Service); Food and Drug Administration (HHS); Commodity Futures Trading Commission; Farm Credit Administration.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - USDA rural energy and electrification programs (e.g. Rural Utilities Service)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 1
+    - source_id: congress_api_committees_119
+      location: hsap01
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap02
+  congress: 119
+  chamber: House
+  name: Subcommittee on Defense
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of Defense (military): Army,
+    Navy (incl. Marine Corps), Air Force (incl. Space Force), Office of the Secretary of Defense and Defense Agencies (except
+    accounts under Military Construction and Veterans Affairs and Army Corps of Engineers civil works); Central Intelligence
+    Agency; Office of the Director of National Intelligence.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - DoD procurement and RDT&E
+  - Defense Production Act purchases
+  - Office of Strategic Capital
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 3
+    - source_id: congress_api_committees_119
+      location: hsap02
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap04
+  congress: 119
+  chamber: House
+  name: Subcommittee on National Security, Department of State, and Related Programs
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of State; Treasury International
+    Affairs Technical Assistance and International Financial Institutions; Export-Import Bank; Millennium Challenge Corporation;
+    Peace Corps; Trade and Development Agency; USAID; U.S. International Development Finance Corporation; related programs
+    and agencies (e.g. American Institute in Taiwan, U.S.-China Economic and Security Review Commission).'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - Export finance (EXIM)
+  - Development finance (DFC)
+  - Project preparation grants (USTDA)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 11
+    - source_id: congress_api_committees_119
+      location: hsap04
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. USAID is listed as in the January 2025 document; most USAID functions
+      were moved into the Department of State from 2025-07-01, so its accounts may now appear under State (not re-checked
+      here). 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsap06
+  congress: 119
+  chamber: House
+  name: Subcommittee on Interior, Environment, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of the Interior (except Bureau
+    of Reclamation and Central Utah Project); Environmental Protection Agency; Forest Service (USDA); Council on Environmental
+    Quality and Office of Environmental Quality; other related agencies.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - USGS (incl. critical minerals science)
+  - EPA
+  - Public lands minerals management
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 7
+    - source_id: congress_api_committees_119
+      location: hsap06
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap07
+  congress: 119
+  chamber: House
+  name: Subcommittee on Labor, Health and Human Services, Education, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of Education; Department of
+    Health and Human Services (with exceptions); Department of Labor; related agencies.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - DOL Employment and Training Administration (WIOA)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 8
+    - source_id: congress_api_committees_119
+      location: hsap07
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap10
+  congress: 119
+  chamber: House
+  name: Subcommittee on Energy and Water Development, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Army Corps of Engineers (Civil Works);
+    Department of Energy (incl. NNSA, power marketing administrations and FERC); Bureau of Reclamation; Central Utah Project;
+    related agencies incl. Appalachian Regional Commission, Delta Regional Authority, Denali Commission, Great Lakes Authority,
+    Northern Border Regional Commission, Nuclear Regulatory Commission, Southeast Crescent and Southwest Border Regional Commissions,
+    Tennessee Valley Authority.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - DOE energy programs, loan programs and national laboratories
+  - NRC
+  - Regional commissions
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 4
+    - source_id: congress_api_committees_119
+      location: hsap10
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap15
+  congress: 119
+  chamber: House
+  name: Subcommittee on Homeland Security
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of Homeland Security.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - CBP (customs and trade enforcement operations)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 6
+    - source_id: congress_api_committees_119
+      location: hsap15
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap18
+  congress: 119
+  chamber: House
+  name: Subcommittee on Military Construction, Veterans Affairs, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): DoD military construction and family housing
+    accounts, base closure account, NATO Security Investment Program; Department of Veterans Affairs; related agencies.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 10
+    - source_id: congress_api_committees_119
+      location: hsap18
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap19
+  congress: 119
+  chamber: House
+  name: Subcommittee on Commerce, Justice, Science, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of Commerce; Department of
+    Justice; NASA; National Science Foundation; related agencies incl. International Trade Commission, National Space Council,
+    Office of Science and Technology Policy, Office of the United States Trade Representative.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - Commerce (NIST, EDA, BIS, ITA)
+  - NSF
+  - USTR and USITC
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 2
+    - source_id: congress_api_committees_119
+      location: hsap19
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap20
+  congress: 119
+  chamber: House
+  name: Subcommittee on Transportation, and Housing and Urban Development, and Related Agencies
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of Housing and Urban Development;
+    Department of Transportation; related agencies (e.g. Federal Maritime Commission, Surface Transportation Board).'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - DOT highway, transit and maritime programs
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 12
+    - source_id: congress_api_committees_119
+      location: hsap20
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap23
+  congress: 119
+  chamber: House
+  name: Subcommittee on Financial Services and General Government
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Department of the Treasury (except International
+    Affairs Technical Assistance and International Financial Institutions); District of Columbia; Executive Office of the
+    President (except National Space Council, OSTP, USTR, and CEQ/Office of Environmental Quality); the Judiciary; independent
+    agencies incl. Federal Permitting Improvement Steering Council, General Services Administration, Small Business Administration,
+    SEC, FCC.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - Treasury and IRS administration
+  - SBA
+  - Permitting Council
+  - EOP (OMB, NSC, CEA)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 5
+    - source_id: congress_api_committees_119
+      location: hsap23
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsap24
+  congress: 119
+  chamber: House
+  name: Subcommittee on Legislative Branch
+  parent_id: hsap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: 'Agencies within subcommittee jurisdiction (119th Congress): Architect of the Capitol; Capitol Police;
+    Congressional Budget Office; Government Accountability Office; Government Publishing Office; House of Representatives;
+    Joint Items; Library of Congress; other legislative entities.'
+  rule_citation: House Rule X, cl. 1(b); Committee on Appropriations subcommittee jurisdiction (approved 2025-01-23)
+  relevant_policy_functions:
+  - GAO, CBO, CRS (Library of Congress) and joint committees (Joint Items)
+  effective_date: '2025-01-23'
+  valid_from: '2025-01-23'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsap00_subcommittee_jurisdiction_119
+      location: p. 9
+    - source_id: congress_api_committees_119
+      location: hsap24
+    effective_date: '2025-01-23'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Agency-level jurisdiction from the committee's subcommittee jurisdiction document (approved 2025-01-23);
+      individual accounts may be carried in another bill. 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsas00
+  congress: 119
+  chamber: House
+  name: Committee on Armed Services
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(c) includes: (2) common defense generally; (4) the Department of Defense generally; (7)
+    military applications of nuclear energy; (9) national security aspects of merchant marine, including maintenance of the
+    U.S. shipbuilding and ship repair industrial base; (11) scientific research and development in support of the armed services;
+    (15) strategic and critical materials necessary for the common defense.'
+  rule_citation: House Rule X, cl. 1(c); cl. 3(b)
+  relevant_policy_functions:
+  - Annual NDAA (DoD acquisition, domestic sourcing restrictions)
+  - National Defense Stockpile (strategic and critical materials)
+  - Defense industrial base and shipbuilding base
+  - DoD R&D (e.g. DARPA)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(c), p. 6
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsba00
+  congress: 119
+  chamber: House
+  name: Committee on Financial Services
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(h): (1) banks and banking; (2) economic stabilization, defense production, renegotiation,
+    and control of the price of commodities, rents, and services; (3) financial aid to commerce and industry (other than transportation);
+    (4) insurance generally; (5) international finance; (6) international financial and monetary organizations; (7) money
+    and credit; (8) public and private housing; (9) securities and exchanges; (10) urban development.'
+  rule_citation: House Rule X, cl. 1(h)
+  relevant_policy_functions:
+  - Defense Production Act (defense production)
+  - Export-Import Bank (named in committee oversight plan)
+  - CFIUS / DPA section 721 (named in committee oversight plan)
+  - International financial institutions
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(h), p. 7
+    - source_id: house_hsba00_oversight_plan_119
+      location: pp. 4-5 (CFIUS, International Trade, DPA)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsba10
+  congress: 119
+  chamber: House
+  name: Subcommittee on National Security, Illicit Finance, and International Financial Institutions
+  parent_id: hsba00
+  committee_kind: subcommittee
+  formal_jurisdiction: No subcommittee jurisdiction text was retrieved. Parent committee jurisdiction under Rule X cl. 1(h)
+    covers defense production, international finance and international financial and monetary organizations; the committee's
+    119th oversight plan lists CFIUS, sanctions/AML, the Export-Import Bank and the Defense Production Act without assigning
+    them to subcommittees.
+  rule_citation: House Rule X, cl. 1(h) (parent committee)
+  relevant_policy_functions:
+  - Defense Production Act and CFIUS (assignment to this subcommittee not confirmed from a jurisdiction text)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsba00_oversight_plan_119
+      location: pp. 4-5
+    - source_id: congress_api_committees_119
+      location: hsba10
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee-level jurisdiction not confirmed; secondary leads indicate this subcommittee held DPA hearings
+      in 2025 (not verified from a primary record here). 119th Congress only; the 120th Congress adopts new rules from 2027-01-03.
+      Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and concurrent referrals
+      not captured.
+- committee_id: hsbu00
+  congress: 119
+  chamber: House
+  name: Committee on the Budget
+  committee_kind: budget
+  formal_jurisdiction: 'Rule X cl. 1(d): (1) concurrent resolutions on the budget and other matters required to be referred
+    under titles III and IV of the Congressional Budget Act of 1974; (2) budget process generally; (3) establishment, extension,
+    and enforcement of special controls over the Federal budget. Cl. 3(c): study effect on budget outlays of existing and
+    proposed legislation. Cl. 4(b)(1): review on a continuing basis the conduct by the Congressional Budget Office of its
+    functions and duties.'
+  rule_citation: House Rule X, cl. 1(d); cl. 3(c); cl. 4(b)
+  relevant_policy_functions:
+  - Budget resolutions and reconciliation instructions (e.g. the process used for P.L. 117-169 and P.L. 119-21)
+  - Budget process including credit budgeting
+  - Oversight of CBO
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(d), p. 6; clause 3(c), p. 9; clause 4(b), p. 10
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsed00
+  congress: 119
+  chamber: House
+  name: Committee on Education and Workforce
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(e) includes: (5) labor standards and statistics; (6) education or labor generally; (11)
+    wages and hours of labor; (13) work incentive programs; (14) organization, administration, and general management of the
+    Department of Education; (15) organization, administration, and general management of the Department of Labor. Committee
+    renamed ''Education and Workforce'' by H.Res. 5 (119th), sec. 2(e).'
+  rule_citation: House Rule X, cl. 1(e); cl. 3(d)
+  relevant_policy_functions:
+  - Workforce development and training (WIOA)
+  - Labor standards (e.g. prevailing wage)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(e), p. 6
+    - source_id: govinfo_bills_119hres5eh
+      location: Sec. 2(e)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsfa00
+  congress: 119
+  chamber: House
+  name: Committee on Foreign Affairs
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(i) includes: (1) relations of the United States with foreign nations generally; (4) export
+    controls, including nonproliferation of nuclear technology and nuclear hardware; (5) foreign loans; (6) international
+    commodity agreements (other than sugar); (11) measures to foster commercial intercourse with foreign nations and to safeguard
+    American business interests abroad; (12) international economic policy; (16) trading with the enemy. Special oversight
+    (cl. 3(f)): customs administration, intelligence activities relating to foreign policy, international financial and monetary
+    organizations, international fishing agreements.'
+  rule_citation: House Rule X, cl. 1(i); cl. 3(f)
+  relevant_policy_functions:
+  - Export controls
+  - International economic policy and commercial relations
+  - Foreign assistance and development finance (by practice; not named in Rule X)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(i), pp. 7-8; clause 3(f), p. 9
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsgo00
+  congress: 119
+  chamber: House
+  name: Committee on Oversight and Government Reform
+  committee_kind: oversight
+  formal_jurisdiction: 'Rule X cl. 1(n) includes: (4) government management and accounting measures generally; (6) overall
+    economy, efficiency, and management of government operations and activities, including Federal procurement; (11) relationship
+    of the Federal Government to the States and municipalities generally; (12) reorganizations in the executive branch of
+    the Government. Special oversight (cl. 3(i)): operation of Government activities at all levels, including the Executive
+    Office of the President. Committee renamed by H.Res. 5 (119th), sec. 2(d).'
+  rule_citation: House Rule X, cl. 1(n); cl. 3(i)
+  relevant_policy_functions:
+  - Federal procurement law (incl. Buy American Act)
+  - Executive branch reorganization
+  - Government-wide oversight including EOP
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(n), pp. 8; clause 3(i), p. 9
+    - source_id: govinfo_bills_119hres5eh
+      location: Sec. 2(d)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hshm00
+  congress: 119
+  chamber: House
+  name: Committee on Homeland Security
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(j): (1) overall homeland security policy; (2) organization, administration, and general
+    management of the Department of Homeland Security; (3) functions of DHS relating to (A) border and port security (except
+    immigration policy and non-border enforcement), (B) customs (except customs revenue), (C)-(D) homeland security information
+    and terrorism preparedness, (E) research and development, (F) transportation security, (G) cybersecurity.'
+  rule_citation: House Rule X, cl. 1(j); cl. 3(g)
+  relevant_policy_functions:
+  - Customs (non-revenue) and border functions of CBP, including import enforcement operations
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(j), p. 7
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsif00
+  congress: 119
+  chamber: House
+  name: Committee on Energy and Commerce
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(f) includes: (5) interstate and foreign commerce generally; (6) exploration, production,
+    storage, supply, marketing, pricing, and regulation of energy resources, including all fossil fuels, solar energy, and
+    other unconventional or renewable energy resources; (7) conservation of energy resources; (8) energy information generally;
+    (9) generation and marketing of power (except by federally chartered or Federal regional power marketing authorities),
+    reliability and interstate transmission of, and ratemaking for, all power, and siting of generation facilities; (10) general
+    management of the Department of Energy and management and all functions of the Federal Energy Regulatory Commission; (11)
+    national energy policy generally; (13) regulation of the domestic nuclear energy industry. Special oversight (cl. 3(e)):
+    laws, programs and activities relating to nuclear and other energy and nonmilitary nuclear energy R&D.'
+  rule_citation: House Rule X, cl. 1(f); cl. 3(e)
+  relevant_policy_functions:
+  - Department of Energy general management
+  - FERC, electricity markets, transmission and siting
+  - Nuclear regulation
+  - Interstate and foreign commerce
+  - Clean Air Act and EPA (per committee subcommittee resolution)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(f), pp. 6-7; clause 3(e), p. 9
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsif03
+  congress: 119
+  chamber: House
+  name: Subcommittee on Energy
+  parent_id: hsif00
+  committee_kind: subcommittee
+  formal_jurisdiction: National energy policy; fossil, renewable and nuclear energy; nuclear facilities; the Department of
+    Energy; the Nuclear Regulatory Commission; the Federal Energy Regulatory Commission; synthetic and alternative fuels;
+    energy conservation; energy information; energy security; utility issues; interstate energy compacts; energy generation,
+    marketing, reliability, transmission, siting, exploration, production, consumption, efficiency, cybersecurity, and ratemaking
+    for all generated power; pipelines (incl. PHMSA safety aspects); all laws, programs, and government activities affecting
+    energy matters.
+  rule_citation: House Rule X, cl. 1(f); Energy and Commerce subcommittee jurisdiction resolution (2025-01-15)
+  relevant_policy_functions:
+  - DOE, FERC and NRC authorizing legislation
+  - Electricity transmission, siting and reliability
+  effective_date: '2025-01-15'
+  valid_from: '2025-01-15'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsif00_subcommittee_resolution_119
+      location: Subcommittee on Energy
+    - source_id: congress_api_committees_119
+      location: hsif03
+    effective_date: '2025-01-15'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction set by committee resolution, not by House rule; 119th Congress only; the 120th
+      Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill;
+      referral precedents and concurrent referrals not captured.
+- committee_id: hsif17
+  congress: 119
+  chamber: House
+  name: Subcommittee on Commerce, Manufacturing, and Trade
+  parent_id: hsif00
+  committee_kind: subcommittee
+  formal_jurisdiction: Interstate and foreign commerce, including all trade matters within the jurisdiction of the full committee;
+    regulation of commercial practices; consumer protection; consumer product safety; motor vehicle safety; the FTC, CPSC
+    and NHTSA; the National Semiconductor Technology Center; and the above-referenced jurisdiction related to the Department
+    of Commerce and the CFPB.
+  rule_citation: House Rule X, cl. 1(f)(5); Energy and Commerce subcommittee jurisdiction resolution (2025-01-15)
+  relevant_policy_functions:
+  - Commerce Department matters within E&C jurisdiction
+  - National Semiconductor Technology Center (CHIPS R&D)
+  effective_date: '2025-01-15'
+  valid_from: '2025-01-15'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsif00_subcommittee_resolution_119
+      location: Subcommittee on Commerce, Manufacturing, and Trade
+    - source_id: congress_api_committees_119
+      location: hsif17
+    effective_date: '2025-01-15'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction set by committee resolution, not by House rule; 119th Congress only; the 120th
+      Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill;
+      referral precedents and concurrent referrals not captured.
+- committee_id: hsif18
+  congress: 119
+  chamber: House
+  name: Subcommittee on Environment
+  parent_id: hsif00
+  committee_kind: subcommittee
+  formal_jurisdiction: The Clean Air Act and air emissions; soil, air and water contamination including Superfund and RCRA;
+    regulation of solid, hazardous and nuclear wastes; drinking water (SDWA) including underground injection; toxic substances
+    (TSCA); noise; the Environmental Protection Agency; the Chemical Safety Board.
+  rule_citation: Energy and Commerce subcommittee jurisdiction resolution (2025-01-15)
+  relevant_policy_functions:
+  - Clean Air Act regulation (e.g. CAA sec. 111 standards)
+  - EPA authorizing legislation
+  effective_date: '2025-01-15'
+  valid_from: '2025-01-15'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsif00_subcommittee_resolution_119
+      location: Subcommittee on Environment
+    - source_id: congress_api_committees_119
+      location: hsif18
+    effective_date: '2025-01-15'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction set by committee resolution, not by House rule; 119th Congress only; the 120th
+      Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill;
+      referral precedents and concurrent referrals not captured.
+- committee_id: hsii00
+  congress: 119
+  chamber: House
+  name: Committee on Natural Resources
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(m) includes: (4) Geological Survey; (11) mineral land laws and claims and entries thereunder;
+    (12) mineral resources of public lands; (13) mining interests generally; (14) mining schools and experimental stations;
+    (17) petroleum conservation on public lands; (19) public lands generally, including entry, easements, and grazing thereon;
+    (20) relations with Native Americans and Native American tribes.'
+  rule_citation: House Rule X, cl. 1(m); cl. 3(h)
+  relevant_policy_functions:
+  - Federal mineral leasing and mining law
+  - U.S. Geological Survey (critical minerals science)
+  - Public lands energy development
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(m), p. 8
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hsii06
+  congress: 119
+  chamber: House
+  name: Subcommittee on Energy and Mineral Resources
+  parent_id: hsii00
+  committee_kind: subcommittee
+  formal_jurisdiction: 'Includes: all measures and matters concerning the U.S. Geological Survey (except Water Resources and
+    Ecosystem Mission Areas); leasing, development, and conservation of fossil fuel resources belonging to the United States;
+    mining interests generally, including mining regulation and enforcement; mineral withdrawals on public lands and public
+    forest lands; conservation of United States uranium supply.'
+  rule_citation: House Rule X, cl. 1(m); Natural Resources Committee subcommittee jurisdiction statement
+  relevant_policy_functions:
+  - USGS critical minerals science
+  - Federal mineral leasing and mining law
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hsii06_jurisdiction_web
+      location: Jurisdiction list
+    - source_id: congress_api_committees_119
+      location: hsii06
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Partial quotation of the subcommittee page; full list not recorded. 119th Congress only; the 120th Congress
+      adopts new rules from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill; referral
+      precedents and concurrent referrals not captured.
+- committee_id: hspw00
+  congress: 119
+  chamber: House
+  name: Committee on Transportation and Infrastructure
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(r) includes: (2) Federal management of emergencies and natural disasters; (10) construction
+    or maintenance of roads and post roads (other than appropriations therefor); (12) merchant marine (except national security
+    aspects); (16) public buildings and grounds; (17) public works for the benefit of navigation; (19) roads and the safety
+    thereof; (20) transportation, including civil aviation, railroads, water transportation, transportation safety (with exceptions),
+    transportation infrastructure, transportation labor; (21) water power.'
+  rule_citation: House Rule X, cl. 1(r)
+  relevant_policy_functions:
+  - Surface transportation programs (highways, transit, EV charging formula and grant programs)
+  - Economic Development Administration and regional commissions (per subcommittee jurisdiction page)
+  - Public buildings
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(r), p. 8
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hspw12
+  congress: 119
+  chamber: House
+  name: Subcommittee on Highways and Transit
+  parent_id: hspw00
+  committee_kind: subcommittee
+  formal_jurisdiction: Responsibility for the development of national surface transportation policy, including policies related
+    to the construction and improvement of highway and transit facilities, safety and research programs, and regulation of
+    commercial motor vehicle operations; jurisdiction over many DOT programs and modal administrations.
+  rule_citation: House Rule X, cl. 1(r)(10),(19),(20); Transportation and Infrastructure subcommittee jurisdiction statement
+  relevant_policy_functions:
+  - Federal-aid highway programs incl. EV charging formula and grant programs
+  - Federal transit programs incl. Low-No bus grants
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hspw12_jurisdiction_web
+      location: Jurisdiction
+    - source_id: congress_api_committees_119
+      location: hspw12
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hspw13
+  congress: 119
+  chamber: House
+  name: Subcommittee on Economic Development, Public Buildings, and Emergency Management
+  parent_id: hspw00
+  committee_kind: subcommittee
+  formal_jurisdiction: Includes agencies and programs promoting economic development in communities suffering economic distress,
+    such as the Economic Development Administration, the Appalachian Regional Commission, the Denali Commission, the Delta
+    Regional Authority and other regional commissions; also public buildings and federal emergency management.
+  rule_citation: House Rule X, cl. 1(r)(2),(16); Transportation and Infrastructure subcommittee jurisdiction statement
+  relevant_policy_functions:
+  - EDA (PWEDA programs)
+  - Federal regional commissions
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hspw13_jurisdiction_web
+      location: Jurisdiction
+    - source_id: congress_api_committees_119
+      location: hspw13
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hssm00
+  congress: 119
+  chamber: House
+  name: Committee on Small Business
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(q): (1) assistance to and protection of small business, including financial aid, regulatory
+    flexibility, and paperwork reduction; (2) participation of small-business enterprises in Federal procurement and Government
+    contracts. Special oversight (cl. 3(l)): problems of all types of small business.'
+  rule_citation: House Rule X, cl. 1(q); cl. 3(l)
+  relevant_policy_functions:
+  - SBA capital access programs (loans, SBIC)
+  - Small business participation in federal procurement
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(q), p. 8; clause 3(l), p. 9
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hssy00
+  congress: 119
+  chamber: House
+  name: Committee on Science, Space, and Technology
+  committee_kind: authorizing
+  formal_jurisdiction: 'Rule X cl. 1(p) includes: (1) all energy research, development, and demonstration, and projects therefor,
+    and all federally owned or operated nonmilitary energy laboratories; (4) environmental R&D; (6) commercial application
+    of energy technology; (7) National Institute of Standards and Technology, standardization of weights and measures, and
+    the metric system; (10) National Science Foundation; (14) scientific research, development, and demonstration, and projects
+    therefor. Special oversight (cl. 3(k)): nonmilitary research and development.'
+  rule_citation: House Rule X, cl. 1(p); cl. 3(k)
+  relevant_policy_functions:
+  - Energy RD&D and DOE national laboratories
+  - NIST (including Manufacturing USA, MEP)
+  - NSF
+  - Commercial application of energy technology
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(p), p. 8; clause 3(k), p. 9
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hssy15
+  congress: 119
+  chamber: House
+  name: Subcommittee on Research and Technology
+  parent_id: hssy00
+  committee_kind: subcommittee
+  formal_jurisdiction: Science policy and STEM education; the Office of Science and Technology Policy; the National Science
+    Foundation; RD&D relating to semiconductors, semiconductor manufacturing, and microelectronics; quantum information science;
+    materials RD&D; competitiveness, technology, standards, and innovation; NIST; technology transfer; SBIR/STTR; relevant
+    oversight.
+  rule_citation: House Rule X, cl. 1(p)(7),(10),(14); Committee on Science, Space, and Technology Rules (119th), Rule VI(b)(3)
+  relevant_policy_functions:
+  - NSF (incl. TIP directorate)
+  - NIST (incl. Manufacturing USA, MEP)
+  - CHIPS R&D programs
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hssy00_rules_119
+      location: Rule VI(b)(3), p. 9
+    - source_id: congress_api_committees_119
+      location: hssy15
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction set by committee rules; 119th Congress only; the 120th Congress adopts new rules
+      from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and
+      concurrent referrals not captured.
+- committee_id: hssy20
+  congress: 119
+  chamber: House
+  name: Subcommittee on Energy
+  parent_id: hssy00
+  committee_kind: subcommittee
+  formal_jurisdiction: All matters relating to energy research, development, and demonstration projects; commercial application
+    of energy technology; DOE research, development, and demonstration programs; DOE laboratories; DOE science activities;
+    DOE international RD&D; nuclear, solar, renewable and other advanced energy technologies; uranium supply and enrichment;
+    fossil energy R&D; energy conservation R&D including industrial process improvements; energy standards; relevant oversight.
+  rule_citation: House Rule X, cl. 1(p)(1),(6); Committee on Science, Space, and Technology Rules (119th), Rule VI(b)(1)
+  relevant_policy_functions:
+  - DOE RD&D programs and national laboratories
+  - Demonstration programs (e.g. hydrogen, advanced nuclear)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hssy00_rules_119
+      location: Rule VI(b)(1), p. 8
+    - source_id: congress_api_committees_119
+      location: hssy20
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction set by committee rules; 119th Congress only; the 120th Congress adopts new rules
+      from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill; referral precedents and
+      concurrent referrals not captured.
+- committee_id: hswm00
+  congress: 119
+  chamber: House
+  name: Committee on Ways and Means
+  committee_kind: tax
+  formal_jurisdiction: 'Rule X cl. 1(t): (1) customs revenue, collection districts, and ports of entry and delivery; (2) reciprocal
+    trade agreements; (3) revenue measures generally; (4) revenue measures relating to insular possessions; (5) bonded debt
+    of the United States; (6) deposit of public monies; (7) transportation of dutiable goods; (8) tax exempt foundations and
+    charitable trusts; (9) national social security (with exceptions).'
+  rule_citation: House Rule X, cl. 1(t)
+  relevant_policy_functions:
+  - Federal tax expenditures, including energy and manufacturing tax credits
+  - Tariffs, customs revenue and trade agreements
+  - Trade remedies and import relief (per Trade Subcommittee jurisdiction statement)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_rule_x_119
+      location: Rule X, clause 1(t), p. 8
+    - source_id: govinfo_bills_119hres5eh
+      location: Sec. 1 (adoption of 118th rules with amendments)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 119th Congress only; the 120th Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish
+      exclusive jurisdiction over any bill; referral precedents and concurrent referrals not captured.
+- committee_id: hswm04
+  congress: 119
+  chamber: House
+  name: Subcommittee on Trade
+  parent_id: hswm00
+  committee_kind: subcommittee
+  formal_jurisdiction: Bills and matters referred to Ways and Means relating to customs and customs administration including
+    tariff and import fee structure, classification and valuation of imports; import trade matters including industry relief
+    from injurious imports, adjustment assistance, unfair import practices including antidumping and countervailing duty provisions,
+    and import policy relating to dependence on foreign sources of supply; commodity and reciprocal trade agreements; budget
+    authorizations for the customs revenue functions of DHS, the U.S. International Trade Commission, and USTR; export policy
+    and promotion, access to materials in short supply, and trade with non-market economies.
+  rule_citation: House Rule X, cl. 1(t)(1)-(2); Ways and Means Trade Subcommittee jurisdiction statement
+  relevant_policy_functions:
+  - Tariff and trade-remedy statutes (sections 201, 232, 301; AD/CVD)
+  - USTR and USITC authorizations
+  - Trade agreements
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hswm00_subcommittees_web
+      location: Subcommittee on Trade, jurisdiction
+    - source_id: congress_api_committees_119
+      location: hswm04
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction statement from committee website (date of adoption not shown); 119th Congress only; the 120th
+      Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill;
+      referral precedents and concurrent referrals not captured.
+- committee_id: hswm05
+  congress: 119
+  chamber: House
+  name: Subcommittee on Tax
+  parent_id: hswm00
+  committee_kind: subcommittee
+  formal_jurisdiction: Tax measures referred to the Subcommittee by the Chairman of the full Committee (committee website
+    describes Ways and Means as having sole House jurisdiction to originate federal tax legislation).
+  rule_citation: House Rule X, cl. 1(t)(3); Ways and Means subcommittee jurisdiction statement
+  relevant_policy_functions:
+  - Energy and manufacturing tax credits (IRC)
+  effective_date: '2025-01-03'
+  valid_from: '2025-01-03'
+  valid_to: '2027-01-03'
+  as_of: '2026-12-13'
+  provenance:
+    sources:
+    - source_id: house_hswm00_subcommittees_web
+      location: Subcommittee on Tax, jurisdiction
+    - source_id: congress_api_committees_119
+      location: hswm05
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Jurisdiction statement from committee website (date of adoption not shown); 119th Congress only; the 120th
+      Congress adopts new rules from 2027-01-03. Jurisdiction text does not establish exclusive jurisdiction over any bill;
+      referral precedents and concurrent referrals not captured.
+- committee_id: jsec00
+  congress: 119
+  chamber: Joint
+  name: Joint Economic Committee
+  committee_kind: joint
+  formal_jurisdiction: 'Statutory joint committee of 10 Senators and 10 Representatives. Functions: continuing study of matters
+    relating to the President''s Economic Report; study means of coordinating programs to further the policy of the Employment
+    Act; file an annual report with findings and recommendations on the main recommendations of the Economic Report. No legislative
+    referral jurisdiction.'
+  rule_citation: 15 U.S.C. 1024 (Employment Act of 1946, sec. 5)
+  relevant_policy_functions:
+  - Economic studies and hearings, including on industrial competitiveness (no legislative jurisdiction)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: uscode_15_1024
+      location: sec. 1024(a)-(b)
+    - source_id: congress_api_committee_jec
+      location: jsec00, jjec00, jhje00
+    - source_id: repo_congress_committees_api
+      location: jsec00; jhje00; jjec00
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Congress.gov lists three current systemCodes for the JEC (jsec00, jjec00, jhje00); jsec00 is used here (establishingAuthority
+      79 PL 304). Crosswalks that join BILLSTATUS data may need the aliases.
+- committee_id: jstx00
+  congress: 119
+  chamber: Joint
+  name: Joint Committee on Taxation
+  committee_kind: joint
+  formal_jurisdiction: 'Statutory joint committee of 10 members (5 from Senate Finance, 5 from House Ways and Means). Duties:
+    investigate the operation and effects of the Federal system of internal revenue taxes and its administration by the IRS;
+    investigate simplification measures; report to Finance and Ways and Means, including at least once each Congress on the
+    overall state of the Federal tax system. Powers include hearings, subpoenas and review of GAO requests for IRS investigations;
+    return inspection under sec. 6103(f); refund review under sec. 6405. No legislative referral jurisdiction.'
+  rule_citation: 26 U.S.C. 8001-8023 (esp. 8001, 8002, 8021, 8022)
+  relevant_policy_functions:
+  - Revenue estimates for tax legislation (by practice; see notes)
+  - Tax expenditure estimates (by practice)
+  - Investigation of IRS administration
+  - Review of large refunds (26 U.S.C. 6405)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: uscode_26_8001
+      location: sec. 8001
+    - source_id: uscode_26_8002
+      location: sec. 8002(a)
+    - source_id: uscode_26_8021
+      location: sec. 8021(a),(b),(e)
+    - source_id: uscode_26_8022
+      location: sec. 8022(1)-(4)
+    - source_id: repo_congress_committees_api
+      location: jstx00
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Revenue-estimating role is established by the Congressional Budget Act and practice, not 26 U.S.C. 8022;
+      not checked here. U.S. Code 2024 edition text.
+- committee_id: ssaf00
+  congress: 119
+  chamber: Senate
+  name: Committee on Agriculture, Nutrition, and Forestry
+  committee_kind: authorizing
+  formal_jurisdiction: Agricultural economics, production, marketing and price stabilization; agriculture and agricultural
+    commodities; farm credit and farm security; forestry and forest reserves not created from the public domain; rural development,
+    rural electrification, and watersheds; and related subjects.
+  rule_citation: Senate Rule XXV, para. 1(a)
+  relevant_policy_functions:
+  - Rural electrification and rural development (USDA Rural Utilities Service)
+  - Farm credit
+  - Biofuel feedstocks and agricultural commodities
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(a)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: ssaf13
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Commodities, Derivatives, Risk Management, and Trade
+  parent_id: ssaf00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Agriculture, Nutrition, and Forestry; jurisdiction is assigned by
+    the full committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssaf13
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssaf15
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Rural Development, Energy, and Credit
+  parent_id: ssaf00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Agriculture, Nutrition, and Forestry; jurisdiction is assigned by
+    the full committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssaf15
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssap00
+  congress: 119
+  chamber: Senate
+  name: Committee on Appropriations
+  committee_kind: appropriations
+  formal_jurisdiction: Appropriation of the revenue for the support of the Government; rescission of appropriations contained
+    in appropriation Acts; the amount of new spending authority under sec. 401(c)(2)(A)-(B) of the Congressional Budget Act
+    effective for a fiscal year; and new spending authority under sec. 401(c)(2)(C) in bills referred under sec. 401(b)(2).
+  rule_citation: Senate Rule XXV, para. 1(b)
+  relevant_policy_functions:
+  - Annual discretionary appropriations (12 subcommittee bills)
+  - Rescissions of prior appropriations
+  - Credit subsidy appropriations for federal loan programs
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: senate_approps_subcommittees
+      location: subcommittee list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here. FY2026 appropriations enactment status is not recorded here.
+- committee_id: ssap01
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Rural Utilities Service (USDA) and the Office of the Under Secretary for Rural Development.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Rural Utilities Service electric loan and grant programs
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap01
+    - source_id: senate_approps_ssap01
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap02
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Department of Defense
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of Defense (military), the military departments, Office of the Secretary of
+    Defense, Defense Advanced Research Projects Agency and Defense Logistics Agency. The page does not list Defense Production
+    Act purchases separately.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - DoD procurement and RDT&E appropriations
+  - Defense Production Act Fund appropriations (not listed on the page; see notes)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap02
+    - source_id: senate_approps_ssap02
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap08
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Legislative Branch
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Government Accountability Office, Congressional Budget Office, Congressional Research
+    Service (Library of Congress) and Joint Committee on Taxation.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Funding of congressional support agencies (GAO, CBO, CRS, JCT)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap08
+    - source_id: senate_approps_ssap08
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee. committees_api.csv types this subcommittee as 'Standing'
+      (Congress.gov data quirk).
+- committee_id: ssap14
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Department of Homeland Security
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes U.S. Customs and Border Protection.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - CBP operations, including trade enforcement
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap14
+    - source_id: senate_approps_ssap14
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap16
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Commerce, Justice, Science, and Related Agencies
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of Commerce, Economic Development Administration, International Trade Administration,
+    National Institute of Standards and Technology, International Trade Commission, National Science Foundation, Office of
+    Science and Technology Policy and Office of the U.S. Trade Representative.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Commerce Department, NIST and NSF appropriations
+  - USTR and USITC appropriations
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap16
+    - source_id: senate_approps_ssap16
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap17
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Department of the Interior, Environment, and Related Agencies
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of the Interior (except the Bureau of Reclamation), U.S. Geological Survey,
+    Environmental Protection Agency and Council on Environmental Quality.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Interior minerals and lands agencies, USGS
+  - EPA appropriations
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap17
+    - source_id: senate_approps_ssap17
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap18
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Departments of Labor, Health and Human Services, and Education, and Related Agencies
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of Labor and its Employment and Training Administration.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Workforce training appropriations (ETA)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap18
+    - source_id: senate_approps_ssap18
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee. committees_api.csv types this subcommittee as 'Standing'
+      (Congress.gov data quirk).
+- committee_id: ssap19
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Military Construction, Veterans Affairs, and Related Agencies
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Military construction and veterans affairs appropriations; agency list not checked in this session.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap19
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap20
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on State, Foreign Operations, and Related Programs
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of State, Export-Import Bank of the United States, Trade and Development Agency,
+    Millennium Challenge Corporation and the Overseas Private Investment Corporation (predecessor of the DFC; the page does
+    not name the DFC).
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - EXIM, USTDA and development finance appropriations
+  - State Department programs
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap20
+    - source_id: senate_approps_ssap20
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap22
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Energy and Water Development
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of Energy (EERE, Electricity Delivery and Energy Reliability, Fossil Energy
+    R&D, Nuclear Energy, Office of Science, ARPA-E, ATVM loans, Innovative Technology Loan Guarantee Program, Inspector General),
+    FERC, NRC, the Appalachian Regional Commission, Delta Regional Authority, Northern Border Regional Commission and Southeast
+    Crescent Regional Commission.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - DOE program and loan-program appropriations
+  - NRC and FERC (offsetting collections)
+  - Federal regional commissions
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap22
+    - source_id: senate_approps_ssap22
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap23
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Financial Services and General Government
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of the Treasury, Internal Revenue Service, Executive Office of the President
+    (OMB, Council of Economic Advisers, National Security Council), and the Small Business Administration.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Treasury and IRS administration appropriations
+  - EOP and SBA appropriations
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap23
+    - source_id: senate_approps_ssap23
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssap24
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Transportation, Housing and Urban Development, and Related Agencies
+  parent_id: ssap00
+  committee_kind: appropriations_subcommittee
+  formal_jurisdiction: Exercises the Appropriations Committee's jurisdiction (Rule XXV para. 1(b)) for the agencies assigned
+    to it. Agency list includes the Department of Transportation, Federal Highway Administration, Federal Transit Administration,
+    Maritime Administration and the Appalachian Regional Commission/Appalachian Development Highway System.
+  rule_citation: Senate Rule XXV, para. 1(b); Senate Appropriations Committee subcommittee jurisdiction list
+  relevant_policy_functions:
+  - Federal-aid highway and transit obligation limitations and appropriations
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(b)
+    - source_id: repo_congress_committees_api
+      location: ssap24
+    - source_id: senate_approps_ssap24
+      location: Jurisdiction list
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee agency lists are committee web pages, not rules; they may be stale (e.g. the SFOPS page still
+      lists OPIC; the E&W page uses pre-2018 DOE office names and pre-EDF loan program names) and do not fix account-level
+      allocation, which is set each Congress by the full committee.
+- committee_id: ssas00
+  congress: 119
+  chamber: Senate
+  name: Committee on Armed Services
+  committee_kind: authorizing
+  formal_jurisdiction: Aeronautical and space activities associated with weapons systems or military operations; common defense;
+    Department of Defense and the military departments, generally; military research and development; national security aspects
+    of nuclear energy; naval petroleum reserves (except Alaska); pay and benefits of the Armed Forces; selective service;
+    strategic and critical materials necessary for the common defense. Also studies common defense policy (para. 1(c)(2)).
+  rule_citation: Senate Rule XXV, para. 1(c)
+  relevant_policy_functions:
+  - Annual National Defense Authorization Act
+  - Defense industrial base and defense procurement sourcing rules
+  - National Defense Stockpile (strategic and critical materials)
+  - Military R&D (DARPA)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(c)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here. Rule text says 'Department of Defense'; the executive branch also uses the
+      secondary name 'Department of War' (2025 EO); statute unchanged.
+- committee_id: ssas15
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Readiness and Management Support
+  parent_id: ssas00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Armed Services; jurisdiction is assigned by the full committee under
+    its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssas15
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Relevance to defense industrial base is inferred. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssas16
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Strategic Forces
+  parent_id: ssas00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Armed Services; jurisdiction is assigned by the full committee under
+    its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssas16
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssas20
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Emerging Threats and Capabilities
+  parent_id: ssas00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Armed Services; jurisdiction is assigned by the full committee under
+    its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssas20
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssbk00
+  congress: 119
+  chamber: Senate
+  name: Committee on Banking, Housing, and Urban Affairs
+  committee_kind: authorizing
+  formal_jurisdiction: Banks, banking and financial institutions; control of prices of commodities, rents and services; deposit
+    insurance; economic stabilization and defense production; export and foreign trade promotion; export controls; Federal
+    monetary policy; financial aid to commerce and industry; issuance and redemption of notes; money and credit; nursing home
+    construction; public and private housing; renegotiation of Government contracts; urban development and urban mass transit.
+    Also studies international economic policy as it affects US monetary affairs, credit and financial institutions (para.
+    1(d)(2)).
+  rule_citation: Senate Rule XXV, para. 1(d)
+  relevant_policy_functions:
+  - Defense Production Act (defense production)
+  - Export controls (ECRA)
+  - Export promotion and export finance (EXIM)
+  - Urban mass transit (FTA)
+  - Financial aid to commerce and industry
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(d)
+    - source_id: senate_banking_subcommittees
+      location: National Security and International Trade and Finance
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: ssbk05
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on National Security and International Trade and Finance
+  parent_id: ssbk00
+  committee_kind: subcommittee
+  formal_jurisdiction: Export and foreign trade promotion; export controls; export financing; international economic policy;
+    international financial and development institutions; the Export-Import Bank; the International Trade Administration;
+    the Bureau of Export Administration; the Defense Production Act.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - EXIM reauthorization
+  - Export controls (ECRA)
+  - Defense Production Act
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_banking_subcommittees
+      location: National Security and International Trade and Finance
+    - source_id: repo_congress_committees_api
+      location: ssbk05
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. 'Bureau of Export Administration' is the former name of BIS. The
+      page does not mention CFIUS. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssbk09
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Housing, Transportation, and Community Development
+  parent_id: ssbk00
+  committee_kind: subcommittee
+  formal_jurisdiction: Urban mass transit, urban affairs and development; the Federal Transit Administration; HUD; housing
+    programs.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Federal transit programs (FTA)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_banking_subcommittees
+      location: Housing, Transportation, and Community Development
+    - source_id: repo_congress_committees_api
+      location: ssbk09
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssbk12
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Economic Policy
+  parent_id: ssbk00
+  committee_kind: subcommittee
+  formal_jurisdiction: Economic growth, employment and price stability; monetary policy; the Council of Economic Advisers;
+    money and credit; economic stabilization; financial aid to commerce and industry; loan guarantees; small business lending.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Financial aid to commerce and industry, loan guarantees
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_banking_subcommittees
+      location: Economic Policy
+    - source_id: repo_congress_committees_api
+      location: ssbk12
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssbu00
+  congress: 119
+  chamber: Senate
+  name: Committee on the Budget
+  committee_kind: budget
+  formal_jurisdiction: Concurrent resolutions on the budget and matters required to be referred under titles III and IV of
+    the Congressional Budget Act of 1974; continuing studies of budget outlays and of tax expenditures; review of the conduct
+    of the Congressional Budget Office. S. Res. 445 (108th) sec. 101(d) gives it exclusive jurisdiction over measures affecting
+    the congressional budget process.
+  rule_citation: Senate Rule XXV, para. 1(e); S. Res. 445, 108th Congress, sec. 101(d)
+  relevant_policy_functions:
+  - Budget resolutions and reconciliation instructions (e.g. the reconciliation process used for P.L. 119-21)
+  - Tax expenditure studies
+  - CBO oversight
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(e) and footnote 12
+    - source_id: sres_108_445
+      location: sec. 101(d)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here. The reconciliation example in relevant_policy_functions is descriptive context,
+      not checked against the FY2025 budget resolution text.
+- committee_id: sscm00
+  congress: 119
+  chamber: Senate
+  name: Committee on Commerce, Science, and Transportation
+  committee_kind: authorizing
+  formal_jurisdiction: Coast Guard; coastal zone management; communications; highway safety; inland waterways (except construction);
+    interstate commerce; marine and ocean navigation; marine fisheries; merchant marine and navigation; nonmilitary aeronautical
+    and space sciences; oceans, weather and atmospheric activities; regulation of consumer products; regulation of interstate
+    common carriers including pipelines; science, engineering, and technology research and development and policy; standards
+    and measurement; transportation; transportation and commerce aspects of OCS lands.
+  rule_citation: Senate Rule XXV, para. 1(f)
+  relevant_policy_functions:
+  - Science and technology R&D policy (NSF, NIST, OSTP)
+  - Standards and measurement
+  - Interstate commerce and transportation (except highway construction and transit)
+  - Merchant marine (MARAD)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(f)
+    - source_id: senate_commerce_subcommittees
+      location: Science, Manufacturing, and Competitiveness; Coast Guard, Maritime, and Fisheries
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: sscm36
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Coast Guard, Maritime, and Fisheries
+  parent_id: sscm00
+  committee_kind: subcommittee
+  formal_jurisdiction: Matters affecting oceans, coasts and inland waterways, including coastal zone management and marine
+    fisheries; oversees the Coast Guard, NOAA, MARAD and the Panama Canal.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Merchant marine and shipbuilding programs (MARAD)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_commerce_subcommittees
+      location: Coast Guard, Maritime, & Fisheries
+    - source_id: repo_congress_committees_api
+      location: sscm36
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sscm37
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Science, Manufacturing, and Competitiveness
+  parent_id: sscm00
+  committee_kind: subcommittee
+  formal_jurisdiction: Legislation and oversight of science, technology, engineering and math research; standards and measurement;
+    economic development tied to tourism, trade, manufacturing and exports; oversees NIST, NSF, OSTP, the Minority Business
+    Development Agency and workforce development.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - NIST, NSF and OSTP authorization
+  - Manufacturing and competitiveness programs
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_commerce_subcommittees
+      location: Science, Manufacturing, & Competitiveness
+    - source_id: repo_congress_committees_api
+      location: sscm37
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sscm38
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Surface Transportation, Freight, Pipelines, and Safety
+  parent_id: sscm00
+  committee_kind: subcommittee
+  formal_jurisdiction: Legislative and oversight jurisdiction over surface transportation policy; oversees FMCSA, FRA, NHTSA,
+    PHMSA, Amtrak and the Surface Transportation Board.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Pipeline and rail safety regulation
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_commerce_subcommittees
+      location: Surface Transportation, Freight, Pipelines, & Safety
+    - source_id: repo_congress_committees_api
+      location: sscm38
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sseg00
+  congress: 119
+  chamber: Senate
+  name: Committee on Energy and Natural Resources
+  committee_kind: authorizing
+  formal_jurisdiction: Coal production, distribution and utilization; energy policy; energy regulation and conservation; energy
+    research and development; extraction of minerals from oceans and OCS lands; hydroelectric power, irrigation and reclamation;
+    mining education and research; mining, mineral lands, mining claims and mineral conservation; nonmilitary development
+    of nuclear energy; oil and gas production and distribution; public lands and forests, including mineral extraction; solar
+    energy systems; national parks; territorial possessions. Also studies energy and resources development (para. 1(g)(2)).
+  rule_citation: Senate Rule XXV, para. 1(g)
+  relevant_policy_functions:
+  - Department of Energy programs and energy R&D
+  - Federal energy regulation (Federal Power Act subjects)
+  - Mining and mineral policy on public lands
+  - Nonmilitary nuclear energy development
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(g)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: sseg01
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Energy
+  parent_id: sseg00
+  committee_kind: subcommittee
+  formal_jurisdiction: Nuclear, coal and synthetic fuels research; DOE National Laboratories; global climate change; energy
+    conservation and information; liquefied natural gas; oil and natural gas regulation; the Strategic Petroleum Reserve;
+    Arctic energy research; the Trans-Alaska Pipeline System.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - DOE R&D and national laboratories
+  - Oil, gas and LNG regulation
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_enr_subcommittees
+      location: Subcommittee on Energy
+    - source_id: repo_congress_committees_api
+      location: sseg01
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sseg03
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Public Lands, Forests, and Mining
+  parent_id: sseg00
+  committee_kind: subcommittee
+  formal_jurisdiction: Public lands managed by BLM and the Forest Service; wildlife refuges; national mining and minerals
+    policy; federal mineral leasing; Outer Continental Shelf leasing; deep seabed mining.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Mining and minerals policy
+  - Federal mineral leasing
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_enr_subcommittees
+      location: Subcommittee on Public Lands, Forests, and Mining
+    - source_id: repo_congress_committees_api
+      location: sseg03
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sseg07
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Water and Power
+  parent_id: sseg00
+  committee_kind: subcommittee
+  formal_jurisdiction: Irrigation and reclamation projects; power marketing administrations; groundwater management; hydroelectric
+    and low head hydro power; energy-related aspects of deepwater ports.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Power marketing administrations
+  - Hydropower
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_enr_subcommittees
+      location: Subcommittee on Water & Power
+    - source_id: repo_congress_committees_api
+      location: sseg07
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Committee web page statement, condensed. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssev00
+  congress: 119
+  chamber: Senate
+  name: Committee on Environment and Public Works
+  committee_kind: authorizing
+  formal_jurisdiction: Air pollution; construction and maintenance of highways; environmental aspects of OCS lands; environmental
+    effects of toxic substances; environmental policy; environmental R&D; fisheries and wildlife; flood control and rivers
+    and harbors; nonmilitary environmental regulation and control of nuclear energy; public buildings; public works, bridges
+    and dams; regional economic development; solid waste disposal and recycling; water pollution; water resources.
+  rule_citation: Senate Rule XXV, para. 1(h)
+  relevant_policy_functions:
+  - Clean Air Act and environmental policy (incl. NEPA)
+  - Federal-aid highways (title 23 programs)
+  - Nuclear regulation (NRC)
+  - Regional economic development (EDA, regional commissions)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(h)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: ssev08
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Transportation and Infrastructure
+  parent_id: ssev00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Environment and Public Works; jurisdiction is assigned by the full
+    committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssev08
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssev10
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Clean Air, Climate, and Nuclear Innovation and Safety
+  parent_id: ssev00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Environment and Public Works; jurisdiction is assigned by the full
+    committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssev10
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Congress.gov name repeats 'Subcommittee'; name normalised here. Subcommittee jurisdiction is not set by Rule
+      XXV.
+- committee_id: ssfi00
+  congress: 119
+  chamber: Senate
+  name: Committee on Finance
+  committee_kind: tax
+  formal_jurisdiction: Bonded debt of the United States; customs, collection districts and ports of entry; deposit of public
+    moneys; general revenue sharing; Social Security Act health programs; national social security; reciprocal trade agreements;
+    revenue measures generally; tariffs and import quotas, and matters related thereto; transportation of dutiable goods.
+  rule_citation: Senate Rule XXV, para. 1(i)
+  relevant_policy_functions:
+  - Tax expenditures for industry and energy (Internal Revenue Code credits)
+  - Tariffs, trade remedies and trade agreements
+  - Customs revenue and commercial functions of CBP (excluded from HSGAC by S. Res. 445, 108th, sec. 101(b)(1)(C))
+  - Five members serve on the Joint Committee on Taxation (26 U.S.C. 8002(a)(1))
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(i)
+    - source_id: sres_108_445
+      location: sec. 101(b)(1)(C)
+    - source_id: uscode_26_8002
+      location: sec. 8002(a)(1)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: ssfi11
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Taxation and IRS Oversight
+  parent_id: ssfi00
+  committee_kind: subcommittee
+  formal_jurisdiction: The committee's subcommittee page states only that subcommittees are a forum to examine areas within
+    the Committee's jurisdiction; no separate jurisdiction statement.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Tax provisions and IRS administration
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_finance_subcommittees
+      location: Taxation and IRS Oversight
+    - source_id: repo_congress_committees_api
+      location: ssfi11
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Policy functions inferred from the subcommittee name. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssfi12
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Energy, Natural Resources, and Infrastructure
+  parent_id: ssfi00
+  committee_kind: subcommittee
+  formal_jurisdiction: The committee's subcommittee page states only that subcommittees are a forum to examine areas within
+    the Committee's jurisdiction; no separate jurisdiction statement.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Energy tax provisions (inferred from name)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_finance_subcommittees
+      location: Energy, Natural Resources, and Infrastructure
+    - source_id: repo_congress_committees_api
+      location: ssfi12
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Policy functions inferred from the subcommittee name. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssfi13
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on International Trade, Customs, and Global Competitiveness
+  parent_id: ssfi00
+  committee_kind: subcommittee
+  formal_jurisdiction: The committee's subcommittee page states only that subcommittees are a forum to examine areas within
+    the Committee's jurisdiction; no separate jurisdiction statement.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  relevant_policy_functions:
+  - Tariffs, trade remedies, customs (inferred from name)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_finance_subcommittees
+      location: International Trade, Customs, and Global Competitiveness
+    - source_id: repo_congress_committees_api
+      location: ssfi13
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Policy functions inferred from the subcommittee name. Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssfi14
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Fiscal Responsibility and Economic Growth
+  parent_id: ssfi00
+  committee_kind: subcommittee
+  formal_jurisdiction: The committee's subcommittee page states only that subcommittees are a forum to examine areas within
+    the Committee's jurisdiction; no separate jurisdiction statement.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_finance_subcommittees
+      location: Fiscal Responsibility and Economic Growth
+    - source_id: repo_congress_committees_api
+      location: ssfi14
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssfr00
+  congress: 119
+  chamber: Senate
+  name: Committee on Foreign Relations
+  committee_kind: authorizing
+  formal_jurisdiction: Diplomatic service; foreign economic, military, technical and humanitarian assistance; foreign loans;
+    international aspects of nuclear energy; measures to foster commercial intercourse with foreign nations and safeguard
+    American business interests abroad; relations with foreign nations generally; treaties and executive agreements, except
+    reciprocal trade agreements; United Nations; World Bank group and regional development banks. Also studies international
+    economic policy as it relates to foreign policy (para. 1(j)(2)).
+  rule_citation: Senate Rule XXV, para. 1(j)
+  relevant_policy_functions:
+  - Development finance and foreign loans (DFC, USTDA)
+  - Treaties and executive agreements other than reciprocal trade agreements
+  - Commercial diplomacy and protection of US business abroad
+  - International aspects of nuclear energy
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(j)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: ssfr14
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on State Department and USAID Management, International Operations, and Bilateral International Development
+  parent_id: ssfr00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Foreign Relations; jurisdiction is assigned by the full committee
+    under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssfr14
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Name still refers to USAID; USAID's 2025 restructuring is not recorded here. Subcommittee jurisdiction is
+      not set by Rule XXV.
+- committee_id: ssfr15
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Multilateral International Development, Multilateral Institutions, and International Economic, Energy,
+    and Environmental Policy
+  parent_id: ssfr00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Foreign Relations; jurisdiction is assigned by the full committee
+    under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssfr15
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssga00
+  congress: 119
+  chamber: Senate
+  name: Committee on Homeland Security and Governmental Affairs
+  committee_kind: oversight
+  formal_jurisdiction: 'Department of Homeland Security, except Coast Guard, TSA, FLETC, Secret Service, USCIS, immigration
+    functions, and customs revenue and commercial functions of CBP (S. Res. 445, 108th, sec. 101(b)(1)); budget and accounting
+    measures other than appropriations; census and statistics; Federal civil service; government information; intergovernmental
+    relations; organization and management of US nuclear export policy; organization and reorganization of the executive branch;
+    Postal Service. Duties: receive and examine reports of the Comptroller General; study the efficiency, economy and effectiveness
+    of all agencies.'
+  rule_citation: Senate Rule XXV, para. 1(k) (Committee on Governmental Affairs); S. Res. 445, 108th Congress, sec. 101
+  relevant_policy_functions:
+  - Government-wide oversight and executive reorganization
+  - Receives GAO reports
+  - Federal procurement and permitting process statutes (by practice; see notes)
+  - Inspectors general (by practice)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(k) and footnote 13
+    - source_id: sres_108_445
+      location: sec. 101(a)-(c)
+    - source_id: senate_hsgac_rules_119
+      location: S. Res. 94 (119th), sec. 12(a)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text still lists the 'Committee on Governmental Affairs'; S. Res. 445 renamed it and modified jurisdiction
+      without amending the rule text. Procurement, permitting and IG items in relevant_policy_functions are by practice, not
+      rule text.
+- committee_id: ssga01
+  congress: 119
+  chamber: Senate
+  name: Permanent Subcommittee on Investigations
+  parent_id: ssga00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Homeland Security and Governmental Affairs; jurisdiction is assigned
+    by the full committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssga01
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: ssga22
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Border Management, Federal Workforce, and Regulatory Affairs
+  parent_id: ssga00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Homeland Security and Governmental Affairs; jurisdiction is assigned
+    by the full committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: ssga22
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sshr00
+  congress: 119
+  chamber: Senate
+  name: Committee on Health, Education, Labor, and Pensions
+  committee_kind: authorizing
+  formal_jurisdiction: Measures relating to education, labor, health and public welfare; labor standards and labor statistics;
+    occupational safety and health; private pension plans; public health; wages and hours of labor; and related subjects.
+    Also studies health, education and training, and public welfare (para. 1(l)(2)).
+  rule_citation: Senate Rule XXV, para. 1(l)
+  relevant_policy_functions:
+  - Workforce development and training (WIOA)
+  - Labor standards (incl. prevailing wage and apprenticeship as labor matters)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(l)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.
+- committee_id: sshr11
+  congress: 119
+  chamber: Senate
+  name: Subcommittee on Employment and Workplace Safety
+  parent_id: sshr00
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Committee on Health, Education, Labor, and Pensions; jurisdiction is assigned by
+    the full committee under its own rules. No subcommittee jurisdiction statement was checked in this session.
+  rule_citation: Committee rules / committee subcommittee statement (not Senate Rule XXV)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: repo_congress_committees_api
+      location: sshr11
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Subcommittee jurisdiction is not set by Rule XXV.
+- committee_id: sssb00
+  congress: 119
+  chamber: Senate
+  name: Committee on Small Business and Entrepreneurship
+  committee_kind: authorizing
+  formal_jurisdiction: All proposed legislation and other matters relating to the Small Business Administration; sequential
+    consideration rules for measures touching SBA functions (para. 1(o)(2)); studies all problems of American small business
+    enterprises (para. 1(o)(3)).
+  rule_citation: Senate Rule XXV, para. 1(o)
+  relevant_policy_functions:
+  - SBA capital access programs (SBIC, 7(a), 504)
+  - SBIR/STTR (SBA administration)
+  effective_date: '2025-01-03'
+  provenance:
+    sources:
+    - source_id: senate_rule_xxv
+      location: Rule XXV, para. 1(o)
+    effective_date: '2025-01-03'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Rule XXV text from the 2022 revised edition (S. Doc. 117-9); jurisdiction in practice also depends on precedent
+      and referral agreements not captured here.

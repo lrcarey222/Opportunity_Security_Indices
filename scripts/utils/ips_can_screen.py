@@ -107,6 +107,10 @@ pams.excl("General, small, ended or dissolved programme (Low Carbon Economy Fund
           [9529, 9374, 6722, 5870, 8268, 5918, 7096, 7159, 11387, 11587, 530, 2789, 6525, 4824, 1855, 1337, 1786, 3886, 1792, 1133, 1179, 6287, 5961,
            6463])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("CAN-CIB", [163399])
+nipo.excl("Federal and Ontario support for Ford's Oakville Assembly Complex, retooled for Super Duty pickups since 2024; not EV production (verify)", [162940, 162941])
+
 if __name__ == "__main__":
     nipo.run(sys.argv[1], "Entry ID", sys.argv[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")
     pams.run(sys.argv[2], "policy_id", sys.argv[3] + "/pams_screen.csv", "policy_id", title_col="title")

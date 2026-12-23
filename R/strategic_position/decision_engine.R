@@ -3,8 +3,10 @@
 # decides the industrial response; Deployment & Use is decided on its own Need.
 #
 #   1. Secure override (posture_engine.R: Test 1 AND one of the three routes) -> secure, whatever else.
-#   2. Deployment & Use: deployment_need NA -> not_assessed; >= deployment_threshold -> deploy /
-#      accelerate; else deploy / watch. Never Partner, Preserve or Catch Up: those are supply-chain answers.
+#   2. Deployment & Use: the Deploy priority (deploy_priority.R; user decision 2026-12-11, replacing Accelerate /
+#      Watch): High / Medium / Low from the security, demand and climate lenses -> deploy_high / deploy_medium /
+#      deploy_low; not assessed when neither security nor demand is assessed. Never Partner, Preserve or Catch Up:
+#      those are supply-chain answers.
 #   3. Producing stages (Extraction, Refining, Components, Assembly, Recovery):
 #      a. supply_chain_need or the prize NA -> not_assessed (never Watch, whatever the large-yard case);
 #      b. the large-yard case (strategic_value.R sp_large_yard_case(), decision_framework.large_yard) TRUE ->
@@ -40,9 +42,11 @@
 # Pure functions: no IO. Needs posture_engine.R (sp_delivery_mode, sp_json_str) and sp_helpers.R; strategic_value.R
 # for sp_choice_inputs() (sp_siv_cfg, sp_ly_cfg).
 
-SP_CHOICES <- c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed")
+SP_CHOICES <- c("secure", "preserve", "catch_up", "partner", "deploy_high", "deploy_medium", "deploy_low", "watch", "not_assessed")
 SP_CHOICE_POSTURES <- c("secure", "compete", "deploy", "not_assessed")
-SP_DEPLOY_MODES <- c("accelerate", "watch")
+# The Deploy priority at Deployment & Use (deploy_priority.R): deploy_mode is the choice itself.
+SP_DEPLOY_MODES <- c("deploy_high", "deploy_medium", "deploy_low", "watch")   # watch: the supply-chain stages
+SP_DEPLOY_PRIORITIES <- c("high", "medium", "low")
 SP_CHOICE_COMPETE_MODES <- c("preserve", "catch_up", "partner")
 # review_strong_position_low_prize (D2): high need, low prize, strong position -> Preserve, for review.
 # review_top_quarter_below_floor: Catch Up or Partner although Competitive Position is in the top quarter
@@ -50,9 +54,10 @@ SP_CHOICE_COMPETE_MODES <- c("preserve", "catch_up", "partner")
 # domestic base) is not met: a leading score in a fragmented node, for review rather than silent override.
 SP_CHOICE_FLAGS <- c("review_strong_position_low_prize", "review_top_quarter_below_floor")
 SP_CHOICE_VERB_POSTURE <- c(secure = "secure", preserve = "compete", catch_up = "compete", partner = "compete",
-                            accelerate = "deploy", watch = "deploy", not_assessed = "not_assessed")
+                            deploy_high = "deploy", deploy_medium = "deploy", deploy_low = "deploy", watch = "deploy",
+                            not_assessed = "not_assessed")
 # The deployment case (deployment_need.R dn_cases()): why a country needs more of a technology. A descriptive
-# tag on Deployment cells decided Accelerate or Watch; it never changes the choice (user decision 2026-11-17).
+# tag on Deployment cells; it never changes the choice (user decision 2026-11-17).
 SP_DEPLOY_CASES <- c("security", "climate", "demand", "integration")
 SP_DEPLOY_CASE_LABEL <- c(security = "energy security", climate = "climate", demand = "demand growth", integration = "grid integration")
 
@@ -61,9 +66,78 @@ SP_DEPLOY_CASE_LABEL <- c(security = "energy security", climate = "climate", dem
 sp_choice_thresholds <- function(cfg = list()) {
   list(need = cfg$need_threshold %||% 0.67, prize = cfg$prize_threshold %||% 0.6, cp = cfg$cp_preserve_pct %||% 0.75,
        deployment = cfg$deployment_threshold %||% 0.6, band = cfg$borderline_band %||% 0.05,
-       floor = unlist(cfg$capability_floor %||% c("moderate", "strong")),
+       floor = unlist(cfg[["capability_floor"]] %||% c("moderate", "strong")),
        large_min = as.integer(cfg$large_yard$min_signals %||% 5L), large_position_first = !isFALSE(cfg$large_yard$position_first),
-       case_watch = cfg$deployment_case$watch_min %||% 0.75)
+       case_watch = cfg$deployment_case$watch_min %||% 0.75,
+       cp_strict = isTRUE(cfg[["cp_preserve_strict"]]), floor_basis = cfg[["capability_floor_basis"]] %||% "lower",
+       leeway = sp_choice_leeway_cfg(cfg[["prize_leeway"]]))
+}
+
+# The downstream-linkage leeway on the prize bar (decision_framework.prize_leeway; NEIS 2026-12-10, GC_027): a cell whose
+# prize sits within `band` below the bar counts as a high prize when the same economy's choice at a later stage of the
+# same technology (downstream_stages, default Components and Assembly) is one of downstream_choices (default Preserve
+# or Catch Up): a refining step matters more to an economy building the stages it feeds. A market-only capped prize
+# never qualifies (the cap is a rule, not a measurement near the bar). The downstream choices are read BEFORE any
+# leeway, so the leeway never cascades. lifts_large_yard: the leeway also sets aside a large-yard Watch (default no).
+sp_choice_leeway_cfg <- function(x) {
+  x <- x %||% list()
+  list(enabled = isTRUE(x[["enabled"]]), band = as.numeric(x[["band"]] %||% 0.05),
+       downstream_stages = as.character(unlist(x[["downstream_stages"]] %||% c("Components", "Assembly"))),
+       downstream_choices = as.character(unlist(x[["downstream_choices"]] %||% c("preserve", "catch_up"))),
+       lifts_large_yard = isTRUE(x[["lifts_large_yard"]]))
+}
+
+# Which cells take the leeway. tbl: iso3, tech, supply_chain (one row per cell or layer); prize, capped: as
+# sp_choice_inputs() gives them; downstream: one row per (iso3, tech, supply_chain) with `choice`, the choices before any
+# leeway (the cell table's). Returns the reason per row ("<stage>:<choice>" of the first qualifying downstream stage, in
+# chain order), NA where the leeway does not apply.
+sp_choice_downstream_leeway <- function(tbl, prize, capped, th, downstream) {
+  lw <- th$leeway
+  out <- rep(NA_character_, nrow(tbl))
+  if (!isTRUE(lw$enabled) || is.null(downstream) || !nrow(tbl)) return(out)
+  stage_ord <- match(tbl$supply_chain, SUPPLY_CHAIN_STAGES)
+  near <- !is.na(prize) & prize < th$prize & prize >= th$prize - lw$band - 1e-12 & !(capped %in% TRUE) &
+    tbl$supply_chain != "Deployment"
+  if (!any(near)) return(out)
+  d <- downstream[downstream$supply_chain %in% lw$downstream_stages & downstream$choice %in% lw$downstream_choices, , drop = FALSE]
+  if (!nrow(d)) return(out)
+  d$ord <- match(d$supply_chain, SUPPLY_CHAIN_STAGES)
+  d <- d[order(d$ord), , drop = FALSE]
+  key <- paste(d$iso3, d$tech)
+  for (i in which(near)) {
+    k <- which(key == paste(tbl$iso3[i], tbl$tech[i]) & d$ord > stage_ord[i])
+    if (length(k)) out[i] <- paste0(d$supply_chain[k[1]], ":", d$choice[k[1]])
+  }
+  out
+}
+
+# The prize and large-yard case the rule reads once the leeway is applied (stored prize_leeway): the prize lifted to the
+# bar where the leeway applies, and the large-yard case set aside there when lifts_large_yard.
+sp_choice_leeway_inputs <- function(prize, large, leeway, th) {
+  on <- !is.na(leeway)
+  list(prize = ifelse(on, pmax(prize, th$prize), prize),
+       large = if (isTRUE(th$leeway$lifts_large_yard)) ifelse(on, FALSE, large) else large)
+}
+
+# The capability reading the floor tests (decision_framework.capability_floor_basis): "lower" (default) the
+# engine's strict lower bound t3_capability_lo; "central" the central estimate t3_capability_mid, which scores
+# an unanswered learning question at its midpoint instead of 0 (NEIS 2026-12-10, GC_026: a lower bound of "none"
+# that rests only on unanswered node attributes no longer blocks a top-quarter position). Falls back to the lower
+# bound where the table has no central estimate.
+sp_choice_floor_capability <- function(tbl, th) {
+  n <- nrow(tbl)
+  lo <- if ("t3_capability_lo" %in% names(tbl)) as.character(tbl$t3_capability_lo) else rep(NA_character_, n)
+  if (identical(th$floor_basis, "central") && "t3_capability_mid" %in% names(tbl)) {
+    return(dplyr::coalesce(as.character(tbl$t3_capability_mid), lo))
+  }
+  if (!th$floor_basis %in% c("lower", "central")) stop("decision_framework.capability_floor_basis must be lower or central.")
+  lo
+}
+
+# sp_choice_high_cp() on a cell table with the thresholds' floor basis and bar.
+sp_choice_high_cp_tbl <- function(tbl, th, cp_t = th$cp) {
+  sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, sp_choice_floor_capability(tbl, th),
+                    cp_t, th$floor, strict = isTRUE(th$cp_strict))
 }
 
 # The strongest material deployment case per cell (its percentile within the technology), NA where none is
@@ -130,7 +204,10 @@ sp_choice_inputs <- function(tbl, cfg = list()) {
   near <- if (on) as.logical(col("large_yard_near")) %in% TRUE else rep(FALSE, n)
   capped <- pcol == "strategic_industrial_value" & col("siv_cap") %in% "market_only"
   list(need = ifelse(dep, NA_real_, as.numeric(col("supply_chain_need"))), prize = ifelse(dep, NA_real_, as.numeric(col(pcol))),
-       dn = ifelse(dep, as.numeric(col("deployment_need")), NA_real_), large = ifelse(dep, NA, large), prize_col = pcol,
+       # at Deployment the rule reads the Deploy priority (high / medium / low / not_assessed), not a number
+       dn = ifelse(dep, as.character(col("deploy_priority")), NA_character_),
+       dn_num = ifelse(dep, suppressWarnings(as.numeric(col("deployment_need"))), NA_real_),
+       large = ifelse(dep, NA, large), prize_col = pcol,
        capped = !dep & capped, near = !dep & near)
 }
 
@@ -196,13 +273,17 @@ sp_cp_contender_pct <- function(tbl, cfg = list()) {
 }
 
 # High Competitive Position: in the top quarter of contenders, a contender itself (wherever the node
-# measures supply shares), and the engine's capability lower bound at least moderate.
-sp_choice_high_cp <- function(cp_pct, basis, is_contender, cap_lo, cp_t, floor) {
-  !is.na(cp_pct) & cp_pct >= cp_t & (basis %in% "all_countries" | is_contender %in% TRUE) & cap_lo %in% floor
+# measures supply shares), and the engine's capability (the floor basis's reading, sp_choice_floor_capability())
+# at least moderate. strict: the position must be above the bar, not at it (decision_framework.cp_preserve_strict;
+# NEIS 2026-12-10, GC_027: a percentile of exactly 0.750 is not in the top quarter).
+sp_choice_high_cp <- function(cp_pct, basis, is_contender, cap_lo, cp_t, floor, strict = FALSE) {
+  above <- if (isTRUE(strict)) cp_pct > cp_t else cp_pct >= cp_t
+  !is.na(cp_pct) & above & (basis %in% "all_countries" | is_contender %in% TRUE) & cap_lo %in% floor
 }
 
 # The choice rule itself, vectorised (also used by the threshold sensitivity). stage: supply_chain;
-# secure: logical (the engine's Secure); need, prize, dn: numerics; cp_high: logical; pathway: yes / no /
+# secure: logical (the engine's Secure); need, prize: numerics; dn: the Deploy priority at Deployment (high /
+# medium / low / not_assessed; deploy_priority.R); cp_high: logical; pathway: yes / no /
 # unknown; large: the large-yard case (logical; FALSE / NA do not decide); capped: the prize is capped as
 # market-only (never high). Returns the choice verb (SP_CHOICES).
 sp_choice_rule <- function(stage, secure, need, prize, cp_high, pathway, dn, th, large = FALSE, capped = FALSE) {
@@ -214,9 +295,8 @@ sp_choice_rule <- function(stage, secure, need, prize, cp_high, pathway, dn, th,
   ly <- !dep & large %in% TRUE & !(isTRUE(th$large_position_first) & ch)
   dplyr::case_when(
     secure %in% TRUE ~ "secure",
-    dep & is.na(dn) ~ "not_assessed",
-    dep & dn >= th$deployment ~ "accelerate",
-    dep ~ "watch",
+    dep & !(dn %in% SP_DEPLOY_PRIORITIES) ~ "not_assessed",
+    dep ~ paste0("deploy_", dn),
     is.na(need) | is.na(prize) ~ "not_assessed",
     ly ~ "watch",
     hp & ch ~ "preserve",
@@ -234,7 +314,9 @@ sp_choice_rule <- function(stage, secure, need, prize, cp_high, pathway, dn, th,
 # cfg: the decision_framework list; post_cfg: the
 # strategic_posture list (delivery, concentration_watch). The engine's own posture and variant are kept as
 # engine_posture / engine_variant and its full trace as engine_trace.
-sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
+# downstream: the choices before leeway of the cells (iso3, tech, supply_chain, choice) for the prize leeway; NULL: this
+# table's own (a cell table). A layer table passes its cells'.
+sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list(), downstream = NULL) {
   th <- sp_choice_thresholds(cfg)
   band <- th$band
   n <- nrow(tbl)
@@ -251,6 +333,7 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   need <- inp$need
   prize <- inp$prize
   dn <- inp$dn
+  dn_num <- inp$dn_num
   large <- inp$large
   pcol <- inp$prize_col
   # a market-only cap is a rule, not a measurement near the threshold: never high, never borderline
@@ -259,11 +342,25 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   cp_pct <- col("cp_contender_pct", NA_real_)
   cp_basis <- col("cp_contender_basis", NA_character_)
   is_c <- col("cp_is_contender", NA)
-  cap_lo <- col("t3_capability_lo", NA_character_)
+  cap_lo <- sp_choice_floor_capability(tbl, th)
   pathway <- col("pathway_credible", NA_character_)
-  cp_high <- sp_choice_high_cp(cp_pct, cp_basis, is_c, cap_lo, th$cp, th$floor)
+  cp_high <- sp_choice_high_cp(cp_pct, cp_basis, is_c, cap_lo, th$cp, th$floor, strict = th$cp_strict)
   verb <- sp_choice_rule(stage, secure, need, prize, cp_high, pathway, dn, th, large, capped)
   verb[excluded] <- NA_character_
+  # The downstream-linkage leeway on the prize bar: read the choices before leeway, then decide again with the lifted
+  # prize (prize_actual keeps the measured value for the trace, the reason and choice_prize).
+  choice_base <- verb
+  if (is.null(downstream)) downstream <- data.frame(iso3 = tbl$iso3, tech = tbl$tech, supply_chain = stage, choice = verb)
+  leeway <- sp_choice_downstream_leeway(tbl, prize, capped, th, downstream)
+  leeway[excluded | secure] <- NA_character_
+  prize_actual <- prize
+  li <- sp_choice_leeway_inputs(prize, large, leeway, th)
+  prize <- li$prize
+  large <- li$large
+  if (any(!is.na(leeway))) {
+    verb <- sp_choice_rule(stage, secure, need, prize, cp_high, pathway, dn, th, large, capped)
+    verb[excluded] <- NA_character_
+  }
   assessed <- !is.na(need) & !is.na(prize)
   # decided by the large-yard case (an assessed cell only): prize, position and pathway are not read
   ly_dec <- !excluded & !secure & !dep & assessed & large %in% TRUE & !(th$large_position_first & cp_high %in% TRUE)
@@ -273,10 +370,11 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   live <- !excluded & !secure
   tri <- live & !dep & !ly_dec
   nb_need <- tri & near(need, th$need) & !is.na(prize)
-  nb_prize <- tri & near(prize, th$prize) & !is.na(need) & !capped
+  nb_prize <- tri & near(prize_actual, th$prize) & !is.na(need) & !capped
   nb_cp <- tri & assessed & near(cp_pct, th$cp) &
     (cp_basis %in% "all_countries" | is_c %in% TRUE) & cap_lo %in% th$floor
-  nb_dn <- live & dep & near(dn, th$deployment)
+  # the Deploy priority has no single numeric threshold: no deployment borderline (lens bars: deploy_priority.R)
+  nb_dn <- rep(FALSE, n)
   # a large-yard case that holds on exactly min_signals is narrow: one signal less and it fails; one that fails
   # for want of a single signal (large_yard_near) is narrow the other way
   nb_large <- ly_dec & !is.na(ly_n) & ly_n == th$large_min
@@ -288,9 +386,11 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
     sp_choice_rule(stage, secure, need., prize., cp_high., pathway., dn., th, large., capped)
   }
   alt_need <- ifelse(nb_need, rule(need. = flip(need, th$need)), NA_character_)
-  alt_prize <- ifelse(nb_prize, rule(prize. = flip(prize, th$prize)), NA_character_)
+  # the prize flipped across the bar; a leeway cell flips to just under the leeway band
+  alt_prize <- ifelse(nb_prize, rule(prize. = ifelse(is.na(leeway), flip(prize_actual, th$prize), th$prize - th$leeway$band - 0.001)),
+                      NA_character_)
   alt_cp <- ifelse(nb_cp, rule(cp_high. = !cp_high), NA_character_)
-  alt_dn <- ifelse(nb_dn, rule(dn. = flip(dn, th$deployment)), NA_character_)
+  alt_dn <- rep(NA_character_, n)
   pw_unknown <- tri & pathway %in% "unknown"
   alt_pw <- ifelse(pw_unknown, rule(pathway. = "yes"), NA_character_)
   alt_large <- ifelse(nb_large, rule(large. = FALSE), ifelse(ly_unknown | nb_large_near, rule(large. = TRUE), NA_character_))
@@ -323,7 +423,8 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   # Consistency: strong position, high need, low prize -> preserve, flagged for review (D2).
   hn <- !is.na(need) & need >= th$need
   hp <- sp_choice_prize_high(prize, th, capped)
-  top_q <- !dep & !is.na(cp_pct) & cp_pct >= th$cp & (cp_basis %in% "all_countries" | is_c %in% TRUE)
+  top_q <- !dep & !is.na(cp_pct) & (if (isTRUE(th$cp_strict)) cp_pct > th$cp else cp_pct >= th$cp) &
+    (cp_basis %in% "all_countries" | is_c %in% TRUE)
   flag <- dplyr::case_when(
     verb %in% "preserve" & !hp & hn & cp_high ~ "review_strong_position_low_prize",
     verb %in% c("catch_up", "partner") & top_q & !cp_high ~ "review_top_quarter_below_floor",
@@ -344,7 +445,7 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
     (!ly_dec & verb %in% c("catch_up", "partner", "watch") & hp & !cp_high & pathway %in% "unknown") + cp_unmeasured +
     (verb %in% c("preserve", "catch_up", "partner") & ev_low) + !is.na(flag) +
     (!dep & !ly_dec & verb %in% SP_CHOICES[2:6] & dplyr::coalesce(col("supply_chain_need_n_families", NA_integer_), 0L) < 2) +
-    (dep & verb %in% c("accelerate", "watch") & !is.na(dn_fam) & dn_fam < 2)
+    (dep & verb %in% SP_DEPLOY_MODES & suppressWarnings(as.integer(col("deploy_assessed_n", NA_integer_))) %in% 1L)
   conf <- dplyr::case_when(is.na(verb) ~ NA_character_, verb == "not_assessed" ~ "low", secure ~ col("posture_confidence", NA_character_),
                            issues == 0 ~ "high", issues == 1 ~ "moderate", TRUE ~ "low")
 
@@ -363,8 +464,9 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
     is.na(verb) | verb == "not_assessed" ~ NA_character_,
     verb == "secure" ~ eng_var,
     posture %in% "compete" ~ paste0("compete_", verb),
-    # Accelerate is a Medium-yard answer (user fence mapping), so its own design: a medium, permeable fence
-    verb == "accelerate" ~ "deploy_accelerate",
+    # a High or Medium Deploy priority keeps the medium, permeable fence Accelerate had (policy_design.R); Low takes
+    # the plain Deploy design
+    verb %in% c("deploy_high", "deploy_medium") ~ verb,
     ly_floor ~ "deploy_floor",
     TRUE ~ deploy_variant
   )
@@ -376,10 +478,10 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   tbl$compete_mode <- mode
   tbl$deploy_mode <- dmode
   # the deployment case tag (security / climate / demand / integration, two joined by "+", or none) on Deployment cells
-  # decided Accelerate or Watch; NA elsewhere and where no case is assessed
+  # with a Deploy priority; NA elsewhere and where no case is assessed
   tbl$deploy_case <- ifelse(dep & verb %in% SP_DEPLOY_MODES, col("dn_case", NA_character_), NA_character_)
   # what kind of Watch (deployment_need.R dn_watch_kind): phase_down / momentum / declining / low_need
-  tbl$watch_kind <- ifelse(dep & verb %in% "watch", col("dn_watch_kind", NA_character_), NA_character_)
+  tbl$watch_kind <- ifelse(dep & verb %in% "deploy_low", col("dn_watch_kind", NA_character_), NA_character_)
   tbl$posture_variant <- variant
   tbl$compete_strategy <- mode
   tbl$security_rationale <- ifelse(verb %in% "secure", col("security_rationale", NA_character_), NA_character_)
@@ -389,15 +491,18 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   tbl$posture_possible <- post_possible
   tbl$pivotal_inputs <- ifelse(is.na(verb), NA_character_, piv)
   tbl$cp_high <- ifelse(dep | is.na(verb), NA, cp_high)
-  tbl$need_high <- ifelse(dep, ifelse(is.na(dn), NA, dn >= th$deployment), ifelse(is.na(need), NA, hn))
+  tbl$need_high <- ifelse(dep, ifelse(!(dn %in% SP_DEPLOY_PRIORITIES), NA, dn %in% c("high", "medium")), ifelse(is.na(need), NA, hn))
   tbl$prize_high <- ifelse(dep | is.na(prize), NA, hp)
   tbl$prize_measure <- ifelse(dep | is.na(verb), NA_character_, if (pcol == "industrial_opportunity") "market" else "strategic_value")
-  tbl$choice_prize <- ifelse(dep, NA_real_, prize)
+  tbl$choice_prize <- ifelse(dep, NA_real_, prize_actual)
+  tbl$choice_base <- choice_base
+  tbl$prize_leeway <- ifelse(is.na(verb), NA_character_, leeway)
   tbl$decision_step <- dplyr::case_when(
     is.na(verb) ~ NA_character_, secure ~ "secure_override", ly_dec ~ "large_yard", verb == "not_assessed" ~ "not_assessed",
-    dep ~ "deployment_need", TRUE ~ "triage")
+    dep ~ "deploy_priority", TRUE ~ "triage")
   tbl$posture_primary_rationale <- unname(c(secure = "security", preserve = "capability", catch_up = "capability", partner = "need",
-                                            accelerate = "deployment", watch = "openness", not_assessed = NA_character_)[verb])
+                                            deploy_high = "deployment", deploy_medium = "deployment", deploy_low = "openness",
+                                            watch = "openness", not_assessed = NA_character_)[verb])
   if ("posture_secondary_rationale" %in% names(tbl)) {
     tbl$posture_secondary_rationale <- ifelse(verb %in% "secure", tbl$posture_secondary_rationale, NA_character_)
   }
@@ -409,10 +514,10 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   # Watch. A flag for readers, never Catch Up.
   anchor <- col("catch_up_anchor", NA)
   tbl$greenfield_option <- ifelse(is.na(verb) | dep, NA, !ly_dec & verb %in% c("partner", "watch") & hp & !(cp_high %in% TRUE) & !(anchor %in% TRUE))
-  tbl$watch_reasons <- sp_watch_reasons(tbl, verb, need, prize, hp, hn, cp_high, pathway, dn, th, diversify, ly_dec)
-  tbl$decision_trace <- sp_choice_trace(tbl, verb, secure, sec_possible, need, prize, cp_pct, cp_high, cap_lo, pathway, dn, th,
+  tbl$watch_reasons <- sp_watch_reasons(tbl, verb, need, prize_actual, hp, hn, cp_high, pathway, dn_num, th, diversify, ly_dec)
+  tbl$decision_trace <- sp_choice_trace(tbl, verb, secure, sec_possible, need, prize_actual, cp_pct, cp_high, cap_lo, pathway, dn, th,
                                         contender = cp_basis %in% "all_countries" | is_c %in% TRUE, large = large,
-                                        ly_dec = ly_dec, prize_col = pcol, ly_enabled = sp_ly_cfg(cfg)$enabled)
+                                        ly_dec = ly_dec, prize_col = pcol, ly_enabled = sp_ly_cfg(cfg)$enabled, leeway = leeway)
   tbl
 }
 
@@ -457,7 +562,7 @@ sp_watch_reasons <- function(tbl, verb, need, prize, hp, hn, cp_high, pathway, d
 # economy is a contender, or the node measures no supply share (cp_contender_basis all_countries).
 sp_choice_trace <- function(tbl, verb, secure, sec_possible, need, prize, cp_pct, cp_high, cap_lo, pathway, dn, th,
                             contender = rep(TRUE, length(verb)), large = rep(FALSE, length(verb)), ly_dec = rep(FALSE, length(verb)),
-                            prize_col = "industrial_opportunity", ly_enabled = FALSE) {
+                            prize_col = "industrial_opportunity", ly_enabled = FALSE, leeway = rep(NA_character_, length(verb))) {
   num <- function(v) ifelse(is.na(v), NA_character_, format(round(v, 3), nsmall = 0, trim = TRUE, scientific = FALSE))
   step <- function(st, test, value, thr, result, value_str = FALSE) {
     v <- if (value_str) ifelse(is.na(value), NA_character_, sp_json_str(value)) else value
@@ -470,22 +575,33 @@ sp_choice_trace <- function(tbl, verb, secure, sec_possible, need, prize, cp_pct
   routes <- if ("security_routes_met" %in% names(tbl)) tbl$security_routes_met else rep(NA_character_, nrow(tbl))
   s1 <- step("secure", "secure_override", routes, NA, ifelse(secure, "yes", ifelse(sec_possible, "unknown", "no")), value_str = TRUE)
   lvl <- function(v, t) ifelse(is.na(v), "not_assessed", ifelse(v >= t, "high", "low"))
-  s_dn <- step("need", "deployment_need", num(dn), num(th$deployment), lvl(dn, th$deployment))
+  # the Deploy priority: the lens readings as the value, the priority as the result
+  lens <- function(nm) if (nm %in% names(tbl)) tbl[[nm]] else rep(NA_character_, nrow(tbl))
+  lens_v <- paste0("security ", dplyr::coalesce(lens("lens_security"), "not assessed"), "; demand ",
+                   dplyr::coalesce(lens("lens_demand"), "not assessed"), "; climate ", dplyr::coalesce(lens("lens_climate"), "not assessed"))
+  s_dn <- step("need", "deploy_priority", lens_v, NA, ifelse(dn %in% SP_DEPLOY_PRIORITIES, dn, "not_assessed"), value_str = TRUE)
   s_need <- step("need", "supply_chain_need", num(need), num(th$need), lvl(need, th$need))
   s_prize <- step("prize", prize_col, num(prize), num(th$prize), lvl(prize, th$prize))
+  # a prize within the leeway band that counts because of a downstream Preserve or Catch Up: result high, with the
+  # band and the downstream stage and choice (the review QC reads them)
+  lw_on <- !is.na(leeway)
+  s_prize_lw <- paste0("{\"step\":\"prize\",\"test\":\"", prize_col, "\",\"value\":", num(prize), ",\"threshold\":", num(th$prize),
+                       ",\"result\":\"high\",\"leeway\":", num(th$leeway$band), ",\"downstream_stage\":", sp_json_str(sub(":.*$", "", leeway)),
+                       ",\"downstream_choice\":", sp_json_str(sub("^.*:", "", leeway)), "}")
+  s_prize <- ifelse(lw_on, s_prize_lw, s_prize)
   ly_n <- if ("large_yard_n" %in% names(tbl)) suppressWarnings(as.integer(tbl$large_yard_n)) else rep(NA_integer_, nrow(tbl))
   s_ly <- step("large_yard", "large_yard_case", ifelse(is.na(ly_n), NA_character_, as.character(ly_n)), as.character(th$large_min),
                ifelse(is.na(large), "unknown", ifelse(large, "yes", "no")))
   s_ly <- if (isTRUE(ly_enabled)) paste0(s_ly, ",") else rep("", length(verb))
   pos_res <- ifelse(is.na(cp_pct), "unknown", ifelse(cp_high %in% TRUE, "high",
-                    ifelse(cp_pct < th$cp, "not_top_quarter",
+                    ifelse(if (isTRUE(th$cp_strict)) cp_pct <= th$cp else cp_pct < th$cp, "not_top_quarter",
                            ifelse(contender %in% TRUE, "capability_floor_not_met", "not_a_contender"))))
   s_cp <- step("position", "cp_contender_pct", num(cp_pct), num(th$cp), pos_res)
   s_pw <- step("pathway", "pathway_credible",
                if ("pathway_basis" %in% names(tbl)) tbl$pathway_basis else rep(NA_character_, nrow(tbl)), NA,
                dplyr::coalesce(pathway, "unknown"), value_str = TRUE)
   s_ch <- step("choice", "choice", NA, NA, dplyr::coalesce(verb, "not_classified"))
-  hp <- !is.na(prize) & prize >= th$prize
+  hp <- (!is.na(prize) & prize >= th$prize) | lw_on
   show_cp <- !dep & !secure & !ly_dec & !is.na(need) & !is.na(prize)
   show_pw <- show_cp & hp & !(cp_high %in% TRUE)
   parts <- ifelse(secure, paste(s1, s_ch, sep = ","),
@@ -512,7 +628,8 @@ sp_choice_reason <- function(tbl, cfg = list()) {
   cp <- col("cp_contender_pct", NA_real_)
   pw <- dplyr::coalesce(col("pathway_basis", NA_character_), "")
   hn <- !is.na(need) & need >= th$need
-  hp <- !is.na(prize) & prize >= th$prize
+  lw <- col("prize_leeway", NA_character_)
+  hp <- (!is.na(prize) & prize >= th$prize) | !is.na(lw)
   need_w <- paste0(ifelse(hn, "High", "Low"), " supply-chain need (", p2(need), ")")
   # a percentile capped by the score floor (supply_chain_need.R) says why it is low
   floored <- col("supply_chain_need_cap", NA_character_) %in% "score_below_floor"
@@ -529,14 +646,21 @@ sp_choice_reason <- function(tbl, cfg = list()) {
     ifelse(capped, paste0("a strategic industrial value held below the threshold (", p2(prize), ": the market prize alone; ", fams, ")"),
            paste0(ifelse(hp, "a high", "a low"), " strategic industrial value (", p2(prize), "; ", fams, ")"))
   } else paste0(ifelse(hp, "a high", "a low"), " industrial prize (", p2(prize), ")")
+  stage_word <- c(Extraction = "Mining & Extraction", Refining = "Refining & Processing", Components = "Component Manufacturing",
+                  Assembly = "Final Assembly & Equipment")
+  lw_choice <- c(preserve = "Preserve", catch_up = "Catch Up")[sub("^.*:", "", lw)]
+  lw_stage <- stage_word[sub(":.*$", "", lw)]
+  prize_w <- ifelse(is.na(lw), prize_w,
+                    paste0(sub("^a low ", "a ", prize_w), " that counts as high: it is within ", p2(th$leeway$band),
+                           " of the bar and the economy is ", lw_choice, " downstream, in ", lw_stage))
   prize_na_w <- if (siv) "the strategic industrial value" else "the industrial prize"
   # a large-yard Watch: decided by the large-yard case before need and prize are read
   ly_dec <- v %in% "watch" & tbl$supply_chain != "Deployment" & col("decision_step", NA_character_) %in% "large_yard"
   ly_w <- sub("[.]$", "", dplyr::coalesce(col("large_yard_reason", NA_character_), "Large yard"))
   # why the position is not high (the checks of sp_choice_high_cp(), in the trace's order)
   contender <- col("cp_contender_basis", NA_character_) %in% "all_countries" | col("cp_is_contender", NA) %in% TRUE
-  floor_met <- col("t3_capability_lo", NA_character_) %in% th$floor
-  top_q <- !is.na(cp) & cp >= th$cp
+  floor_met <- sp_choice_floor_capability(tbl, th) %in% th$floor
+  top_q <- !is.na(cp) & (if (isTRUE(th$cp_strict)) cp > th$cp else cp >= th$cp)
   why_not <- dplyr::case_when(
     is.na(cp) ~ "Competitive Position not measured",
     top_q & !contender ~ paste0("a top-quarter score (", p2(cp), ") without a contender share"),
@@ -590,22 +714,21 @@ sp_choice_reason <- function(tbl, cfg = list()) {
     wk %in% "momentum" ~ ". The national target is met at the recent build rate",
     wk %in% "declining" ~ paste0(". Deployment is falling", tg_w),
     TRUE ~ "")
-  # an Accelerate for a fossil technology that a climate-aligned pathway phases down says so
-  acc_pd <- col("dn_phase_down", NA) %in% TRUE
+  # the Deploy priority reason (deploy_priority.R dp_reason(): which lenses are strong, the fossil cap)
+  dp_reason <- col("deploy_priority_reason", NA_character_)
   dplyr::case_when(
     is.na(v) ~ NA_character_,
     v == "secure" ~ paste0("An acute vulnerability (", gsub("_", " ", dplyr::coalesce(tbl$security_rationale, "security")), "): Secure, whatever the prize."),
-    v == "not_assessed" & tbl$supply_chain == "Deployment" ~ "Deployment need is not measured for this technology here: not assessed.",
+    v == "not_assessed" & tbl$supply_chain == "Deployment" ~ "Neither the security nor the demand case is measured for this technology here: not assessed.",
     v == "not_assessed" & is.na(need) & is.na(prize) ~ paste0("Neither supply-chain need nor ", prize_na_w, " is measured: not assessed."),
     v == "not_assessed" & is.na(need) ~ "Supply-chain need is not measured (too few comparable importers or no trade data): not assessed.",
     v == "not_assessed" ~ paste0("The market prize behind ", prize_na_w, " is not measured for this node: not assessed."),
     ly_dec ~ paste0(ly_w, ". Watch: keep it open."),
-    v == "accelerate" ~ paste0("Deployment need ", p2(dn), " is at or above ", p2(th$deployment), ": the energy system needs more of it",
-                               ifelse(is.na(case_w), "", paste0(", mainly for ", case_w)),
-                               ifelse(acc_pd, ", though a climate-aligned pathway deploys substantially less of it by 2035", ""),
-                               ". This says nothing about where the equipment is made."),
-    v == "watch" & tbl$supply_chain == "Deployment" ~ paste0("Deployment need ", p2(dn), " is below ", p2(th$deployment), ": no major acceleration is required",
-                                                         ifelse(!is.na(strong_w), paste0(", though the case on ", strong_w, " is strong"), ""), kind_w, "."),
+    v %in% c("deploy_high", "deploy_medium", "deploy_low") ~ paste0(
+      c(deploy_high = "High deployment priority. ", deploy_medium = "Medium deployment priority. ", deploy_low = "Low deployment priority. ")[v],
+      dplyr::coalesce(dp_reason, "Security, demand and climate lenses"), ".",
+      ifelse(v == "deploy_low", kind_w, ""), ifelse(v == "deploy_low" & kind_w != "", ".", ""),
+      " This says nothing about where the equipment is made."),
     v == "preserve" & !hp ~ paste0(need_w, ", ", prize_w, ", but a top-quarter position (", p2(cp), " among contenders): Preserve, flagged for review rather than handed to partners."),
     v == "preserve" ~ paste0(prize_w, " and a top-quarter position among contenders (", p2(cp), "): Preserve and extend it."),
     v == "catch_up" ~ paste0(prize_w, ", ", pos_cu, " and ", pw_yes, ": Catch Up."),
@@ -618,6 +741,17 @@ sp_choice_reason <- function(tbl, cfg = list()) {
 }
 
 # ---- Diagnostics helpers ------------------------------------------------------------------------------
+# The rule's inputs with the stored downstream leeway (prize_leeway) applied, when the configuration enables it: the
+# reruns below re-decide from stored inputs, so they read the leeway the run recorded (its downstream choices are not
+# re-derived under other thresholds).
+sp_choice_apply_stored_leeway <- function(tbl, inp, th) {
+  if (!isTRUE(th$leeway$enabled) || !"prize_leeway" %in% names(tbl)) return(inp)
+  li <- sp_choice_leeway_inputs(inp$prize, inp$large, tbl$prize_leeway, th)
+  inp$prize <- li$prize
+  inp$large <- li$large
+  inp
+}
+
 # The choice at alternative thresholds, from the stored inputs (no engine rerun): for each parameter and
 # value, cells per choice and how many change against the configured thresholds. tbl: the final cell
 # table. grid: list(need = c(...), prize = c(...), cp = c(...), deployment = c(...)). A prize capped as
@@ -627,8 +761,9 @@ sp_choice_threshold_sensitivity <- function(tbl, cfg = list(), grid = list()) {
   x <- tbl[!is.na(tbl$strategic_choice), , drop = FALSE]
   secure <- x$engine_posture %in% "secure"
   inp <- sp_choice_inputs(x, cfg)
+  inp <- sp_choice_apply_stored_leeway(x, inp, th0)
   run <- function(th) {
-    ch <- sp_choice_high_cp(x$cp_contender_pct, x$cp_contender_basis, x$cp_is_contender, x$t3_capability_lo, th$cp, th$floor)
+    ch <- sp_choice_high_cp_tbl(x, th)
     sp_choice_rule(x$supply_chain, secure, inp$need, inp$prize, ch, x$pathway_credible, inp$dn, th, inp$large, inp$capped)
   }
   base <- run(th0)
@@ -650,7 +785,8 @@ sp_choice_threshold_sensitivity <- function(tbl, cfg = list(), grid = list()) {
 sp_choice_rerun <- function(tbl, cfg = list()) {
   th <- sp_choice_thresholds(cfg)
   inp <- sp_choice_inputs(tbl, cfg)
-  ch <- sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, tbl$t3_capability_lo, th$cp, th$floor)
+  inp <- sp_choice_apply_stored_leeway(tbl, inp, th)
+  ch <- sp_choice_high_cp_tbl(tbl, th)
   v <- sp_choice_rule(tbl$supply_chain, tbl$engine_posture %in% "secure", inp$need, inp$prize, ch, tbl$pathway_credible, inp$dn, th,
                       inp$large, inp$capped)
   v[is.na(tbl$strategic_choice)] <- NA_character_

@@ -1,0 +1,1161 @@
+source_id,indicator_id,classification_system,classification_version,classification_code,year,value,unit,status
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1997,65.364,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,54.169,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1998,68.457,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,60.264,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1999,72.601,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,64.135,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2000,77.786,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,65.968,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2001,75.181,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,60.114,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2002,75.965,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,67.764,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2003,80.711,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,74.212,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2004,86.469,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,76.606,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2005,89.003,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,81.131,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2006,93.99,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,90.364,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2007,97.902,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,87.121,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2008,95.802,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,67.446,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2009,87.305,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,29.456,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2010,92.465,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,60.878,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2011,93.114,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,77.257,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2012,93.12,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,81.891,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2013,96.229,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,87.065,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2014,97.133,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,90.955,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2015,97.87,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,90.886,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2016,97.138,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,95.845,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2017,100,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,100,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2018,104.897,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,104.141,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2019,105.456,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,105.109,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2020,101.456,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,93.249,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2021,109.721,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,113.784,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2022,108.754,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,137.575,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2023,108.74,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,134.254,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2024,112.887,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,137.011,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2025,114.483,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,143.058,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1997,1379,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,86.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1998,1444.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,95.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1999,1531.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,102.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2000,1641.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,105,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2001,1586.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,95.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2002,1602.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,107.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2003,1702.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,118.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2004,1824.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,121.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2005,1877.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,129.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2006,1982.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,143.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2007,2065.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,138.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2008,2021.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,107.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2009,1841.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,46.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2010,1950.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,96.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2011,1964.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,122.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2012,1964.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,130.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2013,2030.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,138.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2014,2049.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,144.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2015,2064.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,144.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2016,2049.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,152.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2017,2109.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,159.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2018,2213,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,165.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2019,2224.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,167.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2020,2140.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,148.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2021,2314.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,181.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2022,2294.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,218.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2023,2294.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,213.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2024,2381.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,218,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2025,2415.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,227.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1997,89.112,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,81.043,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1998,93.359,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,85.16,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1999,96.798,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,95.451,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2000,99.524,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,90.993,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2001,95.128,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,87.065,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2002,94.44,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,91.724,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2003,94.481,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,94.055,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2004,97.217,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,96.331,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2005,101.221,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,99.272,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2006,102.898,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,99.667,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2007,105.869,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,96.546,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2008,100.017,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,78.16,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2009,88.074,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,62.455,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2010,92.754,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,78.483,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2011,95.488,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,88.729,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2012,97.384,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,90.103,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2013,99.871,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,96.002,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2014,100.393,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,102.417,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2015,100.622,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,106.751,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2016,100.278,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,105.926,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2017,100,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,100,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2018,101.935,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,105.236,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2019,100.987,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,106.562,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2020,93.976,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,94.346,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2021,97.088,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,105.846,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2022,96.867,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,107.433,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2023,97.676,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,115.337,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2024,97.861,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,113.142,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2025,98.229,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,112.036,index 2017=100,reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1997,5058.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,484,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1998,5299.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,508.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,1999,5494.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,570,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2000,5649.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,543.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2001,5400,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,519.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2002,5361,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,547.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2003,5363.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,561.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2004,5518.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,575.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2005,5745.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,592.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2006,5841.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,595.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2007,6009.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,576.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2008,5677.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,466.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2009,4999.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,373,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2010,5265.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,468.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2011,5420.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,529.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2012,5528.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,538.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2013,5669.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,573.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2014,5698.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,611.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2015,5711.9,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,637.5,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2016,5692.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,632.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2017,5676.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,597.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2018,5786.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,628.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2019,5732.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,636.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2020,5334.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,563.4,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2021,5511.3,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,632.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2022,5498.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,641.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2023,5544.7,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,688.8,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2024,5555.2,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,675.6,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",31G,2025,5576.1,"USD billions, chained 2017",reported
+bea_gdp_by_industry,bea_gdpind.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,669,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1997,110.609,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1997,105.241,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1997,194.31,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,54.169,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1997,46.575,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1997,68.404,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1997,67.317,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1997,63.431,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1998,126.26,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1998,117.617,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1998,237.279,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,60.264,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1998,50.969,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1998,72.839,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1998,71.172,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1998,65.307,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1999,127.456,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1999,126.737,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1999,259.205,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,64.135,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1999,54.891,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1999,77.902,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1999,76.266,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1999,70.493,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2000,130.027,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2000,120.575,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2000,245.048,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,65.968,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2000,58.772,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2000,69.994,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2000,70.093,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2000,70.304,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2001,121.225,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2001,122.977,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2001,200.364,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,60.114,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2001,51.086,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2001,72.999,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2001,71.996,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2001,68.329,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2002,128.554,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2002,162.402,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2002,165.564,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,67.764,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2002,55.718,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2002,68.056,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2002,67.112,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2002,63.662,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2003,133.612,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2003,193.434,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2003,166.258,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,74.212,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2003,59.796,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2003,62.919,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2003,63.654,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2003,66.339,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2004,128.67,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2004,187.395,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2004,201.539,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,76.606,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2004,64.672,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2004,63.428,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2004,65.112,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2004,71.436,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2005,131.865,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2005,213.965,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2005,207.132,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,81.131,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2005,66.879,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2005,74.594,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2005,74.882,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2005,75.701,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2006,167.759,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2006,264.787,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2006,204.568,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,90.364,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2006,68.662,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2006,78.437,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2006,78.108,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2006,76.486,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2007,164.258,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2007,260.244,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2007,136.887,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,87.121,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2007,66.807,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2007,92.83,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2007,91.696,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2007,86.829,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2008,129.884,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2008,145.725,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2008,124.378,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,67.446,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2008,57.042,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2008,88.239,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2008,90.841,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2008,101.415,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2009,41.437,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2009,13.668,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2009,69.795,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,29.456,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2009,31.092,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2009,90.12,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2009,87.889,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2009,78.616,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2010,102.579,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2010,74.711,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2010,104.921,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,60.878,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2010,47.027,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2010,92.879,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2010,90.548,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2010,80.891,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2011,147.1,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2011,82.404,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2011,145.121,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,77.257,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2011,61.547,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2011,94.674,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2011,94.369,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2011,93.302,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2012,142.244,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2012,93.904,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2012,158.024,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,81.891,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2012,64.379,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2012,92.323,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2012,92.47,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2012,93.347,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2013,143.578,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2013,91.649,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2013,178.708,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,87.065,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2013,72.301,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2013,93.955,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2013,95.059,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2013,100.064,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2014,144.386,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2014,90.11,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2014,168.564,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,90.955,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2014,79.657,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2014,96.06,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2014,96.429,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2014,98.223,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2015,120.462,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2015,93.146,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2015,164.071,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,90.886,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2015,81.28,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2015,100.754,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2015,99.899,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2015,96.356,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2016,126.372,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2016,99.829,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2016,101.963,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,95.845,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2016,88.831,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2016,96.013,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2016,97.712,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2016,105.043,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2018,101.31,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2018,99.774,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2018,120.559,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,104.141,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2018,106.31,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2018,105.636,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2018,105.336,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2018,103.996,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2019,100.774,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2019,106.83,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2019,124.783,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,105.109,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2019,103.384,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2019,106.639,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2019,107.618,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2019,112.084,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2020,79.801,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2020,101.242,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2020,85.079,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,93.249,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2020,90.855,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2020,84.2,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2020,92.578,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2020,130.77,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2021,92.412,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2021,119.594,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2021,97.391,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,113.784,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2021,114.514,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2021,89.923,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2021,100.996,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2021,151.541,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2022,131.612,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2022,159.257,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2022,139.035,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,137.575,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2022,126.24,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2022,94.325,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2022,103.622,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2022,146.208,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2023,147.605,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2023,151.648,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2023,143.645,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,134.254,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2023,122.095,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2023,100.248,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2023,106.382,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2023,135.318,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2024,156.46,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2024,157.927,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2024,149.682,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,137.011,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2024,122.042,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2024,101.048,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2024,106.77,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2024,133.924,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2025,154.678,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2025,163.062,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2025,165.15,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,143.058,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2025,128.943,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2025,115.643,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2025,119.697,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.value_added_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2025,139.644,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1997,13.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1997,58.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1997,10.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,86.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1997,40,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1997,84.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1997,101.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1997,17.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1998,15.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1998,65.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1998,13.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,95.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1998,43.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1998,89.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1998,107.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1998,18.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1999,15.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1999,70.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1999,14.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,102.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1999,47.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1999,95.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1999,115.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1999,19.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2000,15.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2000,67.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2000,13.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,105,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2000,50.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2000,86,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2000,105.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2000,19.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2001,14.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2001,68.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2001,11.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,95.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2001,43.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2001,89.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2001,108.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2001,19.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2002,15.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2002,90.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2002,9.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,107.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2002,47.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2002,83.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2002,101.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2002,17.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2003,16,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2003,107.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2003,9.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,118.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2003,51.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2003,77.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2003,96.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2003,18.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2004,15.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2004,104.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2004,11.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,121.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2004,55.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2004,78,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2004,98.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2004,20,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2005,15.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2005,119.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2005,11.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,129.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2005,57.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2005,91.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2005,113,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2005,21.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2006,20.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2006,147.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2006,11.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,143.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2006,58.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2006,96.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2006,117.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2006,21.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2007,19.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2007,145,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2007,7.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,138.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2007,57.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2007,114.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2007,138.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2007,24.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2008,15.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2008,81.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2008,7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,107.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2008,49,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2008,108.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2008,137.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2008,28.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2009,5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2009,7.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2009,3.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,46.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2009,26.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2009,110.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2009,132.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2009,22,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2010,12.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2010,41.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2010,5.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,96.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2010,40.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2010,114.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2010,136.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2010,22.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2011,17.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2011,45.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2011,8.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,122.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2011,52.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2011,116.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2011,142.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2011,26.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2012,17,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2012,52.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2012,8.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,130.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2012,55.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2012,113.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2012,139.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2012,26.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2013,17.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2013,51.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2013,10,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,138.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2013,62,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2013,115.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2013,143.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2013,28,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2014,17.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2014,50.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2014,9.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,144.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2014,68.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2014,118.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2014,145.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2014,27.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2015,14.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2015,51.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2015,9.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,144.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2015,69.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2015,123.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2015,150.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2015,27,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2016,15.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2016,55.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2016,5.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,152.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2016,76.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2016,118,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2016,147.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2016,29.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2017,12,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2017,55.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2017,5.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,159.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2017,85.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2017,122.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2017,150.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2017,28,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2018,12.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2018,55.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2018,6.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,165.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2018,91.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2018,129.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2018,159,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2018,29.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2019,12.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2019,59.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2019,7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,167.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2019,88.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2019,131.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2019,162.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2019,31.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2020,9.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2020,56.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2020,4.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,148.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2020,78,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2020,103.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2020,139.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2020,36.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2021,11.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2021,66.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2021,5.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,181.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2021,98.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2021,110.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2021,152.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2021,42.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2022,15.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2022,88.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2022,7.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,218.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2022,108.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2022,115.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2022,156.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2022,40.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2023,17.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2023,84.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2023,8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,213.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2023,104.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2023,123.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2023,160.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2023,37.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2024,18.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2024,88,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2024,8.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,218,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2024,104.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2024,124.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2024,161.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2024,37.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2025,18.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2025,90.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2025,9.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,227.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2025,110.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2025,142.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2025,180.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_value_added,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2025,39.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1997,252.64,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1997,58.625,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1997,89.537,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,81.043,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1997,72.321,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1997,67.932,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1997,67.243,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1997,65.134,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1998,262.605,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1998,61.875,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1998,112.071,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,85.16,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1998,75.159,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1998,81.7,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1998,79.09,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1998,70.476,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1999,258.057,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1999,77.159,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1999,134.528,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,95.451,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1999,83.51,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1999,77.398,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1999,76.595,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1999,74.143,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2000,257.641,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2000,67.044,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2000,119.259,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,90.993,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2000,82.896,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2000,63.941,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2000,66.884,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2000,77.272,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2001,238.205,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2001,75.967,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2001,77.308,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,87.065,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2001,74.878,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2001,71.362,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2001,73.079,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2001,79.21,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2002,225.869,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2002,80.747,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2002,95.063,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,91.724,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2002,80.989,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2002,67.322,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2002,70.145,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2002,80.155,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2003,215.502,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2003,89.297,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2003,90.87,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,94.055,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2003,81.462,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2003,62.73,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2003,66.979,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2003,82.056,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2004,228.906,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2004,89.191,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2004,119.525,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,96.331,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2004,82.106,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2004,61.058,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2004,66.55,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2004,86.074,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2005,234.983,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2005,91.748,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2005,144.113,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,99.272,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2005,83.498,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2005,70.177,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2005,74.99,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2005,92.095,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2006,263.493,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2006,89.017,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2006,156.96,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,99.667,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2006,81.306,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2006,69.512,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2006,75.451,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2006,96.529,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2007,235.18,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2007,91.958,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2007,106.505,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,96.546,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2007,80.956,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2007,86.742,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2007,91.042,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2007,106.431,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2008,195.413,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2008,66.155,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2008,94.215,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,78.16,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2008,69.188,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2008,82.472,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2008,90.455,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2008,118.75,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2009,117.799,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2009,54.214,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2009,90.973,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,62.455,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2009,58.19,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2009,76.103,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2009,82.119,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2009,103.466,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2010,138.458,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2010,74.049,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2010,110.868,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,78.483,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2010,71.017,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2010,77.989,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2010,81.558,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2010,94.28,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2011,136.504,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2011,91.122,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2011,130.692,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,88.729,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2011,77.951,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2011,80.875,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2011,82.946,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2011,90.36,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2012,150.233,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2012,89.109,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2012,134.455,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,90.103,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2012,79.66,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2012,90.678,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2012,91.689,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2012,95.33,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2013,152.029,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2013,99.9,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2013,127.71,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,96.002,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2013,83.981,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2013,93.161,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2013,94.265,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2013,98.242,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2014,151.792,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2014,105.628,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2014,128.997,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,102.417,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2014,92,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2014,96.702,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2014,98.131,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2014,103.276,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2015,143.833,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2015,110.826,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2015,138.509,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,106.751,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2015,96.881,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2015,95.82,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2015,98.475,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2015,108.047,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2016,134.924,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2016,109.658,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2016,97.391,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,105.926,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2016,100.495,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2016,88.318,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2016,90.846,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2016,99.961,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2017,100,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2018,102.038,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2018,107.903,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2018,139.647,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,105.236,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2018,101.024,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2018,104.94,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2018,103.624,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2018,98.87,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2019,88.152,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2019,123.202,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2019,128.782,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,106.562,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2019,96.018,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2019,94.857,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2019,94.903,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2019,95.071,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2020,69.07,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2020,118.371,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2020,82.99,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,94.346,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2020,82.617,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2020,78.229,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2020,80.683,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2020,89.57,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2021,80.147,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2021,132.83,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2021,95.224,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,105.846,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2021,92.171,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2021,74.338,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2021,78.506,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2021,93.564,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2022,85.825,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2022,128.043,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2022,120.511,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,107.433,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2022,95.402,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2022,78.95,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2022,82.27,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2022,94.373,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2023,89.282,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2023,147.629,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2023,137.961,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,115.337,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2023,95.697,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2023,92.273,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2023,93.046,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2023,96.464,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2024,72.098,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2024,146.598,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2024,134.928,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,113.142,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2024,94.539,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2024,94.306,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2024,94.093,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2024,94.092,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2025,67.247,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2025,142.703,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2025,133.943,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,112.036,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2025,95.615,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2025,114.295,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2025,109.804,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.gross_output_qi,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2025,94.893,index 2017=100,reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1997,101.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1997,124.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1997,23.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1997,484,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1997,230.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1997,178.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1997,225.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1997,47.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1998,105.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1998,131.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1998,29.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1998,508.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1998,239.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1998,214.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1998,265.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1998,51.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,1999,103.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,1999,164.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,1999,35.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,1999,570,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,1999,265.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,1999,203.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,1999,257,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,1999,54,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2000,103.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2000,142.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2000,31.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2000,543.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2000,263.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2000,168,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2000,224.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2000,56.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2001,95.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2001,161.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2001,20.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2001,519.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2001,238.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2001,187.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2001,245.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2001,57.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2002,90.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2002,171.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2002,24.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2002,547.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2002,257.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2002,176.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2002,235.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2002,58.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2003,86.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2003,190.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2003,23.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2003,561.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2003,259.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2003,164.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2003,224.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2003,59.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2004,91.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2004,189.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2004,31.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2004,575.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2004,261.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2004,160.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2004,223.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2004,62.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2005,94.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2005,195.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2005,37.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2005,592.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2005,265.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2005,184.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2005,251.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2005,67.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2006,105.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2006,189.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2006,41.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2006,595.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2006,258.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2006,182.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2006,253.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2006,70.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2007,94.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2007,195.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2007,27.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2007,576.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2007,257.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2007,227.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2007,305.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2007,77.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2008,78.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2008,140.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2008,24.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2008,466.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2008,220.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2008,216.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2008,303.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2008,86.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2009,47.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2009,115.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2009,23.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2009,373,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2009,185.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2009,200,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2009,275.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2009,75.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2010,55.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2010,157.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2010,29,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2010,468.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2010,225.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2010,204.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2010,273.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2010,68.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2011,54.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2011,194,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2011,34.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2011,529.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2011,248,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2011,212.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2011,278.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2011,65.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2012,60.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2012,189.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2012,35.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2012,538.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2012,253.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2012,238.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2012,307.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2012,69.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2013,60.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2013,212.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2013,33.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2013,573.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2013,267.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2013,244.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2013,316.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2013,71.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2014,60.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2014,224.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2014,33.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2014,611.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2014,292.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2014,254.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2014,329.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2014,75.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2015,57.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2015,235.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2015,36.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2015,637.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2015,308.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2015,251.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2015,330.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2015,78.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2016,54,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2016,233.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2016,25.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2016,632.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2016,319.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2016,232.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2016,304.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2016,72.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2017,40,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2017,212.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2017,26.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2017,597.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2017,318.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2017,262.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2017,335.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2017,72.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2018,40.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2018,229.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2018,36.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2018,628.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2018,321.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2018,275.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2018,347.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2018,72,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2019,35.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2019,262.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2019,33.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2019,636.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2019,305.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2019,249.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2019,318.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2019,69.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2020,27.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2020,251.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2020,21.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2020,563.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2020,262.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2020,205.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2020,270.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2020,65.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2021,32.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2021,282.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2021,24.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2021,632.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2021,293.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2021,195.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2021,263.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2021,68.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2022,34.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2022,272.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2022,31.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2022,641.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2022,303.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2022,207.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2022,276.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2022,68.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2023,35.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2023,314.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2023,36.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2023,688.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2023,304.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2023,242.4,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2023,312.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2023,70.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2024,28.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2024,312,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2024,35.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2024,675.6,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2024,300.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2024,247.8,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2024,315.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2024,68.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336111,2025,26.9,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",336112,2025,303.7,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",33612,2025,35.1,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3361MV,2025,669,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3362BP,2025,304.2,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364,2025,300.3,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3364OT,2025,368.5,"USD billions, chained 2017",reported
+bea_underlying_gdp_by_industry,bea_ugdp.real_gross_output,BEA_GDP,"BEA GDP-by-industry codes, 2017 NAICS basis",3365AO,2025,69.1,"USD billions, chained 2017",reported

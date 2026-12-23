@@ -1,0 +1,45 @@
+# Census ACES robotic equipment capital expenditures by industry (Output J6, autos as a buyer of capital equipment).
+source:
+  source_id: census_aces_robotics
+  name: "Annual Capital Expenditures Survey (ACES): capital expenditures for robotic equipment by industry, Tables 2a and 2b"
+  publisher: "US Census Bureau"
+  url: "https://www2.census.gov/programs-surveys/aces/visualizations/2022/robotics/table2a.xlsx"
+  access: open_bulk
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Census Bureau, Annual Capital Expenditures Survey, robotics tables 2019-2022, Table 2a (Capital Expenditures for Robotic Equipment by Industry) and Table 2b (Relative Standard Errors). Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_capex.R
+  coverage: "USA national, employer companies; about 150 ACES industry lines (NAICS 2017 groups, incl. '3361, 3362, 3363' motor vehicle, body, trailer and parts manufacturing, 31-33 manufacturing and the all-industry total); 2019, 2020, 2021, 2022 (no robotics tables at the same path for 2018 or 2023-2024 as of 2026-12-21)."
+  workstream: "WS1 industrial structure and productivity (anchor role J6)"
+  status: acquired
+  notes: >-
+    One request per table and year (the unprefixed table2a.xlsx / table2b.xlsx; OLD-* files at the same path are
+    superseded versions and are not used). Values in millions of current dollars; RSE (percent) from Table 2b goes to
+    uncertainty with uncertainty_type 'relative standard error (percent)'. Symbols (ACES survey description): D ->
+    withheld_disclosure; S and X -> suppressed (not published; X: the RSE cannot be calculated reliably); Z (greater
+    than 0 but rounds to zero) -> suppressed with value NA and the range in quality_note, never 0; '-' -> zero;
+    unknown symbols -> not_available. D, X and Z are defined on the ACES survey description page; S and '-' follow general Census conventions and do
+    not occur in the 2019-2022 robotics tables, which print no symbol key. Year-specific use: in 2020-2022 a value Z
+    pairs with an RSE X; 2019 reverses the pairing (value X, RSE Z), so the 2019 value X is noted as likely a
+    rounds-to-zero amount (inferred from the tables, not a published 2019 key; status is suppressed either way,
+    value NA). A published 0 -> zero. classification_code is the ACES NAICS line as published
+    (e.g. '3361, 3362, 3363'); the all-industry line is 'all_industries'. quality_flag (module rule): good for
+    RSE <= 15 percent, caution for 15-30, poor above 30, unknown when no RSE or no value. The autos line combines
+    3361-3363 (vehicles, bodies and trailers incl. RVs, parts) and cannot be split. ACES asks companies for robotic
+    equipment as one category of their equipment capital expenditure; company-level reporting assigns a
+    multi-industry company's spending by its industry lines as ACES collects them, and definitions of 'robotic
+    equipment' rest on respondents' reading of the form. Four years only.
+indicators:
+  - indicator_id: census_aces.robotic_capex
+    name: "Capital expenditures for robotic equipment by industry"
+    measures: "Companies' capital expenditures for new and used robotic equipment in the year, by ACES industry line, millions of current dollars."
+    does_not_measure: "Robot stock or density; robot imports or domestic robot production; robotic equipment leased rather than bought; non-employer businesses; capability."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP]
+    unit: "USD millions"
+    geo_coverage: "USA (national)"
+    time_coverage: "2019-2022"
+    method: "As published in ACES robotics Table 2a; RSE from Table 2b."
+    known_biases: "Sample survey: RSEs for the autos line are 6.6 (2019), 7.9 (2020), 28.9 (2021) and 21.6 (2022) percent; many small-industry cells are suppressed or rounded to Z. Lumpy, model-year-driven spending in autos."
+    intl_comparability: "US only; IFR robot installations are the usual international measure (units, not dollars)."
+    evidence_type: observed

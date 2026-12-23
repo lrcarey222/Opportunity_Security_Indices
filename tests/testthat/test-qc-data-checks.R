@@ -18,7 +18,7 @@ qd_cell <- function(iso3, ...) {
   base <- list(Country = paste("Country", iso3), iso3 = iso3, tech = "Solar", supply_chain = "Components", engine_posture = "deploy",
                posture_exclusion = NA_character_, supply_chain_need = 0.9, supply_chain_need_uncapped = 0.9, supply_chain_need_score = 0.5,
                supply_chain_need_cap = NA_character_, strategic_industrial_value = 0.3, industrial_opportunity = 0.3, siv_cap = NA_character_,
-               deployment_need = NA_real_, cp_contender_pct = 0.2, cp_contender_basis = "contenders", cp_is_contender = TRUE,
+               deployment_need = NA_real_, deploy_priority = NA_character_, cp_contender_pct = 0.2, cp_contender_basis = "contenders", cp_is_contender = TRUE,
                t3_capability_lo = "moderate", pathway_credible = "no", large_yard_case = FALSE, large_yard_near = FALSE,
                competitive_position_score = 0.4, competitive_position_percentile = 0.4, home_share = 0.05, home_share_exposure = 0.05,
                top_supplier_iso3 = "CHN", top_supplier_share = 0.5, china_share = 0.5, import_hhi = 0.3, imports_usd = 1e8,
@@ -185,9 +185,9 @@ test_that("the HS6 crosswalk counts multi-cell codes by design and flags duplica
 
 test_that("an irreproducible stored choice is a fail with examples; a reproducible table passes", {
   x <- qd_tbl(qd_cell("AAA"), qd_cell("BBB", strategic_industrial_value = 0.8, cp_contender_pct = 0.9),
-              qd_cell("CCC", supply_chain = "Deployment", deployment_need = 0.7, supply_chain_need = NA_real_),
+              qd_cell("CCC", supply_chain = "Deployment", deploy_priority = "high", supply_chain_need = NA_real_),
               qd_cell("DDD", supply_chain_need = NA_real_), qd_cell("EEE", posture_exclusion = "entrepot"))
-  expect_equal(x$strategic_choice, c("partner", "preserve", "accelerate", "not_assessed", NA))
+  expect_equal(x$strategic_choice, c("partner", "preserve", "deploy_high", "not_assessed", NA))
   ok <- qc_choice_reproduction(x, qd_cfg())
   expect_equal(qd_row(ok, "class_choice_reproduced")$status, "info")
   expect_equal(qd_row(ok, "class_choice_reproduced")$n, 0L)
@@ -223,7 +223,7 @@ test_that("excluded rows counted as contenders are flagged", {
 })
 
 test_that("posture invariants fail on a mode on the wrong posture and Compete at Deployment", {
-  x <- qd_tbl(qd_cell("AAA"), qd_cell("BBB", supply_chain = "Deployment", deployment_need = 0.3, supply_chain_need = NA_real_))
+  x <- qd_tbl(qd_cell("AAA"), qd_cell("BBB", supply_chain = "Deployment", deploy_priority = "low", supply_chain_need = NA_real_))
   expect_false(any(qc_posture_invariants_sp(x)$status == "fail"))
   bad <- x
   bad$deploy_mode[1] <- "watch"
@@ -242,7 +242,7 @@ test_that("knife-edges: values exactly on a threshold, a node-constant prize and
                       supply_chain_need_cap = "score_below_floor", strategic_industrial_value = 0.62),
               qd_cell("CCC", strategic_industrial_value = 0.62), qd_cell("DDD", strategic_industrial_value = 0.62),
               qd_cell("EEE", strategic_industrial_value = 0.62))
-  expect_equal(x$strategic_choice[1], "preserve")
+  expect_equal(x$strategic_choice[1], "partner")   # the bar is strict: exactly 0.75 is not a strong position
   b <- qc_threshold_boundaries(x, qd_cfg())
   expect_equal(qd_row(b, "class_exactly_on_threshold_cp")$n, 1L)
   expect_true(qd_row(b, "class_exactly_on_threshold_cp")$needs_human_explanation)

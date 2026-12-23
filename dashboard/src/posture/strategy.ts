@@ -34,11 +34,13 @@ export function nodePhrase(meta: Pick<PostureMeta, 'phrases'>, tech: string, sta
 }
 
 /** The verbs of the sentence, in its order. */
-export const SENTENCE_ORDER: Exclude<Verb, 'watch'>[] = ['preserve', 'secure', 'catch_up', 'partner', 'accelerate'];
+/** The verbs a strategy sentence names (Watch and a Low Deploy priority are never a clause). */
+export type SentenceVerb = Exclude<Verb, 'watch' | 'deploy_low'>;
+export const SENTENCE_ORDER: SentenceVerb[] = ['preserve', 'secure', 'catch_up', 'partner', 'deploy_high', 'deploy_medium'];
 const MAX_NAMED = 3;
 
 export interface StrategyClause {
-  verb: Exclude<Verb, 'watch'>;
+  verb: SentenceVerb;
   text: string;
   /** the cell keys of the nodes named in the clause ("Tech|Stage"), in order */
   keys: string[];
@@ -47,20 +49,22 @@ export interface StrategyClause {
 }
 
 const desc = (v: number | null) => (v === null ? -Infinity : v);
-const RANK: Record<Exclude<Verb, 'watch'>, (a: PostureCell, b: PostureCell) => number> = {
+const RANK: Record<SentenceVerb, (a: PostureCell, b: PostureCell) => number> = {
   preserve: (a, b) => desc(b.cp) - desc(a.cp) || desc(b.prize) - desc(a.prize),
   secure: (a, b) => desc(b.need) - desc(a.need),
   catch_up: (a, b) => desc(b.prize) - desc(a.prize) || desc(b.cp) - desc(a.cp),
   partner: (a, b) => desc(b.need) - desc(a.need),
-  accelerate: (a, b) => desc(b.need) - desc(a.need),
+  deploy_high: (a, b) => desc(b.need) - desc(a.need),
+  deploy_medium: (a, b) => desc(b.need) - desc(a.need),
 };
 
-const LEAD: Record<Exclude<Verb, 'watch'>, [whole: string, counted: (n: number) => string]> = {
+const LEAD: Record<SentenceVerb, [whole: string, counted: (n: number) => string]> = {
   preserve: ['preserve its strongest positions in', (n) => `preserve ${n} strong positions, led by`],
   secure: ['secure', (n) => `secure ${n} vulnerable supply-chain steps, led by`],
   catch_up: [CHOICE_PROSE.catch_up, (n) => `${CHOICE_PROSE.catch_up} ${n} supply-chain steps, led by`],
   partner: [CHOICE_PROSE.partner, (n) => `${CHOICE_PROSE.partner} ${n} supply-chain steps, led by`],
-  accelerate: ['accelerate deployment of', (n) => `accelerate deployment of ${n} technologies, led by`],
+  deploy_high: [CHOICE_PROSE.deploy_high, (n) => `${CHOICE_PROSE.deploy_high} ${n} technologies as a high priority, led by`],
+  deploy_medium: [CHOICE_PROSE.deploy_medium, (n) => `${CHOICE_PROSE.deploy_medium} of ${n} technologies, led by`],
 };
 
 /**

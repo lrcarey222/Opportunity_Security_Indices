@@ -1,0 +1,137 @@
+study:
+  study_id: katz2022why
+  title: "Why Do Sectoral Employment Programs Work? Lessons from WorkAdvance"
+  authors: ["Katz, Lawrence F.", "Roth, Jonathan", "Hendra, Richard", "Schaberg, Kelsey"]
+  year: 2022
+  journal_or_publisher: "Journal of Labor Economics 40(S1): S249-S291"
+  doi: "10.1086/717932"
+  working_paper_id: "NBER w28248"
+  url: "https://doi.org/10.1086/717932"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 28248 (December 2020)", url: "https://doi.org/10.3386/w28248", relation: earlier_working_paper}
+    - {label: "SSRN 3753158", url: "https://doi.org/10.2139/ssrn.3753158", relation: same_working_paper_other_series}
+  summary: "Reviews the randomised evaluations of US sector-focused training programmes for low-wage workers, which combine up-front screening, occupational and soft-skills training tied to employer demand in a target sector, and wraparound services, and then probes mechanisms using the WorkAdvance demonstration. According to the abstract, these programmes produce substantial and persistent earnings gains after training (a range of 12 to 34 percent across studies), mainly by placing participants in higher-wage jobs in higher-paying industries and occupations rather than only by raising employment. The authors point to training in transferable, certifiable skills that employers underprovide because of poaching, and to lowering entry barriers to high-wage sectors for non-traditional workers. Only the abstract was read: site-level heterogeneity, including weaker or null provider results, and cost-effectiveness could not be checked."
+  research_designs: [rct, literature_review, theoretical]
+  primary_design: rct
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [USA]
+  technologies: [manufacturing_general, economy_wide]
+  study_period: "Not verified (abstract only)"
+  funding_conflicts: "Not verified (abstract only). Two co-authors are MDRC researchers who ran the WorkAdvance evaluation."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1086/717932", "https://api.crossref.org/works/10.1086/717932", "https://www.nber.org/papers/w28248"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via Crossref and OpenAlex. Open copies were not reachable on 2026-12-10: the NBER site was down (outage page), the author's Harvard page returned 403, SSRN returned 403; the JOLE version is paywalled. Recorded from the abstract only; no effect estimates. Re-extract from NBER w28248 when available."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Underlying evidence is from randomised trials (from abstract; not verified in full text)."}
+    identification_strategy: {rating: high, note: "Random assignment to programme offer."}
+    measurement_quality: {rating: unclear, note: "Earnings data source not verified (abstract only)."}
+    counterfactual_credibility: {rating: high, note: "Randomised control groups."}
+    sample_coverage: {rating: unclear, note: "Number of sites and participants not verified."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "Selected, screened low-wage applicants in a few sectors and cities; scaling and general-equilibrium displacement are open questions."}
+    transparency_reproducibility: {rating: unclear, note: "Not verified."}
+    conflicts_of_interest: {rating: moderate, note: "MDRC co-authors evaluated the programme they discuss; typical for evaluation research, flagged for review."}
+    neis_relevance: {rating: moderate, note: "Evidence on the workforce complement to industrial policy, not on industrial policy itself."}
+  bias_risks:
+    selection_bias: {level: low, note: "Randomisation within applicant pools; applicants are screened, which shapes external validity, not internal validity."}
+    policy_endogeneity: {level: not_applicable, note: "Experimental assignment."}
+    reverse_causality: {level: not_applicable, note: "Experimental assignment."}
+    omitted_variables: {level: low, note: "Experimental assignment."}
+    pre_trend_violation: {level: not_applicable, note: "Experimental."}
+    anticipation_effects: {level: not_applicable, note: "Experimental."}
+    treatment_heterogeneity: {level: some_concerns, note: "The 12-34 percent range implies heterogeneity across programmes; site-level results not read."}
+    spillovers_to_controls: {level: unclear, note: "Displacement of non-participants in the same labour markets not assessed in what was read."}
+    survivorship_bias: {level: unclear, note: "Attrition from survey or administrative follow-up not verified."}
+    publication_bias: {level: some_concerns, note: "Synthesis of the best-known successful sectoral programmes; weaker programmes may be under-represented."}
+    model_dependence: {level: low, note: "Experimental means comparisons."}
+  us_applicability: {rating: high, note: "US programmes and labour markets; directly relevant to workforce components of CHIPS, IRA and regional hub packages, subject to scale-up limits."}
+
+policy_cases:
+  - policy_case_id: katz2022why-pc1
+    program: "Sector-focused employment and training programmes (WorkAdvance and comparable RCT-evaluated programmes)"
+    legislation: []
+    instrument_ids: [workforce_development]
+    objective: "Raise earnings of low-wage workers by training and placing them in jobs in employer-demand sectors."
+    rationales: [coordination_failure, distributional_regional]
+    rationale_evidence: "The authors suggest transferable, certifiable skills are underprovided by employers because of poaching (abstract); not verified in full text."
+    barriers: [workforce_capability_gap]
+    country: USA
+    geographic_scale: local
+    technologies: [manufacturing_general, economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not verified (abstract only)"
+    policy_intensity: "Not verified (abstract only)"
+    eligibility: "Low-wage, screened applicants (abstract)."
+    conditionality: "Up-front screening of applicants."
+    design_features: [targeting_precision, eligibility]
+    complementary_policies: "Wraparound services packaged with training (abstract)."
+    institutional_arrangements: "Delivered by sector-focused providers working with employers."
+
+findings:
+  - finding_id: katz2022why-f1
+    policy_case_id: katz2022why-pc1
+    research_question: "Do employer-driven sectoral training programmes raise participants' earnings?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_experimental
+    principal_result: "Across the randomised evaluations reviewed, sector-focused programmes produced substantial and persistent earnings gains after training, in a range the abstract gives as 12 to 34 percent."
+    mechanism: "Combination of screening, occupational and soft-skills training and support services aligned with employer demand."
+    conditions: "Screened low-wage applicants; sectors with identifiable employer demand."
+    limitations: "Abstract only: programme-level heterogeneity, null sites, costs and follow-up length not checked."
+    design_features_tested: [{feature: targeting_precision, result: "Sector focus and screening associated with large gains (abstract)."}]
+    source_location: "Abstract (journal version, p. S249)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: katz2022why-f2
+    policy_case_id: katz2022why-pc1
+    research_question: "Do sectoral programmes work by raising employment or by upgrading job quality?"
+    pillar: tools
+    outcome_id: job_quality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_experimental
+    principal_result: "In WorkAdvance, earnings gains came mainly from placing participants in higher-wage jobs in higher-paying industries and occupations, not just from raising employment."
+    mechanism: "Access to higher-wage sectors for non-traditional workers."
+    conditions: "WorkAdvance sites."
+    limitations: "Abstract only."
+    design_features_tested: []
+    source_location: "Abstract (journal version, p. S249)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: katz2022why-f3
+    policy_case_id: katz2022why-pc1
+    research_question: "Why might employers underinvest in the skills industrial expansion needs?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The authors propose that training in transferable, certifiable skills, likely underprovided by employers who fear poaching, and lower entry barriers to high-wage sectors for non-traditional workers are the key channels."
+    mechanism: "Poaching externality on general training; screening and credentialing lower hiring frictions."
+    conditions: ""
+    limitations: "Mechanisms are explored, not identified separately, per the abstract."
+    design_features_tested: []
+    source_location: "Abstract (journal version, p. S249)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

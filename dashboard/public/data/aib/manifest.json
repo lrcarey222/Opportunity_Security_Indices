@@ -1,7 +1,7 @@
 {
   "schema": "osi-aib",
   "version": 3,
-  "created": "2026-11-26T00:36:29Z",
+  "created": "2026-12-15T13:13:12Z",
   "demandScope": "coalition",
   "candidateUniverse": "global",
   "shockSemantics": "hold",
@@ -10,11 +10,11 @@
   "headlineShock": "china_100",
   "headlineScenario": "reallocation",
   "files": {
-    "compacts": "compacts.5f89d49d.json",
+    "compacts": "compacts.82f3bb30.json",
     "scenarios": {
-      "managed": "scenario-managed.b4fd312e.json",
-      "baseline": "scenario-baseline.c47c8bcc.json"
+      "managed": "scenario-managed.5ebc524d.json",
+      "baseline": "scenario-baseline.364027e0.json"
     }
   },
-  "git_commit": "583bd65a"
+  "git_commit": "df7e93be"
 }

@@ -9,7 +9,7 @@
 
 import { AIB_CLASSES, type AibDoc, type AibInvestmentHost, type AibNode } from '../../aib/contract.ts';
 import { SUPPLY_STAGES, DEPLOYMENT_STAGE } from '../../lib/stages.ts';
-import { ALIGNMENTS, ROLLUP_YARDS, YARD_CODES, yardOfVerb, type PostureCell, type PostureThresholds } from '../../posture/contract.ts';
+import { ALIGNMENTS, ROLLUP_YARDS, YARD_CODES, yardOfVerb, type PostureCell, type PostureThresholdKey, type PostureThresholds } from '../../posture/contract.ts';
 import type { NodeDetail } from '../../posture/detail.ts';
 import { releaseCompleteness } from '../release.ts';
 import { cellKey, isObj, type DecodedBundles, type RawBundles } from './bundles.ts';
@@ -56,7 +56,7 @@ export function parseDefaultThresholds(source: string): Partial<PostureThreshold
   const out: Partial<PostureThresholds> = {};
   for (const part of m[1].split(',')) {
     const kv = /^\s*(\w+)\s*:\s*([0-9.eE+-]+)\s*$/.exec(part);
-    if (kv && ['need', 'prize', 'cp', 'deployment', 'borderline_band'].includes(kv[1])) out[kv[1] as keyof PostureThresholds] = Number(kv[2]);
+    if (kv && ['need', 'prize', 'cp', 'deployment', 'borderline_band'].includes(kv[1])) out[kv[1] as PostureThresholdKey] = Number(kv[2]);
   }
   return Object.keys(out).length ? out : null;
 }
@@ -79,7 +79,7 @@ class Rows {
 }
 
 const COMPETE = new Set(['preserve', 'catch_up', 'partner']);
-const DEPLOY = new Set(['accelerate', 'watch']);
+const DEPLOY = new Set(['deploy_high', 'deploy_medium', 'deploy_low', 'watch']);
 const RATIONALES = new Set(['operational_control', 'coercive_chokepoint', 'systemic_resilience']);
 const PATHWAYS = new Set(['yes', 'no', 'unknown']);
 const CONF = new Set(['high', 'moderate', 'low']);
@@ -158,7 +158,8 @@ export function traceWordIssues(
       const lv = (v: number | null, bar: number) => (v === null ? 'not_assessed' : v >= bar - ROUND_TOL && v < bar + ROUND_TOL ? null : v >= bar ? 'high' : 'low');
       if (t.test === 'supply_chain_need' || t.test === 'strategic_industrial_value' || t.test === 'industrial_opportunity' || t.test === 'deployment_need') {
         const v = t.test === 'supply_chain_need' || t.test === 'deployment_need' ? d.need : d.prize.value;
-        const bar = t.test === 'supply_chain_need' ? th.need : t.test === 'deployment_need' ? th.deployment : th.prize;
+        // a prize step with the downstream leeway reads high from the bar less the band
+        const bar = t.test === 'supply_chain_need' ? th.need : t.test === 'deployment_need' ? th.deployment : th.prize - (t.leeway ?? 0);
         const want = lv(v, bar);
         // a value within rounding of the bar can read either way (the trace word, computed unrounded, decides)
         if (want !== null && t.result !== want) out.push(`${k} ${t.test}: value ${v} against ${bar} reads ${want}, trace says ${t.result}`);
@@ -242,7 +243,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
   const cells = p.core.cells;
   R.check('BQ-POST-SCHEMA-01', 'posture.schema', [
     ...(man.schema !== 'osi-posture' ? [`manifest schema ${String(man.schema)}`] : []),
-    ...(man.schema_version !== 2 ? [`manifest schema_version ${String(man.schema_version)}`] : []),
+    ...(man.schema_version !== 3 ? [`manifest schema_version ${String(man.schema_version)}`] : []),
   ], 'posture manifest osi-posture v2; core and details decode with the app\'s own decoders (decodeCore, checkPostureDetail)', (k) => `${k} posture schema problems`);
   postureRawChecks(input.raw, R);
 
@@ -312,9 +313,11 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
     if (c.posture === 'S' && !c.rationale) inv.push(`${k}: Secure without a rationale`);
     if (c.posture !== 'S' && c.rationale) inv.push(`${k}: rationale outside Secure`);
     if (dep && c.posture === 'C') inv.push(`${k}: Compete at Deployment & Use`);
-    if (!dep && c.deployMode === 'accelerate') inv.push(`${k}: Accelerate outside Deployment & Use`);
-    if (c.posture === 'N' && c.need !== null) inv.push(`${k}: not assessed with a need value`);
-    if (c.posture !== 'N' && c.posture !== 'S' && c.need === null) inv.push(`${k}: assessed without a need value`);
+    if (!dep && (c.deployMode === 'deploy_high' || c.deployMode === 'deploy_medium' || c.deployMode === 'deploy_low')) inv.push(`${k}: Deploy priority outside Deployment & Use`);
+    if (dep && c.deployMode === 'watch') inv.push(`${k}: Watch at Deployment & Use (schema 3 uses the Deploy priority)`);
+    if (c.posture === 'N' && !dep && c.need !== null) inv.push(`${k}: not assessed with a need value`);
+    // at Deployment & Use deployment need is context (schema 3): a security or demand case can rate a cell without it
+    if (c.posture !== 'N' && c.posture !== 'S' && !dep && c.need === null) inv.push(`${k}: assessed without a need value`);
     if (c.posture !== 'N' && c.posture !== 'S' && !dep && c.prize === null) inv.push(`${k}: assessed producing cell without a prize`);
     if (v && v !== 'not_assessed') {
       const y = yardOfVerb(v);
@@ -324,7 +327,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
     const d = index.get(k);
     if (d && detailChoice(d) !== v) inv.push(`${k}: detail choice ${detailChoice(d)} vs core ${v}`);
   }
-  R.check('BQ-POST-INV-01', 'posture.invariants', inv, 'Compete has a mode, Deploy a deploy mode, Secure a rationale; no Compete at Deployment, Accelerate only there; not assessed has no need; yards match the choice; core and detail choices agree', (k) => `${k} posture invariant violations`, 'fail', cells.length);
+  R.check('BQ-POST-INV-01', 'posture.invariants', inv, 'Compete has a mode, Deploy a deploy mode, Secure a rationale; no Compete at Deployment, the Deploy priority only there and no Watch there; not assessed has no need; yards match the choice; core and detail choices agree', (k) => `${k} posture invariant violations`, 'fail', cells.length);
 
   // core vs detail values
   const agree: string[] = [];
@@ -451,7 +454,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
       on.push(`${k} ${t.test} = ${t.threshold} -> ${t.result} (choice ${shippedChoice(c)})`);
     }
   }
-  R.add('BQ-POST-EDGE-01', 'posture.knife_edge', on.length ? 'warn' : 'pass', on.length, `${on.length} trace steps sit exactly on their threshold at the shipped 3-decimal precision (the inclusive >= rule decides them): ${Object.entries(onCount).map(([k, v]) => `${k} ${v}`).join(', ')}`, [...on.filter((x) => !x.includes('large_yard_case')), ...on.filter((x) => x.includes('large_yard_case'))]);
+  R.add('BQ-POST-EDGE-01', 'posture.knife_edge', on.length ? 'warn' : 'pass', on.length, `${on.length} trace steps sit exactly on their threshold at the shipped 3-decimal precision (the rule's side of the bar decides them: >= for need, prize and deployment; the position bar is strict where meta.thresholds.cp_strict): ${Object.entries(onCount).map(([k, v]) => `${k} ${v}`).join(', ')}`, [...on.filter((x) => !x.includes('large_yard_case')), ...on.filter((x) => x.includes('large_yard_case'))]);
   // whole nodes sharing one prize within the band of the bar
   const byNode = new Map<string, number[]>();
   for (const c of cells) if (c.stage !== DEPLOYMENT_STAGE && c.prize !== null && c.posture !== 'N') (byNode.get(`${c.tech}|${c.stage}`) ?? byNode.set(`${c.tech}|${c.stage}`, []).get(`${c.tech}|${c.stage}`)!).push(c.prize);
@@ -466,7 +469,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
   // TS fallback thresholds
   const fb = input.fallbackThresholds;
   if (fb) {
-    const diff = (Object.keys(fb) as (keyof PostureThresholds)[]).filter((k) => fb[k] !== undefined && Math.abs((fb[k] as number) - th[k]) > EPS).map((k) => `${k}: DEFAULT_THRESHOLDS ${fb[k]} vs core meta ${th[k]}`);
+    const diff = (Object.keys(fb).filter((k) => k !== 'cp_strict') as PostureThresholdKey[]).filter((k) => fb[k] !== undefined && Math.abs((fb[k] as number) - th[k]) > EPS).map((k) => `${k}: DEFAULT_THRESHOLDS ${fb[k]} vs core meta ${th[k]}`);
     R.check('BQ-POST-FALLBACK-01', 'posture.thresholds', diff, `the TypeScript fallback thresholds of posture/contract.ts equal the core's meta.thresholds`, (k) => `${k} fallback thresholds in posture/contract.ts DEFAULT_THRESHOLDS differ from the shipped meta.thresholds (latent: decodeCore records a missing threshold as a contract problem and throws, so today the fallback never reaches a page; it would if that rule were relaxed)`, 'warn');
   } else R.add('BQ-POST-FALLBACK-01', 'posture.thresholds', 'info', 0, 'DEFAULT_THRESHOLDS of posture/contract.ts not supplied (not compared)');
 }
@@ -475,7 +478,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
 
 /** The node classification of config/aib.yml (aib_compacts.R) re-run on the exported fields; null when undecidable. */
 export function aibClassFromExport(n: AibNode, t: Record<string, number | undefined>): { cls: string | null; why: string } {
-  const exp = num(n.exposure);
+  const exp = num(n.classificationExposure ?? n.exposure);
   const res = num(n.residual);
   const ex = num(n.existing);
   const div = num(n.dividend);

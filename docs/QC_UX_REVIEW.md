@@ -375,7 +375,27 @@ The review data were rebuilt after the fixes. The rebuild is byte-identical acro
 - **Method cards.** The brief links each assumption to its method card, and several card examples name the Explorer's conclusion for a review case (MC_015: polysilicon is Low intervention; MC_013: Japan's EV refining is Secure). The examples stay hidden while any assigned case is unsubmitted, optional outside and self-selected cases included (`MethodCardsView.tsx` exampleHoldReason).
 - **Admin.** The prior (did the blind answer differ?) is computed, not asked, so the reviewer is never asked to restate it after seeing the answer.
 
-## Rapid fire comes first (owner decision, 2026-12-07)
+## Rapid fire after the cases (owner decision, 2026-12-16)
+
+**The decision.** The NEIS lead moved the rapid-fire round after the cases ("Let's do the rapid fire after the
+cases"), reversing the 2026-12-07 order below. The journey is now profile -> "Before you start" -> assigned cases ->
+rapid fire (optional) -> summary.
+
+- `ReviewLayout.tsx` `primaryAction`: no profile -> the profile; otherwise `casesAction` (the calibration when
+  unread, the next or unfinished case) until every assigned case is in; then "Finish with rapid fire" ("Resume rapid
+  fire" when a round is under way) unless a round was sent; then the summary.
+- Still never a gate. The home page puts a quiet "Skip it and see your summary" under the rapid-fire button; the
+  rapid-fire page offers "Back to your cases" while assigned cases are open, and "Skip it and see your summary" once
+  they are in. After sending a round the main button is "See your summary" (or "Continue to your cases" when cases
+  are still open: `afterRapidLabel`).
+- A profile save goes to the cases (through the calibration when unread). The last case's done screen offers
+  "Finish with rapid fire" when no round was sent. The main nav is Overview / Your profile / Your cases / Rapid fire,
+  and the progress strip is profile, before you start, cases, rapid fire (optional).
+- Blind-first is unaffected: rapid-fire statements still cannot touch a review case's subject, and doing the round
+  after the cases removes the path the 2026-12-07 order opened (post-round reasons carried into the cases).
+- Admin note: `open_cases_at_start` will now be empty for most rounds.
+
+## Rapid fire comes first (owner decision, 2026-12-07; reversed 2026-12-16)
 
 **The decision.** The NEIS lead decided that the rapid-fire round comes first: "It's easiest to understand, and the most likely piece people will complete." The reviewer journey is now profile -> rapid fire -> "Before you start" -> assigned cases -> summary.
 
@@ -434,11 +454,11 @@ The residual flagged in the first pass, the RF_008 text itself, is closed: RF_00
 ## UX choices that need NEIS judgment
 
 1. **Rules before the answer.** The analytical assumptions (the security routes, the prize cap, the large-producer guard) are shown before the answer. They are definitions, not conclusions, but a careful reader can replay the rule. Should the brief keep them, fold them all, or move the rule-like ones to the reveal?
-2. **Impossible options at Deployment.** Deployment cases offer all six choices, although the rule can only give Secure, Accelerate or Watch (keep open). Should the extra options be kept, as they are informative for "None of these", or narrowed?
+2. **Impossible options at Deployment. Decided (NEIS lead, 2026-12-10): keep all six.** Deployment cases (CASE_012) offer all six choices, although the rule can only give Secure, Accelerate or Watch (keep open): the extra options say what reviewers would want even where the method cannot produce it.
 3. **Time per case. Decided (NEIS lead, 2026-12-07): unlimited time per case.** The old rule (6 minutes, +2 each for a partnership, decision use and threat) understated briefs of 6,000-12,000 characters. No time per case or in total is estimated or shown any more: the home page says "3 cases. Take as long as you need.", the cases page has no per-case or time-left line, and `caseMinutes` / `estimateMinutes` are gone from `ReviewLayout.tsx`. The profile ("about two minutes") and the rapid-fire round ("about 5 minutes") keep their own lines: they are meant to be quick.
 4. **Repeated warnings.** Divergence warnings appear in the warnings, per stage and as a fact on chain cases. Keep all three or show them once?
 5. **Order of the closing questions.** The compact question "Does it help?" comes before the threat table that informs it.
-6. **The partnership headline.** The partnership case's Explorer conclusion is always "Build together" whenever the memo has a joint build (stated in the reveal). Keep the case, re-pose it on the memo's ranking within boxes, or score agreement on the box contents rather than the headline?
+6. **The partnership headline. Decided (NEIS lead, 2026-12-10): re-pose as a sorting task.** The partnership case's Explorer conclusion is always "Build together" whenever the memo has a joint build. The case becomes a sorting task scored on the box contents (the reviewer sorts the memo's products into Build together, Trade and standards, Institutions and Stay out) under a new id, CASE_024; CASE_021 is retired because its saved answers reuse v1 keys with new meanings. To build.
 7. **Capped prize and need floor.** These states appear only after the reveal; brief-data treats them as model-derived on purpose.
 8. **Thresholds and counting rules.** Several were fixed in code and are still to confirm:
    - insufficient evidence hides confidence and driver;

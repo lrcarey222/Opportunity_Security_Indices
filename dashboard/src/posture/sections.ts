@@ -7,10 +7,11 @@
 
 import { isProducingStage, stageDisplay, stageRank } from '../lib/stages.ts';
 import type { AibGap, Alignment, DivisionNode, PostureCell, PostureDetail, PostureThresholds, SecurityRationale, Verb } from './contract.ts';
+import { cpClearsBar } from './contract.ts';
 import type { DeploymentNeed, DetailPartner, NodeDetail } from './detail.ts';
 import { splitPartners, type Membership } from './partnerEligibility.ts';
 import {
-  ALIGNMENT_ATTENTION, ALLIED_GAP_WORDS, DEPLOY_MODE_LABEL, GAP_ORDER, MODE_LABEL, PARTNER_GAP_REASON_ORDER, partnerGapReasonWords, RATIONALE_TAG, RATIONALE_WORDS, type NeedTag, VERB_LABEL,
+  ALIGNMENT_ATTENTION, ALLIED_GAP_WORDS, GAP_ORDER, PARTNER_GAP_REASON_ORDER, partnerGapReasonWords, RATIONALE_TAG, RATIONALE_WORDS, type NeedTag, VERB_LABEL,
   verbOf, watchReasonWords,
 } from './grammar.ts';
 
@@ -103,9 +104,9 @@ export function prizePositionPoints(cells: readonly PostureCell[], stage: string
 
 /** The light interpretive quadrant of a point (spec XIII.1): tendencies, not rules. */
 export type PrizeQuadrant = 'strong_strong' | 'weak_strong_prize' | 'weak_weak' | 'strong_weak_prize';
-export function prizeQuadrant(p: { prize: number; cp: number }, t: Pick<PostureThresholds, 'prize' | 'cp'>): PrizeQuadrant {
+export function prizeQuadrant(p: { prize: number; cp: number }, t: Pick<PostureThresholds, 'prize' | 'cp' | 'cp_strict'>): PrizeQuadrant {
   const hp = p.prize >= t.prize;
-  const hc = p.cp >= t.cp;
+  const hc = cpClearsBar(p.cp, t);
   return hp ? (hc ? 'strong_strong' : 'weak_strong_prize') : hc ? 'strong_weak_prize' : 'weak_weak';
 }
 export const PRIZE_QUADRANT_WORDS: Record<PrizeQuadrant, [string, string]> = {
@@ -142,7 +143,9 @@ export interface ChoiceGroups {
   preserve: PostureCell[];
   catch_up: PostureCell[];
   partner: PostureCell[];
-  accelerate: PostureCell[];
+  deploy_high: PostureCell[];
+  deploy_medium: PostureCell[];
+  deploy_low: PostureCell[];
   watch: PostureCell[];
   /** nodes with a consistency flag (design D2), whatever their choice */
   review: PostureCell[];
@@ -151,7 +154,7 @@ export interface ChoiceGroups {
 
 const d1 = (v: number | null) => (v === null ? -Infinity : v);
 
-/** The six groups, each in its reading order: Secure by need, Preserve by position, Catch Up by prize, Partner by need, Accelerate by deployment need, Watch in chain order. */
+/** The groups, each in its reading order: Secure by need, Preserve by position, Catch Up by prize, Partner by need, the Deploy priority by deployment need, Watch in chain order. */
 export function choiceGroups(cells: readonly PostureCell[]): ChoiceGroups {
   const of = (v: Verb) => cells.filter((c) => verbOf(c) === v);
   const chain = (a: PostureCell, b: PostureCell) => stageRank(a.stage) - stageRank(b.stage) || a.tech.localeCompare(b.tech);
@@ -160,7 +163,9 @@ export function choiceGroups(cells: readonly PostureCell[]): ChoiceGroups {
     preserve: of('preserve').sort((a, b) => d1(b.cp) - d1(a.cp) || chain(a, b)),
     catch_up: of('catch_up').sort((a, b) => d1(b.prize) - d1(a.prize) || chain(a, b)),
     partner: of('partner').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
-    accelerate: of('accelerate').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
+    deploy_high: of('deploy_high').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
+    deploy_medium: of('deploy_medium').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
+    deploy_low: of('deploy_low').sort(chain),
     watch: of('watch').sort(chain),
     review: cells.filter((c) => c.flag !== null).slice().sort(chain),
     notAssessed: cells.filter((c) => c.posture === 'N').slice().sort(chain),
@@ -238,8 +243,8 @@ export function secureTreatment(d: NodeDetail | null, design: Record<string, { f
 }
 
 /** How far a node's position is below the Preserve bar (percentile points, rounded), or null when it is at or above it or not measured. */
-export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp'>): number | null {
-  return c.cp === null || c.cp >= t.cp ? null : Math.round((t.cp - c.cp) * 100);
+export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>): number | null {
+  return c.cp === null || cpClearsBar(c.cp, t) ? null : Math.round((t.cp - c.cp) * 100);
 }
 
 /**
@@ -248,17 +253,17 @@ export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThreshold
  * capability floor); else below the bar: "a position below the top quarter" in a sentence (`sentence`), or the
  * gap in points with the position (`gap`, the Strategic Choices field).
  */
-export function catchUpPositionWords(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp'>, style: 'sentence' | 'gap'): string {
+export function catchUpPositionWords(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>, style: 'sentence' | 'gap'): string {
   if (c.cp === null) return 'position not measured';
-  if (c.cp >= t.cp) return TOP_QUARTER_NOT_PRESERVE;
+  if (cpClearsBar(c.cp, t)) return TOP_QUARTER_NOT_PRESERVE;
   return style === 'sentence' ? 'a position below the top quarter' : `${positionGap(c, t)} points below the Preserve bar (position ${Math.round(c.cp * 100)})`;
 }
 
 /** The weak or moderate domestic case of a Partner node (spec XIV), in words. */
-export function domesticCase(c: Pick<PostureCell, 'cp' | 'prize' | 'pathway'>, t: Pick<PostureThresholds, 'cp' | 'prize'>): string {
+export function domesticCase(c: Pick<PostureCell, 'cp' | 'prize' | 'pathway'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict' | 'prize'>): string {
   const bits: string[] = [];
   // a Partner node at or above the bar failed the Preserve test (not a contender, or below the capability floor)
-  if (c.cp !== null) bits.push(c.cp >= t.cp ? `position ${Math.round(c.cp * 100)} (top-quarter score, but not a main producer or below the capability floor)` : `position ${Math.round(c.cp * 100)} (below the Preserve bar of ${Math.round(t.cp * 100)})`);
+  if (c.cp !== null) bits.push(cpClearsBar(c.cp, t) ? `position ${Math.round(c.cp * 100)} (top-quarter score, but not a main producer or below the capability floor)` : `position ${Math.round(c.cp * 100)} (below the Preserve bar of ${Math.round(t.cp * 100)})`);
   else bits.push('position not measured');
   if (c.prize !== null) bits.push(c.prize >= t.prize ? `prize ${Math.round(c.prize * 100)} (high)` : `prize ${Math.round(c.prize * 100)} (below ${Math.round(t.prize * 100)})`);
   if (c.pathway === 'no' || c.pathway === 'unknown') bits.push('no credible pathway');
@@ -272,7 +277,7 @@ export interface PolicyRow {
   tech: string;
   stage: string;
   verb: Verb;
-  /** the recommendation in words ("Partner", "Accelerate") */
+  /** the recommendation in words ("Partner", "High deployment priority") */
   recommendation: string;
   alignment: Alignment | null;
   alignmentConfidence: PostureCell['alignmentConfidence'];
@@ -300,7 +305,7 @@ export function policyRows(cells: readonly PostureCell[], detail: PostureDetail 
       const p = d.get(cellKeyOf(c))?.policy;
       return {
         key: cellKeyOf(c), tech: c.tech, stage: c.stage, verb: v,
-        recommendation: v === 'secure' ? 'Secure' : v in MODE_LABEL ? MODE_LABEL[v as keyof typeof MODE_LABEL] : DEPLOY_MODE_LABEL[v as keyof typeof DEPLOY_MODE_LABEL],
+        recommendation: VERB_LABEL[v],
         alignment: c.alignment, alignmentConfidence: c.alignmentConfidence,
         intensity: p?.priority ?? null, support: p?.support ?? null, protection: p?.protection ?? null, protectionRecorded: p?.protectionRecorded ?? null,
         momentum: p?.momentum ?? null, sources: p?.sources ?? [],

@@ -13,10 +13,15 @@
 
 COUNTRY_BRIEF_FACTS_SCHEMA <- "osi-country-brief-facts"
 
-COUNTRY_BRIEF_CHOICES <- c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed")
+# Deployment & Use takes a High / Medium / Low deployment priority (deploy_priority.R, user decision 2026-12-11);
+# Watch is the keep-open choice of the producing stages only.
+COUNTRY_BRIEF_CHOICES <- c("secure", "preserve", "catch_up", "partner", "deploy_high", "deploy_medium", "deploy_low", "watch", "not_assessed")
+COUNTRY_BRIEF_DEPLOY <- c("deploy_high", "deploy_medium", "deploy_low")
 COUNTRY_BRIEF_PRODUCING <- c("Extraction", "Refining", "Components", "Assembly", "Recovery")
-# the yard of a choice (R sp_yard_of_choice(), yard_rollup.R): Secure small, Watch large, the rest medium
-COUNTRY_BRIEF_YARD <- c(secure = "small", preserve = "medium", catch_up = "medium", partner = "medium", accelerate = "medium", watch = "large")
+# the yard of a choice (R sp_yard_of_choice(), yard_rollup.R): Secure small; Watch and a Low deployment priority
+# large; the rest medium
+COUNTRY_BRIEF_YARD <- c(secure = "small", preserve = "medium", catch_up = "medium", partner = "medium", deploy_high = "medium",
+                        deploy_medium = "medium", deploy_low = "large", watch = "large")
 COUNTRY_BRIEF_FENCE_OF_YARD <- c(small = "high", medium = "medium", large = "low")
 # the Secure rationale a layer's variant stands for (the variant words of yards.ts VARIANT_WORDS)
 COUNTRY_BRIEF_VARIANT_ROUTE <- c(secure_control = "operational_control", secure_integrated = "operational_control", secure_whole = "operational_control",
@@ -141,11 +146,48 @@ country_brief_split <- function(x) {
   if (is.na(x) || !nzchar(x)) character() else strsplit(x, ";", fixed = TRUE)[[1]]
 }
 
-# The fence a choice sits behind (grammar.ts nodeFence): Secure high; Preserve, Catch Up, Partner and
-# Accelerate medium; Watch low; none when not assessed.
+# The fence a choice sits behind (grammar.ts nodeFence): Secure high; Preserve, Catch Up, Partner and a High or
+# Medium deployment priority medium; Watch and a Low deployment priority low; none when not assessed.
 country_brief_fence <- function(choice) {
   y <- COUNTRY_BRIEF_YARD[choice]
   unname(ifelse(is.na(y), NA_character_, COUNTRY_BRIEF_FENCE_OF_YARD[y]))
+}
+
+# The deployment priority lenses of a Deployment step from the posture detail's compact deploy_lenses string
+# ("s;w;na:bnef_national": security strong, demand weak, climate not assessed; then the climate basis), the
+# Explorer's detail.ts parseDeployLenses. Returns list(security, demand, climate, basis): "strong", "weak" or NA.
+country_brief_lenses <- function(d) {
+  x <- country_brief_chr(d[["deploy_lenses"]])
+  out <- list(security = NA_character_, demand = NA_character_, climate = NA_character_, basis = NA_character_)
+  if (is.na(x)) return(out)
+  parts <- strsplit(x, ":", fixed = TRUE)[[1]]
+  codes <- strsplit(parts[1], ";", fixed = TRUE)[[1]]
+  if (length(codes) != 3) return(out)
+  rd <- c(s = "strong", w = "weak", na = NA_character_)
+  out$security <- unname(rd[codes[1]]); out$demand <- unname(rd[codes[2]]); out$climate <- unname(rd[codes[3]])
+  if (length(parts) > 1 && nzchar(parts[2])) out$basis <- parts[2]
+  out
+}
+
+# One lens reading of a Deployment step ("strong", "weak" or NA).
+country_brief_lens_reading <- function(d, lens) country_brief_lenses(d)[[lens]]
+
+# The lens facts of a Deployment step: each lens reading, the climate basis and the strong lenses in words.
+country_brief_lens_facts <- function(d, cell, cfg) {
+  w <- cfg$words
+  S <- "neis_strategy"
+  ln <- country_brief_lenses(d)
+  f <- list()
+  for (k in c("security", "demand", "climate")) {
+    v <- if (is.na(ln[[k]])) "na" else ln[[k]]
+    src <- if (k == "climate") c(S, "iea_weo") else S
+    f[[paste0("lens_", k)]] <- country_brief_word(v, w$lens_reading, src, sprintf("the %s case for deploying more of %s (deployment priority lens)", k, cell))
+  }
+  if (!is.na(ln$basis)) f$climate_basis <- country_brief_word(ln$basis, w$climate_basis, c(S, "iea_weo"), sprintf("what the climate case of %s rests on", cell))
+  strong <- c("security", "demand", "climate")[vapply(c("security", "demand", "climate"), function(k) identical(ln[[k]], "strong"), TRUE)]
+  f$strong_cases <- country_brief_fv(paste(strong, collapse = "+"), if (length(strong)) country_brief_join(unname(unlist(w$deploy_lens[strong]))) else "none",
+                                     S, sprintf("the strong cases for deploying more of %s", cell))
+  f
 }
 
 # One economy's 66 steps as a tidy table joined with its posture detail, and its layers. Returns
@@ -235,6 +277,13 @@ country_brief_high_fence <- function(units, groups) {
 
 # ---- Facts --------------------------------------------------------------------------------------------
 
+# The source keys of a step's world-supply shares: the trade data unless config share_sources names the
+# engine's measure for "<tech>|<stage>" (Green Hydrogen Assembly reads IEA ETP 2026; 2026-12-16 review).
+country_brief_share_src <- function(share_sources, tech, stage) {
+  s <- share_sources[[paste(tech, stage, sep = "|")]]
+  if (is.null(s) || !length(s)) "comtrade_matrix" else as.character(unlist(s))
+}
+
 # The facts of one step (cells.<key>).
 country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 0.67, prize = 0.6, cp = 0.75, deployment = 0.6)) {
   bar <- function(k) country_brief_round(100 * (th[[k]] %||% NA_real_))
@@ -251,7 +300,9 @@ country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 
     yard = if (isTRUE(row$mixed)) country_brief_word(row$yard_rollup, w$mixed, S, sprintf("%s holds parts behind more than one fence", cell)) else NULL
   )
   if (row$stage == "Deployment") {
-    f$dn <- country_brief_score(row$need, c(S, "ember", "iea_weo"), sprintf("deployment need of %s (0-100; Accelerate at %s or above)", cell, bar("deployment")))
+    # deployment need is context: the priority reads the security, demand and climate lenses (deploy_priority.R)
+    f$dn <- country_brief_score(row$need, c(S, "ember", "iea_weo"), sprintf("deployment need of %s (0-100; context for the deployment priority)", cell))
+    f <- c(f, country_brief_lens_facts(d, cell, cfg))
     for (fam in c("dn_demand", "dn_policy_gap", "dn_system")) {
       x <- d[[fam]]
       if (!is.null(x[["value"]])) f[[fam]] <- country_brief_score(x[["value"]], c(S, "ember", "iea_weo"), sprintf("%s family of the deployment need of %s (0-100)", sub("^dn_", "", fam), cell))
@@ -272,7 +323,8 @@ country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 
     f$siv <- country_brief_score(row$prize, c(S, "iea_weo", "cim", "yf_attributes"), sprintf("Strategic Industrial Value of %s (0-100; high at %s or above)", cell, bar("prize")))
     f$market <- country_brief_score(row$io, c(S, "iea_weo", "cim"), sprintf("market prize of %s (0-100)", cell))
     if (row$stage != "Recovery") f$cp <- country_brief_score(row$cp, c(S, "comtrade_matrix"), sprintf("Competitive Position of %s among contenders (0-100; top quarter at %s)", cell, bar("cp")))
-    f$share <- country_brief_pct(row$share, c(S, "comtrade_matrix"), sprintf("the economy's share of world supply of %s", cell))
+    wsrc <- country_brief_share_src(cfg$share_sources, row$tech, row$stage)
+    f$share <- country_brief_pct(row$share, c(S, wsrc), sprintf("the economy's share of world supply of %s", cell))
     f$pathway <- country_brief_word(row$pw, list(yes = "credible", no = "not credible", unknown = "unknown"), S, sprintf("pathway to scale of %s", cell))
     basis <- country_brief_split(d[["pathway_basis"]])
     anch <- basis[basis %in% names(w$anchor)]
@@ -282,10 +334,10 @@ country_brief_cell_facts <- function(row, d, tb, cfg, name_of, th = list(need = 
     f$import_dependence <- country_brief_score(d[["import_dependence"]], c(S, "comtrade_matrix"), sprintf("import dependence of %s (0-100, percentile among importers of the step: net imports against GDP)", cell))
     f$concentration <- country_brief_score(d[["import_hhi"]], c(S, "comtrade_matrix"), sprintf("supplier concentration of the economy's imports of %s (0-100 percentile)", cell))
     f$china_share <- country_brief_pct(d[["china_share"]], "comtrade_matrix", sprintf("China's share of the economy's imports of %s", cell))
-    f$trusted_share <- country_brief_pct(d[["trusted_share"]], "comtrade_matrix", sprintf("share of world supply of %s held by suppliers the economy trusts", cell))
+    f$trusted_share <- country_brief_pct(d[["trusted_share"]], wsrc, sprintf("share of world supply of %s held by suppliers the economy trusts", cell))
     if (!is.null(d[["coercive_top"]])) {
       f$coercive_top <- country_brief_fv(d[["coercive_top"]], name_of(d[["coercive_top"]]), "comtrade_matrix", sprintf("largest potentially coercive supplier of %s", cell))
-      f$coercive_top_share <- country_brief_pct(d[["coercive_top_share"]], "comtrade_matrix", sprintf("world supply share of the largest potentially coercive supplier of %s", cell))
+      f$coercive_top_share <- country_brief_pct(d[["coercive_top_share"]], wsrc, sprintf("world supply share of the largest potentially coercive supplier of %s", cell))
     }
     f$coercive_import_share <- country_brief_pct(d[["coercive_import_share"]], "comtrade_matrix", sprintf("share of the economy's imports of %s from potentially coercive suppliers", cell))
     if (!is.null(d[["top_supplier"]])) {
@@ -381,11 +433,11 @@ country_brief_lists <- function(tb, cfg) {
   nm <- function(x) x$name
   L <- function(x, src, m) country_brief_list(nm(x), src, m, x$key)
   pres <- by_siv("preserve"); cu <- by_siv("catch_up"); pa <- by_siv("partner")
-  acc <- cc[cc$choice == "accelerate", , drop = FALSE]; acc <- acc[order(-acc$need), , drop = FALSE]
+  dep_of <- function(ch) { x <- cc[cc$choice == ch, , drop = FALSE]; x[order(-ifelse(is.na(x$need), -1, x$need)), , drop = FALSE] }
+  dhi <- dep_of("deploy_high"); dme <- dep_of("deploy_medium"); dlo <- dep_of("deploy_low")
   wsup <- cc[cc$choice == "watch" & cc$stage != "Deployment", , drop = FALSE]; wsup <- wsup[order(-wsup$prize), , drop = FALSE]
-  wdep <- cc[cc$choice == "watch" & cc$stage == "Deployment", , drop = FALSE]; wdep <- wdep[order(-wdep$need), , drop = FALSE]
+  lens_of <- function(x, lens) x[vapply(x$node, function(n) identical(country_brief_lens_reading(tb$detail[[n]], lens), "strong"), TRUE), , drop = FALSE]
   na <- cc[cc$choice == "not_assessed", , drop = FALSE]
-  wkind <- function(x, k) x[vapply(x$node, function(n) identical(country_brief_watch_kind(tb$detail[[n]][["watch_reasons"]]), k), TRUE), , drop = FALSE]
   al <- function(code) { x <- cc[!is.na(cc$al) & cc$al == code, , drop = FALSE]; x[order(-x$prize), , drop = FALSE] }
   lay_of <- function(ch) { x <- ly[ly$choice == ch, , drop = FALSE]; paste0(tolower(substr(x$label, 1, 1)), substr(x$label, 2, nchar(x$label))) }
   list(
@@ -396,18 +448,18 @@ country_brief_lists <- function(tb, cfg) {
     partner_layers = country_brief_list(lay_of("partner"), S, "Partner layers inside steps with another choice"),
     partner_gap = L(pa[vapply(pa$node, function(k) identical(tb$detail[[k]]$partner_aib_status, "gap"), TRUE), , drop = FALSE], c(S, "neis_aib"),
                     "Partner steps where allied supply falls short"),
-    accelerate = L(acc, S, "Accelerate steps, by deployment need"),
+    deploy_high = L(dhi, S, "deployment steps with a High deployment priority (two or more strong cases), by deployment need"),
+    deploy_medium = L(dme, S, "deployment steps with a Medium deployment priority (one strong case), by deployment need"),
+    deploy_low = L(dlo, S, "deployment steps with a Low deployment priority (no strong case), by deployment need"),
+    deploy_security = L(lens_of(rbind(dhi, dme), "security"), S, "deployment steps with a strong security case"),
+    deploy_demand = L(lens_of(rbind(dhi, dme), "demand"), S, "deployment steps with a strong demand case"),
+    deploy_climate = L(lens_of(rbind(dhi, dme), "climate"), S, "deployment steps with a strong climate case"),
     watch_top = L(utils::head(wsup, 6), S, "the most valuable producing steps left open (Watch), by Strategic Industrial Value"),
-    watch_deploy = L(wdep, S, "deployment steps below the Accelerate bar, by deployment need"),
-    watch_phase_down = L(wkind(wdep, "phase_down"), S, "deployment Watch steps to plan a phase-down of (a climate-aligned pathway deploys substantially less by 2035)"),
-    watch_momentum = L(wkind(wdep, "strong_momentum"), S, "deployment Watch steps already growing fast (or meeting their national target)"),
-    watch_strong_case = L(wkind(wdep, "strong_deployment_case"), S, "deployment Watch steps with a strong case on one ground, though overall need is below the bar"),
-    watch_low_need = L(wkind(wdep, "low_need"), S, "deployment Watch steps with low need and no strong case"),
     not_assessed = country_brief_list(nm(na), S, "steps not assessed"),
     misaligned = L(al("misaligned"), c(S, "gta_nipo", "iea_pams"), "steps where policy uses the wrong tool (protection of a Partner step)"),
     over_prioritized = L(al("over_prioritized"), c(S, "gta_nipo", "iea_pams"), "steps with too much intervention (protection of a Watch step)"),
     under_prioritized = L(al("under_prioritized"), c(S, "gta_nipo", "iea_pams"), "steps that need more policy attention"),
-    deployment_gap = L(al("deployment_gap"), c(S, "gta_nipo", "iea_pams"), "Accelerate steps where deployment policy lags"),
+    deployment_gap = L(al("deployment_gap"), c(S, "gta_nipo", "iea_pams"), "deployment-priority steps where deployment policy lags"),
     aligned = L(al("aligned"), c(S, "gta_nipo", "iea_pams"), "steps where policy is broadly aligned with the choice")
   )
 }
@@ -415,7 +467,7 @@ country_brief_lists <- function(tb, cfg) {
 # The facts of the country's place in the Allied Industrial Base (structural roles from the strategic layer;
 # workstreams and investment from the Decoupling and Managed Interdependence runs; the division of labor
 # and partner recommendations from the posture core).
-country_brief_aib_facts <- function(aib, managed, core, core_cells, iso3, name_of, tb, words = list()) {
+country_brief_aib_facts <- function(aib, managed, core, core_cells, iso3, name_of, tb, words = list(), share_sources = list()) {
   A <- "neis_aib"
   st <- aib$strategic
   me <- Filter(function(x) identical(x$iso3, iso3), st$countries)
@@ -495,9 +547,9 @@ country_brief_aib_facts <- function(aib, managed, core, core_cells, iso3, name_o
   if (nrow(dv)) {
     out$division <- stats::setNames(lapply(seq_len(nrow(dv)), function(i) Filter(Negate(is.null), list(
       name = country_brief_fv(dv$node[i], dv$name[i], A, "a step where the economy holds the largest allied supply"),
-      share = country_brief_pct(dv$share[i], c(A, "comtrade_matrix"), sprintf("the economy's share of world supply of %s (%s), the largest of any ally", dv$name[i],
+      share = country_brief_pct(dv$share[i], c(A, country_brief_share_src(share_sources, dv$tech[i], dv$stage[i])), sprintf("the economy's share of world supply of %s (%s), the largest of any ally", dv$name[i],
                                                                          if (identical(dv$source[i], "aib_position_share")) "world exports or production, the Allied Industrial Base measure" else "world supply")),
-      allied_part = if (!is.na(dv$allied_share[i]) && dv$allied_share[i] > 0 && dv$allied_share[i] <= 1) country_brief_pct(dv$share[i] / dv$allied_share[i], c(A, "comtrade_matrix"),
+      allied_part = if (!is.na(dv$allied_share[i]) && dv$allied_share[i] > 0 && dv$allied_share[i] <= 1) country_brief_pct(dv$share[i] / dv$allied_share[i], c(A, country_brief_share_src(share_sources, dv$tech[i], dv$stage[i])),
                                                                          sprintf("the economy's part of the supply of %s held by allied economies", dv$name[i])) else NULL,
       backups = country_brief_list(name_of(c(dv$backup_1[i], dv$backup_2[i])), A, sprintf("the next allied holders of %s", dv$name[i])),
       single_point = if (identical(dv$gap[i], "single_point_of_failure")) country_brief_fv(TRUE, "a single point of failure", A, sprintf("allied supply of %s rests on one holder", dv$name[i])) else NULL))),
@@ -616,8 +668,12 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
     preserve = country_brief_count(ch[["preserve"]], S, "Preserve steps", cc$key[cc$choice == "preserve"]),
     catch_up = country_brief_count(ch[["catch_up"]], S, "Catch Up steps", cc$key[cc$choice == "catch_up"]),
     partner = country_brief_count(ch[["partner"]], S, "Partner steps", cc$key[cc$choice == "partner"]),
-    accelerate = country_brief_count(ch[["accelerate"]], S, "Accelerate steps", cc$key[cc$choice == "accelerate"]),
-    watch = country_brief_count(ch[["watch"]], S, "Watch steps"),
+    deploy_high = country_brief_count(ch[["deploy_high"]], S, "deployment steps with a High deployment priority", cc$key[cc$choice == "deploy_high"]),
+    deploy_medium = country_brief_count(ch[["deploy_medium"]], S, "deployment steps with a Medium deployment priority", cc$key[cc$choice == "deploy_medium"]),
+    deploy_low = country_brief_count(ch[["deploy_low"]], S, "deployment steps with a Low deployment priority", cc$key[cc$choice == "deploy_low"]),
+    deploy_priority = country_brief_count(ch[["deploy_high"]] + ch[["deploy_medium"]], S, "deployment steps with a High or Medium deployment priority",
+                                          cc$key[cc$choice %in% c("deploy_high", "deploy_medium")]),
+    watch = country_brief_count(ch[["watch"]], S, "Watch steps (producing stages)"),
     mixed = country_brief_count(sum(cc$mixed), S, "steps whose parts sit behind more than one fence"),
     layers = country_brief_count(nrow(lyr), S, "named layers (capabilities inside a step) with a choice of their own or not assessed"),
     layers_assessed = country_brief_count(sum(lyr$choice != "not_assessed"), S, "named layers with a choice of their own"),
@@ -642,8 +698,7 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
     bars = Filter(Negate(is.null), list(
       need = country_brief_score(core$meta$thresholds$need, S, "the bar of high supply-chain need (0-100)"),
       prize = country_brief_score(core$meta$thresholds$prize, S, "the bar of high Strategic Industrial Value (0-100)"),
-      cp = country_brief_score(core$meta$thresholds$cp, S, "the bar of a top-quarter Competitive Position (0-100)"),
-      deployment = country_brief_score(core$meta$thresholds$deployment, S, "the bar of Accelerate on deployment need (0-100)")))
+      cp = country_brief_score(core$meta$thresholds$cp, S, "the bar of a top-quarter Competitive Position (0-100)")))
   )
   lists <- country_brief_lists(tb, cfg)
   gp <- country_brief_policy_gaps(tb, cfg)
@@ -651,8 +706,8 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
   dr <- country_brief_deployment_rank(tb, cfg)
   lists$policy_gaps <- country_brief_list(gp$name, c(S, "gta_nipo", "iea_pams"), "the most consequential gaps between the choice and recorded policy (low-confidence choices left out)")
   lists$low_cases <- country_brief_list(lc$name, S, "producing steps left open (Watch) with a high value or a recorded policy priority, most valuable first")
-  lists$deploy_rank <- country_brief_list(dr$name, S, "deployment steps by deployment need, highest first")
-  aibf <- country_brief_aib_facts(aib, managed, core, core_cells, iso3, name_of, tb, cfg$words)
+  lists$deploy_rank <- country_brief_list(dr$name, S, "deployment steps by deployment priority (High first), then by deployment need")
+  aibf <- country_brief_aib_facts(aib, managed, core, core_cells, iso3, name_of, tb, cfg$words, cfg$share_sources %||% list())
   aibf$network <- country_brief_network_facts(core, aib, iso3, treat_as_allied)
   mx <- country_brief_aib_matrix(aib, managed, tb, iso3, name_of, cfg, country_brief_division(core, iso3, tb))
   aibf$matrix <- country_brief_matrix_facts(mx, cfg)
@@ -675,7 +730,21 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
     sf <- country_brief_spend_facts(pol_in$spend, pol_in$te_proj, tb, cfg)
     if (!is.null(sf)) out$spend <- sf
   }
+  dc <- country_brief_data_caveats(cfg[["data_caveats"]][[iso3]])
+  if (!is.null(dc)) out$caveats <- dc
   out
+}
+
+# The dated data caveats of one economy (config data_caveats.<ISO3>.<id>: as_of, text, src), cited as
+# caveats.<id>; NULL when it has none.
+country_brief_data_caveats <- function(dc) {
+  if (!length(dc)) return(NULL)
+  out <- stats::setNames(lapply(names(dc), function(k) {
+    z <- dc[[k]]
+    country_brief_fv(z[["as_of"]] %||% k, z[["text"]], unlist(z[["src"]]) %||% "neis_strategy", sprintf("dated data caveat (checked %s)", z[["as_of"]] %||% "n/a"))
+  }), names(dc))
+  out <- Filter(Negate(is.null), out)
+  if (length(out)) out else NULL
 }
 
 # The configured instruments of a set of posture variants (config/posture_policy_design.csv: ";"-joined

@@ -1,0 +1,125 @@
+plant_id,unit,event_type,event_year,reason,outcome,design
+USLV008,26065,opening,1999,pre-period years outside the panel,All-industry employment,Counties vs 10 pre-trend-matched counties (national)
+USLV041,01121,opening,2001,pre-period years outside the panel,All-industry employment,Counties vs 10 pre-trend-matched counties (national)
+USLV095,26049,closure,1999,pre-period years outside the panel,All-industry employment,Counties vs 10 pre-trend-matched counties (national)
+USLV008,26065,opening,1999,pre-period years outside the panel,Manufacturing employment,Counties vs 10 pre-trend-matched counties (national)
+USLV041,01121,opening,2001,pre-period years outside the panel,Manufacturing employment,Counties vs 10 pre-trend-matched counties (national)
+USLV095,26049,closure,1999,pre-period years outside the panel,Manufacturing employment,Counties vs 10 pre-trend-matched counties (national)
+USLV008,26065,opening,1999,pre-period years outside the panel,Manufacturing establishments,Counties vs 10 pre-trend-matched counties (national)
+USLV041,01121,opening,2001,pre-period years outside the panel,Manufacturing establishments,Counties vs 10 pre-trend-matched counties (national)
+USLV095,26049,closure,1999,pre-period years outside the panel,Manufacturing establishments,Counties vs 10 pre-trend-matched counties (national)
+USLV008,26065,opening,1999,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV028,48453,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV032,04021,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV038,01083,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV041,01121,opening,2001,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV052,45015,opening,2018,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV057,39155,closure,2019,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV095,26049,closure,1999,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV008,26065,opening,1999,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV028,48453,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV032,04021,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV038,01083,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV041,01121,opening,2001,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV052,45015,opening,2018,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV057,39155,closure,2019,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV095,26049,closure,1999,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (national)
+USLV008,26065,opening,1999,pre-period years outside the panel,All-industry employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV041,01121,opening,2001,pre-period years outside the panel,All-industry employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV065,13121,closure,2006,fewer than 10 eligible comparison units (4),All-industry employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV095,26049,closure,1999,pre-period years outside the panel,All-industry employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV008,26065,opening,1999,pre-period years outside the panel,Manufacturing employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV041,01121,opening,2001,pre-period years outside the panel,Manufacturing employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV095,26049,closure,1999,pre-period years outside the panel,Manufacturing employment,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV008,26065,opening,1999,pre-period years outside the panel,Manufacturing establishments,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV041,01121,opening,2001,pre-period years outside the panel,Manufacturing establishments,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV095,26049,closure,1999,pre-period years outside the panel,Manufacturing establishments,Counties vs 10 pre-trend-matched counties (same Census region)
+USLV008,26065,opening,1999,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV028,48453,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV032,04021,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV038,01083,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV041,01121,opening,2001,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV052,45015,opening,2018,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV057,39155,closure,2019,no data in the base year,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV088,40109,closure,2006,fewer than 10 eligible comparison units (8),"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV095,26049,closure,1999,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV008,26065,opening,1999,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV028,48453,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV032,04021,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV038,01083,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV041,01121,opening,2001,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV052,45015,opening,2018,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV057,39155,closure,2019,no data in the base year,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV095,26049,closure,1999,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Counties vs 10 pre-trend-matched counties (same Census region)
+USLV041,6,opening,2001,pre-period years outside the panel,All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV032,16,opening,2021,fewer than 10 eligible comparison units (0),All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV076,232,closure,2005,fewer than 10 eligible comparison units (1),All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV008,249,opening,1999,pre-period years outside the panel,All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV069,258,closure,2011,fewer than 10 eligible comparison units (0),All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV071,398,closure,2005,fewer than 10 eligible comparison units (1),All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV028,482,opening,2021,fewer than 10 eligible comparison units (6),All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV079,557,closure,2009,fewer than 10 eligible comparison units (4),All-industry employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV046,1,opening,2004,base-year value missing or zero,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV041,6,opening,2001,pre-period years outside the panel,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV032,16,opening,2021,fewer than 10 eligible comparison units (5),Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV091,224,closure,2012,pre-period values missing,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV076,232,closure,2005,fewer than 10 eligible comparison units (9),Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV008,249,opening,1999,pre-period years outside the panel,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV069,258,closure,2011,base-year value missing or zero,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV037,277,opening,2011,fewer than 10 eligible comparison units (8),Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV071,398,closure,2005,fewer than 10 eligible comparison units (1),Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV084,402,closure,2008,fewer than 10 eligible comparison units (3),Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV088,415,closure,2006,pre-period values missing,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV049,101,opening,2011,base-year value missing or zero,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV067,379,closure,2007,no data in the base year,Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV079,557,closure,2009,fewer than 10 eligible comparison units (1),Manufacturing employment,Commuting zones vs 10 pre-trend-matched CZs
+USLV041,6,opening,2001,pre-period years outside the panel,Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV032,16,opening,2021,fewer than 10 eligible comparison units (0),Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV076,232,closure,2005,fewer than 10 eligible comparison units (9),Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV008,249,opening,1999,pre-period years outside the panel,Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV069,258,closure,2011,fewer than 10 eligible comparison units (0),Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV071,398,closure,2005,fewer than 10 eligible comparison units (0),Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV028,482,opening,2021,fewer than 10 eligible comparison units (8),Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV079,557,closure,2009,fewer than 10 eligible comparison units (2),Manufacturing establishments,Commuting zones vs 10 pre-trend-matched CZs
+USLV038,10,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV041,6,opening,2001,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV032,16,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV008,249,opening,1999,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV069,258,closure,2011,fewer than 10 eligible comparison units (7),"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV071,398,closure,2005,fewer than 10 eligible comparison units (0),"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV084,402,closure,2008,fewer than 10 eligible comparison units (3),"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV057,404,closure,2019,no data in the base year,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV052,451,opening,2018,no data in the base year,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV028,482,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV079,557,closure,2009,fewer than 10 eligible comparison units (6),"Auto-parts establishments (3363), to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV038,10,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV041,6,opening,2001,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV032,16,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV076,232,closure,2005,fewer than 10 eligible comparison units (9),"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV008,249,opening,1999,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV069,258,closure,2011,fewer than 10 eligible comparison units (0),"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV071,398,closure,2005,fewer than 10 eligible comparison units (0),"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV057,404,closure,2019,no data in the base year,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV052,451,opening,2018,no data in the base year,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV028,482,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV079,557,closure,2009,fewer than 10 eligible comparison units (2),"Non-auto manufacturing establishments, to 2016",Commuting zones vs 10 pre-trend-matched CZs
+USLV008,26065,opening,1999,pre-period years outside the panel,All-industry employment,"Counties vs 10 matched counties, CZ-clean events only"
+USLV041,01121,opening,2001,pre-period years outside the panel,All-industry employment,"Counties vs 10 matched counties, CZ-clean events only"
+USLV008,26065,opening,1999,pre-period years outside the panel,Manufacturing employment,"Counties vs 10 matched counties, CZ-clean events only"
+USLV041,01121,opening,2001,pre-period years outside the panel,Manufacturing employment,"Counties vs 10 matched counties, CZ-clean events only"
+USLV008,26065,opening,1999,pre-period years outside the panel,Manufacturing establishments,"Counties vs 10 matched counties, CZ-clean events only"
+USLV041,01121,opening,2001,pre-period years outside the panel,Manufacturing establishments,"Counties vs 10 matched counties, CZ-clean events only"
+USLV008,26065,opening,1999,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV028,48453,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV032,04021,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV038,01083,opening,2021,no data in the base year,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV041,01121,opening,2001,pre-period years outside the panel,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV052,45015,opening,2018,no data in the base year,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV057,39155,closure,2019,no data in the base year,"Auto-parts establishments (3363), to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV008,26065,opening,1999,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV028,48453,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV032,04021,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV038,01083,opening,2021,no data in the base year,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV041,01121,opening,2001,pre-period years outside the panel,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV052,45015,opening,2018,no data in the base year,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"
+USLV057,39155,closure,2019,no data in the base year,"Non-auto manufacturing establishments, to 2016","Counties vs 10 matched counties, CZ-clean events only"

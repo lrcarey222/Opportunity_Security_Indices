@@ -1,0 +1,33 @@
+"estimand","component","r2"
+"spec","supplier",0.227110044232636
+"spec","policy unit",0.223332333306085
+"spec","technology x stage cell",0.118084527539693
+"spec","technology",0.0142723513779847
+"spec","stage",0.0293400324339653
+"spec","supplier + cell",0.324834179691581
+"spec","China (one dummy)",0.0651624112614188
+"spec","six explanations (M1 with controls and stage)",0.198729475989389
+"change","supplier",0.0930115093670469
+"change","policy unit",0.0835129575934702
+"change","technology x stage cell",0.577886145286122
+"change","technology",0.216481356344009
+"change","stage",0.125653322645435
+"change","supplier + cell",0.625554552651744
+"change","China (one dummy)",0.000148692978927389
+"change","six explanations (M1 with controls and stage)",0.360752509510816
+"level","supplier",0.147488951674941
+"level","policy unit",0.136793983398572
+"level","technology x stage cell",0.530834371729836
+"level","technology",0.177348114190778
+"level","stage",0.131905473645126
+"level","supplier + cell",0.647640717287618
+"level","China (one dummy)",0.0371466633096506
+"level","six explanations (M1 with controls and stage)",0.419831090619771
+"comp","supplier",0.095138337355975
+"comp","policy unit",0.0858057517917404
+"comp","technology x stage cell",0.640260088238242
+"comp","technology",0.222659699286897
+"comp","stage",0.163502596879494
+"comp","supplier + cell",0.682996127645857
+"comp","China (one dummy)",0.00864980668556403
+"comp","six explanations (M1 with controls and stage)",0.389586702379327

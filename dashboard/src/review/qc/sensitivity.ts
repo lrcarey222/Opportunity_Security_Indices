@@ -57,7 +57,9 @@ export function postureSpecs(base: ChoiceThresholds, fallbackDeployment = 0.67):
   for (const d of [-BAND, BAND]) {
     out.push(local(`cp_${d < 0 ? 'minus' : 'plus'}`, `Competitive Position bar ${roundTh(base.cp + d)} (${sign(d)})`, 'cp_contender_pct', (th) => ({ ...th, cp: roundTh(th.cp + d) })));
   }
-  out.push(local('cp_strict', `Competitive Position strictly above ${base.cp} (not at or above)`, 'cp_inclusive_rule', (th) => ({ ...th, cpStrict: true })));
+  out.push(base.cpStrict
+    ? local('cp_strict', `Competitive Position at or above ${base.cp} (not strictly above)`, 'cp_inclusive_rule', (th) => ({ ...th, cpStrict: false }))
+    : local('cp_strict', `Competitive Position strictly above ${base.cp} (not at or above)`, 'cp_inclusive_rule', (th) => ({ ...th, cpStrict: true })));
   for (const d of [-BAND, BAND]) {
     out.push(local(`deployment_${d < 0 ? 'minus' : 'plus'}`, `Deployment threshold ${roundTh(base.deployment + d)} (${sign(d)})`, 'deployment_need', (th) => ({ ...th, deployment: roundTh(th.deployment + d) })));
   }

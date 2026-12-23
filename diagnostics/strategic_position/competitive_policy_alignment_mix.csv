@@ -24,8 +24,8 @@
 "Algeria","policy_led_bet","compete",1
 "Algeria","policy_led_bet","deploy",2
 "American Samoa","insufficient_data","compete",3
-"American Samoa","insufficient_data","deploy",20
-"American Samoa","insufficient_data","not_assessed",43
+"American Samoa","insufficient_data","deploy",17
+"American Samoa","insufficient_data","not_assessed",46
 "Andorra","aligned_strength","deploy",2
 "Andorra","aligned_strength","not_assessed",1
 "Andorra","insufficient_data","deploy",2
@@ -50,10 +50,10 @@
 "Angola","policy_led_bet","compete",1
 "Angola","policy_led_bet","deploy",4
 "Antigua and Barbuda","aligned_strength","deploy",1
-"Antigua and Barbuda","insufficient_data","deploy",4
-"Antigua and Barbuda","insufficient_data","not_assessed",18
-"Antigua and Barbuda","latent_advantage","deploy",18
-"Antigua and Barbuda","latent_advantage","not_assessed",3
+"Antigua and Barbuda","insufficient_data","deploy",2
+"Antigua and Barbuda","insufficient_data","not_assessed",20
+"Antigua and Barbuda","latent_advantage","deploy",17
+"Antigua and Barbuda","latent_advantage","not_assessed",4
 "Antigua and Barbuda","low_priority","deploy",14
 "Antigua and Barbuda","low_priority","not_assessed",2
 "Antigua and Barbuda","policy_led_bet","deploy",3
@@ -82,11 +82,11 @@
 "Armenia","low_priority","not_assessed",7
 "Armenia","policy_led_bet","deploy",3
 "Aruba","insufficient_data","compete",2
-"Aruba","insufficient_data","deploy",40
-"Aruba","insufficient_data","not_assessed",23
+"Aruba","insufficient_data","deploy",38
+"Aruba","insufficient_data","not_assessed",25
 "Aruba","insufficient_data","secure",1
-"Australia","aligned_strength","compete",4
-"Australia","aligned_strength","deploy",9
+"Australia","aligned_strength","compete",5
+"Australia","aligned_strength","deploy",8
 "Australia","aligned_strength","not_assessed",1
 "Australia","aligned_strength","secure",1
 "Australia","insufficient_data","compete",2
@@ -131,8 +131,8 @@
 "Bahamas","aligned_strength","deploy",2
 "Bahamas","insufficient_data","deploy",5
 "Bahamas","insufficient_data","not_assessed",17
-"Bahamas","latent_advantage","compete",4
-"Bahamas","latent_advantage","deploy",13
+"Bahamas","latent_advantage","compete",3
+"Bahamas","latent_advantage","deploy",14
 "Bahamas","latent_advantage","not_assessed",2
 "Bahamas","low_priority","compete",1
 "Bahamas","low_priority","deploy",18
@@ -177,8 +177,8 @@
 "Belgium","insufficient_data","compete",1
 "Belgium","insufficient_data","deploy",3
 "Belgium","insufficient_data","not_assessed",11
-"Belgium","latent_advantage","compete",6
-"Belgium","latent_advantage","deploy",10
+"Belgium","latent_advantage","compete",7
+"Belgium","latent_advantage","deploy",9
 "Belgium","latent_advantage","secure",2
 "Belgium","low_priority","compete",2
 "Belgium","low_priority","deploy",8
@@ -187,10 +187,10 @@
 "Belgium","policy_led_bet","deploy",7
 "Belgium","policy_led_bet","not_assessed",5
 "Belize","aligned_strength","not_assessed",1
-"Belize","insufficient_data","deploy",4
-"Belize","insufficient_data","not_assessed",18
-"Belize","latent_advantage","deploy",17
-"Belize","latent_advantage","not_assessed",4
+"Belize","insufficient_data","deploy",2
+"Belize","insufficient_data","not_assessed",20
+"Belize","latent_advantage","deploy",16
+"Belize","latent_advantage","not_assessed",5
 "Belize","low_priority","deploy",15
 "Belize","low_priority","not_assessed",1
 "Belize","policy_led_bet","deploy",4
@@ -255,8 +255,8 @@
 "Brazil","policy_led_bet","compete",3
 "Brazil","policy_led_bet","deploy",9
 "Brazil","policy_led_bet","secure",1
-"British Virgin Islands","insufficient_data","deploy",40
-"British Virgin Islands","insufficient_data","not_assessed",26
+"British Virgin Islands","insufficient_data","deploy",37
+"British Virgin Islands","insufficient_data","not_assessed",29
 "Brunei Darussalam","aligned_strength","deploy",1
 "Brunei Darussalam","insufficient_data","compete",1
 "Brunei Darussalam","insufficient_data","deploy",3
@@ -293,23 +293,23 @@
 "Burkina Faso","low_priority","not_assessed",1
 "Burkina Faso","policy_led_bet","deploy",4
 "Burundi","aligned_strength","deploy",1
-"Burundi","insufficient_data","deploy",5
-"Burundi","insufficient_data","not_assessed",18
+"Burundi","insufficient_data","deploy",6
+"Burundi","insufficient_data","not_assessed",17
 "Burundi","latent_advantage","compete",2
-"Burundi","latent_advantage","deploy",13
-"Burundi","latent_advantage","not_assessed",6
+"Burundi","latent_advantage","deploy",16
+"Burundi","latent_advantage","not_assessed",3
 "Burundi","low_priority","compete",6
-"Burundi","low_priority","deploy",10
-"Burundi","low_priority","not_assessed",2
+"Burundi","low_priority","deploy",11
+"Burundi","low_priority","not_assessed",1
 "Burundi","policy_led_bet","compete",1
 "Burundi","policy_led_bet","deploy",2
 "Cabo Verde","aligned_strength","deploy",6
-"Cabo Verde","insufficient_data","deploy",4
-"Cabo Verde","insufficient_data","not_assessed",18
-"Cabo Verde","latent_advantage","deploy",12
-"Cabo Verde","latent_advantage","not_assessed",4
-"Cabo Verde","low_priority","deploy",14
-"Cabo Verde","low_priority","not_assessed",4
+"Cabo Verde","insufficient_data","deploy",5
+"Cabo Verde","insufficient_data","not_assessed",17
+"Cabo Verde","latent_advantage","deploy",13
+"Cabo Verde","latent_advantage","not_assessed",3
+"Cabo Verde","low_priority","deploy",17
+"Cabo Verde","low_priority","not_assessed",1
 "Cabo Verde","policy_led_bet","deploy",4
 "Cambodia","insufficient_data","compete",17
 "Cambodia","insufficient_data","deploy",24
@@ -339,11 +339,11 @@
 "Canada","policy_led_bet","not_assessed",2
 "Canada","policy_led_bet","secure",2
 "Cayman Islands","insufficient_data","compete",1
-"Cayman Islands","insufficient_data","deploy",39
-"Cayman Islands","insufficient_data","not_assessed",26
+"Cayman Islands","insufficient_data","deploy",36
+"Cayman Islands","insufficient_data","not_assessed",29
 "Central African Republic","aligned_strength","deploy",1
-"Central African Republic","insufficient_data","deploy",4
-"Central African Republic","insufficient_data","not_assessed",18
+"Central African Republic","insufficient_data","deploy",5
+"Central African Republic","insufficient_data","not_assessed",17
 "Central African Republic","latent_advantage","deploy",17
 "Central African Republic","latent_advantage","not_assessed",4
 "Central African Republic","low_priority","compete",3
@@ -353,8 +353,8 @@
 "Chad","aligned_strength","deploy",2
 "Chad","insufficient_data","deploy",5
 "Chad","insufficient_data","not_assessed",16
-"Chad","latent_advantage","deploy",17
-"Chad","latent_advantage","not_assessed",4
+"Chad","latent_advantage","deploy",18
+"Chad","latent_advantage","not_assessed",3
 "Chad","low_priority","compete",4
 "Chad","low_priority","deploy",15
 "Chad","low_priority","not_assessed",1
@@ -363,7 +363,8 @@
 "Chile","aligned_strength","compete",5
 "Chile","aligned_strength","deploy",7
 "Chile","aligned_strength","not_assessed",1
-"Chile","insufficient_data","deploy",4
+"Chile","insufficient_data","compete",1
+"Chile","insufficient_data","deploy",3
 "Chile","insufficient_data","not_assessed",11
 "Chile","latent_advantage","compete",2
 "Chile","latent_advantage","deploy",9
@@ -374,8 +375,8 @@
 "Chile","policy_led_bet","compete",1
 "Chile","policy_led_bet","deploy",11
 "Chile","policy_led_bet","not_assessed",2
-"China","aligned_strength","compete",6
-"China","aligned_strength","deploy",10
+"China","aligned_strength","compete",7
+"China","aligned_strength","deploy",9
 "China","aligned_strength","not_assessed",1
 "China","insufficient_data","compete",1
 "China","insufficient_data","deploy",3
@@ -404,19 +405,17 @@
 "Colombia","policy_led_bet","deploy",8
 "Colombia","policy_led_bet","not_assessed",4
 "Comoros","aligned_strength","deploy",1
-"Comoros","insufficient_data","deploy",8
-"Comoros","insufficient_data","not_assessed",18
+"Comoros","insufficient_data","deploy",9
+"Comoros","insufficient_data","not_assessed",17
 "Comoros","latent_advantage","compete",3
-"Comoros","latent_advantage","deploy",9
-"Comoros","latent_advantage","not_assessed",5
+"Comoros","latent_advantage","deploy",10
+"Comoros","latent_advantage","not_assessed",4
 "Comoros","latent_advantage","secure",2
 "Comoros","low_priority","compete",3
-"Comoros","low_priority","deploy",11
-"Comoros","low_priority","not_assessed",3
+"Comoros","low_priority","deploy",14
 "Comoros","policy_led_bet","deploy",3
 "Congo","aligned_strength","compete",4
-"Congo","aligned_strength","deploy",1
-"Congo","aligned_strength","secure",1
+"Congo","aligned_strength","deploy",2
 "Congo","insufficient_data","deploy",4
 "Congo","insufficient_data","not_assessed",15
 "Congo","latent_advantage","compete",2
@@ -506,8 +505,8 @@
 "Democratic Republic of Congo","aligned_strength","not_assessed",1
 "Democratic Republic of Congo","insufficient_data","deploy",5
 "Democratic Republic of Congo","insufficient_data","not_assessed",17
-"Democratic Republic of Congo","latent_advantage","compete",5
-"Democratic Republic of Congo","latent_advantage","deploy",10
+"Democratic Republic of Congo","latent_advantage","compete",6
+"Democratic Republic of Congo","latent_advantage","deploy",9
 "Democratic Republic of Congo","latent_advantage","not_assessed",2
 "Democratic Republic of Congo","low_priority","compete",10
 "Democratic Republic of Congo","low_priority","deploy",9
@@ -532,22 +531,22 @@
 "Denmark","policy_led_bet","secure",1
 "Djibouti","aligned_strength","compete",1
 "Djibouti","aligned_strength","deploy",2
-"Djibouti","insufficient_data","deploy",6
-"Djibouti","insufficient_data","not_assessed",18
+"Djibouti","insufficient_data","deploy",7
+"Djibouti","insufficient_data","not_assessed",17
 "Djibouti","latent_advantage","compete",8
-"Djibouti","latent_advantage","deploy",5
-"Djibouti","latent_advantage","not_assessed",6
+"Djibouti","latent_advantage","deploy",9
+"Djibouti","latent_advantage","not_assessed",2
 "Djibouti","low_priority","compete",5
 "Djibouti","low_priority","deploy",12
 "Djibouti","low_priority","not_assessed",2
 "Djibouti","policy_led_bet","compete",1
 "Dominica","aligned_strength","compete",1
 "Dominica","aligned_strength","deploy",2
-"Dominica","insufficient_data","deploy",7
-"Dominica","insufficient_data","not_assessed",18
+"Dominica","insufficient_data","deploy",5
+"Dominica","insufficient_data","not_assessed",20
 "Dominica","latent_advantage","compete",3
-"Dominica","latent_advantage","deploy",8
-"Dominica","latent_advantage","not_assessed",7
+"Dominica","latent_advantage","deploy",7
+"Dominica","latent_advantage","not_assessed",8
 "Dominica","low_priority","compete",1
 "Dominica","low_priority","deploy",17
 "Dominica","low_priority","not_assessed",1
@@ -610,8 +609,8 @@
 "Equatorial Guinea","low_priority","not_assessed",1
 "Equatorial Guinea","policy_led_bet","deploy",2
 "Eritrea","insufficient_data","compete",9
-"Eritrea","insufficient_data","deploy",30
-"Eritrea","insufficient_data","not_assessed",26
+"Eritrea","insufficient_data","deploy",35
+"Eritrea","insufficient_data","not_assessed",21
 "Eritrea","insufficient_data","secure",1
 "Estonia","aligned_strength","compete",1
 "Estonia","aligned_strength","deploy",6
@@ -648,8 +647,8 @@
 "Ethiopia","low_priority","not_assessed",1
 "Ethiopia","policy_led_bet","compete",2
 "Faroe Islands","insufficient_data","compete",4
-"Faroe Islands","insufficient_data","deploy",35
-"Faroe Islands","insufficient_data","not_assessed",26
+"Faroe Islands","insufficient_data","deploy",32
+"Faroe Islands","insufficient_data","not_assessed",29
 "Faroe Islands","insufficient_data","secure",1
 "Fiji","insufficient_data","compete",4
 "Fiji","insufficient_data","deploy",41
@@ -687,8 +686,8 @@
 "France","policy_led_bet","not_assessed",3
 "France","policy_led_bet","secure",1
 "French Polynesia","insufficient_data","compete",5
-"French Polynesia","insufficient_data","deploy",34
-"French Polynesia","insufficient_data","not_assessed",26
+"French Polynesia","insufficient_data","deploy",31
+"French Polynesia","insufficient_data","not_assessed",29
 "French Polynesia","insufficient_data","secure",1
 "Gabon","aligned_strength","compete",1
 "Gabon","aligned_strength","deploy",3
@@ -703,14 +702,13 @@
 "Gabon","policy_led_bet","deploy",6
 "Gambia","aligned_strength","deploy",3
 "Gambia","insufficient_data","compete",1
-"Gambia","insufficient_data","deploy",3
-"Gambia","insufficient_data","not_assessed",18
+"Gambia","insufficient_data","deploy",4
+"Gambia","insufficient_data","not_assessed",17
 "Gambia","latent_advantage","compete",4
-"Gambia","latent_advantage","deploy",8
-"Gambia","latent_advantage","not_assessed",7
+"Gambia","latent_advantage","deploy",11
+"Gambia","latent_advantage","not_assessed",4
 "Gambia","low_priority","compete",4
-"Gambia","low_priority","deploy",10
-"Gambia","low_priority","not_assessed",1
+"Gambia","low_priority","deploy",11
 "Gambia","policy_led_bet","deploy",7
 "Georgia","insufficient_data","compete",11
 "Georgia","insufficient_data","deploy",31
@@ -763,16 +761,16 @@
 "Greece","policy_led_bet","compete",2
 "Greece","policy_led_bet","deploy",8
 "Greenland","insufficient_data","compete",1
-"Greenland","insufficient_data","deploy",38
-"Greenland","insufficient_data","not_assessed",26
+"Greenland","insufficient_data","deploy",35
+"Greenland","insufficient_data","not_assessed",29
 "Greenland","insufficient_data","secure",1
 "Grenada","aligned_strength","deploy",1
-"Grenada","insufficient_data","deploy",4
-"Grenada","insufficient_data","not_assessed",18
-"Grenada","latent_advantage","deploy",16
-"Grenada","latent_advantage","not_assessed",5
-"Grenada","low_priority","deploy",16
-"Grenada","low_priority","not_assessed",3
+"Grenada","insufficient_data","deploy",5
+"Grenada","insufficient_data","not_assessed",17
+"Grenada","latent_advantage","deploy",18
+"Grenada","latent_advantage","not_assessed",3
+"Grenada","low_priority","deploy",18
+"Grenada","low_priority","not_assessed",1
 "Grenada","policy_led_bet","deploy",3
 "Guam","insufficient_data","compete",4
 "Guam","insufficient_data","deploy",27
@@ -801,13 +799,12 @@
 "Guinea","low_priority","not_assessed",2
 "Guinea","policy_led_bet","deploy",4
 "Guinea-Bissau","aligned_strength","deploy",5
-"Guinea-Bissau","insufficient_data","deploy",7
-"Guinea-Bissau","insufficient_data","not_assessed",18
-"Guinea-Bissau","latent_advantage","deploy",9
-"Guinea-Bissau","latent_advantage","not_assessed",7
+"Guinea-Bissau","insufficient_data","deploy",8
+"Guinea-Bissau","insufficient_data","not_assessed",17
+"Guinea-Bissau","latent_advantage","deploy",12
+"Guinea-Bissau","latent_advantage","not_assessed",4
 "Guinea-Bissau","low_priority","compete",2
-"Guinea-Bissau","low_priority","deploy",12
-"Guinea-Bissau","low_priority","not_assessed",1
+"Guinea-Bissau","low_priority","deploy",13
 "Guinea-Bissau","policy_led_bet","deploy",5
 "Guyana","aligned_strength","deploy",3
 "Guyana","insufficient_data","deploy",4
@@ -878,8 +875,8 @@
 "India","insufficient_data","compete",2
 "India","insufficient_data","deploy",2
 "India","insufficient_data","not_assessed",11
-"India","latent_advantage","compete",3
-"India","latent_advantage","deploy",2
+"India","latent_advantage","compete",2
+"India","latent_advantage","deploy",3
 "India","latent_advantage","not_assessed",1
 "India","low_priority","compete",3
 "India","low_priority","deploy",9
@@ -1036,8 +1033,8 @@
 "Kenya","policy_led_bet","compete",5
 "Kenya","policy_led_bet","deploy",5
 "Kiribati","insufficient_data","compete",5
-"Kiribati","insufficient_data","deploy",35
-"Kiribati","insufficient_data","not_assessed",26
+"Kiribati","insufficient_data","deploy",40
+"Kiribati","insufficient_data","not_assessed",21
 "Kosovo","insufficient_data","deploy",8
 "Kosovo","insufficient_data","not_assessed",58
 "Kuwait","aligned_strength","deploy",6
@@ -1091,8 +1088,8 @@
 "Lebanon","policy_led_bet","deploy",2
 "Lesotho","aligned_strength","deploy",4
 "Lesotho","insufficient_data","compete",1
-"Lesotho","insufficient_data","deploy",3
-"Lesotho","insufficient_data","not_assessed",18
+"Lesotho","insufficient_data","deploy",4
+"Lesotho","insufficient_data","not_assessed",17
 "Lesotho","latent_advantage","compete",5
 "Lesotho","latent_advantage","deploy",10
 "Lesotho","latent_advantage","not_assessed",3
@@ -1189,10 +1186,10 @@
 "Malaysia","policy_led_bet","not_assessed",1
 "Maldives","aligned_strength","deploy",1
 "Maldives","aligned_strength","not_assessed",3
-"Maldives","insufficient_data","deploy",4
-"Maldives","insufficient_data","not_assessed",18
-"Maldives","latent_advantage","deploy",16
-"Maldives","latent_advantage","not_assessed",3
+"Maldives","insufficient_data","deploy",2
+"Maldives","insufficient_data","not_assessed",20
+"Maldives","latent_advantage","deploy",15
+"Maldives","latent_advantage","not_assessed",4
 "Maldives","low_priority","compete",5
 "Maldives","low_priority","deploy",10
 "Maldives","low_priority","not_assessed",1
@@ -1270,8 +1267,8 @@
 "Mexico","policy_led_bet","not_assessed",1
 "Mexico","policy_led_bet","secure",1
 "Micronesia","insufficient_data","compete",5
-"Micronesia","insufficient_data","deploy",31
-"Micronesia","insufficient_data","not_assessed",29
+"Micronesia","insufficient_data","deploy",39
+"Micronesia","insufficient_data","not_assessed",21
 "Micronesia","insufficient_data","secure",1
 "Moldova","insufficient_data","compete",6
 "Moldova","insufficient_data","deploy",36
@@ -1341,9 +1338,10 @@
 "Namibia","policy_led_bet","compete",1
 "Namibia","policy_led_bet","deploy",6
 "Namibia","policy_led_bet","not_assessed",1
-"Nauru","aligned_strength","deploy",3
-"Nauru","insufficient_data","deploy",10
-"Nauru","insufficient_data","not_assessed",18
+"Nauru","aligned_strength","deploy",2
+"Nauru","aligned_strength","not_assessed",1
+"Nauru","insufficient_data","deploy",8
+"Nauru","insufficient_data","not_assessed",20
 "Nauru","latent_advantage","compete",4
 "Nauru","latent_advantage","deploy",7
 "Nauru","latent_advantage","not_assessed",5
@@ -1581,8 +1579,8 @@
 "Romania","insufficient_data","deploy",4
 "Romania","insufficient_data","not_assessed",11
 "Romania","latent_advantage","compete",4
-"Romania","latent_advantage","deploy",10
-"Romania","latent_advantage","secure",1
+"Romania","latent_advantage","deploy",9
+"Romania","latent_advantage","secure",2
 "Romania","low_priority","compete",4
 "Romania","low_priority","deploy",5
 "Romania","low_priority","not_assessed",6
@@ -1617,21 +1615,20 @@
 "Réunion","insufficient_data","deploy",8
 "Réunion","insufficient_data","not_assessed",58
 "Samoa","insufficient_data","compete",2
-"Samoa","insufficient_data","deploy",38
-"Samoa","insufficient_data","not_assessed",26
+"Samoa","insufficient_data","deploy",35
+"Samoa","insufficient_data","not_assessed",29
 "San Marino","insufficient_data","compete",1
 "San Marino","insufficient_data","deploy",35
 "San Marino","insufficient_data","not_assessed",29
 "San Marino","insufficient_data","secure",1
-"Sao Tome and Principe","insufficient_data","deploy",7
-"Sao Tome and Principe","insufficient_data","not_assessed",18
-"Sao Tome and Principe","latent_advantage","deploy",16
-"Sao Tome and Principe","latent_advantage","not_assessed",5
-"Sao Tome and Principe","low_priority","deploy",13
-"Sao Tome and Principe","low_priority","not_assessed",3
+"Sao Tome and Principe","insufficient_data","deploy",8
+"Sao Tome and Principe","insufficient_data","not_assessed",17
+"Sao Tome and Principe","latent_advantage","deploy",17
+"Sao Tome and Principe","latent_advantage","not_assessed",4
+"Sao Tome and Principe","low_priority","deploy",16
 "Sao Tome and Principe","policy_led_bet","deploy",4
-"Saudi Arabia","aligned_strength","compete",6
-"Saudi Arabia","aligned_strength","deploy",13
+"Saudi Arabia","aligned_strength","compete",7
+"Saudi Arabia","aligned_strength","deploy",12
 "Saudi Arabia","insufficient_data","compete",1
 "Saudi Arabia","insufficient_data","deploy",3
 "Saudi Arabia","insufficient_data","not_assessed",11
@@ -1669,27 +1666,26 @@
 "Serbia","low_priority","secure",1
 "Serbia","policy_led_bet","deploy",2
 "Seychelles","aligned_strength","deploy",1
-"Seychelles","insufficient_data","deploy",4
-"Seychelles","insufficient_data","not_assessed",18
+"Seychelles","insufficient_data","deploy",2
+"Seychelles","insufficient_data","not_assessed",20
 "Seychelles","latent_advantage","compete",1
-"Seychelles","latent_advantage","deploy",17
-"Seychelles","latent_advantage","not_assessed",4
+"Seychelles","latent_advantage","deploy",16
+"Seychelles","latent_advantage","not_assessed",5
 "Seychelles","low_priority","deploy",15
 "Seychelles","low_priority","not_assessed",3
 "Seychelles","policy_led_bet","deploy",3
 "Sierra Leone","aligned_strength","compete",2
 "Sierra Leone","aligned_strength","deploy",2
 "Sierra Leone","insufficient_data","compete",1
-"Sierra Leone","insufficient_data","deploy",5
-"Sierra Leone","insufficient_data","not_assessed",18
+"Sierra Leone","insufficient_data","deploy",6
+"Sierra Leone","insufficient_data","not_assessed",17
 "Sierra Leone","latent_advantage","compete",5
-"Sierra Leone","latent_advantage","deploy",9
-"Sierra Leone","latent_advantage","not_assessed",3
+"Sierra Leone","latent_advantage","deploy",10
+"Sierra Leone","latent_advantage","not_assessed",2
 "Sierra Leone","low_priority","compete",2
-"Sierra Leone","low_priority","deploy",8
-"Sierra Leone","low_priority","not_assessed",4
-"Sierra Leone","policy_led_bet","deploy",6
-"Sierra Leone","policy_led_bet","not_assessed",1
+"Sierra Leone","low_priority","deploy",10
+"Sierra Leone","low_priority","not_assessed",2
+"Sierra Leone","policy_led_bet","deploy",7
 "Singapore","aligned_strength","compete",9
 "Singapore","aligned_strength","deploy",7
 "Singapore","insufficient_data","compete",2
@@ -1734,11 +1730,11 @@
 "Slovenia","policy_led_bet","not_assessed",1
 "Slovenia","policy_led_bet","secure",1
 "Solomon Islands","insufficient_data","compete",7
-"Solomon Islands","insufficient_data","deploy",33
-"Solomon Islands","insufficient_data","not_assessed",26
+"Solomon Islands","insufficient_data","deploy",38
+"Solomon Islands","insufficient_data","not_assessed",21
 "Somalia","insufficient_data","compete",7
-"Somalia","insufficient_data","deploy",33
-"Somalia","insufficient_data","not_assessed",26
+"Somalia","insufficient_data","deploy",38
+"Somalia","insufficient_data","not_assessed",21
 "South Africa","aligned_strength","compete",3
 "South Africa","aligned_strength","deploy",11
 "South Africa","aligned_strength","not_assessed",1
@@ -1771,8 +1767,8 @@
 "South Korea","policy_led_bet","not_assessed",2
 "South Korea","policy_led_bet","secure",1
 "South Sudan","insufficient_data","compete",4
-"South Sudan","insufficient_data","deploy",41
-"South Sudan","insufficient_data","not_assessed",21
+"South Sudan","insufficient_data","deploy",42
+"South Sudan","insufficient_data","not_assessed",20
 "Spain","aligned_strength","compete",6
 "Spain","aligned_strength","deploy",10
 "Spain","insufficient_data","compete",2
@@ -1792,28 +1788,28 @@
 "Sri Lanka","insufficient_data","not_assessed",19
 "Sri Lanka","insufficient_data","secure",4
 "St. Kitts and Nevis","aligned_strength","deploy",3
-"St. Kitts and Nevis","insufficient_data","deploy",9
-"St. Kitts and Nevis","insufficient_data","not_assessed",18
-"St. Kitts and Nevis","latent_advantage","deploy",11
-"St. Kitts and Nevis","latent_advantage","not_assessed",6
+"St. Kitts and Nevis","insufficient_data","deploy",7
+"St. Kitts and Nevis","insufficient_data","not_assessed",20
+"St. Kitts and Nevis","latent_advantage","deploy",10
+"St. Kitts and Nevis","latent_advantage","not_assessed",7
 "St. Kitts and Nevis","low_priority","compete",1
 "St. Kitts and Nevis","low_priority","deploy",15
 "St. Kitts and Nevis","low_priority","not_assessed",2
 "St. Kitts and Nevis","policy_led_bet","deploy",1
 "St. Lucia","aligned_strength","deploy",3
-"St. Lucia","insufficient_data","deploy",8
-"St. Lucia","insufficient_data","not_assessed",18
-"St. Lucia","latent_advantage","deploy",11
-"St. Lucia","latent_advantage","not_assessed",6
+"St. Lucia","insufficient_data","deploy",6
+"St. Lucia","insufficient_data","not_assessed",20
+"St. Lucia","latent_advantage","deploy",10
+"St. Lucia","latent_advantage","not_assessed",7
 "St. Lucia","low_priority","deploy",17
 "St. Lucia","low_priority","not_assessed",2
 "St. Lucia","policy_led_bet","deploy",1
 "St. Martin (French part)","insufficient_data","not_assessed",66
 "St. Vincent and the Grenadines","aligned_strength","deploy",4
-"St. Vincent and the Grenadines","insufficient_data","deploy",6
-"St. Vincent and the Grenadines","insufficient_data","not_assessed",18
-"St. Vincent and the Grenadines","latent_advantage","deploy",11
-"St. Vincent and the Grenadines","latent_advantage","not_assessed",6
+"St. Vincent and the Grenadines","insufficient_data","deploy",4
+"St. Vincent and the Grenadines","insufficient_data","not_assessed",20
+"St. Vincent and the Grenadines","latent_advantage","deploy",10
+"St. Vincent and the Grenadines","latent_advantage","not_assessed",7
 "St. Vincent and the Grenadines","low_priority","deploy",19
 "St. Vincent and the Grenadines","low_priority","not_assessed",2
 "Sudan","insufficient_data","compete",6
@@ -1837,8 +1833,8 @@
 "Sweden","insufficient_data","compete",2
 "Sweden","insufficient_data","deploy",2
 "Sweden","insufficient_data","not_assessed",11
-"Sweden","latent_advantage","compete",5
-"Sweden","latent_advantage","deploy",7
+"Sweden","latent_advantage","compete",6
+"Sweden","latent_advantage","deploy",6
 "Sweden","latent_advantage","not_assessed",1
 "Sweden","low_priority","compete",1
 "Sweden","low_priority","deploy",2
@@ -1922,8 +1918,8 @@
 "Togo","policy_led_bet","compete",1
 "Togo","policy_led_bet","deploy",6
 "Tonga","insufficient_data","compete",1
-"Tonga","insufficient_data","deploy",39
-"Tonga","insufficient_data","not_assessed",26
+"Tonga","insufficient_data","deploy",36
+"Tonga","insufficient_data","not_assessed",29
 "Trinidad and Tobago","aligned_strength","deploy",3
 "Trinidad and Tobago","insufficient_data","deploy",4
 "Trinidad and Tobago","insufficient_data","not_assessed",15
@@ -1972,8 +1968,8 @@
 "Turkmenistan","low_priority","secure",1
 "Turkmenistan","policy_led_bet","deploy",3
 "Turks and Caicos Islands","insufficient_data","compete",8
-"Turks and Caicos Islands","insufficient_data","deploy",31
-"Turks and Caicos Islands","insufficient_data","not_assessed",26
+"Turks and Caicos Islands","insufficient_data","deploy",28
+"Turks and Caicos Islands","insufficient_data","not_assessed",29
 "Turks and Caicos Islands","insufficient_data","secure",1
 "Tuvalu","insufficient_data","compete",1
 "Tuvalu","insufficient_data","deploy",36
@@ -2005,8 +2001,8 @@
 "Ukraine","policy_led_bet","deploy",8
 "Ukraine","policy_led_bet","not_assessed",6
 "Ukraine","policy_led_bet","secure",1
-"United Arab Emirates","aligned_strength","compete",6
-"United Arab Emirates","aligned_strength","deploy",8
+"United Arab Emirates","aligned_strength","compete",5
+"United Arab Emirates","aligned_strength","deploy",9
 "United Arab Emirates","aligned_strength","not_assessed",2
 "United Arab Emirates","insufficient_data","compete",2
 "United Arab Emirates","insufficient_data","deploy",3
@@ -2045,8 +2041,8 @@
 "United States","insufficient_data","compete",2
 "United States","insufficient_data","deploy",2
 "United States","insufficient_data","not_assessed",11
-"United States","latent_advantage","compete",4
-"United States","latent_advantage","deploy",7
+"United States","latent_advantage","compete",5
+"United States","latent_advantage","deploy",6
 "United States","latent_advantage","not_assessed",1
 "United States","low_priority","compete",2
 "United States","low_priority","deploy",8
@@ -2080,8 +2076,8 @@
 "Uzbekistan","policy_led_bet","deploy",5
 "Uzbekistan","policy_led_bet","not_assessed",1
 "Vanuatu","insufficient_data","compete",1
-"Vanuatu","insufficient_data","deploy",39
-"Vanuatu","insufficient_data","not_assessed",26
+"Vanuatu","insufficient_data","deploy",44
+"Vanuatu","insufficient_data","not_assessed",21
 "Venezuela","aligned_strength","deploy",7
 "Venezuela","insufficient_data","deploy",5
 "Venezuela","insufficient_data","not_assessed",15
@@ -2108,8 +2104,7 @@
 "Viet Nam","policy_led_bet","compete",4
 "Viet Nam","policy_led_bet","deploy",8
 "Viet Nam","policy_led_bet","not_assessed",1
-"Virgin Islands (U.S.)","insufficient_data","deploy",3
-"Virgin Islands (U.S.)","insufficient_data","not_assessed",63
+"Virgin Islands (U.S.)","insufficient_data","not_assessed",66
 "West Bank and Gaza","insufficient_data","compete",1
 "West Bank and Gaza","insufficient_data","deploy",44
 "West Bank and Gaza","insufficient_data","not_assessed",21

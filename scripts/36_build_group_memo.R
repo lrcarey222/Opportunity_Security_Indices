@@ -87,6 +87,8 @@ compacts <- compacts[compacts$scenario == cfg$inputs$aib_scenario, , drop = FALS
 devpart <- if (file.exists(devpart_path)) as.data.frame(readRDS(devpart_path)) else { warning("no development-partnership table: ", devpart_path); NULL }
 evdir <- file.path(ref_dir, "partnership_evidence")
 ev <- rchr(file.path(evdir, "policy_evidence.csv"))
+# the statutory sources of the time-limited-authority caveats, cited on the caveat (config institution_caveats src)
+ev <- pm_add_caveat_evidence(ev, cfg[["institution_caveats"]])
 mech_bi <- rchr(file.path(evdir, "bilateral_mechanisms.csv"))
 mech_pl <- rchr(file.path(evdir, "plurilateral_mechanisms.csv"))
 # plurilateral bodies from their own file; the bilateral file adds the two-party channels among members (a row in both
@@ -227,6 +229,6 @@ if (!tables_only && !("--no-pdf" %in% args)) {
   dcfg <- utils::modifyList(cfg$document, cfg$group_document)
   pm_print_publish(memo$markdown, memo$boxes, ev, list(title = gcfg$title), dcfg, id, "groups",
                    list(group = id, members = I(mem)),
-                   list(args = args, processed_dir = processed_dir, out_dir = out_dir, repo_root = repo_root, step = step, stem = "group_memo"))
+                   list(args = args, processed_dir = processed_dir, aib_dir = aib_dir, out_dir = out_dir, repo_root = repo_root, step = step, stem = "group_memo"))
 }
 step("done: ", nrow(na), " nodes; ", length(mem), " members; ", sum(na$priority_tier == 1), " group bets; governance ", gov$option)

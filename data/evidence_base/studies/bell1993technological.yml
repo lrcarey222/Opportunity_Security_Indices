@@ -1,0 +1,132 @@
+study:
+  study_id: bell1993technological
+  title: 'Technological Accumulation and Industrial Growth: Contrasts Between Developed and Developing Countries'
+  authors:
+  - Bell, Martin
+  - Pavitt, Keith
+  year: 1993
+  journal_or_publisher: 'Industrial and Corporate Change 2(2): 157-210'
+  doi: 10.1093/icc/2.2.157
+  working_paper_id: ''
+  url: https://doi.org/10.1093/icc/2.2.157
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: Conceptual paper contrasting technological accumulation in developed and developing countries. Listed for the capability-space
+    batch as a foundational treatment of how production capacity differs from technological capability. Full text and abstract
+    were not accessible (Oxford Academic PDF only); content is not extracted.
+  research_designs:
+  - theoretical
+  primary_design: theoretical
+  pillars:
+  - sectors
+  themes: []
+  countries:
+  - WLD
+  technologies:
+  - manufacturing_general
+  study_period: ''
+  funding_conflicts: Not checked.
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+  - https://academic.oup.com/icc/article-abstract/2/2/157/732066
+  - https://api.crossref.org/works/10.1093/icc/2.2.157
+  review_status: screened
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: Bibliographic details verified via Crossref and Oxford Academic. Not read.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: not_applicable
+      note: Conceptual or theoretical work; no causal estimate.
+    identification_strategy:
+      rating: not_applicable
+      note: No identification; mechanism argument.
+    measurement_quality:
+      rating: not_applicable
+      note: Not an empirical measurement exercise.
+    counterfactual_credibility:
+      rating: not_applicable
+      note: No counterfactual.
+    sample_coverage:
+      rating: not_applicable
+      note: Not a sample-based claim.
+    statistical_uncertainty:
+      rating: not_applicable
+      note: No statistical inference.
+    robustness:
+      rating: not_applicable
+      note: Not applicable.
+    external_validity:
+      rating: unclear
+      note: Not read.
+    transparency_reproducibility:
+      rating: unclear
+      note: Not read; cannot assess.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: moderate
+      note: Foundational distinction between production capacity and technological capability; needs reading.
+  bias_risks:
+    selection_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    policy_endogeneity:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    reverse_causality:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    omitted_variables:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    pre_trend_violation:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    anticipation_effects:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    treatment_heterogeneity:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    survivorship_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    publication_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    model_dependence:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+  us_applicability:
+    rating: unclear
+    note: Not read.
+policy_cases: []
+findings:
+- finding_id: bell1993technological-f1
+  policy_case_id: ''
+  research_question: How does technological accumulation differ between developed and developing countries?
+  pillar: sectors
+  outcome_id: learning
+  effect_sign: not_applicable
+  assessment: mechanism_only
+  causal_designation: theoretical_mechanism
+  principal_result: 'Not extracted: the paper was not read. Recorded so it can be linked.'
+  mechanism: Not extracted.
+  conditions: Not extracted.
+  limitations: Not read; outcome 'learning' is a placeholder.
+  design_features_tested: []
+  source_location: Not read
+  strategic_choices:
+  - catch_up
+  relevance: medium
+  verification_status: screened
+effect_estimates: []

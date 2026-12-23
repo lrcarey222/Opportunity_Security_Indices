@@ -1,0 +1,147 @@
+study:
+  study_id: doeoig2012department
+  title: "The Department's Management of the Smart Grid Investment Grant Program"
+  authors: ["U.S. Department of Energy Office of Inspector General"]
+  year: 2012
+  journal_or_publisher: "U.S. Department of Energy Office of Inspector General, Audit Report OAS-RA-12-04"
+  doi: ""
+  working_paper_id: "OAS-RA-12-04"
+  url: "https://www.energy.gov/sites/default/files/OAS-RA-12-04.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    An Inspector General audit (November 2010 to January 2012) of whether DOE's Office of Electricity Delivery and
+    Energy Reliability adequately administered and monitored the $3.5 billion Recovery Act Smart Grid Investment Grant
+    programme, which funded up to half the cost of 99 utility and grid-technology projects. Reviewing 20 grants, the
+    OIG found one project approved although the recipient planned to use federally sourced partner reimbursements as
+    its cost share (pushing the federal share to about 60 percent), a duplicate reimbursement of transportation
+    costs, and cyber security plans that DOE approved despite known gaps (36 of 99 application approaches lacked
+    required elements). It attributes these to an accelerated, disbursement-focused rollout: only 2 of 10 technical
+    project officers were trained and certified, and monitoring of indirect costs relied on end-of-grant audits.
+    Questioned costs exceeded $2 million. DOE concurred but disputed several assertions. The audit measures no grid
+    outcomes; it is evidence on administrative capacity in a rapid grant scale-up.
+  research_designs: [government_audit_evaluation]
+  primary_design: government_audit_evaluation
+  pillars: [institutions]
+  themes: [resilience]
+  countries: [USA]
+  technologies: [electric_grid]
+  study_period: "2009-2011"
+  funding_conflicts: "Statutory Inspector General audit under generally accepted government auditing standards; management generally concurred with the recommendations but disputed assertions on cost reimbursement and cyber security, and some text was revised after its comments."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.energy.gov/sites/default/files/OAS-RA-12-04.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-055. Free PDF from energy.gov via curl, converted with pdftotext; read the memorandum (pp. 1-3), Details of Finding (report pp. 1-5), Recommendations and Management Reaction (pp. 6-7) and the Appendix 1 scope. Management comments in Appendix 3 not read beyond the OIG summary. Page numbers are the report's own page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Compliance audit; no outcome effect is claimed."}
+    identification_strategy: {rating: not_applicable, note: "Document review, transaction testing and interviews against regulations and award terms."}
+    measurement_quality: {rating: moderate, note: "Questioned costs are specific; cyber plan findings rest on 5 plans reviewed."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: low, note: "20 of 99 grants and 5 cyber security plans; site visits in two states; not a random sample."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation; OIG notes the questioned amount could be higher programme-wide."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "Typical of Recovery Act rapid-disbursement grant programmes; one office."}
+    transparency_reproducibility: {rating: moderate, note: "Scope and method appendix; underlying records not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent IG, management disagreements disclosed."}
+    neis_relevance: {rating: high, note: "Historical precedent for oversight risk in large federal grid grant programmes such as IIJA GRIP."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Grants selected for review were not a random sample; findings may not generalise."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level outcome sample."}
+    publication_bias: {level: low, note: "IG reports are published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US federal grid grant programme; informs delivery capacity, not whether the grants improved reliability."}
+
+policy_cases:
+  - policy_case_id: doeoig2012department-pc1
+    program: "Smart Grid Investment Grant (SGIG) program, DOE Office of Electricity Delivery and Energy Reliability"
+    legislation: ["ARRA SGIG", "EISA 2007"]
+    instrument_ids: [capital_grant, electricity_infrastructure]
+    primary_instrument: capital_grant
+    objective: "Cost-shared grants to install smart grid information technologies, improve grid reliability and enable consumers to reduce energy use"
+    rationales: [public_goods_infrastructure, coordination_failure]
+    rationale_evidence: "Assumed in statute; not examined by the audit."
+    barriers: [high_upfront_capital, infrastructure_constraint]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_grid]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Awards 2009-2010; 3-year project implementation; audit November 2010-January 2012"
+    policy_intensity: "$3.5 billion Recovery Act funding; 99 awards from $397,000 to $200 million"
+    eligibility: "Utilities and other grid entities; merit review by subject matter experts and a committee"
+    conditionality: "Federal share capped at 50 percent of project cost, no federal funds for cost share; cyber security plan required"
+    design_features: [competitive_allocation, risk_sharing, administrative_burden, review_mechanism]
+    complementary_policies: "State utility regulator cost recovery for utility investments"
+    institutional_arrangements: "New grants management office in OE staffed by new hires and staff borrowed from other offices; technical project officers and contracting officers split cost oversight"
+
+findings:
+  - finding_id: doeoig2012department-f1
+    instrument_attribution: primary
+    policy_case_id: doeoig2012department-pc1
+    research_question: "Were grant funds disbursed in line with cost-share rules and allowable-cost requirements?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "DOE approved one project whose recipient used federally sourced partner reimbursements toward its cost share, so DOE funded about 60 percent of that project against a 50 percent cap, and reimbursed another recipient twice for transportation costs; questioned costs exceeded $2 million."
+    mechanism: "Cost-share and indirect-rate checks were left to contracting officers and end-of-grant audits, not reviewed during disbursement."
+    conditions: "Rapid Recovery Act rollout; 20 of 99 grants reviewed."
+    limitations: "Small, non-random review; DOE disputed the cost-share finding; OIG notes programme-wide amounts may be higher."
+    design_features_tested: [{feature: risk_sharing, result: "The 50 percent cost-share cap was breached in one reviewed award through federally sourced matching funds."}]
+    source_location: "Memorandum pp. 1-2; Details of Finding pp. 1-2; Management Reaction p. 7"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: doeoig2012department-f2
+    instrument_attribution: primary
+    policy_case_id: doeoig2012department-pc1
+    research_question: "Did the implementing office have trained staff and an effective monitoring method?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Only 2 of 10 technical project officers were trained and certified as DOE policy required, one only for awards under $10 million, while five oversaw grants of $100-200 million; officers did not check indirect cost rates and the monitoring methodology was not shown to be effective."
+    mechanism: "An office built quickly with new hires and borrowed staff, focused on disbursing funds, did not train staff for oversight."
+    conditions: "Accelerated Recovery Act spending; new grants office."
+    limitations: "Risks are stated as threats to programme goals, not observed project failures."
+    design_features_tested: [{feature: review_mechanism, result: "Reliance on final cost audits rather than in-flight review raised recovery risk."}]
+    source_location: "Details of Finding pp. 4-5, Performance Monitoring and Oversight; Training"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: doeoig2012department-f3
+    instrument_attribution: primary
+    policy_case_id: doeoig2012department-pc1
+    research_question: "Did grant conditions secure adequate cyber security in funded grid assets?"
+    pillar: institutions
+    outcome_id: reliability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "DOE's own review found 36 of 99 application cyber security approaches lacked required elements, and three of five approved recipient plans the OIG examined were incomplete and did not fully address the gaps DOE had identified."
+    mechanism: "A deliberately limited federal role in grants led officials to approve plans they knew were thin, deferring controls to the 3-year implementation period."
+    conditions: "No federal or state cyber standards then applied to distribution systems, as management noted."
+    limitations: "Five plans reviewed; management disputed which plan contents were required."
+    design_features_tested: [{feature: administrative_burden, result: "A plan requirement without enforcement of content produced incomplete security controls."}]
+    source_location: "Memorandum p. 2; Details of Finding pp. 2-4, Cyber Security; Realization of Goals and Objectives p. 5"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction

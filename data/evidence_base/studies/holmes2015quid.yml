@@ -1,0 +1,156 @@
+study:
+  study_id: holmes2015quid
+  title: "Quid Pro Quo: Technology Capital Transfers for Market Access in China"
+  authors: ["Holmes, Thomas J.", "McGrattan, Ellen R.", "Prescott, Edward C."]
+  year: 2015
+  journal_or_publisher: "Review of Economic Studies 82(3): 1154-1193"
+  doi: "10.1093/restud/rdv008"
+  working_paper_id: "Federal Reserve Bank of Minneapolis Staff Report 486; NBER w19249"
+  url: "https://researchdatabase.minneapolisfed.org/downloads/x059c743t"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Minneapolis Fed Staff Report 486, revised February 2015 - the version read", url: "https://researchdatabase.minneapolisfed.org/downloads/x059c743t", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 19249 (2013)", url: "https://www.nber.org/papers/w19249", relation: earlier_working_paper}
+  summary: >-
+    Documents and models China's practice of granting foreign multinationals market access in exchange for
+    transferring technology capital to domestic partners (joint-venture requirements, foreign equity caps such as the
+    50 percent limit for complete-vehicle manufacturing). Patent evidence shows that patents shared between foreign
+    firms and Chinese partners almost never also appear abroad, while exclusive foreign patents usually do, and in autos
+    Chinese JV partners own far fewer exclusive patents than independent Chinese automakers despite outproducing them.
+    A calibrated multi-country growth model with technology capital, fitted to 1990-2010 FDI and GDP, finds the policy
+    raised Chinese welfare substantially and lowered welfare in the United States, Western Europe and Japan. Welfare
+    magnitudes are model outputs that rest on calibrated transfer rates.
+  research_designs: [general_equilibrium_model, calibrated_model, descriptive_statistics]
+  primary_design: general_equilibrium_model
+  pillars: [tools]
+  themes: [political_economy]
+  countries: [CHN, USA, JPN, EUU]
+  technologies: [automotive, manufacturing_general]
+  study_period: "1990-2010 (calibration); patent data around 2000s"
+  funding_conflicts: "Authors affiliated with the Federal Reserve Bank of Minneapolis; views stated as their own. No conflict identified."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://researchdatabase.minneapolisfed.org/downloads/x059c743t"
+    - "https://api.crossref.org/works/10.1093/restud/rdv008"
+    - "https://api.openalex.org/works/doi:10.1093/restud/rdv008"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read Minneapolis Fed SR 486 revised Feb 2015 (introduction pp. 2-3, Section 3 auto patent evidence pp. 11-12, Section 6 policy analysis pp. 27-28, Table 9 PDF p. 47). OUP PDF not retrievable (HTML). Bibliographic details from Crossref."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Welfare results are internally consistent within a calibrated GE model; transfer rates are inferred, not observed."}
+    identification_strategy: {rating: low, note: "QPQ transfer parameters calibrated to match relative FDI flows; no quasi-experimental variation."}
+    measurement_quality: {rating: moderate, note: "Patent matching across offices is careful but technology capital is unobserved."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is China ending QPQ in 1991 with all else equal."}
+    sample_coverage: {rating: high, note: "Global, multi-country."}
+    statistical_uncertainty: {rating: low, note: "No uncertainty bands on welfare numbers."}
+    robustness: {rating: moderate, note: "Authors report robustness to alternative assumptions (Section 7)."}
+    external_validity: {rating: moderate, note: "Mechanism (market access priced in technology) applies to any large market imposing JV or technology conditions."}
+    transparency_reproducibility: {rating: moderate, note: "Model documented; patent data public."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Directly on the trade-off between market access and technology transfer in autos."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Model-based."}
+    policy_endogeneity: {level: some_concerns, note: "China's openness and QPQ parameters calibrated jointly."}
+    reverse_causality: {level: not_applicable, note: "Model-based."}
+    omitted_variables: {level: some_concerns, note: "Other channels of technology acquisition (licensing, hiring, imitation) are not separately modelled."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "Policy change assumed unanticipated."}
+    treatment_heterogeneity: {level: some_concerns, note: "Single aggregate QPQ parameter per source country."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Aggregate model."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Welfare magnitudes depend on calibrated QPQ rates and technology-capital structure."}
+  us_applicability: {rating: moderate, note: "Speaks to costs borne by US firms selling into China and, by analogy, to US conditions on foreign (e.g. Chinese) EV and battery investment; no US policy evaluated."}
+
+policy_cases:
+  - policy_case_id: holmes2015quid-pc1
+    program: "China's quid pro quo: joint-venture and foreign-equity requirements (e.g. 50 percent cap in complete-vehicle manufacturing) granting market access in exchange for technology transfer"
+    legislation: []
+    instrument_ids: [investment_screening, technology_transfer]
+    primary_instrument: investment_screening
+    objective: "Acquire foreign technology capital and build indigenous innovation capability."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "The paper documents the transfer mechanism and models its welfare effect; it does not test a market-failure rationale."
+    barriers: [limited_production_experience]
+    country: CHN
+    geographic_scale: national
+    technologies: [automotive, manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China far behind the frontier in 1990."
+    implementation_period: "1990s-2010 (modelled)"
+    policy_intensity: ""
+    eligibility: "Foreign investors in regulated sectors."
+    conditionality: "Market access conditional on JV with domestic partner."
+    design_features: [foreign_investment_treatment, performance_conditionality]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: holmes2015quid-f1
+    policy_case_id: holmes2015quid-pc1
+    research_question: "Who gains and who loses from conditioning market access on technology transfer?"
+    pillar: tools
+    outcome_id: gains_distribution_countries
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Relative to China ending the policy in 1991, quid pro quo raises Chinese welfare by the equivalent of 4.69 percent of consumption and lowers it by 0.45 percent in the US, 0.43 percent in Western Europe and 0.32 percent in Japan; China's welfare is still increasing in stricter QPQ at the actual level."
+    mechanism: "QPQ acts like a tax on foreign technology capital collected by China; China's market is large enough for this to affect advanced-country welfare and multinational incentives to create technology capital."
+    conditions: "Calibrated 1990-2010; holds the size of China's market and openness path as observed."
+    limitations: "Calibrated model; transfer rates inferred; no uncertainty reported."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "Higher QPQ raises host welfare locally but harms source countries."}]
+    source_location: "SR 486, introduction pp. 2-3; Section 6 pp. 27-28; Table 9 panel A (PDF p. 47)"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: holmes2015quid-f2
+    policy_case_id: holmes2015quid-pc1
+    research_question: "Does technology flow to Chinese JV partners in autos?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "All twelve foreign automakers in China operate through JVs with one of seven Chinese firms; patents shared with Chinese partners stay inside China while exclusive foreign patents go abroad, and the JV Chinese firms own fewer than one-third the exclusive patents of the six main independents despite producing about four times as much, consistent with JV partners obtaining technology mainly from foreign partners."
+    mechanism: "Shared patents as a footprint of technology capital transferred under QPQ."
+    conditions: "Chinese patent office data; auto sector."
+    limitations: "Descriptive; patents capture only codified technology."
+    design_features_tested: []
+    source_location: "SR 486, Section 3, pp. 11-12; Table 1 panel B"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: holmes2015quid-e1
+    finding_id: holmes2015quid-f1
+    outcome_measure: "US welfare (compensating change in consumption path)"
+    treatment_measure: "China's actual QPQ policy vs China ending QPQ from 1991"
+    estimate: -0.45
+    unit: "percent of consumption"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated multi-country GE model with technology capital"
+    specification: "Table 9 panel A, U.S. column (China +4.69, W. Europe -0.43, Japan -0.32)"
+    time_horizon: "1990-2010 path"
+    baseline: "China without QPQ from 1991"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Economy-wide, not auto-specific."
+    source_location: "SR 486, Table 9 panel A (PDF p. 47); text p. 28"
+    verification_status: draft_extraction

@@ -1,0 +1,5 @@
+check,value
+detail 2017 direct requirements CxI: max |recomputed - published|,3.4455454545454477e-4
+detail 2017 total requirements IxI: max |recomputed - published|,0.11556452459288989
+"detail 2017 total requirements IxI 3361MV-col check: recomputed L[336370,336111]",0.08054188344117356
+"detail 2017 total requirements IxI: published L[336370,336111]",0.0804735

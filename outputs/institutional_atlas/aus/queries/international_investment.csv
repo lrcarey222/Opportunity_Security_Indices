@@ -1,0 +1,25 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"au_abf","Australian Border Force","trusted_sourcing","active","AUS-ADCVD-CABLES; AUS-ADCVD-SILICON-METAL; AUS-TARIFF-CONCESSIONS"
+"au_accc","Australian Competition and Consumer Commission",,"active","AUS-GAS-RESERVATION; AUS-GAS-SUPPLY-INTERVENTIONS"
+"au_adc","Australian Trade Remedies Commission",,"active_restructured","AUS-ADCVD-CABLES; AUS-ADCVD-SILICON-METAL"
+"au_aemc","Australian Energy Market Commission",,"active","AUS-DER-STANDARDS"
+"au_aemo","Australian Energy Market Operator Limited",,"active","AUS-DER-STANDARDS"
+"au_aer","Australian Energy Regulator",,"active","AUS-GAS-RESERVATION"
+"au_ansto","Australian Nuclear Science and Technology Organisation","research_collaboration","active","AUS-CRITICAL-MINERALS-RD-HUB"
+"au_ato","Australian Taxation Office","investment_screening","active",
+"au_austrade","Australian Trade and Investment Commission","trade_negotiation","active","AUS-EMDG"
+"au_cer","Clean Energy Regulator",,"active","AUS-DER-STANDARDS"
+"au_csiro","Commonwealth Scientific and Industrial Research Organisation","research_collaboration","active","AUS-CRITICAL-MINERALS-RD-HUB"
+"au_dcceew","Department of Climate Change, Energy, the Environment and Water",,"active","AUS-GAS-SUPPLY-INTERVENTIONS"
+"au_defence","Department of Defence","export_controls; technology_partnership","active","AUS-DEFENCE-EXPORT-CONTROLS"
+"au_defence_dec","Defence Export Controls","export_controls","active","AUS-DEFENCE-EXPORT-CONTROLS"
+"au_dfat","Department of Foreign Affairs and Trade","trade_negotiation; development_finance; export_finance; critical_minerals_agreement","active","AUS-CRITICAL-MINERALS-RESERVE; AUS-EFA-NATIONAL-INTEREST; AUS-EMDG; AUS-FUEL-SECURITY-FACILITY; AUS-SEA-IFF"
+"au_dfat_aiffp","Australian Infrastructure Financing Facility for the Pacific","development_finance","active","AUS-AIFFP"
+"au_disr","Department of Industry, Science and Resources","research_collaboration","active_restructured","AUS-ADCVD-CABLES; AUS-ADCVD-SILICON-METAL; AUS-CRITICAL-MINERALS-RD-HUB; AUS-GAS-RESERVATION; AUS-GAS-SUPPLY-INTERVENTIONS; AUS-INTL-PARTNERSHIPS-CRITICAL-MINERALS"
+"au_disr_cmo","Critical Minerals Office (Department of Industry, Science and Resources)","critical_minerals_agreement","unknown",
+"au_efa","Export Finance and Insurance Corporation (operating as Export Finance Australia)","export_finance; development_finance; critical_minerals_agreement","active","AUS-AIFFP; AUS-CRITICAL-MINERALS-RESERVE; AUS-EFA-NATIONAL-INTEREST; AUS-FUEL-SECURITY-FACILITY; AUS-SEA-IFF"
+"au_firb","Foreign Investment Review Board","investment_screening","active",
+"au_ga","Geoscience Australia",,"active","AUS-CRITICAL-MINERALS-RD-HUB"
+"au_homeaffairs","Department of Home Affairs","trusted_sourcing","active",
+"au_pmc","Department of the Prime Minister and Cabinet",,"active","AUS-SEA-IFF"
+"au_treasury","Department of the Treasury","investment_screening","active_restructured","AUS-GAS-SUPPLY-INTERVENTIONS"

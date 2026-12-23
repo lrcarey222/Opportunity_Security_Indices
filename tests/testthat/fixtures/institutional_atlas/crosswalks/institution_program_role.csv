@@ -1,0 +1,7 @@
+actor_id,actor_type,program_id,role,role_detail,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+treasury_irs,institution,US-IRC-45X,administrator,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+treasury,institution,US-IRC-45X,policymaker,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+ssfi00,committee,US-IRC-45X,authorizer,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+doe_lpo,institution,US-DOE-LPO-1706,financier,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+exim,institution,US-EXIM-GENERAL,financier,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,
+gao,institution,US-DOE-LPO-1706,oversight_body,,fx_statute,s.1,2023-01-01,2026-12-13,United States,source_checked,

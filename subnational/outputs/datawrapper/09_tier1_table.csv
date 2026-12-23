@@ -1,0 +1,68 @@
+Rank,Region,Fit,Readiness,Weakest readiness rating(s)
+1,"Augusta-Richmond County, GA-SC (GA portion)",10,9,Power
+2,"Kansas City, MO-KS (KS portion) *",10,8,"Power, State partner"
+3,"Lexington-Fayette, KY",10,8,"Power, State partner"
+4,"Richmond, VA *",10,8,"Power, Permitting"
+5,"Augusta-Richmond County, GA-SC (SC portion)",10,8,"People, Power"
+6,"Toledo, OH *",9,9,Permitting
+7,"LaGrange, GA-AL (GA portion) *",9,9,Power
+8,"Reno, NV *",9,8,"Power, State partner"
+9,"Beaumont-Port Arthur, TX *",9,8,"Permitting, State partner"
+10,"New Orleans-Metairie, LA",9,8,"Permitting, State partner"
+11,"Allentown-Bethlehem-Easton, PA-NJ (PA portion)",9,8,"Permitting, State partner"
+12,"Cedar Rapids, IA",9,8,"Permitting, State partner"
+13,"Rochester, NY",9,8,"Power, Permitting"
+14,"Rockford, IL",9,8,"Permitting, State partner"
+15,"Saginaw, MI",9,8,"People, Property"
+16,"Roanoke, VA",9,8,"Power, Permitting"
+17,"Canton-Massillon, OH",9,8,"Permitting, State partner"
+18,"Lima, OH",9,8,"Permitting, State partner"
+19,"Corpus Christi, TX",9,7,"People, Permitting, State partner"
+20,"Birmingham, AL *",9,7,"Power, Permitting, State partner"
+21,"Blytheville, AR",9,7,"People, Power, State partner"
+22,"Youngstown-Warren, OH",9,7,"People, Permitting, State partner"
+23,"Longview, TX",9,7,"People, Permitting, State partner"
+24,"Non-metro WV: Charleston, WV area",9,7,"People, Permitting, State partner"
+25,"Blacksburg-Christiansburg-Radford, VA",9,6,Permitting
+26,"Stockton-Lodi, CA",9,6,Permitting
+27,"Texarkana, TX-AR (AR portion)",9,6,"People, Property, Power, State partner"
+28,"Wilmington, NC",9,5,"People, Property, Power, Permitting, State partner"
+29,"Tulsa, OK",8,10,None (all High)
+30,"Albuquerque, NM",8,10,None (all High)
+31,"Warren-Troy-Farmington Hills, MI",8,9,Permitting
+32,"Baton Rouge, LA",8,9,State partner
+33,"Detroit-Dearborn-Livonia, MI",8,9,Permitting
+34,"Cincinnati, OH-KY-IN (OH portion)",8,9,Permitting
+35,"Lake Charles, LA",8,9,State partner
+36,"York-Hanover, PA",8,9,State partner
+37,"Louisville/Jefferson County, KY-IN (KY portion)",8,8,"Power, Permitting"
+38,"Atlanta-Sandy Springs-Roswell, GA",8,8,"Power, State partner"
+39,"Cleveland, OH",8,8,"Permitting, State partner"
+40,"Indianapolis-Carmel-Greenwood, IN",8,8,"Permitting, State partner"
+41,"Nashville-Davidson--Murfreesboro--Franklin, TN",8,8,"Power, State partner"
+42,"Columbia, SC",8,8,"Power, State partner"
+43,"Columbus, OH",8,8,"Permitting, State partner"
+44,"Spartanburg, SC",8,8,"Power, State partner"
+45,"Jacksonville, FL",8,8,"Permitting, State partner"
+46,"Charleston-North Charleston, SC",8,8,"Power, State partner"
+47,"Savannah, GA",8,8,"Power, State partner"
+48,"Charlotte-Concord-Gastonia, NC-SC (SC portion)",8,8,"Property, State partner"
+49,"Tampa, FL",8,8,"Permitting, State partner"
+50,"Peoria, IL",8,8,"Permitting, State partner"
+51,"Des Moines-West Des Moines, IA",8,8,"Permitting, State partner"
+52,"Shreveport-Bossier City, LA",8,8,"People, State partner"
+53,"Phoenix-Mesa-Chandler, AZ *",8,7,"Power, Permitting, State partner"
+54,"Chattanooga, TN-GA (TN portion)",8,7,"People, Power, State partner"
+55,"Florence, SC",8,7,"Property, Power, State partner"
+56,"Kingsport-Bristol, TN-VA (TN portion)",8,7,State partner
+57,"Dayton-Kettering-Beavercreek, OH",8,7,State partner
+58,"Elizabethtown, KY",8,7,"Property, Power, State partner"
+59,"Flint, MI",8,7,"People, Power, State partner"
+60,"Albany, GA",8,7,"People, Power, State partner"
+61,"Terre Haute, IN",8,6,State partner
+62,"Provo-Orem-Lehi, UT",8,6,State partner
+63,"South Bend-Mishawaka, IN-MI (IN portion)",8,6,State partner
+64,"Talladega-Sylacauga, AL",8,6,State partner
+65,"Orangeburg, SC",8,6,"People, Property, Power, State partner"
+66,"Coshocton, OH",8,6,"People, Property, Permitting, State partner"
+67,"Durham-Chapel Hill, NC",8,5,State partner

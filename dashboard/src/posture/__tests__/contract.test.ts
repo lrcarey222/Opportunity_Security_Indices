@@ -35,7 +35,7 @@ describe('the core, schema 2', () => {
     expect([a('Batteries', 'Refining').posture, a('Batteries', 'Refining').rationale]).toEqual(['S', 'coercive_chokepoint']);
     expect([a('Solar', 'Refining').rationale, a('Solar', 'Components').rationale]).toEqual(['systemic_resilience', 'operational_control']);
     expect([a('Batteries', 'Extraction').mode, a('Batteries', 'Components').mode, a('Batteries', 'Assembly').mode]).toEqual(['partner', 'catch_up', 'preserve']);
-    expect([a('Batteries', 'Deployment').posture, a('Batteries', 'Deployment').deployMode, a('Batteries', 'Deployment').needType]).toEqual(['D', 'accelerate', 'deployment']);
+    expect([a('Batteries', 'Deployment').posture, a('Batteries', 'Deployment').deployMode, a('Batteries', 'Deployment').needType]).toEqual(['D', 'deploy_high', 'deployment']);
     expect([a('Solar', 'Extraction').deployMode, a('Solar', 'Extraction').needType]).toEqual(['watch', 'supply_chain']);
     const na = a('Batteries', 'Recovery');
     expect([na.posture, na.mode, na.deployMode, na.need, na.prize]).toEqual(['N', null, null, null, 0.3]);
@@ -113,7 +113,9 @@ describe('the core, schema 2', () => {
       ['a Deploy node without its deploy mode alone', (d) => (cellsOf(d).m[at(d, 0, 1, 0)] = 'partner')],
       ['a Secure or not-assessed node with a mode', (d) => (cellsOf(d).dm[at(d, 0, 0, 5)] = 'watch')],
       ['a Compete node at Deployment', (d) => Object.assign(cellsOf(d), { p: cellsOf(d).p.map((x, i) => (i === at(d, 0, 0, 4) ? 'C' : x)), m: cellsOf(d).m.map((x, i) => (i === at(d, 0, 0, 4) ? 'partner' : x)), dm: cellsOf(d).dm.map((x, i) => (i === at(d, 0, 0, 4) ? null : x)) })],
-      ['Accelerate outside Deployment', (d) => (cellsOf(d).dm[at(d, 0, 1, 0)] = 'accelerate')],
+      ['a Deploy priority outside Deployment', (d) => (cellsOf(d).dm[at(d, 0, 1, 0)] = 'deploy_high')],
+      ['Watch at Deployment', (d) => (cellsOf(d).dm[at(d, 0, 0, 4)] = 'watch')],
+      ['an unknown deploy mode', (d) => (cellsOf(d).dm[at(d, 0, 0, 4)] = 'accelerate')],
       ['an unknown posture or index', (d) => (cellsOf(d).p[0] = 'X')],
       ['an unknown compete mode', (d) => (cellsOf(d).m[at(d, 0, 0, 0)] = 'grow')],
       ['an unknown Secure rationale', (d) => (cellsOf(d).sec[at(d, 0, 0, 1)] = 'reshore')],
@@ -214,7 +216,8 @@ describe('the detail document, schema 2', () => {
   it("reads the engine's Watch reasons as a \";\"-separated string or an array; none where the document writes none", () => {
     expect(node('Solar|Extraction').watchReasons).toEqual(['low_need', 'low_prize', 'ample_diversified_supply']);
     expect(node('Solar|Recovery').watchReasons).toEqual(['low_need', 'low_prize', 'option_value']);
-    expect(node('Solar|Deployment').watchReasons).toEqual(['low_deployment_need']);
+    // schema 3: a Deployment cell is never Watch, so the engine writes no Watch reasons for it
+    expect(node('Solar|Deployment').watchReasons).toEqual([]);
     expect(node('Batteries|Extraction').watchReasons).toEqual([]);
   });
 

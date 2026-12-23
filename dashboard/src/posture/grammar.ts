@@ -3,9 +3,10 @@
 //
 // - One colour per choice, NEIS tokens only, grouped by fence (the user's Yards & Fences framing,
 //   2026-10-30; VERB_COLOR, FENCE_OF_VERB): High fence Secure (signal orange); Medium fence Preserve (brand
-//   blue), Catch Up (the lightest step of the NEIS sequential ramp), Partner (teal) and Accelerate (green);
-//   Low fence Watch (ink-600). Supply-chain nodes: High = Secure, Medium = Preserve / Catch Up / Partner,
-//   Low = Watch; Deployment & Use nodes: Medium = Accelerate, Low = Watch (no deployment node is Secure). A
+//   blue), Catch Up (the lightest step of the NEIS sequential ramp), Partner (teal), and at Deployment & Use the
+//   Deploy priority High (brand green) and Medium (stage-mid olive); Low fence Watch and a Low Deploy priority
+//   (ink-600). Supply-chain nodes: High = Secure, Medium = Preserve / Catch Up / Partner, Low = Watch;
+//   Deployment & Use nodes: Medium = a high or medium deployment priority, Low = a low deployment priority (no deployment node is Secure). A
 //   node that is not assessed has no colour: it is drawn empty and hatched (design D1).
 // - The Country Strategy Map is colour alone (user, 2026-10-30: "make it all color-coded, rather than the
 //   arrows"): no letters, arrows, dots or border codes in a cell. Every cell's accessible name and its
@@ -19,8 +20,10 @@
 //   15.4, and the four Medium-fence colours pass all pairs (CVD and normal floor).
 // - The five producing-stage choices "#f58229,#1889b0,#b4e7fe,#55c4c5,#4b5563" pass all-pairs CVD (worst
 //   12.9) and the normal-vision floor (15.4): the scatters and the five producing columns of the map.
-// - Secure orange and Accelerate green collide under deuteranopia (dE 1.9): they never share a context
-//   (Accelerate only at Deployment & Use, where nothing is Secure; the scatters plot no Accelerate).
+// - Secure orange and the Deploy greens collide under deuteranopia (brand green dE 1.9): they never share a context
+//   (the Deploy priority only at Deployment & Use, where nothing is Secure; the scatters plot no Deploy priority).
+//   The two Deploy greens (#a3b63b High, #8b9d17 Medium) differ mainly in lightness: not yet run through the
+//   validator (schema 3, 2026-12-11) and to be confirmed by NEIS.
 // - Watch #4b5563 is 1.94:1 on the card (below 3:1): it carries a paper-mute outline (VERB_OUTLINE) and the
 //   table twin; the lightness-band and chroma checks fail for the pale Catch Up and the grey Watch by design
 //   (the user's tokens).
@@ -53,11 +56,13 @@ export const NOT_ASSESSED_BORDER = '1px dashed rgb(255 255 255 / 0.3)';
 
 // ---- the six verbs ------------------------------------------------------------------------------------
 
-/** The six verbs in the order of the counts line and the Choices section. */
-export const VERB_ORDER: Verb[] = ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch'];
+/** The verbs in the order of the counts line and the Choices section (the Deploy priority at Deployment & Use). */
+export const VERB_ORDER: Verb[] = ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch'];
 export const VERB_LABEL: Record<Verb, string> = CHOICE_NAME;
 /** The family each verb belongs to (its background). */
-export const VERB_FAMILY: Record<Verb, AssessedPosture> = { secure: 'S', preserve: 'C', catch_up: 'C', partner: 'C', accelerate: 'D', watch: 'D' };
+export const VERB_FAMILY: Record<Verb, AssessedPosture> = {
+  secure: 'S', preserve: 'C', catch_up: 'C', partner: 'C', deploy_high: 'D', deploy_medium: 'D', deploy_low: 'D', watch: 'D',
+};
 /**
  * A choice with its fence, the words of every label that names a node's choice (the drawer, the tables, the
  * tooltips): "Secure · High fence", "Partner · Medium fence", "Watch · Low fence". The fence of a choice is the
@@ -69,14 +74,29 @@ export const VERB_LONG: Record<Verb, string> = {
   preserve: 'Preserve · Medium fence',
   catch_up: 'Catch Up · Medium fence',
   partner: 'Partner · Medium fence',
-  accelerate: 'Accelerate · Medium fence',
+  deploy_high: 'High deployment priority · Medium fence',
+  deploy_medium: 'Medium deployment priority · Medium fence',
+  deploy_low: 'Low deployment priority · Low fence',
   watch: 'Watch · Low fence',
 };
 /** Each choice as an action: the Choices section's subtitles (spec XIV), the counts lines (vocabulary CHOICE_ACTION). */
 export const VERB_SUBTITLE: Record<Verb, string> = CHOICE_ACTION;
 
 export const MODE_LABEL: Record<CompeteMode, string> = { preserve: 'Preserve', catch_up: 'Catch Up', partner: 'Partner' };
-export const DEPLOY_MODE_LABEL: Record<DeployMode, string> = { accelerate: 'Accelerate', watch: 'Watch' };
+export const DEPLOY_MODE_LABEL: Record<DeployMode, string> = { deploy_high: 'High', deploy_medium: 'Medium', deploy_low: 'Low', watch: 'Watch' };
+/** The Deploy priority's lenses in words: "Strong on energy security and climate additionality; demand growth not
+ *  assessed" (R deploy_priority.R dp_reason). Null without lenses. */
+export function deployLensWords(l: { security: 'strong' | 'weak' | null; demand: 'strong' | 'weak' | null; climate: 'strong' | 'weak' | null } | null | undefined): string | null {
+  if (!l) return null;
+  const names = { security: 'energy security', demand: 'demand growth', climate: 'climate additionality' } as const;
+  const keys = ['security', 'demand', 'climate'] as const;
+  const strong = keys.filter((k) => l[k] === 'strong').map((k) => names[k]);
+  const na = keys.filter((k) => l[k] === null).map((k) => names[k]);
+  const join = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+  let out = strong.length ? `Strong on ${join(strong)}` : 'No strong case';
+  if (na.length) out += `; ${join(na)} not assessed`;
+  return out;
+}
 /**
  * Why more deployment is needed, in words (R decision_engine.R SP_DEPLOY_CASE_LABEL): a sub-label of Accelerate
  * and Watch, never a seventh choice. Climate reads the country's own targets and a climate-aligned pathway; grid
@@ -135,20 +155,26 @@ export const VERB_COLOR: Record<Verb, string> = {
   preserve: '#1889b0',
   catch_up: '#b4e7fe',
   partner: '#55c4c5',
-  accelerate: '#a3b63b',
+  deploy_high: '#a3b63b',
+  deploy_medium: '#8b9d17',
+  deploy_low: '#4b5563',
   watch: '#4b5563',
 };
 /** The outline of a choice's mark on the dark card: the card colour as a ring between marks, except Watch,
  *  whose ink-600 fill is 1.94:1 on the card and so takes a paper-mute hairline to read as a mark. */
 export const VERB_OUTLINE: Record<Verb, string> = {
-  secure: '#1f2937', preserve: '#1f2937', catch_up: '#1f2937', partner: '#1f2937', accelerate: '#1f2937', watch: '#9ca3af',
+  secure: '#1f2937', preserve: '#1f2937', catch_up: '#1f2937', partner: '#1f2937', deploy_high: '#1f2937', deploy_medium: '#1f2937',
+  deploy_low: '#9ca3af', watch: '#9ca3af',
 };
 
 export type Fence = 'high' | 'medium' | 'low';
 export const FENCE_ORDER: Fence[] = ['high', 'medium', 'low'];
 export const FENCE_LABEL: Record<Fence, 'High fence' | 'Medium fence' | 'Low fence'> = FENCE_NAME;
-/** The fence of each choice: Secure high; Preserve, Catch Up, Partner and Accelerate medium; Watch low. */
-export const FENCE_OF_VERB: Record<Verb, Fence> = { secure: 'high', preserve: 'medium', catch_up: 'medium', partner: 'medium', accelerate: 'medium', watch: 'low' };
+/** The fence of each choice: Secure high; Preserve, Catch Up, Partner and a High or Medium Deploy priority medium; Watch and a
+ *  Low Deploy priority low. */
+export const FENCE_OF_VERB: Record<Verb, Fence> = {
+  secure: 'high', preserve: 'medium', catch_up: 'medium', partner: 'medium', deploy_high: 'medium', deploy_medium: 'medium', deploy_low: 'low', watch: 'low',
+};
 /** The choices of each fence, in VERB_ORDER. */
 export const FENCE_VERBS: Record<Fence, Verb[]> = {
   high: VERB_ORDER.filter((v) => FENCE_OF_VERB[v] === 'high'),
@@ -157,12 +183,12 @@ export const FENCE_VERBS: Record<Fence, Verb[]> = {
 };
 /**
  * The fence of one node from its choice and stage (null: not assessed). Supply-chain (producing-stage)
- * nodes: Secure high, Preserve / Catch Up / Partner medium, Watch low. Deployment & Use nodes: Accelerate
- * medium, Watch low (the engine writes no Secure there; were it to, Secure stays the high fence).
+ * nodes: Secure high, Preserve / Catch Up / Partner medium, Watch low. Deployment & Use nodes: a High or Medium
+ * Deploy priority medium, a Low one low (the engine writes no Secure there; were it to, Secure stays the high fence).
  */
 export function nodeFence(verb: Verb | null, stage: string): Fence | null {
   if (!verb) return null;
-  if (stage === DEPLOYMENT_STAGE) return verb === 'watch' ? 'low' : verb === 'secure' ? 'high' : 'medium';
+  if (stage === DEPLOYMENT_STAGE) return verb === 'watch' || verb === 'deploy_low' ? 'low' : verb === 'secure' ? 'high' : 'medium';
   return FENCE_OF_VERB[verb];
 }
 /** "Partner · Medium fence", "Secure · High fence", "Not assessed". */
@@ -293,7 +319,7 @@ export const WATCH_REASON_LABEL: Record<string, string> = {
   ample_diversified_supply: 'Ample diversified supply',
   weak_domestic_case: 'Weak domestic case (no strong position or credible pathway)',
   option_value: 'Emerging technology, research and option value',
-  low_deployment_need: 'Deployment need below the acceleration bar',
+  low_deployment_need: 'No strong security, demand or climate case (Low deployment priority)',
   // R decision_engine.R (2026-10-30): the large-yard case holds, so affordable, diversified access should dominate
   large_yard_case: 'Large yard: affordable, diversified access should dominate',
   // R decision_engine.R (2026-11-17): one deployment case is in the top quarter although overall need is below the bar
@@ -313,7 +339,7 @@ export const ALIGNMENT_FLAG_LABEL: Record<string, string> = {
   watch_protection: 'heavy protection or localization where the choice is Watch',
   watch_localisation_deployment: 'heavy local-content protection on the equipment of a Watch deployment',
   watch_attention: 'heavy total policy attention where the choice is Watch (protection not measured)',
-  weak_deployment_policy: 'deployment policy below the middle where the choice is Accelerate',
+  weak_deployment_policy: 'deployment policy below the middle where the Deploy priority is High or Medium',
   sources_disagree: 'the policy sources (industrial-policy measures and IEA records) disagree',
 };
 export const alignmentFlagWords = (f: string | null | undefined): string | null => (f ? (ALIGNMENT_FLAG_LABEL[f] ?? f.replace(/_/g, ' ')) : null);

@@ -110,7 +110,7 @@ export default function CountryAboutView() {
       </p>
       <p className={p}>
         The sections follow that order: the Country Strategy Map (each step colored by its choice and grouped by fence); the High fence (Secure); the Medium fence (Preserve, Catch
-        Up and Partner at the producing stages, with the prize, the competitive position and the best-placed partners behind them, and Accelerate at Deployment &amp; Use); the Low
+        Up and Partner at the producing stages, with the prize, the competitive position and the best-placed partners behind them, and a High or Medium Deploy priority at Deployment &amp; Use); the Low
         fence (Watch: keep open); policy alignment; where the country fits in the Allied Industrial Base (the compacts in which it has a role); and Evidence &amp; methodology. One
         drawer answers the same five questions for any step, from every section.
       </p>
@@ -132,7 +132,7 @@ export default function CountryAboutView() {
       </p>
       <p className={p}>
         <strong className="text-paper">Choice</strong>: the Secure tests come first (control-system risk, chokepoint risk, system resilience). At Deployment &amp; Use deployment need
-        decides Accelerate or Watch. At the producing stages need and the prize decide whether a step matters and Competitive Position decides the response: Preserve a strong position
+        decides the Deploy priority (High, Medium or Low). At the producing stages need and the prize decide whether a step matters and Competitive Position decides the response: Preserve a strong position
         with a prize; Catch Up where the prize is high and there is a credible pathway (a capability anchor to build from, corroborated by a signal of another kind); Partner where the
         need is high and the domestic case weak; and Watch where the need is low, with a low prize and also with a high prize where there is neither a strong position nor a credible
         pathway (a deliberate conclusion: domestic production is a low priority). A step whose need or prize is not measured is not assessed, never Watch.{' '}
@@ -175,7 +175,7 @@ export default function CountryAboutView() {
       <p className={p}>
         {POLICY_ALIGNMENT_INTRO} <Term id="policy_alignment">Policy alignment</Term> sets each assessed step&apos;s choice beside its observed policy (support, protection or
         localization, and its momentum where the time series allows): {ALIGNMENT_NAME.under_prioritized.toLowerCase()} when a Secure, Preserve or Catch Up step gets weak support,
-        or an Accelerate step weak deployment policy; {ALIGNMENT_NAME.over_prioritized.toLowerCase()} when a Watch step gets heavy protection;{' '}
+        or a High or Medium Deploy priority weak deployment policy; {ALIGNMENT_NAME.over_prioritized.toLowerCase()} when a Watch step gets heavy protection;{' '}
         {ALIGNMENT_NAME.misaligned.toLowerCase()} when a Partner step meets localization; {ALIGNMENT_NAME.mixed.toLowerCase()} when the sources disagree. There is no overall score,
         and where policy data are thin the alignment says so ({ALIGNMENT_NAME.insufficient_data.toLowerCase()}).
       </p>
@@ -219,9 +219,15 @@ export default function CountryAboutView() {
         share of the score&apos;s weight times its distance from the middle economy of the sector, so the longest bars are the categories that set the country apart. Under the main bars are the
         figures behind them, in their own units and years, with the share of economies the country beats on each. Measures that are the same for every economy in a sector (such as how
         concentrated world exports are) never count as a reason. Trade partners, factory projects and policy counts are context, not causes: the index&apos;s Energy Security does not measure how
-        concentrated a country&apos;s own suppliers are. Two kinds of figure exist only for the EU as a whole: the announced 2035 shares of world manufacturing capacity (International Energy
-        Agency, Energy Technology Perspectives) and the electric-vehicle production, sales and trade figures by region (International Energy Agency, Global EV Outlook). The index gives each EU member
-        the EU&apos;s value, so for an EU member these figures are marked &ldquo;the EU&apos;s figure, carried by each EU member&rdquo;: they are not the country&apos;s own.
+        concentrated a country&apos;s own suppliers are. Shares of world manufacturing capacity are each country&apos;s own: its share of current operational capacity in 2025 of the
+        stage&apos;s product (solar cells and modules, wind blades and nacelles, battery cells, zero-emission vehicles), from the Clean Investment Monitor (Rhodium Group and MIT CEEPR, 2026
+        Global CIM, Q4 2025 data, released March 2026); the Sector pages also show each country&apos;s share of the GCIM pipeline to 2030 (announced, under construction and operating).
+        The Sector page&apos;s capacity share reads one product per step, which differs in two places: wafers, not cells, at Solar Components, and no blade share at Wind Components.
+        Until the Country data are next exported, the figures shown here may still be the earlier International Energy Agency ones described below. They
+        replace the regional &ldquo;Pipeline&rdquo; column of the International Energy Agency&apos;s Energy Technology Perspectives 2024 (project cut-off June 2024), which earlier versions
+        called announced 2035 shares. Two kinds of figure are regional, not the country&apos;s own: electrolyser manufacturing shares (International Energy Agency, Energy Technology
+        Perspectives 2026, which reports Europe as one bloc) and the electric-vehicle production, sales and trade figures by region (International Energy Agency, Global EV Outlook 2026). The
+        index gives each EU member the regional value, so for an EU member these figures are marked &ldquo;carried by each EU member&rdquo;: they are not the country&apos;s own.
       </p>
 
       <H id="memos">The memos</H>

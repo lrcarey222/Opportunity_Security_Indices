@@ -1,0 +1,49 @@
+"scenario","open_threshold","verdict","cells","imports_usd"
+"observed",5,"Aligned",12,244511099043
+"observed",5,"Taxes trusted partners",17,485511145785
+"observed",5,"Fence above recommendation",16,378796266255
+"observed",5,"Fence below recommendation / missing",1,145541246
+"observed",10,"Aligned",16,292533172025
+"observed",10,"Taxes trusted partners",13,437489072803
+"observed",10,"Fence above recommendation",16,378796266255
+"observed",10,"Fence below recommendation / missing",1,145541246
+"observed",15,"Aligned",25,537682005929
+"observed",15,"Taxes trusted partners",8,193235902683
+"observed",15,"Fence above recommendation",12,377900602471
+"observed",15,"Fence below recommendation / missing",1,145541246
+"dec4",5,"Aligned",12,244511099043
+"dec4",5,"Taxes trusted partners",17,485511145785
+"dec4",5,"Fence above recommendation",16,378796266255
+"dec4",5,"Fence below recommendation / missing",1,145541246
+"dec4",10,"Aligned",16,292533172025
+"dec4",10,"Taxes trusted partners",13,437489072803
+"dec4",10,"Fence above recommendation",16,378796266255
+"dec4",10,"Fence below recommendation / missing",1,145541246
+"dec4",15,"Aligned",23,358313223169
+"dec4",15,"Taxes trusted partners",10,372604685443
+"dec4",15,"Fence above recommendation",12,377900602471
+"dec4",15,"Fence below recommendation / missing",1,145541246
+"proposal_base",5,"Aligned",12,244511099043
+"proposal_base",5,"Taxes trusted partners",17,485511145785
+"proposal_base",5,"Fence above recommendation",16,378796266255
+"proposal_base",5,"Fence below recommendation / missing",1,145541246
+"proposal_base",10,"Aligned",16,292533172025
+"proposal_base",10,"Taxes trusted partners",13,437489072803
+"proposal_base",10,"Fence above recommendation",16,378796266255
+"proposal_base",10,"Fence below recommendation / missing",1,145541246
+"proposal_base",15,"Aligned",21,357583817591
+"proposal_base",15,"Taxes trusted partners",11,373176792753
+"proposal_base",15,"Fence above recommendation",13,378057900739
+"proposal_base",15,"Fence below recommendation / missing",1,145541246
+"proposal_high",5,"Aligned",13,244656640289
+"proposal_high",5,"Taxes trusted partners",17,485511145785
+"proposal_high",5,"Fence above recommendation",16,378796266255
+"proposal_high",5,"Fence below recommendation / missing",0,0
+"proposal_high",10,"Aligned",16,292419522209
+"proposal_high",10,"Taxes trusted partners",14,437748263865
+"proposal_high",10,"Fence above recommendation",16,378796266255
+"proposal_high",10,"Fence below recommendation / missing",0,0
+"proposal_high",15,"Aligned",19,356990993321
+"proposal_high",15,"Taxes trusted partners",11,373176792753
+"proposal_high",15,"Fence above recommendation",16,378796266255
+"proposal_high",15,"Fence below recommendation / missing",0,0

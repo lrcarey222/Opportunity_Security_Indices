@@ -18,7 +18,7 @@ brief:
   # the verbatim provenance line under the title (screen, PDF, Word). 2026-11-03 (17D): a quiet provenance line
   # replaces the AI disclosure in the title area; the dashboard checks it against BRIEF_LABEL_PREFIX
   # (dashboard/src/country/contract.ts). The disclosure is kept, at the end of the brief.
-  label: "Generated from Allied Industrial Base Explorer data; evidence, sources and caveats in the appendix. Data as of {as_of_label}."
+  label: "Generated from Allied Industrial Base Explorer data; evidence, sources and caveats in the appendix. Data as of {as_of_label}; posture run {posture_commit}."
   disclosure: "AI-generated from the data and checked against it by an independent verifier."
   footer: "Allied Industrial Base Explorer, Country strategy brief: {country}"
   eyebrow: "Country strategy brief"
@@ -151,7 +151,16 @@ words:
     low_confidence: "low confidence"
     single_indicator: "a single indicator of low confidence"
     thin_anchor: "a thin capability anchor (corroborated by context signals only)"
-  choice: {secure: "Secure", preserve: "Preserve", catch_up: "Catch Up", partner: "Partner", accelerate: "Accelerate", watch: "Watch", not_assessed: "Not assessed"}
+  choice: {secure: "Secure", preserve: "Preserve", catch_up: "Catch Up", partner: "Partner", deploy_high: "High deployment priority",
+           deploy_medium: "Medium deployment priority", deploy_low: "Low deployment priority", watch: "Watch", not_assessed: "Not assessed"}
+  # the Deployment priority lenses (deploy_priority.R; the Explorer's detail.ts parseDeployLenses) and their readings
+  deploy_lens: {security: "security", demand: "demand", climate: "climate"}
+  lens_reading: {strong: "strong", weak: "weak", na: "not assessed"}
+  # the basis of the climate lens (deploy_priority.R dp_climate_lens)
+  climate_basis: {bnef_national: "the national clean-energy outlook (share and value)", bnef_national_share: "the national clean-energy outlook (share)",
+                  iea_world_fossil_share: "the world transition share and the fossil share of generation", iea_world_context: "the world transition share (context only)",
+                  iea_world_no_grid_data: "the world transition share (no generation data)", enabling: "enabling the strongest of solar and wind",
+                  phase_down: "a fossil technology (never strong)"}
   fence: {high: "High", medium: "Medium", low: "Low"}
   mixed: {mixed_high_medium: "Mixed High/Medium", mixed_medium_low: "Mixed Medium/Low", mixed_high_low: "Mixed High/Low", mixed_high_medium_low: "Mixed High/Medium/Low"}
   rationale: {operational_control: "control-system risk", coercive_chokepoint: "chokepoint risk", systemic_resilience: "system resilience"}
@@ -167,7 +176,7 @@ words:
     partner_autarkic: "protection or localization in the top third"
     fence_without_build: "heavy protection with little support (a fence without a build)"
     watch_protection: "heavy protection or localization"
-    watch_localisation_deployment: "heavy local-content protection on the equipment of a Watch deployment"
+    watch_localisation_deployment: "heavy local-content protection on the equipment of a Low-priority deployment"
     watch_attention: "heavy total policy attention where the choice is Watch (protection not measured)"
     weak_deployment_policy: "deployment policy below the middle"
     sources_disagree: "the policy sources (industrial-policy measures and IEA records) disagree"
@@ -213,8 +222,10 @@ words:
 # Chart colours: the dashboard's NEIS choice colours (dashboard/src/posture/grammar.ts VERB_COLOR). Print
 # shows Watch in a mid grey (the dashboard's Watch outline) so dark text stays legible on white paper.
 charts:
-  colors: {secure: "#f58229", preserve: "#1889b0", catch_up: "#b4e7fe", partner: "#55c4c5", accelerate: "#a3b63b", watch: "#c5cad3", not_assessed: "#ffffff"}
-  text_on: {secure: "#111827", preserve: "#ffffff", catch_up: "#111827", partner: "#111827", accelerate: "#111827", watch: "#111827", not_assessed: "#4b5563"}
+  colors: {secure: "#f58229", preserve: "#1889b0", catch_up: "#b4e7fe", partner: "#55c4c5", deploy_high: "#a3b63b", deploy_medium: "#8b9d17",
+           deploy_low: "#c5cad3", watch: "#c5cad3", not_assessed: "#ffffff"}
+  text_on: {secure: "#111827", preserve: "#ffffff", catch_up: "#111827", partner: "#111827", deploy_high: "#111827", deploy_medium: "#111827",
+            deploy_low: "#111827", watch: "#111827", not_assessed: "#4b5563"}
   # the corner flags of mixed steps carry fence colours that no choice uses for its fill (2026-11-02 review:
   # the Preserve blue read as Preserve): High orange, Medium violet, Low grey
   yard_colors: {small: "#f58229", medium: "#7c6fd6", large: "#9ca3af"}
@@ -261,16 +272,26 @@ sources:
     edition: "2022-2024 data"
     licence: "attribution"
     url: "https://comtradeplus.un.org/"
+  atlas:
+    label: "Harvard Growth Lab, Atlas of Economic Complexity, HS6 exports"
+    edition: "V18, data to 2024"
+    licence: "attribution"
+    url: "https://atlas.hks.harvard.edu/"
   iea_weo:
     label: "International Energy Agency, World Energy Outlook 2025 (Stated Policies Scenario) and Global Critical Minerals Outlook: demand 2024-2035"
     edition: "2025"
     licence: "CC BY-NC-SA 4.0 (free dataset)"
     url: "https://www.iea.org/"
+  # covers both the capex series and the GCIM Global 2026 capacity by economy (the battery-basket caveat's 6%; 2026-12-16)
   cim:
-    label: "Clean Investment Monitor: clean-technology manufacturing investment and capacity (aggregated), world capital expenditure 2021-22 to 2024-25"
-    edition: null
+    label: "Clean Investment Monitor (Rhodium Group and MIT CEEPR): manufacturing investment 2021-22 to 2024-25 and capacity by economy"
+    edition: "Global 2026 edition, Q4 2025 data"
     licence: "attribution"
     url: "https://www.cleaninvestmentmonitor.org/"
+  iea_etp2026:
+    label: "International Energy Agency, Energy Technology Perspectives 2026: electrolyser manufacturing capacity (p. 345)"
+    edition: "2024 data"
+    licence: "CC BY 4.0"
   ember:
     label: "Ember, electricity generation and capacity data (2020-2025) and 2030 Renewable Target Tracker"
     edition: null
@@ -286,7 +307,7 @@ sources:
     licence: "public domain (USAspending.gov)"
     url: "https://www.usaspending.gov/"
   treasury_te:
-    label: "U.S. Department of the Treasury, Office of Tax Analysis, Tax Expenditures (revenue loss and outlay effects), mapped to technology and supply-chain step by the authors"
+    label: "U.S. Treasury, Office of Tax Analysis, Tax Expenditures, mapped to technology and step by the authors"
     edition: "{te_edition}"
     licence: "public domain"
     url: "https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures"
@@ -300,6 +321,15 @@ sources:
     edition: "export of 2026-10-26"
     licence: "attribution"
     url: "https://www.iea.org/policies"
+  us_statutes:
+    label: "12 U.S.C. 635f (EXIM charter); H.R. 1520 and the White House statement, 12 Dec 2026 (DPA Title III)"
+    edition: "checked 2026-12-15"
+    licence: "public domain"
+  epa_ggrf:
+    label: "U.S. EPA, Greenhouse Gas Reduction Fund; Climate United Fund v. Citibank, D.C. Cir. No. 25-5122 (en banc, 4 August 2026); Solar for All rulings (D.R.I., D.D.C., September 2026)"
+    edition: "checked 2026-12-16"
+    licence: "public domain"
+    url: "https://www.epa.gov/greenhouse-gas-reduction-fund"
   ei:
     label: "Energy Institute, Statistical Review of World Energy 2026: oil consumption"
     edition: "2026 (data to 2025)"
@@ -381,6 +411,7 @@ policy_module:
     US-FED-ENERGY-PERMITTING: "federal energy permitting measures"
     US-FERC-INTERCONNECTION: "FERC interconnection rules"
     US-DPA-T3-MATERIALS: "Defense Production Act Title III awards for battery and grid materials"
+    US-DPA-DETERMINATIONS: "Defense Production Act determinations for solar, grid and energy infrastructure"
     US-DOE-LEU-HALEU: "the Energy Department's enriched-uranium purchases"
     US-48E-STORAGE: "the clean electricity investment credit (48E) for storage"
     US-48E45Y-SOLAR: "the clean electricity credits (48E and 45Y) for solar"
@@ -402,3 +433,50 @@ policy_module:
   programme_years:
     US-USG-EQUITY-MINERALS: 2025
     US-MINERALS-PERMITTING: 2025
+  # dated caveats on time-limited authorities (handbook review P02/I03, checked 2026-12-15; re-check 2027-01-02 and
+  # update or drop when EXIM is reauthorised or the DPA extension gets its public law number). A programme in `ids`
+  # carries `short` after its name in the step lists (pol.cells.<step>.programmes); the brief cites `text` as
+  # pol.caveats.<id> when any of `ids` is in the economy's set. Display only: no score changes.
+  programme_caveats:
+    exim_charter:
+      ids: [US-EXIM-NUCLEAR, US-EXIM-DFC-LNG, US-EXIM-SCRI, US-EXIM-VAULT]
+      as_of: "2026-12-15"
+      # names EXIM: US-EXIM-DFC-LNG is a joint EXIM and DFC record, and DFC's authority runs to 2031 (2026-12-16 review)
+      short: "EXIM's new-deal authority lapses 31 December 2026 unless renewed"
+      text: "the Export-Import Bank cannot approve new transactions after 31 December 2026 unless Congress reauthorizes it (12 U.S.C. 635f); none had passed by 15 December 2026"
+      src: [us_statutes]
+    dpa_title3:
+      # US-DOD-REE-MAGNETS: DPA Title III and IBAS awards (Atlas program_authority dpa_title_iii); US-DOD-MP-PRICE-FLOOR
+      # stays out until its DPA basis is confirmed (2026-12-16 review)
+      ids: [US-DPA-T3-MATERIALS, US-DPA-DETERMINATIONS, US-DPA-FOSSIL-2026, US-DOD-REE-MAGNETS]
+      as_of: "2026-12-15"
+      short: "extension signed 12 December 2026, no public law number yet"
+      text: "the extension of Defense Production Act Title III to 30 September 2027 (H.R. 1520) was signed on 12 December 2026, the White House says, but had no public law number by 15 December 2026"
+      src: [us_statutes]
+  # spending lines whose programmes the agency has since moved to terminate (handbook review P03): their obligations stay in every
+  # total (they were obligated) and the brief cites them as spend.terminated.<id>. Matched on the File B federal
+  # account and program activity.
+  terminated_lines:
+    ggrf:
+      account: "068-0103"
+      program_activity: "GREENHOUSE GAS REDUCTION FUND"
+      label: "Greenhouse Gas Reduction Fund grants (National Clean Investment Fund, Clean Communities Investment Accelerator, Solar for All)"
+      # dated facts, not a conclusion (2026-12-16 review; re-check with the EXIM/DPA caveats on 2027-01-02)
+      status: "which EPA moved to terminate in 2025; courts have since enjoined or held unlawful the terminations (appeals pending)"
+      src: [epa_ggrf]
+
+# Sources of the world-supply shares of a step (share, trusted_share, coercive_top_share and the AIB division share)
+# where the engine's measure is not the trade data (config/strategic_position.yml supply_measure_priority): Green
+# Hydrogen Assembly has no HS6 basket and reads the IEA ETP 2026 electrolyser shares (2026-12-16 review). Every
+# other step keeps comtrade_matrix.
+share_sources:
+  "Green Hydrogen|Assembly": [iea_etp2026]
+
+# Dated data caveats a brief cites as caveats.<id> (by economy). 2026-12-15, handbook review I05: the battery
+# components export position rests on one HS6 code; under NEIS review, no score change.
+data_caveats:
+  USA:
+    batteries_components_basket:
+      as_of: "2026-12-15"
+      text: "the Preserve call for battery components rests on HS 850790 (accumulator parts), where the United States has about 30% of world exports in the Atlas data (14% in UN Comtrade, 2022-2024) but about 6% of world cell capacity (2025, Clean Investment Monitor); the basket is under review"
+      src: [atlas, comtrade_matrix, cim]

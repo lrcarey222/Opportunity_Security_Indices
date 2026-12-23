@@ -1,0 +1,8 @@
+"group","label","model","vars","p_cluster","p_wild_boot","p_m1","p_m1_boot","signs","p_boot_holm","p_m1_boot_holm"
+"geopolitics","1 Geopolitical conflict","M3","geo_distance",0.30308684367342,0.52,0.193716384687697,0.2585,"geo_distance +1.69 (expected +)",1,1
+"vulnerability","2 Supply-chain vulnerability","M2","need+cell_hhi+partner_share",0.419772834218446,0.9155,0.56684297288903,0.9125,"need +2.73 (expected +/-); cell_hhi -1.24 (expected +/-); partner_share -0.77 (expected +/-)",1,1
+"competition","3 Industrial competition","M2","siv+cp_us+cp_partner",0.236094602049244,0.5405,0.21201152572607,0.5155,"siv -2.72 (expected +); cp_us -2.57 (expected +); cp_partner -1.63 (expected +)",1,1
+"market_access","4a Market access (reciprocity)","M3","mkt_tariff",0.0427197099503629,0.265,0.262001940270893,0.464,"mkt_tariff +1.62 (expected +)",1,1
+"deployment","4b Deployment need","M2","deploy_need",0.965504199997006,0.975,0.857742076986083,0.896,"deploy_need +0.05 (expected -)",1,1
+"balance","5 Balance of trade","M3","unit_deficit_share+dyad_deficit_share",0.425319697752673,0.471,0.789947384973637,0.834,"unit_deficit_share +1.18 (expected +); dyad_deficit_share +0.31 (expected +)",1,1
+"leverage","6 Political leverage (investment)","M3","log_pledge+log_fdi_unit+log_cmfdi_projects",0.119760154830333,0.746,0.187181054888096,0.7425,"log_pledge -2.09 (expected -); log_fdi_unit +1.19 (expected -); log_cmfdi_projects +1.23 (expected -)",1,1

@@ -1,0 +1,86 @@
+"plant_id","stage","company","state_model","city_model","naat_id","role","city_naat","state_naat","country","zip","lat","lon","precision","site_differs"
+"A01","anode","Syrah Technologies (Vidalia)","LA","Vidalia","2134","primary","Vidalia","LA","US","71373",31.5480766284055,-91.4874666597503,"address",FALSE
+"A02","anode","NOVONIX (Riverside)","TN","Chattanooga","2099","primary","Chattanooga","TN","US","37408",35.0388653826694,-85.3240315162515,"address",FALSE
+"A03","anode","NOVONIX (Riverside expansion)","TN","Chattanooga","2100","primary","Chattanooga","TN","US","37419",35.0120208656071,-85.3791268920739,"address",FALSE
+"A04","anode","Westwater Resources (Kellyton)","AL","Kellyton","2008","primary","Kelllyton","AL","US","35089",32.9737,-86.0372,"address",TRUE
+"A05","anode","Graphex Technologies (Graphex Group; Hong Kong listed)","MI","Warren","2061","primary","Warren","MI","US",,42.5223243254673,-83.0404080309591,"town",FALSE
+"A06","anode","Anovion Technologies (Bainbridge)","GA","Bainbridge","2018","primary","Bainbridge","GA","US",,30.9053714239627,-84.5755990733887,"town",FALSE
+"A07","anode","Epsilon Advanced Materials","NC","Leland","2050","primary","Wilmington","NC","US",,34.2105154683909,-77.8854636737222,"town",TRUE
+"A08","anode","Graphite One (Conneaut)","OH","Conneaut","2062","primary","Warren","OH","US","44483",41.2456103104616,-80.8229724462844,"address",TRUE
+"A09","anode","Birla Carbon (Aditya Birla)","SC","Orangeburg County","2036","primary","Orangeburg County","SC","US",,33.4470097126239,-80.8918011993055,"town",FALSE
+"C01","cells","Panasonic Energy (Gigafactory Nevada; Tesla customer)","NV","Sparks","4106","location","Sparks","NV","US","89434",39.5377783814037,-119.439104074746,"address",FALSE
+"C02","cells","Tesla","NV","Sparks","4106","secondary","Sparks","NV","US","89434",39.5377783814037,-119.439104074746,"address",FALSE
+"C03","cells","Tesla (LFP line; equipment reported to come from CATL)","NV","Sparks","4106","location","Sparks","NV","US","89434",39.5377783814037,-119.439104074746,"address",FALSE
+"C04","cells","Tesla (Giga Texas)","TX","Austin","4107","primary","Austin","TX","US","78725",30.23,-97.6,"address",FALSE
+"C05","cells","Ultium Cells (GM / LG Energy Solution JV)","OH","Warren (Lordstown)","4110","primary","Warren","OH","US","44481",41.1522508340096,-80.8603973,"address",FALSE
+"C06","cells","Ultium Cells (GM / LG Energy Solution JV)","TN","Spring Hill","4109","primary","Spring Hill","TN","US","37174",35.7273977059276,-86.9670925341904,"address",FALSE
+"C07","cells","LG Energy Solution (bought GM share of Lansing plant)","MI","Lansing (Delta Twp)","4060","primary","Lansing","MI","US","48864",42.7277663796731,-84.55,"address",FALSE
+"C08","cells","LG Energy Solution Michigan","MI","Holland","4063","primary","Holland","MI","US","49423",42.7557146219597,-86.0695218035115,"address",FALSE
+"C09","cells","LG Energy Solution Arizona","AZ","Queen Creek","4062","primary","Queens Creek","AZ","US","85142",33.25,-111.63,"address",TRUE
+"C10","cells","LG Energy Solution Arizona","AZ","Queen Creek","4061","primary","Queens Creek","AZ","US","85142",33.25,-111.63,"address",TRUE
+"C11","cells","L-H Battery Co. (LG Energy Solution 51% / Honda 49%)","OH","Jeffersonville","4050","primary","Jeffersonville","OH","US","43128",39.6301071355065,-83.5651480936838,"address",FALSE
+"C12","cells","SK Battery America (SK On)","GA","Commerce","4095","primary","Commerce","GA","US","30529",34.2395817016472,-83.4834659287688,"address",FALSE
+"C13","cells","HSAGP Energy (Hyundai Motor Group / SK On)","GA","Bartow County (Cartersville)","4053","primary","Bartow County","GA","US","35960",34.2664660058321,-84.8155940253084,"address",FALSE
+"C14","cells","HL-GA Battery (Hyundai / LG Energy Solution)","GA","Ellabell","4052","primary","Savannah","GA","US",,32.1700626254056,-81.4557614920721,"town",TRUE
+"C15","cells","Ford (ex-BlueOval SK Kentucky 1)","KY","Glendale","4041","primary","Glendale","KY","US","42740",37.6,-85.9,"address",FALSE
+"C16","cells","Ford (ex-BlueOval SK Kentucky 2)","KY","Glendale","4041","location","Glendale","KY","US","42740",37.6,-85.9,"address",FALSE
+"C17","cells","SK On (BlueOval City battery plant; ex-BlueOval SK)","TN","Stanton","4040","primary","Stanton","TN","US","38069",35.4029156200476,-89.4173119460369,"address",FALSE
+"C18","cells","Ford BlueOval Battery Park Michigan (CATL technology licence)","MI","Marshall","4042","primary","Marshall","MI","US",,42.2804622713384,-84.9598877203881,"town",FALSE
+"C19","cells","Toyota Battery Manufacturing North Carolina","NC","Liberty","4108","primary","Liberty","NC","US",,35.8554259702831,-79.5706239770629,"town",FALSE
+"C20","cells","Panasonic Energy of North America","KS","De Soto","4083","primary","De Soto","KS","US","66018",38.9409312131978,-95.0065400717227,"address",FALSE
+"C21","cells","StarPlus Energy 1 (Stellantis / Samsung SDI)","IN","Kokomo","4098","primary","Kokomo","IN","US",,40.495539904812,-86.131014737889,"town",FALSE
+"C21b","cells","StarPlus Energy 1 (Stellantis / Samsung SDI) - ESS lines","IN","Kokomo","4098","primary","Kokomo","IN","US",,40.495539904812,-86.131014737889,"town",FALSE
+"C22","cells","StarPlus Energy 2 (Stellantis / Samsung SDI)","IN","Kokomo","4099","primary","Kokomo","IN","US",,40.495539904812,-86.131014737889,"town",FALSE
+"C23","cells","Samsung SDI (100%; bought GM 49.99% Aug 2026)","IN","New Carlisle","4047","primary","near New Carlisle","IN","US",,41.7067108249136,-86.498274978759,"town",FALSE
+"C24","cells","Fixx Energy (Smyrna; ex-AESC; AESC/Envision technology partner)","TN","Smyrna",,,,,,,,,"none",FALSE
+"C25","cells","AESC (Chinese-owned)","KY","Bowling Green","4008","primary","Bowling Green","KY","US","42101",37.04,-86.3,"address",FALSE
+"C26","cells","AESC (Chinese-owned)","SC","Florence","4007","primary","Florence","SC","US",,34.1951896337324,-79.7626747522883,"town",FALSE
+"C27","cells","Gotion (Chinese-owned)","IL","Manteno","4048","primary","Manteno","IL","US",,41.2450305051776,-87.8660127959432,"town",FALSE
+"C28","cells","Amplify Cell Technologies (Accelera/Cummins + Daimler Truck + PACCAR; EVE Energy 10% and technology)","MS","Byhalia","4012","primary","Byhalia","MS","US",,34.8706052214557,-89.6907200349882,"town",FALSE
+"C29","cells","Stellantis / Samsung SDI (Belvidere)","IL","Belvidere","4101","primary","Belvidere","IL","US","61008",42.2369564477996,-88.8707051325588,"address",FALSE
+"C30","cells","KORE Power","AZ","Coolidge","4059","primary","Buckeye","AZ","US","85326",33.3752496052389,-112.622191176728,"address",TRUE
+"C31","cells","FREYR (now T1 Energy) Giga America","GA","Coweta County","4046","primary",,"GA","US",,34.2673932940044,-79.7600651927821,"town",FALSE
+"C32","cells","Our Next Energy (ONE)","MI","Van Buren Twp","4082","primary","Van Buren Township","MI","US","48111",42.2458674465168,-83.5462543573433,"address",TRUE
+"C33","cells","Gotion (Big Rapids; Chinese-owned)","MI","Big Rapids","4049","primary","Big Rapids","MI","US",,43.7765275280581,-85.5036261073791,"town",FALSE
+"C34","cells","Shelbyville Battery Manufacturing (Canadian Solar e-STORAGE; CSI Solar 24.9%)","KY","Shelbyville","4037","primary","Shelbyville","KY","US","40065",38.1678,-85.1856,"address",FALSE
+"C35","cells","American Battery Factory (KAN Battery technology)","AZ","Tucson","4010","primary","Tucson","AZ","US","84003",32.08906460598,-110.804343619547,"address",FALSE
+"C36","cells","Forge Battery (Forge Nano)","NC","Morrisville","4044","primary","Morrisville","NC","US","27560",35.826784277159,-78.8306905927219,"address",FALSE
+"C37","cells","Microvast (Clarksville)","TN","Clarksville","4074","primary","Clarksville","TN","US","37040",36.587270686141,-87.2609107306246,"address",FALSE
+"L01","lithium","Albemarle (Silver Peak)","NV","Silver Peak","1003","primary","Silver Peak","NV","US","89047",37.740208,-117.792319,"address",FALSE
+"L02","lithium","Arcadium Lithium / Rio Tinto (Bessemer City)","NC","Bessemer City","2023","primary","Bessemer City","NC","US","28016",35.2797779315376,-81.3090211892144,"address",FALSE
+"L03","lithium","R3 Lithium (ex-Ascend Elements Covington)","GA","Covington","2026","primary","Covington","GA","US","30014",33.6124,-83.8423,"address",FALSE
+"L04","lithium","Tesla (Robstown)","TX","Robstown","2136","primary","Robstown","TX","US","78380",28.3372442022074,-97.6711166447172,"address",FALSE
+"L05","lithium","Lithium Americas (Thacker Pass Phase 1; GM ~38% of Phase 1; DOE loan)","NV","Humboldt County","2079","primary","Humboldt County","NV","US",,41.5699754610991,-117.785810940654,"town",FALSE
+"L06","lithium","Smackover Lithium (Standard Lithium / Equinor) South West Arkansas","AR","Lewisville","1080","primary","Smackover","AR","US",,33.3602,-93.5774,"town",TRUE
+"L07","lithium","ioneer (Rhyolite Ridge)","NV","Esmeralda County","1036","primary","Esmeralda County","NV","US","89010",37.8647,-117.8285,"address",FALSE
+"L08","lithium","Albemarle (Richburg megaflex)","SC","Richburg","2009","primary","Richburg","SC","US",,34.7172445447742,-81.0191340928558,"town",FALSE
+"L09","lithium","Piedmont Lithium / Elevra (Carolina Lithium + Tennessee Lithium)","NC/TN","Gaston County","2104","primary","Bessemer City","NC","US","28016",35.3603611732435,-81.2964622485048,"address",TRUE
+"L10","lithium","Century Lithium (Angel Island)","NV","Esmeralda County","1012","primary","Clayton Valley","NV","US","89047",37.7525324085565,-117.590624526261,"address",TRUE
+"L11","lithium","American Battery Technology Co (Tonopah Flats)","NV","Tonopah","2014","primary","Tonopah","NV","US","89049",38.0673,-117.3235,"address",FALSE
+"L12","lithium","EnergySource Minerals (Project ATLiS)","CA","Imperial County","1020","primary","Imperial County","CA","US",,33.313056,-115.834444,"town",FALSE
+"L13","lithium","GeoFrame Energy","TX","",,,,,,,,,"none",FALSE
+"L14","lithium","Stardust Power","OK","Muskogee","2129","primary","Muskogee","OK","US",,35.7479,-95.3697,"town",FALSE
+"L15","lithium","ReElement Technologies","IN","Marion","6109","primary","Noblesville","IN","US","46060",40.0399537373624,-86.0017871306811,"address",TRUE
+"L16","lithium","Small announced: Anson (UT 13.1 kt LiOH), Prime/IBC (WY 8 kt LiOH), alkaLi (PA 5 kt), Aqua Metals (NV 1.4 kt)","various","","1006","secondary","Moab","UT","US","84532",38.5726947514886,-109.547665752765,"address",FALSE
+"L17","lithium","Lanxess / Standard Lithium (El Dorado / Central Arkansas)","AR","El Dorado","2072","primary","El Dorado","AR","US","71730",33.1858326602264,-92.7008489316008,"address",FALSE
+"L18","lithium","ExxonMobil (Saltwerx)","AR","Magnolia","2052","primary","Magnolia","AR","US","71753",,,"none",FALSE
+"L19","lithium","Smackover Lithium (Standard Lithium / Equinor) Franklin","TX","Franklin County","2128","primary","Mount Pleasant Area","TX","US","75455",33.155,-94.9675,"address",TRUE
+"L20","lithium","Lithium Universe (Brownsville)","TX","Brownsville","2160","primary","Brownsville","TX","US",,25.989404,-97.480625,"town",FALSE
+"L21","lithium","Element3","TX","Midland","2162","primary","Midland","TX","US",,32.024642,-102.113467,"town",FALSE
+"L22","lithium","Mariana Minerals (with Select Water)","TX","Joaquin","2163","primary","Joaquin","TX","US",,31.965579,-94.048368,"town",FALSE
+"L23","lithium","Controlled Thermal Resources (Hell's Kitchen Stage 1)","CA","Imperial County","2042","primary","Imperial","CA","US","92251",32.848538462018,-115.571086418149,"address",FALSE
+"L24","lithium","Lilac Solutions (Great Salt Lake Phase 1)","UT","Box Elder County","2077","primary","Box Elder County","UT","US",,41.5055103096968,-113.112417007856,"town",FALSE
+"M01","cam","LG Chem (Tennessee cathode plant)","TN","Clarksville","2075","primary","Clarksville","TN","US",,37.0456814281372,-87.3069304548243,"town",FALSE
+"M02","cam","Tesla (Giga Texas cathode facility)","TX","Austin","2137","primary","Austin","TX","US","78725",30.23,-97.6,"address",FALSE
+"M03","cam","Redwood Materials (Nevada cathode)","NV","McCarran","6103","primary","McCarran","NV","US","89434",39.4946711021784,-119.447446517356,"address",FALSE
+"M04","cam","Redwood Materials (South Carolina Camp Hall)","SC","Ridgeville","6107","primary","Ridgeville","SC","US","29472",33.1324419778158,-80.2669172329486,"address",FALSE
+"M05","cam","BASF (Elyria)","OH","Elyria","2032","primary","Elyria","OH","US","44035",41.3716259601506,-82.1023341390719,"address",FALSE
+"M06","cam","BASF (Battle Creek)","MI","Battle Creek","2030","primary","Battle Creek","MI","US","49037",42.9707277521715,-85.4668560714269,"address",FALSE
+"M07","cam","Ascend Elements (Hopkinsville)","KY","Hopkinsville","2025","location","Hopkinsville","KY","US","42266",36.7976504741716,-87.4214038180311,"address",FALSE
+"M08","cam","ICL (St. Louis north riverfront)","MO","St. Louis","2067","primary","St. Louis","MO","US","63111",38.5473101130915,-90.2688666386177,"address",FALSE
+"M09","cam","Green New Energy Materials (Chinese-owned)","NC","Denver","3057","location","Denver","NC","US","28037",35.5326,-81.0253,"address",FALSE
+"M10","cam","Unidentified GCIM LFP CAM project (SC 50 kt)","SC","",,,,,,,,,"none",FALSE
+"M11","cam","Mitra Chem (Muskegon; L&F partner reported)","MI","Egelston Twp","2071","primary","Muskegon","MI","US",,43.2342,-86.2484,"town",TRUE
+"M12","cam","6K Energy (PlusCAM)","TN","Jackson","2002","primary","Jackson","TN","US",,,,"none",FALSE
+"M13","cam","Wildcat Discovery Technologies / EnergyX (Hooks)","TX","Hooks","2153","primary","San Diego","CA","US",,32.7467670188841,-117.139259457448,"town",TRUE
+"P01","pcam","Ascend Elements Apex 1 (pCAM)","KY","Hopkinsville","2025","primary","Hopkinsville","KY","US","42266",36.7976504741716,-87.4214038180311,"address",FALSE

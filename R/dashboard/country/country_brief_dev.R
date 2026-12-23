@@ -348,8 +348,8 @@ country_brief_dev_durable <- function(r, w, role, donor) {
   inst <- c(if (grepl("offtake", tl)) "long-term offtake", if (grepl("joint venture", tl)) "joint ventures", if (grepl("guarantee", tl)) "investment guarantees")
   c(if (length(inst)) paste0(country_brief_join(inst), " as the capability scales"),
     if (!is.na(role)) sprintf("the partner's role as %s", role),
-    if (r$demand_anchor %in% c("allied", "both")) sprintf("%s own deployment demand for the technology (Accelerate)", country_poss(donor)),
-    if (r$demand_anchor %in% c("local", "both")) "the partner's own deployment demand for the technology (Accelerate)")
+    if (r$demand_anchor %in% c("allied", "both")) sprintf("%s own deployment demand for the technology (a High or Medium deployment priority)", country_poss(donor)),
+    if (r$demand_anchor %in% c("local", "both")) "the partner's own deployment demand for the technology (a High or Medium deployment priority)")
 }
 
 # The development table of the brief (donor: the user's six columns; recipient: the inverse six), the appendix

@@ -19,6 +19,7 @@ source(file.path(repo_root, "R", "categories", "consumption", "energy_consumptio
 source(file.path(repo_root, "R", "categories", "energy_imports", "import_dependence.R"))
 source(file.path(repo_root, "R", "categories", "production", "critical_minerals_production.R"))
 source(file.path(repo_root, "R", "categories", "reserves", "reserves.R"))
+source(file.path(repo_root, "R", "categories", "investment", "investment_momentum.R"))
 source(file.path(repo_root, "R", "categories", "foreign_dependency", "foreign_dependency.R"))
 source(file.path(repo_root, "R", "categories", "foreign_dependency", "market_share_manufacturing.R"))
 
@@ -97,38 +98,31 @@ test_that("CSV header labels get their word separators back", {
 })
 
 # The IEA extract as read.csv() delivers it: "Heat Pumps - Current" becomes "Heat.Pumps...Current".
-cleantech_fixture <- function() {
-  utils::read.csv(text = paste(
-    ",Solar - Current,Solar - Pipeline,Electrolyzers - Current,Electrolyzers - Pipeline,Heat Pumps - Current,Heat Pumps - Pipeline",
-    "China,79,80,41,26,36,28",
-    "United States,5,6,10,12,9,10",
-    "Germany,2,3,8,9,20,21",
-    "Other,14,11,41,53,35,41",
-    sep = "\n"
-  ))
+gcim_label_fixture <- function() {
+  data.frame(
+    Country = c("China", "US", "China", "US", "China", "US", "China", "US", "China", "US", "China", "US"),
+    Segment = "Manufacturing",
+    Technology = rep(c("Solar", "Solar", "Wind", "Wind", "Batteries", "Zero Emission Vehicles"), each = 2),
+    Product = rep(c("Modules", "Cells", "Nacelles", "Blades", "Cells", "ZEVs"), each = 2),
+    Category = "Current operational capacity",
+    Value = c(9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1),
+    stringsAsFactors = FALSE
+  )
 }
 
-cleantech_ei_fixture <- function() {
-  tibble::tibble(Country = c("China", "United States", "Germany"), EU = c(0L, 0L, 1L))
-}
-
-test_that("the clean-tech midstream builders label heat pumps 'Heat Pumps'", {
-  expect_true("Heat.Pumps...Current" %in% names(cleantech_fixture()))
-
-  market_share <- market_share_manufacturing_build_cleantech_midstream(
-    ei = cleantech_ei_fixture(),
-    cleantech_midstream = cleantech_fixture()
-  )
-  dependency <- foreign_dependency_build_cleantech_midstream(
-    ei = cleantech_ei_fixture(),
-    cleantech_midstream = cleantech_fixture()
-  )
+test_that("the manufacturing-capacity builders label technologies, products and sources cleanly", {
+  ei <- tibble::tibble(Country = c("China", "United States", "Germany"), EU = c(0L, 0L, 1L))
+  elec <- utils::read.csv(file.path(repo_root, "data", "reference", "iea_etp2026_electrolyser_shares.csv"),
+                          stringsAsFactors = FALSE, na.strings = "")
+  market_share <- market_share_manufacturing_build_capacity(ei, gcim_label_fixture(), elec)
+  dependency <- foreign_dependency_build_cleantech_midstream(ei, gcim_label_fixture(), elec)
 
   for (tbl in list(market_share, dependency)) {
-    expect_true("Heat Pumps" %in% tbl$tech)
+    expect_setequal(unique(tbl$tech), c("Solar", "Wind", "Batteries", "Electric Vehicles", "Green Hydrogen", "Clean Tech Midstream"))
     expect_false(any(grepl(".", tbl$tech, fixed = TRUE)))
-    expect_false(any(grepl("Heat.Pumps", tbl$explanation, fixed = TRUE)))
+    expect_false(any(grepl("ETP 2024|2035", paste(tbl$source, tbl$explanation))))
+    expect_true(all(grepl("Clean Investment Monitor|Energy Technology Perspectives 2026", tbl$source)))
   }
-  # Electrolyser capacity still maps to Green Hydrogen in the market-share theme.
-  expect_true("Green Hydrogen" %in% market_share$tech)
+  # Electrolyser capacity still maps to Green Hydrogen.
+  expect_false("Electrolyzers" %in% market_share$tech)
 })

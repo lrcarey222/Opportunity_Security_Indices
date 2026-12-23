@@ -1,0 +1,5 @@
+"iso3","entity","share","year","is_aggregate","note","source","page","licence","verification_status"
+"CHN","China",0.60,2024,FALSE,"ETP: nearly 60% (ETP26-010)","IEA (2026), Energy Technology Perspectives 2026, electrolyser manufacturing capacity (Chapter 7)",345,"CC BY 4.0","ai_extracted"
+"EUU","Europe",0.16,2024,TRUE,"Europe in the source (ETP26-011); filed under the EU node code as an aggregate, never a member-level share","IEA (2026), Energy Technology Perspectives 2026, electrolyser manufacturing capacity (Chapter 7)",345,"CC BY 4.0","ai_extracted"
+"USA","United States",0.10,2024,FALSE,"ETP26-009","IEA (2026), Energy Technology Perspectives 2026, electrolyser manufacturing capacity (Chapter 7)",345,"CC BY 4.0","ai_extracted"
+"","Rest of world",0.14,2024,FALSE,"Residual: 1 minus the three listed shares; not an economy","IEA (2026), Energy Technology Perspectives 2026, electrolyser manufacturing capacity (Chapter 7)",345,"CC BY 4.0","derived"

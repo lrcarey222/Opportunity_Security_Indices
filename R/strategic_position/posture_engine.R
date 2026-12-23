@@ -73,7 +73,7 @@ SP_POSTURE_VARIANTS <- c(
   "secure_dual_use", "secure_resilience",
   "compete_preserve", "compete_adjacent_capability", "compete_catch_up", "compete_leap_ahead", "compete_costly",
   "compete_partner",
-  "deploy", "deploy_floor", "deploy_diversify", "deploy_accelerate"
+  "deploy", "deploy_floor", "deploy_diversify", "deploy_high", "deploy_medium"
 )
 SP_COMPETE_STRATEGIES <- c("preserve", "adjacent_capability", "catch_up", "leap_ahead")
 
@@ -457,11 +457,13 @@ sp_self_supplied <- function(x, cfg) {
 }
 
 # ---- Tests 3-5: capability case, strategy, proportionality ------------------------------------------
+# bound: "low" scores an unanswered question 0, "high" 1, "central" 0.5 (its midpoint).
 sp_learning_score <- function(x, bound) {
+  na_score <- switch(bound, high = 1, central = 0.5, 0)
   s <- 0
   for (id in c("process_knowledge", "workforce_suppliers", "adjacent_innovation")) {
     v <- x[[id]]
-    s <- s + ifelse(v %in% "yes", 1, ifelse(v %in% "partly", 0.5, ifelse(is.na(v) & bound == "high", 1, 0)))
+    s <- s + ifelse(v %in% "yes", 1, ifelse(v %in% "partly", 0.5, ifelse(is.na(v), na_score, 0)))
   }
   s
 }
@@ -498,6 +500,8 @@ sp_test_capability <- function(x, cfg) {
   base_hi <- base_lo | position == "unknown" | is.na(comp)
   lv_lo <- ifelse(base_lo, sp_learning_level(sp_learning_score(x, "low")), "weak")
   lv_hi <- ifelse(base_hi, sp_learning_level(sp_learning_score(x, "high")), "weak")
+  # central: on the base the evidence establishes (base_lo), an unanswered learning question scores its midpoint
+  lv_mid <- ifelse(base_lo, sp_learning_level(sp_learning_score(x, "central")), "weak")
   learning_level <- ifelse(lv_lo == lv_hi, lv_lo, "unknown")
 
   # Leap ahead (gates.ts leapCredible), only for curated leap candidates.
@@ -520,6 +524,11 @@ sp_test_capability <- function(x, cfg) {
   }
   st_lo <- strength_of(position == "yes", lv_lo, leap_lo)
   st_hi <- strength_of(position != "no", lv_hi, leap_hi)
+  # The central estimate: position and leap at their lower bound (measured or curated facts), learning at its
+  # midpoint; it moves off the lower bound only where node attributes are unanswered. Never above st_hi.
+  st_mid <- strength_of(position == "yes", lv_mid, leap_lo)
+  rank_of <- function(v) match(v, c("none", "moderate", "strong"))
+  st_mid <- ifelse(rank_of(st_mid) > rank_of(st_hi), st_hi, st_mid)
   strength <- ifelse(!applies, "none", ifelse(st_lo == st_hi, st_lo, "unknown"))
 
   detail <- dplyr::case_when(
@@ -533,7 +542,8 @@ sp_test_capability <- function(x, cfg) {
   list(
     state = strength, applies = applies, position = position, position_marginal = position_marginal,
     learning = learning_level, learning_lo = lv_lo, learning_hi = lv_hi, leap = leap,
-    strength_lo = ifelse(applies, st_lo, "none"), strength_hi = ifelse(applies, st_hi, "none"), detail = detail
+    strength_lo = ifelse(applies, st_lo, "none"), strength_hi = ifelse(applies, st_hi, "none"),
+    strength_mid = ifelse(applies, st_mid, "none"), detail = detail
   )
 }
 
@@ -868,6 +878,7 @@ sp_strategic_posture <- function(x, cfg = list()) {
     # the strict (lower-bound) reading of the capability case and of learning: the canonical choice's
     # capability floor for Preserve and the learning leg of the Catch Up pathway (decision_engine.R)
     t3_capability_lo = ifelse(g$cap$applies, g$cap$strength_lo, "n_a"),
+    t3_capability_mid = ifelse(g$cap$applies, g$cap$strength_mid, "n_a"),
     t3_learning_lo = ifelse(g$cap$applies, g$cap$learning_lo, "n_a"),
     t3_position = ifelse(g$cap$applies, g$cap$position, "n_a"),
     t3_learning = ifelse(g$cap$applies, g$cap$learning, "n_a"),
@@ -995,7 +1006,8 @@ sp_policy_alignment_inputs <- function(tbl, cfg, has_record) {
   disagree <- !is.na(nipo) & !is.na(pams) & abs(nipo - pams) >= gap & ((nipo >= 0.5) != (pams >= 0.5))
   fence_no_build <- posture %in% "compete" & !mode %in% "partner" & !is.na(pro) & !is.na(sup) & pro >= fwb$protection_min & sup <= fwb$support_max
   autarkic <- mode %in% "partner" & !is.na(pro) & pro >= (cfg$partner_autarky$protection_min %||% 0.67)
-  watch <- posture %in% "deploy" & dmode %in% "watch"
+  # Watch, and a Low Deploy priority at Deployment & Use (the old Deployment Watch)
+  watch <- posture %in% "deploy" & dmode %in% c("watch", "deploy_low")
   # protection measure for Watch: the cell's NIPO protection, at Deployment the Assembly equipment's
   protect <- ifelse(dep, loc_dep, pro)
   # Does NIPO observe the cell's protection? Its stock says so (a zero is an observed zero); the
@@ -1030,8 +1042,8 @@ sp_policy_alignment <- function(tbl, cfg = list(), has_record = NULL) {
     a$posture %in% c("secure", "compete") & (a$disagree | a$fence_no_build) ~ "mixed",
     a$posture %in% c("secure", "compete") & support >= matched ~ "aligned",
     a$posture %in% c("secure", "compete") ~ "under_prioritized",
-    a$dmode %in% "accelerate" & a$pp < dep_gap ~ "deployment_gap",
-    a$dmode %in% "accelerate" ~ "aligned",
+    a$dmode %in% c("deploy_high", "deploy_medium") & a$pp < dep_gap ~ "deployment_gap",
+    a$dmode %in% c("deploy_high", "deploy_medium") ~ "aligned",
     (a$over_protect | a$over_attention) & !settled ~ "insufficient_data",
     a$over_protect | a$over_attention ~ "over_prioritized",
     a$disagree ~ "mixed",
@@ -1057,7 +1069,7 @@ sp_policy_alignment_flag <- function(tbl, cfg = list(), has_record = NULL) {
     a$over_protect & a$dep ~ "watch_localisation_deployment",
     a$over_protect ~ "watch_protection",
     a$over_attention ~ "watch_attention",
-    a$dmode %in% "accelerate" & !is.na(a$pp) & a$pp < dep_gap ~ "weak_deployment_policy",
+    a$dmode %in% c("deploy_high", "deploy_medium") & !is.na(a$pp) & a$pp < dep_gap ~ "weak_deployment_policy",
     a$disagree ~ "sources_disagree",
     TRUE ~ NA_character_
   )

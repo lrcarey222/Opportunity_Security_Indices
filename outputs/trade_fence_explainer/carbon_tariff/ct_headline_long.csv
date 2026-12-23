@@ -1,0 +1,106 @@
+"scenario","scenario_label","group","imports_bn","emissions_mt","kg_per_usd","duty_bn","mean_rate_pct","ict_usd_per_t"
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","All suppliers",3106,1945,0.6262,74.98,2.414,38.56
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Trusted",1241,546.7,0.4404,9.809,0.7902,17.94
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Nonaligned",1091,738.3,0.6769,7.921,0.7262,10.73
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Coercive",651.4,546.9,0.8396,55.34,8.495,101.2
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","China",419.5,359.1,0.8561,45.94,10.95,127.9
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Coercive excl. China",231.9,187.8,0.8098,9.393,4.05,50.01
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Unassigned (rest of world)",122.1,112.6,0.9223,1.912,1.566,16.98
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","All suppliers excl. China",2686,1585,0.5902,29.04,1.081,18.31
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Electro-industrial basket",531.2,369.3,0.6952,8.071,1.519,21.85
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Basket: clean technologies",277.3,170.8,0.6161,7.273,2.623,42.58
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Basket: clean technologies, China",33.72,42.09,1.248,5.013,14.87,119.1
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Basket: clean technologies, trusted",122.3,50.91,0.4162,1.346,1.101,26.44
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,0.8478,0.3322,4.258
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","CBAM goods (EU scope)",95.39,145.5,1.525,2.356,2.47,16.2
+"y2024_mfn","2024 without Section 232 metals and 201 (China keeps Section 301)","Outside CBAM scope",3010,1799,0.5977,72.62,2.413,40.37
+"y2024","2024 applied","All suppliers",3106,1945,0.6262,76.79,2.473,39.49
+"y2024","2024 applied","Trusted",1241,546.7,0.4404,9.848,0.7933,18.01
+"y2024","2024 applied","Nonaligned",1091,738.3,0.6769,8.331,0.7638,11.28
+"y2024","2024 applied","Coercive",651.4,546.9,0.8396,56.68,8.702,103.6
+"y2024","2024 applied","China",419.5,359.1,0.8561,47.09,11.23,131.1
+"y2024","2024 applied","Coercive excl. China",231.9,187.8,0.8098,9.589,4.134,51.05
+"y2024","2024 applied","Unassigned (rest of world)",122.1,112.6,0.9223,1.925,1.577,17.1
+"y2024","2024 applied","All suppliers excl. China",2686,1585,0.5902,29.69,1.105,18.73
+"y2024","2024 applied","Electro-industrial basket",531.2,369.3,0.6952,8.518,1.603,23.06
+"y2024","2024 applied","Basket: clean technologies",277.3,170.8,0.6161,7.682,2.771,44.97
+"y2024","2024 applied","Basket: clean technologies, China",33.72,42.09,1.248,5.046,14.96,119.9
+"y2024","2024 applied","Basket: clean technologies, trusted",122.3,50.91,0.4162,1.348,1.102,26.47
+"y2024","2024 applied","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,0.8848,0.3467,4.444
+"y2024","2024 applied","CBAM goods (EU scope)",95.39,145.5,1.525,3.599,3.772,24.74
+"y2024","2024 applied","Outside CBAM scope",3010,1799,0.5977,73.19,2.431,40.68
+"aug2026","August 2026 observed","All suppliers",3106,1945,0.6262,298,9.595,153.2
+"aug2026","August 2026 observed","Trusted",1241,546.7,0.4404,92.72,7.469,169.6
+"aug2026","August 2026 observed","Nonaligned",1091,738.3,0.6769,72.19,6.619,97.78
+"aug2026","August 2026 observed","Coercive",651.4,546.9,0.8396,122.7,18.84,224.4
+"aug2026","August 2026 observed","China",419.5,359.1,0.8561,94.94,22.63,264.4
+"aug2026","August 2026 observed","Coercive excl. China",231.9,187.8,0.8098,27.77,11.97,147.9
+"aug2026","August 2026 observed","Unassigned (rest of world)",122.1,112.6,0.9223,10.36,8.48,91.94
+"aug2026","August 2026 observed","All suppliers excl. China",2686,1585,0.5902,203,7.559,128.1
+"aug2026","August 2026 observed","Electro-industrial basket",531.2,369.3,0.6952,44.03,8.288,119.2
+"aug2026","August 2026 observed","Basket: clean technologies",277.3,170.8,0.6161,40.48,14.6,237
+"aug2026","August 2026 observed","Basket: clean technologies, China",33.72,42.09,1.248,12.44,36.89,295.6
+"aug2026","August 2026 observed","Basket: clean technologies, trusted",122.3,50.91,0.4162,16.66,13.62,327.3
+"aug2026","August 2026 observed","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,3.709,1.453,18.63
+"aug2026","August 2026 observed","CBAM goods (EU scope)",95.39,145.5,1.525,37.09,38.88,254.9
+"aug2026","August 2026 observed","Outside CBAM scope",3010,1799,0.5977,260.9,8.667,145
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","All suppliers",3106,1945,0.6262,309.3,9.961,159.1
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Trusted",1241,546.7,0.4404,101.8,8.197,186.1
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Nonaligned",1091,738.3,0.6769,73.41,6.731,99.43
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Coercive",651.4,546.9,0.8396,123.8,19.01,226.4
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","China",419.5,359.1,0.8561,94.94,22.63,264.4
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Coercive excl. China",231.9,187.8,0.8098,28.87,12.45,153.7
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Unassigned (rest of world)",122.1,112.6,0.9223,10.35,8.479,91.94
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","All suppliers excl. China",2686,1585,0.5902,214.4,7.981,135.2
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Electro-industrial basket",531.2,369.3,0.6952,47.81,9.001,129.5
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Basket: clean technologies",277.3,170.8,0.6161,44.23,15.95,258.9
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Basket: clean technologies, China",33.72,42.09,1.248,12.44,36.88,295.5
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Basket: clean technologies, trusted",122.3,50.91,0.4162,18.08,14.78,355.1
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,3.743,1.467,18.8
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","CBAM goods (EU scope)",95.39,145.5,1.525,38.05,39.88,261.5
+"dec4","4 Dec 2026 statutory (excl. AD/CVD)","Outside CBAM scope",3010,1799,0.5977,271.3,9.012,150.8
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","All suppliers",3106,1945,0.6262,407.1,13.11,209.3
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Trusted",1241,546.7,0.4404,110.5,8.898,202.1
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Nonaligned",1091,738.3,0.6769,86.12,7.896,116.6
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Coercive",651.4,546.9,0.8396,200.1,30.72,365.9
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","China",419.5,359.1,0.8561,147.9,35.26,411.9
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Coercive excl. China",231.9,187.8,0.8098,52.23,22.52,278
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Unassigned (rest of world)",122.1,112.6,0.9223,10.35,8.479,91.94
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","All suppliers excl. China",2686,1585,0.5902,259.2,9.648,163.5
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Electro-industrial basket",531.2,369.3,0.6952,54.04,10.17,146.3
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Basket: clean technologies",277.3,170.8,0.6161,50.28,18.13,294.3
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Basket: clean technologies, China",33.72,42.09,1.248,16.02,47.51,380.6
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Basket: clean technologies, trusted",122.3,50.91,0.4162,18.26,14.93,358.6
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,3.968,1.555,19.93
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","CBAM goods (EU scope)",95.39,145.5,1.525,39.52,41.43,271.7
+"proposal","25 Nov 2026 USTR proposal, base (excl. AD/CVD)","Outside CBAM scope",3010,1799,0.5977,367.5,12.21,204.3
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","All suppliers",3106,1945,0.6262,318,10.24,163.5
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Trusted",1241,546.7,0.4404,102,8.22,186.7
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Nonaligned",1091,738.3,0.6769,77.21,7.079,104.6
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Coercive",651.4,546.9,0.8396,128.4,19.71,234.8
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","China",419.5,359.1,0.8561,94.98,22.64,264.5
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Coercive excl. China",231.9,187.8,0.8098,33.42,14.41,177.9
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Unassigned (rest of world)",122.1,112.6,0.9223,10.35,8.479,91.94
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","All suppliers excl. China",2686,1585,0.5902,223,8.303,140.7
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Electro-industrial basket",531.2,369.3,0.6952,56.33,10.6,152.5
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Basket: clean technologies",277.3,170.8,0.6161,52.33,18.87,306.4
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Basket: clean technologies, China",33.72,42.09,1.248,12.45,36.92,295.8
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Basket: clean technologies, trusted",122.3,50.91,0.4162,18.1,14.8,355.6
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,4.151,1.627,20.85
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","CBAM goods (EU scope)",95.39,145.5,1.525,38.66,40.53,265.7
+"dec4_adcvd","4 Dec 2026 statutory incl. AD/CVD","Outside CBAM scope",3010,1799,0.5977,279.4,9.28,155.3
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","All suppliers",3106,1945,0.6262,414.3,13.34,213.1
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Trusted",1241,546.7,0.4404,110.8,8.922,202.6
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Nonaligned",1091,738.3,0.6769,89.62,8.217,121.4
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Coercive",651.4,546.9,0.8396,203.6,31.25,372.2
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","China",419.5,359.1,0.8561,147.9,35.27,411.9
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Coercive excl. China",231.9,187.8,0.8098,55.66,24,296.3
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Unassigned (rest of world)",122.1,112.6,0.9223,10.35,8.479,91.94
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","All suppliers excl. China",2686,1585,0.5902,266.4,9.918,168
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Electro-industrial basket",531.2,369.3,0.6952,61.14,11.51,165.6
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Basket: clean technologies",277.3,170.8,0.6161,56.98,20.55,333.6
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Basket: clean technologies, China",33.72,42.09,1.248,16.03,47.53,380.8
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Basket: clean technologies, trusted",122.3,50.91,0.4162,18.28,14.95,359.1
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Basket: fossil technologies (gas, oil, coal)",255.2,199.1,0.7802,4.374,1.714,21.97
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","CBAM goods (EU scope)",95.39,145.5,1.525,40.12,42.06,275.8
+"proposal_adcvd","USTR proposal, base, incl. AD/CVD","Outside CBAM scope",3010,1799,0.5977,374.2,12.43,208

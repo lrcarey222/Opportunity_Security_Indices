@@ -41,7 +41,8 @@ country_brief_cell_extra <- function(row, d, design, cfg) {
 # ---- Deployment cases and kinds of Watch -----------------------------------------------------------------
 
 # The four deployment cases (R decision_engine.R SP_DEPLOY_CASES; the Explorer's grammar.ts DEPLOY_CASE_LABEL):
-# why a country needs more of a technology. A descriptive tag on Accelerate and Watch, never a choice.
+# why a country needs more of a technology. A descriptive tag at Deployment, never the choice (the deployment
+# priority reads the security, demand and climate lenses: deploy_priority.R).
 COUNTRY_BRIEF_DEPLOY_CASES <- c("security", "climate", "demand", "integration")
 
 # The case scores of the compact dn_cases string ("nm;49;49;79": security;climate;demand;integration, 0-100;
@@ -108,19 +109,18 @@ country_brief_deploy_case_facts <- function(row, d, cfg) {
   f
 }
 
-# The label of a step in Figure 4: why more is needed and, for a Watch that is not simply low need, its kind.
+# The label of a step in Figure 4: its strong deployment-priority lenses ("strong: security, climate"), or
+# "no strong case".
 country_brief_deploy_label <- function(d, choice, cfg) {
   w <- cfg$words
-  cw <- country_brief_deploy_case_words(d[["deploy_case"]], w$deploy_case)
-  wk <- if (identical(choice, "watch")) country_brief_watch_kind(d[["watch_reasons"]]) else NA_character_
-  kw <- if (!is.na(wk) && wk != "low_need") w$watch_kind[[wk]] %||% wk else NA_character_
-  x <- c(cw, kw)
-  x <- x[!is.na(x)]
-  if (length(x)) paste(x, collapse = "; ") else (w$watch_kind$low_need %||% "low need")
+  ln <- country_brief_lenses(d)
+  k <- c("security", "demand", "climate")
+  s <- k[vapply(k, function(x) identical(ln[[x]], "strong"), TRUE)]
+  if (length(s)) paste0("strong: ", paste(unname(unlist(w$deploy_lens[s])), collapse = ", ")) else "no strong case"
 }
 
 # The gap of a step's choice against recorded policy: Secure or a build choice with weak policy, Partner with
-# localization, Watch with protection, Accelerate with weak deployment policy; NA otherwise.
+# localization, Watch with protection, a deployment priority with weak deployment policy; NA otherwise.
 country_brief_gap_code <- function(choice, alignment) {
   if (is.na(alignment)) return(NA_character_)
   if (alignment == "under_prioritized" && identical(choice, "secure")) return("secure_under")
@@ -130,18 +130,23 @@ country_brief_gap_code <- function(choice, alignment) {
 
 # ---- Rankings and selections ------------------------------------------------------------------------------
 
-# The deployment steps by deployment need, with their choice, why more is needed (the deployment case), the
-# kind of Watch and confidence (Figure 4).
+# The deployment steps with a deployment priority, High first, then by deployment need (context), with the
+# three lens readings and confidence (Figure 4).
 country_brief_deployment_rank <- function(tb, cfg) {
-  cc <- tb$cells[tb$cells$stage == "Deployment" & !is.na(tb$cells$need), , drop = FALSE]
+  cc <- tb$cells[tb$cells$stage == "Deployment" & tb$cells$choice %in% COUNTRY_BRIEF_DEPLOY, , drop = FALSE]
+  if (!nrow(cc)) return(data.frame(key = character(), node = character(), tech = character(), name = character(), dn = numeric(),
+                                   choice = character(), stringsAsFactors = FALSE))
   out <- do.call(rbind, lapply(seq_len(nrow(cc)), function(i) {
     d <- tb$detail[[cc$node[i]]]
+    ln <- country_brief_lenses(d)
     data.frame(key = cc$key[i], node = cc$node[i], tech = cc$tech[i], name = cc$name[i], dn = cc$need[i], choice = cc$choice[i],
                driver = country_brief_deploy_label(d, cc$choice[i], cfg),
+               security = ln$security, demand = ln$demand, climate = ln$climate, climate_basis = ln$basis,
                families = country_brief_num(d[["dn_families_observed"]]), confidence = country_brief_chr(d[["dn_confidence"]]),
                review = if (is.null(cc$review)) NA_character_ else cc$review[i], stringsAsFactors = FALSE)
   }))
-  out[order(-out$dn), , drop = FALSE]
+  rank <- match(out$choice, COUNTRY_BRIEF_DEPLOY)
+  out[order(rank, -ifelse(is.na(out$dn), -1, out$dn)), , drop = FALSE]
 }
 
 # The strategy-policy gaps worth a government's attention: the mismatches of country_brief_gap_code(), most
@@ -174,7 +179,7 @@ country_brief_policy_gaps <- function(tb, cfg, max = cfg$brief$policy_gaps_max %
 
 # The low-fence cases worth naming: processing and manufacturing steps left open (Watch; mining is a
 # resource question, not a restraint decision) that the energy system needs, that recorded policy treats as
-# a priority, or whose value is high, leaving out review cases (country_brief_review()). Ranked: the technology's deployment is Accelerate (with more than low
+# a priority, or whose value is high, leaving out review cases (country_brief_review()). Ranked: the technology's deployment has a High or Medium priority (with more than low
 # confidence) first, then over-prioritized, then by value.
 country_brief_low_cases <- function(tb, th, max = 5) {
   cc <- tb$cells
@@ -183,11 +188,11 @@ country_brief_low_cases <- function(tb, th, max = 5) {
   dep <- vapply(w$tech, function(t) {
     k <- paste(t, "Deployment", sep = "|")
     i <- match(k, cc$node)
-    !is.na(i) && cc$choice[i] == "accelerate" && !identical(country_brief_chr(tb$detail[[k]][["dn_confidence"]]), "low") && (is.null(cc$review) || is.na(cc$review[i]))
+    !is.na(i) && cc$choice[i] %in% c("deploy_high", "deploy_medium") && !identical(country_brief_chr(tb$detail[[k]][["dn_confidence"]]), "low") && (is.null(cc$review) || is.na(cc$review[i]))
   }, TRUE)
   keep <- dep | al %in% "over_prioritized" | (!is.na(w$prize) & w$prize >= (th$prize %||% 0.6))
   score <- 2 * dep + (al %in% "over_prioritized") + ifelse(is.na(w$prize), 0, w$prize)
-  w$deploy_accelerate <- dep
+  w$deploy_priority <- dep
   w <- w[keep, , drop = FALSE][order(-score[keep]), , drop = FALSE]
   utils::head(w, max)
 }

@@ -1,0 +1,236 @@
+# OECD STAN Database for Structural Analysis, 2025 edition (international productivity workstream).
+source:
+  source_id: oecd_stan
+  name: "OECD STAN Database for Structural Analysis, 2025 edition (ISIC Rev. 4)"
+  publisher: "OECD Directorate for Science, Technology and Innovation"
+  url: "https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_STAN@DF_STAN_2025,1.0"
+  access: open_api
+  licence: "CC BY 4.0 (OECD data published from July 2024)"
+  redistribution: open
+  citation: "OECD (2026). STAN Database for Structural Analysis, 2025 edition (DSD_STAN@DF_STAN_2025), OECD Data Explorer. Retrieved via the OECD SDMX API."
+  acquisition_script: scripts/capability_space/fetch_oecd_stan.R
+  coverage: "15 OECD auto-producing members (USA, KOR, JPN, DEU, MEX, CAN, FRA, ITA, ESP, GBR, CZE, SVK, HUN, POL, SWE); about 150 ISIC Rev. 4 activities and STAN aggregates (incl. C manufacturing, C26, C27, C28, C29 motor vehicles, C29_30); annual from 1990 to the latest year each country reports (2023-2025)."
+  workstream: "WS1 industrial structure and productivity (international comparison)"
+  status: acquired
+  notes: >-
+    Built from national accounts by activity (SNA 2008), with OECD estimates filling gaps. OBS_STATUS E (estimated)
+    is common (about 60 percent of Korea's kept values); these are status estimated_by_source with quality_flag caution,
+    and the flag plus EST_METHOD are kept in quality_note. Values are in national currency or persons, so
+    cross-country LEVELS need PPPs or exchange rates that STAN does not carry: the module compares within-country
+    ratios and volume indexes only (cs_stan_ratios). Chain-linked volumes are non-additive across activities. Not
+    every activity is published for every country. C29 current-price value added is published for all 15, but
+    C29 value-added volumes are not published for KOR or JPN (both publish volumes for C29_30), and KOR
+    publishes no GFCF by activity. diagnostics/X_extensibility/stan_ratio_coverage.csv lists every country x
+    activity x ratio the data cannot produce. One unit string per indicator: the currency (ISO 4217) and the
+    chain-linking or index reference year are in quality_note. China, India and
+    other non-members are not in STAN. Kept: the 16 measure x price-base x unit combinations in CS_STAN_INDICATORS;
+    the raw files hold the rest (previous-year prices, replacement-cost capital, factor-cost value added).
+indicators:
+  - indicator_id: oecd_stan.value_added
+    name: "Gross value added, current prices"
+    measures: "Gross value added at basic prices by ISIC Rev. 4 activity, national currency, current prices."
+    does_not_measure: "Volume change; capability; value added by firm ownership; cross-country levels without PPPs."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published in STAN (SNA 2008 national accounts by activity; OECD estimates where flagged E)."
+    known_biases: "Estimated cells (flag E) are model-based; small activities more often estimated."
+    intl_comparability: "Within-country shares and growth comparable; levels need currency conversion."
+    evidence_type: observed
+  - indicator_id: oecd_stan.value_added_volume
+    name: "Gross value added, chain-linked volume"
+    measures: "Gross value added in chain-linked volumes (national currency, country reference year)."
+    does_not_measure: "Quality change beyond what national deflators capture; additive totals across activities."
+    concept_dimension: productivity
+    capability_dimensions: []
+    unit: "national currency, chain-linked volume"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published (chain-linked volumes; reference year in unit)."
+    known_biases: "Deflator methods differ across countries (hedonic adjustment for computers/vehicles varies)."
+    intl_comparability: "Growth rates comparable with care; levels not comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.value_added_deflator
+    name: "Gross value added deflator"
+    measures: "Implicit price index of gross value added."
+    does_not_measure: "Output prices; quality-adjusted prices where national methods do not adjust."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "index"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "National deflator methods differ."
+    intl_comparability: "Country-specific base years."
+    evidence_type: observed
+  - indicator_id: oecd_stan.output
+    name: "Output (gross output), current prices"
+    measures: "Production (gross output) at basic prices by activity, current prices."
+    does_not_measure: "Physical units; volume change."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "Includes intra-industry deliveries, so output grows with fragmentation."
+    intl_comparability: "Within-country ratios comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.output_volume
+    name: "Output, chain-linked volume"
+    measures: "Gross output in chain-linked volumes."
+    does_not_measure: "Physical units (vehicles); quality change beyond national deflators."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "national currency, chain-linked volume"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "As for value-added volume."
+    intl_comparability: "Growth comparable with care."
+    evidence_type: observed
+  - indicator_id: oecd_stan.intermediate_consumption
+    name: "Intermediate consumption, current prices"
+    measures: "Intermediate inputs purchased by the activity, current prices."
+    does_not_measure: "Origin of inputs (domestic vs imported); input mix."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "As for output."
+    intl_comparability: "Within-country ratios comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.employment
+    name: "Total employment (persons)"
+    measures: "Persons employed (employees and self-employed) by activity."
+    does_not_measure: "Hours; skills or occupations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "persons"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published (national accounts employment concept; jobs in some countries)."
+    known_biases: "Persons vs jobs concept differs by country; check the country notes before level comparison."
+    intl_comparability: "Shares comparable; levels concept-dependent."
+    evidence_type: observed
+  - indicator_id: oecd_stan.employees
+    name: "Employees (persons)"
+    measures: "Employees by activity."
+    does_not_measure: "Self-employed; hours."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "persons"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "As for employment."
+    intl_comparability: "Shares comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.self_employed
+    name: "Self-employed (persons)"
+    measures: "Self-employed persons by activity."
+    does_not_measure: "Hours; business ownership size."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "persons"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "Often estimated or not published for detailed manufacturing."
+    intl_comparability: "Limited."
+    evidence_type: observed
+  - indicator_id: oecd_stan.hours_worked
+    name: "Hours worked, total employment"
+    measures: "Total hours worked by persons employed in the activity."
+    does_not_measure: "Effective labour input quality."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours"
+    geo_coverage: "Countries that report hours (sparse for detailed activities)"
+    time_coverage: "Country-specific"
+    method: "As published."
+    known_biases: "Sparse; many countries publish hours only for aggregates."
+    intl_comparability: "Limited."
+    evidence_type: observed
+  - indicator_id: oecd_stan.compensation
+    name: "Compensation of employees, current prices"
+    measures: "Wages, salaries and employers' social contributions by activity."
+    does_not_measure: "Self-employed labour income; skills."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "Labour share excludes the self-employed (small in C29)."
+    intl_comparability: "Within-country ratios comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.gfcf
+    name: "Gross fixed capital formation, current prices"
+    measures: "Investment in fixed assets by the activity, current prices."
+    does_not_measure: "Asset type; intangible vs tangible split (not kept); location of the assets' suppliers."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP, CAP-SCL]
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries (detail varies)"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "Investment by activity is often estimated; lumpy at plant scale."
+    intl_comparability: "Investment rates (GFCF / value added) comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.gfcf_volume
+    name: "Gross fixed capital formation, chain-linked volume"
+    measures: "Investment in chain-linked volumes."
+    does_not_measure: "Asset type."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP, CAP-SCL]
+    unit: "national currency, chain-linked volume"
+    geo_coverage: "15 OECD countries (detail varies)"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "As for GFCF."
+    intl_comparability: "Growth comparable with care."
+    evidence_type: observed
+  - indicator_id: oecd_stan.net_capital_stock_volume
+    name: "Net capital stock, chain-linked volume"
+    measures: "Net stock of fixed assets used by the activity, chain-linked volume."
+    does_not_measure: "Asset vintage or technology; capability embodied in equipment."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP]
+    unit: "national currency, chain-linked volume"
+    geo_coverage: "Countries publishing capital stocks by activity (subset)"
+    time_coverage: "Country-specific"
+    method: "As published (perpetual inventory, national methods)."
+    known_biases: "Depreciation assumptions differ across countries."
+    intl_comparability: "Growth comparable with care."
+    evidence_type: observed
+  - indicator_id: oecd_stan.consumption_fixed_capital
+    name: "Consumption of fixed capital, current prices"
+    measures: "Depreciation of fixed assets used by the activity."
+    does_not_measure: "Economic obsolescence of specific capabilities."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries (detail varies)"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "Model-based depreciation."
+    intl_comparability: "Within-country ratios comparable."
+    evidence_type: observed
+  - indicator_id: oecd_stan.gross_operating_surplus
+    name: "Gross operating surplus and mixed income, current prices"
+    measures: "Value added less compensation and net production taxes."
+    does_not_measure: "Profitability of firms by ownership; returns to capability."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "national currency, current prices"
+    geo_coverage: "15 OECD countries (detail varies)"
+    time_coverage: "1990-latest (country-specific)"
+    method: "As published."
+    known_biases: "Includes mixed income of the self-employed."
+    intl_comparability: "Within-country ratios comparable."
+    evidence_type: observed
