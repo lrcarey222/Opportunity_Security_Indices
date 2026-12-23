@@ -1,0 +1,53 @@
+event_id: EVT-USA-KOR-FDI-2005
+name: "Korean automaker assembly investment in the US South (Hyundai Alabama 2005, Kia Georgia 2009)"
+geo_ids: [USA]
+counterpart_geo_ids: [KOR]
+event_types: [fdi_entry]
+policy_or_market_change: >-
+  Hyundai opened its Montgomery, Alabama assembly plant (production from May 2005 per a secondary source) and
+  Kia opened its first North American plant at West Point, Georgia, launching production in November 2009 with
+  a reported investment of about 1 billion dollars and annual capacity of 300,000 vehicles. The plants were
+  followed by Korean supplier investment in the region and, later, Hyundai Motor Group's Georgia EV Metaplant.
+start_date: "2005"
+end_date: ""
+key_dates:
+  - {date: "2004-06", what: "HMMA construction completed (secondary source)", source: "Wikipedia, Hyundai Motor Manufacturing Alabama"}
+  - {date: "2005-05", what: "HMMA official start of production (secondary source)", source: "Wikipedia, Hyundai Motor Manufacturing Alabama"}
+  - {date: "2009-11", what: "Kia Georgia 'Job One' production launch (Ward's article dated 17 Nov 2009, launch on the Monday)", source: "WardsAuto, Kia Launches Output at U.S. Plant"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["336111", "336112", "3363"]}
+affected_products:
+  - {system: HS, version: "HS2022", description: "8703 passenger vehicles assembled in the US; 8708 parts"}
+affected_firms: [Hyundai, Kia, "Korean tier-1 suppliers", "Incumbent US and Japanese-owned assemblers in the Southeast"]
+competition_measures:
+  - "Kia Georgia: about 1 billion dollars, capacity 300,000 vehicles a year at launch [WardsAuto, Nov 2009]."
+  - "HMMA: initial investment reported as 1.1 billion dollars, current 1.7 billion dollars (undated) [Wikipedia; secondary, not verified]."
+data_available:
+  - {dataset: "Census County Business Patterns (county x NAICS 3361/3363)", coverage: "1998-2023", pre_event: "1998-2004", post_event: "2005-2023", source_id_or_url: census_cbp, in_module: "yes"}
+  - {dataset: "Census ASM (state x NAICS)", coverage: "2002-2021", pre_event: "2002-2004", post_event: "2005-2021", source_id_or_url: census_asm, in_module: "yes"}
+  - {dataset: "BLS CES employment (national 3361-3363)", coverage: "1990-2026 monthly", pre_event: "yes", post_event: "yes", source_id_or_url: bls_ces, in_module: "yes"}
+  - {dataset: "Census trade by HS (US imports from KOR, 8703/8708)", coverage: "2013-2025", pre_event: "no", post_event: "late only", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral trade (KOR to USA)", coverage: "1995-2024", pre_event: "1995-2004", post_event: "2005-2024", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "Curated US light-vehicle assembly plants", coverage: "plant start years and owners", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/capability_space/curated/us_light_vehicle_assembly_plants.csv", in_module: "yes"}
+treatment_groups: ["Montgomery AL and West Point GA commuting zones and neighbouring counties", "Southeastern parts-supplier counties"]
+comparison_groups: ["Runner-up sites if documented in contemporaneous reporting (not collected)", "Synthetic control from other Southeastern counties"]
+potential_identification:
+  - {strategy: "Synthetic control / DiD for host commuting zones (CBP)", why_might_fail: "Sites chosen on incentives and labour supply; the 2008-09 recession coincides with the Kia launch."}
+  - {strategy: "Supplier entry event study around launch dates", why_might_fail: "Korean suppliers co-located by design (follow-the-customer), so spillovers to domestic suppliers are hard to separate from relocation."}
+  - {strategy: "Shift in US import mix from KOR (Atlas HS92) as substitution test", why_might_fail: "the Korea-US FTA and exchange rates move imports at the same time."}
+confounders: ["Great Recession 2008-09 and the GM/Chrysler restructuring", "State incentive packages", "KORUS FTA", "Other Southeastern transplant openings (Honda AL, Toyota MS, Nissan MS)"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Formation of a Korean-owned supplier cluster; possible supplier upgrading or crowding out of domestic suppliers."}
+  - {family: CAP-MFG, mechanism: "Accumulation of US-located manufacturing execution capability in foreign-owned plants; workforce skills potentially portable to other plants."}
+  - {family: CAP-SCL, mechanism: "Demonstrated greenfield build-and-ramp capability in the US South, later reused for EV and battery plants."}
+existing_studies:
+  - {citation: "Head, K. and Mayer, T. (2019). Brands in Motion: How Frictions Shape Multinational Production. American Economic Review 109(9): 3073-3124.", study_id: head2019brands}
+suitability: causal_candidate
+suitability_reason: >-
+  Two dated greenfield plants with county-level data before and after (CBP, ASM) suit synthetic-control and
+  supplier event studies. Weaknesses: endogenous site selection, few treated units and the 2008-09 recession at
+  the Kia launch.
+sources:
+  - {citation: "WardsAuto (2009-11-17). Kia Launches Output at U.S. Plant.", url: "https://wardsauto.com/kia/kia-launches-output-at-u-s-plant", accessed: "2026-12-15"}
+  - {citation: "Wikipedia. Hyundai Motor Manufacturing Alabama (secondary source).", url: "https://en.wikipedia.org/wiki/Hyundai_Motor_Manufacturing_Alabama", accessed: "2026-12-15"}
+  - {citation: "OSI curated US light-vehicle assembly plants (lists HMMA start 2004, which conflicts with the 2005 production start above; likely construction vs production).", url: "data/capability_space/curated/us_light_vehicle_assembly_plants.csv", accessed: "2026-12-15"}

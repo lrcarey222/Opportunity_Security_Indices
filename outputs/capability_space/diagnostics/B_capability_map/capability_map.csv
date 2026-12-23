@@ -1,0 +1,64 @@
+capability_id,name,family_id,level,n_activities,n_essential,activities,ice_ev_relations,requirement_natures,n_strong,n_moderate,n_weak,n_low_confidence,transferability_status
+CAP-DES-001,Mechanical and structural design,CAP-DES,capability,1,1,ACT-02,shared,design_knowledge,0,1,0,0,partially_evidenced
+CAP-DES-002,Vehicle architecture and platform engineering,CAP-DES,capability,1,1,ACT-01,shared,design_knowledge,0,1,0,0,hypothesized
+CAP-DES-002-ev-skateboard,Battery-electric skateboard platform engineering,CAP-DES,manifestation,1,1,ACT-01,ev_new,design_knowledge,0,1,0,0,
+CAP-DES-003,Power electronics design,CAP-DES,capability,1,0,ACT-11,ev_new,design_knowledge,0,1,0,0,partially_evidenced
+CAP-DES-003-ev-traction-inverter,EV traction inverter and on-board charger design,CAP-DES,manifestation,1,1,ACT-07,ev_new,design_knowledge,0,1,0,0,
+CAP-DES-003-grid-inverter,Grid-scale and PV/storage inverter design,CAP-DES,manifestation,1,1,GPE-01,not_vehicle_specific,design_knowledge,0,1,0,0,
+CAP-DES-004-ev-traction-motor,"High-power-density traction motor design (PMSM, induction, wound-rotor)",CAP-DES,manifestation,1,1,ACT-06,ev_new,design_knowledge,0,1,0,0,
+CAP-DES-005-ev-pack,Automotive traction battery pack design,CAP-DES,manifestation,1,1,ACT-10,ev_new,design_knowledge,0,1,0,0,
+CAP-DES-005-stationary,Stationary storage system design,CAP-DES,manifestation,1,0,ACT-10,not_vehicle_specific,design_knowledge,0,0,1,1,
+CAP-DES-006,Thermal systems design,CAP-DES,capability,2,1,ACT-12;GPE-01,ev_increasing;not_vehicle_specific,design_knowledge,0,2,0,0,hypothesized
+CAP-DES-007,Combustion powertrain engineering,CAP-DES,capability,1,1,ACT-05,ice_declining,design_knowledge,0,1,0,0,hypothesized
+CAP-DES-008,Mechanical driveline and transmission design,CAP-DES,capability,2,1,ACT-05;ACT-06,ice_declining;shared,design_knowledge,0,2,0,0,hypothesized
+CAP-EQP-001,Machine tool design and building,CAP-EQP,capability,2,0,ACT-04;ACT-15,shared,production_equipment,0,1,1,0,partially_evidenced
+CAP-EQP-002,"Precision tooling, dies and molds",CAP-EQP,capability,2,2,ACT-04;ACT-15,shared,production_equipment,0,2,0,0,partially_evidenced
+CAP-EQP-003,Industrial automation and robotics integration,CAP-EQP,capability,1,1,ACT-14,shared,production_equipment,0,1,0,0,partially_evidenced
+CAP-EQP-004,Battery manufacturing equipment design and building,CAP-EQP,capability,2,0,ACT-09;ACT-15,ev_new,production_equipment,0,0,2,0,hypothesized
+CAP-MFG-001,High-volume sheet-metal forming and stamping operations,CAP-MFG,capability,1,1,ACT-03,shared,production_equipment,0,1,0,0,hypothesized
+CAP-MFG-002,High-volume assembly operations and production control,CAP-MFG,capability,2,2,ACT-10;ACT-16,ev_new;shared,organizational_routine;skilled_labor,1,1,0,0,partially_evidenced
+CAP-MFG-003,Electrical and electromechanical assembly,CAP-MFG,capability,2,2,ACT-07;GPE-02,ev_increasing;not_vehicle_specific,skilled_labor,0,2,0,0,partially_evidenced
+CAP-MFG-004,Manufacturing quality management,CAP-MFG,capability,2,2,ACT-16;GPE-02,not_vehicle_specific;shared,organizational_routine,0,2,0,0,partially_evidenced
+CAP-MFG-005,Painting and surface finishing operations,CAP-MFG,capability,1,1,ACT-16,shared,process_knowledge,0,1,0,0,hypothesized
+CAP-OPS-001,Industrial equipment maintenance and reliability engineering,CAP-OPS,capability,1,1,ACT-14,shared,skilled_labor,0,1,0,0,partially_evidenced
+CAP-OPS-002,"Vehicle service, diagnostics and repair",CAP-OPS,capability,1,1,ACT-20,shared,skilled_labor,1,0,0,0,hypothesized
+CAP-OPS-002-ev-hv-service,High-voltage EV service and battery diagnostics,CAP-OPS,manifestation,1,1,ACT-20,ev_new,skilled_labor,0,1,0,0,
+CAP-OPS-003,"Remanufacturing, repurposing and recycling",CAP-OPS,capability,1,0,ACT-20,ev_increasing,process_knowledge,0,1,0,0,hypothesized
+CAP-ORG-001,Product development programme management,CAP-ORG,capability,1,1,ACT-01,shared,organizational_routine,1,0,0,0,partially_evidenced
+CAP-ORG-003,Management practices and organizational routines,CAP-ORG,capability,1,0,ACT-16,shared,organizational_routine,0,1,0,0,partially_evidenced
+CAP-PRO-001,Manufacturing and industrial engineering,CAP-PRO,capability,1,1,ACT-16,shared,process_knowledge,1,0,0,0,partially_evidenced
+CAP-PRO-002,High-volume precision coating and film processing,CAP-PRO,capability,1,0,ACT-08,ev_new,process_knowledge,0,1,0,0,hypothesized
+CAP-PRO-002-electrode-coating,Battery electrode coating and calendering,CAP-PRO,manifestation,1,1,ACT-09,ev_new,process_knowledge,0,1,0,0,
+CAP-PRO-003,Electrochemical cell manufacturing process engineering,CAP-PRO,capability,1,1,ACT-09,ev_new,process_knowledge,1,0,0,0,partially_evidenced
+CAP-PRO-004,Metallurgical and chemical refining process engineering,CAP-PRO,capability,1,1,ACT-08,ev_new,process_knowledge,0,1,0,0,hypothesized
+CAP-PRO-004-cathode-synthesis,Cathode active material and precursor synthesis,CAP-PRO,manifestation,1,1,ACT-08,ev_new,process_knowledge,0,1,0,0,
+CAP-PRO-005,Precision machining process engineering,CAP-PRO,capability,4,3,ACT-03;ACT-04;ACT-05;ACT-06,ice_declining;shared,process_knowledge,0,4,0,0,partially_evidenced
+CAP-PRO-006,Semiconductor wafer and device process engineering,CAP-PRO,capability,2,0,ACT-07;GPE-02,ev_increasing;not_vehicle_specific,process_knowledge,0,0,2,0,hypothesized
+CAP-PRO-007,Electric machine and magnetics manufacturing process engineering,CAP-PRO,capability,2,2,ACT-06;GPE-03,ev_new;not_vehicle_specific,process_knowledge,0,2,0,0,partially_evidenced
+CAP-PRO-008,Metal casting and die-casting process engineering,CAP-PRO,capability,1,1,ACT-03,shared,process_knowledge,0,1,0,0,hypothesized
+CAP-PRO-008-giga-casting,Large-format structural die casting (giga casting),CAP-PRO,manifestation,1,0,ACT-03,ev_increasing,process_knowledge,0,1,0,0,
+CAP-PRO-009,"Joining process engineering (welding, bonding, fastening)",CAP-PRO,capability,1,1,ACT-03,shared,process_knowledge,0,1,0,0,partially_evidenced
+CAP-PRO-009-battery-laser-welding,Laser welding of cell tabs and busbars,CAP-PRO,manifestation,1,1,ACT-10,ev_new,process_knowledge,0,1,0,0,
+CAP-SCI-001,Electrochemistry and electrochemical materials science,CAP-SCI,capability,2,1,ACT-08;ACT-09,ev_new,materials_knowledge,0,2,0,0,partially_evidenced
+CAP-SCI-002,"Materials science and engineering (metals, polymers, composites, magnetic materials)",CAP-SCI,capability,3,0,ACT-02;ACT-06;GPE-03,ev_increasing;not_vehicle_specific,materials_knowledge,0,3,0,0,hypothesized
+CAP-SCI-003,Power semiconductor device physics,CAP-SCI,capability,2,2,ACT-07;GPE-01,ev_increasing;not_vehicle_specific,design_knowledge,0,2,0,0,partially_evidenced
+CAP-SCI-004,Applied research and technology absorption,CAP-SCI,capability,1,0,ACT-01,ev_increasing,design_knowledge,0,0,1,1,partially_evidenced
+CAP-SCL-001,Industrial facility design and construction,CAP-SCL,capability,2,1,ACT-08;ACT-19,ev_new;shared,infrastructure,0,2,0,0,partially_evidenced
+CAP-SCL-002,Production launch and ramp-up management,CAP-SCL,capability,2,2,ACT-09;ACT-19,ev_new;shared,organizational_routine,0,2,0,0,partially_evidenced
+CAP-SCL-003,Plant replication and capacity scaling,CAP-SCL,capability,1,0,ACT-19,ev_increasing,organizational_routine,0,0,1,1,hypothesized
+CAP-SCN-001,Supplier development and supplier quality engineering,CAP-SCN,capability,1,1,ACT-18,shared,supplier_network,1,0,0,0,partially_evidenced
+CAP-SCN-002,Procurement engineering and cost engineering,CAP-SCN,capability,1,0,ACT-18,shared,organizational_routine,0,1,0,0,hypothesized
+CAP-SCN-003,Production logistics and just-in-time sequencing,CAP-SCN,capability,1,1,ACT-16,shared,supplier_network,0,1,0,0,partially_evidenced
+CAP-SCN-004,Industrial ecosystem and cluster coordination,CAP-SCN,capability,1,0,ACT-18,shared,supplier_network,0,1,0,0,hypothesized
+CAP-SFT-001,Embedded software and real-time controls,CAP-SFT,capability,3,2,ACT-12;ACT-13;GPE-01,ev_increasing;not_vehicle_specific;shared,software_controls,0,3,0,0,partially_evidenced
+CAP-SFT-001-sdv,Software-defined vehicle architecture and over-the-air updates,CAP-SFT,manifestation,1,0,ACT-13,ev_increasing,software_controls,0,1,0,0,
+CAP-SFT-002,Battery management systems and energy-storage controls,CAP-SFT,capability,1,1,ACT-11,ev_new,software_controls,0,1,0,0,partially_evidenced
+CAP-SFT-003,Industrial control systems and manufacturing software,CAP-SFT,capability,1,1,ACT-14,shared,software_controls,0,1,0,0,partially_evidenced
+CAP-SFT-004,Engineering simulation and virtual development,CAP-SFT,capability,2,0,ACT-01;ACT-02,shared,software_controls,0,2,0,0,hypothesized
+CAP-SYS-001,Complex product integration,CAP-SYS,capability,1,1,ACT-01,shared,design_knowledge,0,1,0,0,hypothesized
+CAP-SYS-002,Hardware-software and electrical/electronic architecture integration,CAP-SYS,capability,1,1,ACT-13,ev_increasing,design_knowledge,0,1,0,0,hypothesized
+CAP-SYS-003,High-voltage electrical system integration,CAP-SYS,capability,1,1,ACT-10,ev_new,design_knowledge,0,1,0,0,hypothesized
+CAP-TST-001,Dimensional metrology and inspection,CAP-TST,capability,1,1,ACT-17,shared,testing_qualification,0,1,0,0,partially_evidenced
+CAP-TST-002,"Electrical, electrochemical and power-device testing",CAP-TST,capability,5,5,ACT-07;ACT-09;ACT-17;GPE-01;GPE-03,ev_increasing;ev_new;not_vehicle_specific,testing_qualification,1,4,0,0,hypothesized
+CAP-TST-003,Safety assurance and abuse testing,CAP-TST,capability,3,3,ACT-02;ACT-11;ACT-17,ev_increasing;ev_new;shared,testing_qualification,1,2,0,0,hypothesized
+CAP-TST-004,"Product validation, homologation and certification",CAP-TST,capability,2,2,ACT-05;ACT-17,ice_declining;shared,testing_qualification,2,0,0,0,hypothesized

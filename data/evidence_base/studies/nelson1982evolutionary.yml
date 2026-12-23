@@ -1,0 +1,133 @@
+study:
+  study_id: nelson1982evolutionary
+  title: An Evolutionary Theory of Economic Change
+  authors:
+  - Nelson, Richard R.
+  - Winter, Sidney G.
+  year: 1982
+  journal_or_publisher: Belknap Press of Harvard University Press, Cambridge, MA
+  doi: ''
+  working_paper_id: ''
+  url: https://search.worldcat.org/title/7945991
+  publication_status: book
+  peer_review_status: editor_reviewed
+  related_versions: []
+  summary: Book developing an evolutionary theory of firms and industries in which firm behaviour is governed by routines
+    and industries change through search and selection. Recorded as a foundational theoretical source for treating capabilities
+    as organisational routines. The book was not read for this record; no page references or claims are extracted.
+  research_designs:
+  - theoretical
+  primary_design: theoretical
+  pillars:
+  - sectors
+  themes: []
+  countries:
+  - WLD
+  technologies:
+  - economy_wide
+  study_period: ''
+  funding_conflicts: Not checked.
+  full_text_availability: book_not_read
+  sources_consulted:
+  - https://search.worldcat.org/title/An-evolutionary-theory-of-economic-change/oclc/7945991
+  - https://mitpressbookstore.mit.edu/book/9780674272286
+  review_status: screened
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: Bibliographic details verified from library catalogues (WorldCat, MIT Press Bookstore). Not read.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: not_applicable
+      note: Conceptual or theoretical work; no causal estimate.
+    identification_strategy:
+      rating: not_applicable
+      note: No identification; mechanism argument.
+    measurement_quality:
+      rating: not_applicable
+      note: Not an empirical measurement exercise.
+    counterfactual_credibility:
+      rating: not_applicable
+      note: No counterfactual.
+    sample_coverage:
+      rating: not_applicable
+      note: Not a sample-based claim.
+    statistical_uncertainty:
+      rating: not_applicable
+      note: No statistical inference.
+    robustness:
+      rating: not_applicable
+      note: Not applicable.
+    external_validity:
+      rating: unclear
+      note: Not read.
+    transparency_reproducibility:
+      rating: unclear
+      note: Not read; cannot assess.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: moderate
+      note: Foundational theory of capabilities as routines.
+  bias_risks:
+    selection_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    policy_endogeneity:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    reverse_causality:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    omitted_variables:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    pre_trend_violation:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    anticipation_effects:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    treatment_heterogeneity:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    survivorship_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    publication_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    model_dependence:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+  us_applicability:
+    rating: unclear
+    note: Not read.
+policy_cases: []
+findings:
+- finding_id: nelson1982evolutionary-f1
+  policy_case_id: ''
+  research_question: How do firm capabilities persist and change?
+  pillar: sectors
+  outcome_id: learning
+  effect_sign: not_applicable
+  assessment: mechanism_only
+  causal_designation: theoretical_mechanism
+  principal_result: 'Not extracted: the book was not read. Catalogue table of contents lists chapters on skills, organisational
+    capabilities and behaviour; recorded so it can be linked.'
+  mechanism: Not extracted.
+  conditions: Not extracted.
+  limitations: Not read; outcome 'learning' is a placeholder.
+  design_features_tested: []
+  source_location: Not read (catalogue table of contents only)
+  strategic_choices:
+  - preserve
+  relevance: medium
+  verification_status: screened
+effect_estimates: []

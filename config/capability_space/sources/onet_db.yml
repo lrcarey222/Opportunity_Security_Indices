@@ -1,0 +1,173 @@
+# O*NET database: occupational requirements and worker characteristics (occupations workstream).
+source:
+  source_id: onet_db
+  name: "O*NET 31.1 Database (text release)"
+  publisher: "National Center for O*NET Development, for the US Department of Labor, Employment and Training Administration"
+  url: "https://www.onetcenter.org/database.html"
+  access: open_bulk
+  licence: "CC BY 4.0 (O*NET Resource Center licence); attribution required"
+  redistribution: open
+  citation: "National Center for O*NET Development. O*NET 31.1 Database (December 2026 release). O*NET Resource Center, https://www.onetcenter.org/database.html. Licensed under CC BY 4.0. Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_occupations.R
+  coverage: "USA; all 1,016 O*NET-SOC 2019 occupations (867 SOC 2018 detailed codes); content-model elements for knowledge, essential and transferable skills, abilities, work activities, work styles, work context, education/training/experience, tasks, software skills, job zones. Ratings carry their own collection dates (roughly 2008-2026)."
+  workstream: "WS occupations and skills"
+  status: acquired
+  notes: >-
+    Release 31.1 (December 2026). Structure changed from 30.x: the 'Skills' file was split into
+    'Essential Skills' (content model 2.A, basic skills) and 'Transferable Skills' (2.B, cross-functional
+    skills); 'Technology Skills' is published as 'Software Skills'; there is no 'Tools Used' file in the
+    31.1 text release (tools examples are therefore not acquired; 30.x carried them as 'Tools Used').
+    Work Styles now use a DR scale with 'AI/Expert' domain source. Normalised long tables per file are in
+    outputs/capability_space/normalized/onet_db/ (onetsoc_code, element_id, element_name, scale_id,
+    category, data_value, n, se, lower_ci, upper_ci, recommend_suppress, not_relevant, date,
+    domain_source, domain). Concordance O*NET-SOC 2019 -> SOC 2018 in
+    data/capability_space/concordances/onet_soc2018.csv. Observation layout: classification_code is the
+    O*NET-SOC occupation and source_series_id is the content-model element id; observation ids hash
+    '<onetsoc_code>|<element_id>' because the shared id does not include source_series_id. period is
+    the year of the rating's data-collection date (point_in_time), not the release year; the release is in
+    quality_note. Ratings are a cumulative database: occupations are updated on a rolling basis, so two
+    occupations' ratings can be a decade apart.
+indicators:
+  - indicator_id: onet.knowledge_importance
+    name: "O*NET knowledge importance"
+    measures: "Mean rated importance (1-5) of a knowledge area (element id in source_series_id) for an occupation, from incumbent or analyst ratings."
+    does_not_measure: "Whether US workers in the occupation actually hold the knowledge, or the stock of that knowledge in an industry or region; it is a job requirement, not a workforce endowment."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (importance, 1-5)"
+    geo_coverage: "USA (national; no regional variation)"
+    time_coverage: "Collection dates 2008-2026 (rolling updates); release 31.1"
+    method: "As published (IM scale). SE in uncertainty; recommend_suppress=Y -> quality poor."
+    known_biases: "Survey of incumbents with small n for some occupations; rolling update cycle mixes vintages; occupation-level averages hide within-occupation and cross-industry variation (a mechanical engineer in autos is rated the same as one in HVAC)."
+    intl_comparability: "US-only; can be mapped to ISCO via SOC-ISCO crosswalks with information loss."
+    evidence_type: observed
+  - indicator_id: onet.knowledge_level
+    name: "O*NET knowledge level"
+    measures: "Mean rated level (0-7) of a knowledge area required to perform the occupation."
+    does_not_measure: "Worker attainment or the industry's stock of knowledge; only meaningful when importance is non-trivial (see not_relevant flag)."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (level, 0-7)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (LV scale). not_relevant=Y -> quality caution."
+    known_biases: "As for importance; level anchors are occupation-generic."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.essential_skills_importance
+    name: "O*NET essential (basic) skills importance"
+    measures: "Mean rated importance (1-5) of a basic skill (content model 2.A, e.g. Mathematics, Science, Critical Thinking)."
+    does_not_measure: "Skill supply or proficiency of the workforce."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (importance, 1-5)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (IM scale) from 'Essential Skills' (31.x split of the former Skills file)."
+    known_biases: "Skills ratings are analyst-based (not incumbent) for most occupations."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.essential_skills_level
+    name: "O*NET essential (basic) skills level"
+    measures: "Mean rated level (0-7) of a basic skill required by the occupation."
+    does_not_measure: "Skill supply or proficiency of the workforce."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (level, 0-7)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (LV scale)."
+    known_biases: "Analyst ratings; level anchors generic."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.transferable_skills_importance
+    name: "O*NET transferable (cross-functional) skills importance"
+    measures: "Mean rated importance (1-5) of a cross-functional skill (content model 2.B: social, complex problem solving, technical, systems, resource management)."
+    does_not_measure: "Actual transferability of workers between industries; the name is O*NET's, not evidence of mobility."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (importance, 1-5)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (IM scale) from 'Transferable Skills'."
+    known_biases: "Analyst ratings."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.transferable_skills_level
+    name: "O*NET transferable (cross-functional) skills level"
+    measures: "Mean rated level (0-7) of a cross-functional skill required by the occupation."
+    does_not_measure: "Worker mobility or realised transfer of skills."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (level, 0-7)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (LV scale)."
+    known_biases: "Analyst ratings."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.abilities_importance
+    name: "O*NET abilities importance"
+    measures: "Mean rated importance (1-5) of an enduring ability (cognitive, psychomotor, physical, sensory)."
+    does_not_measure: "Capabilities of firms or industries."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (importance, 1-5)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (IM scale)."
+    known_biases: "Analyst ratings."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.abilities_level
+    name: "O*NET abilities level"
+    measures: "Mean rated level (0-7) of an ability required by the occupation."
+    does_not_measure: "Capabilities of firms or industries."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "scale score (level, 0-7)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (LV scale)."
+    known_biases: "Analyst ratings."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.work_activities_importance
+    name: "O*NET generalized work activities importance"
+    measures: "Mean rated importance (1-5) of a generalized work activity (e.g. 4.A.3.b.2 Drafting, laying out and specifying technical devices)."
+    does_not_measure: "How much of the activity an industry performs; occupation weights (OEWS) are needed for any industry profile."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "scale score (importance, 1-5)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (IM scale)."
+    known_biases: "Incumbent survey, small n for some occupations."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.work_activities_level
+    name: "O*NET generalized work activities level"
+    measures: "Mean rated level (0-7) of a generalized work activity."
+    does_not_measure: "Industry activity volumes."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "scale score (level, 0-7)"
+    geo_coverage: "USA"
+    time_coverage: "Collection dates 2008-2026; release 31.1"
+    method: "As published (LV scale)."
+    known_biases: "Incumbent survey, small n for some occupations."
+    intl_comparability: "US-only."
+    evidence_type: observed
+  - indicator_id: onet.job_zone
+    name: "O*NET job zone"
+    measures: "Preparation needed for the occupation, 1 (little or none) to 5 (extensive), source_series_id 'JZ'."
+    does_not_measure: "Actual education of workers or wage premia."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "job zone (1-5)"
+    geo_coverage: "USA"
+    time_coverage: "Assignment dates 2008-2026; release 31.1"
+    method: "As published (analyst assignment)."
+    known_biases: "Coarse ordinal scale; treat as ordinal, not interval."
+    intl_comparability: "US-only."
+    evidence_type: observed

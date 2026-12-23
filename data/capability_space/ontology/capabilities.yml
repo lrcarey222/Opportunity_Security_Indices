@@ -1,0 +1,1047 @@
+# Industrial capabilities (level = capability) and technology-specific manifestations (level = manifestation).
+# Technology-independent ids: CAP-<FAM>-<NNN>. Manifestations: CAP-<FAM>-<NNN>-<slug>.
+# Granularity rules (docs/capability_space/ONTOLOGY.md section 3):
+#   G1 A capability is a body of knowledge + routines + assets that (a) is used in at least two distinct
+#      products or industries, or plausibly could be, and (b) has an identifiable workforce, equipment or
+#      process signature that some data source could observe (occupations, CPC groups, NAICS, equipment HS).
+#   G2 Split a capability when its parts have different occupational or equipment signatures AND different
+#      transferability (e.g. high-volume stamping vs precision machining). Merge when no data could tell them apart.
+#   G3 A manifestation is a capability applied to one technology with technology-specific know-how
+#      (battery electrode coating). Create one only when the technology-specific part matters for the pilot
+#      questions (is it newly required by EVs? is it tied to auto scale?).
+#   G4 Activities (stamping a body panel, assembling a pack) are NOT capabilities; they draw on capabilities
+#      (data/capability_space/mappings/pilot_activities.yml).
+#
+# Field notes
+#   knowledge: O*NET Knowledge element NAMES (resolved to element ids at build time against the O*NET
+#              content model; unresolved names are reported). skills: O*NET Skill names.
+#   soc: SOC 2018 detailed codes (curated, mapping_quality 'inferred'); scored mappings are computed
+#        separately from O*NET task/knowledge similarity (scripts/66, capability_concordances, method 'onet_profile').
+#   cpc: CPC groups/subclasses where patents embodying the capability are filed (curated, 'inferred').
+#   naics: industries where the capability is concentrated (curated, 'inferred'; not exhaustive).
+#   applications: application domains (vocabulary in data/capability_space/ontology/application_domains.yml).
+#   transferability: evidence status + short reasoning. Hypotheses are labelled as such.
+#   refs: short citations; full records live in the Evidence Base where they are empirical studies.
+capabilities:
+
+# ---------------------------------------------------------------- CAP-SCI Scientific & technological knowledge
+- id: CAP-SCI-001
+  name: Electrochemistry and electrochemical materials science
+  definition: Knowledge of electrode, electrolyte and interface chemistry and its translation into cell and material design (energy storage, electrolysis, fuel cells, corrosion, plating).
+  family: CAP-SCI
+  knowledge: [Chemistry, Physics, Engineering and Technology, Mathematics]
+  skills: [Science, Complex Problem Solving]
+  soc: ["19-2031", "19-2032", "17-2041", "17-2131"]
+  equipment: [glove boxes, coin/pouch cell lines, potentiostats, materials characterisation (XRD, SEM)]
+  processes: [materials synthesis, cell formulation, electrochemical testing]
+  cpc: [H01M4, H01M10, H01M50, C25B, H01G11]
+  naics: ["335911", "325180", "541715"]
+  applications: [automotive, stationary_storage, consumer_electronics, hydrogen_equipment, defense]
+  related: [CAP-SCI-002, CAP-PRO-003]
+  complements: [CAP-PRO-003, CAP-TST-002]
+  transferability: {status: partially_evidenced, note: "Same cell chemistries serve EV and stationary storage (LFP); patent co-classification of H01M with H02J and C25B is observable."}
+  refs: ["Barwick et al. (2025) Drive Down the Cost (Evidence Base barwick2025drive)"]
+
+- id: CAP-SCI-002
+  name: Materials science and engineering (metals, polymers, composites, magnetic materials)
+  definition: Knowledge of the structure-property-processing relationships of engineering materials, including lightweight alloys, high-strength steels, polymers, composites and magnetic materials.
+  family: CAP-SCI
+  knowledge: [Chemistry, Physics, Engineering and Technology, Production and Processing]
+  skills: [Science, Operations Analysis]
+  soc: ["17-2131", "19-2032", "17-2041", "19-4031"]
+  equipment: [materials test frames, metallography, heat-treatment furnaces]
+  processes: [alloy design, heat treatment, failure analysis]
+  cpc: [C22C, C21D, C08L, H01F1, B32B]
+  naics: ["3311", "3313", "325211", "331110", "541715"]
+  applications: [automotive, aerospace, grid_equipment, nuclear_components, defense, industrial_machinery]
+  related: [CAP-SCI-001, CAP-PRO-004]
+  complements: [CAP-DES-001, CAP-TST-001]
+  transferability: {status: hypothesized, note: "Generic materials knowledge transfers widely; alloy/qualification specifics (aerospace, nuclear) do not transfer without requalification."}
+  refs: []
+
+- id: CAP-SCI-003
+  name: Power semiconductor device physics
+  definition: Knowledge of wide-bandgap and silicon power device physics, packaging and reliability (SiC, GaN, IGBT).
+  family: CAP-SCI
+  knowledge: [Physics, Engineering and Technology, Computers and Electronics, Chemistry]
+  skills: [Science, Complex Problem Solving]
+  soc: ["17-2072", "17-2061", "19-2012", "51-9141"]
+  equipment: [epitaxy reactors, device characterisation, reliability chambers]
+  processes: [device design, wafer processing, module packaging]
+  cpc: [H01L29, H01L21, H10D, H01L25]
+  naics: ["334413", "541715"]
+  applications: [automotive, grid_equipment, industrial_machinery, data_center_equipment, renewable_inverters, rail]
+  related: [CAP-DES-003, CAP-PRO-006]
+  complements: [CAP-DES-003, CAP-TST-002]
+  transferability: {status: partially_evidenced, note: "SiC MOSFETs serve EV inverters, PV/storage inverters and industrial drives; EV demand is a large share of SiC demand, so scale dependence on autos is a live hypothesis."}
+  refs: []
+
+- id: CAP-SCI-004
+  name: Applied research and technology absorption
+  definition: Ability to monitor, evaluate and absorb external scientific and technological knowledge (absorptive capacity) and run applied R&D programmes.
+  family: CAP-SCI
+  knowledge: [Engineering and Technology, Mathematics, Physics, Chemistry]
+  skills: [Science, Active Learning, Critical Thinking]
+  soc: ["11-9041", "11-9121", "19-1099", "17-2199"]
+  equipment: [R&D laboratories, prototype shops]
+  processes: [technology scouting, applied research, licensing evaluation]
+  cpc: []
+  naics: ["5417", "541715"]
+  applications: [cross_cutting]
+  related: [CAP-ORG-002]
+  complements: [CAP-ORG-002, CAP-DES-005]
+  transferability: {status: partially_evidenced, note: "Absorptive capacity is general by construction (Cohen & Levinthal 1990); its value depends on adjacent production experience."}
+  refs: ["Cohen & Levinthal (1990) ASQ"]
+
+# ---------------------------------------------------------------- CAP-DES Product design & engineering
+- id: CAP-DES-001
+  name: Mechanical and structural design
+  definition: Design of load-bearing structures, mechanisms and assemblies for strength, stiffness, durability, crashworthiness and manufacturability.
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Design, Mechanical, Mathematics, Physics]
+  skills: [Operations Analysis, Technology Design, Mathematics]
+  soc: ["17-2141", "17-3013", "17-3027", "17-2011"]
+  equipment: [CAD/CAE workstations, prototype shops]
+  processes: [CAD, finite-element analysis, design for manufacture]
+  cpc: [B62D, F16, B60G, G06F30]
+  naics: ["3361", "3363", "3364", "3339", "541330"]
+  applications: [automotive, aerospace, industrial_machinery, robotics, rail, heavy_equipment, defense]
+  related: [CAP-DES-002, CAP-DES-006]
+  complements: [CAP-TST-001, CAP-PRO-001]
+  transferability: {status: partially_evidenced, note: "Mechanical engineers work across all transport-equipment and machinery industries (occupational overlap observable in OEWS/ACS); domain codes and safety regimes differ."}
+  refs: []
+
+- id: CAP-DES-002
+  name: Vehicle architecture and platform engineering
+  definition: Defining a product family's architecture (platform, modularity, packaging, interfaces) and the trade-offs among cost, performance and reuse across variants.
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Design, Mechanical, Computers and Electronics]
+  skills: [Systems Analysis, Systems Evaluation, Judgment and Decision Making]
+  soc: ["17-2141", "17-2071", "11-9041", "17-2199"]
+  equipment: [CAE and simulation, prototype vehicles]
+  processes: [platform definition, packaging studies, variant management]
+  cpc: [B62D21, B62D25, B60K1, B60L50]
+  naics: ["3361", "541330"]
+  applications: [automotive, heavy_equipment, rail, aerospace]
+  related: [CAP-SYS-001, CAP-DES-001]
+  complements: [CAP-SYS-001, CAP-ORG-001]
+  transferability: {status: hypothesized, note: "Platform engineering is concentrated at OEMs; the EV 'skateboard' architecture changes packaging logic but not the platform discipline."}
+  refs: []
+  manifestations:
+    - id: CAP-DES-002-ev-skateboard
+      name: Battery-electric skateboard platform engineering
+      technology: Electric Vehicles
+      note: Integrating a structural or cell-to-pack battery into the floor; changes crash, thermal and packaging constraints.
+      ice_ev_relation: ev_new
+
+- id: CAP-DES-003
+  name: Power electronics design
+  definition: "Design of converters, inverters, chargers and motor drives: topology, switching, magnetics, thermal design, EMC."
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Computers and Electronics, Physics, Design]
+  skills: [Technology Design, Troubleshooting, Mathematics]
+  soc: ["17-2071", "17-2072", "17-3023"]
+  equipment: [power analysers, EMC chambers, hardware-in-the-loop rigs]
+  processes: [circuit design, magnetics design, thermal management design]
+  cpc: [H02M, H02P, H02J7, B60L53, B60L15]
+  naics: ["335999", "334419", "33632", "335312", "335311"]
+  applications: [automotive, grid_equipment, renewable_inverters, data_center_equipment, industrial_machinery, rail, stationary_storage]
+  related: [CAP-SCI-003, CAP-DES-004]
+  complements: [CAP-SCI-003, CAP-SFT-001, CAP-TST-002]
+  transferability: {status: partially_evidenced, note: "Inverter and converter design is shared across EV traction, PV/storage inverters and industrial drives; CPC H02M patents are filed by firms in all three."}
+  refs: []
+  manifestations:
+    - id: CAP-DES-003-ev-traction-inverter
+      name: EV traction inverter and on-board charger design
+      technology: Electric Vehicles
+      note: High-power-density automotive-grade inverters (SiC), DC-DC converters and on-board chargers.
+      ice_ev_relation: ev_new
+    - id: CAP-DES-003-grid-inverter
+      name: Grid-scale and PV/storage inverter design
+      technology: Electric Grid
+      note: Utility-scale inverters and grid-forming controls; shares topologies and devices with traction inverters.
+      ice_ev_relation: not_vehicle_specific
+    - id: CAP-DES-003-industrial-drive
+      name: Industrial motor drive design
+      technology: Industrial machinery
+      note: Variable-frequency drives for motors.
+      ice_ev_relation: not_vehicle_specific
+
+- id: CAP-DES-004
+  name: Electric machine design
+  definition: "Design of electric motors and generators: electromagnetic design, magnet and winding choice, cooling, NVH, rare-earth-free alternatives."
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Physics, Design, Mechanical]
+  skills: [Technology Design, Mathematics, Operations Analysis]
+  soc: ["17-2071", "17-2141", "17-3024"]
+  equipment: [dynamometers, magnetic test equipment]
+  processes: [electromagnetic FEA, winding design, rotor/stator design]
+  cpc: [H02K, B60L50, B60K1]
+  naics: ["335312", "33632", "333612"]
+  applications: [automotive, industrial_machinery, wind, appliances, aerospace, robotics]
+  related: [CAP-DES-003, CAP-SCI-002]
+  complements: [CAP-PRO-007, CAP-DES-003]
+  transferability: {status: partially_evidenced, note: "Motor design is a long-standing industrial capability (NAICS 335312) predating EVs; EV traction motors add power density and high-volume requirements."}
+  refs: []
+  manifestations:
+    - id: CAP-DES-004-ev-traction-motor
+      name: High-power-density traction motor design (PMSM, induction, wound-rotor)
+      technology: Electric Vehicles
+      note: Hairpin windings, oil cooling, high-speed rotors.
+      ice_ev_relation: ev_new
+
+- id: CAP-DES-005
+  name: Battery cell and pack design
+  definition: Design of cells, modules and packs to meet energy, power, safety, cost and life targets, including mechanical, electrical and thermal integration.
+  family: CAP-DES
+  knowledge: [Chemistry, Engineering and Technology, Physics, Design]
+  skills: [Science, Technology Design, Systems Analysis]
+  soc: ["17-2071", "17-2141", "17-2041", "19-2032"]
+  equipment: [cell test labs, abuse-test facilities]
+  processes: [cell format design, module/pack design, cell-to-pack integration]
+  cpc: [H01M10, H01M50, B60L50, B60L58]
+  naics: ["335911", "33632", "3361"]
+  applications: [automotive, stationary_storage, consumer_electronics, aerospace, defense, industrial_machinery]
+  related: [CAP-SCI-001, CAP-DES-006, CAP-SFT-002]
+  complements: [CAP-SFT-002, CAP-DES-006, CAP-TST-003]
+  transferability: {status: partially_evidenced, note: "Pack design for vehicles and for stationary storage share cells and BMS; stationary packs have different duty cycles and lower density constraints."}
+  refs: []
+  manifestations:
+    - id: CAP-DES-005-ev-pack
+      name: Automotive traction battery pack design
+      technology: Electric Vehicles
+      note: Crash-safe, structural, fast-charge capable packs.
+      ice_ev_relation: ev_new
+    - id: CAP-DES-005-stationary
+      name: Stationary storage system design
+      technology: Batteries
+      note: Containerised LFP systems; links to grid power electronics.
+      ice_ev_relation: not_vehicle_specific
+
+- id: CAP-DES-006
+  name: Thermal systems design
+  definition: Design of heating, cooling and heat-rejection systems for products and equipment (heat pumps, liquid cooling loops, heat exchangers).
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Physics, Mechanical, Design]
+  skills: [Technology Design, Operations Analysis]
+  soc: ["17-2141", "17-3027"]
+  equipment: [climatic chambers, thermal test benches]
+  processes: [CFD, heat-exchanger design, refrigerant circuit design]
+  cpc: [B60H, F28, F25B, H01M10/6, H05K7/20]
+  naics: ["336390", "3334", "332410"]
+  applications: [automotive, data_center_equipment, hvac_heat_pumps, stationary_storage, aerospace, power_electronics]
+  related: [CAP-DES-005, CAP-DES-003]
+  complements: [CAP-DES-005]
+  transferability: {status: hypothesized, note: "EV battery and power-electronics cooling and data-centre liquid cooling draw on the same thermal design knowledge; heat pumps link to HVAC industry."}
+  refs: []
+
+- id: CAP-DES-007
+  name: Combustion powertrain engineering
+  definition: Design of internal-combustion engines, fuel and after-treatment systems and their calibration.
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Mechanical, Chemistry, Physics]
+  skills: [Technology Design, Troubleshooting, Operations Analysis]
+  soc: ["17-2141", "17-3027", "49-3023"]
+  equipment: [engine dynamometers, emissions labs]
+  processes: [combustion development, calibration, emissions control]
+  cpc: [F02B, F02D, F02F, F02M, F01N]
+  naics: ["33631", "336310", "333618"]
+  applications: [automotive, heavy_equipment, marine, power_generation_engines, aerospace]
+  related: [CAP-DES-008]
+  complements: [CAP-TST-004]
+  transferability: {status: hypothesized, note: "Declining in light vehicles; persists in heavy-duty, off-road, marine and generator engines. Engineers' mechanical/thermal skills may transfer; combustion-specific knowledge less so."}
+  refs: []
+
+- id: CAP-DES-008
+  name: Mechanical driveline and transmission design
+  definition: Design of gearing, transmissions, differentials, axles and power-transfer components.
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Mechanical, Physics, Design]
+  skills: [Technology Design, Operations Analysis]
+  soc: ["17-2141", "17-3027"]
+  equipment: [gear test rigs, NVH labs]
+  processes: [gear design, transmission design, lubrication design]
+  cpc: [F16H, B60K17, B60K6]
+  naics: ["33635", "333612", "336350"]
+  applications: [automotive, wind, industrial_machinery, robotics, aerospace, heavy_equipment]
+  related: [CAP-DES-007, CAP-DES-004]
+  complements: [CAP-PRO-005]
+  transferability: {status: hypothesized, note: "Multi-speed transmissions decline with EVs; single-speed reduction gears, e-axles, wind gearboxes and robot reducers keep gear design relevant."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-PRO Process & production engineering
+- id: CAP-PRO-001
+  name: Manufacturing and industrial engineering
+  definition: Designing production systems, line balancing, takt, layout, work design, and continuous improvement of flow, cost and quality.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Engineering and Technology, Mathematics, Administration and Management]
+  skills: [Operations Analysis, Systems Analysis, Quality Control Analysis]
+  soc: ["17-2112", "17-3026", "11-3051", "13-1199"]
+  equipment: [simulation software, MES]
+  processes: [line design, lean / Toyota Production System, value-stream mapping]
+  cpc: [G05B19/418, G06Q50/04, B23P21]
+  naics: ["3361", "3363", "3364", "3344", "3332"]
+  applications: [cross_cutting]
+  related: [CAP-MFG-002, CAP-SCL-002]
+  complements: [CAP-MFG-002, CAP-EQP-003]
+  transferability: {status: partially_evidenced, note: "Lean production diffused from autos to other industries (Womack, Jones & Roos 1990; transplant studies); industrial engineers are employed across manufacturing."}
+  refs: ["Womack, Jones & Roos (1990)", "Krafcik (1988)"]
+
+- id: CAP-PRO-002
+  name: High-volume precision coating and film processing
+  definition: Continuous roll-to-roll or sheet coating, drying, calendering and slitting at tight thickness and defect tolerances.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Chemistry, Engineering and Technology, Physics]
+  skills: [Quality Control Analysis, Operations Monitoring, Operations Analysis]
+  soc: ["17-2041", "51-9124", "51-9012", "51-9023"]
+  equipment: [slot-die coaters, drying ovens, calenders, slitters]
+  processes: [slurry mixing, coating, drying, calendering, slitting]
+  cpc: [B05C, B05D, H01M4/04, B29C48]
+  naics: ["335911", "3222", "3261", "325992"]
+  applications: [automotive, stationary_storage, consumer_electronics, films_and_packaging, solar, semiconductors]
+  related: [CAP-PRO-003, CAP-EQP-004]
+  complements: [CAP-EQP-004, CAP-TST-002]
+  transferability: {status: hypothesized, note: "Coating know-how exists in film, paper and tape industries (Japanese/Korean entrants came from film and electronics); battery electrode tolerances and dry-room requirements are stricter."}
+  refs: []
+  manifestations:
+    - id: CAP-PRO-002-electrode-coating
+      name: Battery electrode coating and calendering
+      technology: Batteries
+      note: Cathode/anode slurry coating on foil, drying with solvent recovery, calendering.
+      ice_ev_relation: ev_new
+
+- id: CAP-PRO-003
+  name: Electrochemical cell manufacturing process engineering
+  definition: Process engineering of cell assembly (stacking/winding, electrolyte filling, sealing), formation and ageing, and yield improvement.
+  family: CAP-PRO
+  knowledge: [Chemistry, Production and Processing, Engineering and Technology]
+  skills: [Quality Control Analysis, Operations Analysis, Troubleshooting]
+  soc: ["17-2041", "17-2112", "17-2131", "51-9011"]
+  equipment: [stacking/winding machines, filling stations, formation cyclers, dry rooms]
+  processes: [cell assembly, formation, ageing, grading]
+  cpc: [H01M10/04, H01M10/44, H01M10/058]
+  naics: ["335911"]
+  applications: [automotive, stationary_storage, consumer_electronics]
+  related: [CAP-PRO-002, CAP-SCI-001]
+  complements: [CAP-EQP-004, CAP-SCL-002]
+  transferability: {status: partially_evidenced, note: "Cell manufacturing serves EV and stationary storage alike; plant learning curves are documented (Barwick et al. 2025)."}
+  refs: ["Barwick et al. (2025) (barwick2025drive)"]
+
+- id: CAP-PRO-004
+  name: Metallurgical and chemical refining process engineering
+  definition: Design and operation of hydrometallurgical, pyrometallurgical and chemical conversion processes for metals and battery-grade chemicals.
+  family: CAP-PRO
+  knowledge: [Chemistry, Production and Processing, Engineering and Technology, Physics]
+  skills: [Operations Analysis, Quality Control Analysis, Science]
+  soc: ["17-2041", "17-2151", "51-8091", "51-4051"]
+  equipment: [reactors, crystallisers, kilns, solvent-extraction circuits]
+  processes: [leaching, solvent extraction, precipitation, calcination]
+  cpc: [C22B, C01D, C01G, C01B]
+  naics: ["3313", "3314", "325180", "331410"]
+  applications: [automotive, stationary_storage, critical_minerals, chemicals, defense]
+  related: [CAP-SCI-001, CAP-PRO-008]
+  complements: [CAP-SCL-002]
+  transferability: {status: hypothesized, note: "Chemical-engineering skills transfer from the chemical industry; battery-grade purity and precursor (pCAM) synthesis are specialised."}
+  refs: []
+  manifestations:
+    - id: CAP-PRO-004-cathode-synthesis
+      name: Cathode active material and precursor synthesis
+      technology: Batteries
+      note: Co-precipitation of pCAM and lithiation/calcination to CAM (NMC, LFP).
+      ice_ev_relation: ev_new
+
+- id: CAP-PRO-005
+  name: Precision machining process engineering
+  definition: Process planning, fixturing, tool selection and tolerance control for precision machined components.
+  family: CAP-PRO
+  knowledge: [Mechanical, Production and Processing, Engineering and Technology, Mathematics]
+  skills: [Operations Analysis, Quality Control Analysis, Programming]
+  soc: ["17-2141", "51-9161", "51-4041", "17-3027"]
+  equipment: [CNC machining centres, grinders, CMMs]
+  processes: [CNC programming, fixturing, gear cutting and grinding]
+  cpc: [B23Q, B23C, B23B, B24B, G05B19/4093]
+  naics: ["3327", "33631", "33635", "3364", "3339"]
+  applications: [automotive, aerospace, industrial_machinery, medical_devices, defense, robotics, nuclear_components]
+  related: [CAP-MFG-001, CAP-EQP-001]
+  complements: [CAP-TST-001, CAP-EQP-001]
+  transferability: {status: partially_evidenced, note: "Machinists and CNC programmers are employed across machinery, aerospace and auto parts; aerospace adds certification (AS9100) and materials (titanium) requirements."}
+  refs: []
+
+- id: CAP-PRO-006
+  name: Semiconductor wafer and device process engineering
+  definition: Process integration for wafer fabrication and device packaging (lithography, etch, deposition, implantation, back-end packaging).
+  family: CAP-PRO
+  knowledge: [Physics, Chemistry, Engineering and Technology, Production and Processing]
+  skills: [Science, Quality Control Analysis, Operations Analysis]
+  soc: ["17-2072", "51-9141", "17-2131", "19-2012"]
+  equipment: [fab tools, cleanrooms, packaging lines]
+  processes: [front-end fabrication, back-end assembly and test]
+  cpc: [H01L21, H01L23, H10D]
+  naics: ["334413"]
+  applications: [semiconductors, automotive, data_center_equipment, grid_equipment, defense]
+  related: [CAP-SCI-003]
+  complements: [CAP-EQP-005, CAP-TST-002]
+  transferability: {status: hypothesized, note: "Not automotive-specific; automotive is a demand source for mature-node and power devices."}
+  refs: []
+
+- id: CAP-PRO-007
+  name: Electric machine and magnetics manufacturing process engineering
+  definition: Process engineering for lamination stamping and stacking, winding (incl. hairpin), magnet insertion, impregnation and end-of-line testing.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Engineering and Technology, Mechanical, Physics]
+  skills: [Operations Analysis, Quality Control Analysis]
+  soc: ["17-2112", "51-2028", "51-4031", "17-3024"]
+  equipment: [lamination presses, winding machines, impregnation lines, motor test benches]
+  processes: [lamination stamping, winding, magnetising, impregnation]
+  cpc: [H02K15, H01F41]
+  naics: ["335312", "33632", "335311"]
+  applications: [automotive, industrial_machinery, wind, appliances, grid_equipment]
+  related: [CAP-DES-004, CAP-MFG-003]
+  complements: [CAP-EQP-001]
+  transferability: {status: partially_evidenced, note: "Motor and transformer lamination and winding processes are shared with industrial motors and grid magnetics."}
+  refs: []
+
+- id: CAP-PRO-008
+  name: Metal casting and die-casting process engineering
+  definition: Process design for sand, investment, high-pressure and large-format (giga) die casting of ferrous and non-ferrous metals.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Engineering and Technology, Chemistry, Physics]
+  skills: [Operations Analysis, Quality Control Analysis]
+  soc: ["17-2131", "51-4072", "51-4051", "17-2141"]
+  equipment: [die-casting cells, furnaces, X-ray inspection]
+  processes: [high-pressure die casting, sand casting, heat treatment]
+  cpc: [B22D, B22C, C22C21]
+  naics: ["3315", "331523", "33639"]
+  applications: [automotive, aerospace, industrial_machinery, defense, energy_equipment]
+  related: [CAP-MFG-001, CAP-SCI-002]
+  complements: [CAP-EQP-002]
+  transferability: {status: hypothesized, note: "Foundry capability is broad; large-format (giga) casting is an EV-era automotive manifestation that may concentrate demand on a few equipment suppliers."}
+  refs: []
+  manifestations:
+    - id: CAP-PRO-008-giga-casting
+      name: Large-format structural die casting (giga casting)
+      technology: Electric Vehicles
+      note: Single-piece underbody castings replacing multi-part stamped assemblies.
+      ice_ev_relation: ev_increasing
+
+- id: CAP-PRO-009
+  name: Joining process engineering (welding, bonding, fastening)
+  definition: Selection and control of joining processes for metals and multi-material structures, including laser welding of battery tabs and busbars.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Engineering and Technology, Physics, Mechanical]
+  skills: [Quality Control Analysis, Operations Analysis]
+  soc: ["17-2141", "51-4121", "51-4122", "17-3026"]
+  equipment: [robotic welding cells, laser welders, adhesive dispensing]
+  processes: [resistance spot welding, laser welding, adhesive bonding]
+  cpc: [B23K, B29C65, F16B]
+  naics: ["3361", "3363", "3364", "335911", "3332"]
+  applications: [automotive, aerospace, shipbuilding, rail, energy_equipment, stationary_storage]
+  related: [CAP-MFG-001]
+  complements: [CAP-EQP-003, CAP-TST-001]
+  transferability: {status: partially_evidenced, note: "Welding engineers and welders work across metal industries; battery tab/busbar laser welding is a newer manifestation."}
+  refs: []
+  manifestations:
+    - id: CAP-PRO-009-battery-laser-welding
+      name: Laser welding of cell tabs and busbars
+      technology: Batteries
+      note: High-volume dissimilar-metal laser welding in module/pack assembly.
+      ice_ev_relation: ev_new
+
+# ---------------------------------------------------------------- CAP-MFG Manufacturing execution
+- id: CAP-MFG-001
+  name: High-volume sheet-metal forming and stamping operations
+  definition: Running press lines and transfer presses producing formed metal parts at high volume and tight dimensional tolerance.
+  family: CAP-MFG
+  knowledge: [Production and Processing, Mechanical, Engineering and Technology]
+  skills: [Operations Monitoring, Operation and Control, Quality Control Analysis]
+  soc: ["51-4031", "51-4111", "51-1011", "49-9041"]
+  equipment: [transfer and tandem press lines, dies]
+  processes: [blanking, drawing, trimming, hot stamping]
+  cpc: [B21D]
+  naics: ["33637", "336370", "3321", "3361"]
+  applications: [automotive, appliances, aerospace, heavy_equipment, grid_equipment]
+  related: [CAP-EQP-002, CAP-PRO-008]
+  complements: [CAP-EQP-002]
+  transferability: {status: hypothesized, note: "Body stamping volume is tied to vehicle volume and body design; appliance and electrical-enclosure stamping are smaller-scale users. Giga casting may substitute some stamping in EVs."}
+  refs: []
+
+- id: CAP-MFG-002
+  name: High-volume assembly operations and production control
+  definition: Operating paced, high-volume assembly with standard work, in-station quality, material flow, and production scheduling.
+  family: CAP-MFG
+  knowledge: [Production and Processing, Administration and Management, Mechanical]
+  skills: [Coordination, Monitoring, Quality Control Analysis, Time Management]
+  soc: ["51-2090", "51-2092", "51-1011", "11-3051", "43-5061"]
+  equipment: [conveyors, AGVs, torque tools, MES]
+  processes: [final assembly, kitting, sequencing, in-line inspection]
+  cpc: [B62D65, B23P19, B23P21]
+  naics: ["3361", "3363", "3352", "3341", "335911"]
+  applications: [automotive, appliances, consumer_electronics, stationary_storage, aerospace, heavy_equipment]
+  related: [CAP-PRO-001, CAP-MFG-004]
+  complements: [CAP-PRO-001, CAP-SCN-001]
+  transferability: {status: partially_evidenced, note: "Assembly routines diffused across industries; transferable in principle but the scale and cadence of auto assembly is unusual."}
+  refs: ["MacDuffie (1995)", "Levitt, List & Syverson (2013)"]
+
+- id: CAP-MFG-003
+  name: Electrical and electromechanical assembly
+  definition: Assembly of wiring, connectors, motors, electronic modules and high-voltage components with electrical safety and test discipline.
+  family: CAP-MFG
+  knowledge: [Computers and Electronics, Production and Processing, Engineering and Technology]
+  skills: [Quality Control Analysis, Equipment Selection, Operation and Control]
+  soc: ["51-2028", "51-2022", "17-3023", "51-9061"]
+  equipment: [harness boards, soldering, HV test stations]
+  processes: [harness manufacture, module assembly, end-of-line electrical test]
+  cpc: [H01R43, H05K13, H01B13]
+  naics: ["33632", "336320", "3353", "3344", "335931"]
+  applications: [automotive, grid_equipment, aerospace, consumer_electronics, data_center_equipment, industrial_machinery]
+  related: [CAP-PRO-007, CAP-MFG-002]
+  complements: [CAP-TST-002]
+  transferability: {status: partially_evidenced, note: "Electrical assembly workforce is shared with electrical-equipment and electronics industries (occupational overlap observable)."}
+  refs: []
+
+- id: CAP-MFG-004
+  name: Manufacturing quality management
+  definition: Statistical process control, quality systems (IATF 16949, AS9100, ISO 9001), root-cause analysis and supplier quality.
+  family: CAP-MFG
+  knowledge: [Production and Processing, Mathematics, Engineering and Technology, Administration and Management]
+  skills: [Quality Control Analysis, Critical Thinking, Monitoring]
+  soc: ["17-2112", "51-9061", "11-3051", "13-1041"]
+  equipment: [SPC software, CMMs, inspection systems]
+  processes: [SPC, PPAP/APQP, 8D problem solving, audits]
+  cpc: [G05B19/418, G06Q10/06]
+  naics: ["3361", "3363", "3364", "3391", "3344"]
+  applications: [cross_cutting]
+  related: [CAP-TST-001, CAP-SCN-001]
+  complements: [CAP-SCN-001, CAP-TST-001]
+  transferability: {status: partially_evidenced, note: "Auto quality systems (APQP/PPAP) were adopted by other industries; aerospace and medical have their own regimes."}
+  refs: []
+
+- id: CAP-MFG-005
+  name: Painting and surface finishing operations
+  definition: Pretreatment, e-coat, painting and surface finishing at high volume with environmental controls.
+  family: CAP-MFG
+  knowledge: [Chemistry, Production and Processing]
+  skills: [Operations Monitoring, Quality Control Analysis]
+  soc: ["51-9124", "51-9192", "17-2041"]
+  equipment: [paint shops, ovens, robotic sprayers]
+  processes: [pretreatment, e-coat, top coat, curing]
+  cpc: [B05B, B05D, C25D]
+  naics: ["3361", "3328", "3363"]
+  applications: [automotive, aerospace, appliances, heavy_equipment]
+  related: [CAP-PRO-002]
+  complements: [CAP-EQP-003]
+  transferability: {status: hypothesized, note: "Finishing capability is common across durable goods; vehicle paint shops are among the largest single capex items in an assembly plant."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-EQP Production technology & equipment
+- id: CAP-EQP-001
+  name: Machine tool design and building
+  definition: Design and manufacture of metal-cutting and metal-forming machine tools and their controls.
+  family: CAP-EQP
+  knowledge: [Mechanical, Engineering and Technology, Computers and Electronics, Design]
+  skills: [Technology Design, Equipment Selection, Programming]
+  soc: ["17-2141", "51-4041", "49-9041", "17-3024"]
+  equipment: [machine tool assembly, test cutting]
+  processes: [machine design, spindle and axis design, CNC integration]
+  cpc: [B23Q, B23B, B21D28, B30B, G05B19]
+  naics: ["333517", "3335"]
+  applications: [automotive, aerospace, industrial_machinery, defense, medical_devices, energy_equipment]
+  related: [CAP-PRO-005, CAP-EQP-002]
+  complements: [CAP-PRO-005]
+  transferability: {status: partially_evidenced, note: "Machine tools are capital goods for all metalworking (Rosenberg 1963); autos have historically been the largest buyer, so auto demand shapes the domestic machine-tool base (hypothesis to test with BEA IO sales shares)."}
+  refs: ["Rosenberg (1963) J. Economic History"]
+
+- id: CAP-EQP-002
+  name: Precision tooling, dies and molds
+  definition: Design and manufacture of stamping dies, casting dies, injection molds, jigs and fixtures, and their maintenance.
+  family: CAP-EQP
+  knowledge: [Mechanical, Engineering and Technology, Design, Production and Processing]
+  skills: [Technology Design, Quality Control Analysis, Equipment Maintenance]
+  soc: ["51-4111", "51-4041", "51-9161", "17-2141"]
+  equipment: [CNC machining, EDM, tryout presses]
+  processes: [die design, die build and tryout, mold making]
+  cpc: [B21D37, B22D17/22, B29C45/26, B29C33]
+  naics: ["333514", "333511", "333517"]
+  applications: [automotive, appliances, aerospace, consumer_electronics, medical_devices, packaging]
+  related: [CAP-EQP-001, CAP-MFG-001]
+  complements: [CAP-MFG-001, CAP-PRO-008]
+  transferability: {status: partially_evidenced, note: "Tool and die makers serve many industries, but new vehicle programmes are the largest single source of die demand; the tooling base is often cited as auto-scale dependent (hypothesis: test with BEA detail IO and CBP county co-location)."}
+  refs: []
+
+- id: CAP-EQP-003
+  name: Industrial automation and robotics integration
+  definition: Specifying, programming and integrating industrial robots, PLC-controlled cells and material-handling automation into production lines.
+  family: CAP-EQP
+  knowledge: [Computers and Electronics, Engineering and Technology, Mechanical, Mathematics]
+  skills: [Programming, Systems Analysis, Installation, Troubleshooting]
+  soc: ["17-2199", "17-3024", "49-2094", "15-1252", "17-2112"]
+  equipment: [industrial robots, PLCs, vision systems]
+  processes: [cell design, offline programming, commissioning]
+  cpc: [B25J, G05B19/418, G05B19/42]
+  naics: ["333249", "333922", "541330", "3361"]
+  applications: [automotive, consumer_electronics, logistics, semiconductors, food_processing, stationary_storage, aerospace]
+  related: [CAP-SFT-003, CAP-EQP-001]
+  complements: [CAP-SFT-003, CAP-PRO-001]
+  transferability: {status: partially_evidenced, note: "Automotive has been the largest industrial-robot user by installations (IFR statistics, to be collected); integrator firms serve many industries."}
+  refs: []
+
+- id: CAP-EQP-004
+  name: Battery manufacturing equipment design and building
+  definition: Design and manufacture of electrode mixing/coating/calendering lines, cell assembly machines, formation and testing equipment.
+  family: CAP-EQP
+  knowledge: [Mechanical, Engineering and Technology, Chemistry, Computers and Electronics]
+  skills: [Technology Design, Equipment Selection]
+  soc: ["17-2141", "17-2071", "17-3024"]
+  equipment: [coating lines, stacking machines, formation cyclers]
+  processes: [equipment design, line integration]
+  cpc: [H01M10/04, B05C, H01M4/04, H01M10/44]
+  naics: ["333249", "333994", "335999"]
+  applications: [automotive, stationary_storage, consumer_electronics]
+  related: [CAP-PRO-002, CAP-PRO-003]
+  complements: [CAP-PRO-003, CAP-SCL-002]
+  transferability: {status: hypothesized, note: "Equipment supply is concentrated in China, Korea and Japan (hypothesis to quantify with HS 8475/8479 trade and company data); dependence on foreign equipment is a WS8 control question."}
+  refs: []
+
+- id: CAP-EQP-005
+  name: Semiconductor and electronics process equipment
+  definition: Design and manufacture of wafer-fab, packaging, SMT and test equipment.
+  family: CAP-EQP
+  knowledge: [Physics, Engineering and Technology, Computers and Electronics, Mechanical]
+  skills: [Technology Design, Science]
+  soc: ["17-2072", "17-2141", "17-3023"]
+  equipment: [vacuum and plasma systems, lithography]
+  processes: [equipment design]
+  cpc: [H01L21/67, B23K1, H05K13]
+  naics: ["333242"]
+  applications: [semiconductors, consumer_electronics, solar]
+  related: [CAP-PRO-006]
+  complements: [CAP-PRO-006]
+  transferability: {status: unknown, note: "Weak link to automotive except through power-device and electronics supply."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-SFT Software & digital systems
+- id: CAP-SFT-001
+  name: Embedded software and real-time controls
+  definition: Development of safety-relevant embedded software for electronic control units and controllers (functional safety, AUTOSAR, model-based design).
+  family: CAP-SFT
+  knowledge: [Computers and Electronics, Engineering and Technology, Mathematics]
+  skills: [Programming, Systems Analysis, Quality Control Analysis]
+  soc: ["15-1252", "15-1253", "17-2061", "17-2072"]
+  equipment: [HIL rigs, toolchains]
+  processes: [model-based design, ISO 26262 development, software integration]
+  cpc: [B60W, G06F8, G05B13, B60R16]
+  naics: ["3361", "33632", "3345", "3364", "5112"]
+  applications: [automotive, aerospace, industrial_machinery, robotics, medical_devices, grid_equipment]
+  related: [CAP-SYS-002, CAP-SFT-002]
+  complements: [CAP-SYS-002, CAP-TST-004]
+  transferability: {status: partially_evidenced, note: "Software developers are mobile across industries (occupation is general); safety-certification domains differ (ISO 26262 vs DO-178C)."}
+  refs: []
+  manifestations:
+    - id: CAP-SFT-001-sdv
+      name: Software-defined vehicle architecture and over-the-air updates
+      technology: Electric Vehicles
+      note: Centralised compute, zonal architecture and OTA; strongly associated with EV entrants but not EV-specific.
+      ice_ev_relation: ev_increasing
+
+- id: CAP-SFT-002
+  name: Battery management systems and energy-storage controls
+  definition: State estimation (SOC/SOH), cell balancing, thermal and safety control for battery systems.
+  family: CAP-SFT
+  knowledge: [Computers and Electronics, Engineering and Technology, Chemistry, Mathematics]
+  skills: [Programming, Systems Analysis, Science]
+  soc: ["17-2071", "17-2072", "15-1252"]
+  equipment: [cell cyclers, HIL]
+  processes: [algorithm development, BMS hardware/software integration]
+  cpc: [H01M10/42, H01M10/48, H02J7/00, B60L58, G01R31/36]
+  naics: ["33632", "335911", "334419"]
+  applications: [automotive, stationary_storage, consumer_electronics, aerospace]
+  related: [CAP-DES-005, CAP-SFT-001]
+  complements: [CAP-DES-005]
+  transferability: {status: partially_evidenced, note: "Same algorithms serve vehicle and stationary storage; observable in shared CPC groups H01M10/42-48 and G01R31/36."}
+  refs: []
+
+- id: CAP-SFT-003
+  name: Industrial control systems and manufacturing software
+  definition: PLC/SCADA/MES programming, industrial networking, manufacturing data systems and digital twins of production.
+  family: CAP-SFT
+  knowledge: [Computers and Electronics, Engineering and Technology, Production and Processing]
+  skills: [Programming, Systems Analysis, Troubleshooting]
+  soc: ["17-3024", "15-1252", "17-2112", "49-2094"]
+  equipment: [PLCs, SCADA, MES]
+  processes: [controls engineering, data integration, simulation]
+  cpc: [G05B19/418, G05B23, G06Q50/04]
+  naics: ["334513", "5415", "333249"]
+  applications: [cross_cutting]
+  related: [CAP-EQP-003]
+  complements: [CAP-EQP-003, CAP-PRO-001]
+  transferability: {status: partially_evidenced, note: "Industrial controls are general-purpose across process and discrete manufacturing."}
+  refs: []
+
+- id: CAP-SFT-004
+  name: Engineering simulation and virtual development
+  definition: Use and development of CAE, multi-physics simulation and virtual validation to replace physical prototypes.
+  family: CAP-SFT
+  knowledge: [Mathematics, Physics, Engineering and Technology, Computers and Electronics]
+  skills: [Mathematics, Programming, Systems Analysis]
+  soc: ["17-2141", "15-2031", "17-2199", "15-1252"]
+  equipment: [HPC clusters, CAE software]
+  processes: [FEA, CFD, crash simulation, virtual validation]
+  cpc: [G06F30, G06F111]
+  naics: ["541330", "5112", "3361", "3364"]
+  applications: [automotive, aerospace, energy_equipment, industrial_machinery, semiconductors]
+  related: [CAP-DES-001, CAP-TST-004]
+  complements: [CAP-DES-001]
+  transferability: {status: hypothesized, note: "Tools and skills are general; validation data and correlation to physical tests are product-specific."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-SYS Systems integration
+- id: CAP-SYS-001
+  name: Complex product integration
+  definition: Integrating many subsystems from many suppliers into a working product that meets system-level targets; managing interfaces and system trade-offs.
+  family: CAP-SYS
+  knowledge: [Engineering and Technology, Design, Administration and Management, Computers and Electronics]
+  skills: [Systems Analysis, Systems Evaluation, Coordination, Judgment and Decision Making]
+  soc: ["11-9041", "17-2199", "17-2141", "17-2071"]
+  equipment: [integration labs, test fleets]
+  processes: [requirements management, interface management, integration testing]
+  cpc: [B60W50, B60R16, B62D]
+  naics: ["3361", "3364", "3366", "3365", "3336"]
+  applications: [automotive, aerospace, shipbuilding, rail, heavy_equipment, energy_equipment, defense]
+  related: [CAP-DES-002, CAP-SCN-001]
+  complements: [CAP-SCN-001, CAP-TST-004]
+  transferability: {status: hypothesized, note: "Prime-contractor integration in aerospace/defense shares the discipline; volumes and cost pressures differ (Prencipe et al. 2003)."}
+  refs: ["Prencipe, Davies & Hobday (2003)"]
+
+- id: CAP-SYS-002
+  name: Hardware-software and electrical/electronic architecture integration
+  definition: Integrating ECUs, networks, sensors, power distribution and software into a coherent electrical/electronic architecture.
+  family: CAP-SYS
+  knowledge: [Computers and Electronics, Engineering and Technology, Design]
+  skills: [Systems Analysis, Programming, Troubleshooting]
+  soc: ["17-2072", "17-2071", "15-1252", "17-2061"]
+  equipment: [HIL benches, network analysers]
+  processes: [E/E architecture design, network integration, cybersecurity]
+  cpc: [B60R16, B60W50, H04L12/40]
+  naics: ["3361", "33632", "3364", "3345"]
+  applications: [automotive, aerospace, robotics, industrial_machinery]
+  related: [CAP-SFT-001, CAP-SYS-001]
+  complements: [CAP-SFT-001]
+  transferability: {status: hypothesized, note: "Increasingly important with EVs and software-defined vehicles; skills overlap with aerospace avionics and robotics."}
+  refs: []
+
+- id: CAP-SYS-003
+  name: High-voltage electrical system integration
+  definition: Integrating high-voltage batteries, inverters, motors, chargers and distribution with isolation, protection and EMC.
+  family: CAP-SYS
+  knowledge: [Engineering and Technology, Computers and Electronics, Physics, Public Safety and Security]
+  skills: [Systems Analysis, Troubleshooting, Installation]
+  soc: ["17-2071", "17-3023", "47-2111"]
+  equipment: [HV test labs, insulation testers]
+  processes: [HV architecture, isolation monitoring, charging integration]
+  cpc: [B60L3, B60L50, B60L53, H02J7]
+  naics: ["3361", "33632", "3353"]
+  applications: [automotive, stationary_storage, grid_equipment, rail, marine]
+  related: [CAP-DES-003, CAP-DES-005]
+  complements: [CAP-TST-002]
+  transferability: {status: hypothesized, note: "Shared with battery storage system integration and rail traction; new to automotive in the EV transition."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-TST Testing, qualification & metrology
+- id: CAP-TST-001
+  name: Dimensional metrology and inspection
+  definition: Measurement of geometry and surface at production tolerances (CMM, optical scanning, gauging) and measurement-system analysis.
+  family: CAP-TST
+  knowledge: [Mathematics, Engineering and Technology, Production and Processing]
+  skills: [Quality Control Analysis, Operations Monitoring]
+  soc: ["51-9061", "17-3026", "17-3027"]
+  equipment: [CMMs, laser trackers, vision gauges]
+  processes: [inspection planning, MSA/gauge R&R]
+  cpc: [G01B, G01N21/88]
+  naics: ["334513", "334519", "3361", "3364"]
+  applications: [cross_cutting]
+  related: [CAP-MFG-004]
+  complements: [CAP-MFG-004]
+  transferability: {status: partially_evidenced, note: "Inspectors and metrology equipment are common to all precision manufacturing."}
+  refs: ["Tassey (2005)"]
+
+- id: CAP-TST-002
+  name: Electrical, electrochemical and power-device testing
+  definition: Characterisation, end-of-line and reliability testing of cells, power electronics, motors and HV systems.
+  family: CAP-TST
+  knowledge: [Computers and Electronics, Engineering and Technology, Physics, Chemistry]
+  skills: [Quality Control Analysis, Troubleshooting, Science]
+  soc: ["17-3023", "17-2071", "51-9061", "19-4031"]
+  equipment: [cyclers, power analysers, insulation and hipot testers, climatic chambers]
+  processes: [characterisation, EOL test, reliability testing]
+  cpc: [G01R31, G01R19, H01M10/48]
+  naics: ["334515", "335911", "33632", "334413"]
+  applications: [automotive, stationary_storage, grid_equipment, semiconductors, consumer_electronics]
+  related: [CAP-TST-003]
+  complements: [CAP-DES-003, CAP-DES-005]
+  transferability: {status: hypothesized, note: "Test regimes overlap between EV and grid/storage products."}
+  refs: []
+
+- id: CAP-TST-003
+  name: Safety assurance and abuse testing
+  definition: Crash, fire, thermal-runaway and functional-safety assurance, including test facilities and safety cases.
+  family: CAP-TST
+  knowledge: [Engineering and Technology, Public Safety and Security, Physics, Law and Government]
+  skills: [Systems Evaluation, Science, Critical Thinking]
+  soc: ["17-2111", "17-2141", "17-2071", "19-5011"]
+  equipment: [crash labs, abuse chambers, fire test facilities]
+  processes: [crash testing, battery abuse testing, ISO 26262 safety cases]
+  cpc: [G01M17, G01M7, H01M10/42]
+  naics: ["3361", "541380"]
+  applications: [automotive, stationary_storage, aerospace, rail]
+  related: [CAP-TST-004]
+  complements: [CAP-DES-005]
+  transferability: {status: hypothesized, note: "Battery fire safety knowledge links vehicles and stationary storage (UL 9540A)."}
+  refs: []
+
+- id: CAP-TST-004
+  name: Product validation, homologation and certification
+  definition: Vehicle- or product-level validation, durability testing, regulatory compliance and certification (FMVSS, EPA, UNECE).
+  family: CAP-TST
+  knowledge: [Engineering and Technology, Law and Government, Mechanical]
+  skills: [Systems Evaluation, Quality Control Analysis]
+  soc: ["17-2141", "17-3027", "13-1041", "51-9061"]
+  equipment: [proving grounds, emissions and EMC labs, durability rigs]
+  processes: [validation planning, durability testing, homologation]
+  cpc: [G01M17, G01M15]
+  naics: ["3361", "541380", "3364"]
+  applications: [automotive, aerospace, heavy_equipment, medical_devices]
+  related: [CAP-TST-003, CAP-SYS-001]
+  complements: [CAP-SYS-001]
+  transferability: {status: hypothesized, note: "Regime-specific (FMVSS vs FAA); proving-ground and lab assets are product-specific, engineering judgement partly transfers."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-SCL Industrial scaling & delivery
+- id: CAP-SCL-001
+  name: Industrial facility design and construction
+  definition: Designing and building large manufacturing facilities and their utilities (cleanrooms, dry rooms, paint shops, power supply) on time and budget.
+  family: CAP-SCL
+  knowledge: [Building and Construction, Engineering and Technology, Administration and Management, Design]
+  skills: [Management of Material Resources, Coordination, Judgment and Decision Making]
+  soc: ["11-9021", "17-2051", "13-1082", "47-2111", "47-2152"]
+  equipment: [construction equipment, utilities]
+  processes: [EPC, site selection, permitting, commissioning]
+  cpc: [E04H5]
+  naics: ["236210", "237", "541330"]
+  applications: [cross_cutting]
+  related: [CAP-SCL-002]
+  complements: [CAP-SCL-002]
+  transferability: {status: partially_evidenced, note: "Industrial construction serves all sectors; the 2022-2025 US manufacturing construction boom (Census construction spending) is observable."}
+  refs: []
+
+- id: CAP-SCL-002
+  name: Production launch and ramp-up management
+  definition: Commissioning production lines and ramping to rated output and yield, including launch of new products into existing plants.
+  family: CAP-SCL
+  knowledge: [Production and Processing, Engineering and Technology, Administration and Management]
+  skills: [Coordination, Monitoring, Complex Problem Solving, Time Management]
+  soc: ["11-3051", "17-2112", "13-1082", "17-2141"]
+  equipment: [pilot lines, ramp tooling]
+  processes: [launch planning, ramp-up, yield ramp]
+  cpc: []
+  naics: ["3361", "335911", "334413"]
+  applications: [automotive, stationary_storage, semiconductors, solar, aerospace]
+  related: [CAP-SCL-001, CAP-PRO-001]
+  complements: [CAP-PRO-003, CAP-EQP-004]
+  transferability: {status: partially_evidenced, note: "Ramp speed is a documented differentiator in battery cells (yield ramp) and autos (launch curves; Levitt, List & Syverson 2013). Whether ramp skill transfers across products is untested here."}
+  refs: ["Levitt, List & Syverson (2013)"]
+
+- id: CAP-SCL-003
+  name: Plant replication and capacity scaling
+  definition: Replicating a proven plant design and process recipe across sites and expanding capacity quickly.
+  family: CAP-SCL
+  knowledge: [Production and Processing, Administration and Management, Engineering and Technology]
+  skills: [Management of Personnel Resources, Coordination, Systems Evaluation]
+  soc: ["11-3051", "11-1021", "17-2112"]
+  equipment: []
+  processes: [copy-exact transfer, standard plant design]
+  cpc: []
+  naics: ["335911", "334413", "3361"]
+  applications: [stationary_storage, automotive, semiconductors, solar]
+  related: [CAP-SCL-002]
+  complements: [CAP-SCL-001]
+  transferability: {status: hypothesized, note: "Hypothesis: replication capability is firm-specific and mobile with the firm (relevant to FDI and licensing scenarios)."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-SCN Supply-chain & ecosystem coordination
+- id: CAP-SCN-001
+  name: Supplier development and supplier quality engineering
+  definition: Qualifying, developing and improving suppliers' processes and quality, including tier-2/3 development and joint problem solving.
+  family: CAP-SCN
+  knowledge: [Production and Processing, Engineering and Technology, Administration and Management]
+  skills: [Coordination, Quality Control Analysis, Negotiation]
+  soc: ["17-2112", "13-1023", "11-3061", "13-1041"]
+  equipment: []
+  processes: [APQP/PPAP, supplier audits, supplier development programmes]
+  cpc: []
+  naics: ["3361", "3363", "3364"]
+  applications: [automotive, aerospace, heavy_equipment, consumer_electronics]
+  related: [CAP-MFG-004, CAP-SCN-002]
+  complements: [CAP-SYS-001, CAP-MFG-004]
+  transferability: {status: partially_evidenced, note: "Supplier development by Japanese transplants raised US supplier performance (Dyer & Nobeoka 2000; Helper & Sako 1995): evidence that the capability diffuses through FDI."}
+  refs: ["Dyer & Nobeoka (2000)", "Helper & Sako (1995)"]
+
+- id: CAP-SCN-002
+  name: Procurement engineering and cost engineering
+  definition: Should-cost modelling, design-to-cost, commodity strategy and technical negotiation with suppliers.
+  family: CAP-SCN
+  knowledge: [Economics and Accounting, Engineering and Technology, Production and Processing]
+  skills: [Negotiation, Judgment and Decision Making, Management of Financial Resources]
+  soc: ["13-1023", "11-3061", "13-2051", "17-2112"]
+  equipment: []
+  processes: [should-cost analysis, sourcing, commodity management]
+  cpc: []
+  naics: ["3361", "3364"]
+  applications: [cross_cutting]
+  related: [CAP-SCN-001]
+  complements: [CAP-SCN-001]
+  transferability: {status: hypothesized, note: "General business capability; technical depth is product-specific."}
+  refs: []
+
+- id: CAP-SCN-003
+  name: Production logistics and just-in-time sequencing
+  definition: Inbound logistics, just-in-sequence delivery, inventory and network design supporting high-volume production.
+  family: CAP-SCN
+  knowledge: [Transportation, Production and Processing, Administration and Management]
+  skills: [Coordination, Management of Material Resources, Time Management]
+  soc: ["13-1081", "11-3071", "43-5061", "53-7062"]
+  equipment: [WMS, cross-docks]
+  processes: [JIT/JIS, milk runs, network design]
+  cpc: [G06Q10/08]
+  naics: ["3361", "4931", "4841", "4885"]
+  applications: [cross_cutting]
+  related: [CAP-SCN-001]
+  complements: [CAP-MFG-002]
+  transferability: {status: partially_evidenced, note: "Logistics capability is general; geographic co-location of suppliers around assembly plants (observable in CBP) is auto-specific in degree."}
+  refs: []
+
+- id: CAP-SCN-004
+  name: Industrial ecosystem and cluster coordination
+  definition: Collective capabilities of co-located firms, training institutions and service providers (the 'industrial commons'), including skills pipelines and shared infrastructure.
+  family: CAP-SCN
+  knowledge: [Education and Training, Administration and Management, Production and Processing]
+  skills: [Coordination, Instructing, Social Perceptiveness]
+  soc: ["25-1032", "25-2032", "11-9039"]
+  equipment: [shared test and training facilities]
+  processes: [workforce training, consortia, standards bodies]
+  cpc: []
+  naics: ["6113", "6115", "8139"]
+  applications: [cross_cutting]
+  related: [CAP-SCN-001]
+  complements: [CAP-SCN-001]
+  transferability: {status: hypothesized, note: "Pisano & Shih's 'industrial commons' hypothesis; agglomeration evidence (Greenstone, Hornbeck & Moretti 2010) shows productivity spillovers to incumbents near large new plants."}
+  refs: ["Pisano & Shih (2009)", "Greenstone, Hornbeck & Moretti (2010) (greenstone2010identifying)"]
+
+# ---------------------------------------------------------------- CAP-OPS Operations & lifecycle
+- id: CAP-OPS-001
+  name: Industrial equipment maintenance and reliability engineering
+  definition: "Maintaining production equipment and automation for uptime: preventive/predictive maintenance, troubleshooting, reliability engineering."
+  family: CAP-OPS
+  knowledge: [Mechanical, Computers and Electronics, Engineering and Technology]
+  skills: [Equipment Maintenance, Repairing, Troubleshooting]
+  soc: ["49-9041", "49-9071", "49-2094", "49-9043", "47-2111"]
+  equipment: [CMMS, condition monitoring]
+  processes: [TPM, predictive maintenance]
+  cpc: [G05B23/02]
+  naics: ["3361", "3363", "811310"]
+  applications: [cross_cutting]
+  related: [CAP-EQP-003]
+  complements: [CAP-EQP-003, CAP-SFT-003]
+  transferability: {status: partially_evidenced, note: "Industrial maintenance occupations are among the most cross-industry in manufacturing."}
+  refs: []
+
+- id: CAP-OPS-002
+  name: Vehicle service, diagnostics and repair
+  definition: Diagnosing and repairing vehicles in the field, including high-voltage EV systems and software diagnostics.
+  family: CAP-OPS
+  knowledge: [Mechanical, Computers and Electronics, Customer and Personal Service]
+  skills: [Repairing, Troubleshooting, Equipment Maintenance]
+  soc: ["49-3023", "49-3031", "49-2096"]
+  equipment: [diagnostic scanners, HV-safe service tools]
+  processes: [diagnostics, repair, OTA service]
+  cpc: [G07C5, G01M17]
+  naics: ["8111", "4411"]
+  applications: [automotive, heavy_equipment]
+  related: [CAP-OPS-003]
+  complements: [CAP-SFT-001]
+  transferability: {status: hypothesized, note: "Large workforce tied to the vehicle stock, not to domestic production; EVs need less mechanical maintenance and more HV/software skills."}
+  refs: []
+  manifestations:
+    - id: CAP-OPS-002-ev-hv-service
+      name: High-voltage EV service and battery diagnostics
+      technology: Electric Vehicles
+      note: HV-safe workshops and battery state-of-health diagnostics.
+      ice_ev_relation: ev_new
+
+- id: CAP-OPS-003
+  name: Remanufacturing, repurposing and recycling
+  definition: "Recovering value from used products: remanufacturing components, second-life battery repurposing, and material recycling."
+  family: CAP-OPS
+  knowledge: [Production and Processing, Chemistry, Mechanical]
+  skills: [Operations Analysis, Quality Control Analysis]
+  soc: ["51-9199", "17-2041", "51-2090"]
+  equipment: [disassembly lines, shredders, hydrometallurgical plants]
+  processes: [remanufacturing, battery disassembly, black-mass recycling]
+  cpc: [H01M10/54, C22B7, Y02W30]
+  naics: ["336390", "562920", "331492"]
+  applications: [automotive, stationary_storage, critical_minerals]
+  related: [CAP-PRO-004, CAP-OPS-002]
+  complements: [CAP-PRO-004]
+  transferability: {status: hypothesized, note: "Battery recycling links to refining capability (CAP-PRO-004); starter-motor/alternator remanufacturing declines with ICE."}
+  refs: []
+
+# ---------------------------------------------------------------- CAP-ORG Commercialization & organizational
+- id: CAP-ORG-001
+  name: Product development programme management
+  definition: Running multi-year, cross-functional development programmes to cost, timing and quality gates.
+  family: CAP-ORG
+  knowledge: [Administration and Management, Engineering and Technology, Economics and Accounting]
+  skills: [Coordination, Management of Personnel Resources, Judgment and Decision Making, Time Management]
+  soc: ["11-9041", "13-1082", "11-1021", "11-3051"]
+  equipment: []
+  processes: [stage-gate, simultaneous engineering, programme reviews]
+  cpc: []
+  naics: ["3361", "3364", "541330"]
+  applications: [cross_cutting]
+  related: [CAP-SYS-001]
+  complements: [CAP-SYS-001, CAP-DES-002]
+  transferability: {status: partially_evidenced, note: "Development lead time and productivity differences among automakers were documented by Clark & Fujimoto (1991); recent EV entrants compressed development cycles (to be evidenced)."}
+  refs: ["Clark & Fujimoto (1991)"]
+
+- id: CAP-ORG-002
+  name: Technology commercialization and licensing
+  definition: Bringing new technologies to market, including licensing in/out, partnerships and IP management.
+  family: CAP-ORG
+  knowledge: [Law and Government, Economics and Accounting, Engineering and Technology, Sales and Marketing]
+  skills: [Negotiation, Judgment and Decision Making]
+  soc: ["11-9041", "23-1011", "13-1199", "11-2021"]
+  equipment: []
+  processes: [licensing, JV formation, IP management]
+  cpc: []
+  naics: ["5417", "5331"]
+  applications: [cross_cutting]
+  related: [CAP-SCI-004]
+  complements: [CAP-SCI-004]
+  transferability: {status: hypothesized, note: "Central to licensing and JV scenarios (e.g. LFP licensing); whether licensees accumulate capability is an open question (Bai et al.; Holmes et al.)."}
+  refs: []
+
+- id: CAP-ORG-003
+  name: Management practices and organizational routines
+  definition: Structured management (monitoring, targets, incentives) and production routines that raise plant productivity.
+  family: CAP-ORG
+  knowledge: [Administration and Management, Personnel and Human Resources, Production and Processing]
+  skills: [Management of Personnel Resources, Monitoring, Coordination]
+  soc: ["11-3051", "51-1011", "11-1021", "11-3121"]
+  equipment: []
+  processes: [lean management, performance management]
+  cpc: []
+  naics: ["31-33"]
+  applications: [cross_cutting]
+  related: [CAP-PRO-001, CAP-MFG-002]
+  complements: [CAP-PRO-001]
+  transferability: {status: partially_evidenced, note: "Management practices explain a large share of productivity dispersion and transfer via multinationals (Bloom & Van Reenen line of work; to be linked in the Evidence Base)."}
+  refs: []

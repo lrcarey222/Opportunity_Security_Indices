@@ -1,0 +1,31 @@
+# Template for a source + indicator registry fragment. Copy to <source_id>.yml (lower snake_case).
+# scripts/66_build_capability_space.R compiles every fragment into tables/sources.csv and tables/indicators.csv
+# and validates them against config/capability_space/schema.yml. Files starting with '_' are ignored.
+source:
+  source_id: example_source            # also the observations file name: observations/<source_id>.csv.gz
+  name: "Full dataset name"
+  publisher: "Agency"
+  url: "https://..."                   # landing page or API base (no keys)
+  access: open_api                     # vocab: access
+  licence: "Public domain (US Government work)"
+  redistribution: open                 # vocab: redistribution
+  citation: "Agency (2026). Title. Table/Series. Retrieved YYYY-MM-DD."
+  acquisition_script: scripts/capability_space/fetch_example.R
+  coverage: "Geography, industries, years"
+  workstream: "WS1 industrial structure and productivity"
+  status: acquired                     # acquired | partial | documented_not_acquired | blocked
+  notes: "Vintage, revisions, classification breaks, anything a user must know."
+indicators:
+  - indicator_id: example.gross_output  # <source prefix>.<measure>; stable across vintages
+    name: "Gross output, nominal"
+    measures: "What the number is."
+    does_not_measure: "What it is commonly mistaken for (e.g. employment is not capability)."
+    concept_dimension: activity         # vocab: concept_dimensions
+    capability_dimensions: []           # capability family ids it bears on, e.g. [CAP-MFG]; [] when none
+    unit: "USD millions"
+    geo_coverage: "USA"
+    time_coverage: "1997-2024"
+    method: "As published / how derived."
+    known_biases: "..."
+    intl_comparability: "..."
+    evidence_type: observed             # vocab: evidence_type

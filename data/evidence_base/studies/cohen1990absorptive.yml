@@ -1,0 +1,138 @@
+study:
+  study_id: cohen1990absorptive
+  title: 'Absorptive Capacity: A New Perspective on Learning and Innovation'
+  authors:
+  - Cohen, Wesley M.
+  - Levinthal, Daniel A.
+  year: 1990
+  journal_or_publisher: 'Administrative Science Quarterly 35(1): 128-152'
+  doi: 10.2307/2393553
+  working_paper_id: ''
+  url: https://doi.org/10.2307/2393553
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: 'Conceptual paper that defines absorptive capacity: a firm''s ability to recognise the value of external information,
+    assimilate it and apply it commercially, which the authors argue depends largely on prior related knowledge and therefore
+    accumulates in a path-dependent way. Own R&D thus has two faces, generating innovations and building the capacity to absorb
+    others'' knowledge. The paper also contains a model of firm R&D investment and an empirical test on industry R&D intensity,
+    which were not read. Recorded here as a theoretical mechanism only.'
+  research_designs:
+  - theoretical
+  primary_design: theoretical
+  pillars:
+  - sectors
+  themes:
+  - complementarity
+  countries:
+  - WLD
+  technologies:
+  - manufacturing_general
+  study_period: ''
+  funding_conflicts: Not checked.
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+  - https://search.worldcat.org/title/5549755552
+  - https://api.crossref.org/works/10.2307/2393553
+  review_status: abstract_reviewed
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: JSTOR full text not accessed; abstract read via WorldCat record. Empirical section not extracted.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: not_applicable
+      note: Conceptual or theoretical work; no causal estimate.
+    identification_strategy:
+      rating: not_applicable
+      note: No identification; mechanism argument.
+    measurement_quality:
+      rating: not_applicable
+      note: Not an empirical measurement exercise.
+    counterfactual_credibility:
+      rating: not_applicable
+      note: No counterfactual.
+    sample_coverage:
+      rating: not_applicable
+      note: Not a sample-based claim.
+    statistical_uncertainty:
+      rating: not_applicable
+      note: No statistical inference.
+    robustness:
+      rating: not_applicable
+      note: Not applicable.
+    external_validity:
+      rating: unclear
+      note: Concept widely applied across industries; not assessed from full text.
+    transparency_reproducibility:
+      rating: unclear
+      note: Not read; cannot assess.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: moderate
+      note: Core mechanism for whether spillovers from foreign EV/battery entrants can be absorbed by US firms.
+  bias_risks:
+    selection_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    policy_endogeneity:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    reverse_causality:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    omitted_variables:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    pre_trend_violation:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    anticipation_effects:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    treatment_heterogeneity:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    survivorship_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    publication_bias:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+    model_dependence:
+      level: not_applicable
+      note: Theoretical or conceptual work.
+  us_applicability:
+    rating: moderate
+    note: General mechanism; applies to whether US automakers and suppliers can absorb battery and software know-how.
+policy_cases: []
+findings:
+- finding_id: cohen1990absorptive-f1
+  policy_case_id: ''
+  research_question: What determines a firm's ability to exploit external knowledge?
+  pillar: sectors
+  outcome_id: innovation
+  effect_sign: not_applicable
+  assessment: mechanism_only
+  causal_designation: theoretical_mechanism
+  principal_result: Per the abstract, a firm's ability to recognise, assimilate and apply external knowledge depends largely
+    on its prior related knowledge, so absorptive capacity and innovative performance are path-dependent and own R&D partly
+    builds that capacity.
+  mechanism: Prior related knowledge lowers the cost of learning; lack of early investment can lock a firm out of later knowledge.
+  conditions: Firms in technologically dynamic fields.
+  limitations: Abstract only; empirical test not read. No outcome id for absorptive capacity; 'innovation' is the closest.
+  design_features_tested: []
+  source_location: Abstract
+  strategic_choices:
+  - catch_up
+  - partner
+  relevance: high
+  verification_status: abstract_reviewed
+effect_estimates: []

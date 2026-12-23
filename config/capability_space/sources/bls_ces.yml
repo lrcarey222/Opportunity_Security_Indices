@@ -1,0 +1,258 @@
+# BLS Current Employment Statistics, national (productivity workstream).
+source:
+  source_id: bls_ces
+  name: "Current Employment Statistics (CES), national estimates"
+  publisher: "US Bureau of Labor Statistics"
+  url: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Bureau of Labor Statistics, Current Employment Statistics (national), series CE[S|U]<industry8><datatype>, via BLS Public Data API v2. Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_productivity.R
+  coverage: "USA national; monthly 1990-01 to 2026-11 (latest month preliminary); NAICS 31-33, 3361-3363 (motor vehicles and parts), 3361, 3362, 3363 and its 5-digit 33631/33632/33635/33637/33639, 3353, 3359, 33591, 3344, 334413, 3364, 3332, 3335; SA and NSA."
+  workstream: "WS1 industrial structure and productivity"
+  status: partial
+  notes: >-
+    CES industry codes are 8 digits (supersector 31 + NAICS padded); classification_code keeps the NAICS code
+    the CES cell represents ('3361-3363' = CES 31336001, motor vehicles and parts). CES publishes on the
+    current NAICS (2022) basis with history reconstructed back to 1990. Requested but not published by CES
+    (no data returned): 33611/336111/336112/336120 and 33633/33634/33636/33639x sub-cells; the 5-digit cells kept
+    are those CES publishes. All-employee hours and earnings (datatypes 02/03) start in 2006-03; production-worker
+    series (06/07/08) start in 1990. Values carry the vintage of retrieval: CES is benchmarked every February, so
+    history revises (e.g. motor vehicles and parts Dec 2024 = 987.8 thousand in this vintage). Preliminary values
+    (BLS footnote P, last two months) are quality_flag caution. 24 API calls used (12 cached batches x 2 windows).
+indicators:
+  - indicator_id: bls_ces.all_employees_sa
+    name: "All employees, seasonally adjusted"
+    measures: "Payroll jobs (all employees) on establishment payrolls in the pay period including the 12th, seasonally adjusted."
+    does_not_measure: "Hours, output or capability; self-employed; workers employed via staffing agencies (NAICS 5613)."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 01, CES prefix)."
+    known_biases: "Establishments classified by primary activity; temporary/agency workers in auto plants are counted in services; benchmark revisions."
+    intl_comparability: "Comparable in concept to OECD/ILO establishment employment; NAICS maps to ISIC 29 at 3-4 digits."
+    evidence_type: observed
+  - indicator_id: bls_ces.all_employees_nsa
+    name: "All employees, not seasonally adjusted"
+    measures: "As bls_ces.all_employees_sa but not seasonally adjusted (model-year retooling shutdowns visible)."
+    does_not_measure: "Hours, output or capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 01, CEU prefix)."
+    known_biases: "Seasonal shutdowns (July retooling) dominate month-to-month changes in autos."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.production_employees_sa
+    name: "Production and nonsupervisory employees, seasonally adjusted"
+    measures: "Production employees (manufacturing), seasonally adjusted."
+    does_not_measure: "Skill level; engineering/managerial staff are excluded by construction."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 06)."
+    known_biases: "Respondent classification of production vs non-production workers varies by firm."
+    intl_comparability: "No direct international equivalent."
+    evidence_type: observed
+  - indicator_id: bls_ces.production_employees_nsa
+    name: "Production employees, not seasonally adjusted"
+    measures: "Production employees, not seasonally adjusted."
+    does_not_measure: "Skill level."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 06, CEU)."
+    known_biases: "As above."
+    intl_comparability: "No direct international equivalent."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_weekly_hours_all_sa
+    name: "Average weekly hours, all employees, SA"
+    measures: "Average weekly paid hours of all employees."
+    does_not_measure: "Hours actually worked (paid leave included); labor intensity of output."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA national"
+    time_coverage: "2006-2026 monthly"
+    method: "As published (datatype 02)."
+    known_biases: "Paid-hours concept; short series (from 2006-03)."
+    intl_comparability: "Paid vs worked hours differ across countries."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_weekly_hours_all_nsa
+    name: "Average weekly hours, all employees, NSA"
+    measures: "As above, not seasonally adjusted."
+    does_not_measure: "Hours actually worked."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA national"
+    time_coverage: "2006-2026 monthly"
+    method: "As published (datatype 02, CEU)."
+    known_biases: "As above."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_hourly_earnings_all_sa
+    name: "Average hourly earnings, all employees, SA"
+    measures: "Average gross hourly earnings of all employees, current dollars."
+    does_not_measure: "Benefits or total compensation; productivity; real wages (nominal)."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per hour"
+    geo_coverage: "USA national"
+    time_coverage: "2006-2026 monthly"
+    method: "As published (datatype 03), nominal."
+    known_biases: "Composition shifts (layoffs of low-wage workers raise the average)."
+    intl_comparability: "Earnings concepts differ across countries."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_hourly_earnings_all_nsa
+    name: "Average hourly earnings, all employees, NSA"
+    measures: "As above, not seasonally adjusted."
+    does_not_measure: "Benefits or total compensation."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per hour"
+    geo_coverage: "USA national"
+    time_coverage: "2006-2026 monthly"
+    method: "As published (datatype 03, CEU), nominal."
+    known_biases: "Composition shifts."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_weekly_hours_production_sa
+    name: "Average weekly hours, production employees, SA"
+    measures: "Average weekly paid hours of production employees."
+    does_not_measure: "Hours actually worked."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 07)."
+    known_biases: "Paid-hours concept; overtime-driven swings."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_weekly_hours_production_nsa
+    name: "Average weekly hours, production employees, NSA"
+    measures: "As above, not seasonally adjusted."
+    does_not_measure: "Hours actually worked."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 07, CEU)."
+    known_biases: "As above."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_hourly_earnings_production_sa
+    name: "Average hourly earnings, production employees, SA"
+    measures: "Average gross hourly earnings of production employees, current dollars."
+    does_not_measure: "Benefits; productivity; real wages."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per hour"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 08), nominal."
+    known_biases: "Composition and overtime premia."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.avg_hourly_earnings_production_nsa
+    name: "Average hourly earnings, production employees, NSA"
+    measures: "As above, not seasonally adjusted."
+    does_not_measure: "Benefits; productivity."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per hour"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2026 monthly"
+    method: "As published (datatype 08, CEU), nominal."
+    known_biases: "As above."
+    intl_comparability: "As above."
+    evidence_type: observed
+  - indicator_id: bls_ces.all_employees_annual_avg
+    name: "All employees, annual average (derived)"
+    measures: "Mean of the 12 NSA monthly all-employee values of a calendar year."
+    does_not_measure: "Hours or output; years with fewer than 12 published months are not computed."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2025 annual"
+    method: "Derived: arithmetic mean of the 12 CEU monthly values (BLS computes its published annual averages the same way; tiny rounding differences possible)."
+    known_biases: "Includes preliminary months when the year is recent."
+    intl_comparability: "As monthly."
+    evidence_type: derived
+  - indicator_id: bls_ces.production_employees_annual_avg
+    name: "Production employees, annual average (derived)"
+    measures: "Mean of the 12 NSA monthly production-employee values."
+    does_not_measure: "Skill level."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2025 annual"
+    method: "Derived: mean of 12 CEU monthly values."
+    known_biases: "As monthly."
+    intl_comparability: "No direct equivalent."
+    evidence_type: derived
+  - indicator_id: bls_ces.avg_weekly_hours_all_annual_avg
+    name: "Average weekly hours, all employees, annual average (derived)"
+    measures: "Unweighted mean of 12 NSA monthly values."
+    does_not_measure: "Employment-weighted hours (BLS annual averages are simple means too)."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA national"
+    time_coverage: "2007-2025 annual"
+    method: "Derived: mean of 12 CEU monthly values."
+    known_biases: "Unweighted mean."
+    intl_comparability: "As monthly."
+    evidence_type: derived
+  - indicator_id: bls_ces.avg_hourly_earnings_all_annual_avg
+    name: "Average hourly earnings, all employees, annual average (derived)"
+    measures: "Unweighted mean of 12 NSA monthly values, current dollars."
+    does_not_measure: "Hours-weighted annual earnings; real wages."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per hour"
+    geo_coverage: "USA national"
+    time_coverage: "2007-2025 annual"
+    method: "Derived: mean of 12 CEU monthly values, nominal."
+    known_biases: "Unweighted mean."
+    intl_comparability: "As monthly."
+    evidence_type: derived
+  - indicator_id: bls_ces.avg_weekly_hours_production_annual_avg
+    name: "Average weekly hours, production employees, annual average (derived)"
+    measures: "Unweighted mean of 12 NSA monthly values."
+    does_not_measure: "Hours actually worked."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2025 annual"
+    method: "Derived: mean of 12 CEU monthly values."
+    known_biases: "Unweighted mean."
+    intl_comparability: "As monthly."
+    evidence_type: derived
+  - indicator_id: bls_ces.avg_hourly_earnings_production_annual_avg
+    name: "Average hourly earnings, production employees, annual average (derived)"
+    measures: "Unweighted mean of 12 NSA monthly values, current dollars."
+    does_not_measure: "Real wages; benefits."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per hour"
+    geo_coverage: "USA national"
+    time_coverage: "1990-2025 annual"
+    method: "Derived: mean of 12 CEU monthly values, nominal."
+    known_biases: "Unweighted mean."
+    intl_comparability: "As monthly."
+    evidence_type: derived

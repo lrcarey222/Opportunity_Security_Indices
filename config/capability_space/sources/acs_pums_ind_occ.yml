@@ -1,0 +1,96 @@
+source:
+  source_id: acs_pums_ind_occ
+  name: "American Community Survey 1-year Public Use Microdata Sample: industry x occupation employment matrix"
+  publisher: "U.S. Census Bureau"
+  url: "https://api.census.gov/data/2023/acs/acs1/pums"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "U.S. Census Bureau (2006-2025). American Community Survey 1-year Public Use Microdata Sample, 2005-2024, via the Census Data API (acs/acs1/pums); Census industry and occupation code lists with crosswalks. Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_acs_occupations.R
+  coverage: "USA (national); survey years 2005, 2008, 2010, 2012, 2015, 2017, 2019, 2021, 2023, 2024; all ACS manufacturing industries (INDP 1070-3990) plus comparators (utilities 0570-0690, motor-vehicle wholesale 4070 and dealers 4670, A&E services 7290, computer systems design 7380, scientific R&D 7460, automotive repair 8770, where the code exists in that year); all occupations; employed persons (ESR 1,2,4,5)."
+  workstream: "WS3 labor, skills and occupational capability"
+  status: acquired
+  notes: >-
+    Tabulated by OSI from person microdata, not a published table. CODE CONVENTION: classification_system
+    ACS_IND, classification_code '<INDP>x<OCCP>' (4-digit, zero-padded native codes of that survey year);
+    '<INDP>xALL' is the industry total over all occupations. classification_version 'IND<v>xOCC<v>'.
+    Code-set versions by survey year: INDP 2002 codes (2005), 2007 codes (2008-2012), 2012 codes (2013-2017),
+    2017 codes (2018-2022), 2022 codes (2023+); OCCP 2002 codes (2005-2009), 2010 codes (2010-2011),
+    2012 PUMS recode of 2010 codes (2012-2017), 2018 codes (2018+). Codes are NOT harmonised across
+    revisions: e.g. 2018 split/merged many production and computer occupations, so OCCP series across
+    2017->2019 are not comparable without a crosswalk. Concordances to NAICS and SOC are in
+    data/capability_space/concordances/acs_ind_naics.csv and acs_occ_soc.csv (from the Census code-list
+    workbooks; mapping_quality exact/partial/ambiguous). INDP 3570 'Motor vehicles and motor vehicle
+    equipment' covers NAICS 3361+3362+3363 (vehicles, bodies and trailers, parts) in every year: the ACS
+    cannot separate assembly from parts. Survey year 2020 not used (experimental weights). Persons are
+    classified by the industry of their employer, not the product; a person's industry is self-reported
+    text coded by Census, so small industries carry coding error. Replicate-weight standard errors
+    (80 SDR replicates) are computed for employment in 2023 and 2024 only; other years and indicators
+    carry no uncertainty and should be read with the unweighted n (quality_flag caution when n < 30).
+indicators:
+  - indicator_id: acs_indocc.employment
+    name: "Employed persons by ACS industry x occupation (weighted)"
+    measures: "Estimated number of employed persons (civilian employed at work or with a job, plus armed forces) whose current or most recent employer is in the ACS industry and whose occupation is the ACS occupation, summed PWGTP person weights; national, survey-year average."
+    does_not_measure: "Jobs or full-time equivalents (multiple jobholders counted once, part-timers counted fully); place of work (residence-based survey); establishment employment as in CES/QCEW; capability itself: an occupation count is evidence about labour inputs, not about what the workers can do."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "persons"
+    geo_coverage: "USA"
+    time_coverage: "2005, 2008, 2010, 2012, 2015, 2017, 2019, 2021, 2023, 2024"
+    method: "Sum of PWGTP over employed person records (ESR in 1,2,4,5) by INDP x OCCP; industry totals over all occupations as '<INDP>xALL'. SE for 2023-2024 from 80 replicate weights: sqrt(4/80 * sum (X_r - X)^2)."
+    known_biases: "Self-reported industry and occupation text coded by Census: misclassification between neighbouring industries (e.g. vehicles vs parts vs dealers) and small cells are noisy; ACS employment levels differ from CES/QCEW (household vs establishment concept). Classification revisions in 2010, 2012/13, 2018 and 2023 create breaks."
+    intl_comparability: "US only; occupations map to SOC (and via SOC-ISCO crosswalk to ISCO-08), industries to NAICS."
+    evidence_type: derived
+  - indicator_id: acs_indocc.sample_n
+    name: "Unweighted sample person records by ACS industry x occupation"
+    measures: "Number of PUMS person records behind each cell; a reliability guide for the weighted estimates."
+    does_not_measure: "Employment; anything about the population on its own."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "count of sample person records"
+    geo_coverage: "USA"
+    time_coverage: "2005, 2008, 2010, 2012, 2015, 2017, 2019, 2021, 2023, 2024"
+    method: "Count of employed person records (ESR 1,2,4,5) by INDP x OCCP."
+    known_biases: "The 1-year PUMS is about a 1% sample of the population; n under 30 means the weighted estimates are unreliable."
+    intl_comparability: "Not applicable."
+    evidence_type: derived
+  - indicator_id: acs_indocc.mean_usual_hours
+    name: "Mean usual weekly hours worked, by ACS industry x occupation (weighted)"
+    measures: "PWGTP-weighted mean of usual hours worked per week in the past 12 months (WKHP), among employed persons reporting positive hours."
+    does_not_measure: "Actual hours in the reference week; total hours (multiply by employment for a rough input measure); hours on the current job only (WKHP covers all jobs)."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "hours per week"
+    geo_coverage: "USA"
+    time_coverage: "2005, 2008, 2010, 2012, 2015, 2017, 2019, 2021, 2023, 2024"
+    method: "Weighted mean of WKHP > 0 by cell. No uncertainty computed."
+    known_biases: "WKHP is top-coded (99) and refers to the past 12 months, while employment status refers to the reference week."
+    intl_comparability: "Low; national labour force surveys define usual hours differently."
+    evidence_type: derived
+  - indicator_id: acs_indocc.share_bachelor_plus
+    name: "Share of employed persons with a bachelor's degree or higher, by ACS industry x occupation"
+    measures: "PWGTP-weighted share of employed persons whose educational attainment is a bachelor's degree or higher (SCHL >= 21 from 2008; SCHL >= 13 in the 2005 coding)."
+    does_not_measure: "Skills, field of study, vocational training, apprenticeships or on-the-job learning, which matter most for production capability."
+    concept_dimension: capability
+    capability_dimensions: []
+    unit: "share (0-1)"
+    geo_coverage: "USA"
+    time_coverage: "2005, 2008, 2010, 2012, 2015, 2017, 2019, 2021, 2023, 2024"
+    method: "sum(PWGTP | bachelor's+) / sum(PWGTP | education reported) by cell. No uncertainty computed."
+    known_biases: "Credential, not skill; SCHL coding changed in 2008 (mapped to the same bachelor's threshold)."
+    intl_comparability: "Moderate via ISCED level 6+."
+    evidence_type: derived
+  - indicator_id: acs_indocc.median_wage
+    name: "Median annual wage and salary income, by ACS industry x occupation (weighted)"
+    measures: "PWGTP-weighted median of wage and salary income in the past 12 months (WAGP x ADJINC, i.e. in survey-year dollars) among employed persons with positive wages; reported only when at least 30 wage earners are in the cell (status suppressed otherwise)."
+    does_not_measure: "Hourly pay, total compensation (benefits), self-employment income, productivity; WAGP is income from all jobs over the past 12 months, not the current job."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per year"
+    geo_coverage: "USA"
+    time_coverage: "2005, 2008, 2010, 2012, 2015, 2017, 2019, 2021, 2023, 2024"
+    method: "Lower weighted median of WAGP * ADJINC/1e6 (ADJUST in 2005) for WAGP > 0. Nominal survey-year dollars: deflate before comparing years. No uncertainty computed."
+    known_biases: "WAGP is top-coded (state-specific) which matters little for medians; includes part-year and part-time workers, so medians in occupations with many part-timers are low."
+    intl_comparability: "Low."
+    evidence_type: derived

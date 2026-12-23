@@ -1,0 +1,48 @@
+event_id: EVT-CHN-WTO-2001
+name: "China's WTO accession and automotive tariff commitments (2001-2006)"
+geo_ids: [CHN]
+counterpart_geo_ids: [USA, JPN, DEU, KOR]
+event_types: [wto_accession, tariff_change]
+policy_or_market_change: >-
+  On accession to the WTO China agreed to reduce tariffs on imported cars from 80-100 percent to 25 percent and
+  on auto parts from 40-50 percent to 10 percent by 2006, and to phase out import quotas by 2005 (CRS, Lum 2000).
+  China later imposed a charge on imported parts equal to the vehicle tariff when parts content exceeded
+  thresholds, which a WTO panel found inconsistent with WTO rules in July 2008 (per USTR material surfaced by
+  search; not read in full). Ownership caps on assembly were not part of the tariff commitments.
+start_date: "2001"
+end_date: "2006-07"
+key_dates:
+  - {date: "2000-07-07", what: "CRS report on China's auto industry and WTO accession records the tariff commitments", source: "Lum (2000), CRS RS20624, WTO-accession commitments paragraph"}
+  - {date: "2006", what: "Deadline for cars to 25 percent and parts to 10 percent", source: "Lum (2000), CRS RS20624"}
+affected_industries:
+  - {system: ISIC, version: "Rev.4", codes: ["2910", "2930"]}
+  - {system: NAICS, version: "2022", codes: ["3361", "3363"]}
+affected_products:
+  - {system: HS, version: "HS1996/HS2002", description: "8703 passenger cars; 8708 parts"}
+affected_firms: ["Foreign-JV and domestic Chinese assemblers", "Exporters to China (US, Japanese, German, Korean OEMs)"]
+competition_measures:
+  - "Car import tariff commitment 80-100 percent to 25 percent; parts 40-50 percent to 10 percent by 2006 [Lum 2000, CRS RS20624]."
+  - "Chinese motor-vehicle production 18.4 million (2011) to 31.3 million (2024) [OICA; curated auto_hist.motor_vehicle_production] - post-period scale only; pre-2011 not collected."
+data_available:
+  - {dataset: "Atlas HS92 bilateral trade (imports of 8703/8708 into CHN)", coverage: "1995-2024", pre_event: "1995-2001", post_event: "2002-2024", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "OICA production by country", coverage: "curated 2011-2012, 2015-2024", pre_event: "not collected", post_event: "partial", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "China Industrial Enterprise Database (ASIF) firm-level", coverage: "not checked (licensed)", pre_event: "unknown", post_event: "unknown", source_id_or_url: "licensed", in_module: "no"}
+  - {dataset: "China tariff schedules (WITS/TRAINS)", coverage: "not checked", pre_event: "yes", post_event: "yes", source_id_or_url: "https://wits.worldbank.org", in_module: "no"}
+treatment_groups: ["Vehicle and parts lines with large tariff cuts", "Chinese assemblers and suppliers in segments competing with imports"]
+comparison_groups: ["Lines with smaller cuts", "Non-auto machinery industries with similar ownership structure"]
+potential_identification:
+  - {strategy: "DiD across HS lines by size of tariff cut (input vs output tariffs)", why_might_fail: "Cuts phased and anticipated; parts charge partly offset parts liberalisation; demand boom swamps tariff effects."}
+  - {strategy: "Firm-level input-tariff exposure (Brandt et al. style)", why_might_fail: "ASIF covers above-scale firms only and is licensed; JV ownership rules confound foreign-input access."}
+confounders: ["Rapid domestic demand growth", "JV ownership rules (EVT-CHN-JV-1994)", "2004 automotive industry policy revisions", "Local protectionism and provincial subsidies", "Exchange-rate regime"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Cheaper imported parts could raise downstream productivity (input liberalisation) or displace domestic suppliers; the parts charge was designed to limit this."}
+  - {family: CAP-MFG, mechanism: "Import competition in finished cars as pressure on domestic assemblers' manufacturing execution (direction unknown)."}
+existing_studies:
+  - {citation: "Bai, J., Barwick, P. J., Cao, S. and Li, S. (2025). Quid Pro Quo, Knowledge Spillovers, and Industrial Quality Upgrading: Evidence from the Chinese Auto Industry. American Economic Review 115(11): 3825-3852.", study_id: bai2025quid}
+suitability: unclear
+suitability_reason: >-
+  The tariff cuts have product-level variation, but they were phased and anticipated, offset by the parts
+  charge, and overwhelmed by demand growth and ownership rules; module data start only in 1995 with no Chinese
+  firm data. Usable for descriptive trade timelines; causal designs would need licensed firm data.
+sources:
+  - {citation: "Lum, T. (2000). China's Automobile Industry and WTO Accession. Congressional Research Service Report RS20624, updated July 7, 2000.", url: "https://stuff.mit.edu/afs/sipb.mit.edu/contrib/wikileaks-crs/wikileaks-crs-reports/RS20624.pdf", accessed: "2026-12-15"}

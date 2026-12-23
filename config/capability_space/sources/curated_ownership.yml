@@ -1,0 +1,51 @@
+source:
+  source_id: curated_ownership
+  name: "Curated ownership and control of US light-vehicle assembly plants and US battery-cell plants"
+  publisher: "OSI curation (Wikipedia plant lists and articles; OSI battery-chain plant pipeline built on GCIM Q4-2025 and news; company releases)"
+  url: "data/capability_space/curated/us_light_vehicle_assembly_plants.csv; data/capability_space/curated/us_battery_cell_plants_ownership.csv"
+  access: open_bulk
+  licence: "Wikipedia text CC BY-SA 4.0 (facts extracted, attribution via source_url); GCIM-derived pipeline rows per that project's terms"
+  redistribution: cite_only
+  citation: "Wikipedia, 'List of automotive assembly plants in the United States' and 'List of former automotive manufacturing plants' plus plant articles (accessed 2026-12-15); outputs/portfolio/pilot_us/battery_chain/research/pipeline_plants.csv (2026-12-11); Ford 'From the Road' 13 Feb 2023."
+  acquisition_script: "none (hand-curated); Wikipedia extracts pulled with the MediaWiki API in a scratch session"
+  coverage: "96 US light-vehicle assembly plants (current, announced, and major closures since 1980; one heavy-truck line flagged); 37 US battery-cell plants and projects (operating to cancelled), status as of Dec 2026"
+  workstream: "WS8 ownership and control"
+  status: partial
+  notes: >-
+    Plant-level reference tables, not observations; they are joined to other sources by state/plant.
+    Columns separate (1) location of production (city/state/FIPS), (2) operator, (3) ultimate owner and owner HQ
+    country, (4) ownership_type (domestic | foreign_wholly_owned | joint_venture), and, for battery plants,
+    (5) technology_source / licensing_arrangement. Owner HQ is the parent's domicile at the access date; it changes
+    over time (Chrysler -> DaimlerChrysler (DEU) 1998-2007 -> FCA (ITA/NLD/GBR) -> Stellantis (NLD); Volvo Cars SWE
+    with Chinese controlling shareholder; AESC Japan-operated but Chinese-controlled), so historical analysis
+    needs a dated ownership panel, which these tables do NOT yet provide. Start/closure years are only filled
+    where the source text read states them; blanks are unknown, not absent. Wikipedia is a tertiary source:
+    verify before publication. R&D location and IP ownership are not in these tables (see
+    docs/capability_space/PERFORMANCE_AND_OWNERSHIP_EVIDENCE.md).
+indicators:
+  - indicator_id: ownership.lv_assembly_plant
+    name: "US light-vehicle assembly plant ownership record"
+    measures: "Location, operator, ultimate owner, owner HQ country, ownership type, JV partners, years, products, EV status of each plant."
+    does_not_measure: "Capacity, output, employment, value added, or where design/R&D/IP sit."
+    concept_dimension: economic_security
+    capability_dimensions: [CAP-MFG, CAP-ORG]
+    unit: "plant record"
+    geo_coverage: "USA (state, city)"
+    time_coverage: "plants operating 1980-2026"
+    method: "Hand curation from cited pages."
+    known_biases: "Wikipedia coverage uneven; announced plants change quickly; current-owner HQ applied to whole history."
+    intl_comparability: "None (US only)."
+    evidence_type: curated_fact
+  - indicator_id: ownership.battery_cell_plant
+    name: "US battery-cell plant ownership and technology-licensing record"
+    measures: "Location, operator, ultimate owner(s), owner HQ, JV partners, technology source and licensing arrangement, Chinese link, chemistry, nameplate, status."
+    does_not_measure: "Output, realised capacity, or licence terms (royalties, scope, duration are not public)."
+    concept_dimension: economic_security
+    capability_dimensions: [CAP-SCL, CAP-PRO, CAP-SCN]
+    unit: "plant record"
+    geo_coverage: "USA (state, city)"
+    time_coverage: "2013-2030 (status as of Dec 2026)"
+    method: "Re-keyed from the OSI battery-chain pipeline file with owner HQ, JV partner and licensing columns added."
+    known_biases: "Licensing arrangements are mostly press-reported; several statuses are [J] in the pipeline file."
+    intl_comparability: "None."
+    evidence_type: curated_fact

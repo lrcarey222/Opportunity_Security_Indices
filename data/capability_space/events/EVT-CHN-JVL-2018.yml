@@ -1,0 +1,45 @@
+event_id: EVT-CHN-JVL-2018
+name: "Removal of China's automotive foreign-ownership caps (2018-2022)"
+geo_ids: [CHN]
+counterpart_geo_ids: [USA, DEU, JPN]
+event_types: [fdi_requirement, ownership_change, regulatory_change]
+policy_or_market_change: >-
+  On 17 April 2018 the NDRC announced a timetable to phase out share-holding limits for foreign investors in
+  vehicle manufacturing: special-purpose and new-energy vehicles in 2018, commercial vehicles in 2020 and
+  passenger vehicles in 2022. Tesla's wholly owned Shanghai plant (EVT-CHN-USA-TSL-2019) was the first major
+  use. Several incumbents subsequently raised stakes in existing JVs (not verified here).
+start_date: "2018-04-17"
+end_date: "2022"
+key_dates:
+  - {date: "2018-04-17", what: "NDRC announces phase-out timetable", source: "Xinhua via China Daily, 'China to phase out automobile share-holding limits for foreign investors', 2018-04-17"}
+  - {date: "2018", what: "Limits scrapped for special-purpose and new-energy vehicles", source: "Xinhua via China Daily, 2018-04-17"}
+  - {date: "2020", what: "Limits scrapped for commercial vehicles (scheduled)", source: "Xinhua via China Daily, 2018-04-17"}
+  - {date: "2022", what: "Limits scrapped for passenger vehicles (scheduled)", source: "Xinhua via China Daily, 2018-04-17"}
+affected_industries:
+  - {system: ISIC, version: "Rev.4", codes: ["2910"]}
+affected_products:
+  - {system: HS, version: "n/a", description: "Vehicles produced in China; NEVs first"}
+affected_firms: [Tesla, Volkswagen, BMW, "existing Chinese JV partners"]
+competition_measures:
+  - "No measures curated. Implementation in 2020 and 2022 is as scheduled in the 2018 announcement; actual negative-list texts were not read."
+data_available:
+  - {dataset: "OICA production by country (CHN)", coverage: "curated 2015-2024", pre_event: "2015-2017", post_event: "2018-2024", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral trade (CHN exports of 8703)", coverage: "1995-2024", pre_event: "yes", post_event: "yes", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "Firm ownership filings (JV stake changes)", coverage: "event-level", pre_event: "n/a", post_event: "n/a", source_id_or_url: "company disclosures (not collected)", in_module: "no"}
+treatment_groups: ["NEV segment (liberalised 2018) vs passenger ICE (2022)"]
+comparison_groups: ["Segments liberalised later (staggered timing)"]
+potential_identification:
+  - {strategy: "Staggered DiD by vehicle category (2018 NEV / 2020 commercial / 2022 passenger)", why_might_fail: "NEV segment simultaneously received subsidies and dual-credit mandates; categories differ in demand trends; few firms switched ownership."}
+  - {strategy: "Event study of JV partner stock prices at announcement", why_might_fail: "Measures expectations only; US-China trade war news on the same days."}
+confounders: ["US-China trade war 2018-", "NEV subsidies and dual-credit policy (EVT-CHN-NEV-2009)", "COVID-19", "Tariff cut on imported cars announced in 2018 (not verified here)"]
+capability_mechanisms:
+  - {family: CAP-ORG, mechanism: "Foreign firms gain control of Chinese operations: possible reduced transfer to Chinese partners (capability erosion for partners) or stronger competitive pressure on them (accumulation)."}
+  - {family: CAP-SCN, mechanism: "Wholly foreign-owned plants (Tesla) still source locally, potentially upgrading Chinese battery and parts suppliers."}
+existing_studies:
+  - {citation: "Bai, J., Barwick, P. J., Cao, S. and Li, S. (2025). Quid Pro Quo, Knowledge Spillovers, and Industrial Quality Upgrading. American Economic Review 115(11): 3825-3852 (pre-removal period).", study_id: bai2025quid}
+suitability: unclear
+suitability_reason: >-
+  Staggered schedule is attractive, but the first liberalised segment (NEVs) is the one with the heaviest
+  concurrent industrial policy, and post-2022 data are short; ownership change was rare outside Tesla.
+sources:
+  - {citation: "Xinhua (2018-04-17). China to phase out automobile share-holding limits for foreign investors. China Daily.", url: "https://www.chinadaily.com.cn/a/201804/17/WS5ad5aff3a3105cdcf6518d3b.html", accessed: "2026-12-15"}
