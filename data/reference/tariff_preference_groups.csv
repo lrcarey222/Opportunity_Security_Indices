@@ -1,0 +1,84 @@
+code,importers,members,status,basis
+A84,,EU27,member,Unnamed in WITS. Read as the EU: zero on every code for importer EUN itself (trade inside the union) and present for the importers with an EU agreement in force and no direct row for EU members
+A36,MEX;EGY,EU27;GBR,member,WITS name: EU 28 members 2013. Preference years 2018 and 2019: before the UK left
+A39,,CHE;NOR;ISL;LIE,member,WITS name: European Free Trade Association
+A43,,CHE;LIE,member,WITS name: Switzerland and Liechtenstein
+A50,,ARM;BLR;KAZ;KGZ;RUS,member,Unnamed in WITS. Read as the Eurasian Economic Union: zero on every code for Kazakhstan (a member) and otherwise present only for Viet Nam (EAEU agreement in force since 2016)
+C50,,AUS;CAN;JPN;MEX;NZL;SGP;VNM,member,Unnamed in WITS. Read as CPTPP (parties at the start of 2021): present only for parties; Canada has no direct row for Japan Singapore or Viet Nam
+C57,,ARE;BHR;DZA;EGY;IRQ;JOR;KWT;LBN;LBY;MAR;OMN;PSE;QAT;SAU;SDN;SYR;TUN;YEM,member,Unnamed in WITS. Read as the Greater Arab Free Trade Area: present only for the UAE Egypt and Morocco and zero on nearly every code
+N52,,BRN;KHM;IDN;LAO;MYS;MMR;PHL;SGP;THA;VNM,member,WITS name: ASEAN
+N44,MYS,BRN;KHM;IDN;LAO;MYS;MMR;PHL;SGP;THA;VNM,member,WITS name: ASEAN
+N92,MYS,AUS;NZL,member,WITS name: Australia New Zealand
+C02,,AUS;NZL;BRN;KHM;IDN;LAO;MYS;MMR;PHL;SGP;THA;VNM,member,WITS name: ASEAN-Australia-New Zealand Free Trade Area
+T00,,BRN;CHL;NZL;SGP,member,WITS name: Trans-Pacific Strategic Economic Partnership
+N37,,ARG;BRA;PRY;URY,member,WITS name: MERCOSUR
+N33,,BOL;COL;ECU;PER,member,WITS name: Andean Pact countries
+N61,,ARE;BHR;KWT;OMN;QAT;SAU,member,WITS name: Gulf Cooperation Council
+N62,,ARE;BHR;DZA;EGY;IRQ;JOR;KWT;LBN;LBY;MAR;OMN;PSE;QAT;SAU;SDN;SYR;TUN;YEM,member,WITS name: League of Arab States (parties of the Greater Arab Free Trade Area)
+M08,,EGY;JOR;MAR;TUN,member,WITS name: Agadir countries
+N26,,BWA;LSO;NAM;SWZ;ZAF,member,WITS name: Southern African Customs Union
+M03,,BGD;CHN;IND;KOR;LAO;LKA;MNG,member,WITS name: Asia-Pacific Trade Agreement
+N75,USA,CRI;DOM;SLV;GTM;HND;NIC,member,WITS name: CAFTA countries
+P22,USA,CAN;MEX,member,WITS name: NAFTA (USMCA since 2020-07-01)
+Q06,IND,AFG;BGD;BTN;LKA;MDV;NPL;PAK,member,WITS name: SAARC 2009
+A95,CHN,BGD;IND;LAO;LKA;MNG,possible,Unnamed in WITS. Partial cuts on 70 codes: looks like the Asia-Pacific Trade Agreement
+A87,EUN,IND;IDN;KEN;NGA,possible,Unnamed in WITS. Partial cuts: looks like the general GSP scheme. India is graduated from it for some sections
+A90,GBR,IND;IDN;KEN;NGA,possible,Unnamed in WITS. Partial cuts: looks like the UK general GSP scheme
+B33,TUR,IND;IDN;KEN;NGA,possible,Unnamed in WITS. Partial cuts matching the EU general GSP scheme
+A88,EUN,PHL;PAK;LKA;BOL;MNG;BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. One of several zero-duty schemes: GSP+ or Everything But Arms
+A91,GBR,PHL;PAK;LKA;BOL;MNG;BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. One of several zero-duty schemes: UK enhanced or least-developed framework
+B35,TUR,PHL;PAK;LKA;BOL;MNG;BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. Zero-duty scheme matching EU GSP+ or Everything But Arms
+L71,,BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,WITS name: GSP for LDC: Australia 2006
+C13,IND,BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. Zero on nearly every code: looks like the least-developed-country scheme
+A94,CHN,BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. Zero on every listed code: looks like a least-developed-country scheme
+C15,KOR,BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. Zero on every listed code: looks like a least-developed-country scheme
+B13,CAN,BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. Zero on every listed code: looks like a least-developed-country scheme
+C62,JPN,BGD;KHM;LAO;MMR;MOZ;MDG;TZA;ZMB;COD;GIN;RWA;SEN;NPL,possible,Unnamed in WITS. Looks like the least-developed-country scheme
+A04,,,unresolved,WITS name: Preferential tariff for selected African countries
+A25,,,unresolved,WITS name: GSP for LDC Beneficiaries: Morocco 2014
+A32,,,unresolved,WITS name: GSP Beneficiaries: New Zealand 2014
+A41,,,unresolved,WITS name: Caribbean Basin Economic Recovery Act
+A46,,,unresolved,WITS name: Bangladesh and Laos
+A56,,,unresolved,Unnamed in WITS; members not established
+A66,,,unresolved,Unnamed in WITS; members not established
+A77,,,unresolved,Unnamed in WITS; members not established
+A85,,,unresolved,Unnamed in WITS; members not established
+A86,,,unresolved,Unnamed in WITS; members not established
+A89,,,unresolved,Unnamed in WITS; members not established
+A92,,,unresolved,Unnamed in WITS; members not established
+A93,,,unresolved,Unnamed in WITS; members not established
+B05,,,unresolved,Unnamed in WITS; members not established
+B06,,,unresolved,Unnamed in WITS; members not established
+B07,,,unresolved,Unnamed in WITS; members not established
+B12,,,unresolved,Unnamed in WITS; members not established
+B15,,,unresolved,US GSP lapsed on 2020-12-31
+B17,,,unresolved,Unnamed in WITS; members not established
+B21,,,unresolved,Unnamed in WITS; members not established
+B27,,,unresolved,Unnamed in WITS; members not established
+B28,,,unresolved,Unnamed in WITS; members not established
+B31,,,unresolved,Unnamed in WITS; members not established
+B32,,,unresolved,Unnamed in WITS; members not established
+B34,,,unresolved,Unnamed in WITS; members not established
+B36,,,unresolved,Unnamed in WITS; members not established
+B37,,,unresolved,Unnamed in WITS; members not established
+C08,,,unresolved,US scheme
+C09,,,unresolved,US scheme
+C26,,,unresolved,Unnamed in WITS; members not established
+C27,,,unresolved,Unnamed in WITS; members not established
+C28,,,unresolved,Unnamed in WITS; members not established
+C33,,,unresolved,Unnamed in WITS; members not established
+C34,,,unresolved,Unnamed in WITS; members not established
+C43,,,unresolved,Unnamed in WITS; members not established
+C44,,,unresolved,Unnamed in WITS; members not established
+C58,,,unresolved,Unnamed in WITS; members not established
+C61,,,unresolved,Unnamed in WITS; members not established
+C65,,,unresolved,Unnamed in WITS; members not established
+C69,,,unresolved,US scheme
+C76,,,unresolved,Rates equal MFN
+M12,,,unresolved,WITS name: COMESA Free Trade Area 2008
+N66,,,unresolved,WITS name: Caribbean Community
+N72,,,unresolved,WITS name: Forum Islands Countries
+P29,,,unresolved,WITS name: CARIFORUM - EU EPA
+PP0,,,unresolved,Unnamed in WITS; members not established
+732,,,unresolved,Numeric code without a name in WITS
+895,,,unresolved,Numeric code without a name in WITS
