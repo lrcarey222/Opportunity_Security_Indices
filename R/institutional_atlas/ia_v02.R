@@ -109,7 +109,7 @@ ia_financial_positions <- function(inp_institutions) {
     rows[[length(rows) + 1]] <- data.frame(institution_id = r[["institution_id"]], name = r[["name"]],
       measure = as.character(f[["measure"]] %||% NA), program_or_authority = as.character(f[["program_or_authority"]] %||% NA),
       amount = ia_amt(f), unit = if (identical(f[["measure"]], "staffing")) "staff" else
-        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]]) && is.null(f[["amount_krw"]])) "USD" else "local",
+        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]]) && is.null(f[["amount_krw"]]) && is.null(f[["amount_eur"]])) "USD" else "local",
       as_of = as.character(f[["as_of"]] %||% NA),
       period = as.character(f[["period"]] %||% NA), basis = as.character(f[["basis"]] %||% NA),
       source_id = as.character(f[["source_id"]] %||% NA), location = as.character(f[["location"]] %||% NA),
@@ -197,6 +197,7 @@ ia_congress_sector_layers <- function(comp, layers) {
 
 # All v0.2 tables in one call (used by scripts/71 and scripts/73).
 ia_v02_tables <- function(comp, inp, legis_cmte) {
+  comp <- ia_without_proposals(comp)
   layers <- ia_congress_layers(comp, legis_cmte)
   list(
     ips_comparison = ia_ips_comparison(comp),

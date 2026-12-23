@@ -1,0 +1,2 @@
+"severity","check","record_type","record_id","field","message"
+"warning","inconsistent_roles","programs","EU-COMPETITIVENESS-FUND","institution_program_role","federal program with no executive delivery role (administrator/allocator/financier/purchaser/regulator)"

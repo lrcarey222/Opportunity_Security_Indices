@@ -51,11 +51,14 @@ ia_card <- function(plot, data, body_h, width, title, subtitle, as_of, notes = c
        notes = c(notes, sprintf(IA_SOURCE, getOption("ia.atlas_title", "US Industrial Policy Institutional Atlas"), as_of)))
 }
 
+# Shorter chart labels for a country's own names (vocab country$chart_labels, ordered list of {from, to} patterns).
+ia_chart_names <- function(comp, x) { for (r in comp$country$chart_labels %||% list()) x <- sub(r$from, r$to, x); x }
+
 ia_inst_label <- function(comp, ids) {
   I <- comp$registries$institutions
   a <- I$acronym[match(ids, I$institution_id)]
   nm <- sub(" \\(category\\)$", "", I$name[match(ids, I$institution_id)])
-  ifelse(!is.na(a), a, ifelse(!is.na(nm), nm, ids))
+  ifelse(!is.na(a), a, ifelse(!is.na(nm), ia_chart_names(comp, nm), ids))
 }
 
 # Instrument display names from config/industrial_policy/instruments.csv (ids unchanged in the data).
@@ -95,7 +98,7 @@ ia_chart_architecture <- function(comp, as_of, family = "") {
            infrastructure_regulation_deployment = "Infrastructure, regulation & deployment",
            innovation_workforce_regional = "Innovation, workforce & regional", evaluation_oversight = "Evaluation & oversight")
   I$group <- factor(grp[I$functional_group], levels = grp)
-  I$label <- ifelse(is.na(I$acronym) | startsWith(I$name, I$acronym), I$name, paste0(I$acronym, ": ", I$name))
+  I$label <- ifelse(is.na(I$acronym) | startsWith(I$name, I$acronym), I$name, paste0(I$acronym, ": ", ia_chart_names(comp, I$name)))
   I$label <- ifelse(nchar(I$label) > 40, paste0(trimws(substr(I$label, 1, 38)), "\u2026"), I$label)
   same <- !is.na(I$parent_id) & I$parent_id %in% I$institution_id &
     I$functional_group == I$functional_group[match(I$parent_id, I$institution_id)]
@@ -169,6 +172,7 @@ ia_chart_authorities <- function(comp, views, as_of, family = "") {
   k <- match(w$authority_id, A$authority_id)
   w$auth <- if (is.null(comp$vocab[["country"]])) paste0(w$authority_id, " [", A$legal_status[k], "]") else {
     ttl <- ifelse(is.na(A$title[k]), w$authority_id, A$title[k])   # country Atlases: Act titles, not ids
+    ttl <- ia_chart_names(comp, ttl)
     ttl <- ifelse(nchar(ttl) > 62, paste0(substr(ttl, 1, 60), "\u2026"), ttl)
     paste0(ttl, " [", gsub("_", " ", A$legal_status[k]), "]")
   }
@@ -236,7 +240,7 @@ ia_chart_financial <- function(comp, fiscal, as_of, family = "", by_inst = NULL)
           width = IA_CARD_WIDE, title = "Federal financial resources by institution, FY2022-FY2025",
           subtitle = "NEIS federal spending tracker attributed to Atlas programs (each program counted once, under its financier or administrator); panels are different measures and must not be added",
           as_of = as_of, notes = c("Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.",
-            if (!is.null(named)) "Where the ledger names the body that provided the money, the amount is shown under that body."))
+            if (!is.null(named)) "Where the ledger names the body that provided the money, the amount is shown under that body.", comp$country$financial_note))
 }
 
 # 5. Institutional coverage of the electro-industrial stack
@@ -295,6 +299,8 @@ ia_committee_labels <- function(comp, ids) {
   letter <- ifelse(is.na(ch), toupper(substr(ids, 1, 1)), toupper(substr(ch, 1, 1)))   # House / Senate / Joint
   if (any(C$chamber %in% "House of Councillors"))   # Japan: both Houses start with "H"
     letter <- ifelse(ch %in% "House of Councillors", "HC", ifelse(ch %in% "House of Representatives", "HR", letter))
+  if (any(C$chamber %in% "European Parliament"))   # EU: Parliament committees and Council configurations
+    { letter <- ifelse(ch %in% "European Parliament", "EP", "Council"); nm <- ifelse(C$committee_kind[match(ids, C$committee_id)] %in% "preparatory_body", sub(" of the Council$", "", C$name[match(ids, C$committee_id)]), sub("( of the)? Council$", "", nm)) }
   if (length(unique(stats::na.omit(C$chamber))) == 1) return(ifelse(is.na(nm), ids, nm))   # one chamber: no letter needed
   paste0(ifelse(is.na(nm), ids, nm), " (", letter, ")")
 }
@@ -386,5 +392,6 @@ ia_chart_coverage_group <- function(comp, views, group, as_of, family = "") {
   ia_card(p, d, body_h = 0.3 * length(unique(d$tech)) + 0.6, width = IA_CARD_STD,
           title = sprintf("Sector coverage: %s", tolower(IA_BASIS_GROUP_LABEL[[group]])), subtitle = sub, as_of = as_of,
           notes = paste0("Note: Horizontal programs (eligibility not limited by sector) are counted separately and not spread across cells. Inherited NEIS Industrial Policy Strength mappings are excluded.",
-            if (nocell) sprintf(" %d %s to a sector but no technology and stage (for example critical minerals in general) and %s not shown.", nocell, if (nocell == 1) "program is mapped" else "programs are mapped", if (nocell == 1) "is" else "are") else ""))
+            if (nocell) sprintf(" %d %s to a sector but no technology and stage (for example critical minerals in general) and %s not shown.", nocell, if (nocell == 1) "program is mapped" else "programs are mapped", if (nocell == 1) "is" else "are") else "",
+            if (group == "observed" && !is.null(comp$country$observed_use_note)) paste0(" ", comp$country$observed_use_note) else ""))
 }

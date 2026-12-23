@@ -48,7 +48,7 @@ ia_apply_country_arg <- function(args) {
 # Global display options for the engine's text helpers (currency symbol, country wording).
 ia_set_country_options <- function(vocab) {
   cty <- ia_country(vocab)
-  options(ia.currency_symbol = cty$currency_symbol, ia.l10n = cty$l10n, ia.atlas_title = cty$atlas_title)
+  options(ia.currency_symbol = cty$currency_symbol, ia.l10n = cty$l10n, ia.atlas_title = cty$atlas_title, ia.evidence_notes = cty$evidence_note_pattern)
   invisible(cty)
 }
 
@@ -102,19 +102,32 @@ ia_read_yaml_list <- function(path, key) {
   if (is.null(y)) list() else y
 }
 
+# IPS records and contexts. A country normally has its own IPS set. The EU has none: EU-level records sit inside the member
+# state sets, so vocab country$ips_member_sets lists those sets and country$ips_id_prefix keeps the EU-level records, merged
+# by policy_id with the union of their technology x stage mappings.
+ia_read_ips <- function(repo_root, p, vocab) {
+  rd <- function(dir) { y <- yaml::read_yaml(file.path(dir, "records.yml")); if (!is.null(y$records)) y$records else y }
+  sets <- unlist(vocab$country$ips_member_sets)
+  if (is.null(sets)) return(list(records = rd(p$ips_us), contexts = ia_read_csv(file.path(p$ips_us, "contexts.csv"))))
+  dirs <- file.path(repo_root, "data", "reference", "industrial_policy", sets)
+  ctx <- do.call(rbind, lapply(dirs, function(d) ia_read_csv(file.path(d, "contexts.csv"))))
+  list(records = ia_merge_member_ips(lapply(dirs, rd), vocab$country$ips_id_prefix), contexts = ctx)
+}
+
 # Everything the compiler needs, read from disk. The compiler (ia_compile) is pure.
 ia_read_inputs <- function(repo_root) {
   p <- ia_paths(repo_root)
   cw <- function(n) ia_read_csv(file.path(p$crosswalks, paste0(n, ".csv")))
   opt <- function(path) if (file.exists(path)) ia_read_csv(path) else NULL
-  ips_records <- yaml::read_yaml(file.path(p$ips_us, "records.yml"))
-  if (!is.null(ips_records$records)) ips_records <- ips_records$records
+  vocab <- yaml::read_yaml(file.path(p$config, "vocab.yml"))
+  ips_in <- ia_read_ips(repo_root, p, vocab)
+  ips_records <- ips_in$records
   list(
-    vocab = yaml::read_yaml(file.path(p$config, "vocab.yml")),
+    vocab = vocab,
     sectors = ia_read_csv(file.path(p$config, "sectors.csv")),
     technologies = ia_read_csv(file.path(p$config, "technologies.csv")),
     instruments = ia_read_csv(file.path(p$ips_config, "instruments.csv")),
-    ips_contexts = ia_read_csv(file.path(p$ips_us, "contexts.csv")),
+    ips_contexts = ips_in$contexts,
     ips_records = ips_records,
     compacts = yaml::read_yaml(file.path(repo_root, "config", "aib_strategic_compacts.yml")),
     institutions = ia_read_yaml_list(file.path(p$data, "institutions.yml"), "institutions"),

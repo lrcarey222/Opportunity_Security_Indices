@@ -217,7 +217,7 @@ All end with the provenance columns of 1.2.
 | legislation_committee.csv | `legislation_id, committee_id, activity, activity_date` (from BILLSTATUS) |
 | provision_authority.csv | `provision_id, authority_id, effect` (vocab `provision_effects`) |
 | program_appropriations.csv | `program_id, account_id, fiscal_year, legislation_id, fiscal_measure, amount_usd, funding_type, house_subcommittee_id, senate_subcommittee_id, availability, note` |
-| program_evidence.csv | `program_id, evidence_ref_type` (finding / study / policy_case / institutional_case), `evidence_ref, evidence_class` (vocab), `theme` (vocab), `note` |
+| program_evidence.csv | `program_id, evidence_ref_type` (finding / study / policy_case / institutional_case; `audit_report` cites an official audit report that is not in the Evidence Base: `note` holds the finding, `source_id` an `audit_evaluation` source, `evidence_ref` `<body>-sr-<year>-<nn>-f<n>`), `evidence_ref, evidence_class` (vocab), `theme` (vocab), `note` |
 | institution_evidence.csv | `institution_id, evidence_ref_type, evidence_ref, evidence_class, theme, note` |
 | arrangement_institution.csv | `arrangement_id, institution_id, role` (lead / participant / financier / counterpart_liaison) |
 
