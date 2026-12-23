@@ -95,3 +95,103 @@ test_that("modal country ignores blanks and geocoding outliers", {
   m <- cs_patents_modal_country(c("a", "a", "a", "b", "c"), c("JPN", "PRK", "", NA, "USA"), c(10, 1, 50, 3, 2))
   expect_equal(m, c("JPN", "JPN", "JPN", NA, "USA"))
 })
+
+# --- Battery supply-chain stage overlay (scope_set battery_stage) ------------------------------------------
+
+test_that("CPC subgroup keys order as decimal fractions", {
+  k <- cs_patents_subgroup_key(c("36", "362", "38", "5825", "583", "62", "00", "0404", "x", NA))
+  expect_true(k[1] < k[2] && k[2] < k[3] && k[3] < k[4] && k[4] < k[5] && k[5] < k[6])
+  expect_true(k[7] < k[8] && k[8] < k[1])
+  expect_true(all(is.na(k[9:10])))
+})
+
+test_that("scope sets: files without scope_set are all core; blank scope_set is core", {
+  s0 <- data.frame(scope_id = c("A", "B"), cpc_prefix = c("H01M", "B60L"))
+  expect_identical(cs_patents_scope_set(s0, "core"), s0)
+  expect_equal(nrow(cs_patents_scope_set(s0, "battery_stage")), 0)
+  s1 <- data.frame(scope_id = c("A", "B", "C"), scope_set = c("core", NA, "battery_stage"))
+  expect_identical(cs_patents_scope_set(s1, "core")$scope_id, c("A", "B"))
+  expect_identical(cs_patents_scope_set(s1, "battery_stage")$scope_id, "C")
+})
+
+test_that("overlay matching handles subtree, range, open end and main group, and returns every overlapping scope", {
+  scope <- data.frame(
+    scope_id = c("ACT", "LIOX", "CARB", "NI2", "THERM", "BMS", "G"),
+    cpc_prefix = c("H01M4/36", "H01M4/525", "H01M4/583", "C01G53/00", "H01M10/60", "B60L58/", "C01B32/20"),
+    prefix_level = c("subtree", "subtree", "subtree", "range", "subtree", "main_group", "range"),
+    cpc_range_end = c("H01M4/62", "H01M4/54", "H01M4/60", "C01G53/42", NA, NA, "C01B32/22"))
+  codes <- c("H01M4/525", "H01M4/38", "H01M4/364", "H01M4/62", "H01M4/0404", "H01M4/587", "H01M40/36",
+             "C01G53/10", "C01G53/50", "H01M10/6556", "H01M10/54", "B60L58/12", "C01B32/215", "C01B32/225")
+  m <- cs_patents_scope_match_all(codes, scope)
+  got <- vapply(seq_along(codes), function(i) paste(sort(m$scope_id[m$row == i]), collapse = ";"), "")
+  expect_identical(got, c("ACT;LIOX", "ACT", "ACT", "", "", "ACT;CARB", "", "NI2", "", "THERM", "", "BMS", "G", ""))
+  expect_error(cs_patents_scope_match_all("H01M4/36", data.frame(scope_id = "X", cpc_prefix = "H01M4/36",
+                                          prefix_level = "range", cpc_range_end = "H01M10/04")), "main group")
+  expect_equal(nrow(cs_patents_scope_match_all(character(), scope)), 0)
+})
+
+test_that("overlay matches count once per scope and once per stage", {
+  skip_if_not_installed("data.table")
+  scope <- data.frame(scope_id = c("S3-ACT", "S3-LIOX", "S4-MFG", "S8-MACH"), stage_id = c("BSC-S3", "BSC-S3", "BSC-S4", "BSC-S8"),
+                      cpc_prefix = c("H01M4/36", "H01M4/525", "H01M10/04", "H01M10/0404"), prefix_level = "subtree",
+                      cpc_range_end = c("H01M4/62", "H01M4/54", "H01M10/05", "H01M10/0413"))
+  rows <- data.frame(patent_id = c(1L, 1L, 2L, 3L), cpc_group = c("H01M4/525", "H01M4/505", "H01M10/0409", "H01M2/10"))
+  m <- cs_patents_scope_match_all(rows$cpc_group, scope)
+  ps <- unique(data.frame(patent_id = rows$patent_id[m$row], code = m$scope_id))
+  pst <- unique(data.frame(patent_id = ps$patent_id, code = scope$stage_id[match(ps$code, scope$scope_id)]))
+  sh <- cs_patents_inventor_shares(data.frame(patent_id = c(1L, 2L, 2L), country = c("USA", "USA", "KOR")))
+  yrs <- data.frame(patent_id = 1:3, year = 2024L)
+  cs <- cs_patents_count_by(ps, yrs, sh)
+  st <- cs_patents_count_by(pst, yrs, sh)
+  expect_equal(cs[code == "S3-ACT", sum(frac)], 1)       # patent 1 counted once despite two active-material codes
+  expect_equal(cs[code == "S3-LIOX", sum(frac)], 1)
+  expect_equal(st[code == "BSC-S3", sum(frac)], 1)
+  expect_equal(st[code == "BSC-S4" & country == "USA", frac], 0.5)
+  expect_equal(st[code == "BSC-S8", sum(whole)], 2)      # whole counts once per inventor country
+  expect_false(3L %in% ps$patent_id)
+})
+
+test_that("patents_cpc_scope.csv: core set unchanged in shape; battery-stage overlay well formed and DRAFT", {
+  scope <- utils::read.csv(file.path(root, "data", "capability_space", "concordances", "patents_cpc_scope.csv"),
+                           na.strings = "", stringsAsFactors = FALSE, colClasses = "character")
+  expect_false(anyDuplicated(scope$scope_id) > 0)
+  core <- cs_patents_scope_set(scope, "core")
+  expect_equal(nrow(core), 51)
+  expect_identical(cs_patents_scope_match(c("H01M10/052", "H01M4/36", "Y02T10/64", "C01G53/50", "C22B23/04"), core),
+                   c("BAT-H01M10", "BAT-H01M4", "Y02-Y02T10-EV", "MAT-C01G53", NA))
+  b <- cs_patents_scope_set(scope, "battery_stage")
+  stages <- c(`BSC-S1` = "mining_extraction", `BSC-S2` = "refining_conversion", `BSC-S3` = "components_materials",
+              `BSC-S4` = "cell_manufacturing", `BSC-S5` = "modules_packs_bms", `BSC-S6` = "end_uses",
+              `BSC-S7` = "recycling_recovery", `BSC-S8` = "production_equipment")
+  expect_true(nrow(b) > 0)
+  expect_true(all(b$stage_id %in% names(stages)))
+  expect_identical(unname(stages[b$stage_id]), b$stage)
+  expect_true(all(sprintf("BSC-S%d", 2:8) %in% b$stage_id))
+  expect_true(all(startsWith(b$scope_id, paste0(b$stage_id, "-"))))
+  expect_true(all(b$mapping_status == "DRAFT") && all(nzchar(b$basis)) && all(b$confidence %in% c("high", "medium", "low")))
+  expect_true(all(!is.na(b$cpc_title) & nzchar(b$cpc_title)))
+  expect_true(all(b$prefix_level %in% c("main_group", "subtree", "range")))
+  rg <- b[b$prefix_level %in% c("subtree", "range"), ]
+  expect_true(all(grepl("/", rg$cpc_prefix) & !endsWith(rg$cpc_prefix, "/")))
+  has_end <- !is.na(rg$cpc_range_end)
+  expect_identical(sub("/.*$", "", rg$cpc_range_end[has_end]), sub("/.*$", "", rg$cpc_prefix[has_end]))
+  expect_true(all(cs_patents_subgroup_key(sub("^.*/", "", rg$cpc_range_end[has_end])) >
+                  cs_patents_subgroup_key(sub("^.*/", "", rg$cpc_prefix[has_end]))))
+  expect_true(all(rg$prefix_level[!has_end] == "subtree"))
+  expect_true(all(endsWith(b$cpc_prefix[b$prefix_level == "main_group"], "/")))
+  # Known placements (CPC titles checked against PatentsView g_cpc_title, release 2026-03-12)
+  m <- cs_patents_scope_match_all(c("H01M4/525", "C01G53/50", "C01G53/10", "H01M10/0569", "H01M10/4285",
+                                    "C01B32/225", "C22B26/12", "C22B26/22", "H01M4/587", "Y02W30/84", "H01M50/105"), b)
+  st <- function(i) sort(unique(b$stage_id[match(m$scope_id[m$row == i], b$scope_id)]))
+  expect_identical(st(1), "BSC-S3")
+  expect_identical(st(2), "BSC-S3")
+  expect_identical(st(3), "BSC-S2")
+  expect_identical(st(4), "BSC-S3")
+  expect_identical(st(5), c("BSC-S5", "BSC-S8"))
+  expect_identical(st(6), character())
+  expect_identical(st(7), "BSC-S2")
+  expect_identical(st(8), character())
+  expect_identical(sort(m$scope_id[m$row == 9]), c("BSC-S3-H01M4-36", "BSC-S3-H01M4-583", "BSC-S3-H01M4-587"))
+  expect_identical(st(10), "BSC-S7")
+  expect_identical(st(11), "BSC-S3")
+})

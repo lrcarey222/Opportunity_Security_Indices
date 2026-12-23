@@ -1,0 +1,49 @@
+event_id: EVT-CHN-BTE-2025
+name: "China adds cathode-preparation and lithium extraction and refining technologies to its technology export control catalogue (MOFCOM-MOST 2025 No. 28)"
+geo_ids: [CHN]
+counterpart_geo_ids: []
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  MOFCOM-MOST Announcement 2025 No. 28 amended China's technology export control catalogue ('Catalogue amendment'
+  in the ledger). It was announced and took effect on 15 July 2025 and is recorded as in force at 1 December 2026. It adds three
+  cathode-preparation control points (LFP, LMFP and phosphate cathode raw materials) and five lithium control points
+  (spodumene to Li2CO3, spodumene to LiOH, lithium metal, brine extraction, and Li purification liquor); it also
+  amends the gallium extraction entry. This is a technology-layer control: no HS codes apply. The ledger's
+  evidence confidence is moderate: the coding rests on the CSET translation and secondary sources, and the MOFCOM
+  page was not read.
+start_date: "2025-07-15"
+end_date: ""
+affected_stages: [BSC-S1, BSC-S2, BSC-S3]
+stage_note: >-
+  BSC-S1 brine lithium extraction technology; BSC-S2 spodumene-to-carbonate/hydroxide conversion, lithium metal and
+  purification technology; BSC-S3 LFP/LMFP/phosphate cathode material preparation technology. The ledger maps the
+  cathode items to its Batteries Refining layer.
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2025-07-15", what: "Catalogue amendment announced and effective", source: "export_controls_ledger.csv CHN-2025-28 announced_date / effective_date"}
+affected_industries: []
+affected_products:
+  - {system: NONE, version: "", description: "Technologies, not goods: LFP / LMFP / phosphate cathode material preparation; spodumene lithium carbonate and hydroxide, lithium metal and Li purification; brine lithium extraction. No HS codes."}
+affected_firms: ["Chinese holders of cathode and lithium process technology", "Foreign firms licensing or buying Chinese cathode or lithium process technology"]
+competition_measures:
+  - "Technology export licensing requirement; no licence data are in the repo."
+data_available:
+  - {dataset: "Curated US battery supply-chain facilities (US LFP CAM projects, lithium chemical projects, chinese_link and licensing flags)", coverage: "135 records, status Dec 2026", pre_event: "n/a", post_event: "status only", source_id_or_url: curated_battery_chain_facilities, in_module: "yes"}
+  - {dataset: "US battery-cell plant ownership and technology licensing", coverage: "37 cell plants", pre_event: "n/a", post_event: "n/a", source_id_or_url: curated_ownership, in_module: "yes"}
+  - {dataset: "Export controls ledger", coverage: "25 measures as of 1 Dec 2026", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/reference/export_controls/export_controls_ledger.csv", in_module: "no"}
+treatment_groups: ["Projects outside China that rely on Chinese LFP cathode or lithium process technology"]
+comparison_groups: ["Projects using non-Chinese process technology"]
+potential_identification:
+  - {strategy: "None identified with module data", why_might_fail: "Technology transfers and licences are rarely public; there is no traded-goods series to observe."}
+confounders: ["MOFCOM-GAC 2025 No. 58 battery, cathode and equipment controls (announced Oct 2025, suspended)", "US prohibited-foreign-entity rules for 45X (P.L. 119-21)", "Lithium price cycle"]
+capability_mechanisms:
+  - {family: CAP-PRO, mechanism: "Records a restriction on access to Chinese process technology at BSC-S1 to S3; no effect on US capability is estimated or implied here."}
+existing_studies: []
+suitability: neither
+suitability_reason: >-
+  A technology-layer control with no goods flow or licence data in the module. Useful only as a dated marker next
+  to the facility table's licensing flags.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_id CHN-2025-28, Batteries rows (Refining x2, Extraction x1); the Solar gallium row is not used"}
+sources:
+  - {citation: "MOFCOM-MOST Announcement 2025 No. 28 (Catalogue amendment), as coded in data/reference/export_controls/export_controls_ledger.csv from the CSET translation incorporating the July 2025 modifications and CISTEC / Chinese press (Sci-Tech Daily 15 Jul 2025); evidence_confidence moderate.", url: "https://cset.georgetown.edu/wp-content/uploads/t0650_china_export_controls_july_2025_EN.pdf", accessed: "2026-12-21 (repo file read)"}

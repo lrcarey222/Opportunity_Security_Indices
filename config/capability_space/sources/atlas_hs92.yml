@@ -21,6 +21,16 @@ source:
     mixes EVs with other residual vehicles; industrial robots (847950) have no HS92 code. Each HS92 code
     is counted once when summing to basket groups. World totals and country total exports are summed
     from the same file (all products, all countries), so shares and RCA are internally consistent.
+    Battery chain (2026-12-21): the basket's 35 battery-chain codes add HS92 product rows through their
+    hs92_code (same code for most; 284169 -> 284160, 262099 -> 262090, 903033 -> 903039, n:1). 8549.13-19
+    (battery waste, HS2022) and 285390 (pCAM, HS2017) have no usable HS92 equivalent: the electro-industrial
+    dictionary's joins (382390 residual chemical products; 285100 other inorganic compounds) are residual
+    headings in which the battery good cannot be found, so the basket leaves hs92_code empty
+    (cs_trade_hs92_not_used()) and the Atlas adds nothing for them; 854810 and 285300 have no HS92 code.
+    810530 (cobalt scrap) maps to 810510, which is already counted under 810520 (materials group). Li-ion
+    cells stay inside HS92 850780. See data/capability_space/concordances/battery_chain_hs6.csv
+    (hs92_meaningful: yes / weak / no). The rebuild kept the vintage label 2026-12-16 of the earlier run from
+    the same input file.
 indicators:
   - indicator_id: atlas_hs92.exports
     name: "Exports by country and HS92 product (Atlas, mirror-reconciled)"

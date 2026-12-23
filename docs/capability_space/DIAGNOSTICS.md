@@ -22,6 +22,17 @@ All outputs are descriptive. None is a score, an index or a recommendation. Each
 - J6: buyer of production equipment. Autos' share of investment in BEA's metalworking-machinery asset type (partly modelled detail, 1947-2025), the 1997 capital flow table by equipment commodity, and Census ACES robotic equipment (2019-2022), set against J1's intermediate-sales shares.
 
 No score; nothing causal. |
+| K. Battery supply chain | `K_battery_supply_chain/` | `diag_battery_chain.R` | The lithium-ion battery chain in eight stages: mining, refining, components, cells, packs, end uses, recycling and production equipment.
+- K0: what the module holds per stage (activities, capabilities, trade, industry and patent codes, facilities, minerals, events), with counts before the extension.
+- K1: country shares of mining and refining for lithium, nickel, cobalt, graphite and manganese (IEA, USGS). IEA projections are in separate files.
+- K2: US imports by stage, with the shares of China, the largest partners and FTA partners (Census, 2013-2025).
+- K3: export RCA by stage for 25 countries (Atlas HS92; only codes with a meaningful HS92 equivalent).
+- K4: US establishments, employment and shipments for battery-chain NAICS codes, all of them broader than their stage.
+- K5: 135 US facility records by stage, status and owner headquarters.
+- K6: US patent grants by stage and the US inventor share.
+- K7: policy and market events by stage.
+
+Packs and battery management have no trade or industry code of their own. Most trade codes are mixed or broad headings, so battery-specific codes are always shown separately. The stage tags are AI-drafted and unreviewed. |
 | Extensibility (Phase 6) | `X_extensibility/` | `scripts/68` | Grid power-electronics capability reuse. Korea vs US export RCA and patent specialization. OECD STAN labour-productivity growth (C29, C29_30, C27, C26) and motor vehicles' share of manufacturing, labour share and investment rate against 14 OECD peers, as within-country ratios with no currency conversion (X3, X4). STAN does not publish C29 volumes for KOR or JPN (use the C29_30 panel) or GFCF by activity for KOR. `stan_ratio_coverage.csv` lists the gaps, and `stan_ratios_by_country.csv` flags ratios built from OECD estimates (`ingredient_status`). Architecture validation only. |
 
 ## Output I derivation rules

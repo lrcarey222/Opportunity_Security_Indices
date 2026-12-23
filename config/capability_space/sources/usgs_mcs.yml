@@ -1,0 +1,82 @@
+# USGS Mineral Commodity Summaries 2026 data release: world mine production by country for battery minerals (BSC-S1).
+source:
+  source_id: usgs_mcs
+  name: "Mineral Commodity Summaries 2026 Data Release (MCS2026_Commodities_Data.csv), world mine production tables"
+  publisher: "U.S. Geological Survey, National Minerals Information Center"
+  url: "https://doi.org/10.5066/P1WKQ63T"
+  access: open_bulk
+  licence: "CC0 1.0 (ScienceBase item rights: This work is marked with the Creative Commons Zero v1.0 Universal (CC0-1.0) public domain dedication)"
+  redistribution: open
+  citation: "National Minerals Information Center, 2026, U.S. Geological Survey Mineral Commodity Summaries 2026 Data Release: U.S. Geological Survey data release, https://doi.org/10.5066/P1WKQ63T. Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_minerals.R
+  coverage: "Mine production by listed country, Other countries and World total, 2024 and 2025, for lithium, nickel, cobalt, natural graphite and manganese. Reserves and the other MCS chapters are in the raw file but not parsed."
+  workstream: "Batteries extension (battery supply-chain stage BSC-S1)"
+  status: acquired
+  notes: >-
+    One request: the file URL listed on ScienceBase item 696a75d5d4be0228872d3bf8 (the landing page of doi:10.5066/P1WKQ63T; item JSON read once on 2026-12-21, last updated 2026-05-27), fetched through cs_download and cached by vintage; the script logs whether the file MD5 matches the MD5 the item listed (36185ff3742087e1dd90c52fe634fe12 on 2026-12-21; it matched). The CSV is windows-1252 encoded. Rows kept: Section 'World Mine Production and Reserves' (manganese: 'World Mine Production (manganese content) and Reserves'), Statistics 'Production', Statistics_detail 'Mine production' and, for the world total, 'Mine production: rounded'. The parser checks the Unit column and the content basis stated in 'Other notes' (or the section title for manganese) and stops on a mismatch. Statuses: numbers -> reported, or estimated_by_source when the row note says 'Estimated.' (quality caution); 'W' -> withheld_disclosure; em dash -> zero with quality caution (read as zero following the MCS symbol convention; the data-release CSV carries no symbol key and the 2026 PDF was not re-checked); 'NA' -> not_available; 'XX' -> not_applicable; blank -> missing. USGS row notes are kept in quality_note. Geography: countries -> ISO3; 'Other countries' -> USGS-OTHER (region_custom; producers not listed in that chapter's table); 'World total' -> WLD. Country shares of the world total are derived in normalized/usgs_mcs/world_mine_production_shares.csv.gz and world_mine_production_share_summary.csv.gz, not written as observations. 2025 values are USGS estimates (most rows) and 2024 values are revised in this release for some countries (chapter 'Other notes'). Stage tag BSC-S1 mining_extraction (DRAFT, AI-drafted from the table title 'Mine production', confidence high).
+indicators:
+  - indicator_id: usgs_mcs.lithium_mine_production
+    name: "USGS world mine production: Lithium (BSC-S1 mining_extraction)"
+    measures: "Lithium mine production by country, lithium content, as published in the MCS 2026 data release."
+    does_not_measure: "Refining or chemical production; capacity; reserves; ownership or control of the mines (attributed to host country); trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "metric tons (lithium content)"
+    geo_coverage: "Countries listed in the MCS chapter table, Other countries (USGS-OTHER) where published, World total (WLD)"
+    time_coverage: "2024-2025"
+    method: "As published in MCS2026_Commodities_Data.csv, chapter LITHIUM, world mine production table; USGS symbols kept as statuses (see source notes)."
+    known_biases: "2025 values are mostly USGS estimates; World total excludes US production (USGS note); US production is withheld (W)."
+    intl_comparability: "One source and method across countries; not directly comparable with IEA supply tables (different basis and coverage)."
+    evidence_type: observed
+  - indicator_id: usgs_mcs.nickel_mine_production
+    name: "USGS world mine production: Nickel (BSC-S1 mining_extraction)"
+    measures: "Nickel mine production by country, nickel content, as published in the MCS 2026 data release."
+    does_not_measure: "Refining or chemical production; capacity; reserves; ownership or control of the mines (attributed to host country); trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "metric tons (nickel content)"
+    geo_coverage: "Countries listed in the MCS chapter table, Other countries (USGS-OTHER) where published, World total (WLD)"
+    time_coverage: "2024-2025"
+    method: "As published in MCS2026_Commodities_Data.csv, chapter NICKEL, world mine production table; USGS symbols kept as statuses (see source notes)."
+    known_biases: "2025 values are mostly USGS estimates;"
+    intl_comparability: "One source and method across countries; not directly comparable with IEA supply tables (different basis and coverage)."
+    evidence_type: observed
+  - indicator_id: usgs_mcs.cobalt_mine_production
+    name: "USGS world mine production: Cobalt (BSC-S1 mining_extraction)"
+    measures: "Cobalt mine production by country, cobalt content, as published in the MCS 2026 data release."
+    does_not_measure: "Refining or chemical production; capacity; reserves; ownership or control of the mines (attributed to host country); trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "metric tons (cobalt content)"
+    geo_coverage: "Countries listed in the MCS chapter table, Other countries (USGS-OTHER) where published, World total (WLD)"
+    time_coverage: "2024-2025"
+    method: "As published in MCS2026_Commodities_Data.csv, chapter COBALT, world mine production table; USGS symbols kept as statuses (see source notes)."
+    known_biases: "2025 values are mostly USGS estimates;"
+    intl_comparability: "One source and method across countries; not directly comparable with IEA supply tables (different basis and coverage)."
+    evidence_type: observed
+  - indicator_id: usgs_mcs.graphite_natural_mine_production
+    name: "USGS world mine production: Graphite (Natural) (BSC-S1 mining_extraction)"
+    measures: "Natural graphite mine production by country (tonnage basis as published: 'Data in metric tons unless otherwise specified'), as published in the MCS 2026 data release."
+    does_not_measure: "Refining or chemical production; capacity; reserves; ownership or control of the mines (attributed to host country); trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "metric tons"
+    geo_coverage: "Countries listed in the MCS chapter table, Other countries (USGS-OTHER) where published, World total (WLD)"
+    time_coverage: "2024-2025"
+    method: "As published in MCS2026_Commodities_Data.csv, chapter GRAPHITE (NATURAL), world mine production table; USGS symbols kept as statuses (see source notes)."
+    known_biases: "2025 values are mostly USGS estimates; No synthetic graphite; no 'Other countries' row in this table."
+    intl_comparability: "One source and method across countries; not directly comparable with IEA supply tables (different basis and coverage)."
+    evidence_type: observed
+  - indicator_id: usgs_mcs.manganese_mine_production
+    name: "USGS world mine production: Manganese (BSC-S1 mining_extraction)"
+    measures: "Manganese mine production by country, manganese content, as published in the MCS 2026 data release."
+    does_not_measure: "Refining or chemical production; capacity; reserves; ownership or control of the mines (attributed to host country); trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand metric tons (manganese content)"
+    geo_coverage: "Countries listed in the MCS chapter table, Other countries (USGS-OTHER) where published, World total (WLD)"
+    time_coverage: "2024-2025"
+    method: "As published in MCS2026_Commodities_Data.csv, chapter MANGANESE, world mine production table; USGS symbols kept as statuses (see source notes)."
+    known_biases: "2025 values are mostly USGS estimates;"
+    intl_comparability: "One source and method across countries; not directly comparable with IEA supply tables (different basis and coverage)."
+    evidence_type: observed

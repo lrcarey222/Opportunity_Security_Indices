@@ -2,16 +2,21 @@
 # census_ecn) from the Census Data API (https://api.census.gov/data.html).
 #
 #   census_cbp  County Business Patterns 1998-latest (NAICS years): national + state for every industry
-#               (observations keep total, 31-33 and all 3-6 digit manufacturing), county for the pilot codes
+#               (observations keep total, 31-33, all 3-6 digit manufacturing and the other codes listed under
+#               industries: in module.yml), county for the pilot codes
 #   census_bds  Business Dynamics Statistics 1978-latest: national by NAICS 2-4 digit (all industries), firm
 #               age 0 (startups), state by sector
 #   census_asm  Annual Survey of Manufactures: as published (2002-2016 timeseries/asm/industry + state,
 #               2018-2021 timeseries/asm/area2017), benchmark revisions (benchmark2017, benchmark2022) and
 #               product-class shipments (timeseries/asm/product)
-#   census_ecn  Economic Census manufacturing basic statistics 2012, 2017, 2022 (ecnbasic), national + state
+#   census_ecn  Economic Census manufacturing basic statistics 2012, 2017, 2022 (ecnbasic), national + state;
+#               also the module.yml-listed codes outside manufacturing, with the variables their sector publishes
 #
 # Raw JSON: data/raw/capability_space/<source_id>/<vintage>/ (via cs_download; key redacted in manifests).
 # Usage (from the repo root): Rscript scripts/capability_space/fetch_census_structure.R [--only=cbp,bds,asm,ecn]
+#   [--cache-only]   (or OPSI_CS_CACHE_ONLY=1) read only responses already in the vintage folder: a query that is
+#                    not cached is logged and skipped, never requested. Use with OPSI_CS_VINTAGE=<cached date> to
+#                    rebuild observations after a filter or module.yml change without calling the API.
 
 local({
   fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -27,15 +32,27 @@ today <- format(Sys.Date(), "%Y-%m-%d")
 args <- commandArgs(trailingOnly = TRUE)
 only <- sub("^--only=", "", grep("^--only=", args, value = TRUE))
 only <- if (length(only)) strsplit(only, ",")[[1]] else c("cbp", "cbp_county_totals", "bds", "asm", "ecn")
-key <- cs_key(cfg, "census")
+cache_only <- "--cache-only" %in% args || identical(Sys.getenv("OPSI_CS_CACHE_ONLY"), "1")
+key <- cs_key(cfg, "census", required = !cache_only)
+# Industries outside manufacturing that module.yml lists (battery-chain mining, recycling, scrap wholesale) are kept
+# as observations alongside 31-33; see cs_census_structure_keep().
+listed <- cs_census_structure_listed_codes(cfg$industries)
 API <- "https://api.census.gov/data/"
 rbind_all <- function(x) as.data.frame(data.table::rbindlist(Filter(function(d) NROW(d) > 0, x), fill = TRUE))
 
+# Cached file, or a download (cache-only runs never download). Never prints the URL.
+census_file <- function(source_id, url, file) {
+  if (!cache_only) return(cs_download(cfg, source_id, url, file, vintage = vintage))
+  f <- file.path(cs_path(cfg, "raw", source_id, vintage), file)
+  if (file.exists(f) && file.size(f) > 0) return(f)
+  cs_log(cfg, source_id, paste("cache-only run: not cached in", vintage, "and not requested:", file))
+  NA_character_
+}
 # Fetch one API query (cached in the vintage folder) and parse it. Never prints the URL.
 census_get <- function(source_id, path, query, file, keyed = TRUE) {
   url <- paste0(API, path, if (nzchar(query)) paste0("?", query) else "",
                 if (keyed) paste0(if (nzchar(query)) "&" else "?", "key=", key) else "")
-  f <- cs_download(cfg, source_id, url, file, vintage = vintage)
+  f <- census_file(source_id, url, file)
   if (is.na(f)) { cs_log(cfg, source_id, paste("no data:", file)); return(data.frame()) }
   if (file.size(f) == 0) return(data.frame())
   txt <- readLines(f, warn = FALSE, encoding = "UTF-8")
@@ -43,7 +60,7 @@ census_get <- function(source_id, path, query, file, keyed = TRUE) {
   cs_census_structure_parse_json(txt)
 }
 census_vars <- function(source_id, path, file) {
-  f <- cs_download(cfg, source_id, paste0(API, path, "/variables.json"), file, vintage = vintage)
+  f <- census_file(source_id, paste0(API, path, "/variables.json"), file)
   if (is.na(f)) return(character())
   names(jsonlite::fromJSON(f)$variables)
 }
@@ -118,13 +135,15 @@ if ("cbp" %in% only) {
     # county ids are kept for the county file (keepc comes from the national/state table, which has none)
     if (nrow(d_co)) wide_co[[as.character(y)]] <- d_co[, intersect(c("year", "naics_var", "naics", "state", "county",
       "ESTAB", "EMP", "PAYANN", "ESTAB_F", "EMP_F", "PAYANN_F"), names(d_co))]
-    dm <- d[cs_census_structure_is_mfg(d$naics), ]
+    dm <- d[cs_census_structure_keep(d$naics, listed), ]
     for (x in list(dm, d_co)) {
       if (!nrow(x)) next
       long[[length(long) + 1]] <- cs_census_structure_long(x, CS_CENSUS_CBP_VARS, "census_cbp", "naics", y, nv,
         sprintf("cbp/%d", y), zero_rule = "zero", withheld_fun = cs_census_structure_cbp_withheld)
     }
-    cs_log(cfg, sid, sprintf("%d: %d national+state rows (%d manufacturing), %d county rows", y, nrow(d), nrow(dm), nrow(d_co)))
+    cs_log(cfg, sid, sprintf("%d: %d national+state rows (%d kept: %d manufacturing, %d module-listed outside 31-33), %d county rows",
+                             y, nrow(d), nrow(dm), sum(cs_census_structure_is_mfg(dm$naics)),
+                             sum(!cs_census_structure_is_mfg(dm$naics)), nrow(d_co)))
   }
   cs_write_normalized(cfg, rbind_all(wide), sid, "cbp_us_state_all_industries")
   cs_write_normalized(cfg, rbind_all(wide_co), sid, "cbp_county_pilot_industries")
@@ -293,13 +312,16 @@ if ("ecn" %in% only) {
       stem <- sprintf("ecnbasic_%d_%s", y, sub(":\\*", "", geo))
       x <- get_chunked(sid, path, av, CS_CENSUS_MFG_VARS$var, ids, geo, "", stem)
       if (!nrow(x)) next
-      x <- x[cs_census_structure_is_mfg(x[[nv]], include_totals = FALSE) | x[[nv]] == "31-33", ]
+      x <- x[cs_census_structure_keep(x[[nv]], listed, include_totals = FALSE) | x[[nv]] == "31-33", ]
       for (cc in intersect(c("TAXSTAT", "TYPOP"), names(x))) x <- x[x[[cc]] == "00", ]
       x$year <- y
       norm[[stem]] <- x
-      long[[stem]] <- cs_census_structure_long(x, CS_CENSUS_MFG_VARS, "census_ecn", nv, y, paste0("NAICS", y),
-                                               path, zero_rule = "ambiguous")
-      cs_log(cfg, sid, sprintf("%s: %d manufacturing rows", stem, nrow(x)))
+      # Listed codes outside manufacturing keep only the variables their sector's census publishes.
+      sec <- cs_census_structure_ecn_sector(x[[nv]])
+      long[[stem]] <- rbind_all(lapply(unique(sec), function(s) cs_census_structure_long(x[sec == s, , drop = FALSE],
+        cs_census_structure_ecn_vars(s), "census_ecn", nv, y, paste0("NAICS", y), path, zero_rule = "ambiguous")))
+      cs_log(cfg, sid, sprintf("%s: %d rows (%d manufacturing, %d module-listed outside 31-33)", stem, nrow(x),
+                               sum(sec == "31-33"), sum(sec != "31-33")))
     }
   }
   cs_write_normalized(cfg, rbind_all(lapply(norm, function(x) { names(x)[names(x) == grep("^NAICS[0-9]{4}$", names(x), value = TRUE)] <- "naics"; x })),

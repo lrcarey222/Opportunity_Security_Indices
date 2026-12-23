@@ -932,6 +932,44 @@ sources:
       - data/raw/capability_space/census_aces_robotics
     status: integrated
 
+  - source_id: usgs_mcs
+    name: USGS Mineral Commodity Summaries 2026 Data Release, world mine production
+    publisher: U.S. Geological Survey, National Minerals Information Center
+    url: https://doi.org/10.5066/P1WKQ63T
+    licence: CC0 1.0 (public domain dedication)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: Mine production by country, other countries and world, 2024-2025, for lithium, nickel, cobalt, natural
+      graphite and manganese.
+    limitations: Two years only; US lithium production withheld and excluded from the world total; 2025 values are
+      USGS estimates; reserves and other chapters not parsed.
+    consumers:
+      - script:capability_space/fetch_minerals.R
+      - script:capability_space/diag_battery_chain.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/usgs_mcs
+    status: integrated
+
+  - source_id: curated_battery_chain_facilities
+    name: Curated US battery supply-chain facilities (lithium chemicals, cathode and precursor, anode, electrolyte,
+      separator, foil, cells, recovery)
+    publisher: OSI curation from the battery-chain plant pipeline and NAATBatt Lithium-Ion Battery Supply Chain Database
+    url: data/capability_space/curated/us_battery_chain_facilities.csv
+    licence: Per input; NAATBatt rows free to use and copy with its notice; GCIM-linked fields keep the curated
+      ownership precedent and their redistribution terms are unsettled (flagged per row).
+    redistribution: cite_only
+    retrieved: '2026-12-21'
+    coverage: 135 US facility records across stages S2-S4 and S7 (no stand-alone mines, Ni/Co/Mn refineries, binder
+      or can plants in the tracked inputs).
+    limitations: Re-keyed from tracked repo files only; GCIM-derived capacities flagged; capacity only where published.
+    consumers:
+      - script:capability_space/diag_battery_chain.R
+      - script:66_build_capability_space.R
+    location:
+      - data/capability_space/curated/us_battery_chain_facilities.csv
+    status: integrated
+
   # --- Staged only on unmerged branches ----------------------------------------------------
 
   - source_id: wits_trains_tariffs

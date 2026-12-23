@@ -1,0 +1,52 @@
+event_id: EVT-COD-COB-2025
+name: "DR Congo cobalt export suspension (February 2025) and export quota system (from October 2025)"
+geo_ids: [COD]
+counterpart_geo_ids: []
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  ARECOMS Decision 001/ARECOMS/2025 temporarily suspended cobalt exports (hydroxide, concentrate, metal) from
+  22 February 2025. The suspension was extended to 15 October 2025 and then replaced by a quota regime on 16 October
+  2025. ARECOMS Decision 004/2025 (announced 20 September 2025 per IEA, 21 September per S&P) sets quotas of
+  96,600 t per year in 2026 and 2027 (87,000 t base plus 9,600 t strategic). Unused H1-2026 quotas were withdrawn
+  on 29 June 2026, and ARECOMS said in August 2026 that it did not plan to change volumes. The ledger's evidence
+  confidence is moderate: the primary ARECOMS texts were not located, and the coding uses IEA policy pages.
+start_date: "2025-02-22"
+end_date: ""
+affected_stages: [BSC-S1, BSC-S2]
+stage_note: "Cobalt concentrate (BSC-S1); cobalt hydroxide intermediate and cobalt metal (BSC-S2). The ledger maps all three to its Extraction layer."
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2025-02-22", what: "Temporary suspension of cobalt exports (Decision 001/ARECOMS/2025)", source: "export_controls_ledger.csv COD-2025-001"}
+  - {date: "2025-09-20", what: "Quota system announced (Decision 004/2025; 21 Sep per S&P)", source: "export_controls_ledger.csv COD-2025-004"}
+  - {date: "2025-10-15", what: "Suspension ends", source: "export_controls_ledger.csv COD-2025-001 ended_date"}
+  - {date: "2025-10-16", what: "Quota regime in effect (96,600 t per year in 2026 and 2027)", source: "export_controls_ledger.csv COD-2025-004 effective_date"}
+  - {date: "2026-06-29", what: "Unused H1-2026 quotas withdrawn", source: "export_controls_ledger.csv COD-2025-004 notes"}
+affected_industries: []
+affected_products:
+  - {system: NONE, version: "", description: "Cobalt hydroxide, concentrate and metal. No HS codes in the ledger."}
+affected_firms: ["Congolese cobalt producers", "Cobalt refiners and buyers outside DR Congo"]
+competition_measures:
+  - "Quota 96,600 t per year in 2026 and 2027: 87,000 t base + 9,600 t strategic [export_controls_ledger.csv COD-2025-004]."
+data_available:
+  - {dataset: "Export controls ledger", coverage: "25 measures as of 1 Dec 2026", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/reference/export_controls/export_controls_ledger.csv", in_module: "no"}
+  - {dataset: "Census trade by HS (US imports of cobalt oxides and hydroxides 282200 and unwrought cobalt 810520 by partner)", coverage: "282200 and 810520 are in concordances/auto_trade_hs6.csv with Census annual rows 2013-2025; how DR Congo cobalt hydroxide intermediate is declared was not checked", pre_event: "yes", post_event: "yes (2025 annual only)", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "USGS Mineral Commodity Summaries 2026 data release: cobalt mine production by country (production, not trade)", coverage: "2024 and 2025 (2025 mostly USGS estimates); DR Congo listed", pre_event: "yes (2024)", post_event: "yes (2025)", source_id_or_url: usgs_mcs, in_module: "yes"}
+  - {dataset: "IEA Critical Minerals Dataset 2026: cobalt mining supply by country (production, not trade)", coverage: "base year 2025 and base case projections 2030, 2035, 2040; DR Congo listed", pre_event: "no", post_event: "2025 base year; 2030-2040 projections", source_id_or_url: iea_critical_minerals, in_module: "yes"}
+treatment_groups: ["Cobalt exports from DR Congo"]
+comparison_groups: ["Cobalt supply from other origins"]
+potential_identification:
+  - {strategy: "Monthly trade before and after the suspension and quota dates", why_might_fail: "DR Congo exports to third countries are not in the module (census_trade_hs covers US imports only, annually); Atlas HS92 data in the module end in 2024; mineral production data (usgs_mcs, iea_critical_minerals) are not trade; the suspension and quota phases follow one another closely."}
+confounders: ["Cobalt price cycle"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Records an upstream export suspension and quota affecting cobalt supply networks (BSC-S1/S2); no effect is estimated or implied here."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  Sharp dates (suspension, quota start, quota withdrawal), but cobalt trade in the module is annual US imports by
+  partner (Census, to 2025) and Atlas HS92 data to 2024, mine production is annual (USGS 2024-2025, IEA 2025 base
+  year), and the primary texts were not located.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_ids COD-2025-001 and COD-2025-004"}
+sources:
+  - {citation: "IEA Policies: Temporary suspension of cobalt export from the DRC, as coded in data/reference/export_controls/export_controls_ledger.csv (evidence_confidence moderate).", url: "https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "IEA Policies: DRC ARECOMS Decision No. 004/2025 - Cobalt Quota System, as coded in the same ledger (evidence_confidence moderate).", url: "https://www.iea.org/policies/29138-drc-arecoms-decision-no-0042025-cobalt-quota-system", accessed: "2026-12-21 (repo file read)"}

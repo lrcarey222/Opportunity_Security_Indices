@@ -6,9 +6,9 @@ source:
   access: api_key_free
   licence: "Public domain (US Government work)"
   redistribution: open
-  citation: "U.S. Census Bureau (2026). International Trade API, timeseries/intltrade/imports/hs and exports/hs, December year-to-date values. Retrieved 2026-12-15."
+  citation: "U.S. Census Bureau (2026). International Trade API, timeseries/intltrade/imports/hs and exports/hs, December year-to-date values. Retrieved 2026-12-18 (automotive basket headings) and 2026-12-21 (21 headings added for the battery chain)."
   acquisition_script: scripts/capability_space/fetch_trade.R
-  coverage: "USA reporter x all Census partner codes (countries, EU, Census groupings, world total) x the automotive HS6 basket (data/capability_space/concordances/auto_trade_hs6.csv) x 2013-2025, annual (December YTD). HS10 heading 8703 for passenger-vehicle unit values."
+  coverage: "USA reporter x all Census partner codes (countries, EU, Census groupings, world total) x the automotive HS6 basket (data/capability_space/concordances/auto_trade_hs6.csv: 315 codes since 2026-12-21, of which 35 battery-chain codes in the battery_chain_* groups) x 2013-2025, annual (December YTD). HS10 heading 8703 for passenger-vehicle unit values."
   workstream: "Trade and competition"
   status: acquired
   notes: >-
@@ -30,6 +30,27 @@ source:
     partners and all years (time=from 2013-12 to 2025-12, MONTH=12); chapter-level wildcards time out
     (HTTP 524). The basket concordance is enumerated from the same responses (every HS6 code reported in
     any year under a basket heading, filtered by the curated prefix rules).
+    Battery chain (2026-12-21): 35 HS6 codes of the eight-stage battery chain
+    (data/capability_space/concordances/battery_chain_hs6.csv, which stages all 58 battery-chain codes of the
+    basket) were appended to the basket with `fetch_trade.R --extend-basket` (existing rows unchanged) in four new
+    product groups, battery_chain_minerals / _materials / _recycling / _equipment, so the sums of the earlier
+    groups did not change. Their group sums are dominated by broad codes (aluminium and copper foil, dryers,
+    measuring instruments, residual chemical subheadings) and are not battery-chain trade totals; the stage file's
+    `specificity` says how much of each code is battery content. 8549.13/14/19 (battery waste without lead,
+    cadmium or mercury) exist only from HS2022 (US rows 2022-2025; 854914 world totals 2023-2025 only); their
+    HS2002-2017 predecessor 854810 (all battery scrap incl. lead-acid, rows 2013-2021) is pulled separately and
+    never summed with them in one year. 285390 (pCAM among other inorganic compounds) starts in 2017; its
+    predecessor 285300 covers 2013-2016. 854912 (waste containing lead, cadmium or mercury) is not a
+    battery-chain code.
+    Vintages: the battery-chain run (OPSI_CS_VINTAGE=2026-12-21, --reuse-vintage=2026-12-18) read the 116
+    heading and 2 HS10 responses cached on 2026-12-18 in place from that folder and downloaded only the 42
+    responses of the 21 new headings (2530, 2602, 2604, 2605, 2620, 2820, 2826, 2827, 2835, 2853, 2920, 3904,
+    7410, 7503, 7607, 8419, 8420, 8548, 8549, 9030, 9031) into the 2026-12-21 folder. Each observation's
+    `vintage` is the folder of the raw file it comes from: rows of codes under the earlier headings (incl. the
+    new 280519, 283329, 283699, 284169, 380190, 810530) keep 2026-12-18; rows of codes under the new headings
+    are 2026-12-21; derived rows (basket groups, balances) take the latest vintage of their inputs. Responses
+    of the two dates are not a single API snapshot: the Census API revises recent months, so values of the
+    same year read on different dates can differ slightly.
 indicators:
   - indicator_id: trade_hs.imports_general
     name: "US general imports by HS6 and partner, customs value"
