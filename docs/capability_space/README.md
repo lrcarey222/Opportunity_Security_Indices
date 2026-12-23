@@ -16,7 +16,7 @@ A research layer for the AIB Explorer that describes the industrial capabilities
 | `data/capability_space/ontology/` | 12 capability families, 55 capabilities, 13 manifestations, 32 application domains |
 | `data/capability_space/mappings/` | `pilot_activities.yml` (20 auto/EV activities, 81 requirements); `extension_grid_power_electronics.yml` (Phase 6 demo) |
 | `data/capability_space/concordances/` | BEA-IO↔NAICS, SIC↔NAICS, O*NET↔SOC, ACS↔NAICS/SOC, CPC scope, HS6 auto basket, Census country↔ISO3, relatedness sector maps |
-| `data/capability_space/literature/` | `links_*.csv`: 117 links from Evidence Base findings to relationship types and capability families |
+| `data/capability_space/literature/` | `links_*.csv`: 136 links (117 + 19 on anchor exit, `links_anchor.csv`) from Evidence Base findings to relationship types and capability families |
 | `data/capability_space/events/` | 17 competition and policy episodes (`EVT-*.yml`) |
 | `data/capability_space/curated/` | Auto history, manufacturing performance facts, assembly-plant and battery-cell-plant ownership, preservation-matrix overrides |
 | `data/evidence_base/studies/` | 35 studies added to the NEIS Evidence Base for this module |
@@ -32,7 +32,7 @@ A research layer for the AIB Explorer that describes the industrial capabilities
 Rscript scripts/capability_space/fetch_bea_industry.R
 Rscript scripts/capability_space/fetch_bea_io_mne.R
 Rscript scripts/capability_space/fetch_productivity.R
-Rscript scripts/capability_space/fetch_census_structure.R      # --only=cbp,bds,asm,ecn
+Rscript scripts/capability_space/fetch_census_structure.R      # --only=cbp,cbp_county_totals,cbp_county_sizeclass,bds,asm,ecn
 Rscript scripts/capability_space/fetch_occupations.R
 Rscript scripts/capability_space/fetch_acs_occupations.R
 Rscript scripts/capability_space/fetch_patents.R               # stages download/build/all; large
@@ -46,9 +46,14 @@ Rscript scripts/66_build_capability_space.R --strict
 # 4. Diagnostics A-I, then the Phase 6 demo
 Rscript scripts/67_capability_space_diagnostics.R
 Rscript scripts/68_capability_space_extensibility_demo.R
+# 5. Anchor role of the auto industry (J1-J4)
+Rscript scripts/capability_space/diag_anchor_customers.R
+Rscript scripts/capability_space/diag_anchor_regions.R
+Rscript scripts/capability_space/diag_option_value.R
+Rscript scripts/capability_space/diag_anchor_events.R
 ```
 
-API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 13.2M observations in about 50 minutes.
+API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`); none is stored in the repo. A full acquisition takes a few hours, dominated by patents and Census; the build validates 13.8M observations in about 50 minutes.
 
 ## Deliverables
 

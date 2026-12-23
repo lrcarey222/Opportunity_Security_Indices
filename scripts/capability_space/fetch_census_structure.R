@@ -26,7 +26,7 @@ vintage <- cs_vintage()
 today <- format(Sys.Date(), "%Y-%m-%d")
 args <- commandArgs(trailingOnly = TRUE)
 only <- sub("^--only=", "", grep("^--only=", args, value = TRUE))
-only <- if (length(only)) strsplit(only, ",")[[1]] else c("cbp", "bds", "asm", "ecn")
+only <- if (length(only)) strsplit(only, ",")[[1]] else c("cbp", "cbp_county_totals", "bds", "asm", "ecn")
 key <- cs_key(cfg, "census")
 API <- "https://api.census.gov/data/"
 rbind_all <- function(x) as.data.frame(data.table::rbindlist(Filter(function(d) NROW(d) > 0, x), fill = TRUE))
@@ -115,7 +115,9 @@ if ("cbp" %in% only) {
     keepc <- intersect(c("year", "naics_var", "naics", "state", "county", "ESTAB", "EMP", "PAYANN", "ESTAB_F",
                          "EMP_F", "PAYANN_F", "EMP_N", "PAYANN_N"), names(d))
     wide[[as.character(y)]] <- d[, keepc]
-    if (nrow(d_co)) wide_co[[as.character(y)]] <- d_co[, intersect(keepc, names(d_co))]
+    # county ids are kept for the county file (keepc comes from the national/state table, which has none)
+    if (nrow(d_co)) wide_co[[as.character(y)]] <- d_co[, intersect(c("year", "naics_var", "naics", "state", "county",
+      "ESTAB", "EMP", "PAYANN", "ESTAB_F", "EMP_F", "PAYANN_F"), names(d_co))]
     dm <- d[cs_census_structure_is_mfg(d$naics), ]
     for (x in list(dm, d_co)) {
       if (!nrow(x)) next
@@ -131,6 +133,77 @@ if ("cbp" %in% only) {
                                    "census_cbp.annual_payroll_per_employee", "USD per employee", scale = 1000)
   obs_cbp <- finish(rbind_all(list(long, der)), sid)
   rm(wide, wide_co, long, der); invisible(gc())
+}
+
+# ======================================================================================================
+# 1b. County Business Patterns, county totals (all industries "00" and manufacturing "31-33")
+# ======================================================================================================
+# Denominators for the anchor-role diagnostics (auto share of a county's manufacturing; county outcomes around
+# assembly-plant openings and closures). A separate source so the census_cbp store is not rewritten. Run with
+# --only=cbp_county_totals; part of the default run.
+if ("cbp_county_totals" %in% only) {
+  sid <- "census_cbp_county_totals"
+  long <- list()
+  for (y in 1998:2023) {
+    av <- census_vars("census_cbp", sprintf("%d/cbp", y), sprintf("cbp_%d_variables.json", y))
+    if (!length(av)) next
+    nv <- cs_census_structure_cbp_naics_var(y)
+    getv <- c(nv, "ESTAB", "EMP", "PAYANN", intersect(c("ESTAB_F", "EMP_F", "PAYANN_F"), av))
+    pred <- paste0("&EMPSZES=001", if ("LFO" %in% av) "&LFO=001" else "")
+    d <- rbind_all(lapply(c("00", "31-33"), function(code) census_get(sid, sprintf("%d/cbp", y),
+      paste0("get=", paste(getv, collapse = ","), "&for=county:*", pred, "&", nv, "=", code),
+      sprintf("cbp_%d_county_%s.json", y, sub("-", "_", code)))))
+    if (!nrow(d)) { cs_log(cfg, sid, sprintf("%d: no county totals returned", y)); next }
+    nd <- sum(duplicated(d))   # the API repeats some rows (Puerto Rico 31-33 in 2004): drop exact copies only
+    if (nd) { d <- d[!duplicated(d), ]; cs_log(cfg, sid, sprintf("%d: dropped %d exact duplicate API rows", y, nd)) }
+    d$naics <- cs_census_structure_clean_naics(d[[nv]])
+    long[[length(long) + 1]] <- cs_census_structure_long(d, CS_CENSUS_CBP_VARS, "cbp_cty", "naics", y, nv,
+      sprintf("cbp/%d", y), zero_rule = "zero", withheld_fun = cs_census_structure_cbp_withheld)
+    cs_log(cfg, sid, sprintf("%d: %d county total rows", y, nrow(d)))
+  }
+  finish(rbind_all(long), sid)
+}
+
+# ======================================================================================================
+# 1c. County Business Patterns, establishments by employment-size class for the auto codes
+# ======================================================================================================
+# County auto employment is withheld for most counties with an assembly plant (one employer dominates), so the
+# anchor-role diagnostics bound it from establishment counts by size class instead (diag_anchor_regions.R).
+# Writes normalized/census_cbp_county_totals/cbp_county_sizeclass.csv.gz (year, naics, state, county, empszes,
+# size_label, estab); the observation store is unchanged. Run with --only=cbp_county_sizeclass.
+if ("cbp_county_sizeclass" %in% only) {
+  sid <- "census_cbp_county_totals"
+  out <- list()
+  # Nationwide county queries with a label column exceed the API cell limit (HTTP 400), so labels come from
+  # CS_CBP_EMPSZES. Before 2017 even the slim query exceeds it; those years are pulled one size class at a time.
+  for (y in 1998:2023) {
+    av <- census_vars("census_cbp", sprintf("%d/cbp", y), sprintf("cbp_%d_variables.json", y))
+    if (!length(av)) next
+    nv <- cs_census_structure_cbp_naics_var(y)
+    lfo <- if ("LFO" %in% av) "&LFO=001" else ""
+    for (code in c("3361", "3362", "3363")) {
+      q <- function(cls) paste0("get=EMPSZES,ESTAB&for=county:*&", nv, "=", code, "&EMPSZES=", cls, lfo)
+      d <- census_get(sid, sprintf("%d/cbp", y), q("*"), sprintf("cbp_%d_county_sz_%s.json", y, code))
+      if (!nrow(d)) {
+        cls <- setdiff(CS_CBP_EMPSZES$empszes, c("001", if (y >= 2017) "212" else "210"))
+        d <- rbind_all(lapply(cls, function(cl) census_get(sid, sprintf("%d/cbp", y), q(cl),
+                                                           sprintf("cbp_%d_county_sz_%s_%s.json", y, code, cl))))
+      }
+      if (!nrow(d)) { cs_log(cfg, sid, sprintf("%d %s: no size-class rows", y, code)); next }
+      d <- d[!duplicated(d[, c("EMPSZES", "state", "county")]), ]
+      out[[length(out) + 1]] <- data.frame(year = y, naics = code, state = d$state, county = d$county,
+        empszes = d$EMPSZES, estab = suppressWarnings(as.numeric(d$ESTAB)), stringsAsFactors = FALSE)
+    }
+    cs_log(cfg, sid, sprintf("%d: size classes fetched", y))
+  }
+  sz <- rbind_all(out)
+  sz$size_label <- CS_CBP_EMPSZES$size_label[match(sz$empszes, CS_CBP_EMPSZES$empszes)]
+  unk <- unique(sz$empszes[is.na(sz$size_label)])
+  if (length(unk)) cs_log(cfg, sid, paste("size-class codes not in CS_CBP_EMPSZES (dropped):", paste(unk, collapse = ", ")))
+  sz <- sz[!is.na(sz$size_label), ]
+  n_cls <- tapply(sz$empszes, sz$year, function(z) length(unique(z)))
+  cs_log(cfg, sid, paste("size classes per year:", paste(names(n_cls), n_cls, sep = "=", collapse = " ")))
+  cs_write_normalized(cfg, sz, sid, "cbp_county_sizeclass")
 }
 
 # ======================================================================================================

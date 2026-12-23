@@ -28,6 +28,9 @@ note <- "Source: RMI NEIS Industrial Capability Space (pilot mapping and literat
 
 capabilities <- rt("capabilities.csv")
 cmatrix <- rt("capability_matrix.csv")
+# Output B is the auto pilot's map: extension technologies (GPE-, BES-, ROB-, DGV-, HPC- activities) are reported in
+# X_extensibility and J_anchor_role (J3) instead.
+cmatrix <- cmatrix[startsWith(cmatrix$activity_id, "ACT-"), ]
 ice_ev <- rt("capability_ice_ev_summary.csv")
 ice_ev$n_activities <- as.integer(ice_ev$n_activities)
 links <- do.call(rbind, lapply(sort(Sys.glob(file.path(root, "data", "capability_space", "literature", "links_*.csv"))),

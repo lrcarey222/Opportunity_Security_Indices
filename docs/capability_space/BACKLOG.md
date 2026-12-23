@@ -9,7 +9,7 @@ Ordered by what most limits the pilot's evidence today. P1 = blocks a diagnostic
 | 1 | **NBER-CES Manufacturing Industry Database** (1958–2018, 6-digit NAICS: TFP, capital, energy, deflators) | Only long consistent detailed-industry productivity and capital series. Without it, Output A has no TFP before 1987 (BLS) and no 6-digit capital. | The host refused connections from this network (2026-12-15). Download from another network and drop the files into `data/raw/capability_space/nber_ces/<date>/`. The source fragment is already written (`documented_not_acquired`). |
 | 2 | **Historical OEWS by industry** (1997–2023) | The occupational profile (Output C) is one year (latest OEWS via the BLS API). It cannot show how the auto workforce's composition changed. | `download.bls.gov` bulk files return 403 to scripted clients, and spoofing a browser is not allowed. Options: ask BLS for access via the API team, or download manually and place the files under the raw folder with a MANIFEST row. |
 | 3 | **Researcher verification of the capability mappings** | All 81 pilot requirements and 55 capabilities are AI-drafted from engineering literature (status `draft`). The preservation matrix and capability map inherit that. | Sector-expert review session; flip `status` to `reviewed` per capability; record changes in the YAML history. |
-| 4 | **Capability-level literature links** | All 117 relationship links are tagged at family level (`CAP-MFG`, `CAP-PRO`, …). Output I therefore shows inherited evidence for most cells. | Re-tag links where the study's setting names the capability (e.g. battery learning → CAP-PRO-003). Nine cells are already curated in `curated/preservation_overrides.csv`. |
+| 4 | **Capability-level literature links** | All 136 relationship links (incl. the 19 anchor-exit links) are tagged at family level (`CAP-MFG`, `CAP-PRO`, …). Output I therefore shows inherited evidence for most cells. | Re-tag links where the study's setting names the capability (e.g. battery learning → CAP-PRO-003). Nine cells are already curated in `curated/preservation_overrides.csv`. |
 | 5 | **Full-text verification of abstract-only studies** | Several of the new studies were read from abstracts only (paywalled; see each link note). Their estimates stay `ai_extracted`. | Library access, then the Evidence Base verification ladder. |
 
 ## P2: coverage
@@ -36,6 +36,12 @@ Ordered by what most limits the pilot's evidence today. P1 = blocks a diagnostic
 | 18 | Vintage-stamp the module through the change layer before it feeds the Explorer. |
 | 19 | Grid power electronics as a full pilot: add NAICS 335999/335311 to `industries:` and a power-electronics HS basket to the Census trade pull. |
 | 20 | Network component for the Explorer (no force-directed graph exists in the dashboard today). |
+| 21 | Anchor role (J): add a county-to-commuting-zone crosswalk (USDA ERS) so J2 and J4 use labour markets, not counties. |
+| 22 | Anchor role (J4): a stronger design than state-matched comparison counties, e.g. winner and runner-up sites for openings (as in Greenstone, Hornbeck and Moretti 2010) or matching on pre-trends. FSRDC plant microdata would be needed for causal estimates. |
+| 23 | Anchor role (J3): expert review of the four AI-drafted technology mappings (storage, robotics, defense ground vehicles, heat pumps). Also add their non-auto capabilities to the registry: today it is built from the auto pilot, so overlap is largely by construction. Several of their HS6 codes are not HS92 codes, so Atlas finds no rows for them. |
+| 24 | Anchor role (J2): from 2017 CBP does not publish county size classes for small cells. Bounding 2017+ would need QCEW size-class data (also suppressed) or restricted microdata. |
+| 25 | Curated plants: settle the county of USLV031 (Rivian Georgia: Morgan or Walton), the closure year of USLV092 (Van Nuys) and whether USLV074 (Buffalo) was light-vehicle assembly to 2007. |
+| 26 | Anchor-literature gaps: Feyrer, Sacerdote and Stern (2007) and Goolsbee and Krueger (2015) were found but could not be read (access blocked), so they are not in the Evidence Base. |
 
 ## Not in scope, by design
 

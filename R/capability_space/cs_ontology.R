@@ -113,7 +113,11 @@ cs_capability_matrix <- function(applications, capabilities) {
 }
 
 # Capability-level summary of the ICE/EV relation across activities (shared / ev_* / ice_declining).
-cs_ice_ev_summary <- function(applications, capabilities) {
+# Only the auto pilot's activities (ids starting with pilot_prefix) count: the ICE-to-EV relation describes the auto
+# pilot, and extension technologies (grid power electronics, storage, robotics, ...) mark their rows
+# not_vehicle_specific, which would otherwise reclassify auto capabilities. NULL uses every activity.
+cs_ice_ev_summary <- function(applications, capabilities, pilot_prefix = "ACT-") {
+  if (!is.null(pilot_prefix)) applications <- applications[startsWith(applications$activity_id, pilot_prefix), , drop = FALSE]
   base_id <- sub("^(CAP-[A-Z]{3}-[0-9]{3}).*$", "\\1", applications$capability_id)
   s <- split(applications$ice_ev_relation, base_id)
   out <- data.frame(capability_id = names(s), stringsAsFactors = FALSE)

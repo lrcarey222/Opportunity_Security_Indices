@@ -1,0 +1,177 @@
+study:
+  study_id: delgado2014clusters
+  title: "Clusters, Convergence, and Economic Performance"
+  authors: ["Delgado, Mercedes", "Porter, Michael E.", "Stern, Scott"]
+  year: 2014
+  journal_or_publisher: "Research Policy 43(10): 1785-1799"
+  doi: "10.1016/j.respol.2014.05.007"
+  working_paper_id: "NBER w18250; US Census Bureau CES 10-34"
+  url: "https://www2.census.gov/ces/wp/2010/CES-WP-10-34.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "US Census Bureau Center for Economic Studies Working Paper CES 10-34 (October 2010), the version read", url: "https://www2.census.gov/ces/wp/2010/CES-WP-10-34.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 18250 (2012), not read", url: "https://doi.org/10.3386/w18250", relation: earlier_working_paper}
+  summary: "Uses US Cluster Mapping Project data built from County Business Patterns for 177 Economic Areas and 589 traded industries grouped into 41 traded clusters (co-location-based groups of related industries) to separate two forces in regional growth over 1990-2005: convergence within a region-industry (growth falls with the industry's own initial size) and agglomeration across related industries (growth rises with the strength of the surrounding cluster). With region and industry fixed effects, region-industries in stronger clusters grew faster in employment, wages, establishments and patenting; related clusters in the region and the same cluster in neighbouring regions add to growth; new region-industries were more likely to appear where the cluster environment was strong; randomly assigned clusters show no effect. Automotive is one of the 41 clusters, with a cluster-strength coefficient (0.237) above the all-cluster average (0.179). Estimates are conditional associations on initial conditions, not causal effects; the 2010 working paper was read."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: [place_based]
+  countries: [USA]
+  technologies: [manufacturing_general, automotive, economy_wide]
+  study_period: "1990-2005"
+  funding_conflicts: "Delgado acknowledges Kauffman Foundation and NBER Innovation Policy group support (abstract page). Porter is the originator of the cluster framework being tested."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www2.census.gov/ces/wp/2010/CES-WP-10-34.pdf", "https://api.openalex.org/works/doi:10.1016/j.respol.2014.05.007"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read CES WP 10-34 (October 2010): abstract, introduction (pp. 2-4), Section 5 results (pp. 23-29), conclusions (p. 29), Tables 3, 4, 7 (pp. 37, 39). Page numbers are the CES working paper's printed pages. Published Research Policy version not read; coefficients may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Initial cluster strength is not exogenous; fixed effects absorb only region and industry averages."}
+    identification_strategy: {rating: low, note: "Growth regressions on initial conditions."}
+    measurement_quality: {rating: moderate, note: "County Business Patterns employment; cluster definitions from co-location."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All US Economic Areas and traded industries."}
+    statistical_uncertainty: {rating: high, note: "55,083 region-industries; precise coefficients."}
+    robustness: {rating: moderate, note: "Random-cluster falsification gives zero; robust to MSAs, dropping extremes and non-zero samples."}
+    external_validity: {rating: moderate, note: "US 1990-2005."}
+    transparency_reproducibility: {rating: moderate, note: "Public CBP-based data; cluster definitions published."}
+    conflicts_of_interest: {rating: moderate, note: "Co-author is the originator of the cluster concept tested."}
+    neis_relevance: {rating: high, note: "US evidence that related-industry clusters, including automotive, are associated with growth and new-industry emergence."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Strong clusters may reflect unobserved regional advantages."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: some_concerns, note: "Anticipated growth could shape 1990 cluster strength."}
+    omitted_variables: {level: high, note: "Region-cluster-specific shocks not controlled."}
+    pre_trend_violation: {level: not_applicable, note: "Not an event design."}
+    anticipation_effects: {level: not_applicable, note: ""}
+    treatment_heterogeneity: {level: some_concerns, note: "Coefficients vary by cluster (Table 7)."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Main growth sample conditions on positive 1990 employment; entry modelled separately."}
+    publication_bias: {level: unclear, note: ""}
+    model_dependence: {level: low, note: "Log-linear growth models; spatial autocorrelation tested."}
+  us_applicability: {rating: high, note: "US regions and the automotive cluster are in the sample."}
+
+policy_cases: []
+
+findings:
+  - finding_id: delgado2014clusters-f1
+    policy_case_id: ""
+    research_question: "Do industries located in strong regional clusters grow faster?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Conditional on the industry's own initial size (which predicts slower growth) and region and industry fixed effects, a one-standard-deviation stronger surrounding cluster is associated with about 2.9 percentage points higher annual region-industry employment growth, against an average of about -2 percent; random cluster groupings show no association."
+    mechanism: "Shared technologies, inputs, skills and institutions among related industries."
+    conditions: "177 US Economic Areas, 589 traded industries, 1990-2005."
+    limitations: "Associational; cluster strength is an initial condition, not an exogenous shock."
+    design_features_tested: []
+    source_location: "Table 3, models 3-3 and 3-5 (p. 37); text p. 23"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: delgado2014clusters-f2
+    policy_case_id: ""
+    research_question: "Do strong clusters seed new industries in a region?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Among region-industries with zero 1990 employment, a one-standard-deviation stronger cluster is associated with about a 5 percentage point higher probability of positive employment by 2005, against a mean of 0.3; related clusters and the same cluster in neighbouring regions also raise the probability."
+    mechanism: "New industries emerge from related local capabilities."
+    conditions: "Probit, 48,430 initially empty region-industries."
+    limitations: "Associational; entry measured as any positive employment."
+    design_features_tested: []
+    source_location: "Table 4, model 4-3 (p. 37); text pp. 24-25"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: delgado2014clusters-f3
+    policy_case_id: ""
+    research_question: "Is cluster strength associated with wage, establishment and patent growth, not only employment?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Region-industry growth in average wages, number of establishments and patenting each rises with the strength of the surrounding cluster and falls with the industry's own initial level."
+    mechanism: "Agglomeration across complementary activities."
+    conditions: "Region-industries with positive activity in 1990 and 2005."
+    limitations: "Associational; patents only for patenting industries."
+    design_features_tested: []
+    source_location: "Table 5 (p. 38); text p. 25"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: delgado2014clusters-f4
+    policy_case_id: ""
+    research_question: "Does the automotive cluster show the same cluster association?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Estimated by cluster, the automotive cluster's coefficient on surrounding-cluster strength is 0.237, above the all-cluster average of 0.179 and close to the traditional-manufacturing average of 0.176."
+    mechanism: "Co-located automotive, production technology and metal manufacturing industries."
+    conditions: "Model 3-3 with cluster-specific coefficients."
+    limitations: "Significance flagged by bold type in the source table and not recoverable from the text extraction."
+    design_features_tested: []
+    source_location: "Table 7 (p. 39)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: delgado2014clusters-e1
+    finding_id: delgado2014clusters-f1
+    outcome_measure: "Log change in EA-industry employment, ln(Emp 2005 / Emp 1990)"
+    treatment_measure: "Ln cluster specialisation outside the industry, 1990"
+    estimate: 0.200
+    unit: "coefficient on log cluster specialisation; dependent variable is the 15-year log employment change (+1 SD, 2.20 log units, is about +2.9 pp a year)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.008
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "55,083 EA-industries"
+    estimation_method: "OLS growth regression with EA and industry fixed effects, SEs clustered by EA-cluster"
+    specification: "Model 3-3"
+    time_horizon: "1990-2005"
+    baseline: "Industry-specialisation coefficient -0.395 (SE 0.006) in the same model"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, model 3-3 (p. 37)"
+    verification_status: draft_extraction
+  - estimate_id: delgado2014clusters-e2
+    finding_id: delgado2014clusters-f2
+    outcome_measure: "Probability an initially empty EA-industry has positive employment in 2005"
+    treatment_measure: "Ln cluster specialisation outside the industry, 1990"
+    estimate: 0.026
+    unit: "probit marginal effect per log unit"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.002
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "48,430 EA-industries"
+    estimation_method: "Probit with EA and industry fixed effects"
+    specification: "Model 4-3"
+    time_horizon: "1990-2005"
+    baseline: "Mean of dependent variable about 0.3"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, model 4-3 (p. 37)"
+    verification_status: draft_extraction

@@ -1,7 +1,26 @@
 activity_id,name,description,vehicle_scope,osi_technology,aib_nodes,naics,hs6
+DGV-01,Combat and tactical vehicle design and systems integration,,both,,,336992;541330,
+DGV-02,Armored hull and structure fabrication,,both,,,336992;332313,871000
+DGV-03,"Powertrain and mobility systems, including hybrid-electric drive",,both,,,333618;336350;335312,840820;850153;850760
+DGV-04,Vetronics and electrical/electronic integration,,both,,,336320;334511,854430
+DGV-05,"Low-rate production, depot overhaul and sustainment",,both,,,336992;336120;811111,
 GPE-01,"Grid-scale inverter and converter design (PV, storage, HVDC/FACTS)",,not_vehicle,Electric Grid;Solar;Batteries,static-converters-and-inverters;power-electronics-components,335999;335311,850440;850490
 GPE-02,Power module and converter manufacturing,,not_vehicle,Electric Grid;Semiconductors,power-semiconductors;static-converters-and-inverters,334413;335999,854129;850440
 GPE-03,Transformer and magnetics manufacturing for converters,,not_vehicle,Electric Grid,transformers;grain-oriented-electrical-steel-goes,335311,850421;850422;850423;850431
+HPC-01,Heat pump and HVAC system design and refrigerant-circuit engineering,,not_vehicle,,heat-pumps-and-ac-units,333415;541330,
+HPC-02,"Compressor and motor manufacturing (hermetic rotary and scroll compressors, fan motors)",,not_vehicle,,refrigeration-and-heat-pump-compressors;electric-motors,333415;335312,841430;850140;850131
+HPC-03,Variable-speed drives and unit controls for heat pumps,,not_vehicle,,static-converters-and-inverters;automatic-controllers,335314;334512,850440;903289;903210
+HPC-04,Heat exchanger (coil) fabrication,,not_vehicle,,heat-pumps-and-ac-units,333415;332410,841950;841959;841590;841899
+HPC-05,"High-volume unit assembly, refrigerant charging and end-of-line testing",,not_vehicle,,heat-pumps-and-ac-units,333415,841861;841581;841582;841510
+ROB-01,"Robot arm, servo motor, reducer and drive design",,not_vehicle,,electric-motors;static-converters-and-inverters,333249;335312;333612;541330,847950;850151;850152;848340;850440
+ROB-02,"Robot controller, motion-control and programming software",,not_vehicle,,automatic-controllers,333249;335314;511210,853710;903289
+ROB-03,Machine vision and sensing for robot guidance and inspection,,not_vehicle,,,333314;334519;541512,852580;903149;903180
+ROB-04,Precision machining and assembly of robots and their components,,not_vehicle,,,333249;335312;333612;332991,847950;847990;848340
+ROB-05,Robot system integration and commissioning at customer plants,,not_vehicle,,,541330;238290;811310,
+BES-01,Stationary storage system design and cell-to-system integration,,not_vehicle,Batteries;Electric Grid,li-ion-cells-and-packs,335911;541330,850760;850790
+BES-02,Power conversion system and plant controls,,not_vehicle,Batteries;Electric Grid,static-converters-and-inverters;automatic-controllers,335999,850440;850490
+BES-03,"Rack, enclosure and container manufacturing and system assembly",,not_vehicle,Batteries,li-ion-cells-and-packs,335911;332439;333415,850760;850790;860900;841582;841869
+BES-04,"Grid interconnection, site construction and commissioning",,not_vehicle,Electric Grid;Batteries,transformers;switchgear-and-protection,237130;238210;541330,850422;850423;853720;853521
 ACT-01,Vehicle architecture and product development,,both,Electric Vehicles,electric-and-plug-in-cars,336111;336112;541330,
 ACT-02,Body and chassis engineering,,both,,,336111;336112;33633;33634;33637,870710;870790;870830;870880
 ACT-03,"Stamping, casting, forging and machining",,both,,,33637;3315;3321;3327;33631;33635,870829;840991;848340

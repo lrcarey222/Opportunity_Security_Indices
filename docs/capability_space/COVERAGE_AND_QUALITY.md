@@ -1,6 +1,6 @@
 # Coverage and quality assessment
 
-Build of 2026-12-18 (`scripts/66`): 30 registered sources (26 with observations, 1 curated table source without observations (`curated_ownership`), 3 documented but not acquired), 453 indicators, 13,246,514 observations, 17 events, 117 literature links. **Validation: 0 errors, 5 warnings.** Per-source counts are in `outputs/capability_space/qa/coverage_by_source.csv`, per-indicator counts in `qa/coverage.csv`, the source index in `SOURCE_INVENTORY.md`, spot checks against published figures in `VALIDATION_LOG.md`.
+Build of 2026-12-20 (`scripts/66`): 31 registered sources (27 with observations, 1 curated table source without observations (`curated_ownership`), 3 documented but not acquired), 456 indicators, 13,777,919 observations, 17 events, 136 literature links. **Validation: 0 errors, 5 warnings.** Per-source counts are in `outputs/capability_space/qa/coverage_by_source.csv`, per-indicator counts in `qa/coverage.csv`, the source index in `SOURCE_INVENTORY.md`, spot checks against published figures in `VALIDATION_LOG.md`.
 
 ## Status semantics hold
 
