@@ -8,15 +8,19 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.9.0"
+methodology_version: "0.10.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
 # R/industrial_policy/ips_score.R that turns the evidence into a fraction of `max`.
+# Since 0.10.0 the maturity sub-score is reported but not scored (maturity informs the diagnosis instead, see
+# `diagnosis`), additionality moves to Delivery & discipline, and the delivery sub-scores are split (see the 0.10.0
+# notes below). A policy's score is still points over its observed maximum, shown on 0-100. Fit keeps its 60 because
+# the maturity sub-score (15) stays in the table; in diagnosis mode it is not applicable, so Fit scores out of 45.
 pillars:
   fit: {label: "Fit", max: 60}
-  force: {label: "Force", max: 20}
-  delivery: {label: "Delivery & discipline", max: 20}
+  force: {label: "Force", max: 16}
+  delivery: {label: "Delivery & discipline", max: 24}
 
 subscores:
   objective:
@@ -33,7 +37,7 @@ subscores:
     question: "Does the instrument directly address the constraint that is actually preventing investment or capability in this cell?"
   maturity:
     pillar: fit
-    label: "Maturity and competitive-position fit"
+    label: "Maturity and competitive-position fit (reported, not scored since 0.10.0)"
     max: 15
     rule: maturity
     question: "Is the instrument appropriate to how proven the technology is and to where this country's industry stands against the global frontier?"
@@ -55,48 +59,48 @@ subscores:
     max: 4
     rule: coverage
     question: "Does the policy reach a meaningful share of the target market, firms, demand or production?"
-  additionality:
+  certainty:
     pillar: force
-    label: "Additionality / risk transfer"
+    label: "Legal certainty / investment horizon"
+    max: 4
+    rule: certainty
+    question: "Is the legal basis firm and long enough for firms to invest against it? (Political reversal risk is judged under political durability since 0.10.0.)"
+  implementation:
+    pillar: delivery
+    label: "Administrative capacity / accountable owner"
+    max: 4
+    rule: implementation
+    question: "Is there an institution with the authority, staff and skills the instrument demands?"
+  political_durability:
+    pillar: delivery
+    label: "Political durability"
+    max: 4
+    rule: political_durability
+    question: "Is the policy likely to survive changes of government and budget cycles (stability record, reversal risk)?"
+  conditionality:
+    pillar: delivery
+    label: "Performance conditionality"
+    max: 4
+    rule: conditionality
+    question: "Is support paid against measured performance (output, cost reduction, milestones) rather than eligibility alone?"
+  additionality:
+    pillar: delivery
+    label: "Additionality / screening"
     max: 4
     rule: additionality
     question: "Is it likely to change behaviour or project economics, rather than pay for what would happen anyway?"
-  certainty:
-    pillar: force
-    label: "Certainty / investment horizon"
-    max: 4
-    rule: certainty
-    question: "Is the policy predictable and durable enough for firms to invest against it?"
-  implementation:
+  evaluation_exit:
     pillar: delivery
-    label: "Implementation capacity / accountable owner"
+    label: "Evaluation, review and exit"
     max: 4
-    rule: implementation
-    question: "Is there a capable institution with authority and responsibility for execution?"
-  bundle:
+    rule: evaluation_exit
+    question: "Are there metrics, independent review and a credible taper, sunset or exit?"
+  enforcement:
     pillar: delivery
-    label: "Policy-bundle coherence / sequencing"
+    label: "Enforcement"
     max: 4
-    rule: bundle
-    question: "Does the intervention work with adjacent policies and come in the right order?"
-  conditionality:
-    pillar: delivery
-    label: "Conditionality / reciprocal discipline"
-    max: 4
-    rule: conditionality
-    question: "Where appropriate, is support tied to investment, output, cost reduction, resilience or another measurable outcome?"
-  monitoring:
-    pillar: delivery
-    label: "Monitoring / adaptation"
-    max: 4
-    rule: monitoring
-    question: "Are there performance metrics, review points and adjustment mechanisms?"
-  durability_exit:
-    pillar: delivery
-    label: "Durability + taper / exit logic"
-    max: 4
-    rule: durability_exit
-    question: "Can investors rely on it, and is there a credible way to taper, graduate or end it?"
+    rule: enforcement
+    question: "Are conditions enforced: compliance verified, clawbacks or penalties applied when targets are missed?"
 
 # ---- Evidence scales: categorical evidence -> fraction of the sub-score's max ----------------------------
 # A field that is absent, null or "unknown" is UNKNOWN: the sub-score is not observed (never 0). A value
@@ -115,8 +119,15 @@ scales:
   monitoring: {metrics_review_adjust: 1.0, metrics_review: 0.75, reporting_only: 0.25, none: 0.0}
   # durability_exit = half durability + half exit logic
   durability: {stable: 1.0, cliff_risk: 0.5, fragile: 0.0}
+  # political_durability (since 0.10.0) = half durability + half reversal risk; the reversal half is 1 minus the
+  # certainty penalty it replaces (reversal_risk_penalty below), so no new number is introduced.
+  reversal_risk_durability: {low: 1.0, medium: 0.85, high: 0.65}
+  # evaluation_exit (since 0.10.0) = half monitoring + half exit_logic (the two scales above and below).
+  # enforcement (since 0.10.0): verified compliance with clawbacks or penalties applied / provisions written but not
+  # known to be applied / none. Same three-step shape as conditionality.
+  enforcement: {enforced: 1.0, provisions_only: 0.5, none: 0.0}
   exit_logic: {scheduled_taper: 1.0, sunset_or_review: 0.5, none: 0.0}
-  # certainty = legal-form base x duration factor - reversal penalty (floored at 0)
+  # certainty = legal-form base x duration factor (until 0.9.0 also minus the reversal penalty; see revision)
   legal_form:
     statute: 1.0
     binding_contract: 1.0
@@ -285,6 +296,73 @@ support_intensity:
       heavy_unmatched: "Heavy support, weak fit to the remaining needs (often a leading industry, or support aimed elsewhere)"
       light: "Light support"
       none: "No recorded support"
+
+# ---- Methodology 0.10.0 (docs/industrial-policy-strength-methodology.md, "What changed in 0.10.0") ----------------
+# Switches that select the 0.10.0 rules. The alternative values reproduce the 0.9.0 rule for that one element, for the
+# comparison in scripts/61 (not for production use).
+revision:
+  # diagnosis: maturity and competitive position change which constraints bind (diagnostic_conditions.csv); the
+  #   instrument x maturity and x position matrices are reported but no longer score, cap or scale contributions.
+  # instrument_fit: 0.9.0 (maturity sub-score, context fit = mean of maturity and stage fit, wrong-maturity cap).
+  maturity_mode: diagnosis
+  # max: a constraint's coverage is its best contribution, whatever the mechanism (no reward for stacking several
+  #   instruments on one constraint; complementarity comes from covering different constraints).
+  # noisy_or: 0.9.0 (mechanisms on the same constraint combine as 1 - prod(1 - e)).
+  combine_within_constraint: max
+  # FALSE since 0.10.0: reversal risk is judged once, under political durability.
+  certainty_includes_reversal: false
+
+# Diagnosis (since 0.10.0). Technology maturity, competitive position and (when set) industrial geography inform which
+# constraints bind in a cell; they no longer prescribe instruments. A rule makes a constraint less binding (weight x
+# less_binding_factor, gateway removed) or more binding (weight / less_binding_factor); weights are renormalised.
+# The factor reuses the demand-base factor for an established demand base (0.25, since 0.7.0): no new number.
+# Demand base (above) stays as it was and is part of the diagnosis.
+diagnosis:
+  less_binding_factor: 0.25
+
+# Coherence (since 0.10.0): interactions between the policies in a cell (interaction_rules.csv), reported beside
+# strength. A negative interaction counts as documented when its basis is empirical or a structural mechanism with
+# evidence; otherwise it is a hypothesis. Positive complementarity is never credited (the Evidence Base has no
+# empirically established case; P-interaction_effects: "do not assume positive complementarity by default").
+coherence:
+  documented_bases: [empirically_established, plausible_mechanism_with_evidence]
+  classes:
+    documented_conflict: "Documented conflict between policies"
+    possible_conflict: "Possible conflict (hypothesis)"
+    overlapping_support: "Overlapping or substitute support"
+    no_interaction_found: "No documented interaction"
+    single_record: "One policy record"
+    no_records: "No policy records"
+
+# Gateway requirements (since 0.10.0; gateway_requirements.csv): the commercial, technological, infrastructure and
+# institutional conditions an instrument needs to work, checked per record. They replace the fixed before/after
+# sequencing rules (sequencing_rules.csv, kept for reference). Reported, not scored. min_coverage reuses the old
+# sequencing threshold.
+gateway_requirements:
+  min_coverage: 0.25
+  capacity_support_instruments: [capital_grant, investment_tax_credit, production_incentive, concessional_loan, public_equity, foak_commercial_support]
+
+# International interoperability (since 0.10.0; interop_rules.csv): where a country's policy may reinforce or undermine
+# capabilities held by trusted partners. Reported, not scored; no assumption that coordination improves outcomes.
+# partner_set: the assessed economies in the AIB trusted network (allied_network_members.csv, scripts/13; 17 of the 19
+# G20 sets; China and Russia are outside it and are not assessed). A partner is "strong" in a cell at these positions.
+interoperability:
+  partner_set: [USA, ARG, AUS, BRA, CAN, DEU, FRA, GBR, IDN, IND, ITA, JPN, KOR, MEX, SAU, TUR, ZAF]
+  strong_positions: [leader, contender]
+  classes:
+    may_undermine: "May undermine partner capabilities"
+    may_reinforce: "Reinforces partner capabilities"
+    mixed: "Reinforces some partner capabilities, may undermine others"
+    conditional: "Effect on partners depends on alignment or target"
+    no_partner_interaction: "No partner interaction identified"
+    no_records: "No policy records"
+    not_assessed: "Not assessed (outside the trusted network)"
+
+# Evidence layer (since 0.10.0): what the NEIS Industrial Policy Evidence Base says about each instrument x constraint,
+# from a pinned snapshot (data/reference/industrial_policy/evidence/, scripts/utils/ips_evidence_snapshot.R). Reported
+# beside fit and strength, never multiplied into them; absence of evidence never lowers a score.
+evidence_layer:
+  snapshot: data/reference/industrial_policy/evidence/evidence_support.csv
 
 competitiveness_gap:
   stages: [Extraction, Refining, Components, Assembly]

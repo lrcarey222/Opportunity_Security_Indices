@@ -174,6 +174,19 @@ ips_rule_maturity <- function(rec, ctx, onto) {
   conf <- ips_min_confidence(ctx$maturity_confidence, if (use_tech) tech$confidence, if (use_pos) posf$confidence,
                              if (use_pos && identical(ctx$position_source, "derived")) "medium")
   wrong <- f <= as.numeric(onto$methodology$clearly_wrong_fit)
+  # Since 0.10.0 (revision.maturity_mode = diagnosis) maturity and position act through the diagnosis of the need
+  # vector; the instrument x maturity / position judgement is reported with a mismatch flag but not scored or capped.
+  if (identical(onto$methodology$revision$maturity_mode, "diagnosis")) {
+    return(ips_sub("maturity", onto, "not_applicable", confidence = conf,
+                   source = c(if (use_tech) "fit_instrument_maturity", if (use_pos) "fit_instrument_position"),
+                   reasoning = sprintf("Reported, not scored (0.10.0: maturity and position inform the diagnosis). %s (basis %s): %s%s -> %.2f/3%s. %s",
+                                       a, basis, paste(parts, collapse = "; "), note, f, if (wrong) " (theoretical mismatch)" else "",
+                                       if (use_pos) posf$rationale else tech$rationale),
+                   detail = list(basis = basis, technology_fit = if (use_tech) tech$fit else NA_real_,
+                                 position = if (use_pos) pos else NA_character_, position_fit = if (use_pos) posf$fit else NA_real_,
+                                 theoretical_fit = f),
+                   flags = list(clearly_wrong = FALSE, theoretical_mismatch = wrong)))
+  }
   ips_sub("maturity", onto, "observed", score = mx * f / 3, confidence = conf,
           source = c(if (use_tech) "fit_instrument_maturity", if (use_pos) "fit_instrument_position"),
           reasoning = sprintf("%s (basis %s): %s%s -> %.2f/3. %s", a, basis, paste(parts, collapse = "; "), note, f,
@@ -285,11 +298,12 @@ ips_rule_certainty <- function(rec, ctx, onto) {
     why <- paste0(why, ", duration not known (legal form only)")
   }
   pen <- 0
+  if (!isTRUE(onto$methodology$revision$certainty_includes_reversal %||% TRUE)) rv <- NULL  # 0.10.0: political durability
   if (!is.null(rv)) {
     pen <- ips_scale_value(sc$reversal_risk_penalty, rv$value, "reversal_risk")
     why <- paste0(why, sprintf(", reversal risk %s (-%.0f%%)", rv$value, 100 * pen))
     conf <- ips_min_confidence(conf, rv$confidence)
-  } else {
+  } else if (isTRUE(onto$methodology$revision$certainty_includes_reversal %||% TRUE)) {
     miss <- c(miss, "reversal_risk")
   }
   f <- max(0, base * factor - pen)
@@ -337,6 +351,32 @@ ips_rule_durability <- function(rec, ctx, onto) {
     ips_half(rec, "exit_logic", function(v) ips_scale_value(sc$exit_logic, v, "exit_logic"))))
 }
 
+# Political durability (since 0.10.0): half stability record, half reversal risk.
+ips_rule_political_durability <- function(rec, ctx, onto) {
+  sc <- onto$methodology$scales
+  ips_two_halves("political_durability", onto, list(
+    ips_half(rec, "durability", function(v) ips_scale_value(sc$durability, v, "durability")),
+    ips_half(rec, "reversal_risk", function(v) ips_scale_value(sc$reversal_risk_durability, v, "reversal_risk"))))
+}
+
+# Evaluation, review and exit (since 0.10.0): half monitoring, half exit logic.
+ips_rule_evaluation_exit <- function(rec, ctx, onto) {
+  sc <- onto$methodology$scales
+  ips_two_halves("evaluation_exit", onto, list(
+    ips_half(rec, "monitoring", function(v) ips_scale_value(sc$monitoring, v, "monitoring")),
+    ips_half(rec, "exit_logic", function(v) ips_scale_value(sc$exit_logic, v, "exit_logic"))))
+}
+
+# Enforcement (since 0.10.0): not applicable where conditionality is not a design feature.
+ips_rule_enforcement <- function(rec, ctx, onto) {
+  inst <- ips_instrument(onto, rec$instrument_archetype)
+  if (!is.null(inst) && !isTRUE(as.logical(inst$conditionality_relevant))) {
+    return(ips_sub("enforcement", onto, "not_applicable",
+                   reasoning = sprintf("Enforcement of conditions does not apply to %s (instruments.csv conditionality_relevant).", inst$instrument_id)))
+  }
+  ips_rule_categorical("enforcement", "enforcement", "enforcement", rec, onto)
+}
+
 ips_rule_conditionality <- function(rec, ctx, onto) {
   inst <- ips_instrument(onto, rec$instrument_archetype)
   if (!is.null(inst) && !isTRUE(as.logical(inst$conditionality_relevant))) {
@@ -350,22 +390,28 @@ ips_rule_conditionality <- function(rec, ctx, onto) {
 
 ips_score_policy <- function(rec, ctx, onto) {
   m <- onto$methodology
-  subs <- list(
-    objective = ips_rule_objective(rec, ctx, onto),
-    binding_constraint = ips_rule_binding(rec, ctx, onto),
-    maturity = ips_rule_maturity(rec, ctx, onto),
-    supply_chain = ips_rule_stage(rec, ctx, onto),
-    materiality = ips_rule_materiality(rec, ctx, onto),
-    coverage = ips_rule_coverage(rec, ctx, onto),
-    additionality = ips_rule_additionality(rec, ctx, onto),
-    certainty = ips_rule_certainty(rec, ctx, onto),
-    implementation = ips_rule_implementation(rec, ctx, onto),
-    bundle = ips_rule_categorical("bundle", "bundle_design", "bundle_design", rec, onto),
-    conditionality = ips_rule_conditionality(rec, ctx, onto),
-    monitoring = ips_rule_categorical("monitoring", "monitoring", "monitoring", rec, onto),
-    durability_exit = ips_rule_durability(rec, ctx, onto)
+  rules <- list(
+    objective = function() ips_rule_objective(rec, ctx, onto),
+    binding_constraint = function() ips_rule_binding(rec, ctx, onto),
+    maturity = function() ips_rule_maturity(rec, ctx, onto),
+    supply_chain = function() ips_rule_stage(rec, ctx, onto),
+    materiality = function() ips_rule_materiality(rec, ctx, onto),
+    coverage = function() ips_rule_coverage(rec, ctx, onto),
+    additionality = function() ips_rule_additionality(rec, ctx, onto),
+    certainty = function() ips_rule_certainty(rec, ctx, onto),
+    implementation = function() ips_rule_implementation(rec, ctx, onto),
+    political_durability = function() ips_rule_political_durability(rec, ctx, onto),
+    bundle = function() ips_rule_categorical("bundle", "bundle_design", "bundle_design", rec, onto),
+    conditionality = function() ips_rule_conditionality(rec, ctx, onto),
+    monitoring = function() ips_rule_categorical("monitoring", "monitoring", "monitoring", rec, onto),
+    evaluation_exit = function() ips_rule_evaluation_exit(rec, ctx, onto),
+    enforcement = function() ips_rule_enforcement(rec, ctx, onto),
+    durability_exit = function() ips_rule_durability(rec, ctx, onto)
   )
-  stopifnot(identical(names(subs), names(m$subscores)))
+  unknown_ids <- setdiff(names(m$subscores), names(rules))
+  if (length(unknown_ids)) stop("methodology names sub-scores with no rule: ", paste(unknown_ids, collapse = ", "))
+  subs <- lapply(names(m$subscores), function(id) rules[[id]]())
+  names(subs) <- names(m$subscores)
   app <- Filter(function(s) s$status != "not_applicable", subs)
   points <- sum(vapply(app, function(s) if (is.na(s$score)) 0 else s$score, numeric(1)))
   obs_max <- sum(vapply(app, `[[`, numeric(1), "observed_max"))
