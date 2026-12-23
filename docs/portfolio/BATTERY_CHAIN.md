@@ -155,9 +155,54 @@ Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets
 - **Demand is the largest driver** of cost and of whether 80% can be reached: storage demand most of all for the latter.
 - **What to buy first is unchanged:** LFP cathode and graphite, then LFP cells.
 - **A ten-year 45X at full rate** cuts the other support needed for 80% cells to $8.3bn, but adds about $78bn in credits, mostly to plants already coming.
-- **Not rebuilt:** the `_dy3`, `_slip`, `_nolinks`, `_demand-*` and `_progx4` datasets and outputs, the per-regime folders `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv`, and the political profile.
+- **Rebuilt 2026-12-23:** the `_dy3`, `_slip` and `_demand-export` datasets and outputs (table below).
+- **Not rebuilt:** the `_nolinks`, `_demand-net_zero*` (including `_progx4`) datasets and outputs, the per-regime folders `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv`, and the political profile.
 - **Magnets pilot:** its builder (`scripts/60`) had the same learning, contract and 45X faults. It was fixed and rerun on the same day; see [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md).
 - **Remaining limits:** learning counts from the first supported plant, although US LFP cell plants are already being built. Material plants last 20 years, so the few started in 2027 are credited slightly past their retirement in the 2045 test.
+
+### Other cases on the corrected model (2026-12-23)
+
+Federal cost, PV ($bn), untariffed. Before the fixes in brackets.
+
+| Scenario | 1-year cutoff | 3-year cutoff | Pipeline slips, 1-year | More EV exports, 1-year |
+|---|---|---|---|---|
+| Cells 50% by 2030 | 3.7 (2.9) | 2.2 (2.2) | 5.7 (4.3) | 4.6 (3.4) |
+| Cells 80% by 2030 | infeasible | infeasible | infeasible | infeasible |
+| Cells 50% by 2035 | 3.1 (2.6) | 3.5 (2.9) | 6.4 (5.5) | 3.3 (2.7) |
+| **Cells 80% by 2035** | **17.9** (12.8) | **20.5** (15.2) | **25.6** (17.8) | **20.2** (14.3) |
+| Every stage 80% by 2035 (except pCAM) | 18.4 (13.3) | 21.9 (16.2) | 26.6 (18.6) | 21.3 (14.9) |
+| Cells 80%, China cuts off the US only | 15.6 (11.5) | 18.7 (14.1) | 22.7 (15.7) | 17.8 (12.6) |
+| Cells 80%, no stockpiles | 22.8 (17.0) | 21.8 (16.4) | 30.6 (22.2) | 25.1 (18.6) |
+| EV value weighed at 5% a year | 0.4 (1.0) | 1.6 (3.3) | 0.2 (3.1) | 0.6 (1.4) |
+
+| Annual budget: lowest cell coverage | 1-year | 3-year | Slip | Exports |
+|---|---|---|---|---|
+| $0 | 25% | 26% | 23% | 24% |
+| $250m | 48% | 46% | 39% | 46% |
+| $500m | 56% | 53% | 48% | 53% |
+| $1bn | 67% | 65% | 57% | 65% |
+| $2bn | 85% | 81% | 74% | 81% |
+| $4bn | 98% | 99% | 86% | 94% |
+
+- **A pipeline slip is the most expensive risk here:** it adds $7.7bn to the cost of 80% cells. A 3-year instead of a 1-year cutoff adds $2.6bn, and higher EV exports $2.3bn.
+- **The 3-year portfolio adds natural graphite:** three natural-graphite plants, one fewer LFP cathode plant and more allied graphite.
+- **The slip portfolio needs nine LFP cell plants** instead of five, plus one natural-graphite plant and allied NMC cells.
+
+Security, climate and cost together, on the corrected model. Minimum federal cost ($bn PV) for each pair of floors, 1-year cutoff, with the 3-year cutoff in brackets. This replaces the table under "Security, climate and cost together".
+
+| Transition potential floor | No cell floor | Cells ≥ 50% | Cells ≥ 80% |
+|---|---|---|---|
+| None | 0 | 3.2, delivers 8 Mt (3.5, 40 Mt) | 17.9, delivers 19 Mt (20.5, 98 Mt) |
+| 10 Mt | 0.4 (0.1) | 3.3 (3.9) | 17.9 (20.5) |
+| 20 Mt | 4.3 (0.2) | 5.0 (4.2) | 18.4 (20.5) |
+| 30 Mt | 10.1 (0.4) | 11.3 (4.5) | 23.3 (20.5) |
+| 35 Mt | 13.6 (0.5) | 14.7 (4.7) | 26.5 (20.5) |
+| 100 Mt (3-year only) | – (6.6) | – (7.9) | – (21.0) |
+| 150 Mt (3-year only) | – (11.8) | – (13.6) | – (25.5) |
+
+- **High climate targets got cheaper while security got dearer.** Without a cell floor, 30 Mt costs $10.1bn instead of $17.8bn. The corrected model credits support with 71% of a US NMC cell plant (24% before), so these portfolios now buy NMC cell, cathode and precursor plants instead of LFP plants. NMC cells avoid more emissions each.
+- **Climate and security pull further apart.** That 30 Mt portfolio leaves the weaker cell type at only 38% coverage. Reaching 30 Mt and 80% cells together costs $23.3bn.
+- **This rests on a judgement:** the share of NMC plants that would not be built without support.
 
 ## Correction of 2026-12-23: partner precursor counted once
 
@@ -272,6 +317,7 @@ See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
   - production location: about 2 Mt CO2e avoided over plant lifetimes;
   - deployment kept going if the cutoff happens: about 19 Mt (98 Mt for a 3-year cutoff).
 - **EV output:** see "EV assembly at risk".
+- **GDP, supplier jobs and trade:** about $1.0bn of GDP a year and 6,000 gross jobs, including US suppliers. Imports from China fall by $3.6bn a year, and the battery trade deficit narrows by $0.9bn. See [ECONOMIC_IMPACT.md](ECONOMIC_IMPACT.md).
 
 ### Who pays: trade regimes (`--trade=none|current|excess_capacity`)
 
