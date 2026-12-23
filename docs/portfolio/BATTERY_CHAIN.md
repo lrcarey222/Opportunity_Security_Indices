@@ -260,6 +260,7 @@ See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
   - production location: about 2 Mt CO2e avoided over plant lifetimes;
   - deployment kept going if the cutoff happens: about 19 Mt (98 Mt for a 3-year cutoff).
 - **EV output:** see "EV assembly at risk".
+- **GDP, supplier jobs and trade:** about $1.0bn of GDP a year and 6,000 gross jobs, including US suppliers. Imports from China fall by $3.6bn a year, and the battery trade deficit narrows by $0.9bn. See [ECONOMIC_IMPACT.md](ECONOMIC_IMPACT.md).
 
 ### Who pays: trade regimes (`--trade=none|current|excess_capacity`)
 

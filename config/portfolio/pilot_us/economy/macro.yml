@@ -1,0 +1,24 @@
+# Macro scenarios for the economic outputs (scripts/82_portfolio_macro_scenarios.R; docs/portfolio/ECONOMIC_IMPACT.md).
+# Tags: [S] sourced, [D] derived, [J] judgement.
+labour:
+  # local slack: commuting-zone unemployment, mean of these years (USDA ERS county file; 2020-21 left out as pandemic years [J])
+  years: [2018, 2019, 2022, 2023]
+  # tiers by percentile of commuting zones, weighted by labour force; share of a new direct job that is a net national gain
+  # [D/J] Bartik (research/bartik_jobs.md): booming 0.06-0.15, average 0.30, severely distressed 0.68; 0.50 interpolates [J]
+  tiers:
+    tight:      {upto: 0.20, net_share: 0.10}
+    average:    {upto: 0.80, net_share: 0.30}
+    distressed: {upto: 0.90, net_share: 0.50}
+    severe:     {upto: 1.00, net_share: 0.68}
+  # national conditions scale the local share [J]: Bartik gives the direction (higher in recessions, near zero when the Fed offsets
+  # demand at full employment), not a size. Results are kept inside the researched range.
+  national: {tight: 0.33, average: 1.0, slack: 1.5}
+  bounds: [0.05, 0.70]
+rates:
+  # shift applied together to private debt, private equity and the federal loan rate; the 3% discount rate stays fixed so
+  # present values are comparable [J]
+  shift: {low: -0.02, base: 0.0, high: 0.02}
+  # who lends: federal loan covering 70% of capex (as in the main runs), or private debt only at these shares [J]: lenders
+  # stretch further when debt service is cheap. The CfD is in place in both cases.
+  private_debt_share: {low: 0.60, base: 0.50, high: 0.40}
+  scenarios: [CELLS50_2035, CELLS80_2035]

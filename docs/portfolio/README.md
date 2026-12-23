@@ -47,6 +47,9 @@ Rscript scripts/64_portfolio_uncertainty.R [--n=100] [--workers=4]   # joint unc
 Rscript scripts/65_portfolio_trade_choice.R [--workers=4] [--fresh]   # tariffs as a choice: the regime menu and national cost (about 5-10 min with HiGHS)
 Rscript scripts/66_build_political_geo.R            # political profile step 1: plant and EV-plant districts, members' party (docs/portfolio/POLITICAL_PROFILE.md)
 Rscript scripts/67_portfolio_political_profile.R    # political profile step 2: who gains, who pays, who is exposed, by state and district
+Rscript scripts/68_build_io_multipliers.R           # economic impact step 1: US supply-chain multipliers from BEA tables (OPSI_BEA_IO_DIR; docs/portfolio/ECONOMIC_IMPACT.md)
+Rscript scripts/69_portfolio_gdp_jobs.R             # economic impact step 2: GDP, direct and supplier jobs, and the battery trade balance of each solved portfolio
+Rscript scripts/82_portfolio_macro_scenarios.R      # net jobs by labour-market slack and plant location; federal cost and leverage by interest rate and lender
 Rscript scripts/62_naatbatt_crosscheck.R   # NAATBatt cross-check of the battery plant pipeline (workbook path: OPSI_NAATBATT_XLSX)
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```

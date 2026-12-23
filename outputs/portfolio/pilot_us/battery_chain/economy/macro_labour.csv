@@ -1,0 +1,13 @@
+"dataset","scenario","siting","national","direct_jobs","net_direct_jobs","jobs_in_distressed","net_share"
+"pilot_battery_chain","CELLS50_2035","cluster","tight",364.5,42.73,52.97,0.1172
+"pilot_battery_chain","CELLS50_2035","cluster","average",364.5,129.5,52.97,0.3552
+"pilot_battery_chain","CELLS50_2035","cluster","slack",364.5,177.3,52.97,0.4863
+"pilot_battery_chain","CELLS50_2035","most_distressed","tight",364.5,81.79,364.5,0.2244
+"pilot_battery_chain","CELLS50_2035","most_distressed","average",364.5,247.9,364.5,0.68
+"pilot_battery_chain","CELLS50_2035","most_distressed","slack",364.5,255.2,364.5,0.7
+"pilot_battery_chain","CELLS80_2035","cluster","tight",3118,387.1,805.7,0.1242
+"pilot_battery_chain","CELLS80_2035","cluster","average",3118,1160,805.7,0.372
+"pilot_battery_chain","CELLS80_2035","cluster","slack",3118,1528,805.7,0.49
+"pilot_battery_chain","CELLS80_2035","most_distressed","tight",3118,699.7,3118,0.2244
+"pilot_battery_chain","CELLS80_2035","most_distressed","average",3118,2120,3118,0.68
+"pilot_battery_chain","CELLS80_2035","most_distressed","slack",3118,2183,3118,0.7
