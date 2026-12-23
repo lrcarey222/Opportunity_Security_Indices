@@ -109,7 +109,7 @@ ia_financial_positions <- function(inp_institutions) {
     rows[[length(rows) + 1]] <- data.frame(institution_id = r[["institution_id"]], name = r[["name"]],
       measure = as.character(f[["measure"]] %||% NA), program_or_authority = as.character(f[["program_or_authority"]] %||% NA),
       amount = ia_amt(f), unit = if (identical(f[["measure"]], "staffing")) "staff" else
-        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]])) "USD" else "local",
+        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]]) && is.null(f[["amount_krw"]])) "USD" else "local",
       as_of = as.character(f[["as_of"]] %||% NA),
       period = as.character(f[["period"]] %||% NA), basis = as.character(f[["basis"]] %||% NA),
       source_id = as.character(f[["source_id"]] %||% NA), location = as.character(f[["location"]] %||% NA),
@@ -133,7 +133,9 @@ IA_POLICY_FUNCTION <- c(tax_provision = "Tax incentives", credit_authority = "Cr
 
 ia_congress_layers <- function(comp, legis_cmte = NULL) {
   A <- comp$registries$authorities; xw <- comp$xw
-  fn <- function(ids) { t <- A$authority_type[match(ids, A$authority_id)]; v <- unname(IA_POLICY_FUNCTION[t]); ifelse(is.na(v), "Other", v) }
+  fn <- function(ids) { t <- A$authority_type[match(ids, A$authority_id)]; v <- unname(IA_POLICY_FUNCTION[t]); v <- ifelse(is.na(v), "Other", v)
+    for (r in comp$country$policy_function_labels) v[v == r$from] <- r$to   # country wording, before committees are grouped
+    v }
   out <- list()
   ac <- xw$authority_committee
   if (nrow(ac)) {

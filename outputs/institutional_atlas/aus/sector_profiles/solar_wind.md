@@ -5,9 +5,9 @@ Sector ids: solar, wind. Technologies and stages from `config/institutional_atla
 Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).
 
 - **Extraction**: no mapped programs
-- **Refining**: au_abf (1), au_adc (1), au_arena (1), au_cer (1), au_dcceew (1), au_disr (1)
+- **Refining**: au_disr (3), au_abf (1), au_adc (1), au_arena (1), au_cer (1), au_dcceew (1), au_dfat (1), au_disr_ausindustry (1), au_efa (1), au_finance (1), au_naif (1), au_nrfc (1)
 - **Components**: au_arena (3), au_disr (3), au_dcceew (2), au_finance (2), au_iisa (2), au_cefc (1), au_disr_ausindustry (1), au_nrfc (1)
-- **Assembly**: au_disr (2), au_iisa (2), au_arena (1), au_cefc (1), au_dcceew (1), au_disr_ausindustry (1), au_finance (1)
+- **Assembly**: au_arena (2), au_dcceew (2), au_disr (2), au_iisa (2), au_cefc (1), au_disr_ausindustry (1), au_finance (1)
 - **Deployment**: au_dcceew (13), au_sub_state_govts (6), au_cer (4), au_disr (3), au_arena (2), au_asl (2), au_cefc (2), au_finance (2), au_iisa (2), au_treasury (2), au_aeic (1), au_aemc (1), au_aemo (1), au_dewr (1), au_disr_ausindustry (1), au_ditrdca (1), au_efa (1), au_ga (1), au_naif (1), au_oir (1), au_sub_energy_agencies (1), au_sub_investment_vehicles (1)
 - **Recovery**: au_disr (1), au_disr_ausindustry (1), au_iisa (1)
 - **All**: no mapped programs
@@ -110,25 +110,15 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
 | aus47_jnt_jcpaa | Joint Committee of Public Accounts and Audit | 2 | formal_rule |
-| aus47_jnt_jcpaa | Joint Committee of Public Accounts and Audit | 1 | formal_rule |
-| aus47_sen_ec_leg | Environment and Communications Legislation Committee | 8 | inferred |
-| aus47_sen_ec_leg | Environment and Communications Legislation Committee | 5 | inferred |
-| aus47_sen_econ_leg | Economics Legislation Committee | 5 | inferred |
-| aus47_sen_econ_leg | Economics Legislation Committee | 4 | inferred |
+| aus47_sen_ec_leg | Environment and Communications Legislation Committee | 9 | inferred |
+| aus47_sen_econ_leg | Economics Legislation Committee | 6 | inferred |
 | aus47_sen_fpa_leg | Finance and Public Administration Legislation Committee | 2 | inferred |
-| aus47_sen_fpa_leg | Finance and Public Administration Legislation Committee | 1 | inferred |
-| aus48_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | 7 | inferred |
-| aus48_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | 4 | inferred |
-| aus48_hor_isr | Standing Committee on Industry, Science and Resources | 4 | inferred |
-| aus48_hor_isr | Standing Committee on Industry, Science and Resources | 3 | inferred |
+| aus48_hor_cceew | Standing Committee on Climate Change, Energy, Environment and Water | 8 | inferred |
+| aus48_hor_isr | Standing Committee on Industry, Science and Resources | 5 | inferred |
 | aus48_jnt_jcpaa | Joint Committee of Public Accounts and Audit | 2 | formal_rule |
-| aus48_jnt_jcpaa | Joint Committee of Public Accounts and Audit | 1 | formal_rule |
-| aus48_sen_ec_leg | Environment and Communications Legislation Committee | 8 | inferred |
-| aus48_sen_ec_leg | Environment and Communications Legislation Committee | 5 | inferred |
-| aus48_sen_econ_leg | Economics Legislation Committee | 5 | inferred |
-| aus48_sen_econ_leg | Economics Legislation Committee | 4 | inferred |
+| aus48_sen_ec_leg | Environment and Communications Legislation Committee | 9 | inferred |
+| aus48_sen_econ_leg | Economics Legislation Committee | 6 | inferred |
 | aus48_sen_fpa_leg | Finance and Public Administration Legislation Committee | 2 | inferred |
-| aus48_sen_fpa_leg | Finance and Public Administration Legislation Committee | 1 | inferred |
 
 ## International institutional relationships
 | Id | Arrangement | Partners | Status |
@@ -143,15 +133,13 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
 | administrative_capacity | qualitative_institutional | geddes2018multiple-f1 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | Across the three banks, interviewees describe roles beyond capital and de-risking: training their own staff and the financial sector, signalling project quality so private lenders join, and funding first-of-a-kind projects to give later projects a track record. |
-| administrative_capacity | qualitative_institutional | geddes2018multiple-f1 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | Across the three banks, interviewees describe roles beyond capital and de-risking: training their own staff and the financial sector, signalling project quality so private lenders join, and funding first-of-a-kind projects to give later projects a track record. |
-| administrative_capacity | qualitative_institutional | INST-043 |  | Curated institutional case: Public green investment banks as builders of private-sector capacity (KfW, UK Green Investment Bank, Australia's CEFC); interview-based, no counterfactual; the documented warning is the exit problem. |
+| administrative_capacity | qualitative_institutional | INST-043 | Curated institutional case | Curated institutional case: Public green investment banks as builders of private-sector capacity (KfW, UK Green Investment Bank, Australia's CEFC); interview-based, no counterfactual; the documented warning is the exit problem. |
 | institutional_capture | qualitative_institutional | INST-010 |  | [comparable instrument abroad: Brazil] Comparable instrument outside Australia (Brazil): Curated institutional case: State-owned development bank with discretionary lending and equity (BNDES); lower financial expenses for recipients but no consistent change in investment or profitability, and an association between political donations and loan size. |
 | institutional_capture | administrative_record | lazzarini2015state-f4 | lazzarini2015state: World Development (2015) | [comparable instrument abroad: Brazil] Firms that donated to winning candidates received larger BNDES loans, while donations to losing candidates were associated with smaller loans; however, BNDES also favoured firms with good past operating performance and there is no evidence of systematic bailouts of weak firms. |
 | political_durability | qualitative_institutional | geddes2018multiple-f3 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | [comparable instrument abroad: Germany] German solar developers concede KfW's concessional rates are no longer essential and may crowd out private lenders; GIB offering equity to biomass sponsors who wanted debt is a further form of crowding out. The authors find no major crowding out in early phases and call for phase-out triggers. |
 | political_durability | administrative_record | irwin1996trade-f3 | irwin1996trade: In Anne O. Krueger (ed.), The Political Economy of American Trade Policy, University of Chicago Press for NBER, pp. 11-72 (1996) | [comparable instrument abroad: United States] The anti-dumping price provisions angered semiconductor-using industries, especially computer makers, who organised as a countervailing interest group and forced the price provisions out of the 1991 renegotiation; parts of the provisions were later found GATT-illegal. A cited price index for DRAMs swung from steep annual declines to a rise around 1987-88. |
 | program_implementation | descriptive_audit | fleck2023achieving-f1 | fleck2023achieving: Energy Policy 173: 113357 (2023) | [comparable instrument abroad: 19 EU member states and the United Kingdom] Only six of the countries studied stated coherent objective sets; the rest combine at least one conflicting pair, such as support cost efficiency with actor diversity or security of supply, which cannot all be maximised by one auction design. |
 | program_implementation | qualitative_institutional | geddes2018multiple-f2 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | [comparable instrument abroad: Germany] KfW's concessional fixed-rate debt via local banks, with standard risk profiles and due diligence, is credited by developers with familiarising German banks with solar risk; by 2013-16 debt and equity were plentiful and the market competitive. |
-| program_implementation | qualitative_institutional | geddes2018multiple-f4 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | The CEFC's long-term debt eased counterparty and fuel-supply risk but did not address technology risk or revenue uncertainty; waste-to-energy and biomass developers needed equity or subordinated debt the bank did not offer, and some saw it as less able than the GIB to assess these risks. |
 | program_implementation | qualitative_institutional | geddes2018multiple-f4 | geddes2018multiple: Energy Policy 115: 158-170 (2018) | The CEFC's long-term debt eased counterparty and fuel-supply risk but did not address technology risk or revenue uncertainty; waste-to-energy and biomass developers needed equity or subordinated debt the bank did not offer, and some saw it as less able than the GIB to assess these risks. |
 | program_implementation | descriptive_audit | jansen2020offshore-f3 | jansen2020offshore: Nature Energy 5(8): 614-622 (2020) | [comparable instrument abroad: United Kingdom, Germany, Netherlands, Denmark and Belgium] After harmonisation, expected lifetime revenues are similar across countries with very different auction designs, with no outliers attributable to design; the authors infer design is not particularly influential on the outcome. |
 | program_implementation | causal_research | wang2026incidence-f4 | wang2026incidence: Journal of the Association of Environmental and Resource Economists, 13(1), 41-75 (2026) | [comparable instrument abroad: United States] Pass-through of the tariff to final installed-system prices exceeds one in all supply models (about 1.16 to 1.35), so buyers pay more than the tariff. |

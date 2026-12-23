@@ -27,6 +27,18 @@ source:
     top_assignees_vehicle_battery_by_year, firm_groups_by_domain_year, firm_groups_matched_names.
     Absent code x year x country cells are implicit zeros (no grants), not missing data; observations
     carry only non-empty cells.
+    Battery supply-chain stage overlay (added 2026-12-22): rows of patents_cpc_scope.csv with scope_set
+    battery_stage (47 scopes, ids BSC-S2-* to BSC-S8-*, stages BSC-S1..S8 as in the battery extension) are
+    matched separately from the core scopes, so they never change core scope, domain, in-scope or observation
+    results. Overlay scopes are CPC subtrees or contiguous runs of groups (cpc_prefix to cpc_range_end,
+    exclusive, in CPC decimal order; titles checked against g_cpc_title of this release) or whole main groups,
+    and may overlap (nested scopes; a few CPC groups sit in two stages, see the scope notes). A patent counts
+    once per overlay scope and once per stage it touches (BSC-ANY = any overlay scope), all CPC types.
+    BSC-S1 (mining) has no distinctive CPC group: ore leaching and winning sit in C22B and are filed under
+    BSC-S2. Overlay scopes are AI-drafted (mapping_status DRAFT, basis and confidence per row) and not
+    reviewed. Tables: counts_battery_stage_scope_grant_year, counts_battery_stage_{grant,filing}_year,
+    battery_stage_patents (patent-level list). No observations are written for the overlay. Rebuild from the
+    cached raw files with --stage=scopes (also checks that core scope counts are unchanged).
 indicators:
   - indicator_id: uspto_pv.grants_whole
     name: "US utility patents granted, whole count by inventor country"

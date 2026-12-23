@@ -78,7 +78,7 @@ def main():
     data = os.path.join(root, "data", "institutional_atlas") if country == "usa" else os.path.join(root, "data", "institutional_atlas", country)
     title = "US Industrial Policy Institutional Atlas" if country == "usa" else "Australian Industrial Policy Institutional Atlas" if country == "aus" else "Japanese Industrial Policy Institutional Atlas" if country == "jpn" else f"{country.upper()} Industrial Policy Institutional Atlas"
     if country != "usa":  # local-currency amount column in program_appropriations
-        XW["program_appropriations"] = [("amount_" + {"aus": "aud", "jpn": "jpy"}.get(country, "lcu") if c == "amount_usd" else c) for c in XW["program_appropriations"]]
+        XW["program_appropriations"] = [("amount_" + {"aus": "aud", "jpn": "jpy", "kor": "krw"}.get(country, "lcu") if c == "amount_usd" else c) for c in XW["program_appropriations"]]
     stg = os.path.join(data, "_staging")
     batches = sorted(d for d in os.listdir(stg) if not d.startswith("_") if os.path.isdir(os.path.join(stg, d)) and (only is None or d in only))
     log = []

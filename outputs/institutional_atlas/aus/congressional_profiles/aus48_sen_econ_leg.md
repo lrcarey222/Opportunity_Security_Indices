@@ -71,7 +71,7 @@ _Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48t
 | au_csiro | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
 | au_ansto | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
 | au_nrfc | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
-| au_nzea | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
+| au_nzea | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament (inferred: the rule does not name this body) |
 | au_oir | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
 | au_adrp | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
 

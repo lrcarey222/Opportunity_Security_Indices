@@ -43,7 +43,7 @@ _No records._
 | ssbu00 | Committee on the Budget | oversight | Senate Rule XXV, para. 1(e)(2)(D); S. Res. 445 (108th), sec. 101(d)(2) |
 | ssap08 | Subcommittee on Legislative Branch | appropriations | Senate Rule XXV, para. 1(b); subcommittee jurisdiction list |
 | hsbu00 | Committee on the Budget | oversight | House Rule X, cl. 4(b)(1) |
-| ssbu00 | Committee on the Budget | oversight | 2 U.S.C. 601(a)(2) (Budget Committee recommendations for Director) |
+| ssbu00 | Committee on the Budget | oversight | 2 U.S.C. 601(a)(2) (Budget Committee recommendations for Director) (inferred: the rule does not name this body) |
 | hsap24 | Subcommittee on Legislative Branch | appropriations | P.L. 119-37 Div. C (FY2026) |
 | ssap08 | Subcommittee on Legislative Branch | appropriations | P.L. 119-37 Div. C (FY2026) |
 

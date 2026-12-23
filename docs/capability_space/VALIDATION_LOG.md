@@ -22,6 +22,10 @@ Spot checks of module observations against independently published figures, made
 | 16 | `bea_capital_flow_1997` | Published Total vs sum of the 123 using-industry cells, every commodity row | 0 rows differ by more than $1m | identity | pass |
 | 17 | `nsf_berd` | Autos' rank bounds on domestic R&D performed, 2013/2015/2021/2024 | 4-5; 7; 6-7; 7-8 | Hand check against published parent and total rows (residual = parent minus published sub-rows) | pass after fix 2026-12-21: the first version ignored parent residuals and gave 4-9, 7-12, 6-16, 7-9 |
 | 18 | `census_aces_robotics` | Symbol pairing between value (2a) and RSE (2b) tables, 2019-2022 | 2020-2022 value Z / RSE X; 2019 value X / RSE Z | Downloaded tables (no symbol key printed) | documented: 2019 X noted as likely rounds-to-zero; status suppressed and value NA either way |
+| 19 | `usgs_mcs` | World mine production shares, 2025: cobalt COD, lithium AUS, nickel IDN, graphite CHN, manganese ZAF | 74.2%; 31.7%; 66.7%; 77.8%; 38.0% | Recomputed from the raw USGS CSV by an independent reviewer | pass |
+| 20 | `iea_critical_minerals` | Lithium refining CHN and total; battery-grade graphite US and total; cobalt mining COD and total (kt, 2025) | 235 of 319; 13.1 of 2,266; 210 of 320 | Read from the workbook by an independent reviewer | pass |
+| 21 | `census_trade_hs` | US imports of HS 850760, 2013 and 2025; sum of partner rows vs the world row for every battery-chain code and year | $1.67bn, $19.73bn; difference 0 | Recomputed from observations; identity | pass |
+| 22 | Battery extension | Observation counts of every pre-existing Census indicator after the industry filter was widened | identical | `qa/coverage.csv` at the previous commit | pass: the extension only adds rows |
 
 ## 2026-12-21: Census country concordance
 

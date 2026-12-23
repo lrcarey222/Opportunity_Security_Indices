@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='468.00pt' height='461.64pt' viewBox='0 0 468.00 461.64'>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='468.00pt' height='476.63pt' viewBox='0 0 468.00 476.63'>
 <defs>
   <style type='text/css'><![CDATA[
     .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
@@ -16,13 +16,13 @@
 </defs>
 <rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
 <defs>
-  <clipPath id='cpMC4wMHw0NjguMDB8MC4wMHw0NjEuNjQ='>
-    <rect x='0.00' y='0.00' width='468.00' height='461.64' />
+  <clipPath id='cpMC4wMHw0NjguMDB8MC4wMHw0NzYuNjM='>
+    <rect x='0.00' y='0.00' width='468.00' height='476.63' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NjEuNjQ=)'>
-<rect x='0.00' y='-0.00000000000011' width='468.00' height='461.64' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
-<rect x='0.00' y='-0.00000000000010' width='468.00' height='3.24' style='stroke-width: 0.75; stroke: none; fill: #F58229;' />
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NzYuNjM=)'>
+<rect x='0.00' y='0.00' width='468.00' height='476.63' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='0.00' y='-0.000000000000048' width='468.00' height='3.24' style='stroke-width: 0.75; stroke: none; fill: #F58229;' />
 <path d='M 52.54 24.91 L 52.24 26.19 L 51.62 27.35 L 50.72 28.35 L 49.57 29.16 L 48.19 29.75 L 46.63 30.09 L 44.91 30.12 L 43.06 29.83 L 41.11 29.18 L 39.09 28.12 L 37.04 26.63 L 34.99 24.68 L 34.35 23.96 L 33.58 23.08 L 32.68 22.09 L 31.67 21.06 L 30.54 20.03 L 29.30 19.07 L 27.95 18.23 L 26.51 17.58 L 24.97 17.18 L 23.34 17.07 L 21.63 17.33 L 19.84 18.00 L 19.25 18.37 L 18.70 18.88 L 18.20 19.52 L 17.79 20.25 L 17.51 21.05 L 17.38 21.90 L 17.43 22.76 L 17.70 23.63 L 18.21 24.47 L 19.01 25.25 L 20.12 25.96 L 21.56 26.57 L 21.24 25.97 L 21.00 25.38 L 20.84 24.82 L 20.76 24.29 L 20.74 23.80 L 20.80 23.33 L 20.92 22.91 L 21.10 22.53 L 21.33 22.20 L 21.62 21.91 L 21.96 21.68 L 22.34 21.50 L 23.13 21.28 L 23.92 21.19 L 24.73 21.23 L 25.56 21.39 L 26.42 21.68 L 27.32 22.10 L 28.26 22.63 L 29.24 23.29 L 30.29 24.07 L 31.40 24.96 L 32.57 25.98 L 33.83 27.11 L 36.03 28.85 L 38.24 30.13 L 40.43 30.99 L 42.55 31.45 L 44.57 31.56 L 46.45 31.33 L 48.15 30.81 L 49.62 30.03 L 50.84 29.02 L 51.76 27.81 L 52.34 26.43 L 52.54 24.92 Z' style='fill-rule: nonzero; fill: #F58229; stroke-width: 0.75; stroke: none;' />
 <path d='M 14.81 20.10 L 15.00 21.66 L 15.53 23.18 L 16.32 24.59 L 17.32 25.85 L 18.46 26.89 L 19.66 27.66 L 20.86 28.11 L 21.99 28.18 L 22.99 27.81 L 23.79 26.95 L 24.32 25.54 L 24.51 23.52 L 24.58 23.57 L 24.78 23.72 L 25.07 23.95 L 25.43 24.27 L 25.83 24.67 L 26.25 25.13 L 26.65 25.67 L 27.01 26.26 L 27.30 26.91 L 27.49 27.60 L 27.55 28.34 L 27.46 29.11 L 26.80 30.77 L 25.74 32.05 L 24.36 32.93 L 22.78 33.40 L 21.10 33.44 L 19.40 33.02 L 17.81 32.14 L 16.41 30.78 L 15.31 28.91 L 14.60 26.52 L 14.40 23.59 L 14.81 20.10 Z' style='fill-rule: nonzero; fill: #1889B0; stroke-width: 0.75; stroke: none;' />
 <path d='M 26.80 23.82 L 28.07 24.66 L 29.12 25.57 L 29.95 26.53 L 30.60 27.51 L 31.08 28.50 L 31.40 29.48 L 31.59 30.42 L 31.67 31.31 L 31.66 32.11 L 31.58 32.81 L 31.45 33.39 L 31.28 33.82 L 30.99 34.29 L 30.65 34.63 L 30.28 34.85 L 29.90 34.96 L 29.52 34.97 L 29.17 34.89 L 28.86 34.72 L 28.60 34.47 L 28.43 34.16 L 28.34 33.78 L 28.37 33.35 L 28.52 32.87 L 28.71 32.39 L 28.89 31.83 L 29.05 31.22 L 29.17 30.55 L 29.24 29.83 L 29.24 29.07 L 29.15 28.26 L 28.95 27.42 L 28.64 26.55 L 28.18 25.66 L 27.57 24.75 L 26.80 23.83 Z' style='fill-rule: nonzero; fill: #A3B63B; stroke-width: 0.75; stroke: none;' />
@@ -52,7 +52,7 @@
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MTI1LjE0fDQyNC4zMg==)'>
 <rect x='0.00' y='125.14' width='468.00' height='299.19' style='stroke-width: 0.87; stroke: none;' />
 </g>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NjEuNjQ=)'>
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NzYuNjM=)'>
 </g>
 <defs>
   <clipPath id='cpNTAuMTZ8NDU0LjA1fDE0Mi4xNnw0MjAuMzQ='>
@@ -120,7 +120,7 @@
 <text x='343.90' y='398.37' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
 <text x='343.90' y='413.65' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
 </g>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NjEuNjQ=)'>
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NzYuNjM=)'>
 <text x='160.31' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>Extraction</text>
 <text x='343.90' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='26.17px' lengthAdjust='spacingAndGlyphs'>Refining</text>
 <text x='46.13' y='413.72' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='27.94px' lengthAdjust='spacingAndGlyphs'>Treasury</text>
@@ -142,6 +142,7 @@
 <text x='46.13' y='169.17' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='23.29px' lengthAdjust='spacingAndGlyphs'>ANSTO</text>
 <text x='46.13' y='153.89' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.13px' lengthAdjust='spacingAndGlyphs'>ABF</text>
 <line x1='14.40' y1='431.52' x2='453.60' y2='431.52' style='stroke-width: 0.60; stroke: #D1D5DB;' />
-<text x='14.40' y='442.83' style='font-size: 6.80px;fill: #6B7280; font-family: "Roboto";' textLength='423.97px' lengthAdjust='spacingAndGlyphs'>Source: NEIS Australian Industrial Policy Institutional Atlas v0.1 (AI-provisional; not researcher-verified), as of 2026-12-20. Chart: NEIS Center.</text>
+<text x='14.40' y='442.83' style='font-size: 6.80px;fill: #6B7280; font-family: "Roboto";' textLength='277.10px' lengthAdjust='spacingAndGlyphs'>Note: 4 programs are mapped to the sector without a supply-chain stage and are not shown.</text>
+<text x='14.40' y='457.83' style='font-size: 6.80px;fill: #6B7280; font-family: "Roboto";' textLength='423.97px' lengthAdjust='spacingAndGlyphs'>Source: NEIS Australian Industrial Policy Institutional Atlas v0.1 (AI-provisional; not researcher-verified), as of 2026-12-20. Chart: NEIS Center.</text>
 </g>
 </svg>

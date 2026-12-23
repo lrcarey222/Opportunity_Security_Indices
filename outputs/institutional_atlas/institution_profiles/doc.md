@@ -87,7 +87,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
-| institutional_capture | qualitative_institutional | INST-034 |  | Curated institutional case: Producer-led trade policy and the downstream-user counterweight (US-Japan Semiconductor Agreements, 1986-1996). |
+| institutional_capture | qualitative_institutional | INST-034 | Curated institutional case | Curated institutional case: Producer-led trade policy and the downstream-user counterweight (US-Japan Semiconductor Agreements, 1986-1996). |
 
 ## Sources
 uscode_15_1501; uscode_15_1512; uscode_19_1862; uscode_50_4565; eo_14255; pl_119_74; repo_fedspend_program_map; ips_us_pilot_records

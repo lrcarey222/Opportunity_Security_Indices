@@ -997,3 +997,172 @@
 2026-12-21T14:09:15	census_trade_naics	validated 265107 observations, 0 issues
 2026-12-21T14:09:38	census_trade_naics	wrote 265107 observations to census_trade_naics.csv.gz
 2026-12-21T14:09:38	census_trade_hs	fetch_trade.R finished steps: hs,naics
+2026-12-21T19:26:33	iea_critical_minerals	raw copy IEA Critical Minerals Dataset 2026.xlsx (sha256 05e0b244058c1f5f55b60842db1c5f077ec0ee22686204c91167abb9ae3637c8)
+2026-12-21T19:26:34	iea_critical_minerals	Notice sheet: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer If you have any feedback or questions, or would like to suggest a specific project to be added to the database, please contact: IEACriticalMinerals@iea.org.
+2026-12-21T19:26:34	iea_critical_minerals	sheet '2 Total supply for key minerals': 12 blocks, years 2025,2030,2035,2040; base year 2025
+2026-12-21T19:26:34	iea_critical_minerals	arithmetic checks: 48 block-years; max |sum-total|/total 0.0044; max |top3 computed-published| 0.0038; 7 outside tolerance
+2026-12-21T19:26:34	iea_critical_minerals	check outside tolerance: Cobalt - Mining 2035
+2026-12-21T19:26:34	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Mining 2035
+2026-12-21T19:26:34	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Mining 2040
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Cobalt - Refining 2030
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Refining 2030
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Refining 2035
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Refining 2040
+2026-12-21T19:26:35	iea_critical_minerals	Cobalt - Mining 2025: top3 COD;IDN;RUS = 83.1%; top1 COD = 65.6%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Cobalt - Refining 2025: top3 CHN;FIN;CAN = 86.8%; top1 CHN = 75.6%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Graphite - Battery grade 2025: top3 CHN;JPN;IDN = 98.8%; top1 CHN = 94.4%; USA 0.6% (rank 4 among listed)
+2026-12-21T19:26:35	iea_critical_minerals	Graphite - Mining (natural) 2025: top3 CHN;MDG;MOZ = 88.1%; top1 CHN = 80.4%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Lithium - Mining 2025: top3 AUS;CHN;CHL = 74.8%; top1 AUS = 34.4%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Lithium - Refining 2025: top3 CHN;CHL;ARG = 94.9%; top1 CHN = 73.7%; USA 0.4% (rank 6 among listed)
+2026-12-21T19:26:35	iea_critical_minerals	Nickel - Mining 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 62.7%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Nickel - Refining 2025: top3 IDN;CHN;CAN = 79.5%; top1 IDN = 45.1%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:36	iea_critical_minerals	wrote 264 observations to iea_critical_minerals.csv.gz
+2026-12-21T19:26:36	usgs_mcs	MCS2026_Commodities_Data.csv md5 36185ff3742087e1dd90c52fe634fe12 (matches the MD5 listed on the ScienceBase item on 2026-12-21)
+2026-12-21T19:26:37	usgs_mcs	136 world mine production rows: COBALT=28, GRAPHITE (NATURAL)=40, LITHIUM=24, MANGANESE=22, NICKEL=22
+2026-12-21T19:26:37	usgs_mcs	LITHIUM 2024: top3 AUS;CHL;CHN = 77.9%; top1 AUS = 37.3%; USA USA row status withheld_disclosure
+2026-12-21T19:26:37	usgs_mcs	LITHIUM 2025: top3 AUS;CHN;CHL = 72.4%; top1 AUS = 31.7%; USA USA row status withheld_disclosure
+2026-12-21T19:26:37	usgs_mcs	NICKEL 2024: top3 IDN;PHL;RUS = 77.3%; top1 IDN = 62.3%; USA 0.2% (rank 9 among listed)
+2026-12-21T19:26:37	usgs_mcs	NICKEL 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 66.7%; USA 0.3% (rank 9 among listed)
+2026-12-21T19:26:37	usgs_mcs	COBALT 2024: top3 COD;IDN;RUS = 89.1%; top1 COD = 74.8%; USA 0.1% (rank 12 among listed)
+2026-12-21T19:26:37	usgs_mcs	COBALT 2025: top3 COD;IDN;RUS = 90.9%; top1 COD = 74.2%; USA 0.1% (rank 12 among listed)
+2026-12-21T19:26:37	usgs_mcs	GRAPHITE (NATURAL) 2024: top3 CHN;MDG;BRA = 91.2%; top1 CHN = 81.9%; USA 0.0% (rank 19 among listed)
+2026-12-21T19:26:37	usgs_mcs	GRAPHITE (NATURAL) 2025: top3 CHN;MDG;TZA = 86.4%; top1 CHN = 77.8%; USA 0.0% (rank 19 among listed)
+2026-12-21T19:26:37	usgs_mcs	MANGANESE 2024: top3 ZAF;GAB;AUS = 73.4%; top1 ZAF = 40.1%; USA 0.0% (rank 9 among listed)
+2026-12-21T19:26:37	usgs_mcs	MANGANESE 2025: top3 ZAF;GAB;GHA = 73.0%; top1 ZAF = 38.0%; USA 0.0% (rank 9 among listed)
+2026-12-21T19:26:38	usgs_mcs	wrote 136 observations to usgs_mcs.csv.gz
+2026-12-21T19:28:36	census_trade_hs	basket extended by 35 HS6 codes: 253090,260200,260400,260500,262099,280519,282010,282090,282690,282739,283329,283529,283699,284169,285300,285390,292090,380190,390469,741011,741012,741021,741022,750300,760711,760719,810530,841939,842010,854810,854913,854914,854919,903033,903180
+2026-12-21T19:28:36	census_trade_hs	basket: 315 HS6 codes in 12 groups
+2026-12-21T19:28:57	iea_critical_minerals	raw copy IEA Critical Minerals Dataset 2026.xlsx (sha256 05e0b244058c1f5f55b60842db1c5f077ec0ee22686204c91167abb9ae3637c8)
+2026-12-21T19:28:58	iea_critical_minerals	Notice sheet: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer If you have any feedback or questions, or would like to suggest a specific project to be added to the database, please contact: IEACriticalMinerals@iea.org.
+2026-12-21T19:28:58	iea_critical_minerals	sheet '2 Total supply for key minerals': 12 blocks, years 2025,2030,2035,2040; base year 2025
+2026-12-21T19:28:59	iea_critical_minerals	arithmetic checks: 48 block-years; max |sum-total|/total 0.0044; max |top3 computed-published| 0.0038; 0 outside tolerance
+2026-12-21T19:28:59	iea_critical_minerals	Cobalt - Mining 2025: top3 COD;IDN;RUS = 83.1%; top1 COD = 65.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Cobalt - Refining 2025: top3 CHN;FIN;CAN = 86.8%; top1 CHN = 75.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Graphite - Battery grade 2025: top3 CHN;JPN;IDN = 98.8%; top1 CHN = 94.4%; USA: 0.6% (rank 4 among listed)
+2026-12-21T19:29:00	iea_critical_minerals	Graphite - Mining (natural) 2025: top3 CHN;MDG;MOZ = 88.1%; top1 CHN = 80.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Lithium - Mining 2025: top3 AUS;CHN;CHL = 74.8%; top1 AUS = 34.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Lithium - Refining 2025: top3 CHN;CHL;ARG = 94.9%; top1 CHN = 73.7%; USA: 0.4% (rank 6 among listed)
+2026-12-21T19:29:00	iea_critical_minerals	Nickel - Mining 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 62.7%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Nickel - Refining 2025: top3 IDN;CHN;CAN = 79.5%; top1 IDN = 45.1%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:02	iea_critical_minerals	wrote 264 observations to iea_critical_minerals.csv.gz
+2026-12-21T19:29:02	usgs_mcs	MCS2026_Commodities_Data.csv md5 36185ff3742087e1dd90c52fe634fe12 (matches the MD5 listed on the ScienceBase item on 2026-12-21)
+2026-12-21T19:29:04	usgs_mcs	136 world mine production rows: COBALT=28, GRAPHITE (NATURAL)=40, LITHIUM=24, MANGANESE=22, NICKEL=22
+2026-12-21T19:29:04	usgs_mcs	LITHIUM 2024: top3 AUS;CHL;CHN = 77.9%; top1 AUS = 37.3%; USA: USA row status withheld_disclosure
+2026-12-21T19:29:04	usgs_mcs	LITHIUM 2025: top3 AUS;CHN;CHL = 72.4%; top1 AUS = 31.7%; USA: USA row status withheld_disclosure
+2026-12-21T19:29:04	usgs_mcs	NICKEL 2024: top3 IDN;PHL;RUS = 77.3%; top1 IDN = 62.3%; USA: 0.2% (rank 9 among listed)
+2026-12-21T19:29:04	usgs_mcs	NICKEL 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 66.7%; USA: 0.3% (rank 9 among listed)
+2026-12-21T19:29:04	usgs_mcs	COBALT 2024: top3 COD;IDN;RUS = 89.1%; top1 COD = 74.8%; USA: 0.1% (rank 12 among listed)
+2026-12-21T19:29:04	usgs_mcs	COBALT 2025: top3 COD;IDN;RUS = 90.9%; top1 COD = 74.2%; USA: 0.1% (rank 12 among listed)
+2026-12-21T19:29:04	usgs_mcs	GRAPHITE (NATURAL) 2024: top3 CHN;MDG;BRA = 91.2%; top1 CHN = 81.9%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	GRAPHITE (NATURAL) 2025: top3 CHN;MDG;TZA = 86.4%; top1 CHN = 77.8%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	MANGANESE 2024: top3 ZAF;GAB;AUS = 73.4%; top1 ZAF = 40.1%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	MANGANESE 2025: top3 ZAF;GAB;GHA = 73.0%; top1 ZAF = 38.0%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	wrote 136 observations to usgs_mcs.csv.gz
+2026-12-21T19:30:43	census_trade_hs	observations by vintage: 2026-12-18 = 701904; 2026-12-21 = 77214
+2026-12-21T19:30:43	census_trade_hs	raw files read by vintage: 2026-12-18 = 118; 2026-12-21 = 42
+2026-12-21T19:31:16	census_trade_hs	validated 779118 observations, 0 issues
+2026-12-21T19:31:33	census_trade_hs	wrote 779118 observations to census_trade_hs.csv.gz
+2026-12-21T19:31:33	census_trade_hs	fetch_trade.R finished steps: basket,hs
+2026-12-21T19:39:34	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-21T19:39:50	census_trade_naics	validated 265107 observations, 0 issues
+2026-12-21T19:39:55	census_trade_naics	wrote 265107 observations to census_trade_naics.csv.gz
+2026-12-21T19:39:55	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-21T19:41:06	atlas_hs92	atlas: 1294506 basket rows, 6755 country-years; file read in place: hs92_country_product_year_6.csv
+2026-12-21T19:45:39	atlas_hs92	validated 1040707 observations, 0 issues
+2026-12-21T19:45:48	atlas_hs92	wrote 1040707 observations to atlas_hs92.csv.gz
+2026-12-21T19:45:48	census_trade_hs	fetch_trade.R finished steps: atlas
+2026-12-22T07:23:39	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_1998_county_pilot.json
+2026-12-22T07:23:39	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-22T07:23:44	census_cbp	1998: 100230 national+state rows (32585 kept: 32244 manufacturing, 341 module-listed outside 31-33), 9368 county rows
+2026-12-22T07:23:53	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_1999_county_pilot.json
+2026-12-22T07:23:53	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-22T07:23:59	census_cbp	1999: 100615 national+state rows (32818 kept: 32480 manufacturing, 338 module-listed outside 31-33), 9284 county rows
+2026-12-22T07:24:11	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2000_county_pilot.json
+2026-12-22T07:24:11	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-22T07:24:15	census_cbp	2000: 100677 national+state rows (32878 kept: 32543 manufacturing, 335 module-listed outside 31-33), 9170 county rows
+2026-12-22T07:24:24	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2001_county_pilot.json
+2026-12-22T07:24:24	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-22T07:24:28	census_cbp	2001: 100799 national+state rows (32888 kept: 32556 manufacturing, 332 module-listed outside 31-33), 9075 county rows
+2026-12-22T07:24:37	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2002_county_pilot.json
+2026-12-22T07:24:37	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-22T07:24:41	census_cbp	2002: 100579 national+state rows (32581 kept: 32250 manufacturing, 331 module-listed outside 31-33), 8953 county rows
+2026-12-22T07:24:51	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2003_county_pilot.json
+2026-12-22T07:24:51	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-22T07:24:56	census_cbp	2003: 101545 national+state rows (32623 kept: 32244 manufacturing, 379 module-listed outside 31-33), 8951 county rows
+2026-12-22T07:25:04	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2004_county_pilot.json
+2026-12-22T07:25:04	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-22T07:25:08	census_cbp	2004: 101433 national+state rows (32535 kept: 32162 manufacturing, 373 module-listed outside 31-33), 9012 county rows
+2026-12-22T07:25:19	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2005_county_pilot.json
+2026-12-22T07:25:19	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-22T07:25:23	census_cbp	2005: 103143 national+state rows (33009 kept: 32627 manufacturing, 382 module-listed outside 31-33), 9041 county rows
+2026-12-22T07:25:34	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2006_county_pilot.json
+2026-12-22T07:25:34	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-22T07:25:42	census_cbp	2006: 103093 national+state rows (32953 kept: 32568 manufacturing, 385 module-listed outside 31-33), 9017 county rows
+2026-12-22T07:25:55	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2007_county_pilot.json
+2026-12-22T07:25:55	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-22T07:26:01	census_cbp	2007: 103204 national+state rows (32981 kept: 32605 manufacturing, 376 module-listed outside 31-33), 9078 county rows
+2026-12-22T07:26:20	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2008_county_pilot.json
+2026-12-22T07:26:20	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-22T07:26:27	census_cbp	2008: 105747 national+state rows (33248 kept: 32860 manufacturing, 388 module-listed outside 31-33), 9105 county rows
+2026-12-22T07:26:41	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2009_county_pilot.json
+2026-12-22T07:26:41	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-22T07:26:48	census_cbp	2009: 105447 national+state rows (33099 kept: 32719 manufacturing, 380 module-listed outside 31-33), 8759 county rows
+2026-12-22T07:27:00	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2010_county_pilot.json
+2026-12-22T07:27:00	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-22T07:27:05	census_cbp	2010: 105339 national+state rows (33044 kept: 32666 manufacturing, 378 module-listed outside 31-33), 8686 county rows
+2026-12-22T07:27:15	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2011_county_pilot.json
+2026-12-22T07:27:15	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-22T07:27:18	census_cbp	2011: 105381 national+state rows (32991 kept: 32618 manufacturing, 373 module-listed outside 31-33), 8562 county rows
+2026-12-22T07:27:30	census_cbp	2012: 101809 national+state rows (29883 kept: 29507 manufacturing, 376 module-listed outside 31-33), 8652 county rows
+2026-12-22T07:27:44	census_cbp	2013: 101682 national+state rows (29866 kept: 29499 manufacturing, 367 module-listed outside 31-33), 8562 county rows
+2026-12-22T07:27:57	census_cbp	2014: 101693 national+state rows (29925 kept: 29544 manufacturing, 381 module-listed outside 31-33), 8504 county rows
+2026-12-22T07:28:07	census_cbp	2015: 101730 national+state rows (29931 kept: 29552 manufacturing, 379 module-listed outside 31-33), 8465 county rows
+2026-12-22T07:28:18	census_cbp	2016: 101693 national+state rows (29858 kept: 29478 manufacturing, 380 module-listed outside 31-33), 8366 county rows
+2026-12-22T07:28:29	census_cbp	2017: 90333 national+state rows (23458 kept: 23229 manufacturing, 229 module-listed outside 31-33), 1869 county rows
+2026-12-22T07:28:42	census_cbp	2018: 90189 national+state rows (23500 kept: 23264 manufacturing, 236 module-listed outside 31-33), 1851 county rows
+2026-12-22T07:28:54	census_cbp	2019: 90220 national+state rows (23444 kept: 23209 manufacturing, 235 module-listed outside 31-33), 1814 county rows
+2026-12-22T07:29:04	census_cbp	2020: 90099 national+state rows (23330 kept: 23092 manufacturing, 238 module-listed outside 31-33), 1782 county rows
+2026-12-22T07:29:12	census_cbp	2021: 90238 national+state rows (23328 kept: 23088 manufacturing, 240 module-listed outside 31-33), 1768 county rows
+2026-12-22T07:29:20	census_cbp	2022: 90379 national+state rows (23376 kept: 23132 manufacturing, 244 module-listed outside 31-33), 1791 county rows
+2026-12-22T07:29:28	census_cbp	2023: 90215 national+state rows (23232 kept: 22979 manufacturing, 253 module-listed outside 31-33), 1792 county rows
+2026-12-22T07:57:07	census_cbp	wrote 3376814 observations to census_cbp.csv.gz
+2026-12-22T07:57:18	census_ecn	ecnbasic_2012_us: 394 rows (386 manufacturing, 8 module-listed outside 31-33)
+2026-12-22T07:58:30	census_ecn	ecnbasic_2012_state: 22465 rows (22238 manufacturing, 227 module-listed outside 31-33)
+2026-12-22T07:58:31	census_ecn	ecnbasic_2017_us: 659 rows (648 manufacturing, 11 module-listed outside 31-33)
+2026-12-22T08:00:34	census_ecn	ecnbasic_2017_state: 22023 rows (21818 manufacturing, 205 module-listed outside 31-33)
+2026-12-22T08:00:36	census_ecn	ecnbasic_2022_us: 640 rows (630 manufacturing, 10 module-listed outside 31-33)
+2026-12-22T08:01:44	census_ecn	ecnbasic_2022_state: 21457 rows (21258 manufacturing, 199 module-listed outside 31-33)
+2026-12-22T08:12:34	census_ecn	wrote 1267437 observations to census_ecn.csv.gz
+2026-12-22T08:12:34	census_structure	done
+2026-12-22T11:59:41	census_trade_naics	module industries absent from the Census NAICS trade data: 213114, 213115, 562920, 423930
+2026-12-22T12:02:26	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-22T12:03:04	census_trade_naics	validated 356676 observations, 0 issues
+2026-12-22T12:03:53	census_trade_naics	wrote 356676 observations to census_trade_naics.csv.gz
+2026-12-22T12:03:53	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-22T12:26:37	uspto_patentsview	[3.5 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
+2026-12-22T12:28:01	uspto_patentsview	[4.9 min] filing dates matched: 8512784; last complete grant year 2025
+2026-12-22T12:43:30	uspto_patentsview	[20.4 min] in-scope CPC rows 6125361 on 1437893 patents; battery-stage overlay patent x scope pairs 275208 on 94436 patents
+2026-12-22T12:48:41	uspto_patentsview	[25.6 min] inventor rows: 22258463; share of inventors with unknown country 0.0071
+2026-12-22T12:49:26	uspto_patentsview	[26.3 min] battery-stage overlay: 94436 patents; 47 of 47 scopes matched; patents per stage (all years) BSC-ANY=94436, BSC-S2=5396, BSC-S3=42991, BSC-S4=35724, BSC-S5=47474, BSC-S6=12359, BSC-S7=871, BSC-S8=1753
+2026-12-22T12:49:56	uspto_patentsview	[26.8 min] core scope counts vs existing counts_scope_grant_year: 57550 cells, 0 differ
+2026-12-22T12:49:56	uspto_patentsview	[26.8 min] done (stage=scopes)
+2026-12-22T16:22:15	census_trade_naics	module industries absent from the Census NAICS trade data: 213114, 213115, 562920, 423930
+2026-12-22T16:23:11	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-22T16:23:34	census_trade_naics	validated 356676 observations, 0 issues
+2026-12-22T16:24:01	census_trade_naics	wrote 356676 observations to census_trade_naics.csv.gz
+2026-12-22T16:24:01	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-22T17:18:44	iea_critical_minerals	raw copy IEA Critical Minerals Dataset 2026.xlsx (sha256 05e0b244058c1f5f55b60842db1c5f077ec0ee22686204c91167abb9ae3637c8)
+2026-12-22T17:18:44	iea_critical_minerals	Notice sheet: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer If you have any feedback or questions, or would like to suggest a specific project to be added to the database, please contact: IEACriticalMinerals@iea.org.
+2026-12-22T17:18:45	iea_critical_minerals	sheet '2 Total supply for key minerals': 12 blocks, years 2025,2030,2035,2040; base year 2025
+2026-12-22T17:18:45	iea_critical_minerals	arithmetic checks: 48 block-years; max |sum-total|/total 0.0044; max |top3 computed-published| 0.0038; 0 outside tolerance
+2026-12-22T17:18:46	iea_critical_minerals	Cobalt - Mining 2025: top3 COD;IDN;RUS = 83.1%; top1 COD = 65.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Cobalt - Refining 2025: top3 CHN;FIN;CAN = 86.8%; top1 CHN = 75.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Graphite - Battery grade 2025: top3 CHN;JPN;IDN = 98.8%; top1 CHN = 94.4%; USA: 0.6% (rank 4 among listed)
+2026-12-22T17:18:46	iea_critical_minerals	Graphite - Mining (natural) 2025: top3 CHN;MDG;MOZ = 88.1%; top1 CHN = 80.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Lithium - Mining 2025: top3 AUS;CHN;CHL = 74.8%; top1 AUS = 34.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Lithium - Refining 2025: top3 CHN;CHL;ARG = 94.9%; top1 CHN = 73.7%; USA: 0.4% (rank 6 among listed)
+2026-12-22T17:18:46	iea_critical_minerals	Nickel - Mining 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 62.7%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Nickel - Refining 2025: top3 IDN;CHN;CAN = 79.5%; top1 IDN = 45.1%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:47	iea_critical_minerals	wrote 264 observations to iea_critical_minerals.csv.gz
+2026-12-22T17:33:19	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-22T17:33:19	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz

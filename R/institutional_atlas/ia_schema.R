@@ -109,7 +109,7 @@ ia_benchmarks <- function(vocab = NULL) {
 
 # Record-level amount: amount, amount_usd or amount_aud (exact names; `$` would partially match).
 ia_amt <- function(rec, default = NA_real_) {
-  for (k in c("amount", "amount_aud", "amount_jpy", "amount_usd")) {   # local currency first; US dollars only when nothing else is given
+  for (k in c("amount", "amount_aud", "amount_jpy", "amount_krw", "amount_usd")) {   # local currency first; US dollars only when nothing else is given
     v <- rec[[k]]
     if (!is.null(v) && length(v)) return(suppressWarnings(as.numeric(v[[1]])))
   }
@@ -118,8 +118,8 @@ ia_amt <- function(rec, default = NA_real_) {
 
 # Money label in the country's currency (scripts set options(ia.currency_symbol = ...)).
 ia_fmt_money <- function(x, sym = getOption("ia.currency_symbol", "$")) {
-  yen <- identical(sym, "\u00a5")   # yen amounts reach trillions
-  ifelse(is.na(x), "", ifelse(yen & abs(x) >= 1e12, sprintf("%s%.2ftn", sym, x / 1e12), ifelse(abs(x) >= 1e9, sprintf("%s%.2fbn", sym, x / 1e9),
+  big <- sym %in% c("\u00a5", "\u20a9")   # yen and won amounts reach trillions
+  ifelse(is.na(x), "", ifelse(big & abs(x) >= 1e12, sprintf("%s%.2ftn", sym, x / 1e12), ifelse(abs(x) >= 1e9, sprintf("%s%.2fbn", sym, x / 1e9),
          ifelse(abs(x) >= 1e6, sprintf("%s%.1fm", sym, x / 1e6), sprintf("%s%s", sym, format(round(x), big.mark = ",", trim = TRUE, scientific = FALSE))))))
 }
 
@@ -139,6 +139,11 @@ ia_fmt_position <- function(fp) {
 ia_l10n <- function(text, vocab = NULL) {
   rep <- if (is.null(vocab)) getOption("ia.l10n", list()) else ia_country(vocab)$l10n
   if (is.null(text) || !length(rep)) return(text)
+  # names of US bodies cited as sources keep their own name ("Congressional Research Service" is not a National Assembly body)
+  keep <- c("Congressional Research Service", "Congressional Budget Office", "Congressional Record", "Library of Congress")
+  mark <- sprintf("\u0001%d\u0001", seq_along(keep))
+  for (i in seq_along(keep)) text <- gsub(keep[i], mark[i], text, fixed = TRUE)
   for (r in rep) text <- gsub(r$from, r$to, text, fixed = TRUE)
+  for (i in seq_along(keep)) text <- gsub(mark[i], keep[i], text, fixed = TRUE)
   text
 }

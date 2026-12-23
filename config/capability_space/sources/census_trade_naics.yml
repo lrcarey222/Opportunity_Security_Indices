@@ -24,6 +24,21 @@ source:
     336111 + 336112 -> 336110, 335911 (+335912) -> 335910, 333249 (+333244) -> 333248 from 2023; the
     successors and the unchanged 5-digit parents (33611, 33591, 33324) are included as observations so a
     continuous series exists. The 2017-based module codes end in 2022.
+    On 2026-12-22 the observations were rebuilt from the cached 2026-12-18 responses (no API call;
+    vintage stays 2026-12-18) after the battery_chain industries were added to module.yml. That run
+    added 28 codes: mining 21223, 212230, 212234, 21229, 212290, 212299, 21239, 212390, 212393 and 212399,
+    plus 18 manufacturing codes from 325180 to 335999. 213114, 213115, 562920 and 423930 are services
+    and have no goods trade code. Mining code breaks in the trade data: 212234 -> 212230 in 2018
+    (imports: 212234 2013-2017, 212230 2018-2025; exports: 212234 2013-2018, 212230 2019-2025, so in 2018
+    imports sit under 212230 and exports under 212234); 212299 -> 212290 and 212393 + 212399 -> 212390 in
+    2023 (old codes 2013-2022, new codes 2023-2025). These breaks are NOT spliced: old and new codes are
+    kept as separate series, each with only the years the API reports for it, and nothing is filled or
+    imputed across the break. classification_version is the year-based label of cs_trade_naics_version
+    (NAICS2012 to 2016, NAICS2017 2017-2022, NAICS2022 from 2023), as for the manufacturing codes, so it
+    gives the period, not the NAICS edition that defines the code (212234, a NAICS 2012 code, carries
+    NAICS2017 in 2017-2018). Do not add old and new codes together; the 5-digit parents 21223, 21229 and
+    21239 are the series that run across the breaks. 335912 ends in 2022 (into 335910). These are
+    commodity-based codes: lithium, cobalt and graphite are only part of 212393, 212299 and 212399.
 indicators:
   - indicator_id: trade_naics.imports_general
     name: "US general imports by NAICS-based product code and partner"

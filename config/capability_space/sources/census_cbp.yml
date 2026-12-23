@@ -25,7 +25,16 @@ source:
     makes the 2006 queries fail (HTTP 500).
     Pre-2017 county queries are split into code groups because of the API cell limit.
     2017+ absent cells are not turned into rows (absence cannot be told apart from
-    no establishments).'
+    no establishments).
+    Since 2026-12-22 national and state observations also keep every code in the industries
+    list of config/capability_space/module.yml that lies outside 31-33 (the battery_chain
+    mining, recycling and scrap-wholesale codes: 21223, 212230, 212234, 21229, 212299, 21239,
+    212393, 212399, 213114, 213115, 562920, 423930), matched exactly (cs_census_structure_keep).
+    They were rebuilt from the cached 2026-12-15 responses (fetch_census_structure.R --only=cbp
+    --cache-only with OPSI_CS_VINTAGE=2026-12-15), so they carry vintage 2026-12-15; no API call
+    was made. Status rules are unchanged and identical for these codes (flags 1998-2011; inferred
+    withheld from 2012). NAICS 2022 codes 212290 and 212390 do not occur: CBP 2017-2023 is on a
+    NAICS 2017 basis. County rows still cover the pilot codes only.'
 indicators:
   - indicator_id: census_cbp.establishments
     name: Establishments (CBP)

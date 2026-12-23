@@ -66,7 +66,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
-| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
+| program_implementation | causal_research | eichenauer2024mild-f1 | eichenauer2024mild: Kiel Institute for the World Economy, Kiel Working Paper No. 2265 (2024) | [cross-country finding] Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition. |
 
 ## Sources
 jp_egov_mof_org_order_text; jp_egov_meti_org_order_text

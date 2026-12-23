@@ -108,6 +108,50 @@ cs_census_structure_is_mfg <- function(code, include_totals = TRUE) {
   m
 }
 
+# NAICS codes listed under `industries:` in config/capability_space/module.yml (a list of {naics, label, role,
+# group}), as written there ('31-33' stays a range).
+cs_census_structure_listed_codes <- function(industries) {
+  if (!length(industries)) return(character())
+  codes <- vapply(industries, function(z) if (is.null(z$naics)) NA_character_ else as.character(z$naics), "")
+  unique(codes[!is.na(codes) & nzchar(codes)])
+}
+
+# Codes kept as observations: manufacturing (cs_census_structure_is_mfg) plus every code listed in module.yml,
+# so battery-chain mining, waste-management and wholesale industries outside 31-33 are kept when listed. Listed
+# codes match exactly: listing 21223 does not bring in 212231 or 212234.
+cs_census_structure_keep <- function(code, listed = character(), include_totals = TRUE) {
+  cs_census_structure_is_mfg(code, include_totals) | as.character(code) %in% as.character(listed)
+}
+
+# Economic Census (ecnbasic) variables kept for listed codes outside manufacturing. ecnbasic offers one variable
+# list for every sector, and the API returns 0 for variables a sector's census does not collect. Checked against
+# the cached 2012, 2017 and 2022 national and state responses (2026-12-22): in mining (21) EMPAVPW, CEXBLD,
+# CEXMCH and DPRTOT are 0 in every row; in wholesale (42) and administrative, support and waste management (56)
+# only ESTAB, EMP, PAYANN, RCPTOT and (42 only) inventories are ever non-zero. RCPTOT is "sales, value of
+# shipments, or revenue": for mining it is the value of shipments and receipts and is kept under the shipments
+# indicator; for wholesale and services it is sales or revenue, a different concept, and is not kept. Sectors
+# not named here keep the three counts only.
+CS_CENSUS_ECN_SECTOR_VARS <- list(
+  "21" = c("ESTAB", "EMP", "PAYANN", "PAYANPW", "HOURS", "RCPTOT", "VALADD", "CSTMTOT", "CSTELEC", "ELECPCH",
+           "CEXTOT", "INVTOTB", "INVTOTE", "BENEFIT"),
+  other = c("ESTAB", "EMP", "PAYANN"))
+
+# Variable group of an ecnbasic code: "31-33" (manufacturing, all variables), a sector named in
+# CS_CENSUS_ECN_SECTOR_VARS, or "other".
+cs_census_structure_ecn_sector <- function(code) {
+  code <- as.character(code)
+  sec <- substr(code, 1, 2)
+  ifelse(cs_census_structure_is_mfg(code), "31-33",
+         ifelse(sec %in% setdiff(names(CS_CENSUS_ECN_SECTOR_VARS), "other"), sec, "other"))
+}
+
+# Rows of a variable map (CS_CENSUS_MFG_VARS) kept for one variable group.
+cs_census_structure_ecn_vars <- function(sector, vars = CS_CENSUS_MFG_VARS) {
+  if (identical(sector, "31-33")) return(vars)
+  keep <- CS_CENSUS_ECN_SECTOR_VARS[[if (sector %in% names(CS_CENSUS_ECN_SECTOR_VARS)) sector else "other"]]
+  vars[vars$var %in% keep, , drop = FALSE]
+}
+
 cs_census_structure_geo <- function(state = NA, county = NA) {
   state <- as.character(state); county <- as.character(county)
   has_st <- !is.na(state) & nzchar(state) & state != "00"

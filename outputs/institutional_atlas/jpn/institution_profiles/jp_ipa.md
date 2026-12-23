@@ -56,8 +56,8 @@ Formal eligibility and explicit targeting, independently sourced; observed use a
 |---|---|---|---|
 | jp_hr_economy_trade_industry | Committee on Economy, Trade and Industry | subject_allocation | HoR Rules art. 92 item 9(1) |
 | jp_hc_economy_industry | Committee on Economy and Industry | subject_allocation | HoC Rules art. 74 item 9 |
-| jp_hr_sp_regional_children_digital | Special Committee on Regional Revitalisation, Children Policy and the Formation of a Digital Society | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 |
-| jp_hc_sp_digital_ai | Special Committee on the Formation of a Digital Society, Utilization of Artificial Intelligence and Related Matters | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 |
+| jp_hr_sp_regional_children_digital | Special Committee on Regional Revitalisation, Children Policy and the Formation of a Digital Society | inquiry | Diet Act art. 45; HoR resolution of 2026-10-05 (inferred: the rule does not name this body) |
+| jp_hc_sp_digital_ai | Special Committee on the Formation of a Digital Society, Utilization of Artificial Intelligence and Related Matters | inquiry | Diet Act art. 45; HoC resolution of 2026-10-05 (inferred: the rule does not name this body) |
 
 ## International functions
 - **Functions.** none recorded

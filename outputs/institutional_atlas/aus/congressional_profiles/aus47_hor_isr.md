@@ -15,7 +15,7 @@ _No records._
 ## Executive institutions
 | Institution | Relationship | Basis |
 |---|---|---|
-| au_disr | subject_allocation | House of Representatives SO 215 |
+| au_disr | subject_allocation | House of Representatives SO 215 (inferred: the rule does not name this body) |
 
 ## Relevant sectors
 _No records._

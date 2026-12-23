@@ -167,43 +167,26 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
 | hsap00 | Committee on Appropriations |  4 | formal_rule |
-| hsap00 | Committee on Appropriations |  3 | formal_rule |
-| hsas00 | Committee on Armed Services |  1 | formal_rule |
-| hsas00 | Committee on Armed Services |  1 | formal_rule |
-| hsba00 | Committee on Financial Services |  5 | formal_rule; rule_interpretation |
-| hsba00 | Committee on Financial Services |  3 | formal_rule; rule_interpretation |
+| hsas00 | Committee on Armed Services |  2 | formal_rule |
+| hsba00 | Committee on Financial Services |  6 | formal_rule; rule_interpretation |
 | hsbu00 | Committee on the Budget |  4 | inferred |
-| hsbu00 | Committee on the Budget |  3 | inferred |
 | hsfa00 | Committee on Foreign Affairs |  1 | rule_interpretation |
 | hsgo00 | Committee on Oversight and Government Reform |  1 | formal_rule |
 | hsif00 | Committee on Energy and Commerce |  3 | formal_rule; inferred; rule_interpretation |
-| hsif00 | Committee on Energy and Commerce |  2 | formal_rule; inferred |
 | hsif03 | Subcommittee on Energy |  1 | rule_interpretation |
-| hsif03 | Subcommittee on Energy |  1 | rule_interpretation |
-| hsii00 | Committee on Natural Resources |  1 | reported_or_markup |
 | hsii00 | Committee on Natural Resources |  1 | reported_or_markup |
 | hsju00 |  |  1 | rule_interpretation |
-| hswm00 | Committee on Ways and Means | 11 | formal_rule; rule_interpretation |
-| hswm00 | Committee on Ways and Means |  6 | formal_rule |
-| hswm04 | Subcommittee on Trade |  6 | rule_interpretation |
-| hswm04 | Subcommittee on Trade |  3 | rule_interpretation |
+| hswm00 | Committee on Ways and Means | 13 | formal_rule; rule_interpretation |
+| hswm04 | Subcommittee on Trade |  8 | rule_interpretation |
 | jstx00 | Joint Committee on Taxation |  4 | rule_interpretation |
-| jstx00 | Joint Committee on Taxation |  3 | rule_interpretation |
-| ssas00 | Committee on Armed Services |  1 | formal_rule |
-| ssas00 | Committee on Armed Services |  1 | formal_rule |
-| ssbk00 | Committee on Banking, Housing, and Urban Affairs |  5 | formal_rule; inferred |
-| ssbk00 | Committee on Banking, Housing, and Urban Affairs |  3 | formal_rule |
+| ssas00 | Committee on Armed Services |  2 | formal_rule |
+| ssbk00 | Committee on Banking, Housing, and Urban Affairs |  6 | formal_rule; inferred |
 | ssbu00 | Committee on the Budget |  4 | inferred |
-| ssbu00 | Committee on the Budget |  3 | inferred |
 | sseg00 | Committee on Energy and Natural Resources |  3 | formal_rule; reported_or_markup |
-| sseg00 | Committee on Energy and Natural Resources |  2 | formal_rule; reported_or_markup |
 | ssev00 | Committee on Environment and Public Works |  1 | formal_rule |
-| ssev00 | Committee on Environment and Public Works |  1 | formal_rule |
-| ssfi00 | Committee on Finance | 11 | formal_rule; inferred |
-| ssfi00 | Committee on Finance |  6 | formal_rule |
+| ssfi00 | Committee on Finance | 13 | formal_rule; inferred |
 | ssfr00 | Committee on Foreign Relations |  1 | reported_or_markup |
 | ssga00 | Committee on Homeland Security and Governmental Affairs |  2 | inferred; reported_or_markup |
-| ssga00 | Committee on Homeland Security and Governmental Affairs |  1 | reported_or_markup |
 
 ## International institutional relationships
 | Id | Arrangement | Partners | Status |
@@ -217,14 +200,13 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 ## Evidence Base
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
-| administrative_capacity | qualitative_institutional | INST-044 |  | Curated institutional case: IRS implementation of new IRA credits: rule-making and the elective pay and transfer system. |
+| administrative_capacity | qualitative_institutional | INST-044 | Curated institutional case | Curated institutional case: IRS implementation of new IRA credits: rule-making and the elective pay and transfer system. |
 | administrative_capacity | descriptive_audit | tigta2024review-f1 | tigta2024review: Treasury Inspector General for Tax Administration, Final Audit Report 2024-308-035 (2024) | The credit applied to components sold from January 1, 2023, but proposed regulations were not published until December 15, 2023, and final regulations were still pending in early 2024; firms therefore claimed the first year of credits without proposed rules. |
 | administrative_capacity | descriptive_audit | tigta2024review-f2 | tigta2024review: Treasury Inspector General for Tax Administration, Final Audit Report 2024-308-035 (2024) | Chief Counsel had no written procedure for logging and considering pre-rulemaking comments. For 45X, about 9 percent of 924 comments were not transcribed and written consideration was documented for 38 percent of those transcribed; for the elective-payment and transfer provisions, written consideration was documented for under 1 percent. Dozens of comments relevant to the other provision were never referred across drafting teams. |
 | conditionality_enforcement | qualitative_institutional | barlow2024analysis-f2 | barlow2024analysis: Idaho National Laboratory, report INL/RPT-24-82448 (Securing Solar for the Grid), for DOE EERE Solar Energy Technologies Office (2024) | Because domestic content is scored by component cost rather than criticality, modules (a large cost share) are rewarded far more than inverters and other connected digital components; the authors link this to rapid module capacity growth alongside modest inverter growth. |
 | disbursement_delivery | descriptive_audit | gao2025defense-f3 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD struggled to obligate funds on time because a single executive agent limited contracting staff, mid-year supplementals counted against a USD 750 million balance cap, and continuing resolutions delayed awards; DOD lacks in-house expertise for DPA loans, and HHS found its first civilian presidential determination slow and difficult. |
 | monitoring_evaluation | descriptive_audit | crs2026section-f2 | crs2026section: Congressional Research Service, In Focus IF12809 (version 3, updated October 20, 2026) (2026) | CRS found no post hoc analysis of the credit's economic or environmental effects; ex-ante studies from 2023-25 projected it would push solar and wind component costs below average import prices and lower EV battery costs, but did not examine emissions, import reliance or employment. |
 | monitoring_evaluation | descriptive_audit | gao2015electricity-f1 | gao2015electricity: U.S. Government Accountability Office, GAO-15-302 (2015) | The ITC and PTC, the two largest tax expenditures for utility-scale generation, cost an estimated $11.5 billion over 2004-2013, but the generating capacity they supported is unknown because IRS collects credit claims as aggregate line items and has no project-level data for the PTC; GAO concludes Congress cannot evaluate their effectiveness. |
-| monitoring_evaluation | descriptive_audit | gao2025energyrelated-f1 | gao2025energyrelated: U.S. Government Accountability Office, GAO-25-107704 (2025) | As of January 2025, IRS had internal data for only six of the 21 IRA energy tax expenditures, expected data for 11 more during 2025 and for the last four in 2026 or 2027, with data generally arriving about two years after the tax year. |
 | monitoring_evaluation | descriptive_audit | gao2025energyrelated-f1 | gao2025energyrelated: U.S. Government Accountability Office, GAO-25-107704 (2025) | As of January 2025, IRS had internal data for only six of the 21 IRA energy tax expenditures, expected data for 11 more during 2025 and for the last four in 2026 or 2027, with data generally arriving about two years after the tax year. |
 | political_durability | causal_research | balkir2026green-f5 | balkir2026green: arXiv preprint (econ.GN) (2026) | Support for state renewable requirements rose about 5 percentage points in designated counties, with no shift in support for carbon or clean air rules; gains concentrated among moderate Republicans and parents. |
 | political_durability | administrative_record | barradale2010impact-f1 | barradale2010impact: Energy Policy 38(12), 7698-7709 (2010) | US annual wind additions fell sharply in 2000, 2002 and 2004, years in which the PTC had lapsed or was renewed too late to allow a construction window, even though every lapse was later covered retroactively. |
@@ -233,20 +215,21 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | political_durability | statutory_fact | buffie2025iraa-f2 | buffie2025iraa: Congressional Research Service, Insight IN12624 (2025) | The new technology-neutral clean electricity credits were the main target: wind and solar must start construction by July 5, 2026 or be in service before 2028, and JCT scores the clean electricity investment credit restrictions alone at $136.7 billion of savings over FY2026-2033. Legacy wind and solar credits for projects begun before 2025 were left untouched. |
 | political_durability | descriptive_audit | crs2026section-f4 | crs2026section: Congressional Research Service, In Focus IF12809 (version 3, updated October 20, 2026) (2026) | Three years after enactment, P.L. 119-21 ended wind-component credits after 2027, converted permanent mineral credits into a 2031-34 phase-out, added foreign-entity limits and a 65 percent domestic-content test, and added metallurgical coal, the only eligible product without a US production requirement. |
 | political_durability | administrative_record | gazmararian2026why-f2 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Living near new projects does not raise the share crediting the Biden Administration; point estimates are near zero and equivalence tests reject effects larger than 6.7 points (manufacturing) and 6.6 points (renewables). |
-| political_durability | administrative_record | gazmararian2026why-f2 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Living near new projects does not raise the share crediting the Biden Administration; point estimates are near zero and equivalence tests reject effects larger than 6.7 points (manufacturing) and 6.6 points (renewables). |
 | political_durability | administrative_record | gazmararian2026why-f3 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Governors receive the most credit for clean-energy investment in respondents' states; President Biden trails by eight points, and 41 per cent see him as responsible. Respondents credit governors more when they share the governor's party. |
-| political_durability | administrative_record | gazmararian2026why-f3 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Governors receive the most credit for clean-energy investment in respondents' states; President Biden trails by eight points, and 41 per cent see him as responsible. Respondents credit governors more when they share the governor's party. |
-| political_durability | qualitative_institutional | INST-036 |  | Curated institutional case: Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015). |
-| political_durability | qualitative_institutional | INST-036 |  | Curated institutional case: Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015). |
-| political_durability | qualitative_institutional | INST-037 |  | Curated institutional case: Selective reversal of the IRA in the 2025 reconciliation law, and the electoral return to local investment. |
-| political_durability | qualitative_institutional | INST-037 |  | Curated institutional case: Selective reversal of the IRA in the 2025 reconciliation law, and the electoral return to local investment. |
+| political_durability | qualitative_institutional | INST-036 | Curated institutional case | Curated institutional case: Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015). |
+| political_durability | qualitative_institutional | INST-037 | Curated institutional case | Curated institutional case: Selective reversal of the IRA in the 2025 reconciliation law, and the electoral return to local investment. |
 | political_durability | statutory_fact | irs2025certifications-f2 | irs2025certifications: Internal Revenue Service, Announcement 2025-22 (Internal Revenue Bulletin) (2025) | OBBBA (July 2025) amended s48C(e)(3)(C) so that previously allocated Round 1 credits that are later revoked are no longer available for future allocation rounds. |
-| political_durability | modelled_result | jct2025estimated-f1 | jct2025estimated: Joint Committee on Taxation, U.S. Congress, JCX-35-25 (2025) | Less than three years after enactment, Congress terminated, phased out or restricted most IRA clean-energy credits; JCT scores the chapter that does so as a revenue gain of about $499 billion over ten years, a measure of how much expected support was withdrawn. |
 | political_durability | modelled_result | jct2025estimated-f1 | jct2025estimated: Joint Committee on Taxation, U.S. Congress, JCX-35-25 (2025) | Less than three years after enactment, Congress terminated, phased out or restricted most IRA clean-energy credits; JCT scores the chapter that does so as a revenue gain of about $499 billion over ten years, a measure of how much expected support was withdrawn. |
 | political_durability | modelled_result | jct2025estimated-f4 | jct2025estimated: Joint Committee on Taxation, U.S. Congress, JCX-35-25 (2025) | The reversal was selective: terminating the clean vehicle credit (about $77.8 billion) and restricting the clean electricity investment credit (about $165.7 billion) raise revenue, while extending the clean fuel production credit and modifying the carbon oxide sequestration credit cost about $25.7 billion and $14.2 billion. |
 | political_durability | causal_research | keuzenkamp2026effectiveness-f4 | keuzenkamp2026effectiveness: Proceedings of the National Academy of Sciences 123(33): e2600276123 (2026) | No significant change in Republican presidential vote share in designated Rust Belt counties through 2024, and no change in county climate-policy attitudes. |
 | political_durability | causal_research | kurban2022does-f1 | kurban2022does: SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04) (2022) | After the 2015 lapse, exports of the ten most ExIm-dependent industries fell on average about 2.2-2.6 percent relative to synthetic controls, which the author translates into roughly 55-56 cents of exports per dollar of lost ExIm support. |
 | political_durability | causal_research | miao2026green-f1 | miao2026green: APSA Preprints (version 2, 19 June 2026) (2026) | Counties receiving IRA-linked investment showed no consistent change in Democratic vote share in the 2024 presidential, House, Senate or gubernatorial races relative to reweighted never-treated counties. The presidential estimate is 0.084 pp with SE 0.361; a Senate estimate near 1 pp loses significance in robustness checks. |
+| political_durability | causal_research | morton2026electoral-f1 | morton2026electoral: npj Climate Action 5:99 (2026) | Instrumented IRA investment raised incumbents' 2022-24 vote share swing for both Democrats and Republicans, although no Republican voted for the bill. |
+| political_durability | administrative_record | morton2026electoral-f4 | morton2026electoral: npj Climate Action 5:99 (2026) | Although Republican incumbents claimed credit for IRA investment and some lobbied to protect the credits, the authors note that only two Republican House members opposed the 2025 repeal of many IRA provisions. |
+| political_durability | causal_research | muller2025big-f1 | muller2025big: OSF Preprints (2025) | Counties with announced IRA-linked investments saw no statistically detectable change in the 2024 Democratic two-party vote share relative to matched counties; the point estimate is about 0.15 percentage points, equivalent to a few hundred votes per county. |
+| political_durability | administrative_record | shimberg2026employment-f2 | shimberg2026employment: SSRN working paper (2026) | Local job gains were concentrated in populous counties whose residents already supported climate policy, limiting the credits' scope to build new constituencies. |
+| program_implementation | administrative_record | allan2026us-f1 | allan2026us: Environmental Research Letters 21, 034019 (2026) | Projects announced after the IRA raised projected 2030 US capacity from 19 to 87 GW of modules, 9 to 31 GW of cells and 5 to 15 GW of wafers, and from 571 to 1,057 GWh of battery cells, with large increases in cathode, anode and precursor pipelines. |
+| program_implementation | administrative_record | allan2026us-f2 | allan2026us: Environmental Research Letters 21, 034019 (2026) | Even assuming every announced project is built on time and run at full capacity, 2030 US supply would meet only 44 per cent of cell, 21 per cent of wafer, 18 per cent of ingot and 31 per cent of polysilicon needs for US-made modules, and 48 per cent of cathode, 28 per cent of anode and 26 per cent of precursor needs for US battery cells. |
 
 _Table truncated at 30 rows; full table in outputs/institutional_atlas/tables/._
 

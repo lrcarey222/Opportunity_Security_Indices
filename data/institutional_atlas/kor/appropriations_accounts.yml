@@ -1,0 +1,637 @@
+# KOR Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: KR-FUND-CLIMATE-RESPONSE
+  title: Climate Response Fund
+  title_ko: 기후대응기금
+  institution_id: kr_mcee
+  agency_code: Ministry of Climate, Energy and Environment
+  budget_function: Climate response, the move to carbon neutrality and green growth. From 2027 it also carries zero-emission
+    vehicle, hydrogen and carbon capture lines that were in the energy special account.
+  funding_type: multi_year_fund
+  appropriations_bill: Framework Act on Carbon Neutrality and Green Growth arts. 69 to 72; fund plan voted by the National
+    Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Its income includes revenue from auctioned emission allowances and 7 percent of the transport, energy and environment
+    tax, paid in through the general account. The climate minister has managed it since 1 October 2025; before that the finance
+    ministry did, and the budget data list its lines up to 2026 under the finance ministry.
+  provenance:
+    sources:
+    - source_id: kr_law_279771
+      location: arts. 69 to 72
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2026-05-12'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-ELECTRIC-POWER-INDUSTRY
+  title: Electric Power Industry Basis Fund
+  title_ko: 전력산업기반기금
+  institution_id: kr_mcee
+  agency_code: Ministry of Climate, Energy and Environment
+  budget_function: Renewable power, demand management, power research and other power sector uses.
+  funding_type: multi_year_fund
+  appropriations_bill: Electric Utility Act arts. 48 to 52; fund plan voted by the National Assembly under the National Finance
+    Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Paid for mainly by a charge on electricity bills.
+  provenance:
+    sources:
+    - source_id: kr_law_289751
+      location: arts. 48 to 52
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2026-09-15'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The fund is
+      in operation. The version of the Act that was read was promulgated on 15 September 2026, and its changes take effect
+      in stages up to 16 March 2027.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-FUTURE-RESPONSE
+  title: Future Response Fund
+  title_ko: 미래대응기금
+  institution_id: kr_mpb
+  agency_code: Ministry of Planning and Budget
+  budget_function: Investment for future growth, held in general, youth, growth engine, regional, and education and talent
+    accounts.
+  funding_type: multi_year_fund
+  appropriations_bill: Act on the Establishment and Operation of the Future Response Fund arts. 3 to 5; fund plan voted by
+    the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: Created on 16 December 2026; first plan year 2027. The Minister of Planning and Budget manages it. Several ministries
+    spend from it.
+  provenance:
+    sources:
+    - source_id: kr_law_292783
+      location: arts. 3 to 5 and the article on management
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2026-12-16'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-INDUSTRIAL-TECHNOLOGY
+  title: Industrial Technology Promotion and Commercialization Fund
+  title_ko: 산업기술진흥및사업화촉진기금
+  institution_id: kr_motir
+  agency_code: Ministry of Trade, Industry and Resources
+  budget_function: Industrial technology promotion and commercialisation, including loans.
+  funding_type: multi_year_fund
+  appropriations_bill: Industrial Technology Innovation Promotion Act arts. 37-2 to 37-7; fund plan voted by the National
+    Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_284363
+      location: arts. 37-2 to 37-7
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2026-09-18'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-NUCLEAR
+  title: Nuclear Fund
+  title_ko: 원자력기금
+  institution_id: kr_msit
+  agency_code: Ministry of Science and ICT
+  budget_function: Nuclear research and development, and nuclear safety regulation, in two separate accounts.
+  funding_type: multi_year_fund
+  appropriations_bill: Nuclear Energy Promotion Act arts. 17 and 18; fund plan voted by the National Assembly under the National
+    Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: The science minister manages the research account. The Nuclear Safety and Security Commission manages the safety regulation
+    account.
+  provenance:
+    sources:
+    - source_id: kr_law_283881
+      location: arts. 17 and 18
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2026-09-11'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-RADIOACTIVE-WASTE
+  title: Radioactive Waste Management Fund
+  title_ko: 방사성폐기물관리기금
+  institution_id: kr_mcee
+  agency_code: Ministry of Climate, Energy and Environment
+  budget_function: Management of radioactive waste of all levels.
+  funding_type: multi_year_fund
+  appropriations_bill: Radioactive Waste Management Act arts. 28 to 31; fund plan voted by the National Assembly under the
+    National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: Its income includes charges on those who produce the waste.
+  provenance:
+    sources:
+    - source_id: kr_law_276509
+      location: arts. 28 to 31
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-RESOURCE-SECURITY
+  title: Resource Security Fund
+  title_ko: 자원안보기금
+  institution_id: kr_motir
+  agency_code: Ministry of Trade, Industry and Resources
+  budget_function: Resource security crises, supply chains for key resources and national resource security.
+  funding_type: multi_year_fund
+  appropriations_bill: Special Act on National Resource Security arts. 39 to 42; fund plan voted by the National Assembly
+    under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Enacted but not yet in operation on 22 December 2026. It starts on 1 January 2027 and takes over oil, minerals, overseas
+    resource and mine lines of the energy special account.
+  provenance:
+    sources:
+    - source_id: kr_law_292915
+      location: arts. 39 to 42
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this fund
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-FUND-TRADE-INSURANCE
+  title: Trade Insurance Fund
+  title_ko: 무역보험기금
+  institution_id: kr_ksure
+  agency_code: Korea Trade Insurance Corporation
+  budget_function: Trade insurance and guarantees written by K-SURE.
+  funding_type: multi_year_fund
+  appropriations_bill: Trade Insurance Act arts. 30 to 36
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: The government contribution is a line of the general account of the Ministry of Trade, Industry and Resources and
+    is recorded there.
+  provenance:
+    sources:
+    - source_id: kr_law_276501
+      location: arts. 30 to 36
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Insurance and guarantee contracts are exposure, not spending.
+  as_of: '2026-12-22'
+- account_id: KR-GA-FSC-INDUSTRIAL-FINANCE
+  title: 'General account: industrial finance lines'
+  title_ko: 일반회계 (금융위원회)
+  institution_id: kr_fsc
+  agency_code: Financial Services Commission
+  budget_function: Capital contributions to the Korea Development Bank for the Nuclear Industry Growth Fund (2025) and the
+    government contribution to the National Growth Fund (2026).
+  funding_type: annual_appropriation
+  appropriations_bill: Annual budget, general account (일반회계), voted by the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_292785
+      location: definition and passage of the annual budget
+    - source_id: kr_openfiscal_budget_2026_page
+      location: lines in the general account
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account is one account for the whole government. This record covers only the lines of one ministry
+      that fund the programs in this atlas.
+  as_of: '2026-12-22'
+- account_id: KR-GA-MCEE-HLW-COMMITTEE
+  title: 'General account: High-level Radioactive Waste Management Committee lines'
+  title_ko: 일반회계 (고준위 방사성폐기물 관리위원회)
+  institution_id: kr_mcee
+  agency_code: Ministry of Climate, Energy and Environment
+  budget_function: Staff, running costs and support of the High-level Radioactive Waste Management Committee.
+  funding_type: annual_appropriation
+  appropriations_bill: Annual budget, general account (일반회계), voted by the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_292785
+      location: definition and passage of the annual budget
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in the general account
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account is one account for the whole government. This record covers only the lines of one ministry
+      that fund the programs in this atlas. The committee is separate from the ministry; the data set lists its budget under
+      the ministry.
+  as_of: '2026-12-22'
+- account_id: KR-GA-MOFE-ECONOMIC-COOPERATION
+  title: 'General account: finance and economy lines'
+  title_ko: 일반회계 (재정경제부)
+  institution_id: kr_mofe
+  agency_code: Ministry of Finance and Economy
+  budget_function: US investment support programme, capital of the Export-Import Bank of Korea and supply chain stabilisation
+    programme.
+  funding_type: annual_appropriation
+  appropriations_bill: Annual budget, general account (일반회계), voted by the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_292785
+      location: definition and passage of the annual budget
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in the general account
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account is one account for the whole government. This record covers only the lines of one ministry
+      that fund the programs in this atlas.
+  as_of: '2026-12-22'
+- account_id: KR-GA-MOLIT-RESEARCH
+  title: 'General account: land and transport research and testing lines'
+  title_ko: 일반회계 (국토교통부)
+  institution_id: kr_molit
+  agency_code: Ministry of Land, Infrastructure and Transport
+  budget_function: Used battery safety research and testing equipment.
+  funding_type: annual_appropriation
+  appropriations_bill: Annual budget, general account (일반회계), voted by the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_292785
+      location: definition and passage of the annual budget
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in the general account
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account is one account for the whole government. This record covers only the lines of one ministry
+      that fund the programs in this atlas.
+  as_of: '2026-12-22'
+- account_id: KR-GA-MOTIR-INDUSTRY
+  title: 'General account: trade, industry and resources lines'
+  title_ko: 일반회계 (산업통상부)
+  institution_id: kr_motir
+  agency_code: Ministry of Trade, Industry and Resources
+  budget_function: Strategic industry complexes, investment grants, trade insurance contributions, export control, trade remedies
+    and industrial research.
+  funding_type: annual_appropriation
+  appropriations_bill: Annual budget, general account (일반회계), voted by the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_292785
+      location: definition and passage of the annual budget
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in the general account
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account is one account for the whole government. This record covers only the lines of one ministry
+      that fund the programs in this atlas.
+  as_of: '2026-12-22'
+- account_id: KR-GA-MSIT-RESEARCH
+  title: 'General account: science and ICT research lines'
+  title_ko: 일반회계 (과학기술정보통신부)
+  institution_id: kr_msit
+  agency_code: Ministry of Science and ICT
+  budget_function: Battery source technology research.
+  funding_type: annual_appropriation
+  appropriations_bill: Annual budget, general account (일반회계), voted by the National Assembly under the National Finance Act
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_292785
+      location: definition and passage of the annual budget
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in the general account
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account is one account for the whole government. This record covers only the lines of one ministry
+      that fund the programs in this atlas.
+  as_of: '2026-12-22'
+- account_id: KR-PBF-ADVANCED-STRATEGIC-INDUSTRY-FUND
+  title: Advanced Strategic Industry Fund
+  title_ko: 첨단전략산업기금
+  institution_id: kr_kdb
+  agency_code: Korea Development Bank
+  budget_function: Finance for companies in advanced strategic industries and their supply chains.
+  funding_type: own_source
+  appropriations_bill: Korea Development Bank Act arts. 29-7 to 29-11
+  in_fedspend: false
+  credit_account_type: program
+  note: Set up at the Korea Development Bank by an amendment promulgated on 9 September 2025 that took effect three months
+    later. Financed by fund bonds, borrowing and contributions.
+  provenance:
+    sources:
+    - source_id: kr_law_277271
+      location: arts. 29-7 to 29-11
+    effective_date: '2025-12-10'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Outside the budget. Bonds, loans and investments of the fund are not appropriations and are not in the appropriation
+      records.
+  as_of: '2026-12-22'
+- account_id: KR-PBF-KUS-STRATEGIC-INVESTMENT-FUND
+  title: Korea-US Strategic Investment Fund
+  title_ko: 한미전략투자기금
+  institution_id: kr_kusic
+  agency_code: Korea-U.S. Strategic Investment Corporation
+  budget_function: Strategic investments under the Korea-US investment arrangement.
+  funding_type: own_source
+  appropriations_bill: Special Act on the Operation and Management of Strategic Investment between the Republic of Korea and
+    the United States of America arts. 40 to 43
+  in_fedspend: false
+  credit_account_type: program
+  note: Set up at the Korea-U.S. Strategic Investment Corporation. Budget money for the US investment support programme is
+    recorded under the general account. The Act was promulgated on 17 March 2026 and took effect on 18 June 2026.
+  provenance:
+    sources:
+    - source_id: kr_law_284615
+      location: arts. 40 to 43
+    effective_date: '2026-06-18'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Outside the budget. Bonds, loans and investments of the fund are not appropriations and are not in the appropriation
+      records. The link between the budget programme and this fund is not stated in the budget data.
+  as_of: '2026-12-22'
+- account_id: KR-PBF-SUPPLY-CHAIN-STABILIZATION-FUND
+  title: Supply Chain Stabilization Fund
+  title_ko: 공급망안정화기금
+  institution_id: kr_kexim
+  agency_code: Export-Import Bank of Korea
+  budget_function: Finance for securing key items and for investment and technology that stabilise supply chains.
+  funding_type: own_source
+  appropriations_bill: Framework Act on Supporting Supply Chain Stabilization for Economic Security arts. 38 and following
+  in_fedspend: false
+  credit_account_type: program
+  note: Set up at the Export-Import Bank of Korea. Government contributions are recorded under the budget accounts that pay
+    them.
+  provenance:
+    sources:
+    - source_id: kr_law_280361
+      location: arts. 38 and following
+    effective_date: '2026-06-24'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Outside the budget. Bonds, loans and investments of the fund are not appropriations and are not in the appropriation
+      records.
+  as_of: '2026-12-22'
+- account_id: KR-SA-ENERGY-RESOURCES
+  title: Special Account for Energy and Resources-related Projects
+  title_ko: 에너지및자원사업특별회계
+  institution_id: kr_mcee
+  agency_code: Ministry of Climate, Energy and Environment
+  budget_function: Supply, price stability and projects for energy and resources. It has an investment account and a loan
+    account.
+  funding_type: special_account
+  appropriations_bill: Special Accounts for Energy and Resources-related Projects Act arts. 3 to 6; annual budget
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: Repealed from 1 January 2027. In the 2027 budget its lines appear in the Climate Response Fund and the Resource Security
+    Fund. Managed by the Minister of Climate, Energy and Environment since 1 October 2025, and earlier by the industry minister;
+    several resource lines stayed with the Ministry of Trade, Industry and Resources.
+  provenance:
+    sources:
+    - source_id: kr_law_276553
+      location: arts. 3 to 6
+    - source_id: kr_law_292943
+      location: repeal
+    - source_id: kr_openfiscal_budget_2026_page
+      location: lines in this account
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines. The repealed
+      version of the Act applies until 31 December 2026.
+  as_of: '2026-12-22'
+- account_id: KR-SA-ENVIRONMENT
+  title: Special Account for Environmental Improvement
+  title_ko: 환경개선특별회계
+  institution_id: kr_mcee
+  agency_code: Ministry of Climate, Energy and Environment
+  budget_function: Environmental improvement projects, including used battery circulation.
+  funding_type: special_account
+  appropriations_bill: Framework Act on Environmental Policy art. 45; annual budget
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: ''
+  provenance:
+    sources:
+    - source_id: kr_law_276839
+      location: art. 45
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this account
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-SA-MPE
+  title: Special Account for the Competitiveness and Supply Chain Stabilization of the Materials, Parts and Equipment Industry
+  title_ko: 소재·부품·장비산업 경쟁력강화 및 공급망안정화 특별회계
+  institution_id: kr_motir
+  agency_code: Ministry of Trade, Industry and Resources
+  budget_function: Research, infrastructure and support for materials, parts and equipment.
+  funding_type: special_account
+  appropriations_bill: Act on Special Measures for the Competitiveness and Supply Chain Stabilization of the Materials, Parts
+    and Equipment Industry arts. 68 to 70; annual budget
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: Valid until 31 December 2029.
+  provenance:
+    sources:
+    - source_id: kr_law_276539
+      location: arts. 68 to 70
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this account
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-SA-PROCUREMENT
+  title: Special Account for Procurement
+  title_ko: 조달특별회계
+  institution_id: kr_pps
+  agency_code: Public Procurement Service
+  budget_function: Runs the government procurement business, including the purchase, storage and sale of stockpile goods.
+  funding_type: special_account
+  appropriations_bill: Government Enterprise Budget Act art. 3; annual budget
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: Fees from the bodies served and any surplus on stockpile sales go to this account. Money for stockpile goods passes
+    to a revolving fund.
+  provenance:
+    sources:
+    - source_id: kr_law_276143
+      location: arts 2 to 4
+    - source_id: kr_law_283847
+      location: arts 16 and 30
+    - source_id: kr_openfiscal_budget_2026_page
+      location: lines of the Public Procurement Service
+    effective_date: '2026-01-02'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The date the account was created was not checked.
+  as_of: '2026-12-22'
+- account_id: KR-SA-REGIONAL-BALANCED-DEVELOPMENT
+  title: Special Account for Regional Balanced Development
+  title_ko: 지역균형발전특별회계
+  institution_id: kr_mpb
+  agency_code: Ministry of Planning and Budget
+  budget_function: Regional projects, including hydrogen city support.
+  funding_type: special_account
+  appropriations_bill: Special Act on Decentralization and Balanced Growth arts. 74 and 75; annual budget
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: Managed by the Minister of Planning and Budget. The Act was called the Special Act on Decentralization and Balanced
+    Regional Development until 2 June 2026. From 1 January 2027 the account has five parts, including a new one for cooperation
+    across regions.
+  provenance:
+    sources:
+    - source_id: kr_law_286503
+      location: arts. 74 to 76
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this account
+    effective_date: '2026-06-02'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'
+- account_id: KR-SA-SEMICONDUCTOR
+  title: Special Account for Semiconductor Industry Competitiveness
+  title_ko: 반도체산업경쟁력강화특별회계
+  institution_id: kr_motir
+  agency_code: Ministry of Trade, Industry and Resources
+  budget_function: Support for the semiconductor industry, including infrastructure and power supply for complexes.
+  funding_type: special_account
+  appropriations_bill: Special Act on Strengthening the Competitiveness of and Supporting the Semiconductor Industry arts.
+    35 and 36; annual budget
+  house_subcommittee_id: kr_na_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: First budget year 2027. Valid until 31 December 2036.
+  provenance:
+    sources:
+    - source_id: kr_law_284355
+      location: arts. 35 and 36
+    - source_id: kr_openfiscal_budget_2027_page
+      location: lines in this account
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The amounts recorded for programs are single budget lines.
+  as_of: '2026-12-22'

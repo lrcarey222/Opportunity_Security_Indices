@@ -310,7 +310,7 @@ The function map holds 10 appropriations, 51 formal jurisdiction, 11 inferred ju
 
 Statutory amounts, budget lines and announced envelopes are listed line by line in Appendix F, because lines for one program differ in measure, year and instrument and cannot be summed. Commitments, loan principal and equity are sums of award years 2022-2025 from the NEIS Japan subsidy ledger, which records grants at award value and loans and equity at face value. Blank means not recorded, not zero. Columns are different measures and are not added.
 
-| Benchmark | Statutory and appropriation lines | Committed | Paid | Loan principal | Equity | Guarantees | Tax expenditure |
+| Benchmark | Recorded amount lines (budgets, ceilings, estimates, envelopes) | Committed | Paid | Loan principal | Equity | Guarantees | Tax expenditure |
 |---|---|---|---|---|---|---|---|
 | GX Promotion Act (Climate Transition Bonds and GX investment support) | 11 (Appendix F) |  |  |  |  |  |  |
 | Economic Security Promotion Act supply assurance (batteries) | 6 (Appendix F) | ¥624.00bn |  |  |  |  |  |

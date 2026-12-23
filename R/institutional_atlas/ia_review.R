@@ -68,7 +68,7 @@ ia_coverage_stats <- function(comp, inp, fiscal) {
   sector_cov <- do.call(rbind, lapply(unique(comp$sectors$sector_id), function(s) {
     d <- sec[sec$sector %in% s, ]
     data.frame(sector = s, programs = length(unique(d$program_id)),
-               programs_formal_or_stated = length(unique(d$program_id[d$basis %in% c("formal_eligibility", "stated_targeting")])),
+               programs_formal_or_stated = length(unique(d$program_id[d$basis %in% c(IA_BASIS_GROUPS$formal_targeting, "stated_targeting")])),
                programs_ips_mapping = length(unique(d$program_id[d$basis == "ips_mapping"])), stringsAsFactors = FALSE)
   }))
   list(

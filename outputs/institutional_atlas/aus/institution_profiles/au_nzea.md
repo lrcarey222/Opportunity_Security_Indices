@@ -45,7 +45,7 @@ _No records._
 ## Parliamentary committees
 | Committee | Name | Relationship | Basis |
 |---|---|---|---|
-| aus48_sen_econ_leg | Economics Legislation Committee | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament |
+| aus48_sen_econ_leg | Economics Legislation Committee | estimates_allocation | Senate SO 26; SO 25(2)(a); Senate allocation resolution, 48th Parliament (inferred: the rule does not name this body) |
 
 ## International functions
 - **Functions.** none recorded

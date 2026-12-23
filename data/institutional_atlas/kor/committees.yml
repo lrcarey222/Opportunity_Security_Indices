@@ -1,0 +1,824 @@
+# KOR Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: kr_na_agriculture_oceans
+  congress: 22
+  chamber: National Assembly
+  name: Agriculture, Food, Rural Affairs, Oceans, and Fisheries Committee
+  name_ko: 농림축산식품해양수산위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 11 (농림축산식품해양수산위원회), translated: (a) matters under the Ministry
+    of Agriculture, Food and Rural Affairs; (b) matters under the Ministry of Oceans and Fisheries. The responsible standing
+    committee also makes the preliminary review of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2)
+    and conducts the annual inspection of them (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 11
+  relevant_policy_functions:
+  - Ministry of Oceans and Fisheries matters, including ports and fisheries
+  members: 19
+  chair: SEO Samseok
+  chair_ko: 서삼석
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 11
+    - source_id: kr_law_288747
+      location: 농림축산식품해양수산위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 농림축산식품해양수산위원회
+    - source_id: kr_na_committees_en_page
+      location: Agriculture, Food, Rural Affairs, Oceans, and Fisheries Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 11
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. The wording of item 11 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_budget
+  congress: 22
+  chamber: National Assembly
+  name: Special Committee on Budget and Accounts
+  name_ko: 예산결산특별위원회
+  committee_kind: special_committee
+  formal_jurisdiction: 'National Assembly Act art. 45(1), translated: a Special Committee on Budget and Accounts is established
+    to examine the budget bill, the fund management plan bill and the settlement of accounts (the settlement of revenue and
+    expenditure and the settlement of the funds). It has 50 members (art. 45(2)), who serve for one year (art. 45(3)). The
+    rules that a special committee must have a fixed period of activity do not apply to it (art. 45(5)), so it is permanent.'
+  rule_citation: National Assembly Act art. 45
+  relevant_policy_functions:
+  - 'Examines the budget bill and the settlement of accounts after the preliminary reviews of the standing committees and
+    before the plenary vote (art. 84(2)): general questions on policy, examination by ministry or in subcommittees, debate
+    and vote (art. 84(3))'
+  - Examines fund management plans in the same way (art. 84-2) and must hold a public hearing on the main budget (art. 84-3)
+  - Committees must finish the budget by 30 November; otherwise it is treated as placed before the plenary the next day, unless
+    the Speaker and the party groups agree otherwise (art. 85-3)
+  - Consulted by other committees on bills that need substantial budget or fund measures (art. 83-2)
+  - Every budget line recorded in the Atlas is linked to this committee
+  members: 50
+  chair: LEE Kwangjae
+  chair_ko: 이광재
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: arts 45, 83-2, 84, 84-2, 84-3, 85-3
+    - source_id: kr_na_open_api_committee_page
+      location: 예산결산특별위원회
+    - source_id: kr_na_committees_en_page
+      location: Special Committee on Budget & Accounts
+    - source_id: kr_na_budget_intro_page
+      location: overview
+    - source_id: kr_law_292785
+      location: arts 33, 61, 68
+    - source_id: kr_law_61603
+      location: arts 54, 57
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of the Act was made for the Atlas and is not an official translation. The date of the chair's
+      election (2026-06-30) comes from a press report. Members serve one year, so membership changes during an Assembly term.
+      The committee examines budgets; it does not have jurisdiction over the ministries or the Acts under which money is spent.
+- committee_id: kr_na_climate_energy
+  congress: 22
+  chamber: National Assembly
+  name: Climate, Energy, Environment and Labor Committee
+  name_ko: 기후에너지환경노동위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 14 (기후에너지환경노동위원회), translated: (a) matters under the Ministry
+    of Climate, Energy and Environment; (b) matters under the Ministry of Employment and Labor. The responsible standing committee
+    also makes the preliminary review of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2) and conducts
+    the annual inspection of them (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 14
+  relevant_policy_functions:
+  - Electricity, renewable energy, hydrogen, domestic nuclear power, radioactive waste and energy efficiency (from 1 October
+    2025)
+  - Climate policy, emissions trading, vehicle emissions and recycling
+  - 'Example: committee alternative bill No. 2220261 amending the National Power Grid Expansion Special Act, approved by the
+    committee on 2026-05-19; promulgated 2026-09-15 as Act No. 21940'
+  members: 26
+  chair: KIM Jungho
+  chair_ko: 김정호
+  chair_as_of: '2026-12-22'
+  effective_date: '2025-10-01'
+  valid_from: '2025-10-01'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 14
+    - source_id: kr_law_288747
+      location: 기후에너지환경노동위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 기후에너지환경노동위원회
+    - source_id: kr_na_committees_en_page
+      location: Climate, Energy, Environment and Labor Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 14
+    - source_id: kr_law_252535
+      location: art. 2
+    - source_id: kr_na_climate_energy_intro_page
+      location: history and list of chairs
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair''s election (2026-06-30) is given on the committee website and in press reports. Predecessor: Environment and
+      Labor Committee (환경노동위원회), with the Ministry of Environment and the Ministry of Employment and Labor. It was renamed
+      on 1 October 2025 by Act No. 21067, when energy matters moved to the renamed ministry. The current chair first took
+      office on 6 April 2026 and was elected again for the second half of the Assembly. A bill can also be referred to another
+      committee for its opinion (art. 83) or to a special committee (art. 82), so jurisdiction is not exclusive.'
+- committee_id: kr_na_defense
+  congress: 22
+  chamber: National Assembly
+  name: National Defense Committee
+  name_ko: 국방위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 8 (국방위원회), translated: matters under the Ministry of National
+    Defense. The responsible standing committee also makes the preliminary review of its ministries'' budgets, fund plans
+    and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them (Act on the Inspection and Investigation
+    of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 8
+  relevant_policy_functions:
+  - Ministry of National Defense matters, including the Defense Acquisition Program Administration
+  members: 17
+  chair: JIN Sungjoon
+  chair_ko: 진성준
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 8
+    - source_id: kr_law_288747
+      location: 국방위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 국방위원회
+    - source_id: kr_na_committees_en_page
+      location: National Defense Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 8
+    - source_id: kr_law_252535
+      location: art. 2
+    - source_id: kr_na_defense_org_page
+      location: 방위사업청
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. The wording of item 8 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_finance_economy
+  congress: 22
+  chamber: National Assembly
+  name: Finance, Economy, Planning and Budget Committee
+  name_ko: 재정경제기획위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 4 (재정경제기획위원회), translated: (a) matters under the Ministry of
+    Finance and Economy; (b) matters under the Ministry of Planning and Budget; (c) matters under the Ministry of Data and
+    Statistics; (d) matters under the Bank of Korea. The responsible standing committee also makes the preliminary review
+    of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them
+    (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 4
+  relevant_policy_functions:
+  - Taxation (including the Restriction of Special Taxation Act), customs, treasury and foreign exchange
+  - Ministry of Planning and Budget matters; examination of the budget as a whole belongs to the Special Committee on Budget
+    and Accounts
+  - Economic security supply chain policy, the Export-Import Bank of Korea and the Economic Development Cooperation Fund
+  - Named with the Trade, Industry, Resources, SMEs, and Startups Committee as the committees whose consent is required for
+    a US investment that has not been shown to be commercially reasonable (Act No. 21486, art. 3(3))
+  - 'Example: committee alternative bill No. 2223419 amending the Restriction of Special Taxation Act, approved by the committee
+    on 2026-11-30; promulgated 2026-12-22 as Act No. 22152'
+  members: 22
+  chair: JO Seounglae
+  chair_ko: 조승래
+  chair_as_of: '2026-12-22'
+  effective_date: '2026-01-02'
+  valid_from: '2026-01-02'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 4
+    - source_id: kr_law_288747
+      location: 재정경제기획위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 재정경제기획위원회
+    - source_id: kr_na_committees_en_page
+      location: Finance, Economy, Planning and Budget Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 4
+    - source_id: kr_law_252535
+      location: art. 2
+    - source_id: kr_na_finance_economy_intro_page
+      location: overview and history
+    - source_id: kr_law_284615
+      location: art. 3(3)
+    effective_date: '2026-01-02'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: 'English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair''s election (2026-06-30) comes from press reports. Predecessor: Strategy and Finance Committee (기획재정위원회), with
+      the Ministry of Economy and Finance and the Bank of Korea. Act No. 21067 of 1 October 2025 changed the name and items
+      (a) and (b) with effect from 2 January 2026. Its members and chair were deemed to be those of the renamed committee.
+      A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82), so jurisdiction
+      is not exclusive. Two points differ between official sources. The number of seats is 22 under the rule in force since
+      30 July 2026 and in the current membership count, while the open data service and the committee website still show 26.
+      The committee website dates the change of name to 1 October 2025, the date of the amending Act, but the Act itself puts
+      the change into force on 2 January 2026.'
+- committee_id: kr_na_foreign_affairs
+  congress: 22
+  chamber: National Assembly
+  name: Foreign Affairs and Unification Committee
+  name_ko: 외교통일위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 7 (외교통일위원회), translated: (a) matters under the Ministry of Foreign
+    Affairs; (b) matters under the Ministry of Unification; (c) matters concerning the affairs of the Peaceful Unification
+    Advisory Council. The responsible standing committee also makes the preliminary review of its ministries'' budgets, fund
+    plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them (Act on the Inspection and Investigation
+    of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 7
+  relevant_policy_functions:
+  - Ministry of Foreign Affairs matters and grant aid (Korea International Cooperation Agency)
+  members: 21
+  chair: SONG Seogjun
+  chair_ko: 송석준
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 7
+    - source_id: kr_law_288747
+      location: 외교통일위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 외교통일위원회
+    - source_id: kr_na_committees_en_page
+      location: Foreign Affairs and Unification Committee
+    - source_id: kr_newsis_chairs_july_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 7
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-07-23) comes from press reports. The wording of item 7 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_land
+  congress: 22
+  chamber: National Assembly
+  name: Land Infrastructure and Transport Committee
+  name_ko: 국토교통위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 15 (국토교통위원회), translated: matters under the Ministry of Land,
+    Infrastructure and Transport. The responsible standing committee also makes the preliminary review of its ministries''
+    budgets, fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them (Act on the Inspection
+    and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 15
+  relevant_policy_functions:
+  - Land use, construction, transport and overseas construction (including the Korea Overseas Infrastructure and Urban Development
+    Corporation)
+  members: 30
+  chair: YU Euidong
+  chair_ko: 유의동
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 15
+    - source_id: kr_law_288747
+      location: 국토교통위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 국토교통위원회
+    - source_id: kr_na_committees_en_page
+      location: Land Infrastructure and Transport Committee
+    - source_id: kr_newsis_chairs_july_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 15
+    - source_id: kr_law_252535
+      location: art. 2
+    - source_id: kr_na_land_org_page
+      location: 한국해외인프라도시개발지원공사
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-07-23) comes from press reports. The wording of item 15 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_legislation_judiciary
+  congress: 22
+  chamber: National Assembly
+  name: Legislation and Judiciary Committee
+  name_ko: 법제사법위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 2 (법제사법위원회), translated: (a) matters under the Ministry of Justice;
+    (b) matters under the Ministry of Government Legislation; (c) matters under the Board of Audit and Inspection; (d) matters
+    under the Corruption Investigation Office for High-ranking Officials; (e) matters concerning the affairs of the Constitutional
+    Court; (f) matters concerning the judicial administration of courts and military courts; (g) matters concerning impeachment;
+    (h) review of the legal system, form and wording of bills and draft National Assembly rules. The responsible standing
+    committee also makes the preliminary review of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2)
+    and conducts the annual inspection of them (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 2
+  relevant_policy_functions:
+  - Reviews the legal system, form and wording of every bill after the responsible committee has finished with it (art. 86(1));
+    it may not go beyond that review (art. 86(5))
+  - If it does not finish within 60 days without a reason, the responsible committee may ask the Speaker to place the bill
+    before the plenary (art. 86(3))
+  - Board of Audit and Inspection matters
+  members: 18
+  chair: SEO Youngkyo
+  chair_ko: 서영교
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 2
+    - source_id: kr_law_288747
+      location: 법제사법위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 법제사법위원회
+    - source_id: kr_na_committees_en_page
+      location: Legislation and Judiciary Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 2
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. The wording of item 2 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_national_policy
+  congress: 22
+  chamber: National Assembly
+  name: National Policy Committee
+  name_ko: 정무위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 3 (정무위원회), translated: (a) matters under the Office for Government
+    Policy Coordination and the Prime Minister''s Secretariat; (b) matters under the Ministry of Patriots and Veterans Affairs;
+    (c) matters under the Korea Fair Trade Commission; (d) matters under the Financial Services Commission; (e) matters under
+    the Anti-Corruption and Civil Rights Commission. The responsible standing committee also makes the preliminary review
+    of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them
+    (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 3
+  relevant_policy_functions:
+  - Financial Services Commission and the policy banks and funds it supervises (Korea Development Bank, Industrial Bank of
+    Korea, Korea Credit Guarantee Fund)
+  - Office for Government Policy Coordination and Korea Fair Trade Commission matters
+  - 'Example: committee alternative bill No. 2212395 amending the Korea Development Bank Act, approved by the committee on
+    2025-07-30; promulgated 2025-09-09 as Act No. 21048'
+  members: 24
+  chair: YOO Dongsoo
+  chair_ko: 유동수
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 3
+    - source_id: kr_law_288747
+      location: 정무위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 정무위원회
+    - source_id: kr_na_committees_en_page
+      location: National Policy Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 3
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. The wording of item 3 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_public_administration
+  congress: 22
+  chamber: National Assembly
+  name: Public Administration and Security Committee
+  name_ko: 행정안전위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 9 (행정안전위원회), translated: (a) matters under the Ministry of the
+    Interior and Safety; (b) matters under the Ministry of Personnel Management; (c) matters concerning the affairs of the
+    National Election Commission; (d) matters concerning local governments. The responsible standing committee also makes
+    the preliminary review of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual
+    inspection of them (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 9
+  relevant_policy_functions:
+  - Government organisation, local governments and local taxation
+  - 'Example: committee alternative bill No. 2213247 amending the Government Organization Act, approved by the committee on
+    2025-09-22; promulgated 2025-10-01 as Act No. 21065'
+  members: 22
+  chair: KIM Youngjin
+  chair_ko: 김영진
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 9
+    - source_id: kr_law_288747
+      location: 행정안전위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 행정안전위원회
+    - source_id: kr_na_committees_en_page
+      location: Public Administration and Security Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 9
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. The wording of item 9 is the same in the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_science_ict
+  congress: 22
+  chamber: National Assembly
+  name: Science, ICT, Broadcasting, and Communications Committee
+  name_ko: 과학기술정보방송통신위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 6 (과학기술정보방송통신위원회), translated: (a) matters under the Ministry
+    of Science and ICT; (b) matters under the Korea Media and Communications Commission; (c) matters under the Nuclear Safety
+    and Security Commission. The responsible standing committee also makes the preliminary review of its ministries'' budgets,
+    fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them (Act on the Inspection and
+    Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 6
+  relevant_policy_functions:
+  - Science and technology policy, research institutes and nuclear research promotion
+  - Nuclear safety regulation (Nuclear Safety and Security Commission)
+  members: 20
+  chair: SONG Kihun
+  chair_ko: 송기헌
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 6
+    - source_id: kr_law_288747
+      location: 과학기술정보방송통신위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 과학기술정보방송통신위원회
+    - source_id: kr_na_committees_en_page
+      location: Science, ICT, Broadcasting, and Communications Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 6
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. From 1 October 2025 item (b) names the new media and communications
+      commission instead of the Korea Communications Commission. Items (a) and (c) are unchanged from the version of 12 March
+      2024. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee (art. 82),
+      so jurisdiction is not exclusive.
+- committee_id: kr_na_sp_climate_crisis
+  congress: 22
+  chamber: National Assembly
+  name: Special Committee on the Climate Crisis
+  name_ko: 기후위기 특별위원회
+  committee_kind: special_committee
+  formal_jurisdiction: Set up by resolution of the plenary (bill No. 2208898, adopted on 13 March 2025) under National Assembly
+    Act art. 44. It examined and handled bills on the Carbon Neutrality Act and the emissions trading Act, and could give
+    the budget committee its opinion on the Climate Response Fund plan. It ran until 29 May 2026. A second resolution (bill
+    No. 2219176, adopted on 11 June 2026) set it up again with the same remit until 31 August 2026.
+  rule_citation: National Assembly Act art. 44; resolutions of 13 March 2025 and 11 June 2026
+  relevant_policy_functions:
+  - Bills on the Carbon Neutrality Act and the emissions trading Act
+  - Opinion on the Climate Response Fund plan
+  members: 20
+  chair: KIM Jung-ho
+  chair_ko: 김정호
+  chair_as_of: '2026-06-11'
+  effective_date: '2025-03-13'
+  valid_from: '2025-03-13'
+  valid_to: '2026-08-31'
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_bill_2208898_page
+      location: resolution text
+    - source_id: kr_bill_2219176_page
+      location: resolution text
+    - source_id: kr_law_289167
+      location: art. 44
+    - source_id: kr_viva100_climate_committee_page
+      location: article text
+    - source_id: kr_segye_climate_committee_page
+      location: article text (chair and size)
+    - source_id: kr_kgnews_climate_committee_page
+      location: article text (change of chair, August 2025)
+    effective_date: '2025-03-13'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The committee did not exist from 30 May to 10 June 2026. The chairs come from press reports. Han Jeoung-ae
+      was followed by Wi Seong-gon on 18 August 2025. Kim Jung-ho was chair before the first term ended and again from June
+      2026. The date he first took the chair was not confirmed. The English name is a translation.
+- committee_id: kr_na_sp_megaregion_zones
+  congress: 22
+  chamber: National Assembly
+  name: Special Committee on Mega-regional Strategic Industry Special Zones for Region-led Growth
+  name_ko: 지방주도성장을 위한 초광역권전략산업특구 특별위원회
+  committee_kind: special_committee
+  formal_jurisdiction: Established by a plenary resolution of 5 November 2026 (bill No. 2222446) under National Assembly Act
+    art. 44. According to press reports of the resolution, it is to examine the bill for a special act on the designation
+    and operation of mega-regional strategic industry special zones, together with related bills that depend on it, and to
+    support those zones and special lead complexes for renewable energy.
+  rule_citation: National Assembly Act art. 44; resolution of 5 November 2026 (bill No. 2222446)
+  relevant_policy_functions:
+  - Examination of the bill for a special act on mega-regional strategic industry special zones and related amendments (land
+    acquisition, land-use regulation, special provisions on state property)
+  members: 18
+  chair: KIM Taenyeon
+  chair_ko: 김태년
+  chair_as_of: '2026-12-22'
+  effective_date: '2026-11-05'
+  valid_from: '2026-11-05'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_bill_2222446_page
+      location: proposal, committee and plenary dates and results
+    - source_id: kr_na_open_api_committee_page
+      location: 지방주도성장을 위한 초광역권전략산업특구 특별위원회
+    - source_id: kr_na_committee_portal_page
+      location: list of special committees
+    - source_id: kr_meconomy_megaregion_committee_page
+      location: composition and end date
+    - source_id: kr_thevaluenews_megaregion_committee_page
+      location: purpose, bills and end date
+    - source_id: kr_sbsbiz_megaregion_committee_page
+      location: end date
+    - source_id: kr_law_289167
+      location: art. 44
+    effective_date: '2026-11-05'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: 'The existence, chair, number of seats and dates of the resolution are taken from National Assembly records.
+      The remit and the end of the period of activity come from press reports, as the National Assembly page gives no text
+      of the resolution. Reports differ on the last day: two give 31 January 2027 and one gives 30 January 2027. The bill
+      it examines is a proposal, not law. The English name and the spelling of the chair''s name are unofficial, as the English
+      website does not list this committee.'
+- committee_id: kr_na_sp_us_investment
+  congress: 22
+  chamber: National Assembly
+  name: Special Committee on the Special Act on Investment in the United States
+  name_ko: 대미투자특별법 처리를 위한 특별위원회
+  committee_kind: special_committee
+  formal_jurisdiction: Set up by resolution of the plenary (bill No. 2216662, adopted on 9 February 2026) under National Assembly
+    Act art. 44. It discussed how to carry out the Korea-US memorandum on strategic investment signed on 14 November 2025,
+    and examined and handled the related bills. Members came from the national policy, finance and trade committees. The resolution
+    set its end at 9 March 2026.
+  rule_citation: National Assembly Act art. 44; resolution of 9 February 2026
+  relevant_policy_functions:
+  - Korea-US strategic investment act (bill No. 2217405, reported on 9 March 2026, later Act No. 21486)
+  members: 16
+  chair: KIM Sang-hoon
+  chair_ko: 김상훈
+  chair_as_of: '2026-03-09'
+  effective_date: '2026-02-09'
+  valid_from: '2026-02-09'
+  valid_to: '2026-03-09'
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_bill_2216662_page
+      location: resolution text
+    - source_id: kr_bill_2217405_page
+      location: committee field
+    - source_id: kr_law_289167
+      location: art. 44
+    - source_id: kr_asiae_us_investment_committee_page
+      location: article text
+    - source_id: kr_asiae_us_investment_chair_page
+      location: article text (election of the chair)
+    - source_id: kr_newsis_us_investment_chair_page
+      location: article text (chair on 9 March 2026)
+    effective_date: '2026-02-09'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The chair is taken from press reports; he was elected on 12 February 2026. The English name is a translation.
+- committee_id: kr_na_steering
+  congress: 22
+  chamber: National Assembly
+  name: House Steering Committee
+  name_ko: 국회운영위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 1 (국회운영위원회), translated: (a) matters concerning the operation
+    of the National Assembly; (b) matters concerning the National Assembly Act and National Assembly rules; (c) matters under
+    the National Assembly Secretariat; (d) matters under the National Assembly Library; (e) matters under the National Assembly
+    Budget Office; (f) matters under the National Assembly Research Service; (g) matters under the National Assembly Archives;
+    (h) matters under the Office of the President, the Office of National Security and the Presidential Security Service;
+    (i) matters under the National Human Rights Commission. The responsible standing committee also makes the preliminary
+    review of its ministries'' budgets, fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection
+    of them (Act on the Inspection and Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 1
+  relevant_policy_functions:
+  - Presidential Office matters
+  - National Assembly Budget Office and National Assembly Research Service matters
+  - Consulted by the Speaker when it is unclear which standing committee a bill belongs to (art. 81(2))
+  members: 28
+  chair: HAN Byungdo
+  chair_ko: 한병도
+  chair_as_of: '2026-12-22'
+  effective_date: '2024-05-30'
+  valid_from: '2024-05-30'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 1
+    - source_id: kr_law_288747
+      location: 국회운영위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 국회운영위원회
+    - source_id: kr_na_committees_en_page
+      location: House Steering Committee
+    - source_id: kr_newsis_chairs_june_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 1
+    - source_id: kr_law_252535
+      location: art. 2
+    effective_date: '2024-05-30'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-06-30) comes from press reports. The National Assembly Archives were added to item 1 with effect
+      from 2 December 2025. A bill can also be referred to another committee for its opinion (art. 83) or to a special committee
+      (art. 82), so jurisdiction is not exclusive.
+- committee_id: kr_na_trade_industry
+  congress: 22
+  chamber: National Assembly
+  name: Trade, Industry, Resources, SMEs, and Startups Committee
+  name_ko: 산업통상자원중소벤처기업위원회
+  committee_kind: standing_committee
+  formal_jurisdiction: 'National Assembly Act art. 37(1) item 12 (산업통상자원중소벤처기업위원회), translated: (a) matters under the Ministry
+    of Trade, Industry and Resources; (b) matters under the Ministry of SMEs and Startups; (c) matters under the Ministry
+    of Intellectual Property. The responsible standing committee also makes the preliminary review of its ministries'' budgets,
+    fund plans and accounts (art. 84(1), art. 84-2) and conducts the annual inspection of them (Act on the Inspection and
+    Investigation of State Administration, art. 2).'
+  rule_citation: National Assembly Act art. 37(1) item 12
+  relevant_policy_functions:
+  - Industry, trade, foreign investment, resources (oil, gas and minerals) and exports of nuclear power plants
+  - SMEs and startups
+  - Named with the Finance, Economy, Planning and Budget Committee as the committees whose consent is required for a US investment
+    that has not been shown to be commercially reasonable (Act No. 21486, art. 3(3))
+  - 'Example: committee alternative bill No. 2215103, Special Act on the Semiconductor Industry; promulgated 2026-02-10 as
+    Act No. 21337'
+  - 'Example: committee alternative bill No. 2214591, Special Act on the Steel Industry, approved by the committee on 2025-11-21;
+    promulgated 2025-12-16 as Act No. 21202'
+  members: 24
+  chair: KIM Sungwon
+  chair_ko: 김성원
+  chair_as_of: '2026-12-22'
+  effective_date: '2025-10-01'
+  valid_from: '2025-10-01'
+  valid_to: ''
+  as_of: '2026-12-22'
+  provenance:
+    sources:
+    - source_id: kr_law_289167
+      location: art. 37(1) item 12
+    - source_id: kr_law_288747
+      location: 산업통상자원중소벤처기업위원회
+    - source_id: kr_na_open_api_committee_page
+      location: 산업통상자원중소벤처기업위원회
+    - source_id: kr_na_committees_en_page
+      location: Trade, Industry, Resources, SMEs, and Startups Committee
+    - source_id: kr_newsis_chairs_july_2026_page
+      location: list of chairs elected
+    - source_id: kr_law_261097
+      location: art. 37(1) item 12
+    - source_id: kr_law_252535
+      location: art. 2
+    - source_id: kr_law_284615
+      location: art. 3(3)
+    effective_date: '2025-10-01'
+    date_accessed: '2026-12-22'
+    geography: Korea (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: English rendering of article 37 was made for the Atlas and is not an official translation. The date of the
+      chair's election (2026-07-23) comes from press reports. The Korean name of the committee did not change in October 2025.
+      Until then item 12 named the Ministry of Trade, Industry and Energy, whose electricity, renewable energy, hydrogen and
+      domestic nuclear matters were examined here. They moved to the Climate, Energy, Environment and Labor Committee on 1
+      October 2025. Item (c) was added by the same amendment. A bill can also be referred to another committee for its opinion
+      (art. 83) or to a special committee (art. 82), so jurisdiction is not exclusive.

@@ -1,0 +1,44 @@
+event_id: EVT-IDN-NIO-2020
+name: "Indonesia nickel ore export ban (MEMR Regulation 11/2019, in force from January 2020)"
+geo_ids: [IDN]
+counterpart_geo_ids: []
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  Indonesia banned nickel ore exports under MEMR Regulation 11/2019, in force since 1 January 2020 and recorded as
+  in force at 1 December 2026. A WTO panel found the ban inconsistent with WTO rules (EU case); Indonesia appealed.
+  Evidence confidence in the ledger is moderate: the primary regulation text was not read, and the announcement
+  date is not verified. Ore rows for foreign measures carry no HS codes in the ledger by design.
+start_date: "2020-01-01"
+end_date: ""
+affected_stages: [BSC-S1]
+stage_note: "Nickel ore (mining and extraction)."
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2020-01-01", what: "Nickel ore export ban in force", source: "export_controls_ledger.csv IDN-2020-NICKEL effective_date"}
+affected_industries: []
+affected_products:
+  - {system: NONE, version: "", description: "Nickel ore. No HS codes in the ledger (ore rows for foreign measures are uncoded by design)."}
+affected_firms: ["Indonesian nickel miners", "Foreign buyers of Indonesian nickel ore"]
+competition_measures:
+  - "Export ban (no quantity or price figures in the repo)."
+data_available:
+  - {dataset: "Export controls ledger", coverage: "25 measures as of 1 Dec 2026", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/reference/export_controls/export_controls_ledger.csv", in_module: "no"}
+  - {dataset: "USGS Mineral Commodity Summaries 2026 data release: nickel mine production by country (production, not trade)", coverage: "2024 and 2025 (2025 mostly USGS estimates); Indonesia listed", pre_event: "no", post_event: "yes (2024-2025)", source_id_or_url: usgs_mcs, in_module: "yes"}
+  - {dataset: "IEA Critical Minerals Dataset 2026: nickel mining and refining supply by country (production, not trade)", coverage: "base year 2025 and base case projections 2030, 2035, 2040; Indonesia listed", pre_event: "no", post_event: "2025 base year; 2030-2040 projections", source_id_or_url: iea_critical_minerals, in_module: "yes"}
+treatment_groups: ["Indonesian nickel ore exports"]
+comparison_groups: ["Nickel ore exports from other origins"]
+potential_identification:
+  - {strategy: "Country x product comparison of ore and intermediate trade", why_might_fail: "Nickel ore (HS 260400) is in the module as Census US imports by partner (annual, 2013-2025) and Atlas HS92 country totals (Indonesia's exports, 1995-2024, no partner breakdown); Indonesian exports by destination are not in the module, and the ledger gives no pre-2020 history of Indonesian ore measures."}
+confounders: ["Nickel price cycle", "WTO dispute (EU case) and appeal"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Records an upstream (BSC-S1) export restriction affecting nickel supply networks; no effect is estimated or implied here."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A dated upstream marker. Nickel ore trade in the module is US imports by partner (Census, 2013-2025) and Atlas
+  HS92 country totals to 2024, with no Indonesian exports by destination; the mineral production series (USGS
+  2024-2025, IEA 2025 base year) start after the event; and the ledger's coding rests on a secondary source.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_id IDN-2020-NICKEL"}
+sources:
+  - {citation: "Fortune Asia, 15 Dec 2023, 'Indonesia nickel ore export ban', as coded in data/reference/export_controls/export_controls_ledger.csv (evidence_confidence moderate).", url: "https://fortune.com/asia/2023/12/15/indonesia-ban-nickel-ore-exports-surprising-success-jokowi-president-election-february/", accessed: "2026-12-21 (repo file read)"}

@@ -22,13 +22,28 @@ All outputs are descriptive. None is a score, an index or a recommendation. Each
 - J6: buyer of production equipment. Autos' share of investment in BEA's metalworking-machinery asset type (partly modelled detail, 1947-2025), the 1997 capital flow table by equipment commodity, and Census ACES robotic equipment (2019-2022), set against J1's intermediate-sales shares.
 
 No score; nothing causal. |
+| K. Battery supply chain | `K_battery_supply_chain/` | `diag_battery_chain.R` | The lithium-ion battery chain in eight stages: mining, refining, components, cells, packs, end uses, recycling and production equipment.
+- K0: what the module holds per stage (activities, capabilities, trade, industry and patent codes, facilities, minerals, events), with counts before the extension.
+- K1: country shares of mining and refining for lithium, nickel, cobalt, graphite and manganese (IEA, USGS). IEA projections are in separate files.
+- K2: US imports by stage, with the shares of China, the largest partners and FTA partners (Census, 2013-2025).
+- K3: export RCA by stage for 25 countries (Atlas HS92; only codes with a meaningful HS92 equivalent).
+- K4: US establishments, employment and shipments for battery-chain NAICS codes, all of them broader than their stage.
+- K5: 135 US facility records by stage, status and owner headquarters.
+- K6: US patent grants by stage and the US inventor share.
+- K7: policy and market events by stage.
+
+Packs and battery management have no trade or industry code of their own. Most trade codes are mixed or broad headings, so battery-specific codes are always shown separately. The stage tags are AI-drafted and unreviewed. |
 | Extensibility (Phase 6) | `X_extensibility/` | `scripts/68` | Grid power-electronics capability reuse. Korea vs US export RCA and patent specialization. OECD STAN labour-productivity growth (C29, C29_30, C27, C26) and motor vehicles' share of manufacturing, labour share and investment rate against 14 OECD peers, as within-country ratios with no currency conversion (X3, X4). STAN does not publish C29 volumes for KOR or JPN (use the C29_30 panel) or GFCF by activity for KOR. `stan_ratio_coverage.csv` lists the gaps, and `stan_ratios_by_country.csv` flags ratios built from OECD estimates (`ingredient_status`). Architecture validation only. |
 
 ## Output I derivation rules
 
 The matrix records what the registries say, and how. For each capability and dimension:
 
-1. **Link-based dimensions** (direct productivity, knowledge spillovers, dependence on scale, recoverability, competition benefits and risks, international partnership access) take the relationship links whose `relationship_type` belongs to the dimension (`CS_PRESERVATION_RELATIONSHIPS` in `R/capability_space/cs_diag_registry.R`). A link tagged with the capability id takes precedence; otherwise the capability inherits its family's links (`basis = family_links`). All 117 current links are family-level, so most cells are inherited.
+1. **Link-based dimensions** (direct productivity, knowledge spillovers, dependence on scale, recoverability, competition benefits and risks, international partnership access) take the relationship links whose `relationship_type` belongs to the dimension (`CS_PRESERVATION_RELATIONSHIPS` in `R/capability_space/cs_diag_registry.R`). A link tagged directly with the capability id takes precedence (`basis = capability_links`). All 117 links are tagged at family level. The draft file `data/capability_space/literature/link_capability_tags.csv` then resolves each (link, family) pair:
+   - `specific`: the link reaches only the listed capabilities (`basis = capability_tags_draft`).
+   - `family_general`, `family_tag_doubtful`, or no row: the link reaches every capability of the family (`basis = family_links`). Doubtful tags are kept until a reviewer removes the family from the link, and they are flagged on the review packet.
+
+   The tags are AI-drafted and adversarially AI-checked (`tag_status`), not expert-reviewed. `I_preservation_matrix/preservation_tag_effect.csv` lists every cell they change against pure family inheritance.
 2. **Competition benefits vs risks** split competition-type links by the Evidence Base finding's `effect_sign` (increase / mixed / no detectable effect for benefits; decrease / mixed / no detectable effect for risks; exit studies count only as risks). Sign meaning depends on the outcome, so this split is a reading aid, not a classification; the raw signs are in `effect_signs`.
 3. **Status:** no links → `unknown`; any link with a curated `conflicts_with` → `contested`; any credible-causal, plausibly-causal or structural-model link → `partially_evidenced`; otherwise `hypothesized`. Opposing effect signs alone never make a cell contested (fewer defects is a "decrease").
 4. **Mapping-based dimensions:** cross-sector transferability takes the ontology's curated `transferability` status; obsolescence exposure the pilot mapping's ICE/EV relations; dependence on domestic auto the ontology's application domains. Obsolescence exposure and dependence on domestic auto are mapping facts and stay `hypothesized` at most; cross-sector transferability carries the ontology's curated status as is (29 capabilities are `partially_evidenced`).

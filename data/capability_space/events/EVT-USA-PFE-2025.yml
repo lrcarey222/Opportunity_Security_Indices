@@ -1,0 +1,72 @@
+event_id: EVT-USA-PFE-2025
+name: "US prohibited-foreign-entity rules for the 45X battery and critical-mineral credits and 48E storage, and termination of 30D (P.L. 119-21, July 2025)"
+geo_ids: [USA]
+counterpart_geo_ids: [CHN, RUS, IRN, PRK]
+event_types: [subsidy_program, regulatory_change]
+policy_or_market_change: >-
+  P.L. 119-21 (enacted 4 July 2025) added prohibited-foreign-entity (PFE) rules to the 45X advanced manufacturing
+  production credit, for taxable years beginning after 4 July 2025. Under 45X(d)(4), there is no credit if the
+  taxpayer is a specified foreign entity or a foreign-influenced entity (IRC 7701(a)(51)). The foreign-influenced
+  tests include a single specified foreign entity owning at least 25 percent, specified foreign entities together
+  owning at least 40 percent, or at least 15 percent of debt issued to them. Payments to a specified foreign entity
+  under a contract giving it effective control also bar the credit (7701(a)(51)(D)); IP licences entered into or
+  modified on or after 4 July 2025 count as effective control by statute. A component is excluded if its material
+  assistance cost ratio (MACR) is below the threshold for the year sold (7701(a)(52)(C)): 60, 65, 70, 80 and 85
+  percent in 2026, 2027, 2028, 2029 and 2030 onward for battery components (cells, modules, electrode active
+  materials). For applicable critical minerals the thresholds are 0 percent to 2029, then 25, 30, 40 and 50 percent
+  in 2030, 2031, 2032 and 2033 onward. The critical-mineral credit, previously permanent, now phases out: 100 percent
+  through 2030, 75, 50 and 25 percent in 2031 to 2033, and 0 from 2034. Storage under 48E that begins construction
+  after 31 December 2025 must meet a MACR of 55 to 75 percent (2026 to 2030 onward). The same law ended 30D for
+  vehicles acquired after 30 September 2025.
+start_date: "2025-07-04"
+end_date: ""
+affected_stages: [BSC-S2, BSC-S3, BSC-S4, BSC-S5, BSC-S6]
+stage_note: >-
+  BSC-S2 applicable critical minerals (battery-grade lithium carbonate/hydroxide, graphite purified to 99.9% C,
+  nickel, cobalt, manganese at specified purities); BSC-S3 electrode active materials (CAM, anode active material);
+  BSC-S4 cells; BSC-S5 modules; BSC-S6 storage demand (48E MACR) and EV demand (30D terminated).
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2025-07-04", what: "P.L. 119-21 enacted; PFE taxpayer test for taxable years beginning after this date", source: "current_law.md section 1.3"}
+  - {date: "2025-09-30", what: "30D (and 25E, 45W) end for vehicles acquired after this date", source: "current_law.md section 2; current_law_verification.csv row '30D / 45W'"}
+  - {date: "2025-12-31", what: "48E storage beginning construction after this date must meet MACR", source: "current_law.md section 2"}
+  - {date: "2026-01-01", what: "Battery-component MACR 60 percent for components sold in 2026", source: "current_law_verification.csv row 'MACR battery components'"}
+  - {date: "2026-02-12", what: "Treasury/IRS Notice 2026-15: interim MACR rules and safe harbors (search-snippet source)", source: "current_law.md section 1.4"}
+  - {date: "2026-12-31", what: "New PFE safe-harbor tables due; not found published by 11 Dec 2026", source: "current_law.md section 1.4"}
+  - {date: "2027-01-01", what: "45X pre-existing-contract carve-out ends (applies to products sold before this date)", source: "current_law.md section 1.3; current_law_verification.csv"}
+  - {date: "2027-12-31", what: "Treasury mineral-specific MACR thresholds due", source: "current_law.md section 1.3"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["335910"]}
+affected_products:
+  - {system: NONE, version: "", description: "Tax-credit eligibility of battery cells ($35/kWh), modules ($10/kWh), electrode active materials (10% of production costs) and applicable critical minerals (10% of production costs) produced in the US; energy storage (48E); new clean vehicles (30D, terminated). No HS codes."}
+affected_firms: ["US battery cell, module, CAM, anode-material and lithium-chemical producers claiming 45X", "Plants with Chinese ownership or Chinese technology licences (chinese_link in the facility and cell-ownership tables)", "Storage developers claiming 48E"]
+competition_measures:
+  - "Battery-component MACR thresholds 60/65/70/80/85 percent for 2026/27/28/29/2030+ [7701(a)(52)(C)(i)(IV), as read in current_law_verification.csv]."
+  - "Critical-mineral MACR 0 percent to 2029, then 25/30/40/50 percent [7701(a)(52)(C)(i)(V)]."
+  - "48E storage MACR 55/60/65/70/75 percent for construction starting 2026/27/28/29/2030+ [7701(a)(52)(B)(ii)]."
+data_available:
+  - {dataset: "Curated US battery supply-chain facilities (chinese_link, owner HQ, status Dec 2026)", coverage: "135 records", pre_event: "status only", post_event: "status only", source_id_or_url: curated_battery_chain_facilities, in_module: "yes"}
+  - {dataset: "US battery-cell plant ownership and technology licensing (licensing_arrangement, technology_source)", coverage: "37 cell plants", pre_event: "n/a", post_event: "n/a", source_id_or_url: curated_ownership, in_module: "yes"}
+  - {dataset: "Firm-level MACR, supplier and licence data", coverage: "not public", pre_event: "no", post_event: "no", source_id_or_url: "not available", in_module: "no"}
+treatment_groups: ["Producers whose owners, licensors or material suppliers are specified foreign entities"]
+comparison_groups: ["Producers with no such links"]
+potential_identification:
+  - {strategy: "Compare status changes of Chinese-owned or Chinese-licensed US plants with other plants after July 2025", why_might_fail: "Licence terms, ownership shares and MACR inputs are mostly not public; 30D ended at the same time; EV demand changes and the storage pivot affect all plants; facility status is a snapshot, not a panel."}
+confounders: ["30D termination (30 Sep 2025)", "Section 301 and Section 232 tariffs on batteries and parts", "DOE grant and loan cancellations and restructurings (2025-2026)", "EV-to-storage conversions of cell plants"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Eligibility rules that depend on supplier and licensor identity; records an exposure for plants with Chinese links, no effect is estimated or implied here."}
+existing_studies: []
+suitability: unclear
+suitability_reason: >-
+  Thresholds step up by year and differ by component, but firm-level exposure (MACR inputs, licence dates and
+  terms) is not observable in the module, and the July 2025 law changed several credits at once. The facility
+  tables give exposure flags at one point in time only.
+related_events: [EVT-USA-IRA-2022]
+source_rows:
+  - {file: "outputs/portfolio/pilot_us/battery_chain/research/current_law.md", rows: "sections 1.2, 1.3, 1.4, 2"}
+  - {file: "outputs/portfolio/pilot_us/battery_chain/research/current_law_authorities.csv", rows: "45X cells/modules; 45X electrode active materials; 45X applicable critical minerals; 6418/6417; 48E; 30D"}
+  - {file: "outputs/portfolio/pilot_us/battery_chain/research/current_law_verification.csv", rows: "MACR battery components; MACR critical minerals; MACR storage (48E); 30D / 45W"}
+  - {file: "outputs/portfolio/pilot_us/battery_chain/research/pipeline.md", rows: "Verification table, trust-factor row (effective-control licence rule is statutory)"}
+sources:
+  - {citation: "Public Law 119-21 (2025), enrolled text, secs 70502-70504, 70512-70514 and IRC 7701(a)(51)-(52), as read in outputs/portfolio/pilot_us/battery_chain/research/current_law.md (statute read 2026-12-11; verification 2026-12-12).", url: "https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "Treasury/IRS Notice 2026-15 (12 Feb 2026), as summarised in current_law.md section 1.4 (search snippets of irs.gov newsroom and law-firm summaries; not read in full).", url: "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-certain-energy-tax-credits-regarding-material-assistance-provided-by-prohibited-foreign-entities-under-the-one-big-beautiful-bill", accessed: "2026-12-21 (repo file read)"}
