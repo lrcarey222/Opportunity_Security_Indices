@@ -2,7 +2,7 @@
   "id": "05C_spending_vs_strength_money_free",
   "family": "05_industrial_policy",
   "title": "Removing every money-based input leaves the picture unchanged",
-  "subtitle": "Expenditure-independent strength variant vs spending (Spearman r = 0.62; original 0.62)",
+  "subtitle": "Expenditure-independent strength variant vs spending (Spearman r = 0.61; original 0.61)",
   "notes": [
     "Note: Each point is a country-technology pair (18 countries x 7 technologies; EU-level and Russia excluded). Spending = central-government subsidy value, 2021-25 annual average; pairs with no measurable spending sit in the grey strip at 0. Strength excludes spending by construction. Neither axis measures outcomes, so the ratio is not cost-effectiveness.",
     "Variant: the engine rerun with money-ratio materiality evidence (share of gap covered, fiscal intensity) removed (unknown, not zero). Project-level sensitivity; the published index is the reference."
@@ -24,7 +24,7 @@
     "white": 7.9442,
     "blue": 7.9442
   },
-  "rendered": "2026-12-02 19:04",
+  "rendered": "2026-12-23 00:40",
   "coverage": "18 countries x 7 technologies (Batteries, Solar, Grid, Nuclear, Wind, EVs, Hydrogen); spending 2021-25",
   "vintage": "IPS 0.9.0 (2026-11-30); ledgers ausub 7f9aeca6; fedspend tracker",
   "caveats": [
@@ -38,7 +38,7 @@
   "data_quality": "medium",
   "originality": "high: design-quality vs money on a common CEEPR basis",
   "measures": "Sensitivity: strength recomputed without any spending-derived evidence.",
-  "finding": "Mean absolute change in pair strength 0.07 points; Spearman r with spending 0.62 vs 0.62.",
+  "finding": "Mean absolute change in pair strength 0.07 points; Spearman r with spending 0.61 vs 0.61.",
   "publication": false,
   "variant_of": "05C_spending_vs_strength",
   "headline": "Removing every money-based input leaves the picture unchanged"

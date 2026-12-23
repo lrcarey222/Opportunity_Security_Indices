@@ -1,0 +1,3 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+^Clean Technology Investment Tax Credit,Cross-cutting energy|Deployment,,,,,,,,,"Covers clean electricity, storage, heat pumps and non-road zero-emission vehicles: no technology split published"
+^Clean Electricity Investment Tax Credit,Cross-cutting energy|Deployment,,,,,,,,,"Covers clean generation, storage and interties: no technology split published"

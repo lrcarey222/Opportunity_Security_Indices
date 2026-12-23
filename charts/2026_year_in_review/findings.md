@@ -30,7 +30,7 @@ data tell a more nuanced story than the article's five hypotheses.
   been signed ($4.9bn excluding the domestic Project Vault loan), and the largest delivered items are gas plants for
   data centres. Conventional FTAs are flat; growth is in minerals frameworks, sector compacts and managed trade.
 - **Strong industrial policy and big budgets go together — and 2026's strategies have not yet become instruments.**
-  Across 126 country-technology pairs, NEIS policy strength and central-government spending correlate at r = 0.62
+  Across 126 country-technology pairs, NEIS policy strength and central-government spending correlate at r = 0.61
   (spending is not part of the score). The US leads on both. China is the big-spend, low-strength exception by design
   of the index (its mature industries have little need). The year's headline strategies (Japan's Growth Strategy,
   K-GX, China's 15th FYP, the EU Industrial Accelerator Act proposal, BAAJA) are strategies, proposals or bills awaiting
@@ -71,9 +71,9 @@ data tell a more nuanced story than the article's five hypotheses.
    fastest, Chinese EV exports to that market grew fastest too (rank correlation 0.63, n = 24). *(01B, 01C; Ember
    Monthly EV Sales; Ember China Cleantech Exports.)*
 5. **Policy design follows money and existing capability.** NEIS policy strength and central-government subsidy value
-   correlate at r = 0.62 across 126 country-technology pairs (0.43–0.69 across every variant, including a money-free
+   correlate at r = 0.61 across 126 country-technology pairs (0.42–0.67 across every variant, including a money-free
    strength rerun). The US has the highest mean strength (38 vs France 25, India 24, Korea and Germany 20, Japan 19) and
-   ~40% of measured spending ($58bn a year of ~$150bn, 2021–25, 2024 USD). Strength also tracks existing capability
+   ~40% of measured spending ($58bn a year of ~$145bn, 2021–25, 2024 USD). Strength also tracks existing capability
    (r = 0.52) far more than industrial opportunity (0.24), and is strongest at deployment (mean 24) and weakest in
    extraction (9) and recycling (4). *(05B, 05C, 05D, 05F; NEIS IPS 0.9.0; NEIS subsidy-value ledgers.)*
 
@@ -106,7 +106,7 @@ data tell a more nuanced story than the article's five hypotheses.
 | The physical foundations of AI are not keeping up (Moment 2) | **Not supported nationally, so far.** National energy supply outgrew data-centre demand; the constraint is regional (PJM), in firm capacity and in projected 2027–30 load. Valuations outrunning capacity is not evidence of shortage. |
 | Electricity abundance underpins competitiveness, and economies diverge into abundant/cheap vs scarce/expensive (Moment 3) | **Divergence in quantity is real (China, India); the abundance–price link is weak** (Spearman −0.28; ~0 for supply growth). The cheapest-power economy (US) is not electrifying because gas is cheaper. Low per-capita use in the EU/Japan reflects efficiency and structure, not scarcity. BAAJA targets build rates (permitting, transmission, interconnection), not prices. |
 | A new international industrial architecture is emerging beneath the trade war (Moment 4) | **Overstated.** The 2026 network is US hub-and-spoke (US in 47 of 76 agreements), mostly signed frameworks; delivery is small and gas-heavy. China cut a separate set (managed trade with US/Canada/EU, ACFTA 3.0, zero tariffs for 53 African countries). Coverage bias: the curated census under-captures China-led, Gulf and South-South deals. |
-| Strong policy design and big budgets rarely coincide; 2026 strategies changed the picture (Moment 5) | **Opposite.** They coincide (r = 0.62), led by the US. 2026's strategies are not yet binding instruments; on the record, 2026 moved strength by +0.27 points on average (largest US +1.3). |
+| Strong policy design and big budgets rarely coincide; 2026 strategies changed the picture (Moment 5) | **Opposite.** They coincide (r = 0.61), led by the US. 2026's strategies are not yet binding instruments; on the record, 2026 moved strength by +0.27 points on average (largest US +1.3). |
 
 ## 5. Analytical summary by chart family
 
@@ -149,8 +149,8 @@ China–GCC FTA) could not be verified and are excluded.
 ### 5. Industrial policy strength, spending and prioritization (30 charts)
 Uses the NEIS Industrial Policy Strength module (0.9.0, 670 records, 19 country sets) and the NEIS subsidy-value
 ledgers (CEEPR method, central government, 2021–25, 2024 USD). The baseline rerun reproduces production scores exactly.
-Spending and strength coincide (r = 0.62); no pair has strength ≥ 35 with bottom-third spending, while 19 pairs pair
-top-third spending with strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany, France). Of 263 high-need
+Spending and strength coincide (r = 0.61); no pair has strength ≥ 35 with bottom-third spending, while 19 pairs pair
+top-third spending with strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany, France, Italy). Of 263 high-need
 cells, only 7 have strong policy. Mean pairwise similarity of technology priorities is 0.47 (Japan 0.30 and Italy 0.37
 are the outliers): countries pursue similar sectors, which is descriptive, not evidence of waste. The 2025→2026
 comparison is an additions-only reconstruction (458 of 670 records undated) and should be published only with that
