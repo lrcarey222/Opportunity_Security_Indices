@@ -654,11 +654,21 @@ export function stepsForV2(s: CaseFlowStateV2): FlowStepV2[] {
   });
 }
 
-/** Problems with the verdict step. */
-export function verdictErrorsV2(s: CaseFlowStateV2): string[] {
+/** What the reviewer sees when a stored statement contradicts their blind answer (a draft from before the check). */
+export const VERDICT_INCONSISTENT_TEXT = {
+  differs: 'Your initial answer differed from the Explorer’s, so choose a statement other than “same conclusion”.',
+  matches: 'Your initial answer matched the Explorer’s, so choose a statement other than “persuaded me”.',
+} as const;
+
+/**
+ * Problems with the verdict step. `prior` is whether the blind answer differed from the Explorer's conclusion
+ * (priorDiffers; null when there is nothing to compare): a statement that contradicts it is refused.
+ */
+export function verdictErrorsV2(s: CaseFlowStateV2, prior: boolean | null = null): string[] {
   const r = s.reveal;
   if (!r.verdict_code) return ['Choose the statement that best describes your view.'];
   const e: string[] = [];
+  if (verdictCodeConsistency(r.verdict_code, prior) === 'inconsistent') e.push(prior ? VERDICT_INCONSISTENT_TEXT.differs : VERDICT_INCONSISTENT_TEXT.matches);
   if (r.verdict_code !== 'outside_expertise') {
     if (!r.validity) e.push("Say whether the evidence supports the Explorer's conclusion.");
     if (!r.persuasion) e.push('Say whether the evidence changed your view.');
@@ -677,13 +687,13 @@ export function productErrorsV2(s: CaseFlowStateV2): string[] {
   return s.reveal.product_answers[qs[0].id] ? [] : ['Answer the first question (or choose "Not sure").'];
 }
 
-/** Problems that keep the current step from advancing. */
-export function stepErrorsV2(s: CaseFlowStateV2): string[] {
+/** Problems that keep the current step from advancing (`prior` as in verdictErrorsV2). */
+export function stepErrorsV2(s: CaseFlowStateV2, prior: boolean | null = null): string[] {
   switch (s.step) {
     case 'blind':
       return canRevealV2(s) ? [] : blindErrorsV2(s);
     case 'verdict':
-      return verdictErrorsV2(s);
+      return verdictErrorsV2(s, prior);
     case 'product':
       return productErrorsV2(s);
     default:
@@ -888,15 +898,21 @@ export function stageJaccard(a: readonly string[], b: readonly string[]): number
 }
 
 /**
- * Whether a statement agrees with the stored prior: "same conclusion ..." needs the blind answer to have matched
- * the Explorer, "different initial conclusion, but persuaded" needs it to have differed. Not enforced (the
- * reviewer's statement is stored as given); the admin flags inconsistent pairs.
+ * Whether a statement agrees with the prior: "same conclusion ..." needs the blind answer to have matched the
+ * Explorer, "different initial conclusion, but persuaded" needs it to have differed. Enforced since 2026-12-10: the
+ * verdict step offers only the statements allowedVerdictCodes leaves and verdictErrorsV2 refuses the others; exports
+ * and the admin still flag inconsistent pairs in submissions made before.
  */
 export function verdictCodeConsistency(code: ReviewVerdictCode | null | undefined, prior: boolean | null | undefined): 'consistent' | 'inconsistent' | 'unknown' {
   if (!code || prior === null || prior === undefined) return 'unknown';
   if ((code === 'same_same' || code === 'same_different_reasons') && prior) return 'inconsistent';
   if (code === 'persuaded' && !prior) return 'inconsistent';
   return 'consistent';
+}
+
+/** The statements a reviewer may choose given the prior (all of them when there is nothing to compare). */
+export function allowedVerdictCodes(prior: boolean | null | undefined): ReviewVerdictCode[] {
+  return REVIEW_VERDICT_CODES.filter((c) => verdictCodeConsistency(c, prior) !== 'inconsistent');
 }
 
 // ---- payload -------------------------------------------------------------------------------------------------
@@ -951,9 +967,11 @@ export function toSubmissionPayloadV2(s: CaseFlowStateV2, c: CaseForPayloadV2): 
   if (!canRevealV2(s)) throw new Error('the blind answer is not stored');
   const r = s.reveal;
   if (!r.verdict_code || r.revealed_at === null) throw new Error('no verdict');
-  const ve = verdictErrorsV2(s);
-  if (ve.length) throw new Error(ve.join(' '));
   const blind = blindAnswerOfV2(s);
+  const kind = c.kind ?? s.kind;
+  const prior = priorDiffers(blind.choice, explorerComparisonValue(kind, c.snapshot));
+  const ve = verdictErrorsV2(s, prior);
+  if (ve.length) throw new Error(ve.join(' '));
   const code = r.verdict_code;
   const issue = verdictCodeNeedsIssue(code) && r.issue_type ? { text: (cut(r.issue_text) as string), type: r.issue_type, ...(r.metric_ids.length ? { metric_ids: [...r.metric_ids] } : {}) } : null;
   const rt = { must_be_true: cut(r.must_be_true), resolving_evidence: r.resolving_evidence, resolving_evidence_text: cut(r.resolving_evidence_text) };
@@ -963,7 +981,6 @@ export function toSubmissionPayloadV2(s: CaseFlowStateV2, c: CaseForPayloadV2): 
     const v = r.product_answers[q.id];
     if (v && q.options.some((o) => o.value === v)) answers[q.id] = v;
   }
-  const kind = c.kind ?? s.kind;
   const reveal: RevealResponse = {
     revealed_at: r.revealed_at,
     verdict: REVIEW_VERDICT_LEGACY[code],
@@ -971,7 +988,7 @@ export function toSubmissionPayloadV2(s: CaseFlowStateV2, c: CaseForPayloadV2): 
     suggested_choice: cut(r.suggested_choice),
     evidence_wanted: cut(r.evidence_wanted),
     verdict_code: code,
-    prior_differs: priorDiffers(blind.choice, explorerComparisonValue(kind, c.snapshot)),
+    prior_differs: prior,
     validity: r.validity,
     persuasion: r.persuasion,
     red_team: rt.must_be_true || rt.resolving_evidence || rt.resolving_evidence_text ? rt : null,
