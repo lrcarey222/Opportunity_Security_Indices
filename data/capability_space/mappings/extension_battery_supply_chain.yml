@@ -1,0 +1,415 @@
+# Technology extension: the lithium-ion battery supply chain, mine to recycling, in eight stages.
+# Status: DRAFT. AI-drafted (Claude, 2026-12-21); NOT reviewed by a domain expert. Treat every row as a hypothesis.
+# Purpose: split the pilot's single battery-materials activity (ACT-08) into observable activities by supply-chain
+# stage, so that trade, industry, patent and facility evidence can be attached to the right step. This file only
+# records requirements; it makes no claim about US capability levels and assigns no weights or scores.
+#
+# Stages (field `stage`; the same ids are used across the module):
+#   BSC-S1 mining_extraction       Li, Ni, Co, Mn and natural graphite ores and concentrates
+#   BSC-S2 refining_conversion     lithium chemicals, Ni/Co/Mn intermediates and sulphates, EMD, purified/spherical graphite
+#   BSC-S3 components_materials    pCAM/CAM, anode active material, electrolyte salts and solvents, separators,
+#                                  Cu/Al foil, binders, cans and casings
+#   BSC-S4 cell_manufacturing      pilot ACT-09 (not duplicated here)
+#   BSC-S5 modules_packs_bms       pilot ACT-10, ACT-11; storage BES-01, BES-03 (not duplicated here)
+#   BSC-S6 end_uses                EV (pilot ACT-16) and stationary storage (BES-01..BES-04) (not duplicated here)
+#   BSC-S7 recycling_recovery      collection, dismantling, black mass, hydro/pyrometallurgical refining
+#   BSC-S8 production_equipment    electrode coating/drying, calendering, cell assembly, formation and test
+# S4-S6 are referenced in `stage_coverage` below and are not new activities. The build (scripts/66) reads only
+# `activities:`; `stage` and the `stage_coverage` / `unmapped_requirements` keys are ignored by the compiler
+# (cs_compile_activities keeps no stage column) and are read by diagnostics and tests directly.
+#
+# Rules followed:
+# - Every `cap` exists in data/capability_space/ontology/capabilities.yml. New entries added for this file (DRAFT):
+#   CAP-PRO-010 (mineral extraction and beneficiation; no existing parent fits) and seven manifestations of existing
+#   parents (CAP-PRO-002-separator-film, CAP-PRO-002-current-collector-foil, CAP-PRO-004-lithium-conversion,
+#   CAP-PRO-004-battery-metal-sulphates, CAP-PRO-004-graphite-anode, CAP-PRO-004-electrolyte-chemicals,
+#   CAP-PRO-004-black-mass-hydromet). Equipment uses CAP-EQP-004 itself: it is already battery-specific, so an
+#   "electrode line" manifestation would be a split of the capability (rule G2), not a technology manifestation (G3).
+# - Requirements with no adequate capability are NOT forced onto one; they are listed under `unmapped_requirements`
+#   with the nearest existing id and why it does not cover them.
+# - ice_ev is not_vehicle_specific throughout: every requirement below is the same whether the cells go into a
+#   vehicle, a stationary system or a device. The ICE-to-EV relation of battery materials is recorded on the pilot's
+#   ACT-08, and cs_ice_ev_summary counts ACT- rows only.
+# - scope is not_vehicle throughout: the vehicle_scope field (ice | ev | both | not_vehicle) has no value for
+#   "supplies EV and non-vehicle cells alike". It is NOT a statement that these activities do not serve vehicles.
+# - Activity ids use the BSC prefix so they never collide with ACT/GPE/BES/HPC/ROB/DGV.
+#
+# Codes. naics = NAICS 2017, every code checked present in Census CBP 2022 (NAICS2017 basis) in
+# outputs/capability_space/normalized/census_cbp. hs6 = HS 2017/2022 codes checked against
+# data/reference/electro_industrial_hs6_dictionary.csv (dictionary) and data/reference/energy_hs6_master.csv
+# (master; Batteries tech). Every code is BROADER than the activity unless a comment says otherwise. HS92 joins
+# (for the Atlas pull, which matches these codes as HS92 codes) are from the dictionary's hs1992_join column and are
+# given where they differ. aib_nodes are node ids from config/aib_strategic_compacts.yml (SC-BATTERIES) and
+# config/aib_node_functions.yml; codes outside the dictionary map to no node.
+# Confidence is deliberately conservative. Evidence strings are engineering statements about the activity.
+activities:
+
+# ================================================================ BSC-S1 mining_extraction
+- id: BSC-01
+  name: Lithium resource extraction and concentration (hard-rock spodumene, brine)
+  stage: BSC-S1
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [lithium-minerals]
+  # 212393 = other chemical and fertilizer mineral mining (NAICS 2017 index lists lithium mineral mining and
+  # beneficiating; also barite, fluorspar, sulphur and others); 213115 = support activities for nonmetallic minerals.
+  naics: ["212393", "213115"]
+  # 253090 = mineral substances n.e.c. in chapter 25: the only HS line carrying spodumene concentrate (dictionary
+  # core by exception; the lithium share swings with price). Brine is not traded.
+  hs6: ["253090"]
+  requires:
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Hard-rock lithium is mined in open pits and concentrated by crushing, dense-media separation and flotation into spodumene concentrate; brine is pumped from wellfields and concentrated in evaporation ponds."}
+    - {cap: CAP-PRO-004-lithium-conversion, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Brine operations usually convert to lithium carbonate on site, and direct lithium extraction replaces ponds with sorbent or ion-exchange columns, so for brine the extraction and conversion steps are one operation."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Remote mine and concentrator sites need their own power, water, roads and tailings facilities before production."}
+    - {cap: CAP-OPS-001, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Mobile fleets, crushers and separation circuits run continuously; availability depends on planned maintenance."}
+
+- id: BSC-02
+  name: Nickel, cobalt and manganese ore mining and beneficiation
+  stage: BSC-S1
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  # 260500 is the cobalt-ores node; 260400 falls in the extended-scope rest node other-battery-mineral-ores;
+  # 260200 is not in the dictionary (no node).
+  aib_nodes: [cobalt-ores, other-battery-mineral-ores]
+  # 212230 = copper, nickel, lead and zinc mining; 212299 = all other metal ore mining (cobalt, manganese);
+  # 213114 = support activities for metal mining. All dominated by non-battery output.
+  naics: ["212230", "212299", "213114"]
+  # 260400 nickel ores (laterite mostly feeds nickel pig iron and stainless); 260500 cobalt ores; 260200 manganese
+  # ores (master only; steel dominates).
+  hs6: ["260400", "260500", "260200"]
+  requires:
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Sulphide nickel and copper-cobalt ores are mined and concentrated by flotation; manganese ores by crushing, screening and gravity or dense-media separation."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Laterite nickel ores cannot be upgraded much physically and go directly to smelting or high-pressure acid leaching, so for laterites the mine and the refinery are designed together."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Mine, concentrator, tailings storage and site utilities are built as one project."}
+    - {cap: CAP-OPS-001, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Fleet and plant maintenance sets availability of continuous mining and milling operations."}
+
+- id: BSC-03
+  name: Natural graphite mining and flake concentration
+  stage: BSC-S1
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [natural-graphite]
+  # 212399 = all other nonmetallic mineral mining (graphite with many other minerals).
+  naics: ["212399"]
+  # 250410 natural graphite in powder or flakes (refractories share; China declares spherical graphite here, so
+  # this code also carries S2 product); 250490 other forms (amorphous/lump, mainly refractories and foundry).
+  hs6: ["250410", "250490"]
+  requires:
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Flake graphite ore is crushed, ground in stages and floated repeatedly to a concentrate graded by flake size and carbon content."}
+    - {cap: CAP-PRO-004-graphite-anode, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Concentrate is sold for spheronisation and purification (BSC-07); its flake-size distribution and impurities affect the yield of battery-grade spherical graphite."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Concentrator, tailings and site utilities are built with the mine."}
+
+# ================================================================ BSC-S2 refining_conversion
+- id: BSC-04
+  name: Lithium chemical conversion and refining (hydroxide, carbonate, metal)
+  stage: BSC-S2
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [lithium-chemicals]
+  # 325180 = other basic inorganic chemical manufacturing (all inorganic chemicals n.e.c.).
+  naics: ["325180"]
+  # 283691 lithium carbonate and 282520 lithium oxide/hydroxide (dictionary specificity 1: dedicated lines, but all
+  # grades, technical and battery); 280519 alkali and alkaline-earth metals n.e.c. (mostly lithium metal).
+  hs6: ["283691", "282520", "280519"]
+  requires:
+    - {cap: CAP-PRO-004-lithium-conversion, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Spodumene concentrate is calcined to convert alpha- to beta-spodumene, leached, purified and crystallised to battery-grade hydroxide or carbonate; brine-derived feed is purified and carbonated."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Leaching, ion exchange, evaporation, crystallisation and solid-liquid separation are standard inorganic-chemical unit operations."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Lithium metal is produced by molten-salt electrolysis of lithium chloride."}
+    - {cap: CAP-SCL-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "A new converter commissions its lines and ramps them to rated output and consistent battery-grade yield; ramp-up duration as a bottleneck is a hypothesis to evidence with plant histories."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Conversion plants need reagent supply (acids, soda ash, lime), steam and outlets for by-products such as sodium sulphate."}
+
+- id: BSC-05
+  name: Nickel and cobalt refining to battery-grade intermediates and sulphates
+  stage: BSC-S2
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [nickel-intermediates-and-chemicals, cobalt-intermediates-and-chemicals]
+  # 331410 = nonferrous metal (except aluminum) smelting and refining; 325180 = other basic inorganic chemicals.
+  naics: ["331410", "325180"]
+  # 750110 matte, 750120 oxide sinters and other intermediates (incl. MHP), 282540 nickel oxides/hydroxides,
+  # 283324 nickel sulphate (about 80% battery grade per the dictionary note), 810520 cobalt intermediates/unwrought
+  # (HS92 810510), 282200 cobalt oxides/hydroxides, 283329 sulphates n.e.c. (CoSO4 and MnSO4 with Zn/Fe sulphates),
+  # 750210 unwrought nickel and 750400 nickel powders (both dominated by alloy and stainless uses; master only
+  # keeps them with a caveat).
+  hs6: ["750110", "750120", "282540", "283324", "810520", "282200", "283329", "750210", "750400"]
+  requires:
+    - {cap: CAP-PRO-004-battery-metal-sulphates, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Laterite is pressure-leached to mixed hydroxide precipitate, or matte and intermediates are re-leached; solvent extraction separates nickel from cobalt and manganese before sulphate crystallisation."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Pyrometallurgical routes (smelting to matte, converting nickel pig iron to matte) supply part of the sulphate feed."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "High-pressure acid leach plants need autoclaves, acid plants and large residue storage."}
+    - {cap: CAP-OPS-001, nature: skilled_labor, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Autoclave scaling and corrosion make maintenance a recurring constraint on availability (hypothesis)."}
+
+- id: BSC-06
+  name: Manganese refining to battery-grade chemicals (EMD, high-purity manganese sulphate, Mn3O4)
+  stage: BSC-S2
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  # 282010 is the manganese-dioxide-emd node; 283329 sits in cobalt-intermediates-and-chemicals; 282090 and 811100
+  # are in the extended-scope rest node other-battery-metal-chemicals.
+  aib_nodes: [manganese-dioxide-emd, cobalt-intermediates-and-chemicals, other-battery-metal-chemicals]
+  naics: ["325180", "331410"]
+  # 282010 manganese dioxide (EMD for alkaline primary cells dominates; LMO/LMFP a minority); 282090 other manganese
+  # oxides (Mn3O4 also for ferrites); 283329 as BSC-05; 811100 manganese metal (EMM; stainless and Al alloys dominate).
+  hs6: ["282010", "282090", "283329", "811100"]
+  requires:
+    - {cap: CAP-PRO-004-battery-metal-sulphates, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "High-purity manganese sulphate is made by leaching ore or dissolving electrolytic manganese metal, then removing heavy metals, calcium and magnesium before crystallisation."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Electrolytic manganese dioxide and manganese metal are produced by electrolysis of purified manganese sulphate solution."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Ore reduction roasting and leaching precede both electrolytic routes."}
+
+- id: BSC-07
+  name: Natural graphite purification and spheronisation
+  stage: BSC-S2
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [natural-graphite, synthetic-graphite-anode-grade]
+  # 327992 = ground or treated mineral and earth manufacturing (beneficiating minerals outside mines, many
+  # minerals); 335991 = carbon and graphite products (mostly electrodes and synthetic graphite).
+  naics: ["327992", "335991"]
+  # 250410 (spherical graphite declared here by China, mixed with flake concentrate) and 380190 graphite and carbon
+  # preparations and semi-manufactures (some coated spherical graphite; mostly pastes, blocks, plates).
+  hs6: ["250410", "380190"]
+  requires:
+    - {cap: CAP-PRO-004-graphite-anode, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Flake concentrate is micronised and rounded in mill-classifier lines, then purified to battery grade with hydrofluoric acid, alkaline roasting or high-temperature thermal treatment."}
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Spheronisation is comminution and air classification, unit operations shared with mineral processing; the much lower yield to spherical product is graphite-specific."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Acid purification requires hydrofluoric-acid handling and fluoride effluent treatment, which constrain siting and permitting."}
+
+# ================================================================ BSC-S3 components_materials
+- id: BSC-08
+  name: Cathode active material and precursor production (pCAM, NMC/NCA, LFP/LMFP, LMO)
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [cathode-materials-and-precursors]
+  # 325180 = other basic inorganic chemicals; 335911 = storage batteries (in-house CAM at integrated cell makers).
+  naics: ["325180", "335911"]
+  # 285390 NCM/NCA precursor hydroxides (CN/KR practice; misc. inorganics basket; HS92 join 285100, n:n);
+  # 284190 layered-oxide CAM (lithium nickelates/cobaltates; also LTO); 284290 LFP/LMFP (complex phosphate salts
+  # basket); 284169 LMO (with sodium permanganate; HS2022 line, HS92 join 284160); 283529 iron phosphate LFP
+  # precursor (mixed with Al/Zn phosphates); 282540 nickel hydroxide pCAM (secondary; primary row is S2 refining).
+  hs6: ["285390", "284190", "284290", "284169", "283529", "282540"]
+  requires:
+    - {cap: CAP-PRO-004-cathode-synthesis, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Precursor hydroxides are co-precipitated under controlled pH and ammonia, then mixed with lithium hydroxide or carbonate and calcined; LFP is made by solid-state or hydrothermal synthesis with carbon coating."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Composition, dopants, particle morphology and surface coatings set capacity, cycle life and safety of the cathode."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Lots are released on electrochemical tests in coin or pouch cells as well as on chemical and particle-size specifications."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Cell makers require lot-to-lot consistency under statistical process control and change notification."}
+    - {cap: CAP-SCL-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "A new cathode or precursor plant commissions its lines and ramps them to rated output and consistent yield; ramp-up duration as a bottleneck is a hypothesis to evidence with plant histories."}
+
+- id: BSC-09
+  name: Anode active material production (synthetic graphite, coated natural spherical graphite, silicon-based)
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [synthetic-graphite-anode-grade]
+  # 335991 = carbon and graphite products (graphite electrodes dominate); 327992 = ground or treated minerals.
+  naics: ["335991", "327992"]
+  # 380110 artificial graphite (anode powder with isostatic blocks; anode/other boundary not separable in HS);
+  # 380190 as BSC-07. Silicon-based anode materials have no identified HS line (not in dictionary or master).
+  hs6: ["380110", "380190"]
+  requires:
+    - {cap: CAP-PRO-004-graphite-anode, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Synthetic anode is made by shaping coke, graphitising at about 3,000 C and coating; natural anode by coating purified spherical graphite with pitch or carbon."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Particle shape, surface area and coating control first-cycle loss and the solid-electrolyte interphase."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Graphitisation is electricity-intensive, so plants need large firm grid connections."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Half-cell capacity and first-cycle efficiency tests are part of lot release."}
+
+- id: BSC-10
+  name: Electrolyte salts, solvents and formulated electrolyte
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [battery-materials-foil-electrolyte]
+  # 325180 inorganic chemicals (LiPF6); 325199 all other basic organic chemicals (carbonate solvents);
+  # 325998 all other miscellaneous chemical products (formulated blends). All far broader.
+  naics: ["325180", "325199", "325998"]
+  # 282690 complex fluorine salts n.e.c. (LiPF6/LiBF4/NaPF6 with fluorosilicates); 292090 esters of other inorganic
+  # acids (carbonate solvents EC/DMC/EMC/DEC; DMC also for polycarbonate; HS92 join n:1). Formulated electrolyte may
+  # be declared under residual 382499 (excluded from the OSI master as a residual heading; not listed here).
+  hs6: ["282690", "292090"]
+  requires:
+    - {cap: CAP-PRO-004-electrolyte-chemicals, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "LiPF6 is synthesised from hydrogen fluoride and phosphorus halides and decomposes with moisture, so synthesis, drying and blending run under ppm-level water control."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Additive packages (film formers, flame retardants, overcharge protection) are formulated per cell chemistry and customer."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Anhydrous hydrogen fluoride and phosphorus pentachloride feedstocks come from the general fluorochemical and inorganic-chemical industries."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Handling hydrogen fluoride sets plant design, permitting and emergency-response requirements."}
+
+- id: BSC-11
+  name: Separator manufacture (microporous film and coating)
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [accumulator-parts-and-separators]
+  # 326113 = unlaminated plastics film and sheet (except packaging); 335911 = storage batteries (in-house).
+  naics: ["326113", "335911"]
+  # 850790 parts of accumulators (cut-to-shape separators, cases, plates; lead-acid grids included). Separator film
+  # in rolls may be declared under chapter 39 film lines (392010/392020), which the OSI master excludes as mostly
+  # packaging film; not listed here.
+  hs6: ["850790"]
+  requires:
+    - {cap: CAP-PRO-002-separator-film, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Wet-process separators are extruded with a plasticiser, biaxially stretched and solvent-extracted; dry-process separators are extruded, annealed and stretched; most are then ceramic-coated."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Polymer grade and process set pore structure, strength and thermal shutdown behaviour."}
+    - {cap: CAP-TST-003, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Shrinkage, puncture and shutdown tests are part of the cell safety case."}
+
+- id: BSC-12
+  name: Current-collector foil production (copper and aluminium)
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [battery-materials-foil-electrolyte]
+  # 331420 = copper rolling, drawing, extruding and alloying; 331315 = aluminum sheet, plate and foil.
+  # Where electrodeposited copper foil is classified within NAICS is not verified (inferred).
+  naics: ["331420", "331315"]
+  # 741011 refined-copper foil <=0.15 mm not backed (Li-ion ED foil largest use, plus PCB foil; dictionary core);
+  # 741012 copper-alloy foil not backed; 741021/741022 backed copper foil (not battery foil; kept because the OSI
+  # master lists them); 760711 rolled aluminium foil <=0.2 mm not backed (packaging dominates); 760719 other
+  # unbacked aluminium foil (includes further-worked foil). The last five are master-only, not in the dictionary.
+  hs6: ["741011", "741012", "741021", "741022", "760711", "760719"]
+  requires:
+    - {cap: CAP-PRO-002-current-collector-foil, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Battery copper foil is electrodeposited on rotating drums and surface-treated; aluminium foil is cold-rolled in several passes; both are inspected and slit to width."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Drum electrodeposition shares electrolyte management and tankhouse electrochemistry with copper electrorefining and electrowinning."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Thinner foils need grain-structure control to keep tensile strength and elongation through coating and calendering."}
+    - {cap: CAP-TST-001, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "In-line thickness, pinhole and surface inspection at micrometre gauges."}
+
+- id: BSC-13
+  name: Binders and conductive additives
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [battery-materials-foil-electrolyte]
+  # 325211 = plastics material and resin (PVDF, SBR latex); 325180 = other basic inorganic chemicals (carbon black).
+  naics: ["325211", "325180"]
+  # 390469 fluoropolymers other than PTFE (PVDF binder a minority vs FEP, PFA, FKM); 391231 carboxymethylcellulose and
+  # its salts (food and other uses dominate; not in dictionary or master); 280300 carbon (carbon black; master excludes
+  # it as mainly tyre reinforcement).
+  hs6: ["390469", "391231", "280300"]
+  requires:
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Binder molecular weight and chemistry set electrode adhesion, flexibility and slurry rheology."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Binder and conductive-additive choice must be stable at electrode potentials and in the electrolyte."}
+
+- id: BSC-14
+  name: Cell cans, casings, lids and other inactive cell components
+  stage: BSC-S3
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [accumulator-parts-and-separators]
+  # 332119 = metal crown, closure and other metal stamping (except automotive); 332439 = other metal containers;
+  # 335911 = storage batteries (in-house). Can and lid makers for cells are not separable in NAICS.
+  naics: ["332119", "332439", "335911"]
+  # 850790 parts of accumulators (cases, lids; with separators and lead-acid grids). Pouch laminate film may be
+  # declared as backed aluminium foil or plastics film; not listed.
+  hs6: ["850790"]
+  requires:
+    - {cap: CAP-MFG-001, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Cylindrical and prismatic cans are deep-drawn and ironed from nickel-plated steel or aluminium strip in multi-stage transfer presses."}
+    - {cap: CAP-EQP-002, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Drawing and ironing dies and progressive dies for lids set wall-thickness tolerance and die life."}
+    - {cap: CAP-TST-001, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Thin-wall cans need dimensional and surface inspection because defects cause sealing and short-circuit failures."}
+    - {cap: CAP-MFG-005, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Steel can stock is nickel-plated for corrosion resistance, usually by the strip supplier (pre-plated) rather than the can maker."}
+    - {cap: CAP-DES-005, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Lids carry safety vents and current-interrupt devices whose design is part of the cell safety concept."}
+
+# ================================================================ BSC-S7 recycling_recovery
+- id: BSC-15
+  name: Battery collection, discharge, dismantling and black-mass production
+  stage: BSC-S7
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [battery-recycling-feed]
+  # 562920 = materials recovery facilities; 423930 = recyclable material merchant wholesalers; 331492 = secondary
+  # smelting and refining of nonferrous metal (except copper and aluminum). All mostly non-battery.
+  naics: ["562920", "423930", "331492"]
+  # 854913 sorted and 854914 unsorted waste of cells and accumulators without Pb/Cd/Hg; 854919 other (production
+  # scrap, may carry black mass). All three are HS 2022-only (the dictionary's HS92 join, 382390, is not
+  # meaningful). 262099 metal-bearing residues n.e.c. (some black mass; spent catalysts mixed; HS92 262090).
+  hs6: ["854913", "854914", "854919", "262099"]
+  requires:
+    - {cap: CAP-OPS-003, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Spent cells and production scrap are discharged, dismantled to module or cell level and shredded under inert atmosphere or liquid, then separated into black mass, copper, aluminium, steel and plastics."}
+    - {cap: CAP-OPS-002-ev-hv-service, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Traction packs must be made safe and dismantled under high-voltage safety procedures before shredding."}
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Shredding, sieving, magnetic and eddy-current separation are mineral-processing unit operations applied to a manufactured feed."}
+    - {cap: CAP-TST-003, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Damaged and defective cells carry thermal-runaway risk in storage and shredding, which sets fire-protection and handling procedures."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Automated pack dismantling is being developed because pack designs vary widely (hypothesis on adoption)."}
+
+- id: BSC-16
+  name: Black-mass hydrometallurgical and pyrometallurgical refining
+  stage: BSC-S7
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [battery-recycling-feed, lithium-chemicals, nickel-intermediates-and-chemicals, cobalt-intermediates-and-chemicals]
+  # 331492 = secondary smelting and refining of nonferrous metal (except Cu, Al); 325180 = inorganic chemicals;
+  # 562920 = materials recovery facilities.
+  naics: ["331492", "325180", "562920"]
+  # Feed codes only (outputs are the S2 chemicals of BSC-04/BSC-05): 262099 residues n.e.c. incl. some black mass
+  # (HS92 262090); 810530 cobalt scrap (mostly superalloy and hard-metal; HS92 810510); 750300 nickel scrap (mostly
+  # alloy and stainless). All much broader than battery recycling.
+  hs6: ["262099", "810530", "750300"]
+  requires:
+    - {cap: CAP-PRO-004-black-mass-hydromet, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Black mass is leached, copper, aluminium, iron and fluoride are removed, nickel, cobalt and manganese are separated by solvent extraction and lithium is recovered as carbonate or hydroxide."}
+    - {cap: CAP-OPS-003, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Feed sourcing and characterisation across mixed chemistries (NMC, LFP, LCO) and states of charge are recycling-specific."}
+    - {cap: CAP-PRO-004, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Pyrometallurgical recyclers smelt cells or black mass to a cobalt-nickel-copper alloy that is then leached; lithium reports to the slag."}
+    - {cap: CAP-PRO-004-battery-metal-sulphates, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "The solvent-extraction and crystallisation back end is the same as in primary nickel and cobalt sulphate refining."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Hydrometallurgical plants need reagent supply, wastewater treatment and hazardous-waste permits."}
+
+# ================================================================ BSC-S8 production_equipment
+- id: BSC-17
+  name: Electrode production equipment (mixing, coating and drying, calendering, slitting)
+  stage: BSC-S8
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  # The dictionary files 841939 and 842010 under Cells/packs (extended scope) and the node splits put them in the
+  # rest node other-accumulators, which is the other-chemistries cell node; it is not used here. No AIB node
+  # isolates battery equipment.
+  aib_nodes: []
+  # 333249 = other industrial machinery (coating lines, calenders); 333994 = industrial process furnaces and ovens
+  # (drying ovens). Both far broader.
+  naics: ["333249", "333994"]
+  # 847982 mixing and kneading machines (master excludes as general process machinery); 841939 industrial dryers
+  # n.e.c. (battery electrode dryers a minority; HS92 join n:n); 842010 calendering machines (with paper, plastics
+  # and textile calenders; HS92 join n:1).
+  hs6: ["847982", "841939", "842010"]
+  requires:
+    - {cap: CAP-EQP-004, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Equipment makers design slurry mixers, slot-die coaters with multi-zone dryers and solvent recovery, calenders and slitters to electrode specifications."}
+    - {cap: CAP-PRO-002-electrode-coating, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: medium, evidence: "Line makers guarantee coat-weight uniformity and line speed, which requires process knowledge of the slurry and drying, not only machine design."}
+    - {cap: CAP-TST-001, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "In-line coat-weight and thickness gauges (beta or X-ray) and defect inspection are built into coating and calendering lines."}
+    - {cap: CAP-SFT-003, nature: software_controls, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Closed-loop control of web tension, coat weight and dryer zones, and line data for traceability."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Roll handling, automatic splicing and material transport are automated."}
+
+- id: BSC-18
+  name: Cell assembly, formation and test equipment
+  stage: BSC-S8
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: []
+  # 333249 = other industrial machinery (stacking, winding, filling machines); 334515 = instruments for measuring
+  # and testing electricity (cyclers, testers); 335999 = other electrical equipment (formation power supplies).
+  naics: ["333249", "334515", "335999"]
+  # 847989 machines with individual functions n.e.c. (residual heading; master excludes it); 851580 laser and
+  # ultrasonic welding machines (battery/EV a large but not majority use); 903033 and 903089 electrical test
+  # instruments incl. cell testers and cyclers (HS92 joins 903039, 903089); 903180 measuring and checking instruments
+  # n.e.c. (catch-all).
+  hs6: ["847989", "851580", "903033", "903089", "903180"]
+  requires:
+    - {cap: CAP-EQP-004, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Stacking and winding machines, electrolyte filling and sealing stations, and formation and grading systems are battery-specific machinery."}
+    - {cap: CAP-PRO-003, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: medium, evidence: "Formation protocols and assembly tolerances are specified with the cell maker; equipment makers need that process knowledge to commission lines."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Assembly lines are automated cells with robots, vision inspection and material handling."}
+    - {cap: CAP-DES-003, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Formation and grading cyclers are bidirectional power converters that return energy to the plant bus."}
+    - {cap: CAP-PRO-009-battery-laser-welding, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Tab welding and can or lid sealing stations use laser and ultrasonic welding."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Cyclers, insulation and leak testers must be calibrated and validated for grading accuracy."}
+
+# Stages covered by existing activities (not duplicated in this file). Read by tests and diagnostics only.
+stage_coverage:
+  - {stage: BSC-S3, activity: ACT-08, note: "Pilot activity lumping all battery materials and components; BSC-04..BSC-14 split it by material."}
+  - {stage: BSC-S4, activity: ACT-09, note: "Battery cell manufacturing."}
+  - {stage: BSC-S5, activity: ACT-10, note: "Battery pack manufacturing and integration (EV)."}
+  - {stage: BSC-S5, activity: ACT-11, note: "Battery management systems."}
+  - {stage: BSC-S5, activity: BES-01, note: "Stationary storage system design and cell-to-system integration."}
+  - {stage: BSC-S5, activity: BES-03, note: "Rack, enclosure and container manufacturing and system assembly."}
+  - {stage: BSC-S6, activity: ACT-16, note: "Final vehicle assembly (EV end use)."}
+  - {stage: BSC-S6, activity: BES-02, note: "Stationary storage power conversion and plant controls."}
+  - {stage: BSC-S6, activity: BES-04, note: "Stationary storage grid interconnection and commissioning."}
+  - {stage: BSC-S7, activity: ACT-20, note: "Vehicle maintenance and remanufacturing; touches battery repurposing and recycling only through CAP-OPS-003."}
+  - {stage: BSC-S8, activity: ACT-15, note: "Manufacturing equipment; requires CAP-EQP-004 for battery equipment."}
+
+# Requirements with no adequate existing capability. Listed, not mapped.
+unmapped_requirements:
+  - {activity: BSC-01, need: "Mine permitting, tailings and water management, closure planning and community and Indigenous consultation", nearest_existing_cap: CAP-SCL-001, why_not_covered: "CAP-SCL-001 is design and construction of manufacturing facilities; mine permitting, tailings stewardship and closure are a different body of practice with their own regulators and professions."}
+  - {activity: BSC-01, need: "Resource geology: exploration, resource and reserve estimation (including brine hydrogeology) to reporting codes", nearest_existing_cap: CAP-PRO-010, why_not_covered: "CAP-PRO-010 runs extraction and concentration of a defined deposit; finding and estimating the resource is geoscience the registry does not define."}
+  - {activity: BSC-04, need: "Trace-impurity analytical chemistry (ICP-OES/MS, moisture, particle analysis) to battery-grade specifications, and qualification of the plant as a supplier by its customers", nearest_existing_cap: CAP-TST-002, why_not_covered: "CAP-TST-002 is electrical and electrochemical testing of cells and devices; chemical analysis at ppm levels and being qualified as a supplier by customers are not described by any capability. Plant ramp-up is mapped separately to CAP-SCL-002 (complementary)."}
+  - {activity: BSC-08, need: "Trace-impurity analytical chemistry, and qualification of the plant as a supplier by its cell-maker customers (as BSC-04)", nearest_existing_cap: CAP-SCN-001, why_not_covered: "CAP-SCN-001 is the buyer qualifying and developing suppliers; being qualified as a material supplier by customers, and the analytical chemistry behind it, is not covered. Plant ramp-up is mapped separately to CAP-SCL-002 (complementary)."}
+  - {activity: BSC-09, need: "Needle-coke and pitch precursor production for synthetic graphite", nearest_existing_cap: CAP-PRO-004, why_not_covered: "Coke and pitch come from petroleum refining and coal-tar distillation; CAP-PRO-004 is metal and battery-chemical refining and does not describe them."}
+  - {activity: BSC-09, need: "Silicon-based anode material synthesis (silicon-carbon composites by chemical vapour deposition, silicon oxide)", nearest_existing_cap: CAP-PRO-004-graphite-anode, why_not_covered: "The graphite manifestation covers graphitisation, spheronisation and purification; gas-phase deposition of silicon into porous carbon is a different process with no capability in the registry."}
+  - {activity: BSC-13, need: "Fluoropolymer and water-based binder polymerisation (PVDF, SBR) at battery grade", nearest_existing_cap: CAP-SCI-002, why_not_covered: "CAP-SCI-002 is materials knowledge; polymerisation process engineering is not defined in the registry (CAP-PRO-004 covers metals and inorganic chemicals)."}
+  - {activity: BSC-13, need: "Conductive carbon production (carbon black, carbon nanotubes by catalytic chemical vapour deposition)", nearest_existing_cap: CAP-PRO-004, why_not_covered: "Carbon-black furnaces and nanotube reactors are carbon-materials processes that CAP-PRO-004 does not describe."}
+  - {activity: BSC-15, need: "Reverse logistics and regulated transport of spent and damaged lithium batteries (hazardous-materials class 9 rules, collection networks)", nearest_existing_cap: CAP-SCN-003, why_not_covered: "CAP-SCN-003 is inbound production logistics and sequencing; collection networks and hazardous-waste transport of end-of-life batteries are a different practice."}

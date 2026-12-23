@@ -21,6 +21,21 @@ source:
     are not in the API with these variables. The 2012 national file has only 3- and
     6-digit codes (plus 31-33); 4- and 5-digit aggregates (e.g. 3361) start in 2017.
     Unflagged zeros are recorded as not_available.
+    Since 2026-12-22 observations also keep the codes in the industries list of
+    config/capability_space/module.yml that lie outside 31-33 (battery_chain mining 2122xx/2123xx
+    and 213114/213115, materials recovery 562920, recyclable-material wholesale 423930), rebuilt
+    from the cached 2026-12-15 responses without any API call (vintage 2026-12-15). ecnbasic offers
+    one variable list for all sectors and returns 0 for variables a sector's census does not collect,
+    so these rows keep only the variables their sector publishes (CS_CENSUS_ECN_SECTOR_VARS, checked
+    against the 2012, 2017 and 2022 responses). Mining (21) keeps ESTAB, EMP, PAYANN, PAYANPW, HOURS,
+    RCPTOT, VALADD, CSTMTOT, CSTELEC, ELECPCH, CEXTOT, INVTOTB, INVTOTE and BENEFIT. In mining,
+    RCPTOT is the value of shipments and receipts (indicator census_ecn.shipments), and PAYANPW and
+    HOURS cover production, development and exploration workers. Sectors 42 and 56 keep ESTAB, EMP and
+    PAYANN only. Their RCPTOT is sales or revenue, a different concept, so it is not stored under
+    shipments. The indicators' 'manufacturing industry' wording therefore extends to these listed
+    codes. Mining value added and cost of supplies are the Economic Census mining concepts, not the
+    manufacturing ones. The normalized file keeps its name (ecnbasic_manufacturing) but now also holds
+    these rows.
 indicators:
   - indicator_id: census_ecn.establishments
     name: Number of establishments

@@ -29,8 +29,9 @@ cs_compile_capabilities <- function(families, capabilities) {
         capability_id = m$id, level = "manifestation", name = m$name, definition = trimws(cs_chr(m$note)),
         parent_id = c$id, family_id = c$family,
         knowledge_skills = NA_character_, equipment_assets = NA_character_, processes = NA_character_,
-        applications = cs_chr(m$technology), transferability_evidence = NA_character_,
-        transferability_status = NA_character_,
+        # Optional per-manifestation transferability {status, note}; NA when the entry has none.
+        applications = cs_chr(m$technology), transferability_evidence = cs_chr(m$transferability$note),
+        transferability_status = cs_chr(m$transferability$status),
         granularity_note = paste0("Technology-specific manifestation (", cs_chr(m$technology), "); ice_ev_relation=", cs_chr(m$ice_ev_relation)),
         references = NA_character_, status = "draft", stringsAsFactors = FALSE)
     }

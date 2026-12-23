@@ -1,4 +1,22 @@
 activity_id,name,description,vehicle_scope,osi_technology,aib_nodes,naics,hs6
+BSC-01,"Lithium resource extraction and concentration (hard-rock spodumene, brine)",,not_vehicle,Batteries,lithium-minerals,212393;213115,253090
+BSC-02,"Nickel, cobalt and manganese ore mining and beneficiation",,not_vehicle,Batteries,cobalt-ores;other-battery-mineral-ores,212230;212299;213114,260400;260500;260200
+BSC-03,Natural graphite mining and flake concentration,,not_vehicle,Batteries,natural-graphite,212399,250410;250490
+BSC-04,"Lithium chemical conversion and refining (hydroxide, carbonate, metal)",,not_vehicle,Batteries,lithium-chemicals,325180,283691;282520;280519
+BSC-05,Nickel and cobalt refining to battery-grade intermediates and sulphates,,not_vehicle,Batteries,nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals,331410;325180,750110;750120;282540;283324;810520;282200;283329;750210;750400
+BSC-06,"Manganese refining to battery-grade chemicals (EMD, high-purity manganese sulphate, Mn3O4)",,not_vehicle,Batteries,manganese-dioxide-emd;cobalt-intermediates-and-chemicals;other-battery-metal-chemicals,325180;331410,282010;282090;283329;811100
+BSC-07,Natural graphite purification and spheronisation,,not_vehicle,Batteries,natural-graphite;synthetic-graphite-anode-grade,327992;335991,250410;380190
+BSC-08,"Cathode active material and precursor production (pCAM, NMC/NCA, LFP/LMFP, LMO)",,not_vehicle,Batteries,cathode-materials-and-precursors,325180;335911,285390;284190;284290;284169;283529;282540
+BSC-09,"Anode active material production (synthetic graphite, coated natural spherical graphite, silicon-based)",,not_vehicle,Batteries,synthetic-graphite-anode-grade,335991;327992,380110;380190
+BSC-10,"Electrolyte salts, solvents and formulated electrolyte",,not_vehicle,Batteries,battery-materials-foil-electrolyte,325180;325199;325998,282690;292090
+BSC-11,Separator manufacture (microporous film and coating),,not_vehicle,Batteries,accumulator-parts-and-separators,326113;335911,850790
+BSC-12,Current-collector foil production (copper and aluminium),,not_vehicle,Batteries,battery-materials-foil-electrolyte,331420;331315,741011;741012;741021;741022;760711;760719
+BSC-13,Binders and conductive additives,,not_vehicle,Batteries,battery-materials-foil-electrolyte,325211;325180,390469;391231;280300
+BSC-14,"Cell cans, casings, lids and other inactive cell components",,not_vehicle,Batteries,accumulator-parts-and-separators,332119;332439;335911,850790
+BSC-15,"Battery collection, discharge, dismantling and black-mass production",,not_vehicle,Batteries,battery-recycling-feed,562920;423930;331492,854913;854914;854919;262099
+BSC-16,Black-mass hydrometallurgical and pyrometallurgical refining,,not_vehicle,Batteries,battery-recycling-feed;lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals,331492;325180;562920,262099;810530;750300
+BSC-17,"Electrode production equipment (mixing, coating and drying, calendering, slitting)",,not_vehicle,Batteries,,333249;333994,847982;841939;842010
+BSC-18,"Cell assembly, formation and test equipment",,not_vehicle,Batteries,,333249;334515;335999,847989;851580;903033;903089;903180
 DGV-01,Combat and tactical vehicle design and systems integration,,both,,,336992;541330,
 DGV-02,Armored hull and structure fabrication,,both,,,336992;332313,871000
 DGV-03,"Powertrain and mobility systems, including hybrid-electric drive",,both,,,333618;336350;335312,840820;850153;850760
@@ -40,4 +58,4 @@ ACT-16,Final vehicle assembly,,both,Electric Vehicles,electric-and-plug-in-cars;
 ACT-17,"Testing, quality assurance and certification",,both,Electric Vehicles,,3361;541380,903180;902480
 ACT-18,Supplier development and coordination,,both,,,3361;3363,
 ACT-19,"Factory design, construction and production ramp-up",,both,Electric Vehicles;Batteries,,236210;541330;3361;335911,
-ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854912
+ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854913;854914

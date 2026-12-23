@@ -44,6 +44,12 @@ Ordered by what most limits the pilot's evidence today. P1 = blocks a diagnostic
 | 26 | Anchor-literature gaps: Feyrer, Sacerdote and Stern (2007) and Goolsbee and Krueger (2015) were found but could not be read (access blocked), so they are not in the Evidence Base. |
 | 27 | Anchor role (J5): BERD flag 'r' is read as relative standard error above 50% from a summary of the BERD Technical Notes; confirm it against the verbatim notes (the xlsx tables carry no symbol key). NCSES sampling errors per cell are available on request only. |
 | 28 | Anchor role (J6): ACES 2019 uses X where 2020-2022 use Z (value) and the reverse in the RSE tables; confirm against a 2019 symbol key. The 1997 capital flow table is the latest benchmark: a newer equipment-by-buyer source (e.g. ACES by equipment type, or a future BEA capital flow table) would update J6b. Where auto equipment is made (imported vs domestic machine tools and robots) is not measured. |
+| 29 | Battery chain (K): sector-expert review of the 18 draft battery activities, the new capability CAP-PRO-010 (mineral extraction and beneficiation), the seven new sub-capabilities, and every stage tag (HS6, NAICS, CPC, IEA tables, events). |
+| 30 | Battery chain (K5): settle the redistribution terms of GCIM-linked facility fields (57 of 135 records), then keep, restrict or drop the capacities. The NAATBatt notice wording was taken from the repo's own notes and should be checked against the source workbook. |
+| 31 | Battery chain (K5): the facility table has no stand-alone mines, no nickel, cobalt or manganese refineries, no binder or cell-can plants and one recycling record, because the tracked inputs have none. The NAATBatt workbook's raw-material and recycling sheets are the obvious next source. |
+| 32 | Battery chain (K7): 17 earlier events carry no stage tag. Several bear on batteries (the IRA, the 2024 Section 301 increases, China's NEV programme) and should be tagged. |
+| 33 | Battery chain (K1): IEA's 2025 base-year column does not say whether it is actual production or an estimate, and IEA gives no earlier year. An earlier edition of the dataset would add a time path and settle this. Manganese refining and synthetic graphite are not covered. |
+| 34 | Battery chain (K2): eight HS6 codes cited by the battery activities are not in the trade basket (280300, 391231, 750210, 750400, 811100, 847982, 847989, 903089). Partner detail for exports is pulled only for NAICS 33. |
 
 ## Not in scope, by design
 

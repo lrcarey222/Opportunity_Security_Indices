@@ -968,6 +968,8 @@ inputs:
   - scripts/40_build_index_vintages.R
   - scripts/87_export_sector_data.R
   - scripts/paper/fig_es.R
+  - scripts/capability_space/fetch_minerals.R
+  - scripts/capability_space/diag_battery_chain.R
 - id: iea_ev_outlook
   path: EV data by country 2026.csv
   pattern: ^EV data by country \d{4}\.csv$|^IEA_EVDataExplorer\d{4}\.xlsx$

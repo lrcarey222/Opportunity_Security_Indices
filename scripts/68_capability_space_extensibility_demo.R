@@ -29,7 +29,8 @@ note <- "Source: RMI NEIS Industrial Capability Space; Growth Lab Atlas (HS92); 
 # --- 1. Technology extension: capability reuse ----------------------------------------------------------
 apps <- read.csv(file.path(cs_path(cfg, "tables"), "capability_applications.csv"), colClasses = "character", na.strings = "")
 if (!any(startsWith(apps$activity_id, "GPE-"))) stop("No GPE activities in capability_applications.csv: rerun scripts/66 first.")
-reuse <- cs_capability_reuse(apps, "GPE-")
+# compared with the auto pilot (ACT-) only: the other extensions (BES, BSC, DGV, HPC, ROB) are not the pilot
+reuse <- cs_capability_reuse(apps[grepl("^(ACT|GPE)-", apps$activity_id), ], "GPE-")
 wcsv(reuse, "gpe_capability_reuse.csv")
 cat("Grid power electronics:", nrow(reuse), "requirements;", paste(names(table(reuse$reuse)), table(reuse$reuse), collapse = ", "), "\n")
 
@@ -43,6 +44,9 @@ read_obs <- function(source_id, keep) {
 cols <- c("indicator_id", "geo_id", "classification_code", "period", "value", "status")
 atlas <- read_obs("atlas_hs92", cols)
 auto_hs <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character")
+# The auto pilot's product groups only: the battery supply-chain extension adds battery_chain_* groups to the same
+# concordance (for the trade pull); they are not part of this demonstration.
+auto_hs <- auto_hs[!startsWith(auto_hs$product_group, "battery_chain_"), ]
 gpe <- yaml::read_yaml(file.path(root, "data", "capability_space", "mappings", "extension_grid_power_electronics.yml"))$activities
 groups <- rbind(unique(data.frame(code = auto_hs$hs92_code, group = auto_hs$product_group)),
                 data.frame(code = unique(unlist(lapply(gpe, `[[`, "hs6"))), group = "grid_power_electronics (GPE ext.)"))
