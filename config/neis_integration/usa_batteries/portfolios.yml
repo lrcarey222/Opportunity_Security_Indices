@@ -1,0 +1,41 @@
+# Portfolios compared in the US battery assessment, and the evidence cases each is run under. Every portfolio is a PAM scenario
+# with some existing options switched off; the engine, demand and costs are PAM's. Coverage targets are test levels, not
+# targets the Explorer sets: no strategic choice is turned into a number here (tested).
+#   options:  all | us_build (US plants only) | us_and_stockpile | allied_and_stockpile. The committed pipeline always stays
+#   scenario: a PAM scenario; budget ($m a year) or floor (share of cell demand kept in a cutoff) replaces its own
+portfolios:
+  no_new_money:        {label: "No new money", options: all, scenario: B0_2035, question: "What does the plant pipeline already deliver?"}
+  buy_and_store:       {label: "Buy from allies and store, $500m a year", options: allied_and_stockpile, scenario: B500_2035, budget: 500, question: "How far do purchases go without new US plants?"}
+  build_us:            {label: "Build in the US, $500m a year", options: us_build, scenario: B500_2035, budget: 500, question: "How far do US plants alone go for the same money?"}
+  mixed:               {label: "Best mix, $500m a year", options: all, scenario: B500_2035, budget: 500, question: "What does the model pick when it may use every tool?"}
+  half_cover:          {label: "Half of cell demand, least cost", options: all, scenario: CELLS80_2035, floor: 0.5, question: "What does a moderate security level cost?"}
+  half_cover_us:       {label: "Half of cell demand, no allied purchases", options: us_and_stockpile, scenario: CELLS80_2035, floor: 0.5, question: "What does doing it at home add?"}
+  high_cover:          {label: "80% of cell demand, least cost", options: all, scenario: CELLS80_2035, floor: 0.8, question: "What does a high security level cost?"}
+  existing_law_label:  {label: "Existing law, as PAM labels it", options: all, scenario: EXISTING_BUDGET_MAXRES_2035, question: "What did PAM say existing powers could do?"}
+  existing_law_funded: {label: "Existing law with $500m a year", options: all, scenario: EXISTING_BUDGET_MAXRES_2035, budget: 500, question: "Is the limit the law or the money?"}
+# evidence cases: what each changes from PAM's central inputs
+cases:
+  central:             {label: "PAM central", learning: model_central}
+  evidence_learning:   {label: "Learning only where evidence exists", learning: evidence_only}
+  graphite_recorded:   {label: "Allied graphite at recorded 2024 imports", learning: model_central, partner_graphite: recorded}
+  graphite_high:       {label: "Allied graphite, high screen", learning: model_central, partner_graphite: screen_high}
+  graphite_low:        {label: "Allied graphite, low screen", learning: model_central, partner_graphite: screen_low}
+  strict:              {label: "Evidence-only learning and low allied graphite", learning: evidence_only, partner_graphite: screen_low}
+  existing_law_atlas:  {label: "Existing law, with recorded limits", learning: model_central, law: recorded}
+runs:
+  - {cases: [central, evidence_learning, graphite_high, graphite_low, strict], portfolios: [no_new_money, buy_and_store, build_us, mixed, half_cover, half_cover_us, high_cover]}
+  - {cases: [graphite_recorded], portfolios: [no_new_money, mixed, half_cover, high_cover]}
+  - {cases: [central], portfolios: [existing_law_label, existing_law_funded]}
+  - {cases: [existing_law_atlas], portfolios: [existing_law_label, existing_law_funded]}
+# the recorded limits, applied to PAM inputs in the existing_law_atlas case. Terms come from instruments.yml
+existing_law:
+  contract_years: 10            # 10 U.S.C. 4817(i); 50 U.S.C. 4533(b)
+  federal_loan_share: 0.2       # 10 U.S.C. 149(d): 80% of capital from non-federal sources
+  total_debt_share: 0.5         # PAM's private financing share; the federal loan replaces part of it
+  osc_subsidy_rate: 0.0997      # Atlas, 097-0362, FY2026 estimate
+  excluded_families: [offtake, allied_jv, cells]   # legal_finding not_shown or new_law
+# annual cutoff odds at which federal cost equals the expected value of protected EV output
+value_test:
+  discount: 0.03
+  base_year: 2027
+  protection_years: {long: [2034, 2052], short: [2034, 2043]}   # purchases lapse after ten years

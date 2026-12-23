@@ -37,6 +37,8 @@ outputs/*
 !outputs/federal_spending/
 # Portfolio allocation model outputs are versioned (docs/portfolio/README.md); synthetic ones are illustrative only.
 !outputs/portfolio/
+# NEIS integration links, solved portfolios, assessment and feedback releases are versioned (docs/integration/README.md)
+!outputs/neis_integration/
 # Institutional Atlas outputs are versioned (Handbook Part III exhibits; docs/institutional_atlas/README.md).
 !outputs/institutional_atlas/
 # Industrial Capability Space: validated tables, QA and diagnostics are versioned; raw, normalized and the

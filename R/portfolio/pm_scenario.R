@@ -93,6 +93,8 @@ pm_eligibility <- function(data, sc) {
     if (any(is.na(unlist(r[core])))) set(i, "missing core parameters (data gap)")
     if (r$action == "discontinue" && !isTRUE(sc$fiscal$allow_discontinue)) set(i, "baseline reallocation not allowed in this fiscal scenario")
     if (match(r$authority_status, pm_env_levels) > env_rank) set(i, paste0("needs ", r$authority_status, " institutional reform"))
+    if (isTRUE(sc$institutional$enforce_end_dates) && r$authority_status == "existing" && isTRUE(r$authority_ends < max(r$earliest_start, sc$horizon$start)))
+      set(i, sprintf("the legal power ends in %d, before the first possible start", as.integer(r$authority_ends)))
     if (!r$delivery %in% c(allowed, "baseline")) set(i, paste0("delivery mode '", r$delivery, "' not allowed in this international scenario"))
     if (r$delivery %in% c("partner", "joint")) {
       if (!is.na(r$partner_credibility) && r$partner_credibility < (sc$international$min_credibility %||% 0)) set(i, "partner commitment below credibility threshold")

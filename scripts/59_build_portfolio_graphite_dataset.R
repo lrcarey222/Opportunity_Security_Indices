@@ -9,7 +9,7 @@
 # Units: kt/yr capacity, US$m.
 #
 # Usage: Rscript scripts/59_build_portfolio_graphite_dataset.R [--price=china_parity|protected_premium|high_premium]
-#          [--nat=4] [--learning=none|central|high] [--allied=none|low|central|high]
+#          [--nat=4] [--learning=none|central|high] [--allied=none|low|central|high] [--override=<yml of dotted paths in graphite_plants.yml>] [--tag=<suffix>]
 #   --allied=none keeps the base allied option (offtake reservation, 80 kt at $1,500/t) and adds no co-investment;
 #   low/central/high allied DEMAND adds US co-funded allied plants and sets the US share of their output and the offtake cap.
 
@@ -30,6 +30,9 @@ opt <- function(name, default) {
 price_scn <- opt("price", "china_parity"); nat_max_plants <- as.integer(opt("nat", "4"))   # [J] trusted flake caps natural AAM (~24 kt/plant)
 learn_case <- opt("learning", "none"); allied_case <- opt("allied", "none")
 pc <- yaml::read_yaml(file.path(repo_root, "config", "portfolio", "pilot_us", "graphite_plants.yml"))
+ovr <- opt("override", ""); tag <- opt("tag", "")
+if (nzchar(ovr)) { ov <- yaml::read_yaml(ovr); for (pth in names(ov)) pc <- pm_set_path(pc, pth, ov[[pth]]) }
+credit_rate <- pc$credit_rate %||% 0.078; cyears <- pc$contract$years %||% 15
 lc <- pc$learning_cases[[learn_case]]; if (is.null(lc)) stop("unknown learning case ", learn_case)
 gd <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "graphite")
 dem <- utils::read.csv(file.path(gd, "graphite_demand_paths.csv"))
@@ -39,7 +42,7 @@ market <- pc$price_scenarios[[price_scn]]; social <- pc$price_scenarios[[pc$soci
 comp_margin <- pc$competitiveness$margin %||% NA_real_
 comp_of <- function(p) if (is.na(comp_margin)) 0 else { be <- pm_breakeven_price(p, list()); as.numeric(is.finite(be) && be <= (1 + comp_margin) * market) }
 suffix <- paste0(if (nat_max_plants != 4) paste0("_nat", nat_max_plants) else "", if (learn_case != "none") paste0("_learn-", learn_case) else "",
-                 if (allied_case != "none") paste0("_allied-", allied_case) else "")
+                 if (allied_case != "none") paste0("_allied-", allied_case) else "", if (nzchar(tag)) paste0("_", tag) else "")
 out_dir <- file.path(repo_root, "config", "portfolio", paste0("pilot_graphite_", price_scn, suffix))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
@@ -101,7 +104,7 @@ row_from <- function(id, label, n, extra = list()) {
 }
 # CfD programme, from the shared builder (R/portfolio/pm_build.R): plants started together all cost what the first does; a US
 # programme also gets second-wave rows, which learn from the plants the first wave has finished (pm_follow_on_rows).
-graphite_ctx <- list(market = market, social = social, resp = pc$response, learning = lc, credit_rate = 0.078, capability_id = "US_GRAPHITE",
+graphite_ctx <- list(market = market, social = social, resp = pc$response, learning = lc, credit_rate = credit_rate, contract_years = cyears, capability_id = "US_GRAPHITE",
                      unit_div = 1000, scale = 1e6, competitive_margin = if (is.na(comp_margin)) NULL else comp_margin)
 cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, us_share = 1, offtake_share = 1, us_45x = TRUE, extra = list(),
                           cross_plant = TRUE) {
@@ -119,14 +122,14 @@ for (pl in c("synthetic_us", "natural_us")) {
   lpo_fun <- function(p, y = NULL) pm_package_policy(pc$packages$US_GRA_LPO, p, y)   # loan-only and grant-only rows: 45X of a plant decided in 2027
   p1 <- utils::modifyList(plant, list(price = market))
   rows[[length(rows) + 1]] <- row_from(paste0("GRA_", short, "_LPO"), paste(plant$label, "- DOE loan + 45X"),
-                                       plant_numbers(p1, lpo_fun(p1), cfp_fun(p1), credit = list(observed_rate = 0.078)),
+                                       plant_numbers(p1, lpo_fun(p1), cfp_fun(p1), credit = list(observed_rate = credit_rate)),
                                        list(instruments = "loan;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years,
                                             competitive_share = comp_of(p1)))
   rows[[length(rows) + 1]] <- row_from(paste0("GRA_", short, "_GRANT"), paste(plant$label, "- 30% grant + 45X"),
                                        plant_numbers(p1, pm_package_policy(pc$packages$US_GRA_GRANT, p1), cfp_fun(p1)),
                                        list(instruments = "grant;production_incentive", exclusive_group = paste0("graphite_", pl), lead_time_years = plant$build_years,
                                             competitive_share = comp_of(p1)))
-  rows <- c(rows, cfd_programme(paste0("GRA_", short, "_CFD"), paste(plant$label, "- DOE loan + 15-yr CfD at $%s/t + 45X"),
+  rows <- c(rows, cfd_programme(paste0("GRA_", short, "_CFD"), paste(plant$label, sprintf("- DOE loan + %g-yr CfD at $%%s/t + 45X", cyears)),
                                             pc$plants[[pl]], if (pl == "natural_us") nat_max_plants else 15, lpo_fun, cfp_fun,
                                             extra = list(exclusive_group = paste0("graphite_", pl))))
 }
@@ -157,7 +160,7 @@ if (allied_case != "none") {
     nolocal <- function(p) list(production_incentive = 0)                         # no US 45X abroad
     lpo_abroad <- function(p) { x <- pm_package_policy(pc$packages$US_GRA_LPO, p); x$production_incentive <- 0; x$incentive_years <- 0; x }
     rows <- c(rows, cfd_programme(paste0("GRA_ALLY_JV_", if (grepl("synthetic", nm)) "SYN" else "NAT"),
-      paste(jp$label, "- partner-financed loan + 15-yr CfD at $%s/t (US share of support and output)"), plant0, jp$max_plants, lpo_abroad, nolocal,
+      paste(jp$label, sprintf("- partner-financed loan + %g-yr CfD at $%%s/t (US share of support and output)", cyears)), plant0, jp$max_plants, lpo_abroad, nolocal,
       us_share = aj$us_funding_share, offtake_share = ad$us_offtake_share, us_45x = FALSE, cross_plant = FALSE,
       extra = list(delivery = "partner", partner_country = jp$partner, institution = "DOS_DFC", authority = "DFC equity/loan + co-funded CfD (new authority, verify)",
                    authority_status = "incremental", exclusive_group = paste0("graphite_jv_", nm), param_status = "illustrative",

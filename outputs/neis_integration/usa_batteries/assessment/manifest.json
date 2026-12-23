@@ -1,0 +1,58 @@
+{
+  "schema": "neis-integration-assessment/0.1.0",
+  "inputs_id": "ni-b8ba08c47616",
+  "tables": [
+    {
+      "file": "baseline_vs_induced.csv",
+      "md5": "41252e936edacb8e0d969497cedefcfb"
+    },
+    {
+      "file": "built_plants.csv",
+      "md5": "ce66922654c7e54312bd60e7201709ba"
+    },
+    {
+      "file": "chain_assessment.csv",
+      "md5": "ce2b63e0c36100d1d26c0647d31c332f"
+    },
+    {
+      "file": "competitiveness.csv",
+      "md5": "a93eb1541a375e86f0e56f10408eef83"
+    },
+    {
+      "file": "competitiveness_range.csv",
+      "md5": "050e60e3554e1f312ef755c425fe74a7"
+    },
+    {
+      "file": "evidence_gaps.csv",
+      "md5": "892baba0f8bbd49cb7e6f5a87846a84f"
+    },
+    {
+      "file": "home_vs_allied.csv",
+      "md5": "2a2e0ef8e44b8741d2993492a010ceaa"
+    },
+    {
+      "file": "matching.csv",
+      "md5": "e98d21ffa82e4fcb6a4f5d0920d88c54"
+    },
+    {
+      "file": "matching_supply.csv",
+      "md5": "300ae5f6ce189f7e3ad1b6fbb271c203"
+    },
+    {
+      "file": "objectives.csv",
+      "md5": "d1d4faed46b9abc965c246e998153ffd"
+    },
+    {
+      "file": "reforms.csv",
+      "md5": "08346443615679f1d62ebfbfb1ead833"
+    },
+    {
+      "file": "taper.csv",
+      "md5": "96fa135da73488dc50cc28d8eb115646"
+    },
+    {
+      "file": "vs_11afa2d9.csv",
+      "md5": "866de7e264083ed7d6862275745db104"
+    }
+  ]
+}

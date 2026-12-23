@@ -82,6 +82,9 @@ pm_coerce <- function(data) {
     if (tb == "interventions" && !"tranche_cost_mult" %in% names(d)) d$tranche_cost_mult <- ""   # optional column
     if (tb == "interventions") d$tax_years <- if ("tax_years" %in% names(d)) suppressWarnings(as.numeric(d$tax_years)) else rep(NA_real_, nrow(d))   # optional: years of tax expenditure
     if (tb == "interventions") for (cc in c("investment", "investment_private")) d[[cc]] <- if (cc %in% names(d)) suppressWarnings(as.numeric(d[[cc]])) else rep(NA_real_, nrow(d))   # optional: expected capex ($m) per tranche
+    # optional: last year in which the legal power behind the row can still be used (binds only when the scenario sets
+    # institutional$enforce_end_dates; filled from the Institutional Atlas by scripts/61 --institutions)
+    if (tb == "interventions") d$authority_ends <- if ("authority_ends" %in% names(d)) suppressWarnings(as.numeric(d$authority_ends)) else rep(NA_real_, nrow(d))
     # optional: second wave of a programme (pm_follow_on_rows): base intervention, plants it must have finished, plant limit for both
     if (tb == "interventions" && !"by_start" %in% names(d)) d$by_start <- ""   # optional: values that change with the start year
     if (tb == "interventions") d$by_start[is.na(d$by_start)] <- ""

@@ -62,7 +62,7 @@ baseline:
     pcam:      {dom: {"2030": 0,   "2035": 1.0}, par: {"2030": 85, "2035": 110}}  # [D] dom; [J] partner = non-China pCAM inside US-bound CAM (KOR ~40, JPN ~45)
     cam_nmc:   {dom: {"2030": 73.9, "2035": 96.2}, par: {"2030": 136, "2035": 166}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
     cam_lfp:   {dom: {"2030": 8.8, "2035": 10.5}, par: {"2030": 65, "2035": 100}}   # [D] dom; [J] partner = Korean LFP CAM ~50% to US
-    graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 84.3, "2035": 84.3}} # [D] dom; [D] partner = 2024 non-China imports
+    graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 84.3, "2035": 84.3}} # [D] dom; [J] partner = 73.8 kt recorded 2024 non-China imports (all grades) + 10.5 kt added 2026-12-21 with no derivation on file (docs/integration/audit/04_portfolio_model.md)
     cells_nmc: {dom_share: 0.90, par_share: 0.06, pipeline_dom: {"2030": 224, "2035": 246.6}}   # [D/J] pipeline trusted NMC output 224 GWh far exceeds NMC demand (128 GWh 2030 / 173 GWh 2035 on the US-assembled basis); capped at 90%
     cells_lfp: {dom: {"2030": 92.9, "2035": 102.2}, par: {"2030": 7.2, "2035": 7.2}}   # [D] dom (Chinese-licensed lines at 0.5); [J] partner
   slip:

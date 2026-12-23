@@ -53,8 +53,10 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     # committed existing-policy capacity (instruments "existing_policy") is not a choice: one start at its earliest year, fixed on
     committed <- identical(r$instruments, "existing_policy")
     t0 <- max(years[1], r$earliest_start)
+    # existing powers can lapse: no start after authority_ends when the scenario enforces end dates (committed plants are exempt)
+    last_i <- if (!committed && isTRUE(sc$institutional$enforce_end_dates) && identical(r$authority_status, "existing") && isTRUE(!is.na(r$authority_ends))) min(last_start, r$authority_ends) else last_start
     for (t in if (committed) t0 else seq(t0, last_start)) {
-      if (t > last_start && !committed) next
+      if (t > last_i && !committed) next
       base <- NA
       # identical whole plants (tranche_cost_mult "1", no decay): z[i,t,2] counts plants 2..K in one integer variable
       count <- K > 2 && identical(r$tranche_cost_mult, "1") && isTRUE(is.na(r$tranche_decay) || r$tranche_decay == 1)

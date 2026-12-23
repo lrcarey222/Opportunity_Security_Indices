@@ -1,0 +1,53 @@
+# Shared identifiers for the US battery demonstration: one row per PAM capability (the unit every module is joined on).
+# Joins use these keys only. Never join PAM to the AIB Explorer on technology and stage: the Explorer files cathode and anode
+# materials under Refining, the Capability module files them under components (BSC-S3) and PAM's datasets have said both.
+#   pam_capability     config/portfolio/pilot_battery_chain/capabilities.csv
+#   aib_cell           cells.<id> in dashboard/country-memos/USA/brief.facts.json
+#   aib_layer          cells.<id>.layers[] in the same file; the most specific choice the Explorer publishes
+#   aib_nodes          node_id in the AIB taxonomy (config/aib_node_functions.yml); the Atlas uses the same ids
+#   activities         Capability module activities (ACT- in pilot_activities.yml, BSC- in the battery extension)
+#   atlas_cells        tech|stage tags in the Atlas export. Cells are filed under two stages there, so both are listed
+#   plants             PAM plant ids (battery_chain.yml plants, graphite_plants.yml plants)
+#   programmes         PAM intervention families that build US plants for this step
+#   chemistry          lfp | nmc (all nickel-based: NMC, NCA) | both
+#   *_basis            exact | broader (the other module covers more than this step) | partial
+#   mapping_review     draft until a person signs it
+iso3: USA
+technology: Batteries
+capabilities:
+  US_LI_CHEM:
+    {label: "Lithium chemicals", aib_cell: batteries-refining, aib_layer: li-chemicals, aib_nodes: [lithium-chemicals], activities: [BSC-04],
+     atlas_cells: ["Batteries|Refining"], register_stage: lithium, plants: [lithium_us], programmes: [LI_DOM_CFD], chemistry: both, unit: "kt", unit_long: "kt of lithium carbonate equivalent a year",
+     aib_basis: exact, capability_basis: partial, atlas_basis: broader, mapping_review: draft, note: "PAM's plant also extracts the brine (BSC-01)."}
+  US_PCAM:
+    {label: "Nickel cathode precursor", aib_cell: batteries-refining, aib_layer: bess-cathode, aib_nodes: [cathode-materials-and-precursors], activities: [BSC-08],
+     atlas_cells: ["Batteries|Refining"], register_stage: pcam, plants: [pcam_us], programmes: [PCAM_DOM_CFD], chemistry: nmc, unit: "kt", unit_long: "kt of precursor a year",
+     aib_basis: broader, capability_basis: broader, atlas_basis: broader, mapping_review: draft, note: "One Explorer layer and one capability activity cover precursor and all cathode material."}
+  US_CAM_NMC:
+    {label: "Nickel cathode material", aib_cell: batteries-refining, aib_layer: bess-cathode, aib_nodes: [cathode-materials-and-precursors], activities: [BSC-08],
+     atlas_cells: ["Batteries|Refining"], register_stage: cam, plants: [cathode_us], programmes: [CAMN_DOM_CFD], chemistry: nmc, unit: "kt", unit_long: "kt of cathode material a year",
+     aib_basis: broader, capability_basis: broader, atlas_basis: broader, mapping_review: draft, note: ""}
+  US_CAM_LFP:
+    {label: "LFP cathode material", aib_cell: batteries-refining, aib_layer: bess-cathode, aib_nodes: [cathode-materials-and-precursors], activities: [BSC-08],
+     atlas_cells: ["Batteries|Refining"], register_stage: cam, plants: [cathode_lfp_us], programmes: [CAML_DOM_CFD], chemistry: lfp, unit: "kt", unit_long: "kt of cathode material a year",
+     aib_basis: broader, capability_basis: broader, atlas_basis: broader, mapping_review: draft, note: "The Explorer gives nickel and LFP cathode one choice, on export shares. The LFP gap is far wider, so Catch Up may understate it."}
+  US_GRAPHITE:
+    {label: "Anode graphite", aib_cell: batteries-refining, aib_layer: bess-anode, aib_nodes: [synthetic-graphite-anode-grade, natural-graphite], activities: [BSC-09, BSC-07],
+     atlas_cells: ["Batteries|Refining"], register_stage: anode, plants: [natural_us, synthetic_us], programmes: [GRA_NAT_CFD, GRA_SYN_CFD], chemistry: both, unit: "kt", unit_long: "kt of anode material a year",
+     aib_basis: exact, capability_basis: partial, atlas_basis: partial, mapping_review: draft, note: "Purified natural graphite sits under Extraction in the Explorer's trade nodes."}
+  US_CELLS_NMC:
+    {label: "Nickel-based cells", aib_cell: batteries-assembly, aib_layer: bess-cells, aib_nodes: [li-ion-cells-and-packs], activities: [ACT-09],
+     atlas_cells: ["Batteries|Assembly", "Batteries|Components"], register_stage: cells, plants: [cells_nmc_us], programmes: [CELLN_DOM_CFD], chemistry: nmc, unit: "GWh", unit_long: "GWh of cells a year",
+     aib_basis: broader, capability_basis: broader, atlas_basis: broader, mapping_review: draft, note: ""}
+  US_CELLS_LFP:
+    {label: "LFP cells", aib_cell: batteries-assembly, aib_layer: bess-cells, aib_nodes: [li-ion-cells-and-packs], activities: [ACT-09],
+     atlas_cells: ["Batteries|Assembly", "Batteries|Components"], register_stage: cells, plants: [cells_lfp_us], programmes: [CELLL_DOM_CFD], chemistry: lfp, unit: "GWh", unit_long: "GWh of cells a year",
+     aib_basis: broader, capability_basis: broader, atlas_basis: broader, mapping_review: draft, note: "The Explorer gives both chemistries one Preserve. The established base is nickel cells; most LFP lines opened after 2024."}
+# Battery steps that PAM does not model. Listed so that a gap in the demonstration is visible, not silent.
+not_in_pam:
+  - {step: "Mining", aib_cell: batteries-extraction, activities: [BSC-01, BSC-02, BSC-03], effect: "Mined lithium, nickel, cobalt and graphite enter as costs, not as limits."}
+  - {step: "Nickel, cobalt and manganese refining", aib_cell: batteries-refining, activities: [BSC-05, BSC-06], effect: "Partner precursor carries one judged survival rate for Chinese-owned nickel."}
+  - {step: "Electrolyte, separators, foils, binders and cans", aib_cell: batteries-components, activities: [BSC-10, BSC-11, BSC-12, BSC-13, BSC-14], effect: "A cutoff of any of these stops cells too, so PAM's coverage is an upper bound."}
+  - {step: "Battery management and remote control", aib_cell: batteries-assembly, activities: [ACT-11], effect: "Secure in the Explorer. PAM values cell supply only."}
+  - {step: "Recycling", aib_cell: batteries-recovery, activities: [BSC-15, BSC-16], effect: "Recycled metal is not a supply source in PAM."}
+  - {step: "Production equipment", aib_cell: "", activities: [BSC-17, BSC-18], effect: "No module tests whether the equipment can be bought outside China."}

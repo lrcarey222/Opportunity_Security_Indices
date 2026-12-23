@@ -1,0 +1,44 @@
+# NEIS integration contract: how the AIB Explorer, Industrial Capability Space, Institutional Atlas and Portfolio Allocation
+# Model (PAM) read each other. This folder holds mappings and rules only. It is not a fifth model: every number is owned by one
+# of the four modules (authoritative_sources.csv) and every result comes from PAM's own engine.
+module: neis-integration
+contract_version: 0.1.0
+status: draft                # mappings and legal findings have not been reviewed by a person
+link_schema: neis-integration-links/0.1.0
+feedback_schema: neis-pam-feedback/0.1.0
+
+# Allowed flows, in order. An input a later step writes can never be read by an earlier step (ni_check_edges(), tested).
+steps: [upstream, links, pam_dataset, pam_runs, assessment, feedback]
+edges:
+  - {from: upstream,    to: links,       script: scripts/neis_integration/01_build_links.R}
+  - {from: links,       to: pam_dataset, script: scripts/61_build_portfolio_battery_chain.R}
+  - {from: pam_dataset, to: pam_runs,    script: scripts/neis_integration/02_run_portfolios.R}
+  - {from: links,       to: assessment,  script: scripts/neis_integration/03_assess.R}
+  - {from: pam_runs,    to: assessment,  script: scripts/neis_integration/03_assess.R}
+  - {from: assessment,  to: feedback,    script: scripts/neis_integration/04_feedback.R}
+
+# Upstream files read, with the module that owns them. `vintage` says where the release stamp is. Hashes are recorded in
+# outputs/neis_integration/usa_batteries/links/manifest.json at build time and re-checked by the tests.
+sources:
+  aib_brief:       {module: aib,        step: upstream, path: dashboard/country-memos/USA/brief.facts.json, vintage: {json: meta.posture_created}, holds: "strategic choices, need, trusted share, partners, allied-supply status"}
+  aib_posture:     {module: aib,        step: upstream, path: dashboard/public/data/posture/manifest.json, vintage: {json: created}, holds: "stamp of the current Explorer release; must equal the brief's"}
+  aib_partners:    {module: aib,        step: upstream, path: diagnostics/strategic_position/partner_recs_review.csv, vintage: {git: true}, holds: "allied capacity number behind the allied-supply status; blank means not measured"}
+  cap_mapping:     {module: capability, step: upstream, path: data/capability_space/mappings/extension_battery_supply_chain.yml, snapshot: data/neis_integration/snapshots/capability_battery_activities.yml, vintage: {git: true}, holds: "capabilities each battery step needs"}
+  cap_pilot:       {module: capability, step: upstream, path: data/capability_space/mappings/pilot_activities.yml, vintage: {git: true}, holds: "cell manufacturing (ACT-09) requirements"}
+  cap_cells:       {module: capability, step: upstream, path: data/capability_space/curated/us_battery_cell_plants_ownership.csv, vintage: {git: true}, holds: "owner and technology source of US cell plants"}
+  cap_facts:       {module: capability, step: upstream, path: data/capability_space/curated/mfg_performance_facts.csv, vintage: {git: true}, holds: "yield, scale and price facts"}
+  cap_patents:     {module: capability, step: upstream, path: data/neis_integration/snapshots/us_patent_share_by_step.csv, vintage: {git: true}, holds: "US share of inventors by step, pinned from the module's uncommitted K6 indicator; favours US inventors and shows invention, not production"}
+  evidence_params: {module: evidence_base, step: upstream, path: data/evidence_base/curated/parameters.yml, vintage: {git: true}, holds: "learning rate and additionality estimates, with usage restrictions"}
+  atlas_export:    {module: atlas,      step: upstream, path: outputs/institutional_atlas/exports/pam_institutional_export.json, vintage: {json: as_of}, holds: "programs, authorities, expiry dates"}
+  atlas_money:     {module: atlas,      step: upstream, path: outputs/institutional_atlas/tables/v02_financial_positions.csv, vintage: {git: true}, holds: "balances, appropriations and ceilings, kept apart by measure type"}
+  pam_config:      {module: pam,        step: upstream, path: config/portfolio/pilot_us/battery_chain.yml, vintage: {git: true}, holds: "demand, plants, baselines, learning, contract terms"}
+  pam_graphite:    {module: pam,        step: upstream, path: config/portfolio/pilot_us/graphite_plants.yml, vintage: {git: true}, holds: "graphite plants"}
+  pam_pipeline:    {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/battery_chain/research/pipeline_plants.csv, vintage: {git: true}, holds: "the plant register; the capability module's facility list is copied from it"}
+  graphite_trade:  {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/graphite/us_graphite_imports_by_origin_2024.csv, vintage: {git: true}, holds: "US graphite imports by origin and HS code, 2024"}
+  graphite_world:  {module: pam,        step: upstream, path: outputs/portfolio/pilot_us/graphite/iea_battery_grade_graphite_supply.csv, vintage: {git: true}, holds: "battery-grade graphite supply by country"}
+
+# Things that look like independent evidence and are not. The assessment must not count them twice (tested).
+not_independent:
+  - {file: "data/capability_space/curated/us_battery_chain_facilities.csv", of: pam_pipeline, why: "85 of 135 rows are copied from PAM's plant register"}
+  - {file: "data/capability_space/curated/us_battery_cell_plants_ownership.csv", of: pam_pipeline, why: "plant list and capacity come from PAM; only ownership and technology source are new"}
+  - {file: "baseline.central.pcam.par in battery_chain.yml", of: "baseline.central.cam_nmc.par", why: "partner precursor is already inside partner cathode"}

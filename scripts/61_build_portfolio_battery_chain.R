@@ -9,6 +9,8 @@
 # Usage: Rscript scripts/61_build_portfolio_battery_chain.R [--demand=low|central|high|net_zero] [--disruption-years=1|3]
 #          [--pipeline=central|slip] [--links=on|off] [--programme-scale=1] [--trade=<regime>] [--trade-case=<case>]
 #          [--override=<draw.yml>] [--tag=<suffix>] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
+# AIB Explorer labels (stage, strategic choice) and the last year each legal power can be used come from the integration links
+# (outputs/neis_integration/usa_batteries/links/, written by scripts/neis_integration/01_build_links.R): run that first if they change.
 # Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks]/ (GENERATED),
 #        config/portfolio/scenarios_<that name>.yml (GENERATED from pilot_us/battery_chain_scenarios.yml) and
 #        outputs/portfolio/pilot_us/battery_chain/chain_packages_<name>.csv
@@ -117,8 +119,12 @@ d30["US_PCAM"] <- dom("cam_nmc", "2030") * it$pcam_t_per_t_cam; d35["US_PCAM"] <
 nmc_dem <- function(yr) (if (yr == "2030") d30 else d35)[["US_CELLS_NMC"]]
 nmc_dom <- function(yr) min(bl$cells_nmc$dom_share * nmc_dem(yr), as.numeric(bl$cells_nmc$pipeline_dom[[yr]] %||% Inf))
 nmc_capped <- any(vapply(c("2030", "2035"), function(yr) nmc_dom(yr) < bl$cells_nmc$dom_share * nmc_dem(yr) - 1e-9, logical(1)))
-cap_row <- function(id, label, unit, stage, posture, src, dm, pm, shares = FALSE) {
-  D <- d30[[id]]
+# strategic labels are read from the Explorer, never typed here. They are labels: no floor or weight is derived from them.
+link_dir <- file.path(repo_root, "outputs", "neis_integration", "usa_batteries", "links")
+read_link <- function(f) { p <- file.path(link_dir, f); if (!file.exists(p)) stop("missing ", p, ": run scripts/neis_integration/01_build_links.R"); utils::read.csv(p, na.strings = "") }
+cap_link <- read_link("capability_links.csv"); law_link <- read_link("instrument_links.csv")
+cap_row <- function(id, label, unit, src, dm, pm, shares = FALSE) {
+  D <- d30[[id]]; lk <- cap_link[cap_link$pam_capability == id, ]; stopifnot(nrow(lk) == 1); stage <- lk$aib_stage; posture <- lk$aib_choice
   data.frame(capability_id = id, label = label, family = "batteries", tech_id = "Batteries", stage_id = stage, aib_posture = posture,
              strategic_choice = posture, unit = unit, evidence_quality = "low", param_status = "estimated", source_ids = src,
              demand_target = round(D, 2), baseline_domestic = round(dm, 2), baseline_partner = round(pm, 2),
@@ -126,14 +132,14 @@ cap_row <- function(id, label, unit, stage, posture, src, dm, pm, shares = FALSE
 }
 SRC_P <- "EV-BAT-PIPELINE-2026"; SRC_C <- "EV-BAT-CHINA-CONTENT"
 caps <- rbind(
-  cap_row("US_LI_CHEM", "Battery-grade lithium chemicals (kt LCE)", "kt LCE/yr", "Refining", "partner", paste(SRC_P, "EV-COMTRADE-BAT;EV-LI-OWNERSHIP", sep = ";"), dom("lithium", "2030"), par("lithium", "2030")),
-  cap_row("US_PCAM", "NMC precursor (pCAM) for US cathode plants (kt)", "kt/yr", "Refining", "catch_up", paste(SRC_P, "EV-PCAM-LFP", SRC_C, sep = ";"), dom("pcam", "2030"), par("pcam", "2030")),
-  cap_row("US_CAM_NMC", "NMC/NCA cathode active material (kt)", "kt/yr", "Components", "catch_up", paste(SRC_P, "EV-PCAM-LFP;EV-BATPAC6", sep = ";"), dom("cam_nmc", "2030"), par("cam_nmc", "2030")),
-  cap_row("US_CAM_LFP", "LFP cathode active material (kt)", "kt/yr", "Components", "catch_up", paste(SRC_P, "EV-PCAM-LFP;EV-BATPAC6", sep = ";"), dom("cam_lfp", "2030"), par("cam_lfp", "2030")),
-  cap_row("US_GRAPHITE", "Battery-grade graphite (kt AAM)", "kt/yr", "Components", "secure", paste(SRC_P, "EV-BATPAC6;EV-COMTRADE-GRA", sep = ";"), dom("graphite", "2030"), par("graphite", "2030")),
-  cap_row("US_CELLS_NMC", "NMC/NCA lithium-ion cells (GWh)", "GWh/yr", "Assembly", "preserve", paste(SRC_P, "EV-IEA-GEVO-US-OUTLOOK", sep = ";"),
+  cap_row("US_LI_CHEM", "Battery-grade lithium chemicals (kt LCE)", "kt LCE/yr", paste(SRC_P, "EV-COMTRADE-BAT;EV-LI-OWNERSHIP", sep = ";"), dom("lithium", "2030"), par("lithium", "2030")),
+  cap_row("US_PCAM", "NMC precursor (pCAM) for US cathode plants (kt)", "kt/yr", paste(SRC_P, "EV-PCAM-LFP", SRC_C, sep = ";"), dom("pcam", "2030"), par("pcam", "2030")),
+  cap_row("US_CAM_NMC", "NMC/NCA cathode active material (kt)", "kt/yr", paste(SRC_P, "EV-PCAM-LFP;EV-BATPAC6", sep = ";"), dom("cam_nmc", "2030"), par("cam_nmc", "2030")),
+  cap_row("US_CAM_LFP", "LFP cathode active material (kt)", "kt/yr", paste(SRC_P, "EV-PCAM-LFP;EV-BATPAC6", sep = ";"), dom("cam_lfp", "2030"), par("cam_lfp", "2030")),
+  cap_row("US_GRAPHITE", "Battery-grade graphite (kt AAM)", "kt/yr", paste(SRC_P, "EV-BATPAC6;EV-COMTRADE-GRA", sep = ";"), dom("graphite", "2030"), par("graphite", "2030")),
+  cap_row("US_CELLS_NMC", "NMC/NCA lithium-ion cells (GWh)", "GWh/yr", paste(SRC_P, "EV-IEA-GEVO-US-OUTLOOK", sep = ";"),
           nmc_dom("2030"), bl$cells_nmc$par_share * d30[["US_CELLS_NMC"]], shares = !nmc_capped),
-  cap_row("US_CELLS_LFP", "LFP lithium-ion cells (GWh)", "GWh/yr", "Assembly", "catch_up", paste(SRC_P, "EV-PCAM-LFP;EV-IEA-GEVO-US-OUTLOOK", sep = ";"), dom("cells_lfp", "2030"), par("cells_lfp", "2030")))
+  cap_row("US_CELLS_LFP", "LFP lithium-ion cells (GWh)", "GWh/yr", paste(SRC_P, "EV-PCAM-LFP;EV-IEA-GEVO-US-OUTLOOK", sep = ";"), dom("cells_lfp", "2030"), par("cells_lfp", "2030")))
 demand_mult_2035 <- round(d35[caps$capability_id] / d30[caps$capability_id], 4)
 
 # --- chain links ------------------------------------------------------------------------------------------------------
@@ -150,21 +156,23 @@ if (!links_on) links <- links[0, ]
 
 # --- programmes ---------------------------------------------------------------------------------------------------------
 rows <- list(); au <- bc$authority
-ctx_for <- function(pl, capid, unit_div, bc = get("bc", envir = globalenv())) list(market = pl$price, social = pl$price_social %||% pl$price, competitive_margin = bc$competitiveness$margin, resp = bc$response, learning = bc$learning, credit_rate = bc$credit_rate,
+ctx_for <- function(pl, capid, unit_div, bc = get("bc", envir = globalenv())) list(market = pl$price, social = pl$price_social %||% pl$price, competitive_margin = bc$competitiveness$margin, resp = bc$response, learning = pm_learning_for(bc$learning, capid), credit_rate = bc$credit_rate, contract_years = bc$contract$years,
                                               capability_id = capid, unit_div = unit_div, scale = 1e6)
 # probability that the market builds a first plant of programme id with 45X only, decided in 2027, under config b
 p0_of <- function(b, id) {
   pg <- b$programmes[[id]]; pl <- b$plants[[pg$plant]]; cx <- ctx_for(pl, pg$capability, pg$unit_div, b); p <- pm_ctx_learning(pl, cx, 1)
   pm_unsupported_prob(p, pm_package_policy(b$packages[[pg$cf]], p), cx)
 }
-auth <- function(k) list(institution = au[[k]]$institution, authority = au[[k]]$authority, authority_status = au[[k]]$status)
+# last year each legal power can sign (Atlas, via the links); it binds only where a scenario sets institutional$enforce_end_dates
+law_end <- function(k) { x <- law_link$last_signing_year[law_link$pam_kind == k]; stopifnot(length(x) == 1); as.numeric(x) }
+auth <- function(k) list(institution = au[[k]]$institution, authority = au[[k]]$authority, authority_status = au[[k]]$status, authority_ends = law_end(k))
 for (id in names(bc$programmes)) {
   pg <- bc$programmes[[id]]; pl <- bc$plants[[pg$plant]]; ctx <- ctx_for(pl, pg$capability, pg$unit_div)
   pol_fun <- function(p, y) pm_package_policy(bc$packages[[pg$pol]], p, y); cfp_fun <- function(p, y) pm_package_policy(bc$packages[[pg$cf]], p, y)
   # plants the configured world would build anyway are already in the baseline: a case that lowers P0 does not hand them to the programme
   if (nzchar(trade) || nzchar(ovr)) ctx$p0_ref <- p0_of(bc_ref, id)
   ex <- c(list(ramp_years = 3, life_years = pl$life, source_ids = "EV-PCAM-LFP;EV-BAT-PLANTS-2026;EV-CURRENT-LAW-2026"), auth(pg$kind))
-  b1 <- pm_cfd_programme(id, paste(pl$label, "- loan + 15-yr CfD at %s + 45X"), pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = c(list(exclusive_group = id), ex))
+  b1 <- pm_cfd_programme(id, paste(pl$label, sprintf("- loan + %g-yr CfD at %%s + 45X", bc$contract$years %||% 15)), pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = c(list(exclusive_group = id), ex))
   rows <- c(rows, list(b1), pm_follow_on_rows(b1, pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = ex))   # second wave learns from finished plants
 }
 for (id in names(bc$allied)) {
@@ -244,6 +252,7 @@ giv <- utils::read.csv(file.path(gdir, "interventions.csv"), colClasses = "chara
 gdis <- utils::read.csv(file.path(gdir, "disruptions.csv"), colClasses = "character", na.strings = "")
 for (cc in setdiff(names(new$interventions), names(giv))) giv[[cc]] <- ""
 dom_g <- giv$delivery == "domestic" & giv$institution == "DOE_LPO"
+giv$authority_ends[dom_g] <- law_end("materials"); giv$authority_ends[giv$delivery == "sourcing"] <- law_end("offtake"); giv$authority_ends[giv$delivery == "partner"] <- law_end("allied_jv")
 giv$institution[dom_g] <- au$materials$institution; giv$authority[dom_g] <- au$materials$authority; giv$authority_status[dom_g] <- au$materials$status
 if (psk != 1) { nt <- suppressWarnings(as.numeric(giv$n_tranches)); ok <- !is.na(nt); giv$n_tranches[ok] <- as.character(ceiling(nt[ok] * psk))
   if ("follows_max_total" %in% names(giv)) { ft <- suppressWarnings(as.numeric(giv$follows_max_total)); fo <- !is.na(ft)

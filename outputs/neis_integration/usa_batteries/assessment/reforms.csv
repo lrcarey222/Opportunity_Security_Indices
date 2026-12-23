@@ -1,0 +1,6 @@
+"pam_kind","label","pam_status","legal_finding","last_signing_year","contract_years_max","loan_share_max","change_needed","legal_review","used_by_portfolios"
+"materials","Loan plus price contract for US material plants","existing","existing_with_limits",2028,10,0.2,"Contracts longer than 10 years, loans above 20% of project cost and awards after 2028 need Congress.","none","build_us;mixed;half_cover;half_cover_us;high_cover;existing_law_funded"
+"cells","Loan plus price contract for US cell plants","incremental","not_shown",2028,10,0.2,"A statute that lets an agency pay the price gap on commercial battery cells.","none","high_cover"
+"offtake","Purchases from existing allied plants","existing","not_shown",2027,10,,"Confirmation that an existing power reaches allied cathode and cells for commercial use, or a new one.","none","buy_and_store;mixed;half_cover;high_cover;existing_law_label;existing_law_funded"
+"allied_jv","Co-funded plants in allied countries","incremental","new_law",2031,,0.25,"A price-contract power for plants abroad. DFC loans alone are available until 2031.","none",""
+"stockpile","Government stockpile","existing","existing_with_limits",2029,,,"A finding that anode graphite is a shortfall material. New money after September 2029.","none","buy_and_store;mixed;half_cover;half_cover_us;high_cover;existing_law_label;existing_law_funded"

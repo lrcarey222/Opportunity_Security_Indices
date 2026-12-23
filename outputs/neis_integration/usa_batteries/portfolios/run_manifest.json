@@ -1,0 +1,26 @@
+{
+  "inputs_id": "ni-b8ba08c47616",
+  "solver": "HiGHS",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "runs": 43,
+  "not_solved": 0,
+  "time_limited": 0,
+  "portfolios_md5": "b9e932178ab4f7ad4d39a27fc25a27dd",
+  "engine": {
+    "R/portfolio/pm_analysis.R": "b1bd6cc1d98b5554e4c90567ae86dee3",
+    "R/portfolio/pm_build.R": "134f5399f99ca5c33a65e2e89f9ebc6d",
+    "R/portfolio/pm_charts.R": "bfcc08f0bf9a45421a98f02a23756018",
+    "R/portfolio/pm_data.R": "d23f2111004ecaa0cc2c0cbc81e07bdc",
+    "R/portfolio/pm_econ.R": "becf147d1d7f4c8177e951f7fd223c1c",
+    "R/portfolio/pm_inputs.R": "f1b6fc98e8b1b6dda1e452be21719e1d",
+    "R/portfolio/pm_model.R": "f12f2b85f21d38f0fdd4402fbb942861",
+    "R/portfolio/pm_naatbatt.R": "cc14c50d2453f114ee02e16a221238ac",
+    "R/portfolio/pm_outcomes.R": "08cfabd5cee10288d086dd2a14c3a51f",
+    "R/portfolio/pm_pilot.R": "0e6a99e8907417867668ab1c820ed288",
+    "R/portfolio/pm_scenario.R": "430b4f4b32d03e38ae067bdca57ff42a",
+    "R/portfolio/pm_solve.R": "316b0836e69ae3f7e6c5cda883cb2a92",
+    "R/portfolio/pm_trade.R": "29391141a289a782c6a155b047b1e091",
+    "scripts/59_build_portfolio_graphite_dataset.R": "feff85ad79aac65de250cfe14d4c64c6",
+    "scripts/61_build_portfolio_battery_chain.R": "53483d77eb5ef149f142c7b747273eac"
+  }
+}

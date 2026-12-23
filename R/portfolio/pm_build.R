@@ -10,8 +10,15 @@
 #   ctx$p0_ref         optional: first plant's unsupported probability in the configured world, already in the baseline supply;
 #                      a case that lowers it must not let support claim those plants
 #   ctx$scale          plant money units per model money unit (1e6 for US$ -> US$m)
+#   ctx$contract_years optional: length of the price contract (default 15). Existing US purchase powers stop at 10 years
 # Rows are plain lists in the interventions schema plus a few report-only fields (p_invest, strike_usd_t) that callers drop.
 
+# Learning parameters for one capability: the shared values, overlaid with learning$by_capability$<id> when a case sets it. The only
+# battery estimate is for cells (Evidence Base P-learning_rate), so a case can switch learning off where no evidence exists.
+pm_learning_for <- function(lc, capability_id) {
+  s <- lc$by_capability[[capability_id]]; lc$by_capability <- NULL
+  if (is.null(s)) lc else utils::modifyList(lc, s)
+}
 pm_ctx_learning <- function(plant, ctx, k = 1, cross = TRUE) {
   lc <- ctx$learning %||% list(b = 0, opex_learning_annual = 0, opex_learning_years = 0)
   m <- if (cross) k^lc$b else 1
@@ -19,8 +26,9 @@ pm_ctx_learning <- function(plant, ctx, k = 1, cross = TRUE) {
                                 opex_learning_annual = lc$opex_learning_annual, opex_learning_years = lc$opex_learning_years, price = ctx$market))
 }
 
-# CfD strike (on the whole output, 15 years) at which the sponsor invests with probability p_target.
-pm_cfd_strike <- function(p, lpo, cfp, ctx, p_target = 0.9, years = 15) {
+# CfD strike (on the whole output, ctx$contract_years) at which the sponsor invests with probability p_target.
+pm_contract_years <- function(ctx) as.numeric(ctx$contract_years %||% 15)
+pm_cfd_strike <- function(p, lpo, cfp, ctx, p_target = 0.9, years = pm_contract_years(ctx)) {
   f <- function(s) pm_derive_intervention(p, utils::modifyList(lpo, list(offtake_share = 1, offtake_price = s, floor_years = years)), cfp,
                                           resp = ctx$resp, credit = list(observed_rate = ctx$credit_rate), social_price = ctx$social)$p_invest_policy - p_target
   hi <- max(10 * p$var_cost, 20 * ctx$market) + 1e6
@@ -51,7 +59,7 @@ pm_plant_numbers <- function(p, pol, cfp, ctx, us_share = 1, offtake_share = 1, 
   list(d = d, cap = out * d$p_invest_policy * offtake_share / (ctx$unit_div %||% 1), cfd = us_share * cfd, tax = us_share * tax, tax_years = ty, inv = inv, inv_private = invp,
        loan = us_share * d$loan_face / sc, grant = us_share * d$grant / sc, res = us_share * max(0, -d$net_national_value_pv) / sc,
        strike = if (off > 0) s else NA,
-       pv = us_share * (d$grant / sc + d$loan_face / sc * d$credit_subsidy_rate + cfd * sum(1.03^-(1:15)) + tax * sum(1.03^-seq_len(ty))))
+       pv = us_share * (d$grant / sc + d$loan_face / sc * d$credit_subsidy_rate + cfd * sum(1.03^-seq_len(pm_contract_years(ctx))) + tax * sum(1.03^-seq_len(ty))))
 }
 
 pm_row <- function(id, label, n, ctx, extra = list()) utils::modifyList(list(
@@ -59,14 +67,14 @@ pm_row <- function(id, label, n, ctx, extra = list()) utils::modifyList(list(
   partner_country = "", strategic_objective = "resilience", market_failure = "security externality; learning", barrier = "unit-cost gap vs China",
   geography = "US", institution = "DOE_LPO", authority = "Title 17 / ATVM loan (verify)", authority_status = "existing", exclusive_group = "",
   evidence_quality = "low", param_status = "estimated", source_ids = "", review_exit = "exit when unsupported cost reaches import parity",
-  earliest_start = 2027, lead_time_years = 3, ramp_years = 3, life_years = 20, support_years = 15,
+  earliest_start = 2027, lead_time_years = 3, ramp_years = 3, life_years = 20, support_years = pm_contract_years(ctx),
   gross_capacity = n$cap, additionality = n$d$additionality, additionality_low = NA, additionality_high = NA, grant = n$grant, equity_gross = 0,
   equity_recovery_rate = 0, loan_face = n$loan, credit_subsidy_rate = n$d$credit_subsidy_rate, guarantee_exposure = 0, expected_loss_rate = 0,
   production_incentive_annual = 0, price_floor_expected_annual = 0, price_floor_tail_annual = 0, tax_expenditure_annual = n$tax,
   procurement_incremental_annual = n$cfd, admin_annual = 1, tariff_revenue_annual = 0, econ_benefit_pv = 0, resource_cost_pv = n$res, emissions_mt = 0,
   jobs = 0, afford_pv = 0, competitive_share = 0, competitive_by_tranche = "", breakeven_price = "", partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
   n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "", tax_years = n$tax_years %||% NA,
-  follows = "", follows_min_plants = NA, follows_max_total = NA, by_start = "",
+  follows = "", follows_min_plants = NA, follows_max_total = NA, by_start = "", authority_ends = NA,
   investment = n$inv %||% 0, investment_private = n$inv_private %||% 0, investment_mult = "",
   p_invest = n$d$p_invest_policy, strike_usd_t = n$strike), extra)
 
@@ -106,7 +114,7 @@ pm_cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, ctx
   p0 <- p0 %||% max(pm_unsupported_prob(p, pols(first)$cfp, ctx), if (us_45x) ctx$p0_ref)
   at <- function(s) {
     q <- pols(s); k <- pm_cfd_strike(p, q$l, q$cfp, ctx)
-    pm_plant_numbers(p, utils::modifyList(q$l, list(offtake_share = 1, offtake_price = k, floor_years = 15)), q$cfp, ctx, us_share, offtake_share, us_45x, p0 = p0)
+    pm_plant_numbers(p, utils::modifyList(q$l, list(offtake_share = 1, offtake_price = k, floor_years = pm_contract_years(ctx))), q$cfp, ctx, us_share, offtake_share, us_45x, p0 = p0)
   }
   n <- at(first)
   # competitiveness (US plants only): can this plant stand alone -- no CfD, loan or 45X -- at the market price it faces, within a margin?
@@ -144,7 +152,7 @@ pm_follow_on_rows <- function(base, plant0, n_max, lpo_fun, cfp_fun, ctx, extra 
   out <- list()
   for (n1 in sizes) {
     p <- pm_ctx_learning(plant0, ctx, n1 + 1)
-    f <- pm_cfd_programme(paste0(base$intervention_id, "_F", n1), paste0("Second wave after ", n1, " finished: ", plant0$label, " - loan + 15-yr CfD at %s + 45X"),
+    f <- pm_cfd_programme(paste0(base$intervention_id, "_F", n1), paste0("Second wave after ", n1, " finished: ", plant0$label, " - loan + ", pm_contract_years(ctx), "-yr CfD at %s + 45X"),
                           pm_learned_plant(plant0, n1 + 1, lc$b), n_max - n1, lpo_fun, cfp_fun, ctx, extra = utils::modifyList(extra, list(earliest_start = first)), p0 = P0)
     out[[length(out) + 1]] <- utils::modifyList(f, tie(n1, "F"))
     at <- function(s) {
