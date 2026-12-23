@@ -1,0 +1,160 @@
+study:
+  study_id: jofremonseny2018big
+  title: "Big plant closures and local employment"
+  authors: ["Jofre-Monseny, Jordi", "Sanchez-Vidal, Maria", "Viladecans-Marsal, Elisabet"]
+  year: 2018
+  journal_or_publisher: "Journal of Economic Geography 18(1): 163-186"
+  doi: "10.1093/jeg/lbx026"
+  working_paper_id: "SERC Discussion Paper 179"
+  url: "https://eprints.lse.ac.uk/87605/1/S%C3%A1nchez-Vidal_Big%20Plant%20Closures.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author accepted manuscript, LSE Research Online (April 2018), the version read", url: "https://eprints.lse.ac.uk/87605/", relation: accepted_manuscript}
+    - {label: "SERC Discussion Paper 179, not read", url: "https://cep.lse.ac.uk/pubs/download/sercdp0179.pdf", relation: earlier_working_paper}
+  summary: "Studies 45 large Spanish manufacturing plants that closed and relocated abroad in 2001-2006 (median layoff 264 workers, about 30 percent of the affected local industry but about 3 percent of total local employment). Each closure municipality is matched to four municipalities with similar 1990 and 2000 employment levels and mix, and 2000-2008 changes are compared in difference-in-differences and yearly event-study models. For each job lost in the closing plant, the local 2-digit industry loses only about 0.6-0.7 jobs, because local incumbents expand and some new plants enter; there is no detectable effect on input-supplier industries outside the 2-digit industry, on other manufacturing or services, or on population, participation and unemployment. The authors stress that the closures were moderate relative to the local economy, occurred in a growing economy, in places with same-industry neighbours and under strict employment protection with active regional re-employment support, and caution that consequences may be far more negative in stagnant economies or where a closure is a large share of the local economy. It contrasts with Gathmann, Helm and Schoenberg's larger German layoffs."
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [sectors]
+  themes: [place_based, resilience]
+  countries: [ESP]
+  technologies: [manufacturing_general]
+  study_period: "Closures 2001-2006; outcomes 2000-2008; matching on 1990 and 2000"
+  funding_conflicts: "Spanish Ministerio de Economia y Competitividad and Generalitat de Catalunya research grants (acknowledgement, p. 1); no conflicts stated."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://eprints.lse.ac.uk/87605/1/S%C3%A1nchez-Vidal_Big%20Plant%20Closures.pdf", "https://api.openalex.org/works/doi:10.1093/jeg/lbx026"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read the LSE author accepted manuscript in full text: abstract, introduction (pp. 1-4), Sections 4.3-4.4 (pp. 18-19), conclusions (pp. 21-22), Tables 2 and 6 (pp. 30, 34). Page numbers are the manuscript's, not the JEG typeset pages."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Matched controls with no pre-trend differences (Table 1; Table 2 cols. 5-8)."}
+    identification_strategy: {rating: moderate, note: "Relocations attributed to parent-company international strategy; not random."}
+    measurement_quality: {rating: moderate, note: "Social Security employment at 2-digit industry; SABI firm data at 3-digit for supplier tests."}
+    counterfactual_credibility: {rating: moderate, note: "Four matched municipalities per case."}
+    sample_coverage: {rating: low, note: "45 closures; medium-sized relative to local economy."}
+    statistical_uncertainty: {rating: moderate, note: "Main coefficient significant at 1-10 percent depending on controls; Conley spatial standard errors."}
+    robustness: {rating: moderate, note: "Similar across specifications, data sources and yearly models."}
+    external_validity: {rating: low, note: "Authors caution it may not carry over to closures that are large relative to the local economy or isolated from same-industry firms."}
+    transparency_reproducibility: {rating: moderate, note: "Administrative and commercial firm data; method replicable."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Counter-evidence to the assumption that every large-plant exit triggers a regional cascade."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Closing plants may sit in municipalities with unobserved weaknesses."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: low, note: "Closure timing set by multinational relocation decisions."}
+    omitted_variables: {level: some_concerns, note: "Local shocks coinciding with closures."}
+    pre_trend_violation: {level: low, note: "Pre-period coefficients near zero (Table 2, cols. 5-8)."}
+    anticipation_effects: {level: low, note: "No pre-closure decline."}
+    treatment_heterogeneity: {level: some_concerns, note: "Averages over small and large closures."}
+    spillovers_to_controls: {level: low, note: "Closures small relative to national employment; neighbouring effects tested (Table 3)."}
+    survivorship_bias: {level: low, note: "Municipality-level outcomes."}
+    publication_bias: {level: unclear, note: "Null spillover result reported prominently."}
+    model_dependence: {level: low, note: "Reduced-form DiD."}
+  us_applicability: {rating: low, note: "Spanish closures during a boom with strict employment protection and active regional re-employment support; relevant mainly as a bound on spillovers from medium-size exits in diversified places."}
+
+policy_cases: []
+
+findings:
+  - finding_id: jofremonseny2018big-f1
+    policy_case_id: ""
+    research_question: "How many local industry jobs are lost per job lost in a large plant closure?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "For each job lost in the closing plant, employment in the same local 2-digit industry fell by about 0.57-0.66 jobs over 2000-2008, so roughly a third of the layoff was offset by other local firms in the industry."
+    mechanism: "Local incumbents expand (about 0.2 jobs per job lost) and new plants enter (about 0.1), absorbing industry-specific skills."
+    conditions: "Closures of about 30 percent of the local industry but about 3 percent of local employment; growing national economy."
+    limitations: "Moderate-size shocks; coefficient significant only at 10 percent in the preferred specification."
+    design_features_tested: []
+    source_location: "Table 2, cols. 1-3 (manuscript p. 30); text pp. 3, 13"
+    strategic_choices: [preserve, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: jofremonseny2018big-f2
+    policy_case_id: ""
+    research_question: "Do closures of large plants reduce employment in local supplier industries and other sectors?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No negative employment effect on the closing plant's main input-supplier industries outside its 2-digit industry, on other manufacturing or on services; a small positive effect appears only for suppliers inside the same 2-digit industry."
+    mechanism: "Roughly half of the plants' inputs came from within the same 2-digit industry; freed labour reabsorbed locally."
+    conditions: "Input-output links from the 2001 Catalan table; 3-digit SABI data."
+    limitations: "Supplier links proxied at industry level; imprecise estimates outside the 2-digit industry."
+    design_features_tested: []
+    source_location: "Table 6 (manuscript p. 34); Section 4.3-4.4, pp. 18-19"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: jofremonseny2018big-f3
+    policy_case_id: ""
+    research_question: "Do big plant closures change local population, participation or unemployment?"
+    pillar: sectors
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Closure coefficients on population growth, labour force participation and unemployment are close to zero and statistically insignificant."
+    mechanism: "Shock small relative to the whole local economy."
+    conditions: "As above."
+    limitations: "Authors note results may not carry to closures that are a large share of the local economy."
+    design_features_tested: []
+    source_location: "Table 8 (manuscript p. 36); text p. 21"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: jofremonseny2018big-e1
+    finding_id: jofremonseny2018big-f1
+    outcome_measure: "Change in local 2-digit industry employment, 2000-2008"
+    treatment_measure: "Jobs lost in the closing plant"
+    estimate: -0.658
+    unit: "jobs per job lost in the closure"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.313
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "197 municipality observations (45 treated, matched controls)"
+    estimation_method: "Long-difference DiD with case fixed effects, Conley spatial HAC standard errors"
+    specification: "Preferred specification with matching and other controls, column 3"
+    time_horizon: "2000-2008"
+    baseline: "Four matched municipalities per closure"
+    geography: ESP
+    technology: manufacturing_general
+    transferability: "Moderate shocks relative to local economy."
+    source_location: "Table 2, col. 3 (manuscript p. 30)"
+    verification_status: draft_extraction
+  - estimate_id: jofremonseny2018big-e2
+    finding_id: jofremonseny2018big-f2
+    outcome_measure: "Change in employment of the three main input-supplier 3-digit industries outside the closing plant's 2-digit industry, 2000-2008"
+    treatment_measure: "Jobs lost in the closing plant"
+    estimate: -0.255
+    unit: "jobs per job lost, per supplier industry"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.714
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "756 observations"
+    estimation_method: "Long-difference DiD with case fixed effects"
+    specification: "Panel A, column 7 (with pre-treatment and other controls)"
+    time_horizon: "2000-2008"
+    baseline: "Matched municipalities"
+    geography: ESP
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 6, panel A, col. 7 (manuscript p. 34)"
+    verification_status: draft_extraction

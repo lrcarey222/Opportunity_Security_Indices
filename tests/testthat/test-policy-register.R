@@ -95,6 +95,25 @@ test_that("funding attribution keeps every dollar and labels where it came from"
   expect_equal(sum(fb$usd2024_window_all), sum(f$usd2024))
 })
 
+test_that("the programme map links only unlinked rows, in technologies the record covers, and keeps predecessors apart", {
+  f <- data.frame(country = c("DEU", "DEU", "DEU", "FRA", "DEU"), year = 2024L, scope = "in",
+                  tech = c("Solar", "Gas", "Electric Vehicles", "Solar", "Batteries"), usd2024 = c(10, 4, 6, 3, 8),
+                  program = c("EEG account", "EEG account", "Umweltbonus", "EEG account", "Cell plan"),
+                  source = "ledger", stringsAsFactors = FALSE)
+  lm <- data.frame(country = "DEU", program = "Cell plan", policy_id = "DEU-CELLS", stringsAsFactors = FALSE)
+  te <- data.frame(provision = character(), tech_regex = character(), policy_id = character())
+  pm <- data.frame(country = "DEU", program_regex = c("^EEG", "^Umweltbonus", "."), tech_regex = ".*",
+                   policy_id = c("DEU-EEG", "DEU-EV-2026", "DEU-EEG"), basis = c("named", "predecessor", "component"), stringsAsFactors = FALSE)
+  techs <- data.frame(policy_id = c("DEU-EEG", "DEU-EEG", "DEU-EV-2026"), tech = c("Solar", "Batteries", "Electric Vehicles"), stringsAsFactors = FALSE)
+  a <- pr_attribute_funding(f, lm, te, c("DEU-EEG", "DEU-EV-2026", "DEU-CELLS"), pm, techs)
+  # linked; wrong technology; replaced scheme; other country; already linked by the ledger
+  expect_equal(a$policy_id, c("DEU-EEG", "FUND-DEU-EEG-ACCOUNT", "FUND-DEU-UMWELTBONUS", "FUND-FRA-EEG-ACCOUNT", "DEU-CELLS"))
+  expect_equal(a$attribution[1:3], c("ledger programme map", "funding programme (no IPS record)",
+                                     "funding programme (replaced by an IPS record's scheme)"))
+  expect_equal(sum(a$usd2024), sum(f$usd2024))
+  expect_equal(pr_match_programmes(f, pm), c(1L, 1L, 2L, NA, 3L))
+})
+
 test_that("roll-up sums dollars over a policy and its linked units", {
   nipo <- data.frame(policy_id = c("N1", "N2"), policy_name = c("A", "B"), stringsAsFactors = FALSE)
   links <- data.frame(policy_id = c("N1", "N1"), target_id = c("R1", "FUND-X"), relation = c("same", "same"), stringsAsFactors = FALSE)
@@ -111,6 +130,7 @@ test_that("reference tables have the columns the build reads", {
                nipo_policy_names.csv = c("implementer", "grouping_name", "policy_name", "scope"),
                nipo_policy_novelty.csv = c("implementer", "policy_name", "novelty", "note"),
                us_tax_expenditure_map.csv = c("provision", "tech_regex", "policy_id"),
+               ledger_programme_map.csv = c("country", "program_regex", "tech_regex", "policy_id", "basis", "note"),
                policy_links_manual.csv = c("policy_id", "target_id", "relation", "note"))
   for (f in names(cols)) {
     x <- utils::read.csv(file.path(ref, f), colClasses = "character", fileEncoding = "UTF-8-BOM")
@@ -120,4 +140,9 @@ test_that("reference tables have the columns the build reads", {
   expect_true(all(nov$novelty %in% c("Change to existing policy", "Routine activity of existing programme")))
   ml <- utils::read.csv(file.path(ref, "policy_links_manual.csv"), colClasses = "character", fileEncoding = "UTF-8-BOM")
   expect_true(all(ml$relation %in% c("same", "part_of", "contains")))
+  pm <- utils::read.csv(file.path(ref, "ledger_programme_map.csv"), colClasses = "character", fileEncoding = "UTF-8")
+  expect_true(all(pm$basis %in% c("named", "component", "predecessor")))
+  sets <- list.files(file.path(prt_root(), "data", "reference", "industrial_policy"), "^records[.]yml$", recursive = TRUE, full.names = TRUE)
+  ids <- unlist(lapply(sets, function(s) sub("^ *- policy_id: *", "", grep("^ *- policy_id:", readLines(s, warn = FALSE), value = TRUE))))
+  expect_equal(setdiff(pm$policy_id, trimws(ids)), character())
 })

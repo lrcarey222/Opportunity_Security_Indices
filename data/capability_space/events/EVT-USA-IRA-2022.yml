@@ -1,0 +1,54 @@
+event_id: EVT-USA-IRA-2022
+name: "US Inflation Reduction Act clean-vehicle (30D) and advanced manufacturing (45X) credits (2022)"
+geo_ids: [USA]
+counterpart_geo_ids: [CHN, KOR, JPN, MEX, CAN]
+event_types: [subsidy_program, regulatory_change, fdi_requirement]
+policy_or_market_change: >-
+  The IRA (August 2022) restructured the Section 30D clean-vehicle purchase credit around North American final
+  assembly, battery-component and critical-mineral sourcing rules, buyer income and price caps, and
+  foreign-entity-of-concern exclusions, with eligibility changes in August 2022, January 2023 and April 2023
+  (Allcott et al. 2024). Section 45X created production credits for battery cells, modules and other components.
+  The 45W commercial credit allowed leased EVs to bypass 30D sourcing rules. Per the Allcott et al. record, 30D
+  ended in September 2025 under the One Big Beautiful Bill Act.
+start_date: "2022-08"
+end_date: "2025-09"
+key_dates:
+  - {date: "2022-08", what: "IRA enacted; North American final assembly requirement for 30D", source: "allcott2024effects (Evidence Base)"}
+  - {date: "2023-01", what: "New 30D rules incl. income and price caps; 45W leasing route opens", source: "allcott2024effects (Evidence Base)"}
+  - {date: "2023-04", what: "Battery-component and critical-mineral requirements take effect", source: "allcott2024effects (Evidence Base)"}
+  - {date: "2025-09", what: "30D and 45W end (One Big Beautiful Bill Act)", source: "allcott2024effects (Evidence Base)"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["336111", "336112", "335910", "3363"]}
+affected_products:
+  - {system: HS, version: "HS2022", description: "8703.80 BEVs, 8703.60 PHEVs; 8507.60 Li-ion cells and modules; battery materials"}
+affected_firms: ["All EV assemblers selling in the US", "Battery makers (incl. Korean and Japanese JVs with US OEMs)", "Chinese battery and materials suppliers (FEOC exclusions)"]
+competition_measures:
+  - "No numbers curated here; see Allcott et al. (2024) for estimated incidence and Bistline et al. (2023) for fiscal cost projections (Evidence Base records)."
+data_available:
+  - {dataset: "Curated US battery cell plants (ownership)", coverage: "plant-level announcements and start years", pre_event: "yes", post_event: "yes", source_id_or_url: "data/capability_space/curated/us_battery_cell_plants_ownership.csv", in_module: "yes"}
+  - {dataset: "Curated US light-vehicle assembly plants (EV production start)", coverage: "plant-level", pre_event: "yes", post_event: "yes", source_id_or_url: "data/capability_space/curated/us_light_vehicle_assembly_plants.csv", in_module: "yes"}
+  - {dataset: "Census trade by HS (8507.60, 8703.80 imports)", coverage: "2013-2025", pre_event: "2013-2022", post_event: "2023-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "BLS CES employment 3361-3363", coverage: "1990-2026 monthly", pre_event: "yes", post_event: "yes", source_id_or_url: bls_ces, in_module: "yes"}
+  - {dataset: "Census manufacturing construction spending / Clean Investment Monitor", coverage: "not checked", pre_event: "yes", post_event: "yes", source_id_or_url: "not in module", in_module: "no"}
+treatment_groups: ["Vehicle models eligible vs ineligible for 30D at each rule change", "Battery plants qualifying for 45X"]
+comparison_groups: ["Ineligible models (imported or non-compliant)", "Leased vehicles via 45W (different rules)"]
+potential_identification:
+  - {strategy: "Model-level event study at eligibility changes (Allcott et al. 2024)", why_might_fail: "Supply shocks in 2022; price changes by OEMs; leasing loophole substitution."}
+  - {strategy: "County synthetic control around battery-plant announcements", why_might_fail: "Sites chosen for incentives and grid/labour; announcements vs actual production differ."}
+  - {strategy: "Shift-share of state exposure to 45X investment", why_might_fail: "Investment boom also driven by CHIPS and data centres (Cakir Melek 2026)."}
+confounders: ["Section 301 tariffs on Chinese EVs and batteries", "USMCA content rules", "Interest-rate rise 2022-23", "State EV incentives and ZEV mandates", "2025 repeal and tariff changes"]
+capability_mechanisms:
+  - {family: CAP-SCL, mechanism: "Production credits target build-and-ramp of US battery capacity; capability accumulation if plants reach volume, or stranded capacity if demand falls (contested)."}
+  - {family: CAP-SCN, mechanism: "Sourcing rules push supply chains toward FTA partners and away from China; possible supplier capability accumulation in North America."}
+  - {family: CAP-PRO, mechanism: "Process learning in cell manufacturing by foreign-owned JVs in the US; transfer to US-owned firms uncertain."}
+existing_studies:
+  - {citation: "Allcott, H., Kane, R., Maydanchik, M. S., Shapiro, J. S. and Tintelnot, F. (2024). The Effects of 'Buy American': Electric Vehicles and the Inflation Reduction Act. NBER Working Paper 33032.", study_id: allcott2024effects}
+  - {citation: "Bistline, J. E. T., Mehrotra, N. R. and Wolfram, C. (2023). Economic Implications of the Climate Provisions of the Inflation Reduction Act. Brookings Papers on Economic Activity 2023(1): 77-182.", study_id: bistline2023economic}
+  - {citation: "Cakir Melek, N. (2026). Has the Investment Boom Expanded U.S. Productive Capacity? Federal Reserve Bank of Kansas City, Economic Bulletin.", study_id: cakirmelek2026investment}
+suitability: causal_candidate
+suitability_reason: >-
+  Sharp, model-specific eligibility changes give credible short-run demand designs (Allcott et al.), but the
+  capability question (did 45X build lasting US battery capability?) has a short, policy-crowded post-period and
+  30D ended in 2025.
+sources:
+  - {citation: "OSI Evidence Base study records allcott2024effects, bistline2023economic, cakirmelek2026investment (facts as extracted from the papers).", url: "data/evidence_base/studies/", accessed: "2026-12-15"}

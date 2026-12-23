@@ -1,0 +1,2 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+^DECARB-IND,Industrial decarbonisation|All,,,,,,,,,"Industrial-site decarbonisation (efficiency, fuel switching, CCS), not buildings"

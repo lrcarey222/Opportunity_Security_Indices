@@ -49,8 +49,24 @@ rounds, annual renewals, routine deals by existing state banks); everything else
 
 Sources of links: the IPS NIPO screens (`data/reference/industrial_policy/<set>/nipo_screen.csv`, entry -> record),
 ledger records that carry an IPS `policy_id`, the US tax-expenditure map (`us_tax_expenditure_map.csv`, provision x
-technology -> IPS record) and `policy_links_manual.csv`. `link_candidates.csv` lists fuzzy name matches between NIPO
+technology -> IPS record), the ledger programme map (below) and `policy_links_manual.csv`. `link_candidates.csv` lists fuzzy name matches between NIPO
 policies and funding programmes for review; only reviewed ones go into the manual file.
+
+### Linking ledger programmes to IPS records
+
+Most ledgers carry no IPS id, so `ledger_programme_map.csv` links their programmes to records (country, programme regex,
+technology regex; the first matching row wins). It is read only for rows that no other source has linked. `basis` says why:
+
+| Basis | Meaning | Dollars |
+|---|---|---|
+| `named` | the record names the programme, or is the same scheme | go to the IPS record |
+| `component` | the programme is one part of a record that bundles several | go to the IPS record |
+| `predecessor` | the record's scheme replaced this one (iZEV, FAME, Umweltbonus) | stay with the funding programme, labelled "replaced by an IPS record's scheme" |
+
+A record only receives dollars in technologies it maps. Money the ledger files under another technology stays with the
+funding programme, so a wrong tag in a ledger cannot inflate a record. A programme with no row in the map has no IPS record that
+clearly covers it. Leave out programmes that `policy_links_manual.csv` already ties to a NIPO policy: mapping them would remove the
+`FUND-` unit those links point to, and the build warns. The build stops if the map names an unknown record and warns when a row matches nothing.
 
 ### Screening the register's policies into IPS
 

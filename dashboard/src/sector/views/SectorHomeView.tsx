@@ -35,7 +35,7 @@ import { yearText } from './caption.ts';
 import { CellGrid, GroupLegend, type CellGridTech } from './kit.tsx';
 import { useSectorUrl } from './state.tsx';
 import { Section } from './common.tsx';
-import { PostureBasisTag } from '../../posture/index.ts';
+import { PostureBasisTag } from '../../posture/basis.tsx';
 import { SectorStrategyCard, SectorStrategyIntro } from '../posture/SectorStrategyCard.tsx';
 import { SECTOR_LANDING, SECTOR_SECTION } from '../copy.ts';
 

@@ -1,0 +1,43 @@
+# Extensibility demonstration (brief Phase 6): a second technology, grid power electronics, added with
+# mappings only. No new capability is defined; every requirement reuses an existing capability id, which shows
+# the registry is technology-independent. Activity ids use the GPE prefix so they never collide with the auto pilot.
+# Status: architecture validation, not a second empirical pilot. Confidence is deliberately conservative.
+activities:
+
+- id: GPE-01
+  name: Grid-scale inverter and converter design (PV, storage, HVDC/FACTS)
+  scope: not_vehicle
+  osi_technology: [Electric Grid, Solar, Batteries]
+  aib_nodes: [static-converters-and-inverters, power-electronics-components]
+  naics: ["335999", "335311"]
+  hs6: ["850440", "850490"]
+  requires:
+    - {cap: CAP-DES-003-grid-inverter, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Converter topologies and controls for utility-scale PV/storage and grid-forming inverters."}
+    - {cap: CAP-SCI-003, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "IGBT and SiC modules are the switching devices; the same device families serve EV traction inverters."}
+    - {cap: CAP-DES-006, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Thermal design of high-power converters."}
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Embedded control firmware (grid codes, grid-forming control)."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "IEEE 1547 / UL 1741 certification testing."}
+
+- id: GPE-02
+  name: Power module and converter manufacturing
+  scope: not_vehicle
+  osi_technology: [Electric Grid, Semiconductors]
+  aib_nodes: [power-semiconductors, static-converters-and-inverters]
+  naics: ["334413", "335999"]
+  hs6: ["854129", "850440"]
+  requires:
+    - {cap: CAP-PRO-006, nature: process_knowledge, need: substitutable, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: medium, evidence: "Power devices can be bought from merchant suppliers; module packaging is often in-house."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Electromechanical assembly and EOL electrical test."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Quality systems for long-life utility equipment."}
+
+- id: GPE-03
+  name: Transformer and magnetics manufacturing for converters
+  scope: not_vehicle
+  osi_technology: [Electric Grid]
+  aib_nodes: [transformers, grain-oriented-electrical-steel-goes]
+  naics: ["335311"]
+  hs6: ["850421", "850422", "850423", "850431"]
+  requires:
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Core stacking and winding processes are shared with motor manufacturing."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Electrical-steel and insulation materials."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: high, evidence: "Factory acceptance testing of transformers."}

@@ -1,0 +1,61 @@
+event_id: EVT-USA-JPN-VER-1981
+name: "Japanese voluntary export restraint on passenger cars to the US (1981-1994)"
+geo_ids: [USA]
+counterpart_geo_ids: [JPN]
+event_types: [voluntary_export_restraint, trade_restriction]
+policy_or_market_change: >-
+  Under US pressure, MITI capped Japanese passenger-car exports to the US from April 1981: 1.68 million cars a
+  year for JFY1981-1983, 1.85 million in JFY1984 and 2.3 million from JFY1985. The US stopped requesting the
+  restraint in March 1985 but Japan continued it unilaterally until March 1994. Actual exports fell short of the
+  limit from the late 1980s as transplant production grew, so the restraint was binding mainly in the early years.
+start_date: "1981-04"
+end_date: "1994-03"
+key_dates:
+  - {date: "1981-04", what: "Brock-Tanaka agreement; JFY1981 ceiling 1.68 million passenger cars", source: "Atsumi (2017), p. 89"}
+  - {date: "1983-11", what: "Uno-Brock meeting: VER extended to a fourth year at 1.85 million", source: "Atsumi (2017), pp. 89-90"}
+  - {date: "1985-03-01", what: "President Reagan announces the US no longer requests the VER", source: "Atsumi (2017), p. 90"}
+  - {date: "1985-03-28", what: "MITI Minister Murata continues the VER at 2.3 million", source: "Atsumi (2017), p. 90"}
+  - {date: "1994-03", what: "VER ends; Uruguay Round bans grey-area measures", source: "Atsumi (2017), p. 90"}
+affected_industries:
+  - {system: SIC, version: "1987", codes: ["3711", "3714"]}
+  - {system: NAICS, version: "2022", codes: ["336111", "3363"]}
+affected_products:
+  - {system: HS, version: "n/a (pre-HS)", description: "Passenger cars from Japan; separate SUV and Puerto Rico quotas (Atsumi endnote iii)"}
+affected_firms: [Toyota, Nissan, Honda, Mazda, Mitsubishi, Subaru, Isuzu, Suzuki, General Motors, Ford, Chrysler]
+competition_measures:
+  - "Import share of US car sales, 1981-1984 [Atsumi 2017 Table 1b; curated auto_hist.us_import_share_new_cars; Ward's-derived series, cite-only: values kept local in the git-ignored data/capability_space/curated/restricted/auto_history_wards_atsumi2017.csv]."
+  - "Japanese car exports to the US, 1981-1994, peaking in 1986 [Atsumi 2017 Table 2; curated auto_hist.jpn_car_exports_to_us; local only, as above]."
+  - "VER ceiling 1.68m (JFY1981-83), 1.85m (JFY1984), 2.3m (JFY1985-), 1.65m (JFY1992-93; table only) [curated auto_hist.jpn_us_ver_limit]."
+  - "Big Three profits: 6.3 billion dollars in 1983 vs losses over 4 billion dollars in 1980 [Atsumi 2017 p. 89]."
+data_available:
+  - {dataset: "curated_auto_history (Ward's/JAMA via Atsumi 2017; local only, git-ignored)", coverage: "US sales/imports 1974-1984; exports, VER limits, transplant output to 1995", pre_event: "1974-1980", post_event: "1981-1995", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "EPA Automotive Trends", coverage: "MY1975-2025 fleet tables", pre_event: "1975-1980", post_event: "1981-1994", source_id_or_url: epa_auto_trends, in_module: "yes"}
+  - {dataset: "USPTO PatentsView (auto CPC classes, assignee nationality)", coverage: "1976-2025", pre_event: "1976-1980", post_event: "1981-1994", source_id_or_url: uspto_patentsview, in_module: "yes"}
+  - {dataset: "Census BDS / BEA NIPA employment (SIC)", coverage: "BDS 1978-; NIPA SIC to 2000", pre_event: "short", post_event: "yes", source_id_or_url: "census_bds; bea_nipa_industry_employment", in_module: "yes"}
+  - {dataset: "Model-level prices, characteristics and sales (BLP-type data, Ward's / Automotive News)", coverage: "model-year panels used in BLP-type studies (years per study)", pre_event: "yes", post_event: "yes", source_id_or_url: "licensed / replication files of published studies", in_module: "no"}
+  - {dataset: "NBER-CES Manufacturing Industry Database", coverage: "4-digit SIC / 6-digit NAICS manufacturing, annual from 1958 (end year not checked)", pre_event: "yes", post_event: "yes", source_id_or_url: "https://www.nber.org/research/data/nber-ces-manufacturing-industry-database", in_module: "no"}
+treatment_groups: ["Japanese-made cars (quantity-restricted)", "US incumbents' small-car segments (protected)"]
+comparison_groups: ["European imports (not restrained)", "Light trucks (largely outside the car VER)", "Canadian market (no equivalent VER; Atsumi notes Toyota/Honda Canadian production)"]
+potential_identification:
+  - {strategy: "Structural demand/supply model (counterfactual without quota)", why_might_fail: "Results depend on conduct assumptions; the policy was accompanied by other changes (transplant entry, other trade measures)."}
+  - {strategy: "Event study on product prices / quality (Japanese vs European imports)", why_might_fail: "Quality upgrading by Japanese firms is itself a response; dollar movements hit European and Japanese prices differently."}
+  - {strategy: "DiD on US plant productivity by exposure to restrained segments", why_might_fail: "Exposure correlated with firm (GM/Ford/Chrysler) and early-1980s recession recovery; few plants."}
+confounders: ["early-1980s recession and recovery", "Dollar appreciation to 1985 then depreciation", "Fuel-price decline after 1981", "Simultaneous transplant entry (EVT-USA-JPN-FDI-1982)", "US local content bill pressure (House passage December 1982, Atsumi p. 89)"]
+capability_mechanisms:
+  - {family: CAP-DES, mechanism: "Quota rents and quantity limits gave Japanese firms an incentive to upgrade product quality and move up-market (Feenstra 1988 tests quality change); possible accumulation of Japanese design capability in larger segments."}
+  - {family: CAP-PRO, mechanism: "Protection gave US incumbents 'breathing room' that could fund process upgrading or reduce pressure to adopt it; direction contested."}
+  - {family: CAP-SCL, mechanism: "Quantity limits on exports encouraged relocation of capacity to the US (transplants), building US-located scaling capability owned by Japanese firms."}
+existing_studies:
+  - {citation: "Feenstra, R. C. (1988). Quality Change Under Trade Restraints in Japanese Autos. Quarterly Journal of Economics 103(1): 131-146.", study_id: feenstra1988quality}
+  - {citation: "Berry, S., Levinsohn, J. and Pakes, A. (1999). Voluntary Export Restraints on Automobiles: Evaluating a Trade Policy. American Economic Review 89(3): 400-430.", study_id: berry1999voluntary}
+  - {citation: "Crandall, R. W. (1987). The Effects of U.S. Trade Protection for Autos and Steel. Brookings Papers on Economic Activity 1987(1).", study_id: null}
+  - {citation: "Atsumi, T. (2017). A review of Japanese voluntary export restraint (VER) on automobiles. Meiji Gakuin University, no. 154 (survey of welfare estimates in its evaluation section).", study_id: null}
+suitability: causal_candidate
+suitability_reason: >-
+  Sharp start date, a documented binding quantity limit and well-studied model-level data make it a candidate
+  for structural and event-study work on prices and quality. It is not a clean experiment: it was endogenous to
+  the import surge, overlapped with recession, dollar swings and transplant entry, and became non-binding as
+  transplants substituted for exports, so effects on US capability are poorly identified.
+sources:
+  - {citation: "Atsumi, T. (2017). A review of Japanese voluntary export restraint (VER) on automobiles. Meiji Gakuin University, Faculty of Economics, no. 154.", url: "https://econ.meijigakuin.ac.jp/research/publication/154-5.pdf", accessed: "2026-12-15"}
+  - {citation: "Crandall, R. W. (1987). The Effects of U.S. Trade Protection for Autos and Steel. Brookings Papers on Economic Activity 1987(1).", url: "https://www.brookings.edu/bpea/", accessed: "2026-12-15"}

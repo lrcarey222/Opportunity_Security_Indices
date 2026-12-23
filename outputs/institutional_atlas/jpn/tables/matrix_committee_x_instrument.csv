@@ -1,0 +1,17 @@
+"committee_id","capital_grant","carbon_pricing","circularity_mandate","concessional_loan","demand_mandate","demonstration_funding","enabling_infrastructure","export_finance_promotion","export_investment_controls","investment_tax_credit","loan_guarantee","market_design_reform","performance_standard","permitting_reform","price_floor_cfd","production_incentive","public_data_information","public_equity","rd_grant_mission","strategic_stockpile","strategy_or_announcement","supplier_development_cluster","trade_remedy","workforce_skills"
+"jp_hc_audit",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0
+"jp_hc_cabinet",3,0,0,1,0,2,0,1,1,0,1,0,0,2,0,0,2,1,3,1,0,2,0,1
+"jp_hc_economy_industry",10,1,2,6,1,8,3,2,3,1,6,3,1,4,4,2,3,9,10,3,1,2,0,0
+"jp_hc_environment",0,0,1,1,1,0,2,0,1,0,0,3,0,2,2,0,0,0,0,0,0,0,0,0
+"jp_hc_financial_affairs",6,0,0,5,0,1,2,2,2,2,3,0,0,0,0,2,2,6,2,1,1,3,1,1
+"jp_hc_general_affairs",1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"jp_hc_land_transport",0,0,0,0,0,0,1,0,0,0,0,0,1,1,2,0,0,0,0,0,0,0,0,0
+"jp_hc_rc_resources_energy",0,0,0,1,1,0,2,0,1,0,0,3,0,1,2,0,0,0,0,0,0,0,0,0
+"jp_hr_audit_oversight",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0
+"jp_hr_cabinet",3,0,0,1,0,2,0,1,1,0,1,0,0,2,0,0,2,1,3,1,0,2,0,1
+"jp_hr_economy_trade_industry",10,1,2,6,1,8,3,2,3,1,6,3,1,4,4,2,3,9,10,3,1,2,0,0
+"jp_hr_environment",0,0,1,1,1,0,2,0,1,0,0,3,0,2,2,0,0,0,0,0,0,0,0,0
+"jp_hr_financial_affairs",6,0,0,5,0,1,2,2,2,2,3,0,0,0,0,2,2,6,2,1,1,3,1,1
+"jp_hr_internal_affairs",1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+"jp_hr_land_infrastructure",0,0,0,0,0,0,1,0,0,0,0,0,1,1,2,0,0,0,0,0,0,0,0,0
+"jp_hr_sp_reconstruction_nuclear",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0

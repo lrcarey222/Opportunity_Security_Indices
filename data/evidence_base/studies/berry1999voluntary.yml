@@ -1,0 +1,112 @@
+study:
+  study_id: berry1999voluntary
+  title: "Voluntary Export Restraints on Automobiles: Evaluating a Trade Policy"
+  authors: ["Berry, Steven", "Levinsohn, James", "Pakes, Ariel"]
+  year: 1999
+  journal_or_publisher: "American Economic Review 89(3): 400-430"
+  doi: "10.1257/aer.89.3.400"
+  working_paper_id: "NBER w5235"
+  url: "https://ideas.repec.org/a/aea/aecrev/v89y1999i3p400-430.html"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 5235 (1995), 'Evaluating a Strategic Trade Policy' - abstract read; PDF blocked", url: "https://ideas.repec.org/p/nbr/nberwo/5235.html", relation: earlier_working_paper}
+  summary: >-
+    Uses an estimated differentiated-products demand and oligopoly supply model of the US car market to evaluate the
+    1981 voluntary export restraint on Japanese cars, asking whether the 'strategic trade policy' arguments from
+    imperfect-competition trade theory applied: the abstracts state the paper evaluates effects on US consumer welfare,
+    firm profits and forgone tariff revenue from 1981 through 1990. The abstracts do not report results and the full
+    text could not be accessed, so this record is a placeholder pending full-text extraction.
+  research_designs: [structural_model]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [political_economy]
+  countries: [USA, JPN]
+  technologies: [automotive]
+  study_period: "1981-1990"
+  funding_conflicts: "Not read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://ideas.repec.org/a/aea/aecrev/v89y1999i3p400-430.html"
+    - "https://ideas.repec.org/p/nbr/nberwo/5235.html"
+    - "https://api.crossref.org/works/10.1257/aer.89.3.400"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Crossref lists pages 400-431; IDEAS/RePEc 400-430. AER full text restricted; NBER PDF and Michigan RSIE WP 393 not retrievable. No results extracted."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Not read."}
+    identification_strategy: {rating: unclear, note: "Structural demand/supply model (BLP framework)."}
+    measurement_quality: {rating: unclear, note: "Not read."}
+    counterfactual_credibility: {rating: unclear, note: "Not read."}
+    sample_coverage: {rating: unclear, note: "US car market."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: unclear, note: "Not read."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Leading structural evaluation of the main historical US restraint on foreign car competition."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not read."}
+    policy_endogeneity: {level: unclear, note: "Not read."}
+    reverse_causality: {level: unclear, note: "Not read."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: unclear, note: "Not read."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not read."}
+    model_dependence: {level: unclear, note: "Structural model; not read."}
+  us_applicability: {rating: high, note: "US policy restraining Japanese car imports; direct analogue for restraints on Chinese EVs."}
+
+policy_cases:
+  - policy_case_id: berry1999voluntary-pc1
+    program: "Voluntary export restraint on Japanese automobile exports to the US (from 1981)"
+    legislation: []
+    instrument_ids: [import_quota]
+    primary_instrument: import_quota
+    objective: "Protect US automakers from Japanese import competition."
+    rationales: [none_identified]
+    rationale_evidence: "WP abstract frames the test as whether strategic-trade-policy theory could justify the VER; result not read."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [automotive]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US producers behind Japanese producers on small-car cost and quality in the early 1980s (context, not from the paper)."
+    implementation_period: "1981-1990 (evaluated)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Restraint administered by Japan."
+
+findings:
+  - finding_id: berry1999voluntary-f1
+    instrument_attribution: single
+    policy_case_id: berry1999voluntary-pc1
+    research_question: "Did the 1981 VER on Japanese cars raise US welfare once consumer losses, profits and forgone tariff revenue are counted?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Results not extracted: the abstracts state only that the paper evaluates the VER's effects on US consumer welfare, firm profits and forgone tariff revenue from 1981 to 1990 and tests strategic-trade-policy arguments empirically."
+    mechanism: "Quantity restraint on imports in an imperfectly competitive differentiated-products market."
+    conditions: "US car market 1981-1990."
+    limitations: "Placeholder pending full-text read; do not use for synthesis."
+    design_features_tested: []
+    source_location: "AER abstract and NBER w5235 abstract (IDEAS)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

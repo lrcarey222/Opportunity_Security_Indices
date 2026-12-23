@@ -1,0 +1,2467 @@
+# Australian Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: aus46_jnt_pjcis
+  congress: 46
+  chamber: Joint
+  name: Parliamentary Joint Committee on Intelligence and Security
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Intelligence Services Act 2001 s 28(1): the Committee "is to be established after the commencement
+    of the first session of each Parliament". Functions under s 29 include review of the administration and expenditure of
+    the intelligence agencies and review of national security legislation referred to it (condensed; 46th-Parliament wording
+    not checked).'
+  rule_citation: Intelligence Services Act 2001 ss 28, 29
+  relevant_policy_functions:
+  - 'Bill review: Security Legislation Amendment (Critical Infrastructure) Bill 2020 (advisory report, September 2021)'
+  - 'Bill review: Security Legislation Amendment (Critical Infrastructure Protection) Bill 2022 (referred 2022-02-10, reported
+    2022-03-25)'
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_isa_2001
+      location: ss 28(1), 29 (latest compilation; 46th-Parliament text not read)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Establishing provision read for the 47th-Parliament record from the 2026-08-27 compilation; s 28 membership
+      was amended in 2023 (No. 53, 2023), so the 46th-Parliament membership and wording differ and were not checked. Appointment
+      date in the 46th Parliament not checked. Bill reviews from law-firm and trade-press summaries (leads only). Committee
+      ceased at dissolution on 2022-04-11.
+- committee_id: aus46_sen_ec_leg
+  congress: 46
+  chamber: Senate
+  name: Environment and Communications Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: not recorded (46th-Parliament allocation not read).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 46th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Bill inquiry: Clean Energy Finance Corporation Amendment (Grid Reliability Fund) Bill 2020 (referred 2020-09-03)'
+  - 'Bill inquiry: Offshore Electricity Infrastructure Bill 2021 and Offshore Electricity Infrastructure (Regulatory Levies)
+    Bill 2021 (referred 2021-09-02)'
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_46
+      location: Allocation of departments and agencies (not fetched)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers and the committee name are from AI knowledge
+      and were not checked against the Standing Orders as they stood in the 46th Parliament. The 46th-Parliament resolution
+      allocating departments and agencies to Senate committees was not read, so no portfolio allocation is recorded; the portfolio
+      structure changed during the Parliament (Administrative Arrangements Orders of 2019-2021). Relevant policy functions
+      list only bill referrals found in this batch. Bill referral is by Senate decision on Selection of Bills Committee reports
+      and is not exclusive jurisdiction. Record versioned by Parliament: 46th Parliament ran 2019-07-02 to dissolution of
+      the House on 2022-04-11; Senate standing committees are standing bodies and senators'' terms continued to 2022-06-30,
+      so committee activity after 2022-04-11 is possible and not captured. Name as used in web-search summaries of the 2020
+      and 2021 inquiry pages (lead only).'
+- committee_id: aus46_sen_econ_leg
+  congress: 46
+  chamber: Senate
+  name: Economics Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: not recorded (46th-Parliament allocation not read).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 46th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Bill inquiry: Foreign Investment Reform (Protecting Australia''s National Security) Bill 2020 and Foreign Acquisitions
+    and Takeovers Fees Imposition Amendment Bill 2020 (report November 2020)'
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_46
+      location: Allocation of departments and agencies (not fetched)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers and the committee name are from AI knowledge
+      and were not checked against the Standing Orders as they stood in the 46th Parliament. The 46th-Parliament resolution
+      allocating departments and agencies to Senate committees was not read, so no portfolio allocation is recorded; the portfolio
+      structure changed during the Parliament (Administrative Arrangements Orders of 2019-2021). Relevant policy functions
+      list only bill referrals found in this batch. Bill referral is by Senate decision on Selection of Bills Committee reports
+      and is not exclusive jurisdiction. Record versioned by Parliament: 46th Parliament ran 2019-07-02 to dissolution of
+      the House on 2022-04-11; Senate standing committees are standing bodies and senators'' terms continued to 2022-06-30,
+      so committee activity after 2022-04-11 is possible and not captured. Name as used in a web-search summary of the 2020
+      foreign investment bills inquiry; the Treasury government response (May 2024) calls it the Senate Committee on Economics.'
+- committee_id: aus46_sen_fadt_leg
+  congress: 46
+  chamber: Senate
+  name: Foreign Affairs, Defence and Trade Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: not recorded (46th-Parliament allocation not read).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 46th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Bill inquiry: Export Finance and Insurance Corporation Amendment (Equity Investments and Other Measures) Bill 2021 (report;
+    dates not found)'
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_46
+      location: Allocation of departments and agencies (not fetched)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers and the committee name are from AI knowledge
+      and were not checked against the Standing Orders as they stood in the 46th Parliament. The 46th-Parliament resolution
+      allocating departments and agencies to Senate committees was not read, so no portfolio allocation is recorded; the portfolio
+      structure changed during the Parliament (Administrative Arrangements Orders of 2019-2021). Relevant policy functions
+      list only bill referrals found in this batch. Bill referral is by Senate decision on Selection of Bills Committee reports
+      and is not exclusive jurisdiction. Record versioned by Parliament: 46th Parliament ran 2019-07-02 to dissolution of
+      the House on 2022-04-11; Senate standing committees are standing bodies and senators'' terms continued to 2022-06-30,
+      so committee activity after 2022-04-11 is possible and not captured. Committee id was already referenced by a round-1
+      legislation_committee row (EFIC 2021 bill); this record creates it.'
+- committee_id: aus46_sen_fpa_leg
+  congress: 46
+  chamber: Senate
+  name: Finance and Public Administration Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: not recorded (46th-Parliament allocation not read).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 46th Parliament (date unknown)
+  relevant_policy_functions: []
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_46
+      location: Allocation of departments and agencies (not fetched)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers and the committee name are from AI knowledge
+      and were not checked against the Standing Orders as they stood in the 46th Parliament. The 46th-Parliament resolution
+      allocating departments and agencies to Senate committees was not read, so no portfolio allocation is recorded; the portfolio
+      structure changed during the Parliament (Administrative Arrangements Orders of 2019-2021). Relevant policy functions
+      list only bill referrals found in this batch. Bill referral is by Senate decision on Selection of Bills Committee reports
+      and is not exclusive jurisdiction. Record versioned by Parliament: 46th Parliament ran 2019-07-02 to dissolution of
+      the House on 2022-04-11; Senate standing committees are standing bodies and senators'' terms continued to 2022-06-30,
+      so committee activity after 2022-04-11 is possible and not captured. No 46th-Parliament bill in legislation.yml was
+      found to have been referred to this committee; record created for estimates and authority linkage of the Parliament.'
+- committee_id: aus46_sen_lca_leg
+  congress: 46
+  chamber: Senate
+  name: Legal and Constitutional Affairs Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: not recorded (46th-Parliament allocation not read).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 46th Parliament (date unknown)
+  relevant_policy_functions: []
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_46
+      location: Allocation of departments and agencies (not fetched)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers and the committee name are from AI knowledge
+      and were not checked against the Standing Orders as they stood in the 46th Parliament. The 46th-Parliament resolution
+      allocating departments and agencies to Senate committees was not read, so no portfolio allocation is recorded; the portfolio
+      structure changed during the Parliament (Administrative Arrangements Orders of 2019-2021). Relevant policy functions
+      list only bill referrals found in this batch. Bill referral is by Senate decision on Selection of Bills Committee reports
+      and is not exclusive jurisdiction. Record versioned by Parliament: 46th Parliament ran 2019-07-02 to dissolution of
+      the House on 2022-04-11; Senate standing committees are standing bodies and senators'' terms continued to 2022-06-30,
+      so committee activity after 2022-04-11 is possible and not captured. No 46th-Parliament bill in legislation.yml was
+      found to have been referred to this committee; the 2020 and 2022 critical infrastructure bills went to the PJCIS (see
+      aus46_jnt_pjcis).'
+- committee_id: aus46_sen_rrat_leg
+  congress: 46
+  chamber: Senate
+  name: Rural and Regional Affairs and Transport Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: not recorded (46th-Parliament allocation not read).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 46th Parliament (date unknown)
+  relevant_policy_functions: []
+  effective_date: '2019-07-02'
+  valid_from: '2019-07-02'
+  valid_to: '2022-04-11'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_46
+      location: Allocation of departments and agencies (not fetched)
+    effective_date: '2019-07-02'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers and the committee name are from AI knowledge
+      and were not checked against the Standing Orders as they stood in the 46th Parliament. The 46th-Parliament resolution
+      allocating departments and agencies to Senate committees was not read, so no portfolio allocation is recorded; the portfolio
+      structure changed during the Parliament (Administrative Arrangements Orders of 2019-2021). Relevant policy functions
+      list only bill referrals found in this batch. Bill referral is by Senate decision on Selection of Bills Committee reports
+      and is not exclusive jurisdiction. Record versioned by Parliament: 46th Parliament ran 2019-07-02 to dissolution of
+      the House on 2022-04-11; Senate standing committees are standing bodies and senators'' terms continued to 2022-06-30,
+      so committee activity after 2022-04-11 is possible and not captured. No 46th-Parliament bill in legislation.yml was
+      found to have been referred to this committee. The NAIF Amendment (Extension and Other Measures) Bill 2021 referral
+      was searched and not established.'
+- committee_id: aus47_hor_cceew
+  congress: 47
+  chamber: House of Representatives
+  name: Standing Committee on Climate Change, Energy, Environment and Water
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: &id001
+  - Climate change, energy and environment inquiries referred by the House or a Minister
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 47th Parliament the same name is assumed and must be verified (names can change with each Parliament's
+      amendment of SO 215). House committees have no estimates role; subject matter is by referral from the House or a Minister,
+      not an allocation of agencies. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_hor_econ
+  congress: 47
+  chamber: House of Representatives
+  name: Standing Committee on Economics
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: &id002
+  - Treasury portfolio matters referred (incl. Reserve Bank and ACCC annual reports)
+  - Tax and economic policy inquiries
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 47th Parliament the same name is assumed and must be verified (names can change with each Parliament's
+      amendment of SO 215). House committees have no estimates role; subject matter is by referral from the House or a Minister,
+      not an allocation of agencies. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_hor_eet
+  congress: 47
+  chamber: House of Representatives
+  name: Standing Committee on Employment, Education and Training
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: &id003
+  - Employment, skills and training inquiries
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 47th Parliament the same name is assumed and must be verified (names can change with each Parliament's
+      amendment of SO 215). House committees have no estimates role; subject matter is by referral from the House or a Minister,
+      not an allocation of agencies. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_hor_isr
+  congress: 47
+  chamber: House of Representatives
+  name: Standing Committee on Industry, Science and Resources
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: &id004
+  - Industry, science and resources inquiries referred by the House or a Minister
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 47th Parliament the same name is assumed and must be verified (names can change with each Parliament's
+      amendment of SO 215). House committees have no estimates role; subject matter is by referral from the House or a Minister,
+      not an allocation of agencies. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_hor_rdit
+  congress: 47
+  chamber: House of Representatives
+  name: Standing Committee on Regional Development, Infrastructure and Transport
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: &id005
+  - Infrastructure, transport and regional development inquiries
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 47th Parliament the same name is assumed and must be verified (names can change with each Parliament's
+      amendment of SO 215). House committees have no estimates role; subject matter is by referral from the House or a Minister,
+      not an allocation of agencies. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_hor_select_nuclear
+  congress: 47
+  chamber: House of Representatives
+  name: Select Committee on Nuclear Energy
+  committee_kind: select
+  formal_jurisdiction: Appointed by resolution of the House to inquire into and report on the consideration of nuclear power
+    generation, including deployment of small modular reactors, in Australia (terms condensed from AI knowledge; resolution
+    text not fetched).
+  rule_citation: Resolution of appointment of the House of Representatives (date unknown)
+  relevant_policy_functions:
+  - Inquiry into nuclear power generation (Nuclear)
+  effective_date: unknown
+  valid_from: unknown
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_select_committees
+      location: House select committee page (not fetched)
+    effective_date: unknown
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'Not checked: aph.gov.au 403. Appointment date, terms of reference and reporting date unknown (valid_from
+      set to unknown); a select committee ceases no later than dissolution (2025-03-28). Existence taken from the batch brief
+      and AI knowledge. Verifier 2026-12-20: effective_date changed from 2022-07-26 (opening of the Parliament, not the appointment
+      date) to unknown. Leads not fetched (aph.gov.au 403): web-search result summaries state the resolution of appointment
+      passed the House on 10 October 2024, that the inquiry was the inquiry into nuclear power generation in Australia, that
+      an interim report was presented in February 2025, and that the committee ceased at dissolution on 2025-03-28 without
+      a final report. Not recorded as values until the Votes and Proceedings are checked.'
+- committee_id: aus47_jnt_jcpaa
+  congress: 47
+  chamber: Joint
+  name: Joint Committee of Public Accounts and Audit
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Public Accounts and Audit Committee Act 1951 s 5(1): "As soon as practicable after the commencement
+    of this subsection and the first session of each Parliament, a joint committee of members of the Parliament, to be known
+    as the Joint Committee of Public Accounts and Audit, is to be appointed." 16 members (6 Senate, 10 House) (s 5(2)). Duties
+    (s 8(1)) include: "(a) to examine the accounts of the receipts and expenditure of the Commonwealth, including the financial
+    statements given to the Auditor-General under paragraphs 42(1)(b) and 48(1)(b) of the Public Governance, Performance and
+    Accountability Act 2013"; "(c) to examine all reports of the Auditor-General (including reports of the results of performance
+    audits) that are tabled in each House of the Parliament"; (g) to consider the operations and resources of the Audit Office;
+    (j) to consider draft estimates for the Audit Office. Parliamentary Service Act 1999 s 64S(1): duties to consider work
+    plans (s 64Q) and draft estimates (s 64R) of the Parliamentary Budget Office and its operations and resources; s 64XA
+    approval of the proposed appointment of the Parliamentary Budget Officer.'
+  rule_citation: Public Accounts and Audit Committee Act 1951 ss 5, 8; Parliamentary Service Act 1999 ss 64Q-64S, 64XA
+  relevant_policy_functions:
+  - Examination of Commonwealth accounts and financial statements
+  - Examination of all Auditor-General reports, including performance audits of industry and energy programs
+  - ANAO budget and audit priorities
+  - Parliamentary Budget Office work plan and estimates
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_pac_act_1951
+      location: ss 5(1)-(2), 8(1)(a)-(m)
+    - source_id: au_ps_act_1999
+      location: ss 64Q, 64R, 64S(1), 64XA (compilation 2019-03-01)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Statutory functions checked against the Acts (PAAC Act compilation 2017-03-22; Parliamentary Service Act
+      compilation 2019-03-01 as served by latest/text, later amendments not checked). The date the committee was appointed
+      in the 47th Parliament was not checked; valid_from is the opening date of the Parliament. Committee ceased at dissolution
+      on 2025-03-28.
+- committee_id: aus47_jnt_jscfadt
+  congress: 47
+  chamber: Joint
+  name: Joint Standing Committee on Foreign Affairs, Defence and Trade
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses at the start of each Parliament (condensed, not quoted): considers
+    and reports on annual reports of departments and agencies in the Foreign Affairs and Trade and Defence portfolios referred
+    to it, and matters relating to foreign affairs, defence and trade referred by either House or a Minister; operates through
+    subcommittees (including Defence and Trade).'
+  rule_citation: Resolution of appointment, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - Inquiries into trade policy, export finance, defence industry and regional partnerships referred to it
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_joint_committee_resolutions
+      location: JSCFADT resolution of appointment (not fetched)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: resolution, subcommittee names and membership not checked. Subcommittees not recorded as
+      separate records. Committee ceased at dissolution on 2025-03-28.'
+- committee_id: aus47_jnt_jscna
+  congress: 47
+  chamber: Joint
+  name: Joint Standing Committee on Northern Australia
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses (condensed, not quoted): inquires into and reports on matters
+    relating to northern Australia referred by either House or a Minister.'
+  rule_citation: Resolution of appointment, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - Northern Australia development, including the Northern Australia Infrastructure Facility, when referred
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_joint_committee_resolutions
+      location: JSCNA resolution of appointment (not fetched)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: whether the committee was re-appointed in the 47th Parliament and its terms were not checked.
+      Committee ceased at dissolution on 2025-03-28.'
+- committee_id: aus47_jnt_jscot
+  congress: 47
+  chamber: Joint
+  name: Joint Standing Committee on Treaties
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses at the start of each Parliament (terms condensed, not quoted):
+    inquires into and reports on matters arising from treaties and related National Interest Analyses and proposed treaty
+    actions presented or deemed presented to the Parliament, and any question relating to a treaty or international instrument
+    referred by either House or a Minister.'
+  rule_citation: Resolution of appointment, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - Pre-ratification review of treaty actions (free trade agreements, critical minerals and energy agreements that are treaties)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_joint_committee_resolutions
+      location: JSCOT resolution of appointment (not fetched)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: resolution text and date not checked; terms from AI knowledge. Non-treaty arrangements (MOUs,
+      frameworks, compacts) are generally not tabled and are outside its review unless referred. Committee ceased at dissolution
+      on 2025-03-28.'
+- committee_id: aus47_jnt_jsctig
+  congress: 47
+  chamber: Joint
+  name: Joint Standing Committee on Trade and Investment Growth
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses at the start of the Parliament (condensed, not quoted; resolution
+    text not read): inquires into and reports on matters relating to trade and investment growth referred to it by either
+    House or a Minister.'
+  rule_citation: Resolution of appointment, 47th Parliament (House 2022-07-26; Senate 2022-07-27)
+  relevant_policy_functions:
+  - Trade and investment growth inquiries referred by either House or a Minister
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_jsctig_resolution
+      location: Resolution of Appointment page (not fetched)
+    - source_id: au_jsctig_completed_inquiries
+      location: Completed inquiries list (not fetched)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: resolution of appointment, membership and terms of reference not read; appointment dates
+      (House 2022-07-26, Senate 2022-07-27) and the committee name come from a web-search summary of the committee''s Resolution
+      of Appointment page (lead only). Inquiries seen only as search-result titles (an inquiry into the Australian Government''s
+      approach to negotiating trade and investment agreements, with an interim report, and a page slug "GreenEnergySuperpower");
+      their Parliament was not confirmed, so they are not listed as functions. Not recorded: which portfolios or entities
+      the resolution names. Committee ceased at dissolution on 2025-03-28.'
+- committee_id: aus47_jnt_pjccfs
+  congress: 47
+  chamber: Joint
+  name: Parliamentary Joint Committee on Corporations and Financial Services
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Australian Securities and Investments Commission Act 2001 s 1(2)(d) and s 241: committee of 10 members
+    (5 senators, 5 members of the House) (s 241(2)); established by s 241(1) of the ASIC Act 1989 and continued by s 261.
+    s 243: duties to inquire into and report on activities of ASIC or the Takeovers Panel, the operation of the corporations
+    legislation, and laws affecting it; to examine annual reports of bodies established by the Act; and to inquire into questions
+    referred by a House.'
+  rule_citation: Australian Securities and Investments Commission Act 2001 ss 241, 243
+  relevant_policy_functions:
+  - Corporations and financial services law; ASIC oversight (relevant to green finance disclosure and sustainable finance
+    only indirectly)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_asic_act_2001
+      location: s 1(2)(d); s 241(2) and note; s 243(a)-(c) (compilation 2026-12-01)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked against the 2026-12-01 compilation. ASIC is not a master institution in this Atlas, so no committee_institution
+      rows. Appointment date not checked. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_jnt_pjcis
+  congress: 47
+  chamber: Joint
+  name: Parliamentary Joint Committee on Intelligence and Security
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Intelligence Services Act 2001 s 28(1): "A Committee to be known as the Parliamentary Joint Committee
+    on Intelligence and Security is to be established after the commencement of the first session of each Parliament." 13
+    members (s 28(2), as at the 2026-08-27 compilation; s 28 was amended by No. 53, 2023, whose Schedule 1 items commenced
+    12 August 2023 per the endnotes, so membership earlier in the 47th Parliament may differ). s 29(1)(a): reviews the administration
+    and expenditure of ACIC, ASIO, ASIS, AGO, DIO, ASD and ONI, and of "AFP, AUSTRAC and the Department of Home Affairs, in
+    relation to the performance of the intelligence functions of that body"; s 29(1)(ba)-(baaa): reviews proposed reforms
+    to legislation relating to counter-terrorism or national security referred to it or as the Committee sees fit.'
+  rule_citation: Intelligence Services Act 2001 ss 28, 29
+  relevant_policy_functions:
+  - Review of national security legislation, including critical infrastructure security bills when referred
+  - Oversight of intelligence agencies and Home Affairs intelligence functions
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_isa_2001
+      location: ss 28(1)-(3), 29(1)(a), (b), (ba), (baaa), (bad) (compilation 2026-08-27)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Functions as at the 2026-08-27 compilation; s 29 was amended during 2022-2026 and the 47th-Parliament wording
+      was not checked separately. Referrals of particular bills (e.g. SOCI amendments) not captured. Appointment date not
+      checked. Committee ceased at dissolution on 2025-03-28. Verifier 2026-12-20: endnotes of the 2026-08-27 compilation
+      show s 28 amended by No. 53, 2023 (National Security Legislation Amendment (Comprehensive Review and Other Measures
+      No. 2) Act 2023, assent 11 Aug 2023); the 13-member figure is the current text and may not apply before that amendment
+      commenced. Pre-amendment membership not checked.'
+- committee_id: aus47_jnt_pwc
+  congress: 47
+  chamber: Joint
+  name: Parliamentary Standing Committee on Public Works
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Public Works Committee Act 1969 s 7(1): "As soon as practicable after the commencement of the first
+    session of each Parliament, a joint committee of members of the Parliament, to be known as the Parliamentary Standing
+    Committee on Public Works, shall be appointed." Nine members (3 Senate, 6 House) (s 7(3)). s 17(1): considers "each public
+    work that is referred to it in accordance with this Act" and reports "concerning the expedience of carrying out the work".
+    s 18(5): a referred public work "shall not be commenced" before the report is presented to both Houses. s 18(9): threshold
+    amount means "$15,000,000" or another amount specified in the regulations. Public work (s 5AA) covers works by or for
+    the Commonwealth with appropriated money and works of authorities of the Commonwealth to which the Act applies; excludes
+    works in the Parliamentary zone and assistance to overseas countries.'
+  rule_citation: Public Works Committee Act 1969 ss 5AA, 7, 17, 18
+  relevant_policy_functions:
+  - Pre-commencement review of Commonwealth public works above the threshold (e.g. Defence estate, Commonwealth facilities)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_pwc_act_1969
+      location: ss 5AA, 7(1), 7(3), 17(1), 18(1), 18(5), 18(9)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked against the compilation registered 2017-03-22. Whether regulations specify a different threshold
+      amount, and which Commonwealth authorities the Act applies to (s 6A), were not checked. Appointment date in the 47th
+      Parliament not checked. Committee ceased at dissolution on 2025-03-28.
+- committee_id: aus47_sen_ca_leg
+  congress: 47
+  chamber: Senate
+  name: Community Affairs Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Health portfolio (named Health, Disability and Ageing from May 2025 in the
+    48th Parliament; Health and Aged Care in the 47th); Social Services portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26; Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - Estimates examination of the Health portfolio, including ARPANSA (radiation protection and nuclear safety regulation)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a)
+    - source_id: au_senate_allocation_47
+      location: Allocation (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Included only because ARPANSA (au_arpansa) sits in the Health portfolio; the portfolio name
+      in each Parliament needs checking. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of
+      the House on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30,
+      so committee activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against
+      the AAO 13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure,
+      Transport, Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_ec_leg
+  congress: 47
+  chamber: Senate
+  name: Environment and Communications Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Climate Change, Energy, the Environment and Water portfolio; Infrastructure,
+    Transport, Regional Development, Communications and the Arts portfolio (communications and arts functions).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Climate Change, Energy, the Environment and Water portfolio; Infrastructure, Transport, Regional
+    Development, Communications and the Arts portfolio (communications and arts functions)'
+  - Energy policy and clean energy finance (CEFC, ARENA)
+  - Renewable Energy Target, Safeguard Mechanism, Guarantee of Origin (Clean Energy Regulator)
+  - Climate Change Authority
+  - Offshore electricity infrastructure
+  - Environmental approvals (EPBC Act)
+  - Fuel security
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_ec_ref
+  congress: 47
+  chamber: Senate
+  name: Environment and Communications References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Climate Change, Energy, the Environment and Water portfolio; Infrastructure, Transport, Regional
+    Development, Communications and the Arts portfolio (communications and arts functions).'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Climate Change, Energy, the Environment and Water portfolio; Infrastructure,
+    Transport, Regional Development, Communications and the Arts portfolio (communications and arts functions)'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_econ_leg
+  congress: 47
+  chamber: Senate
+  name: Economics Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Industry, Science and Resources portfolio; Treasury portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Industry, Science and Resources portfolio; Treasury portfolio'
+  - Tax measures and production tax incentives (ITAA 1997)
+  - Industry policy, manufacturing and the National Reconstruction Fund
+  - Resources and critical minerals policy
+  - Foreign investment screening (FATA)
+  - Competition and energy-market economic regulation (ACCC/AER)
+  - Anti-dumping and countervailing system (Anti-Dumping Commission; renamed Australian Trade Remedies Commission from 2026-09-29
+    by Act No. 92, 2026)
+  - Science agencies (CSIRO, ANSTO, Geoscience Australia)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_econ_ref
+  congress: 47
+  chamber: Senate
+  name: Economics References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Industry, Science and Resources portfolio; Treasury portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Industry, Science and Resources portfolio; Treasury portfolio'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_ee_leg
+  congress: 47
+  chamber: Senate
+  name: Education and Employment Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Education portfolio; Employment and Workplace Relations portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Education portfolio; Employment and Workplace Relations portfolio'
+  - Skills and workforce (Jobs and Skills Australia)
+  - Research funding (Australian Research Council)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_ee_ref
+  congress: 47
+  chamber: Senate
+  name: Education and Employment References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Education portfolio; Employment and Workplace Relations portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Education portfolio; Employment and Workplace Relations portfolio'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_fadt_leg
+  congress: 47
+  chamber: Senate
+  name: Foreign Affairs, Defence and Trade Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Defence portfolio (including Veterans'' Affairs); Foreign Affairs and Trade
+    portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Defence portfolio (including Veterans'' Affairs); Foreign Affairs and Trade portfolio'
+  - Trade policy and agreements
+  - Export finance (Export Finance Australia, National Interest Account)
+  - Austrade and export market development grants
+  - Defence industry, Defence export controls, Australian Submarine Agency
+  - Autonomous sanctions
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_fadt_ref
+  congress: 47
+  chamber: Senate
+  name: Foreign Affairs, Defence and Trade References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Defence portfolio (including Veterans'' Affairs); Foreign Affairs and Trade portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Defence portfolio (including Veterans'' Affairs); Foreign Affairs
+    and Trade portfolio'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_fpa_leg
+  congress: 47
+  chamber: Senate
+  name: Finance and Public Administration Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary departments.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary departments'
+  - Public financial management framework (PGPA Act)
+  - Central coordination (PM&C)
+  - Australian National Audit Office
+  - Parliamentary Budget Office
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_fpa_ref
+  congress: 47
+  chamber: Senate
+  name: Finance and Public Administration References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary departments.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary
+    departments'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_lca_leg
+  congress: 47
+  chamber: Senate
+  name: Legal and Constitutional Affairs Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Attorney-General''s portfolio; Home Affairs portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Attorney-General''s portfolio; Home Affairs portfolio'
+  - Customs and border (Australian Border Force, Customs Tariff)
+  - Critical infrastructure security (SOCI Act, Critical Infrastructure Security Centre, formerly Cyber and Infrastructure
+    Security Centre; name per cisc.gov.au fetched 2026-12-21)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_lca_ref
+  congress: 47
+  chamber: Senate
+  name: Legal and Constitutional Affairs References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Attorney-General''s portfolio; Home Affairs portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Attorney-General''s portfolio; Home Affairs portfolio'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_rrat_leg
+  congress: 47
+  chamber: Senate
+  name: Rural and Regional Affairs and Transport Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Agriculture, Fisheries and Forestry portfolio; Infrastructure, Transport, Regional
+    Development, Communications and the Arts portfolio (infrastructure, transport and regional development functions).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 47th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Agriculture, Fisheries and Forestry portfolio; Infrastructure, Transport, Regional Development,
+    Communications and the Arts portfolio (infrastructure, transport and regional development functions)'
+  - Infrastructure and transport (Infrastructure Australia)
+  - Northern Australia Infrastructure Facility
+  - New Vehicle Efficiency Standard
+  - Regional development
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_47
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_rrat_ref
+  congress: 47
+  chamber: Senate
+  name: Rural and Regional Affairs and Transport References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Agriculture, Fisheries and Forestry portfolio; Infrastructure, Transport, Regional Development,
+    Communications and the Arts portfolio (infrastructure, transport and regional development functions).'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Agriculture, Fisheries and Forestry portfolio; Infrastructure,
+    Transport, Regional Development, Communications and the Arts portfolio (infrastructure, transport and regional development
+    functions)'
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House
+      on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee
+      activity after 2025-03-28 is possible and not captured. Verifier 2026-12-20: portfolio names checked against the AAO
+      13 October 2022 (C2022Q00008, compilation 2024-07-29): in the 47th Parliament the department was ''Infrastructure, Transport,
+      Regional Development, Communications and the Arts'' and the Sport function sat in Health and Aged Care; 47th-Parliament
+      text corrected to that name. The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus47_sen_scrutiny_bills
+  congress: 47
+  chamber: Senate
+  name: Senate Standing Committee for the Scrutiny of Bills
+  committee_kind: scrutiny
+  formal_jurisdiction: 'Senate SO 24 (condensed): scrutinises all bills (and Acts) against personal rights and liberties,
+    delegation of legislative power, and parliamentary scrutiny of the exercise of legislative power, whatever their subject;
+    does not consider policy merits.'
+  rule_citation: Senate SO 24
+  relevant_policy_functions:
+  - Technical scrutiny of every bill, including industry, energy and tax bills (not policy merits)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 24
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Record versioned by Parliament: 47th Parliament ran 2022-07-26 to dissolution of the House on 2025-03-28;
+      Senate standing committees are standing bodies and senators'' terms continued to 2025-06-30, so committee activity after
+      2025-03-28 is possible and not captured.'
+- committee_id: aus47_sen_sdl
+  congress: 47
+  chamber: Senate
+  name: Senate Standing Committee for the Scrutiny of Delegated Legislation
+  committee_kind: scrutiny
+  formal_jurisdiction: 'Senate SO 23 (condensed): scrutinises each disallowable legislative instrument (and other instruments
+    as specified) against technical scrutiny principles and may recommend disallowance; known as the Regulations and Ordinances
+    Committee until renamed in 2019.'
+  rule_citation: Senate SO 23
+  relevant_policy_functions:
+  - Scrutiny of legislative instruments made under industry, energy, customs and tax Acts (rules, regulations, determinations,
+    grant instruments)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 23
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). Renaming year (2019) from AI knowledge. Record versioned by Parliament: 47th Parliament ran 2022-07-26
+      to dissolution of the House on 2025-03-28; Senate standing committees are standing bodies and senators'' terms continued
+      to 2025-06-30, so committee activity after 2025-03-28 is possible and not captured.'
+- committee_id: aus47_sen_sel_energy_planning
+  congress: 47
+  chamber: Senate
+  name: Select Committee on Energy Planning and Regulation in Australia
+  committee_kind: select
+  formal_jurisdiction: Appointed by resolution of the Senate to inquire into energy planning and regulation in Australia (terms
+    of reference not fetched; not quoted).
+  rule_citation: Senate resolution of appointment (date unknown)
+  relevant_policy_functions:
+  - Inquiry into energy planning and regulation (electricity system, energy market rules)
+  effective_date: unknown
+  valid_from: unknown
+  valid_to: unknown
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_select_committees
+      location: Senate select committee page (not fetched)
+    - source_id: au_wattclarity_epra
+      location: Article on the committee final report (release date only)
+    effective_date: unknown
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'Not checked: aph.gov.au 403. Exact name, appointment date, terms of reference and reporting date unknown
+      (valid_from and valid_to set to unknown). Existence taken from the batch brief (''energy planning and regulation'')
+      and AI knowledge only. Verifier 2026-12-20: effective_date changed from 2022-07-26 to unknown. The committee name matches
+      APH page titles seen in web-search results (not fetched). A secondary source fetched 2026-12-20 (au_wattclarity_epra)
+      states the final report was released on Friday 20 December 2024; a web-search summary (not fetched) states the Senate
+      established the committee on 16 September 2024 and that it was chaired by Senator David Van. valid_from and valid_to
+      left unknown because the Journals of the Senate were not checked (secondary sources cannot fix legal dates).'
+- committee_id: aus47_sen_selection_bills
+  congress: 47
+  chamber: Senate
+  name: Senate Selection of Bills Committee
+  committee_kind: scrutiny
+  formal_jurisdiction: 'Senate SO 24A (condensed): considers each bill introduced or received and reports to the Senate recommending
+    whether it be referred to a legislation committee, which committee, and the reporting date; the Senate decides the referral.'
+  rule_citation: Senate SO 24A
+  relevant_policy_functions:
+  - Gatekeeper for referral of bills to Senate legislation committees (referral is not exclusive jurisdiction)
+  effective_date: '2022-07-26'
+  valid_from: '2022-07-26'
+  valid_to: '2025-03-28'
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 24A
+    effective_date: '2022-07-26'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 47th-Parliament allocation resolution
+      (date unknown). committee_kind set to scrutiny for want of a procedural kind in vocab. Record versioned by Parliament:
+      47th Parliament ran 2022-07-26 to dissolution of the House on 2025-03-28; Senate standing committees are standing bodies
+      and senators'' terms continued to 2025-06-30, so committee activity after 2025-03-28 is possible and not captured.'
+- committee_id: aus48_hor_cceew
+  congress: 48
+  chamber: House of Representatives
+  name: Standing Committee on Climate Change, Energy, Environment and Water
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: *id001
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 48th Parliament the same name is assumed (not verified) and must be verified (names can change
+      with each Parliament's amendment of SO 215). House committees have no estimates role; subject matter is by referral
+      from the House or a Minister, not an allocation of agencies.
+- committee_id: aus48_hor_econ
+  congress: 48
+  chamber: House of Representatives
+  name: Standing Committee on Economics
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: *id002
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 48th Parliament the same name is assumed (not verified) and must be verified (names can change
+      with each Parliament's amendment of SO 215). House committees have no estimates role; subject matter is by referral
+      from the House or a Minister, not an allocation of agencies.
+- committee_id: aus48_hor_eet
+  congress: 48
+  chamber: House of Representatives
+  name: Standing Committee on Employment, Education and Training
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: *id003
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 48th Parliament the same name is assumed (not verified) and must be verified (names can change
+      with each Parliament's amendment of SO 215). House committees have no estimates role; subject matter is by referral
+      from the House or a Minister, not an allocation of agencies.
+- committee_id: aus48_hor_isr
+  congress: 48
+  chamber: House of Representatives
+  name: Standing Committee on Industry, Science and Resources
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: *id004
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 48th Parliament the same name is assumed (not verified) and must be verified (names can change
+      with each Parliament's amendment of SO 215). House committees have no estimates role; subject matter is by referral
+      from the House or a Minister, not an allocation of agencies.
+- committee_id: aus48_hor_rdit
+  congress: 48
+  chamber: House of Representatives
+  name: Standing Committee on Regional Development, Infrastructure and Transport
+  committee_kind: house_standing
+  formal_jurisdiction: 'House SO 215 (condensed, not quoted): general purpose standing committee; may inquire into and report
+    on any matter referred by the House or a Minister, including annual reports of government departments and authorities
+    and reports of the Auditor-General presented to the House.'
+  rule_citation: House of Representatives SO 215
+  relevant_policy_functions: *id005
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_house_standing_orders
+      location: SO 215(a), (c)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403). Committee names and the SO 215 list are from AI knowledge for the
+      47th Parliament; for the 48th Parliament the same name is assumed (not verified) and must be verified (names can change
+      with each Parliament's amendment of SO 215). House committees have no estimates role; subject matter is by referral
+      from the House or a Minister, not an allocation of agencies.
+- committee_id: aus48_jnt_jcpaa
+  congress: 48
+  chamber: Joint
+  name: Joint Committee of Public Accounts and Audit
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Public Accounts and Audit Committee Act 1951 s 5(1): "As soon as practicable after the commencement
+    of this subsection and the first session of each Parliament, a joint committee of members of the Parliament, to be known
+    as the Joint Committee of Public Accounts and Audit, is to be appointed." 16 members (6 Senate, 10 House) (s 5(2)). Duties
+    (s 8(1)) include: "(a) to examine the accounts of the receipts and expenditure of the Commonwealth, including the financial
+    statements given to the Auditor-General under paragraphs 42(1)(b) and 48(1)(b) of the Public Governance, Performance and
+    Accountability Act 2013"; "(c) to examine all reports of the Auditor-General (including reports of the results of performance
+    audits) that are tabled in each House of the Parliament"; (g) to consider the operations and resources of the Audit Office;
+    (j) to consider draft estimates for the Audit Office. Parliamentary Service Act 1999 s 64S(1): duties to consider work
+    plans (s 64Q) and draft estimates (s 64R) of the Parliamentary Budget Office and its operations and resources; s 64XA
+    approval of the proposed appointment of the Parliamentary Budget Officer.'
+  rule_citation: Public Accounts and Audit Committee Act 1951 ss 5, 8; Parliamentary Service Act 1999 ss 64Q-64S, 64XA
+  relevant_policy_functions:
+  - Examination of Commonwealth accounts and financial statements
+  - Examination of all Auditor-General reports, including performance audits of industry and energy programs
+  - ANAO budget and audit priorities
+  - Parliamentary Budget Office work plan and estimates
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_pac_act_1951
+      location: ss 5(1)-(2), 8(1)(a)-(m)
+    - source_id: au_ps_act_1999
+      location: ss 64Q, 64R, 64S(1), 64XA (compilation 2019-03-01)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Statutory functions checked against the Acts (PAAC Act compilation 2017-03-22; Parliamentary Service Act
+      compilation 2019-03-01 as served by latest/text, later amendments not checked). The date the committee was appointed
+      in the 48th Parliament was not checked; valid_from is the opening date of the Parliament.
+- committee_id: aus48_jnt_jscfadt
+  congress: 48
+  chamber: Joint
+  name: Joint Standing Committee on Foreign Affairs, Defence and Trade
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses at the start of each Parliament (condensed, not quoted): considers
+    and reports on annual reports of departments and agencies in the Foreign Affairs and Trade and Defence portfolios referred
+    to it, and matters relating to foreign affairs, defence and trade referred by either House or a Minister; operates through
+    subcommittees (including Defence and Trade).'
+  rule_citation: Resolution of appointment, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - Inquiries into trade policy, export finance, defence industry and regional partnerships referred to it
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_joint_committee_resolutions
+      location: JSCFADT resolution of appointment (not fetched)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: resolution, subcommittee names and membership not checked. Subcommittees not recorded as
+      separate records.'
+- committee_id: aus48_jnt_jscna
+  congress: 48
+  chamber: Joint
+  name: Joint Standing Committee on Northern Australia
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses (condensed, not quoted): inquires into and reports on matters
+    relating to northern Australia referred by either House or a Minister.'
+  rule_citation: Resolution of appointment, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - Northern Australia development, including the Northern Australia Infrastructure Facility, when referred
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_joint_committee_resolutions
+      location: JSCNA resolution of appointment (not fetched)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: whether the committee was re-appointed in the 48th Parliament and its terms were not checked.'
+- committee_id: aus48_jnt_jscot
+  congress: 48
+  chamber: Joint
+  name: Joint Standing Committee on Treaties
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses at the start of each Parliament (terms condensed, not quoted):
+    inquires into and reports on matters arising from treaties and related National Interest Analyses and proposed treaty
+    actions presented or deemed presented to the Parliament, and any question relating to a treaty or international instrument
+    referred by either House or a Minister.'
+  rule_citation: Resolution of appointment, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - Pre-ratification review of treaty actions (free trade agreements, critical minerals and energy agreements that are treaties)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_aph_joint_committee_resolutions
+      location: JSCOT resolution of appointment (not fetched)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: resolution text and date not checked; terms from AI knowledge. Non-treaty arrangements (MOUs,
+      frameworks, compacts) are generally not tabled and are outside its review unless referred.'
+- committee_id: aus48_jnt_jsctig
+  congress: 48
+  chamber: Joint
+  name: Joint Standing Committee on Trade and Investment Growth
+  committee_kind: joint_standing
+  formal_jurisdiction: 'Appointed by resolution of both Houses at the start of the Parliament (condensed, not quoted; resolution
+    text not read): inquires into and reports on matters relating to trade and investment growth referred to it by either
+    House or a Minister.'
+  rule_citation: Resolution of appointment, 48th Parliament (House 2025-07-23; Senate 2025-07-24)
+  relevant_policy_functions:
+  - Trade and investment growth inquiries referred by either House or a Minister
+  - 'Inquiry: Creating sustainable economic growth in rural and regional Australia (referred by the Minister for Trade and
+    Tourism, adopted 2025-09-03)'
+  effective_date: '2025-07-24'
+  valid_from: '2025-07-24'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_jsctig_resolution
+      location: Resolution of Appointment page (not fetched)
+    - source_id: au_jsctig_rural_regional_2025
+      location: Inquiry page (not fetched)
+    effective_date: '2025-07-24'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au 403: resolution of appointment not read; the House (2025-07-23) and Senate (2025-07-24) agreement
+      dates come from a web-search summary of the Resolution of Appointment page (lead only). valid_from set to the date both
+      Houses had agreed. The summary saw fragments on annual-report inquiries and subcommittee chairs but not the full terms.
+      Inquiry details from a web-search summary of the inquiry page.'
+- committee_id: aus48_jnt_pjccfs
+  congress: 48
+  chamber: Joint
+  name: Parliamentary Joint Committee on Corporations and Financial Services
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Australian Securities and Investments Commission Act 2001 s 1(2)(d) and s 241: committee of 10 members
+    (5 senators, 5 members of the House) (s 241(2)); established by s 241(1) of the ASIC Act 1989 and continued by s 261.
+    s 243: duties to inquire into and report on activities of ASIC or the Takeovers Panel, the operation of the corporations
+    legislation, and laws affecting it; to examine annual reports of bodies established by the Act; and to inquire into questions
+    referred by a House.'
+  rule_citation: Australian Securities and Investments Commission Act 2001 ss 241, 243
+  relevant_policy_functions:
+  - Corporations and financial services law; ASIC oversight (relevant to green finance disclosure and sustainable finance
+    only indirectly)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_asic_act_2001
+      location: s 1(2)(d); s 241(2) and note; s 243(a)-(c) (compilation 2026-12-01)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked against the 2026-12-01 compilation. ASIC is not a master institution in this Atlas, so no committee_institution
+      rows. Appointment date not checked.
+- committee_id: aus48_jnt_pjcis
+  congress: 48
+  chamber: Joint
+  name: Parliamentary Joint Committee on Intelligence and Security
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Intelligence Services Act 2001 s 28(1): "A Committee to be known as the Parliamentary Joint Committee
+    on Intelligence and Security is to be established after the commencement of the first session of each Parliament." 13
+    members (s 28(2)). s 29(1)(a): reviews the administration and expenditure of ACIC, ASIO, ASIS, AGO, DIO, ASD and ONI,
+    and of "AFP, AUSTRAC and the Department of Home Affairs, in relation to the performance of the intelligence functions
+    of that body"; s 29(1)(ba)-(baaa): reviews proposed reforms to legislation relating to counter-terrorism or national security
+    referred to it or as the Committee sees fit.'
+  rule_citation: Intelligence Services Act 2001 ss 28, 29
+  relevant_policy_functions:
+  - Review of national security legislation, including critical infrastructure security bills when referred
+  - Oversight of intelligence agencies and Home Affairs intelligence functions
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_isa_2001
+      location: ss 28(1)-(3), 29(1)(a), (b), (ba), (baaa), (bad) (compilation 2026-08-27)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Functions as at the 2026-08-27 compilation; s 29 was amended during 2022-2026 and the 47th-Parliament wording
+      was not checked separately. Referrals of particular bills (e.g. SOCI amendments) not captured. Appointment date not
+      checked.
+- committee_id: aus48_jnt_pwc
+  congress: 48
+  chamber: Joint
+  name: Parliamentary Standing Committee on Public Works
+  committee_kind: joint_statutory
+  formal_jurisdiction: 'Public Works Committee Act 1969 s 7(1): "As soon as practicable after the commencement of the first
+    session of each Parliament, a joint committee of members of the Parliament, to be known as the Parliamentary Standing
+    Committee on Public Works, shall be appointed." Nine members (3 Senate, 6 House) (s 7(3)). s 17(1): considers "each public
+    work that is referred to it in accordance with this Act" and reports "concerning the expedience of carrying out the work".
+    s 18(5): a referred public work "shall not be commenced" before the report is presented to both Houses. s 18(9): threshold
+    amount means "$15,000,000" or another amount specified in the regulations. Public work (s 5AA) covers works by or for
+    the Commonwealth with appropriated money and works of authorities of the Commonwealth to which the Act applies; excludes
+    works in the Parliamentary zone and assistance to overseas countries.'
+  rule_citation: Public Works Committee Act 1969 ss 5AA, 7, 17, 18
+  relevant_policy_functions:
+  - Pre-commencement review of Commonwealth public works above the threshold (e.g. Defence estate, Commonwealth facilities)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_pwc_act_1969
+      location: ss 5AA, 7(1), 7(3), 17(1), 18(1), 18(5), 18(9)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked against the compilation registered 2017-03-22. Whether regulations specify a different threshold
+      amount, and which Commonwealth authorities the Act applies to (s 6A), were not checked. Appointment date in the 48th
+      Parliament not checked.
+- committee_id: aus48_sen_ca_leg
+  congress: 48
+  chamber: Senate
+  name: Community Affairs Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Health portfolio (named Health, Disability and Ageing from May 2025 in the
+    48th Parliament; Health and Aged Care in the 47th); Social Services portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26; Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - Estimates examination of the Health portfolio, including ARPANSA (radiation protection and nuclear safety regulation)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a)
+    - source_id: au_senate_allocation_48
+      location: Allocation (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Included only because ARPANSA (au_arpansa) sits in the Health portfolio; the portfolio name
+      in each Parliament needs checking. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003,
+      compilation 2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health,
+      Disability and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_ec_leg
+  congress: 48
+  chamber: Senate
+  name: Environment and Communications Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Climate Change, Energy, the Environment and Water portfolio; Infrastructure,
+    Transport, Regional Development, Communications, Sport and the Arts portfolio (communications and arts functions).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Climate Change, Energy, the Environment and Water portfolio; Infrastructure, Transport, Regional
+    Development, Communications, Sport and the Arts portfolio (communications and arts functions)'
+  - Energy policy and clean energy finance (CEFC, ARENA)
+  - Renewable Energy Target, Safeguard Mechanism, Guarantee of Origin (Clean Energy Regulator)
+  - Climate Change Authority
+  - Offshore electricity infrastructure
+  - Environmental approvals (EPBC Act)
+  - Fuel security
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_ec_ref
+  congress: 48
+  chamber: Senate
+  name: Environment and Communications References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Climate Change, Energy, the Environment and Water portfolio; Infrastructure, Transport, Regional
+    Development, Communications, Sport and the Arts portfolio (communications and arts functions).'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Climate Change, Energy, the Environment and Water portfolio; Infrastructure,
+    Transport, Regional Development, Communications, Sport and the Arts portfolio (communications and arts functions)'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_econ_leg
+  congress: 48
+  chamber: Senate
+  name: Economics Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Industry, Science and Resources portfolio; Treasury portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Industry, Science and Resources portfolio; Treasury portfolio'
+  - Tax measures and production tax incentives (ITAA 1997)
+  - Industry policy, manufacturing and the National Reconstruction Fund
+  - Resources and critical minerals policy
+  - Foreign investment screening (FATA)
+  - Competition and energy-market economic regulation (ACCC/AER)
+  - Anti-dumping and countervailing system (Australian Trade Remedies Commission, named Anti-Dumping Commission until 2026-09-28;
+    Act No. 92, 2026 Sch 1 commenced 2026-09-29)
+  - Science agencies (CSIRO, ANSTO, Geoscience Australia)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    - source_id: au_aph_senate_estimates_economics
+      location: Search-result summary only (not fetched)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_econ_ref
+  congress: 48
+  chamber: Senate
+  name: Economics References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Industry, Science and Resources portfolio; Treasury portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Industry, Science and Resources portfolio; Treasury portfolio'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_ee_leg
+  congress: 48
+  chamber: Senate
+  name: Education and Employment Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Education portfolio; Employment and Workplace Relations portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Education portfolio; Employment and Workplace Relations portfolio'
+  - Skills and workforce (Jobs and Skills Australia)
+  - Research funding (Australian Research Council)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_ee_ref
+  congress: 48
+  chamber: Senate
+  name: Education and Employment References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Education portfolio; Employment and Workplace Relations portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Education portfolio; Employment and Workplace Relations portfolio'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_fadt_leg
+  congress: 48
+  chamber: Senate
+  name: Foreign Affairs, Defence and Trade Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Defence portfolio (including Veterans'' Affairs); Foreign Affairs and Trade
+    portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Defence portfolio (including Veterans'' Affairs); Foreign Affairs and Trade portfolio'
+  - Trade policy and agreements
+  - Export finance (Export Finance Australia, National Interest Account)
+  - Austrade and export market development grants
+  - Defence industry, Defence export controls, Australian Submarine Agency
+  - Autonomous sanctions
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_fadt_ref
+  congress: 48
+  chamber: Senate
+  name: Foreign Affairs, Defence and Trade References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Defence portfolio (including Veterans'' Affairs); Foreign Affairs and Trade portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Defence portfolio (including Veterans'' Affairs); Foreign Affairs
+    and Trade portfolio'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_fpa_leg
+  congress: 48
+  chamber: Senate
+  name: Finance and Public Administration Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary departments.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary departments'
+  - Public financial management framework (PGPA Act)
+  - Central coordination (PM&C)
+  - Australian National Audit Office
+  - Parliamentary Budget Office
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_fpa_ref
+  congress: 48
+  chamber: Senate
+  name: Finance and Public Administration References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary departments.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Finance portfolio; Prime Minister and Cabinet portfolio; Parliamentary
+    departments'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_lca_leg
+  congress: 48
+  chamber: Senate
+  name: Legal and Constitutional Affairs Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Attorney-General''s portfolio; Home Affairs portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Attorney-General''s portfolio; Home Affairs portfolio'
+  - Customs and border (Australian Border Force, Customs Tariff)
+  - Critical infrastructure security (SOCI Act, Critical Infrastructure Security Centre, formerly Cyber and Infrastructure
+    Security Centre; name per cisc.gov.au fetched 2026-12-21)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_lca_ref
+  congress: 48
+  chamber: Senate
+  name: Legal and Constitutional Affairs References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Attorney-General''s portfolio; Home Affairs portfolio.'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Attorney-General''s portfolio; Home Affairs portfolio'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_rrat_leg
+  congress: 48
+  chamber: Senate
+  name: Rural and Regional Affairs and Transport Legislation Committee
+  committee_kind: senate_legislation
+  formal_jurisdiction: 'Senate SO 25(2)(a) (condensed, not quoted): a legislation committee inquires into and reports on bills
+    and draft bills referred to it, the estimates of expenditure of the departments and agencies allocated to it (SO 26),
+    annual reports of those departments and agencies, and their performance. Departments and agencies allocated by Senate
+    resolution at the start of the Parliament: Agriculture, Fisheries and Forestry portfolio; Infrastructure, Transport, Regional
+    Development, Communications, Sport and the Arts portfolio (infrastructure, transport and regional development functions).'
+  rule_citation: Senate SO 25(1), 25(2)(a); SO 26 (estimates); Senate allocation resolution, 48th Parliament (date unknown)
+  relevant_policy_functions:
+  - 'Estimates examination: Agriculture, Fisheries and Forestry portfolio; Infrastructure, Transport, Regional Development,
+    Communications, Sport and the Arts portfolio (infrastructure, transport and regional development functions)'
+  - Infrastructure and transport (Infrastructure Australia)
+  - Northern Australia Infrastructure Facility
+  - New Vehicle Efficiency Standard
+  - Regional development
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(a), 26
+    - source_id: au_senate_allocation_48
+      location: Allocation of departments and agencies (location unknown)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_rrat_ref
+  congress: 48
+  chamber: Senate
+  name: Rural and Regional Affairs and Transport References Committee
+  committee_kind: senate_references
+  formal_jurisdiction: 'Senate SO 25(2)(b) (condensed, not quoted): a references committee inquires into and reports on matters
+    referred to it by the Senate other than bills, estimates, annual reports and performance; same subject areas as the paired
+    legislation committee: Agriculture, Fisheries and Forestry portfolio; Infrastructure, Transport, Regional Development,
+    Communications, Sport and the Arts portfolio (infrastructure, transport and regional development functions).'
+  rule_citation: Senate SO 25(1), 25(2)(b)
+  relevant_policy_functions:
+  - 'Inquiries referred by the Senate in the subject areas: Agriculture, Fisheries and Forestry portfolio; Infrastructure,
+    Transport, Regional Development, Communications, Sport and the Arts portfolio (infrastructure, transport and regional
+    development functions)'
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 25(1), 25(2)(b)
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: 'aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Portfolio names follow the Administrative Arrangements Order current in 2025-26; the split of the Infrastructure
+      portfolio between Environment and Communications and Rural and Regional Affairs and Transport, and the placement of
+      the Sport function, need checking. Bill referral is by Senate decision on Selection of Bills Committee reports and is
+      not exclusive jurisdiction. Verifier 2026-12-20: portfolio names checked against the AAO 13 May 2025 (C2025Q00003, compilation
+      2025-07-01) (Infrastructure, Transport, Regional Development, Communications, Sport and the Arts; Health, Disability
+      and Ageing). The allocation of portfolios to this committee is still unchecked (aph.gov.au 403).'
+- committee_id: aus48_sen_scrutiny_bills
+  congress: 48
+  chamber: Senate
+  name: Senate Standing Committee for the Scrutiny of Bills
+  committee_kind: scrutiny
+  formal_jurisdiction: 'Senate SO 24 (condensed): scrutinises all bills (and Acts) against personal rights and liberties,
+    delegation of legislative power, and parliamentary scrutiny of the exercise of legislative power, whatever their subject;
+    does not consider policy merits.'
+  rule_citation: Senate SO 24
+  relevant_policy_functions:
+  - Technical scrutiny of every bill, including industry, energy and tax bills (not policy merits)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 24
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown).
+- committee_id: aus48_sen_sdl
+  congress: 48
+  chamber: Senate
+  name: Senate Standing Committee for the Scrutiny of Delegated Legislation
+  committee_kind: scrutiny
+  formal_jurisdiction: 'Senate SO 23 (condensed): scrutinises each disallowable legislative instrument (and other instruments
+    as specified) against technical scrutiny principles and may recommend disallowance; known as the Regulations and Ordinances
+    Committee until renamed in 2019.'
+  rule_citation: Senate SO 23
+  relevant_policy_functions:
+  - Scrutiny of legislative instruments made under industry, energy, customs and tax Acts (rules, regulations, determinations,
+    grant instruments)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 23
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). Renaming year (2019) from AI knowledge.
+- committee_id: aus48_sen_selection_bills
+  congress: 48
+  chamber: Senate
+  name: Senate Selection of Bills Committee
+  committee_kind: scrutiny
+  formal_jurisdiction: 'Senate SO 24A (condensed): considers each bill introduced or received and reports to the Senate recommending
+    whether it be referred to a legislation committee, which committee, and the reporting date; the Senate decides the referral.'
+  rule_citation: Senate SO 24A
+  relevant_policy_functions:
+  - Gatekeeper for referral of bills to Senate legislation committees (referral is not exclusive jurisdiction)
+  effective_date: '2025-07-22'
+  valid_from: '2025-07-22'
+  valid_to: ''
+  as_of: '2026-12-20'
+  provenance:
+    sources:
+    - source_id: au_senate_standing_orders
+      location: SO 24A
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-20'
+    geography: Australia (Commonwealth)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: aph.gov.au was not reachable (HTTP 403); standing order numbers, the committee name and the portfolio allocation
+      are from AI knowledge and were not checked against the Standing Orders or the 48th-Parliament allocation resolution
+      (date unknown). committee_kind set to scrutiny for want of a procedural kind in vocab.

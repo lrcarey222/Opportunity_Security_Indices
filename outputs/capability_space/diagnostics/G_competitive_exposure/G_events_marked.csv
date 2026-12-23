@@ -1,0 +1,13 @@
+event_id,name,start_date,year,short
+EVT-USA-JPN-IMP-1974,Japanese passenger-car import competition in the US market (1974-1981),1974,1974,USA-JPN-IMP-1974
+EVT-USA-JPN-VER-1981,Japanese voluntary export restraint on passenger cars to the US (1981-1994),1981-04,1981,USA-JPN-VER-1981
+EVT-USA-JPN-FDI-1982,Japanese transplant assembly investment in the US (Honda Marysville 1982 onward),1982,1982,USA-JPN-FDI-1982
+EVT-USA-KOR-ENT-1986,"Korean automaker entry into the US market (Hyundai Excel, 1986)",1986-02,1986,USA-KOR-ENT-1986
+EVT-USA-MEX-NAFTA-1994,NAFTA and its automotive rules of origin (1994),1994,1994,USA-MEX-NAFTA-1994
+EVT-CHN-WTO-2001,China's WTO accession and automotive tariff commitments (2001-2006),2001,2001,CHN-WTO-2001
+EVT-USA-KOR-FDI-2005,"Korean automaker assembly investment in the US South (Hyundai Alabama 2005, Kia Georgia 2009)",2005,2005,USA-KOR-FDI-2005
+EVT-CHN-NEV-2009,"China's new-energy-vehicle policy: Ten Cities pilots (2009), purchase subsidies (2010s) and dual-credit mandate (2017/2018)",2009,2009,CHN-NEV-2009
+EVT-USA-CHN-301-2018,"US Section 301 tariffs on Chinese vehicles including EVs (List 1, 25 percent, July 2018)",2018-07-06,2018,USA-CHN-301-2018
+EVT-USA-MEX-USMCA-2020,USMCA automotive rules of origin (2020),2020-07-01,2020,USA-MEX-USMCA-2020
+EVT-USA-IRA-2022,US Inflation Reduction Act clean-vehicle (30D) and advanced manufacturing (45X) credits (2022),2022-08,2022,USA-IRA-2022
+EVT-USA-CHN-301-2024,US Section 301 four-year review: 100 percent tariff on Chinese EVs (September 2024),2024-09-27,2024,USA-CHN-301-2024

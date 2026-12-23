@@ -1,4 +1,4 @@
-# US Industrial Policy Institutional Atlas: query CLI.
+# Industrial Policy Institutional Atlas: query CLI (US default; add --country aus for Australia).
 #
 # Usage:
 #   Rscript scripts/74_query_institutional_atlas.R --list
@@ -17,15 +17,17 @@ local({
 repo_root <- ia_find_root()
 ia_source_engine(repo_root)
 args <- commandArgs(trailingOnly = TRUE)
+ia_apply_country_arg(args)
 arg <- function(k) if (k %in% args) args[which(args == k) + 1] else NULL
 if ("--list" %in% args || !length(args)) {
   cat("Presets:\n"); for (n in names(IA_QUERY_PRESETS)) cat(sprintf("  %-38s %s\n", n, IA_QUERY_PRESETS[[n]])); quit(status = 0)
 }
 inp <- ia_read_inputs(repo_root)
+ia_set_country_options(inp$vocab)
 comp <- ia_compile(inp)
 comp$registry_funding <- ia_registry_funding(inp$programs, comp$xw$program_appropriations)
-fiscal <- ia_program_fiscal(comp, inp$fedspend)
-observed <- ia_observed_cells(fiscal)
+fiscal <- ia_program_fiscal(comp, inp$fedspend, inp$ledger)
+observed <- ia_observed_cells(fiscal, comp$country)
 show <- function(res, title) {
   cat("\n== ", title, " (", nrow(res), " rows) ==\n", sep = "")
   if (nrow(res)) print(utils::head(res, 50), right = FALSE, row.names = FALSE)

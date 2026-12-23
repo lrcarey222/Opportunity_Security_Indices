@@ -1,0 +1,64 @@
+event_id: EVT-USA-CHN-AAM-2026
+name: "US antidumping and countervailing duty investigations of active anode material (graphite) from China end without orders (USITC negative final, 2026)"
+geo_ids: [USA]
+counterpart_geo_ids: [CHN]
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  Commerce made final affirmative antidumping (A-570-194) and countervailing duty (C-570-195) determinations on
+  active anode material from China. The final rates were AD 102.72 percent (China-wide; 93.50 percent for Shanshan)
+  and CVD 66.86 percent (FR Docs 2026-02998 and 2026-02999). The scope excluded active anode material inside
+  lithium-ion battery products. The USITC then made negative final determinations (Inv. Nos. 701-TA-752 and
+  731-TA-1730 (Final), USITC Pub. 5719). The vote was 2-1 on 12 March 2026; the determinations were filed on
+  31 March 2026 and published on 3 April 2026 (FR Doc 2026-06488, 91 FR 16968). The test was material retardation of
+  the establishment of a US industry, and the Commission found that 'the establishment of an industry in the United
+  States is not materially retarded by reason of imports of active anode material from China'. No orders were
+  issued and deposits were refunded; nothing was in force on 4 December 2026. HTS: 2504.10.5000, 3801.10.5010,
+  3801.10.5090. Petitioners were the American Active Anode Material Producers: Anovion, Syrah, NOVONIX, Epsilon and
+  SKI US.
+start_date: "2026-02-11"
+end_date: "2026-03-31"
+affected_stages: [BSC-S3]
+stage_note: "Active anode material (natural and synthetic graphite) is BSC-S3; the HTS lines are classified under natural graphite (2504.10) and artificial graphite (3801.10)."
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2026-02-11", what: "Commerce final determinations: AD 93.50% (Shanshan) / 102.72% (China-wide); CVD 66.86% (ledger) or ~66.8% (not re-checked)", source: "current_law_verification.csv row 'AD/CVD on Chinese active anode material'; adcvd_orders.csv"}
+  - {date: "2026-03-12", what: "USITC negative final vote (2-1)", source: "current_law_verification.csv; current_law.md (USITC news release er0312)"}
+  - {date: "2026-03-31", what: "USITC determinations filed; recorded as 'Negative ITC final 2026-03-31; no order; deposits refunded'", source: "data/reference/adcvd_orders.csv; intervention_objectives.csv S55 notes"}
+  - {date: "2026-04-03", what: "USITC determinations published, 91 FR 16968", source: "intervention_objectives.csv S55 quote_source (FR Doc 2026-06488)"}
+affected_industries: []
+affected_products:
+  - {system: HS, version: "HTSUS statistical reporting numbers as listed in adcvd_orders.csv", description: "2504.10.5000; 3801.10.5010; 3801.10.5090 (active anode material, natural and artificial graphite)"}
+affected_firms: ["Petitioners (American Active Anode Material Producers): Anovion, Syrah, NOVONIX, Epsilon, SKI US", "Chinese anode-material exporters (e.g. Shanshan)", "US cell makers importing anode material"]
+competition_measures:
+  - "Commerce final rates that never became orders: AD 102.72 percent, CVD 66.86 percent [adcvd_orders.csv]."
+  - "No order in force on 4 December 2026 [intervention_objectives.csv S55]."
+data_available:
+  - {dataset: "Curated US battery supply-chain facilities: petitioners' plants (Syrah Vidalia A01, NOVONIX Chattanooga A02/A03, Anovion Bainbridge A06, Epsilon Leland A07) and other US anode projects, with status Dec 2026", coverage: "9 anode records", pre_event: "n/a", post_event: "status only", source_id_or_url: curated_battery_chain_facilities, in_module: "yes"}
+  - {dataset: "Census trade by HS (US imports of 250410 and 380110 by partner)", coverage: "250410 and 380110 are in concordances/auto_trade_hs6.csv, with Census annual rows 2013-2025", pre_event: "yes", post_event: "no (annual rows end in 2025)", source_id_or_url: census_trade_hs, in_module: "yes"}
+treatment_groups: ["US imports of the three HTS lines from China (provisional deposits, then refunded)"]
+comparison_groups: ["Same lines from other origins"]
+potential_identification:
+  - {strategy: "Origin x product comparison around the provisional-measure period", why_might_fail: "Provisional dates and deposit rates are not in the repo; the measure ended without an order; Section 301 increases on Chinese natural graphite (1 Jan 2026) and China's graphite export licensing overlap."}
+confounders: ["Section 301 increase on Chinese natural graphite to 25 percent (1 Jan 2026)", "China graphite export licensing (EVT-CHN-GRA-2023)", "45X electrode-active-material credit and prohibited-foreign-entity rules (EVT-USA-PFE-2025)"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Records a trade-remedy case brought by US anode-material entrants that ended without an order; no effect on US anode capability is estimated or implied here."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  The case ended without orders, so there is no lasting treatment; the provisional-measure window is not documented
+  in the repo. Useful as a dated record next to the status of the petitioners' US plants.
+conflicts_in_sources: >-
+  pipeline.md (2026-12-11, Plant highlights, Anode) said that AD/CVD on Chinese anode graphite (105% preliminary,
+  160%+ final; snippet) supports the US projects; its own verification section corrects this: the USITC
+  determination was negative and no orders are in force. The CVD rate is 66.86 in adcvd_orders.csv and '~66.8, not
+  re-checked' in current_law.md. The ITC date is the 12 Mar 2026 vote in current_law files and the 31 Mar 2026
+  filing in adcvd_orders.csv.
+source_rows:
+  - {file: "data/reference/adcvd_orders.csv", rows: "family 'Graphite anode material' (A-570-194 / C-570-195)"}
+  - {file: "data/reference/trade_fence_explainer/adcvd_orders_dec4.csv", rows: "same row"}
+  - {file: "data/reference/trade_fence_explainer/intervention_objectives.csv", rows: "ref S55"}
+  - {file: "outputs/portfolio/pilot_us/battery_chain/research/current_law_verification.csv", rows: "parameter 'AD/CVD on Chinese active anode material'"}
+  - {file: "outputs/portfolio/pilot_us/battery_chain/research/current_law.md", rows: "section 'Tariffs' bullet on AD/CVD; verification table row"}
+sources:
+  - {citation: "US Department of Commerce final determinations, active anode material from China, FR Docs 2026-02998 and 2026-02999 (as recorded in data/reference/adcvd_orders.csv).", url: "https://www.federalregister.gov/d/2026-02998", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "USITC (2026). Active Anode Material from China, Inv. Nos. 701-TA-752 and 731-TA-1730 (Final), determinations, FR Doc 2026-06488, 91 FR 16968, 3 Apr 2026; USITC Pub. 5719 (as recorded in intervention_objectives.csv S55 and current_law.md).", url: "https://www.federalregister.gov/d/2026-06488", accessed: "2026-12-21 (repo file read)"}

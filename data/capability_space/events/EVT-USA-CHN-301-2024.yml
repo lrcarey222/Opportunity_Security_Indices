@@ -1,0 +1,46 @@
+event_id: EVT-USA-CHN-301-2024
+name: "US Section 301 four-year review: 100 percent tariff on Chinese EVs (September 2024)"
+geo_ids: [USA]
+counterpart_geo_ids: [CHN]
+event_types: [tariff_change, trade_restriction]
+policy_or_market_change: >-
+  Following the four-year review and presidential direction, USTR raised the Section 301 duty on Chinese
+  electric vehicles to 100 percent for entries on or after 27 September 2024, covering eight subheadings
+  (8702.40.31, 8702.40.61, 8702.90.31, 8702.90.61, 8703.60.00, 8703.70.00, 8703.80.00, 8703.90.01), and raised
+  duties on lithium-ion EV batteries (8507.60.0010) in 2024 and other lithium-ion batteries in 2026. USTR cited
+  China producing 70 percent of the world's electric cars as the rationale.
+start_date: "2024-09-27"
+end_date: ""
+key_dates:
+  - {date: "2024-09-18", what: "Notice of modification published (89 FR 76581)", source: "Federal Register 2024-21217"}
+  - {date: "2024-09-27", what: "100 percent rate applies to EV entries", source: "89 FR 76581, DATES"}
+  - {date: "2026-01-01", what: "Increase on 8507.60.0020 (other lithium-ion batteries) scheduled", source: "89 FR 76585-76586"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["336111", "336120", "335910"]}
+affected_products:
+  - {system: HS, version: "HTSUS 2024", description: "8702.40.31/61, 8702.90.31/61 buses; 8703.60.00, 8703.70.00 PHEVs; 8703.80.00 BEVs; 8703.90.01; 8507.60.0010 Li-ion EV batteries"}
+affected_firms: ["Chinese EV makers and exporters", "US EV and battery producers"]
+competition_measures:
+  - "Section 301 duty on Chinese EVs: 25 percent (from July 2018) to 100 percent (from 27 Sep 2024) [83 FR 28710; 89 FR 76581]."
+  - "USTR: China produces 70 percent of the world's electric cars [89 FR 76585]."
+data_available:
+  - {dataset: "Census trade by HS (US imports of 8703.80 from CHN; HS10 unit values)", coverage: "2013-2025", pre_event: "2013-2024", post_event: "2024-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral trade (CHN EV exports to third markets for diversion)", coverage: "1995-2024", pre_event: "yes", post_event: "no", source_id_or_url: atlas_hs92, in_module: "yes"}
+treatment_groups: ["US imports of the eight EV subheadings from China"]
+comparison_groups: ["Same subheadings from other origins", "Chinese EV exports to markets without new barriers"]
+potential_identification:
+  - {strategy: "Origin x product DiD on US imports", why_might_fail: "IRA 30D content rules restrict credits for Chinese-content vehicles; pre-existing 25 percent duty may have kept flows small (check census_trade_hs); very short post-period."}
+  - {strategy: "Trade-deflection event study (Chinese EV exports to third countries)", why_might_fail: "EU CVDs and other countries' measures in the same months."}
+confounders: ["EU countervailing duties (Oct 2024)", "IRA 30D foreign-entity-of-concern rules", "Commerce connected-vehicle rulemaking", "2025 tariff changes"]
+capability_mechanisms:
+  - {family: CAP-SCL, mechanism: "Protection of the nascent US EV and battery build-out from lower-cost Chinese scale; may support US scale-up or reduce cost pressure (contested)."}
+  - {family: CAP-SCN, mechanism: "Battery tariffs raise costs of imported cells for US assemblers unless localised."}
+existing_studies:
+  - {citation: "Freund, C., Mattoo, A., Mulabdic, A. and Ruta, M. (2024). Is US trade policy reshaping global supply chains? Journal of International Economics 152: 104011.", study_id: freund2024us}
+suitability: neither
+suitability_reason: >-
+  The 100 percent rate stacked on an existing 25 percent duty and IRA content rules that likely limited Chinese EVs
+  in the US market (to be confirmed with census_trade_hs), so there may be little pre-period trade to perturb. Useful as a policy marker, not as a
+  quasi-experiment.
+sources:
+  - {citation: "USTR (2024). Notice of Modification: China's Acts, Policies and Practices Related to Technology Transfer, Intellectual Property and Innovation. 89 FR 76581-76614, 18 September 2024.", url: "https://www.govinfo.gov/content/pkg/FR-2024-09-18/html/2024-21217.htm", accessed: "2026-12-15"}

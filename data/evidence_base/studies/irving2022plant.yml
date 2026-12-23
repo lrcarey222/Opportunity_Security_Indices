@@ -1,0 +1,100 @@
+study:
+  study_id: irving2022plant
+  title: "Plant closures in Australia's automotive industry: continuity and change"
+  authors: ["Irving, Jacob", "Beer, Andrew", "Weller, Sally", "Barnes, Tom"]
+  year: 2022
+  journal_or_publisher: "Regional Studies, Regional Science 9(1): 5-22"
+  doi: "10.1080/21681376.2021.2016071"
+  working_paper_id: ""
+  url: "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/2b48190a-9ff5-47a2-8bbd-5cf2b91763aa/content"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Compares retrenched workers from two Australian automotive closures: Mitsubishi's Lonsdale plant (MMAL study,
+    third survey wave) and the 2016-17 end of passenger-vehicle manufacturing by Ford, Holden and Toyota plus supply-chain
+    firms (Future Work, Future Communities study, first wave of 1277 workers, surveyed in 2020 two to three years after
+    retrenchment). Both populations were long-tenure, mostly male workers. About two-thirds in each found new jobs, but
+    most moved to lower pay and a large share to casual or part-time work; the later cohort had more unemployment,
+    which the authors attribute partly to Covid-19, and a larger share with higher wages. The design is a descriptive
+    inter-temporal comparison of surveys with different questions, not a causal estimate of closure effects.
+  research_designs: [descriptive_statistics, historical_comparative]
+  primary_design: descriptive_statistics
+  pillars: [sectors]
+  themes: [place_based]
+  countries: [AUS]
+  technologies: [automotive]
+  study_period: "Lonsdale closure (first-wave interviews March-November 2005; wave 3 data 2008) and 2016-17 industry closure (survey 2020)"
+  funding_conflicts: "FWFC is an ARC-funded longitudinal study (per the paper); no conflict identified."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/2b48190a-9ff5-47a2-8bbd-5cf2b91763aa/content"
+    - "https://api.openalex.org/works/doi:10.1080/21681376.2021.2016071"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read OA PDF (Adelaide repository copy of the T&F article; PDF page 1 is a cover page, so article page = PDF page + 3). Sections read: data (pp. 11-12), outcomes (pp. 14-17). The issue banner reads 2021, the publisher citation 2022."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Descriptive comparison of two surveys; no counterfactual for what workers would have earned without closure."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification attempted."}
+    measurement_quality: {rating: moderate, note: "Self-reported outcomes; question wording differs across studies (authors flag)."}
+    counterfactual_credibility: {rating: very_low, note: "No control group of non-displaced workers."}
+    sample_coverage: {rating: moderate, note: "Large FWFC sample including supply-chain workers; response selection unknown."}
+    statistical_uncertainty: {rating: low, note: "Percentages without uncertainty."}
+    robustness: {rating: low, note: "Single comparison."}
+    external_validity: {rating: moderate, note: "Australian labour market and policy context; closure of a whole national assembly industry."}
+    transparency_reproducibility: {rating: moderate, note: "Survey design described; microdata not public."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Worker-level consequences of complete assembly exit; little on firm capabilities."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Survey respondents may differ from all retrenched workers."}
+    policy_endogeneity: {level: not_applicable, note: "No policy effect estimated."}
+    reverse_causality: {level: not_applicable, note: "Descriptive."}
+    omitted_variables: {level: high, note: "Labour-market conditions (Covid-19 in 2020) differ across cohorts."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: some_concerns, note: "2016-17 closures announced years ahead; workers could pre-adjust."}
+    treatment_heterogeneity: {level: some_concerns, note: "OEM vs supplier workers pooled."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Attrition to wave 3 in MMAL study."}
+    publication_bias: {level: low, note: "Reports adverse and favourable outcomes."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: low, note: "Indicative for worker adjustment if US assembly or parts plants close; different institutions."}
+
+policy_cases: []
+
+findings:
+  - finding_id: irving2022plant-f1
+    policy_case_id: ""
+    research_question: "What happened to workers displaced when Australia ended automotive assembly?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "About two to three years after retrenchment, 65 percent of the 2016-17 cohort (OEM and supplier workers) were in paid work, close to the 62.7 percent of Mitsubishi workers; 14.4 percent were unemployed and looking for work versus 5.3 percent for Mitsubishi workers, a gap the authors link partly to Covid-19."
+    mechanism: "Long-tenure, firm-specific careers (over 70 percent with more than 10 years with their employer) and age barriers."
+    conditions: "Australia; closures announced well ahead with adjustment assistance."
+    limitations: "Descriptive; differing survey timing, wording and macro conditions."
+    design_features_tested: []
+    source_location: "Section on outcomes, p. 14 (PDF p. 11); sample description pp. 11-12"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: irving2022plant-f2
+    policy_case_id: ""
+    research_question: "Did displaced automotive workers lose earnings?"
+    pillar: sectors
+    outcome_id: earnings
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Most re-employed workers reported lower pay than in the automotive job: 73.9 percent of Mitsubishi workers and 51 percent of the 2016-17 cohort; 33.4 percent of the later cohort reported higher pay (18.7 percent for Mitsubishi)."
+    mechanism: "Loss of industry-specific wage premia; the authors suggest employer recognition of training quality or better adjustment assistance may explain the later cohort's better results."
+    conditions: "As f1."
+    limitations: "Self-reported pay direction, no magnitudes; no control group."
+    design_features_tested: []
+    source_location: "p. 16 (PDF p. 13), Figure 5"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction

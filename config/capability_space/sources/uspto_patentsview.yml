@@ -1,0 +1,81 @@
+source:
+  source_id: uspto_patentsview
+  name: "PatentsView Granted Patent Disambiguated Data (PVGPATDIS)"
+  publisher: "USPTO Office of the Chief Economist (PatentsView), distributed via the USPTO Open Data Portal"
+  url: "https://data.uspto.gov/bulkdata/datasets/pvgpatdis"
+  access: api_key_free
+  licence: "PatentsView data are released under CC BY 4.0; underlying USPTO grant records are US Government works"
+  redistribution: cite_only
+  citation: "USPTO PatentsView (2026). Granted Patent Disambiguated Data, release of 2026-03-12 (grants 1976-01-01 to 2025-12-31). Tables g_patent, g_application, g_cpc_current, g_inventor_disambiguated, g_location_disambiguated, g_assignee_disambiguated, g_us_patent_citation. Retrieved 2026-12-15 from the USPTO Open Data Portal."
+  acquisition_script: scripts/capability_space/fetch_patents.R
+  coverage: "All US utility patents granted 1976-2025 (all CPC subclasses, all inventor countries); patent-level, main-group, co-classification, citation and assignee tables for an automotive/EV/battery/power-electronics/manufacturing/adjacent CPC scope (data/capability_space/concordances/patents_cpc_scope.csv)"
+  workstream: "Patents (innovation activity by technology and inventor geography)"
+  status: acquired
+  notes: >-
+    Bulk files are fetched through the ODP API (https://api.uspto.gov/api/v1/datasets/products/PVGPATDIS,
+    header X-API-KEY = USPTO_KEY), which redirects to signed data.uspto.gov URLs. The legacy
+    s3.amazonaws.com/data.patentsview.org host returns 403 and patentsview.org/download redirects to the ODP
+    transition guide. Raw zips (~3.9 GB) are never modified: each member is extracted to the R session temp directory (outside the repo), read in row chunks and deleted. Utility patents
+    only (all-digit patent_id; design, plant, reissue, SIR and defensive publications excluded), withdrawn
+    patents excluded. CPC is 'CPC current' as assigned in the release: reclassification is applied
+    retroactively to old patents (e.g. H01M50 created 2021, H10D created 2025), so counts by CPC for early
+    years reflect today's scheme, not the scheme at issue. Inventor country = disambiguated location of each
+    inventor (XXX = missing). Normalized tables (outputs/capability_space/normalized/uspto_patentsview/):
+    counts_{total,subclass}_{grant,filing}_year, counts_main_group_grant_year_in_scope,
+    counts_scope_grant_year, counts_domain_{grant,filing}_year, patents_in_scope,
+    cooccurrence_subclass_period5_in_scope, citation_flows_subclass_in_scope,
+    top_assignees_vehicle_battery_by_year, firm_groups_by_domain_year, firm_groups_matched_names.
+    Absent code x year x country cells are implicit zeros (no grants), not missing data; observations
+    carry only non-empty cells.
+    Battery supply-chain stage overlay (added 2026-12-22): rows of patents_cpc_scope.csv with scope_set
+    battery_stage (47 scopes, ids BSC-S2-* to BSC-S8-*, stages BSC-S1..S8 as in the battery extension) are
+    matched separately from the core scopes, so they never change core scope, domain, in-scope or observation
+    results. Overlay scopes are CPC subtrees or contiguous runs of groups (cpc_prefix to cpc_range_end,
+    exclusive, in CPC decimal order; titles checked against g_cpc_title of this release) or whole main groups,
+    and may overlap (nested scopes; a few CPC groups sit in two stages, see the scope notes). A patent counts
+    once per overlay scope and once per stage it touches (BSC-ANY = any overlay scope), all CPC types.
+    BSC-S1 (mining) has no distinctive CPC group: ore leaching and winning sit in C22B and are filed under
+    BSC-S2. Overlay scopes are AI-drafted (mapping_status DRAFT, basis and confidence per row) and not
+    reviewed. Tables: counts_battery_stage_scope_grant_year, counts_battery_stage_{grant,filing}_year,
+    battery_stage_patents (patent-level list). No observations are written for the overlay. Rebuild from the
+    cached raw files with --stage=scopes (also checks that core scope counts are unchanged).
+indicators:
+  - indicator_id: uspto_pv.grants_whole
+    name: "US utility patents granted, whole count by inventor country"
+    measures: "Number of US utility patents granted in the year with at least one inventor located in the country (whole count: a patent with inventors in two countries counts once in each), overall (classification NONE), by CPC subclass, or by CPC main group within the automotive/adjacent scope. A patent carrying several CPC codes counts once under each code."
+    does_not_measure: "Capability, invention quality or value, or patenting in other offices. Not applications (only grants). Country totals across countries exceed world grants because of co-invention double counting. Not the assignee's (owner's) country."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "patents"
+    geo_coverage: "All inventor countries (ISO3; historical codes SUN/DDR/YUG/CSK/ANT; XXX = location unknown)"
+    time_coverage: "Grant years 1976-2025"
+    method: "Count of distinct granted utility patents per (CPC code, grant year, inventor country) from g_patent x g_cpc_current (all CPC types: inventional and additional) x g_inventor_disambiguated x g_location_disambiguated."
+    known_biases: "US-office home bias (US inventors over-represented relative to their global inventive activity; foreign applicants file only their more valuable inventions in the US). Patenting propensity differs strongly by industry and firm (process and software know-how is often kept secret). CPC current is applied retroactively. Grant counts follow USPTO examination throughput (pendency changes shift counts between years)."
+    intl_comparability: "Comparable across inventor countries only as 'US-filed inventive activity'; for unbiased cross-country comparison use triadic/IP5 families (OECD) which this source does not provide."
+    evidence_type: observed
+  - indicator_id: uspto_pv.grants_frac
+    name: "US utility patents granted, fractional count by inventor share"
+    measures: "US utility patents granted in the year, each patent split across countries in proportion to the share of its inventors located there (sums to the number of patents across countries). By CPC code as for the whole count (no fractioning across CPC codes)."
+    does_not_measure: "As for uspto_pv.grants_whole; inventor shares are head counts, not contribution."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "patents"
+    geo_coverage: "All inventor countries (ISO3; XXX = location unknown)"
+    time_coverage: "Grant years 1976-2025"
+    method: "Derived: for each patent, share = inventors in country / all inventors; summed by (CPC code, grant year, country). Patents without any inventor record are assigned to XXX with share 1."
+    known_biases: "As for the whole count. Fractioning removes co-invention double counting across countries but not across CPC codes."
+    intl_comparability: "As for the whole count."
+    evidence_type: derived
+  - indicator_id: uspto_pv.grants_by_filing_year_frac
+    name: "US utility patents granted, by application filing year, fractional by inventor share"
+    measures: "Granted US utility patents by the filing year of the US application (g_application.filing_date), fractional by inventor share; overall and by CPC subclass. Closer in time to the inventive activity than the grant year."
+    does_not_measure: "Applications filed (rejected and pending applications are not included). Priority date (the earliest filing worldwide), which can precede the US filing by 12-30 months."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "patents"
+    geo_coverage: "All inventor countries (ISO3; XXX = location unknown)"
+    time_coverage: "Filing years ~1960s-2025; recent years truncated"
+    method: "Derived: as uspto_pv.grants_frac but keyed on filing year. Filing dates before 1900 (data-entry errors like '1074') are set NA and dropped."
+    known_biases: "Strong right truncation: patents filed in the last ~4 years are still pending, so recent filing years are flagged quality 'caution' and understate activity. Continuations/divisionals carry their own US filing date."
+    intl_comparability: "As for the whole count."
+    evidence_type: derived

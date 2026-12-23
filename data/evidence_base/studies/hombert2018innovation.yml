@@ -1,0 +1,179 @@
+study:
+  study_id: hombert2018innovation
+  title: "Can Innovation Help U.S. Manufacturing Firms Escape Import Competition from China?"
+  authors: ["Hombert, Johan", "Matray, Adrien"]
+  year: 2018
+  journal_or_publisher: "Journal of Finance 73(5): 2003-2039"
+  doi: "10.1111/jofi.12691"
+  working_paper_id: "CEPR DP10666; HEC Paris FIN-2015-1075"
+  url: "https://finance.unibocconi.eu/sites/default/files/files/media/attachments/hombert20170222110841.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEPR Discussion Paper 10666 (2015)", url: "https://cepr.org/publications/DP10666", relation: earlier_working_paper}
+    - {label: "Working paper, December 2016 (version read)", url: "https://finance.unibocconi.eu/sites/default/files/files/media/attachments/hombert20170222110841.pdf", relation: earlier_working_paper}
+  summary: "Asks whether a larger R&D stock makes US manufacturing firms more resilient to Chinese import competition, rather than whether competition changes innovation. Chinese import penetration is instrumented with Chinese imports into eight other high-income markets, and firm R&D stock with tax-induced variation in the user cost of R&D from staggered state R&D tax credits. Import competition lowers sales growth, profitability, capital spending and employment, but these effects are about half as large for firms moving from the bottom to the top quartile of R&D stock. R&D-intensive firms raise product differentiation (text-based measures), and the cushioning is stronger in industries where differentiation is more prevalent. The paper supports a capability-as-buffer reading: accumulated innovation capability conditions who survives a competition shock."
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [sectors, tools]
+  themes: []
+  countries: [USA, CHN]
+  technologies: [manufacturing_general]
+  study_period: "1991-2007"
+  funding_conflicts: "Hombert acknowledges Investissements d'Avenir Labex funding (title page of version read)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://finance.unibocconi.eu/sites/default/files/files/media/attachments/hombert20170222110841.pdf"
+    - "https://api.crossref.org/works/10.1111/jofi.12691"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the December 2016 working paper (abstract, Section 4 sales and employment results, Table 6). The Journal of Finance version was not read; values may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Two instruments; R&D stock instrument relies on state tax-credit timing being unrelated to industry trade exposure."}
+    identification_strategy: {rating: moderate, note: "Staggered state R&D credits plus other-country China imports."}
+    measurement_quality: {rating: moderate, note: "Predicted R&D stock; Compustat sales and employment."}
+    counterfactual_credibility: {rating: moderate, note: "Industry-year fixed effects absorb industry shocks."}
+    sample_coverage: {rating: moderate, note: "Listed manufacturing firms, 23,907 firm-years."}
+    statistical_uncertainty: {rating: moderate, note: "Bootstrapped SEs for generated regressors."}
+    robustness: {rating: moderate, note: "Robust to age interaction and industry-year FE."}
+    external_validity: {rating: moderate, note: "US listed firms 1991-2007."}
+    transparency_reproducibility: {rating: moderate, note: "Public and licensed data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Links innovation capability to resilience under import competition."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Listed firms."}
+    policy_endogeneity: {level: some_concerns, note: "States might adopt credits where firms are resilient; authors test."}
+    reverse_causality: {level: low, note: "Both regressors instrumented."}
+    omitted_variables: {level: some_concerns, note: "Firm-specific shocks correlated with inventor location."}
+    pre_trend_violation: {level: unclear, note: "Not an event design."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Heterogeneity is the object of study."}
+    spillovers_to_controls: {level: unclear, note: "Not assessed."}
+    survivorship_bias: {level: some_concerns, note: "Firm exit not modelled in the sales-growth panel."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Linear interaction; authors check non-monotonicity in an appendix."}
+  us_applicability: {rating: high, note: "US manufacturers; supports capability-buffer interpretation relevant to US automakers facing Chinese EV competition, though autos were not a China-import industry in the sample period."}
+
+policy_cases: []
+
+findings:
+  - finding_id: hombert2018innovation-f1
+    policy_case_id: ""
+    research_question: "How does Chinese import competition affect US manufacturing firms' sales growth?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "A one-SD rise in instrumented Chinese import penetration (22 thousand dollars per worker) lowers annual sales growth by about 1.8 percentage points on average."
+    mechanism: "Market-share and price competition."
+    conditions: "US listed manufacturing firms 1991-2007."
+    limitations: "Outcome is sales growth; closest outcome id is competitiveness."
+    design_features_tested: []
+    source_location: "Table 6 col. 1 and text p. 23 with fn. 24 (December 2016 WP)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: hombert2018innovation-f2
+    policy_case_id: ""
+    research_question: "Does a larger R&D stock cushion firms against import competition?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "The interaction of import penetration with instrumented R&D stock is positive: moving from the 25th to the 75th percentile of R&D stock (4 to 43 percent of assets) offsets 0.9 pp, about half, of the sales-growth effect of a one-SD import shock with industry-year fixed effects."
+    mechanism: "R&D raises product differentiation, softening head-to-head price competition."
+    conditions: "Same sample; R&D stock instrumented with state R&D tax-credit user cost."
+    limitations: "Firm age interaction insignificant; quadratic check in appendix not read."
+    design_features_tested: []
+    source_location: "Table 6 cols. 2-4 and text p. 23 (December 2016 WP)"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: hombert2018innovation-f3
+    policy_case_id: ""
+    research_question: "Do R&D-intensive firms shed fewer jobs under import competition?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Under a one-SD import shock, firms at the bottom quartile of R&D stock cut employment growth by 1.3 pp (significant at 5 percent), while top-quartile firms cut it by an insignificant 0.6 pp."
+    mechanism: "As f2."
+    conditions: "Same sample."
+    limitations: "Table 9 coefficients not separately extracted."
+    design_features_tested: []
+    source_location: "Table 9 text, p. 26 (December 2016 WP)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: hombert2018innovation-f4
+    policy_case_id: ""
+    research_question: "What mechanism explains the R&D cushion?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_quasi_experimental
+    principal_result: "Higher R&D leads to greater product differentiation independent of import intensity, R&D-intensive firms raise differentiation more under import competition, and the cushioning effect is stronger in industries where differentiation is more prevalent."
+    mechanism: "Product differentiation (text-based product similarity measures)."
+    conditions: "Same sample."
+    limitations: "Read from introduction and section summaries only; Tables 10-12 not read. No outcome id for product differentiation; innovation used as closest."
+    design_features_tested: []
+    source_location: "Abstract and Section 5 overview, pp. 1-2 and pp. 30-34 (December 2016 WP)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: hombert2018innovation-e1
+    finding_id: hombert2018innovation-f1
+    outcome_measure: "Firm annual sales growth"
+    treatment_measure: "Chinese import penetration in US industry (million USD per worker), instrumented"
+    estimate: -0.84
+    unit: "change in sales growth per million USD per worker"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.21
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "23,907 firm-years"
+    estimation_method: "2SLS, firm and year FE, bootstrapped SEs"
+    specification: "Table 6 col. 1"
+    time_horizon: "Annual"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 6, col. 1 (December 2016 WP)"
+    verification_status: draft_extraction
+  - estimate_id: hombert2018innovation-e2
+    finding_id: hombert2018innovation-f2
+    outcome_measure: "Firm annual sales growth"
+    treatment_measure: "Import penetration x predicted R&D stock (share of assets)"
+    estimate: 1.07
+    unit: "interaction coefficient"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.40
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "23,907 firm-years"
+    estimation_method: "2SLS with industry-year FE"
+    specification: "Table 6 col. 3 (col. 2 with year FE: 0.83, SE 0.33)"
+    time_horizon: "Annual"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 6, col. 3 (December 2016 WP)"
+    verification_status: draft_extraction

@@ -1,0 +1,96 @@
+study:
+  study_id: pavcnik2002trade
+  title: "Trade Liberalization, Exit, and Productivity Improvements: Evidence from Chilean Plants"
+  authors: ["Pavcnik, Nina"]
+  year: 2002
+  journal_or_publisher: "Review of Economic Studies 69(1): 245-276"
+  doi: "10.1111/1467-937X.00205"
+  working_paper_id: "NBER w7852"
+  url: "https://econpapers.repec.org/RePEc:bla:restud:v:69:y:2002:i:1:p:245-76"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 7852 (2000)", url: "https://doi.org/10.3386/w7852", relation: earlier_working_paper}
+  summary: "Studies Chilean manufacturing plants after the trade liberalization of the late 1970s and early 1980s. A semiparametric production function corrects for simultaneity and for selection through plant exit, and the resulting plant productivity is compared across import-competing, export-oriented and non-traded sectors. The paper attributes within-plant productivity gains in the import-competing sector to liberalization and finds that reallocation of resources toward more efficient producers, including the exit of less productive plants, contributes to aggregate productivity growth. It is an early plant-level test of both the within-plant and the selection channels of import competition, in a developing economy with large unilateral tariff cuts."
+  research_designs: [structural_model, observational_regression]
+  primary_design: structural_model
+  pillars: [sectors]
+  themes: []
+  countries: [CHL]
+  technologies: [manufacturing_general]
+  study_period: "Late 1970s to mid-1980s (Chilean plant census panel)"
+  funding_conflicts: "Not reported in the sources read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://econpapers.repec.org/RePEc:bla:restud:v:69:y:2002:i:1:p:245-76"
+    - "https://api.crossref.org/works/10.1111/1467-937X.00205"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Publisher and NBER full text were not accessible to the agent (bot block). Findings recorded from the RePEc abstract without estimates; magnitudes and study period should be filled from the full text by a human reviewer."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Production-function approach corrects for selection and simultaneity; trade-orientation comparison is not randomised."}
+    identification_strategy: {rating: moderate, note: "Sector trade orientation x period; not read in full."}
+    measurement_quality: {rating: moderate, note: "Revenue-based productivity likely; not verified."}
+    counterfactual_credibility: {rating: moderate, note: "Non-traded sector as comparison."}
+    sample_coverage: {rating: moderate, note: "Chilean manufacturing census; not verified."}
+    statistical_uncertainty: {rating: moderate, note: "Not read."}
+    robustness: {rating: moderate, note: "Not read."}
+    external_validity: {rating: low, note: "Developing economy, large unilateral liberalization; distant from US autos."}
+    transparency_reproducibility: {rating: moderate, note: "Method widely replicated."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Classic within-plant plus selection evidence."}
+  bias_risks:
+    selection_bias: {level: low, note: "Exit modelled explicitly."}
+    policy_endogeneity: {level: low, note: "Economy-wide reform."}
+    reverse_causality: {level: some_concerns, note: "Not assessed from full text."}
+    omitted_variables: {level: some_concerns, note: "Concurrent macro reforms and crises in Chile."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: some_concerns, note: "Non-traded sector may be affected by input-price changes."}
+    survivorship_bias: {level: low, note: "Exit modelled."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Productivity is a model output."}
+  us_applicability: {rating: low, note: "Developing-economy reform far behind the frontier; Shu and Steinwender place such settings on the side where competition tends to raise innovation."}
+
+policy_cases: []
+
+findings:
+  - finding_id: pavcnik2002trade-f1
+    policy_case_id: ""
+    research_question: "Did trade liberalization raise productivity within Chilean import-competing plants?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Within-plant productivity improvements in the import-competing sector are attributed to liberalized trade, relative to plants in non-traded sectors."
+    mechanism: "Import competition pressure on plant efficiency."
+    conditions: "Chile, late-1970s and early-1980s liberalization."
+    limitations: "Recorded from the abstract only; magnitudes not extracted because the full text could not be accessed."
+    design_features_tested: []
+    source_location: "Abstract (RePEc)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: pavcnik2002trade-f2
+    policy_case_id: ""
+    research_question: "Does reallocation and exit contribute to aggregate productivity after liberalization?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Reshuffling of resources and output from less to more efficient producers, including exit, contributes to aggregate productivity growth."
+    mechanism: "Selection and market-share reallocation."
+    conditions: "As f1."
+    limitations: "Abstract only; decomposition shares not extracted."
+    design_features_tested: []
+    source_location: "Abstract (RePEc)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

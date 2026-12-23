@@ -1,0 +1,13 @@
+"n","state_act_id","announced","actor","label","class","families","n_interventions","cum"
+1,"96334","2026-02-05","Germany","opens EUR 3bn of aid for clean-tech factories; eight more EU states follow","support","Domestic subsidies",4,84
+2,"96631","2026-03-04","EU","proposes the Industrial Accelerator Act, with made-in-Europe rules for public money","restrict","Localisation, procurement and FDI rules",6,174
+3,"97026","2026-03-27","China","opens trade-barrier investigations into US green-product and supply-chain practices","restrict","Sanctions and other",1,306
+4,"97146","2026-04-02","United States","revises the Section 232 tariffs on steel, aluminium and copper","restrict","Import tariffs and barriers",6,328
+5,"97450","2026-04-22","EU","launches AccelerateEU, its energy response to the Middle East crisis","support","Domestic subsidies",1,398
+6,"99513","2026-07-06","China","sets its renewable-energy action plan for the 15th Five-Year Plan","support","Domestic subsidies",1,615
+7,"99630","2026-07-30","United States","authorises export restrictions on recoverable critical minerals","restrict","Export restrictions",1,699
+8,"99799","2026-08-03","Korea","proposes a domestic production tax credit for six strategic industries","support","Domestic subsidies",1,715
+9,"100139","2026-08-26","United States","declares a national emergency to secure the bulk-power system","restrict","Import tariffs and barriers; Localisation, procurement and FDI rules",2,800
+10,"101499","2026-10-30","EU","imposes a provisional safeguard on imports of hybrid vehicles","restrict","Trade defence",1,1010
+11,"101645","2026-11-04","India","funds grid-scale storage on condition of 40% domestic content (INR 145bn)","restrict","Domestic subsidies; Localisation, procurement and FDI rules",2,1032
+12,"102436","2026-12-11","United States","opens a Section 232 investigation into battery imports","restrict","Import tariffs and barriers",2,1107

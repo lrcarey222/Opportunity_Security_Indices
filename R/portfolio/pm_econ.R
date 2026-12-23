@@ -61,9 +61,13 @@ pm_project_cashflows <- function(p, pol = list()) {
   cv <- p$price_cv
   floor_pay <- if (g(pol$price_floor) > 0) pm_price_floor(pol$price_floor, price, cv) else list(expected = 0, tail = 0, prob_pay = 0)
   merchant_rev <- q * (1 - off) * price
-  off_rev <- q * off * g(pol$offtake_price, price)
-  rev_cv <- if (q > 0) cv * (1 - off) * (if (g(pol$price_floor) > 0) 0.5 else 1) else 0   # floor truncates the downside
   yrs <- seq_len(n); op <- yrs > B
+  # the contract price is paid for the contract term only (floor_years; whole life when no term is given); the contracted share
+  # then sells at the uncertain market price, so it carries price risk in those years (weighted by PV at the cost of equity)
+  con <- op & (yrs - B) <= g(pol$floor_years, p$life)
+  off_rev <- q * off * ifelse(con, g(pol$offtake_price, price), price)
+  wt <- (1 + p$cost_of_equity)^-yrs; con_share <- sum(wt[con]) / sum(wt[op])
+  rev_cv <- if (q > 0) cv * (1 - off * con_share) * (if (g(pol$price_floor) > 0) 0.5 else 1) else 0   # floor truncates the downside
   # within-plant learning: unit variable cost falls by opex_learning_annual per operating year for opex_learning_years
   lf <- (1 - g(p$opex_learning_annual))^pmin(pmax(yrs - B - 1, 0), g(p$opex_learning_years))
   opex <- q * p$var_cost * lf * (1 + g(pol$input_cost_change)) + p$fixed_opex * (1 - g(pol$opex_reduction))
@@ -120,7 +124,8 @@ pm_derive_intervention <- function(p, pol, cf_pol = list(), social_rate = 0.03, 
   P1 <- rp(w); P0 <- rp(c0)
   addl <- if (P1 > 0) max(0, (P1 - P0) / P1) else 0
   # social value of the additional plant: unsubsidised, untaxed (taxes are transfers) resource flows at the social rate
-  base <- pm_project_cashflows(utils::modifyList(p, list(tax_rate = 0, price = social_price %||% p$price)), list())
+  # social value: untariffed prices and costs (p$var_cost_social, when a trade regime has raised input costs) -- duties are transfers
+  base <- pm_project_cashflows(utils::modifyList(p, list(tax_rate = 0, price = social_price %||% p$price, var_cost = p$var_cost_social %||% p$var_cost)), list())
   ext <- c(0, ifelse(seq_len(p$build_years + p$life) > p$build_years, base$output * (p$external_benefit_per_unit %||% 0), 0))
   social_npv <- pm_npv(base$fcf + ext, social_rate)
   loan_rate <- pol$public_loan_rate %||% NA
@@ -148,10 +153,28 @@ pm_breakeven_price <- function(p, pol = list(), lower = 0, upper = NULL) {
 }
 
 # Translate a config package into pm_project_cashflows() policy arguments for a plant.
-pm_package_policy <- function(pkg, plant) {
-  pol <- pkg[setdiff(names(pkg), c("label", "production_incentive_share_of_var_cost", "credit_subsidy_rate_observed"))]
+# credit_phase (optional, named by calendar year: share of the full rate from that year on, 1 before the first) makes the
+# production credit depend on when the plant first produces: first_year (default: a plant decided in base_year). The credit is
+# paid at the average remaining share over the years that still pay.
+pm_package_policy <- function(pkg, plant, first_year = NULL, base_year = 2027) {
+  pol <- pkg[setdiff(names(pkg), c("label", "production_incentive_share_of_var_cost", "credit_subsidy_rate_observed", "credit_phase"))]
   if (!is.null(pkg$production_incentive_share_of_var_cost)) pol$production_incentive <- pkg$production_incentive_share_of_var_cost * plant$var_cost
+  if (!is.null(pkg$credit_phase) && !is.null(pol$production_incentive)) {
+    y0 <- first_year %||% (base_year + max(1, plant$build_years)); ph <- pkg$credit_phase; ky <- as.numeric(names(ph)); kv <- as.numeric(unlist(ph))
+    kv <- kv[order(ky)]; ky <- sort(ky)
+    f <- vapply(y0 + seq_len(pkg$incentive_years %||% plant$life) - 1, function(y) if (any(ky <= y)) kv[max(which(ky <= y))] else 1, numeric(1))
+    n <- if (any(f > 0)) max(which(f > 0)) else 0
+    pol$incentive_years <- n; pol$production_incentive <- pol$production_incentive * (if (n > 0) mean(f[seq_len(n)]) else 0)
+    pol$incentive_shares <- if (n > 0) f[seq_len(n)] / mean(f[seq_len(n)]) else numeric(0)   # year pattern, for pm_ramped_credit()
+  }
   pol
+}
+
+# The budget pays the credit on ramping output, when a phased-down credit is at its highest. Factor that turns the average annual
+# credit into the amount which, paid over the same years with the same ramp, gives the year-by-year total.
+pm_ramped_credit <- function(pol, ramp_years = 3) {
+  f <- pol$incentive_shares; if (is.null(f) || !length(f)) return(1)
+  r <- pmin(1, seq_along(f) / max(1, ramp_years)); sum(r * f) / sum(r)
 }
 
 # Every package x price scenario for one plant: private returns, break-even price, investment probability,

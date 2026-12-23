@@ -1,0 +1,225 @@
+# IEA Critical Minerals Dataset 2026: country supply of battery minerals by stage (mining, refining), base year and base case projections.
+source:
+  source_id: iea_critical_minerals
+  name: "IEA Critical Minerals Dataset 2026 (Critical Minerals Data Explorer workbook), sheet 2 Total supply for key minerals"
+  publisher: "International Energy Agency (IEA)"
+  url: "https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer"
+  access: registration_free
+  licence: "CC BY 4.0. Notice sheet text: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer"
+  redistribution: open
+  citation: "IEA (2026), Critical Minerals Dataset 2026 (Critical Minerals Data Explorer), IEA, Paris, licence CC BY 4.0. The workbook Notice sheet asks for the citation 'IEA (2024), Critical Minerals Data Explorer, IEA, Paris'; the year there is as printed in the 2026 workbook."
+  acquisition_script: scripts/capability_space/fetch_minerals.R
+  coverage: "Lithium, nickel, cobalt and graphite (natural mining; battery grade): mining and refining supply by listed country (6-7 countries per table), Rest of world and table total; base year 2025 and base case projections 2030, 2035, 2040. Copper and magnet rare earth tables are parsed into the normalized layer only."
+  workstream: "Batteries extension (battery supply-chain stages BSC-S1, BSC-S2)"
+  status: acquired
+  notes: >-
+    Acquisition: the workbook is not downloaded by the script. A local copy is passed with --iea-file=PATH (or env OPSI_IEA_CRITICAL_MINERALS_FILE), copied byte for byte into data/raw/capability_space/iea_critical_minerals/<vintage>/ and recorded in MANIFEST.csv with its sha256; the script parses only the copy and stops if the Notice sheet does not state CC BY 4.0. Sheet '2 Total supply for key minerals', title 'Total supply for key energy transition minerals, base case (kt)', year columns 2025, 2030, 2035, 2040; side-by-side blocks '<Mineral> - Mining' and '<Mineral> - Refining' ('Graphite - Mining (natural)', 'Graphite - Battery grade'). Access: the copy used was supplied locally; how it was obtained from the IEA was not re-checked (access recorded as registration_free). Manganese has no supply table in this workbook (not acquired from IEA; see usgs_mcs for manganese mine production). Evidence: the earliest year column (2025) is the base year of the base-case supply table and is written, as published, under the *_supply indicators (evidence_type observed, quality_flag caution on every row): the column belongs to the table titled 'base case', and the sheet does not state whether its values are actual production or estimates, or name its sources. It is reported as the IEA base-year value (from the base-case table), not as observed production. 2030-2040 are the IEA base case projection, written as evidence_type modeled under separate *_supply_base_case indicators; the sheet note says: 'Supply projections for the key energy transition minerals are built using the data for the pipeline of operating and announced mining and refining projects by country. Base case is assessed through their probability of coming online based on various factors such as the status of financing, permitting and feasibility studies.' The base case is not a policy scenario and not a forecast of demand. Geography: listed countries -> ISO3 (explicit table in R/capability_space/cs_minerals.R; IEA 'Korea' = Republic of Korea); 'Rest of world' -> geo_id IEA-ROW (geo_level region_custom), whose composition differs by table (the countries not listed in it); 'Total' -> WLD. The cobalt refining total row is labelled 'Total clean technologies' in the sheet; it equals the sum of the listed rows and Rest of world and is mapped to WLD with quality caution. 'Top 3 share' rows are published shares (fraction), kept in the normalized table and used to check the parse, not written as observations. Levels vs shares: every observation is a level (kt); country shares of the table total are derived in normalized/iea_critical_minerals/supply_shares.csv.gz and supply_share_summary.csv.gz, not written as observations. A US share exists only where the US is listed (lithium refining, battery-grade graphite); elsewhere US supply is inside Rest of world and is not zero. Stage tags (BSC-S1 mining_extraction, BSC-S2 refining_conversion) are a DRAFT mapping drafted by an AI assistant from the block labels (basis expert_judgement; confidence high, medium for battery-grade graphite whose scope the sheet does not define), not reviewed; table normalized/iea_critical_minerals/block_stage_map_DRAFT.csv.gz. Normalized tables: supply_tidy, supply_checks (listed + Rest of world vs total, computed vs published top-3 share), supply_shares, supply_share_summary, supply_sheet_meta.
+indicators:
+  - indicator_id: iea_cm.lithium_mining_supply
+    name: "IEA supply, base year: Lithium - Mining (BSC-S1 mining_extraction)"
+    measures: "Lithium supply at the mining stage by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Lithium - Mining', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.lithium_mining_supply_base_case
+    name: "IEA base case projected supply: Lithium - Mining (BSC-S1 mining_extraction)"
+    measures: "Projected lithium supply at the mining stage by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Lithium - Mining', year columns after the base year; evidence_type modeled. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.lithium_refining_supply
+    name: "IEA supply, base year: Lithium - Refining (BSC-S2 refining_conversion)"
+    measures: "Lithium supply at the refining stage by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Lithium - Refining', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S2 refining_conversion is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.lithium_refining_supply_base_case
+    name: "IEA base case projected supply: Lithium - Refining (BSC-S2 refining_conversion)"
+    measures: "Projected lithium supply at the refining stage by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Lithium - Refining', year columns after the base year; evidence_type modeled. Stage tag BSC-S2 refining_conversion is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.nickel_mining_supply
+    name: "IEA supply, base year: Nickel - Mining (BSC-S1 mining_extraction)"
+    measures: "Nickel supply at the mining stage by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Nickel - Mining', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.nickel_mining_supply_base_case
+    name: "IEA base case projected supply: Nickel - Mining (BSC-S1 mining_extraction)"
+    measures: "Projected nickel supply at the mining stage by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Nickel - Mining', year columns after the base year; evidence_type modeled. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.nickel_refining_supply
+    name: "IEA supply, base year: Nickel - Refining (BSC-S2 refining_conversion)"
+    measures: "Nickel supply at the refining stage (all uses; the sheet does not split battery-grade products) by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Nickel - Refining', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S2 refining_conversion is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.nickel_refining_supply_base_case
+    name: "IEA base case projected supply: Nickel - Refining (BSC-S2 refining_conversion)"
+    measures: "Projected nickel supply at the refining stage (all uses; the sheet does not split battery-grade products) by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Nickel - Refining', year columns after the base year; evidence_type modeled. Stage tag BSC-S2 refining_conversion is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.cobalt_mining_supply
+    name: "IEA supply, base year: Cobalt - Mining (BSC-S1 mining_extraction)"
+    measures: "Cobalt supply at the mining stage by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Cobalt - Mining', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.cobalt_mining_supply_base_case
+    name: "IEA base case projected supply: Cobalt - Mining (BSC-S1 mining_extraction)"
+    measures: "Projected cobalt supply at the mining stage by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Cobalt - Mining', year columns after the base year; evidence_type modeled. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.cobalt_refining_supply
+    name: "IEA supply, base year: Cobalt - Refining (BSC-S2 refining_conversion)"
+    measures: "Cobalt supply at the refining stage by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Cobalt - Refining', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S2 refining_conversion is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation. The total row is labelled 'Total clean technologies' in the sheet."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.cobalt_refining_supply_base_case
+    name: "IEA base case projected supply: Cobalt - Refining (BSC-S2 refining_conversion)"
+    measures: "Projected cobalt supply at the refining stage by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Cobalt - Refining', year columns after the base year; evidence_type modeled. Stage tag BSC-S2 refining_conversion is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation. The total row is labelled 'Total clean technologies' in the sheet."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.graphite_mining_natural_supply
+    name: "IEA supply, base year: Graphite - Mining (natural) (BSC-S1 mining_extraction)"
+    measures: "Natural graphite supply at the mining stage by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Graphite - Mining (natural)', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.graphite_mining_natural_supply_base_case
+    name: "IEA base case projected supply: Graphite - Mining (natural) (BSC-S1 mining_extraction)"
+    measures: "Projected natural graphite supply at the mining stage by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Graphite - Mining (natural)', year columns after the base year; evidence_type modeled. Stage tag BSC-S1 mining_extraction is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled
+  - indicator_id: iea_cm.graphite_battery_grade_supply
+    name: "IEA supply, base year: Graphite - Battery grade (BSC-S2 refining_conversion (DRAFT; boundary with BSC-S3 anode active material))"
+    measures: "Battery-grade graphite supply (scope not defined in the sheet) by country in the IEA base year (2025 column of the base-case supply table; the sheet does not state whether it is actual production or an estimate), as published, kt."
+    does_not_measure: "Confirmed actual production (the base-year basis is not stated); ownership or control of the operations (a mine or refinery is attributed to its host country); capacity; reserves; trade; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2025"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Graphite - Battery grade', base-year column; evidence_type observed (as published), quality_flag caution: the column belongs to the base-case table and its basis (actual or estimate) is not stated. Stage tag BSC-S2 refining_conversion (DRAFT; boundary with BSC-S3 anode active material) is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation. The sheet does not define 'battery grade' (natural spherical vs synthetic graphite)."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: observed
+  - indicator_id: iea_cm.graphite_battery_grade_supply_base_case
+    name: "IEA base case projected supply: Graphite - Battery grade (BSC-S2 refining_conversion (DRAFT; boundary with BSC-S3 anode active material))"
+    measures: "Projected battery-grade graphite supply (scope not defined in the sheet) by country in the IEA base case (operating and announced projects weighted by their probability of coming online), kt."
+    does_not_measure: "Actual production in any year; a policy scenario; demand; capacity; ownership or control of the operations; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "kt"
+    geo_coverage: "Countries listed in the IEA table (6-7), Rest of world (IEA-ROW) and table total (WLD)"
+    time_coverage: "2030, 2035, 2040"
+    method: "As published in sheet '2 Total supply for key minerals', block 'Graphite - Battery grade', year columns after the base year; evidence_type modeled. Stage tag BSC-S2 refining_conversion (DRAFT; boundary with BSC-S3 anode active material) is a DRAFT AI-drafted mapping. The sheet states 'kt' only. The workbook's demand sheet note says lithium demand is in lithium (Li) content and graphite demand includes all grades of mined and synthetic graphite; the supply sheet does not restate the basis (2025 lithium mining of 302 kt is of the order of USGS 2025 world mine production of 290,000 t lithium content excluding the US)."
+    known_biases: "Depends on the IEA project pipeline and its probability weights; projections are not observations. Only the largest producers are listed; Rest of world composition differs by table. Country attribution is by location of the operation. The sheet does not define 'battery grade' (natural spherical vs synthetic graphite)."
+    intl_comparability: "Single source with one method across countries; not directly comparable with USGS mine production (different basis, revisions and coverage)."
+    evidence_type: modeled

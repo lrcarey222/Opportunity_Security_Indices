@@ -1,4 +1,4 @@
-"program_id","sector","basis","fiscal_measure","shared","program_total_fy2022_2025_usd","note"
+"program_id","sector","basis","fiscal_measure","shared","program_total_fy2022_2025","note"
 "US-232-PROGRAM","advanced_manufacturing","formal_eligibility",,,,"Program-level tracker total (not split by sector); never add across measures or across programs flagged shared"
 "US-45Q","advanced_manufacturing","formal_eligibility","tax_expenditure_revenue_loss",FALSE,1.46e+09,"Program-level tracker total (not split by sector); never add across measures or across programs flagged shared"
 "US-45Q","advanced_manufacturing","formal_eligibility","tax_expenditure_outlays",FALSE,1.8e+08,"Program-level tracker total (not split by sector); never add across measures or across programs flagged shared"

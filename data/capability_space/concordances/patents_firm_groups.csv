@@ -1,0 +1,21 @@
+firm_group,pattern,hq_iso3,note
+Toyota group,^TOYOTA,JPN,"Toyota Jidosha KK plus Toyota Industries, Toyota Boshoku, Toyota Central R&D etc. (separate legal entities in the Toyota group)"
+General Motors,^(GENERAL MOTORS|GM GLOBAL TECHNOLOGY),USA,GM Global Technology Operations LLC holds most GM patents
+Ford,^FORD (GLOBAL TECHNOLOGIES|MOTOR),USA,Ford Global Technologies LLC holds most Ford patents
+Hyundai Motor Group,^(HYUNDAI MOTOR|HYUNDAI MOBIS|KIA (MOTORS )?CORP|KIA CORPORATION),KOR,"Hyundai Motor, Kia, Hyundai Mobis"
+BYD,^BYD,CHN,
+CATL,CONTEMPORARY AMPEREX,CHN,Contemporary Amperex Technology Co.
+LG (battery),^LG (ENERGY SOLUTION|CHEM),KOR,LG Chem transferred battery IP to LG Energy Solution in 2020
+Tesla,"^TESLA(,? INC| MOTORS)?\b",USA,Excludes unrelated 'Tesla' names only if they do not start with TESLA
+Honda,^HONDA MOTOR,JPN,
+Nissan,^NISSAN (MOTOR|NORTH AMERICA),JPN,
+Volkswagen group,^(VOLKSWAGEN|AUDI AG|DR\. ING\. H\.?C\.? F\. PORSCHE|PORSCHE),DEU,
+BMW,^BAYERISCHE MOTOREN WERKE,DEU,
+Mercedes-Benz / Daimler,^(DAIMLER|MERCEDES-BENZ),DEU,Daimler Truck separated in 2021 and is included
+Stellantis / FCA / PSA,^(FCA US|CHRYSLER|STELLANTIS|PSA AUTOMOBILES|PEUGEOT CITROEN|FIAT),NLD,
+Panasonic,^PANASONIC,JPN,All Panasonic entities (not only batteries)
+Samsung SDI,^SAMSUNG SDI,KOR,
+SK On / SK Innovation,^SK (ON|INNOVATION),KOR,
+Bosch,^ROBERT BOSCH,DEU,
+Denso,^DENSO,JPN,
+Rivian,^RIVIAN,USA,

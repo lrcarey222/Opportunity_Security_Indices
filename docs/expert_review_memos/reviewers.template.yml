@@ -1,0 +1,10 @@
+# Copy to qc/private/expert_review_reviewers.yml (git-ignored) and fill in. Never commit the filled copy:
+# the repository is public. scripts/83_build_expert_review_memos.R reads it for the personalized question in
+# each reviewer's copy and for outputs/expert_review_memos/outreach_manifest.csv.
+memos:
+  S01:
+    reviewers:
+      - {name: "", organization: "", expertise: ""}
+    question: ""            # one optional memo-specific question, kept apart from the analysis
+    outstanding_issues: ""  # analytical issues to disclose or resolve before sending
+    status: "draft: not yet reviewed internally"

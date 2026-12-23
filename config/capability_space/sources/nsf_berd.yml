@@ -1,0 +1,107 @@
+# NCSES Business Enterprise Research and Development Survey (BERD) data tables: Output J5 (autos as an R&D anchor).
+source:
+  source_id: nsf_berd
+  name: "Business Enterprise Research and Development Survey (BERD; BRDIS before 2017) data tables, survey years 2008-2024"
+  publisher: "National Center for Science and Engineering Statistics (NCSES), National Science Foundation, with the US Census Bureau"
+  url: "https://ncses.nsf.gov/surveys/business-enterprise-research-development"
+  access: open_bulk
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "National Center for Science and Engineering Statistics (2026). Business Enterprise Research and Development: 2024 (NSF 27-300), Table 58; and Business R&D data tables for survey years 2015-2023 (NSF 18-313, 19-318, 20-311, 21-312, 22-329, 23-314, 23-351, 24-335, 25-354), employment and R&D-per-R&D-employee tables. Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_rd.R
+  coverage: "USA; all published BERD industry rows (about 73 NAICS-based rows: all industries, manufacturing, nonmanufacturing, 3- to 6-digit industries and residual 'other' rows; company-size rows excluded). Domestic R&D performed 2008-2024 (2024 release, Table 58); domestic employment, R&D employment, R&D employee percentage and R&D per R&D employee 2015-2024, one original release per survey year."
+  workstream: "J anchor role (J5 R&D anchor)"
+  status: acquired
+  notes: >-
+    Files: ncses.nsf.gov/pubs/<release>/assets/data-tables/tables/<release>-tabNNN.xlsx for 2020+ releases; for the
+    2015-2019 releases (nsf18313, nsf19318, nsf20311, nsf21312, nsf22329) the tables are published only inside the
+    release's data-tables zip, which is cached whole in the raw vintage folder and the two tables extracted from it.
+    One request per file, cached by vintage. Release and table numbers per survey year are in cs_rd_berd_releases()
+    (employment tables T50/T53/T53/T53/T55/T47/T47/T47/T46/T46 for 2015-2024; R&D per R&D employee T51/T54/T54/T54/T56/T48/T48/T48/T47/T47).
+    The multi-year Table 58 carries NCSES's revised estimates for earlier years (most pre-2024 statistics revised
+    since first publication; e.g. autos 2015 domestic R&D is 19,113 in Table 58 and 19,078 in the 2015 release);
+    the employment tables are each year's original release and are never revised here, so the two are different
+    vintages and should not be mixed in one ratio. Statuses: D -> withheld_disclosure; NA -> not_available;
+    '*' (greater than 0 but below half the table unit) -> suppressed; a published range 'lo - hi' (shown by NCSES
+    instead of an estimate to avoid disclosure) -> suppressed with value NA and the range in quality_note (and in
+    range_lo / range_hi of the normalized berd_tidy table); flag 'i' (more than 50% of the estimate is imputation
+    and reweighting for nonresponse) -> estimated_by_source with quality caution; flag 'r' (2023+ tables; the
+    survey Technical Notes describe it as relative standard error above 50%, read from a page summary, not checked
+    verbatim; the xlsx files carry no symbol key) -> status kept, quality caution when a value is published (unknown when the cell is suppressed), note always kept; any other flag is kept in
+    quality_note. Nothing is imputed. Rows are matched on the NAICS code cell (en dashes normalised to '-', e.g.
+    autos '3361-63'), not on the label, which changes across releases ('Automobiles, bodies, trailers, and parts'
+    in 2015-2017). Coverage break: the survey covered companies with 5+ domestic employees in 2008-2016 and 10+
+    from 2017; from 2018 statistics represent companies that performed or funded $50,000 or more of R&D, and
+    NCSES says they are not comparable with estimates for years before 2018. Every observation for 2008-2017
+    carries the break in quality_note. Industry classification is the company's dominant business code for
+    domestic R&D performance (sampling frame code when not reported), so all R&D of a company is assigned to one
+    industry; NAICS basis 2002 (2008), 2007 (2009-2013), 2012 (2014-2019), 2017 (2020+). Year-to-year swings of
+    a row can reflect reclassification of a few large companies (autos domestic employees 1,088 thousand in 2016,
+    852 thousand in 2017). Normalized tables: berd_tidy.csv.gz (every parsed cell with flags and ranges),
+    berd_industry_rows.csv.gz.
+indicators:
+  - indicator_id: berd.domestic_rd_performed
+    name: "Domestic R&D paid for by the company and others and performed by the company"
+    measures: "R&D performed in the United States by companies classified to the industry (dominant business code for domestic R&D), whoever pays for it, current dollars."
+    does_not_measure: "R&D by establishment or product field; R&D performed abroad; R&D purchased from others; capitalized R&D investment (BEA); innovative output or capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "USD millions"
+    geo_coverage: "USA"
+    time_coverage: "2008-2024 (as revised in the 2024 release)"
+    method: "As published in NCSES BERD 2024 data tables (NSF 27-300) Table 58; one observation per industry row and year; NCSES ranges and suppression codes kept as statuses."
+    known_biases: "Company-level classification puts all of a diversified company's R&D in one industry; disclosure suppression and published ranges leave gaps (autos 2010-2012 D; 2016 range 0-47,558; 2020 range 23,516-23,521); coverage break before 2018."
+    intl_comparability: "Comparable in concept with OECD BERD (Frascati Manual) business R&D by main activity; industry detail and classification rules differ by country."
+    evidence_type: observed
+  - indicator_id: berd.domestic_employees
+    name: "Domestic employees of R&D-performing or -funding companies"
+    measures: "Total US employment (all occupations) of the companies covered by BERD in the industry, thousands."
+    does_not_measure: "Industry employment (companies without R&D are outside the survey frame); full-time equivalents."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA"
+    time_coverage: "2015-2024 (each year from its own original release)"
+    method: "As published in each survey year's 'Worldwide, domestic, and foreign total and R&D employment' table, domestic employees, Total."
+    known_biases: "Frame-dependent: changes with the set of R&D companies and their classification; coverage break before 2018."
+    intl_comparability: "Not directly comparable (survey-frame employment)."
+    evidence_type: observed
+  - indicator_id: berd.domestic_rd_employees
+    name: "Domestic R&D employees"
+    measures: "US employees of BERD companies who work on R&D or provide direct support to it, headcount, thousands."
+    does_not_measure: "Full-time equivalents; researchers only; R&D workers of contractors; skills or capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "thousand persons"
+    geo_coverage: "USA"
+    time_coverage: "2015-2024 (each year from its own original release)"
+    method: "As published in each survey year's employment table, domestic employees, R&D."
+    known_biases: "Headcount of R&D and R&D-support staff as reported by companies; coverage break before 2018; company-level classification."
+    intl_comparability: "OECD reports business R&D personnel mostly in full-time equivalents; headcounts are not directly comparable."
+    evidence_type: observed
+  - indicator_id: berd.rd_employee_share
+    name: "R&D employees as a percentage of domestic employees"
+    measures: "Domestic R&D employees per 100 domestic employees of the BERD companies in the industry, as published by NCSES."
+    does_not_measure: "R&D intensity of the whole industry (companies without R&D are outside the frame); R&D spending intensity."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "percent"
+    geo_coverage: "USA"
+    time_coverage: "2015-2024 (each year from its own original release)"
+    method: "As published (computed by NCSES from unrounded data)."
+    known_biases: "Denominator limited to companies in the frame, so industries with few R&D performers can show high ratios."
+    intl_comparability: "Limited."
+    evidence_type: observed
+  - indicator_id: berd.domestic_rd_per_rd_employee
+    name: "Company-performed domestic R&D per domestic R&D employee"
+    measures: "Domestic company-performed R&D divided by domestic R&D employees, as published by NCSES, thousands of dollars per R&D employee."
+    does_not_measure: "Wages of R&D staff; productivity of R&D; capability."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "USD thousands per R&D employee"
+    geo_coverage: "USA"
+    time_coverage: "2015-2024 (each year from its own original release)"
+    method: "As published in each survey year's 'R&D employment, and R&D cost per R&D employee' table, domestic column."
+    known_biases: "Includes non-labour R&D costs (materials, depreciation, purchased services), so capital-heavy R&D (prototypes, test tracks) raises it."
+    intl_comparability: "Limited."
+    evidence_type: observed

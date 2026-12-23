@@ -1,0 +1,16 @@
+variable,owner,source_id,location,unit,read_by,other_copies,rule
+Strategic choice and supply-chain stage,aib,aib_brief,cells.<cell>.choice and .layers.<layer>.choice,label,PAM labels; assessment,scripts/61 typed them by hand until 2026-12-23,Read from the Explorer. Never turned into a security target
+Allied-supply status,aib,aib_brief,cells.<cell>.aib_status,label,assessment,PAM battery memo quoted the 2 December release,Use only with the capacity number beside it. A blank number means not measured
+Allied capacity behind the status,aib,aib_partners,partner_trusted_capacity,share of world supply,assessment,none,World share. Not tonnes available to US buyers
+Capabilities a step needs,capability,cap_mapping,activities[].requires[],label with confidence,assessment,none,No score and no weight. Draft until a domain expert signs
+Owner and technology source of US cell plants,capability,cap_cells,ownership_type; technology_source,label,assessment,none,Plant list and capacity belong to PAM
+Learning rate,evidence_base,evidence_params,P-learning_rate,elasticity per doubling,PAM learning cases,battery_chain.yml learning$b; parameters.yml,Battery cells only. Use elsewhere is an assumption. Step 1 stops if a copy differs from the owner
+US plant register and expected output,pam,pam_pipeline,exp_out_2035_central,kt or GWh a year,PAM baselines; capability module,capability facility register,PAM owns it. The capability register is a copy
+Demand by step,pam,pam_config,segments; intensity,kt or GWh a year,assessment,none,PAM owns it
+Plant cost and market price,pam,pam_config,plants.<plant>,US$,assessment,none,PAM owns it; most values are judgements
+Partner supply reaching the US,pam,pam_config,baseline.central.<step>.par,kt or GWh a year,assessment,none,Gross. The supply ladder reads it from PAM and says how much is shown to be qualified
+"Programs, authorities and expiry dates",atlas,atlas_export,programs[].authorities[],label and date,PAM end dates; assessment,config battery_chain.yml authority block,Descriptive and unreviewed. Unknown is not no
+"Balances, appropriations and ceilings",atlas,atlas_money,measure,US$,assessment,none,"Never add measure types. Past spending, ceilings and old balances are not available money"
+"Legal limits on contract length, loan share and use",integration,instruments,usa_batteries/instruments.yml,years; share,PAM existing-law case,none,Transcribed from the Atlas registry and the U.S. Code. Needs legal review
+Federal cost and coverage,pam,pam_runs,outputs/neis_integration/usa_batteries/portfolios/,US$m; share,feedback,PAM battery memo data,PAM engine only
+Range across uncertain inputs,pam,pam_uncertainty,fiscal_pv p05 p50 p95,US$m,assessment,none,100 draws of 40 inputs. Untariffed demand is higher than in the central case

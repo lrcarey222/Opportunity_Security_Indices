@@ -1,0 +1,15 @@
+"actor_id","inst","fiscal_measure","amount"
+"au_sub_state_govts","State and territory governments (generic category)","obligated",7847870.6
+"au_disr","DISR","obligated",8250000
+"au_cefc","CEFC","obligated",9779000
+"au_treasury","Treasury","obligated",30259369.4
+"au_efa","EFA","obligated",36300000
+"au_disr_ausindustry","AusIndustry","obligated",407618496.9
+"au_dcceew","DCCEEW","obligated",1060095494.9
+"au_arena","ARENA","obligated",1266855482.55
+"au_nrfc","NRFC","loan_principal",3e+08
+"au_efa","EFA","loan_principal",2655110000
+"au_cefc","CEFC","loan_principal",8830600000
+"au_nrfc","NRFC","equity_exposure",5e+07
+"au_cefc","CEFC","equity_exposure",165310000
+"au_efa","EFA","guarantee_exposure",2.5e+07

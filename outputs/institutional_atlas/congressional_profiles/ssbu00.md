@@ -25,7 +25,7 @@ _Senate Rule XXV, para. 1(e); S. Res. 445, 108th Congress, sec. 101(d)_
 | Institution | Relationship | Basis |
 |---|---|---|
 | cbo | oversight | Senate Rule XXV, para. 1(e)(2)(D); S. Res. 445 (108th), sec. 101(d)(2) |
-| cbo | oversight | 2 U.S.C. 601(a)(2) (Budget Committee recommendations for Director) |
+| cbo | oversight | 2 U.S.C. 601(a)(2) (Budget Committee recommendations for Director) (inferred: the rule does not name this body) |
 
 ## Relevant sectors
 | Sector | Programs | Basis |

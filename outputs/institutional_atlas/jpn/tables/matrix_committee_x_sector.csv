@@ -1,0 +1,17 @@
+"committee_id","advanced_manufacturing","batteries","critical_minerals","evs","fossil","geothermal","grid_equipment","hydrogen","nuclear","semiconductors","solar","wind"
+"jp_hc_audit",0,0,0,0,0,0,0,0,0,0,1,0
+"jp_hc_cabinet",0,1,1,1,2,0,1,0,5,0,0,2
+"jp_hc_economy_industry",2,5,5,4,9,4,5,3,8,5,6,8
+"jp_hc_environment",0,1,0,0,1,2,4,0,3,0,2,3
+"jp_hc_financial_affairs",1,2,2,5,4,1,2,1,2,4,3,2
+"jp_hc_general_affairs",0,0,0,1,0,0,0,0,0,1,0,0
+"jp_hc_land_transport",0,0,0,0,1,0,0,2,0,0,0,1
+"jp_hc_rc_resources_energy",0,0,0,0,1,2,4,0,3,0,2,3
+"jp_hr_audit_oversight",0,0,0,0,0,0,0,0,0,0,1,0
+"jp_hr_cabinet",0,1,1,1,2,0,1,0,5,0,0,2
+"jp_hr_economy_trade_industry",2,5,5,4,9,4,5,3,8,5,6,8
+"jp_hr_environment",0,1,0,0,1,2,4,0,3,0,2,3
+"jp_hr_financial_affairs",1,2,2,5,4,1,2,1,2,4,3,2
+"jp_hr_internal_affairs",0,0,0,1,0,0,0,0,0,1,0,0
+"jp_hr_land_infrastructure",0,0,0,0,1,0,0,2,0,0,0,1
+"jp_hr_sp_reconstruction_nuclear",0,0,0,0,0,0,0,0,1,0,0,0

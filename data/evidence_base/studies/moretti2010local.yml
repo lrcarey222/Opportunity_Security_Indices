@@ -1,0 +1,276 @@
+study:
+  study_id: moretti2010local
+  title: Local Multipliers
+  authors:
+  - Moretti, Enrico
+  year: 2010
+  journal_or_publisher: 'American Economic Review: Papers & Proceedings 100(2): 373-377'
+  doi: 10.1257/aer.100.2.373
+  working_paper_id: ''
+  url: https://eml.berkeley.edu/~moretti/multipliers.pdf
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions: []
+  summary: Estimates long-run local employment multipliers for US cities using Census of Population changes for 1980-1990
+    and 1990-2000. Manufacturing employment changes are instrumented with a shift-share predictor built from national growth
+    of 77 manufacturing industries weighted by each city's initial industry mix. Each additional manufacturing job is associated
+    with about 1.6 additional jobs in local non-tradable sectors; skilled tradable jobs carry larger but imprecise multipliers
+    than unskilled ones, and high-tech manufacturing groups the largest. Randomly splitting manufacturing into two groups,
+    employment gains in one part of the tradable sector have no discernible effect on the other, consistent with higher local
+    labour costs offsetting any agglomeration or local-supplier gains. The author stresses that a large multiplier is not
+    itself a market failure and does not by itself justify subsidies.
+  research_designs:
+  - instrumental_variables
+  primary_design: instrumental_variables
+  pillars:
+  - sectors
+  themes:
+  - place_based
+  countries:
+  - USA
+  technologies:
+  - manufacturing_general
+  study_period: 1980-2000
+  funding_conflicts: None reported.
+  full_text_availability: open_access
+  sources_consulted:
+  - https://eml.berkeley.edu/~moretti/multipliers.pdf
+  - https://api.crossref.org/works?query.bibliographic=Moretti+Local+Multipliers+American+Economic+Review+2010
+  review_status: draft_extraction
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: Read the full 5-page author copy (AEA P&P layout; its internal pagination 1-5 differs from journal pp. 373-377).
+      Table 1 layout garbled in text extraction; only cells whose position is unambiguous were extracted. A later replication
+      reportedly disputes the magnitude (not read; see report).
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: moderate
+      note: Shift-share IV addresses local demand shocks but relies on exogeneity of initial industry shares.
+    identification_strategy:
+      rating: moderate
+      note: Bartik instrument; first-stage reported.
+    measurement_quality:
+      rating: moderate
+      note: Census employment counts by sector.
+    counterfactual_credibility:
+      rating: moderate
+      note: Cities with similar manufacturing shares but different mix.
+    sample_coverage:
+      rating: high
+      note: All US metro areas, two decades.
+    statistical_uncertainty:
+      rating: moderate
+      note: Some multipliers (skilled/unskilled) imprecise.
+    robustness:
+      rating: low
+      note: Short P&P paper; few robustness checks shown.
+    external_validity:
+      rating: moderate
+      note: US cities; long-run decade changes.
+    transparency_reproducibility:
+      rating: moderate
+      note: Public census data.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Bears directly on local job effects of attracting plants such as EV and battery factories.
+  bias_risks:
+    selection_bias:
+      level: some_concerns
+      note: Initial industry mix may correlate with other city trends.
+    policy_endogeneity:
+      level: low
+      note: No policy evaluated.
+    reverse_causality:
+      level: some_concerns
+      note: Addressed by IV.
+    omitted_variables:
+      level: some_concerns
+      note: Shift-share exclusion restriction.
+    pre_trend_violation:
+      level: unclear
+      note: Not tested in the paper.
+    anticipation_effects:
+      level: not_applicable
+      note: Not applicable.
+    treatment_heterogeneity:
+      level: some_concerns
+      note: Varies by skill and industry.
+    spillovers_to_controls:
+      level: some_concerns
+      note: Cities interact through migration.
+    survivorship_bias:
+      level: low
+      note: Census coverage complete.
+    publication_bias:
+      level: unclear
+      note: Disputed by a later replication (not read).
+    model_dependence:
+      level: some_concerns
+      note: Conversion of elasticities to job counts uses sector ratios.
+  us_applicability:
+    rating: high
+    note: US evidence on the local employment footprint of manufacturing jobs; the tradable-on-tradable null is relevant to
+      whether an EV plant crowds in other local manufacturing.
+policy_cases: []
+findings:
+- finding_id: moretti2010local-f1
+  policy_case_id: ''
+  research_question: How many local non-tradable jobs does an additional manufacturing job create?
+  pillar: sectors
+  outcome_id: employment
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: causal_quasi_experimental
+  principal_result: Each additional manufacturing job is associated with about 1.6 additional jobs in local non-tradable sectors
+    in the long run (IV elasticity about 0.33).
+  mechanism: Higher local income raises demand for local services, net of higher wages and housing costs.
+  conditions: US cities, decade changes 1980-2000.
+  limitations: Local multiplier is an upper bound for national effects (author); reallocation across cities; a later replication
+    reportedly finds a smaller multiplier (not read). Outcome is total local employment, closest to vocab 'employment'.
+  design_features_tested: []
+  source_location: Table 1, Model 1, p. 4 of author copy (journal p. 376)
+  strategic_choices:
+  - accelerate
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: moretti2010local-f2
+  policy_case_id: ''
+  research_question: Does adding jobs in one tradable industry raise employment in other local tradable industries?
+  pillar: sectors
+  outcome_id: regional_impact
+  effect_sign: no_detectable_effect
+  assessment: 'null'
+  causal_designation: causal_quasi_experimental
+  principal_result: Employment gains in a randomly chosen half of manufacturing have no discernible, statistically significant
+    effect on employment in the other half.
+  mechanism: Higher local labour costs hurt other tradables; offset by agglomeration and local supply only if they are large.
+  conditions: US cities; random split of 77 industries; group-specific shift-share instrument.
+  limitations: Random split averages over related and unrelated industries, so it cannot reveal clustering among related industries.
+  design_features_tested: []
+  source_location: Table 1, Model 3 and text, p. 4 of author copy
+  strategic_choices:
+  - accelerate
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: moretti2010local-f3
+  policy_case_id: ''
+  research_question: Do multipliers differ by skill?
+  pillar: sectors
+  outcome_id: employment
+  effect_sign: increase
+  assessment: favourable
+  causal_designation: causal_quasi_experimental
+  principal_result: Skilled tradable jobs carry a larger non-tradable multiplier (about 2.5) than unskilled jobs (about 1.0),
+    but the author notes the estimates are not very precise.
+  mechanism: Skilled jobs pay more and generate more local spending.
+  conditions: US cities.
+  limitations: Imprecise; relative-wage general-equilibrium effects complicate interpretation.
+  design_features_tested: []
+  source_location: Table 2, cols. 1-3, p. 5 of author copy; text p. 4
+  strategic_choices:
+  - accelerate
+  relevance: medium
+  verification_status: draft_extraction
+effect_estimates:
+- estimate_id: moretti2010local-e1
+  finding_id: moretti2010local-f1
+  outcome_measure: additional non-tradable jobs in the city
+  treatment_measure: one additional manufacturing job
+  estimate: 1.59
+  unit: jobs per job
+  estimate_type: observed_causal
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 0.26
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_reported
+  sample_size: Two decade-changes per US city (count not stated in sections read)
+  estimation_method: IV (shift-share of 77 manufacturing industries), city-clustered SEs
+  specification: Model 1
+  time_horizon: Decade (long run)
+  baseline: About five non-tradable jobs per tradable job
+  geography: USA
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 1, Model 1, last column, p. 4 of author copy
+  verification_status: draft_extraction
+- estimate_id: moretti2010local-e2
+  finding_id: moretti2010local-f1
+  outcome_measure: change in log non-tradable employment
+  treatment_measure: change in log manufacturing employment
+  estimate: 0.335
+  unit: elasticity
+  estimate_type: observed_causal
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 0.055
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_reported
+  sample_size: ''
+  estimation_method: IV (shift-share)
+  specification: Model 1
+  time_horizon: Decade
+  baseline: ''
+  geography: USA
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 1, Model 1, IV column, p. 4 of author copy; text p. 4
+  verification_status: draft_extraction
+- estimate_id: moretti2010local-e3
+  finding_id: moretti2010local-f3
+  outcome_measure: additional non-tradable jobs
+  treatment_measure: one additional skilled tradable job
+  estimate: 2.52
+  unit: jobs per job
+  estimate_type: observed_causal
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 1.54
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_reported
+  sample_size: ''
+  estimation_method: IV (skill-specific shift-share)
+  specification: Table 2 col. 3
+  time_horizon: Decade
+  baseline: ''
+  geography: USA
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 2, col. 3, p. 5 of author copy
+  verification_status: draft_extraction
+- estimate_id: moretti2010local-e4
+  finding_id: moretti2010local-f3
+  outcome_measure: additional non-tradable jobs
+  treatment_measure: one additional unskilled tradable job
+  estimate: 1.04
+  unit: jobs per job
+  estimate_type: observed_causal
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: 0.99
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_reported
+  sample_size: ''
+  estimation_method: IV (skill-specific shift-share)
+  specification: Table 2 col. 3
+  time_horizon: Decade
+  baseline: ''
+  geography: USA
+  technology: manufacturing_general
+  transferability: ''
+  source_location: Table 2, col. 3, p. 5 of author copy
+  verification_status: draft_extraction

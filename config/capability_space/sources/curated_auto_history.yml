@@ -1,0 +1,184 @@
+# Curated historical automotive facts for the event registry (data/capability_space/events/).
+# Values live in data/capability_space/curated/auto_history_observations.csv; scripts/66 converts them to
+# observations/curated_auto_history.csv.gz. Every row carries its own citation, URL and table/page location.
+# The 82 Ward's-derived Atsumi (2017) rows are in the git-ignored curated/restricted/auto_history_wards_atsumi2017.csv
+# (cite-only, not redistributed); scripts/66 reads that file when present.
+source:
+  source_id: curated_auto_history
+  name: "Curated historical automotive competition and industrial-policy facts (US-Japan 1974-1995, China and Australia production, EU BEV imports from China, US Section 301 EV duties)"
+  publisher: "Compiled by the OSI Industrial Capability Space module from published sources (Atsumi 2017 using Ward's/JAMA; OICA; European Commission; USTR / Federal Register)"
+  url: "https://oica.net/production-statistics/"
+  access: open_bulk
+  licence: "Mixed: Federal Register and USTR notices public domain; EU Official Journal reusable with attribution; OICA statistics free to consult, cite OICA; Atsumi (2017) academic note, figures from Ward's Automotive Yearbook (licensed) and JAMA - cite, do not redistribute the underlying Ward's series."
+  redistribution: cite_only
+  citation: "OSI Industrial Capability Space (2026). Curated automotive history observations, compiled 2026-12-15 from the sources cited row by row in data/capability_space/curated/auto_history_observations.csv and (US-Japan rows, local only) curated/restricted/auto_history_wards_atsumi2017.csv."
+  acquisition_script: "manual curation (sources downloaded to a scratch folder outside the repo; no fetch script)"
+  coverage: "USA 1974-1995 (passenger-car sales, imports, import share 1974-1984; Japanese car exports to US 1974-1995; VER limits JFY1981-1993; Japanese US production 1982-1995); CHN and AUS motor-vehicle production 2011-2012 and 2015-2024 (AUS 2018 missing); EU BEV consumption and imports from China in the CVD investigation period (2022-Q4 to 2023-Q3); US Section 301 additional duties on Chinese EVs (2018, 2024)."
+  workstream: "WS4 competition exposure and industrial-policy events"
+  status: partial
+  notes: >-
+    Hand-curated, not a time-series database. Gaps a user must know: US import share stops in 1984 (Atsumi
+    Table 1); no Chinese vehicle export series (CAAM pages not read); China and Australia production 2013-2014
+    not collected; Australia 2000-2010 production not collected (Productivity Commission 2014 gives only rounded
+    figures, e.g. 'about 300 000 in 2006 to about 200 000 in 2013', PDF p. 23). Atsumi's tables were read from a
+    layout-garbled PDF extraction; row alignment was reconstructed and cross-checked against the text and against
+    implied shares (see row notes). OICA editions revise earlier years; the latest edition was used where years
+    overlap. The VER limit is on a Japanese fiscal year (April-March) while exports are calendar years. EU figures
+    are for the investigation period, coded as period 2023. quality_flag defaults to caution.
+indicators:
+  - indicator_id: auto_hist.us_new_car_sales_total
+    name: "US new passenger-car sales, all brands"
+    measures: "Calendar-year new passenger-car sales in the US market (Ward's via Atsumi 2017 Table 1)."
+    does_not_measure: "Light trucks; US production; sales by country of assembly."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "passenger cars (units)"
+    geo_coverage: "USA"
+    time_coverage: "1974-1984"
+    method: "As published in Atsumi (2017) Table 1 panel a."
+    known_biases: "Excludes light trucks, which grew fast in the 1980s and were partly outside the car VER."
+    intl_comparability: "US-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.us_imported_car_sales
+    name: "US imported passenger-car sales"
+    measures: "Calendar-year US sales of imported passenger cars (all source countries)."
+    does_not_measure: "Japanese-only imports; transplant (US-built) output of foreign brands."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "passenger cars (units)"
+    geo_coverage: "USA"
+    time_coverage: "1974-1984"
+    method: "As published in Atsumi (2017) Table 1 panel a, column 'Total imports'."
+    known_biases: "Brand vs origin classification of early transplant output (Honda Marysville from 1982) not documented in the table."
+    intl_comparability: "US-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.us_import_share_new_cars
+    name: "Import share of US passenger-car sales"
+    measures: "Share of imported cars in US passenger-car sales, calendar year."
+    does_not_measure: "Import penetration for light trucks or parts; foreign-brand share."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "percent"
+    geo_coverage: "USA"
+    time_coverage: "1974-1984"
+    method: "As published in Atsumi (2017) Table 1 panel b."
+    known_biases: "As above."
+    intl_comparability: "US-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.jpn_car_exports_to_us
+    name: "Japanese passenger-car exports to the US"
+    measures: "Calendar-year passenger-car exports from Japan to the US (JAMA via Atsumi 2017 Table 2)."
+    does_not_measure: "US sales of Japanese brands; light-truck exports."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "passenger cars (units)"
+    geo_coverage: "JPN to USA"
+    time_coverage: "1974-1995"
+    method: "As published."
+    known_biases: "Calendar year vs fiscal-year VER limits; shipments, not sales."
+    intl_comparability: "Bilateral only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.jpn_us_ver_limit
+    name: "Japanese VER ceiling on passenger-car exports to the US"
+    measures: "Upper limit on Japanese passenger-car exports to the US set by MITI, by Japanese fiscal year."
+    does_not_measure: "Binding status (actual exports fell below the limit from the late 1980s); SUV and Puerto Rico sub-quotas."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "passenger cars (units), Japanese fiscal year"
+    geo_coverage: "JPN to USA"
+    time_coverage: "JFY1981-JFY1993"
+    method: "As published in Atsumi (2017) Table 2 and text pp. 89-90."
+    known_biases: "JFY1986-1993 values read from table column order in a garbled extraction."
+    intl_comparability: "Bilateral policy parameter."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.jpn_transplant_us_production
+    name: "US production by Japanese manufacturers (transplants)"
+    measures: "Calendar-year vehicle production in the US by Japanese manufacturers incl. JVs (Ward's/JAMA via Atsumi 2017 Table 2)."
+    does_not_measure: "Local content, value added, or capability; employment."
+    concept_dimension: activity
+    capability_dimensions: [CAP-MFG, CAP-SCL]
+    unit: "vehicles (units)"
+    geo_coverage: "USA"
+    time_coverage: "1982-1995"
+    method: "As published."
+    known_biases: "Includes JV output shared with US partners (NUMMI, DSM, MMUC) and light trucks."
+    intl_comparability: "US-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.motor_vehicle_production
+    name: "Motor-vehicle production, all types (OICA)"
+    measures: "Annual production of cars and commercial vehicles by country (OICA correspondents survey)."
+    does_not_measure: "Value added, domestic content, ownership of producers, or exports."
+    concept_dimension: activity
+    capability_dimensions: [CAP-MFG, CAP-SCL]
+    unit: "motor vehicles (units)"
+    geo_coverage: "CHN, AUS"
+    time_coverage: "2011-2012, 2015-2024"
+    method: "As published in OICA annual by-country tables (editions 2012, 2016, 2017, 2018, 2023, 2024)."
+    known_biases: "National correspondents differ in coverage (China series from CAAM); OICA revises earlier years across editions; Australia after 2017 is residual heavy-vehicle output flagged 'yearly only'."
+    intl_comparability: "Designed for cross-country comparison; definitions per OICA."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.eu_bev_apparent_consumption
+    name: "EU apparent consumption of BEVs (CVD investigation period)"
+    measures: "Union industry BEV sales plus imports, investigation period, per Regulation (EU) 2024/2754 Table 1."
+    does_not_measure: "PHEVs; calendar-year registrations."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "BEVs (pieces)"
+    geo_coverage: "EU27"
+    time_coverage: "2022-Q4 to 2023-Q3"
+    method: "As published (EEA and Member States customs data)."
+    known_biases: "Mixed data sources; see recitals 710-713."
+    intl_comparability: "EU-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.eu_bev_registrations_imported_from_china
+    name: "EU BEV registrations following importation from China"
+    measures: "BEVs registered in the EU after importation from China during the investigation period (EEA)."
+    does_not_measure: "Chinese-brand share (includes Tesla Shanghai and EU-brand vehicles built in China)."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "BEVs (pieces)"
+    geo_coverage: "EU27 from CHN"
+    time_coverage: "2022-Q4 to 2023-Q3"
+    method: "As published, Table 2."
+    known_biases: "Registration basis differs from customs basis (Table 7a)."
+    intl_comparability: "EU-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.eu_bev_market_share_imports_from_china
+    name: "Market share of BEV imports from China in the EU"
+    measures: "Share of EU BEV consumption accounted for by imports from China, investigation period."
+    does_not_measure: "Chinese-brand share; share of all passenger cars."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "percent"
+    geo_coverage: "EU27"
+    time_coverage: "2022-Q4 to 2023-Q3"
+    method: "As published: 22.8% (registrations, Table 2); 25.0% on customs basis (recital 722)."
+    known_biases: "Denominator not reproducible from Table 1; two bases give different shares."
+    intl_comparability: "EU-only."
+    evidence_type: curated_fact
+  - indicator_id: auto_hist.eu_bev_imports_from_china_customs
+    name: "EU BEV imports from China, customs basis"
+    measures: "Sum of the four investigation-period quarters in Regulation (EU) 2024/2754 Table 7a."
+    does_not_measure: "Registrations; value."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "BEVs (pieces)"
+    geo_coverage: "EU27 from CHN"
+    time_coverage: "2022-Q4 to 2023-Q3"
+    method: "Derived: sum of published quarterly figures."
+    known_biases: "Customs clearance timing."
+    intl_comparability: "EU-only."
+    evidence_type: derived
+  - indicator_id: auto_hist.us_section301_additional_duty_cn_ev
+    name: "US Section 301 additional duty on Chinese electric passenger vehicles"
+    measures: "Additional ad valorem duty on HTS 8703.80.00 (and other 8703 lines) of Chinese origin, by year of change."
+    does_not_measure: "the MFN duty, other trade remedies, or the effective protection including IRA 30D rules."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "percent ad valorem"
+    geo_coverage: "USA imports from CHN"
+    time_coverage: "2018 (25%, from July 6), 2024 (100%, from September 27)"
+    method: "As published in the Federal Register notices."
+    known_biases: "Point-in-time policy parameter, not an annual series."
+    intl_comparability: "US-only."
+    evidence_type: curated_fact
