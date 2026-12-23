@@ -1,14 +1,14 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "490e4be09b3d193f8b313f63684e7ce81b93595804c240665ac9b7937e2f1e70",
-  "facts_sha256": "dd8f1b7803dcc5b8b47b18b7946f276351ff63cb45e2aea55d5ffe3fc97087e5",
-  "claims_sha256": "18d62f3e97e8831ebebec2a98e510a2992a8f70f35f91837233ca7c1275aa6df",
-  "words": 3161,
+  "src_sha256": "ab965510fadf11918aed23b7cceeadd83be48ae10406d892c50265394c7b7b03",
+  "facts_sha256": "c768429c1aa2108594355be60afe1b06c62245e988c8286902903f15c323eb59",
+  "claims_sha256": "784aa6b00c2298022909fd83bb9a0429e93e615cf9259e6fddbcd7ffb500ea97",
+  "words": 3172,
   "words_tables": 2188,
   "words_sections": {
-    "1": 449,
-    "2": 645,
+    "1": 454,
+    "2": 651,
     "3": 353,
     "4": 427,
     "5": 147,
@@ -16,7 +16,7 @@
     "7": 450
   },
   "n_claims": 1227,
-  "n_sentences": 1300,
+  "n_sentences": 1301,
   "n_errors": 0,
   "n_warnings": 8,
   "items": [
@@ -80,7 +80,7 @@
       "id": "l8",
       "severity": "warning",
       "check": "words",
-      "detail": "main text 3161 words (aim 1800-3050)",
+      "detail": "main text 3172 words (aim 1800-3050)",
       "section": null,
       "sentence_id": null
     }
