@@ -969,6 +969,7 @@
 2026-12-20T12:46:16	census_structure	done
 2026-12-20T13:04:33	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
 2026-12-20T13:04:33	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-20T13:41:40	usda_ers_commuting_zones	county_cz2020.csv: 3239 counties (17 legacy codes) in 598 commuting zones
 2026-12-21T14:03:39	census_trade_hs	validated 690707 observations, 0 issues
 2026-12-21T14:04:07	census_trade_hs	wrote 690707 observations to census_trade_hs.csv.gz
 2026-12-21T14:09:15	census_trade_naics	validated 265107 observations, 0 issues

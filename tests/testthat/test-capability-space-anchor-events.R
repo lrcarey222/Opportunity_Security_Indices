@@ -36,3 +36,37 @@ test_that("summary counts events and signs without pooling into a score", {
   expect_equal(nrow(s), 2); expect_equal(s$n_events, c(1, 1)); expect_equal(s$share_negative, c(1, 1))
   expect_equal(nrow(cs_anchor_event_paths(transform(ev, event_year = 2030), panel, "39001")), 0)
 })
+
+test_that("pre-trend matching picks the comparison units whose pre-period path is closest", {
+  yrs <- 2010:2016
+  mk <- function(u, v) data.frame(unit = u, year = yrs, value = v)
+  panel <- rbind(
+    mk("E", c(120, 115, 110, 105, 100, 90, 85)),   # event unit: declining before, closure in 2015
+    mk("A", c(121, 116, 111, 106, 100, 99, 98)),   # same decline before: should be matched
+    mk("B", c(119, 114, 109, 104, 100, 98, 97)),   # same decline before: should be matched
+    mk("C", c(100, 100, 100, 100, 100, 110, 120))) # flat before: should not be matched
+  ev <- data.frame(unit = "E", plant_id = "p", event_type = "closure", event_year = 2015)
+  p <- cs_anchor_event_paths_matched(ev, panel, comparison = c("A", "B", "C"), window = c(-4, 1), pre = c(-4, -2), k = 2)
+  r1 <- p[p$rel_year == 1, ]
+  expect_equal(r1$index, 85)
+  expect_equal(r1$comp_index, median(c(98, 97)))       # C (flat pre-trend, rising after) is not used
+  expect_equal(r1$n_matched, 2)
+  expect_lt(r1$match_rmse, 1.5)
+  expect_equal(sort(attr(p, "matches")$matched_unit), c("A", "B"))
+  # not enough comparison units -> no rows, and the event is recorded as dropped with a reason
+  q <- cs_anchor_event_paths_matched(ev, panel, comparison = "A", window = c(-4, 1), pre = c(-4, -2), k = 2)
+  expect_equal(nrow(q), 0); expect_match(attr(q, "dropped")$reason, "fewer than 2")
+  # pre-period outside the panel is dropped with its reason
+  q2 <- cs_anchor_event_paths_matched(transform(ev, event_year = 2012), panel, c("A", "B", "C"), window = c(-4, 1), pre = c(-4, -2), k = 2)
+  expect_match(attr(q2, "dropped")$reason, "outside the panel")
+  # size band: a candidate 10x larger is not eligible
+  big <- rbind(panel, data.frame(unit = "D", year = yrs, value = 10 * c(121, 116, 111, 106, 100, 99, 98)))
+  p3 <- cs_anchor_event_paths_matched(ev, big, c("A", "B", "D"), window = c(-4, 1), pre = c(-4, -2), k = 2)
+  expect_false("D" %in% attr(p3, "matches")$matched_unit)
+  # group restriction and per-event exclusion
+  grp <- c(E = 1, A = 1, B = 2, C = 1)
+  p4 <- cs_anchor_event_paths_matched(ev, panel, c("A", "B", "C"), window = c(-4, 1), pre = c(-4, -2), k = 2, group = grp)
+  expect_equal(sort(attr(p4, "matches")$matched_unit), c("A", "C"))
+  p5 <- cs_anchor_event_paths_matched(ev, panel, c("A", "B", "C"), window = c(-4, 1), pre = c(-4, -2), k = 2, exclude = function(e) "A")
+  expect_equal(sort(attr(p5, "matches")$matched_unit), c("B", "C"))
+})

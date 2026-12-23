@@ -36,11 +36,11 @@ Ordered by what most limits the pilot's evidence today. P1 = blocks a diagnostic
 | 18 | Vintage-stamp the module through the change layer before it feeds the Explorer. |
 | 19 | Grid power electronics as a full pilot: add NAICS 335999/335311 to `industries:` and a power-electronics HS basket to the Census trade pull. |
 | 20 | Network component for the Explorer (no force-directed graph exists in the dashboard today). |
-| 21 | Anchor role (J): add a county-to-commuting-zone crosswalk (USDA ERS) so J2 and J4 use labour markets, not counties. |
-| 22 | Anchor role (J4): a stronger design than state-matched comparison counties, e.g. winner and runner-up sites for openings (as in Greenstone, Hornbeck and Moretti 2010) or matching on pre-trends. FSRDC plant microdata would be needed for causal estimates. |
+| 21 | ~~Anchor role (J): add a county-to-commuting-zone crosswalk.~~ Done 2026-12-20: USDA ERS 2020 commuting zones (`fetch_commuting_zones.R`, `concordances/county_cz2020.csv`); J2 and J4 report CZ results next to county ones. 2020 boundaries are held fixed for 1998-2023. |
+| 22 | Anchor role (J4): pre-trend matching done 2026-12-20 (10 nearest counties or CZs nationwide on the rel. -5..-2 path). Still open: winner and runner-up sites for openings (as in Greenstone, Hornbeck and Moretti 2010) and FSRDC plant microdata for causal estimates. |
 | 23 | Anchor role (J3): expert review of the four AI-drafted technology mappings (storage, robotics, defense ground vehicles, heat pumps). Also add their non-auto capabilities to the registry: today it is built from the auto pilot, so overlap is largely by construction. Several of their HS6 codes are not HS92 codes, so Atlas finds no rows for them. |
 | 24 | Anchor role (J2): from 2017 CBP does not publish county size classes for small cells. Bounding 2017+ would need QCEW size-class data (also suppressed) or restricted microdata. |
-| 25 | Curated plants: settle the county of USLV031 (Rivian Georgia: Morgan or Walton), the closure year of USLV092 (Van Nuys) and whether USLV074 (Buffalo) was light-vehicle assembly to 2007. |
+| 25 | Curated plants: Van Nuys closure set to 1992 and Buffalo's corrected to 1958 (assembly ended then; Buffalo Stamping continues), both sourced, 2026-12-20. Still open: the county of USLV031 (Rivian Georgia), whose site straddles Morgan and Walton counties with no source assigning the main building. |
 | 26 | Anchor-literature gaps: Feyrer, Sacerdote and Stern (2007) and Goolsbee and Krueger (2015) were found but could not be read (access blocked), so they are not in the Evidence Base. |
 
 ## Not in scope, by design

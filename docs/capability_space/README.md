@@ -33,6 +33,7 @@ Rscript scripts/capability_space/fetch_bea_industry.R
 Rscript scripts/capability_space/fetch_bea_io_mne.R
 Rscript scripts/capability_space/fetch_productivity.R
 Rscript scripts/capability_space/fetch_census_structure.R      # --only=cbp,cbp_county_totals,cbp_county_sizeclass,bds,asm,ecn
+Rscript scripts/capability_space/fetch_commuting_zones.R         # county -> 2020 commuting zone crosswalk (USDA ERS)
 Rscript scripts/capability_space/fetch_occupations.R
 Rscript scripts/capability_space/fetch_acs_occupations.R
 Rscript scripts/capability_space/fetch_patents.R               # stages download/build/all; large
