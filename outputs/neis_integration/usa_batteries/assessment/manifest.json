@@ -1,0 +1,92 @@
+{
+  "schema": "neis-integration-assessment/0.2.0",
+  "inputs_id": "ni-d85475ed09b2",
+  "made_from": {
+    "outputs/neis_integration/usa_batteries/links/manifest.json": "md5:9a7851442ea3ef94459d9552d0d64e38",
+    "outputs/neis_integration/usa_batteries/portfolios/run_manifest.json": "md5:57f0558553cbf9bef619c0e1f86712ef",
+    "outputs/neis_integration/usa_batteries/pam_faults/manifest.json": "md5:bb4a34d7ebb3953a3718f51b8bfe8732",
+    "config/neis_integration/usa_batteries/evidence_gaps.yml": "md5:5a3ac50eb64c078996b2e20004ae9890",
+    "config/portfolio/pilot_battery_chain/interventions.csv": "md5:eacca6dbc11b18ecbe68ee8a4cbf984e",
+    "config/portfolio/scenarios_pilot_battery_chain.yml": "md5:f496ec0c3fe71b95898a9ebe20f31856",
+    "R/neis_integration/ni_capability.R": "md5:5d61958e486ae7d21ddc42f93dcc4331",
+    "R/neis_integration/ni_contract.R": "md5:f2911d3e321d244f6b0b87f443ef4d44",
+    "R/neis_integration/ni_diagnosis.R": "md5:0b9797c604558ccab536bff6fa7f28a3",
+    "R/neis_integration/ni_evaluate.R": "md5:b0b6539814b2023e4c7be5f8df1e1981",
+    "R/neis_integration/ni_institutions.R": "md5:1940e70bafc103a298ec48d0e8b292ce",
+    "scripts/neis_integration/03_assess.R": "md5:23a3a46573bcb84c4a318f7c5e3f5da2"
+  },
+  "tables": [
+    {
+      "file": "baseline_vs_induced.csv",
+      "md5": "md5:998b4dcf5b670ac50a64357fcc3a9be3"
+    },
+    {
+      "file": "built_plants.csv",
+      "md5": "md5:6490f23a6baf0051eec7ebe6590339c0"
+    },
+    {
+      "file": "chain_assessment.csv",
+      "md5": "md5:76540c321be86d46d45ce8d276a20423"
+    },
+    {
+      "file": "competitiveness.csv",
+      "md5": "md5:fec4daa4401db34760bfcd24aa7087ea"
+    },
+    {
+      "file": "competitiveness_range.csv",
+      "md5": "md5:55f3a304f77ac7d2a075af1131343258"
+    },
+    {
+      "file": "evidence_gaps.csv",
+      "md5": "md5:8a7bcf4b1646fd9079f776fab58ab50f"
+    },
+    {
+      "file": "facts.json",
+      "md5": "md5:519d96e4ed4efa2d9b20b42a4b2651a4"
+    },
+    {
+      "file": "faults_alone.csv",
+      "md5": "md5:bbe7140558bba953a351f3cfb427b27b"
+    },
+    {
+      "file": "home_vs_allied.csv",
+      "md5": "md5:b09b69d83f87dff85ca214bd3bdba2f3"
+    },
+    {
+      "file": "law_readings.csv",
+      "md5": "md5:1a0f62d63e7ee50ffc899f9800ca42e7"
+    },
+    {
+      "file": "matching.csv",
+      "md5": "md5:48450836fd714150309b4b12e16f4a95"
+    },
+    {
+      "file": "matching_supply.csv",
+      "md5": "md5:f8eba3e546da5dad7a02e196636be512"
+    },
+    {
+      "file": "objectives.csv",
+      "md5": "md5:b7f2213786b274babd05d8aa67d6a333"
+    },
+    {
+      "file": "reforms.csv",
+      "md5": "md5:b59bc898605b0179be8ee98b2b5ebb15"
+    },
+    {
+      "file": "stockpile_no_resale.csv",
+      "md5": "md5:4c4903722908615de7707410ba390370"
+    },
+    {
+      "file": "taper.csv",
+      "md5": "md5:96fa135da73488dc50cc28d8eb115646"
+    },
+    {
+      "file": "uncertainty.csv",
+      "md5": "md5:19238b1979554a928b911c4c13a2c4d8"
+    },
+    {
+      "file": "vs_11afa2d9.csv",
+      "md5": "md5:7f025ebe470b436e1ccb0333d1ae6a14"
+    }
+  ]
+}

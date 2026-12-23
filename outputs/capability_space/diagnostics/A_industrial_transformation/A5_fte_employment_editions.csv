@@ -1,0 +1,211 @@
+indicator_id,edition,classification_system,classification_version,classification_code,year,value,unit,status,source_id
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1929,540,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1930,403,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1931,352,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1932,299,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1933,300,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1934,433,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1935,464,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1936,492,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1937,580,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1938,363,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1939,467,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1940,543,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1941,655,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1942,575,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1943,325,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1944,341,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1945,308,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1946,667,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1947,749,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic_pre1972,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",SIC,"SIC pre-1972 edition (NIPA 6.xA, 1929-1948)",motor_vehicles_and_equipment,1948,766,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1948,757,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1949,733,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1950,797,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1951,835,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1952,778,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1953,899,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1954,765,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1955,874,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1956,784,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1957,755,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1958,596,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1959,666,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1960,699,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1961,628,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1962,686,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1963,729,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1964,748,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1965,828,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1966,863,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1967,816,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1968,870,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1969,906,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1970,797,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1971,831,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1972,870,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1973,953,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1974,897,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1975,776,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1976,868,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1977,943,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1978,1000,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1979,994,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1980,794,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1981,793,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1982,702,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1983,750,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1984,847,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1985,872,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1986,863,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1972,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",SIC,"SIC 1972 (NIPA 6.xB, 1948-1987)",motor_vehicles_and_equipment,1987,844,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1987,844,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1988,843,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1989,844,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1990,815,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1991,775,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1992,812,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1993,827,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1994,891,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1995,960,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1996,958,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1997,973,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1998,987,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,1999,1015,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees_sic1987,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",SIC,"SIC 1987 (NIPA 6.xC, 1987-2000)",motor_vehicles_and_equipment,2000,1012,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,1998,1258,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,1999,1300,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2000,1301,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2001,1202,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2002,1139,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2003,1101,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2004,1101,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2005,1088,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2006,1052,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2007,978,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2008,866,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2009,658,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2010,666,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2011,708,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2012,769,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2013,810,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2014,863,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2015,906,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2016,934,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2017,959,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2018,990,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2019,987,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2020,881,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2021,948,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2022,979,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2023,994,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2024,991,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",motor_vehicles_bodies_and_trailers_and_parts,2025,947,thousand persons,reported,bea_nipa_industry_employment
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1990,1054.175,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1991,1017.567,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1992,1047.033,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1993,1077.75,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1994,1168.492,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1995,1241.533,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1996,1240.317,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1997,1253.942,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1998,1271.533,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,1999,1312.5,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2000,1313.575,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2001,1212.9,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2002,1151.167,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2003,1125.325,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2004,1112.758,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2005,1096.692,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2006,1069.95,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2007,994.225,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2008,875.533,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2009,664.108,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2010,678.492,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2011,717.7,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2012,777.308,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2013,824.775,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2014,872.05,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2015,913.708,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2016,944.317,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2017,963.358,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2018,998.442,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2019,993.492,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2020,887.475,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2021,960.033,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2022,1005.7,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2023,1024.875,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2024,1010.217,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361-3363 (jobs, not FTE)",NAICS,2022,3361-3363,2025,967.117,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1990,271.4,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1991,258.442,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1992,259.908,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1993,263.65,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1994,281.483,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1995,294.742,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1996,285.317,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1997,286.792,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1998,283.608,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,1999,291.258,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2000,291.4,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2001,278.742,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2002,265.425,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2003,264.575,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2004,255.908,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2005,247.617,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2006,236.45,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2007,219.992,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2008,191.583,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2009,146.367,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2010,152.575,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2011,157.908,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2012,167.592,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2013,181.533,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2014,193.967,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2015,200.783,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2016,211.833,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2017,218.858,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2018,233.633,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2019,237.142,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2020,206.317,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2021,253.833,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2022,281.708,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2023,293.65,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2024,297.933,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3361 (jobs, not FTE)",NAICS,2022,3361,2025,285.833,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1990,652.958,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1991,638.875,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1992,661.175,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1993,677.842,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1994,735.625,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1995,786.933,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1996,799.858,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1997,808.942,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1998,818.217,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,1999,837.05,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2000,839.508,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2001,774.717,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2002,733.592,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2003,707.775,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2004,692.1,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2005,678.083,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2006,654.725,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2007,607.85,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2008,543.708,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2009,413.65,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2010,418.85,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2011,445.45,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2012,482.75,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2013,508.675,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2014,536.967,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2015,564.883,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2016,581.167,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2017,589.242,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2018,599.733,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2019,594.058,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2020,530.308,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2021,541.783,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2022,551.875,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2023,563.783,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2024,550.842,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, NAICS 3363 (jobs, not FTE)",NAICS,2022,3363,2025,524.692,thousand persons,reported,bls_ces

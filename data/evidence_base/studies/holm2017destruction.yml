@@ -1,0 +1,112 @@
+study:
+  study_id: holm2017destruction
+  title: "Destruction and reallocation of skills following large company closures"
+  authors: ["Holm, Jacob Rubaek", "Ostergaard, Christian Richter", "Olesen, Thomas Roslyng"]
+  year: 2017
+  journal_or_publisher: "Journal of Regional Science 57(2): 245-265"
+  doi: "10.1111/jors.12302"
+  working_paper_id: "DRUID Society Conference 2014 paper; SSRN 2479785"
+  url: "https://vbn.aau.dk/ws/files/201979413/210214The_sinking_shipyard_DRUID.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "DRUID Society Conference 2014 paper 'Destruction and Reallocation of Skills Following Large Company Exit' (pre-print, Aalborg University repository), the version read", url: "https://vbn.aau.dk/ws/files/201979413/210214The_sinking_shipyard_DRUID.pdf", relation: preprint}
+    - {label: "SSRN 2479785, not read", url: "https://doi.org/10.2139/ssrn.2479785", relation: same_working_paper_other_series}
+  summary: "Follows the workers displaced when four large Danish shipyards closed between 1987 and 2000 (1,376 to 4,599 workers each) through matched employer-employee registers, using the wage in the first new job as a proxy for how much of a worker's specific skill was reused. 82-91 percent found new jobs and average wages were roughly maintained, but with wide dispersion. Workers who moved into skill-related industries, moved voluntarily before closure, joined spin-offs, had higher education or retrained earned more, i.e. lost less skill. Qualitative case histories suggest that where the owner and local institutions organised business parks and spin-offs (Aalborg, Frederikshavn) more skills were reallocated than where the yard simply went bankrupt (Copenhagen). Four cases and OLS with selection concerns make this associational evidence on what determines whether an anchor exit destroys or redeploys a region's industrial skills."
+  research_designs: [observational_regression, institutional_case_study, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: [place_based, resilience]
+  countries: [DNK]
+  technologies: [shipbuilding]
+  study_period: "Shipyard closures 1987-2000; workers followed up to seven years after closure"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://vbn.aau.dk/ws/files/201979413/210214The_sinking_shipyard_DRUID.pdf", "https://api.openalex.org/works/doi:10.1111/jors.12302"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read the DRUID 2014 pre-print: introduction (pp. 1-2), Sections 5-6 (pp. 17-21), Tables 5-6. Page numbers are the pre-print's printed pages. The JRS 2017 published version was not read; coefficients may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "OLS on re-employed workers; sorting into related industries and voluntary moves is endogenous."}
+    identification_strategy: {rating: low, note: "No comparison group of non-displaced workers."}
+    measurement_quality: {rating: moderate, note: "Register wages; wage as proxy for skill reuse is indirect."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual."}
+    sample_coverage: {rating: low, note: "Four shipyards in one country."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs; 898-3,249 workers per yard."}
+    robustness: {rating: low, note: "Coefficient signs differ across yards for several controls."}
+    external_validity: {rating: low, note: "Danish shipbuilding 1987-2000."}
+    transparency_reproducibility: {rating: low, note: "Restricted Statistics Denmark registers."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Mechanism evidence on skill destruction vs reallocation after an anchor closure."}
+  bias_risks:
+    selection_bias: {level: high, note: "Only re-employed workers observed; movers self-select."}
+    policy_endogeneity: {level: some_concerns, note: "Local institutional responses differed by case."}
+    reverse_causality: {level: some_concerns, note: "Workers with transferable skills choose related jobs."}
+    omitted_variables: {level: high, note: "Worker ability not observed."}
+    pre_trend_violation: {level: not_applicable, note: "Not an event design."}
+    anticipation_effects: {level: some_concerns, note: "Voluntary leavers before closure."}
+    treatment_heterogeneity: {level: high, note: "Large differences across the four yards."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Conditional on re-employment."}
+    publication_bias: {level: unclear, note: ""}
+    model_dependence: {level: some_concerns, note: "Wage-as-skill proxy."}
+  us_applicability: {rating: low, note: "Different sector and labour market; useful for the mechanism (related industries and organised spin-offs preserve skills when an anchor closes)."}
+
+policy_cases: []
+
+findings:
+  - finding_id: holm2017destruction-f1
+    policy_case_id: ""
+    research_question: "Are workers' skills reused when a large anchor company closes, and does relatedness matter?"
+    pillar: sectors
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Moving into an industry more skill-related to shipbuilding is associated with a higher first-job wage in all four closures, by about 1.6-2.8 dollars per hour (coefficient on the mean-centred relatedness measure, by yard), consistent with more skill reallocation and less skill destruction."
+    mechanism: "Skill-related industries can reuse shipyard workers' specific skills."
+    conditions: "Re-employed workers from four Danish shipyard closures."
+    limitations: "Associational; re-employed workers only; wage is an indirect skill proxy."
+    design_features_tested: []
+    source_location: "Table 5, Relatedness row (pre-print p. 18); text p. 19"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: holm2017destruction-f2
+    policy_case_id: ""
+    research_question: "How much of a closing anchor's specific skill base survives in new jobs?"
+    pillar: sectors
+    outcome_id: earnings
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "82-91 percent of displaced workers found new jobs and mean wages were roughly maintained, but each extra dollar of shipyard wage carried only about 0.53-0.70 dollars into the new job, implying partial destruction of specific skills that was largest at the Copenhagen yard (B&W)."
+    mechanism: "Firm- and industry-specific skills lose value outside the closed firm."
+    conditions: "Four closures, 1987-2000."
+    limitations: "Conditional on re-employment; no non-displaced comparison."
+    design_features_tested: []
+    source_location: "Introduction p. 2; Table 5, WageShipyard row (p. 18); text p. 17"
+    strategic_choices: [preserve, watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: holm2017destruction-f3
+    policy_case_id: ""
+    research_question: "Does the way an anchor closes affect whether skills are reallocated?"
+    pillar: sectors
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "Closures where the owning group and local institutions set up business parks and spin-offs (Aalborg 1987, Frederikshavn 2000) saw more voluntary moves and spin-off jobs with smaller wage losses than the bankrupt Copenhagen yard; a business park without owner involvement (Nakskov) helped less."
+    mechanism: "Organised spin-offs and owner involvement carry teams and routines into new firms."
+    conditions: "Four case histories."
+    limitations: "Case comparison only; spin-off coefficients insignificant for two yards."
+    design_features_tested: []
+    source_location: "Table 6 (p. 20); Section 6, pp. 19-21"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

@@ -29,7 +29,7 @@ test_that("the Australia facts follow the published bundles", {
   expect_equal(f$counts$steps$v, 66L)
   cc <- country_brief_core_cells(b$core)
   cc <- cc[cc$iso3 == "AUS", ]
-  for (ch in c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed")) {
+  for (ch in c("secure", "preserve", "catch_up", "partner", "deploy_high", "deploy_medium", "deploy_low", "watch", "not_assessed")) {
     expect_equal(f$counts[[ch]]$v, sum(cc$choice == ch), info = ch)
   }
   expect_equal(f$counts$mixed$v, sum(cc$yd %in% c("SM", "ML", "SL", "SML")))

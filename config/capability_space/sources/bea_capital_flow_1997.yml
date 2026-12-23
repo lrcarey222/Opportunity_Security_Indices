@@ -1,0 +1,53 @@
+# BEA 1997 Capital Flow Table (Output J6, autos as a buyer of capital equipment).
+source:
+  source_id: bea_capital_flow_1997
+  name: "1997 Capital Flow Table (I-O commodities x 123 using industries, producers' prices)"
+  publisher: "US Bureau of Economic Analysis"
+  url: "https://apps.bea.gov/industry/xls/flow1997.xls"
+  access: open_bulk
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Bureau of Economic Analysis, The Capital Flow Table for 1997 (flow1997.xls, sheet 180x123Combined); methodology in 'The Capital Flow Table for 1997' (as the file's ReadMe names it), Survey of Current Business, November 2003. Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_capex.R
+  coverage: "USA national, 1997 only: 180 I-O commodity rows (new equipment, software and structures) x 123 using industries (1997 NAICS basis, incl. 3361 motor vehicle manufacturing and 336A motor vehicle body, trailer and parts manufacturing), millions of 1997 dollars."
+  workstream: "WS1 industrial structure and productivity (anchor role J6)"
+  status: acquired
+  notes: >-
+    One request for one legacy .xls (read with readxl; apps.bea.gov's robots.txt disallows crawlers, so the module
+    fetches the named file once and caches it by vintage). The 1997 table is the last capital flow table BEA
+    produced ("BEA did not produce a 2002 capital flow table"): it is a single, old benchmark, not a time series.
+    Sheet parsed: 180x123Combined (producers' prices; equipment, software and structures combined); the NIPA-category
+    sheets in purchasers' prices are left in the raw file. Encoding: classification_system BEA_IO,
+    classification_version '1997 benchmark I-O commodity (NAICS 1997 basis) | 1997 capital flow table using industry
+    (123)', classification_code '<commodity>|<using industry>' (e.g. '333512|3361'); the published Total column is
+    a separate indicator with the commodity code alone. Each column is the industry that purchased or LEASED the
+    capital in 1997 (unlike the Fixed Assets ownership basis). Cells are rounded to whole millions (published 0 ->
+    status zero); every published Total equals its row sum in the 1997 file. quality_flag caution throughout
+    (1997 vintage; 1997 commodity codes such as 333512/333513 were merged into 333517 in later NAICS).
+indicators:
+  - indicator_id: bea_cft97.investment_flow
+    name: "Investment purchases of a commodity by using industry, 1997 capital flow table"
+    measures: "New equipment, software or structures of one I-O commodity bought or leased by one using industry in 1997, millions of 1997 dollars at producers' prices."
+    does_not_measure: "Later years; imports vs domestic supply of the capital good; used-asset purchases; capability."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP]
+    unit: "USD millions, 1997 producers' prices"
+    geo_coverage: "USA (national)"
+    time_coverage: "1997 (benchmark year)"
+    method: "As published in flow1997.xls, sheet 180x123Combined."
+    known_biases: "Allocation of commodities to using industries partly relies on capital expenditure survey data by asset and on BEA judgement; leased capital is assigned to the lessee."
+    intl_comparability: "US only."
+    evidence_type: observed
+  - indicator_id: bea_cft97.investment_total
+    name: "Total investment purchases of a commodity, all using industries, 1997 capital flow table"
+    measures: "The published Total column: the commodity's investment purchases by all 123 using industries in 1997."
+    does_not_measure: "Final demand other than private fixed investment; later years."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP]
+    unit: "USD millions, 1997 producers' prices"
+    geo_coverage: "USA (national)"
+    time_coverage: "1997 (benchmark year)"
+    method: "As published (Total column of 180x123Combined)."
+    known_biases: "As for the flows."
+    intl_comparability: "US only."
+    evidence_type: observed

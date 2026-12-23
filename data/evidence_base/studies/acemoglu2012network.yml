@@ -1,0 +1,217 @@
+study:
+  study_id: acemoglu2012network
+  title: The Network Origins of Aggregate Fluctuations
+  authors:
+  - Acemoglu, Daron
+  - Carvalho, Vasco M.
+  - Ozdaglar, Asuman
+  - Tahbaz-Salehi, Alireza
+  year: 2012
+  journal_or_publisher: 'Econometrica 80(5): 1977-2016'
+  doi: 10.3982/ECTA9623
+  working_paper_id: UPF Economics Working Paper 1291 (October 2011)
+  url: https://econ-papers.upf.edu/papers/1291.pdf
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: UPF Economics Working Paper 1291 / MIT WP 11-23 (October 2011; the version read)
+    url: https://econ-papers.upf.edu/papers/1291.pdf
+    relation: earlier_working_paper
+  summary: 'Shows theoretically that with input-output linkages, independent sector-level productivity shocks need not average
+    out: the rate at which aggregate volatility declines with disaggregation depends on how asymmetric sectors are as direct
+    and indirect suppliers. If the distribution of sectors'' supplier importance has heavy (power-law) tails, aggregate volatility
+    decays more slowly than the standard diversification argument implies; second-order (supplier-of-supplier) links can matter
+    more than first-order ones, while sparsity of the input-output matrix is irrelevant. Using US benchmark input-output tables
+    1972-2002, the authors document Pareto-like tails in both first- and second-order degree distributions. The empirical
+    section is descriptive; magnitudes for disaggregated economies are, in the authors'' words, speculative extrapolations.'
+  research_designs:
+  - theoretical
+  - descriptive_statistics
+  primary_design: theoretical
+  pillars:
+  - sectors
+  themes:
+  - resilience
+  countries:
+  - USA
+  technologies:
+  - economy_wide
+  study_period: 1972-2002 (IO tables)
+  funding_conflicts: Acknowledged grants from NSF, AFOSR, Spanish and Catalan governments; no conflicts noted.
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+  - https://econ-papers.upf.edu/papers/1291.pdf
+  - https://api.crossref.org/works/10.3982/ECTA9623
+  review_status: draft_extraction
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: Read the October 2011 working paper (abstract, introduction, Section 4 incl. Table 1). Published pagination not
+      checked.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: not_applicable
+      note: Theory plus descriptive statistics.
+    identification_strategy:
+      rating: not_applicable
+      note: No identification needed for the theorems.
+    measurement_quality:
+      rating: moderate
+      note: BEA benchmark IO commodity-level tables.
+    counterfactual_credibility:
+      rating: not_applicable
+      note: No counterfactual.
+    sample_coverage:
+      rating: high
+      note: Full US IO tables, seven benchmark years.
+    statistical_uncertainty:
+      rating: moderate
+      note: Shape-parameter SEs reported.
+    robustness:
+      rating: moderate
+      note: OLS, kernel and Hill-type MLE estimates agree.
+    external_validity:
+      rating: moderate
+      note: Theorems general; US network statistics specific.
+    transparency_reproducibility:
+      rating: high
+      note: Public data.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Foundational mechanism for why disruptions to key supplier sectors (e.g. batteries, chips) propagate.
+  bias_risks:
+    selection_bias:
+      level: not_applicable
+      note: Theory/descriptive.
+    policy_endogeneity:
+      level: not_applicable
+      note: Theory/descriptive.
+    reverse_causality:
+      level: not_applicable
+      note: Theory/descriptive.
+    omitted_variables:
+      level: not_applicable
+      note: Theory/descriptive.
+    pre_trend_violation:
+      level: not_applicable
+      note: Theory/descriptive.
+    anticipation_effects:
+      level: not_applicable
+      note: Theory/descriptive.
+    treatment_heterogeneity:
+      level: not_applicable
+      note: Theory/descriptive.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Theory/descriptive.
+    survivorship_bias:
+      level: not_applicable
+      note: Theory/descriptive.
+    publication_bias:
+      level: unclear
+      note: Single study.
+    model_dependence:
+      level: some_concerns
+      note: Cobb-Douglas economy; results depend on unit elasticities.
+  us_applicability:
+    rating: moderate
+    note: Mechanism directly relevant to auto supply chains (concentrated suppliers of chips, batteries); theory is general,
+      the US network statistics are dated and sector-level.
+policy_cases: []
+findings:
+- finding_id: acemoglu2012network-f1
+  policy_case_id: ''
+  research_question: Can idiosyncratic sector shocks cause aggregate fluctuations through input-output links?
+  pillar: sectors
+  outcome_id: shock_propagation
+  effect_sign: increase
+  assessment: mechanism_only
+  causal_designation: theoretical_mechanism
+  principal_result: Aggregate volatility from independent sector shocks decays more slowly than the diversification rate when
+    sectors are asymmetric as direct or indirect suppliers; with power-law degree tails with shape parameter between 1 and
+    2, decay is slower than n^((beta-1)/beta); input-output sparsity is irrelevant.
+  mechanism: 'Cascades: shocks to a large supplier propagate to its customers and their customers.'
+  conditions: Cobb-Douglas multi-sector economy with independent shocks.
+  limitations: Theoretical; elasticity assumptions (Cobb-Douglas) shut off nonlinear amplification later studied by Baqaee
+    and Farhi.
+  design_features_tested: []
+  source_location: Introduction pp. 3-4; Theorems 2-3 and Corollaries 1-2, Section 3
+  strategic_choices:
+  - secure
+  - watch
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: acemoglu2012network-f2
+  policy_case_id: ''
+  research_question: Is the US input-output network asymmetric enough for network-originated fluctuations?
+  pillar: sectors
+  outcome_id: shock_propagation
+  effect_sign: increase
+  assessment: adverse
+  causal_designation: descriptive
+  principal_result: US first- and second-order degree distributions have Pareto-like tails; averaged across benchmark years
+    the corrected OLS shape estimates are about 1.38 (first order) and 1.18 (second order), and the authors compute that linkages
+    at least double the impact of sectoral shocks at the observed level of aggregation.
+  mechanism: A few general-purpose input sectors supply many others.
+  conditions: US benchmark IO tables 1972-2002, about 474-529 sectors.
+  limitations: Descriptive; extrapolation to finer disaggregation is described by the authors as speculative.
+  design_features_tested: []
+  source_location: Section 4, Table 1 and text pp. 21-22
+  strategic_choices:
+  - secure
+  relevance: medium
+  verification_status: draft_extraction
+effect_estimates:
+- estimate_id: acemoglu2012network-e1
+  finding_id: acemoglu2012network-f2
+  outcome_measure: power-law shape parameter of first-order weighted outdegree distribution
+  treatment_measure: ''
+  estimate: 1.38
+  unit: shape parameter (average across 7 benchmark years)
+  estimate_type: descriptive_statistic
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_applicable
+  sample_size: Top 20% of sectors per year (83-106)
+  estimation_method: Log rank-log size regression with Gabaix-Ibragimov correction
+  specification: ''
+  time_horizon: 1972-2002
+  baseline: ''
+  geography: USA
+  technology: economy_wide
+  transferability: ''
+  source_location: Section 4, text p. 21 (Table 1)
+  verification_status: draft_extraction
+- estimate_id: acemoglu2012network-e2
+  finding_id: acemoglu2012network-f2
+  outcome_measure: power-law shape parameter of second-order weighted outdegree distribution
+  treatment_measure: ''
+  estimate: 1.18
+  unit: shape parameter (average across 7 benchmark years)
+  estimate_type: descriptive_statistic
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_applicable
+  sample_size: Top 20% of sectors per year (83-106)
+  estimation_method: Log rank-log size regression with Gabaix-Ibragimov correction
+  specification: ''
+  time_horizon: 1972-2002
+  baseline: ''
+  geography: USA
+  technology: economy_wide
+  transferability: ''
+  source_location: Section 4, text p. 21 (Table 1)
+  verification_status: draft_extraction

@@ -1,7 +1,7 @@
 // "What should [COUNTRY] do?" (external review readiness, 2026-11-23): the answer first, at the top of the
 // Strategy section, above the Country Strategy Map. Built only from what the page already loaded (the posture
 // core's cells and meta, the economy's detail document): the top three steps of each choice from
-// posture/sections.ts choiceGroups (Secure, Preserve, Catch Up, Partner, Accelerate, in VERB_ORDER), each named
+// posture/sections.ts choiceGroups (Secure, Preserve, Catch Up, Partner, a high or medium deployment priority, in VERB_ORDER), each named
 // by its phrase (strategy.ts nodePhrase) with the one field that explains it (fences.ts fenceReason; Partner's
 // lead from the trusted network only, partnerEligibility.ts). Flagged or low-confidence steps are never listed
 // as an answer; they are counted. Watch is one line, and Not assessed is its own count, never merged into Watch.
@@ -29,14 +29,16 @@ import { listAnd, plural } from '../../../posture/derive.ts';
 import { cap, proseName } from '../../derive/text.ts';
 import { useProfile } from './common.tsx';
 
-/** The choices the block lists, in the page's order (Watch is a line of its own). */
-export const BOTTOM_LINE_VERBS: readonly Exclude<Verb, 'watch'>[] = ['secure', 'preserve', 'catch_up', 'partner', 'accelerate'];
-const MEDIUM: readonly Verb[] = ['preserve', 'catch_up', 'partner', 'accelerate'];
+/** The choices the block lists, in the page's order (Watch and a Low Deploy priority are a line of their own). */
+type ListedVerb = Exclude<Verb, 'watch' | 'deploy_low'>;
+export const BOTTOM_LINE_VERBS: readonly ListedVerb[] = ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium'];
+const MEDIUM: readonly Verb[] = ['preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium'];
 export const BOTTOM_LINE_TOP = 3;
 
 /** The fence section that lists every step of a choice. */
-const SECTION_OF: Record<Exclude<Verb, 'watch'>, string> = {
-  secure: '#high-fence', preserve: '#medium-fence', catch_up: '#medium-fence', partner: '#medium-partner', accelerate: '#medium-fence',
+const SECTION_OF: Record<ListedVerb, string> = {
+  secure: '#high-fence', preserve: '#medium-fence', catch_up: '#medium-fence', partner: '#medium-partner', deploy_high: '#medium-fence',
+  deploy_medium: '#medium-fence',
 };
 
 export const FEASIBILITY_CAVEAT =
@@ -73,8 +75,8 @@ export function bottomLineSynthesis(cells: readonly PostureCell[]): string | nul
   if (!assessed) return null;
   const high = verbs.filter((v) => v === 'secure').length;
   const mediumCells = cells.filter((c) => { const v = verbOf(c); return v !== null && MEDIUM.includes(v); });
-  const low = verbs.filter((v) => v === 'watch').length;
-  const first = `Of ${plural(assessed, 'assessed step')}, ${high} ${high === 1 ? 'needs' : 'need'} a high fence (Secure), ${mediumCells.length} a medium fence (Preserve, Catch Up, Partner or Accelerate) and ${low} can stay open (Watch).`;
+  const low = verbs.filter((v) => v === 'watch' || v === 'deploy_low').length;
+  const first = `Of ${plural(assessed, 'assessed step')}, ${high} ${high === 1 ? 'needs' : 'need'} a high fence (Secure), ${mediumCells.length} a medium fence (Preserve, Catch Up, Partner or a high or medium deployment priority) and ${low} can stay open (Watch or a low deployment priority).`;
   if (mediumCells.length < 3) return first;
   const top = (key: (c: PostureCell) => string, words: (k: string) => string): { names: string; n: number } | null => {
     const by = new Map<string, number>();
@@ -197,7 +199,7 @@ export function BottomLine() {
       </div>
       {!groups.partner.length && <TrustedNetworkControl className="mt-3" />}
       <p className="mt-4 text-sm text-paper-dim" data-testid="bottom-line-watch">
-        <span className="text-paper">{keepOpenLine(groups.watch.length)}</span>
+        <span className="text-paper">{keepOpenLine(groups.watch.length + groups.deploy_low.length)}</span>
         <span className="text-paper-mute"> · Not assessed: {groups.notAssessed.length}</span>
       </p>
       <p className="mt-2 max-w-3xl text-sm text-paper-dim" data-testid="bottom-line-deployment">

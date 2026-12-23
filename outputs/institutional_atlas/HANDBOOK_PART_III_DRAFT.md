@@ -337,7 +337,7 @@ Full committee list with formal jurisdiction: Appendix E.
 
 ![Exhibit 10](figures/ex10_coverage.png)
 
-Source-checked means an AI agent fetched the cited primary source and it confirmed the recorded value; it is not researcher verification. The human verification queue holds 377 items, 49 of them priority 1, led by the records behind the exhibits above.
+Source-checked means an AI agent fetched the cited primary source and it confirmed the recorded value; it is not researcher verification. The human verification queue holds 351 items, 49 of them priority 1, led by the records behind the exhibits above.
 
 ---
 
@@ -738,7 +738,7 @@ Source-checked means an AI agent fetched the cited primary source and it confirm
 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | 22 U.S.C. 9601 et seq. | Organic mandate | In force amended | Board of Directors and Chief Executive Officer of the DFC |
 | Build America, Buy America Act (IIJA div. G, title IX, subtitle A) | 41 U.S.C. 8301 note | Domestic preference | In force | head of each federal agency awarding infrastructure financial assistance (waivers); OMB issues guidance |
 | Buy American Act (American materials required for public use) | 41 U.S.C. 8301-8305 | Domestic preference | In force | the head of the Federal agency concerned |
-| CHIPS for America International Technology Security and Innovation (ITSI) Fund |  | Appropriation authority | In force | the Secretary of State (transfers to State, USAID, EXIM and DFC accounts) |
+| CHIPS for America International Technology Security and Innovation (ITSI) Fund | P.L. 117-167 div. A sec. 102(c) | Appropriation authority | In force | the Secretary of State (transfers to State, USAID, EXIM and DFC accounts) |
 | Clean Air Act sec. 111: Standards of performance (oil and gas methane, OOOOb/OOOOc) | 42 U.S.C. 7411 | Regulatory authority | In force amended | the Administrator of the Environmental Protection Agency |
 | Clean electricity investment credit | 26 U.S.C. 48E | Tax provision | In force phasing out | the Secretary (of the Treasury) |
 | Clean electricity production credit | 26 U.S.C. 45Y | Tax provision | In force phasing out | the Secretary (of the Treasury) |
@@ -778,7 +778,7 @@ Source-checked means an AI agent fetched the cited primary source and it confirm
 | IIJA sec. 40106: Transmission facilitation program | 42 U.S.C. 18713 | Credit authority | In force | the Secretary of Energy |
 | IIJA sec. 40207: Battery processing and manufacturing | 42 U.S.C. 18741 | Grant authority | In force | the Secretary of Energy |
 | IIJA sec. 40209: Advanced energy manufacturing and recycling grant program | 42 U.S.C. 18742 | Grant authority | In force | the Secretary of Energy |
-| Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act |  | Appropriation authority | Expired | not specified in sec. 30001 (DPA delegations apply) |
+| Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | P.L. 117-169 sec. 30001 (uncodified) | Appropriation authority | Expired | not specified in sec. 30001 (DPA delegations apply) |
 | International Emergency Economic Powers Act: use for tariffs | 50 U.S.C. 1701 | Trade authority | Terminated | the President |
 | IRA sec. 50143: Domestic manufacturing conversion grants | 42 U.S.C. 16062 (underlying program) | Appropriation authority | In force | the Secretary of Energy |
 | IRA sec. 50151: Transmission facility financing | 42 U.S.C. 18715 | Credit authority | In force | the Secretary of Energy |

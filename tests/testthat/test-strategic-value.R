@@ -68,7 +68,7 @@ test_that("the three families: market unchanged, commons and option on yes 1 / p
   expect_equal(x$siv_score[1], mean(c(0.8, 0.5, 0)))
   expect_equal(x$siv_score[3], 0.6 / 3)
   expect_equal(x$siv_cap[1:3], c(NA, NA, "market_only"))
-  # the fixed score scale (config scale score); Deployment is decided on deployment_need
+  # the fixed score scale (config scale score); Deployment is decided on the Deploy priority
   sc <- sp_siv_cfg(sv_cfg())
   expect_equal(sc$scale, "score")
   expect_equal(x$strategic_industrial_value[1:2], sp_siv_score_scale(x$siv_score[1:2], sc$score_threshold, sc$prize_threshold))
@@ -412,8 +412,8 @@ test_that("a large-yard case is Watch before the prize and the triage are read, 
   # the same node without the case: Catch Up on its prize and pathway
   expect_equal(sp_decision_choice(lo(large_yard_case = FALSE), sv_cfg(), sv_post())$strategic_choice, "catch_up")
   # Deployment & Use is unchanged: decided on deployment need whatever the large-yard case
-  expect_equal(sp_decision_choice(sv_cell(supply_chain = "Deployment", deployment_need = 0.9), sv_cfg(), sv_post())$strategic_choice,
-               "accelerate")
+  expect_equal(sp_decision_choice(sv_cell(supply_chain = "Deployment", deploy_priority = "high"), sv_cfg(), sv_post())$strategic_choice,
+               "deploy_high")
   # position_first (the default, the paper's gate order): a high Competitive Position goes on to the triage
   expect_true(sp_ly_cfg(sv_cfg())$position_first)
   expect_equal(sp_decision_choice(sv_cell(), sv_cfg(), sv_post())$strategic_choice, "preserve")

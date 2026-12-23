@@ -1,0 +1,115 @@
+plant_id,plant_name,cz2020,event_type,event_year,in_data,excluded_reason,clean,note,used
+USLV074,Buffalo Assembly,359,closure,1958,FALSE,"Corrected: Ford's Buffalo light-vehicle assembly ended in 1958 (Fuhrmann Boulevard plant; operations moved to Lorain, OH), not 2007, so closure_year is now 1958, which is outside the 1999-2023 event window; the only Ford site operating in Erie County after that is Buffalo Stamping (Woodlawn/Hamburg, opened 1950, still operating), a stamping plant, and CBP shows only heavy-truck (336120) establishments in Erie County in 1998-2001, so there is no 1999-2023 light-vehicle assembly closure event here.",TRUE,"",FALSE
+USLV072,Mahwah Assembly,347,closure,1980,FALSE,"",TRUE,"",FALSE
+USLV060,Fremont Assembly (GM),39,closure,1982,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV073,San Jose Assembly (Ford Milpitas),51,closure,1984,FALSE,"",TRUE,"",FALSE
+USLV096,GM St. Louis Assembly,140,closure,1986,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV087,Detroit (Clark Street) Assembly,252,closure,1987,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV086,Norwood Assembly,205,closure,1987,FALSE,"",TRUE,"",FALSE
+USLV089,Pontiac Assembly,252,closure,1988,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV082,Leeds Assembly,174,closure,1988,FALSE,"",TRUE,"",FALSE
+USLV063,Volkswagen Westmoreland Assembly,441,closure,1988,FALSE,"",TRUE,"",FALSE
+USLV064,American Motors Kenosha,132,closure,1988,FALSE,"",TRUE,"",FALSE
+USLV078,Framingham Assembly,234,closure,1989,FALSE,"",TRUE,"",FALSE
+USLV075,Atlanta Lakewood Assembly,100,closure,1990,FALSE,"",TRUE,"",FALSE
+USLV092,Van Nuys Assembly,18,closure,1992,FALSE,"",TRUE,"",FALSE
+USLV093,Willow Run Assembly,252,closure,1993,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV085,North Tarrytown Assembly,366,closure,1996,FALSE,"",TRUE,"",FALSE
+USLV095,Buick City,252,closure,1999,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV066,Edison Assembly,347,closure,2004,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV076,Baltimore Assembly,232,closure,2005,TRUE,"",TRUE,"",TRUE
+USLV080,Lansing Car Assembly,249,closure,2005,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV083,Linden Assembly,347,closure,2005,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV071,Lorain Assembly,398,closure,2005,TRUE,"",TRUE,"",TRUE
+USLV065,Atlanta Assembly (Ford Hapeville),100,closure,2006,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV081,Lansing Craft Centre,249,closure,2006,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV070,St. Louis Assembly Plant (Ford Hazelwood),140,closure,2006,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV088,Oklahoma City Assembly,415,closure,2006,TRUE,"",TRUE,"",TRUE
+USLV068,Wixom Assembly Plant,252,closure,2007,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV067,Norfolk Assembly,379,closure,2007,TRUE,"",TRUE,"",TRUE
+USLV059,Newark Assembly,72,closure,2008,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV077,Doraville Assembly,100,closure,2008,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV084,Moraine Assembly,402,closure,2008,TRUE,"",TRUE,"",TRUE
+USLV094,Wilmington Assembly,72,closure,2009,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV090,Pontiac East Assembly,252,closure,2009,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV058,Saint Louis Assembly,140,closure,2009,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV079,Janesville Assembly Plant,557,closure,2009,TRUE,"",TRUE,"",TRUE
+USLV061,NUMMI,39,closure,2010,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV069,Twin Cities Assembly Plant,258,closure,2011,TRUE,"",TRUE,"",TRUE
+USLV091,Shreveport Operations,224,closure,2012,TRUE,"",TRUE,"",TRUE
+USLV062,Diamond-Star Motors / Mitsubishi Motor Manufacturing of America,127,closure,2016,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV057,Lordstown Assembly,404,closure,2019,TRUE,"",TRUE,"",TRUE
+USLV085,North Tarrytown Assembly,366,opening,1900,FALSE,"",TRUE,"",FALSE
+USLV080,Lansing Car Assembly,249,opening,1901,FALSE,"",TRUE,"",FALSE
+USLV064,American Motors Kenosha,132,opening,1902,FALSE,"",TRUE,"",FALSE
+USLV095,Buick City,252,opening,1904,FALSE,"",TRUE,"",FALSE
+USLV024,Toledo Assembly Complex,405,opening,1910,FALSE,"",TRUE,"",FALSE
+USLV079,Janesville Assembly Plant,557,opening,1919,FALSE,"",TRUE,"",FALSE
+USLV087,Detroit (Clark Street) Assembly,252,opening,1921,FALSE,"",TRUE,"",FALSE
+USLV086,Norwood Assembly,205,opening,1923,FALSE,"",TRUE,"",FALSE
+USLV069,Twin Cities Assembly Plant,258,opening,1925,FALSE,"",TRUE,"",FALSE
+USLV067,Norfolk Assembly,379,opening,1925,FALSE,"",TRUE,"",FALSE
+USLV075,Atlanta Lakewood Assembly,100,opening,1927,FALSE,"",TRUE,"",FALSE
+USLV089,Pontiac Assembly,252,opening,1927,FALSE,"",TRUE,"",FALSE
+USLV082,Leeds Assembly,174,opening,1929,FALSE,"",TRUE,"",FALSE
+USLV074,Buffalo Assembly,359,opening,1931,FALSE,"",TRUE,"",FALSE
+USLV076,Baltimore Assembly,232,opening,1935,FALSE,"",TRUE,"",FALSE
+USLV083,Linden Assembly,347,opening,1937,FALSE,"",TRUE,"",FALSE
+USLV025,Warren Truck Assembly,252,opening,1938,FALSE,"",TRUE,"",FALSE
+USLV092,Van Nuys Assembly,18,opening,1947,FALSE,"",TRUE,"",FALSE
+USLV094,Wilmington Assembly,72,opening,1947,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV077,Doraville Assembly,100,opening,1947,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV065,Atlanta Assembly (Ford Hapeville),100,opening,1947,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV005,Flint Assembly,252,opening,1947,FALSE,"",TRUE,"",FALSE
+USLV078,Framingham Assembly,234,opening,1948,FALSE,"",TRUE,"",FALSE
+USLV070,St. Louis Assembly Plant (Ford Hazelwood),140,opening,1948,FALSE,"",TRUE,"",FALSE
+USLV066,Edison Assembly,347,opening,1948,FALSE,"",TRUE,"",FALSE
+USLV059,Newark Assembly,72,opening,1951,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV084,Moraine Assembly,402,opening,1951,FALSE,"",TRUE,"",FALSE
+USLV015,Kansas City Assembly Plant,174,opening,1953,FALSE,"",TRUE,"",FALSE
+USLV001,Arlington Assembly,508,opening,1954,FALSE,"",TRUE,"",FALSE
+USLV073,San Jose Assembly (Ford Milpitas),51,opening,1955,FALSE,"",TRUE,"",FALSE
+USLV017,Louisville Assembly Plant,148,opening,1955,FALSE,"",TRUE,"",FALSE
+USLV072,Mahwah Assembly,347,opening,1955,FALSE,"",TRUE,"",FALSE
+USLV068,Wixom Assembly Plant,252,opening,1957,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV018,Michigan Assembly Plant,252,opening,1957,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV071,Lorain Assembly,398,opening,1958,FALSE,"",TRUE,"",FALSE
+USLV093,Willow Run Assembly,252,opening,1959,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV058,Saint Louis Assembly,140,opening,1959,FALSE,"",TRUE,"",FALSE
+USLV060,Fremont Assembly (GM),39,opening,1963,FALSE,"",TRUE,"",FALSE
+USLV026,Belvidere Assembly Plant,124,opening,1965,FALSE,"",TRUE,"",FALSE
+USLV057,Lordstown Assembly,404,opening,1966,FALSE,"",TRUE,"",FALSE
+USLV016,Kentucky Truck Plant,148,opening,1969,FALSE,"",TRUE,"",FALSE
+USLV090,Pontiac East Assembly,252,opening,1972,FALSE,"",TRUE,"",FALSE
+USLV063,Volkswagen Westmoreland Assembly,441,opening,1978,FALSE,"",TRUE,"",FALSE
+USLV088,Oklahoma City Assembly,415,opening,1979,FALSE,"",TRUE,"",FALSE
+USLV002,Bowling Green Assembly,200,opening,1981,FALSE,"",TRUE,"",FALSE
+USLV091,Shreveport Operations,224,opening,1981,FALSE,"",TRUE,"",FALSE
+USLV039,Honda Marysville Auto Plant,406,opening,1982,FALSE,"",TRUE,"",FALSE
+USLV009,Orion Assembly,252,opening,1983,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV011,Wentzville Assembly,140,opening,1983,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV043,Nissan Smyrna Assembly Plant,465,opening,1983,FALSE,"",TRUE,"",FALSE
+USLV061,NUMMI,39,opening,1984,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV003,Factory Zero (Detroit/Hamtramck Assembly),252,opening,1985,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV006,Fort Wayne Assembly,143,opening,1986,FALSE,"",TRUE,"",FALSE
+USLV081,Lansing Craft Centre,249,opening,1988,FALSE,"",TRUE,"",FALSE
+USLV040,Honda East Liberty Auto Plant,409,opening,1989,FALSE,"",TRUE,"",FALSE
+USLV010,Spring Hill Manufacturing,474,opening,1990,FALSE,"",TRUE,"",FALSE
+USLV021,Detroit Assembly Complex - Jefferson,252,opening,1991,FALSE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV054,BMW Plant Spartanburg,385,opening,1994,FALSE,"",TRUE,"",FALSE
+USLV055,Mercedes-Benz U.S. International,4,opening,1997,FALSE,"",TRUE,"",FALSE
+USLV008,Lansing Grand River Assembly,249,opening,1999,TRUE,"",TRUE,"",TRUE
+USLV041,Honda Manufacturing of Alabama,6,opening,2001,TRUE,"",TRUE,"",TRUE
+USLV046,Hyundai Motor Manufacturing Alabama,1,opening,2004,TRUE,"",TRUE,"",TRUE
+USLV014,Dearborn Truck Plant,252,opening,2004,TRUE,"Same-site replacement: Dearborn Truck (2004) replaced Dearborn Assembly on the Rouge site, so the county gained no new anchor; Wayne County also hosts six other listed plants.",FALSE,another plant event in the county within 5 years,FALSE
+USLV007,Lansing Delta Township Assembly,249,opening,2006,TRUE,"Adjacent-county replacement: Lansing Delta Township (Eaton, 2006) followed the closure of Lansing Car Assembly (Ingham, 2005) in the same metro area; the same-county clean rule does not catch it.",FALSE,another plant event in the county within 5 years,FALSE
+USLV042,Honda Manufacturing of Indiana,150,opening,2008,TRUE,"",TRUE,"",TRUE
+USLV027,Tesla Fremont Factory,39,opening,2010,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV037,Toyota Motor Manufacturing Mississippi,277,opening,2011,TRUE,"",TRUE,"",TRUE
+USLV049,Volkswagen Chattanooga Assembly Plant,101,opening,2011,TRUE,"",TRUE,"",TRUE
+USLV052,Volvo Car Charleston Plant,451,opening,2018,TRUE,"",TRUE,"",TRUE
+USLV038,Mazda Toyota Manufacturing USA,10,opening,2021,TRUE,"",TRUE,"",TRUE
+USLV032,Lucid AMP-1,16,opening,2021,TRUE,"",TRUE,"",TRUE
+USLV030,Rivian Normal Factory,127,opening,2021,TRUE,"",FALSE,another plant event in the county within 5 years,FALSE
+USLV028,Gigafactory Texas,482,opening,2021,TRUE,"",TRUE,"",TRUE
+USLV047,Hyundai Motor Group Metaplant America,98,opening,2024,FALSE,"",TRUE,"",FALSE

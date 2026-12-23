@@ -11,7 +11,7 @@ item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Japan's capability, not the technology), confidence, rationale, objectives from the AIB strategic choice (`strategic_position_tbl`). Where Japan has no domestic production (minerals, oil, gas, coal), the capability is overseas equity and offtake and is called mature. |
 | `records.yml` | 41 policy records from GTA NIPO, IEA PAMS and statute (7 added 2026-11-26 after the competitiveness-gap review; 1 added 2026-12-08 from the subsidy-value ledger). |
-| `nipo_screen.csv` | All 130 Japan NIPO measures linked to these cells (December 2026 extract): 41 folded, 89 excluded (semiconductors, JBIC loans for overseas plants, machine tools). |
+| `nipo_screen.csv` | All 133 Japan NIPO measures linked to these cells (January 2027 extract): 43 folded, 90 excluded (semiconductors, JBIC loans for overseas plants, machine tools). |
 | `pams_screen.csv` | All 76 IEA PAMS candidates: 22 folded, 54 excluded (strategies, partnerships, efficiency measures, superseded laws). |
 
 Rebuild the screens (extract with `OPSI_IPS_ISO3=JPN` / `OPSI_IPS_PAMS_COUNTRY=Japan` and the 11-technology `OPSI_IPS_TECHS`; see

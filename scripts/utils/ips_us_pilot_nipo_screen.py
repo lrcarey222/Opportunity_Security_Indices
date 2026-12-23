@@ -141,6 +141,13 @@ excl("Old tariff reclassification, AGOA change, binational bank loans, biogas, s
      [139461, 70334, 133125, 139472, 137743, 158640, 133725, 117158, 162704])
 excl("Subnational incentive from before 2017 to a named plant or firm; likely lapsed and not verified in force", [19741, 13484, 19738])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+assign("US-232-POLYSILICON", [146770, 158358, 158362, 158360])
+excl("Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)",
+     [163797, 163796, 163580, 163565, 163755])
+excl("EXIM export finance for a single exporter linked through broad HS codes (fuel-cell plants, eVTOL, mining machinery, cryogenic and engine equipment, tanks); not these cells' instruments", [163781, 163570, 163569, 163575, 163800, 163806, 163574, 163559, 163557, 163556])
+excl("AD/CVD on prestressed concrete steel wire strand (construction steel), linked to grid components through a shared HS code", [105858, 105553])
+
 semi = re.compile(r"CHIPS|semiconductor|Semiconductor|quantum|Intel|TSMC|GlobalFoundr|Micron|SK Hynix|Natcast|microelectronics|Huawei|SMIC|Qualcomm|"
                   r"Lattice|Applied Materials|Polar Semiconductor|Bosch|Powerex|Infinera|Rocket Lab|Coherent|BAE Syst|GlobalWafers|SK Siltron|I-Pulse|Oregon CHIPS|Texas CHIPS|"
                   r"export controls on semiconductor|high-technology goods|Commerce Department awards Applied|Department of Commerce awards USD 77|Bae Syst")

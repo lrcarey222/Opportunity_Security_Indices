@@ -17,7 +17,7 @@ Executive department established by the Department of Energy Organization Act (4
 | dpa_title_i | Defense Production Act of 1950 Title I: priorities and allocations | 50 U.S.C. 4511-4518 | delegated_implementer | in_force_amended | source_checked |
 | dpa_title_iii | Defense Production Act of 1950 Title III: expansion of productive capacity and supply | 50 U.S.C. 4531-4534 (principally 4533) | delegated_implementer | in_force_amended | source_checked |
 | dpa_title_vii | Defense Production Act of 1950 Title VII: general provisions (incl. voluntary agreements, definitions, sunset) | 50 U.S.C. 4551-4568 | delegated_implementer | in_force_amended | source_checked |
-| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act |  | delegated_implementer | expired | ai_extracted |
+| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | P.L. 117-169 sec. 30001 (uncodified) | delegated_implementer | expired | ai_extracted |
 | arpa_e_42usc16538 | Advanced Research Projects Agency-Energy (America COMPETES Act sec. 5012) | 42 U.S.C. 16538 | decision_maker | in_force | ai_extracted |
 | irc_48c | Qualifying advanced energy project credit | 26 U.S.C. 48C | consulted_party | in_force_amended | source_checked |
 | irc_48 | Energy credit (energy investment tax credit) | 26 U.S.C. 48 | consulted_party | in_force_phasing_out | source_checked |
@@ -133,7 +133,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 | political_durability | descriptive_audit | gao2026funding-f3 | gao2026funding: U.S. Government Accountability Office, GAO-26-109087 (2026) | The 2025 reconciliation act rescinded about $13.5 billion of unobligated DOE IRA authority ($9.7 billion of it at the loan-financing office), and DOE's review cancelled 155 awards worth $9.1 billion while continuing 381 worth $19.6 billion; recipients were appealing 93 cancellations and 12 had been reinstated. |
 | program_implementation | causal_research | howell2017financing-f1 | howell2017financing: American Economic Review (2017) | Winning a Phase 1 award at the cutoff raises the probability of later venture capital investment by roughly 9 to 10 percentage points from a base near 10 percent; the author finds no average crowding out of private capital. |
 | program_implementation | causal_research | howell2017financing-f5 | howell2017financing: American Economic Review (2017) | Phase 2 awards, though several times larger, show no consistently positive effect on later venture capital; joint estimates are zero to negative and imprecise, and Phase 2 also shows no effect on revenue, survival or exit. |
-| program_implementation | qualitative_institutional | INST-003 |  | Curated institutional case: Competitive, scored grant allocation with a budget cutoff (SBIR). |
+| program_implementation | qualitative_institutional | INST-003 | Curated institutional case | Curated institutional case: Competitive, scored grant allocation with a budget cutoff (SBIR). |
 
 ## Sources
 uscode_42_7131; uscode_42_7132; uscode_42_7133; uscode_50_3021; uscode_50_4565; agency_doe_leadership; agency_doe_org_chart_2026_08_03; agency_doe_realignment_2025_11_20; pl_119_74; repo_fedspend_program_map; ips_us_pilot_records

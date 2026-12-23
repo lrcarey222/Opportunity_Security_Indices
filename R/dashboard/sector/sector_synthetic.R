@@ -365,21 +365,23 @@ sector_synthetic_parts <- function(dict) {
   add("production.ev_region", em, reg, 2024, c(12.4047, 2.369, 2.5))
   add("production.ev_region_sales", emd, reg, 2024, c(11.23, 2.226, 4.0))
   add("manufacturing.ev_net_export_ratio", em, reg, 2024, c(0.1045948, 0.064240791, -0.375))
-  # IEA ETP shares: one figure per technology's manufacturing, filed at one stage (batteries at
-  # Components, solar at Assembly) and shown on both with the note same_figure_pair.
+  # IEA ETP electrolyser shares (Green Hydrogen): one figure for the technology's manufacturing, filed
+  # at Assembly and shown on both stages with the note same_figure_pair; a 0 is "under 1% or not
+  # reported" (nq).
   ent <- c("E:iea_etp:china", "E:iea_etp:eu", "E:iea_etp:us")
+  hc <- "cell:green-hydrogen-components"
+  ha <- "cell:green-hydrogen-assembly"
+  for (k in c(hc, ha)) {
+    add("manufacturing.share_etp", k, ent, 2024, c(0.6, 0.16, 0.1))
+    addw("manufacturing.share_etp", k, 2024, 1, "one")
+  }
+  # CIM country shares of the stage's own product (modules at Solar Assembly): operational 2025 and the
+  # GCIM pipeline to 2030, each summing to 1 over the listed economies; no pair copy.
   sa <- "cell:solar-assembly"
-  sc <- "cell:solar-components"
-  for (k in c(bc, ba)) {
-    add("manufacturing.share_now", k, ent, 2024, c(0.76, 0.08, 0.07))
-    add("manufacturing.share_2035", k, ent, 2035, c(0.68, 0.11, 0.15))
-    addw("manufacturing.share_now", k, 2024, 1, "one")
-    addw("manufacturing.share_2035", k, 2035, 1, "one")
-  }
-  for (k in c(sc, sa)) {
-    add("manufacturing.share_now", k, ent, 2024, c(0.79, 0, 0), c("obs", "nq", "nq"))
-    addw("manufacturing.share_now", k, 2024, 1, "one")
-  }
+  add("manufacturing.share_now", sa, c("CHN", "IDN", "USA", "DEU", "JPN"), 2025, c(0.85, 0.05, 0.06, 0.04, 0), c("obs", "obs", "obs", "obs", "zero"))
+  add("manufacturing.share_2030", sa, c("CHN", "IDN", "USA", "DEU", "JPN"), 2030, c(0.8, 0.06, 0.1, 0.03, 0.01))
+  addw("manufacturing.share_now", sa, 2025, 1, "one")
+  addw("manufacturing.share_2030", sa, 2030, 1, "one")
 
   # Investment (CIM), 2018-2025; 2025 rows are estimates for solar and the critical minerals.
   # Manufacturing capex has no product detail: the same amount on Components and Assembly (note
@@ -406,9 +408,8 @@ sector_synthetic_parts <- function(dict) {
     if (!is.na(note)) inv_notes[[length(inv_notes) + 1]] <- tibble::tibble(var = "investment.annual", item_key = paste0("cell:", inv$cell[i]), geo = inv$geo[i],
                                                                          year = yrs, note = note)
   }
-  etp_notes <- dplyr::bind_rows(lapply(c(bc, ba, sc, sa), function(k) {
-    dplyr::bind_rows(tibble::tibble(var = "manufacturing.share_now", item_key = k, geo = ent, year = 2024L, note = SECTOR_PAIR_NOTE),
-                     if (k %in% c(bc, ba)) tibble::tibble(var = "manufacturing.share_2035", item_key = k, geo = ent, year = 2035L, note = SECTOR_PAIR_NOTE))
+  etp_notes <- dplyr::bind_rows(lapply(c(hc, ha), function(k) {
+    tibble::tibble(var = "manufacturing.share_etp", item_key = k, geo = ent, year = 2024L, note = SECTOR_PAIR_NOTE)
   }))
   for (cl in unique(inv$cell)) for (yr in 2018:2025) {
     x <- dplyr::bind_rows(f)

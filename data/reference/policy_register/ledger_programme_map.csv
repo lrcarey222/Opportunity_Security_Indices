@@ -1,0 +1,122 @@
+country,program_regex,tech_regex,policy_id,basis,note
+CHN,^NEV vehicle purchase tax exemption,.*,CHN-NEV-PURCHASE-TAX,named,Same tax exemption
+CHN,NEV promotion subsidies$,.*,CHN-NEV-PURCHASE-TAX,predecessor,"2009-22 purchase subsidies, which the record says the tax exemption followed"
+CHN,^2022 clearance of renewable subsidy arrears,.*,CHN-RE-LAW-PRICING,named,Record covers legacy feed-in tariff arrears
+CHN,unconventional natural gas production subsidy,.*,CHN-UPSTREAM-SUPPORT,component,Record includes the coalbed-methane (unconventional gas) subsidies
+MEX,^Aportaciones patrimoniales a Pemex,.*,MEX-PEMEX-STATE,named,Pemex capitalisation
+MEX,^Derecho Petrolero para el Bienestar,.*,MEX-PEMEX-STATE,named,The new petroleum duty for welfare
+MEX,P-Caps|pago a proveedores de Pemex|Deer Park|^Cobro anticipado de pagar|banca de desarrollo a Pemex,.*,MEX-PEMEX-STATE,component,Other federal capital support to Pemex
+MEX,Derecho por la Utilidad Compartida|^Est.mulos fiscales a Pemex,.*,MEX-PEMEX-STATE,predecessor,Relief from the upstream duties that the new petroleum duty replaced
+MEX,^ISRE\.DF\.6 ,.*,MEX-RE-ACCELERATED-DEPRECIATION,named,LISR art. 34 XIII immediate deduction
+MEX,^ISRE\.D\.1\.b ,.*,MEX-EV-INCENTIVES,named,Income-tax deduction for EV purchase
+MEX,^IE\.E\.3 ISAN|^EF\.L\.16 ,.*,MEX-EV-INCENTIVES,component,Federal EV tax incentive in the bundled record
+MEX,13 centrales de Iberdrola,.*,MEX-IBERDROLA-ACQUISITION,named,FONADIN equity share
+DEU,^EEG account financing,.*,DEU-EEG,named,Federal budget financing of EEG payments
+DEU,^Umweltbonus,.*,DEU-EV-PURCHASE-2026,predecessor,Ended December 2023; the record is the 2026 scheme
+DEU,^IPCEI ,.*,EU-IPCEI,named,German national aid under the IPCEIs
+DEU,^Charging and refuelling infrastructure,.*,DEU-EV-CHARGING,component,KTF charging title
+DEU,^Alternative-drive buses|^KsNI,.*,DEU-EV-PROCUREMENT,named,KTF bus and commercial-vehicle programmes
+DEU,^Floating LNG terminals,.*,DEU-LNG-TERMINALS,named,Federally chartered floating terminals
+DEU,Northvolt$,.*,DEU-NORTHVOLT-BOND,named,KfW convertible bond
+DEU,^TCTF scheme,.*,DEU-TCTF-NET-ZERO-SCHEME,named,SA.108068
+DEU,"\(NIP, KTF title",.*,DEU-NIP-HYDROGEN,named,National Innovation Programme
+DEU,^Hydrogen core network financing,.*,DEU-H2-CORE-NETWORK,named,Amortisation account loans
+BRA,^REPETRO-SPED,.*,BRA-REPETRO,named,Same regime
+BRA,^SUDENE 75%|^SUDAM 75%,.*,BRA-SUDENE-SUDAM,named,Same incentive
+BRA,^REIDI,.*,BRA-REIDI,named,Same regime
+BRA,^Incentivised infrastructure debentures,.*,BRA-INFRA-DEBENTURES,named,Same incentive
+BRA,^Programa Mover,.*,BRA-MOVER,named,Same programme
+BRA,PROGRAMA FUNDO CLIMA$,.*,BRA-FUNDO-CLIMA,named,Climate Fund lines via BNDES
+BRA,PROGRAMA BNDES MAIS INOVA,.*,BRA-FINEP-ENERGY-INNOVATION,named,BNDES Mais Inovacao finance
+BRA,Angra 3,.*,BRA-ANGRA3,component,Capital and tax relief for completing Angra 3
+BRA,GERA..O DE ENERGIA SOLAR$|GERA..O DE ENERGIAS ALTERNATIVAS,^(Solar|Wind)$,BRA-BNDES-RENEWABLES-LC,named,BNDES finance for wind and solar farms
+EU,^CEF-Energy,.*,EU-CEF-ENERGY,named,Same programme
+EU,^Innovation Fund ,.*,EU-INNOVATION-FUND,named,All Innovation Fund calls
+EU,^European Hydrogen Bank,.*,EU-HYDROGEN-BANK,named,Same programme
+EU,^EIB (own-resource lending|Group energy security|direct loan \(European Battery),.*,EU-EIB-CLEAN-ENERGY,named,EIB lending inside the EU; the wind package and critical-materials facility keep their own links in policy_links_manual.csv
+FRA,^CSPE - soutien EnR electriques,.*,FRA-RENEWABLE-TENDERS,named,Feed-in tariffs and complement de remuneration
+FRA,^Bonus ecologique|^Leasing social,.*,FRA-EV-BONUS-ECOSCORE,named,Purchase bonus and social leasing
+FRA,^IPCEI ,.*,EU-IPCEI,named,French national aid under the IPCEIs
+FRA,^C3IV,.*,FRA-C3IV,named,Same tax credit
+FRA,^France 2030 - State aid SA \(RDI framework\),^Batteries$,FRA-BATTERY-GIGAFACTORY-AID,named,Verkor award
+FRA,^Battery acceleration strategy,.*,FRA-BATTERY-GIGAFACTORY-AID,component,Residual France 2030 battery awards
+FRA,^AAP Metaux critiques,.*,FRA-CRITICAL-METALS,named,Critical metals call for projects
+ITA,^Ecobonus auto,.*,ITA-EV-INCENTIVES,named,Vehicle Ecobonus (not the building Ecobonus)
+ITA,^PNRR (M2C2 I2\.1|M2C2 I2\.2|M7 I1\.1|M7 I4\.1|M7 I7\.1) ,.*,ITA-PNRR-GRIDS,named,Investments named in the record
+ITA,^PNRR M2C2 I1\.1 Agrivoltaics|^PNRR M2C2 I1\.2 Energy communities,.*,ITA-RRF-RENEWABLES,named,Investments named in the record
+ITA,^PNRR M7 I16\.1 ,.*,ITA-RRF-RENEWABLES,component,Recovery-plan support for SME self-generation
+ITA,^Transizione 5\.0,.*,ITA-TRANSIZIONE-5,named,Same tax credit
+ITA,^IPCEI ,.*,EU-IPCEI,named,Italian national aid under the IPCEIs
+ITA,^PNRR M2C2 I5\.2 |PNRR M2C2 I5\.1 ,.*,ITA-RRF-CLEANTECH-MFG,component,Recovery-plan manufacturing investments M2C2 5.1 and 5.2
+ITA,^PNRR M2C2 I3\.4 ,.*,ITA-H2-VALLEYS,component,Recovery-plan hydrogen transport and refuelling
+ITA,^PNRR M2C2 I4\.3 EV charging|^Bonus colonnine,.*,ITA-EV-CHARGING,named,Charging subsidies
+ITA,^Contratti di sviluppo \(SA\.50064\)$,^Batteries$,ITA-BATTERY-MFG,component,FAAM (FIB) development contract
+ITA,^Contratti di sviluppo \(SA\.101250\)$,^Solar$,ITA-SOLAR-MFG,component,Solitek and Midsummer PV plants
+JPN,^Green Innovation Fund,^Green Hydrogen$,JPN-GI-HYDROGEN,named,Fund's hydrogen projects
+JPN,^Green Innovation Fund,^Wind$,JPN-GI-OFFSHORE-WIND,named,Fund's offshore wind project
+JPN,^Green Innovation Fund,^Solar$,JPN-GI-PEROVSKITE,named,Fund's next-generation solar project
+JPN,^Green Innovation Fund,^(Batteries|Electric Vehicles)$,JPN-GI-AUTO,named,Fund's battery and motor projects
+JPN,^Clean energy vehicle purchase subsidy,.*,JPN-CEV-SUBSIDY,named,All yearly tranches
+JPN,^Clean energy vehicle \+ infrastructure,.*,JPN-CEV-SUBSIDY,component,Combined vehicle and charging budget line before FY2023
+JPN,^Charging and hydrogen refuelling|^Hydrogen refuelling station deployment,.*,JPN-EV-CHARGING,named,Record covers chargers and hydrogen stations
+CAN,Trans Mountain|^Canada Account (loan guarantee on syndicated|non-revolving loan refinancing),.*,CAN-PIPELINE-SUPPORT,named,Federal ownership and financing of Trans Mountain
+CAN,^Incentives for Zero-Emission Vehicles,.*,CAN-IZEV,predecessor,iZEV paused January 2025; the record is the 2026 programme that replaced it
+CAN,^SIF Stream,^(Batteries|Electric Vehicles)$,CAN-SIF-EV-SUPPLY-CHAIN,component,SIF awards to the EV and battery supply chain
+CAN,^Clean Technology Investment Tax Credit,.*,CAN-CLEAN-TECH-ITC,named,"Same credit; its dollars are tagged EVs in the ledger, which the record does not cover"
+CAN,^Clean Electricity Investment Tax Credit,.*,CAN-CLEAN-ELECTRICITY-ITC,named,Same credit
+CAN,^Clean Technology Manufacturing Investment Tax Credit,.*,CAN-CTM-ITC,named,Same credit
+CAN,^Smart Renewables and Electrification,.*,CAN-SREPS,named,Same programme
+CAN,^CIB ,^Nuclear$,CAN-DARLINGTON-SMR,named,CIB loan to the Darlington SMR
+CAN,^CIB ,.*,CAN-CIB,named,Canada Infrastructure Bank loans
+CAN,^Zero Emission Transit Fund,.*,CAN-ZETF,named,Same programme
+CAN,^Clean Fuels Fund,.*,CAN-CLEAN-FUELS-FUND,named,Same programme
+CAN,^Zero Emission Vehicle Infrastructure|legacy incl\. EV infrastructure,.*,CAN-ZEVIP,named,ZEVIP and earlier charging initiatives
+CAN,^Contributions to electric vehicle battery manufacturers,.*,CAN-BATTERY-PRODUCTION-SUBSIDIES,named,Same subsidies
+CAN,^Critical Minerals (Infrastructure Fund|Innovation and Global),.*,CAN-CRITICAL-MINERALS-PROGRAMS,named,Critical Minerals Strategy programmes
+ZAF,^Eskom Debt Relief Act,.*,ZAF-ESKOM-DEBT-RELIEF,named,Debt relief advances
+ZAF,^Diesel refund,.*,ZAF-DIESEL-REFUND,named,Same refund
+ZAF,section 12BA|section 6C,.*,ZAF-RENEWABLE-TAX-INCENTIVES,named,Section 12BA allowance and rooftop solar rebate
+GBR,^Electric Car Grant,.*,UK-ELECTRIC-CAR-GRANT,named,Same grant
+GBR,^DRIVE35|^Automotive Transformation Fund,.*,UK-DRIVE35-ATF,named,Same programme
+GBR,^FLOWMIS|^Floating Offshore Wind Manufacturing|^OWMIS,.*,UK-WIND-GRID-MFG,named,Offshore wind manufacturing schemes
+GBR,^Rapid Charging Fund,.*,UK-EV-CHARGING,named,Named in the record
+GBR,^Net Zero Hydrogen Fund,.*,UK-H2-SUPPORT,named,Named in the record
+GBR,^Nuclear Fuel Fund,.*,UK-NUCLEAR-FUEL,named,Named in the record
+IND,^PM Surya Ghar,.*,IND-PM-SURYA-GHAR,named,Same scheme
+IND,^Solar Power \(Grid\),.*,IND-SOLAR-GRID-PROGRAMME,named,Same programme
+IND,^DAE Research and Development,.*,IND-DAE-NUCLEAR-RD,named,Same programme
+IND,^Budgetary support to NPCIL,.*,IND-PHWR-FLEET,component,"Equity for NPCIL, which builds the fleet"
+IND,^FAME India,.*,IND-PM-EDRIVE,predecessor,"FAME I and II, which PM E-DRIVE followed"
+IND,^PM E-DRIVE,.*,IND-PM-EDRIVE,named,Same scheme
+IND,^PM-KUSUM,.*,IND-PM-KUSUM,named,Same scheme
+IND,^Exploration of Coal and Lignite,.*,IND-COAL-EXPLORATION,named,Same scheme
+IND,^Strategic Petroleum Reserve,.*,IND-SPR,named,"Crude purchases, operation and Phase II"
+IND,^Green Energy Corridor,.*,IND-GREEN-ENERGY-CORRIDOR,named,Same programme
+IND,^PLI Automobile,.*,IND-PLI-AUTO,named,Same scheme
+ARG,Res\. MINEM 46/2017,.*,ARG-UNCONVENTIONAL-GAS-INCENTIVE,named,"Same programme, federal and royalty parts"
+ARG,Plan Gas\.Ar,.*,ARG-PLAN-GAS,named,"Same programme, federal and royalty parts"
+ARG,^Transfers to Yacimientos Carboniferos,.*,ARG-YCRT,named,Same transfers
+ARG,^Regimen de fomento de energias renovables,.*,ARG-RENEWABLES-LAW,named,Laws 26.190 and 27.191
+ARG,^Regimen de Inversiones Mineras,.*,ARG-MINING-INVESTMENT-LAW,named,Law 24.196
+ARG,Gasoducto Norte,.*,ARG-GAS-PIPELINE-BUILD,named,Northern pipeline reversal
+ARG,RA-10 \(|CAREM-25,.*,ARG-NUCLEAR-PROGRAMME,named,Projects named in the record
+ARG,^Programa (Desarrollos y Suministros para la Energia Nuclear|Suministros y Tecnologia del Ciclo),.*,ARG-NUCLEAR-PROGRAMME,component,Other CNEA nuclear programmes
+KOR,^Zero-emission vehicle purchase subsidies,.*,KOR-EV-PURCHASE-SUBSIDY,named,Same subsidy
+KOR,^Electric vehicle purchase subsidies and charging,.*,KOR-EV-PURCHASE-SUBSIDY,component,Combined purchase and charging budget line
+KOR,^EV charging infrastructure|^Zero-emission vehicle charging infrastructure,.*,KOR-EV-CHARGING,named,Charger deployment subsidies
+AUS,^Electric Car Discount,.*,AUS-EV-FBT-EXEMPTION,named,Same exemption
+AUS,^Cheaper Home Batteries,.*,AUS-HOME-BATTERIES,named,Same programme
+AUS,^Activating a Regional Hydrogen|^Townsville Hydrogen Hub|^Regional Hydrogen Hubs,.*,AUS-H2-HUBS,named,Regional hydrogen hub grants
+AUS,^Community Solar Banks,.*,AUS-COMMUNITY-ENERGY,named,Named in the record
+IDN,^Penyertaan Modal Negara (tunai|non-tunai \(BMN\))$,^Electric Grid$,IDN-PLN-CAPITAL,named,Capital injections into PLN
+IDN,^Penyertaan Modal Negara non-tunai \(PP (48/2023|50/2020)\),^Gas$,IDN-PERTAMINA-STATE,named,Capital injections into Pertamina
+IDN,^II\.A\.1 Tax holiday,^Batteries$,IDN-SMELTER-TAX-HOLIDAY,named,"Pioneer-industry tax holiday, nickel and battery materials share"
+IDN,KBLBB|PPnBM nol persen untuk kendaraan listrik,.*,IDN-EV-PROGRAMME,named,"Duty, luxury-tax and VAT relief for battery EVs"
+IDN,sepeda motor listrik,.*,IDN-EV-PROGRAMME,component,Electric motorcycle grants under the EV acceleration programme
+IDN,^PPh DTP panas bumi,.*,IDN-GEOTHERMAL-TAX,named,Same tax support
+IDN,hulu migas,.*,IDN-UPSTREAM-FISCAL,named,Upstream oil and gas import and property tax relief
+TUR,^KDV istisnasi - petrol,.*,TUR-EXPLORATION-VAT-EXEMPTION,named,VAT Law art. 13/c
+TUR,^Butceden KIT'lere sermaye,^Coal$,TUR-COAL-STATE,named,Budget payments to the state coal companies
+SAU,Lucid DDTL|AMP-2,.*,SAU-PIF-EV-MFG,named,Lucid plant
+SAU,^SIDF energy-sector loan$|^NIF project finance$,^Green Hydrogen$,SAU-NEOM-H2,named,Both loans are to NEOM Green Hydrogen Company
+USA,^Rural Energy for America Program|^High Energy Cost Grants,.*,US-RURAL-TRIBAL-ENERGY-FINANCE,named,"REAP and High Energy Cost Grants, both named in the record"

@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-framework-scenarios",
   "schema_version": 1,
-  "data_release": "rel-1e35982a6636",
-  "built_at": "2026-12-11T00:00:00Z",
+  "data_release": "rel-9872ea79c1a0",
+  "built_at": "2026-12-16T00:00:00Z",
   "scenarios": [
     {
       "scenario_id": "FS_001",
@@ -30,9 +30,19 @@
           "definition": "The capability matters, but duplicating it at home is not the best answer. Rely on trusted partners or diversified supply, and make that reliance durable."
         },
         {
-          "value": "accelerate",
-          "label": "Accelerate",
-          "definition": "Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home."
+          "value": "deploy_high",
+          "label": "High deployment priority",
+          "definition": "Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_medium",
+          "label": "Medium deployment priority",
+          "definition": "Deploy more of the technology: one of the security, demand and climate cases for more of it is strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_low",
+          "label": "Low deployment priority",
+          "definition": "None of the security, demand and climate cases for deploying more of the technology is strong: no major push is called for. It says nothing about making the equipment at home."
         },
         {
           "value": "watch",
@@ -81,9 +91,19 @@
           "definition": "The capability matters, but duplicating it at home is not the best answer. Rely on trusted partners or diversified supply, and make that reliance durable."
         },
         {
-          "value": "accelerate",
-          "label": "Accelerate",
-          "definition": "Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home."
+          "value": "deploy_high",
+          "label": "High deployment priority",
+          "definition": "Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_medium",
+          "label": "Medium deployment priority",
+          "definition": "Deploy more of the technology: one of the security, demand and climate cases for more of it is strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_low",
+          "label": "Low deployment priority",
+          "definition": "None of the security, demand and climate cases for deploying more of the technology is strong: no major push is called for. It says nothing about making the equipment at home."
         },
         {
           "value": "watch",
@@ -214,9 +234,19 @@
           "definition": "The capability matters, but duplicating it at home is not the best answer. Rely on trusted partners or diversified supply, and make that reliance durable."
         },
         {
-          "value": "accelerate",
-          "label": "Accelerate",
-          "definition": "Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home."
+          "value": "deploy_high",
+          "label": "High deployment priority",
+          "definition": "Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_medium",
+          "label": "Medium deployment priority",
+          "definition": "Deploy more of the technology: one of the security, demand and climate cases for more of it is strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_low",
+          "label": "Low deployment priority",
+          "definition": "None of the security, demand and climate cases for deploying more of the technology is strong: no major push is called for. It says nothing about making the equipment at home."
         },
         {
           "value": "watch",
@@ -265,9 +295,19 @@
           "definition": "The capability matters, but duplicating it at home is not the best answer. Rely on trusted partners or diversified supply, and make that reliance durable."
         },
         {
-          "value": "accelerate",
-          "label": "Accelerate",
-          "definition": "Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home."
+          "value": "deploy_high",
+          "label": "High deployment priority",
+          "definition": "Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_medium",
+          "label": "Medium deployment priority",
+          "definition": "Deploy more of the technology: one of the security, demand and climate cases for more of it is strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_low",
+          "label": "Low deployment priority",
+          "definition": "None of the security, demand and climate cases for deploying more of the technology is strong: no major push is called for. It says nothing about making the equipment at home."
         },
         {
           "value": "watch",
@@ -316,9 +356,19 @@
           "definition": "The capability matters, but duplicating it at home is not the best answer. Rely on trusted partners or diversified supply, and make that reliance durable."
         },
         {
-          "value": "accelerate",
-          "label": "Accelerate",
-          "definition": "Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home."
+          "value": "deploy_high",
+          "label": "High deployment priority",
+          "definition": "Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_medium",
+          "label": "Medium deployment priority",
+          "definition": "Deploy more of the technology: one of the security, demand and climate cases for more of it is strong. It says nothing about making the equipment at home."
+        },
+        {
+          "value": "deploy_low",
+          "label": "Low deployment priority",
+          "definition": "None of the security, demand and climate cases for deploying more of the technology is strong: no major push is called for. It says nothing about making the equipment at home."
         },
         {
           "value": "watch",

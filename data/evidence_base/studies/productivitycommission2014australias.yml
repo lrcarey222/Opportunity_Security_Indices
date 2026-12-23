@@ -1,0 +1,145 @@
+study:
+  study_id: productivitycommission2014australias
+  title: "Australia's Automotive Manufacturing Industry"
+  authors: ["Productivity Commission"]
+  year: 2014
+  journal_or_publisher: "Productivity Commission, Inquiry Report No. 70, Canberra"
+  doi: ""
+  working_paper_id: "Inquiry Report No. 70"
+  url: "https://assets.pc.gov.au/inquiries/completed/automotive/report/automotive.pdf"
+  publication_status: government_evaluation
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Preliminary Findings Report (December 2013)", url: "https://assets.pc.gov.au/inquiries/completed/automotive/preliminary-findings-report/automotive-preliminary.pdf", relation: earlier_draft}
+    - {label: "Supplement: Economywide Modelling of Automotive Industry Change (April 2014), not read", url: "https://assets.pc.gov.au/inquiries/completed/automotive/supplement/automotive-supplement.pdf", relation: supplement}
+  summary: >-
+    Australian Government inquiry into public support for automotive manufacturing, completed in March 2014 after Ford,
+    Holden and Toyota had announced the end of local vehicle production. It estimates net combined assistance to the
+    industry, assesses the policy rationales for industry-specific support, and recommends ending industry-specific
+    assistance, relaxing second-hand import restrictions and relying mainly on generally available labour-market support
+    for adjustment. It estimates direct and supply-chain job losses and reviews evidence on regional adjustment funds.
+    It is an agency assessment with an explicit economywide-efficiency framing, not an ex post causal evaluation, and
+    its normative conclusions should be kept separate from its factual estimates.
+  research_designs: [government_audit_evaluation, literature_review, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, sectors]
+  themes: [place_based, political_economy]
+  countries: [AUS]
+  technologies: [automotive]
+  study_period: "1997-2012 (assistance estimates); closures 2016-2017"
+  funding_conflicts: "Statutory government advisory body; mandate is economywide welfare."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://assets.pc.gov.au/inquiries/completed/automotive/report/automotive.pdf"
+    - "https://pc.gov.au/inquiries/completed/automotive/report"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the 'Recommendations and findings' section of the final report (PDF pp. 45-49, printed pp. 31-35). Chapter text and the economywide-modelling supplement were not read. Report sent to Government 31 March 2014 and released 26 August 2014 (per the PC web page, via search)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Findings are agency judgements and accounting estimates, not causal evaluations."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification."}
+    measurement_quality: {rating: moderate, note: "Assistance estimates use the PC's standard effective-assistance methods (not inspected)."}
+    counterfactual_credibility: {rating: low, note: "Counterfactual to continued support not estimated in the pages read."}
+    sample_coverage: {rating: high, note: "Whole Australian industry."}
+    statistical_uncertainty: {rating: not_applicable, note: "Point estimates."}
+    robustness: {rating: unclear, note: "Not assessed in pages read."}
+    external_validity: {rating: low, note: "Small open economy without domestic-owned automakers; context differs from the US."}
+    transparency_reproducibility: {rating: high, note: "Public report with submissions."}
+    conflicts_of_interest: {rating: moderate, note: "Institutional prior favouring generally available over industry-specific support."}
+    neis_relevance: {rating: high, note: "Rare documented case of a country exiting vehicle assembly and the debate over supporting it."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No causal estimate."}
+    reverse_causality: {level: not_applicable, note: "No causal estimate."}
+    omitted_variables: {level: unclear, note: "Not applicable to accounting estimates."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: unclear, note: "Not assessed."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Industry-wide."}
+    publication_bias: {level: not_applicable, note: "Government inquiry."}
+    model_dependence: {level: unclear, note: "Economywide modelling supplement not read."}
+  us_applicability: {rating: low, note: "Useful as a case of assembly exit and of the debate over industry-specific support; not transferable in magnitude."}
+
+policy_cases:
+  - policy_case_id: productivitycommission2014australias-pc1
+    program: "Industry-specific assistance to Australian automotive manufacturing (tariffs, Automotive Transformation Scheme, Green Car Innovation Fund, ad hoc grants, fleet procurement preferences)"
+    legislation: ["Automotive Transformation Scheme Act 2009 (Cwlth)"]
+    instrument_ids: [sectoral_policy_package, tariff, output_subsidy, capital_grant, public_procurement]
+    primary_instrument: sectoral_policy_package
+    objective: "Sustain domestic vehicle manufacturing and employment."
+    rationales: [none_identified]
+    rationale_evidence: "The Commission judged the policy rationales for industry-specific assistance to be weak (Finding 3.2); this is its assessment, not an estimated effect."
+    barriers: [insufficient_scale, operating_cost_disadvantage]
+    country: AUS
+    geographic_scale: national
+    technologies: [automotive]
+    supply_chain_nodes: [Assembly, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1997-2012 (assistance estimate); ATS to 2020"
+    policy_intensity: "About A$30 billion (2011-12 dollars) net combined assistance, 1997-2012"
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity, duration]
+    complementary_policies: ""
+    institutional_arrangements: "Federal and state (Victoria, South Australia) programs."
+
+findings:
+  - finding_id: productivitycommission2014australias-f1
+    policy_case_id: productivitycommission2014australias-pc1
+    research_question: "How much public support did Australian vehicle manufacturing receive before exit?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "The Commission estimates about A$30 billion (2011-12 dollars) of net combined assistance to automotive manufacturing between 1997 and 2012, making it one of the most heavily assisted industries in Australia; production nonetheless ended in 2016-17."
+    mechanism: ""
+    conditions: "Australia; foreign-owned assemblers."
+    limitations: "Accounting estimate including tariff assistance; not an evaluation of what the support achieved."
+    design_features_tested: []
+    source_location: "Finding 4.1, Recommendations and findings (PDF p. 45); chapter 4 (PDF p. 125)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: productivitycommission2014australias-f2
+    policy_case_id: productivitycommission2014australias-pc1
+    research_question: "How many jobs are exposed when national assembly ends?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Closures would directly affect about 6600 Ford, Holden and Toyota employees; including component makers and other suppliers, the Commission estimates up to 40 000 automotive-related employees may lose their jobs, concentrated in northern Adelaide, parts of Melbourne and Geelong, depending partly on suppliers' ability to diversify into export or other markets."
+    mechanism: "Supplier dependence on domestic assemblers."
+    conditions: "Ex ante estimate before the closures."
+    limitations: "Projection, not observed outcome."
+    design_features_tested: []
+    source_location: "Finding 6.1, Recommendations and findings (PDF p. 47)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: productivitycommission2014australias-f3
+    policy_case_id: ""
+    research_question: "Do regional adjustment funds offset the effects of major plant closures?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "Reviewing the limited objective evaluations available, the Commission concludes that regional adjustment funds have generally been a costly and ineffective way to ease closure adjustment, with little demonstrated additionality and unlikely to change long-term regional employment trends."
+    mechanism: "Funded projects may have proceeded anyway; resources diverted from other regions."
+    conditions: "Australian and comparable programs."
+    limitations: "Agency synthesis of few evaluations; underlying studies not read."
+    design_features_tested: [{feature: geographic_restriction, result: "Place-targeted adjustment funds judged ineffective in the evaluations reviewed."}]
+    source_location: "Finding 7.3, Recommendations and findings (PDF p. 49); chapter 7 (PDF p. 251)"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction

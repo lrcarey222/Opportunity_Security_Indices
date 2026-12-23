@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Canada's capability, not the technology, all low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 48 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 193 Canada NIPO measures linked to these cells (December 2026 extract): 107 folded, 86 excluded. |
+| `nipo_screen.csv` | All 190 Canada NIPO measures linked to these cells (January 2027 extract): 106 folded, 84 excluded. |
 | `pams_screen.csv` | All 131 IEA PAMS candidates: 52 folded, 79 excluded. |
 
 Northvolt, Umicore's Ontario plant and Lion Electric are excluded as failed or paused; EDC finance for Canadian investors abroad is excluded as outward investment.

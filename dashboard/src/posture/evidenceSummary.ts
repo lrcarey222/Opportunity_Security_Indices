@@ -103,7 +103,7 @@ export interface DeploymentSummary {
   /** Deployment & Use steps assessed / not assessed */
   assessed: number;
   notAssessed: number;
-  /** technologies with Accelerate, in the order given */
+  /** technologies with a High or Medium Deploy priority, in the order given */
   accelerate: string[];
   /** the deployment cases of the Accelerate steps, by count */
   cases: { id: DeployCaseId; n: number }[];
@@ -116,7 +116,7 @@ export interface DeploymentSummary {
 /** What the core says about deployment, Deployment & Use steps only. */
 export function deploymentSummary(cells: readonly Cell[]): DeploymentSummary {
   const dep = cells.filter((c) => c.stage === DEPLOYMENT_STAGE);
-  const acc = dep.filter((c) => verbOf(c) === 'accelerate');
+  const acc = dep.filter((c) => verbOf(c) === 'deploy_high' || verbOf(c) === 'deploy_medium');
   const by = new Map<DeployCaseId, number>();
   for (const c of acc) for (const k of deployCaseParts(c.deployCase)) by.set(k, (by.get(k) ?? 0) + 1);
   return {
@@ -136,11 +136,11 @@ export function deploymentSummary(cells: readonly Cell[]): DeploymentSummary {
 export function deploymentLine(d: DeploymentSummary): string {
   const na = d.notAssessed ? ` ${d.notAssessed} not assessed (insufficient evidence).` : '';
   if (!d.assessed) return `Deployment need not assessed for any technology (insufficient evidence).`;
-  if (!d.accelerate.length) return `No technology needs faster deployment (Accelerate) among ${plural(d.assessed, 'assessed technology', 'assessed technologies')}.${na}`;
+  if (!d.accelerate.length) return `No technology has a high or medium deployment priority among ${plural(d.assessed, 'assessed technology', 'assessed technologies')}.${na}`;
   const why = d.cases.length ? `; why: ${d.cases.map((c) => `${DEPLOY_CASE_LABEL[c.id]} (${c.n})`).join(', ')}` : '';
   const policy = [
     d.gap ? `${ALIGNMENT_LABEL.deployment_gap.replace(/^.*?:\s*/, '')} for ${d.gap} of them` : '',
     d.policyThin ? `not enough policy evidence for ${d.policyThin}` : '',
   ].filter(Boolean);
-  return `Faster deployment (Accelerate) for ${listAnd(d.accelerate)} (${d.accelerate.length} of ${plural(d.assessed, 'assessed technology', 'assessed technologies')})${why}${policy.length ? `; ${policy.join(', ')}` : ''}.${na}`;
+  return `A high or medium deployment priority for ${listAnd(d.accelerate)} (${d.accelerate.length} of ${plural(d.assessed, 'assessed technology', 'assessed technologies')})${why}${policy.length ? `; ${policy.join(', ')}` : ''}.${na}`;
 }

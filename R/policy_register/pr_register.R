@@ -109,7 +109,12 @@ pr_link_nipo_ips <- function(entry_policy, screens) {
 # fiscal: rows with country, year, scope, tech, usd2024, program, source (the subsidy-comparison basis).
 # ledger_map: country, program, policy_id (IPS id carried by ledger records); te_map: provision, tech_regex, policy_id.
 # US obligation rows should already carry program = IPS id(s) (";"-separated) or the federal account name.
-pr_attribute_funding <- function(fiscal, ledger_map, te_map, ips_ids) {
+# prog_map: country, program_regex, tech_regex, policy_id, basis (data/reference/policy_register/ledger_programme_map.csv),
+# read only for rows the sources above leave unlinked; the first matching row wins. ips_techs: policy_id, tech (the
+# technologies each IPS record maps). A record only receives dollars in technologies it covers, so money the ledger files
+# under another technology stays with the funding programme. basis "predecessor" marks a scheme the record replaced: its
+# dollars also stay with the funding programme, under their own attribution label.
+pr_attribute_funding <- function(fiscal, ledger_map, te_map, ips_ids, prog_map = NULL, ips_techs = NULL) {
   f <- fiscal
   f$policy_id <- NA_character_; f$attribution <- NA_character_
   k <- match(paste(f$country, f$program, sep = "\r"), paste(ledger_map$country, ledger_map$program, sep = "\r"))
@@ -124,10 +129,31 @@ pr_attribute_funding <- function(fiscal, ledger_map, te_map, ips_ids) {
   f$policy_id[ob] <- f$program[ob]; f$attribution[ob] <- "US tracker IPS link"
   agg <- f$source == "IEA RD&D"
   f$policy_id[agg] <- paste0("AGG-", f$country[agg], "-IEA-RDD"); f$attribution[agg] <- "aggregate (IEA RD&D, no programme detail)"
+  predecessor <- rep(FALSE, nrow(f))
+  if (!is.null(prog_map) && nrow(prog_map)) {
+    j <- pr_match_programmes(f, prog_map)
+    j[!is.na(f$policy_id)] <- NA_integer_
+    covered <- !is.na(j) & paste(prog_map$policy_id[j], f$tech, sep = "\r") %in% paste(ips_techs$policy_id, ips_techs$tech, sep = "\r")
+    predecessor <- covered & prog_map$basis[j] == "predecessor"
+    hit <- covered & !predecessor
+    f$policy_id[hit] <- prog_map$policy_id[j[hit]]; f$attribution[hit] <- "ledger programme map"
+  }
   rest <- is.na(f$policy_id)
   f$policy_id[rest] <- paste0("FUND-", f$country[rest], "-", pr_slug(f$program[rest], 56))
-  f$attribution[rest] <- "funding programme (no IPS record)"
+  f$attribution[rest] <- ifelse(predecessor[rest], "funding programme (replaced by an IPS record's scheme)",
+                                "funding programme (no IPS record)")
   f
+}
+
+# Row of prog_map that each fiscal row matches (same country, program_regex and tech_regex; first match), or NA.
+pr_match_programmes <- function(fiscal, prog_map) {
+  out <- rep(NA_integer_, nrow(fiscal))
+  for (i in seq_len(nrow(prog_map))) {
+    k <- which(is.na(out) & fiscal$country == prog_map$country[i])
+    k <- k[grepl(prog_map$program_regex[i], fiscal$program[k], perl = TRUE) & grepl(prog_map$tech_regex[i], fiscal$tech[k], perl = TRUE)]
+    out[k] <- i
+  }
+  out
 }
 
 pr_funding_by_policy <- function(attr, years = 2024:2025, fossil = c("Oil", "Gas", "Coal")) {

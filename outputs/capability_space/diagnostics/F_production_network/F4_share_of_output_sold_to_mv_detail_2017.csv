@@ -1,0 +1,403 @@
+classification_code,classification_version,io_drv.share_sales_to_mv_assembly_detail,io_drv.share_sales_to_mv_detail,label,is_motor_vehicle_code,source_id,period
+336370,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.804888338864825,0.934915902570737,Motor vehicle metal stamping,TRUE,cs_derived_bea_io,2017
+336360,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.693902958424794,0.898961438914917,Motor vehicle seating and interior trim manufacturing,TRUE,cs_derived_bea_io,2017
+331520,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00576111652061019,0.483446932814021,Nonferrous metal foundries,FALSE,cs_derived_bea_io,2017
+336211,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.325975748389542,0.415403561955286,Motor vehicle body manufacturing,TRUE,cs_derived_bea_io,2017
+332114,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00432061978545888,0.385429082240763,Custom roll forming,FALSE,cs_derived_bea_io,2017
+336350,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.317270141266091,0.37618726194494,Motor vehicle transmission and power train parts manufacturing,TRUE,cs_derived_bea_io,2017
+3363A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.158333004459529,0.345514819053633,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",TRUE,cs_derived_bea_io,2017
+336310,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.313636125517314,0.321232123212321,Motor vehicle gasoline engine and engine parts manufacturing,TRUE,cs_derived_bea_io,2017
+333618,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.165258610803165,0.278030505753278,Other engine equipment manufacturing,FALSE,cs_derived_bea_io,2017
+331510,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00278906202631419,0.269083853756139,Ferrous metal foundries,FALSE,cs_derived_bea_io,2017
+33399B,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.112247770999531,0.260159549507274,Fluid power process machinery,FALSE,cs_derived_bea_io,2017
+336390,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0845286717856559,0.240630615912433,Other motor vehicle parts manufacturing,TRUE,cs_derived_bea_io,2017
+336320,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0914743562992948,0.239327296248383,Motor vehicle electrical and electronic equipment manufacturing,TRUE,cs_derived_bea_io,2017
+333613,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0393030794165316,0.225688816855754,Mechanical power transmission equipment manufacturing,FALSE,cs_derived_bea_io,2017
+423100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.152056837635096,0.218107812235961,Motor vehicle and motor vehicle parts and supplies,FALSE,cs_derived_bea_io,2017
+326220,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0821109425054797,0.204012814027989,Rubber and plastics hoses and belting manufacturing,FALSE,cs_derived_bea_io,2017
+335911,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.173661555017487,0.173661555017487,Storage battery manufacturing,FALSE,cs_derived_bea_io,2017
+326290,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0351585014409222,0.168184438040346,Other rubber product manufacturing,FALSE,cs_derived_bea_io,2017
+332720,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0214702851253865,0.160872552387496,"Turned product and screw, nut, and bolt manufacturing",FALSE,cs_derived_bea_io,2017
+314110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.151165210153974,0.154286308780691,Carpet and rug mills,FALSE,cs_derived_bea_io,2017
+325510,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0793112348364736,0.153681648906751,Paint and coating manufacturing,FALSE,cs_derived_bea_io,2017
+331110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.014533258803801,0.142508311023506,Iron and steel mills and ferroalloy manufacturing,FALSE,cs_derived_bea_io,2017
+325520,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.124235850916979,0.133767172812726,Adhesive manufacturing,FALSE,cs_derived_bea_io,2017
+331420,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.126492724535876,"Copper rolling, drawing, extruding and alloying",FALSE,cs_derived_bea_io,2017
+326210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0978405051201783,0.117153923701385,Tire manufacturing,FALSE,cs_derived_bea_io,2017
+327200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.087009570290159,0.112174476684333,Glass and glass product manufacturing,FALSE,cs_derived_bea_io,2017
+332600,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.070859167404783,0.111780336581045,Spring and wire product manufacturing,FALSE,cs_derived_bea_io,2017
+33131B,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0349956940421201,0.106122289203789,Aluminum product manufacturing from purchased aluminum,FALSE,cs_derived_bea_io,2017
+332119,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00155350452343964,0.102988211642146,"Metal crown, closure, and other metal stamping (except automotive)",FALSE,cs_derived_bea_io,2017
+336214,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.101675010816491,Travel trailer and camper manufacturing,TRUE,cs_derived_bea_io,2017
+332991,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00685274945679425,0.100785559084072,Ball and roller bearing manufacturing,FALSE,cs_derived_bea_io,2017
+33211A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00115013034810612,0.0997546388590707,"All other forging, stamping, and sintering",FALSE,cs_derived_bea_io,2017
+332710,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00574991901522514,0.0948601662887377,Machine shops,FALSE,cs_derived_bea_io,2017
+326150,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0288679245283019,0.0871698113207547,Urethane and other foam product (except polystyrene) manufacturing,FALSE,cs_derived_bea_io,2017
+334514,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0852803738317757,0.0852803738317757,Totalizing fluid meter and counting device manufacturing,FALSE,cs_derived_bea_io,2017
+327993,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00356044667421913,0.0844796892701084,Mineral wool manufacturing,FALSE,cs_derived_bea_io,2017
+335930,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0824408660143308,Wiring device manufacturing,FALSE,cs_derived_bea_io,2017
+331313,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0226860254083485,0.0647686025408348,Alumina refining and primary aluminum production,FALSE,cs_derived_bea_io,2017
+332800,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00589541382742516,0.0623229461756374,"Coating, engraving, heat treating and allied activities",FALSE,cs_derived_bea_io,2017
+327999,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00254752106603958,0.0599647266313933,Miscellaneous nonmetallic mineral products,FALSE,cs_derived_bea_io,2017
+335110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0289645184648805,0.0586531498913831,Electric lamp bulb and part manufacturing,FALSE,cs_derived_bea_io,2017
+33441A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0002764503771573,0.0583705224912128,Other electronic component manufacturing,FALSE,cs_derived_bea_io,2017
+336999,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0540608816470885,All other transportation equipment manufacturing,FALSE,cs_derived_bea_io,2017
+326190,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0112667168766666,0.0528833431717793,Other plastics product manufacturing,FALSE,cs_derived_bea_io,2017
+322210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0286325198546671,0.0522008938619337,Paperboard container manufacturing,FALSE,cs_derived_bea_io,2017
+335920,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0517716011011456,Communication and energy wire and cable manufacturing,FALSE,cs_derived_bea_io,2017
+313300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0496669393479023,Textile and fabric finishing and fabric coating mills,FALSE,cs_derived_bea_io,2017
+326110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0169423958540961,0.0472643013753239,Plastics packaging materials and unlaminated film and sheet manufacturing,FALSE,cs_derived_bea_io,2017
+423800,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0181031113427214,0.0462556109578009,"Machinery, equipment, and supplies",FALSE,cs_derived_bea_io,2017
+339990,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00715279925765543,0.044811320754717,All other miscellaneous manufacturing,FALSE,cs_derived_bea_io,2017
+327910,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00211685012701101,0.0446655376799323,Abrasive product manufacturing,FALSE,cs_derived_bea_io,2017
+333415,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0362577379318757,0.0445216967035648,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",FALSE,cs_derived_bea_io,2017
+334418,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00183684494867639,0.0441923284710967,Printed circuit assembly (electronic assembly) manufacturing,FALSE,cs_derived_bea_io,2017
+321910,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0425725876293359,Millwork,FALSE,cs_derived_bea_io,2017
+336120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0232795589136206,0.0395480225988701,Heavy duty truck manufacturing,TRUE,cs_derived_bea_io,2017
+33291A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0141820443707236,0.0387725482065105,Valve and fittings other than plumbing,FALSE,cs_derived_bea_io,2017
+316000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00624622204311908,0.0374773322587145,Leather and allied product manufacturing,FALSE,cs_derived_bea_io,2017
+326130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0147935526606315,0.0366526827114153,"Laminated plastics plate, sheet (except packaging), and shape manufacturing",FALSE,cs_derived_bea_io,2017
+321200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0363962311348287,"Veneer, plywood, and engineered wood product manufacturing",FALSE,cs_derived_bea_io,2017
+331490,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00473440015150081,0.0359814411514061,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",FALSE,cs_derived_bea_io,2017
+423A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00967945911766136,0.0355839986658606,Other durable goods merchant wholesalers,FALSE,cs_derived_bea_io,2017
+334413,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0105044098701814,0.0350213061143593,Semiconductor and related device manufacturing,FALSE,cs_derived_bea_io,2017
+332500,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0176443629697525,0.0337992667277727,Hardware manufacturing,FALSE,cs_derived_bea_io,2017
+331410,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0171923474663909,0.0333505687693899,Nonferrous metal (except aluminum) smelting and refining,FALSE,cs_derived_bea_io,2017
+3252A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0304675716440422,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,FALSE,cs_derived_bea_io,2017
+532100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",4.98135549799323e-05,0.0290199538868805,Automotive equipment rental and leasing,FALSE,cs_derived_bea_io,2017
+333514,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00620937227127195,0.0269719608033375,"Special tool, die, jig, and fixture manufacturing",FALSE,cs_derived_bea_io,2017
+327992,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000491400491400491,0.0267813267813268,Ground or treated mineral and earth manufacturing,FALSE,cs_derived_bea_io,2017
+332320,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000386473429951691,0.0234299516908213,Ornamental and architectural metal products manufacturing,FALSE,cs_derived_bea_io,2017
+332310,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000623470188888376,0.0208516140950446,Plate work and fabricated structural product manufacturing,FALSE,cs_derived_bea_io,2017
+325211,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.020669324689113,Plastics material and resin manufacturing,FALSE,cs_derived_bea_io,2017
+326120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00867263614349271,0.0194852734133018,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",FALSE,cs_derived_bea_io,2017
+484000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00733900049241185,0.0188236959194685,Truck transportation,FALSE,cs_derived_bea_io,2017
+423600,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00604839618347102,0.0185913817114888,Household appliances and electrical and electronic goods,FALSE,cs_derived_bea_io,2017
+314900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00649746192893401,0.0185786802030457,Other textile product mills,FALSE,cs_derived_bea_io,2017
+327330,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0181847968545216,"Concrete pipe, brick, and block manufacturing",FALSE,cs_derived_bea_io,2017
+333612,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0174859782250082,"Speed changer, industrial high-speed drive, and gear manufacturing",FALSE,cs_derived_bea_io,2017
+332430,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00216154721274175,0.0174630261660978,"Metal can, box, and other metal container (light gauge) manufacturing",FALSE,cs_derived_bea_io,2017
+313100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0170783775541324,"Fiber, yarn, and thread mills",FALSE,cs_derived_bea_io,2017
+3219A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0170526649746193,All other wood product manufacturing,FALSE,cs_derived_bea_io,2017
+33399A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00154525386313466,0.0167770419426049,Other general purpose machinery manufacturing,FALSE,cs_derived_bea_io,2017
+332200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00239835541343079,0.0165600730927364,Cutlery and handtool manufacturing,FALSE,cs_derived_bea_io,2017
+327400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0146274947316227,Lime and gypsum product manufacturing,FALSE,cs_derived_bea_io,2017
+482000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00540245080591854,0.0139955254995678,Rail transportation,FALSE,cs_derived_bea_io,2017
+334111,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0134870034330554,0.0134870034330554,Electronic computer manufacturing,FALSE,cs_derived_bea_io,2017
+550000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00268722706434486,0.0133509703372171,Management of companies and enterprises,FALSE,cs_derived_bea_io,2017
+326140,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0118647862099843,0.0132079695545109,Polystyrene foam product manufacturing,FALSE,cs_derived_bea_io,2017
+332999,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00122293360189914,0.0129487087259909,Other fabricated metal manufacturing,FALSE,cs_derived_bea_io,2017
+33351B,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00333969465648855,0.012881679389313,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",FALSE,cs_derived_bea_io,2017
+327100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000478927203065134,0.0128113026819923,Clay product and refractory manufacturing,FALSE,cs_derived_bea_io,2017
+335314,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00037516413430876,0.0123804164321891,Relay and industrial control manufacturing,FALSE,cs_derived_bea_io,2017
+321100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0118209885127806,Sawmills and wood preservation,FALSE,cs_derived_bea_io,2017
+3259A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00310293434972758,0.0116543282269296,All other chemical product and preparation manufacturing,FALSE,cs_derived_bea_io,2017
+331200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0111387477019574,Steel product manufacturing from purchased steel,FALSE,cs_derived_bea_io,2017
+425000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00727731622673257,0.0105373856346619,Wholesale electronic markets and agents and brokers,FALSE,cs_derived_bea_io,2017
+313200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00416351249053747,0.0103141559424678,Fabric mills,FALSE,cs_derived_bea_io,2017
+333517,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0101302460202605,Machine tool manufacturing,FALSE,cs_derived_bea_io,2017
+441000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0100298543070057,Motor vehicle and parts dealers,FALSE,cs_derived_bea_io,2017
+5419A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000721842502988879,0.00938395253885543,"All other miscellaneous professional, scientific, and technical services",FALSE,cs_derived_bea_io,2017
+327390,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00016025641025641,0.00881410256410256,Other concrete product manufacturing,FALSE,cs_derived_bea_io,2017
+322130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00319528462850938,0.00881029936404529,Paperboard mills,FALSE,cs_derived_bea_io,2017
+424A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00343746183845748,0.00865731129685588,Other nondurable goods merchant wholesalers,FALSE,cs_derived_bea_io,2017
+561900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000345452975213749,0.00814693266545758,Other support services,FALSE,cs_derived_bea_io,2017
+333413,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00788211103495545,Industrial and commercial fan and blower and air purification equipment manufacturing,FALSE,cs_derived_bea_io,2017
+332913,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00782997762863535,Plumbing fixture fitting and trim manufacturing,FALSE,cs_derived_bea_io,2017
+523A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000848056537102474,0.0075894914733446,Securities and commodity contracts intermediation and brokerage,FALSE,cs_derived_bea_io,2017
+811300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00143530219351618,0.00734812318637087,Commercial and industrial machinery and equipment repair and maintenance,FALSE,cs_derived_bea_io,2017
+324190,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000610369093781416,0.00674996409593566,Other petroleum and coal products manufacturing,FALSE,cs_derived_bea_io,2017
+221100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000708703226684103,0.00593072700225118,"Electric power generation, transmission, and distribution",FALSE,cs_derived_bea_io,2017
+541100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00132679908309714,0.00579274833726668,Legal services,FALSE,cs_derived_bea_io,2017
+533000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000524453431062808,0.00556047011247315,Lessors of nonfinancial intangible assets,FALSE,cs_derived_bea_io,2017
+322220,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000288530896850204,0.00548208704015388,Paper bag and coated and treated paper manufacturing,FALSE,cs_derived_bea_io,2017
+517A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000950372724302813,0.00540524486947225,"Satellite, telecommunications resellers, and all other telecommunications",FALSE,cs_derived_bea_io,2017
+541400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000478697941598851,0.00537205467794266,Specialized design services,FALSE,cs_derived_bea_io,2017
+324121,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00531591737545565,Asphalt paving mixture and block manufacturing,FALSE,cs_derived_bea_io,2017
+541610,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00116076610562972,0.00490866344668837,Management consulting services,FALSE,cs_derived_bea_io,2017
+334300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.0048433968356474,0.0048433968356474,Audio and video equipment manufacturing,FALSE,cs_derived_bea_io,2017
+561700,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000892390391754102,0.00483686153163762,Services to buildings and dwellings,FALSE,cs_derived_bea_io,2017
+335120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00460069444444445,Lighting fixture manufacturing,FALSE,cs_derived_bea_io,2017
+423400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00238798740615161,0.00425284572535723,Professional and commercial equipment and supplies,FALSE,cs_derived_bea_io,2017
+221300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00041992416663579,0.00414983882322428,"Water, sewage and other systems",FALSE,cs_derived_bea_io,2017
+424200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00164620996432378,0.00413804146047345,Drugs and druggists' sundries,FALSE,cs_derived_bea_io,2017
+524200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.001415424343678,0.00403017771138849,"Insurance agencies, brokerages, and related activities",FALSE,cs_derived_bea_io,2017
+561300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000328051530126066,0.00380904276646376,Employment services,FALSE,cs_derived_bea_io,2017
+332420,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0037243947858473,Metal tank (heavy gauge) manufacturing,FALSE,cs_derived_bea_io,2017
+230301,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000719079578139981,0.00371279863815133,Nonresidential maintenance and repair,FALSE,cs_derived_bea_io,2017
+541300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000564418692841584,0.00367460086485406,"Architectural, engineering, and related services",FALSE,cs_derived_bea_io,2017
+561600,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000171237763634807,0.00352464396814978,Investigation and security services,FALSE,cs_derived_bea_io,2017
+333912,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00337381916329285,Air and gas compressor manufacturing,FALSE,cs_derived_bea_io,2017
+221200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000685665843867654,0.00331612935397811,Natural gas distribution,FALSE,cs_derived_bea_io,2017
+336212,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00311144635112201,Truck trailer manufacturing,TRUE,cs_derived_bea_io,2017
+327310,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00309789343246592,Cement manufacturing,FALSE,cs_derived_bea_io,2017
+561200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000119040533301589,0.00309505386584132,Facilities support services,FALSE,cs_derived_bea_io,2017
+325190,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000365621386300252,0.00298449085096252,Other basic organic chemical manufacturing,FALSE,cs_derived_bea_io,2017
+335999,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00297536029753603,All other miscellaneous electrical equipment and component manufacturing,FALSE,cs_derived_bea_io,2017
+333920,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00147368421052632,0.00291228070175439,Material handling equipment manufacturing,FALSE,cs_derived_bea_io,2017
+335220,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00288114073640004,Major household appliance manufacturing,FALSE,cs_derived_bea_io,2017
+339940,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00284001262227832,Office supplies (except paper) manufacturing,FALSE,cs_derived_bea_io,2017
+333318,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00272360823619131,Other commercial and service industry machinery manufacturing,FALSE,cs_derived_bea_io,2017
+335312,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00267707752370329,Motor and generator manufacturing,FALSE,cs_derived_bea_io,2017
+52A000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00117896796900277,0.00261361573851216,Monetary authorities and depository credit intermediation,FALSE,cs_derived_bea_io,2017
+444000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",3.4979711767175e-05,0.00258849867077095,Building material and garden equipment and supplies dealers,FALSE,cs_derived_bea_io,2017
+561400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000292207792207792,0.00254329004329004,Business support services,FALSE,cs_derived_bea_io,2017
+333414,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00250912408759124,Heating equipment (except warm air furnaces) manufacturing,FALSE,cs_derived_bea_io,2017
+334512,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00245012250612531,Automatic environmental control manufacturing,FALSE,cs_derived_bea_io,2017
+811200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000475803413889495,0.0022402410737297,Electronic and precision equipment repair and maintenance,FALSE,cs_derived_bea_io,2017
+335313,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00223954134193317,Switchgear and switchboard apparatus manufacturing,FALSE,cs_derived_bea_io,2017
+541512,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000283886404882846,0.00210887043627257,Computer systems design services,FALSE,cs_derived_bea_io,2017
+532400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000125894751987339,0.00209524837236071,Commercial and industrial machinery and equipment rental and leasing,FALSE,cs_derived_bea_io,2017
+424400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000712463134175034,0.00207663673216909,Grocery and related product wholesalers,FALSE,cs_derived_bea_io,2017
+334610,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00207576543850545,Manufacturing and reproducing magnetic and optical media,FALSE,cs_derived_bea_io,2017
+325120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.0020599443815017,Industrial gas manufacturing,FALSE,cs_derived_bea_io,2017
+337110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00201346941609387,Wood kitchen cabinet and countertop manufacturing,FALSE,cs_derived_bea_io,2017
+325180,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",2.97503941927231e-05,0.00199327641091244,Other basic inorganic chemical manufacturing,FALSE,cs_derived_bea_io,2017
+518200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000116884582520515,0.00193867186870234,"Data processing, hosting, and related services",FALSE,cs_derived_bea_io,2017
+325130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00179694519317161,Synthetic dye and pigment manufacturing,FALSE,cs_derived_bea_io,2017
+481000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000617545193080039,0.00177058412001969,Air transportation,FALSE,cs_derived_bea_io,2017
+336213,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00161681487469685,Motor home manufacturing,TRUE,cs_derived_bea_io,2017
+562000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000292889543092313,0.00160713749286551,Waste management and remediation services,FALSE,cs_derived_bea_io,2017
+541800,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000401936198176738,0.00141787309172776,"Advertising, public relations, and related services",FALSE,cs_derived_bea_io,2017
+S00203,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000270878674375812,0.00141043723554302,Other state and local government enterprises,FALSE,cs_derived_bea_io,2017
+541200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000145520487605572,0.00139923545774589,"Accounting, tax preparation, bookkeeping, and payroll services",FALSE,cs_derived_bea_io,2017
+531ORE,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.00020368996373854,0.00134605763109347,Other real estate,FALSE,cs_derived_bea_io,2017
+483000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000245236747783437,0.00122618373891719,Water transportation,FALSE,cs_derived_bea_io,2017
+212100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000251789503974677,0.00118700766159491,Coal mining,FALSE,cs_derived_bea_io,2017
+322120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00115188415336515,Paper mills,FALSE,cs_derived_bea_io,2017
+454000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",3.55593485527345e-06,0.00114145508854278,Nonstore retailers,FALSE,cs_derived_bea_io,2017
+5416A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000657064305846143,0.00112392578631577,Environmental and other technical consulting services,FALSE,cs_derived_bea_io,2017
+522A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000383605895416919,0.00110466960860662,Nondepository credit intermediation and related activities,FALSE,cs_derived_bea_io,2017
+5241XX,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000431619188555926,0.00106020745125444,"Insurance carriers, except direct life",FALSE,cs_derived_bea_io,2017
+339113,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000346776710476124,0.00104033013142837,Surgical appliance and supplies manufacturing,FALSE,cs_derived_bea_io,2017
+424700,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000382841299931459,0.000969452969181275,Petroleum and petroleum products,FALSE,cs_derived_bea_io,2017
+334513,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000290079288338813,0.000966930961129375,Industrial process variable instruments manufacturing,FALSE,cs_derived_bea_io,2017
+811100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000185294798877937,0.000962503538615951,Automotive repair and maintenance (including car washes),FALSE,cs_derived_bea_io,2017
+333511,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000939702427564604,0.000939702427564604,Industrial mold manufacturing,FALSE,cs_derived_bea_io,2017
+339115,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000884303610906411,Ophthalmic goods manufacturing,FALSE,cs_derived_bea_io,2017
+327320,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000848148752242701,Ready-mix concrete manufacturing,FALSE,cs_derived_bea_io,2017
+532A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",3.15049935414763e-05,0.000819129832078384,General and consumer goods rental,FALSE,cs_derived_bea_io,2017
+561100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000472726317724611,0.000787877196207684,Office administrative services,FALSE,cs_derived_bea_io,2017
+811400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000145087868840567,0.000743575327807904,Personal and household goods repair and maintenance,FALSE,cs_derived_bea_io,2017
+485000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",7.32133331938794e-05,0.000721674284339668,Transit and ground passenger transportation,FALSE,cs_derived_bea_io,2017
+452000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000708165455601105,General merchandise stores,FALSE,cs_derived_bea_io,2017
+2122A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00070390989953286,"Iron, gold, silver, and other metal ore mining",FALSE,cs_derived_bea_io,2017
+325310,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000700035001750088,Fertilizer manufacturing,FALSE,cs_derived_bea_io,2017
+721000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",9.28610924685433e-05,0.000692237234765505,Accommodation,FALSE,cs_derived_bea_io,2017
+332996,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000672381912926542,Fabricated pipe and pipe fitting manufacturing,FALSE,cs_derived_bea_io,2017
+322299,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000660356592559982,All other converted paper product manufacturing,FALSE,cs_derived_bea_io,2017
+541511,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000637005998166306,Custom computer programming services,FALSE,cs_derived_bea_io,2017
+517210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",4.83490980695524e-05,0.000632933647455958,Wireless telecommunications carriers (except satellite),FALSE,cs_derived_bea_io,2017
+493000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000139948219158911,0.0006297669862151,Warehousing and storage,FALSE,cs_derived_bea_io,2017
+325610,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",8.12920008671147e-05,0.000623238673314546,Soap and cleaning compound manufacturing,FALSE,cs_derived_bea_io,2017
+335311,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000576368876080692,"Power, distribution, and specialty transformer manufacturing",FALSE,cs_derived_bea_io,2017
+54151A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",4.97405202858422e-05,0.00053056554971565,"Other computer related services, including facilities management",FALSE,cs_derived_bea_io,2017
+315000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000517866390471258,Apparel manufacturing,FALSE,cs_derived_bea_io,2017
+711500,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00050761421319797,"Independent artists, writers, and performers",FALSE,cs_derived_bea_io,2017
+336111,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000427076660260517,0.000427076660260517,Automobile manufacturing,TRUE,cs_derived_bea_io,2017
+812300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000411029285836616,Dry-cleaning and laundry services,FALSE,cs_derived_bea_io,2017
+517110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",8.15002567258087e-06,0.000402067933180656,Wired telecommunications carriers,FALSE,cs_derived_bea_io,2017
+447000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000355737376881517,Gasoline stations,FALSE,cs_derived_bea_io,2017
+324110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",5.85596419496178e-05,0.000299072457099834,Petroleum refineries,FALSE,cs_derived_bea_io,2017
+722110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",2.67691747598805e-05,0.000265014830122817,Full-service restaurants,FALSE,cs_derived_bea_io,2017
+314120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000253936008125952,Curtain and linen mills,FALSE,cs_derived_bea_io,2017
+334112,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000242777373148823,Computer storage device manufacturing,FALSE,cs_derived_bea_io,2017
+722211,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",2.59751054589282e-05,0.000238970970222139,Limited-service restaurants,FALSE,cs_derived_bea_io,2017
+711200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",2.16286363144804e-05,0.000237914999459284,Spectator sports,FALSE,cs_derived_bea_io,2017
+4B0000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",8.67855918560401e-06,0.000234321098011308,All other retail,FALSE,cs_derived_bea_io,2017
+511130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0.000188974677393229,0.000188974677393229,Book publishers,FALSE,cs_derived_bea_io,2017
+325110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000173400381480839,Petrochemical manufacturing,FALSE,cs_derived_bea_io,2017
+813B00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.000168083117101407,"Civic, social, professional, and similar organizations",FALSE,cs_derived_bea_io,2017
+511120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0.00014296947601687,Periodical publishers,FALSE,cs_derived_bea_io,2017
+486000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",1.99219061279783e-05,0.000139453342895848,Pipeline transportation,FALSE,cs_derived_bea_io,2017
+713900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,9.29454410261177e-05,Other amusement and recreation industries,FALSE,cs_derived_bea_io,2017
+711100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,6.45008707617553e-05,Performing arts companies,FALSE,cs_derived_bea_io,2017
+48A000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,6.41996867055289e-05,Scenic and sightseeing transportation and support activities,FALSE,cs_derived_bea_io,2017
+323110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,6.20270437910929e-05,Printing,FALSE,cs_derived_bea_io,2017
+722A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",5.31909235008138e-06,5.31909235008138e-05,All other food and drinking places,FALSE,cs_derived_bea_io,2017
+445000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,3.37829277974376e-05,Food and beverage stores,FALSE,cs_derived_bea_io,2017
+541700,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,2.91807977381639e-05,Scientific research and development services,FALSE,cs_derived_bea_io,2017
+511200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,2.57427866566556e-05,Software publishers,FALSE,cs_derived_bea_io,2017
+523900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,2.3121743687764e-05,Other financial investment activities,FALSE,cs_derived_bea_io,2017
+1111A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Oilseed farming,FALSE,cs_derived_bea_io,2017
+1111B0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Grain farming,FALSE,cs_derived_bea_io,2017
+111200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Vegetable and melon farming,FALSE,cs_derived_bea_io,2017
+111300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Fruit and tree nut farming,FALSE,cs_derived_bea_io,2017
+111400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Greenhouse, nursery, and floriculture production",FALSE,cs_derived_bea_io,2017
+111900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other crop farming,FALSE,cs_derived_bea_io,2017
+112120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Dairy cattle and milk production,FALSE,cs_derived_bea_io,2017
+1121A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",FALSE,cs_derived_bea_io,2017
+112300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Poultry and egg production,FALSE,cs_derived_bea_io,2017
+112A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Animal production, except cattle and poultry and eggs",FALSE,cs_derived_bea_io,2017
+113000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Forestry and logging,FALSE,cs_derived_bea_io,2017
+114000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Fishing, hunting and trapping",FALSE,cs_derived_bea_io,2017
+115000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Support activities for agriculture and forestry,FALSE,cs_derived_bea_io,2017
+211000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Oil and gas extraction,FALSE,cs_derived_bea_io,2017
+212230,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Copper, nickel, lead, and zinc mining",FALSE,cs_derived_bea_io,2017
+212310,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Stone mining and quarrying,FALSE,cs_derived_bea_io,2017
+2123A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other nonmetallic mineral mining and quarrying,FALSE,cs_derived_bea_io,2017
+213111,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Drilling oil and gas wells,FALSE,cs_derived_bea_io,2017
+21311A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other support activities for mining,FALSE,cs_derived_bea_io,2017
+230302,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Residential maintenance and repair,FALSE,cs_derived_bea_io,2017
+233210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Health care structures,FALSE,cs_derived_bea_io,2017
+233230,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Manufacturing structures,FALSE,cs_derived_bea_io,2017
+233240,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Power and communication structures,FALSE,cs_derived_bea_io,2017
+233262,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Educational and vocational structures,FALSE,cs_derived_bea_io,2017
+2332A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Office and commercial structures,FALSE,cs_derived_bea_io,2017
+2332C0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Transportation structures and highways and streets,FALSE,cs_derived_bea_io,2017
+2332D0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other nonresidential structures,FALSE,cs_derived_bea_io,2017
+233411,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Single-family residential structures,FALSE,cs_derived_bea_io,2017
+233412,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Multifamily residential structures,FALSE,cs_derived_bea_io,2017
+2334A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other residential structures,FALSE,cs_derived_bea_io,2017
+311111,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Dog and cat food manufacturing,FALSE,cs_derived_bea_io,2017
+311119,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other animal food manufacturing,FALSE,cs_derived_bea_io,2017
+311210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Flour milling and malt manufacturing,FALSE,cs_derived_bea_io,2017
+311221,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Wet corn milling,FALSE,cs_derived_bea_io,2017
+311224,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Soybean and other oilseed processing,FALSE,cs_derived_bea_io,2017
+311225,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Fats and oils refining and blending,FALSE,cs_derived_bea_io,2017
+311230,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Breakfast cereal manufacturing,FALSE,cs_derived_bea_io,2017
+311300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Sugar and confectionery product manufacturing,FALSE,cs_derived_bea_io,2017
+311410,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Frozen food manufacturing,FALSE,cs_derived_bea_io,2017
+311420,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Fruit and vegetable canning, pickling, and drying",FALSE,cs_derived_bea_io,2017
+311513,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Cheese manufacturing,FALSE,cs_derived_bea_io,2017
+311514,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Dry, condensed, and evaporated dairy product manufacturing",FALSE,cs_derived_bea_io,2017
+31151A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Fluid milk and butter manufacturing,FALSE,cs_derived_bea_io,2017
+311520,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Ice cream and frozen dessert manufacturing,FALSE,cs_derived_bea_io,2017
+311615,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Poultry processing,FALSE,cs_derived_bea_io,2017
+31161A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Animal (except poultry) slaughtering, rendering, and processing",FALSE,cs_derived_bea_io,2017
+311700,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Seafood product preparation and packaging,FALSE,cs_derived_bea_io,2017
+311810,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Bread and bakery product manufacturing,FALSE,cs_derived_bea_io,2017
+3118A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Cookie, cracker, pasta, and tortilla manufacturing",FALSE,cs_derived_bea_io,2017
+311910,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Snack food manufacturing,FALSE,cs_derived_bea_io,2017
+311920,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Coffee and tea manufacturing,FALSE,cs_derived_bea_io,2017
+311930,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Flavoring syrup and concentrate manufacturing,FALSE,cs_derived_bea_io,2017
+311940,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Seasoning and dressing manufacturing,FALSE,cs_derived_bea_io,2017
+311990,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,All other food manufacturing,FALSE,cs_derived_bea_io,2017
+312110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Soft drink and ice manufacturing,FALSE,cs_derived_bea_io,2017
+312120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Breweries,FALSE,cs_derived_bea_io,2017
+312130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Wineries,FALSE,cs_derived_bea_io,2017
+312140,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Distilleries,FALSE,cs_derived_bea_io,2017
+312200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Tobacco manufacturing,FALSE,cs_derived_bea_io,2017
+322110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Pulp mills,FALSE,cs_derived_bea_io,2017
+322230,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Stationery product manufacturing,FALSE,cs_derived_bea_io,2017
+322291,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Sanitary paper product manufacturing,FALSE,cs_derived_bea_io,2017
+323120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Support activities for printing,FALSE,cs_derived_bea_io,2017
+324122,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Asphalt shingle and coating materials manufacturing,FALSE,cs_derived_bea_io,2017
+325320,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Pesticide and other agricultural chemical manufacturing,FALSE,cs_derived_bea_io,2017
+325411,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Medicinal and botanical manufacturing,FALSE,cs_derived_bea_io,2017
+325412,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Pharmaceutical preparation manufacturing,FALSE,cs_derived_bea_io,2017
+325413,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,In-vitro diagnostic substance manufacturing,FALSE,cs_derived_bea_io,2017
+325414,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Biological product (except diagnostic) manufacturing,FALSE,cs_derived_bea_io,2017
+325620,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Toilet preparation manufacturing,FALSE,cs_derived_bea_io,2017
+325910,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Printing ink manufacturing,FALSE,cs_derived_bea_io,2017
+326160,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Plastics bottle manufacturing,FALSE,cs_derived_bea_io,2017
+327991,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Cut stone and stone product manufacturing,FALSE,cs_derived_bea_io,2017
+332410,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Power boiler and heat exchanger manufacturing,FALSE,cs_derived_bea_io,2017
+33299A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Ammunition, arms, ordnance, and accessories manufacturing",FALSE,cs_derived_bea_io,2017
+333111,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Farm machinery and equipment manufacturing,FALSE,cs_derived_bea_io,2017
+333112,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Lawn and garden equipment manufacturing,FALSE,cs_derived_bea_io,2017
+333120,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Construction machinery manufacturing,FALSE,cs_derived_bea_io,2017
+333130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Mining and oil and gas field machinery manufacturing,FALSE,cs_derived_bea_io,2017
+333242,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Semiconductor machinery manufacturing,FALSE,cs_derived_bea_io,2017
+33329A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other industrial machinery manufacturing,FALSE,cs_derived_bea_io,2017
+333314,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Optical instrument and lens manufacturing,FALSE,cs_derived_bea_io,2017
+333316,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Photographic and photocopying equipment manufacturing,FALSE,cs_derived_bea_io,2017
+333611,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Turbine and turbine generator set units manufacturing,FALSE,cs_derived_bea_io,2017
+333914,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Measuring, dispensing, and other pumping equipment manufacturing",FALSE,cs_derived_bea_io,2017
+333991,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Power-driven handtool manufacturing,FALSE,cs_derived_bea_io,2017
+333993,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Packaging machinery manufacturing,FALSE,cs_derived_bea_io,2017
+333994,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Industrial process furnace and oven manufacturing,FALSE,cs_derived_bea_io,2017
+334118,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Computer terminals and other computer peripheral equipment manufacturing,FALSE,cs_derived_bea_io,2017
+334210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Telephone apparatus manufacturing,FALSE,cs_derived_bea_io,2017
+334220,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Broadcast and wireless communications equipment,FALSE,cs_derived_bea_io,2017
+334290,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other communications equipment manufacturing,FALSE,cs_derived_bea_io,2017
+334510,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Electromedical and electrotherapeutic apparatus manufacturing,FALSE,cs_derived_bea_io,2017
+334511,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Search, detection, and navigation instruments manufacturing",FALSE,cs_derived_bea_io,2017
+334515,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Electricity and signal testing instruments manufacturing,FALSE,cs_derived_bea_io,2017
+334516,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Analytical laboratory instrument manufacturing,FALSE,cs_derived_bea_io,2017
+334517,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Irradiation apparatus manufacturing,FALSE,cs_derived_bea_io,2017
+33451A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Watch, clock, and other measuring and controlling device manufacturing",FALSE,cs_derived_bea_io,2017
+335210,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Small electrical appliance manufacturing,FALSE,cs_derived_bea_io,2017
+335912,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Primary battery manufacturing,FALSE,cs_derived_bea_io,2017
+335991,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Carbon and graphite product manufacturing,FALSE,cs_derived_bea_io,2017
+336112,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Light truck and utility vehicle manufacturing,TRUE,cs_derived_bea_io,2017
+336411,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Aircraft manufacturing,FALSE,cs_derived_bea_io,2017
+336412,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Aircraft engine and engine parts manufacturing,FALSE,cs_derived_bea_io,2017
+336413,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other aircraft parts and auxiliary equipment manufacturing,FALSE,cs_derived_bea_io,2017
+336414,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Guided missile and space vehicle manufacturing,FALSE,cs_derived_bea_io,2017
+33641A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Propulsion units and parts for space vehicles and guided missiles,FALSE,cs_derived_bea_io,2017
+336500,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Railroad rolling stock manufacturing,FALSE,cs_derived_bea_io,2017
+336611,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Ship building and repairing,FALSE,cs_derived_bea_io,2017
+336612,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Boat building,FALSE,cs_derived_bea_io,2017
+336991,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Motorcycle, bicycle, and parts manufacturing",FALSE,cs_derived_bea_io,2017
+336992,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Military armored vehicle, tank, and tank component manufacturing",FALSE,cs_derived_bea_io,2017
+337121,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Upholstered household furniture manufacturing,FALSE,cs_derived_bea_io,2017
+337122,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Nonupholstered wood household furniture manufacturing,FALSE,cs_derived_bea_io,2017
+337127,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Institutional furniture manufacturing,FALSE,cs_derived_bea_io,2017
+33712N,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other household nonupholstered furniture,FALSE,cs_derived_bea_io,2017
+337215,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Showcase, partition, shelving, and locker manufacturing",FALSE,cs_derived_bea_io,2017
+33721A,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Office furniture and custom architectural woodwork and millwork manufacturing,FALSE,cs_derived_bea_io,2017
+337900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other furniture related product manufacturing,FALSE,cs_derived_bea_io,2017
+339112,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Surgical and medical instrument manufacturing,FALSE,cs_derived_bea_io,2017
+339114,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Dental equipment and supplies manufacturing,FALSE,cs_derived_bea_io,2017
+339116,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Dental laboratories,FALSE,cs_derived_bea_io,2017
+339910,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Jewelry and silverware manufacturing,FALSE,cs_derived_bea_io,2017
+339920,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Sporting and athletic goods manufacturing,FALSE,cs_derived_bea_io,2017
+339930,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Doll, toy, and game manufacturing",FALSE,cs_derived_bea_io,2017
+339950,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Sign manufacturing,FALSE,cs_derived_bea_io,2017
+4200ID,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Customs duties,FALSE,cs_derived_bea_io,2017
+446000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Health and personal care stores,FALSE,cs_derived_bea_io,2017
+448000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Clothing and clothing accessories stores,FALSE,cs_derived_bea_io,2017
+491000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Postal service,FALSE,cs_derived_bea_io,2017
+492000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Couriers and messengers,FALSE,cs_derived_bea_io,2017
+511110,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Newspaper publishers,FALSE,cs_derived_bea_io,2017
+5111A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Directory, mailing list, and other publishers",FALSE,cs_derived_bea_io,2017
+512100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Motion picture and video industries,FALSE,cs_derived_bea_io,2017
+512200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Sound recording industries,FALSE,cs_derived_bea_io,2017
+515100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Radio and television broadcasting,FALSE,cs_derived_bea_io,2017
+515200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Cable and other subscription programming,FALSE,cs_derived_bea_io,2017
+519130,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Internet publishing and broadcasting and Web search portals,FALSE,cs_derived_bea_io,2017
+5191A0,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"News syndicates, libraries, archives and all other information services",FALSE,cs_derived_bea_io,2017
+524113,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Direct life insurance carriers,FALSE,cs_derived_bea_io,2017
+525000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Funds, trusts, and other financial vehicles",FALSE,cs_derived_bea_io,2017
+531HSO,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Owner-occupied housing,FALSE,cs_derived_bea_io,2017
+531HST,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Tenant-occupied housing,FALSE,cs_derived_bea_io,2017
+541920,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Photographic services,FALSE,cs_derived_bea_io,2017
+541940,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Veterinary services,FALSE,cs_derived_bea_io,2017
+561500,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Travel arrangement and reservation services,FALSE,cs_derived_bea_io,2017
+611100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Elementary and secondary schools,FALSE,cs_derived_bea_io,2017
+611A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Junior colleges, colleges, universities, and professional schools",FALSE,cs_derived_bea_io,2017
+611B00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other educational services,FALSE,cs_derived_bea_io,2017
+621100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Offices of physicians,FALSE,cs_derived_bea_io,2017
+621200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Offices of dentists,FALSE,cs_derived_bea_io,2017
+621300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Offices of other health practitioners,FALSE,cs_derived_bea_io,2017
+621400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Outpatient care centers,FALSE,cs_derived_bea_io,2017
+621500,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Medical and diagnostic laboratories,FALSE,cs_derived_bea_io,2017
+621600,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Home health care services,FALSE,cs_derived_bea_io,2017
+621900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other ambulatory health care services,FALSE,cs_derived_bea_io,2017
+622000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Hospitals,FALSE,cs_derived_bea_io,2017
+623A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Nursing and community care facilities,FALSE,cs_derived_bea_io,2017
+623B00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Residential mental health, substance abuse, and other residential care facilities",FALSE,cs_derived_bea_io,2017
+624100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Individual and family services,FALSE,cs_derived_bea_io,2017
+624400,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Child day care services,FALSE,cs_derived_bea_io,2017
+624A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Community food, housing, and other relief services, including vocational rehabilitation services",FALSE,cs_derived_bea_io,2017
+711A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Promoters of performing arts and sports and agents for public figures,FALSE,cs_derived_bea_io,2017
+712000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Museums, historical sites, zoos, and parks",FALSE,cs_derived_bea_io,2017
+713100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Amusement parks and arcades,FALSE,cs_derived_bea_io,2017
+713200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Gambling industries (except casino hotels),FALSE,cs_derived_bea_io,2017
+812100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Personal care services,FALSE,cs_derived_bea_io,2017
+812200,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Death care services,FALSE,cs_derived_bea_io,2017
+812900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other personal services,FALSE,cs_derived_bea_io,2017
+813100,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Religious organizations,FALSE,cs_derived_bea_io,2017
+813A00,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,"Grantmaking, giving, and social advocacy organizations",FALSE,cs_derived_bea_io,2017
+814000,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Private households,FALSE,cs_derived_bea_io,2017
+GSLGE,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,State and local government (educational services),FALSE,cs_derived_bea_io,2017
+GSLGH,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,State and local government (hospitals and health services),FALSE,cs_derived_bea_io,2017
+GSLGO,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,State and local government (other services),FALSE,cs_derived_bea_io,2017
+S00102,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Other federal government enterprises,FALSE,cs_derived_bea_io,2017
+S00401,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Scrap,FALSE,cs_derived_bea_io,2017
+S00500,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Federal general government (defense),FALSE,cs_derived_bea_io,2017
+S00600,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Federal general government (nondefense),FALSE,cs_derived_bea_io,2017
+S00900,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",0,0,Rest of the world adjustment,FALSE,cs_derived_bea_io,2017
+S00300,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",,,Noncomparable imports,FALSE,cs_derived_bea_io,2017
+S00402,"detail (~400 industries), benchmark-based, BEA I-O 2024 comprehensive update vintage",,,Used and secondhand goods,FALSE,cs_derived_bea_io,2017

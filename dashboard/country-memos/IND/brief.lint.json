@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "IND",
-  "src_sha256": "4c72e5ca206dd23c105e31685fd316bdb780fbd319e91c1065ce0a54fbc5a118",
-  "facts_sha256": "9dfd1369fa71058be9efaa51960b7f7a5fb451504f4040746363a8613d161ac4",
-  "claims_sha256": "124f77a9417d7dd43c5a8f11f0362f91bcf07d690c6cad43bce6d02f9587ee84",
-  "words": 2666,
-  "words_tables": 1437,
+  "src_sha256": "a90625dadb5a0796f7936b97f45d7b5a261b6dd0ecc8c1b87a1949241ded64be",
+  "facts_sha256": "060c1d557aee803e1cb00c94b54277ad2a21ef7b1308264936c151532813507c",
+  "claims_sha256": "4fe652337767cf7f689042350d21f519f52d1147b4f6c9676c57f45094845c93",
+  "words": 2690,
+  "words_tables": 1442,
   "words_sections": {
-    "1": 536,
-    "2": 705,
+    "1": 542,
+    "2": 708,
     "3": 340,
     "4": 290,
-    "5": 277,
+    "5": 292,
     "6": 172,
     "7": 346
   },
-  "n_claims": 973,
+  "n_claims": 970,
   "n_sentences": 1138,
   "n_errors": 0,
-  "n_warnings": 7,
+  "n_warnings": 13,
   "items": [
     {
       "id": "l1",
@@ -63,16 +63,64 @@
     {
       "id": "l6",
       "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"The deployment priority reads three cases for deploying more: security, demand and climate\"",
+      "section": 5,
+      "sentence_id": "s5.2"
+    },
+    {
+      "id": "l7",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Nuclear power, solar and wind power are High on all three; battery storage and grid networ\"",
+      "section": 5,
+      "sentence_id": "s5.3"
+    },
+    {
+      "id": "l8",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.7"
+    },
+    {
+      "id": "l9",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.7"
+    },
+    {
+      "id": "l10",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    },
+    {
+      "id": "l11",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"The high fence (Secure) protects what cannot be allowed to fail; the medium fence covers c\"",
+      "section": 0,
+      "sentence_id": "a.14"
+    },
+    {
+      "id": "l12",
+      "severity": "warning",
       "check": "economy_name",
       "detail": "'Myanmar', 'Zimbabwe' not from a token: \"India's partner lists come from its own trust screen, which admits some economies outside \"",
       "section": 0,
       "sentence_id": "a.47"
     },
     {
-      "id": "l7",
+      "id": "l13",
       "severity": "warning",
       "check": "words",
-      "detail": "main text 2666 words (aim 1800-2600)",
+      "detail": "main text 2690 words (aim 1800-2600)",
       "section": null,
       "sentence_id": null
     }

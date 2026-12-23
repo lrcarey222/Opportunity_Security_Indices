@@ -1,0 +1,1703 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-21",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "All|All",
+      "tech": "All",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-GX-ORG-FINANCE",
+          "name": "GX Acceleration Agency financial support (debt guarantees and equity investment)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "equity"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-DBJ-SPECIFIED-INVESTMENT",
+          "name": "Development Bank of Japan Special Investment Operations (incl. the Green Investment Promotion Fund)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-JIC-INVESTMENT",
+          "name": "Japan Investment Corporation (JIC) investment in specified business activities",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-JFC-SME-FINANCE",
+          "name": "Japan Finance Corporation Environment and Energy Measures Fund loans (GX, non-fossil energy and energy-saving windows)",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-NEDO-RDD-GENERAL",
+          "name": "NEDO energy and industrial technology research, development and demonstration (operating-grant projects, excluding the separately recorded multi-year funds)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-CN-INVESTMENT-TAX",
+          "name": "Carbon neutrality investment promotion tax (special depreciation or tax credit for production-process efficiency equipment under certified energy-use environmental-load reduction plans)",
+          "status": "active",
+          "financial_forms": ["tax_credit", "tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-GX-ETS",
+          "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-FEFTA-EXPORT-CONTROLS",
+          "name": "Security export controls on goods and technology under the Foreign Exchange and Foreign Trade Act (export licences, technology transfer licences)",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-JETRO-SUPPLY-CHAIN-DIVERSIFICATION",
+          "name": "Overseas supply chain diversification support (subsidies for diversifying Japanese firms' production bases in ASEAN and other countries; JETRO secretariat)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY",
+          "name": "Japan Strategic Investment Facility (JBIC), including the Japan-US Strategic Investment Initiative loans and the POWERR Asia FAST Window",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "insurance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao", "jp_dbj", "jp_gx_org", "jp_jbic", "jp_jetro", "jp_jfc", "jp_jic", "jp_meti", "jp_meti_tesb", "jp_moe", "jp_mof", "jp_mof_customs", "jp_mof_filp", "jp_nedo", "jp_nexi", "jp_nta"],
+      "authorities": ["jp_dbj_act", "jp_espa_2022", "jp_fefta_1949", "jp_gx_promotion_act_2023", "jp_ice_act", "jp_jbic_act_2011", "jp_jetro_act", "jp_jfc_act", "jp_jic_act", "jp_nedo_act_2002", "jp_nexi_act", "jp_stma_other"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "demonstration_funding", "export_finance_promotion", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-ORG-FINANCE",
+          "name": "GX Acceleration Agency financial support (debt guarantees and equity investment)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JIC-INVESTMENT",
+          "name": "Japan Investment Corporation (JIC) investment in specified business activities",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ECONSEC-BATTERY",
+          "name": "Economic Security Promotion Act supply-assurance support for storage batteries (certified supply-assurance plans, NEDO supply-assurance support fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-BATTERY-PRODUCTION-BASE-FY2021",
+          "name": "FY2021 supplementary-budget subsidy for advanced production technology and the domestic production base for storage batteries",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-AUTO",
+          "name": "Green Innovation Fund projects: next-generation storage batteries and motors; building a smart mobility society",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-JETRO-SUPPLY-CHAIN-DIVERSIFICATION",
+          "name": "Overseas supply chain diversification support (subsidies for diversifying Japanese firms' production bases in ASEAN and other countries; JETRO secretariat)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_cas_gx", "jp_gx_council", "jp_gx_org", "jp_jetro", "jp_jic", "jp_meti", "jp_meti_commerce_info", "jp_moe", "jp_mof", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_gx_promotion_act_2023", "jp_jetro_act", "jp_jic_act", "jp_nedo_act_2002", "jp_public_finance_act", "jp_special_accounts_act", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "loan_guarantee", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ECONSEC-BATTERY",
+          "name": "Economic Security Promotion Act supply-assurance support for storage batteries (certified supply-assurance plans, NEDO supply-assurance support fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-BATTERY-PRODUCTION-BASE-FY2021",
+          "name": "FY2021 supplementary-budget subsidy for advanced production technology and the domestic production base for storage batteries",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-AUTO",
+          "name": "Green Innovation Fund projects: next-generation storage batteries and motors; building a smart mobility society",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-ESPA-SPECIFIED-TECHNOLOGY",
+          "name": "Development support for specified critical technologies under the Economic Security Promotion Act and the Key and Advanced Technology R&D through Cross Community Collaboration Program (K Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JETRO-SUPPLY-CHAIN-DIVERSIFICATION",
+          "name": "Overseas supply chain diversification support (subsidies for diversifying Japanese firms' production bases in ASEAN and other countries; JETRO secretariat)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao", "jp_cao_econsec", "jp_cas_gx", "jp_gx_council", "jp_jetro", "jp_jst", "jp_meti", "jp_meti_commerce_info", "jp_mext", "jp_mof", "jp_mof_ib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_fefta_1949", "jp_gx_promotion_act_2023", "jp_jetro_act", "jp_nedo_act_2002", "jp_public_finance_act", "jp_special_accounts_act", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "export_investment_controls", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GRID-STORAGE-SUBSIDY",
+          "name": "Support for grid-connected battery storage and other large-scale power storage (incl. water electrolysers) to expand renewables",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_cao", "jp_cas_gx", "jp_egc", "jp_gx_council", "jp_jbic", "jp_meti", "jp_meti_anre", "jp_mof", "jp_nexi", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_gx_promotion_act_2023", "jp_jbic_act_2011", "jp_nexi_act", "jp_public_finance_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "export_finance_promotion", "loan_guarantee", "market_design_reform", "price_floor_cfd", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JOGMEC-MINERALS",
+          "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_mib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_jogmec_act_2002", "jp_nedo_act_2002"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hr_cabinet", "jp_hr_economy_trade_industry"],
+      "instruments": ["capital_grant", "demonstration_funding", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "JPN-BATTERY-PRODUCTION-BASE-FY2021",
+          "name": "FY2021 supplementary-budget subsidy for advanced production technology and the domestic production base for storage batteries",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-AUTO",
+          "name": "Green Innovation Fund projects: next-generation storage batteries and motors; building a smart mobility society",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-BATTERY-COLLECTION",
+          "name": "Collection and recycling of small sealed rechargeable batteries under the Act on the Promotion of Effective Utilization of Resources",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_mib", "jp_moe", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_resource_effective_use_act", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "circularity_mandate", "demonstration_funding", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-BATTERY",
+          "name": "Economic Security Promotion Act supply-assurance support for storage batteries (certified supply-assurance plans, NEDO supply-assurance support fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-BATTERY-PRODUCTION-BASE-FY2021",
+          "name": "FY2021 supplementary-budget subsidy for advanced production technology and the domestic production base for storage batteries",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JOGMEC-MINERALS",
+          "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-RARE-METAL-STOCKPILE",
+          "name": "National rare-metal stockpile held by JOGMEC",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "JPN-ADCVD-EMD",
+          "name": "Anti-dumping duty on electrolytic manganese dioxide from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_commerce_info", "jp_meti_mib", "jp_mof", "jp_mof_customs", "jp_mof_ib", "jp_nedo"],
+      "authorities": ["jp_customs_tariff_act", "jp_espa_2022", "jp_fefta_1949", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "export_investment_controls", "loan_guarantee", "public_equity", "rd_grant_mission", "strategic_stockpile", "trade_remedy"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-NEDO-RDD-GENERAL",
+          "name": "NEDO energy and industrial technology research, development and demonstration (operating-grant projects, excluding the separately recorded multi-year funds)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-COAL-EFFICIENCY-STANDARD",
+          "name": "Thermal power generation efficiency benchmark under the Act on the Rational Use of Energy and the Shift to Non-fossil Energy (coal-fired generation)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-GX-ETS",
+          "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-H2-CFD",
+          "name": "Price-gap support for low-carbon hydrogen and ammonia supply under the Hydrogen Society Promotion Act",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ESPA-INFRA-SCREENING",
+          "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_cabinet", "jp_cao", "jp_cao_econsec", "jp_egc", "jp_gx_org", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_mlit", "jp_moe", "jp_nedo", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_energy_conservation_act", "jp_espa_2022", "jp_gx_promotion_act_2023", "jp_hydrogen_society_act_2024", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_oil_stockpiling_act"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_land_transport", "jp_hc_rc_resources_energy", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_land_infrastructure"],
+      "instruments": ["carbon_pricing", "demonstration_funding", "export_investment_controls", "market_design_reform", "performance_standard", "price_floor_cfd", "rd_grant_mission"]
+    },
+    {
+      "cell": "Coal|Extraction",
+      "tech": "Coal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-UPSTREAM",
+          "name": "JOGMEC risk money for oil, natural gas and coal: equity, debt guarantees, rights acquisition and geological surveys",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "technical_assistance"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-ETS",
+          "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_gx_org", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_moe"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_jogmec_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["carbon_pricing", "loan_guarantee", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Electric Grid|Components",
+      "tech": "Electric Grid",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_meti", "jp_meti_anre"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-FIT-FIP",
+          "name": "Feed-in tariff (from 2012), feed-in premium (from 2022) and price auctions under the Renewable Energy Special Measures Act",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-OCCTO-MASTER-PLAN",
+          "name": "OCCTO wide-area grid master plan (2023) and statutory wide-area grid development plans with grant and loan cost-recovery",
+          "status": "active",
+          "financial_forms": ["coordination", "grant", "direct_loan", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-TSO-REVENUE-CAP",
+          "name": "Revenue-cap regulation of general transmission and distribution operators (approval of revenue outlook for wheeling tariffs)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-ESPA-INFRA-SCREENING",
+          "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_cabinet", "jp_cao", "jp_cao_econsec", "jp_egc", "jp_meti", "jp_meti_anre", "jp_mof", "jp_mof_ib", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_fefta_1949", "jp_gx_power_supply_act_2023", "jp_oil_stockpiling_act", "jp_re_special_measures_act_2011", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["concessional_loan", "demand_mandate", "enabling_infrastructure", "export_investment_controls", "market_design_reform", "price_floor_cfd"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "JPN-STRATEGIC-PRODUCTION-TAX",
+          "name": "Strategic sectors domestic production promotion tax credit (industrial competitiveness foundation strengthening goods)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-CEV-SUBSIDY",
+          "name": "Clean Energy Vehicle (CEV) purchase subsidy",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["jp_meti", "jp_mof", "jp_nta"],
+      "authorities": ["jp_ice_act", "jp_stma_strategic_production_credit", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "production_incentive"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-BATTERY",
+          "name": "Economic Security Promotion Act supply-assurance support for storage batteries (certified supply-assurance plans, NEDO supply-assurance support fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "JPN-BATTERY-PRODUCTION-BASE-FY2021",
+          "name": "FY2021 supplementary-budget subsidy for advanced production technology and the domestic production base for storage batteries",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-AUTO",
+          "name": "Green Innovation Fund projects: next-generation storage batteries and motors; building a smart mobility society",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-ESPA-SPECIFIED-TECHNOLOGY",
+          "name": "Development support for specified critical technologies under the Economic Security Promotion Act and the Key and Advanced Technology R&D through Cross Community Collaboration Program (K Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao", "jp_cao_econsec", "jp_jogmec", "jp_jst", "jp_meti", "jp_meti_commerce_info", "jp_meti_mib", "jp_mext", "jp_mof", "jp_mof_ib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_fefta_1949", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "export_investment_controls", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-AUTO",
+          "name": "Green Innovation Fund projects: next-generation storage batteries and motors; building a smart mobility society",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-CEV-SUBSIDY",
+          "name": "Clean Energy Vehicle (CEV) purchase subsidy",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-EV-CHARGING",
+          "name": "Subsidies for EV charging and hydrogen refuelling infrastructure",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-ECO-CAR-TAX",
+          "name": "Eco-car tax measures: motor vehicle weight tax exemption and reductions; former environmental performance levies",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cas_gx", "jp_gx_council", "jp_meti", "jp_mlit", "jp_mof", "jp_nedo", "jp_sub_prefectures"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_local_tax_act", "jp_nedo_act_2002", "jp_public_finance_act", "jp_special_accounts_act", "jp_stma_other", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hc_general_affairs", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs", "jp_hr_internal_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Extraction",
+      "tech": "Electric Vehicles",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-MINERALS",
+          "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_jogmec", "jp_meti"],
+      "authorities": ["jp_jogmec_act_2002"],
+      "committees": ["jp_hc_economy_industry", "jp_hr_economy_trade_industry"],
+      "instruments": ["loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Electric Vehicles|Recovery",
+      "tech": "Electric Vehicles",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_mib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_jogmec_act_2002", "jp_nedo_act_2002"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hr_cabinet", "jp_hr_economy_trade_industry"],
+      "instruments": ["capital_grant", "demonstration_funding"]
+    },
+    {
+      "cell": "Electric Vehicles|Refining",
+      "tech": "Electric Vehicles",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JOGMEC-MINERALS",
+          "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-RARE-METAL-STOCKPILE",
+          "name": "National rare-metal stockpile held by JOGMEC",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_mib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_jogmec_act_2002", "jp_nedo_act_2002"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hr_cabinet", "jp_hr_economy_trade_industry"],
+      "instruments": ["capital_grant", "demonstration_funding", "loan_guarantee", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Gas|Components",
+      "tech": "Gas",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_cao", "jp_jbic", "jp_meti", "jp_mof", "jp_nexi"],
+      "authorities": ["jp_espa_2022", "jp_jbic_act_2011", "jp_nexi_act"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-NEDO-RDD-GENERAL",
+          "name": "NEDO energy and industrial technology research, development and demonstration (operating-grant projects, excluding the separately recorded multi-year funds)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-STRATEGIC-BUFFER-LNG",
+          "name": "Strategic Buffer LNG (SBL): supply assurance plan for combustible natural gas under the Economic Security Promotion Act",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-ETS",
+          "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ESPA-INFRA-SCREENING",
+          "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY",
+          "name": "Japan Strategic Investment Facility (JBIC), including the Japan-US Strategic Investment Initiative loans and the POWERR Asia FAST Window",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "insurance"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cabinet", "jp_cao", "jp_cao_econsec", "jp_egc", "jp_gx_org", "jp_jbic", "jp_meti", "jp_meti_anre", "jp_moe", "jp_mof", "jp_mof_filp", "jp_mof_ib", "jp_nedo", "jp_nexi", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_fefta_1949", "jp_gx_promotion_act_2023", "jp_jbic_act_2011", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_nexi_act", "jp_oil_stockpiling_act"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["carbon_pricing", "demonstration_funding", "export_finance_promotion", "export_investment_controls", "loan_guarantee", "market_design_reform", "price_floor_cfd", "public_equity", "rd_grant_mission", "strategic_stockpile"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-UPSTREAM",
+          "name": "JOGMEC risk money for oil, natural gas and coal: equity, debt guarantees, rights acquisition and geological surveys",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "technical_assistance"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-ETS",
+          "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_gx_org", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_moe", "jp_mof", "jp_mof_ib"],
+      "authorities": ["jp_fefta_1949", "jp_gx_promotion_act_2023", "jp_jogmec_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["carbon_pricing", "export_investment_controls", "loan_guarantee", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Gas|Refining",
+      "tech": "Gas",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-UPSTREAM",
+          "name": "JOGMEC risk money for oil, natural gas and coal: equity, debt guarantees, rights acquisition and geological surveys",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_jogmec", "jp_meti_anre"],
+      "authorities": ["jp_jogmec_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["loan_guarantee", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Geothermal|Components",
+      "tech": "Geothermal",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_cao", "jp_jbic", "jp_meti", "jp_mof", "jp_nexi"],
+      "authorities": ["jp_espa_2022", "jp_jbic_act_2011", "jp_nexi_act"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JFC-SME-FINANCE",
+          "name": "Japan Finance Corporation Environment and Energy Measures Fund loans (GX, non-fossil energy and energy-saving windows)",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-JOGMEC-GEOTHERMAL",
+          "name": "JOGMEC geothermal resource development support: surveys, survey grants, equity and debt guarantees",
+          "status": "active",
+          "financial_forms": ["technical_assistance", "grant", "equity", "loan_guarantee"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-FIT-FIP",
+          "name": "Feed-in tariff (from 2012), feed-in premium (from 2022) and price auctions under the Renewable Energy Special Measures Act",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_egc", "jp_jfc", "jp_jogmec", "jp_meti", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_gx_power_supply_act_2023", "jp_jfc_act", "jp_jogmec_act_2002", "jp_re_special_measures_act_2011"],
+      "committees": ["jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "loan_guarantee", "market_design_reform", "price_floor_cfd", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Geothermal|Extraction",
+      "tech": "Geothermal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-GEOTHERMAL",
+          "name": "JOGMEC geothermal resource development support: surveys, survey grants, equity and debt guarantees",
+          "status": "active",
+          "financial_forms": ["technical_assistance", "grant", "equity", "loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_jogmec", "jp_meti"],
+      "authorities": ["jp_jogmec_act_2002"],
+      "committees": ["jp_hc_economy_industry", "jp_hr_economy_trade_industry"],
+      "instruments": ["capital_grant", "loan_guarantee", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Green Hydrogen|Assembly",
+      "tech": "Green Hydrogen",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_meti", "jp_meti_anre"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-HYDROGEN",
+          "name": "Green Innovation Fund hydrogen projects (large-scale hydrogen supply chain; water electrolysis using renewable power; fuel ammonia supply chain)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cas_gx", "jp_gx_council", "jp_meti", "jp_meti_anre", "jp_mof", "jp_nedo"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_nedo_act_2002", "jp_public_finance_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "production_incentive", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-ORG-FINANCE",
+          "name": "GX Acceleration Agency financial support (debt guarantees and equity investment)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-H2-CFD",
+          "name": "Price-gap support for low-carbon hydrogen and ammonia supply under the Hydrogen Society Promotion Act",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-H2-HUB-INFRA",
+          "name": "Hub (shared infrastructure) support for low-carbon hydrogen and ammonia under the Hydrogen Society Promotion Act",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-HYDROGEN",
+          "name": "Green Innovation Fund hydrogen projects (large-scale hydrogen supply chain; water electrolysis using renewable power; fuel ammonia supply chain)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-EV-CHARGING",
+          "name": "Subsidies for EV charging and hydrogen refuelling infrastructure",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GRID-STORAGE-SUBSIDY",
+          "name": "Support for grid-connected battery storage and other large-scale power storage (incl. water electrolysers) to expand renewables",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao", "jp_cas_gx", "jp_egc", "jp_gx_council", "jp_gx_org", "jp_jbic", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_mlit", "jp_moe", "jp_mof", "jp_nedo", "jp_nexi", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_gx_promotion_act_2023", "jp_hydrogen_society_act_2024", "jp_jbic_act_2011", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_nexi_act", "jp_public_finance_act", "jp_special_accounts_act", "jp_subsidies_act_1955"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_land_transport", "jp_hc_rc_resources_energy", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs", "jp_hr_land_infrastructure"],
+      "instruments": ["capital_grant", "demonstration_funding", "enabling_infrastructure", "export_finance_promotion", "loan_guarantee", "market_design_reform", "price_floor_cfd", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|Assembly",
+      "tech": "Nuclear",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "JPN-NEXTGEN-REACTOR-RDD",
+          "name": "Next-generation reactor development: fast reactor and high-temperature gas-cooled reactor demonstration projects and support for innovative and small light-water reactors (GX budget)",
+          "status": "active",
+          "financial_forms": ["procurement", "grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-NUCLEAR-SUPPLY-CHAIN",
+          "name": "Nuclear industrial base strengthening subsidies and the Nuclear Supply Chain Platform: supplier technology, business succession, workforce and uranium exploration support",
+          "status": "active",
+          "financial_forms": ["grant", "procurement", "coordination"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["jp_jaea", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_mof"],
+      "authorities": ["jp_atomic_energy_basic_act", "jp_gx_promotion_act_2023", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["demonstration_funding", "public_data_information", "rd_grant_mission", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Nuclear|Components",
+      "tech": "Nuclear",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-NEXTGEN-REACTOR-RDD",
+          "name": "Next-generation reactor development: fast reactor and high-temperature gas-cooled reactor demonstration projects and support for innovative and small light-water reactors (GX budget)",
+          "status": "active",
+          "financial_forms": ["procurement", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-REPROCESSING-FUND",
+          "name": "Reprocessing and decommissioning contribution system: mandatory contributions by reactor operators to the Nuclear Reprocessing and Decommissioning Facilitation Organization (NuRO)",
+          "status": "active",
+          "financial_forms": ["regulatory", "procurement"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-NUCLEAR-SUPPLY-CHAIN",
+          "name": "Nuclear industrial base strengthening subsidies and the Nuclear Supply Chain Platform: supplier technology, business succession, workforce and uranium exploration support",
+          "status": "active",
+          "financial_forms": ["grant", "procurement", "coordination"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_jaea", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_mof", "jp_nuro"],
+      "authorities": ["jp_atomic_energy_basic_act", "jp_gx_power_supply_act_2023", "jp_gx_promotion_act_2023", "jp_reprocessing_act_2016", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["circularity_mandate", "demonstration_funding", "public_data_information", "rd_grant_mission", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-GX-ORG-FINANCE",
+          "name": "GX Acceleration Agency financial support (debt guarantees and equity investment)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-POWER-SUPPLY-ACT",
+          "name": "GX Decarbonisation Power Supply Act (2023): nuclear operating-period rules in the Electricity Business Act, state responsibilities in the Atomic Energy Basic Act and decommissioning contributions",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-NUCLEAR-SUPPLY-CHAIN",
+          "name": "Nuclear industrial base strengthening subsidies and the Nuclear Supply Chain Platform: supplier technology, business succession, workforce and uranium exploration support",
+          "status": "active",
+          "financial_forms": ["grant", "procurement", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "JPN-NUCLEAR-COST-RECOVERY",
+          "name": "Long-Term Decarbonisation Power Source Auction: contract price adjustment for post-award cost increases caused by regulation (applies to nuclear new build)",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ESPA-INFRA-SCREENING",
+          "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_cabinet", "jp_cao", "jp_cao_econsec", "jp_egc", "jp_gx_org", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_moe", "jp_nra", "jp_occto"],
+      "authorities": ["jp_atomic_energy_basic_act", "jp_electricity_business_act_1964", "jp_espa_2022", "jp_gx_power_supply_act_2023", "jp_gx_promotion_act_2023", "jp_oil_stockpiling_act", "jp_reactor_regulation_act", "jp_reprocessing_act_2016", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs", "jp_hr_sp_reconstruction_nuclear"],
+      "instruments": ["export_investment_controls", "loan_guarantee", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_data_information", "public_equity", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Nuclear|Extraction",
+      "tech": "Nuclear",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-NUCLEAR-SUPPLY-CHAIN",
+          "name": "Nuclear industrial base strengthening subsidies and the Nuclear Supply Chain Platform: supplier technology, business succession, workforce and uranium exploration support",
+          "status": "active",
+          "financial_forms": ["grant", "procurement", "coordination"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_jogmec", "jp_meti", "jp_meti_anre"],
+      "authorities": ["jp_atomic_energy_basic_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["public_data_information", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Nuclear|NA",
+      "tech": "Nuclear",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-EXPORT-CONTROLS",
+          "name": "Security export controls on goods and technology under the Foreign Exchange and Foreign Trade Act (export licences, technology transfer licences)",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["jp_meti", "jp_meti_tesb", "jp_mof", "jp_mof_customs", "jp_mof_ib"],
+      "authorities": ["jp_fefta_1949"],
+      "committees": ["jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["export_investment_controls"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "JPN-GX-POWER-SUPPLY-ACT",
+          "name": "GX Decarbonisation Power Supply Act (2023): nuclear operating-period rules in the Electricity Business Act, state responsibilities in the Atomic Energy Basic Act and decommissioning contributions",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-REPROCESSING-FUND",
+          "name": "Reprocessing and decommissioning contribution system: mandatory contributions by reactor operators to the Nuclear Reprocessing and Decommissioning Facilitation Organization (NuRO)",
+          "status": "active",
+          "financial_forms": ["regulatory", "procurement"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-NUMO-DISPOSAL",
+          "name": "High-level radioactive waste final disposal siting process under the Final Disposal Act: NUMO literature surveys and disposal contributions",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_cabinet", "jp_meti", "jp_nra", "jp_numo", "jp_nuro"],
+      "authorities": ["jp_atomic_energy_basic_act", "jp_electricity_business_act_1964", "jp_final_disposal_act_2000", "jp_gx_power_supply_act_2023", "jp_reactor_regulation_act", "jp_reprocessing_act_2016"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_rc_resources_energy", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_sp_reconstruction_nuclear"],
+      "instruments": ["circularity_mandate", "permitting_reform", "public_data_information"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-NEXTGEN-REACTOR-RDD",
+          "name": "Next-generation reactor development: fast reactor and high-temperature gas-cooled reactor demonstration projects and support for innovative and small light-water reactors (GX budget)",
+          "status": "active",
+          "financial_forms": ["procurement", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-NUCLEAR-FUEL",
+          "name": "Economic Security Promotion Act supply-assurance grant to Japan Nuclear Fuel Limited for expansion of uranium enrichment at Rokkasho",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jaea", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_meti_mib", "jp_mof", "jp_nedo"],
+      "authorities": ["jp_atomic_energy_basic_act", "jp_espa_2022", "jp_gx_promotion_act_2023", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-OIL-STOCKPILE",
+          "name": "Oil stockpiling under the Oil Stockpiling Act: national stockpile and mandatory private stocks of oil and LP gas",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "regulatory", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY",
+          "name": "Japan Strategic Investment Facility (JBIC), including the Japan-US Strategic Investment Initiative loans and the POWERR Asia FAST Window",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "insurance"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_cao", "jp_dbj", "jp_jbic", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_mof", "jp_mof_filp", "jp_nexi"],
+      "authorities": ["jp_espa_2022", "jp_jbic_act_2011", "jp_jogmec_act_2002", "jp_nexi_act", "jp_oil_stockpiling_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["concessional_loan", "export_finance_promotion", "loan_guarantee", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-UPSTREAM",
+          "name": "JOGMEC risk money for oil, natural gas and coal: equity, debt guarantees, rights acquisition and geological surveys",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "technical_assistance"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-ETS",
+          "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_gx_org", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_moe", "jp_mof", "jp_mof_ib"],
+      "authorities": ["jp_fefta_1949", "jp_gx_promotion_act_2023", "jp_jogmec_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["carbon_pricing", "export_investment_controls", "loan_guarantee", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Oil|Refining",
+      "tech": "Oil",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "JPN-OIL-STOCKPILE",
+          "name": "Oil stockpiling under the Oil Stockpiling Act: national stockpile and mandatory private stocks of oil and LP gas",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "regulatory", "direct_loan"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-ESPA-INFRA-SCREENING",
+          "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_cabinet", "jp_cao", "jp_cao_econsec", "jp_dbj", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_mof", "jp_mof_ib"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_fefta_1949", "jp_jogmec_act_2002", "jp_oil_stockpiling_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["concessional_loan", "export_investment_controls", "strategic_stockpile"]
+    },
+    {
+      "cell": "Solar|Assembly",
+      "tech": "Solar",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "JPN-GI-PEROVSKITE",
+          "name": "Green Innovation Fund project: development of next-generation solar cells (perovskite single-junction and tandem)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-PEROVSKITE-DEPLOYMENT",
+          "name": "Next-generation solar cell strategy (2024) and support for perovskite solar cell deployment (social implementation models)",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_meti", "jp_meti_anre", "jp_mlit", "jp_moe", "jp_nedo"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_nedo_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission", "strategy_or_announcement", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Solar|Components",
+      "tech": "Solar",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-PEROVSKITE",
+          "name": "Green Innovation Fund project: development of next-generation solar cells (perovskite single-junction and tandem)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cas_gx", "jp_gx_council", "jp_meti", "jp_meti_anre", "jp_mof", "jp_nedo"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_nedo_act_2002", "jp_public_finance_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "production_incentive", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-JFC-SME-FINANCE",
+          "name": "Japan Finance Corporation Environment and Energy Measures Fund loans (GX, non-fossil energy and energy-saving windows)",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-GI-PEROVSKITE",
+          "name": "Green Innovation Fund project: development of next-generation solar cells (perovskite single-junction and tandem)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FIT-FIP",
+          "name": "Feed-in tariff (from 2012), feed-in premium (from 2022) and price auctions under the Renewable Energy Special Measures Act",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-PEROVSKITE-DEPLOYMENT",
+          "name": "Next-generation solar cell strategy (2024) and support for perovskite solar cell deployment (social implementation models)",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao", "jp_cas_gx", "jp_egc", "jp_gx_council", "jp_jbic", "jp_jfc", "jp_meti", "jp_meti_anre", "jp_mlit", "jp_moe", "jp_mof", "jp_nedo", "jp_nexi", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_gx_power_supply_act_2023", "jp_gx_promotion_act_2023", "jp_jbic_act_2011", "jp_jfc_act", "jp_nedo_act_2002", "jp_nexi_act", "jp_public_finance_act", "jp_re_special_measures_act_2011", "jp_special_accounts_act"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_rc_resources_energy", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "demonstration_funding", "export_finance_promotion", "loan_guarantee", "market_design_reform", "price_floor_cfd", "production_incentive", "public_equity", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Wind|Assembly",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-OFFSHORE-WIND",
+          "name": "Green Innovation Fund project: reducing the cost of offshore wind power (next-generation turbines, floating foundations, electrical systems, O&M and floating demonstrations)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-OFFSHORE-WIND-INDUSTRY-VISION",
+          "name": "Offshore Wind Industry Vision (first, December 2020; second, August 2025): deployment and domestic procurement targets",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_meti", "jp_meti_anre", "jp_mlit", "jp_nedo"],
+      "authorities": ["jp_gx_promotion_act_2023", "jp_nedo_act_2002", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_budget", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission", "strategy_or_announcement", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "JPN-GX-BONDS",
+          "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+          "status": "active",
+          "financial_forms": ["grant", "equity", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+          "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-GI-OFFSHORE-WIND",
+          "name": "Green Innovation Fund project: reducing the cost of offshore wind power (next-generation turbines, floating foundations, electrical systems, O&M and floating demonstrations)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-OFFSHORE-WIND-INDUSTRY-VISION",
+          "name": "Offshore Wind Industry Vision (first, December 2020; second, August 2025): deployment and domestic procurement targets",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FEFTA-INWARD-SCREENING",
+          "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_cas_gx", "jp_gx_council", "jp_jogmec", "jp_meti", "jp_meti_anre", "jp_meti_mib", "jp_mlit", "jp_mof", "jp_mof_ib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_fefta_1949", "jp_gx_promotion_act_2023", "jp_jogmec_act_2002", "jp_nedo_act_2002", "jp_public_finance_act", "jp_special_accounts_act"],
+      "committees": ["jp_hc_audit", "jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_financial_affairs", "jp_hr_audit_oversight", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_financial_affairs"],
+      "instruments": ["capital_grant", "demonstration_funding", "export_investment_controls", "production_incentive", "public_equity", "rd_grant_mission", "strategy_or_announcement", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+          "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JFC-SME-FINANCE",
+          "name": "Japan Finance Corporation Environment and Energy Measures Fund loans (GX, non-fossil energy and energy-saving windows)",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-FIT-FIP",
+          "name": "Feed-in tariff (from 2012), feed-in premium (from 2022) and price auctions under the Renewable Energy Special Measures Act",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-OFFSHORE-WIND-ACT",
+          "name": "Offshore renewable energy act: promotion zones, centralised public tenders with up to 30-year occupancy, and (from 2026) EEZ siting",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-GI-OFFSHORE-WIND",
+          "name": "Green Innovation Fund project: reducing the cost of offshore wind power (next-generation turbines, floating foundations, electrical systems, O&M and floating demonstrations)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "JPN-OCCTO-MASTER-PLAN",
+          "name": "OCCTO wide-area grid master plan (2023) and statutory wide-area grid development plans with grant and loan cost-recovery",
+          "status": "active",
+          "financial_forms": ["coordination", "grant", "direct_loan", "regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "JPN-LTDA",
+          "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "JPN-ESPA-INFRA-SCREENING",
+          "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cabinet", "jp_cao", "jp_cao_econsec", "jp_egc", "jp_jbic", "jp_jfc", "jp_meti", "jp_meti_anre", "jp_mlit", "jp_mof", "jp_nedo", "jp_nexi", "jp_occto"],
+      "authorities": ["jp_electricity_business_act_1964", "jp_espa_2022", "jp_gx_power_supply_act_2023", "jp_jbic_act_2011", "jp_jfc_act", "jp_nedo_act_2002", "jp_nexi_act", "jp_offshore_wind_act_2018", "jp_oil_stockpiling_act", "jp_re_special_measures_act_2011", "jp_special_accounts_act"],
+      "committees": ["jp_hc_budget", "jp_hc_cabinet", "jp_hc_economy_industry", "jp_hc_environment", "jp_hc_financial_affairs", "jp_hc_land_transport", "jp_hc_rc_resources_energy", "jp_hr_budget", "jp_hr_cabinet", "jp_hr_economy_trade_industry", "jp_hr_environment", "jp_hr_financial_affairs", "jp_hr_land_infrastructure"],
+      "instruments": ["concessional_loan", "demand_mandate", "demonstration_funding", "enabling_infrastructure", "export_finance_promotion", "export_investment_controls", "loan_guarantee", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Wind|Extraction",
+      "tech": "Wind",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "JPN-JOGMEC-MINERALS",
+          "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_jogmec", "jp_meti"],
+      "authorities": ["jp_jogmec_act_2002"],
+      "committees": ["jp_hc_economy_industry", "jp_hr_economy_trade_industry"],
+      "instruments": ["loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Wind|Recovery",
+      "tech": "Wind",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_mib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_jogmec_act_2002", "jp_nedo_act_2002"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hr_cabinet", "jp_hr_economy_trade_industry"],
+      "instruments": ["capital_grant", "demonstration_funding"]
+    },
+    {
+      "cell": "Wind|Refining",
+      "tech": "Wind",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "JPN-ECONSEC-MINERALS",
+          "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-JOGMEC-MINERALS",
+          "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "JPN-RARE-METAL-STOCKPILE",
+          "name": "National rare-metal stockpile held by JOGMEC",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["jp_boa", "jp_cao_econsec", "jp_jogmec", "jp_meti", "jp_meti_mib", "jp_nedo"],
+      "authorities": ["jp_espa_2022", "jp_jogmec_act_2002", "jp_nedo_act_2002"],
+      "committees": ["jp_hc_cabinet", "jp_hc_economy_industry", "jp_hr_cabinet", "jp_hr_economy_trade_industry"],
+      "instruments": ["capital_grant", "demonstration_funding", "loan_guarantee", "public_equity", "strategic_stockpile"]
+    }
+  ]
+}

@@ -206,7 +206,7 @@ export function PricesSection() {
     <div className="space-y-6">
       <MonthlyPrices items={items} />
       <PriceBoard items={items} title="Price board" />
-      <p className="text-sm text-paper-mute">Levelised costs and overcapacity data are licensed (BNEF) and not part of the public explorer.</p>
+      <p className="text-sm text-paper-mute">Levelised costs and overcapacity data are licensed (BNEF): raw BNEF values never ship in the public explorer. Some indicators are derived in part from licensed BNEF data.</p>
     </div>
   );
 }

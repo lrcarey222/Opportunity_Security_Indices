@@ -1,2 +1,6 @@
 match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,amount,note
 IEA,,,,,FALSE,,,,"IEA RD&D totals are added by the comparison (scripts/54), not stored as ledger rows"
+^Ecobonus \(50-65%,Buildings efficiency|Deployment,,,,,,,,"Building-efficiency tax deduction: windows, boilers and heat pumps, insulation, solar thermal"
+^Transizione 5\.0,Industrial decarbonisation|All,,,,,,,,Industrial energy-efficiency tax credit; self-generation PV is a secondary component
+UNE Evolution,Electric Grid|Components,,,,,,,,Electrical equipment for energy (verify)
+Renesys Energy,Batteries|Assembly,,battery,,,,,,Battery storage system plant (verify)

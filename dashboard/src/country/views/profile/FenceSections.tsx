@@ -4,7 +4,7 @@
 //     the top five Secure nodes by supply-chain need, each with its security rationale; a closed drop-down of
 //     every Secure node x the need variables (import dependence, supplier concentration, risky supplier
 //     exposure, lack of trusted alternatives, with the supply-chain need score).
-//   Medium fence · Preserve, Catch Up, Partner, Accelerate (#medium-fence, aliases #prize-position, #choices)
+//   Medium fence · Preserve, Catch Up, Partner, a high or medium deployment priority (#medium-fence, aliases #prize-position, #choices)
 //     the top five producing-stage Preserve / Catch Up / Partner nodes by Strategic Industrial Value (ties by
 //     Competitive Position) and the top five Accelerate nodes by deployment need; the Prize x Position chart;
 //     then four sub-sections (h3, each with its anchor): Prize (#medium-prize: the nodes x the Strategic
@@ -116,7 +116,7 @@ function Missing({ words }: { words: string }) {
  * written in the detail document: until it is in (or when it failed), null, so the caller shows the state.
  */
 function whyOf(n: FenceNode, core: PostureCore, names: Record<string, string>, ds: DetailState): string | null {
-  if (n.verb === 'watch' && !n.detail && ds !== 'ready') return null;
+  if ((n.verb === 'watch' || n.verb === 'deploy_low') && !n.detail && ds !== 'ready') return null;
   return fenceReason(n, core, names);
 }
 
@@ -570,7 +570,7 @@ function PartnerLead({ nodes, name }: { nodes: FenceNode[]; name: string }) {
 export function MediumFenceSection() {
   const { sheet } = useProfile();
   const name = proseName(sheet.meta.country);
-  const state = usePostureState('Preserve, Catch Up, Partner or Accelerate step');
+  const state = usePostureState('Preserve, Catch Up, Partner or a High or Medium Deploy priority step');
   const p = useReady();
   const names = useNames(p?.core ?? null);
   const g = p ? fenceGroups(p.cells, p.detail, p.core.meta) : null;
@@ -613,12 +613,12 @@ export function MediumFenceSection() {
                 empty="No Preserve, Catch Up or Partner steps."
               />
               <TopList
-                title="Where deployment should speed up (Accelerate)"
+                title="Where deployment should be pushed (high or medium deployment priority)"
                 testId="medium-top-deploy"
                 nodes={g.accelerate}
                 by="deployment need"
                 value={(n) => n.cell.need}
-                empty={`No Accelerate choice: no technology's deployment need reaches the bar for acceleration (${score100(t?.deployment)}).`}
+                empty="No high or medium deployment priority: no technology has a strong security, demand or climate case for more deployment."
               />
             </div>
             <PrizePositionScatter core={p.core} cells={p.cells} name={cap(name)} selected={p.node.selected} onOpen={p.node.select} />
@@ -716,9 +716,9 @@ export function MediumFenceSection() {
         intro={
           t ? (
             <>
-              {CHOICE_DEFINITION.accelerate} <Term id={POSTURE_TERMS.deploymentNeed}>Deployment need</Term> measures how urgently the energy system needs more of the technology:
-              whether expected demand is enough, the gap to national targets, and system requirements, each with its scenario named (the scenarios are not interchangeable).
-              Accelerate takes a deployment need of {score100(t.deployment)} or more; a climate-aligned value is shown as an alternative and never sets the choice.
+              At Deployment &amp; Use the choice is the Deploy priority: High where at least two of the energy security, demand growth and climate additionality
+              cases for more of the technology are strong, Medium where one is, Low where none is. <Term id={POSTURE_TERMS.deploymentNeed}>Deployment need</Term> is
+              shown as context (expected demand, the gap to national targets, system requirements, each with its scenario named); it no longer sets the choice.
             </>
           ) : undefined
         }
@@ -731,9 +731,9 @@ export function MediumFenceSection() {
                 id="medium-accelerate"
                 rows={g.accelerate}
                 cols={deployCols(g.accelerate, p.core, names, ds, false)}
-                caption={`${cap(name)}: the deployment need of the Accelerate technologies`}
+                caption={`${cap(name)}: the deployment need of the high and medium deployment priority technologies`}
                 testId="medium-accelerate-table"
-                what="Accelerate"
+                what="High or medium deployment priority"
                 then="and their deployment need"
                 noun={['technology', 'technologies']}
               />
@@ -745,7 +745,7 @@ export function MediumFenceSection() {
               )}
             </>
           ) : (
-            <p className="text-sm text-paper-mute">No Accelerate choice: no technology&apos;s deployment need reaches the bar for acceleration ({score100(t?.deployment)}).</p>
+            <p className="text-sm text-paper-mute">No high or medium deployment priority: no technology has a strong security, demand or climate case for more deployment.</p>
           ))}
         <Fold id="energy-context" summary={`Energy-system context: ${poss(name)} emissions, transition indicators and the IEA pathway of its region`}>
           <CountryTransitionCards iso3={sheet.iso3} name={name} />
@@ -781,7 +781,7 @@ export function LowFenceSection() {
       intro={
         <>
           <strong className="font-medium text-paper">{FENCE_MEANING.low}</strong> {FENCE_INTRO.low} Missing data never puts a step here: it is not
-          assessed. Listed here: the most valuable steps {name} can leave open, then the technologies whose deployment comes closest to the bar for acceleration, each with the
+          assessed. Listed here: the most valuable steps {name} can leave open, then the Low Deploy priority technologies with the most deployment need, each with the
           reasons for the choice.
         </>
       }
@@ -806,7 +806,7 @@ export function LowFenceSection() {
                   empty="No producing-stage step is Watch."
                 />
                 <TopList
-                  title="Deployment closest to the bar for acceleration"
+                  title="Low Deploy priority: most deployment need"
                   testId="low-top-deploy"
                   nodes={g.watchDeploy}
                   by="deployment need"

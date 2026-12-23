@@ -1,0 +1,111 @@
+study:
+  study_id: feenstra1988quality
+  title: "Quality Change Under Trade Restraints in Japanese Autos"
+  authors: ["Feenstra, Robert C."]
+  year: 1988
+  journal_or_publisher: "Quarterly Journal of Economics 103(1): 131-146"
+  doi: "10.2307/1882645"
+  working_paper_id: ""
+  url: "https://ideas.repec.org/a/oup/qjecon/v103y1988i1p131-146..html"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Measures quality change in Japanese car and truck imports to the US over 1979-1985, comparing cars, which faced the
+    voluntary export restraint (quota) from April 1981, with compact trucks, which faced a 25 percent ad valorem tariff
+    from August 1980. A quantity restraint gives exporters an incentive to ship higher-value units, while an ad valorem
+    tariff does not. Per the abstract, Japanese car imports upgraded substantially, truck quality change was ambiguous,
+    and the welfare cost of the car quota was large per imported vehicle. Full text was not accessed, so the method and
+    magnitudes are not extracted.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: []
+  countries: [USA, JPN]
+  technologies: [automotive]
+  study_period: "1979-1985"
+  funding_conflicts: "Not read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://ideas.repec.org/a/oup/qjecon/v103y1988i1p131-146..html"
+    - "https://api.crossref.org/works/10.2307/1882645"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Full text on JSTOR/OUP not accessible; NBER version blocked. Bibliographic details from Crossref; content from the abstract only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Not read."}
+    identification_strategy: {rating: unclear, note: "Car vs truck comparison under different instruments, per abstract."}
+    measurement_quality: {rating: unclear, note: "Not read."}
+    counterfactual_credibility: {rating: unclear, note: "Not read."}
+    sample_coverage: {rating: unclear, note: "Japanese car and truck imports."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "Quality-upgrading response to quantity limits is general; magnitudes are 1980s-specific."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Classic evidence on how a quota on Japanese cars changed what foreign competitors shipped."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not read."}
+    policy_endogeneity: {level: unclear, note: "Not read."}
+    reverse_causality: {level: unclear, note: "Not read."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: unclear, note: "Not read."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not read."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: moderate, note: "Relevant to quantity-based limits on Chinese EV imports: such limits may shift imports up-market."}
+
+policy_cases:
+  - policy_case_id: feenstra1988quality-pc1
+    program: "US-Japan voluntary export restraint on Japanese passenger cars (from April 1981), contrasted with the 25 percent US tariff on compact trucks (from August 1980)"
+    legislation: []
+    instrument_ids: [import_quota, tariff]
+    primary_instrument: import_quota
+    objective: "Relieve import pressure on US automakers."
+    rationales: [none_identified]
+    rationale_evidence: "Not assessed in the abstract."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [automotive]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1980-1985 (study window)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Restraint administered by Japan (VER)."
+
+findings:
+  - finding_id: feenstra1988quality-f1
+    instrument_attribution: single
+    policy_case_id: feenstra1988quality-pc1
+    research_question: "Does a quantity restraint on imports change the quality mix that foreign competitors ship?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Per the abstract, Japanese car imports under the quota show substantial quality upgrading, while quality change in tariff-bound trucks is ambiguous, and the welfare cost of the car quota exceeded $1,000 per imported car in 1983 and 1984."
+    mechanism: "A unit quota raises the relative return to shipping higher-value vehicles; an ad valorem tariff does not."
+    conditions: "1980s US market; VER administered by Japanese exporters, which capture quota rents."
+    limitations: "Abstract only; causal_designation set conservatively. outcome_id consumer_prices is the closest to quality-adjusted import prices; the welfare figure is not entered as an estimate."
+    design_features_tested: []
+    source_location: "Abstract (QJE; via IDEAS/Crossref)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

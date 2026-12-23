@@ -1,23 +1,80 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "GBR",
-  "src_sha256": "07a7bef08e006edc158470d5648fc40cd9d622354960105fdd483a0a90b9e860",
-  "facts_sha256": "5b94eb712ed69013f49f664fd3851429375a7bbedbf9675ba040fa2b8afe76f4",
-  "claims_sha256": "2b9c73c1dab135bcac77db2fbfc095c57c5bf9a81cc996ee6f54e204f5326d1c",
-  "words": 2543,
-  "words_tables": 1936,
+  "src_sha256": "58ef56886a087b965ad887c548ea7c1d8cb205054bc89cc1315c9666a8d5b667",
+  "facts_sha256": "f4c1223dff4d57fe7ffd9c2ca01cb13b016eb8956cfda35b4c364d4cdae22fd5",
+  "claims_sha256": "f07d4e19bf52ed0e2588802ec39a35960702a16c992675f65e77eb3a25a272e3",
+  "words": 2584,
+  "words_tables": 1994,
   "words_sections": {
-    "1": 384,
+    "1": 402,
     "2": 738,
     "3": 297,
     "4": 386,
-    "5": 184,
-    "6": 169,
+    "5": 200,
+    "6": 176,
     "7": 385
   },
-  "n_claims": 1171,
-  "n_sentences": 1247,
+  "n_claims": 1172,
+  "n_sentences": 1250,
   "n_errors": 0,
-  "n_warnings": 0,
-  "items": []
+  "n_warnings": 7,
+  "items": [
+    {
+      "id": "l1",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"At home EV adoption is the one High deployment priority, and wind and solar power are Medi\"",
+      "section": 1,
+      "sentence_id": "s1.5"
+    },
+    {
+      "id": "l2",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Push EV adoption, a High deployment priority, and deploy more wind and solar power, a Medi\"",
+      "section": 1,
+      "sentence_id": "s1.21"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Wherever the equipment is made, the deployment priority reads three cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.1"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"EV adoption and charging is the one High priority, with strong security and demand cases.\"",
+      "section": 5,
+      "sentence_id": "s5.2"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.6"
+    },
+    {
+      "id": "l6",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.6"
+    },
+    {
+      "id": "l7",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    }
+  ]
 }

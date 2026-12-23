@@ -93,6 +93,8 @@ pm_eligibility <- function(data, sc) {
     if (any(is.na(unlist(r[core])))) set(i, "missing core parameters (data gap)")
     if (r$action == "discontinue" && !isTRUE(sc$fiscal$allow_discontinue)) set(i, "baseline reallocation not allowed in this fiscal scenario")
     if (match(r$authority_status, pm_env_levels) > env_rank) set(i, paste0("needs ", r$authority_status, " institutional reform"))
+    if (isTRUE(sc$institutional$enforce_end_dates) && r$authority_status == "existing" && isTRUE(r$authority_ends < max(r$earliest_start, sc$horizon$start)))
+      set(i, sprintf("the legal power ends in %d, before the first possible start", as.integer(r$authority_ends)))
     if (!r$delivery %in% c(allowed, "baseline")) set(i, paste0("delivery mode '", r$delivery, "' not allowed in this international scenario"))
     if (r$delivery %in% c("partner", "joint")) {
       if (!is.na(r$partner_credibility) && r$partner_credibility < (sc$international$min_credibility %||% 0)) set(i, "partner commitment below credibility threshold")
@@ -138,6 +140,22 @@ pm_has_learning <- function(r) {
   !is.null(v) && !is.na(v) && nzchar(v)
 }
 
+# Row values for a decision in year t: by_start (optional, written by pm_by_start) holds "year:field*ratio,field=value;..." and the
+# latest entry at or before t applies. Jobs and production emissions follow expected additional capacity.
+pm_row_at <- function(r, t) {
+  v <- r$by_start; if (is.null(v) || is.na(v) || !nzchar(v)) return(r)
+  e <- strsplit(strsplit(v, ";", fixed = TRUE)[[1]], ":", fixed = TRUE); y <- as.numeric(vapply(e, `[`, "", 1))
+  if (!any(y <= t)) return(r)
+  g0 <- r$gross_capacity * r$additionality
+  for (x in strsplit(e[[max(which(y <= t))]][2], ",", fixed = TRUE)[[1]]) {
+    mult <- grepl("*", x, fixed = TRUE); kv <- strsplit(x, if (mult) "*" else "=", fixed = TRUE)[[1]]
+    r[[kv[1]]] <- if (mult) r[[kv[1]]] * as.numeric(kv[2]) else as.numeric(kv[2])
+  }
+  m <- if (isTRUE(g0 > 0)) r$gross_capacity * r$additionality / g0 else 1
+  r$jobs <- r$jobs * m; r$emissions_mt <- r$emissions_mt * m
+  r
+}
+
 # Commissioning/qualification delay for new capacity: economic (cost-side) plus security (delayed qualification).
 pm_delay <- function(sc) pm_num0(sc$economic$delay_years %||% 0) + pm_num0(sc$security$delay_years %||% 0)
 
@@ -145,6 +163,7 @@ pm_delay <- function(sc) pm_num0(sc$economic$delay_years %||% 0) + pm_num0(sc$se
 # category, exposure, and lifetime metrics discounted to the horizon start. Tranche k scales benefits by decay^(k-1)
 # while costs are unchanged (diminishing marginal returns to additional support).
 pm_profile <- function(r, t, sc, k = 1) {
+  r <- pm_row_at(r, t)
   years <- pm_years(sc); ec <- sc$economic
   n <- length(years)
   new_cap <- r$delivery %in% c("domestic", "partner", "joint")
@@ -179,12 +198,9 @@ pm_profile <- function(r, t, sc, k = 1) {
     procurement_incremental = pm_num0(r$procurement_incremental_annual)
   )
   adm <- ifelse(years >= t & (years < t + max(1, L) + max(sup, 0) | (sup == 0 & years < t + max(1, L))), pm_num0(r$admin_annual), 0)
-  by_cat <- matrix(0, n, 0)
-  for (nm in names(up)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ifelse(build, up[[nm]] / nb_full, 0)), nm))
-  for (nm in names(ann)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ann[[nm]] * (if (nm == "tax_expenditure") pr_tax else pr)), nm))
-  by_cat <- by_cat * cm
-  by_cat <- cbind(by_cat, admin = adm)
-  by_cat <- as.matrix(by_cat)
+  by_cat <- cbind(matrix(vapply(up, function(u) ifelse(build, u / nb_full, 0), numeric(n)), nrow = n, dimnames = list(NULL, names(up))),
+                  matrix(vapply(names(ann), function(nm) ann[[nm]] * (if (nm == "tax_expenditure") pr_tax else pr), numeric(n)), nrow = n, dimnames = list(NULL, names(ann))))
+  by_cat <- cbind(by_cat * cm, admin = adm)
   sgn <- if (r$action == "discontinue") -1 else 1
   by_cat <- by_cat * sgn
   fiscal <- rowSums(by_cat)
@@ -209,7 +225,7 @@ pm_profile <- function(r, t, sc, k = 1) {
     investment = pm_num0(r$investment) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
     investment_private = pm_num0(r$investment_private) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
     afford_pv = pm_num0(r$afford_pv) * mult,
-    competitive = r$gross_capacity * addl * pm_num0(r$competitive_share) * lm * decay * sgn,
+    competitive = r$gross_capacity * addl * (if (isTRUE(!is.na(r$competitive_by_tranche) & nzchar(r$competitive_by_tranche))) pm_tranche_mult(r$competitive_by_tranche, k) else pm_num0(r$competitive_share)) * lm * decay * sgn,
     partner_benefit = pm_num0(r$partner_benefit_pv) * decay,
     partner_fiscal = pm_num0(r$partner_fiscal_pv) * decay,
     active = years >= t & years < t + max(1, L) + life,

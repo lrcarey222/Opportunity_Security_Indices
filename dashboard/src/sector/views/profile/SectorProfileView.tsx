@@ -20,7 +20,7 @@ import { withBom } from '../../../lib/csv.ts';
 import { useTitle } from '../../../shell/title.ts';
 import { ACTIVITY_OF_STAGE, FAMILY_SECTION, isStageSlug, isTechSlug, STAGE_LABELS, TECH_LABELS, type SectionId, type SectorManifest, type StageSlug, type TechSlug } from '../../contract.ts';
 import { isLegacyStageSlug, legacyStageNote, legacyStageOfSlug, legacyStageTarget } from '../../../lib/stages.ts';
-import { PostureBasisTag } from '../../../posture/index.ts';
+import { PostureBasisTag } from '../../../posture/basis.tsx';
 import { SectorStrategyCard, SectorStrategyIntro } from '../../posture/SectorStrategyCard.tsx';
 import { PROFILE_QUESTION, SECTOR_SECTION } from '../../copy.ts';
 import { useModel, useSectorManifest } from '../../data/SectorDataProvider.tsx';

@@ -1,30 +1,62 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "CAN",
-  "src_sha256": "869cac2bfe6c3327e47523339aa9239e38722303d11810959b0019d354110c80",
-  "facts_sha256": "12ed8460c81cd18469f6a8d6e09000f9fec0a694652ce7d8912efa3f949f305d",
-  "claims_sha256": "a59befeb8596b7d9932751090df682286fab394cfa6f5a9a059d680975010351",
-  "words": 2755,
-  "words_tables": 1700,
+  "src_sha256": "79859e39499e6721853ea35439b34de978876a571c607d8dc930b25b4f4b7f5d",
+  "facts_sha256": "c226bd101bc033ecbfa11e86a88576ba83a1f0ab71cb2e572378c11a8c194f8c",
+  "claims_sha256": "b2b6e1e3fca7fe8cf0ff40e6c68f9b847731a264e212f169581869b6f5cdffd7",
+  "words": 2798,
+  "words_tables": 1783,
   "words_sections": {
-    "1": 438,
-    "2": 854,
+    "1": 463,
+    "2": 857,
     "3": 268,
     "4": 492,
-    "5": 134,
+    "5": 148,
     "6": 144,
-    "7": 425
+    "7": 426
   },
-  "n_claims": 1143,
-  "n_sentences": 1218,
+  "n_claims": 1141,
+  "n_sentences": 1222,
   "n_errors": 0,
-  "n_warnings": 1,
+  "n_warnings": 5,
   "items": [
     {
       "id": "l1",
       "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.5"
+    },
+    {
+      "id": "l2",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.5"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"A step is Secure where an acute vulnerability is measured, and a deployment step takes a H\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"A step is Secure where an acute vulnerability is measured, and a deployment step takes a H\"",
+      "section": 0,
+      "sentence_id": "a.5"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
       "check": "words",
-      "detail": "main text 2755 words (aim 1800-2600)",
+      "detail": "main text 2798 words (aim 1800-2600)",
       "section": null,
       "sentence_id": null
     }

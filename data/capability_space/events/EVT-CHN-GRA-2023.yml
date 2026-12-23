@@ -1,0 +1,55 @@
+event_id: EVT-CHN-GRA-2023
+name: "China export licensing of graphite items (MOFCOM-GAC Announcement 2023 No. 39, effective December 2023)"
+geo_ids: [CHN]
+counterpart_geo_ids: []
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  MOFCOM-GAC Announcement 2023 No. 39, 'Optimising temporary export controls on graphite items (dual-use
+  licensing)', was announced on 20 October 2023 and took effect on 1 December 2023. It controls high-purity,
+  high-strength and high-density artificial graphite and natural flake graphite (including spherical and expandable
+  graphite) and repeals 2006 No. 50. It is a licensing requirement, not a ban, and is recorded as in force at
+  1 December 2026. The HS codes printed in the text are 'reference' codes: 250410, 380190, 382499 and 681519 for
+  natural flake graphite, and 380110, 380190 and 681519 for artificial graphite (anode precursor). Clause 2 of MOFCOM
+  Announcement 2024 No. 46 (3 December 2024) added a stricter end-use review for graphite exported to the United
+  States. That clause is recorded as suspended from 9 November 2025 to 27 January 2027 (moderate confidence).
+start_date: "2023-12-01"
+end_date: ""
+affected_stages: [BSC-S1, BSC-S2, BSC-S3]
+stage_note: >-
+  BSC-S1 natural flake graphite (ledger layer Extraction); BSC-S2 spherical, purified and artificial graphite (ledger
+  layer Refining); BSC-S3 only to the extent that controlled artificial graphite is anode active material (the
+  ledger calls it 'anode precursor').
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2023-10-20", what: "MOFCOM-GAC Announcement 2023 No. 39 announced", source: "export_controls_ledger.csv CHN-2023-39 announced_date"}
+  - {date: "2023-12-01", what: "Graphite dual-use export licensing takes effect", source: "export_controls_ledger.csv CHN-2023-39 effective_date"}
+  - {date: "2024-12-03", what: "MOFCOM Announcement 2024 No. 46 clause 2: stricter end-use review for graphite exported to the US", source: "export_controls_ledger.csv CHN-2024-46 (Batteries row)"}
+  - {date: "2025-11-09", what: "2024 No. 46 clause 2 suspended (2025 No. 72); extension to 27 Jan 2027 by 2026 No. 59, seen via a secondary report only", source: "export_controls_ledger.csv CHN-2024-46 notes"}
+affected_industries: []
+affected_products:
+  - {system: HS, version: "reference codes in the Chinese text", description: "Natural flake graphite 250410, 380190, 382499, 681519; artificial graphite (anode precursor) 380110, 380190, 681519. The natural and artificial code lists overlap (380190, 681519), and some codes also cover non-battery uses such as refractories and electrodes."}
+affected_firms: ["Chinese graphite and anode-material exporters", "Importers of natural and synthetic graphite and anode material outside China"]
+competition_measures:
+  - "Licensing requirement, not a quantitative limit; no licence volumes or refusal data are in the repo."
+data_available:
+  - {dataset: "Curated US battery supply-chain facilities (US anode active material plants, status Dec 2026)", coverage: "9 anode records", pre_event: "n/a", post_event: "status only", source_id_or_url: curated_battery_chain_facilities, in_module: "yes"}
+  - {dataset: "Census trade by HS (US imports of 250410 and 380110 by partner)", coverage: "250410 and 380110 are in concordances/auto_trade_hs6.csv, with Census annual rows 2013-2025", pre_event: "yes", post_event: "yes", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Atlas HS92 trade by country (China's exports of 250410, 380110 and 380190)", coverage: "exports, imports, RCA and world export share by country, 1995-2024; country totals only, no partner breakdown in the module", pre_event: "yes", post_event: "to 2024", source_id_or_url: atlas_hs92, in_module: "partial"}
+  - {dataset: "Export controls ledger (measure, layer and HS code rows)", coverage: "25 measures as of 1 Dec 2026", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/reference/export_controls/export_controls_ledger.csv", in_module: "no"}
+treatment_groups: ["Chinese exports of the listed graphite products"]
+comparison_groups: ["Graphite exports from other origins", "Chinese exports of uncontrolled carbon products"]
+potential_identification:
+  - {strategy: "Origin x product comparison of graphite trade before and after December 2023", why_might_fail: "Licensing has no fixed quantity; reference HS codes are broad and shared with non-battery products; US Section 301 increases on Chinese natural graphite (1 Jan 2026) and later Chinese measures (2024 No. 46, 2025 No. 58) overlap."}
+confounders: ["US Section 301 increases on Chinese natural graphite (25 percent from 1 Jan 2026)", "MOFCOM 2024 No. 46 and 2025 No. 58", "US AD/CVD investigations of active anode material from China (ITC negative March 2026, no order; EVT-USA-CHN-AAM-2026)", "Graphite price cycle"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Records a licensing requirement on a supply-network input to BSC-S1 to S3; no effect on US capability is estimated or implied here."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A dated policy marker for graphite trade series. Licensing without published volumes, broad reference codes and
+  overlapping US and Chinese measures make a clean treatment hard to define from the data in the module.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_id CHN-2023-39 (2 rows: supply_chain Extraction, Refining); CHN-2024-46 (Batteries / Refining row)"}
+sources:
+  - {citation: "MOFCOM/GAC Announcement 2023 No. 39 (Chinese text), as coded in data/reference/export_controls/export_controls_ledger.csv (as of 1 Dec 2026; evidence_confidence high).", url: "https://www.mofcom.gov.cn/zcfb/blgg/art/2023/art_f6b1bc49e2c8482f8eb749012bc66dec.html", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "MOFCOM Announcement 2024 No. 46 (Chinese text), as coded in the same ledger (evidence_confidence moderate).", url: "https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_3d5e990b43424e60828030f58a547b60.html", accessed: "2026-12-21 (repo file read)"}

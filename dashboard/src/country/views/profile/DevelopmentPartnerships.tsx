@@ -242,7 +242,7 @@ function RecipientView({ doc }: { doc: DevpartDoc }) {
     { id: 'reason', header: 'Its own need', value: (r) => `${choiceName(r.donor_choice)}; ${donorReasonWords(r, w)}`, minWidth: 180 },
     {
       id: 'role', header: 'Demand anchor / compact role', minWidth: 160,
-      value: (r) => [...(r.demand_anchor === 'allied' || r.demand_anchor === 'both' ? ['deploys the technology fast (Accelerate)'] : []), ...compactRoleWords(r.donor_compact_role, w, r.compact)].join('; ') || 'no role in the compact',
+      value: (r) => [...(r.demand_anchor === 'allied' || r.demand_anchor === 'both' ? ['pushes deployment of the technology (High or Medium Deploy priority)'] : []), ...compactRoleWords(r.donor_compact_role, w, r.compact)].join('; ') || 'no role in the compact',
     },
     { id: 'aid', header: 'Existing aid / finance / investment', value: (r) => `${aidWords(r, w)}${aidStageWords(r)}; ${tieWords(r)}`, minWidth: 200 },
     { id: 'tool', header: 'Useful support', value: (r) => r.recommended_tool_family, minWidth: 220 },

@@ -73,7 +73,7 @@ export function mixedFill(c: Pick<PostureCell, 'posture' | 'mode' | 'deployMode'
 
 /** Whether a node's mark shows any Watch ink-600 (its own fill or a Large-yard part), which needs the paper-mute hairline on the card. */
 export function showsLargeYard(c: Pick<PostureCell, 'posture' | 'mode' | 'deployMode' | 'yards'>): boolean {
-  return verbOf(c) === 'watch' || (mixedYards(c)?.others.includes('large') ?? false);
+  return verbOf(c) === 'watch' || verbOf(c) === 'deploy_low' || (mixedYards(c)?.others.includes('large') ?? false);
 }
 
 /** "Small and Large yards", "Small, Medium and Large yards". */
@@ -244,6 +244,8 @@ export const VARIANT_WORDS: Record<string, string> = {
   deploy_diversify: 'low domestic priority; diversify supply',
   deploy_floor: 'a large yard kept with a capability floor',
   deploy_accelerate: 'deployment priority high',
+  deploy_high: 'deploy priority high',
+  deploy_medium: 'deploy priority medium',
 };
 export const variantWords = (v: string | null | undefined): string | null => (v ? (VARIANT_WORDS[v] ?? v.replace(/_/g, ' ')) : null);
 

@@ -1,5 +1,10 @@
-# US Industrial Policy Institutional Atlas: IO helpers (the R/institutional_atlas/ engine is pure).
+# Industrial Policy Institutional Atlas: IO helpers (the R/institutional_atlas/ engine is pure).
 # Used by scripts/70-74 and tests/testthat/test-institutional-atlas.R.
+#
+# Country (v0.3): the US Atlas is the default. `--country aus` on scripts 71-74 (or OPSI_IA_COUNTRY=aus) reads
+# config/institutional_atlas/aus, data/institutional_atlas/aus and the IPS set data/reference/industrial_policy/aus,
+# writes outputs/institutional_atlas/aus, and takes fiscal data from the country's NEIS subsidy-value ledger
+# (OPSI_IA_LEDGER, default data/processed/<iso>_subsidies/<iso>_subsidy_records.csv; OPSI_AUS_OUT_DIR also honoured).
 #
 # Environment overrides:
 #   OPSI_IA_DATA   alternative data/institutional_atlas directory (tests)
@@ -31,19 +36,40 @@ ia_source_engine <- function(repo_root) {
   invisible(TRUE)
 }
 
-ia_paths <- function(repo_root) {
-  data <- Sys.getenv("OPSI_IA_DATA", file.path(repo_root, "data", "institutional_atlas"))
+ia_country_code <- function() tolower(Sys.getenv("OPSI_IA_COUNTRY", "usa"))
+
+# Scripts call this with commandArgs(trailingOnly = TRUE) before ia_paths(): `--country aus` sets OPSI_IA_COUNTRY.
+ia_apply_country_arg <- function(args) {
+  i <- match("--country", args)
+  if (!is.na(i) && length(args) > i) Sys.setenv(OPSI_IA_COUNTRY = tolower(args[i + 1]))
+  invisible(ia_country_code())
+}
+
+# Global display options for the engine's text helpers (currency symbol, country wording).
+ia_set_country_options <- function(vocab) {
+  cty <- ia_country(vocab)
+  options(ia.currency_symbol = cty$currency_symbol, ia.l10n = cty$l10n, ia.atlas_title = cty$atlas_title, ia.evidence_notes = cty$evidence_note_pattern)
+  invisible(cty)
+}
+
+ia_paths <- function(repo_root, country = ia_country_code()) {
+  us <- country %in% c("usa", "us", "")
+  sub <- function(...) if (us) file.path(...) else file.path(..., country)
+  data <- Sys.getenv("OPSI_IA_DATA", sub(repo_root, "data", "institutional_atlas"))
+  ledger_dir <- Sys.getenv("OPSI_AUS_OUT_DIR", file.path(repo_root, "data", "processed", "aus_subsidies"))
+  if (!identical(country, "aus")) ledger_dir <- file.path(repo_root, "data", "processed", paste0(country, "_subsidies"))
   list(
-    root = repo_root,
-    config = file.path(repo_root, "config", "institutional_atlas"),
+    root = repo_root, country = if (us) "usa" else country, is_us = us,
+    config = sub(repo_root, "config", "institutional_atlas"),
     data = data,
     crosswalks = file.path(data, "crosswalks"),
     sources = file.path(data, "sources"),
     review = file.path(data, "review_queue"),
     cache = Sys.getenv("OPSI_IA_CACHE", file.path(data, "sources", "cache")),
-    out = Sys.getenv("OPSI_IA_OUT", file.path(repo_root, "outputs", "institutional_atlas")),
+    out = Sys.getenv("OPSI_IA_OUT", sub(repo_root, "outputs", "institutional_atlas")),
     ips_config = file.path(repo_root, "config", "industrial_policy"),
-    ips_us = file.path(repo_root, "data", "reference", "industrial_policy", "us_pilot"),
+    ips_us = file.path(repo_root, "data", "reference", "industrial_policy", if (us) "us_pilot" else country),
+    ledger = Sys.getenv("OPSI_IA_LEDGER", file.path(ledger_dir, paste0(country, "_subsidy_records.csv"))),
     fs_config = file.path(repo_root, "config", "federal_spending"),
     fs_out = Sys.getenv("OPSI_FS_OUT_DIR", file.path(repo_root, "outputs", "federal_spending")),
     eb_studies = file.path(repo_root, "data", "evidence_base", "studies"),
@@ -76,19 +102,32 @@ ia_read_yaml_list <- function(path, key) {
   if (is.null(y)) list() else y
 }
 
+# IPS records and contexts. A country normally has its own IPS set. The EU has none: EU-level records sit inside the member
+# state sets, so vocab country$ips_member_sets lists those sets and country$ips_id_prefix keeps the EU-level records, merged
+# by policy_id with the union of their technology x stage mappings.
+ia_read_ips <- function(repo_root, p, vocab) {
+  rd <- function(dir) { y <- yaml::read_yaml(file.path(dir, "records.yml")); if (!is.null(y$records)) y$records else y }
+  sets <- unlist(vocab$country$ips_member_sets)
+  if (is.null(sets)) return(list(records = rd(p$ips_us), contexts = ia_read_csv(file.path(p$ips_us, "contexts.csv"))))
+  dirs <- file.path(repo_root, "data", "reference", "industrial_policy", sets)
+  ctx <- do.call(rbind, lapply(dirs, function(d) ia_read_csv(file.path(d, "contexts.csv"))))
+  list(records = ia_merge_member_ips(lapply(dirs, rd), vocab$country$ips_id_prefix), contexts = ctx)
+}
+
 # Everything the compiler needs, read from disk. The compiler (ia_compile) is pure.
 ia_read_inputs <- function(repo_root) {
   p <- ia_paths(repo_root)
   cw <- function(n) ia_read_csv(file.path(p$crosswalks, paste0(n, ".csv")))
   opt <- function(path) if (file.exists(path)) ia_read_csv(path) else NULL
-  ips_records <- yaml::read_yaml(file.path(p$ips_us, "records.yml"))
-  if (!is.null(ips_records$records)) ips_records <- ips_records$records
+  vocab <- yaml::read_yaml(file.path(p$config, "vocab.yml"))
+  ips_in <- ia_read_ips(repo_root, p, vocab)
+  ips_records <- ips_in$records
   list(
-    vocab = yaml::read_yaml(file.path(p$config, "vocab.yml")),
+    vocab = vocab,
     sectors = ia_read_csv(file.path(p$config, "sectors.csv")),
     technologies = ia_read_csv(file.path(p$config, "technologies.csv")),
     instruments = ia_read_csv(file.path(p$ips_config, "instruments.csv")),
-    ips_contexts = ia_read_csv(file.path(p$ips_us, "contexts.csv")),
+    ips_contexts = ips_in$contexts,
     ips_records = ips_records,
     compacts = yaml::read_yaml(file.path(repo_root, "config", "aib_strategic_compacts.yml")),
     institutions = ia_read_yaml_list(file.path(p$data, "institutions.yml"), "institutions"),
@@ -124,7 +163,12 @@ ia_read_inputs <- function(repo_root) {
       bill_committees = opt(file.path(p$sources, "congress", "bill_committees.csv")),
       committees_api = opt(file.path(p$sources, "congress", "committees_api.csv"))
     ),
-    fedspend = list(
+    ledger = if (!p$is_us && file.exists(p$ledger)) {
+      lg <- ia_read_csv(p$ledger)
+      attr(lg, "overrides") <- opt(file.path(p$data, "ledger_overrides.csv"))
+      lg
+    } else NULL,
+    fedspend = if (!p$is_us) list() else list(
       program_map = ia_read_csv(file.path(p$fs_config, "program_map.csv")),
       provisions = ia_read_csv(file.path(p$fs_config, "legislation_provisions.csv")),
       te_map = opt(file.path(repo_root, "data", "reference", "policy_register", "us_tax_expenditure_map.csv")),

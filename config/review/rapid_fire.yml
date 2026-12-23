@@ -25,7 +25,7 @@
 #   subject_label optional; the build writes it from the bundles ("Japan, wafers and PV cells")
 #   assertion     {kind, key, field, equals | at_least | at_most}
 #                   posture_cell {iso3, tech, stage}       field choice (secure, preserve, catch_up, partner,
-#                                                          accelerate, watch), robustness, or a posture fact id
+#                                                          deploy_high, deploy_medium, deploy_low, watch), robustness, or a posture fact id
 #                   aib_node {node, scenario}              field class (BUILD, COORDINATE, MANAGE SPECIALIZATION,
 #                                                          LOW INTERVENTION), robustness, or a node fact id
 #                   compact {sid, scenario}                field decision (strategic SC-*: sectoral, narrower, none;
@@ -50,11 +50,11 @@ statements:
     why_selected: "Counter-intuitive restraint: supply-chain vulnerability is high (0.88, Turkiye 51% of imports), but the step is commodity-like (6 of 8 large-yard signals), so the call is to keep supply open and diversified."
 
   - id: RF_002
-    text: "The United States does not need a major push to deploy more solar power."
+    text: "The United States should deploy more solar power, but it is not a high deployment priority."
     product: country
     polarity: restraint
-    assertion: {kind: posture_cell, key: {iso3: USA, tech: Solar, stage: Deployment}, field: choice, equals: watch}
-    why_selected: "Counter-intuitive: the deployment call is below the bar although the bundle notes a gap to the 2030 solar target."
+    assertion: {kind: posture_cell, key: {iso3: USA, tech: Solar, stage: Deployment}, field: choice, equals: deploy_medium}
+    why_selected: "Counter-intuitive: only one of the security, demand and climate cases is strong (climate), so Medium, not High, despite a gap to the 2030 solar target."
 
   # RF_003 (the United States should rely on trusted partners for refined wind-turbine materials) was retired on
   # 2026-12-11: the downstream-linkage leeway on the prize bar (NEIS decision of 2026-12-11) counts its 0.59 prize as
@@ -76,18 +76,18 @@ statements:
     why_selected: "Obvious: a top-quarter producer of a high-value step, with high confidence."
 
   - id: RF_005
-    text: "Japan should deploy clean hydrogen faster: its energy system needs more of it."
+    text: "Japan should make deploying clean hydrogen a high priority."
     product: country
     polarity: action
-    assertion: {kind: posture_cell, key: {iso3: JPN, tech: Green Hydrogen, stage: Deployment}, field: choice, equals: accelerate}
+    assertion: {kind: posture_cell, key: {iso3: JPN, tech: Green Hydrogen, stage: Deployment}, field: choice, equals: deploy_high}
     why_selected: "Contested technology: a stable call, but the bundle attributes no national target to it."
 
   - id: RF_006
-    text: "India should deploy coal power faster: its energy system needs more of it."
+    text: "India should deploy more coal power, though not as a high priority."
     product: country
     polarity: action
-    assertion: {kind: posture_cell, key: {iso3: IND, tech: Coal, stage: Deployment}, field: choice, equals: accelerate}
-    why_selected: "Counter-intuitive and likely divisive: the deployment rule is technology-neutral and reads system need, not climate goals."
+    assertion: {kind: posture_cell, key: {iso3: IND, tech: Coal, stage: Deployment}, field: choice, equals: deploy_medium}
+    why_selected: "Counter-intuitive and likely divisive: the demand case is strong, while a deep-decarbonisation path phases coal down and a fossil technology is never a high deployment priority."
 
   - id: RF_007
     text: "Canada should keep and strengthen its industry making gas-turbine and drilling components."
@@ -110,11 +110,11 @@ statements:
     why_selected: "A build-up call for a mid-sized producer: a high-value step and a credible but not top-quarter position."
 
   - id: RF_010
-    text: "Germany does not need a major push to deploy nuclear power."
+    text: "Germany should not make deploying nuclear power a high priority."
     product: country
     polarity: restraint
-    assertion: {kind: posture_cell, key: {iso3: DEU, tech: Nuclear, stage: Deployment}, field: choice, equals: watch}
-    why_selected: "Obvious: Germany closed its last reactors; a stable call."
+    assertion: {kind: posture_cell, key: {iso3: DEU, tech: Nuclear, stage: Deployment}, field: choice, equals: deploy_medium}
+    why_selected: "Germany closed its last reactors, yet the energy-security case is strong: Medium, not High and not Low."
 
   # ---- Sector (products and chains, both stresses) ------------------------------------------------------------------
   - id: RF_011
@@ -240,11 +240,11 @@ statements:
     why_selected: "How rare the protect-at-any-cost call is."
 
   - id: RF_028
-    text: "Fewer than a third of countries' energy technologies need a major push for faster deployment at home."
+    text: "Fewer than a third of countries' energy technologies are a high deployment priority."
     product: framework
     polarity: restraint
-    assertion: {kind: aggregate, key: null, field: share_accelerate_of_assessed_deployment_cells, at_most: 0.3333}
-    why_selected: "The deployment rule reads most energy systems as not needing a major push."
+    assertion: {kind: aggregate, key: null, field: share_deploy_high_of_assessed_deployment_cells, at_most: 0.3333}
+    why_selected: "A high deployment priority needs two strong cases among security, demand and climate; most energy technologies have one or none."
 
   - id: RF_029
     text: "If China stopped supplying, allies would need new production capacity for most clean-energy products, not just rerouted trade."

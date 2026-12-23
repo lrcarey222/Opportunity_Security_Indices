@@ -27,7 +27,10 @@ const techs = meta.techs;
 const stages = meta.stages;
 const idx = new Map();
 for (let i = 0; i < cells.c.length; i++) idx.set(`${iso[cells.c[i]]}|${techs[cells.t[i]]}|${stages[cells.s[i]]}`, i);
-const LBL = { preserve: 'Preserve', catch_up: 'Catch Up', partner: 'Partner', accelerate: 'Accelerate', watch: 'Watch' };
+const LBL = {
+  preserve: 'Preserve', catch_up: 'Catch Up', partner: 'Partner', watch: 'Watch',
+  deploy_high: 'High deployment priority', deploy_medium: 'Medium deployment priority', deploy_low: 'Low deployment priority',
+};
 const choice = (I, T, S) => {
   const i = idx.get(`${I}|${T}|${S}`);
   if (i == null) return 'no cell';
@@ -36,7 +39,12 @@ const choice = (I, T, S) => {
   if (cells.p[i] === 'D') return LBL[cells.dm[i]] ?? String(cells.dm[i]);
   return 'n.a.';
 };
-const CH = { secure: 'Secure', preserve: 'Preserve', 'catch up': 'Catch Up', partner: 'Partner', accelerate: 'Accelerate', watch: 'Watch' };
+const CH = {
+  secure: 'Secure', preserve: 'Preserve', 'catch up': 'Catch Up', partner: 'Partner', watch: 'Watch',
+  'high deployment priority': 'High deployment priority', 'medium deployment priority': 'Medium deployment priority',
+  'low deployment priority': 'Low deployment priority',
+};
+const CHOICE_RE = 'secure|preserve|catch up|partner|watch|high deployment priority|medium deployment priority|low deployment priority';
 const phrases = Object.entries(meta.phrases).map(([k, v]) => [k.split('|'), v.toLowerCase()]).sort((a, b) => b[1].length - a[1].length);
 const problems = [];
 const basis = [];
@@ -62,8 +70,8 @@ for (const x of cm.countries.filter((c) => c.memo)) {
   const f = x.memo.md;
   checkBasis('brief', I, x.memo, J(`${D}/country/${x.memo.json}`));
   const md = readFileSync(`${D}/country/${f}`, 'utf8');
-  const a = md.match(/(\d+) Secure, (\d+) Preserve, (\d+) Catch Up, (\d+) Partner, (\d+) Accelerate, (\d+) Watch and (\d+) not assessed/);
-  const bc = { Secure: 0, Preserve: 0, 'Catch Up': 0, Partner: 0, Accelerate: 0, Watch: 0, 'n.a.': 0 };
+  const a = md.match(/(\d+) Secure, (\d+) Preserve, (\d+) Catch Up, (\d+) Partner, (\d+) Watch; deployment priority (\d+) High, (\d+) Medium and (\d+) Low; (\d+) not assessed/);
+  const bc = { Secure: 0, Preserve: 0, 'Catch Up': 0, Partner: 0, Watch: 0, 'High deployment priority': 0, 'Medium deployment priority': 0, 'Low deployment priority': 0, 'n.a.': 0 };
   for (const T of techs) for (const S of stages) { const c = choice(I, T, S); if (c in bc) bc[c]++; }
   const memoCounts = a ? a.slice(1).join('/') : 'none';
   const bundleCounts = Object.values(bc).join('/');
@@ -72,7 +80,7 @@ for (const x of cm.countries.filter((c) => c.memo)) {
   const low = md.toLowerCase();
   for (const [[T, S], ph] of phrases) {
     const esc = ph.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re = new RegExp(`(?:[^a-z|]${esc}\\s*\\((secure|preserve|catch up|partner|accelerate|watch)\\)|\\n\\| ${esc}\\s*\\|\\s*(secure|preserve|catch up|partner|accelerate|watch)\\s*\\|)`, 'g');
+    const re = new RegExp(`(?:[^a-z|]${esc}\\s*\\((${CHOICE_RE})\\)|\\n\\| ${esc}\\s*\\|\\s*(${CHOICE_RE})\\s*\\|)`, 'g');
     let m;
     while ((m = re.exec(low))) cmp(f, I, T, S, CH[m[1] || m[2]], low.slice(Math.max(0, m.index - 30), m.index + ph.length + 20).replace(/\n/g, ' '));
   }
@@ -102,7 +110,7 @@ if (pman.groups?.QUAD) {
     for (const T of techs) for (const S of stages) {
       const c = choice(cur, T, S);
       if ((fam === 'Secure' && c === 'Secure') || (fam === 'Partner' && c === 'Partner') ||
-          (fam === 'Compete' && ['Preserve', 'Catch Up', 'Accelerate'].includes(c) && S !== 'Deployment')) bn++;
+          (fam === 'Compete' && ['Preserve', 'Catch Up'].includes(c) && S !== 'Deployment')) bn++;
     }
     quadCounts.push(`${cur} ${fam} memo ${total} bundle ${bn}${total !== bn ? '  DIFF' : ''}`);
     if (total !== bn) problems.push(`quad count | ${quadF} | ${cur} ${fam} | memo ${total} | bundle ${bn}`);
@@ -145,7 +153,7 @@ for (const v of Object.values(pman.pairs ?? {})) {
 
 console.log(`posture bundle ${pm.git_commit} (${pm.created}), ${D}`);
 console.log('BASIS'); basis.forEach((s) => console.log(' ', s));
-console.log('FIGURE 1 COUNTS (Secure/Preserve/Catch Up/Partner/Accelerate/Watch/n.a.)'); fig1.forEach((s) => console.log(' ', s));
+console.log('FIGURE 1 COUNTS (Secure/Preserve/Catch Up/Partner/Watch/High/Medium/Low deployment priority/n.a.)'); fig1.forEach((s) => console.log(' ', s));
 console.log('QUAD FAMILY COUNTS'); quadCounts.forEach((s) => console.log(' ', s));
 console.log(`stated decisions checked ${checked}; pair need codes checked ${gridChecked}`);
 console.log(`stale legacy briefs not checked (hidden in the Explorer): ${stale.length} (${stale.join(' ')})`);

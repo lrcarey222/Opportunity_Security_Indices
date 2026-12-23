@@ -1,0 +1,130 @@
+study:
+  study_id: shu2019impact
+  title: "The Impact of Trade Liberalization on Firm Productivity and Innovation"
+  authors: ["Shu, Pian", "Steinwender, Claudia"]
+  year: 2019
+  journal_or_publisher: "Innovation Policy and the Economy 19: 39-68 (University of Chicago Press for NBER)"
+  doi: "10.1086/699932"
+  working_paper_id: "NBER w24715"
+  url: "https://hdl.handle.net/1721.1/136333"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 24715 (2018)", url: "https://doi.org/10.3386/w24715", relation: earlier_working_paper}
+  summary: "Reviews post-2000 empirical work on how four trade shocks (import competition, export opportunities, access to imported intermediates, foreign input competition) affect firm productivity and innovation. Export opportunities and imported inputs are generally found to raise innovation. Import competition is the contested channel: positive in emerging economies, largely positive in Europe, and mixed in the United States and Canada, where Chinese import competition lowers R&D (driven by initially weaker firms) and the patent results conflict across studies and are sensitive to sector trend controls. Within countries, positive effects concentrate at initially more productive firms. The authors offer three untested explanations for the regional split (initial competitiveness on the inverted U, managerial slack, factor-market frictions) and caution that protection also restricts input access and invites retaliation."
+  research_designs: [literature_review]
+  primary_design: literature_review
+  pillars: [sectors, tools]
+  themes: []
+  countries: [WLD, USA, CAN, CHN]
+  technologies: [manufacturing_general]
+  study_period: "Studies published or written after 2000"
+  funding_conflicts: "Not reported in the version read."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://hdl.handle.net/1721.1/136333"
+    - "https://api.crossref.org/works/10.1086/699932"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the MIT open-access copy of the published chapter: executive summary, Section II (pp. 44-51), Section VI conclusion (pp. 59-61) and footnotes 4-6. Tables 2-4 skimmed for study lists only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Narrative review; no formal inclusion protocol or quality weighting."}
+    identification_strategy: {rating: moderate, note: "Inherits the designs of reviewed studies."}
+    measurement_quality: {rating: moderate, note: "Mixes patents, R&D, TFP, product differentiation and survey innovation measures."}
+    counterfactual_credibility: {rating: moderate, note: "Not applicable to a review."}
+    sample_coverage: {rating: moderate, note: "Post-2000 empirical studies; authors note a striking lack of US studies on non-import trade shocks."}
+    statistical_uncertainty: {rating: low, note: "No pooled estimates."}
+    robustness: {rating: moderate, note: "Explanations for heterogeneity are proposed, not tested."}
+    external_validity: {rating: moderate, note: "Cross-country evidence; US evidence is a minority."}
+    transparency_reproducibility: {rating: moderate, note: "Study tables list designs and samples."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly frames why Chinese import competition findings disagree."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Narrative selection of studies."}
+    policy_endogeneity: {level: unclear, note: "Not applicable."}
+    reverse_causality: {level: unclear, note: "Not applicable."}
+    omitted_variables: {level: unclear, note: "Not applicable."}
+    pre_trend_violation: {level: some_concerns, note: "Review flags pre-trends in US patent studies."}
+    anticipation_effects: {level: unclear, note: "Not applicable."}
+    treatment_heterogeneity: {level: some_concerns, note: "Heterogeneity is the main conclusion."}
+    spillovers_to_controls: {level: unclear, note: "Not applicable."}
+    survivorship_bias: {level: unclear, note: "Not applicable."}
+    publication_bias: {level: some_concerns, note: "Not assessed by the authors."}
+    model_dependence: {level: unclear, note: "Not applicable."}
+  us_applicability: {rating: high, note: "Explicitly contrasts US with European and emerging-economy evidence."}
+
+policy_cases: []
+
+findings:
+  - finding_id: shu2019impact-f1
+    policy_case_id: ""
+    research_question: "Does import competition raise or lower firm innovation, and does the answer differ by region?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "The reviewed studies find overwhelmingly positive innovation effects of import competition in developing economies, largely positive effects in Europe, and mixed effects in the United States and Canada."
+    mechanism: "Schumpeterian (rent-reducing) versus escape-competition and preference (managerial slack) effects; trapped-factors channel."
+    conditions: "Empirical studies published or written after 2000."
+    limitations: "Narrative review without formal quality weighting; authors state no study has tested the drivers of the regional differences."
+    design_features_tested: []
+    source_location: "Section II, p. 51 (summary paragraph) and executive summary p. 39"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: shu2019impact-f2
+    policy_case_id: ""
+    research_question: "Why do US studies of Chinese import competition disagree on patenting?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Chakravorty, Liu and Tang (patents granted 1990-2006) find insignificant count and positive citation-weighted effects, while Autor et al. (patents 1975-2013) find negative effects on both; Autor et al. show US patent estimates are sensitive to sector-specific trend controls because of confounding pre-trends. Chinese competition lowers US R&D, driven by initially weaker firms, but raises product differentiation at high-R&D-stock firms."
+    mechanism: "Schumpeterian effect dominant at initially less productive firms; escape-competition at initially more productive firms."
+    conditions: "US and Canadian firm studies of the China shock."
+    limitations: "Cites working-paper versions (Autor et al. 2017; Hombert and Matray 2017) that were later published."
+    design_features_tested: []
+    source_location: "Section II, pp. 50-51"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: shu2019impact-f3
+    policy_case_id: ""
+    research_question: "Which firms gain innovation and productivity from trade shocks?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Positive effects of trade on productivity and innovation are more pronounced at initially more productive firms, and negative effects at initially less productive firms; the authors read this as within-firm reallocation that complements Melitz-type selection."
+    mechanism: "Distance to frontier conditions the response (Aghion et al. 2005)."
+    conditions: "Across all four trade shocks reviewed."
+    limitations: "Synthesis; heterogeneity measured differently across studies."
+    design_features_tested: []
+    source_location: "Executive summary p. 39; Section VI, p. 60"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: shu2019impact-f4
+    policy_case_id: ""
+    research_question: "What do export opportunities and imported intermediates do to firm innovation?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: synthesis
+    principal_result: "Unlike import competition, export opportunities and access to imported intermediates are generally found to raise firm productivity and innovation across countries; the authors caution that tariffs that shield firms from import competition can also restrict input access and invite retaliation, so protection has clear risks. They note few US studies of these channels."
+    mechanism: "Market-size returns to innovation; better inputs; learning."
+    conditions: "Cross-country evidence."
+    limitations: "Authors stress a striking lack of US studies on the non-import trade shocks."
+    design_features_tested: []
+    source_location: "Section I overview p. 44; Section VI, pp. 60-61"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

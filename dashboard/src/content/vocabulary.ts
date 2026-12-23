@@ -13,7 +13,9 @@
 //   method. Technical detail (score definitions, thresholds, data provenance, caveats) goes in tooltips
 //   (InfoTip / Term with the glossary), drawers, Evidence & Methodology and advanced views, never in a lede.
 // - Say "supply-chain step" or "capability" in visible copy (TERMS.node); keep "node" for methods and data views.
-// - The six choice NAMES do not change (CHOICE_NAME: Secure, Preserve, Catch Up, Partner, Accelerate, Watch);
+// - The choice NAMES do not change without a user decision (CHOICE_NAME: Secure, Preserve, Catch Up, Partner, Watch,
+//   and at Deployment & Use the Deploy priority, High / Medium / Low, which replaced Accelerate / Watch there on
+//   2026-12-11);
 //   explain each as an action (CHOICE_ACTION, CHOICE_DEFINITION) and use CHOICE_PROSE in generated sentences
 //   ("rely on partners for", "leave open"), not the bare name.
 // - Explain the yards with YARD_DEFINITION (the user's wording). A technology is never "in" one yard: its
@@ -239,13 +241,17 @@ export const AVOID_RE =
 
 // ---- the six choices -------------------------------------------------------------------------------------------
 
-/** The choice names (unchanged; posture/grammar.ts VERB_LABEL reads them). */
+/** The choice names (posture/grammar.ts VERB_LABEL reads them). At Deployment & Use the choice is the Deploy priority,
+ * High / Medium / Low, from the security, demand and climate cases (user decision 2026-12-11; it replaced Accelerate /
+ * Watch there). Watch remains the keep-open choice at the producing stages. */
 export const CHOICE_NAME: Record<Verb, string> = {
   secure: 'Secure',
   preserve: 'Preserve',
   catch_up: 'Catch Up',
   partner: 'Partner',
-  accelerate: 'Accelerate',
+  deploy_high: 'High deployment priority',
+  deploy_medium: 'Medium deployment priority',
+  deploy_low: 'Low deployment priority',
   watch: 'Watch',
 };
 
@@ -255,7 +261,9 @@ export const CHOICE_ACTION: Record<Verb, string> = {
   preserve: 'Keep and strengthen an existing strength',
   catch_up: 'Build from a credible industrial base',
   partner: 'Rely on trusted partners or diversified supply',
-  accelerate: 'Deploy faster at home',
+  deploy_high: 'Push deployment: two or more strong cases',
+  deploy_medium: 'Deploy more: one strong case',
+  deploy_low: 'No strong case for a deployment push',
   watch: 'Keep open: buy competitively, do not force localization',
 };
 
@@ -268,7 +276,12 @@ export const CHOICE_DEFINITION: Record<Verb, string> = {
     'Build capability where the strategic prize is high and the country has a credible base to build from. Catch Up means there is something real to build on, not a greenfield ambition.',
   partner:
     'The capability matters, but duplicating it at home is not the best answer. Rely on trusted partners or diversified supply, and make that reliance durable.',
-  accelerate: 'Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home.',
+  deploy_high:
+    'Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home.',
+  deploy_medium:
+    'Deploy more of the technology: one of the security, demand and climate cases for more of it is strong. It says nothing about making the equipment at home.',
+  deploy_low:
+    'None of the security, demand and climate cases for deploying more of the technology is strong: no major push is called for. It says nothing about making the equipment at home.',
   watch: 'Do not make domestic production a major policy priority. Keep access affordable and diversified, and watch for changes in risk or opportunity.',
 };
 
@@ -278,15 +291,29 @@ export const CHOICE_PROSE: Record<Verb, string> = {
   preserve: 'preserve',
   catch_up: 'catch up in',
   partner: 'rely on partners for',
-  accelerate: 'deploy faster',
+  deploy_high: 'push deployment of',
+  deploy_medium: 'deploy more',
+  deploy_low: 'keep current deployment of',
   watch: 'leave open',
 };
 
 /** Watch in prose, where the name alone would read as "do nothing" (guide: "Low domestic priority"). */
 export const WATCH_PROSE_LABEL = 'Low domestic priority';
-/** Watch at Deployment & Use: the deployment-need score is below the bar for acceleration (not "on track"). */
+/** A Low Deploy priority at Deployment & Use: no strong case (not "on track", not missing data). */
 export const WATCH_DEPLOYMENT_DEFINITION =
-  'Deployment need is below the bar for acceleration: the current demand, target and system evidence do not call for a major push.';
+  'None of the security, demand and climate cases for deploying more is strong: the evidence does not call for a major push.';
+/** The three cases the Deploy priority reads (deploy_priority.R), in order. */
+export const DEPLOY_LENS_NAME = { security: 'Energy security', demand: 'Demand growth', climate: 'Climate additionality' } as const;
+/** How the climate case is read, in plain words (deploy_priority.R climate_basis). Categorical only. */
+export const DEPLOY_CLIMATE_BASIS: Record<string, string> = {
+  bnef_national: 'national scenario data: share of the climate-aligned build beyond the baseline and abatement per dollar',
+  bnef_national_share: 'national scenario data: share of the climate-aligned build beyond the baseline',
+  iea_world_fossil_share: 'world scenario data and the fossil share of the national power system',
+  iea_world_context: 'world scenario data only: context, not a national reading',
+  iea_world_no_grid_data: 'world scenario data; the national power mix is not measured',
+  enabling: 'follows the climate case of the solar and wind it enables',
+  phase_down: 'a climate-aligned pathway phases it down',
+};
 /** Partner, as the user names the choice where diversification is the answer. */
 export const PARTNER_LONG_NAME = 'Partner / Diversify';
 
@@ -315,8 +342,8 @@ export const YARD_DEFINITION: Record<Yard, string> = {
 /** The choices behind each fence. */
 export const YARD_CHOICES: Record<Yard, string> = {
   small: 'Secure',
-  medium: 'Preserve, Catch Up, Partner, and Accelerate at Deployment & Use',
-  large: 'Watch',
+  medium: 'Preserve, Catch Up, Partner, and a High or Medium Deploy priority at Deployment & Use',
+  large: 'Watch, and a Low Deploy priority at Deployment & Use',
 };
 /** The section title of each fence on a Country profile. */
 export const FENCE_TITLE: Record<FenceKey, string> = {
@@ -335,7 +362,7 @@ export const FENCE_DEFINITION: Record<FenceKey, string> = {
 export const FENCE_INTRO: Record<FenceKey, string> = {
   high: 'High-fence capabilities are deliberately narrow: control systems, genuine chokepoints and other supply-chain steps where disruption would be hard to absorb quickly. The answer is not always reshoring: trusted allied supply, stockpiles, substitution and redundancy can also solve the problem.',
   medium:
-    'The medium fence is about competitiveness, learning and future capability. A country may preserve an existing strength, catch up where it has a credible base, rely on a partner where duplication makes little sense, or accelerate deployment where the energy system needs the technology.',
+    'The medium fence is about competitiveness, learning and future capability. A country may preserve an existing strength, catch up where it has a credible base, rely on a partner where duplication makes little sense, or push deployment where the security, demand or climate case for more of the technology is strong.',
   low: 'Low-fence capabilities are not unimportant. They are places where affordable, diversified access generally matters more than domestic production. The right strategy may be to buy competitively, keep suppliers diversified and focus policy elsewhere.',
 };
 /** A technology is never in one yard: its steps and their layers can differ. */
@@ -383,7 +410,7 @@ export const STRATEGY_STEP: Record<StrategyStep, { name: string; measure: string
     name: 'Choice',
     measure: 'Strategic choice',
     question: 'What should the country do?',
-    plain: 'Secure, Preserve, Catch Up, Partner, Accelerate or Watch (keep open).',
+    plain: 'Secure, Preserve, Catch Up, Partner or Watch (keep open); at Deployment & Use a Deploy priority, High, Medium or Low.',
   },
   policy: {
     name: 'Policy alignment',
@@ -426,7 +453,7 @@ export const ALIGNMENT_NAME: Record<AlignmentKey, string> = {
   mixed: 'Mixed signals',
   insufficient_data: 'Not enough policy evidence',
 };
-/** A deployment gap: Accelerate met by weak deployment policy (shown under Needs more attention). */
+/** A deployment gap: a High or Medium Deploy priority met by weak deployment policy (shown under Needs more attention). */
 export const ALIGNMENT_DEPLOYMENT_GAP = 'Needs more attention: deployment policy lags';
 /** The section's question and opening line (guide). */
 export const POLICY_ALIGNMENT_TITLE = 'Is policy focused on the right places?';

@@ -91,7 +91,7 @@ async function downloadCsv(scope: HTMLElement): Promise<string[]> {
 const SOURCE = '"Strategic position framework, computed by the Explorer\'s authors"';
 const noAcronyms = () => expect(bareAcronyms(document.body)).toEqual([]);
 const SENTENCE =
-  'Aland should preserve its strongest positions in battery pack assembly and solar module assembly; secure battery materials refining (chokepoint risk), polysilicon refining (system resilience) and solar inverters (control-system risk); catch up in battery cell manufacturing; rely on partners for lithium and nickel mining; and accelerate deployment of battery storage.';
+  'Aland should preserve its strongest positions in battery pack assembly and solar module assembly; secure battery materials refining (chokepoint risk), polysilicon refining (system resilience) and solar inverters (control-system risk); catch up in battery cell manufacturing; rely on partners for lithium and nickel mining; and push deployment of battery storage.';
 
 describe('the Country Strategy Map', () => {
   it('renders all six stages under their display names, every node a button filled with its choice colour alone: no letter, arrow or dot', async () => {
@@ -115,8 +115,11 @@ describe('the Country Strategy Map', () => {
     expect(look(node(/^Batteries Final Assembly & Equipment: Preserve · Medium fence/))).toEqual(['preserve', 'medium', '#1889b0']);
     expect(look(node(/^Batteries Component Manufacturing: Catch Up · Medium fence/))).toEqual(['catch_up', 'medium', '#b4e7fe']);
     expect(look(node(/^Batteries Extraction: Partner · Medium fence/))).toEqual(['partner', 'medium', '#55c4c5']);
-    const acc = node(/^Batteries Deployment & Use: Accelerate · Medium fence/);
-    expect([...look(acc), acc.getAttribute('data-mode')]).toEqual(['accelerate', 'medium', '#a3b63b', 'accelerate']);
+    const acc = node(/^Batteries Deployment & Use: High deployment priority · Medium fence/);
+    expect([...look(acc), acc.getAttribute('data-mode')]).toEqual(['deploy_high', 'medium', '#a3b63b', 'deploy_high']);
+    const low = node(/^Solar Deployment & Use: Low deployment priority · Low fence/);
+    expect(look(low)).toEqual(['deploy_low', 'low', '#4b5563']);
+    expect(cssHex(low.style.border)).toBe(VERB_OUTLINE.deploy_low);
     const watch = node(/^Solar Extraction: Watch · Low fence/);
     expect(look(watch)).toEqual(['watch', 'low', '#4b5563']);
     // Watch's grey is below 3:1 on the card: a light hairline makes it a cell
@@ -129,11 +132,11 @@ describe('the Country Strategy Map', () => {
     // every assessed cell is exactly its verb's colour: six choices, six colours, no family scheme
     const assessed = buttons.filter((b) => b.getAttribute('data-verb') !== 'not_assessed');
     for (const b of assessed) expect(cssHex(b.style.background), b.getAttribute('aria-label') ?? '').toBe(VERB_COLOR[b.getAttribute('data-verb') as Verb]);
-    expect(new Set(assessed.map((b) => b.getAttribute('data-verb')))).toEqual(new Set(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch']));
+    expect(new Set(assessed.map((b) => b.getAttribute('data-verb')))).toEqual(new Set(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_low', 'watch']));
     expect(new Set(assessed.map((b) => cssHex(b.style.background))).size).toBe(6);
-    // Deployment & Use holds only Accelerate and Watch (and the medium or low fence), never Secure
+    // Deployment & Use holds only the deployment priority (the medium or low fence), never Secure or Watch
     const dep = assessed.filter((b) => / Deployment & Use: /.test(b.getAttribute('aria-label') ?? ''));
-    expect(new Set(dep.map((b) => b.getAttribute('data-verb')))).toEqual(new Set(['accelerate', 'watch']));
+    expect(new Set(dep.map((b) => b.getAttribute('data-verb')))).toEqual(new Set(['deploy_high', 'deploy_low']));
     expect(dep.every((b) => b.getAttribute('data-fence') !== 'high')).toBe(true);
   });
 
@@ -217,7 +220,7 @@ describe('the Country Strategy Map', () => {
     expect(screen.getByRole('heading', { level: 3 }).textContent).toBe(COUNTRY_STRATEGY_MAP_TITLE);
     expect(screen.queryAllByRole('heading', { level: 2 })).toHaveLength(0);
     expect(screen.getByRole('region', { name: COUNTRY_STRATEGY_MAP_TITLE })).toBeTruthy();
-    expect(screen.getByRole('figure').getAttribute('aria-label')).toBe(`${SENTENCE} 3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 Accelerate · 3 Watch.`);
+    expect(screen.getByRole('figure').getAttribute('aria-label')).toBe(`${SENTENCE} 3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 High deployment priority · 0 Medium deployment priority · 1 Low deployment priority · 2 Watch.`);
     // one legend, grouped by fence: each fence headed by its yard in the user's words, each choice defined in one line
     expect(screen.getAllByTestId('posture-legend')).toHaveLength(1);
     const legend = screen.getByTestId('posture-legend');
@@ -225,7 +228,7 @@ describe('the Country Strategy Map', () => {
     const groups = [...legend.querySelectorAll('[data-fence]')] as HTMLElement[];
     expect(groups.map((g) => [g.getAttribute('data-fence'), g.getAttribute('data-yard')])).toEqual([['high', 'small'], ['medium', 'medium'], ['low', 'large']]);
     expect(groups.map((g) => [...g.querySelectorAll('[data-verb]')].map((v) => v.getAttribute('data-verb')))).toEqual([
-      ['secure'], ['preserve', 'catch_up', 'partner', 'accelerate'], ['watch'],
+      ['secure'], ['preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium'], ['deploy_low', 'watch'],
     ]);
     expect(groups.map((g) => [...g.querySelectorAll('p')].map((p) => p.textContent))).toEqual(
       (['small', 'medium', 'large'] as const).map((y) => [YARD_AND_FENCE[y], YARD_DEFINITION[y]]),
@@ -234,7 +237,7 @@ describe('the Country Strategy Map', () => {
     // each entry: the name, the map's own step count and the one-line definition; each swatch its choice's colour (not assessed hatched)
     const m = screen.getByTestId('posture-matrix');
     const entries = [...legend.querySelectorAll('li[data-verb]')] as HTMLElement[];
-    expect(entries.map((e) => e.getAttribute('data-verb'))).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed']);
+    expect(entries.map((e) => e.getAttribute('data-verb'))).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed']);
     const steps = (n: number) => `${n} ${n === 1 ? 'step' : 'steps'}`;
     for (const it of entries) {
       const v = it.getAttribute('data-verb')!;
@@ -245,14 +248,13 @@ describe('the Country Strategy Map', () => {
         expect(it.textContent).toBe(`Not assessed · ${steps(n)} · no fence — ${NOT_ASSESSED_DEFINITION}`);
       } else {
         expect(cssHex(sw.style.background), v).toBe(VERB_COLOR[v as Verb]);
-        expect(it.textContent, v).toBe(`${VERB_LABEL[v as Verb]} · ${steps(n)}${v === 'accelerate' ? ' · Deployment & Use only' : ''} — ${MAP_CHOICE_DEFINITION[v as Verb]}`);
+        expect(it.textContent, v).toBe(`${VERB_LABEL[v as Verb]} · ${steps(n)}${v === 'deploy_high' || v === 'deploy_medium' || v === 'deploy_low' ? ' · Deployment & Use only' : ''} — ${MAP_CHOICE_DEFINITION[v as Verb]}`);
       }
     }
     expect(NOT_ASSESSED_DEFINITION).toBe('The available data are not strong enough to make a strategic call.');
     expect(entries[0].textContent).toBe('Secure · 3 steps — Protect what cannot be allowed to fail.');
-    expect(entries[5].textContent).toBe(
-      'Watch · 3 steps — Keep open: buy competitively, do not force localization. At Deployment & Use, deployment need is below the bar for acceleration.',
-    );
+    expect(entries[7].textContent).toBe('Watch · 2 steps — Keep open: buy competitively, do not force localization.');
+    expect(entries[6].textContent).toBe('Low deployment priority · 1 step · Deployment & Use only — No strong case for a deployment push.');
     // the legend leads on wide screens (above the map, inside the card); on a phone it follows the map, so the map stays near the top
     expect(legend.compareDocumentPosition(m) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(legend.className).toMatch(/\border-last\b.*\bsm:order-none\b/);
@@ -290,7 +292,7 @@ describe('the Country Strategy Map', () => {
     expect(legend.textContent).not.toMatch(/\d/);
     expect([...legend.querySelectorAll('li[data-verb]')].map((e) => e.textContent)).toEqual([
       ...(['secure', 'preserve', 'catch_up', 'partner'] as const).map((v) => `${VERB_LABEL[v]} — ${MAP_CHOICE_DEFINITION[v]}`),
-      `Accelerate · Deployment & Use only — ${MAP_CHOICE_DEFINITION.accelerate}`,
+      ...(['deploy_high', 'deploy_medium', 'deploy_low'] as const).map((v) => `${VERB_LABEL[v]} · Deployment & Use only — ${MAP_CHOICE_DEFINITION[v]}`),
       `Watch — ${MAP_CHOICE_DEFINITION.watch}`,
       `Not assessed · no fence — ${NOT_ASSESSED_DEFINITION}`,
     ]);
@@ -360,7 +362,7 @@ describe('the Country Strategy Map', () => {
     expect(need.textContent).not.toContain('Supply-chain vulnerability');
     expect(need.textContent).not.toContain('Import dependence');
     expect((d.querySelector('[data-question="prize"]') as HTMLElement).textContent).toContain('Domestic manufacturing priority');
-    expect((d.querySelector('[data-question="choice"]') as HTMLElement).textContent).toContain('Deploy a technology faster because the domestic energy system needs more of it. It says nothing about making the equipment at home. Domestic manufacturing priority, read at the producing stages, is');
+    expect((d.querySelector('[data-question="choice"]') as HTMLElement).textContent).toContain('Make deploying the technology a high priority: at least two of the security, demand and climate cases for more of it are strong. It says nothing about making the equipment at home.');
     expect((d.querySelector('[data-question="policy"]') as HTMLElement).textContent).toContain('Needs more attention: deployment policy lags');
   });
 
@@ -518,7 +520,7 @@ describe("the page's posture pieces", () => {
     const counts = await screen.findByTestId('posture-tile-counts');
     expect(counts.textContent).toContain('Secure 3 · Compete 4 · Deploy 4 · 1 not assessed');
     expect(document.body.textContent).toContain('STRATEGIC POSTURE');
-    expect(document.body.textContent).toContain('3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 Accelerate · 3 Watch');
+    expect(document.body.textContent).toContain('3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 High deployment priority · 0 Medium deployment priority · 1 Low deployment priority · 2 Watch');
     expect(screen.getByRole('link', { name: 'Country Strategy Map' }).getAttribute('href')).toBe('#strategy');
   });
   it('the tile without a posture or without the data', async () => {
@@ -602,8 +604,8 @@ describe('the Sector posture card (schema 2)', () => {
     expect(screen.getByRole('heading', { level: 3 }).textContent).toBe('Who should secure, compete or deploy in Batteries — Components');
     cleanup();
     at('/', <SectorPostureCard node={{ tech: 'Solar', stage: 'Deployment' }} compact />);
-    expect((await screen.findByTestId('posture-takeaway')).textContent).toBe('In Solar deployment, 3 need no acceleration (watch).');
-    expect(screen.getByTestId('sector-posture-hero').textContent).toContain('At Deployment & Use the choice reads deployment need');
+    expect((await screen.findByTestId('posture-takeaway')).textContent).toBe('In Solar deployment, 3 have no strong case for a push (low deployment priority).');
+    expect(screen.getByTestId('sector-posture-hero').textContent).toContain('At Deployment & Use the choice reads the Deploy priority');
     cleanup();
     at('/', <SectorPostureCard node={{ tech: 'Solar', stage: 'Midstream' }} />);
     expect(await screen.findByText('No posture for this node')).toBeTruthy();

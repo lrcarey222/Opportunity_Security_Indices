@@ -16,7 +16,7 @@ coordinates and then in its AIZ candidate.
 Refining sheets (cathode, anode, lithium) report capacity in mixed tonnage units (MT CAM, MT contained Li, MT
 graphite) and are not summed here.
 
-Output: data/interim/plant_capacity.csv (capacity_id, company, facility, layer, status, status_group, capacity,
+Output: data/interim/plant_capacity.csv (capacity_id, technology, company, facility, layer, status, status_group, capacity,
 capacity_unit, lat, lon, county_fips, candidate_id, capacity_source).
 """
 from __future__ import annotations
@@ -69,7 +69,7 @@ def main() -> None:
                 continue
             lat, lon = float(r["Latitude"]), float(r["Longitude"])
             fips = county_of(lat, lon)
-            rows.append({"capacity_id": f"naatbatt:{r['ID']}", "company": str(r["Company"]).strip(),
+            rows.append({"capacity_id": f"naatbatt:{r['ID']}", "technology": "Batteries", "company": str(r["Company"]).strip(),
                          "facility": str(r["Facility Name"]).strip(), "layer": layer, "status": r["Status"],
                          "status_group": sg, "capacity": round(gwh, 3), "capacity_unit": "GWh/yr",
                          "lat": lat, "lon": lon, "county_fips": fips, "candidate_id": c2c.get(fips),

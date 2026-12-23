@@ -52,7 +52,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
-| administrative_capacity | qualitative_institutional | INST-017 |  | Curated institutional case: New grid office delegating award management (DOE Grid Deployment Office, GRIP). |
+| administrative_capacity | qualitative_institutional | INST-017 | Curated institutional case | Curated institutional case: New grid office delegating award management (DOE Grid Deployment Office, GRIP). |
 | program_implementation | administrative_record | doblinger2019governments-f1 | doblinger2019governments: Research Policy 48(6): 1458-1475 (2019) | According to the abstract, each additional technology-development alliance with a government partner is associated with markedly higher start-up patenting relative to start-ups without such alliances. |
 | program_implementation | administrative_record | doblinger2019governments-f2 | doblinger2019governments: Research Policy 48(6): 1458-1475 (2019) | The abstract reports that each additional licence from a government organisation is associated with more private financing deals, interpreted as a quality signal to investors; the abstract attributes the finance link to licensing alliances, not to technology-development alliances. |
 

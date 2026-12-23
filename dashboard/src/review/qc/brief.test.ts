@@ -237,8 +237,8 @@ describe.skipIf(!HAVE_REAL)('briefs of the shipped campaign', () => {
 
 describe.skipIf(!existsSync(CASES_FILE))('the built campaign', () => {
   const file = JSON.parse(readFileSync(CASES_FILE, 'utf8')) as CasesFile;
-  it('has 23 cases, each with a brief that passes the lint, 5-8 sourced facts and a reasoning reveal', () => {
-    expect(file.cases).toHaveLength(23);
+  it('has 22 cases (CASE_021 dropped for round 1), each with a brief that passes the lint, 5-8 sourced facts and a reasoning reveal', () => {
+    expect(file.cases).toHaveLength(22);
     for (const c of file.cases) {
       const b = c.snapshot.brief!;
       expect(lintBriefNeutrality(b, c.snapshot.conclusion, c.answer_options), c.case_id).toEqual([]);

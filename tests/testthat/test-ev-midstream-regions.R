@@ -12,6 +12,7 @@ source(file.path(repo_root, "R", "utils", "scurve.R"))
 source(file.path(repo_root, "R", "utils", "country.R"))
 source(file.path(repo_root, "R", "utils", "schema.R"))
 source(file.path(repo_root, "R", "utils", "supply_chain_stages.R"))
+source(file.path(repo_root, "R", "categories", "investment", "investment_momentum.R"))
 source(file.path(repo_root, "R", "categories", "foreign_dependency", "foreign_dependency.R"))
 source(file.path(repo_root, "R", "categories", "foreign_dependency", "market_share_manufacturing.R"))
 
@@ -150,40 +151,44 @@ test_that("EV sales are Deployment rows and stay out of the Assembly composite",
   }
 })
 
-test_that("manufacturing-capacity shares sit at their stage and are copied onto the other manufacturing stage", {
-  # The IEA ETP extract as read.csv() names it (data/raw/iea_cleantech_Midstream.csv).
-  cleantech <- data.frame(
-    X = c("China", "EU", "US", "Other"),
-    Solar...Current = c(79, 3, 2, 16), Solar...Pipeline = c(80, 2, 3, 15),
-    Batteries...Current = c(76, 8, 6, 10), Batteries...Pipeline = c(68, 12, 10, 10),
-    Electrolyzers...Current = c(41, 20, 10, 29), Electrolyzers...Pipeline = c(26, 30, 15, 29),
+test_that("manufacturing-capacity shares sit in their product's stage; ZEV capacity is per economy", {
+  # The GCIM mfg_ind_capacity sheet as investment_read_gcim_sheet() returns it (invented values).
+  op <- "Current operational capacity"
+  gcim <- data.frame(
+    Country = c("China", "US", "China", "US", "China", "Germany", "China", "Germany", "China", "US", "China", "US"),
+    Segment = "Manufacturing",
+    Technology = c("Solar", "Solar", "Solar", "Solar", "Wind", "Wind", "Wind", "Wind", "Batteries", "Batteries",
+                   "Zero Emission Vehicles", "Zero Emission Vehicles"),
+    Product = c("Modules", "Modules", "Cells", "Cells", "Nacelles", "Nacelles", "Blades", "Blades", "Cells", "Cells", "ZEVs", "ZEVs"),
+    Category = op,
+    Value = c(90, 10, 95, 5, 70, 30, 80, 20, 85, 15, 75, 25),
     stringsAsFactors = FALSE
   )
   ei <- data.frame(Country = c("China", "Germany", "United States"), EU = c(0, 1, 0), stringsAsFactors = FALSE)
+  elec <- utils::read.csv(file.path(repo_root, "data", "reference", "iea_etp2026_electrolyser_shares.csv"),
+                          stringsAsFactors = FALSE, na.strings = "")
 
-  es <- foreign_dependency_build_cleantech_midstream(ei, cleantech)
-  eo <- market_share_manufacturing_build_cleantech_midstream(ei, cleantech)
+  es <- foreign_dependency_build_cleantech_midstream(ei, gcim, elec)
+  eo <- market_share_manufacturing_build_capacity(ei, gcim, elec)
   for (out in list(es, eo)) {
     stage <- dplyr::distinct(out, tech, supply_chain)
-    # ETP has one figure per technology: battery cells are filed under Components, the others'
-    # end products under Assembly, and each is copied onto the other manufacturing stage.
-    for (t in c("Batteries", "Solar", "Green Hydrogen")) {
-      expect_setequal(stage$supply_chain[stage$tech == t], c("Components", "Assembly"))
-      a <- out[out$tech == t & out$supply_chain == "Assembly", ]
-      cpt <- out[out$tech == t & out$supply_chain == "Components", ]
-      key <- function(d) paste(d$Country, d$data_type)
-      expect_equal(cpt$value[match(key(a), key(cpt))], a$value)
-    }
-    copied <- out$explanation[out$tech == "Batteries" & out$supply_chain == "Assembly"]
-    expect_true(all(grepl("copied from Components", copied, fixed = TRUE)))
-    copied <- out$explanation[out$tech == "Solar" & out$supply_chain == "Components"]
-    expect_true(all(grepl("copied from Assembly", copied, fixed = TRUE)))
+    # Battery cells are Batteries Assembly (HS 8507.60, the #383 remap); solar cells and blades are
+    # Components; modules, nacelles, ZEVs and electrolysers are Assembly. No stage is a copy.
+    expect_equal(stage$supply_chain[stage$tech == "Batteries"], "Assembly")
+    expect_setequal(stage$supply_chain[stage$tech == "Solar"], c("Components", "Assembly"))
+    expect_equal(stage$supply_chain[stage$tech == "Green Hydrogen"], "Assembly")
+    expect_equal(stage$supply_chain[stage$tech == "Electric Vehicles"], "Assembly")
+    expect_false(any(grepl("copied from", out$explanation, fixed = TRUE)))
+    # ZEV capacity is the economy's own, not its IEA region's.
+    zev <- out[out$tech == "Electric Vehicles" & out$data_type == "raw", ]
+    expect_equal(zev$value[match(c("China", "Germany", "United States"), zev$Country)], c(0.75, 0, 0.25))
     # The cross-technology composite is not an index technology and keeps its single stage.
     expect_equal(stage$supply_chain[stage$tech == "Clean Tech Midstream"], "Assembly")
-  }
-  # Electrolysers are Green Hydrogen in both pillars, so the Security side reaches the Green
-  # Hydrogen manufacturing cells the Strategic Index scores.
-  for (out in list(es, eo)) {
     expect_false("Electrolyzers" %in% out$tech)
   }
+})
+
+test_that("the GEVO regional rows are labelled as region-level context", {
+  out <- foreign_dependency_build_ev_midstream(ev_ei_fixture(), ev_midstream_fixture(), year = 2024)
+  expect_true(all(grepl("Region-level context, IEA region: ", out$explanation, fixed = TRUE)))
 })

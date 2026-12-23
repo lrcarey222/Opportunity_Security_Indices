@@ -1,7 +1,7 @@
 // Allied Industrial Base overview /aib (IA refactor, 2026-10-16; brief s.13-14): a light orientation page.
 // It opens (2026-10-29, design L4) with "Allied coverage by technology and stage" (#division): the posture
 // module's allied division of labour (who among trusted allies holds each OSI technology x stage cell, the
-// gaps, partner demand: the economies whose canonical choice is Compete · Partner; Deploy · Accelerate is
+// gaps, partner demand: the economies whose canonical choice is Compete · Partner; the Deploy priority is
 // never counted), its three header metrics as tiles, the matrix card and its node detail, which lists
 // and links the Allied Industrial Base nodes whose six-stage cells (node.yfCells) are in the cell, each link
 // opening the Workstreams node list filtered on that cell (its technology and stage). It follows
@@ -88,7 +88,7 @@ function NodeList({ rows, value, label }: { rows: NodeScenario[]; value: (r: Nod
  * has no column in the matrix).
  */
 export const DIVISION_DEMAND_WORDS =
-  'Partner demand counts the countries whose strategy relies on partners for a step (Partner); Secure demand, those that must secure it. Accelerate is a deployment priority, not a call on allied supply, so it is not counted.';
+  'Partner demand counts the countries whose strategy relies on partners for a step (Partner); Secure demand, those that must secure it. The Deploy priority is about deployment, not a call on allied supply, so it is not counted.';
 
 /** The id and title of the Overview's first section (design L4; the guide's question, MODULE_QUESTION.coverage). */
 export const DIVISION_SECTION = { id: 'division', title: MODULE_QUESTION.coverage } as const;

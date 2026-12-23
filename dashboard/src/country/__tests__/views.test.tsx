@@ -151,11 +151,11 @@ describe.skipIf(!haveFixture())('Country Insights routes on the synthetic fixtur
     expect(screen.getByRole('region', { name: /Trusted network: partners and treated as allied/ })).toBeTruthy();
     expect(screen.getByRole('combobox', { name: /Choose a country/ })).toBeTruthy();
     // the roster line is the strategy's six verbs (the posture fixture's United States), not the legacy corners
-    await waitFor(() => expect(within(usa).getByTestId('roster-line').textContent).toBe('3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 Accelerate · 3 Watch · 1 not assessed'), { timeout: 30_000 });
+    await waitFor(() => expect(within(usa).getByTestId('roster-line').textContent).toBe('3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 High deployment priority · 0 Medium deployment priority · 1 Low deployment priority · 2 Watch · 1 not assessed'), { timeout: 30_000 });
     expect(within(within(core).getByRole('link', { name: /Germany/ })).getByTestId('roster-line').textContent).toBe('Not enough evidence for a strategy map');
     expect(core.textContent).not.toMatch(/Grow \d+ · Upgrade/);
     // the reading guide leads with the six choices; the corners are the Legacy OSI framework with their mapping
-    expect(within(screen.getByTestId('reading-verbs')).getAllByRole('listitem').map((li) => li.textContent?.split(':')[0])).toEqual(['Secure', 'Preserve', 'Catch Up', 'Partner / Diversify', 'Accelerate', 'Watch']);
+    expect(within(screen.getByTestId('reading-verbs')).getAllByRole('listitem').map((li) => li.textContent?.split(':')[0])).toEqual(['Secure', 'Preserve', 'Catch Up', 'Partner / Diversify', 'High deployment priority', 'Medium deployment priority', 'Low deployment priority', 'Watch']);
     // then the three yards in the user's words, each with its fence and choices
     expect(within(screen.getByTestId('reading-yards')).getAllByRole('listitem').map((li) => li.textContent?.split(' (')[0])).toEqual([
       'Small yard / High fence', 'Medium yard / medium, permeable fence', 'Large yard / Low fence',
@@ -180,7 +180,7 @@ describe.skipIf(!haveFixture())('Country Insights routes on the synthetic fixtur
     expect(question.textContent).toBe('What should the United States secure, build, partner for or deploy?');
     expect(question.compareDocumentPosition(sentence) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     await waitFor(() => expect(sentence.textContent).toMatch(/^The United States should preserve its strongest positions in battery pack assembly and solar module assembly; secure /), { timeout: 30_000 });
-    expect(sentence.textContent).toMatch(/; catch up in battery cell manufacturing; rely on partners for lithium and nickel mining; and accelerate deployment of battery storage\.$/);
+    expect(sentence.textContent).toMatch(/; catch up in battery cell manufacturing; rely on partners for lithium and nickel mining; and push deployment of battery storage\.$/);
     expect(screen.getByTestId('data-freshness').textContent).toBe(
       'Data: Strategy built 29 October 2026 · trade benchmark 2022-2024 · trade momentum through Aug 2026 · country facts as of 12 October 2026.',
     );
@@ -215,16 +215,16 @@ describe.skipIf(!haveFixture())('Country Insights routes on the synthetic fixtur
     // the Country Strategy Map: the dominant visual of the Strategy section, with its legend by fence (the counts), table twin and CSV
     const strategy = document.getElementById('strategy')!;
     expect(strategy.querySelector('[data-basis="posture"]')?.textContent).toMatch(/^Country strategy/);
-    expect(strategy.textContent).toMatch(/then recommends one choice: Secure, Preserve, Catch Up, Partner, Accelerate or Watch/);
+    expect(strategy.textContent).toMatch(/then recommends one choice: Secure, Preserve, Catch Up, Partner or Watch, and at Deployment & Use a Deploy priority \(High, Medium or Low\)/);
     const card = await within(strategy).findByRole('region', { name: 'Country Strategy Map' }, { timeout: 30_000 });
     // the one legend: by fence (each headed by its yard), every choice defined, with the step counts
     const legend = within(card).getByTestId('posture-legend');
     expect([...legend.querySelectorAll('[data-fence]')].map((g) => g.getAttribute('data-fence'))).toEqual(['high', 'medium', 'low']);
     expect([...legend.querySelectorAll('li[data-verb]')].map((li) => li.textContent?.split(' — ')[0])).toEqual([
-      'Secure · 3 steps', 'Preserve · 2 steps', 'Catch Up · 1 step', 'Partner · 1 step', 'Accelerate · 1 step · Deployment & Use only', 'Watch · 3 steps', 'Not assessed · 1 step · no fence',
+      'Secure · 3 steps', 'Preserve · 2 steps', 'Catch Up · 1 step', 'Partner · 1 step', 'High deployment priority · 1 step · Deployment & Use only', 'Medium deployment priority · 0 steps · Deployment & Use only', 'Low deployment priority · 1 step · Deployment & Use only', 'Watch · 2 steps', 'Not assessed · 1 step · no fence',
     ]);
     expect([...legend.querySelectorAll('li[data-verb]')].every((li) => /— \S.*\.$/.test(li.textContent ?? ''))).toBe(true);
-    expect(within(card).getByRole('figure').getAttribute('aria-label')).toMatch(/3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 Accelerate · 3 Watch\.$/);
+    expect(within(card).getByRole('figure').getAttribute('aria-label')).toMatch(/3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 High deployment priority · 0 Medium deployment priority · 1 Low deployment priority · 2 Watch\.$/);
     expect(within(card).queryByTestId('posture-takeaway')).toBeNull(); // the sentence is the page head's
     expect(within(card).getByRole('button', { name: 'Table' })).toBeTruthy();
     expect(within(card).getByRole('button', { name: 'Download CSV' })).toBeTruthy();
@@ -482,7 +482,7 @@ describe.skipIf(!haveFixture())('Country Insights routes on the synthetic fixtur
     setPostureStore(
       new PostureStore('/x/', async (url: string) =>
         url.endsWith('manifest.json')
-          ? new Response(JSON.stringify({ schema: 'osi-posture', schema_version: 2, created: '2026-11-21T17:46:30Z', core: 'c.json', details: {}, counts: {} }), { status: 200 })
+          ? new Response(JSON.stringify({ schema: 'osi-posture', schema_version: 3, created: '2026-11-21T17:46:30Z', core: 'c.json', details: {}, counts: {} }), { status: 200 })
           : new Response('', { status: 404 }),
       ),
     );

@@ -23,7 +23,7 @@ import { contrast as contrastRatio } from '../../charts/scale.ts';
 import { fixtureCore, renameEconomies, withoutCell } from './fixture.ts';
 
 // the NEIS tokens of dashboard/src/styles/globals.css (@theme): signal, brand blue / green / teal, the sequential ramp, the ink greys
-const NEIS = new Set(['#f58229', '#1889b0', '#a3b63b', '#55c4c5', '#016787', '#007da3', '#2792ba', '#43a8d0', '#5cbfe8', '#75d5fe', '#b4e7fe', '#111827', '#1f2937', '#374151', '#4b5563', '#6b7280', '#9ca3af', '#d1d5db', '#ffffff']);
+const NEIS = new Set(['#f58229', '#1889b0', '#a3b63b', '#8b9d17', '#55c4c5', '#016787', '#007da3', '#2792ba', '#43a8d0', '#5cbfe8', '#75d5fe', '#b4e7fe', '#111827', '#1f2937', '#374151', '#4b5563', '#6b7280', '#9ca3af', '#d1d5db', '#ffffff']);
 
 describe('one site-wide grammar (spec XX)', () => {
   it('three families in NEIS colours (orange, blue, green) where they are still drawn; a node not assessed has none', () => {
@@ -32,10 +32,12 @@ describe('one site-wide grammar (spec XX)', () => {
     expect(new Set(VERB_ORDER.map((v) => VERB_FAMILY[v]))).toEqual(new Set(['S', 'C', 'D']));
   });
 
-  it('one colour per choice, NEIS tokens only, all six distinct; not assessed is the hatch, never a colour (2026-10-30)', () => {
-    expect(VERB_COLOR).toEqual({ secure: '#f58229', preserve: '#1889b0', catch_up: '#b4e7fe', partner: '#55c4c5', accelerate: '#a3b63b', watch: '#4b5563' });
+  it('one colour per choice, NEIS tokens only; a Low deployment priority shares the Low-fence grey of Watch (they never share a stage); not assessed is the hatch, never a colour', () => {
+    expect(VERB_COLOR).toEqual({
+      secure: '#f58229', preserve: '#1889b0', catch_up: '#b4e7fe', partner: '#55c4c5', deploy_high: '#a3b63b', deploy_medium: '#8b9d17', deploy_low: '#4b5563', watch: '#4b5563',
+    });
     for (const v of VERB_ORDER) expect(NEIS.has(VERB_COLOR[v]), v).toBe(true);
-    expect(new Set(Object.values(VERB_COLOR)).size).toBe(6);
+    expect(new Set(Object.values(VERB_COLOR)).size).toBe(7);
     expect(Object.values(VERB_COLOR)).not.toContain(NOT_ASSESSED_HATCH);
     const c = { posture: 'N' as const, mode: null, deployMode: null, rationale: null };
     expect(nodeFill(c)).toBe(NOT_ASSESSED_HATCH);
@@ -44,21 +46,22 @@ describe('one site-wide grammar (spec XX)', () => {
     // Watch (ink-600) is below 3:1 on the card, so it carries a light outline; the others the card ring
     expect(contrastRatio(VERB_COLOR.watch, '#1f2937')).toBeLessThan(3);
     expect(contrastRatio(VERB_OUTLINE.watch, '#1f2937')).toBeGreaterThanOrEqual(3);
-    for (const v of VERB_ORDER.filter((x) => x !== 'watch')) expect(contrastRatio(VERB_COLOR[v], '#1f2937'), v).toBeGreaterThanOrEqual(3);
+    expect(VERB_OUTLINE.deploy_low).toBe(VERB_OUTLINE.watch);
+    for (const v of VERB_ORDER.filter((x) => x !== 'watch' && x !== 'deploy_low')) expect(contrastRatio(VERB_COLOR[v], '#1f2937'), v).toBeGreaterThanOrEqual(3);
     expect(contrastRatio('#ffffff', '#000000')).toBeCloseTo(21, 5);
   });
 
-  it('the fences: Secure high; Preserve, Catch Up, Partner and Accelerate medium; Watch low; at Deployment & Use, Accelerate medium and Watch low', () => {
+  it('the fences: Secure high; Preserve, Catch Up, Partner and a High or Medium deployment priority medium; Watch and a Low deployment priority low', () => {
     expect(FENCE_ORDER.map((f) => FENCE_LABEL[f])).toEqual(['High fence', 'Medium fence', 'Low fence']);
-    expect(FENCE_VERBS).toEqual({ high: ['secure'], medium: ['preserve', 'catch_up', 'partner', 'accelerate'], low: ['watch'] });
-    expect(VERB_ORDER.map((v) => FENCE_OF_VERB[v])).toEqual(['high', 'medium', 'medium', 'medium', 'medium', 'low']);
+    expect(FENCE_VERBS).toEqual({ high: ['secure'], medium: ['preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium'], low: ['deploy_low', 'watch'] });
+    expect(VERB_ORDER.map((v) => FENCE_OF_VERB[v])).toEqual(['high', 'medium', 'medium', 'medium', 'medium', 'medium', 'low', 'low']);
     for (const s of ['Extraction', 'Refining', 'Components', 'Assembly', 'Recovery']) {
       expect([nodeFence('secure', s), nodeFence('preserve', s), nodeFence('catch_up', s), nodeFence('partner', s), nodeFence('watch', s)], s).toEqual(['high', 'medium', 'medium', 'medium', 'low']);
     }
-    expect([nodeFence('accelerate', 'Deployment'), nodeFence('watch', 'Deployment'), nodeFence(null, 'Deployment')]).toEqual(['medium', 'low', null]);
+    expect([nodeFence('deploy_high', 'Deployment'), nodeFence('deploy_medium', 'Deployment'), nodeFence('deploy_low', 'Deployment'), nodeFence(null, 'Deployment')]).toEqual(['medium', 'medium', 'low', null]);
     const c = { posture: 'C' as const, mode: 'partner' as const, deployMode: null, stage: 'Extraction' as PostureCell['stage'] };
     expect(fenceChoiceWord(c)).toBe('Partner · Medium fence');
-    expect(fenceChoiceWord({ ...c, posture: 'D', mode: null, deployMode: 'accelerate', stage: 'Deployment' })).toBe('Accelerate · Medium fence');
+    expect(fenceChoiceWord({ ...c, posture: 'D', mode: null, deployMode: 'deploy_high', stage: 'Deployment' })).toBe('High deployment priority · Medium fence');
     expect(fenceChoiceWord({ ...c, posture: 'S', mode: null })).toBe('Secure · High fence');
     expect(fenceChoiceWord({ ...c, posture: 'N', mode: null })).toBe('Not assessed');
   });
@@ -74,7 +77,7 @@ describe('one site-wide grammar (spec XX)', () => {
       expect(VERB_LONG[v], v).toBe(`${VERB_LABEL[v]} · ${FENCE_LABEL[FENCE_OF_VERB[v]]}`);
       expect(VERB_LONG[v], v).not.toMatch(/Compete|Deploy/);
     }
-    expect(VERB_ORDER.map((v) => VERB_LABEL[v])).toEqual(['Secure', 'Preserve', 'Catch Up', 'Partner', 'Accelerate', 'Watch']);
+    expect(VERB_ORDER.map((v) => VERB_LABEL[v])).toEqual(['Secure', 'Preserve', 'Catch Up', 'Partner', 'High deployment priority', 'Medium deployment priority', 'Low deployment priority', 'Watch']);
   });
 
   it('policy alignment: five classes; a deployment gap is drawn as under-prioritized and worded as an under-response', () => {
@@ -143,11 +146,11 @@ describe('the headline derivations', () => {
   it('counts the three families, the nodes not assessed and the six verbs', () => {
     const n = countPostures(countryCells(core, 'AAA'));
     expect([n.S, n.C, n.D, n.N]).toEqual([3, 4, 4, 1]);
-    expect(VERB_ORDER.map((v) => n[v])).toEqual([3, 2, 1, 1, 1, 3]);
+    expect(VERB_ORDER.map((v) => n[v])).toEqual([3, 2, 1, 1, 1, 0, 1, 2]);
   });
   it('the counts line: the verbs primary, the families and not assessed secondary (spec XI.6)', () => {
     expect(strategyCountsText(countPostures(countryCells(core, 'AAA')))).toEqual({
-      verbs: '3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 Accelerate · 3 Watch',
+      verbs: '3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 High deployment priority · 0 Medium deployment priority · 1 Low deployment priority · 2 Watch',
       families: '3 Secure · 4 Compete · 4 Deploy',
       notAssessed: '1 not assessed',
     });
@@ -167,9 +170,9 @@ describe('the headline derivations', () => {
     );
     expect(sectorTakeaway('Batteries', 'Refining', [preserve('AAA', 0.2), preserve('BBB', 0.9)], names)).toBe('In Batteries refining, 2 hold an advantage to preserve (Bland and Aland).');
   });
-  it('the sector takeaway at Deployment counts Accelerate and Watch, never Partner', () => {
+  it('the sector takeaway at Deployment counts the deployment priorities, never Partner', () => {
     const d = core.cells.filter((c) => c.tech === 'Batteries' && c.stage === 'Deployment');
-    expect(sectorTakeaway('Batteries', 'Deployment', d, countryNames(core))).toBe('In Batteries deployment, 2 should accelerate deployment and 1 need no acceleration (watch).');
+    expect(sectorTakeaway('Batteries', 'Deployment', d, countryNames(core))).toBe('In Batteries deployment, 2 should push deployment (high deployment priority) and 1 have no strong case for a push (low deployment priority).');
   });
   it('the AIB takeaway leads with the worst gap among nodes members rely on', () => {
     expect(aibTakeaway(core.division, null)).toBe(
@@ -221,7 +224,7 @@ describe('the counts of a page tile and the AIB header tiles', () => {
   it('words the family counts (and not assessed) with the six verbs below', () => {
     expect(postureCountsText(countPostures(countryCells(core, 'AAA')))).toEqual({
       value: 'Secure 3 · Compete 4 · Deploy 4 · 1 not assessed',
-      sub: '3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 Accelerate · 3 Watch',
+      sub: '3 Secure · 2 Preserve · 1 Catch Up · 1 Partner · 1 High deployment priority · 0 Medium deployment priority · 1 Low deployment priority · 2 Watch',
     });
   });
   it('the three AIB metrics as tiles', () => {
@@ -253,7 +256,7 @@ describe('the node of the Sector card (?pnode)', () => {
   it('Deployment, an unknown technology or stage and a malformed value fall back and say why', () => {
     expect(parsePostureNode('Solar|Deployment', meta)).toEqual({
       tech: 'Solar', stage: 'Refining',
-      problem: 'pnode=Solar|Deployment (Deployment is left out here: its choice reads deployment need (Accelerate or Watch) and it has no prize of its own; showing Solar — Refining)',
+      problem: 'pnode=Solar|Deployment (Deployment is left out here: its choice reads the Deploy priority (High, Medium or Low) and it has no prize of its own; showing Solar — Refining)',
     });
     expect(parsePostureNode('Solar|Deployment', meta, meta.stages).problem).toBeNull();
     expect(parsePostureNode('Wind|Assembly', meta).problem).toBe('pnode=Wind|Assembly (Wind is not a technology of the posture data; showing Batteries — Refining)');
@@ -290,7 +293,7 @@ describe('the table twins and CSVs', () => {
     ]);
     const acc = rows[4];
     expect([acc.choice, acc.deployMode, acc.needType, acc.deploymentNeed, acc.supplyChainNeed, acc.alignment]).toEqual([
-      'Accelerate · Medium fence', 'Accelerate', 'Deployment need', 0.85, null, 'Needs more attention: deployment policy lags',
+      'High deployment priority · Medium fence', 'High', 'Deployment need', 0.85, null, 'Needs more attention: deployment policy lags',
     ]);
     const na = rows[5];
     expect([na.posture, na.postureWord, na.choice, na.classified, na.plotted]).toEqual(['N', 'Not assessed', 'Not assessed', true, false]);

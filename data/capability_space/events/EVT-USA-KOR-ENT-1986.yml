@@ -1,0 +1,46 @@
+event_id: EVT-USA-KOR-ENT-1986
+name: "Korean automaker entry into the US market (Hyundai Excel, 1986)"
+geo_ids: [USA]
+counterpart_geo_ids: [KOR]
+event_types: [market_entry, import_surge]
+policy_or_market_change: >-
+  Hyundai began selling the subcompact Excel in the US in February 1986, recording 168,882 sales in 1986, which
+  Hyundai describes as an industry record for an import distributor's first year. The entry came at the low end
+  of the market while Japanese supply was capped by the VER. Early quality problems followed; Kia entered later.
+  The episode is the closest historical analogue to a new low-cost Asian entrant, but its scale was small.
+start_date: "1986-02"
+end_date: ""
+key_dates:
+  - {date: "1986-02", what: "Hyundai launches the Excel in the US", source: "Hyundai Motor Manufacturing Alabama, 'A Look Back - Hyundai Enters the U.S. Market'"}
+  - {date: "1986", what: "Hyundai US sales 168,882 in first calendar year", source: "Hyundai Motor Manufacturing Alabama, 'A Look Back'"}
+affected_industries:
+  - {system: SIC, version: "1987", codes: ["3711"]}
+  - {system: NAICS, version: "2022", codes: ["336111"]}
+affected_products:
+  - {system: HS, version: "n/a (pre-HS in US data)", description: "Subcompact passenger cars"}
+affected_firms: [Hyundai, Kia, "Japanese and US small-car producers"]
+competition_measures:
+  - "Hyundai US sales 168,882 in 1986 (company history; secondary sources differ: Wikipedia repeats 168,882, other press figures range 126,000-168,800 - not verified)."
+data_available:
+  - {dataset: "USPTO PatentsView (Korean assignees)", coverage: "1976-2025", pre_event: "1976-1985", post_event: "1986-", source_id_or_url: uspto_patentsview, in_module: "yes"}
+  - {dataset: "Atlas of Economic Complexity HS92 bilateral trade", coverage: "1995-2024", pre_event: "no", post_event: "1995-", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "Ward's / Automotive News brand sales", coverage: "annual by brand", pre_event: "yes", post_event: "yes", source_id_or_url: "licensed", in_module: "no"}
+  - {dataset: "EPA Automotive Trends", coverage: "MY1975-2025 fleet tables", pre_event: "yes", post_event: "yes", source_id_or_url: epa_auto_trends, in_module: "yes"}
+treatment_groups: ["Subcompact segment where Hyundai entered"]
+comparison_groups: ["Compact and larger segments", "Segments without Korean entry"]
+potential_identification:
+  - {strategy: "Segment-level event study of prices and product introductions (BLP-style data)", why_might_fail: "Entry coincided with VER-induced Japanese up-market moves and the 1985-86 dollar depreciation; entrant volume small."}
+  - {strategy: "Entry-response models (incumbent product repositioning)", why_might_fail: "Entry timing chosen by Hyundai; needs licensed model-level data."}
+confounders: ["VER on Japanese cars (EVT-USA-JPN-VER-1981)", "Plaza Accord dollar depreciation", "Korean won policy and Korean domestic industrial policy", "Quality reputation shocks"]
+capability_mechanisms:
+  - {family: CAP-DES, mechanism: "Entrant learning: Korean design capability built partly on imported foreign technology (hypothesis; see Lee and Lim 2001) - accumulation in the entrant country, not the US."}
+  - {family: CAP-TST, mechanism: "Early quality failures illustrate testing/qualification capability as a binding constraint for entrants."}
+existing_studies:
+  - {citation: "Lee, K. and Lim, C. (2001). Technological regimes, catching-up and leapfrogging: findings from the Korean industries. Research Policy 30(3): 459-483.", study_id: lee2001technological}
+suitability: descriptive_benchmark
+suitability_reason: >-
+  Clear entry date but small volumes, endogenous timing and confounding with the VER and exchange-rate swings;
+  useful for describing how a low-cost entrant climbs quality ladders, not for causal estimates of US effects.
+sources:
+  - {citation: "Hyundai Motor Manufacturing Alabama. A Look Back - Hyundai Enters the U.S. Market.", url: "https://www.hmmausa.com/?p=1744", accessed: "2026-12-15"}
+  - {citation: "Wikipedia. Hyundai Excel (secondary; used only to note conflicting figures).", url: "https://en.wikipedia.org/wiki/Hyundai_Excel", accessed: "2026-12-15"}

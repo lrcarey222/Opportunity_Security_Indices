@@ -1,0 +1,84 @@
+study:
+  study_id: lee2001technological
+  title: "Technological regimes, catching-up and leapfrogging: findings from the Korean industries"
+  authors: ["Lee, Keun", "Lim, Chaisung"]
+  year: 2001
+  journal_or_publisher: "Research Policy 30(3): 459-483"
+  doi: "10.1016/S0048-7333(00)00088-3"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/S0048-7333(00)00088-3"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Comparative case study of Korean catch-up across several industries, including automobiles, framed around
+    technological regimes (cumulativeness of technical advances, predictability of the technological trajectory,
+    properties of the knowledge base). Secondary listings of the paper class the automobile and D-RAM cases as
+    path-skipping catch-up. The full text (Elsevier) was not accessed and the only open copy is on SSRN, which blocks
+    automated access; RePEc lists no abstract. Nothing beyond the framing and the industry classification is recorded,
+    and no numbers are extracted.
+  research_designs: [historical_comparative, institutional_case_study]
+  primary_design: historical_comparative
+  pillars: [sectors]
+  themes: [sequencing]
+  countries: [KOR]
+  technologies: [automotive]
+  study_period: "Not verified (full text not read)"
+  funding_conflicts: "Not read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.1016/S0048-7333(00)00088-3"
+    - "https://ideas.repec.org/a/eee/respol/v30y2001i3p459-483.html"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Bibliographic details verified via OpenAlex and RePEc. Full text paywalled (OA copy only on SSRN, bot-blocked). Classification of autos as path-skipping catch-up taken from secondary search listings, not the paper; treat as unverified. Kim (1997) Imitation to Innovation (book, Hyundai case) not read and not recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Not read; comparative case design cannot separate regime effects from policy and firm strategy."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification."}
+    measurement_quality: {rating: unclear, note: "Not read."}
+    counterfactual_credibility: {rating: low, note: "Cross-industry comparison within one country."}
+    sample_coverage: {rating: unclear, note: "Not read."}
+    statistical_uncertainty: {rating: not_applicable, note: "Qualitative."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: low, note: "Korea's 1970s-90s catch-up under protection and chaebol finance."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: moderate, note: "Framework for when latecomers can catch up in autos; relevant to Chinese EV catch-up and to US position as an incumbent."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Successful Korean industries may be over-represented."}
+    policy_endogeneity: {level: unclear, note: "Not read."}
+    reverse_causality: {level: unclear, note: "Not read."}
+    omitted_variables: {level: high, note: "Policy, finance and firm strategy co-vary with regime."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Case selection on outcome possible."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: low, note: "Bears on the latecomer (China), not directly on US policy; indirect value for judging how durable a challenger's catch-up is."}
+
+policy_cases: []
+
+findings:
+  - finding_id: lee2001technological-f1
+    policy_case_id: ""
+    research_question: "Under what technological conditions can latecomer firms catch up or leapfrog in autos?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The paper frames catch-up patterns in Korean industries, automobiles among them, as depending on technological regime characteristics (cumulativeness, trajectory predictability, knowledge base). Secondary listings report that automobiles are classed as path-skipping catch-up; this classification was not verified in the paper."
+    mechanism: "Predictable trajectories and accessible knowledge let latecomers skip stages; high cumulativeness favours incumbents."
+    conditions: "Korea, catch-up era."
+    limitations: "Full text not read; outcome id competitiveness is the closest available (no 'catch-up' outcome); classification not verified."
+    design_features_tested: []
+    source_location: "Bibliographic records only (OpenAlex, RePEc); full text not read"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

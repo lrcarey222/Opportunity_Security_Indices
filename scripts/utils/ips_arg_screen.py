@@ -36,6 +36,9 @@ pams.excl("Plan or budget programme of the previous government, implemented thro
 pams.excl("Trade agreement", [8538, 8592, 9273, 8591, 8594, 8560, 8595, 8585, 9014])
 pams.excl("Energy-efficiency, transport or old environmental measure", [10347, 4006, 4012, 1236, 1138, 350, 9601, 5212])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("ARG-RIGI", [163131])
+
 if __name__ == "__main__":
     a = sys.argv
     nipo.run(a[1], "Entry ID", a[3] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")

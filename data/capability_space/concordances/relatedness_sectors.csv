@@ -1,0 +1,28 @@
+sector_id,label,naics_2017,role,note
+auto_vehicles,Motor vehicle manufacturing (assembly),3361,focal,
+auto_bodies,Motor vehicle bodies and trailers,3362,focal,
+auto_parts,Motor vehicle parts,3363,focal,
+batteries,Storage batteries,335911,ev_adjacent,NAICS 2022: 335910
+motors_generators,Motors and generators,335312,ev_adjacent,
+semiconductors,Semiconductors and related devices,334413,ev_adjacent,
+grid_equipment,"Electrical equipment (transformers, switchgear, relays)",3353,comparator,
+electronic_components,Other electronic components,3344,comparator,Includes 334413 at 4-digit level; methods that cannot separate 334413 report 3344 only
+computers_datacenter,Computer and peripheral equipment,3341,comparator,Proxy for data-centre equipment (servers); power/cooling equipment sits in 3353/3334
+instruments_controls,"Navigational, measuring and control instruments",3345,comparator,
+aerospace,Aerospace products and parts,3364,comparator,
+rail_equipment,Railroad rolling stock,3365,comparator,
+ships_boats,Ship and boat building,3366,comparator,
+ag_construction_mining_machinery,"Agricultural, construction and mining machinery",3331,comparator,
+industrial_machinery,Industrial machinery (incl. robots in 333249),3332,comparator,Robots (333249) are not separable in most sources
+hvac_commercial_machinery,"Ventilation, heating, AC and commercial refrigeration",3334,comparator,Heat pumps
+metalworking_machinery,"Metalworking machinery (machine tools, dies, molds)",3335,comparator,Tooling (333511/333514) at 6-digit where available
+engines_turbines,"Engine, turbine and power transmission equipment",3336,comparator,
+general_machinery,Other general purpose machinery,3339,comparator,
+boilers_nuclear_components,"Boilers, tanks and shipping containers (incl. nuclear vessels)",3324,comparator,No NAICS isolates nuclear components
+foundries,Foundries,3315,comparator,
+forging_stamping,Forging and stamping,3321,comparator,
+machine_shops,"Machine shops; turned products; screws, nuts, bolts",3327,comparator,
+plastics_products,Plastics products,3261,comparator,
+iron_steel,Iron and steel mills and ferroalloys,3311,comparator,
+appliances,Household appliances,3352,comparator,
+chemicals,Chemical manufacturing,325,comparator,

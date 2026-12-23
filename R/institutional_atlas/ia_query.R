@@ -51,7 +51,7 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       cells <- ia_q_program_cells(comp, sector = "critical_minerals", stages = "Refining", include_observed = TRUE, observed = observed)
       fin <- unique(cells$program_id)
       fin <- fin[vapply(fin, function(p) any(ia_vals(forms_of(p)) %in% IA_FINANCING_FORMS), logical(1))]
-      ia_q_summarise(cells[cells$program_id %in% fin, ], ia_q_roles(comp, fin, c("financier", "administrator", "allocator", "purchaser")), comp)
+      ia_q_summarise(cells[cells$program_id %in% fin, ], ia_q_roles(comp, fin, comp$country$finance_query_roles %||% c("financier", "administrator", "allocator", "purchaser")), comp)
     },
     transformer_authorities = {
       cells <- ia_q_program_cells(comp, techs = "Electric Grid", stages = c("Refining", "Components", "Assembly"))
@@ -59,11 +59,11 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       tr <- unique(c(cells$program_id, nodes$program_id[grepl("transformer|goes|electrical-steel", nodes$node_id %||% "", ignore.case = TRUE)]))
       pa <- comp$xw$program_authority[comp$xw$program_authority$program_id %in% tr, ]
       if (!nrow(pa)) return(data.frame())
-      a <- comp$registries$authorities[c("authority_id", "title", "usc_citation", "legal_status", "authority_type")]
+      a <- comp$registries$authorities[c("authority_id", "title", "citation", "legal_status", "authority_type")]
       bas <- unique(cells[c("program_id", "basis")])
       m <- merge(merge(pa[c("program_id", "authority_id")], a, by = "authority_id", all.x = TRUE), bas, by = "program_id", all.x = TRUE)
       do.call(rbind, lapply(split(m, m$authority_id), function(d) data.frame(
-        authority_id = d$authority_id[1], title = d$title[1], usc_citation = d$usc_citation[1], legal_status = d$legal_status[1],
+        authority_id = d$authority_id[1], title = d$title[1], citation = d$citation[1], legal_status = d$legal_status[1],
         authority_type = d$authority_type[1], programs = ia_collapse(d$program_id), bases = ia_collapse(d$basis), stringsAsFactors = FALSE)))
     },
     ev_demand_side = {
@@ -97,6 +97,14 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       if (!is.null(rf) && nrow(rf)) {
         au <- unique(rf$program_id[rf$fiscal_measure == "authorized"])
         apx <- unique(rf$program_id[rf$fiscal_measure %in% c("appropriated", "loan_authority")])
+        # a program paid from a multi-year fund is funded when that fund's appropriation is recorded under any program
+        pb <- comp$xw$program_budget_account; ac <- comp$registries$accounts
+        if (!is.null(pb) && nrow(pb) && !is.null(ac) && nrow(ac)) {
+          fund <- intersect(ac$account_id[ac$funding_type %in% "multi_year_fund"], rf$account_id[rf$fiscal_measure == "appropriated"])
+          apx <- union(apx, pb$program_id[pb$account_id %in% fund])
+        }
+        # vocab country$account_link_means_funded: a linked budget line or fund pays for the program although no program amount is published
+        if (isTRUE(comp$country$account_link_means_funded) && !is.null(pb) && nrow(pb)) apx <- union(apx, pb$program_id[pb$relation %in% "funds"])
         extra <- setdiff(setdiff(au, apx), st$program_id)
         if (length(extra)) {
           e <- P[P$program_id %in% extra, c("program_id", "name", "implementation_status", "status_note")]
@@ -111,14 +119,34 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       act <- P$program_id[P$implementation_status %in% c("active", "closed_to_new_awards", "funded_not_launched")]
       f <- fiscal[fiscal$program_id %in% act & !fiscal$shared, ]
       approp <- comp$registry_funding
-      ap <- if (!is.null(approp) && nrow(approp)) ia_agg(amount_usd ~ program_id, data = approp[approp$fiscal_measure == "appropriated" & !is.na(approp$amount_usd), ], FUN = sum) else data.frame(program_id = character(), amount_usd = numeric())
+      ap <- if (!is.null(approp) && nrow(approp)) ia_agg(amount ~ program_id, data = approp[approp$fiscal_measure == "appropriated" & !is.na(approp$amount), ], FUN = sum) else data.frame(program_id = character(), amount = numeric())
       names(ap)[2] <- "appropriated_registry_usd"
-      ob <- if (nrow(f)) ia_agg(amount_usd ~ program_id + fiscal_measure, data = f[f$fiscal_measure %in% c("obligated", "outlaid"), ], FUN = sum) else NULL
+      ob <- if (nrow(f)) ia_agg(amount ~ program_id + fiscal_measure, data = f[f$fiscal_measure %in% c("obligated", "outlaid"), ], FUN = sum) else NULL
       ob_w <- if (!is.null(ob) && nrow(ob)) stats::reshape(ob, idvar = "program_id", timevar = "fiscal_measure", direction = "wide") else data.frame(program_id = character())
       m <- merge(ap, ob_w, by = "program_id", all.x = TRUE)
-      for (c in c("amount_usd.obligated", "amount_usd.outlaid")) if (!c %in% names(m)) m[[c]] <- NA_real_
-      m$outlay_to_appropriation <- round(m$amount_usd.outlaid / m$appropriated_registry_usd, 3)
+      for (c in c("amount.obligated", "amount.outlaid")) if (!c %in% names(m)) m[[c]] <- NA_real_
+      m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
       m$note <- "Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"
+      if (!identical((comp$country %||% list(iso3 = "USA"))$iso3, "USA")) {
+        # country ledgers: later budget years have had no time to be used, rescissions reduce what was available, and much of
+        # the support is loans, equity or guarantees rather than payments; those are shown beside the budget, never added
+        yr <- as.integer(substr(comp$vocab$as_of, 1, 4))
+        fy <- suppressWarnings(as.integer(sub("^\\D*(\\d{4}).*$", "\\1", approp$period)))
+        use <- approp[!is.na(approp$amount) & (is.na(fy) | fy <= yr) & approp$fiscal_measure %in% c("appropriated", "rescinded"), ]
+        use$amount <- ifelse(use$fiscal_measure == "rescinded", -abs(use$amount), use$amount)
+        net <- if (nrow(use)) tapply(use$amount, use$program_id, sum) else numeric()
+        m$appropriated_registry_usd <- as.numeric(net[m$program_id])
+        m <- m[!is.na(m$appropriated_registry_usd), ]
+        for (x in c("loan_principal", "equity_exposure", "guarantee_exposure")) {
+          g <- f[f$fiscal_measure == x, ]; s <- if (nrow(g)) tapply(g$amount, g$program_id, sum) else numeric()
+          m[[x]] <- as.numeric(s[m$program_id]); if (!length(s)) m[[x]] <- NA_real_
+        }
+        m$outlay_to_appropriation <- round(m$amount.outlaid / m$appropriated_registry_usd, 3)
+        m <- m[c(setdiff(names(m), "note"), "note")]
+        m$note <- sprintf("Budget lines recorded up to %d, net of recorded cuts, beside ledger awards for the same program. Budget lines, commitments, payments and exposure are different measures and are not added; blank means not recorded, not zero.", yr)
+        if (!is.null(comp$country$limited_query_note)) m$note <- paste(m$note, comp$country$limited_query_note)
+        names(m)[names(m) == "appropriated_registry_usd"] <- "appropriated_registry"
+      }
       m[order(m$outlay_to_appropriation), ]
     },
     battery_multi_stage_agencies = {
@@ -127,7 +155,7 @@ ia_query_preset <- function(name, comp, observed = NULL, fiscal = NULL) {
       m <- merge(r[c("actor_id", "program_id", "role")], unique(cells[c("program_id", "stage", "basis")]), by = "program_id")
       if (!nrow(m)) return(data.frame())
       out <- do.call(rbind, lapply(split(m, m$actor_id), function(d) data.frame(
-        institution_id = d$actor_id[1], n_stages = length(unique(d$stage[d$stage != "All"])),
+        institution_id = d$actor_id[1], n_stages = length(unique(d$stage[!is.na(d$stage) & d$stage != "All"])),
         stages = ia_collapse(d$stage), roles = ia_collapse(d$role), programs = ia_collapse(d$program_id),
         bases = ia_collapse(d$basis), stringsAsFactors = FALSE)))
       out[out$n_stages >= 2, ][order(-out$n_stages[out$n_stages >= 2]), ]

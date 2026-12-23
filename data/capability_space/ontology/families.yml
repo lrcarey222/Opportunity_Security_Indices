@@ -1,0 +1,102 @@
+# Industrial capability families (level = family). Technology- and country-independent.
+# Ids are permanent: CAP-<3 letters>. Capabilities below a family are CAP-<FAM>-<NNN>; technology-specific
+# manifestations are CAP-<FAM>-<NNN>-<slug>. Never reuse a retired id. See docs/capability_space/ONTOLOGY.md.
+#
+# Lineage. The twelve families start from the brief's list and are cross-checked against the
+# capability taxonomies in the literature, so each family maps onto at least one established construct:
+#   Lall (1992) technological capability matrix: investment (pre-investment, project execution),
+#     production (process engineering, product engineering, industrial engineering) and linkage capabilities;
+#   Bell & Pavitt (1993) production capacity vs technological capability (knowledge to generate and
+#     manage technical change);
+#   Nelson & Winter (1982) organizational routines; Cohen & Levinthal (1990) absorptive capacity;
+#   Teece, Pisano & Shuen (1997) dynamic capabilities; Pisano & Shih (2012) the "industrial commons".
+families:
+  - id: CAP-SCI
+    name: Scientific and technological knowledge
+    definition: >
+      The ability to generate, absorb and apply scientific and engineering knowledge relevant to a
+      productive domain: applied research, materials science, electrochemistry, physics of devices.
+      Includes absorptive capacity (Cohen & Levinthal 1990): the knowledge needed to evaluate and use
+      external science, not only to produce it.
+    lineage: [Bell & Pavitt 1993 (technological capability); Cohen & Levinthal 1990]
+    primary_evidence: [patents and citations to science, R&D expenditure, scientists and engineers in R&D, publications]
+  - id: CAP-DES
+    name: Product design and engineering
+    definition: >
+      The ability to specify, design and engineer products and subsystems to meet performance, cost,
+      safety and manufacturability targets: mechanical, electrical, thermal and architectural design.
+    lineage: [Lall 1992 (product engineering)]
+    primary_evidence: [engineering occupations, product patents, design-centre locations, model launches]
+  - id: CAP-PRO
+    name: Process and production engineering
+    definition: >
+      The ability to design, optimise and improve production processes: process design, yield and
+      throughput improvement, process chemistry and metallurgy, industrial engineering, design for
+      manufacture. Distinct from executing the process (CAP-MFG) and from building the equipment (CAP-EQP).
+    lineage: [Lall 1992 (process engineering, industrial engineering); Pisano 1997 (process development)]
+    primary_evidence: [process patents, industrial/manufacturing engineers, yield and scrap data, learning rates]
+  - id: CAP-MFG
+    name: Manufacturing execution
+    definition: >
+      The ability to run production reliably at target quality, cost and rate: precision fabrication,
+      high-volume operations, production control, quality management, lean routines.
+    lineage: [Lall 1992 (production capability); Nelson & Winter 1982 (routines); Womack, Jones & Roos 1990]
+    primary_evidence: [labor hours per unit, defect and scrap rates, utilisation, production occupations, quality surveys]
+  - id: CAP-EQP
+    name: Production technology and equipment
+    definition: >
+      The ability to design, build, integrate and adapt production equipment and tooling: machine tools,
+      dies and molds, industrial automation and robotics, process equipment (coaters, furnaces, formation).
+    lineage: [Rosenberg 1963 (capital goods and technological convergence); Bell & Pavitt 1993]
+    primary_evidence: [equipment-maker presence and trade, tooling employment, equipment patents]
+  - id: CAP-SFT
+    name: Software and digital systems
+    definition: >
+      The ability to develop and maintain embedded software, controls, industrial control systems,
+      simulation and digital-twin tools, and data systems for products and production.
+    lineage: [Brief family; software-defined vehicle literature]
+    primary_evidence: [software occupations in manufacturing, G06F/G05B/B60W patents, software spend]
+  - id: CAP-SYS
+    name: Systems integration
+    definition: >
+      The ability to integrate complex products from many subsystems and suppliers, including
+      hardware-software integration and architecture-level trade-offs. Usually held by final assemblers
+      and tier-1 integrators.
+    lineage: [Prencipe, Davies & Hobday 2003 (business of systems integration); Brusoni et al. 2001]
+    primary_evidence: [OEM engineering centres, platform counts, integration patents]
+  - id: CAP-TST
+    name: Testing, qualification and metrology
+    definition: >
+      The ability to measure, test, validate and certify products and processes: metrology, reliability
+      and durability testing, safety assurance, homologation, standards participation.
+    lineage: [Tassey 2005 (infratechnologies)]
+    primary_evidence: [test labs and facilities, inspectors/testers, G01 patents, certification bodies]
+  - id: CAP-SCL
+    name: Industrial scaling and delivery
+    definition: >
+      The ability to plan, build, commission and ramp new production capacity and to replicate it:
+      project execution, facility construction, production ramp-up, launch management.
+    lineage: [Lall 1992 (investment capabilities: pre-investment and project execution)]
+    primary_evidence: [time from announcement to start of production, ramp curves, capex per unit of capacity]
+  - id: CAP-SCN
+    name: Supply-chain and ecosystem coordination
+    definition: >
+      The ability to develop, coordinate and qualify supplier networks: supplier development,
+      procurement engineering, logistics, quality flow-down, inter-firm problem solving.
+    lineage: [Lall 1992 (linkage capabilities); Helper & Sako 1995; Dyer & Nobeoka 2000]
+    primary_evidence: [input-output linkages, supplier counts and co-location, supplier development programs]
+  - id: CAP-OPS
+    name: Operations and lifecycle management
+    definition: >
+      The ability to operate, maintain, diagnose, repair, remanufacture and recycle products and
+      production assets over their life.
+    lineage: [Brief family; aftermarket/service literature]
+    primary_evidence: [maintenance occupations, service network, remanufacturing activity, recycling capacity]
+  - id: CAP-ORG
+    name: Commercialization and organizational capability
+    definition: >
+      The ability to manage product development programmes, bring technologies to market, organise
+      cross-functional work and adapt the organisation: programme management, commercialisation,
+      dynamic capabilities.
+    lineage: [Teece, Pisano & Shuen 1997; Clark & Fujimoto 1991 (product development performance)]
+    primary_evidence: [development lead time, launch cadence, management practice surveys]

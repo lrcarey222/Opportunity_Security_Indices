@@ -47,9 +47,9 @@ describe.skipIf(!existsSync(join(DIR, 'manifest.json')))('real posture bundle (p
     const counts: Record<string, number> = {};
     for (const c of core.cells) counts[verbOf(c)] = (counts[verbOf(c)] ?? 0) + 1;
     const choices = (read('manifest.json') as { counts: { choices?: Record<string, number> } }).counts.choices ?? {};
-    expect(Object.keys(choices).length).toBe(7);
+    expect(Object.keys(choices).length).toBe(9);
     for (const [verb, n] of Object.entries(choices)) expect(counts[verb] ?? 0, verb).toBe(n);
-    for (const verb of ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed']) expect(counts[verb] ?? 0, verb).toBeGreaterThan(0);
+    for (const verb of ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed']) expect(counts[verb] ?? 0, verb).toBeGreaterThan(0);
   });
 
   it('Need is the node type\'s own: deployment need at Deployment & Use, supply-chain need elsewhere; Secure carries a rationale', () => {
@@ -64,14 +64,14 @@ describe.skipIf(!existsSync(join(DIR, 'manifest.json')))('real posture bundle (p
     }
   });
 
-  it('a node is assessed only with its evidence: Compete and Watch at producing stages have need and prize, Deploy at Deployment has deployment need', () => {
+  it('a node is assessed only with its evidence: Compete and Watch at producing stages have need and prize; at Deployment a deployment priority (deployment need is context)', () => {
     for (const c of core.cells) {
       const at = `${c.iso3} ${c.tech} ${c.stage}`;
       if (c.posture === 'C' || (c.posture === 'D' && c.stage !== DEPLOYMENT_STAGE)) {
         expect(c.need, at).not.toBeNull();
         expect(c.prize, at).not.toBeNull();
       }
-      if (c.posture === 'D' && c.stage === DEPLOYMENT_STAGE) expect(c.need, at).not.toBeNull();
+      if (c.posture === 'D' && c.stage === DEPLOYMENT_STAGE) expect(['deploy_high', 'deploy_medium', 'deploy_low'], at).toContain(c.deployMode);
       if (c.mode === 'catch_up') expect(c.pathway, at).toBe('yes');
     }
   });
@@ -143,7 +143,7 @@ describe.skipIf(!existsSync(join(DIR, 'manifest.json')))('real posture bundle: Y
   const manifest = checkPostureManifest(read('manifest.json'));
   const core = decodeCore(read(manifest.core));
   const byKey = new Map(core.cells.map((c) => [`${c.iso3}|${c.tech}|${c.stage}`, c]));
-  const yardOf = (v: string | null) => (v === 'secure' ? 'small' : v === 'watch' ? 'large' : v === null || v === 'not_assessed' ? null : 'medium');
+  const yardOf = (v: string | null) => (v === 'secure' ? 'small' : v === 'watch' || v === 'deploy_low' ? 'large' : v === null || v === 'not_assessed' ? null : 'medium');
 
   it('the prize is the Strategic Industrial Value with the market prize beside it; every assessed node has a yard roll-up, no other node has one', () => {
     expect(core.meta.prize_measure).toBe('strategic_value');

@@ -1,0 +1,125 @@
+study:
+  study_id: wang2024demandside
+  title: "Demand-side incentives, competition, and firms' innovative activities: Evidence from automobile industry in China"
+  authors: ["Wang, Kunlun", "Zheng, Jianwen", "Lin, Boqiang"]
+  year: 2024
+  journal_or_publisher: "Energy Economics 132: 107426"
+  doi: "10.1016/j.eneco.2024.107426"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.eneco.2024.107426"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Uses the staggered rollout of China's city-level new energy vehicle promotion (demonstration city) programme as
+    variation to study whether demand-side incentives raised vehicle makers' patenting. Per the publisher abstract,
+    manufacturers in demonstration cities filed more patents (both invention and utility-model patents), stimulated
+    demand is a channel, and firms in more competitive local markets filed more patents without lower patent quality.
+    Full text is closed (OpenAlex: not OA) and was not read, so no estimates are recorded.
+  research_designs: [difference_in_differences]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [CHN]
+  technologies: [electric_vehicles, automotive]
+  study_period: "Not verified (full text not read)"
+  funding_conflicts: "Not read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://xjtlu.globalimpact.cn/en/publications/demand-side-incentives-competition-and-firms-innovation-activitie"
+    - "https://api.openalex.org/works/doi:10.1016/j.eneco.2024.107426"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Bibliographic details verified on the XJTLU repository page and OpenAlex. Abstract reports a patent-count effect; not recorded as an estimate because the full text (table, units, SEs) was not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Staggered DiD; pre-trends and heterogeneity-robust estimators not checked."}
+    identification_strategy: {rating: moderate, note: "City selection into the programme is plausibly non-random (larger, richer, auto-producing cities)."}
+    measurement_quality: {rating: unclear, note: "Patent counts; utility-model patents are low-bar in China."}
+    counterfactual_credibility: {rating: unclear, note: "Not read."}
+    sample_coverage: {rating: unclear, note: "Not read."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: low, note: "Chinese early-stage NEV market with local-government targets and local protection."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: moderate, note: "Evidence on how Chinese demand policy fed vehicle-maker innovation, a source of current competitive pressure."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Programme cities chosen by government."}
+    policy_endogeneity: {level: some_concerns, note: "Cities with auto industries may have sought designation."}
+    reverse_causality: {level: unclear, note: "Not read."}
+    omitted_variables: {level: some_concerns, note: "Concurrent national subsidies and patent-promotion policies."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Staggered timing; not read."}
+    spillovers_to_controls: {level: some_concerns, note: "Firms sell across cities."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: low, note: "Indirect: helps explain the origin of Chinese EV capability rather than US policy effects."}
+
+policy_cases:
+  - policy_case_id: wang2024demandside-pc1
+    program: "China city-level new energy vehicle promotion (demonstration city) programme"
+    legislation: []
+    instrument_ids: [consumer_subsidy, public_procurement]
+    objective: "Promote NEV adoption and industry development."
+    rationales: [none_identified]
+    rationale_evidence: "Not read."
+    barriers: [demand_uncertainty]
+    country: CHN
+    geographic_scale: subnational
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not verified (full text not read)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Instrument mix of the city programmes not verified; consumer_subsidy and public_procurement are provisional."
+
+findings:
+  - finding_id: wang2024demandside-f1
+    policy_case_id: wang2024demandside-pc1
+    research_question: "Did demand-side NEV incentives raise Chinese vehicle makers' innovation?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Per the abstract, vehicle manufacturers in demonstration cities filed more invention and utility-model patents after programme adoption, with stimulated demand as a channel."
+    mechanism: "Induced demand (market-size effect on innovation)."
+    conditions: "China, city-level NEV promotion."
+    limitations: "Abstract only; magnitude not recorded; patent counts are a noisy capability measure."
+    design_features_tested: []
+    source_location: "Abstract (publisher/XJTLU repository page)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: wang2024demandside-f2
+    policy_case_id: wang2024demandside-pc1
+    research_question: "Does local competition change the innovation response to demand incentives?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Per the abstract, firms in cities with more local-market competition filed more patents without lower patent quality."
+    mechanism: "Competition raises returns to innovating (escape-competition)."
+    conditions: "As f1; heterogeneity analysis."
+    limitations: "Abstract only; competition is not randomly assigned, so the heterogeneity is treated as associational."
+    design_features_tested: []
+    source_location: "Abstract (publisher/XJTLU repository page)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

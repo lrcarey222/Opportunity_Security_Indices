@@ -80,13 +80,13 @@ dimensions:
       demand_mult: 1
     demand_2035:
       demand_mult:
-        US_LI_CHEM: 1.2006
+        US_LI_CHEM: 1.3547
         US_PCAM: 1.3053
-        US_CAM_NMC: 1.0769
-        US_CAM_LFP: 1.3544
-        US_GRAPHITE: 1.2146
-        US_CELLS_NMC: 1.0769
-        US_CELLS_LFP: 1.3544
+        US_CAM_NMC: 1.291
+        US_CAM_LFP: 1.4178
+        US_GRAPHITE: 1.3611
+        US_CELLS_NMC: 1.291
+        US_CELLS_LFP: 1.4178
   security:
     cells50_2030:
       disruptions: ADV_CUTOFF
@@ -339,6 +339,71 @@ scenarios:
       capabilities:
       - US_CELLS_NMC
       - US_CELLS_LFP
+  EVVALUE_EXPECTED_2035:
+    fiscal: unconstrained
+    institutional: incremental
+    international: with_allies
+    economic: demand_2035
+    security: budget_2035
+    objective:
+      type: weighted
+      weights:
+        fiscal: 1
+        vehicle_value: 0.7292
+  EVLOSS30_2035:
+    fiscal: unconstrained
+    institutional: incremental
+    international: with_allies
+    economic: demand_2035
+    security: budget_2035
+    objective:
+      type: min_fiscal
+      epsilon:
+        vehicle_loss_max_share: 0.3
+  EVLOSS20_2035:
+    fiscal: unconstrained
+    institutional: incremental
+    international: with_allies
+    economic: demand_2035
+    security: budget_2035
+    objective:
+      type: min_fiscal
+      epsilon:
+        vehicle_loss_max_share: 0.2
+  EVLOSS10_2035:
+    fiscal: unconstrained
+    institutional: incremental
+    international: with_allies
+    economic: demand_2035
+    security: budget_2035
+    objective:
+      type: min_fiscal
+      epsilon:
+        vehicle_loss_max_share: 0.1
+frontiers:
+  cost_transition:
+    base: CELLS80_2035
+    capabilities:
+    - US_CELLS_NMC
+    - US_CELLS_LFP
+    floors:
+    - 0
+    - 0.5
+    - 0.8
+    transition_min:
+    - 0
+    - 5
+    - 10
+    - 15
+    - 20
+    - 25
+    - 30
+    - 35
+    - 50
+    - 75
+    - 100
+    - 125
+    - 150
 charts:
   portfolio_scenario: CELLS80_2035
 

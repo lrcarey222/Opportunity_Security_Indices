@@ -1,0 +1,144 @@
+# Expert review memos (docs/expert_review_memos/README.md): the public registry.
+#
+# One entry per memo. The analytical text lives in docs/expert_review_memos/src/<id>.md; every number in it is a
+# {{fact key}} resolved from the Explorer's shipped data by scripts/83_build_expert_review_memos.R. Reviewer
+# names, organisations and the personalised questions are NOT here: the repository is public, so they live in the
+# git-ignored qc/private/expert_review_reviewers.yml (template: docs/expert_review_memos/reviewers.template.yml).
+#
+# scope.techs    Explorer technologies (posture meta.techs) whose steps the memo reads
+# scope.stages   restrict to these stages (all six when absent)
+# scope.iso3     the economy of a country memo (EUU: no Explorer strategy record; see members)
+# scope.members  for the EU memo: the member states whose Explorer records are aggregated
+# compare        economies shown in specialization matrices, in display order (China is shown for reference)
+# explorer       page paths on the public Explorer (base below), hyperlinked from the memo
+
+explorer_base: "https://lrcarey222.github.io/aib-explorer"
+release_label: "Discussion Draft — For Expert Review"
+series: "NEIS Center · Allied Industrial Base Explorer · Expert review memo"
+pages_target: [4, 6]        # substantive pages, excluding references and the questionnaire
+exhibits_target: [4, 6]
+
+compare_default: [USA, CAN, MEX, DEU, FRA, POL, HUN, SWE, GBR, JPN, KOR, AUS, IND, IDN, CHN]
+
+memos:
+  - id: S01
+    kind: sector
+    title: "Global Batteries and Battery Materials"
+    requested_title: "Global Batteries and Battery Materials"
+    scope: {techs: [Batteries]}
+    minerals: [lithium, nickel, cobalt, graphite, manganese]
+    compare: [USA, CAN, MEX, DEU, POL, HUN, SWE, FIN, GBR, JPN, KOR, AUS, IND, IDN, CHN]
+    aib_techs: ["Battery materials", "Battery minerals/refining", "Batteries/storage"]
+    compact: SC-BATTERIES
+    explorer: ["/sector/batteries", "/aib"]
+    pilot: true
+
+  - id: S02
+    kind: sector
+    title: "Electric Vehicles and Automotive Industrial Capabilities"
+    requested_title: "Electric Vehicles and Automotive Industrial Capabilities"
+    scope: {techs: [Electric Vehicles]}
+    minerals: [rare-earths, lithium, nickel, cobalt]
+    compare: [USA, CAN, MEX, DEU, FRA, ESP, CZE, HUN, SWE, GBR, JPN, KOR, IND, THA, CHN]
+    aib_techs: ["EVs/drivetrains", "Batteries/storage", "Rare earths"]
+    compact: SC-EV
+    explorer: ["/sector/electric-vehicles", "/aib"]
+
+  - id: S03
+    kind: sector
+    title: "Critical Minerals and Rare-Earth Supply Chains"
+    requested_title: "Critical Minerals and Rare-Earth Supply Chains"
+    reconciliation: >-
+      The Explorer has no Critical Minerals technology. The memo reads the Extraction and Refining stages of the
+      eleven technologies, the thirteen minerals of the Sector page's mineral axis and the Critical Minerals compact
+      memo (SC-CRITMIN, which is not one of the AIB's ten strategic compacts). Rare earths sit in Electric Vehicles
+      and Wind Refining ("rare-earth and battery-metal refining", "rare-earth and wind materials refining").
+    scope: {techs: [Batteries, Electric Vehicles, Wind, Solar, Electric Grid, Nuclear, Green Hydrogen], stages: [Extraction, Refining]}
+    minerals: [lithium, nickel, cobalt, graphite, rare-earths, copper, manganese, silicon, pgms]
+    compare: [USA, CAN, MEX, CHL, PER, BRA, AUS, IDN, PHL, COD, ZAF, DEU, FIN, JPN, KOR, IND, CHN]
+    aib_techs: ["Critical minerals", "Rare earths", "Battery minerals/refining", "Graphite", "Copper/aluminum"]
+    compact: SC-MAGNETS
+    explorer: ["/sector/electric-vehicles", "/sector/batteries", "/aib"]
+
+  - id: S04
+    kind: sector
+    title: "Grid Equipment and Advanced Grid Technologies"
+    requested_title: "Grid Equipment and Advanced Grid Technologies"
+    reconciliation: >-
+      "Advanced grid technologies" are not a separate Explorer technology: they are read from the named layers of
+      the Electric Grid steps (grid-control software, HVDC converter-station control, smart meters, utility-scale
+      inverter firmware, large power transformers) and the AIB's Digital grid/GETs node.
+    scope: {techs: [Electric Grid]}
+    minerals: [copper]
+    compare: [USA, CAN, MEX, DEU, FRA, ITA, ESP, SWE, FIN, GBR, JPN, KOR, IND, TUR, CHN]
+    aib_techs: ["Cables/conductors", "Transformers/switchgear", "Digital grid/GETs", "Electrical steel", "Copper/aluminum"]
+    compact: SC-GRID
+    explorer: ["/sector/electric-grid", "/aib"]
+
+  - id: S05
+    kind: sector
+    title: "Nuclear Energy and Advanced Reactor Supply Chains"
+    requested_title: "Nuclear Energy and Advanced Reactor Supply Chains"
+    reconciliation: >-
+      The Explorer's Nuclear technology covers uranium mining, conversion and enrichment, fuel and reactor parts,
+      reactors and steam generators, nuclear power and spent-fuel reprocessing. It has no advanced-reactor design
+      inventory: advanced reactors enter through the HALEU and LEU enrichment layers and the fuel-assembly layer,
+      and the memo says where that leaves the analysis.
+    scope: {techs: [Nuclear]}
+    minerals: []
+    compare: [USA, CAN, FRA, GBR, SWE, FIN, DEU, NLD, CZE, JPN, KOR, AUS, KAZ, IND, CHN]
+    aib_techs: ["Uranium/fuel", "Nuclear reactors"]
+    compact: SC-NUCLEAR
+    explorer: ["/sector/nuclear", "/aib"]
+
+  - id: S06
+    kind: sector
+    title: "Solar PV Manufacturing"
+    requested_title: "Solar PV Manufacturing"
+    scope: {techs: [Solar]}
+    minerals: [silicon, silver]
+    compare: [USA, CAN, MEX, DEU, FRA, ITA, ESP, NOR, GBR, JPN, KOR, IND, MYS, VNM, THA, CHN]
+    aib_techs: ["Polysilicon", "Solar PV"]
+    compact: SC-SOLAR
+    explorer: ["/sector/solar", "/aib"]
+
+  - id: C01
+    kind: country
+    title: "United States"
+    requested_title: "United States"
+    scope: {iso3: USA}
+    explorer: ["/countries/USA", "/countries/USA/places"]
+
+  - id: C02
+    kind: country
+    title: "European Union"
+    requested_title: "European Union"
+    reconciliation: >-
+      The Explorer assigns strategic choices to economies, not to the EU. The memo uses the EU bloc only where the
+      Sector page aggregates it (trade, capacity and investment in bloc mode) and reads choices member by member,
+      led by the six largest industrial economies; the US-EU partnership memo supplies the bilateral layer. No
+      EU-level choice is computed or implied.
+    scope: {iso3: EUU, members: [DEU, FRA, ITA, ESP, POL, NLD, SWE, FIN, AUT, CZE, HUN, BEL]}
+    explorer: ["/countries/DEU", "/countries/FRA", "/partnerships/USA_EUU"]
+
+  - id: C03
+    kind: country
+    title: "Japan"
+    requested_title: "Japan"
+    scope: {iso3: JPN}
+    explorer: ["/countries/JPN", "/partnerships/USA_JPN", "/partnerships/JPN_KOR"]
+    pilot: true
+
+  - id: C04
+    kind: country
+    title: "South Korea"
+    requested_title: "South Korea"
+    scope: {iso3: KOR}
+    explorer: ["/countries/KOR", "/partnerships/USA_KOR", "/partnerships/JPN_KOR"]
+
+  - id: C05
+    kind: country
+    title: "India"
+    requested_title: "India"
+    scope: {iso3: IND}
+    explorer: ["/countries/IND", "/partnerships/USA_IND"]

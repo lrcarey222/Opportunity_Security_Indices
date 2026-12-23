@@ -1,0 +1,19 @@
+"sector","label","kind","v01_programs_any_basis","v01_programs_independent","v01_programs_ips_mapping","v02_formal_targeting","v02_observed","v02_indirect_potential","ips_mapping_programs"
+"critical_minerals","Critical minerals and rare earths","priority",0,0,0,9,2,2,6
+"batteries","Batteries and energy storage","priority",0,0,0,17,7,1,12
+"evs","Electric vehicles","priority",0,0,0,12,3,2,12
+"grid_equipment","Grid equipment and electrical infrastructure","priority",0,0,0,4,2,4,5
+"nuclear","Nuclear energy","priority",0,0,0,9,1,2,4
+"solar","Solar","priority",0,0,0,10,1,2,7
+"wind","Wind","priority",0,0,0,9,3,3,8
+"semiconductors","Power electronics and semiconductors","cross_cutting",0,0,0,7,3,0,0
+"power_electronics","Power electronics","cross_cutting",0,0,0,0,0,0,3
+"advanced_manufacturing","Advanced manufacturing","cross_cutting",0,0,0,9,0,0,0
+"industrial_infrastructure","Industrial electricity and infrastructure","cross_cutting",0,0,0,2,0,1,2
+"workforce","Workforce and engineering","cross_cutting",0,0,0,0,0,1,0
+"research_testing","Research and testing facilities","cross_cutting",0,0,0,2,0,0,0
+"clusters","Industrial clusters and shared infrastructure","cross_cutting",0,0,0,3,0,1,0
+"capital_mobilization","Public and private capital mobilization","cross_cutting",0,0,0,1,1,0,0
+"hydrogen","Hydrogen","other",0,0,0,7,3,1,4
+"geothermal","Geothermal","other",0,0,0,3,0,0,0
+"fossil","Oil gas and coal","other",0,0,0,11,6,4,7

@@ -1,0 +1,249 @@
+# Transition additionality lens (prototype, 2026-12-11): an open-data reading of the idea behind Rhodium
+# Group's Transition Acceleration Framework (TAF, July 2026). It asks how much of the deployment or abatement a
+# deep-decarbonisation path needs is NOT delivered by current policy, and how much abatement beyond that baseline
+# a dollar of capital buys. It is context for the AIB Explorer and the portfolio model, never an input to a
+# posture or a choice.
+#
+# Built from public data only. No Rhodium number is used or reproduced here: the TAF report is licensed to the
+# recipient only (docs/transition_additionality/README.md).
+#
+# Read by scripts/63_build_transition_additionality.R; pure helpers in R/climate_additionality/ta_lens.R
+# (ta_config_validate() checks this file).
+#
+# Sources:
+#   - IEA (2025), World Energy Outlook 2025, Annex A free dataset, World (CC BY-NC-SA 4.0): baseline = Current
+#     Policies Scenario, potential = Net Zero Emissions by 2050 Scenario; Historical 2023 and 2024.
+#   - IRENA (2024), Renewable Power Generation Costs in 2023, Table H.1: global weighted-average total installed
+#     cost, 2023 USD/kW.
+#   - IEA (2026), World Energy Investment 2026 data file, World sheet (CC BY 4.0): a cross-check on unit costs
+#     (2024 investment / 2023-24 net capacity added), never the cost used.
+
+scenarios:
+  baseline: "Current Policies Scenario"
+  potential: "Net Zero Emissions by 2050 Scenario"
+  historical: "Historical"
+
+base_year: 2024           # the last historical year; both paths start here
+first_year: 2025          # first year counted in cumulative and discounted totals
+last_year: 2050
+report_years: [2035, 2050]
+discount_rate: 0.05       # real, for the present values of abatement and capital (TAF discounts both)
+
+# Additionality share = (potential - baseline) / (potential - base-year level) for deployment, and
+# (baseline - potential) / (base-year level - potential) for emissions: the share of the change a
+# deep-decarbonisation path needs that current policy does not deliver.
+# share_basis cumulative (user decision 2026-12-11): summed over first_year..last_year, so a baseline that catches up
+# only late (EVs) still counts the years of extra abatement before it does; point: read in share_year only.
+share_basis: cumulative
+share_year: 2050
+classes:
+  mostly_additional: 0.75   # share >= this
+  partly_additional: 0.40   # share >= this; below it: mostly_on_track
+class_labels:
+  mostly_additional: "Mostly additional"
+  partly_additional: "Partly additional"
+  mostly_on_track: "Mostly on track"
+  phase_down: "Phase-down"
+  enabling: "Enabling"
+  not_assessed: "Not assessed"
+
+# The CO2 intensity of electricity in the baseline (gCO2/kWh): what extra clean generation is assumed to displace.
+grid_intensity: {category: "CO2 total intensity", product: "Electricity", flow: "Electricity generation"}
+
+# Upstream cells (every stage but Deployment) of these AIB sectors take the reading of the sector they mostly serve:
+# most battery cells and materials go into electric vehicles, not grid storage (as in config/iea_pathways_map.yml).
+upstream_serves:
+  batteries: electric-vehicles
+
+# One row per lens technology.
+#   method   power      extra generation (TWh, potential - baseline) x baseline grid intensity
+#            sector     baseline emissions - potential emissions of a sector (all its levers, not one technology)
+#            removal    potential - baseline tonnes captured or removed
+#            enabling   no abatement of its own (storage, grids): additionality share only
+#            phase_down the potential path uses less of it than the baseline
+#            none       no WEO series
+#   activity the deployment series the additionality share reads (deployment methods)
+#   emissions the emissions series (sector) or captured/removed tonnes (removal)
+#   capacity + cost + life_years: for transition efficiency (power methods with an IRENA cost)
+#   aib_tech the AIB sector slug (config/sector_dictionary.yml); null = beyond the AIB basket
+technologies:
+  - id: solar_pv
+    label: "Solar PV"
+    aib_tech: solar
+    method: power
+    activity: {category: "Energy", product: "Solar PV", flow: "Electricity generation"}
+    capacity: {category: "Capacity: installed", product: "Solar PV", flow: "Electrical capacity"}
+    cost: {irena: "Solar PV"}
+    wei_check: {label: "o/w solar"}
+    life_years: 30
+  - id: wind
+    label: "Wind (onshore and offshore)"
+    aib_tech: wind
+    method: power
+    activity: {category: "Energy", product: "Wind", flow: "Electricity generation"}
+    capacity: {category: "Capacity: installed", product: "Wind", flow: "Electrical capacity"}
+    # WEO capacity is onshore and offshore together; efficiency is shown at the onshore cost (central) and the
+    # offshore cost (low end of the range).
+    cost: {irena: "Onshore wind", irena_high: "Offshore wind"}
+    wei_check: {label: "o/w wind"}
+    life_years: 25
+  - id: nuclear
+    label: "Nuclear"
+    aib_tech: nuclear
+    method: power
+    activity: {category: "Energy", product: "Nuclear", flow: "Electricity generation"}
+    capacity: {category: "Capacity: installed", product: "Nuclear", flow: "Electrical capacity"}
+    cost: null            # no open, citable global overnight cost is staged (efficiency not assessed)
+    wei_check: {label: "Nuclear"}
+    life_years: 60
+  - id: geothermal
+    label: "Geothermal"
+    aib_tech: geothermal
+    method: power
+    activity: {category: "Energy", product: "Geothermal", flow: "Electricity generation"}
+    capacity: {category: "Capacity: installed", product: "Geothermal", flow: "Electrical capacity"}
+    cost: {irena: "Geothermal"}
+    life_years: 30
+  - id: hydro
+    label: "Hydropower"
+    aib_tech: null
+    method: power
+    activity: {category: "Energy", product: "Hydro", flow: "Electricity generation"}
+    capacity: {category: "Capacity: installed", product: "Hydro", flow: "Electrical capacity"}
+    cost: {irena: "Hydropower"}
+    life_years: 60
+  - id: bioenergy_power
+    label: "Bioenergy power"
+    aib_tech: null
+    method: power
+    activity: {category: "Energy", product: "Modern bioenergy and renewable waste", flow: "Electricity generation"}
+    capacity: {category: "Capacity: installed", product: "Modern bioenergy and renewable waste", flow: "Electrical capacity"}
+    cost: {irena: "Bioenergy"}
+    life_years: 30
+  - id: battery_storage
+    label: "Battery storage"
+    aib_tech: batteries
+    method: enabling
+    activity: {category: "Capacity: installed", product: "Battery storage", flow: "Electrical capacity"}
+    wei_check: {label: "Battery storage"}
+  - id: electric_grid
+    label: "Electricity networks"
+    aib_tech: electric-grid
+    method: none
+    note: "The WEO free dataset has no grid series; grids enable the clean power rows rather than abate on their own."
+  - id: electric_vehicles
+    label: "Electric cars and vans"
+    aib_tech: electric-vehicles
+    method: sector
+    activity: {category: "Energy", product: "Electricity", flow: "Transport"}
+    emissions: {category: "CO2 total", product: "Total", flow: "Road passenger light duty vehicles"}
+    note: "Abatement is the whole cars-and-vans gap, of which electrification is the main lever; the share reads electricity used in transport (no EV stock in the free dataset)."
+  - id: low_emissions_hydrogen
+    label: "Low-emissions hydrogen"
+    aib_tech: green-hydrogen
+    method: deployment_only
+    activity: {category: "Energy", product: "Hydrogen: low-emissions", flow: "Hydrogen production: offsite"}
+    note: "Additionality share only: what the hydrogen displaces differs by use, and no displaced intensity is sourced."
+  - id: coal_power
+    label: "Unabated coal power"
+    aib_tech: coal
+    method: phase_down
+    activity: {category: "Energy", product: "Coal: unabated", flow: "Electricity generation"}
+  - id: gas_power
+    label: "Unabated gas power"
+    aib_tech: gas
+    method: phase_down
+    activity: {category: "Energy", product: "Natural gas: unabated", flow: "Electricity generation"}
+  - id: oil_supply
+    label: "Oil supply"
+    aib_tech: oil
+    method: phase_down
+    activity: {category: "Energy", product: "Oil", flow: "Total energy supply"}
+  - id: semiconductors
+    label: "Semiconductors"
+    aib_tech: semiconductors
+    method: none
+    note: "No climate pathway series."
+  - id: low_carbon_steel
+    label: "Low-emissions iron and steel"
+    aib_tech: null
+    method: sector
+    emissions: {category: "CO2 combustion and process", product: "Total", flow: "Iron and steel"}
+  - id: low_carbon_cement
+    label: "Low-emissions cement"
+    aib_tech: null
+    method: sector
+    emissions: {category: "CO2 combustion and process", product: "Total", flow: "Non-metallic minerals: cement"}
+  - id: ccus
+    label: "Carbon capture (all uses)"
+    aib_tech: null
+    method: removal
+    emissions: {category: "CO2 total captured", product: "Total", flow: "Total energy supply"}
+  - id: carbon_removal
+    label: "Carbon removal (BECCS and DAC)"
+    aib_tech: null
+    method: removal
+    emissions: {category: "CO2 total removed", product: "Total", flow: "Total energy supply"}
+
+# ---- BloombergNEF layer (subscription; R/climate_additionality/ta_bnef.R) --------------------------------------------
+# Read only when OPSI_BNEF_DIR points at the BNEF folder (or the files are staged in data/raw). Raw values and every
+# output of this layer go to the private, gitignored folder (OPSI_TA_PRIVATE_DIR, default
+# data/processed/transition_additionality/private); never to a committed file, an export or a test fixture.
+bnef:
+  scenarios: {baseline: ETS, potential: NZS}
+  first_year: 2026
+  country_base_year: 2025
+  # NEO 2026 global report charts (xlsx)
+  charts:
+    pattern: "^\\d{4}-\\d{2}-\\d{2} - New Energy Outlook \\d{4}\\.xlsx$"
+    abatement_baseline: {sheet: "4.1", title: "CO2 emissions by fuel and abatement by source"}
+    abatement_potential: {sheet: "5.6", title: "CO2 emissions by fuel and abatement by source"}
+    investment_baseline: {sheet: "2.45", title: "Investment summary, Economic Transition Scenario"}
+    investment_potential: {sheet: "2.45", title: "Investment summary, Net Zero Scenario"}
+  investment_to_bn: 1000          # chart investment is $ trillion (real 2025)
+  total_row: Total                # abatement total (excludes carbon removals, a separate row)
+  # Levers: abatement rows against the "No transition" pathway; investment rows of the investment summary.
+  # Clean power excludes hydrogen and CCS in power (BNEF allocates those to Hydrogen and CCS). Grids are left out of
+  # every lever's capital: they enable all of them.
+  levers:
+    - {id: clean_power, label: "Clean power (solar, wind, nuclear, other renewables)", abatement: ["Clean power"],
+       investment: ["Renewable energy", "Nuclear", "Energy storage"], aib_techs: [solar, wind, nuclear, geothermal, batteries]}
+    - {id: electrification, label: "Electrification (transport, heat, industry)", abatement: ["Electrification"],
+       investment: ["Electrified transport", "Electrified heat"], aib_techs: [electric-vehicles]}
+    - {id: hydrogen, label: "Hydrogen", abatement: ["Hydrogen"], investment: ["Hydrogen"], aib_techs: [green-hydrogen]}
+    - {id: ccs, label: "Carbon capture and storage", abatement: ["CCS"], investment: ["CCS"], aib_techs: []}
+    - {id: bioenergy, label: "Bioenergy", abatement: ["Bioenergy"], investment: [], aib_techs: []}
+    - {id: efficiency, label: "Energy efficiency", abatement: ["Energy efficiency"], investment: [], aib_techs: []}
+    - {id: demand_reduction, label: "Demand reduction", abatement: ["Demand reduction"], investment: [], aib_techs: []}
+    - {id: recycling_switching, label: "Recycling and fuel switching", abatement: ["Recycling", "Fuel switching"], investment: [], aib_techs: []}
+    - {id: carbon_removals, label: "Carbon removals", abatement: ["Carbon removals"], investment: [], aib_techs: []}
+  # NEO 2026 Data Viewer (xlsb; sheet DB exported to CSV once by scripts/utils/convert_xlsb_sheet.ps1, cached in the
+  # private folder)
+  viewer:
+    pattern: "^\\d{4}-\\d{2}-\\d{2} - New Energy Outlook \\d{4} Data Viewer.*\\.xlsb$"
+    sheet: DB
+  db_investment_to_bn: 0.001      # database investment is $m (real 2025)
+  power_sector:
+    sector: POWER
+    segment: ALL
+    emissions: EMI
+    generation: PROD
+    generation_fuels: [BIOE, COAL, COAL.CCS, GAS, GAS.CCS, GEO, H2, HYDR, NFIS, OIL, OTHER, PGAS, SMR, SSPV, STH, USPV, WIND, WOFFS]
+    investment: INVEST
+    investment_segment: "Power plants"
+  # AIB sector -> NEO stock series (capacity; CAPCUM); power: true adds potential and efficiency
+  country_series:
+    solar: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [USPV, SSPV, STH], power: true}
+    wind: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [WIND, WOFFS], power: true}
+    nuclear: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [NFIS, SMR], power: true}
+    geothermal: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [GEO], power: true}
+    batteries: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [UBATT, SBATT], enabling: true}
+    green-hydrogen: {sector: H2, segment: "Production: Electrolysis", statistic: CAPCUM}
+    electric-vehicles: {sector: ROAD, segment: Cars, statistic: FLEET, fuels: ["ELEC*"]}
+    coal: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [COAL], fossil: true}
+    gas: {sector: POWER, segment: ALL, statistic: CAPCUM, fuels: [GAS, PGAS], fossil: true}
+  # iso3 -> NEO region, for the economies NEO models nationally (the DB "Global" region holds only shipping; World is the lever layer)
+  national: {USA: USA, CAN: Canada, MEX: Mexico, BRA: Brazil, CHL: Chile, GBR: UK, FRA: France,
+             DEU: Germany, ITA: Italy, POL: Poland, TUR: Turkey, ZAF: South Africa, IND: India, CHN: China,
+             JPN: Japan, KOR: South Korea, TWN: Taiwan, AUS: Australia, IDN: Indonesia, MYS: Malaysia,
+             PHL: Philippines, THA: Thailand, VNM: Vietnam}

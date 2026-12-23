@@ -1,0 +1,114 @@
+# Merge report
+
+Batches: accounts_budget, auth_energy_trade, auth_finance_tax, evidence, inst_core, inst_finance_energy, inst_other, intl, leg_major, leg_other_budgets, parliament, prog_finance, prog_fossil_h2_carbon, prog_minerals_batteries_ev, prog_nuclear, prog_renewables_grid, prog_trade_security_semis, r2_budget_lines, r2_inst_auth, r2_legislation, r2_roles_programs, repo_sources
+
+## Record counts
+- institutions: 59
+- authorities: 61
+- programs: 56
+- committees: 34
+- legislation: 102
+- provisions: 172
+- accounts: 27
+- arrangements: 49
+- sources: 902
+
+## Log
+- duplicate accounts JP-SA-ENERGY-SUPPLY-DEMAND: accounts_budget vs prog_finance -> kept accounts_budget
+- duplicate accounts JP-FILP-INVESTMENT-JBIC: accounts_budget vs prog_finance -> kept accounts_budget
+- duplicate accounts JP-FILP-INVESTMENT-DBJ: accounts_budget vs prog_finance -> kept accounts_budget
+- duplicate accounts JP-FILP-INVESTMENT-JIC: accounts_budget vs prog_finance -> kept accounts_budget
+- duplicate accounts JP-SA-ENERGY-SUPPLY-DEMAND: accounts_budget vs prog_renewables_grid -> kept accounts_budget
+- duplicate accounts JP-SA-ENERGY-AISEMI: accounts_budget vs prog_trade_security_semis -> kept accounts_budget
+- duplicate accounts JP-FUND-NEDO-SPECIFIED-SEMICONDUCTOR: accounts_budget vs prog_trade_security_semis -> kept accounts_budget
+- duplicate accounts JP-FUND-NEDO-POST5G: accounts_budget vs prog_trade_security_semis -> kept accounts_budget
+- duplicate legislation jp-fefta-amendment-2019: leg_other_budgets vs prog_trade_security_semis -> kept leg_other_budgets
+- duplicate legislation jp-fefta-amendment-2026: leg_other_budgets vs prog_trade_security_semis -> kept leg_other_budgets
+- auth_energy_trade/institution_authority.csv: 63 rows
+- auth_finance_tax/institution_authority.csv: 58 rows
+- inst_core/institution_authority.csv: 42 rows
+- inst_finance_energy/institution_authority.csv: 29 rows
+- inst_other/institution_authority.csv: 19 rows
+- r2_inst_auth/institution_authority.csv: 60 rows
+- r2_roles_programs/institution_authority.csv: 3 rows
+- prog_finance/institution_program_role.csv: 52 rows
+- prog_fossil_h2_carbon/institution_program_role.csv: 62 rows
+- prog_minerals_batteries_ev/institution_program_role.csv: 65 rows
+- prog_nuclear/institution_program_role.csv: 33 rows
+- prog_renewables_grid/institution_program_role.csv: 57 rows
+- prog_trade_security_semis/institution_program_role.csv: 45 rows
+- r2_roles_programs/institution_program_role.csv: 35 rows
+- prog_finance/program_authority.csv: 13 rows
+- prog_fossil_h2_carbon/program_authority.csv: 18 rows
+- prog_minerals_batteries_ev/program_authority.csv: 18 rows
+- prog_nuclear/program_authority.csv: 17 rows
+- prog_renewables_grid/program_authority.csv: 20 rows
+- prog_trade_security_semis/program_authority.csv: 14 rows
+- r2_roles_programs/program_authority.csv: 2 rows
+- prog_finance/program_instrument.csv: 18 rows
+- prog_fossil_h2_carbon/program_instrument.csv: 18 rows
+- prog_minerals_batteries_ev/program_instrument.csv: 17 rows
+- prog_nuclear/program_instrument.csv: 12 rows
+- prog_renewables_grid/program_instrument.csv: 20 rows
+- prog_trade_security_semis/program_instrument.csv: 12 rows
+- r2_roles_programs/program_instrument.csv: 3 rows
+- prog_finance/program_sector_node.csv: 38 rows
+- prog_fossil_h2_carbon/program_sector_node.csv: 32 rows
+- prog_minerals_batteries_ev/program_sector_node.csv: 55 rows
+- prog_nuclear/program_sector_node.csv: 19 rows
+- prog_renewables_grid/program_sector_node.csv: 35 rows
+- prog_trade_security_semis/program_sector_node.csv: 36 rows
+- r2_roles_programs/program_sector_node.csv: 7 rows
+- accounts_budget/program_budget_account.csv: 42 rows
+- prog_finance/program_budget_account.csv: 5 rows
+- prog_fossil_h2_carbon/program_budget_account.csv: 7 rows
+- prog_minerals_batteries_ev/program_budget_account.csv: 4 rows
+- prog_nuclear/program_budget_account.csv: 3 rows
+- prog_renewables_grid/program_budget_account.csv: 5 rows
+- prog_trade_security_semis/program_budget_account.csv: 6 rows
+- r2_roles_programs/program_budget_account.csv: 4 rows
+- parliament/authority_committee.csv: 122 rows
+- r2_inst_auth/authority_committee.csv: 50 rows
+- parliament/committee_institution.csv: 118 rows
+- r2_inst_auth/committee_institution.csv: 12 rows
+- r2_legislation/committee_institution.csv: 4 rows
+- r2_roles_programs/committee_institution.csv: 2 rows
+- leg_major/legislation_committee.csv: 63 rows
+- leg_other_budgets/legislation_committee.csv: 185 rows
+- prog_trade_security_semis/legislation_committee.csv: 28 rows
+- r2_budget_lines/legislation_committee.csv: 20 rows
+- r2_legislation/legislation_committee.csv: 48 rows
+- leg_major/provision_authority.csv: 69 rows
+- leg_other_budgets/provision_authority.csv: 85 rows
+- r2_legislation/provision_authority.csv: 35 rows
+- accounts_budget/program_appropriations.csv: 102 rows
+- prog_finance/program_appropriations.csv: 4 rows
+- prog_fossil_h2_carbon/program_appropriations.csv: 3 rows
+- prog_minerals_batteries_ev/program_appropriations.csv: 5 rows
+- prog_nuclear/program_appropriations.csv: 14 rows
+- prog_renewables_grid/program_appropriations.csv: 10 rows
+- prog_trade_security_semis/program_appropriations.csv: 8 rows
+- r2_roles_programs/program_appropriations.csv: 4 rows
+- evidence/program_evidence.csv: 54 rows
+- evidence/institution_evidence.csv: 15 rows
+- intl/arrangement_institution.csv: 90 rows
+- r2_roles_programs/arrangement_institution.csv: 13 rows
+- prog_finance/ips_mapping_review.csv: 3 rows
+- prog_fossil_h2_carbon/ips_mapping_review.csv: 20 rows
+- prog_minerals_batteries_ev/ips_mapping_review.csv: 34 rows
+- prog_nuclear/ips_mapping_review.csv: 10 rows
+- prog_renewables_grid/ips_mapping_review.csv: 31 rows
+- prog_trade_security_semis/ips_mapping_review.csv: 2 rows
+- source jp_egov_eba_text: url differs (https://laws.e-gov.go.jp/law/339AC0000000170 vs https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170 in prog_renewables_grid)
+- source jp_egov_nedo_act_text: url differs (https://laws.e-gov.go.jp/law/414AC0000000145 vs https://laws.e-gov.go.jp/api/2/law_data/414AC0000000145 in prog_renewables_grid)
+- source jp_egov_special_accounts_act_text: url differs (https://laws.e-gov.go.jp/law/419AC0000000023 vs https://laws.e-gov.go.jp/api/2/law_data/419AC0000000023 in prog_renewables_grid)
+- source jp_mof_ctb_uop_fy2025: url differs (https://www.mof.go.jp/english/policy/jgbs/topics/JapanClimateTransitionBonds/UoP_FY2025_eng.pdf vs https://www.mof.go.jp/jgbs/topics/JapanClimateTransitionBonds/UoP_FY2025_jpn.pdf in prog_renewables_grid)
+- source jp_mof_ctb_uop_fy2026: url differs (https://www.mof.go.jp/english/policy/jgbs/topics/JapanClimateTransitionBonds/UoP_FY2026_eng.pdf vs https://www.mof.go.jp/jgbs/topics/JapanClimateTransitionBonds/UoP_FY2026_jpn.pdf in prog_renewables_grid)
+- source jp_espa_2022_text: url differs (https://laws.e-gov.go.jp/law/504AC0000000043 vs https://laws.e-gov.go.jp/api/2/law_data/504AC0000000043 in prog_trade_security_semis)
+- source jp_nedo_act_text: url differs (https://laws.e-gov.go.jp/law/414AC0000000145 vs https://laws.e-gov.go.jp/api/2/law_data/414AC0000000145 in prog_trade_security_semis)
+- source jp_ipa_act_text: url differs (https://laws.e-gov.go.jp/law/345AC0000000090 vs https://laws.e-gov.go.jp/api/2/law_data/345AC0000000090 in prog_trade_security_semis)
+- source jp_egov_fefta_2027_text: url differs (https://laws.e-gov.go.jp/api/2/law_data/324AC0000000228_20270104_508AC0000000030 vs https://laws.e-gov.go.jp/law/324AC0000000228_20270104_508AC0000000030 in r2_inst_auth)
+- source jp_egov_meti_org_order_2024_01_text: url differs (https://laws.e-gov.go.jp/api/2/law_data/412CO0000000254?asof=2024-01-01 vs https://laws.e-gov.go.jp/law/412CO0000000254?asof=2024-01-01 in r2_inst_auth)
+- source jp_egov_meti_org_order_2024_07_text: url differs (https://laws.e-gov.go.jp/api/2/law_data/412CO0000000254?asof=2024-07-01 vs https://laws.e-gov.go.jp/law/412CO0000000254?asof=2024-07-01 in r2_inst_auth)
+- source jp_fefta_text: url differs (https://laws.e-gov.go.jp/api/2/law_data/324AC0000000228 vs https://laws.e-gov.go.jp/law/324AC0000000228 in r2_inst_auth)
+- source jp_egov_ld_504ac0000000043_text: url differs (https://laws.e-gov.go.jp/api/2/law_data/504AC0000000043 vs https://laws.e-gov.go.jp/law/504AC0000000043 in r2_roles_programs)

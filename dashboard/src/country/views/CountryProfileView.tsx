@@ -26,6 +26,7 @@ import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-route
 import { GlossaryVarsProvider } from '../../components/glossaryVars.tsx';
 import { Loading, Notice, PageHead } from '../../components/ui.tsx';
 import { SCORES_VIEW_NAME } from '../../content/vocabulary.ts';
+import { PlacesTeaser } from '../../subnational/PlacesTeaser.tsx';
 import { useAibManifest, useCompactsDoc } from '../../aib/data/hooks.ts';
 import { countryCells, LAYER_KEY, NODE_KEY, PostureNodeDrawer, useNodeSelection, usePostureCore, usePostureDetail } from '../../posture/index.ts';
 import { appendSearch, scenarioPairs, splitSearch } from '../../state/url.ts';
@@ -255,6 +256,7 @@ function Profile({ iso3 }: { iso3: string }) {
             </div>
           )}
           <ProfileHead manifest={manifest} />
+          {sheet.iso3 === 'USA' && <PlacesTeaser />}
           <div className="xl:grid xl:grid-cols-[200px_minmax(0,1fr)] xl:gap-8">
             <SectionNav />
             <div className="min-w-0 space-y-14">

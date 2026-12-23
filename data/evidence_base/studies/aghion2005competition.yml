@@ -1,0 +1,181 @@
+study:
+  study_id: aghion2005competition
+  title: "Competition and Innovation: An Inverted-U Relationship"
+  authors: ["Aghion, Philippe", "Bloom, Nick", "Blundell, Richard", "Griffith, Rachel", "Howitt, Peter"]
+  year: 2005
+  journal_or_publisher: "Quarterly Journal of Economics 120(2): 701-728"
+  doi: "10.1162/0033553053970214"
+  working_paper_id: "NBER w9269"
+  url: "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-614d-6bd4-e053-0100007fdf3b/content"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 9269 (2002)", url: "https://www.nber.org/papers/w9269", relation: earlier_working_paper}
+    - {label: "IFS Working Paper W02/04", url: "https://discovery.ucl.ac.uk/id/eprint/2962/", relation: same_working_paper_other_series}
+  summary: "Combines a step-by-step Schumpeterian growth model with a UK industry panel (seventeen two-digit industries, listed firms, 1973-1994) to show that the relation between product-market competition (1 minus the Lerner index) and citation-weighted patenting is non-monotonic. Competition raises innovation where rivals are technologically level ('escape-competition' effect) and lowers it for laggards far behind the leader ('Schumpeterian' effect); the industry mix of the two states produces an inverted U whose peak lies near the median competition level in the sample. Endogeneity of competition is handled with a control function using Thatcher-era privatisations, the EU Single Market Programme and Monopolies and Mergers Commission remedies. The model's two side predictions (more competition widens within-industry technology gaps; the curve is steeper in neck-and-neck industries) are consistent with the data. The paper is a central reference for why the sign of the competition-innovation effect depends on the initial level of competition and on distance to the frontier."
+  research_designs: [theoretical, observational_regression, instrumental_variables]
+  primary_design: instrumental_variables
+  pillars: [sectors]
+  themes: []
+  countries: [GBR]
+  technologies: [manufacturing_general]
+  study_period: "1973-1994"
+  funding_conflicts: "Not reported in the sections read; academic authors."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-614d-6bd4-e053-0100007fdf3b/content"
+    - "https://api.crossref.org/works/10.1162/0033553053970214"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the published QJE article (Harvard DASH copy): Sections II-III.C, Tables I-III, conclusions. Plain-text extraction drops minus signs in Tables I and III; the sign of the quadratic term is restored as negative because the text and figures describe an inverted U (a positive quadratic term would be a U)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Control function with policy-reform instruments; seventeen industries limits power and the exclusion restriction is argued, not tested."}
+    identification_strategy: {rating: moderate, note: "Differential timing of privatisations, SMP and MMC remedies across industries."}
+    measurement_quality: {rating: moderate, note: "Lerner index from accounting data proxies competition; citation-weighted patents of listed firms A-L plus large R&D firms."}
+    counterfactual_credibility: {rating: moderate, note: "Industry and year effects; no explicit control group."}
+    sample_coverage: {rating: low, note: "311 listed UK firms aggregated to 354 industry-years."}
+    statistical_uncertainty: {rating: moderate, note: "SEs reported; SEs in the control-function column not corrected for the generated regressor."}
+    robustness: {rating: moderate, note: "Holds with five-year averages; R&D version not significant in a smaller sample."}
+    external_validity: {rating: moderate, note: "UK 1973-1994; the inverted-U shape has been contested in later replications using other data."}
+    transparency_reproducibility: {rating: moderate, note: "Data from public patent and accounting sources; code not provided."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Core mechanism for whether competition raises or lowers innovation."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Listed firms only."}
+    policy_endogeneity: {level: some_concerns, note: "MMC actions respond to anticompetitive conduct that may correlate with innovation."}
+    reverse_causality: {level: some_concerns, note: "Innovation can change markups; addressed with instruments."}
+    omitted_variables: {level: some_concerns, note: "Industry-time shocks to both margins and patenting."}
+    pre_trend_violation: {level: unclear, note: "Not an event design."}
+    anticipation_effects: {level: unclear, note: "Reforms announced before implementation."}
+    treatment_heterogeneity: {level: high, note: "The paper's point: effects differ in sign across industries."}
+    spillovers_to_controls: {level: unclear, note: "Not assessed."}
+    survivorship_bias: {level: some_concerns, note: "Firms in large mergers dropped."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Exponential quadratic functional form; a spline gives a similar shape."}
+  us_applicability: {rating: moderate, note: "Mechanism evidence; the US position on the curve is not estimated here."}
+
+policy_cases: []
+
+findings:
+  - finding_id: aghion2005competition-f1
+    policy_case_id: ""
+    research_question: "Does more product-market competition raise or lower innovation?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Citation-weighted patenting rises with competition at low competition levels and falls at high levels (inverted U), with the peak near the sample median; the shape survives instrumenting competition with UK policy reforms. A linear fit would have shown a positive slope."
+    mechanism: "Escape-competition effect for neck-and-neck firms versus Schumpeterian rent-dissipation for laggards."
+    conditions: "UK listed firms aggregated to industry-years, 1973-1994; competition measured as 1 minus the Lerner index."
+    limitations: "Seventeen industries; Poisson exponential-quadratic functional form; R&D-based check not significant; later literature disputes robustness of the inverted U."
+    design_features_tested: []
+    source_location: "Table I cols. 2 and 4, p. 708; text pp. 706-707 and 710; Table II, p. 709"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: aghion2005competition-f2
+    policy_case_id: ""
+    research_question: "Does the competition-innovation relationship depend on how technologically level firms are?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Industries with below-median technology gaps (more neck-and-neck) patent more at any competition level and show a steeper inverted U; the interaction terms are jointly significant."
+    mechanism: "Escape-competition incentives are strongest where firms are close to each other technologically."
+    conditions: "Sample split at the median of average distance to the industry TFP frontier."
+    limitations: "Technology gap is itself endogenous to competition (see f3); not separately instrumented."
+    design_features_tested: []
+    source_location: "Table III cols. 3-4 and text, p. 719; Figure III, p. 720"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: aghion2005competition-f3
+    policy_case_id: ""
+    research_question: "Does competition change the spread of technology within an industry?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "The average within-industry technology gap to the TFP frontier firm is significantly positively related to competition, with year effects and with year and industry effects; the authors read this as dynamic innovation incentives outweighing selective exit of low-TFP firms."
+    mechanism: "Leaders innovate to escape competition, widening the gap."
+    conditions: "UK industry panel 1973-1994."
+    limitations: "Outcome is within-industry TFP dispersion; no outcome id for technology-gap dispersion exists, firm_entry_exit (market structure) is the closest."
+    design_features_tested: []
+    source_location: "Table III cols. 1-2 and text, p. 719 (text pp. 718-719)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: aghion2005competition-f4
+    policy_case_id: ""
+    research_question: "What mechanism links competition to innovation incentives?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "In a step-by-step innovation model, competition raises the incremental profit from innovating for neck-and-neck firms but lowers it for laggards; because the steady-state share of neck-and-neck industries falls as competition rises, aggregate innovation follows an inverted U."
+    mechanism: "Escape-competition and Schumpeterian effects with endogenous industry composition."
+    conditions: "Duopoly, one-step technology lead, Bertrand-like competition parameter."
+    limitations: "Stylised model."
+    design_features_tested: []
+    source_location: "Section III.B-III.C, pp. 712-718; Conclusions pp. 720-721"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: aghion2005competition-e1
+    finding_id: aghion2005competition-f1
+    outcome_measure: "Industry citation-weighted patents (Poisson, exponential quadratic)"
+    treatment_measure: "Competition squared (1 - Lerner index), instrumented by control function"
+    estimate: -204.83
+    unit: "Poisson coefficient on competition squared"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 36.06
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "354 industry-years, 17 industries"
+    estimation_method: "Poisson with control function (policy-reform and US/France instruments)"
+    specification: "Col. 4: year and industry effects; linear term 385.13 (SE 67.56); joint LR test p=0.00"
+    time_horizon: "Annual, 1973-1994"
+    baseline: ""
+    geography: GBR
+    technology: manufacturing_general
+    transferability: "Shape, not level, is the transferable object; SEs not corrected for the control function (table note)."
+    source_location: "Table I, col. 4, p. 708"
+    verification_status: draft_extraction
+    check_note: "Minus sign restored: text extraction drops it; an inverted U requires a negative quadratic term (text p. 707)."
+  - estimate_id: aghion2005competition-e2
+    finding_id: aghion2005competition-f3
+    outcome_measure: "Industry average technology gap to frontier TFP firm"
+    treatment_measure: "Competition (1 - Lerner index)"
+    estimate: 0.942
+    unit: "linear regression coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.419
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "354 industry-years"
+    estimation_method: "OLS with year and industry effects"
+    specification: "Table III col. 2 (col. 1 with year effects only: 2.858, SE 0.400)"
+    time_horizon: "Annual, 1973-1994"
+    baseline: ""
+    geography: GBR
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table III, col. 2, p. 719"
+    verification_status: draft_extraction
+    check_note: "Significance level inferred from the reported coefficient and SE (t about 2.2); the text says 'significantly positive'."

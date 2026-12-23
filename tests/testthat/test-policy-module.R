@@ -39,7 +39,7 @@ test_that("each lens sets a required level from its goal", {
   cells <- data.frame(country = c("AAA", "AAA", "BBB"), tech = c("Batteries", "Batteries", "Batteries"), stage = c("Assembly", "Deployment", "Deployment"),
                       required_strength = c(70, NA, NA), stringsAsFactors = FALSE)
   posture <- data.frame(iso3 = c("AAA", "AAA", "BBB"), tech = "Batteries", stage = c("Assembly", "Deployment", "Deployment"), posture = c("C", "D", "D"),
-                        verb = c("catch_up", "watch", "accelerate"), posture_need = c(0.8, 0.3, 0.5), prize = NA, alignment = NA, alignment_confidence = NA,
+                        verb = c("catch_up", "deploy_low", "deploy_high"), posture_need = c(0.8, 0.3, 0.5), prize = NA, alignment = NA, alignment_confidence = NA,
                         posture_confidence = NA, yard = NA, stringsAsFactors = FALSE)
   roles <- data.frame(iso3 = c("AAA", "BBB", "BBB"), tech = "Batteries", stage = c("Assembly", "Deployment", "Deployment"), compact = "C1", compact_name = "c",
                       role = c("Scaling host", "Demand anchor", "Bridge partner"), role_class = c("build", "demand", "none"), member = TRUE, tier = "core",
