@@ -12,6 +12,8 @@
 #
 # Raw JSON: data/raw/capability_space/<source_id>/<vintage>/ (via cs_download; key redacted in manifests).
 # Usage (from the repo root): Rscript scripts/capability_space/fetch_census_structure.R [--only=cbp,bds,asm,ecn]
+# OPSI_CS_BASE_VINTAGE: read cached responses from this raw vintage first; anything not cached there is
+# requested and written to the run vintage (OPSI_CS_VINTAGE).
 
 local({
   fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -23,6 +25,11 @@ source(file.path(root, "R", "capability_space", "cs_schema.R"))
 source(file.path(root, "R", "capability_space", "cs_census_structure.R"))
 cfg <- cs_config(root)
 vintage <- cs_vintage()
+base_vintage <- Sys.getenv("OPSI_CS_BASE_VINTAGE", vintage)
+# Raw vintage holding a cached file: the base vintage if the file is there, else the run vintage.
+cached_vintage <- function(source_id, file) {
+  if (file.exists(file.path(cs_path(cfg, "raw", source_id, base_vintage), file))) base_vintage else vintage
+}
 today <- format(Sys.Date(), "%Y-%m-%d")
 args <- commandArgs(trailingOnly = TRUE)
 only <- sub("^--only=", "", grep("^--only=", args, value = TRUE))
@@ -35,7 +42,7 @@ rbind_all <- function(x) as.data.frame(data.table::rbindlist(Filter(function(d) 
 census_get <- function(source_id, path, query, file, keyed = TRUE) {
   url <- paste0(API, path, if (nzchar(query)) paste0("?", query) else "",
                 if (keyed) paste0(if (nzchar(query)) "&" else "?", "key=", key) else "")
-  f <- cs_download(cfg, source_id, url, file, vintage = vintage)
+  f <- cs_download(cfg, source_id, url, file, vintage = cached_vintage(source_id, file))
   if (is.na(f)) { cs_log(cfg, source_id, paste("no data:", file)); return(data.frame()) }
   if (file.size(f) == 0) return(data.frame())
   txt <- readLines(f, warn = FALSE, encoding = "UTF-8")
@@ -43,7 +50,7 @@ census_get <- function(source_id, path, query, file, keyed = TRUE) {
   cs_census_structure_parse_json(txt)
 }
 census_vars <- function(source_id, path, file) {
-  f <- cs_download(cfg, source_id, paste0(API, path, "/variables.json"), file, vintage = vintage)
+  f <- cs_download(cfg, source_id, paste0(API, path, "/variables.json"), file, vintage = cached_vintage(source_id, file))
   if (is.na(f)) return(character())
   names(jsonlite::fromJSON(f)$variables)
 }
@@ -82,7 +89,7 @@ if ("cbp" %in% only) {
                     "33635", "33636", "33637", "33639", "335911", "335312", "334413", "3364", "3353",
                     "333514", "333511")
   years <- 1998:2023
-  wide <- list(); wide_co <- list(); long <- list()
+  wide <- list(); wide_co <- list(); wide_grid <- list(); long <- list()
   for (y in years) {
     av <- census_vars(sid, sprintf("%d/cbp", y), sprintf("cbp_%d_variables.json", y))
     if (!length(av)) next
@@ -103,6 +110,12 @@ if ("cbp" %in% only) {
       d_co <- rbind_all(lapply(seq_along(grp), function(i) census_get(sid, sprintf("%d/cbp", y),
         q("county:*", paste0("&", nv, "=", grp[[i]], collapse = "")), sprintf("cbp_%d_county_pilot_g%d.json", y, i))))
     }
+    # Grid-pilot county cells: separate cache files so the auto pilot query above keeps its composition.
+    gg <- cs_census_structure_cbp_county_groups(cs_census_structure_cbp_grid_codes(y), y)
+    d_gr <- rbind_all(lapply(seq_along(gg), function(i) census_get(sid, sprintf("%d/cbp", y),
+      q("county:*", paste0("&", nv, "=", gg[[i]], collapse = "")),
+      if (length(gg) == 1) sprintf("cbp_%d_county_grid.json", y) else sprintf("cbp_%d_county_grid_g%d.json", y, i))))
+    if (nrow(d_gr)) d_co <- rbind_all(list(d_co, d_gr))
     if (nrow(d_us)) d_us$state <- "00"
     d <- rbind_all(list(d_us, d_st))
     for (dd in c("d", "d_co")) {
@@ -116,21 +129,23 @@ if ("cbp" %in% only) {
                          "EMP_F", "PAYANN_F", "EMP_N", "PAYANN_N"), names(d))
     wide[[as.character(y)]] <- d[, keepc]
     if (nrow(d_co)) wide_co[[as.character(y)]] <- d_co[, intersect(keepc, names(d_co))]
+    if (nrow(d_gr)) wide_grid[[as.character(y)]] <- d_co[d_co$naics %in% cs_census_structure_cbp_grid_codes(y), intersect(keepc, names(d_co))]
     dm <- d[cs_census_structure_is_mfg(d$naics), ]
     for (x in list(dm, d_co)) {
       if (!nrow(x)) next
       long[[length(long) + 1]] <- cs_census_structure_long(x, CS_CENSUS_CBP_VARS, "census_cbp", "naics", y, nv,
         sprintf("cbp/%d", y), zero_rule = "zero", withheld_fun = cs_census_structure_cbp_withheld)
     }
-    cs_log(cfg, sid, sprintf("%d: %d national+state rows (%d manufacturing), %d county rows", y, nrow(d), nrow(dm), nrow(d_co)))
+    cs_log(cfg, sid, sprintf("%d: %d national+state rows (%d manufacturing), %d county rows (%d grid)", y, nrow(d), nrow(dm), nrow(d_co), nrow(d_gr)))
   }
   cs_write_normalized(cfg, rbind_all(wide), sid, "cbp_us_state_all_industries")
   cs_write_normalized(cfg, rbind_all(wide_co), sid, "cbp_county_pilot_industries")
+  cs_write_normalized(cfg, rbind_all(wide_grid), sid, "cbp_county_grid_industries")
   long <- rbind_all(long)
   der <- cs_census_structure_ratio(long, "census_cbp.annual_payroll", "census_cbp.employment",
                                    "census_cbp.annual_payroll_per_employee", "USD per employee", scale = 1000)
   obs_cbp <- finish(rbind_all(list(long, der)), sid)
-  rm(wide, wide_co, long, der); invisible(gc())
+  rm(wide, wide_co, wide_grid, long, der); invisible(gc())
 }
 
 # ======================================================================================================

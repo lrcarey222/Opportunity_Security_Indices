@@ -1,6 +1,6 @@
 # Industrial Capability Space
 
-A research layer for the AIB Explorer that describes the industrial capabilities behind a technology, how productive the industries using them are, and how international competition has touched them. The pilot is US automotive and EV manufacturing. The design is technology-agnostic and country-extensible: capabilities, activities, sources and observations are separate registries joined by ids.
+A research layer for the AIB Explorer that describes the industrial capabilities behind a technology, how productive the industries using them are, and how international competition has touched them. The first pilot is US automotive and EV manufacturing; the second is US grid equipment (`GRID_PILOT.md`). The design is technology-agnostic and country-extensible: capabilities, activities, sources and observations are separate registries joined by ids.
 
 **What it is:** a capability ontology, a mapping of production activities to capabilities, a long observation store with explicit status semantics (zero ≠ missing ≠ suppressed), a literature-evidence link table on top of the NEIS Evidence Base, a competition and policy event registry, and descriptive diagnostics.
 
@@ -12,9 +12,9 @@ A research layer for the AIB Explorer that describes the industrial capabilities
 
 | Path | Contents |
 |---|---|
-| `config/capability_space/` | `module.yml` (paths, pilot industries and roles, HTTP settings), `schema.yml` (11 tables), `vocab.yml` (controlled vocabularies), `sources/*.yml` (one registry fragment per source) |
+| `config/capability_space/` | `module.yml` (paths, pilot industries and roles, `technologies:` auto and grid, HTTP settings), `technologies/<id>/<step>.yml` (per-technology diagnostic specs), `schema.yml` (11 tables), `vocab.yml` (controlled vocabularies), `sources/*.yml` (one registry fragment per source) |
 | `data/capability_space/ontology/` | 12 capability families, 55 capabilities, 13 manifestations, 32 application domains |
-| `data/capability_space/mappings/` | `pilot_activities.yml` (20 auto/EV activities, 81 requirements); `extension_grid_power_electronics.yml` (Phase 6 demo) |
+| `data/capability_space/mappings/` | `pilot_activities.yml` (20 auto/EV activities, 81 requirements, `technology: auto`); `grid_activities.yml` (16 grid equipment activities, 82 requirements, `technology: grid`) |
 | `data/capability_space/concordances/` | BEA-IO↔NAICS, SIC↔NAICS, O*NET↔SOC, ACS↔NAICS/SOC, CPC scope, HS6 auto basket, Census country↔ISO3, relatedness sector maps |
 | `data/capability_space/literature/` | `links_*.csv`: 117 links from Evidence Base findings to relationship types and capability families |
 | `data/capability_space/events/` | 17 competition and policy episodes (`EVT-*.yml`) |
@@ -43,8 +43,8 @@ Rscript scripts/capability_space/fetch_oecd_stan.R             # 15 OECD countri
 Rscript scripts/50_build_evidence_base.R
 # 3. Compile and validate
 Rscript scripts/66_build_capability_space.R --strict
-# 4. Diagnostics A-I, then the Phase 6 demo
-Rscript scripts/67_capability_space_diagnostics.R
+# 4. Diagnostics A-I (--technology=auto is the default; grid or all for the grid pilot), then the Phase 6 demo
+Rscript scripts/67_capability_space_diagnostics.R --technology=all
 Rscript scripts/68_capability_space_extensibility_demo.R
 ```
 
@@ -58,6 +58,7 @@ API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USP
 | Ontology and registry | `ONTOLOGY.md`, `CONCEPTUAL_FRAMEWORK.md`, `data/capability_space/ontology/`, `outputs/capability_space/tables/capabilities.csv` |
 | Data architecture | `DATA_ARCHITECTURE.md`, `config/capability_space/schema.yml` |
 | US auto/EV capability mapping | `mappings/pilot_activities.yml`, `tables/capability_matrix.csv`, Output B |
+| US grid equipment pilot | `GRID_PILOT.md`, `mappings/grid_activities.yml`, `tables/capability_matrix_grid.csv`, `outputs/capability_space/diagnostics/grid/` |
 | Source inventory | `SOURCE_INVENTORY.md`, `config/capability_space/sources/` |
 | Working scripts | `scripts/capability_space/`, `scripts/66`–`68` |
 | Validated tables | `outputs/capability_space/tables/`, `qa/validation_report.csv` |

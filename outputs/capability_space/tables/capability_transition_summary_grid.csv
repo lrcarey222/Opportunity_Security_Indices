@@ -1,0 +1,36 @@
+capability_id,n_activities,relations,classification,name
+CAP-DES-003,1,modernization_new,newly required by grid modernization,Power electronics design
+CAP-SFT-005,1,modernization_new,newly required by grid modernization,Operational-technology (OT and ICS) cybersecurity
+CAP-DES-001,2,shared,shared between legacy and modernized grid,Mechanical and structural design
+CAP-DES-006,1,shared,shared between legacy and modernized grid,Thermal systems design
+CAP-DES-010,1,shared,shared between legacy and modernized grid,Static electromagnetic apparatus (transformer and reactor) design
+CAP-EQP-001,3,shared,shared between legacy and modernized grid,Machine tool design and building
+CAP-EQP-003,1,shared,shared between legacy and modernized grid,Industrial automation and robotics integration
+CAP-EQP-005,1,shared,shared between legacy and modernized grid,Semiconductor and electronics process equipment
+CAP-MFG-003,5,shared,shared between legacy and modernized grid,Electrical and electromechanical assembly
+CAP-MFG-004,2,shared,shared between legacy and modernized grid,Manufacturing quality management
+CAP-MFG-005,1,shared,shared between legacy and modernized grid,Painting and surface finishing operations
+CAP-ORG-001,1,shared,shared between legacy and modernized grid,Product development programme management
+CAP-ORG-002,1,shared,shared between legacy and modernized grid,Technology commercialization and licensing
+CAP-PRO-009,2,shared,shared between legacy and modernized grid,"Joining process engineering (welding, bonding, fastening)"
+CAP-SCN-001,1,shared,shared between legacy and modernized grid,Supplier development and supplier quality engineering
+CAP-SCN-004,1,shared,shared between legacy and modernized grid,Industrial ecosystem and cluster coordination
+CAP-SFT-004,1,shared,shared between legacy and modernized grid,Engineering simulation and virtual development
+CAP-TST-002,6,shared,shared between legacy and modernized grid,"Electrical, electrochemical and power-device testing"
+CAP-TST-004,1,shared,shared between legacy and modernized grid,"Product validation, homologation and certification"
+CAP-DES-009,8,modernization_increasing;modernization_new;shared,"shared, increasingly important with grid modernization",High-voltage insulation and dielectric systems engineering
+CAP-DES-011,2,modernization_new;shared,"shared, increasingly important with grid modernization",Current interruption and switching apparatus design
+CAP-MFG-002,1,modernization_increasing,"shared, increasingly important with grid modernization",High-volume assembly operations and production control
+CAP-PRO-006,1,modernization_increasing,"shared, increasingly important with grid modernization",Semiconductor wafer and device process engineering
+CAP-PRO-007,5,modernization_increasing;shared,"shared, increasingly important with grid modernization",Electric machine and magnetics manufacturing process engineering
+CAP-PRO-010,2,modernization_increasing;shared,"shared, increasingly important with grid modernization",Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-011,3,modernization_increasing;shared,"shared, increasingly important with grid modernization",Wire and cable manufacturing process engineering
+CAP-SCI-002,5,modernization_increasing;shared,"shared, increasingly important with grid modernization","Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-003,2,modernization_increasing,"shared, increasingly important with grid modernization",Power semiconductor device physics
+CAP-SCL-001,2,modernization_increasing,"shared, increasingly important with grid modernization",Industrial facility design and construction
+CAP-SCL-002,2,modernization_increasing;shared,"shared, increasingly important with grid modernization",Production launch and ramp-up management
+CAP-SCL-003,2,modernization_increasing,"shared, increasingly important with grid modernization",Plant replication and capacity scaling
+CAP-SFT-001,1,modernization_increasing,"shared, increasingly important with grid modernization",Embedded software and real-time controls
+CAP-SYS-001,1,modernization_increasing,"shared, increasingly important with grid modernization",Complex product integration
+CAP-SYS-004,2,modernization_new;shared,"shared, increasingly important with grid modernization",Power-system engineering and grid integration
+CAP-TST-005,7,modernization_increasing;modernization_new;shared,"shared, increasingly important with grid modernization",High-voltage and high-power testing

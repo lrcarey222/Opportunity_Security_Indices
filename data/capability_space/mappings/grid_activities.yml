@@ -1,0 +1,268 @@
+# Grid equipment pilot (technology: grid): activities and the capabilities each draws on. Same format as
+# pilot_activities.yml. Scope (decision 2026-12-21): the manufacturing chain from electrical steel to HV testing;
+# substation EPC/O&M, grid operations software and meters are out of scope (draft ids GRD-16..18 left unused).
+# Status: AI-drafted from engineering literature and DOE/industry reports, NOT yet reviewed by a sector expert
+# (docs/capability_space/GRID_PILOT.md lists the open questions). Confidence is deliberately conservative.
+#   transition   vocab transition_relation (grid values): shared | modernization_increasing | legacy_declining |
+#                modernization_new | not_grid_specific. "Modernization" = inverter-based resources, HVDC, SF6-free,
+#                digital/IEC 61850 equipment. Research HYPOTHESES, the analogue of ice_ev in the auto pilot.
+#   segment      transmission | distribution | both | interface
+#   ice_ev       not_vehicle_specific on every row (the auto pilot's field; kept so pooled tables stay complete)
+technology: grid
+activities:
+
+- id: GRD-01
+  name: Grain-oriented electrical steel (GOES) production
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [grain-oriented-electrical-steel-goes]
+  naics: ["331110", "331221"]
+  hs6: ["722511", "722611"]
+  requires:
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "GOES needs controlled secondary recrystallisation (Goss texture), decarburising and high-temperature box annealing, insulating coatings and, for premium grades, domain refinement."}
+    - {cap: CAP-PRO-010-goes, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: government_report, confidence: high, evidence: "Cleveland-Cliffs (Butler, PA) is the only US GOES producer; DOE's 2022 grid supply-chain review identifies electrical steel as a transformer bottleneck."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Core loss depends on silicon content, grain orientation and sheet thickness; magnetic materials are within CAP-SCI-002's definition."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: medium, evidence: "Grades are certified by Epstein-frame or single-sheet core-loss tests (IEC 60404 / ASTM A343); magnetic testing is not named in CAP-TST-002's definition."}
+    - {cap: CAP-SCL-002, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "New GOES lines take years to reach prime-grade yield; capacity cannot be added quickly."}
+    - {cap: CAP-ORG-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: low, evidence: "High-permeability GOES (Hi-B) originated at Nippon Steel; whether new entrants mainly acquire the process through licensing or joint ventures is unverified."}
+
+
+- id: GRD-02
+  name: Amorphous and nanocrystalline core alloys (rapid-solidification ribbon) and amorphous cores
+  scope: not_vehicle
+  segment: distribution
+  osi_technology: [Electric Grid]
+  aib_nodes: []           # ribbon has no distinct HS6 or AIB node
+  naics: ["331110", "335311"]   # 331110 placement uncertain
+  hs6: []
+  requires:
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "Amorphous Fe-based ribbon cuts no-load loss in distribution transformers well below GOES."}
+    - {cap: CAP-PRO-010, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: expert_judgement, confidence: low, evidence: "Planar-flow casting differs from flat rolling; whether it belongs in CAP-PRO-010 is an open question for the reviewer."}
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: medium, evidence: "Amorphous ribbon is brittle and thin, so it is used in wound and annealed cores with different handling from stacked GOES."}
+    - {cap: CAP-SCL-003, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: government_report, confidence: medium, evidence: "DOE's 2024 distribution-transformer efficiency rule was set at levels most units can still meet with GOES, after a 2023 proposal implied much wider amorphous adoption; ribbon supply (one US producer) was a stated concern."}
+
+
+- id: GRD-03
+  name: Transformer core manufacturing (slitting, cutting, step-lap stacking, wound cores)
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [transformer-components]
+  naics: ["335311"]
+  hs6: ["850490"]
+  requires:
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Lamination cutting, stacking and stress-relief annealing share process principles with motor laminations (CAP-PRO-007 lists grid_equipment)."}
+    - {cap: CAP-PRO-007-transformer-core, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Mitred step-lap joints and burr control set the gap between built-in and design loss."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Automated core-stacking cells are used for distribution and medium power cores."}
+    - {cap: CAP-EQP-001, nature: production_equipment, need: substitutable, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Cut-to-length and slitting lines are bought from specialist (largely European) builders."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Burr height, flatness and stacking-factor control are quality-system items."}
+
+
+- id: GRD-04
+  name: Transformer windings and insulation system (conductor, CTC, paper/pressboard, drying, impregnation)
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [transformer-components, copper-wire-and-rod]   # node membership of 854411/854419 unverified
+  naics: ["335311", "331420", "335929"]
+  hs6: ["854411", "854419", "740811", "847981"]
+  requires:
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Disc, helical and layer winding are magnetics-winding processes (CAP-PRO-007 definition)."}
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Cellulose-oil insulation design, vapour-phase drying and impregnation set dielectric strength and service life."}
+    - {cap: CAP-PRO-011, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Continuously transposed cable and paper-covered conductor are drawn and wrapped wire products."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Large-coil winding is largely manual skilled work; the training time is a judgement, not measured."}
+    - {cap: CAP-EQP-001, nature: production_equipment, need: substitutable, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: medium, evidence: "Coil-winding machines (HS 847981) are a traded input listed in the dictionary under Grid/Transformers."}
+
+
+- id: GRD-05
+  name: Large power transformer design and engineering (GSU, autotransformer, HVDC converter transformer)
+  scope: not_vehicle
+  segment: transmission
+  osi_technology: [Electric Grid]
+  aib_nodes: [transformers]
+  naics: ["335311", "541330"]
+  hs6: ["850423"]
+  requires:
+    - {cap: CAP-DES-010, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Leakage-field, stray-loss, short-circuit-force and thermal design of static electromagnetic apparatus differs from rotating-machine design (CAP-DES-004)."}
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "Basic insulation level (BIL) and field-grading design; HVDC converter transformers add combined AC/DC stress."}
+    - {cap: CAP-SFT-004, nature: software_controls, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Finite-element magnetic, thermal and dielectric simulation in design."}
+    - {cap: CAP-ORG-001, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Each unit is engineered to order to a utility specification."}
+    - {cap: CAP-SCN-001, nature: supplier_network, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Bushings and on-load tap changers come from a few specialist suppliers."}
+
+
+- id: GRD-06
+  name: Large power transformer manufacturing and factory acceptance testing
+  scope: not_vehicle
+  segment: transmission
+  osi_technology: [Electric Grid]
+  aib_nodes: [transformers]
+  naics: ["335311"]
+  hs6: ["850422", "850423"]
+  requires:
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Core-and-coil assembly at large scale."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Heavy tank fabrication and welding to be leak-tight under vacuum."}
+    - {cap: CAP-DES-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Vapour-phase drying, vacuum oil filling and moisture control decide dielectric performance."}
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "IEEE C57.12.00/C57.12.90 routine and type tests (lightning impulse, induced voltage with partial discharge, losses, temperature rise) need an in-plant HV test bay."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: expert_judgement, confidence: medium, evidence: "Plants need heavy cranes, vapour-phase ovens, shielded test halls and rail or heavy-haul access; CAP-SCL-001's definition (cleanrooms, dry rooms) fits only loosely."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Lead routing, tap-changer fitting and final electrical assembly."}
+    - {cap: CAP-SCL-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: government_report, confidence: medium, evidence: "DOE grid supply-chain reviews report that most US large power transformers are imported and lead times lengthened after 2021."}
+
+
+- id: GRD-07
+  name: Distribution transformer manufacturing (pad-mount, pole-mount, dry-type)
+  scope: not_vehicle
+  segment: distribution
+  osi_technology: [Electric Grid]
+  aib_nodes: [transformers]
+  naics: ["335311"]
+  hs6: ["850421", "850432", "850433", "850434"]
+  requires:
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Wound-core and coil production at batch volume."}
+    - {cap: CAP-MFG-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: expert_judgement, confidence: medium, evidence: "Higher-volume pole-mount lines use paced assembly; most production is high-mix."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Tank fabrication and welding."}
+    - {cap: CAP-MFG-005, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Outdoor tank coating systems for multi-decade corrosion life."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "IEEE C57.12.90 routine tests (ratio, losses, applied/induced potential) on every unit."}
+    - {cap: CAP-SCL-003, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: company_disclosure, confidence: low, evidence: "Several makers announced US capacity expansions in 2023-2025; replication speed is not measured."}
+
+
+- id: GRD-08
+  name: Bushings, on-load tap changers and transformer accessories
+  scope: not_vehicle
+  segment: transmission
+  osi_technology: [Electric Grid]
+  aib_nodes: [insulators-and-bushings, transformer-components, switchgear-and-protection]   # 853590 node unverified
+  naics: ["335311", "335313", "327110"]
+  hs6: ["854690", "853590", "850490"]
+  requires:
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Condenser-graded bushings (OIP, RIP, RIS) are dielectric-design products."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: medium, evidence: "Resin-impregnated and synthetic designs replace oil-impregnated paper."}
+    - {cap: CAP-DES-011, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Tap changers switch load current under oil or in vacuum diverter switches."}
+    - {cap: CAP-DES-001, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Tap-changer drive mechanisms are designed for very high operation counts."}
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "IEEE C57.19.00 / IEC 60137 bushing tests include impulse and partial discharge."}
+
+- id: GRD-09
+  name: Line and station insulators and surge arresters (porcelain, glass, composite; ZnO)
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [insulators-and-bushings, switchgear-and-protection]
+  naics: ["327110", "327212", "335313"]
+  hs6: ["854610", "854620", "854690", "853540"]
+  requires:
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Electrical porcelain, toughened glass, silicone housings and ZnO varistor ceramics."}
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Creepage and pollution-performance design."}
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "IEC 61109 / ANSI C29 insulator tests and IEC 60099-4 arrester tests."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Batch firing and moulding processes need tight process control for decades of field life."}
+
+
+- id: GRD-10
+  name: HV/EHV and submarine power cable and accessories (XLPE extrusion, joints, terminations)
+  scope: not_vehicle
+  segment: transmission
+  osi_technology: [Electric Grid]
+  aib_nodes: [power-cables, other-cables-and-conductors]
+  naics: ["335929", "331420"]
+  hs6: ["854460", "854449"]
+  requires:
+    - {cap: CAP-PRO-011, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "Triple-extrusion of XLPE on vertical (VCV) or catenary (CCV) lines with clean compound handling and degassing."}
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_new, basis: engineering_literature, confidence: high, evidence: "HVDC extruded cable needs DC-specific insulation (space-charge control)."}
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "IEC 60840/62067 type and prequalification tests (the latter run for about a year)."}
+    - {cap: CAP-SCL-001, nature: infrastructure, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: medium, evidence: "Tall extrusion towers; submarine cable needs quayside plants with turntables."}
+    - {cap: CAP-EQP-001, nature: production_equipment, need: substitutable, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Extrusion lines are bought from a few specialist builders."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Field jointing and termination is certified skilled work."}
+
+
+- id: GRD-11
+  name: Overhead conductors (ACSR, AAAC, advanced composite-core) and conductor wire
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [overhead-conductors, aluminium-wire-rod, copper-wire-and-rod]
+  naics: ["331318", "331420", "332618"]
+  hs6: ["761410", "761490", "741300", "760511", "740811"]
+  requires:
+    - {cap: CAP-PRO-011, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Rod rolling, wire drawing and stranding."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: medium, evidence: "Advanced conductors (annealed aluminium on composite cores) rely on alloy and composite know-how."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: medium, evidence: "ASTM conductor tests (tensile, creep, sag); much of this is mechanical rather than electrical."}
+
+
+- id: GRD-12
+  name: MV/HV switchgear and circuit breakers (AIS, GIS, vacuum, SF6-free)
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [switchgear-and-protection, switchgear-components]
+  naics: ["335313"]
+  hs6: ["853521", "853529", "853530", "853510", "853720", "853590", "853890"]
+  requires:
+    - {cap: CAP-DES-011, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Interrupter design (vacuum or gas arc quenching) sets breaking capacity."}
+    - {cap: CAP-DES-011-sf6-free, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, transition: modernization_new, basis: government_report, confidence: medium, evidence: "EU F-gas Regulation (EU) 2024/573 phases SF6 out of new switchgear in stages from 2026, pushing vacuum, clean-air and fluoronitrile-mixture designs."}
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "GIS insulation coordination and spacer design."}
+    - {cap: CAP-DES-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Spring and hydraulic operating mechanisms."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Switchgear assembly and wiring."}
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "IEC 62271-100 / IEEE C37.09 short-circuit type tests need a high-power laboratory."}
+
+
+- id: GRD-13
+  name: Protection relays, IEDs and substation automation (IEC 61850)
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: [switchgear-and-protection, automatic-controllers, sensors-and-controller-parts]
+  naics: ["335314", "334513", "335313"]
+  hs6: ["903289", "853720", "853710"]   # relays (853641/853649) are not in the OSI/dictionary basket
+  requires:
+    - {cap: CAP-SYS-004, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Fault analysis and protection coordination are power-system engineering knowledge."}
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "Numerical relays and IEDs are real-time embedded devices; IEC 61850 adds networked configuration."}
+    - {cap: CAP-SFT-005, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, transition: modernization_new, basis: official_classification_text, confidence: medium, evidence: "NERC CIP standards apply to bulk-system cyber assets, and IEC 62351 secures IEC 61850 communications."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Electronic assembly and panel wiring."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: medium, evidence: "IEC 60255 relay type tests and IEC 61850 conformance testing."}
+
+
+- id: GRD-14
+  name: Grid power electronics systems (HVDC LCC/VSC, FACTS/STATCOM, grid-forming PCS)
+  scope: not_vehicle
+  segment: interface
+  osi_technology: [Electric Grid, Batteries, Solar]
+  aib_nodes: [static-converters-and-inverters, power-electronics-components, power-semiconductors]
+  naics: ["335999", "335311", "541330"]
+  hs6: ["850440", "850490", "850450", "853210", "854130"]
+  requires:
+    - {cap: CAP-DES-003-grid-inverter, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_new, basis: engineering_literature, confidence: high, evidence: "Modular multilevel converters and grid-forming controls for HVDC, STATCOM and BESS."}
+    - {cap: CAP-SCI-003, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "Thyristor valves (LCC) and IGBT/press-pack valves (VSC)."}
+    - {cap: CAP-SYS-004, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_new, basis: official_classification_text, confidence: high, evidence: "Interconnection studies and grid-code compliance (IEEE 2800 for transmission-connected inverter-based resources)."}
+    - {cap: CAP-SYS-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "HVDC stations are turnkey systems integrating converter transformers, valves, filters and control."}
+    - {cap: CAP-DES-009, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_new, basis: engineering_literature, confidence: medium, evidence: "Valve-hall and converter-transformer insulation under DC stress."}
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: modernization_new, basis: official_classification_text, confidence: medium, evidence: "IEC 62501 / IEC 60700-1 valve type tests."}
+    - {cap: CAP-DES-006, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Deionised-water valve cooling."}
+
+
+- id: GRD-15
+  name: Grid-grade power semiconductor modules (press-pack IGBT, HV SiC, thyristors)
+  scope: not_vehicle
+  segment: interface
+  osi_technology: [Electric Grid, Semiconductors]
+  aib_nodes: [power-semiconductors]
+  naics: ["334413"]
+  hs6: ["854129", "854130", "854110"]
+  requires:
+    - {cap: CAP-SCI-003, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: high, evidence: "Same device families as EV traction modules, at higher blocking voltage."}
+    - {cap: CAP-PRO-006, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: engineering_literature, confidence: medium, evidence: "Press-pack and high-isolation module packaging differs from automotive modules."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: high, evidence: "Power-cycling and HV reliability qualification."}
+    - {cap: CAP-EQP-005, nature: production_equipment, need: substitutable, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "Fab and packaging tools are bought in."}
+
+
+- id: GRD-19
+  name: Grid equipment testing and certification infrastructure (high-power, impulse, type-test labs)
+  scope: not_vehicle
+  segment: both
+  osi_technology: [Electric Grid]
+  aib_nodes: []
+  naics: ["541380", "334515"]
+  hs6: ["903033", "903039"]
+  requires:
+    - {cap: CAP-TST-005, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: modernization_increasing, basis: expert_judgement, confidence: medium, evidence: "Full short-circuit type testing needs synthetic-test high-power labs, few worldwide (coordinated through the Short-Circuit Testing Liaison, STL)."}
+    - {cap: CAP-TST-004, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: official_classification_text, confidence: high, evidence: "Certification to IEEE C57/C37, IEC 62271 and UL 1741 / IEEE 1547."}
+    - {cap: CAP-SCN-004, nature: infrastructure, need: essential, ice_ev: not_vehicle_specific, transition: shared, basis: expert_judgement, confidence: medium, evidence: "High-power labs are shared facilities (industrial commons); a domestic lab shortage forces overseas testing, which adds time."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: complementary, ice_ev: not_vehicle_specific, transition: shared, basis: engineering_literature, confidence: medium, evidence: "Lower-power electrical characterisation."}

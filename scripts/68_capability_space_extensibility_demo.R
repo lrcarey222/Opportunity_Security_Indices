@@ -1,7 +1,7 @@
 # Industrial Capability Space: extensibility demonstration (brief Phase 6). Architecture validation only; not a
 # second empirical pilot, and no conclusion about Korea or grid power electronics should be drawn from it.
 #
-# Technology: grid power electronics, added as data/capability_space/mappings/extension_grid_power_electronics.yml
+# Technology: grid equipment, the second technology pilot, data/capability_space/mappings/grid_activities.yml
 #   (no new capability ids). Output: how each requirement reuses capabilities the auto pilot already maps.
 # Country: Korea, added by filtering observations the acquisition scripts already hold for every country
 #   (Atlas HS92 exports, USPTO PatentsView inventor-country counts). Output: Korea vs the United States on
@@ -28,10 +28,10 @@ note <- "Source: RMI NEIS Industrial Capability Space; Growth Lab Atlas (HS92); 
 
 # --- 1. Technology extension: capability reuse ----------------------------------------------------------
 apps <- read.csv(file.path(cs_path(cfg, "tables"), "capability_applications.csv"), colClasses = "character", na.strings = "")
-if (!any(startsWith(apps$activity_id, "GPE-"))) stop("No GPE activities in capability_applications.csv: rerun scripts/66 first.")
-reuse <- cs_capability_reuse(apps, "GPE-")
-wcsv(reuse, "gpe_capability_reuse.csv")
-cat("Grid power electronics:", nrow(reuse), "requirements;", paste(names(table(reuse$reuse)), table(reuse$reuse), collapse = ", "), "\n")
+if (!any(startsWith(apps$activity_id, "GRD-"))) stop("No GRD activities in capability_applications.csv: rerun scripts/66 first.")
+reuse <- cs_capability_reuse(apps, "GRD-")
+wcsv(reuse, "grid_capability_reuse.csv")
+cat("Grid equipment pilot:", nrow(reuse), "requirements;", paste(names(table(reuse$reuse)), table(reuse$reuse), collapse = ", "), "\n")
 
 # --- 2. Country extension: export RCA -------------------------------------------------------------------
 read_obs <- function(source_id, keep) {
@@ -43,9 +43,9 @@ read_obs <- function(source_id, keep) {
 cols <- c("indicator_id", "geo_id", "classification_code", "period", "value", "status")
 atlas <- read_obs("atlas_hs92", cols)
 auto_hs <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character")
-gpe <- yaml::read_yaml(file.path(root, "data", "capability_space", "mappings", "extension_grid_power_electronics.yml"))$activities
+gpe <- yaml::read_yaml(file.path(root, "data", "capability_space", "mappings", "grid_activities.yml"))$activities
 groups <- rbind(unique(data.frame(code = auto_hs$hs92_code, group = auto_hs$product_group)),
-                data.frame(code = unique(unlist(lapply(gpe, `[[`, "hs6"))), group = "grid_power_electronics (GPE ext.)"))
+                data.frame(code = unique(unlist(lapply(gpe, `[[`, "hs6"))), group = "grid equipment (GRD pilot)"))
 groups <- groups[!is.na(groups$code) & nzchar(groups$code), ]
 dup <- groups$code[duplicated(groups$code)]
 if (length(dup)) cat("Note: HS92 codes in more than one group (counted in each):", paste(unique(dup), collapse = ", "), "\n")
@@ -160,7 +160,7 @@ if (!file.exists(stan_file)) {
 }
 
 # --- 5. Technology extension: grid power electronics as a data pilot (backlog #19) -------------------------
-# The US industries and HS6 codes of the grid mapping (extension_grid_power_electronics.yml), through the same
+# The US industries and HS6 codes of the grid power-electronics scope (a subset of grid_activities.yml), through the same
 # fetchers as the auto pilot: industry structure (Census ASM), import penetration (Census NAICS trade over ASM and
 # Economic Census shipments) and partner shares of US imports (Census HS6). Descriptive only; the NAICS codes are
 # broader than grid power electronics (335999 also holds UPS and other electrical equipment, 335311 all
@@ -195,9 +195,10 @@ x5p$panel <- c(census_asm.shipments = "Shipments, $bn (current)", census_asm.val
 x5p$v <- ifelse(x5p$indicator_id == "census_asm.employment", x5p$value / 1e3, x5p$value / 1e6)   # ASM $1,000 -> $bn
 x5p$label <- unname(gpe_lab[x5p$naics_code])
 p5 <- ggplot(x5p, aes(year, v, colour = label)) + geom_line(linewidth = 0.8) + geom_point(size = 0.9) +
+  scale_x_continuous(breaks = c(2002, 2006, 2010, 2014, 2018, 2021)) +
   facet_wrap(~ panel, ncol = 3, scales = "free_y") +
   labs(title = "Grid power-electronics extension: US industry structure, 2002-2021 (Census ASM)",
-       subtitle = "The NAICS codes are broader than grid power electronics: 335999 also holds UPS and other electrical equipment; 335311 all transformers.\nASM ended with 2021 (replaced by the Annual Integrated Economic Survey).",
+       subtitle = "The NAICS codes are broader than grid power electronics: 335999 also holds UPS and other electrical equipment; 335311 all transformers.\nASM ended with 2021 (replaced by the Annual Integrated Economic Survey); 2017 is an Economic Census year with no ASM, so lines bridge it.",
        x = NULL, y = NULL, colour = NULL, caption = "Source: Census Annual Survey of Manufactures (census_asm); NAICS basis of each year. Architecture demonstration.") +
   theme_minimal(base_size = 9) + theme(legend.position = "bottom", legend.direction = "vertical")
 ggsave(file.path(d, "X5_grid_industry_structure.png"), p5, width = 12, height = 5.5, dpi = 150, bg = "white")
@@ -225,6 +226,7 @@ if (nrow(x6)) {
   x6p <- x6[!is.na(x6$import_penetration), ]
   x6p$label <- unname(gpe_lab[x6p$naics_code])
   p6 <- ggplot(x6p, aes(year, 100 * import_penetration, colour = label, shape = denominator_source)) +
+    scale_x_continuous(breaks = seq(2013, 2022, 2)) +
     geom_line(data = x6p[x6p$denominator_source == "Census ASM shipments", ], linewidth = 0.7) + geom_point(size = 2) +
     labs(title = "Grid power-electronics extension: US import penetration by industry",
          subtitle = "Imports for consumption / (domestic shipments - exports + imports). Trade is product-based (HS->NAICS), shipments establishment-based;\ncomponents and flags in grid_import_penetration.csv. Lines: ASM (to 2021); points also Economic Census (2017, 2022).",
@@ -236,11 +238,11 @@ if (nrow(x6)) {
 
 # Partner shares of US general imports for the grid mapping's HS6 codes (HS code sets, not activities, so no code
 # is counted twice).
-gpe_partners <- c("CHN", "MEX", "KOR", "JPN", "TWN", "VNM", "DEU", "CAN", "EU27")
+gpe_partners <- c("CHN", "MEX", "KOR", "JPN", "TWN", "VNM", "THA", "MYS", "DEU", "CAN", "EU27")
 gpe_groups <- list("850440 Static converters (inverters, rectifiers, chargers, UPS)" = "850440",
                    "850490 Parts of transformers and static converters" = "850490",
                    "854129 Transistors, 1 W or more (power devices)" = "854129",
-                   "850421-850431 Transformers (liquid-dielectric; small dry-type)" = c("850421", "850422", "850423", "850431"))
+                   "850421-850431 Transformers (liquid-dielectric, incl. large power; small dry-type)" = c("850421", "850422", "850423", "850431"))
 th <- rd("census_trade_hs", "trade_hs.imports_general", unlist(gpe_groups))
 th <- th[th$counterpart_geo_id %in% c(gpe_partners, "WLD"), ]
 miss_hs <- setdiff(unlist(gpe_groups), unique(th$classification_code))
@@ -258,7 +260,8 @@ if (nrow(x7)) {
   p7 <- ggplot(x7p, aes(year, 100 * share, colour = partner)) + geom_line(linewidth = 0.7) +
     facet_wrap(~ group, ncol = 2) +
     scale_colour_manual(values = c(CHN = "#d7301f", MEX = "#1b9e77", KOR = "#7570b3", JPN = "#1b6ca8", TWN = "#e7298a",
-                                   VNM = "#66a61e", DEU = "#666666", CAN = "#e6ab02", "Other (rest of world)" = "#bbbbbb"), name = NULL) +
+                                   VNM = "#66a61e", THA = "#a6761d", MYS = "#17becf", DEU = "#666666", CAN = "#e6ab02", "Other (rest of world)" = "#bbbbbb"), name = NULL) +
+    scale_x_continuous(breaks = seq(2013, 2025, 2)) +
     labs(title = "Grid power-electronics extension: partner shares of US imports, 2013-2025",
          subtitle = "Share of US general imports (customs value) for the HS6 codes in the grid mapping. Country of origin, not owner nationality.\n850440 and 854129 also serve EVs, data centres and consumer electronics: the codes cannot isolate grid use.",
          x = NULL, y = "Share of US imports, %",

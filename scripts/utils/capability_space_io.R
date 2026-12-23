@@ -53,6 +53,14 @@ cs_path <- function(cfg, key, ...) {
   p
 }
 
+# Per-technology diagnostic spec: config/capability_space/technologies/<tech>/<part>.yml (part = industry,
+# occupations, networks, registry). Each diag script reads its own part; the auto spec holds the auto pilot's
+# code lists so its outputs are unchanged. NULL if the file does not exist.
+cs_tech_spec <- function(cfg, tech, part) {
+  f <- file.path(cfg$root, "config", "capability_space", "technologies", tech, paste0(part, ".yml"))
+  if (file.exists(f)) yaml::read_yaml(f) else NULL
+}
+
 cs_vintage <- function() Sys.getenv("OPSI_CS_VINTAGE", format(Sys.Date(), "%Y-%m-%d"))
 
 cs_log <- function(cfg, source_id, message) {

@@ -80,16 +80,22 @@ cs_compile_capability_concordances <- function(capabilities, onet_elements = NUL
   out[!duplicated(out[, c("capability_id", "system", "version", "code")]), ]
 }
 
+# Each activity may carry `technology` (set by scripts/66 from its mapping file; default auto) and `segment`.
+# Requirement rows give `ice_ev` (auto) and/or `transition` (any technology): transition_relation = transition, else
+# ice_ev; ice_ev_relation = ice_ev, else not_vehicle_specific.
 cs_compile_activities <- function(pilot) {
   acts <- pilot$activities
+  nz <- function(v, d) if (is.null(v) || !length(v)) d else v
   a <- do.call(rbind, lapply(acts, function(x) data.frame(
     activity_id = x$id, name = x$name, description = NA_character_, vehicle_scope = x$scope,
+    technology = nz(x$technology, "auto"), segment = nz(x$segment, NA_character_),
     osi_technology = cs_collapse(unlist(x$osi_technology)), aib_nodes = cs_collapse(unlist(x$aib_nodes)),
     naics = cs_collapse(unlist(x$naics)), hs6 = cs_collapse(unlist(x$hs6)), stringsAsFactors = FALSE)))
   m <- do.call(rbind, lapply(acts, function(x) do.call(rbind, lapply(x$requires, function(r) data.frame(
-    mapping_id = paste0(x$id, "__", r$cap), capability_id = r$cap, activity_id = x$id,
+    mapping_id = paste0(x$id, "__", r$cap), capability_id = r$cap, activity_id = x$id, technology = nz(x$technology, "auto"),
     technology_id = cs_collapse(unlist(x$osi_technology)), node_id = cs_collapse(unlist(x$aib_nodes)),
-    industrial_process = x$name, requirement_nature = r$nature, essentiality = r$need, ice_ev_relation = r$ice_ev,
+    industrial_process = x$name, requirement_nature = r$nature, essentiality = r$need,
+    ice_ev_relation = nz(r$ice_ev, "not_vehicle_specific"), transition_relation = nz(r$transition, nz(r$ice_ev, NA_character_)),
     evidence = r$evidence, evidence_refs = cs_collapse(unlist(r$refs)), basis = r$basis, confidence = r$confidence,
     notes = NA_character_, stringsAsFactors = FALSE)))))
   list(activities = a, applications = m)
@@ -102,14 +108,36 @@ cs_unsupported_assignments <- function(applications) {
 }
 
 # Output B matrix: activity x capability with the ice_ev relation and evidence strength.
-cs_capability_matrix <- function(applications, capabilities) {
+cs_capability_matrix <- function(applications, capabilities, relation = "ice_ev_relation") {
   m <- applications
   m$evidence_strength <- ifelse(m$basis %in% c("academic_study", "government_report", "official_classification_text") & m$confidence == "high", "strong",
                          ifelse(m$confidence == "low" | m$basis == "expert_judgement", "weak", "moderate"))
   m$capability_name <- capabilities$name[match(m$capability_id, capabilities$capability_id)]
   m$family_id <- capabilities$family_id[match(m$capability_id, capabilities$capability_id)]
   m[, c("activity_id", "industrial_process", "family_id", "capability_id", "capability_name", "essentiality",
-        "ice_ev_relation", "requirement_nature", "evidence_strength", "basis", "confidence", "evidence")]
+        relation, "requirement_nature", "evidence_strength", "basis", "confidence", "evidence")]
+}
+
+# Capability-level summary of a technology's transition relation across its activities. spec: a
+# config technologies: entry (transition_values new/increasing/declining, class_labels new/declining/mixed/
+# increasing/shared). The auto spec reproduces cs_ice_ev_summary exactly.
+cs_transition_summary <- function(applications, capabilities, spec, relation = "transition_relation") {
+  tv <- spec$transition_values; cl <- spec$class_labels
+  base_id <- sub("^(CAP-[A-Z]{3}-[0-9]{3}).*$", "\\1", applications$capability_id)
+  s <- split(applications[[relation]], base_id)
+  out <- data.frame(capability_id = names(s), stringsAsFactors = FALSE)
+  out$n_activities <- vapply(names(s), function(k) length(unique(applications$activity_id[base_id == k])), integer(1))
+  out$relations <- vapply(s, function(v) cs_collapse(sort(unique(v))), character(1))
+  out$classification <- vapply(s, function(v) {
+    v <- unique(v)
+    if (all(v %in% tv$new)) cl$new
+    else if (all(v %in% tv$declining)) cl$declining
+    else if (any(v == tv$declining) && any(v %in% c("shared", tv$increasing, tv$new))) cl$mixed
+    else if (any(v %in% c(tv$increasing, tv$new))) cl$increasing
+    else cl$shared
+  }, character(1))
+  out$name <- capabilities$name[match(out$capability_id, capabilities$capability_id)]
+  out[order(out$classification, out$capability_id), ]
 }
 
 # Capability-level summary of the ICE/EV relation across activities (shared / ev_* / ice_declining).

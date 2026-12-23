@@ -1,0 +1,4 @@
+focal,method_a,method_b,n_common,spearman
+grid_equipment,occupational_composition,occupational_composition_acs,5,0.8
+grid_equipment,occupational_composition,onet_knowledge_profile,5,0.8
+grid_equipment,occupational_composition_acs,onet_knowledge_profile,18,0.469556243550052

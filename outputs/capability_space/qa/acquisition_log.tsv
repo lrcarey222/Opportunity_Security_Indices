@@ -607,3 +607,148 @@
 2026-12-18T15:31:08	census_trade_naics	validated 271423 observations, 0 issues
 2026-12-18T15:31:11	census_trade_naics	wrote 271423 observations to census_trade_naics.csv.gz
 2026-12-18T15:31:11	census_trade_hs	fetch_trade.R finished steps: hs,naics
+2026-12-21T08:44:24	census_trade_hs	HS6 kept from mapping files (outside the auto basket): 741011, 760711, 820730, 841520, 847989, 848340, 850421, 850422, 850423, 850431, 850490, 853710, 854912, 902480, 903180, 903289
+2026-12-21T08:44:24	census_trade_hs	mapping HS6 under headings not pulled (add to the basket rules to fetch them): 8483, 8207, 7410, 7607, 8415, 9032, 8537, 9031, 9024, 8549
+2026-12-21T08:46:08	census_trade_hs	validated 712884 observations, 0 issues
+2026-12-21T08:46:21	census_trade_hs	wrote 712884 observations to census_trade_hs.csv.gz
+2026-12-21T08:49:37	census_trade_naics	validated 280659 observations, 0 issues
+2026-12-21T08:49:41	census_trade_naics	wrote 280659 observations to census_trade_naics.csv.gz
+2026-12-21T08:49:41	census_trade_hs	fetch_trade.R finished steps: hs,naics
+2026-12-21T18:02:53	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
+2026-12-21T18:02:54	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-21T18:17:14	uspto_patentsview	[1.2 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
+2026-12-21T18:18:06	uspto_patentsview	[2.1 min] filing dates matched: 8512784; last complete grant year 2025
+2026-12-21T18:18:14	census_trade_hs	heading responses by raw vintage: 2026-12-18=116, 2026-12-21=12
+2026-12-21T18:18:25	census_trade_hs	basket grid: 46 HS6 codes in 16 groups
+2026-12-21T18:18:35	census_trade_hs	HS6 kept from mapping files (outside every basket): 740811, 741011, 741300, 760511, 760711, 761410, 761490, 820730, 841520, 847981, 847989, 848340, 853210, 854912, 902480, 903033, 903039, 903180, 903289
+2026-12-21T18:18:35	census_trade_hs	mapping HS6 under headings not pulled (add to the basket rules to fetch them): 7408, 7614, 7413, 7605, 9032, 8532, 9030, 8483, 8207, 7410, 7607, 8415, 9031, 9024, 8549
+2026-12-21T18:20:21	census_trade_hs	validated 916779 observations, 0 issues
+2026-12-21T18:20:26	census_trade_hs	wrote 916779 observations to census_trade_hs.csv.gz
+2026-12-21T18:20:26	census_trade_hs	fetch_trade.R finished steps: basket,hs
+2026-12-21T18:22:29	uspto_patentsview	[6.4 min] CPC subclass pairs: 18185601; in-scope CPC rows 6492316 on 1511576 patents
+2026-12-21T18:23:50	uspto_patentsview	[7.8 min] inventor rows: 22258463; share of inventors with unknown country 0.0071
+2026-12-21T18:28:21	uspto_patentsview	[12.3 min] counts built: subclass x grant year x country rows 575231
+2026-12-21T18:28:33	uspto_patentsview	[12.5 min] co-classification pairs: 254089
+2026-12-21T18:33:30	uspto_patentsview	[17.5 min] patent-level in-scope table: 1511576
+2026-12-21T18:33:34	uspto_patentsview	[17.5 min] assignee tables written
+2026-12-21T18:43:27	uspto_patentsview	[27.4 min] citations made by in-scope patents: 20754716 (cited id non-utility: 257763)
+2026-12-21T18:44:46	uspto_patentsview	[28.7 min] citation flow rows: 232476
+2026-12-21T18:46:24	uspto_patentsview	wrote 2390369 observations to uspto_patentsview.csv.gz
+2026-12-21T18:46:48	uspto_patentsview	[30.8 min] validation issues: 0
+2026-12-21T18:46:48	uspto_patentsview	[30.8 min] spot: utility grants 2023 = 312067; with CPC H01M 2023 = 5580; US-inventor fractional 2023 = 145804
+2026-12-21T18:46:48	uspto_patentsview	[30.8 min] spot (grid): H02B 2015-2024 frac world/US = 2557/1239; GRD-H02B = 2557/1239
+2026-12-21T18:46:48	uspto_patentsview	[30.8 min] done
+2026-12-21T18:52:57	census_trade_hs	heading responses by raw vintage: 2026-12-18=116, 2026-12-21=12
+2026-12-21T18:53:10	census_trade_hs	basket auto: 280 HS6 codes in 8 groups
+2026-12-21T18:53:10	census_trade_hs	basket auto: no HS92 equivalent for 720810, 720825, 720826, 720827, 720836, 720837, 720838, 720839, 720840, 720851, 720852, 720853, 720854, 720915, 720916, 720917, 720918, 720925, 720926, 720927, 720928, 721030, 721061, 721069, 721113, 721114, 721123, 721220, 845640, 845941, 845949, 846012, 846022, 846023, 846024, 846211, 846219, 846222, 846223, 846224, 846225, 846226, 846232, 846233, 846242, 846251, 846259, 846261, 846262, 846263, 846269, 846290, 847950, 870822, 870830, 870895
+2026-12-21T18:53:10	census_trade_hs	fetch_trade.R finished steps: basket
+2026-12-21T18:58:14	bls_ppi_via_fred	probing 35 candidate PPI series
+2026-12-21T18:58:44	census_trade_naics	validated 337880 observations, 0 issues
+2026-12-21T18:58:53	census_trade_naics	wrote 337880 observations to census_trade_naics.csv.gz
+2026-12-21T18:58:53	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-21T18:59:20	bls_ppi_via_fred	29 of 35 candidate ids exist on FRED; absent: PCU3353113353112, WPU11740, WPU117401, WPU117403, WPU10170, WPU1017061
+2026-12-21T19:01:01	atlas_hs92	atlas: 1303531 basket rows, 6755 country-years; file read in place: hs92_country_product_year_6.csv
+2026-12-21T19:01:13	bls_ppi_via_fred	wrote 16967 observations to bls_ppi_via_fred.csv.gz
+2026-12-21T19:02:29	bls_ppi_via_fred	probing 35 candidate PPI series
+2026-12-21T19:02:31	bls_ppi_via_fred	29 of 35 candidate ids exist on FRED; absent: PCU3353113353112, WPU11740, WPU117401, WPU117403, WPU10170, WPU1017061
+2026-12-21T19:02:41	bls_ppi_via_fred	wrote 16967 observations to bls_ppi_via_fred.csv.gz
+2026-12-21T19:05:10	bls_oews	wrote 6972 observations to bls_oews.csv.gz
+2026-12-21T19:05:10	bls_oews	10 new API calls this run; 6972 observations (5215 reported)
+2026-12-21T19:21:51	atlas_hs92	validated 1329979 observations, 0 issues
+2026-12-21T19:22:02	atlas_hs92	wrote 1329979 observations to atlas_hs92.csv.gz
+2026-12-21T19:22:02	census_trade_hs	fetch_trade.R finished steps: atlas
+2026-12-21T19:22:33	census_cbp	download failed: cbp_1998_county_pilot.json - HTTP 400
+2026-12-21T19:22:33	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-21T19:22:42	census_cbp	1998: 100230 national+state rows (32244 manufacturing), 11588 county rows (2220 grid)
+2026-12-21T19:22:47	census_cbp	download failed: cbp_1999_county_pilot.json - HTTP 400
+2026-12-21T19:22:47	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-21T19:22:54	census_cbp	1999: 100615 national+state rows (32480 manufacturing), 11664 county rows (2380 grid)
+2026-12-21T19:23:01	census_cbp	download failed: cbp_2000_county_pilot.json - HTTP 400
+2026-12-21T19:23:01	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-21T19:23:07	census_cbp	2000: 100677 national+state rows (32543 manufacturing), 11661 county rows (2491 grid)
+2026-12-21T19:23:13	census_cbp	download failed: cbp_2001_county_pilot.json - HTTP 400
+2026-12-21T19:23:13	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-21T19:23:18	census_cbp	2001: 100799 national+state rows (32556 manufacturing), 11671 county rows (2596 grid)
+2026-12-21T19:23:23	census_cbp	download failed: cbp_2002_county_pilot.json - HTTP 400
+2026-12-21T19:23:23	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-21T19:23:29	census_cbp	2002: 100579 national+state rows (32250 manufacturing), 11427 county rows (2474 grid)
+2026-12-21T19:23:34	census_cbp	download failed: cbp_2003_county_pilot.json - HTTP 400
+2026-12-21T19:23:34	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-21T19:23:39	census_cbp	2003: 101545 national+state rows (32244 manufacturing), 11284 county rows (2333 grid)
+2026-12-21T19:23:43	census_cbp	download failed: cbp_2004_county_pilot.json - HTTP 400
+2026-12-21T19:23:43	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-21T19:23:48	census_cbp	2004: 101433 national+state rows (32162 manufacturing), 11285 county rows (2273 grid)
+2026-12-21T19:23:53	census_cbp	download failed: cbp_2005_county_pilot.json - HTTP 400
+2026-12-21T19:23:53	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-21T19:23:58	census_cbp	2005: 103143 national+state rows (32627 manufacturing), 11373 county rows (2332 grid)
+2026-12-21T19:24:04	census_cbp	download failed: cbp_2006_county_pilot.json - HTTP 400
+2026-12-21T19:24:04	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-21T19:24:10	census_cbp	2006: 103093 national+state rows (32568 manufacturing), 11323 county rows (2306 grid)
+2026-12-21T19:24:15	census_cbp	download failed: cbp_2007_county_pilot.json - HTTP 400
+2026-12-21T19:24:15	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-21T19:24:20	census_cbp	2007: 103204 national+state rows (32605 manufacturing), 11434 county rows (2356 grid)
+2026-12-21T19:24:26	census_cbp	download failed: cbp_2008_county_pilot.json - HTTP 400
+2026-12-21T19:24:26	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-21T19:24:31	census_cbp	2008: 105747 national+state rows (32860 manufacturing), 11404 county rows (2299 grid)
+2026-12-21T19:24:36	census_cbp	download failed: cbp_2009_county_pilot.json - HTTP 400
+2026-12-21T19:24:36	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-21T19:24:42	census_cbp	2009: 105447 national+state rows (32719 manufacturing), 10980 county rows (2221 grid)
+2026-12-21T19:24:50	census_cbp	download failed: cbp_2010_county_pilot.json - HTTP 400
+2026-12-21T19:24:50	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-21T19:24:55	census_cbp	2010: 105339 national+state rows (32666 manufacturing), 10904 county rows (2218 grid)
+2026-12-21T19:25:02	census_cbp	download failed: cbp_2011_county_pilot.json - HTTP 400
+2026-12-21T19:25:02	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-21T19:25:07	census_cbp	2011: 105381 national+state rows (32618 manufacturing), 10749 county rows (2187 grid)
+2026-12-21T19:25:16	census_cbp	2012: 101809 national+state rows (29507 manufacturing), 10821 county rows (2169 grid)
+2026-12-21T19:25:26	census_cbp	2013: 101682 national+state rows (29499 manufacturing), 10715 county rows (2153 grid)
+2026-12-21T19:25:45	census_cbp	2014: 101693 national+state rows (29544 manufacturing), 10670 county rows (2166 grid)
+2026-12-21T19:25:56	census_cbp	2015: 101730 national+state rows (29552 manufacturing), 10613 county rows (2148 grid)
+2026-12-21T19:26:12	census_cbp	2016: 101693 national+state rows (29478 manufacturing), 10511 county rows (2145 grid)
+2026-12-21T19:26:19	census_cbp	2017: 90333 national+state rows (23229 manufacturing), 2212 county rows (343 grid)
+2026-12-21T19:26:25	census_cbp	2018: 90189 national+state rows (23264 manufacturing), 2194 county rows (343 grid)
+2026-12-21T19:26:30	census_cbp	2019: 90220 national+state rows (23209 manufacturing), 2141 county rows (327 grid)
+2026-12-21T19:26:35	census_cbp	2020: 90099 national+state rows (23092 manufacturing), 2100 county rows (318 grid)
+2026-12-21T19:26:42	census_cbp	2021: 90238 national+state rows (23088 manufacturing), 2068 county rows (300 grid)
+2026-12-21T19:26:46	census_cbp	2022: 90379 national+state rows (23132 manufacturing), 2095 county rows (304 grid)
+2026-12-21T19:26:55	census_cbp	2023: 90215 national+state rows (22979 manufacturing), 2093 county rows (301 grid)
+2026-12-21T19:40:11	census_cbp	wrote 3489324 observations to census_cbp.csv.gz
+2026-12-21T19:40:14	census_structure	done
+2026-12-22T07:32:34	bea_io_mne	downloads done (0.4 min)
+2026-12-22T07:38:43	bea_io_mne	summary matrices parsed
+2026-12-22T07:40:42	bea_io_mne	detail matrices parsed
+2026-12-22T07:44:22	bea_io_mne	concordance: 2023 rows, 663 BEA codes; quality ambiguous 114, exact 319, inferred 77, partial 1513
+2026-12-22T07:44:25	bea_io_mne	I-O targets: summary 3361MV,335; detail 336111,336112,336120,336211,336212,336213,336214,336310,336320,336350,336360,336370,336390,3363A0,335911,335311,335313,335314,335920,335930,335999; share-of-sales io_drv.share_sales_to_mv_summary,io_drv.share_sales_to_mv_detail,io_drv.share_sales_to_mv_assembly_detail,io_drv.share_sales_to_335_summary,io_drv.share_sales_to_grid_detail
+2026-12-22T07:46:33	bea_io_mne	--skip-mne: MNE requests and bea_amne_inward observations skipped
+2026-12-22T07:46:46	bea_io_summary	wrote 24472 observations to bea_io_summary.csv.gz
+2026-12-22T07:46:46	bea_io_mne	bea_io_summary: 24472 observations, 12 indicators
+2026-12-22T07:47:06	bea_io_detail	wrote 80796 observations to bea_io_detail.csv.gz
+2026-12-22T07:47:06	bea_io_mne	bea_io_detail: 80796 observations, 67 indicators
+2026-12-22T07:47:17	cs_derived_bea_io	wrote 13982 observations to cs_derived_bea_io.csv.gz
+2026-12-22T07:47:17	bea_io_mne	cs_derived_bea_io: 13982 observations, 9 indicators
+2026-12-22T07:47:17	bea_io_mne	done in 15.2 min
+2026-12-22T11:56:02	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
+2026-12-22T11:56:02	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-22T12:27:17	uspto_patentsview	[2.1 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
+2026-12-22T12:28:34	uspto_patentsview	[3.4 min] filing dates matched: 8512784; last complete grant year 2025
+2026-12-22T12:42:01	uspto_patentsview	[16.8 min] CPC subclass pairs: 18185601; in-scope CPC rows 6492316 on 1511576 patents; by scope set: auto 1437893, auto+grid 1511576
+2026-12-22T12:47:36	uspto_patentsview	[22.4 min] inventor rows: 22258463; share of inventors with unknown country 0.0071
+2026-12-22T13:08:55	uspto_patentsview	[43.7 min] counts built: subclass x grant year x country rows 575231
+2026-12-22T13:15:47	uspto_patentsview	[50.6 min] co-classification pairs: 245704
+2026-12-22T13:18:39	uspto_patentsview	[53.5 min] co-classification pairs_auto_grid: 254089
+2026-12-22T14:37:44	uspto_patentsview	[132.5 min] patent-level in-scope table: 1437893
+2026-12-22T16:06:55	uspto_patentsview	[221.7 min] patent-level in-scope table_auto_grid: 1511576
+2026-12-22T16:07:14	uspto_patentsview	[222.1 min] assignee tables written
+2026-12-22T17:23:32	uspto_patentsview	[298.3 min] citations made by in-scope patents: 20754716 (cited id non-utility: 257763)
+2026-12-22T17:26:01	uspto_patentsview	[300.8 min] citation flow rows: 204794
+2026-12-22T17:27:51	uspto_patentsview	[302.7 min] citation flow rows_auto_grid: 232476
+2026-12-22T17:31:32	uspto_patentsview	wrote 2390369 observations to uspto_patentsview.csv.gz
+2026-12-22T17:32:52	uspto_patentsview	[307.7 min] validation issues: 0
+2026-12-22T17:32:52	uspto_patentsview	[307.7 min] spot: utility grants 2023 = 312067; with CPC H01M 2023 = 5580; US-inventor fractional 2023 = 145804
+2026-12-22T17:32:52	uspto_patentsview	[307.7 min] spot (grid): H02B 2015-2024 frac world/US = 2557/1239; GRD-H02B = 2557/1239
+2026-12-22T17:32:52	uspto_patentsview	[307.7 min] done
+2026-12-22T22:12:10	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
+2026-12-22T22:12:11	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-23T01:24:40	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
+2026-12-23T01:24:41	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-23T03:57:37	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
+2026-12-23T03:57:37	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz

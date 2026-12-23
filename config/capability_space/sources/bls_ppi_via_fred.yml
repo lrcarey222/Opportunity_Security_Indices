@@ -1,0 +1,85 @@
+# BLS Producer Price Indexes for grid equipment and electrical steel, via FRED (grid pilot; productivity workstream).
+source:
+  source_id: bls_ppi_via_fred
+  name: "BLS Producer Price Indexes, industry (PCU) and commodity (WPU) series for grid equipment and steel (FRED mirror)"
+  publisher: "US Bureau of Labor Statistics (Producer Price Index program); distributed by Federal Reserve Bank of St. Louis (FRED)"
+  url: "https://fred.stlouisfed.org/graph/fredgraph.csv"
+  access: open_bulk
+  licence: "Public domain (US Government work); FRED terms of use for the mirror"
+  redistribution: open
+  citation: "US Bureau of Labor Statistics, Producer Price Index by Industry (PCU<industry><product>) and by Commodity (WPU<code>), retrieved from FRED, Federal Reserve Bank of St. Louis. Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_productivity.R
+  coverage: "USA national; monthly, not seasonally adjusted; start varies by series (1947-2010), to 2026-11. Industry PPIs for NAICS 335311 (power, distribution and specialty transformers), 335313 (switchgear), 335314 (relays and industrial controls), 335921 (fiber optic cable; series ends 2025-06), 335929 (other communication and energy wire), 335931 (current-carrying wiring devices), 335999, 331110 (iron and steel mills), 33531 and 3353; primary-products indexes for five of them; product lines 3353111 (power and distribution transformers, ends 2023-02), 3311107 and 3311103; commodity PPIs 117 (electrical machinery), 1173 (motors and generators), 1174 (transformers and power regulators), 117409 / 11740999 (power and distribution transformers except parts), 117411 (other transformers and parts), 1175 (switchgear), 1026 (nonferrous wire and cable), 1017 (steel mill products), 101707 / 10170710 (cold rolled steel sheet and strip)."
+  workstream: "WS1 industrial structure and productivity"
+  status: acquired
+  notes: >-
+    The candidate ids are listed in R cs_productivity_ppi_candidates(); each was requested from fredgraph.csv
+    one at a time and the result is cached in raw/bls_ppi_via_fred/<vintage>/probe_status.csv (exists TRUE/FALSE)
+    and normalized/bls_ppi_via_fred/probe_candidates. Ids probed and absent on 2026-12-21: WPU11740, WPU117401,
+    WPU117403, WPU10170, WPU1017061, PCU3353113353112. BLS publishes no PPI for electrical (silicon /
+    grain-oriented) steel: the nearest series is cold rolled steel sheet and strip (WPU101707), the product
+    family electrical steel belongs to, and it is labelled 'electrical steel proxy' in quality_note; read it as
+    flat-rolled steel prices, not GOES. Each series keeps its own base period (e.g. Dec 1982=100, Jun 1981=100,
+    Dec 1999=100): read FRED's units text in quality_note before comparing levels across series; compare
+    changes, not levels. Index values are not seasonally adjusted and are subject to revision four months after
+    first release. WPU117409 and WPU11740999 are the same item at two levels of the commodity tree (same values).
+    Product-line codes (CEN_PROD) are BLS PPI product codes built on Census product codes; commodity codes
+    (classification_system NONE) are BLS commodity codes, which do not map one to one onto NAICS.
+indicators:
+  - indicator_id: bls_ppi.industry_index
+    name: Producer price index by industry, net output
+    measures: Change in the selling prices received by domestic producers of an industry for their net output (monthly index, NSA).
+    does_not_measure: Costs, margins, quality-adjusted capability or import prices; a rising index is a price
+      signal, not evidence of scarcity or capacity on its own.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index (base period per series; see quality_note)
+    geo_coverage: USA national
+    time_coverage: 1947-2026 monthly (start varies)
+    method: As published (FRED mirror of BLS PPI).
+    known_biases: Quality adjustment is limited for custom-engineered equipment (large power transformers are
+      priced as specified items); thin samples in narrow industries; discontinued series end without warning.
+    intl_comparability: Producer price indexes exist for most OECD countries, but product scope, base years and
+      quality adjustment differ.
+    evidence_type: observed
+  - indicator_id: bls_ppi.industry_primary_products_index
+    name: Producer price index by industry, primary products
+    measures: Prices of the products primary to the industry (excludes secondary products and miscellaneous receipts).
+    does_not_measure: As the industry net-output index; costs or margins.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index (base period per series; see quality_note)
+    geo_coverage: USA national
+    time_coverage: 1965-2026 monthly (start varies)
+    method: As published (FRED mirror of BLS PPI).
+    known_biases: As the industry index.
+    intl_comparability: Producer price indexes exist for most OECD countries, but product scope, base years and
+      quality adjustment differ.
+    evidence_type: observed
+  - indicator_id: bls_ppi.product_line_index
+    name: Producer price index by industry, product line
+    measures: Prices of one product line within an industry (e.g. power and distribution transformers, except parts).
+    does_not_measure: Prices of the same product made in other industries or imported.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index (base period per series; see quality_note)
+    geo_coverage: USA national
+    time_coverage: 1965-2026 monthly (start and end vary; some lines discontinued)
+    method: As published (FRED mirror of BLS PPI).
+    known_biases: Narrow samples; BLS discontinues lines when samples thin (3353111 ends 2023-02).
+    intl_comparability: Product detail at this level is US-specific.
+    evidence_type: observed
+  - indicator_id: bls_ppi.commodity_index
+    name: Producer price index by commodity
+    measures: Prices of a commodity group regardless of the producing industry (monthly index, NSA).
+    does_not_measure: Industry output prices; import prices; for WPU101707 it is cold rolled sheet and strip,
+      not electrical steel specifically.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: index (base period per series; see quality_note)
+    geo_coverage: USA national
+    time_coverage: 1926-2026 monthly (start varies)
+    method: As published (FRED mirror of BLS PPI).
+    known_biases: Commodity groups mix products made in several industries; weights updated periodically.
+    intl_comparability: Producer price indexes exist for most OECD countries, but commodity classifications differ.
+    evidence_type: observed

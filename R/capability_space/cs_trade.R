@@ -4,15 +4,29 @@
 # (e.g. '3361', '336111', '31-33'); partner geo ids are ISO3, 'WLD' (world total), 'EU27' (Census EU
 # aggregate) or 'CENSUS-<code>' (other Census groupings / unmapped codes).
 
-# --- 1. Automotive HS6 basket ---------------------------------------------------------------------------
+# --- 1. Technology HS6 baskets (auto, grid) --------------------------------------------------------------
 
-# Curated rules: an HS prefix (heading or subheading) -> product group. The longest matching prefix wins.
-# auto_specificity is the concordance mapping_quality of the code to the automotive industry:
-#   exact = vehicle-specific heading; partial = general-use goods of which vehicles are one use;
-#   ambiguous = classification of the automotive-relevant good under this code is uncertain.
-cs_trade_basket_rules <- function() {
+# Technologies with a curated HS6 trade basket. Each basket is written to
+# data/capability_space/concordances/<technology>_trade_hs6.csv by the fetcher.
+cs_trade_basket_technologies <- function() c("auto", "grid")
+
+# Curated rules for one technology: an HS prefix (heading or subheading) -> product group. The longest
+# matching prefix wins. `specificity` is the concordance mapping_quality of the code to the technology:
+#   exact = technology-specific code; partial = general-use goods of which the technology is one use;
+#   ambiguous = classification of the technology-relevant good under this code is uncertain.
+# Grid rules also carry `activity_ids` (grid activities the code serves beyond the hs6 lists of the mapping
+# file, ';'-separated); the auto rules have none.
+cs_trade_basket_rules <- function(technology = "auto") {
+  switch(technology,
+         auto = cs_trade_basket_rules_auto(),
+         grid = cs_trade_basket_rules_grid(),
+         stop("No trade basket rules for technology '", technology, "'"))
+}
+
+# Automotive basket (auto_trade_hs6.csv).
+cs_trade_basket_rules_auto <- function() {
   r <- function(prefix, group, q, note = NA_character_) data.frame(prefix = prefix, product_group = group,
-    auto_specificity = q, rule_note = note, stringsAsFactors = FALSE)
+    specificity = q, rule_note = note, stringsAsFactors = FALSE)
   rbind(
     r(c("870321", "870322", "870323", "870324", "870331", "870332", "870333"), "finished_vehicles_ice", "exact",
       "Passenger vehicles with only a piston engine (HS2017+); in HS2012 (2013-2016) these codes also held hybrids"),
@@ -63,6 +77,70 @@ cs_trade_basket_rules <- function() {
     r(c("7208", "7209", "7210", "7211", "7212"), "materials", "partial", "Flat-rolled iron and non-alloy steel (hot-rolled, cold-rolled, coated): autos are a major but minority use"),
     r(c("722550", "722611", "722619"), "materials", "partial", "Alloy flat-rolled steel: cold-rolled (722550) and silicon-electrical steel (722611 grain-oriented, 722619 non-oriented: motor laminations)")
   )
+}
+
+# Grid equipment basket (grid_trade_hs6.csv): transformers and their parts, power electronics, MV/HV and
+# LV switchgear, relays, control boards, switchgear parts, winding wire and power cable, insulators and
+# insulating fittings, electrical steel, power semiconductors and (context only) AC generators.
+cs_trade_basket_rules_grid <- function() {
+  r <- function(prefix, group, q, note = NA_character_, act = NA_character_) data.frame(prefix = prefix,
+    product_group = group, specificity = q, activity_ids = act, rule_note = note, stringsAsFactors = FALSE)
+  rbind(
+    r(c("850421", "850422", "850423"), "transformers_liquid", "exact",
+      "Liquid-dielectric transformers: <=650 kVA (distribution), 650 kVA-10 MVA, >10 MVA (large power, GSU, HVDC converter transformers)"),
+    r(c("850433", "850434"), "transformers_dry", "exact", "Dry-type transformers 16-500 kVA and >500 kVA (distribution and power)"),
+    r(c("850431", "850432"), "transformers_dry", "partial",
+      "Dry-type transformers <=1 kVA and 1-16 kVA: instrument transformers (CT/VT) mixed with electronics and control transformers"),
+    r("850440", "power_electronics", "partial", "Static converters: HVDC/FACTS/grid PCS among UPS, PV and EV inverters, chargers and power supplies; cannot be separated"),
+    r("850450", "power_electronics", "partial", "Inductors and reactors (shunt/series reactors among electronic chokes)"),
+    r("850490", "transformer_parts", "partial", "Parts of transformers, static converters and inductors (cores, tanks, bushings declared as parts)"),
+    r("8535", "switchgear_hv", "exact", "Switching/protecting apparatus >1000 V: fuses, circuit breakers (<72.5 kV, >=72.5 kV), disconnectors, surge arresters, other"),
+    r(c("853610", "853620", "853630"), "switchgear_lv", "partial", "LV (<=1000 V) fuses, circuit breakers and protective devices: grid and building/industrial uses"),
+    r(c("853641", "853649"), "relays", "ambiguous",
+      "Relays <=60 V and >60 V (<=1000 V): protection relays are a small share of mostly control, automotive and electronic relays; IEDs may be declared under 8537 or 9032",
+      act = "GRD-13"),
+    r("853710", "control_boards", "partial", "Boards, panels and consoles for electric control or distribution <=1000 V (incl. building panelboards, PLC cabinets)"),
+    r("853720", "control_boards", "exact", "Boards, panels and consoles >1000 V (MV switchboards, substation control boards)"),
+    r(c("853810", "853890"), "switchgear_parts", "partial", "Parts for apparatus of 8535-8537 (unequipped boards and cabinets; other parts): all voltages"),
+    r(c("854411", "854419"), "winding_wire", "partial", "Winding (magnet) wire of copper / other metal: transformers, motors and generators"),
+    r("854449", "power_cable_lv", "partial", "Insulated conductors <=1000 V without connectors: LV power cable and building wire, also control and data cable"),
+    r("854460", "power_cable_mv_hv", "exact", "Insulated conductors >1000 V: MV/HV/EHV and submarine power cable (also some non-utility MV cable)"),
+    r("8546", "insulators", "exact", "Electrical insulators of glass, ceramics and other materials (line, station and bushing insulators)"),
+    r("8547", "insulators", "partial", "Insulating fittings (ceramic, plastic, other) and electrical conduit tubing: grid and general electrical uses"),
+    r(c("722511", "722611"), "electrical_steel", "exact", "Grain-oriented silicon-electrical steel (GOES), >=600 mm and <600 mm: transformer cores"),
+    r(c("722519", "722619"), "electrical_steel", "partial", "Non-oriented silicon-electrical steel (NOES): motor and generator laminations, small transformers"),
+    r(c("854110", "854129", "854130"), "power_semiconductors", "partial",
+      "Diodes, transistors >=1 W (IGBT, MOSFET, SiC) and thyristors: grid converters are one use among industrial drives, EVs, PV and consumer power"),
+    r(c("850161", "850162", "850163", "850164"), "ac_generators", "partial",
+      "AC generators (alternators), all sizes: generation equipment, outside the grid activity scope; kept for context")
+  )
+}
+
+# Activity x HS6 pairs from the `activities` list of a parsed mapping file (one row per hs6 named).
+cs_trade_mapping_hs6 <- function(activities) {
+  rows <- lapply(activities, function(a) {
+    h <- unlist(a$hs6)
+    if (!length(h)) return(NULL)
+    data.frame(activity_id = a$id, hs6 = as.character(h), stringsAsFactors = FALSE)
+  })
+  rows <- rows[!vapply(rows, is.null, logical(1))]
+  if (!length(rows)) return(data.frame(activity_id = character(), hs6 = character(), stringsAsFactors = FALSE))
+  unique(do.call(rbind, rows))
+}
+
+# Classification code of a basket product group: 'basket:<group>' for auto (unchanged since v1),
+# 'basket:<technology>:<group>' for every other technology.
+cs_trade_basket_code <- function(product_group, technology = "auto") {
+  if (identical(technology, "auto")) paste0("basket:", product_group) else paste0("basket:", technology, ":", product_group)
+}
+
+# Technology of a basket classification code (inverse of cs_trade_basket_code); NA for non-basket codes.
+cs_trade_basket_tech <- function(code) {
+  out <- rep(NA_character_, length(code))
+  b <- !is.na(code) & startsWith(code, "basket:")
+  rest <- sub("^basket:", "", code[b])
+  out[b] <- ifelse(grepl(":", rest, fixed = TRUE), sub(":.*$", "", rest), "auto")
+  out
 }
 
 # Index of the longest matching rule prefix for each code (NA when none matches).
@@ -119,13 +197,23 @@ cs_trade_hs92_manual <- function() {
 
 # Build the basket table. `codes` = data.frame(hs6, description, hs_versions) enumerated from the source;
 # `osi_master` = data/reference/energy_hs6_master.csv; `eid` = electro-industrial dictionary;
-# `hs92_codes` = character vector of HS92 6-digit codes present in the Atlas.
-cs_trade_build_basket <- function(codes, rules, osi_master, eid, hs92_codes) {
+# `hs92_codes` = character vector of HS92 6-digit codes present in the Atlas. `activities` (optional) =
+# data.frame(activity_id, hs6) from cs_trade_mapping_hs6: when given, an `activity_ids` column lists the
+# activities naming each code plus the rule's own activity_ids (the auto basket is built without it).
+cs_trade_build_basket <- function(codes, rules, osi_master, eid, hs92_codes, activities = NULL) {
   idx <- cs_trade_match_rules(codes$hs6, rules$prefix)
   b <- codes[!is.na(idx), , drop = FALSE]
   ri <- rules[idx[!is.na(idx)], ]
   b$product_group <- ri$product_group
-  b$mapping_quality <- ri$auto_specificity
+  b$mapping_quality <- if ("specificity" %in% names(ri)) ri$specificity else ri$auto_specificity
+  if (!is.null(activities)) {
+    ra <- if ("activity_ids" %in% names(ri)) ri$activity_ids else rep(NA_character_, nrow(ri))
+    b$activity_ids <- vapply(seq_len(nrow(b)), function(k) {
+      a <- c(activities$activity_id[activities$hs6 == b$hs6[k]], if (!is.na(ra[k])) strsplit(ra[k], ";", fixed = TRUE)[[1]])
+      a <- sort(unique(a[nzchar(a)]))
+      if (length(a)) paste(a, collapse = ";") else NA_character_
+    }, character(1))
+  }
   b$rule_prefix <- ri$prefix
   b$rule_note <- ri$rule_note
   om <- osi_master[!as.logical(osi_master$excluded), , drop = FALSE]
@@ -146,7 +234,8 @@ cs_trade_build_basket <- function(codes, rules, osi_master, eid, hs92_codes) {
   mi <- match(b$hs6, man$hs6); use <- !is.na(mi) & is.na(b$hs92_code)
   b$hs92_code[use] <- man$hs92_manual[mi[use]]; b$hs92_relationship[use] <- man$rel_manual[mi[use]]
   b$hs92_relationship[is.na(b$hs92_code) & is.na(b$hs92_relationship)] <- "no HS92 equivalent identified"
-  b <- b[order(b$hs6), c("hs6", "hs_versions", "description", "product_group", "mapping_quality", "osi_in_basket",
+  b <- b[order(b$hs6), c("hs6", "hs_versions", "description", "product_group", "mapping_quality",
+                         if (!is.null(activities)) "activity_ids", "osi_in_basket",
                          "osi_tech", "osi_sub_sector", "eid_sector", "eid_segment", "hs92_code", "hs92_relationship",
                          "rule_prefix", "rule_note")]
   rownames(b) <- NULL
@@ -236,11 +325,12 @@ cs_trade_hs_version <- function(year) {
 # --- 3. Derived indicators (Census HS and NAICS) -------------------------------------------------------
 
 # Aggregate HS6 rows to basket product groups (sum within year; codes inside one year share one HS version).
-cs_trade_group_sum <- function(long, basket) {
+# Codes are 'basket:<group>' (auto) or 'basket:<technology>:<group>' (cs_trade_basket_code).
+cs_trade_group_sum <- function(long, basket, technology = "auto") {
   x <- long[long$code %in% basket$hs6 & !is.na(long$value), ]
   x$product_group <- basket$product_group[match(x$code, basket$hs6)]
   a <- stats::aggregate(value ~ flow + variable + product_group + counterpart_geo_id + partner_level + year, data = x, FUN = sum)
-  a$code <- paste0("basket:", a$product_group)
+  a$code <- cs_trade_basket_code(a$product_group, technology)
   a
 }
 

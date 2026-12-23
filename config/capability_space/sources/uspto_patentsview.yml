@@ -8,7 +8,7 @@ source:
   redistribution: cite_only
   citation: "USPTO PatentsView (2026). Granted Patent Disambiguated Data, release of 2026-03-12 (grants 1976-01-01 to 2025-12-31). Tables g_patent, g_application, g_cpc_current, g_inventor_disambiguated, g_location_disambiguated, g_assignee_disambiguated, g_us_patent_citation. Retrieved 2026-12-15 from the USPTO Open Data Portal."
   acquisition_script: scripts/capability_space/fetch_patents.R
-  coverage: "All US utility patents granted 1976-2025 (all CPC subclasses, all inventor countries); patent-level, main-group, co-classification, citation and assignee tables for an automotive/EV/battery/power-electronics/manufacturing/adjacent CPC scope (data/capability_space/concordances/patents_cpc_scope.csv)"
+  coverage: "All US utility patents granted 1976-2025 (all CPC subclasses, all inventor countries); patent-level, main-group, co-classification, citation and assignee tables for a CPC scope (data/capability_space/concordances/patents_cpc_scope.csv) held in two layers: auto (automotive, EV, battery, power electronics, manufacturing, materials and adjacent rows) and grid (GRD- rows: transformers, switchgear and protection, cables and insulation, grid power electronics, smart grid, electrical steel, steel alloys)"
   workstream: "Patents (innovation activity by technology and inventor geography)"
   status: acquired
   notes: >-
@@ -25,12 +25,18 @@ source:
     counts_scope_grant_year, counts_domain_{grant,filing}_year, patents_in_scope,
     cooccurrence_subclass_period5_in_scope, citation_flows_subclass_in_scope,
     top_assignees_vehicle_battery_by_year, firm_groups_by_domain_year, firm_groups_matched_names.
+    Scope layers: CPC rows are matched to the scope list separately within each layer, and each domain belongs to
+    one layer. The count tables (counts_scope_*, counts_domain_*, counts_main_group_*) hold the rows of every
+    layer. The patent-level tables (patents_in_scope, cooccurrence_subclass_period5_in_scope,
+    citation_flows_subclass_in_scope, firm_groups_*) hold the auto layer only under these names; the same tables
+    with the suffix _auto_grid cover patents matched by either layer (column scope_layers says which). The sets
+    are defined by D.patent_scope in config/capability_space/technologies/<technology>/networks.yml.
     Absent code x year x country cells are implicit zeros (no grants), not missing data; observations
     carry only non-empty cells.
 indicators:
   - indicator_id: uspto_pv.grants_whole
     name: "US utility patents granted, whole count by inventor country"
-    measures: "Number of US utility patents granted in the year with at least one inventor located in the country (whole count: a patent with inventors in two countries counts once in each), overall (classification NONE), by CPC subclass, or by CPC main group within the automotive/adjacent scope. A patent carrying several CPC codes counts once under each code."
+    measures: "Number of US utility patents granted in the year with at least one inventor located in the country (whole count: a patent with inventors in two countries counts once in each), overall (classification NONE), by CPC subclass, or by CPC main group within the CPC scope list (auto and grid layers). A patent carrying several CPC codes counts once under each code."
     does_not_measure: "Capability, invention quality or value, or patenting in other offices. Not applications (only grants). Country totals across countries exceed world grants because of co-invention double counting. Not the assignee's (owner's) country."
     concept_dimension: activity
     capability_dimensions: []

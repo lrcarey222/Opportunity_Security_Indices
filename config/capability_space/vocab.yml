@@ -32,6 +32,11 @@ requirement_nature: [design_knowledge, process_knowledge, production_equipment, 
 essentiality: [essential, complementary, substitutable]
 # Is this capability shared between conventional and electric vehicles? (Output B; research hypotheses)
 ice_ev_relation: [shared, ev_increasing, ice_declining, ev_new, not_vehicle_specific]
+# Technology pilots (mappings/*.yml top-level `technology:`; config/capability_space/module.yml technologies:).
+technology: [auto, grid]
+# Generic transition relation of a requirement within its technology's transition (auto: ICE to EV, the same
+# values as ice_ev_relation; grid: legacy electromechanical/AC to inverter-based, HVDC, SF6-free and digital).
+transition_relation: [shared, ev_increasing, ice_declining, ev_new, not_vehicle_specific, modernization_increasing, legacy_declining, modernization_new, not_grid_specific]
 
 # Evidence status for capability-level claims (Output I and the mapping tables). Never a score.
 evidence_status: [measured, partially_evidenced, hypothesized, unknown, contested]

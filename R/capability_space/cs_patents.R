@@ -165,3 +165,79 @@ cs_patents_modal_country <- function(id, country, w = NULL) {
   m <- k[, .(modal = country[1]), by = "id"]
   m$modal[match(id, m$id)]
 }
+
+# Scope layers. Each technology pilot keeps its own exclusive longest-prefix hierarchy in
+# patents_cpc_scope.csv: rows whose scope_id starts with a registered prefix (GRD- -> grid) form that
+# layer; all other rows are the original auto/EV layer. Within a layer a CPC row matches at most one
+# scope id (longest prefix); across layers it can match one per layer, so overlapping rows (e.g.
+# ADJ-H02J3 and GRD-H02J3, MAT-C22C and GRD-C22C38) never steal codes from each other. Domains must
+# belong to a single layer (cs_patents_scope_check), so domain counts never count a patent twice.
+cs_patents_scope_layer <- function(scope_id, prefixes = c(`GRD-` = "grid"), default = "auto") {
+  scope_id <- as.character(scope_id)
+  out <- rep(default, length(scope_id))
+  for (p in names(prefixes)) out[!is.na(scope_id) & startsWith(scope_id, p)] <- prefixes[[p]]
+  out
+}
+
+# Longest-prefix match within each layer. Returns a data.frame with one row per hit: row (index into
+# cpc_group), scope_id, layer. A CPC code can appear once per layer; codes out of scope are absent.
+cs_patents_scope_match_layered <- function(cpc_group, scope, layer = cs_patents_scope_layer(scope$scope_id)) {
+  res <- lapply(sort(unique(layer)), function(l) {
+    sid <- cs_patents_scope_match(cpc_group, scope[layer == l, , drop = FALSE])
+    hit <- which(!is.na(sid))
+    data.frame(row = hit, scope_id = sid[hit], layer = rep(l, length(hit)), stringsAsFactors = FALSE)
+  })
+  do.call(rbind, c(list(data.frame(row = integer(), scope_id = character(), layer = character(),
+                                   stringsAsFactors = FALSE)), res))
+}
+
+# Integrity checks on the scope list: duplicated scope ids, the same prefix twice in one layer (the
+# second row could never match) and domains used in more than one layer. Returns a data.frame of
+# issues (check, detail); zero rows when clean.
+cs_patents_scope_check <- function(scope, layer = cs_patents_scope_layer(scope$scope_id)) {
+  iss <- list()
+  d <- unique(scope$scope_id[duplicated(scope$scope_id)])
+  if (length(d)) iss[[length(iss) + 1]] <- data.frame(check = "duplicate_scope_id", detail = d)
+  key <- paste(layer, scope$cpc_prefix)
+  d <- unique(key[duplicated(key)])
+  if (length(d)) iss[[length(iss) + 1]] <- data.frame(check = "duplicate_prefix_in_layer", detail = d)
+  nl <- tapply(layer, scope$domain, function(x) length(unique(x)))
+  d <- names(nl)[nl > 1]
+  if (length(d)) iss[[length(iss) + 1]] <- data.frame(check = "domain_in_several_layers", detail = d)
+  do.call(rbind, c(list(data.frame(check = character(), detail = character())), iss))
+}
+
+# Scope sets: which layers go into the patent-level tables (patents in scope, co-classification, citation
+# flows, firm groups). Each technology spec names its set (networks.yml D$patent_scope: layers, table_suffix).
+# `scopes`: list of those blocks, one per technology. The set with suffix "" is the auto layer alone, so the
+# original table names keep their content when a layer is added; other sets are written as <table><suffix>.
+# Returns the distinct sets, "" first, each list(suffix, layers). Stops when a layer
+# is unknown, one suffix stands for two layer sets, or the "" set is missing.
+cs_patents_scope_sets <- function(scopes, known_layers) {
+  out <- list(); suffixes <- character()
+  for (s in Filter(Negate(is.null), scopes)) {
+    ly <- sort(unique(as.character(unlist(s$layers))))
+    sx <- if (is.null(s$table_suffix)) "" else as.character(s$table_suffix)
+    if (!length(ly) || !all(ly %in% known_layers))
+      stop("patent_scope: unknown or empty layers: ", paste(ly, collapse = ", "))
+    i <- match(sx, suffixes)
+    if (is.na(i)) {
+      suffixes <- c(suffixes, sx)
+      out[[length(out) + 1]] <- list(suffix = sx, layers = ly)
+    } else if (!identical(out[[i]]$layers, ly)) {
+      stop("patent_scope: table_suffix '", sx, "' is used for two different layer sets")
+    }
+  }
+  if (!"" %in% suffixes) stop("patent_scope: no technology uses table_suffix ''")
+  out[order(suffixes != "", suffixes)]
+}
+
+# Normalized table name for a scope set.
+cs_patents_scope_table <- function(table, scope = NULL) {
+  paste0(table, if (is.null(scope$table_suffix)) "" else scope$table_suffix)
+}
+
+# Domains whose scope rows sit in the given layers.
+cs_patents_layer_domains <- function(scope, layers, layer = cs_patents_scope_layer(scope$scope_id)) {
+  sort(unique(as.character(scope$domain[layer %in% layers])))
+}

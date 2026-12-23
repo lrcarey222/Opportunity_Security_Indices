@@ -1,0 +1,7 @@
+buyer,intermediate_coef_total,imported,import_content_of_intermediates,source_id,classification,year
+335311 Transformers,0.447830964846672,0.0723635003739715,0.161586638830898,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+335313 Switchgear & switchboard apparatus,0.546047740976295,0.0961427273478153,0.176070186053547,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+335314 Relays & industrial controls,0.513541373816888,0.109080685971324,0.212408759124087,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+335920 Communication & energy wire & cable,0.652653704676827,0.0865300402872657,0.132581857219538,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+335930 Wiring devices,0.447204968944099,0.065182497033987,0.145755305867665,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017
+"335999 Other electrical equipment (incl. inverters, UPS)",0.571797711332595,0.128737541528239,0.225145255003228,bea_io_detail,"BEA I-O detail 2017 benchmark (2024 comprehensive-update vintage, xlsx)",2017

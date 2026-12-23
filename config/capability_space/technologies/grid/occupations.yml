@@ -1,0 +1,100 @@
+# Output C (occupational profile) and Output E occupational relatedness methods: spec for the US grid equipment
+# pilot. Read by scripts/capability_space/diag_occupations.R --technology=grid. Same structure as
+# technologies/auto/occupations.yml (see the comments there).
+# Coverage, stated on every chart: no occupational source isolates grid equipment.
+#   OEWS 335300 = NAICS 3353 (transformers 335311, motors and generators 335312, switchgear 335313, relays and
+#   industrial controls 335314); OEWS 335900 = NAICS 3359 (batteries 33591, wire and cable 33592, wiring devices
+#   33593, other 33599). ACS has only INDP 3490 = NAICS 3351+3353+3359 (adds lighting): a broad PROXY.
+#   Grid-only activities (electrical steel 331110, insulators 327110, test instruments 334515) are not covered here.
+technology: grid
+output_subdir: "grid"
+column_tag: focal
+write_scored_concordance: false
+capability_scope:
+  activities_file: grid_activities.yml   # capabilities named in this mappings file
+
+c1:
+  focal_industries: ["335300", "335900"]
+  subtitle: "Share of industry employment; '>' = grid-relevant electrical equipment (OEWS 335300 = NAICS 3353, 335900 = NAICS 3359); sorted by production share"
+  caption: "OEWS aggregates 3330A1/3320A1/3320A2 as published; suppressed major-group cells shown as 'Not published'.\nCoverage: NAICS 3353 also covers motors and generators (335312); NAICS 3359 also covers batteries (33591) and other non-grid products. No OEWS industry isolates grid equipment."
+
+c2:
+  industries: ["335300", "335900", "336300", "334400", "334500", "333500", "3330A1", "336400"]
+  short_labels:
+    "335300": "Electrical\nequipment"
+    "335900": "Other elec.\nequipment"
+    "336300": "Auto\nparts"
+    "334400": "Semicond. &\nelec. comp."
+    "334500": "Instruments"
+    "333500": "Metalwork.\nmachinery"
+    "3330A1": "Other\nmachinery"
+    "336400": "Aerospace"
+  occupations: ["11-9041", "15-1252", "17-2071", "17-2072", "17-2112", "17-2131", "17-2141", "17-2199", "17-3012", "17-3023",
+                "17-3024", "17-3026", "17-3027", "49-2094", "49-9041", "49-9071", "51-1011", "51-2021", "51-2028", "51-2090",
+                "51-2092", "51-4041", "51-4121", "51-9061", "51-9124", "51-9161", "53-7051", "53-7062"]
+  title_overrides:
+    "51-2090": "Miscellaneous Assemblers and Fabricators (OEWS broad)"
+    "51-2028": "Electrical, Electronic & Electromechanical Assemblers, exc. Coil Winders"
+  subtitle: "Grid-relevant electrical equipment (335300 = NAICS 3353, 335900 = NAICS 3359) vs advanced-manufacturing comparators"
+  caption: "s = requested but not published (suppressed); - = not requested for that industry. 3330A1 = NAICS 3331+3332+3334+3339.\nCoverage: 3353 includes motors and generators; 3359 includes batteries and other non-grid products. 51-2028 + 51-2021 = SOC broad group 51-2020."
+
+c3:
+  industries: ["3490", "3570", "3580", "3590", "3390", "3380", "3365", "3170", "3180", "3070", "3080", "3291", "3670", "3680",
+               "2880", "2780", "2770", "2370", "2670", "3470", "MFG"]
+  highlight:
+    - {indp: "3490", label: "Electrical equipment proxy (INDP 3490 = NAICS 3351+3353+3359)", colour: "#c00000"}
+    - {indp: "MFG", label: "All manufacturing", colour: "black"}
+  comparator: {label: "Comparator", colour: "#5b9bd5"}
+  title: "Occupational intensities, electrical equipment (grid proxy) vs other manufacturing industries, 2023-2024"
+  caption: "Mean of 2023 and 2024 survey years. OCCP mapped to SOC 2018 via data/capability_space/concordances/acs_occ_soc.csv.\nPROXY: ACS has no grid-equipment industry; INDP 3490 = NAICS 3351 (lighting) + 3353 (incl. motors, generators) + 3359 (incl. batteries)."
+
+c4:
+  focal_indp: "3490"
+  file: "C4_grid_proxy_occupation_location_quotients"
+  min_employment: 3000
+  min_sample: 30
+  title: "Occupations most concentrated in electrical equipment (grid proxy) relative to all manufacturing, 2023-2024"
+  subtitle: "Location quotient = occupation share of INDP 3490 employment / share of all-manufacturing employment; labels = INDP 3490 employment"
+  caption: "Top 25 occupations with >= 3,000 employed and >= 30 sample persons (2 years pooled).\nPROXY: INDP 3490 = NAICS 3351+3353+3359 (lighting; electrical equipment incl. motors and generators; other electrical incl. batteries), broader than grid equipment."
+
+c5:
+  caption: "Ratings are job requirements, not workforce endowments; rows ordered by Engineering and Technology.\nGrid proxy: INDP 3490 = NAICS 3351+3353+3359, broader than grid equipment."
+
+c6:
+  groups:
+    - {group: "Electrical equipment proxy (INDP 3490)", indp: ["3490"], colour: "#c00000"}
+    - {group: "Motor vehicles & equipment (INDP 3570)", indp: ["3570"], colour: "#7f7f7f"}
+    - {group: "Electronic components (INDP 3390)", indp: ["3390"], colour: "#548235"}
+    - {group: "Instruments (INDP 3380)", indp: ["3380"], colour: "#bf9000"}
+    - {group: "All manufacturing", indp: ["MFG"], colour: "black"}
+  focal_group: "Electrical equipment proxy (INDP 3490)"
+  file_major: "C6a_grid_proxy_major_group_history"
+  title_major: "Occupational structure of electrical equipment manufacturing (ACS INDP 3490, grid proxy), 2005-2024"
+  caption_major: "OCCP -> SOC major group via acs_occ_soc.csv (codes spanning groups split equally). 2020 not used.\nPROXY: INDP 3490 = NAICS 3351+3353+3359 in every code set (lighting; electrical equipment; other electrical incl. batteries); 2005 uses SOC 2000 codes."
+  title_categories: "Engineering and production shares of employment, electrical equipment (grid proxy) vs other manufacturing, 2005-2024"
+  caption_categories: "Fixed INDP codes in every year; INDP labels and boundaries shift with the 2007/2012/2017/2022 industry code sets.\nINDP 3490 is a proxy for grid equipment (adds lighting, motors, generators and batteries)."
+
+relatedness:
+  shared_vector_sectors: ["auto_vehicles", "auto_bodies", "auto_parts"]
+  shared_vector_note: "; auto sector shares one vector (ACS INDP 3570)"
+  shared_keep: "auto_parts"
+  # Only grid_equipment exists in the relatedness sector files; no grid_power_electronics sector can be built
+  # from OEWS or ACS (inverters and converters sit inside 3353/3359 and 3344).
+  agreement_focals: ["grid_equipment"]
+  chart_focal: "grid_equipment"
+  chart_drop_in_acs: ["auto_vehicles", "auto_bodies"]
+  chart_file: "C7_grid_equipment_occupational_relatedness"
+  chart_title: "Occupational relatedness of electrical equipment (grid proxy) to other sectors: three separate methods"
+  chart_subtitle: "Methods are not combined and their scales differ (shares cosine vs centred-profile cosine).\nOEWS uses 335300 = NAICS 3353, ACS methods use INDP 3490 = 3351+3353+3359"
+  chart_caption: "Sources: bls_oews (May 2025), acs_pums_ind_occ (2023), onet_db 31.1. In the ACS methods auto_parts stands for INDP 3570 (all of 3361-3363).\nCoverage: grid_equipment is broader than grid equipment (motors, generators; in ACS also lighting and batteries). Relatedness is potential overlap, not feasibility."
+
+c8:
+  focal_industries: ["335300"]
+  file: "C8_signature_occupations_focal_share"
+  chart_file: "C8_capability_transferability"
+  note: "focal_share = OEWS NAICS 3353 (electrical equipment, broader than grid equipment: includes motors and generators) employment / OEWS cross-industry employment of the occupation; NA where either is unpublished. Benchmark: NAICS 3353 is %.4f of all OEWS employment. Occupation-level only; nothing is summed to the capability."
+  title: "How concentrated in electrical equipment (NAICS 3353) are the occupations that score highest for each grid capability?"
+  subtitle: "One point per top-15 scored occupation: NAICS 3353 share of its employment. Dashed line: 3353's %.2f%% share of all employment.\nCapabilities named in grid_activities.yml. Occupation-level values; nothing is summed to a capability. Unpublished cells omitted."
+  x_label: "NAICS 3353 share of the occupation's employment (log scale)"
+  caption: "Occupation scores = mean importance z-score over the capability's O*NET knowledge/skill elements: a ranking heuristic to pick signature occupations, not a capability score.\nCoverage: NAICS 3353 is broader than grid equipment (includes motors and generators 335312) and omits grid products in 3359 (wire, wiring devices)."
+  text_size: 6.5

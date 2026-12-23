@@ -99,6 +99,22 @@ cs_census_structure_clean_naics <- function(x) {
   x
 }
 
+# Grid-pilot county cells (added 2026-12-21). NAICS 331110 (iron and steel mills and ferroalloy) exists from
+# NAICS 2012; CBP years coded to NAICS 1997-2007 (1998-2011) carry 331111 (iron and steel mills) and 331112
+# (electrometallurgical ferroalloy) instead, which are requested as they are (not summed). The other codes
+# are unchanged across NAICS 1997-2017.
+cs_census_structure_cbp_grid_codes <- function(year) {
+  base <- c("335311", "335313", "335314", "335999", "33592", "33593")
+  if (as.integer(year) <= 2011) c(base, "331111", "331112") else c(base, "331110")
+}
+
+# County query groups for one CBP year. Years with flag columns (1998-2011) exceed the API cell limit
+# (HTTP 400) when many codes are asked at once, so they go straight to groups of `size`; later years use
+# one query.
+cs_census_structure_cbp_county_groups <- function(codes, year, size = 3) {
+  if (as.integer(year) <= 2011) split(codes, ceiling(seq_along(codes) / size)) else list(codes)
+}
+
 # Manufacturing codes kept as observations: all-industry total ('00'), sector '31-33' and every 3- to
 # 6-digit code starting 31-33.
 cs_census_structure_is_mfg <- function(code, include_totals = TRUE) {

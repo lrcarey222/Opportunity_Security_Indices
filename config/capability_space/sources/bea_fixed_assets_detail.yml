@@ -1,0 +1,61 @@
+# BEA Detailed Fixed Assets: investment by industry x asset type (Output J6, autos as a buyer of capital equipment).
+source:
+  source_id: bea_fixed_assets_detail
+  name: "Fixed Assets detailed estimates: investment in private nonresidential fixed assets by industry and asset type"
+  publisher: "US Bureau of Economic Analysis"
+  url: "https://apps.bea.gov/national/FA2004/Details/xls/detailnonres_inv1.xlsx"
+  access: open_bulk
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Bureau of Economic Analysis, Fixed Assets detailed estimates, Investment in Private Nonresidential Fixed Assets by industry and asset type (detailnonres_inv1.xlsx, current dollars; detailnonres_inv2.xlsx, fixed-cost 2017 dollars), updated September 30, 2026. Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_capex.R
+  coverage: "USA national; 74 BEA Fixed Assets industries (NAICS 2017 basis, incl. 336M motor vehicles, bodies and trailers, and parts = NAICS 3361-3363) x about 100 NIPA asset types (equipment, structures, IPP and their totals); annual, published 1901-2025, kept from 1947."
+  workstream: "WS1 industrial structure and productivity (anchor role J6)"
+  status: acquired
+  notes: >-
+    Two workbooks, one request each (apps.bea.gov's robots.txt disallows crawlers; the module fetches named published
+    files with single requests, caches them by vintage and never crawls). The 'Datasets' sheet is parsed: series id
+    I3N<industry>1<asset>.A (current dollars) or I2N... (fixed-cost 2017 dollars); industry = characters 4-7, asset
+    = characters 9-12. Encoding: classification_system BEA_ISI (BEA industry codes, NAICS basis), classification_version 'BEA Fixed Assets industry code
+    (2017 NAICS basis) | NIPA asset type code', classification_code '<industry>|<asset>' (e.g. '336M|EI30'
+    metalworking machinery bought by motor vehicles and parts). Asset totals EQ00, ST00, IP00 are kept with their
+    components, so do not sum asset codes. QUALITY: BEA does not publish these detailed industry-by-type estimates in
+    its tables "because their quality is significantly less than that of the higher level aggregates"; they are
+    "more likely to be either based on judgmental trends, on trends in the higher level aggregate, or on less
+    reliable source data". Every observation is therefore quality_flag caution with that caveat in quality_note.
+    Cells are rounded to whole millions (a published 0 -> status zero; it includes amounts under $0.5 million);
+    totals may not equal the sum of rounded components. Ownership basis: assets are classed to the owning industry
+    (leased equipment goes to the lessor, e.g. 5320 rental and leasing). The file has no all-industry total: J6
+    shares use the sum of the 74 published industry cells. Fixed-cost dollars are BEA's real measure at 2017 prices (price_basis
+    real_constant: each cell is one asset type in one industry); do not assume additivity across assets or industries.
+    Asset groups (equipment / structures / intellectual_property) follow the sheet section, so software ENS1-ENS3
+    are intellectual property. Years before 1947 are published but not kept (--start).
+    Normalized lookups: normalized/bea_fixed_assets_detail/assets.csv.gz (code, label, group, production_equipment
+    flag) and industries.csv.gz (code, label, NAICS).
+indicators:
+  - indicator_id: bea_fa_detail.investment_current
+    name: "Investment in private nonresidential fixed assets by industry and asset type, current dollars"
+    measures: "Gross investment (new purchases plus net purchases of used assets) by the owning industry, for one NIPA asset type, millions of current dollars."
+    does_not_measure: "Where the equipment was made (domestic or imported) or who supplied it; leased equipment used by the industry (it is owned by lessors); capital stock; capability."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP]
+    unit: "USD millions"
+    geo_coverage: "USA (national)"
+    time_coverage: "1947-2025 (published from 1901)"
+    method: "As published in the Datasets sheet of detailnonres_inv1.xlsx; series ids I3N<industry>1<asset>.A."
+    known_biases: "Detailed industry-by-type cells are partly judgmental or modelled from aggregate trends (BEA readme): year-to-year movements in a single cell can reflect allocation methods rather than purchases. Benchmarked to Census capital expenditure surveys and the capital flow tables, the latest of which is 1997."
+    intl_comparability: "US only; NIPA asset types have no direct international equivalent."
+    evidence_type: observed
+  - indicator_id: bea_fa_detail.investment_real
+    name: "Investment in private nonresidential fixed assets by industry and asset type, fixed-cost 2017 dollars"
+    measures: "The same investment in BEA's fixed-cost (real) 2017 dollars."
+    does_not_measure: "Additive totals across asset types or industries (chain-type measures are not additive); supplier origin; capability."
+    concept_dimension: activity
+    capability_dimensions: [CAP-EQP]
+    unit: "USD millions, fixed-cost 2017 dollars"
+    geo_coverage: "USA (national)"
+    time_coverage: "1947-2025 (published from 1901)"
+    method: "As published in the Datasets sheet of detailnonres_inv2.xlsx; series ids I2N<industry>1<asset>.A."
+    known_biases: "As for current dollars, plus asset price indexes (quality adjustment for computers and some equipment) that differ across asset types."
+    intl_comparability: "US only."
+    evidence_type: observed

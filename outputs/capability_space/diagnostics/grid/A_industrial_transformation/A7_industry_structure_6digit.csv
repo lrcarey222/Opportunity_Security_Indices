@@ -1,0 +1,400 @@
+source_id,indicator_id,measure,classification_code,classification_version,year,value,unit,status,industry
+census_asm,census_asm.employment,employment,331110,NAICS2012,2012,102974,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2012,2013,101391,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2012,2014,99630,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2012,2015,95497,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2012,2016,91923,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2017,2018,84015,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2017,2019,84632,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2017,2020,78904,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,331110,NAICS2017,2021,72636,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.employment,employment,331110,NAICS2012,2012,102974,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.employment,employment,331110,NAICS2017,2017,84792,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.employment,employment,331110,NAICS2022,2022,75151,persons,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.employment,employment,335311,NAICS2002,2002,21658,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2002,2003,20546,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2002,2004,18692,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2002,2005,19509,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2002,2006,20642,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2007,2007,22307,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2007,2008,22244,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2007,2009,18901,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2007,2010,16956,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2007,2011,18335,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2012,2012,19333,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2012,2013,19211,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2012,2014,17882,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2012,2015,18748,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2012,2016,17415,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2017,2018,17985,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2017,2019,18597,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2017,2020,20478,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335311,NAICS2017,2021,20184,persons,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.employment,employment,335311,NAICS2012,2012,19333,persons,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.employment,employment,335311,NAICS2017,2017,18236,persons,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.employment,employment,335311,NAICS2022,2022,23996,persons,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.employment,employment,335313,NAICS2002,2002,38202,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2002,2003,34877,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2002,2004,34018,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2002,2005,34393,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2002,2006,33521,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2007,2007,36408,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2007,2008,35743,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2007,2009,33132,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2007,2010,30078,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2007,2011,29557,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2012,2012,32050,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2012,2013,32211,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2012,2014,33665,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2012,2015,33628,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2012,2016,31088,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2017,2018,30621,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2017,2019,30462,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2017,2020,30329,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335313,NAICS2017,2021,37493,persons,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.employment,employment,335313,NAICS2012,2012,32050,persons,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.employment,employment,335313,NAICS2017,2017,31163,persons,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.employment,employment,335313,NAICS2022,2022,35586,persons,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.employment,employment,335314,NAICS2002,2002,47128,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2002,2003,42386,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2002,2004,42962,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2002,2005,42070,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2002,2006,42082,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2007,2007,41507,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2007,2008,42078,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2007,2009,34215,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2007,2010,32818,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2007,2011,33441,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2012,2012,33695,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2012,2013,33493,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2012,2014,33086,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2012,2015,33966,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2012,2016,32918,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2017,2018,34384,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2017,2019,33732,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2017,2020,33280,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335314,NAICS2017,2021,30024,persons,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.employment,employment,335314,NAICS2012,2012,33695,persons,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.employment,employment,335314,NAICS2017,2017,33319,persons,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.employment,employment,335314,NAICS2022,2022,31768,persons,reported,335314 Relays & industrial controls
+census_asm,census_asm.employment,employment,335929,NAICS2012,2012,22863,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2012,2013,21664,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2012,2014,21300,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2012,2015,22606,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2012,2016,22484,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2017,2018,17371,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2017,2019,18712,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2017,2020,17846,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,335929,NAICS2017,2021,17272,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.employment,employment,335929,NAICS2012,2012,22863,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.employment,employment,335929,NAICS2017,2017,17648,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.employment,employment,335929,NAICS2022,2022,14865,persons,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.employment,employment,33593,NAICS2002,2002,51712,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2002,2003,47882,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2002,2004,46626,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2002,2005,45288,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2002,2006,44636,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2007,2007,50202,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2007,2008,48618,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2007,2009,39136,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2007,2010,33475,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2007,2011,35747,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2012,2012,40146,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2012,2013,41685,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2012,2014,39267,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2012,2015,38398,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2012,2016,37124,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2017,2018,37932,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2017,2019,35419,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2017,2020,36029,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,33593,NAICS2017,2021,34870,persons,reported,33593 Wiring devices
+census_ecn,census_ecn.employment,employment,33593,NAICS2017,2017,39896,persons,reported,33593 Wiring devices
+census_ecn,census_ecn.employment,employment,33593,NAICS2022,2022,39550,persons,reported,33593 Wiring devices
+census_asm,census_asm.employment,employment,335999,NAICS2002,2002,40752,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2002,2003,35117,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2002,2004,35130,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2002,2005,32376,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2002,2006,31786,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2007,2007,37085,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2007,2008,35694,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2007,2009,27392,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2007,2010,28363,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2007,2011,24565,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2012,2012,28514,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2012,2013,29948,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2012,2014,28015,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2012,2015,29802,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2012,2016,29993,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2017,2018,35902,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2017,2019,39982,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2017,2020,39148,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.employment,employment,335999,NAICS2017,2021,40283,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.employment,employment,335999,NAICS2012,2012,28514,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.employment,employment,335999,NAICS2017,2017,36004,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.employment,employment,335999,NAICS2022,2022,38676,persons,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,331110,NAICS2012,2012,112594350,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2012,2013,107677153,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2012,2014,109137586,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2012,2015,88481293,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2012,2016,79606413,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2017,2018,102481444,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2017,2019,91547590,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2017,2020,74411266,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,331110,NAICS2017,2021,118821270,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.shipments,shipments,331110,NAICS2012,2012,112594350,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.shipments,shipments,331110,NAICS2017,2017,87557262,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.shipments,shipments,331110,NAICS2022,2022,129831729,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.shipments,shipments,335311,NAICS2002,2002,4127668,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2002,2003,4013078,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2002,2004,3702697,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2002,2005,4231617,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2002,2006,5005402,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2007,2007,7391150,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2007,2008,7306804,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2007,2009,5776693,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2007,2010,5439101,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2007,2011,5902426,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2012,2012,5805131,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2012,2013,5664354,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2012,2014,5788874,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2012,2015,5322487,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2012,2016,5151567,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2017,2018,5625040,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2017,2019,6236452,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2017,2020,5887756,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335311,NAICS2017,2021,6102949,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.shipments,shipments,335311,NAICS2012,2012,5805131,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.shipments,shipments,335311,NAICS2017,2017,5162111,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.shipments,shipments,335311,NAICS2022,2022,9556000,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.shipments,shipments,335313,NAICS2002,2002,8325928,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2002,2003,7976780,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2002,2004,8037147,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2002,2005,8627166,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2002,2006,9647798,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2007,2007,10700913,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2007,2008,11321093,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2007,2009,10396883,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2007,2010,9935829,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2007,2011,10794974,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2012,2012,11317596,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2012,2013,12049158,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2012,2014,12274960,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2012,2015,11860973,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2012,2016,11756298,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2017,2018,13122376,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2017,2019,13083922,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2017,2020,13220067,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335313,NAICS2017,2021,16254311,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.shipments,shipments,335313,NAICS2012,2012,11317596,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.shipments,shipments,335313,NAICS2017,2017,12080574,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.shipments,shipments,335313,NAICS2022,2022,15009387,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.shipments,shipments,335314,NAICS2002,2002,9793359,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2002,2003,8812377,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2002,2004,9678532,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2002,2005,9621542,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2002,2006,10071230,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2007,2007,11165843,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2007,2008,11305779,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2007,2009,9295219,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2007,2010,9577972,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2007,2011,10183518,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2012,2012,10360636,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2012,2013,10463378,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2012,2014,10913407,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2012,2015,10364929,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2012,2016,9941943,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2017,2018,10522522,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2017,2019,10222083,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2017,2020,10233661,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335314,NAICS2017,2021,9829842,USD thousands,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.shipments,shipments,335314,NAICS2012,2012,10360636,USD thousands,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.shipments,shipments,335314,NAICS2017,2017,10224112,USD thousands,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.shipments,shipments,335314,NAICS2022,2022,10293473,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.shipments,shipments,335929,NAICS2012,2012,13031241,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2012,2013,12164852,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2012,2014,12550509,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2012,2015,12197862,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2012,2016,11220903,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2017,2018,8341041,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2017,2019,8513730,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2017,2020,8486037,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,335929,NAICS2017,2021,10455322,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.shipments,shipments,335929,NAICS2012,2012,13031241,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.shipments,shipments,335929,NAICS2017,2017,8105683,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.shipments,shipments,335929,NAICS2022,2022,10004072,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.shipments,shipments,33593,NAICS2002,2002,10414349,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2002,2003,10051444,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2002,2004,11113725,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2002,2005,11588947,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2002,2006,12090765,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2007,2007,12811920,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2007,2008,13504960,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2007,2009,9960856,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2007,2010,10310862,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2007,2011,11024957,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2012,2012,13106849,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2012,2013,14623278,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2012,2014,14104709,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2012,2015,13978060,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2012,2016,13716376,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2017,2018,14674785,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2017,2019,13708202,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2017,2020,13869067,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,33593,NAICS2017,2021,14997300,USD thousands,reported,33593 Wiring devices
+census_ecn,census_ecn.shipments,shipments,33593,NAICS2017,2017,14405835,USD thousands,reported,33593 Wiring devices
+census_ecn,census_ecn.shipments,shipments,33593,NAICS2022,2022,18005023,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.shipments,shipments,335999,NAICS2002,2002,6901667,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2002,2003,6819929,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2002,2004,6893834,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2002,2005,7477839,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2002,2006,7815685,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2007,2007,9689584,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2007,2008,9209108,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2007,2009,7231180,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2007,2010,8763438,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2007,2011,9552734,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2012,2012,10444251,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2012,2013,11037951,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2012,2014,10171854,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2012,2015,10717696,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2012,2016,10800263,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2017,2018,11567081,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2017,2019,12461348,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2017,2020,13827722,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.shipments,shipments,335999,NAICS2017,2021,14915855,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.shipments,shipments,335999,NAICS2012,2012,10444251,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.shipments,shipments,335999,NAICS2017,2017,10672185,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.shipments,shipments,335999,NAICS2022,2022,17381153,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,331110,NAICS2012,2012,32580943,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2012,2013,33951264,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2012,2014,35851654,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2012,2015,29350675,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2012,2016,29077074,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2017,2018,37186892,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2017,2019,30215963,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2017,2020,25364029,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,331110,NAICS2017,2021,57932982,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.value_added,value_added,331110,NAICS2012,2012,32580943,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.value_added,value_added,331110,NAICS2017,2017,32645090,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_ecn,census_ecn.value_added,value_added,331110,NAICS2022,2022,49958766,USD thousands,reported,331110 Iron & steel mills (incl. electrical steel)
+census_asm,census_asm.value_added,value_added,335311,NAICS2002,2002,2049432,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2002,2003,2019737,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2002,2004,1798597,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2002,2005,2111720,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2002,2006,2480102,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2007,2007,3587837,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2007,2008,3675252,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2007,2009,2794202,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2007,2010,2557922,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2007,2011,2790138,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2012,2012,2748196,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2012,2013,2736910,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2012,2014,2750114,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2012,2015,2372463,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2012,2016,2346970,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2017,2018,2783028,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2017,2019,3221253,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2017,2020,3078156,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335311,NAICS2017,2021,3497880,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.value_added,value_added,335311,NAICS2012,2012,2748196,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.value_added,value_added,335311,NAICS2017,2017,2470976,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_ecn,census_ecn.value_added,value_added,335311,NAICS2022,2022,5312526,USD thousands,reported,"335311 Power, distribution & specialty transformers"
+census_asm,census_asm.value_added,value_added,335313,NAICS2002,2002,4543576,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2002,2003,4509209,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2002,2004,4429938,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2002,2005,4567807,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2002,2006,4894735,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2007,2007,5410400,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2007,2008,5644455,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2007,2009,5380977,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2007,2010,5252657,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2007,2011,5555255,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2012,2012,5961398,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2012,2013,6325194,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2012,2014,6293381,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2012,2015,6084272,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2012,2016,5931034,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2017,2018,6573222,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2017,2019,6792343,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2017,2020,6859814,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335313,NAICS2017,2021,8197434,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.value_added,value_added,335313,NAICS2012,2012,5961398,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.value_added,value_added,335313,NAICS2017,2017,6369359,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_ecn,census_ecn.value_added,value_added,335313,NAICS2022,2022,7794388,USD thousands,reported,335313 Switchgear & switchboard apparatus
+census_asm,census_asm.value_added,value_added,335314,NAICS2002,2002,5209935,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2002,2003,4863583,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2002,2004,5406025,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2002,2005,5018137,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2002,2006,5560356,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2007,2007,6187590,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2007,2008,6022545,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2007,2009,4717820,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2007,2010,5186362,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2007,2011,5371238,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2012,2012,4975911,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2012,2013,5051109,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2012,2014,5561613,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2012,2015,5176888,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2012,2016,4939203,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2017,2018,5277214,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2017,2019,5241324,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2017,2020,5263191,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335314,NAICS2017,2021,5383397,USD thousands,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.value_added,value_added,335314,NAICS2012,2012,4975911,USD thousands,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.value_added,value_added,335314,NAICS2017,2017,5168061,USD thousands,reported,335314 Relays & industrial controls
+census_ecn,census_ecn.value_added,value_added,335314,NAICS2022,2022,5604086,USD thousands,reported,335314 Relays & industrial controls
+census_asm,census_asm.value_added,value_added,335929,NAICS2012,2012,4757225,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2012,2013,4436598,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2012,2014,4354775,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2012,2015,4414606,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2012,2016,4181279,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2017,2018,2853956,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2017,2019,2981684,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2017,2020,3101828,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,335929,NAICS2017,2021,3919545,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.value_added,value_added,335929,NAICS2012,2012,4757225,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.value_added,value_added,335929,NAICS2017,2017,2964646,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_ecn,census_ecn.value_added,value_added,335929,NAICS2022,2022,3952018,USD thousands,reported,335929 Other communication & energy wire (incl. power cable)
+census_asm,census_asm.value_added,value_added,33593,NAICS2002,2002,6220834,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2002,2003,5968632,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2002,2004,6626856,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2002,2005,6741780,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2002,2006,6788360,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2007,2007,7356032,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2007,2008,7744248,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2007,2009,5558714,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2007,2010,5971474,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2007,2011,6369093,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2012,2012,7486411,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2012,2013,8316945,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2012,2014,8157647,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2012,2015,8036901,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2012,2016,8046218,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2017,2018,8229410,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2017,2019,7826355,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2017,2020,8074211,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,33593,NAICS2017,2021,9078111,USD thousands,reported,33593 Wiring devices
+census_ecn,census_ecn.value_added,value_added,33593,NAICS2017,2017,8275220,USD thousands,reported,33593 Wiring devices
+census_ecn,census_ecn.value_added,value_added,33593,NAICS2022,2022,10491670,USD thousands,reported,33593 Wiring devices
+census_asm,census_asm.value_added,value_added,335999,NAICS2002,2002,4066758,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2002,2003,4015073,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2002,2004,3979033,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2002,2005,4315035,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2002,2006,4534462,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2007,2007,5427285,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2007,2008,5016472,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2007,2009,3969213,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2007,2010,4935687,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2007,2011,5142920,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2012,2012,5393549,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2012,2013,5303323,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2012,2014,4806178,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2012,2015,5481162,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2012,2016,5672063,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2017,2018,6742049,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2017,2019,7265927,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2017,2020,7453997,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_asm,census_asm.value_added,value_added,335999,NAICS2017,2021,8303076,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.value_added,value_added,335999,NAICS2012,2012,5393549,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.value_added,value_added,335999,NAICS2017,2017,5819049,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"
+census_ecn,census_ecn.value_added,value_added,335999,NAICS2022,2022,9332622,USD thousands,reported,"335999 All other electrical equipment (incl. converters, inverters, UPS)"

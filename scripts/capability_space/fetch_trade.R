@@ -1,15 +1,21 @@
 #!/usr/bin/env Rscript
-# Industrial Capability Space, trade workstream: US automotive trade (Census international trade API, HS6
-# and NAICS, by partner, 2013-latest) and international export competitiveness (Growth Lab Atlas HS92,
-# all countries, 1995-2024). Sources: census_trade_hs, census_trade_naics, atlas_hs92.
+# Industrial Capability Space, trade workstream: US trade for each technology basket (auto, grid) from the
+# Census international trade API (HS6 and NAICS, by partner, 2013-latest) and international export
+# competitiveness (Growth Lab Atlas HS92, all countries, 1995-2024). Sources: census_trade_hs,
+# census_trade_naics, atlas_hs92.
 #
 # Usage (from the repo root):
-#   Rscript scripts/capability_space/fetch_trade.R [--only=basket,hs,naics,atlas] [--rebuild-basket]
+#   Rscript scripts/capability_space/fetch_trade.R [--only=basket,hs,naics,atlas] [--rebuild-basket[=auto,grid]]
 # Environment: CENSUS_API_KEY (see config/capability_space/module.yml); OPSI_ATLAS_HS92_DIR = folder holding
 #   hs92_country_product_year_6.csv and hs92_product_year_6.csv (default: <root>/data/raw, then the sibling
 #   'stages' worktree's data/raw). The Atlas file is read in place (never copied).
-# Outputs: data/capability_space/concordances/auto_trade_hs6.csv (basket, built once), raw JSON under
+#   OPSI_CS_TRADE_CACHE_FROM = comma-separated earlier vintages whose cached Census responses are read in
+#   place when the current vintage folder lacks the file (only missing files are downloaded, into the current
+#   vintage; raw observations keep the vintage of the file they came from).
+# Outputs: data/capability_space/concordances/<technology>_trade_hs6.csv (one basket per technology in
+#   cs_trade_basket_technologies(), each built once from cs_trade_basket_rules(<technology>)), raw JSON under
 #   data/raw/capability_space/<source_id>/<vintage>/, normalized tables and observations/<source_id>.csv.gz.
+#   Basket group codes: 'basket:<group>' (auto) and 'basket:<technology>:<group>' (others).
 
 local({
   fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -26,14 +32,21 @@ suppressPackageStartupMessages({ library(data.table) })
 args <- commandArgs(TRUE)
 only <- sub("^--only=", "", grep("^--only=", args, value = TRUE))
 steps <- if (length(only)) strsplit(only, ",")[[1]] else c("basket", "hs", "naics", "atlas")
-rebuild_basket <- "--rebuild-basket" %in% args
+basket_techs <- intersect(names(cfg$technologies), cs_trade_basket_technologies())
+if (!length(basket_techs)) basket_techs <- cs_trade_basket_technologies()
+rb <- grep("^--rebuild-basket", args, value = TRUE)
+rebuild_basket <- if (!length(rb)) character() else if (any(rb == "--rebuild-basket")) basket_techs else
+  intersect(basket_techs, unlist(strsplit(sub("^--rebuild-basket=", "", rb), ",")))
 vintage <- cs_vintage()
+cache_from <- trimws(strsplit(Sys.getenv("OPSI_CS_TRADE_CACHE_FROM", ""), ",")[[1]])
+cache_from <- setdiff(cache_from[nzchar(cache_from)], vintage)
 today <- format(Sys.Date(), "%Y-%m-%d")
 years <- 2013:as.integer(Sys.getenv("OPSI_CS_TRADE_LAST_YEAR", "2025"))
 api <- "https://api.census.gov/data/timeseries/intltrade"
 
 conc_dir <- cs_path(cfg, "concordances")
-basket_file <- file.path(conc_dir, "auto_trade_hs6.csv")
+basket_file_for <- function(tech) file.path(conc_dir, paste0(tech, "_trade_hs6.csv"))
+basket_ver_for <- function(tech) paste0(tech, "_trade_hs6 basket v1")
 cty_map <- read.csv(file.path(conc_dir, "trade_census_cty_iso3.csv"), colClasses = "character", na.strings = "")
 
 atlas_dir <- local({
@@ -48,7 +61,14 @@ key <- if (needs_census) cs_key(cfg, "census") else ""
 
 # Local variant of cs_download (same cache, manifest and redaction) with a longer connect timeout:
 # from this machine the TLS handshake with api.census.gov often exceeds curl's 10 s connect default.
+cache_used <- new.env()
 trade_download <- function(source_id, url, file, attempts = 4) {
+  for (v in cache_from) {
+    old <- cs_path(cfg, "raw", source_id, v, file)
+    if (!file.exists(cs_path(cfg, "raw", source_id, vintage, file)) && file.exists(old) && file.size(old) > 0) {
+      cache_used[[old]] <- v; attr(old, "vintage") <- v; return(old)
+    }
+  }
   dir <- cs_raw_dir(cfg, source_id, vintage)
   dest <- file.path(dir, file)
   if (file.exists(dest) && file.size(dest) > 0) return(dest)
@@ -76,7 +96,9 @@ get_json <- function(source_id, url, file) {
   txt <- readLines(p, warn = FALSE)
   m <- tryCatch(jsonlite::fromJSON(paste(txt, collapse = "\n")), error = function(e) NULL)
   if (is.null(m)) { cs_log(cfg, source_id, paste("unparseable response:", file)); return(data.frame()) }
-  cs_trade_parse_census(m)
+  d <- cs_trade_parse_census(m)
+  attr(d, "vintage") <- if (is.null(attr(p, "vintage"))) vintage else attr(p, "vintage")
+  d
 }
 census_url <- function(endpoint, get, preds) {
   q <- paste(c(paste0("get=", paste(get, collapse = ",")), preds, paste0("key=", key)), collapse = "&")
@@ -99,11 +121,18 @@ validate <- function(obs, source_id) {
 # One call per HS heading and flow returns every HS6 code under the heading x every partner x every year
 # (time=from 2013-12 to <last>-12, MONTH=12 = December year-to-date = calendar-year total).
 time_pred <- c(paste0("time=from+", min(years), "-12+to+", max(years), "-12"), "MONTH=12")
-basket <- if (file.exists(basket_file)) read.csv(basket_file, colClasses = "character", na.strings = "") else NULL
+read_basket <- function(tech) { f <- basket_file_for(tech); if (file.exists(f)) read.csv(f, colClasses = "character", na.strings = "") else NULL }
+baskets <- setNames(lapply(basket_techs, read_basket), basket_techs)
+# Activity x HS6 pairs per technology from the mapping files (top-level `technology:`; none = auto).
+map_files <- list.files(file.path(root, cfg$paths$mappings), pattern = "\\.ya?ml$", full.names = TRUE)
+map_yaml <- lapply(map_files, yaml::read_yaml)
+map_tech <- vapply(map_yaml, function(y) if (is.null(y$technology)) "auto" else as.character(y$technology), "")
+map_acts <- function(tech) { y <- map_yaml[map_tech == tech]
+  do.call(rbind, c(list(cs_trade_mapping_hs6(list())), lapply(y, function(z) cs_trade_mapping_hs6(z$activities)))) }
 if (any(c("basket", "hs") %in% steps)) {
   sid <- "census_trade_hs"
-  rules <- cs_trade_basket_rules()
-  heads <- cs_trade_basket_headings(rules)
+  rules_by_tech <- setNames(lapply(basket_techs, cs_trade_basket_rules), basket_techs)
+  heads <- sort(unique(unlist(lapply(rules_by_tech, cs_trade_basket_headings))))
   raw_i <- list(); raw_e <- list()
   for (hd in heads) {
     raw_i[[hd]] <- get_json(sid, census_url("imports/hs", c("I_COMMODITY", "I_COMMODITY_SDESC", "GEN_VAL_YR", "CON_VAL_YR", "CTY_CODE", "CTY_NAME"),
@@ -113,12 +142,17 @@ if (any(c("basket", "hs") %in% steps)) {
     message("hs heading ", hd, ": ", nrow(raw_i[[hd]]), " import rows, ", nrow(raw_e[[hd]]), " export rows")
   }
   raw_i <- raw_i[vapply(raw_i, nrow, 1L) > 0]; raw_e <- raw_e[vapply(raw_e, nrow, 1L) > 0]
+  # Raw vintage of each heading response (current vintage, or an OPSI_CS_TRADE_CACHE_FROM vintage read in place).
+  vint_i <- vapply(raw_i, function(d) attr(d, "vintage"), ""); vint_e <- vapply(raw_e, function(d) attr(d, "vintage"), "")
+  vt <- table(c(vint_i, vint_e))
+  cs_log(cfg, sid, paste("heading responses by raw vintage:", paste(names(vt), vt, sep = "=", collapse = ", ")))
   ri <- do.call(rbind, lapply(raw_i, function(d) d[, c("I_COMMODITY", "I_COMMODITY_SDESC", "GEN_VAL_YR", "CON_VAL_YR", "CTY_CODE", "CTY_NAME", "time")]))
   re <- do.call(rbind, lapply(raw_e, function(d) d[, c("E_COMMODITY", "E_COMMODITY_SDESC", "ALL_VAL_YR", "CTY_CODE", "CTY_NAME", "time")]))
   missing_heads <- setdiff(heads, union(names(raw_i), names(raw_e)))
   if (length(missing_heads)) cs_log(cfg, sid, paste("headings with no data / failed:", paste(missing_heads, collapse = ",")))
 
-  if (is.null(basket) || rebuild_basket) {
+  to_build <- basket_techs[vapply(baskets, is.null, TRUE) | basket_techs %in% rebuild_basket]
+  if (length(to_build)) {
     if (is.na(atlas_dir)) stop("Atlas HS92 folder not found (set OPSI_ATLAS_HS92_DIR).")
     ce <- cs_trade_codes_from_census(re, "E_COMMODITY", "E_COMMODITY_SDESC")
     codes <- cs_trade_codes_from_census(ri, "I_COMMODITY", "I_COMMODITY_SDESC")
@@ -127,19 +161,28 @@ if (any(c("basket", "hs") %in% steps)) {
     osi <- read.csv(file.path(root, "data", "reference", "energy_hs6_master.csv"), colClasses = "character")
     eid <- read.csv(file.path(root, "data", "reference", "electro_industrial_hs6_dictionary.csv"), colClasses = "character")
     hs92 <- unique(fread(file.path(atlas_dir, "hs92_product_year_6.csv"), select = "product_hs92_code", colClasses = list(character = "product_hs92_code"))$product_hs92_code)
-    basket <- cs_trade_build_basket(codes, rules, osi, eid, hs92)
     dir.create(conc_dir, recursive = TRUE, showWarnings = FALSE)
-    write.csv(basket, basket_file, row.names = FALSE, na = "")
-    cs_log(cfg, sid, sprintf("basket: %d HS6 codes in %d groups", nrow(basket), length(unique(basket$product_group))))
+    for (tech in to_build) {
+      # The auto basket keeps its v1 columns (no activity_ids); other technologies list their mapping activities.
+      b <- cs_trade_build_basket(codes, rules_by_tech[[tech]], osi, eid, hs92, activities = if (tech == "auto") NULL else map_acts(tech))
+      write.csv(b, basket_file_for(tech), row.names = FALSE, na = "")
+      baskets[[tech]] <- read_basket(tech)
+      cs_log(cfg, sid, sprintf("basket %s: %d HS6 codes in %d groups", tech, nrow(b), length(unique(b$product_group))))
+      nohs92 <- b$hs6[is.na(b$hs92_code)]
+      if (length(nohs92)) cs_log(cfg, sid, sprintf("basket %s: no HS92 equivalent for %s", tech, paste(nohs92, collapse = ", ")))
+    }
   }
 }
 # HS6 codes named in any mapping file (`hs6:` of pilot and extension activities, e.g. grid power electronics).
-# The HS step keeps their product-level rows as well as the basket's, and the Atlas step does the same, so a new
+# The HS step keeps their product-level rows as well as the baskets', and the Atlas step does the same, so a new
 # technology needs no fetcher change. They are not added to the basket groups.
-map_codes <- unique(unlist(lapply(list.files(file.path(root, cfg$paths$mappings), pattern = "\\.ya?ml$", full.names = TRUE),
-                                  function(mf) unlist(lapply(yaml::read_yaml(mf)$activities, function(a) a$hs6)))))
+map_codes <- unique(unlist(lapply(map_yaml, function(y) unlist(lapply(y$activities, function(a) a$hs6)))))
 map_codes <- map_codes[!is.na(map_codes)]
-single_tech <- function(code) { t <- basket$osi_tech[match(code, basket$hs6)]; ifelse(!is.na(t) & !grepl(";", t), t, NA_character_) }
+# OSI technology of each basket code (identical across baskets: both come from energy_hs6_master).
+basket_osi <- do.call(rbind, lapply(Filter(Negate(is.null), baskets), function(b) b[, c("hs6", "osi_tech")]))
+basket_osi <- basket_osi[!duplicated(basket_osi$hs6), ]
+all_basket_hs6 <- basket_osi$hs6
+single_tech <- function(code) { t <- basket_osi$osi_tech[match(code, basket_osi$hs6)]; ifelse(!is.na(t) & !grepl(";", t), t, NA_character_) }
 
 if ("hs" %in% steps) {
   sid <- "census_trade_hs"
@@ -155,9 +198,9 @@ if ("hs" %in% steps) {
                  c("COMM_LVL=HS10", "E_COMMODITY=8703*", time_pred)), sprintf("hs10_8703_exports_%d_%d.json", min(years), max(years)))
   if (nrow(he)) { u <- cs_trade_unit_values(he, "E_COMMODITY", "ALL_VAL_YR", "QTY_1_YR"); if (nrow(u)) uv[[length(uv) + 1]] <- cbind(flow = "exports", u) }
   uv <- do.call(rbind, uv)
-  keep_hs6 <- union(basket$hs6, map_codes)
-  extra <- setdiff(map_codes, basket$hs6)
-  if (length(extra)) cs_log(cfg, sid, paste("HS6 kept from mapping files (outside the auto basket):", paste(sort(extra), collapse = ", ")))
+  keep_hs6 <- union(all_basket_hs6, map_codes)
+  extra <- setdiff(map_codes, all_basket_hs6)
+  if (length(extra)) cs_log(cfg, sid, paste("HS6 kept from mapping files (outside every basket):", paste(sort(extra), collapse = ", ")))
   miss_heads <- setdiff(unique(substr(extra, 1, 4)), heads)
   if (length(miss_heads)) cs_log(cfg, sid, paste("mapping HS6 under headings not pulled (add to the basket rules to fetch them):", paste(miss_heads, collapse = ", ")))
   imp <- imp[imp$code %in% keep_hs6, ]; exp <- exp[exp$code %in% keep_hs6, ]
@@ -166,13 +209,18 @@ if ("hs" %in% steps) {
   ver <- cs_trade_hs_version(long$year)
   o1 <- cs_trade_census_obs(long, "trade_hs", sid, ver, paste0("intltrade/", long$flow, "/hs COMM_LVL=HS6"), defaults(sid))
   o1$technology_id <- single_tech(o1$classification_code)
+  # Product-level rows carry the vintage of the raw heading response they came from.
+  hd <- substr(long$code, 1, 4)
+  o1$vintage <- ifelse(long$flow == "imports", unname(vint_i[hd]), unname(vint_e[hd]))
+  o1$vintage[is.na(o1$vintage)] <- vintage
 
-  # Basket product-group sums (derived)
-  g <- cs_trade_group_sum(long, basket)
+  # Basket product-group sums (derived), one set per technology basket
+  g <- do.call(rbind, lapply(names(baskets), function(tech) if (!is.null(baskets[[tech]])) cs_trade_group_sum(long, baskets[[tech]], tech)))
   g$month <- "12"; g$partner_mapped <- TRUE; g$cty_code <- NA; g$cty_name <- NA
-  og <- cs_trade_census_obs(g, "trade_hs", sid, "auto_trade_hs6 basket v1 (HS version of each year)", "sum of HS6 basket codes", defaults(sid))
+  g_tech <- cs_trade_basket_tech(g$code)
+  og <- cs_trade_census_obs(g, "trade_hs", sid, paste0(basket_ver_for(g_tech), " (HS version of each year)"), "sum of HS6 basket codes", defaults(sid))
   og$indicator_id <- sub("^trade_hs\\.", "trade_hs.basket_", og$indicator_id)
-  og$evidence_type <- "derived"; og$source_series_id <- paste0("data/capability_space/concordances/auto_trade_hs6.csv:", og$classification_code)
+  og$evidence_type <- "derived"; og$source_series_id <- paste0("data/capability_space/concordances/", g_tech, "_trade_hs6.csv:", og$classification_code)
   og$observation_id <- cs_observation_id(sid, og$indicator_id, og$geo_id, og$classification_code, og$counterpart_geo_id, og$period)
 
   # Derived indicators on HS6 and basket groups (general imports / total exports)
@@ -181,7 +229,7 @@ if ("hs" %in% steps) {
   gi <- both[both$variable == "GEN_VAL_YR", ]; ge <- both[both$variable == "ALL_VAL_YR", ]
   der <- function(ind, code, partner, year, value, unit, pb, series, note = NA_character_)
     data.frame(indicator_id = ind, geo_id = "USA", geo_level = "country", classification_system = "HS",
-               classification_version = ifelse(grepl("^basket:", code), "auto_trade_hs6 basket v1", cs_trade_hs_version(year)),
+               classification_version = ifelse(grepl("^basket:", code), basket_ver_for(cs_trade_basket_tech(code)), cs_trade_hs_version(year)),
                classification_code = code, counterpart_geo_id = partner, period = year, period_type = "annual",
                value = value, unit = unit, price_basis = pb, evidence_type = "derived", quality_flag = "good",
                source_series_id = series, quality_note = note, stringsAsFactors = FALSE)
@@ -260,9 +308,10 @@ if ("atlas" %in% steps) {
   sid <- "atlas_hs92"
   if (is.na(atlas_dir)) stop("Atlas HS92 folder not found (set OPSI_ATLAS_HS92_DIR).")
   f <- file.path(atlas_dir, "hs92_country_product_year_6.csv")
-  hs92_group <- cs_trade_hs92_groups(basket)
+  # One HS92 -> product-group map per technology basket (an HS92 code may sit in several baskets).
+  hs92_groups <- lapply(Filter(Negate(is.null), baskets), cs_trade_hs92_groups)
   # Product-level rows are also kept for every HS6 code named in a mapping file (map_codes above).
-  atlas_codes <- union(hs92_group$hs92_code, map_codes)
+  atlas_codes <- union(unlist(lapply(hs92_groups, function(h) h$hs92_code)), map_codes)
   acc <- new.env(); acc$tot <- list(); acc$bas <- list()
   cb <- function(x, pos) {
     r <- cs_trade_atlas_chunk(x, atlas_codes)
@@ -277,8 +326,12 @@ if ("atlas" %in% steps) {
   tot <- as.data.frame(tot)
   cs_log(cfg, sid, sprintf("atlas: %d basket rows, %d country-years; file read in place: %s", nrow(bas), nrow(tot), basename(f)))
   prod <- cs_trade_atlas_rca(bas, tot)
-  grp <- cs_trade_atlas_groups(bas[bas$product_hs92_code %in% hs92_group$hs92_code, ], hs92_group)
-  grp <- cs_trade_atlas_rca(transform(grp, product_hs92_code = paste0("basket:", product_group)), tot)
+  grp <- do.call(rbind, lapply(names(hs92_groups), function(tech) {
+    h <- hs92_groups[[tech]]
+    x <- cs_trade_atlas_groups(bas[bas$product_hs92_code %in% h$hs92_code, ], h)
+    cs_trade_atlas_rca(transform(x, product_hs92_code = cs_trade_basket_code(product_group, tech)), tot)
+  }))
+  grp_ver <- paste0("HS1992 (", cs_trade_basket_tech(grp$product_hs92_code), "_trade_hs6 basket groups)")
   cs_write_normalized(cfg, prod, sid, "atlas_hs92_basket_country_product_year")
   cs_write_normalized(cfg, grp, sid, "atlas_hs92_basket_country_group_year")
   cs_write_normalized(cfg, tot, sid, "atlas_hs92_country_total_year")
@@ -298,10 +351,10 @@ if ("atlas" %in% steps) {
     base("atlas_hs92.imports", pc, pc$product_hs92_code, pc$import_value, "USD", "nominal", "observed", "hs92_country_product_year_6.csv:import_value"),
     base("atlas_hs92.world_export_share", pc, pc$product_hs92_code, pc$world_share, "share (0-1)", "ratio", "derived", "export_value / sum over countries"),
     base("atlas_hs92.rca", pc, pc$product_hs92_code, pc$rca, "index (Balassa)", "ratio", "derived", "(x_cpy/X_cy)/(W_py/W_y)"),
-    base("atlas_hs92.basket_exports", grp, grp$product_hs92_code, grp$export_value, "USD", "nominal", "derived", "sum of basket HS92 codes (each HS92 code once)", ver = "HS1992 (auto_trade_hs6 basket groups)"),
-    base("atlas_hs92.basket_imports", grp, grp$product_hs92_code, grp$import_value, "USD", "nominal", "derived", "sum of basket HS92 codes (each HS92 code once)", ver = "HS1992 (auto_trade_hs6 basket groups)"),
-    base("atlas_hs92.basket_world_export_share", grp, grp$product_hs92_code, grp$world_share, "share (0-1)", "ratio", "derived", "group exports / world group exports", ver = "HS1992 (auto_trade_hs6 basket groups)"),
-    base("atlas_hs92.basket_rca", grp, grp$product_hs92_code, grp$rca, "index (Balassa)", "ratio", "derived", "(x_cgy/X_cy)/(W_gy/W_y)", ver = "HS1992 (auto_trade_hs6 basket groups)"),
+    base("atlas_hs92.basket_exports", grp, grp$product_hs92_code, grp$export_value, "USD", "nominal", "derived", "sum of basket HS92 codes (each HS92 code once)", ver = grp_ver),
+    base("atlas_hs92.basket_imports", grp, grp$product_hs92_code, grp$import_value, "USD", "nominal", "derived", "sum of basket HS92 codes (each HS92 code once)", ver = grp_ver),
+    base("atlas_hs92.basket_world_export_share", grp, grp$product_hs92_code, grp$world_share, "share (0-1)", "ratio", "derived", "group exports / world group exports", ver = grp_ver),
+    base("atlas_hs92.basket_rca", grp, grp$product_hs92_code, grp$rca, "index (Balassa)", "ratio", "derived", "(x_cgy/X_cy)/(W_gy/W_y)", ver = grp_ver),
     base("atlas_hs92.total_exports", tot, "TOTAL", tot$export_value, "USD", "nominal", "derived", "sum of export_value over all HS92 products", cls = "NONE", ver = "all products"))
   o$status <- st(o$value)
   o$status[is.na(o$value) & grepl("share|rca", o$indicator_id)] <- "not_applicable"

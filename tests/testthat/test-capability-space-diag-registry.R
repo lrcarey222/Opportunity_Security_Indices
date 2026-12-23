@@ -113,3 +113,79 @@ test_that("group RCA and patent specialization equal 1 for an average country", 
   sp <- cs_patent_specialization(pc, pt)
   expect_equal(sp$specialization[sp$geo_id == "A"], 0.5)
 })
+
+test_that("preservation matrix generalises to another technology without changing auto defaults", {
+  expect_identical(cs_preservation_dimensions(), CS_PRESERVATION_DIMENSIONS)
+  gd <- cs_preservation_dimensions("dependence_on_domestic_grid")
+  expect_length(gd, length(CS_PRESERVATION_DIMENSIONS))
+  expect_true("dependence_on_domestic_grid" %in% gd); expect_false("dependence_on_domestic_auto" %in% gd)
+  gice <- data.frame(capability_id = "CAP-MFG-001", n_activities = 1L, relations = "modernization_increasing",
+                     classification = "shared, increasingly important with grid modernization")
+  pm <- cs_preservation_matrix(caps, links[0, ], gice, auto_domains = c("appliances"),
+                               focal_dimension = "dependence_on_domestic_grid", focal_label = "grid equipment",
+                               relation_label = "legacy/modernized-grid", relation_basis = "pilot_mapping_transition",
+                               capability_ids = c("CAP-MFG", "CAP-MFG-001"))
+  expect_equal(sort(unique(pm$capability_id)), c("CAP-MFG", "CAP-MFG-001"))
+  expect_setequal(unique(pm$dimension), gd)
+  cell <- function(id, d) pm[pm$capability_id == id & pm$dimension == d, ]
+  expect_equal(cell("CAP-MFG-001", "dependence_on_domestic_grid")$note,
+               "1 of 2 mapped application domains are outside grid equipment (automotive).")
+  expect_equal(cell("CAP-MFG-001", "obsolescence_exposure")$basis, "pilot_mapping_transition")
+  expect_match(cell("CAP-MFG-001", "obsolescence_exposure")$note, "legacy/modernized-grid relations across 1")
+  # no links -> every link-based cell is unknown
+  expect_true(all(pm$evidence_status[pm$basis == "none" & pm$level == "capability" &
+                  !pm$dimension %in% c("obsolescence_exposure", "dependence_on_domestic_grid")] == "unknown"))
+  w <- cs_preservation_wide(pm, gd)
+  expect_equal(names(w), c("capability_id", gd))
+})
+
+test_that("capability map takes the technology's relation column", {
+  m <- data.frame(activity_id = c("GRD-01", "GRD-02"), capability_id = "CAP-MFG-001",
+                  essentiality = "essential", transition_relation = c("shared", "modernization_new"),
+                  requirement_nature = "process_knowledge", evidence_strength = "moderate", confidence = "medium")
+  cm <- cs_capability_map(m, caps, relation_col = "transition_relation", out_col = "transition_relations")
+  expect_equal(cm$transition_relations, "modernization_new;shared")
+  expect_false("ice_ev_relations" %in% names(cm))
+  expect_error(cs_capability_map(m, caps), "no column ice_ev_relation")
+})
+
+test_that("transition palette maps roles to each technology's values", {
+  auto <- cs_transition_palette(list(new = "ev_new", increasing = "ev_increasing", declining = "ice_declining",
+                                     not_specific = "not_vehicle_specific"))
+  expect_equal(auto[["shared"]], "#7A8B99"); expect_equal(auto[["ev_new"]], "#1B998B")
+  expect_equal(auto[["ice_declining"]], "#E07A5F"); expect_equal(auto[["not_vehicle_specific"]], "#C9B79C")
+  grid <- cs_transition_palette(list(new = "modernization_new", increasing = "modernization_increasing",
+                                     declining = "legacy_declining", not_specific = "not_grid_specific"))
+  expect_equal(unname(grid[c("modernization_new", "modernization_increasing")]), unname(auto[c("ev_new", "ev_increasing")]))
+  expect_error(cs_transition_palette(list(new = "shared")), "Duplicate")
+})
+
+test_that("required capability ids add base capabilities and families", {
+  allcaps <- rbind(
+    data.frame(capability_id = c("CAP-DES", "CAP-DES-003", "CAP-DES-003-grid-inverter", "CAP-MFG-001"),
+               level = c("family", "capability", "manifestation", "capability"),
+               parent_id = c(NA, "CAP-DES", "CAP-DES-003", "CAP-MFG"), family_id = c("CAP-DES", "CAP-DES", "CAP-DES", "CAP-MFG")))
+  m <- data.frame(capability_id = c("CAP-DES-003-grid-inverter", "CAP-MFG-001"))
+  expect_setequal(cs_required_capability_ids(m, allcaps),
+                  c("CAP-DES-003-grid-inverter", "CAP-MFG-001", "CAP-DES-003", "CAP-DES", "CAP-MFG"))
+})
+
+test_that("preservation overrides are split by technology (blank or missing = auto)", {
+  ov <- data.frame(capability_id = c("A", "B", "C"), dimension = "recoverability", evidence_status = "hypothesized",
+                   technology = c("auto", NA, "grid"), stringsAsFactors = FALSE)
+  a <- cs_preservation_overrides_for(ov, "auto")
+  expect_equal(a$capability_id, c("A", "B")); expect_false("technology" %in% names(a))
+  expect_equal(cs_preservation_overrides_for(ov, "grid")$capability_id, "C")
+  expect_null(cs_preservation_overrides_for(ov[1:2, ], "grid"))
+  expect_equal(nrow(cs_preservation_overrides_for(ov[, 1:3], "auto")), 3)
+  expect_null(cs_preservation_overrides_for(NULL, "auto"))
+})
+
+test_that("empty-state evidence inventory has the columns and no rows", {
+  e <- cs_evidence_inventory_empty(c("link_id", "study_id"))
+  expect_equal(names(e), c("link_id", "study_id")); expect_equal(nrow(e), 0)
+  inv <- cs_evidence_inventory(links[0, ], data.frame(study_id = character(0), title = character(0)),
+                               data.frame(finding_id = character(0), effect_sign = character(0)),
+                               data.frame(estimate_id = character(0), estimate = numeric(0)))
+  expect_equal(nrow(inv), 0)
+})

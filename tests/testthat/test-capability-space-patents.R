@@ -95,3 +95,62 @@ test_that("modal country ignores blanks and geocoding outliers", {
   m <- cs_patents_modal_country(c("a", "a", "a", "b", "c"), c("JPN", "PRK", "", NA, "USA"), c(10, 1, 50, 3, 2))
   expect_equal(m, c("JPN", "JPN", "JPN", NA, "USA"))
 })
+
+test_that("scope layers keep separate longest-prefix hierarchies (grid rows never steal auto codes)", {
+  scope <- data.frame(scope_id = c("ADJ-H02J3", "MAT-C22C", "GRD-H02J3", "GRD-H02J3-36", "GRD-C22C38", "GRD-C21D8-12", "GRD-H01T4"),
+                      cpc_prefix = c("H02J3/", "C22C", "H02J3/", "H02J3/36", "C22C38/", "C21D8/12", "H01T4/"))
+  expect_identical(cs_patents_scope_layer(scope$scope_id), c("auto", "auto", "grid", "grid", "grid", "grid", "grid"))
+  codes <- c("H02J3/381", "H02J3/36", "C22C38/02", "C22C21/00", "C21D8/1233", "C21D8/02", "H01T4/08", "H01T13/20", "H02J7/00")
+  m <- cs_patents_scope_match_layered(codes, scope)
+  m <- m[order(m$row, m$layer), ]
+  expect_identical(m$row, c(1L, 1L, 2L, 2L, 3L, 3L, 4L, 5L, 7L))
+  expect_identical(m$scope_id, c("ADJ-H02J3", "GRD-H02J3", "ADJ-H02J3", "GRD-H02J3-36", "MAT-C22C", "GRD-C22C38",
+                                 "MAT-C22C", "GRD-C21D8-12", "GRD-H01T4"))
+  # Auto-layer result is identical to matching against the auto rows alone
+  auto <- m[m$layer == "auto", ]
+  ref <- cs_patents_scope_match(codes, scope[1:2, ])
+  expect_identical(auto$scope_id, ref[!is.na(ref)])
+  expect_equal(nrow(cs_patents_scope_match_layered(c("A01B1/00", NA), scope)), 0L)
+})
+
+test_that("scope check flags duplicate ids, dead duplicate prefixes and domains spanning layers", {
+  ok <- data.frame(scope_id = c("ADJ-H02J3", "GRD-H02J3"), cpc_prefix = c("H02J3/", "H02J3/"), domain = c("adjacent_grid", "smart_grid"))
+  expect_equal(nrow(cs_patents_scope_check(ok)), 0L)
+  bad <- data.frame(scope_id = c("GRD-A", "GRD-A", "GRD-B", "PWR-X"), cpc_prefix = c("H02B", "H02H", "H02B", "H02M"),
+                    domain = c("grid_switchgear_protection", "grid_switchgear_protection", "grid_switchgear_protection", "grid_switchgear_protection"))
+  iss <- cs_patents_scope_check(bad)
+  expect_setequal(iss$check, c("duplicate_scope_id", "duplicate_prefix_in_layer", "domain_in_several_layers"))
+})
+
+test_that("the shipped scope list passes the integrity check", {
+  sc <- utils::read.csv(file.path(root, "data", "capability_space", "concordances", "patents_cpc_scope.csv"), stringsAsFactors = FALSE)
+  expect_equal(nrow(cs_patents_scope_check(sc)), 0L)
+  expect_true(all(c("grid_transformers", "grid_switchgear_protection", "grid_cables_insulation", "grid_power_electronics",
+                    "smart_grid", "electrical_steel") %in% sc$domain[startsWith(sc$scope_id, "GRD-")]))
+})
+
+test_that("scope sets: the unsuffixed set is the auto layer, others are named by suffix", {
+  auto <- list(layers = "auto", table_suffix = ""); grid <- list(layers = c("grid", "auto"), table_suffix = "_auto_grid")
+  st <- cs_patents_scope_sets(list(grid, NULL, auto, auto), c("auto", "grid"))
+  expect_equal(vapply(st, function(s) s$suffix, ""), c("", "_auto_grid"))
+  expect_equal(st[[1]]$layers, "auto"); expect_equal(st[[2]]$layers, c("auto", "grid"))
+  expect_error(cs_patents_scope_sets(list(grid), c("auto", "grid")), "table_suffix ''")
+  expect_error(cs_patents_scope_sets(list(auto, list(layers = "wind", table_suffix = "_w")), c("auto", "grid")), "unknown")
+  expect_error(cs_patents_scope_sets(list(auto, list(layers = "grid", table_suffix = "")), c("auto", "grid")), "two different")
+  expect_equal(cs_patents_scope_table("patents_in_scope", auto), "patents_in_scope")
+  expect_equal(cs_patents_scope_table("patents_in_scope", grid), "patents_in_scope_auto_grid")
+  expect_equal(cs_patents_scope_table("patents_in_scope", NULL), "patents_in_scope")
+})
+
+test_that("shipped technology specs: auto uses the auto layer only and excludes every grid domain", {
+  skip_if_not_installed("yaml")
+  sc <- utils::read.csv(file.path(root, "data", "capability_space", "concordances", "patents_cpc_scope.csv"), stringsAsFactors = FALSE)
+  spec <- lapply(c(auto = "auto", grid = "grid"), function(t)
+    yaml::read_yaml(file.path(root, "config", "capability_space", "technologies", t, "networks.yml"))$D)
+  st <- cs_patents_scope_sets(lapply(spec, function(d) d$patent_scope), unique(cs_patents_scope_layer(sc$scope_id)))
+  expect_identical(st[[1]], list(suffix = "", layers = "auto"))
+  expect_equal(unlist(spec$auto$csv_domain_layers), "auto")
+  dom <- cs_patents_layer_domains(sc, "auto")
+  expect_true(all(unlist(spec$auto$main_domains) %in% dom))
+  expect_length(intersect(dom, cs_patents_layer_domains(sc, "grid")), 0)
+})

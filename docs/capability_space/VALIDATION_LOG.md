@@ -37,3 +37,9 @@ The battery-cell plant rows in `data/capability_space/curated/us_battery_cell_pl
 ## Credential hygiene
 
 BEA echoes the API UserID in responses. The BEA fetchers scrub it before writing raw files, and about 23 early raw files were scrubbed after the fact. No key is written to any committed file; keys are read from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USPTO_KEY`) through `cs_key()`.
+
+## 2026-12-21: Census country concordance (grid pilot)
+
+The grid chart showed Taiwan's share of US imports at zero for every grid HS6 code and year. The cause was in `data/capability_space/concordances/trade_census_cty_iso3.csv`: 29 territories had the literal string `NA` as their ISO3 code, because the World Bank WDI list used for matching omits them. Those included Taiwan (5830), Kosovo, Gaza and the West Bank, and the French overseas departments. Their rows were dropped as missing.
+
+ISO3 codes now come from ISO2 via `countrycode`, with Kosovo as XKX and Gaza and the West Bank as PSE. The trade observations were rebuilt from the 2026-12-18 cache, with no new API calls. Taiwan now shows $1.48bn of 850440 imports in 2025, and no observation has a missing partner. The auto pilot's diagnostics are unaffected: they use Census world totals, so these territories sat in the "Other" residual.

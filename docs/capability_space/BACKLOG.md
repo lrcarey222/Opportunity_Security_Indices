@@ -34,7 +34,7 @@ Ordered by what most limits the pilot's evidence today. P1 = blocks a diagnostic
 | 16 | Add an `uncertainty_type` vocabulary (CI, SE, relative standard error, noise-infusion flag). |
 | 17 | ~~Register every source in `config/source_register.yml` at merge.~~ Done 2026-12-16: 25 module sources registered (`atlas_hs92` is the manifest file `hs92_country_product_year_6`; `cs_derived_bea_io` and `oecd_patent_statistics` need no row). Add a row for each new source. |
 | 18 | Vintage-stamp the module through the change layer before it feeds the Explorer. |
-| 19 | Grid power electronics as a full pilot: add NAICS 335999/335311 to `industries:` and a power-electronics HS basket to the Census trade pull. |
+| 19 | Grid equipment pilot. Done 2026-12-22 (`GRID_PILOT.md`): activity mapping, eight new capabilities, patents, occupations, producer prices, lead-time evidence and Outputs A-I. Still to do: expert review of the mapping, literature links (Output H is empty) and grid-specific HS splits. |
 | 20 | Network component for the Explorer (no force-directed graph exists in the dashboard today). |
 
 ## Not in scope, by design

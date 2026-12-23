@@ -1,0 +1,212 @@
+# Outputs D (innovation profile), E (patent / input-output / co-location relatedness) and F (production network):
+# spec for the auto pilot. Read by scripts/capability_space/diag_networks.R --technology=auto (the default).
+# These are the code lists, labels and chart texts that used to be literals in the script; the auto outputs do not
+# change when this file is used. Codes are strings: CPC subclasses ("B60L"), BEA I-O codes ("336111", "3361MV"),
+# relatedness sector ids (data/capability_space/concordances/relatedness_sectors*.csv).
+technology: auto
+# Outputs go to <diagnostics>/<output_subdir>/{D_innovation_profile,E_relatedness,F_production_network} ("" = top level).
+output_subdir: ""
+# Extra relatedness sectors (beyond relatedness_sectors.csv) used only by this technology: none for auto.
+extra_sectors_file: null
+
+# --- D. Innovation profile ---------------------------------------------------------------------------------
+D:
+  # Patent-level tables read by D3-D6 and the patent methods of E: the scope layers they cover and the suffix of
+  # their names (patents_in_scope<suffix>, cooccurrence_..., citation_flows_...; written by fetch_patents.R).
+  # "" is the auto layer alone, so these outputs do not move when another technology adds scope rows.
+  patent_scope: {layers: [auto], table_suffix: ""}
+  # D1/D2 CSVs: csv_domains = explicit list (null = no list filter); csv_domain_layers = keep the domains of these
+  # scope layers. Charts show main_domains.
+  csv_domains: null
+  csv_domain_layers: [auto]
+  main_domains: [conventional_vehicle, electric_vehicle, battery, power_electronics, manufacturing_process,
+                 production_equipment, software_controls, materials]
+  # D3: patents counted (null = every in-scope patent; else patents whose scope_layers include this layer).
+  d3_layer: null
+  # D4/D5/D6 focal patents: those carrying any of these CPC subclasses (prefix match on cpc_subclasses).
+  focal_subclasses: [B60K, B60L, B60W, B62D, B60R, B60T, B60G, F02B, F02D, F02F, F02M, F01N, F16H]
+  focal_layer: null          # null = select focal patents by focal_subclasses
+  focal_noun: vehicle        # used in CSV column names (vehicle_patents, vehicle_subclass, ...)
+  # D4: adjacent groups (label -> CPC prefixes).
+  adjacent:
+    H01M: [H01M]
+    H02M: [H02M]
+    H02K: [H02K]
+    B25J: [B25J]
+    B23K: [B23K]
+    G05B: [G05B]
+    "B64*": [B64]
+    H02J: [H02J]
+    "H01L/H10*": [H01L, H10]
+  d4_by_domain: false
+  # D5: adjacent subclasses for the focal-subclass link table; heatmap subclasses (focal set first).
+  d5_adjacent_subclasses: [H01M, H02M, H02K, B25J, B23K, G05B, B64B, B64C, B64D, B64F, B64G, B64U, H02J, H01L, H10D]
+  d5_links_scope: in_scope    # in_scope = all in-scope subclass pairs; focal = pairs touching the focal set
+  heatmap_extra: [H01M, H02K, H02M, H02P, H02J, H01L, H10D, H01F, G05B, G01R, G01M, B25J, B23K, B23P, B23Q, B21D,
+                  B22D, C22C, B64C, B64D]
+  # D6: citation groups. The focal subclasses map to focal_group; other codes use this map, then the CPC
+  # section fallbacks of cs_diag_networks_cpc_group(); groups not in group_levels collapse to other_group.
+  focal_group: "vehicle subclasses (focal set)"
+  citation_groups:
+    H01M: "battery (H01M)"
+    H02K: "motors, power electronics, grid"
+    H02M: "motors, power electronics, grid"
+    H02P: "motors, power electronics, grid"
+    H02J: "motors, power electronics, grid"
+    H01L: "motors, power electronics, grid"
+    H10D: "motors, power electronics, grid"
+    H01F: "motors, power electronics, grid"
+    B25J: "manufacturing & production equipment"
+    B23K: "manufacturing & production equipment"
+    B23P: "manufacturing & production equipment"
+    B23Q: "manufacturing & production equipment"
+    B21D: "manufacturing & production equipment"
+    B21J: "manufacturing & production equipment"
+    B22D: "manufacturing & production equipment"
+    G05B: "control & measurement (G05B, G01M, G01R)"
+    G01M: "control & measurement (G05B, G01M, G01R)"
+    G01R: "control & measurement (G05B, G01M, G01R)"
+    C22C: "materials & chemistry"
+    C01D: "materials & chemistry"
+    C01G: "materials & chemistry"
+  group_levels: ["vehicle subclasses (focal set)", "other vehicle subclasses (B60/B62)", "battery (H01M)",
+                 "motors, power electronics, grid", "manufacturing & production equipment",
+                 "control & measurement (G05B, G01M, G01R)", "computing (G06)", "Y tagging schemes"]
+  other_group: "other (incl. materials, aerospace, nuclear, unclassified)"
+  direction_sources: "sources: cited by vehicle-subclass patents"
+  direction_users: "users: in-scope non-vehicle patents citing vehicle subclasses"
+
+# --- E. Relatedness ----------------------------------------------------------------------------------------
+E:
+  focals: [auto_vehicles, auto_parts]
+  # Sectors shown in the F5 Rasmussen chart as the technology's own industries.
+  own_sectors: [auto_vehicles, auto_bodies, auto_parts]
+  # Co-location universe: counties with an establishment in any of these NAICS codes, CBP 2012-2016. Fixed list (the
+  # county codes pulled for the auto pilot), so county codes pulled for other technologies do not enlarge it.
+  colocation_universe_naics: ["3361", "336111", "336112", "336120", "3362", "3363", "33631", "33632", "33633", "33634",
+                              "33635", "33636", "33637", "33639", "335911", "335312", "334413", "3364", "3353",
+                              "333514", "333511"]
+
+# --- F. Production network ---------------------------------------------------------------------------------
+F:
+  # F1: detail buyers (label -> BEA detail industry codes); F6 focal groups (id -> codes, label).
+  buyers:
+    "336111 Automobiles": ["336111"]
+    "336112 Light trucks & utility vehicles": ["336112"]
+    "336120 Heavy trucks": ["336120"]
+    "3363xx Motor vehicle parts (aggregate)": ["336310", "336320", "3363A0", "336350", "336360", "336370", "336390"]
+  f1_ncol: 2
+  # All detail codes of the technology's own industries (flagged in F4 / F6 tables).
+  own_codes: ["336111", "336112", "336120", "336211", "336212", "336213", "336214",
+              "336310", "336320", "3363A0", "336350", "336360", "336370", "336390"]
+  own_label: "motor-vehicle industry"
+  # F2: summary-level target column (1997-2023).
+  summary_target: "3361MV"
+  summary_target_label: "3361MV"
+  summary_coverage_flag: null
+  # F3: users of the technology's commodities (auto: auto-parts rows; user groups by code list).
+  f3:
+    type: commodity_users_grouped
+    rows: ["336310", "336320", "3363A0", "336350", "336360", "336370", "336390"]
+    user_groups:
+      "Vehicle assembly (3361xx)": ["336111", "336112", "336120"]
+      "Bodies & trailers (3362xx)": ["336211", "336212", "336213", "336214"]
+      "Other parts makers (3363xx)": ["336310", "336320", "3363A0", "336350", "336360", "336370", "336390"]
+    fd_labels:
+      F01000: "Personal consumption (households)"
+      F04000: "Exports"
+      F03000: "Change in private inventories"
+      "^F02": "Private fixed investment"
+      "^F(06|07|10)": "Government"
+    csv: F3_auto_parts_users_detail_2017
+    indicator_id: "use_before_redefinitions_pro (rows 3363xx summed)"
+    note: "Share of total use of auto-parts commodities (intermediate + final, excl. imports column); millions USD"
+  # F4: auto = share of commodity output sold as intermediate input to motor-vehicle industries (derived obs).
+  f4:
+    type: intermediate_sales_share
+    detail_indicator: io_drv.share_sales_to_mv_detail
+    detail_indicator_narrow: io_drv.share_sales_to_mv_assembly_detail
+    summary_indicator: io_drv.share_sales_to_mv_summary
+    detail_csv: F4_share_of_output_sold_to_mv_detail_2017
+    summary_csv: F4_share_of_output_sold_to_mv_summary_1997_2023
+    own_flag_column: is_motor_vehicle_code
+    legend_all: "to all motor-vehicle industries (3361-3363)"
+    legend_narrow: "to vehicle assemblers only (3361xx)"
+  # F5: groups highlighted in the detail scatter; summary codes compared over time.
+  f5_own_group: "motor vehicles, bodies, parts"
+  f5_summary_codes: ["3361MV", "3364OT", "333", "334", "335", "331", "332", "326"]
+  # F6: focal groups whose input mix is compared with every detail industry.
+  f6_focals:
+    AUTO_ASSEMBLY: {codes: ["336111", "336112", "336120"], label: "Vehicle assembly (336111/112/120)"}
+    AUTO_PARTS: {codes: ["336310", "336320", "3363A0", "336350", "336360", "336370", "336390"], label: "Motor vehicle parts (3363xx)"}
+  f6_csv: F6_industries_sharing_inputs_with_autos_detail_2017
+  f6_png: F6_industries_sharing_inputs_with_autos
+
+# --- Derived I-O observations written by scripts/capability_space/fetch_bea_io_mne.R ---------------------------
+# summary / detail: target columns whose direct / total requirement vectors are written (io_sum.* / io_det.*_<code>).
+# share_of_sales: share of each commodity's domestic output sold as intermediate input to the targets (a code
+# list, or a regex over the table's industry codes).
+io_targets:
+  summary: ["3361MV"]
+  detail: ["336111", "336112", "336120", "336211", "336212", "336213", "336214", "336310", "336320", "336350",
+           "336360", "336370", "336390", "3363A0", "335911"]
+  share_of_sales:
+    - {indicator: io_drv.share_sales_to_mv_summary, level: summary, targets: ["3361MV"]}
+    - {indicator: io_drv.share_sales_to_mv_detail, level: detail, target_pattern: "^336[123][0-9A-Z]{2}$|^3361MV$"}
+    - {indicator: io_drv.share_sales_to_mv_assembly_detail, level: detail, target_pattern: "^3361[0-9A-Z]{2}$"}
+
+# --- Chart texts (title / subtitle / caption) ------------------------------------------------------------------
+charts:
+  coverage: null   # appended to every caption when set
+  D1:
+    title: "US utility patents by technological domain, 1976-2025"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), uspto_pv.grants_frac / grants_by_filing_year_frac.\nDomains inferred from CPC (patents_cpc_scope.csv); CPC current applied retroactively.\nFiling years 2022-2025 truncated (pending applications)."
+  D2:
+    title: "Inventor-country shares of US-granted patents by domain (grant year)"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), uspto_pv.grants_frac. US grants only:\nhome bias over-represents US inventors; foreign applicants file selectively in the US. Domains inferred from CPC."
+  D3:
+    title: "In-scope patents by innovation type (inferred from CPC), grant year"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), patents_in_scope table. Type is a CPC-based hint, not an\nexamination of claims; Y02P/Y02T tags and retroactive CPC reclassification affect levels."
+  D4:
+    title: "Share of vehicle patents also classified in adjacent CPC subclasses, by grant year"
+    subtitle: "Vehicle patents = any of B60G/K/L/R/T/W, B62D, F01N, F02B/D/F/M, F16H; whole counts"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), patents_in_scope. CPC current is applied retroactively (H01M50 2021, H10D 2025,\nB64U 2023), so early shares use today's scheme. Co-classification shows overlapping subject matter, not knowledge flows."
+  D5:
+    title: "Co-classification among selected in-scope CPC subclasses, patents granted 2021-2025"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), cooccurrence_subclass_period5_in_scope (in-scope patents only).\nCo-classification is overlapping subject matter, not a knowledge flow. 2021-25 is the most reclassification-sensitive period."
+  D6:
+    title: "Citation flows around vehicle CPC subclasses, by grant period of the citing patent"
+    subtitle: "Left: what vehicle-subclass patents cite. Right: which in-scope non-vehicle subclasses cite vehicle subclasses"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), citation_flows_subclass_in_scope (US patent-to-patent citations only).\nUsers are limited to in-scope citing patents. Citations include examiner-added ones; they are a partial, noisy trace of knowledge flows."
+  F1:
+    title: "Largest direct inputs of US motor-vehicle industries, 2017 detail benchmark"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage): use and import matrices before redefinitions. Imported part assumes each buyer imports\nthe economy-wide import share of a commodity. I-O linkages are transactions, not knowledge spillovers."
+  F2_direct:
+    title: "Top summary-level suppliers of motor vehicles, bodies, trailers and parts (3361MV): direct requirements, 1997-2023"
+    caption: "Source: BEA I-O summary, 2024 comprehensive-update vintage (xlsx): use and import matrices before redefinitions.\nNon-benchmark years are partly modelled; import split assumes import proportionality. Transactions, not knowledge spillovers."
+  F2_total:
+    title: "Top suppliers of 3361MV: total (direct + indirect) requirements, 1997-2023"
+    caption: "Source: BEA I-O summary, 2024 vintage (xlsx): CxC_Domestic published; all-origin CxC recomputed from after-redefinitions make/use\n(industry-technology, scrap-adjusted). Not mixed with the 2026 API vintage. Transactions, not knowledge spillovers."
+  F3:
+    title: "Who uses US auto-parts commodities (3363xx)? Detail benchmark 2017"
+    subtitle: "Share of total use (intermediate and final, before redefinitions, producers' prices); grey bars break down 'Other industries'"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage), use table before redefinitions, rows 336310-336390 summed.\nI-O linkages are transactions, not knowledge spillovers."
+  F4_detail:
+    title: "Non-automotive commodities most dependent on US motor-vehicle industries' purchases, 2017"
+    subtitle: "Domestically produced intermediate sales to motor-vehicle industries / total commodity output"
+    caption: "Source: cs_derived_bea_io io_drv.share_sales_to_mv_detail / _assembly_detail (BEA I-O detail 2017, 2024 vintage).\nDirect intermediate sales only (no indirect or replacement-market demand); import proportionality. Transactions, not knowledge spillovers."
+  F4_summary:
+    title: "Summary commodities most dependent on motor-vehicle industry purchases (3361MV), 1997-2023"
+    subtitle: "Domestic intermediate sales to 3361MV / total commodity output (top 7 by 2019-2023 average)"
+    caption: "Source: cs_derived_bea_io io_drv.share_sales_to_mv_summary (BEA I-O summary, 2024 vintage xlsx). Non-benchmark years partly modelled.\nDirect intermediate sales only. Transactions, not knowledge spillovers."
+  F5_detail:
+    title: "Rasmussen backward and forward linkage indices, US detail industries, 2017"
+    caption: "Source: cs_derived_bea_io io_drv.rasmussen_backward_detail / forward_detail (BEA IxI total requirements, detail 2017, 2024 vintage).\nDemand-pull centrality in money flows; forward index is a weak supply-side measure. Not knowledge spillovers."
+  F5_summary:
+    title: "Rasmussen backward linkage, motor vehicles (3361MV) vs other manufacturing, summary level 1997-2025"
+    caption: "Source: cs_derived_bea_io io_drv.rasmussen_backward_summary (BEA API IxI total requirements, 2026 annual-update vintage).\nIncludes imported inputs' output equivalents as in BEA total requirements. Transactions, not knowledge spillovers."
+  F6:
+    title: "Detail industries whose input mix most resembles autos', 2017"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage), direct requirements CxI after redefinitions. Shared purchased inputs,\nnot shared know-how; I-O linkages are transactions, not knowledge spillovers."
+  E_agreement:
+    caption: "Sources: E_relatedness/*.csv (patents: USPTO PatentsView; I-O: BEA detail 2017; co-location: CBP 2012-16; occupational methods\nwhere present). Similarity is potential overlap, not feasibility of redeployment; methods are not combined."

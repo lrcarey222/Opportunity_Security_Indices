@@ -1,24 +1,37 @@
-activity_id,name,description,vehicle_scope,osi_technology,aib_nodes,naics,hs6
-GPE-01,"Grid-scale inverter and converter design (PV, storage, HVDC/FACTS)",,not_vehicle,Electric Grid;Solar;Batteries,static-converters-and-inverters;power-electronics-components,335999;335311,850440;850490
-GPE-02,Power module and converter manufacturing,,not_vehicle,Electric Grid;Semiconductors,power-semiconductors;static-converters-and-inverters,334413;335999,854129;850440
-GPE-03,Transformer and magnetics manufacturing for converters,,not_vehicle,Electric Grid,transformers;grain-oriented-electrical-steel-goes,335311,850421;850422;850423;850431
-ACT-01,Vehicle architecture and product development,,both,Electric Vehicles,electric-and-plug-in-cars,336111;336112;541330,
-ACT-02,Body and chassis engineering,,both,,,336111;336112;33633;33634;33637,870710;870790;870830;870880
-ACT-03,"Stamping, casting, forging and machining",,both,,,33637;3315;3321;3327;33631;33635,870829;840991;848340
-ACT-04,"Precision tooling, dies and molds",,both,,,333514;333511;333517,848071;848041;820730;846229
-ACT-05,Conventional engines and transmissions,,ice,,,33631;33635;336310;336350,840734;840820;840991;840999;870840
-ACT-06,Electric motors and drivetrains,,ev,Electric Vehicles,electric-motors;motor-and-generator-parts;rare-earth-permanent-magnets;non-oriented-electrical-steel-ngo,335312;33632;33635,850132;850133;850134;850300;850511
-ACT-07,Power electronics and semiconductors,,ev,Electric Vehicles;Semiconductors;Electric Grid,power-semiconductors;static-converters-and-inverters;power-electronics-components;integrated-circuits,334413;33632;335999,854129;854121;850440;854231;854239
-ACT-08,Battery materials and components,,ev,Batteries,lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals;manganese-dioxide-emd;cathode-materials-and-precursors;synthetic-graphite-anode-grade;battery-materials-foil-electrolyte;accumulator-parts-and-separators,325180;331410;335911;326113,282520;283691;284190;380110;741011;760711
-ACT-09,Battery cell manufacturing,,ev,Batteries,li-ion-cells-and-packs,335911,850760
-ACT-10,Battery pack manufacturing and integration,,ev,Batteries;Electric Vehicles,li-ion-cells-and-packs,335911;33632;336390,850760;850790
-ACT-11,Battery management systems,,ev,Batteries;Electric Vehicles,li-ion-cells-and-packs;integrated-circuits,33632;334413,850790;854239
-ACT-12,Thermal management,,both,Electric Vehicles,ev-components,336390;3334,841520;870891
-ACT-13,Embedded software and vehicle controls,,both,Electric Vehicles,automatic-controllers;integrated-circuits,336111;33632;5112,854231;903289
-ACT-14,Industrial automation and robotics,,both,,,333249;333922;3361,847950;853710
-ACT-15,Manufacturing equipment,,both,Batteries;Semiconductors,semiconductor-manufacturing-equipment,3335;333249;333517,845710;846229;847989;851521;847950
-ACT-16,Final vehicle assembly,,both,Electric Vehicles,electric-and-plug-in-cars;electric-buses-trucks-and-tractors,336111;336112;336120,870322;870323;870324;870340;870360;870380
-ACT-17,"Testing, quality assurance and certification",,both,Electric Vehicles,,3361;541380,903180;902480
-ACT-18,Supplier development and coordination,,both,,,3361;3363,
-ACT-19,"Factory design, construction and production ramp-up",,both,Electric Vehicles;Batteries,,236210;541330;3361;335911,
-ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854912
+activity_id,name,description,vehicle_scope,technology,segment,osi_technology,aib_nodes,naics,hs6
+GRD-01,Grain-oriented electrical steel (GOES) production,,not_vehicle,grid,both,Electric Grid,grain-oriented-electrical-steel-goes,331110;331221,722511;722611
+GRD-02,Amorphous and nanocrystalline core alloys (rapid-solidification ribbon) and amorphous cores,,not_vehicle,grid,distribution,Electric Grid,,331110;335311,
+GRD-03,"Transformer core manufacturing (slitting, cutting, step-lap stacking, wound cores)",,not_vehicle,grid,both,Electric Grid,transformer-components,335311,850490
+GRD-04,"Transformer windings and insulation system (conductor, CTC, paper/pressboard, drying, impregnation)",,not_vehicle,grid,both,Electric Grid,transformer-components;copper-wire-and-rod,335311;331420;335929,854411;854419;740811;847981
+GRD-05,"Large power transformer design and engineering (GSU, autotransformer, HVDC converter transformer)",,not_vehicle,grid,transmission,Electric Grid,transformers,335311;541330,850423
+GRD-06,Large power transformer manufacturing and factory acceptance testing,,not_vehicle,grid,transmission,Electric Grid,transformers,335311,850422;850423
+GRD-07,"Distribution transformer manufacturing (pad-mount, pole-mount, dry-type)",,not_vehicle,grid,distribution,Electric Grid,transformers,335311,850421;850432;850433;850434
+GRD-08,"Bushings, on-load tap changers and transformer accessories",,not_vehicle,grid,transmission,Electric Grid,insulators-and-bushings;transformer-components;switchgear-and-protection,335311;335313;327110,854690;853590;850490
+GRD-09,"Line and station insulators and surge arresters (porcelain, glass, composite; ZnO)",,not_vehicle,grid,both,Electric Grid,insulators-and-bushings;switchgear-and-protection,327110;327212;335313,854610;854620;854690;853540
+GRD-10,"HV/EHV and submarine power cable and accessories (XLPE extrusion, joints, terminations)",,not_vehicle,grid,transmission,Electric Grid,power-cables;other-cables-and-conductors,335929;331420,854460;854449
+GRD-11,"Overhead conductors (ACSR, AAAC, advanced composite-core) and conductor wire",,not_vehicle,grid,both,Electric Grid,overhead-conductors;aluminium-wire-rod;copper-wire-and-rod,331318;331420;332618,761410;761490;741300;760511;740811
+GRD-12,"MV/HV switchgear and circuit breakers (AIS, GIS, vacuum, SF6-free)",,not_vehicle,grid,both,Electric Grid,switchgear-and-protection;switchgear-components,335313,853521;853529;853530;853510;853720;853590;853890
+GRD-13,"Protection relays, IEDs and substation automation (IEC 61850)",,not_vehicle,grid,both,Electric Grid,switchgear-and-protection;automatic-controllers;sensors-and-controller-parts,335314;334513;335313,903289;853720;853710
+GRD-14,"Grid power electronics systems (HVDC LCC/VSC, FACTS/STATCOM, grid-forming PCS)",,not_vehicle,grid,interface,Electric Grid;Batteries;Solar,static-converters-and-inverters;power-electronics-components;power-semiconductors,335999;335311;541330,850440;850490;850450;853210;854130
+GRD-15,"Grid-grade power semiconductor modules (press-pack IGBT, HV SiC, thyristors)",,not_vehicle,grid,interface,Electric Grid;Semiconductors,power-semiconductors,334413,854129;854130;854110
+GRD-19,"Grid equipment testing and certification infrastructure (high-power, impulse, type-test labs)",,not_vehicle,grid,both,Electric Grid,,541380;334515,903033;903039
+ACT-01,Vehicle architecture and product development,,both,auto,,Electric Vehicles,electric-and-plug-in-cars,336111;336112;541330,
+ACT-02,Body and chassis engineering,,both,auto,,,,336111;336112;33633;33634;33637,870710;870790;870830;870880
+ACT-03,"Stamping, casting, forging and machining",,both,auto,,,,33637;3315;3321;3327;33631;33635,870829;840991;848340
+ACT-04,"Precision tooling, dies and molds",,both,auto,,,,333514;333511;333517,848071;848041;820730;846229
+ACT-05,Conventional engines and transmissions,,ice,auto,,,,33631;33635;336310;336350,840734;840820;840991;840999;870840
+ACT-06,Electric motors and drivetrains,,ev,auto,,Electric Vehicles,electric-motors;motor-and-generator-parts;rare-earth-permanent-magnets;non-oriented-electrical-steel-ngo,335312;33632;33635,850132;850133;850134;850300;850511
+ACT-07,Power electronics and semiconductors,,ev,auto,,Electric Vehicles;Semiconductors;Electric Grid,power-semiconductors;static-converters-and-inverters;power-electronics-components;integrated-circuits,334413;33632;335999,854129;854121;850440;854231;854239
+ACT-08,Battery materials and components,,ev,auto,,Batteries,lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals;manganese-dioxide-emd;cathode-materials-and-precursors;synthetic-graphite-anode-grade;battery-materials-foil-electrolyte;accumulator-parts-and-separators,325180;331410;335911;326113,282520;283691;284190;380110;741011;760711
+ACT-09,Battery cell manufacturing,,ev,auto,,Batteries,li-ion-cells-and-packs,335911,850760
+ACT-10,Battery pack manufacturing and integration,,ev,auto,,Batteries;Electric Vehicles,li-ion-cells-and-packs,335911;33632;336390,850760;850790
+ACT-11,Battery management systems,,ev,auto,,Batteries;Electric Vehicles,li-ion-cells-and-packs;integrated-circuits,33632;334413,850790;854239
+ACT-12,Thermal management,,both,auto,,Electric Vehicles,ev-components,336390;3334,841520;870891
+ACT-13,Embedded software and vehicle controls,,both,auto,,Electric Vehicles,automatic-controllers;integrated-circuits,336111;33632;5112,854231;903289
+ACT-14,Industrial automation and robotics,,both,auto,,,,333249;333922;3361,847950;853710
+ACT-15,Manufacturing equipment,,both,auto,,Batteries;Semiconductors,semiconductor-manufacturing-equipment,3335;333249;333517,845710;846229;847989;851521;847950
+ACT-16,Final vehicle assembly,,both,auto,,Electric Vehicles,electric-and-plug-in-cars;electric-buses-trucks-and-tractors,336111;336112;336120,870322;870323;870324;870340;870360;870380
+ACT-17,"Testing, quality assurance and certification",,both,auto,,Electric Vehicles,,3361;541380,903180;902480
+ACT-18,Supplier development and coordination,,both,auto,,,,3361;3363,
+ACT-19,"Factory design, construction and production ramp-up",,both,auto,,Electric Vehicles;Batteries,,236210;541330;3361;335911,
+ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,auto,,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854912

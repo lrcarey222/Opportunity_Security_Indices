@@ -400,6 +400,12 @@ capabilities:
   complements: [CAP-EQP-001]
   transferability: {status: partially_evidenced, note: "Motor and transformer lamination and winding processes are shared with industrial motors and grid magnetics."}
   refs: []
+  manifestations:
+    - id: CAP-PRO-007-transformer-core
+      name: Transformer core cutting and step-lap stacking
+      technology: Electric Grid
+      note: Mitred step-lap joints, burr and flatness control set the gap between built-in and design core loss (grid pilot addition 2026-12-21, AI-drafted).
+      ice_ev_relation: not_vehicle_specific
 
 - id: CAP-PRO-008
   name: Metal casting and die-casting process engineering
@@ -1044,4 +1050,155 @@ capabilities:
   related: [CAP-PRO-001, CAP-MFG-002]
   complements: [CAP-PRO-001]
   transferability: {status: partially_evidenced, note: "Management practices explain a large share of productivity dispersion and transfer via multinationals (Bloom & Van Reenen line of work; to be linked in the Evidence Base)."}
+  refs: []
+
+# ---------------------------------------------------------------- Grid pilot additions (2026-12-21)
+# AI-drafted for the grid equipment pilot (mappings/grid_activities.yml) from engineering literature and DOE/industry
+# reports; NOT yet reviewed by a sector expert. G1/G2 justifications are in docs/capability_space/GRID_PILOT.md.
+- id: CAP-PRO-010
+  name: Flat-rolled specialty and electrical steel process engineering
+  definition: Process engineering for hot and cold rolling, continuous and box annealing, decarburising, insulating coatings and domain refinement of specialty flat steels, including grain-oriented (GOES) and non-oriented electrical steel.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Engineering and Technology, Chemistry, Physics]
+  skills: [Operations Analysis, Quality Control Analysis, Science]
+  soc: ["17-2131", "51-4021", "51-4023", "51-4051"]
+  equipment: [cold rolling mills, continuous annealing lines, box annealing furnaces, laser domain-refinement lines]
+  processes: [cold rolling, decarburisation annealing, secondary recrystallisation, coating, domain refinement]
+  cpc: [C21D8/12, H01F1/147, C22C38]
+  naics: ["331110", "331221"]
+  applications: [grid_equipment, automotive, industrial_machinery, appliances]
+  related: [CAP-SCI-002, CAP-PRO-007]
+  complements: [CAP-SCI-002, CAP-SCL-002]
+  transferability: {status: hypothesized, note: "Used for GOES (transformers), non-oriented steel (motors, incl. EV traction motors) and advanced high-strength steel; whether capability transfers between grades is untested."}
+  refs: []
+  manifestations:
+    - id: CAP-PRO-010-goes
+      name: Grain-oriented electrical steel (GOES) production
+      technology: Electric Grid
+      note: Goss-texture secondary recrystallisation and high-permeability grades; one US producer; a transformer supply bottleneck.
+      ice_ev_relation: not_vehicle_specific
+
+- id: CAP-PRO-011
+  name: Wire and cable manufacturing process engineering
+  definition: Process engineering for rod rolling, wire drawing, stranding, continuous insulation extrusion and cross-linking, and cable armouring.
+  family: CAP-PRO
+  knowledge: [Production and Processing, Engineering and Technology, Mechanical]
+  skills: [Operations Analysis, Quality Control Analysis]
+  soc: ["17-2112", "51-4021", "51-4072", "51-9041"]
+  equipment: [wire drawing machines, stranders, extrusion lines, catenary curing lines]
+  processes: [drawing, stranding, insulation extrusion, cross-linking]
+  cpc: [H01B13, B21C1]
+  naics: ["335929", "331420", "331318", "332618"]
+  applications: [grid_equipment, automotive, energy_equipment, data_center_equipment]
+  related: [CAP-PRO-002, CAP-DES-009]
+  complements: [CAP-EQP-001]
+  transferability: {status: hypothesized, note: "Shared across power cable, building wire, magnet wire and automotive harness wire; HV and submarine cable add insulation know-how (CAP-DES-009)."}
+  refs: []
+
+- id: CAP-DES-009
+  name: High-voltage insulation and dielectric systems engineering
+  definition: "Design of insulation systems above about 1 kV: insulation coordination, field grading, cellulose and oil, XLPE, epoxy and resin-impregnated paper, gas insulation, drying and impregnation."
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Physics, Chemistry, Design]
+  skills: [Technology Design, Science, Mathematics]
+  soc: ["17-2071", "17-2131", "17-3023"]
+  equipment: [partial-discharge test sets, impulse generators, vacuum drying ovens]
+  processes: [insulation coordination, field grading design, vapour-phase drying, impregnation]
+  cpc: [H01B3, H01B17, H01B19, H01F27/32, H02G15]
+  naics: ["335311", "335929", "335932", "327110", "335313"]
+  applications: [grid_equipment, power_generation_engines, rail, energy_equipment]
+  related: [CAP-SYS-003, CAP-SCI-002]
+  complements: [CAP-TST-005]
+  transferability: {status: hypothesized, note: "Shared by transformers, cables, GIS, bushings and HV rotating machines; distinct from vehicle HV systems at 1 kV or below (CAP-SYS-003)."}
+  refs: []
+
+- id: CAP-DES-010
+  name: Static electromagnetic apparatus (transformer and reactor) design
+  definition: Electromagnetic, thermal and mechanical design of power, distribution, converter and traction transformers and reactors, including short-circuit withstand and stray-loss control.
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Physics, Design, Mathematics]
+  skills: [Technology Design, Mathematics, Systems Analysis]
+  soc: ["17-2071", "17-2141", "17-3023"]
+  equipment: [electromagnetic simulation software, short-circuit test facilities]
+  processes: [electromagnetic design, thermal design, short-circuit force analysis]
+  cpc: [H01F27, H01F30, H01F38]
+  naics: ["335311"]
+  applications: [grid_equipment, rail, renewable_inverters]
+  related: [CAP-DES-004, CAP-DES-009]
+  complements: [CAP-PRO-007, CAP-TST-005]
+  transferability: {status: hypothesized, note: "A defensible alternative is a manifestation of CAP-DES-004 (rotating machines); kept separate because patent groups and design tools differ. Reviewer question."}
+  refs: []
+
+- id: CAP-DES-011
+  name: Current interruption and switching apparatus design
+  definition: Design of interrupters (vacuum and gas), arc quenching, contact systems and operating mechanisms for AC and DC switching and protection devices.
+  family: CAP-DES
+  knowledge: [Engineering and Technology, Physics, Design, Mechanical]
+  skills: [Technology Design, Troubleshooting, Science]
+  soc: ["17-2071", "17-2141", "17-3023"]
+  equipment: [synthetic test circuits, high-speed arc diagnostics]
+  processes: [interrupter design, mechanism design, dielectric recovery analysis]
+  cpc: [H01H33, H01H9, H01H71, H02B]
+  naics: ["335313", "335314"]
+  applications: [grid_equipment, stationary_storage, automotive, rail, industrial_machinery]
+  related: [CAP-DES-009, CAP-DES-001]
+  complements: [CAP-TST-005]
+  transferability: {status: hypothesized, note: "Shared by HV/MV and LV breakers, tap-changer diverters and DC contactors for EV and storage systems."}
+  refs: []
+  manifestations:
+    - id: CAP-DES-011-sf6-free
+      name: SF6-free switchgear design
+      technology: Electric Grid
+      note: Vacuum, clean-air and fluoronitrile-mixture designs required as the EU F-gas Regulation (EU) 2024/573 phases out SF6.
+      ice_ev_relation: not_vehicle_specific
+
+- id: CAP-SYS-004
+  name: Power-system engineering and grid integration
+  definition: Network-level analysis and integration of equipment into power systems (load flow, short-circuit and protection coordination, interconnection and inverter-based-resource studies, grid codes).
+  family: CAP-SYS
+  knowledge: [Engineering and Technology, Physics, Mathematics, Computers and Electronics]
+  skills: [Systems Analysis, Mathematics, Complex Problem Solving]
+  soc: ["17-2071", "17-3023"]
+  equipment: [power-system simulation software, real-time digital simulators]
+  processes: [load-flow studies, protection coordination, interconnection studies]
+  cpc: [H02J3, H02H]
+  naics: ["541330", "221121", "335314"]
+  applications: [grid_equipment, renewable_inverters, data_center_equipment, stationary_storage]
+  related: [CAP-DES-003, CAP-SFT-001]
+  complements: [CAP-DES-003]
+  transferability: {status: hypothesized, note: "Practised by utilities, equipment makers, HVDC and storage integrators and large industrial power users; distinct from converter hardware design (CAP-DES-003)."}
+  refs: []
+
+- id: CAP-SFT-005
+  name: Operational-technology (OT and ICS) cybersecurity
+  definition: Security engineering for industrial control and protection systems (substation automation, SCADA, IEDs), including secure-by-design devices and compliance with critical-infrastructure standards.
+  family: CAP-SFT
+  knowledge: [Computers and Electronics, Telecommunications, Engineering and Technology, Public Safety and Security]
+  skills: [Systems Analysis, Troubleshooting, Complex Problem Solving]
+  soc: ["15-1212", "15-1244"]
+  equipment: [OT security test beds]
+  processes: [threat modelling, secure firmware development, penetration testing]
+  cpc: [H04L63, H04L9]
+  naics: ["541512", "335314"]
+  applications: [grid_equipment, industrial_machinery, cross_cutting]
+  related: [CAP-SFT-003, CAP-SFT-001]
+  complements: [CAP-SFT-003]
+  transferability: {status: hypothesized, note: "Shared across grid, water, pipelines and manufacturing control systems; classification-based observability is weak."}
+  refs: []
+
+- id: CAP-TST-005
+  name: High-voltage and high-power testing
+  definition: Type and routine testing of HV equipment (lightning and switching impulse, partial discharge, short-circuit and making/breaking, cable prequalification) in specialised laboratories.
+  family: CAP-TST
+  knowledge: [Engineering and Technology, Physics, Public Safety and Security]
+  skills: [Quality Control Analysis, Operations Monitoring, Troubleshooting]
+  soc: ["17-3023", "17-2071"]
+  equipment: [impulse generators, short-circuit generators, synthetic test circuits, partial-discharge test sets]
+  processes: [impulse testing, short-circuit type testing, partial-discharge measurement]
+  cpc: [G01R31]
+  naics: ["541380", "335311", "335313"]
+  applications: [grid_equipment, rail, energy_equipment]
+  related: [CAP-TST-002, CAP-TST-004]
+  complements: [CAP-SCN-004]
+  transferability: {status: hypothesized, note: "High-power laboratories are scarce shared assets (industrial commons); observing the capability needs a facility list rather than a classification code."}
   refs: []

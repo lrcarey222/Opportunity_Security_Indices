@@ -50,3 +50,35 @@ ADJ-H02J3,H02J3/,main_group,"Circuit arrangements for AC mains or AC distributio
 ADJ-H01F27,H01F27/,main_group,Details of transformers or inductances,adjacent_grid,product,inferred,no,
 ADJ-B64,B64,class,"Aircraft; aviation; cosmonautics",adjacent_aerospace,product,inferred,no,
 ADJ-G21,G21,class,Nuclear physics; nuclear engineering,adjacent_nuclear,product,inferred,no,
+GRD-H01F27,H01F27/,main_group,Details of transformers or inductances,grid_transformers,product,inferred,no,"Grid layer (GRD- rows are matched separately from the auto rows): same prefix as ADJ-H01F27 (auto layer, adjacent_grid), so a patent counts in both domains but once per domain. Includes small electronic inductors"
+GRD-H01F30,H01F30/,main_group,Fixed transformers not covered by H01F19,grid_transformers,product,inferred,no,
+GRD-H01F38,H01F38/,main_group,Adaptations of transformers or inductances for specific applications or functions,grid_transformers,product,inferred,no,"Includes instrument transformers (H01F38/20-38) but also ignition coils (H01F38/12) and rotary transformers"
+GRD-H01F41,H01F41/,main_group,"Apparatus or processes for manufacturing magnets, inductances or transformers",grid_transformers,process,inferred,no,"Also covers permanent-magnet and motor/generator core manufacture (shared with electric machines)"
+GRD-H01F1-147,H01F1/147,group_prefix,Soft-magnetic metals or alloys characterised by composition (incl. Fe-Si electrical steel),electrical_steel,materials,inferred,no,"H01F1/147 and subgroups (H01F1/14766 Fe-Si); also Ni-Fe and amorphous/nanocrystalline alloys"
+GRD-H01F1-16,H01F1/16,group_prefix,Soft-magnetic metals or alloys in the form of sheets (laminations),electrical_steel,materials,inferred,no,
+GRD-C21D8-12,C21D8/12,group_prefix,Deformation plus heat treatment in manufacturing articles with special electromagnetic properties (electrical steel sheet),electrical_steel,process,inferred,no,"C21D8/12 and subgroups C21D8/1205-1294 (grain-oriented and non-oriented electrical steel)"
+GRD-C22C38,C22C38/,main_group,"Ferrous alloys, e.g. steel alloys",grid_steel_alloys_broad,materials,inferred,no,"All steel alloy compositions; electrical steel is a small part, so kept out of the electrical_steel domain. Same CPCs also sit inside MAT-C22C (auto layer, materials)"
+GRD-H02B,H02B,subclass,"Boards, substations or switching arrangements for the supply or distribution of electric power (switchgear)",grid_switchgear_protection,product,inferred,no,
+GRD-H01H33,H01H33/,main_group,High-tension or heavy-current switches with arc-extinguishing or arc-preventing means (circuit breakers),grid_switchgear_protection,product,inferred,no,
+GRD-H01H9,H01H9/,main_group,"Details of switching devices (incl. tap changers, H01H9/0005)",grid_switchgear_protection,product,inferred,no,"Broad: also low-voltage switch details (arc quenching, interlocks)"
+GRD-H01H71,H01H71/,main_group,Details of protective switches or relays (circuit breakers),grid_switchgear_protection,product,inferred,no,"Mostly low-voltage miniature and moulded-case breakers"
+GRD-H02H,H02H,subclass,Emergency protective circuit arrangements,grid_switchgear_protection,product,inferred,no,"Includes protection of non-grid equipment (motors, batteries, electronics)"
+GRD-H01T1,H01T1/,main_group,Details of spark gaps,grid_switchgear_protection,product,inferred,no,"H01T taken by main group: spark plugs (H01T13/21), ionisers (H01T23) and corona devices (H01T19) left out"
+GRD-H01T2,H01T2/,main_group,Spark gaps comprising auxiliary triggering means,grid_switchgear_protection,product,inferred,no,
+GRD-H01T4,H01T4/,main_group,Overvoltage arresters using spark gaps,grid_switchgear_protection,product,inferred,no,
+GRD-H01C7-12,H01C7/12,group_prefix,"Overvoltage protection resistors (varistors, metal-oxide surge arresters)",grid_switchgear_protection,product,inferred,no,"Also board-level electronic varistors"
+GRD-H01B3,H01B3/,main_group,Insulators or insulating bodies characterised by the insulating materials,grid_cables_insulation,materials,inferred,no,"Includes dielectric materials for electronics and capacitors"
+GRD-H01B7,H01B7/,main_group,Insulated conductors or cables characterised by their form,grid_cables_insulation,product,inferred,no,"Includes data cables, cable harnesses (H01B7/0045) and ignition cables"
+GRD-H01B9,H01B9/,main_group,Power cables,grid_cables_insulation,product,inferred,no,
+GRD-H01B13,H01B13/,main_group,Apparatus or processes for manufacturing conductors or cables,grid_cables_insulation,process,inferred,no,
+GRD-H01B17,H01B17/,main_group,Insulators or insulating bodies characterised by their form (incl. bushings),grid_cables_insulation,product,inferred,no,
+GRD-H01B19,H01B19/,main_group,Apparatus or processes for manufacturing insulators or insulating bodies,grid_cables_insulation,process,inferred,no,
+GRD-H02G,H02G,subclass,Installation of electric cables or lines; connecting or supporting cables and lines,grid_cables_insulation,product,inferred,no,"Includes building wiring, conduits and cable management as well as overhead lines (H02G7)"
+GRD-H02J3,H02J3/,main_group,Circuit arrangements for AC mains or AC distribution networks (residual),smart_grid,product,inferred,no,"Grid layer: same prefix as ADJ-H02J3 (auto layer, adjacent_grid), counted once per domain. Residual after H02J3/01, 3/18 and 3/36 below; includes DER integration (3/38) and storage (3/32)"
+GRD-H02J3-01,H02J3/01,group_prefix,Arrangements for reducing harmonics or ripples in AC networks,grid_power_electronics,product,inferred,no,
+GRD-H02J3-18,H02J3/18,group_prefix,"Reactive power compensation in AC networks (series/shunt compensators, SVC, STATCOM)",grid_power_electronics,product,inferred,no,
+GRD-H02J3-36,H02J3/36,group_prefix,Transfer of power between AC networks via HVDC links,grid_power_electronics,product,inferred,no,
+GRD-H02J13,H02J13/,main_group,Remote monitoring or remote control of equipment in a power distribution network,smart_grid,software,inferred,no,
+GRD-Y04S,Y04S,subclass,"Smart grids: power network operation integrated with communication or information technologies (tagging scheme)",smart_grid,software,inferred,no,"Includes Y04S30 (EV and transport applications of smart grids)"
+GRD-Y02E40,Y02E40/,main_group,"Efficient electrical power generation, transmission or distribution (FACTS, power filtering, reactive compensation, superconducting equipment)",grid_power_electronics,product,inferred,no,Residual Y02E40 after Y02E40/70
+GRD-Y02E40-70,Y02E40/70,group_prefix,Smart grids as climate-mitigation technology in energy generation and distribution,smart_grid,software,inferred,no,

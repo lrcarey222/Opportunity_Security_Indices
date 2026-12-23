@@ -1,0 +1,26 @@
+item,pct_change,source,kind
+Circuit breakers (January 2021 to March 2025),47,Curated: Wood Mackenzie with American Clean Power,curated statement
+Insulators (January 2021 to March 2025),45,Curated: Wood Mackenzie with American Clean Power,curated statement
+HV switchgear (January 2021 to March 2025),35,Curated: Wood Mackenzie with American Clean Power,curated statement
+MV switchgear (January 2021 to March 2025),50,Curated: Wood Mackenzie with American Clean Power,curated statement
+Power transformers (unit prices) (since 2019),77,Curated: POWER magazine citing Wood Mackenzie,curated statement
+Generator step-up transformers (unit prices) (since 2019),45,Curated: POWER magazine citing Wood Mackenzie,curated statement
+"Distribution transformers (some classes, unit prices), up to (since 2019)",95,Curated: POWER magazine citing Wood Mackenzie,curated statement
+Iron & steel mills (PCU331110) (2019-2025),42.7194336606531,BLS PPI (annual means),BLS PPI
+Transformer manufacturing industry (PCU335311) (2019-2025),75.5657016326261,BLS PPI (annual means),BLS PPI
+Switchgear industry (PCU335313) (2019-2025),66.915649365992,BLS PPI (annual means),BLS PPI
+Relay & industrial control industry (PCU335314) (2019-2025),44.841656658014,BLS PPI (annual means),BLS PPI
+Other communication & energy wire (PCU335929) (2019-2025),75.4636211268211,BLS PPI (annual means),BLS PPI
+All other electrical equipment (PCU335999) (2019-2025),34.2463482573544,BLS PPI (annual means),BLS PPI
+Cold-rolled steel sheet & strip (WPU101707; electrical-steel proxy) (2019-2025),59.655410590944,BLS PPI (annual means),BLS PPI
+Transformers & power regulators (WPU1174) (2019-2025),74.7694601099177,BLS PPI (annual means),BLS PPI
+Power & distribution transformers ex parts (WPU117409) (2019-2025),80.6341109736854,BLS PPI (annual means),BLS PPI
+Iron & steel mills (PCU331110) (2021-2025),-14.4471211301107,BLS PPI (annual means),BLS PPI
+Transformer manufacturing industry (PCU335311) (2021-2025),47.7608486253397,BLS PPI (annual means),BLS PPI
+Switchgear industry (PCU335313) (2021-2025),52.6676139382184,BLS PPI (annual means),BLS PPI
+Relay & industrial control industry (PCU335314) (2021-2025),39.3146264207192,BLS PPI (annual means),BLS PPI
+Other communication & energy wire (PCU335929) (2021-2025),32.3075133292222,BLS PPI (annual means),BLS PPI
+All other electrical equipment (PCU335999) (2021-2025),19.9606115649496,BLS PPI (annual means),BLS PPI
+Cold-rolled steel sheet & strip (WPU101707; electrical-steel proxy) (2021-2025),-31.7063962717999,BLS PPI (annual means),BLS PPI
+Transformers & power regulators (WPU1174) (2021-2025),46.2703137889651,BLS PPI (annual means),BLS PPI
+Power & distribution transformers ex parts (WPU117409) (2021-2025),51.9384372324019,BLS PPI (annual means),BLS PPI

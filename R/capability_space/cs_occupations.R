@@ -195,6 +195,22 @@ cs_occupations_parse_series_id <- function(series_id) {
 
 cs_occupations_soc_dash <- function(soc6) paste0(substr(soc6, 1, 2), "-", substr(soc6, 3, 6))
 
+# SOC 2018 codes that OEWS publishes but the O*NET-SOC 2019 taxonomy does not carry as a '.00' base code,
+# so a request list built from O*NET bases never asks for them. O*NET keeps the SOC 2010 detail 51-2022
+# (electrical and electronic equipment assemblers) and 51-2023 (electromechanical equipment assemblers);
+# SOC 2018 merged both into 51-2028, which is the only code OEWS publishes. The broad groups 51-2020 and
+# 51-2090 are OEWS aggregates published where detailed assembler cells are not. level: detailed | broad.
+cs_occupations_soc2018_supplement <- function() {
+  data.frame(
+    soc = c("51-2028", "51-2020", "51-2090"),
+    title = c("Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",
+              "Electrical, Electronic, and Electromechanical Assemblers (SOC broad group)",
+              "Miscellaneous Assemblers and Fabricators (SOC broad group)"),
+    level = c("detailed", "broad", "broad"),
+    onet_codes = c("51-2022.00; 51-2023.00", "51-2021.00; 51-2022.00; 51-2023.00", "51-2092.00; 51-2099.00"),
+    stringsAsFactors = FALSE)
+}
+
 # Split a vector into batches of at most `size` (BLS API v2: 50 series per request).
 cs_occupations_batches <- function(x, size = 50) {
   x <- unique(x)
