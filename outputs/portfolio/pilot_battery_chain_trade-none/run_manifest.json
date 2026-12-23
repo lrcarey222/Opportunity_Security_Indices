@@ -1,0 +1,11 @@
+{
+  "dataset": "pilot_battery_chain_trade-none",
+  "data_status": "pilot",
+  "inputs_checksum": "07294c0802cc9257000acf1c017aa9970002a3bf0003b767000dcfc8351782f635dcec170004f35000017a4d0001764042fe4d2c",
+  "git_commit": "6effd515",
+  "solver": "HiGHS via highs 1.15.1.2",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": true,
+  "runtime_seconds": 331.9,
+  "note": "Pilot: see data_gaps.csv"
+}

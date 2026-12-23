@@ -3,7 +3,8 @@
 # Decision variables
 #   z[i,t,1] in {0,1}   start intervention i in year t (its base tranche)
 #   z[i,t,k] in [0,1]   k >= 2: extra tranches of a scalable intervention, z[i,t,k] <= z[i,t,k-1], each with benefits
-#                       (integer when tranche_cost_mult is set: learning makes later plants cheaper, so plants are whole and ordered)
+#                       (integer when tranche_cost_mult is set: plants are whole and built in order; when every plant costs the same,
+#                       z[i,t,2] is an integer count of plants 2..K)
 #                       scaled by decay^(k-1) at the same cost (piecewise-linear diminishing returns)
 #   w[p,y]   in {0,1}   both interventions of interaction p have started by year y (linearised product)
 #   c[m]     in {0,1}   compact m adopted (fixed by the international scenario: forced = 1, off = 0, optional free)
@@ -52,12 +53,16 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     # committed existing-policy capacity (instruments "existing_policy") is not a choice: one start at its earliest year, fixed on
     committed <- identical(r$instruments, "existing_policy")
     t0 <- max(years[1], r$earliest_start)
+    # existing powers can lapse: no start after authority_ends when the scenario enforces end dates (committed plants are exempt)
+    last_i <- if (!committed && isTRUE(sc$institutional$enforce_end_dates) && identical(r$authority_status, "existing") && isTRUE(!is.na(r$authority_ends))) min(last_start, r$authority_ends) else last_start
     for (t in if (committed) t0 else seq(t0, last_start)) {
-      if (t > last_start && !committed) next
+      if (t > last_i && !committed) next
       base <- NA
-      for (k in seq_len(K)) {
+      # identical whole plants (tranche_cost_mult "1", no decay): z[i,t,2] counts plants 2..K in one integer variable
+      count <- K > 2 && identical(r$tranche_cost_mult, "1") && isTRUE(is.na(r$tranche_decay) || r$tranche_decay == 1)
+      for (k in if (count) 1:2 else seq_len(K)) {
         # With learning (falling cost per plant) the programme is non-convex: plants are whole units built in order.
-        v <- addvar(sprintf("z[%s,%d,%d]", r$intervention_id, t, k), if (k == 1 || pm_has_learning(r)) "I" else "C", lb = if (committed) 1 else 0)
+        v <- addvar(sprintf("z[%s,%d,%d]", r$intervention_id, t, k), if (k == 1 || pm_has_learning(r)) "I" else "C", lb = if (committed) 1 else 0, ub = if (count && k == 2) K - 1 else 1)
         if (k == 1) base <- v
         zrows[[length(zrows) + 1]] <- data.frame(var = v, i = i, id = r$intervention_id, t = t, k = k, base = base,
                                                  capability_id = r$capability_id, delivery = r$delivery,
@@ -113,7 +118,20 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   # tranche k only after tranche k-1 (same intervention and start year): z[k] <= z[k-1]
   for (j in which(Z$k > 1)) {
     prev <- Z$var[Z$id == Z$id[j] & Z$t == Z$t[j] & Z$k == Z$k[j] - 1]
-    addrow(sprintf("tranche[%s]", vn[Z$var[j]]), "tranche", c(Z$var[j], prev), c(1, -1), "<=", 0)
+    addrow(sprintf("tranche[%s]", vn[Z$var[j]]), "tranche", c(Z$var[j], prev), c(1, -max(1, vub[Z$var[j]])), "<=", 0)   # a plant count needs the first plant
+  }
+  # second wave of a programme: starts only once the first wave's n-th plant is finished (its lead time, plus any delay), and
+  # both waves together stay within the programme's plant limit
+  fol <- if (is.null(iv$follows)) character(nrow(iv)) else iv$follows
+  for (j in which(nzchar(fol[X$i]))) {
+    r <- iv[X$i[j], ]; b <- iv[iv$intervention_id == r$follows, , drop = FALSE]
+    lag <- if (nrow(b)) max(1, pm_num0(b$lead_time_years[1]) + pm_delay(sc)) else 0
+    pre <- Z$var[Z$id == r$follows & Z$t <= X$t[j] - lag]   # plants of the first wave started early enough to be finished
+    addrow(sprintf("follow_on[%s,%d]", r$intervention_id, X$t[j]), "prerequisite", c(pre, X$var[j]), c(rep(1, length(pre)), -r$follows_min_plants), ">=", 0)
+  }
+  for (b in unique(fol[nzchar(fol)])) {
+    v <- Z$var[Z$id == b | fol[Z$i] == b]
+    if (length(v)) addrow(paste0("programme_plants[", b, "]"), "tranche", v, rep(1, length(v)), "<=", max(iv$follows_max_total[fol == b]))
   }
   # exclusive groups and shared projects
   grp <- list()
@@ -261,6 +279,49 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   op <- data$outcome_params
   dcaps <- if (!is.null(op) && nrow(op)) intersect(op$capability_id[op$key == "deploy_avoided_mt_per_unit"], capt$capability_id) else character(0)
   for (cid in dcaps) for (d in dis) for (yr in ryears) stage_expr(cid, d, yr)
+  # climate term: gross transition potential (Mt) of trusted supply in one disruption and year, default the first listed
+  # disruption and the last resilience year. Net potential = this minus the no-new-policy baseline (pm_run adds it to the
+  # epsilon row). Weights are pm_tp_coef(), signed, exactly as in the reporting LPs and transition_potential_mt.
+  tp_d <- sc$objective$climate_disruption %||% dis[1]
+  tp_y <- as.integer(sc$objective$climate_year %||% (if (length(ryears)) max(ryears) else NA))
+  tpv <- list(vars = integer(0), coefs = numeric(0), const = 0, disruption = tp_d, year = tp_y)
+  if (length(dcaps) && tp_d %in% dis && isTRUE(tp_y %in% ryears)) for (cid in dcaps) {
+    k <- pm_tp_coef(data, cid, tp_y); if (is.na(k) || k == 0) next
+    e <- stage_expr(cid, tp_d, tp_y)
+    tpv$vars <- c(tpv$vars, e$vars); tpv$coefs <- c(tpv$coefs, k * e$coefs); tpv$const <- tpv$const + k * e$const
+  }
+  # EV assembly value kept (docs/portfolio/EV_ASSEMBLY_DESIGN.md): value-weighted trusted cells up to demand, in the climate
+  # disruption and year. Built whenever the dataset has vehicles_k_per_unit outcome_params (continuous kept variables with no
+  # cost, so the optimum is unchanged unless the objective or an epsilon row uses them); pm_flow_max "vehicle" reports from it.
+  # value lost = vvv$at_risk - value kept; vehicles lost = vvv$vehicles_at_risk - sum(vvv$veh x kept).
+  vvv <- list(vars = integer(0), coefs = numeric(0), veh = numeric(0), const = 0, at_risk = 0, vehicles_at_risk = 0, disruption = tp_d, year = tp_y)
+  eps0 <- sc$objective$epsilon %||% list()
+  v_used <- !is.null(eps0$vehicle_loss_max) || !is.null(eps0$vehicle_loss_max_share) || (obj_type == "weighted" && !is.null(sc$objective$weights$vehicle_value))
+  if (tp_d %in% dis && isTRUE(tp_y %in% ryears)) for (cid in capt$capability_id) {
+    k <- pm_vehicle_coef(data, cid, tp_y); if (is.na(k[["value"]]) || k[["value"]] == 0) next
+    e <- stage_expr(cid, tp_d, tp_y); D <- demand[[cid]]
+    kv <- addvar(sprintf("vkept[%s,%s,%d]", cid, tp_d, tp_y), "C", 0, D)   # cells reaching vehicle lines count up to demand only
+    addrow(sprintf("vehicle_cap[%s,%s,%d]", cid, tp_d, tp_y), "chain", c(kv, e$vars), c(1, -e$coefs), "<=", e$const)
+    vvv$vars <- c(vvv$vars, kv); vvv$coefs <- c(vvv$coefs, k[["value"]]); vvv$veh <- c(vvv$veh, k[["vehicles"]])
+    vvv$at_risk <- vvv$at_risk + k[["value"]] * D; vvv$vehicles_at_risk <- vvv$vehicles_at_risk + k[["vehicles"]] * D
+  }
+  # expected-value weight by period (objective$vehicle_periods: list of year, share): value kept is measured in each period's own
+  # test year, so a purchase that has lapsed by then earns nothing for that period. Later years use the climate year's demand
+  # and vehicle coefficients. Without periods the whole weight sits on the climate year.
+  vper <- if (obj_type == "weighted" && !is.null(sc$objective$weights$vehicle_value)) sc$objective$vehicle_periods else NULL
+  vpl <- list(); reported <- names(stage_cov)
+  for (pq in vper) {
+    y <- as.integer(pq$year); if (!y %in% years) stop("vehicle_periods year outside the horizon: ", y)
+    if (y == tp_y) { vpl[[length(vpl) + 1]] <- list(vars = vvv$vars, coefs = vvv$coefs * as.numeric(pq$share)); next }
+    for (cid in capt$capability_id) {
+      k <- pm_vehicle_coef(data, cid, tp_y); if (is.na(k[["value"]]) || k[["value"]] == 0) next
+      e <- stage_expr(cid, tp_d, y)
+      kv <- addvar(sprintf("vkept[%s,%s,%d]", cid, tp_d, y), "C", 0, demand[[cid]])
+      addrow(sprintf("vehicle_cap[%s,%s,%d]", cid, tp_d, y), "chain", c(kv, e$vars), c(1, -e$coefs), "<=", e$const)
+      vpl[[length(vpl) + 1]] <- list(vars = kv, coefs = k[["value"]] * as.numeric(pq$share))
+    }
+  }
+  if (v_used && !length(vvv$vars)) stop("the vehicle value term needs vehicles_k_per_unit_<year> outcome_params and the climate disruption/year among the scenario's disruptions and resilience years")
   # material balance: what domestic makers and backfill draw from an input cannot exceed the input's trusted supply
   for (key in names(pool)) {
     pl <- pool[[key]]; e <- stage_cov[[key]]$expr
@@ -309,6 +370,15 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   if (!is.null(eps$afford_max)) addrow("eps_afford_max", "epsilon", affv$vars, affv$coefs, "<=", eps$afford_max, req = TRUE, scale = abs(eps$afford_max) + 1)
   if (!is.null(eps$jobs_min)) addrow("eps_jobs_min", "epsilon", jobv$vars, jobv$coefs, ">=", eps$jobs_min, req = TRUE, scale = abs(eps$jobs_min) + 1)
   if (!is.null(eps$competitive_min)) addrow("eps_competitive_min", "epsilon", compv$vars, compv$coefs, ">=", eps$competitive_min, req = TRUE, scale = abs(eps$competitive_min) + 1)
+  if (!is.null(eps$transition_min)) {   # net Mt over the no-new-policy baseline (transition_baseline_mt, set by pm_run)
+    if (!length(tpv$vars)) stop("epsilon transition_min needs deploy_avoided_mt_per_unit outcome_params and the climate disruption/year among the scenario's disruptions and resilience years")
+    tb <- as.numeric(eps$transition_baseline_mt %||% 0)
+    addrow("eps_transition_min", "epsilon", tpv$vars, tpv$coefs, ">=", eps$transition_min + tb - tpv$const, req = TRUE, scale = abs(eps$transition_min) + 1)
+  }
+  # EV assembly value lost ($m, whole cutoff) <= max  <=>  value kept >= at_risk - max; _share is max as a share of at_risk
+  vmax <- if (!is.null(eps$vehicle_loss_max_share)) eps$vehicle_loss_max_share * vvv$at_risk else eps$vehicle_loss_max
+  if (!is.null(vmax))
+    addrow("eps_vehicle_loss_max", "epsilon", vvv$vars, vvv$coefs, ">=", vvv$at_risk - vmax, req = TRUE, scale = abs(vmax) + 1)
 
   # ---- objective ----
   nv <- length(vn); obj <- numeric(nv); maximize <- TRUE
@@ -326,6 +396,8 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     if (!is.null(wt$affordability)) acc(affv, -wt$affordability / s("affordability"))
     if (!is.null(wt$competitive)) acc(compv, wt$competitive / s("competitive"))
     if (!is.null(wt$fiscal)) acc(fisv, -wt$fiscal / s("fiscal"))
+    if (!is.null(wt$transition)) acc(tpv, wt$transition / s("transition"))
+    if (!is.null(wt$vehicle_value)) for (e in if (length(vpl)) vpl else list(vvv)) acc(e, wt$vehicle_value / s("vehicle_value"))   # $ of EV value kept per $ of the other terms
     acc(fisv, -1e-6)
   } else stop("Unknown objective type: ", obj_type)
 
@@ -349,10 +421,10 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     metrics = list(fiscal_pv = sc_fiscal_pv, exposure = sc_exposure, econ_pv = sc_econ, resource_pv = sc_res, emissions = sc_em,
                    jobs = sc_jobs, afford_pv = sc_aff, competitive = sc_comp, partner_benefit = sc_pben, partner_fiscal = sc_pfis,
                    investment = sc_inv, investment_private = sc_invp),
-    expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv),
+    expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv, transition = tpv, vehicle_value = vvv),
     var = data.frame(name = vn, type = vt, lb = vlb, ub = vub),
     row = data.frame(name = rn, group = rg, dir = rdir, rhs = rrhs, requirement = rreq, scale = rscale),
-    A = list(i = ri, j = ci, v = vv, nrow = length(rn), ncol = nv), obj = obj, maximize = maximize, mvar = mvar, stage_cov = stage_cov, flow_vars = flow_vars,
+    A = list(i = ri, j = ci, v = vv, nrow = length(rn), ncol = nv), obj = obj, maximize = maximize, mvar = mvar, stage_cov = stage_cov, stage_reported = reported, flow_vars = flow_vars,
     diagnose = diagnose
   )
 }
