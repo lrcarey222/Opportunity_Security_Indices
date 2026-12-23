@@ -37,7 +37,7 @@ Every observation carries a `status`. Zero, missing, suppressed and withheld are
 | NBER-CES not acquired | No 6-digit TFP or capital before BLS coverage (1987) | #1 |
 | OEWS latest year only | Occupational profile is a snapshot; ACS gives the history in coarser codes | #2 |
 | Capability mappings AI-drafted | B and I inherit draft status | #3 |
-| Literature links at family level | I is mostly inherited evidence | #4 |
+| Literature links at family level | I is mostly inherited evidence. Draft capability-level tags (41 specific of 242 pairs, AI-checked) narrow 97 cells | #4 |
 | CBP county disclosure withholding (co-location uses 2012–2016; from 2018 suppressed cells are dropped) | County co-location thin (only 29 county-years with positive 3361 employment in 2012–2016) | #6 |
 | ASM ends 2021 | No 6-digit annual shipments after 2021 | #7 |
 | Detail I-O for 2007/2012/2017 only | Detail network analysis is a 2017 snapshot | #8 |
