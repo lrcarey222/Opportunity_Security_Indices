@@ -1,0 +1,83 @@
+# BLS Occupational Employment and Wage Statistics, national industry-specific estimates (occupations workstream).
+source:
+  source_id: bls_oews
+  name: "Occupational Employment and Wage Statistics (OEWS), national industry-specific estimates"
+  publisher: "US Bureau of Labor Statistics"
+  url: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025 national industry-specific estimates, via BLS Public Data API v2 (series OEUN0000000<industry><SOC><datatype>). Retrieved 2026-12-15."
+  acquisition_script: scripts/capability_space/fetch_occupations.R
+  coverage: "USA national; May 2025 survey year only (the API serves the latest year). Focal OEWS industries 336100, 336200, 336300 at detailed SOC for major groups 11, 13, 15, 17, 19, 49, 51 plus selected 43/47/53 occupations and SOC broad groups; priority comparators 336400, 335300, 334400, 333500, 3330A1, 334500 at detailed SOC for groups 17 and 51, nine group-49 maintenance occupations, 13 named management/business/computer occupations and the 43/47/53 selection (wages: annual mean only); 21 further manufacturing industries and cross-industry at SOC major groups."
+  workstream: "WS occupations and skills"
+  status: partial
+  notes: >-
+    OEWS industry cells for the module NAICS codes were discovered against the API on 2026-12-15: OEWS
+    publishes 3- and 4-digit NAICS and OEWS-specific aggregates (3330A1 = 3331+3332+3334+3339;
+    3320A1 = 3321+3322+3325+3326+3329; 3320A2 = 3323+3324; 3250A1/A2), but no 5- or 6-digit cells for
+    3361-3363, 3353, 3344, 3335, 3359 (so 336111, 33632, 335911, 334413 etc. are not available) and no
+    separate 3332 or 3339. The manufacturing sector (31-33) cell was not found under the series codes
+    tried. Values: '-', '*', '**' (not available / not released) and '#' (wage top-coded at the publication
+    cap) map to status not_available with value NA and the flag in quality_note; a requested series
+    that returns no data is kept as not_available (cell not published), never 0. The occupation is the
+    classification (SOC 2018 as used by OEWS, including OEWS broad aggregates such as 51-2090); the
+    industry is in source_series_id (characters 12-17) and quality_note. Employment RSE (datatype 02) was not
+    requested (API call budget), so uncertainty is empty; the cs_ functions attach it when present. SOC broad aggregates (e.g. 51-2090, 17-2110) are published alongside some detailed codes, so do not sum occupations within an industry. Historical OEWS (1997-2024 national
+    industry-specific files, oesm*in4.zip and download.bls.gov/pub/time.series/oe/) is documented but not
+    acquired: those bulk files return HTTP 403 to scripted clients and the API returns only the latest
+    year; acquire manually via a browser download if a time series is needed. API budget: about 110 calls
+    of 50 series under the shared BLS_KEY daily limit (500).
+indicators:
+  - indicator_id: oews.employment
+    name: "OEWS employment by occupation and industry"
+    measures: "Estimated wage-and-salary employment of an occupation within an OEWS industry, May of the survey year (3-year pooled sample)."
+    does_not_measure: "Self-employed workers, hours, or the capability level of the workers; occupation counts are a labour-input mix, not a capability measure."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "persons"
+    geo_coverage: "USA national"
+    time_coverage: "2025 (May 2025 estimates)"
+    method: "As published (datatype 01). Employment RSE not requested in this vintage."
+    known_biases: "Estimates pool three years of survey panels (2022-2025), so they lag shifts such as EV plant ramp-ups; small cells are suppressed; establishments are classified by primary activity, so captive battery or EV plants can sit in 3361, 3363 or 3359."
+    intl_comparability: "SOC maps to ISCO-08 with partial matches; OECD/ILO industry-by-occupation tables are coarser."
+    evidence_type: observed
+  - indicator_id: oews.annual_mean_wage
+    name: "OEWS annual mean wage by occupation and industry"
+    measures: "Mean annual wage of workers in the occupation and industry, current dollars."
+    does_not_measure: "Total compensation (benefits excluded), productivity or skill level directly."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per year"
+    geo_coverage: "USA national"
+    time_coverage: "2025"
+    method: "As published (datatype 04), nominal."
+    known_biases: "Pooled-panel wages are aged to the reference period with ECI factors; top-coded wages are not available."
+    intl_comparability: "Not directly comparable (wage definitions differ)."
+    evidence_type: observed
+  - indicator_id: oews.annual_median_wage
+    name: "OEWS annual median wage by occupation and industry"
+    measures: "Median annual wage of workers in the occupation and industry, current dollars."
+    does_not_measure: "Total compensation or productivity."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD per year"
+    geo_coverage: "USA national"
+    time_coverage: "2025"
+    method: "As published (datatype 13), nominal; focal industries only."
+    known_biases: "Interval-based estimate; top-coded values not available."
+    intl_comparability: "Not directly comparable."
+    evidence_type: observed
+  - indicator_id: oews.occupation_share_of_industry
+    name: "Occupation share of industry employment (derived)"
+    measures: "Employment of the occupation divided by all-occupation employment (SOC 00-0000) in the same OEWS industry and year."
+    does_not_measure: "Capability intensity; a high share of an occupation is a staffing pattern, not proof of the related capability. Shares of suppressed cells are not computed, so shares within an industry need not sum to 1."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "share of industry employment (0-1)"
+    geo_coverage: "USA national"
+    time_coverage: "2025"
+    method: "Derived: oews.employment(soc, industry) / oews.employment(00-0000, industry); only when both are reported. source_series_id carries numerator/denominator series ids."
+    known_biases: "Inherits OEWS suppression (missing small occupations) and pooled-sample lag."
+    intl_comparability: "Comparable in concept to staffing patterns from other countries' LFS but not in classification."
+    evidence_type: derived

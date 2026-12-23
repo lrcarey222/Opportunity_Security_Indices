@@ -1,0 +1,608 @@
+# Generated for the census_structure workstream (2026-12-15). Edit freely; keep ids stable.
+source:
+  source_id: census_bds
+  name: Business Dynamics Statistics (Census Data API timeseries/bds)
+  publisher: U.S. Census Bureau, Center for Economic Studies
+  url: https://api.census.gov/data/timeseries/bds
+  access: api_key_free
+  licence: Public domain (US Government work)
+  redistribution: open
+  citation: U.S. Census Bureau (2026). Business Dynamics Statistics, 1978-2023 release,
+    Census Data API timeseries/bds. Retrieved 2026-12-15.
+  acquisition_script: scripts/capability_space/fetch_census_structure.R
+  coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+    states by total and sector 31-33 only (the API offers no sub-sector by state)
+    ; 1978-2023
+  workstream: WS1 industrial structure and productivity
+  status: acquired
+  notes: All industries at NAICS 2-4 digit kept nationally (normalized + observations);
+    the state file covers all sectors in normalized, observations keep '00' and '31-33'.
+    6-digit detail and 3-digit by state are not offered by the API. classification_version
+    'NAICS2017 (BDS time-consistent)'. Values are as published; BDS has no suppression
+    for these cells.
+indicators:
+  - indicator_id: census_bds.firms
+    name: Number of employer firms (all establishments under common ownership) (BDS)
+    measures: Number of employer firms (all establishments under common ownership),
+      by industry and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: firms
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (FIRM).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.establishments
+    name: Number of establishments (BDS)
+    measures: Number of establishments, by industry and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (ESTAB).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.employment
+    name: Mid-March employment (BDS)
+    measures: Mid-March employment, by industry and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (EMP).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.employment_denominator
+    name: 'DHS denominator: average of employment in t and t-1 (BDS)'
+    measures: 'DHS denominator: average of employment in t and t-1, by industry and
+      area, all firm ages and sizes.'
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (DENOM).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.estab_entry
+    name: Establishment births (new in year t) (BDS)
+    measures: Establishment births (new in year t), by industry and area, all firm
+      ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (ESTABS_ENTRY).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.estab_entry_rate
+    name: Establishment entry rate (percent of average establishments) (BDS)
+    measures: Establishment entry rate (percent of average establishments), by industry
+      and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (ESTABS_ENTRY_RATE).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.estab_exit
+    name: Establishment deaths (BDS)
+    measures: Establishment deaths, by industry and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (ESTABS_EXIT).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.estab_exit_rate
+    name: Establishment exit rate (percent) (BDS)
+    measures: Establishment exit rate (percent), by industry and area, all firm ages
+      and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (ESTABS_EXIT_RATE).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_creation
+    name: Gross job creation (expanding + opening establishments) (BDS)
+    measures: Gross job creation (expanding + opening establishments), by industry
+      and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_CREATION).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_creation_births
+    name: Job creation from establishment births (BDS)
+    measures: Job creation from establishment births, by industry and area, all firm
+      ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_CREATION_BIRTHS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_creation_continuers
+    name: Job creation at continuing expanding establishments (BDS)
+    measures: Job creation at continuing expanding establishments, by industry and
+      area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_CREATION_CONTINUERS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_creation_rate
+    name: Job creation rate (percent of DHS denominator) (BDS)
+    measures: Job creation rate (percent of DHS denominator), by industry and area,
+      all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_CREATION_RATE).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_creation_rate_births
+    name: Job creation rate from births (percent) (BDS)
+    measures: Job creation rate from births (percent), by industry and area, all firm
+      ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_CREATION_RATE_BIRTHS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_destruction
+    name: Gross job destruction (contracting + closing establishments) (BDS)
+    measures: Gross job destruction (contracting + closing establishments), by industry
+      and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_DESTRUCTION).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_destruction_deaths
+    name: Job destruction from establishment deaths (BDS)
+    measures: Job destruction from establishment deaths, by industry and area, all
+      firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_DESTRUCTION_DEATHS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_destruction_continuers
+    name: Job destruction at continuing contracting establishments (BDS)
+    measures: Job destruction at continuing contracting establishments, by industry
+      and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_DESTRUCTION_CONTINUERS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_destruction_rate
+    name: Job destruction rate (percent) (BDS)
+    measures: Job destruction rate (percent), by industry and area, all firm ages
+      and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_DESTRUCTION_RATE).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.job_destruction_rate_deaths
+    name: Job destruction rate from deaths (percent) (BDS)
+    measures: Job destruction rate from deaths (percent), by industry and area, all
+      firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (JOB_DESTRUCTION_RATE_DEATHS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.net_job_creation
+    name: Net job creation (BDS)
+    measures: Net job creation, by industry and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (NET_JOB_CREATION).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.net_job_creation_rate
+    name: Net job creation rate (percent) (BDS)
+    measures: Net job creation rate (percent), by industry and area, all firm ages
+      and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (NET_JOB_CREATION_RATE).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.reallocation_rate
+    name: 'Job reallocation rate: job creation rate + job destruction rate - |net|
+      (percent) (BDS)'
+    measures: 'Job reallocation rate: job creation rate + job destruction rate - |net|
+      (percent), by industry and area, all firm ages and sizes.'
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: percent
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (REALLOCATION_RATE).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.firmdeath_firms
+    name: Firm deaths (all establishments of the firm exit) (BDS)
+    measures: Firm deaths (all establishments of the firm exit), by industry and area,
+      all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: firms
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (FIRMDEATH_FIRMS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.firmdeath_estabs
+    name: Establishments of dying firms (BDS)
+    measures: Establishments of dying firms, by industry and area, all firm ages and
+      sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (FIRMDEATH_ESTABS).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.firmdeath_emp
+    name: Employment of dying firms (BDS)
+    measures: Employment of dying firms, by industry and area, all firm ages and sizes.
+    does_not_measure: Productivity or capability; entry of new products; foreign entry
+      specifically (BDS does not identify ownership).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: jobs
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit (all industries, '00' total);
+      states by total and sector 31-33 only (the API offers no sub-sector by state)
+    time_coverage: 1978-2023
+    method: As published (FIRMDEATH_EMP).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp; definitions differ in
+      detail.
+    evidence_type: observed
+  - indicator_id: census_bds.firm_startups
+    name: Startup firms (firm age 0) (BDS)
+    measures: Firms aged 0 (first year with employment) and their establishments /
+      employment, national by NAICS.
+    does_not_measure: New plants of existing firms (greenfield plants of incumbents
+      or foreign entrants are firm age > 0); innovation.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: firms
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit
+    time_coverage: 1978-2023
+    method: As published (FIRM with FAGE=010).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp startup measures.
+    evidence_type: observed
+  - indicator_id: census_bds.startup_establishments
+    name: Establishments of startup firms (BDS)
+    measures: Firms aged 0 (first year with employment) and their establishments /
+      employment, national by NAICS.
+    does_not_measure: New plants of existing firms (greenfield plants of incumbents
+      or foreign entrants are firm age > 0); innovation.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit
+    time_coverage: 1978-2023
+    method: As published (ESTAB with FAGE=010).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp startup measures.
+    evidence_type: observed
+  - indicator_id: census_bds.startup_employment
+    name: Employment of startup firms (BDS)
+    measures: Firms aged 0 (first year with employment) and their establishments /
+      employment, national by NAICS.
+    does_not_measure: New plants of existing firms (greenfield plants of incumbents
+      or foreign entrants are firm age > 0); innovation.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA by NAICS sector, 3-digit and 4-digit
+    time_coverage: 1978-2023
+    method: As published (EMP with FAGE=010).
+    known_biases: Built from the Business Register (LBD) with time-consistent NAICS
+      2017 codes assigned back to 1978, so early-year industry detail is imputed by
+      Census. Employer businesses only. Establishment entry/exit includes re-classification
+      and ownership-unrelated openings; firm death requires all establishments to
+      exit. March-to-March changes; rates use the DHS denominator (average of t and
+      t-1 employment).
+    intl_comparability: Comparable in concept to OECD DynEmp startup measures.
+    evidence_type: observed
+

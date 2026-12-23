@@ -1,0 +1,57 @@
+event_id: EVT-CHN-BAT-2025
+name: "China export controls on high-energy lithium batteries, cathode precursors, graphite anode material, battery equipment and technology (MOFCOM-GAC 2025 No. 58; suspended)"
+geo_ids: [CHN]
+counterpart_geo_ids: []
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  MOFCOM-GAC Announcement 2025 No. 58, 'Export control on lithium batteries (>=300 Wh/kg), cathode, artificial
+  graphite anode materials, related equipment and technology', was announced on 9 October 2025 with an effective
+  date of 8 November 2025. Its items, as coded in the ledger: lithium-ion cells >=300 Wh/kg (3A001; HS 850760); LFP
+  and NCM/NCA precursor cathode materials (HS 284290, 285390); artificial and blended graphite anode material; cell
+  winding, lamination, injection and formation equipment (HS 847989); cathode equipment (kilns, mixers, mills); anode
+  granulation, graphitisation and coating equipment; high-energy cell production technology (3E901.a); and graphite
+  anode production technology (3E901.b). The printed 8-digit codes are reference tariff numbers, and most items have
+  none. The ledger records a suspension from 7 November 2025, one day before the effective date, by 2025 No. 70.
+  The suspension was continued by MOFCOM-GAC 2026 No. 58 (issued 9 Nov 2026) to 10 January 2027. Status after that
+  date is not recorded in the repo.
+start_date: "2025-10-09"
+end_date: ""
+affected_stages: [BSC-S3, BSC-S4, BSC-S8]
+stage_note: >-
+  BSC-S3 precursor cathode materials and artificial/blended graphite anode material; BSC-S4 cells >=300 Wh/kg and
+  high-energy cell production technology; BSC-S8 cell-assembly, cathode and anode production equipment. The ledger
+  maps the cathode and anode items to its Batteries Refining layer and the cell and cell-equipment items to Assembly.
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2025-10-09", what: "2025 No. 58 announced", source: "export_controls_ledger.csv CHN-2025-58 announced_date"}
+  - {date: "2025-11-07", what: "Suspended by 2025 No. 70 (with 2025 Nos. 55, 56, 57, 61, 62) to 10 Nov 2026", source: "export_controls_ledger.csv CHN-2025-58 suspended_from; export_controls/README.md"}
+  - {date: "2025-11-08", what: "Scheduled effective date", source: "export_controls_ledger.csv CHN-2025-58 effective_date"}
+  - {date: "2026-11-09", what: "MOFCOM-GAC 2026 No. 58 continues the suspension 11 Nov 2026 to 10 Jan 2027", source: "export_controls/README.md (MOFCOM page read)"}
+affected_industries: []
+affected_products:
+  - {system: HS, version: "reference tariff numbers in the Chinese text, converted to HS6 in the ledger", description: "850760 lithium-ion cells (only >=300 Wh/kg controlled); 284290 and 285390 precursor cathode materials; 847989 cell winding/lamination/injection/formation equipment. Graphite anode material, cathode and anode equipment and the technologies carry no code. All three HS6 codes are much broader than the controlled items."}
+affected_firms: ["Chinese cell, cathode-precursor, anode-material and battery-equipment exporters", "Battery and materials plants outside China that buy Chinese equipment or technology"]
+competition_measures:
+  - "Suspended from 7 Nov 2025 before its 8 Nov 2025 effective date; no licence or flow data in the repo."
+data_available:
+  - {dataset: "Curated US battery supply-chain facilities (cells, CAM/pCAM, anode material; chinese_link and licensing flags)", coverage: "135 records, status Dec 2026", pre_event: "n/a", post_event: "status only", source_id_or_url: curated_battery_chain_facilities, in_module: "yes"}
+  - {dataset: "Census trade by HS (US imports of 850760, 284290 and 285390 by partner)", coverage: "850760 and 284290 are in concordances/auto_trade_hs6.csv with Census annual rows 2013-2025; 285390 from 2017", pre_event: "yes", post_event: "yes (2025 annual only)", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Export controls ledger", coverage: "25 measures as of 1 Dec 2026", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/reference/export_controls/export_controls_ledger.csv", in_module: "no"}
+treatment_groups: ["None while suspended"]
+comparison_groups: []
+potential_identification:
+  - {strategy: "None while the measure is suspended", why_might_fail: "The measure has not applied; announcement effects on trade cannot be separated from the October 2025 package of six measures and from US tariff changes in the same months."}
+confounders: ["Other October 2025 Chinese measures (2025 Nos. 55, 56, 57, 61, 62)", "US Section 301 and Section 232 tariff changes on batteries", "US prohibited-foreign-entity rules for 45X (P.L. 119-21)"]
+capability_mechanisms:
+  - {family: CAP-EQP, mechanism: "Records a suspended restriction on Chinese battery production equipment and technology (BSC-S8); no effect is estimated or implied here."}
+existing_studies: []
+suitability: neither
+suitability_reason: >-
+  Suspended before its effective date and still suspended at the last recorded date. It is a policy marker for an
+  announced, unapplied control, not a treatment.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_id CHN-2025-58, 7 rows (product: Assembly 850760, Refining 284290;285390, Refining graphite anode; equipment: Assembly 847989, Refining cathode equipment, Refining anode equipment; technology: Assembly 3E901.a, Refining 3E901.b)"}
+  - {file: "data/reference/export_controls/README.md", rows: "Verification section, suspension chain"}
+sources:
+  - {citation: "MOFCOM/GAC Announcement 2025 No. 58 (Chinese text), as coded in data/reference/export_controls/export_controls_ledger.csv (as of 1 Dec 2026; evidence_confidence high).", url: "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_79646f0161564975a938fe00fee158d5.html", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "MOFCOM-GAC Announcement 2026 No. 58 (status source in the ledger).", url: "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html", accessed: "2026-12-21 (repo file read)"}

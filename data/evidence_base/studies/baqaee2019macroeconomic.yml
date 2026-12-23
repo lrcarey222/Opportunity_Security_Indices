@@ -1,0 +1,218 @@
+study:
+  study_id: baqaee2019macroeconomic
+  title: 'The Macroeconomic Impact of Microeconomic Shocks: Beyond Hulten''s Theorem'
+  authors:
+  - Baqaee, David Rezza
+  - Farhi, Emmanuel
+  year: 2019
+  journal_or_publisher: 'Econometrica 87(4): 1155-1203'
+  doi: 10.3982/ECTA15202
+  working_paper_id: NBER Working Paper 23145
+  url: https://researchonline.lse.ac.uk/id/eprint/87167/
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+  - label: LSE Research Online / CFM Discussion Paper 2017-34, version of 30 June 2017 (the version read)
+    url: https://researchonline.lse.ac.uk/id/eprint/87167/
+    relation: earlier_working_paper
+  - label: NBER Working Paper 23145 (2017)
+    url: https://doi.org/10.3386/w23145
+    relation: earlier_working_paper
+  summary: 'Extends Hulten''s theorem, under which the first-order output effect of a sector''s productivity shock equals
+    its sales share, to second order. The second-order terms depend on elasticities of substitution, network linkages, returns
+    to scale and factor reallocation. With complementarities, negative shocks are amplified and positive ones attenuated,
+    so output becomes asymmetric, fat-tailed and lower on average even with symmetric shocks. Sales shares are therefore not
+    sufficient statistics for the impact of large shocks to critical sectors: in a calibrated US multi-sector model, shocks
+    to oil and gas have larger negative effects than shocks to bigger sectors, and a simple formula using the observed change
+    in oil''s Domar weight implies second-order terms roughly quadrupled the output impact of the 1970s oil shocks. Results
+    are model-based; the working paper version was read and published numbers may differ.'
+  research_designs:
+  - theoretical
+  - calibrated_model
+  primary_design: theoretical
+  pillars:
+  - sectors
+  themes:
+  - resilience
+  countries:
+  - USA
+  technologies:
+  - economy_wide
+  - oil
+  study_period: 1960-2005 (calibration data, as used in sections read)
+  funding_conflicts: Not reported in sections read.
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+  - https://researchonline.lse.ac.uk/id/eprint/87167/
+  - https://api.crossref.org/works/10.3982/ECTA15202
+  review_status: draft_extraction
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: 'Read the June 2017 LSE/CFM working paper: abstract, introduction (pp. 1-5), Section on calibration (pp. 35-36),
+      oil-shock discussion. Published version not read.'
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: not_applicable
+      note: Theory plus calibration.
+    identification_strategy:
+      rating: not_applicable
+      note: No identification.
+    measurement_quality:
+      rating: moderate
+      note: BEA/Jorgenson KLEMS sectoral TFP and IO data.
+    counterfactual_credibility:
+      rating: moderate
+      note: Model-based counterfactuals.
+    sample_coverage:
+      rating: moderate
+      note: US sectors at about 88-industry level (calibration).
+    statistical_uncertainty:
+      rating: not_applicable
+      note: No sampling uncertainty reported for calibrated moments.
+    robustness:
+      rating: moderate
+      note: Several model variants compared (Table 1).
+    external_validity:
+      rating: moderate
+      note: Mechanism general; magnitudes depend on elasticities.
+    transparency_reproducibility:
+      rating: moderate
+      note: Formulas explicit; calibration documented.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Shows why critical upstream inputs (energy, chips, battery materials) can matter beyond their sales share.
+  bias_risks:
+    selection_bias:
+      level: not_applicable
+      note: Theory/calibration.
+    policy_endogeneity:
+      level: not_applicable
+      note: Theory/calibration.
+    reverse_causality:
+      level: not_applicable
+      note: Theory/calibration.
+    omitted_variables:
+      level: not_applicable
+      note: Theory/calibration.
+    pre_trend_violation:
+      level: not_applicable
+      note: Theory/calibration.
+    anticipation_effects:
+      level: not_applicable
+      note: Theory/calibration.
+    treatment_heterogeneity:
+      level: not_applicable
+      note: Theory/calibration.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Theory/calibration.
+    survivorship_bias:
+      level: not_applicable
+      note: Theory/calibration.
+    publication_bias:
+      level: not_applicable
+      note: Theory/calibration.
+    model_dependence:
+      level: high
+      note: Magnitudes hinge on calibrated elasticities of substitution.
+  us_applicability:
+    rating: moderate
+    note: 'Directly relevant to auto supply-chain shocks (e.g. chip shortage): small-share critical inputs can have large
+      output effects under complementarity. Calibrated, not estimated, for the US economy as a whole.'
+policy_cases: []
+findings:
+- finding_id: baqaee2019macroeconomic-f1
+  policy_case_id: ''
+  research_question: Do sales shares suffice to measure the macro impact of micro shocks?
+  pillar: sectors
+  outcome_id: shock_propagation
+  effect_sign: increase
+  assessment: mechanism_only
+  causal_designation: theoretical_mechanism
+  principal_result: 'No: beyond first order, complementarities and network links make negative shocks more damaging and positive
+    shocks less beneficial, so output is asymmetric and fat-tailed and its mean falls even with symmetric shocks.'
+  mechanism: Domar weights of critical inputs rise when they become scarce under complementarity.
+  conditions: Efficient economies; nested CES production networks.
+  limitations: Theoretical; efficiency assumed.
+  design_features_tested: []
+  source_location: Abstract and introduction, pp. 1-5
+  strategic_choices:
+  - secure
+  relevance: high
+  verification_status: draft_extraction
+- finding_id: baqaee2019macroeconomic-f2
+  policy_case_id: ''
+  research_question: How large are second-order effects in a calibrated US model?
+  pillar: sectors
+  outcome_id: shock_propagation
+  effect_sign: increase
+  assessment: mechanism_only
+  causal_designation: modelled
+  principal_result: In the benchmark calibration the mean of log GDP is -0.0057, implying a welfare cost of business cycles
+    of 0.57 percent of output, about an order of magnitude more than the roughly 0.05 percent Lucas cost; second-order terms
+    raise the estimated impact of the 1970s oil shocks from 0.6 to 2.3 percent of output.
+  mechanism: Low substitutability for critical inputs.
+  conditions: 'Benchmark: no labour reallocation across sectors; calibrated elasticities.'
+  limitations: Calibrated magnitudes; working-paper numbers may differ from the published version.
+  design_features_tested: []
+  source_location: Text pp. 5 and 36 (Table 1 discussion)
+  strategic_choices:
+  - secure
+  - watch
+  relevance: medium
+  verification_status: draft_extraction
+effect_estimates:
+- estimate_id: baqaee2019macroeconomic-e1
+  finding_id: baqaee2019macroeconomic-f2
+  outcome_measure: output effect of 1970s oil price shocks
+  treatment_measure: observed change in oil Domar weight, second-order formula
+  estimate: 2.3
+  unit: percent of output (vs 0.6 percent at first order)
+  estimate_type: calibrated_simulation
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_applicable
+  sample_size: ''
+  estimation_method: Nonparametric second-order formula
+  specification: ''
+  time_horizon: 1970s
+  baseline: 0.6 percent first-order
+  geography: USA
+  technology: oil
+  transferability: ''
+  source_location: Introduction, p. 5
+  verification_status: draft_extraction
+- estimate_id: baqaee2019macroeconomic-e2
+  finding_id: baqaee2019macroeconomic-f2
+  outcome_measure: welfare cost of business cycles (mean log GDP)
+  treatment_measure: calibrated sectoral TFP shocks
+  estimate: 0.57
+  unit: percent of output
+  estimate_type: calibrated_simulation
+  normalized_estimate: null
+  normalized_unit: ''
+  standard_error: null
+  ci_lower: null
+  ci_upper: null
+  ci_level: null
+  significance: not_applicable
+  sample_size: ''
+  estimation_method: Calibrated multi-sector network model
+  specification: Benchmark model without reallocation
+  time_horizon: ''
+  baseline: About 0.05 percent (Lucas 1987, as cited)
+  geography: USA
+  technology: economy_wide
+  transferability: ''
+  source_location: Text p. 36; Table 1
+  verification_status: draft_extraction

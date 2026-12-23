@@ -1,0 +1,41 @@
+# BEA NIPA Table 5.6.5, R&D block: Output J5 (autos as an R&D anchor).
+source:
+  source_id: bea_nipa_rd_investment
+  name: "NIPA Table 5.6.5. Private Fixed Investment in Intellectual Property Products by Type (R&D by business industry)"
+  publisher: "US Bureau of Economic Analysis"
+  url: "https://apps.bea.gov/api/data (DatasetName=NIPA, TableName=T50605)"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Bureau of Economic Analysis, National Income and Product Accounts Table 5.6.5, Private Fixed Investment in Intellectual Property Products by Type, via the BEA API. Retrieved 2026-12-21."
+  acquisition_script: scripts/capability_space/fetch_rd.R
+  coverage: "USA national; the R&D lines of Table 5.6.5 (R&D total, business, manufacturing and seven manufacturing industry lines incl. 'Motor vehicles, bodies and trailers, and parts manufacturing', nonmanufacturing lines, nonprofit institutions); annual 1959-2025, current dollars."
+  workstream: "J anchor role (J5 R&D anchor)"
+  status: acquired
+  notes: >-
+    One BEA API request (DatasetName=NIPA, TableName=T50605, Frequency=A, Year=ALL) with the module's BEA key read
+    via cs_key(); apps.bea.gov's robots.txt disallows crawlers, so the module makes single requests for published
+    tables only (no crawling; cs_download's limited retry only). BEA echoes the UserID inside the JSON response,
+    so the saved raw file is scrubbed of the key right after download (MANIFEST.csv status 'userid_redacted').
+    Kept: the R&D block, located by line description (from 'Research and development' to the line before
+    'Entertainment, literary, and artistic originals'); software and entertainment-originals lines stay in the
+    raw file. classification_system NONE (table lines, not a code list), classification_code 'T50605_line<N>' and the line description is in quality_note. Concept: R&D
+    capitalized as fixed investment in the national accounts, allocated to the industry that funds and owns the
+    R&D (BEA builds it largely from NCSES BERD funding data with adjustments), not where it is performed; it
+    differs from BERD R&D performed (berd.domestic_rd_performed) and the two are never combined. Lines are
+    BEA's NAICS-based industry groups; values before the BERD era are BEA's historical estimates. Normalized table:
+    t50605_rd_lines.csv.gz.
+indicators:
+  - indicator_id: bea_rd.rd_investment_current
+    name: "Private fixed investment in research and development, by funding industry, current dollars"
+    measures: "Private fixed investment in R&D (capitalized R&D) by the industry line of Table 5.6.5 that funds and owns it, USD millions, current prices."
+    does_not_measure: "R&D performed by the industry (BERD); R&D employment; R&D stocks; innovative output or capability."
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: "USD millions"
+    geo_coverage: "USA (national)"
+    time_coverage: "1959-2025"
+    method: "As published in NIPA Table 5.6.5 via the BEA API; one observation per R&D line and year; line number and series code in source_series_id."
+    known_biases: "Funder/owner basis: R&D a motor-vehicle company pays others to perform counts here, R&D it performs for others does not. Industry lines are broad (seven manufacturing groups); early years rest on BEA's historical estimates; revised at each comprehensive update."
+    intl_comparability: "Concept follows SNA 2008 capitalization of R&D; industry allocation methods differ across countries."
+    evidence_type: observed

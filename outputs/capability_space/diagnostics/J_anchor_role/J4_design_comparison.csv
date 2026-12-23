@@ -1,0 +1,389 @@
+outcome,event_type,rel_year,n_events,median_gap,mean_gap,q25_gap,q75_gap,share_negative,design
+All-industry employment,closure,-5,13,2.8722808440108,4.93789435403308,1.81391027868081,6.74463104691637,0.0769230769230769,Counties vs same-state comparison counties
+All-industry employment,closure,-4,13,1.85103179811327,3.61905123424835,0.0205311520638247,5.33882209387295,0.230769230769231,Counties vs same-state comparison counties
+All-industry employment,closure,-3,13,1.96102445609321,2.66791602070709,-0.297935604293855,4.9461413998373,0.307692307692308,Counties vs same-state comparison counties
+All-industry employment,closure,-2,13,0.90024269322663,0.766968479457498,-1.44312399805337,2.10241234084853,0.384615384615385,Counties vs same-state comparison counties
+All-industry employment,closure,-1,14,0,0,0,0,0,Counties vs same-state comparison counties
+All-industry employment,closure,0,14,-0.19446552365816,-1.08390091919711,-2.25687230969291,1.12061460519799,0.5,Counties vs same-state comparison counties
+All-industry employment,closure,1,14,-2.40905254898529,-2.61531153355304,-3.0854494021316,-1.50223070034073,0.785714285714286,Counties vs same-state comparison counties
+All-industry employment,closure,2,14,-3.6350525462183,-3.68096093884804,-5.97153783423601,-0.651465105180868,0.785714285714286,Counties vs same-state comparison counties
+All-industry employment,closure,3,14,-2.97071941086137,-2.72727860402006,-6.10106974545554,0.903312518621096,0.642857142857143,Counties vs same-state comparison counties
+All-industry employment,closure,4,14,-2.56549976013068,-2.70332899295485,-5.82934873575115,0.468849626072121,0.714285714285714,Counties vs same-state comparison counties
+All-industry employment,closure,5,13,-2.04874378548926,-1.98042967342164,-4.15251908762284,1.88260063415984,0.615384615384615,Counties vs same-state comparison counties
+All-industry employment,closure,6,13,-1.34777612547745,-2.26662054849066,-5.30587009798235,-0.0570694593401555,0.769230769230769,Counties vs same-state comparison counties
+All-industry employment,closure,7,13,-1.15349706876815,-1.24088202887018,-7.10347619330094,2.53454556347289,0.538461538461538,Counties vs same-state comparison counties
+All-industry employment,closure,8,13,0.0563012669785081,-1.49958296787047,-7.40821035059535,0.709938667670897,0.461538461538462,Counties vs same-state comparison counties
+All-industry employment,opening,-5,8,-9.90957463001649,-6.41718845037613,-12.6291764897721,-2.78680216251092,0.75,Counties vs same-state comparison counties
+All-industry employment,opening,-4,8,-4.11722249802288,-4.61810593443937,-8.1922551114052,-1.56981569177346,0.75,Counties vs same-state comparison counties
+All-industry employment,opening,-3,9,-3.47340487531518,-1.61667167145936,-4.98588693529963,1.77296226281933,0.666666666666667,Counties vs same-state comparison counties
+All-industry employment,opening,-2,9,-1.16911001159903,-0.493673817900764,-2.92882495094993,0.739479140251376,0.666666666666667,Counties vs same-state comparison counties
+All-industry employment,opening,-1,10,0,0,0,0,0,Counties vs same-state comparison counties
+All-industry employment,opening,0,10,0.196112999848239,0.845975305543598,-0.566478087942311,3.30189882467212,0.5,Counties vs same-state comparison counties
+All-industry employment,opening,1,10,6.6055872672092,6.28339463749071,-0.370821913571469,9.25582730616268,0.3,Counties vs same-state comparison counties
+All-industry employment,opening,2,10,9.75587114129429,10.0963416396987,3.56916896506745,12.0759611613364,0.2,Counties vs same-state comparison counties
+All-industry employment,opening,3,7,7.36015983185331,8.8233563364916,3.60525050504866,15.2278827297921,0,Counties vs same-state comparison counties
+All-industry employment,opening,4,7,9.5034108920523,10.4747191642038,6.81963672525461,15.2206480450333,0,Counties vs same-state comparison counties
+All-industry employment,opening,5,7,18.3069080668774,12.8741566540214,4.25498926151772,19.5038420695202,0,Counties vs same-state comparison counties
+All-industry employment,opening,6,6,11.8851858471111,14.0035304355177,4.60122169951419,22.3634006434326,0,Counties vs same-state comparison counties
+All-industry employment,opening,7,6,11.9445887576641,13.1625223608292,3.98652922145297,19.6629202384036,0.166666666666667,Counties vs same-state comparison counties
+All-industry employment,opening,8,6,10.6845459236148,10.3336416503998,4.77533686366724,14.6233073336528,0.166666666666667,Counties vs same-state comparison counties
+Manufacturing employment,closure,-5,13,15.6767343574236,15.5766187672899,2.18402656973537,25.5982091292595,0.230769230769231,Counties vs same-state comparison counties
+Manufacturing employment,closure,-4,13,10.6170907428967,13.7764752588368,2.04252139436957,16.6000921265425,0.0769230769230769,Counties vs same-state comparison counties
+Manufacturing employment,closure,-3,13,8.64331864611964,12.5438420922218,6.97873047720391,12.8578334498037,0,Counties vs same-state comparison counties
+Manufacturing employment,closure,-2,13,5.12965490658044,4.82501953427828,1.34537680836986,6.88453891309463,0.153846153846154,Counties vs same-state comparison counties
+Manufacturing employment,closure,-1,14,0,0,0,0,0,Counties vs same-state comparison counties
+Manufacturing employment,closure,0,14,-5.25208033065041,-7.53307722860556,-11.7070676042718,-1.7005897979991,0.785714285714286,Counties vs same-state comparison counties
+Manufacturing employment,closure,1,14,-12.2416144691956,-13.9157939827888,-21.5026152642381,-8.15294530924528,0.928571428571429,Counties vs same-state comparison counties
+Manufacturing employment,closure,2,14,-10.4794438413237,-13.0127441954205,-18.9093613119557,-7.25021933539334,0.928571428571429,Counties vs same-state comparison counties
+Manufacturing employment,closure,3,14,-10.6745606233764,-11.5257949161978,-18.6767247810945,-4.17877193736872,0.857142857142857,Counties vs same-state comparison counties
+Manufacturing employment,closure,4,14,-10.0148672931897,-11.0173197863575,-12.8723604136762,-6.37182991446746,0.928571428571429,Counties vs same-state comparison counties
+Manufacturing employment,closure,5,13,-9.68493208435346,-10.0321729477522,-12.7687193392072,-4.62517742525944,0.846153846153846,Counties vs same-state comparison counties
+Manufacturing employment,closure,6,13,-7.54642474810972,-11.8024433530918,-22.9876350549372,-5.98302398751112,0.923076923076923,Counties vs same-state comparison counties
+Manufacturing employment,closure,7,13,-8.71503185789307,-11.0259183611028,-19.7223342247021,-3.33172621739804,0.923076923076923,Counties vs same-state comparison counties
+Manufacturing employment,closure,8,13,-9.89431026088582,-13.0372758548332,-23.1320833509518,-4.70884451924447,1,Counties vs same-state comparison counties
+Manufacturing employment,opening,-5,8,-14.2980083500938,-11.6145577291319,-26.234928931585,-3.34259146069973,0.875,Counties vs same-state comparison counties
+Manufacturing employment,opening,-4,8,-23.8261115101802,-14.5780939877691,-24.6933796928346,-2.28964082866294,0.75,Counties vs same-state comparison counties
+Manufacturing employment,opening,-3,9,-9.86535330456476,-8.61928352317007,-19.1440880042088,-5.4082051780065,0.888888888888889,Counties vs same-state comparison counties
+Manufacturing employment,opening,-2,9,-7.30072463768117,-4.62011636850597,-7.37442394135505,-2.75266229640857,0.888888888888889,Counties vs same-state comparison counties
+Manufacturing employment,opening,-1,10,0,0,0,0,0,Counties vs same-state comparison counties
+Manufacturing employment,opening,0,10,0.194041868351263,-0.789104414268836,-1.27709559140525,3.05309794788201,0.5,Counties vs same-state comparison counties
+Manufacturing employment,opening,1,10,15.5349698084363,17.5383161144303,7.70973269193311,25.1569834397504,0.1,Counties vs same-state comparison counties
+Manufacturing employment,opening,2,10,30.1529506918956,27.436264746885,8.24057029877188,41.1221364660758,0.1,Counties vs same-state comparison counties
+Manufacturing employment,opening,3,7,22.0260298416649,18.8534458906982,-0.961376780578952,35.8012986651736,0.285714285714286,Counties vs same-state comparison counties
+Manufacturing employment,opening,4,7,25.6432756081806,21.8925987796261,2.74263925845436,33.7578504957522,0.142857142857143,Counties vs same-state comparison counties
+Manufacturing employment,opening,5,7,28.6539773918679,28.2576033428908,1.91471845935289,51.0755459888895,0.285714285714286,Counties vs same-state comparison counties
+Manufacturing employment,opening,6,5,27.9114788137521,21.9211125974746,-13.3081296270207,48.9378599962592,0.4,Counties vs same-state comparison counties
+Manufacturing employment,opening,7,6,14.5138661860554,16.4933228597009,-10.0262210268434,41.9301559891034,0.333333333333333,Counties vs same-state comparison counties
+Manufacturing employment,opening,8,6,14.2828101547221,13.6718466231865,-13.1895537121656,41.0363332281594,0.5,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,-5,12,4.89774880402894,6.90573380277612,2.56893701269543,10.4700678373995,0.166666666666667,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,-4,12,3.05650684931507,4.79409906538343,2.07575439679232,7.9047423085426,0.0833333333333333,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,-3,12,2.59347422689068,2.59555619473384,-0.730068244618458,5.28360655737705,0.333333333333333,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,-2,12,0.781078309281369,0.860696766033469,-1.19322641894325,2.07899344866105,0.333333333333333,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,-1,13,0,0,0,0,0,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,0,13,-0.819672131147541,-1.74722663079786,-2.8,0,0.692307692307692,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,1,13,-1.66507936507936,-2.23342534975136,-3.68865778355541,0.171232876712324,0.692307692307692,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,2,13,-2.08680502954098,-2.89920307816593,-4.93772867998875,-0.0745098039215719,0.769230769230769,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,3,13,-1.44770651107585,-3.60313224520089,-5.61643835616438,-0.68493150684931,0.923076923076923,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,4,13,-1.08365817091455,-2.08362107366167,-3.39384372533543,0.171232876712324,0.692307692307692,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,5,12,-2.58405076173289,-1.79090696115753,-4.19345449998825,1.10757575757576,0.666666666666667,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,6,11,-1.36763798200305,-1.88852996251875,-3.85356668430156,-0.848660386759086,0.818181818181818,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,7,11,-2.48148148148148,-2.48149957994466,-3.79607123762936,-1.03129299875484,0.818181818181818,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",closure,8,10,-2.4100171432211,-1.83134908963068,-3.58230787425733,-0.872299549995031,0.8,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,-5,4,-4.58552009125898,-4.06029516222121,-6.61806746712407,-2.02774778635612,0.75,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,-4,4,-2.9131070388244,-3.82474173665702,-8.27113662019322,1.5332878447118,0.5,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,-3,5,-1.63170163170163,-3.24439608017745,-7.54716981132076,0.941968040370057,0.6,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,-2,5,0,3.36983674192977,0,6.65104851151364,0.2,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,-1,6,0,0,0,0,0,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,0,6,0.243902439024389,-0.39357780028948,-1.4367816091954,0.891300113861085,0.333333333333333,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,1,6,0.656998461876512,1.05121744713014,-2.18133819269228,3.94182976079528,0.5,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,2,6,-0.181782642773037,-0.591905010534833,-7.09523058592655,4.165847576723,0.5,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,3,6,-2.27042383292383,-1.98698700768133,-6.45728950195484,2.02970423680473,0.5,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,4,6,-3.11403667550022,-2.83518986106565,-5.77287888263499,-1.57017625462944,0.833333333333333,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,5,6,-1.10050910665935,-2.31856640122701,-7.37786654082539,2.51021017009389,0.5,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,6,4,-4.99939064224584,-3.54805843422132,-7.70357700627445,-0.843872070192717,0.75,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,7,4,-4.73984348984349,-4.99038813329781,-9.00678583868239,-0.72344578445891,1,Counties vs same-state comparison counties
+"Non-auto manufacturing establishments, to 2016",opening,8,4,-2.70420093533301,-2.17887670112383,-5.05522039636842,0.172142759911576,0.75,Counties vs same-state comparison counties
+All-industry employment,closure,-5,13,0.212400419493775,0.336635321220822,-0.45900255498043,0.940041537723033,0.384615384615385,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,-4,13,-0.292514851464773,0.00699553961552095,-0.718372738105373,0.375380290082376,0.692307692307692,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,-3,13,0.424478613670829,0.615294127483537,-0.233199984558567,1.70920432006842,0.307692307692308,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,-2,13,-0.893073979394231,-0.704326562838417,-1.34809829735686,-0.416347236946422,0.769230769230769,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,-1,13,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,0,13,-0.530447016230241,-1.31183842676787,-1.46514944706976,0.675701168904467,0.615384615384615,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,1,13,-3.05852299256834,-3.24754845287652,-6.03835230226427,-1.39994542020189,0.769230769230769,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,2,13,-4.08139169722088,-4.18652255000668,-6.84202736921981,-1.58335923603821,0.846153846153846,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,3,13,-4.10179289318205,-4.10525136943734,-6.43677720668561,-0.643355787928641,0.846153846153846,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,4,13,-4.51743529756867,-5.5507598875812,-9.5563275359399,-3.13994644852269,0.846153846153846,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,5,12,-4.75928809093396,-5.56775733247952,-9.13918903555329,-2.23005719382369,0.833333333333333,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,6,12,-4.28749686850607,-5.93125549830915,-8.6156057977149,-1.06413430669986,0.833333333333333,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,7,12,-3.04039832941585,-5.27560630584906,-9.9583304355729,-1.30639686852835,0.833333333333333,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,8,12,-3.24287431174278,-5.62294124407393,-10.7601887278713,-0.123650094743933,0.75,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,-5,8,-0.0584662460109655,-0.377720903690642,-1.18119582522946,0.343424196818894,0.5,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,-4,8,-0.794334341872542,-0.91195550717263,-2.08892011217454,0.621726333425507,0.625,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,-3,8,0.255074828210169,0.58234548017483,-0.84719114500286,1.0854779511954,0.375,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,-2,8,0.171397714258262,0.152082596748427,-0.56405565417262,1.31982101548713,0.5,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,-1,8,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,0,8,1.83164370561984,0.767952657127225,-0.523864420237981,3.20217645379367,0.25,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,1,8,6.73305776769681,6.47356716096725,2.33975464897692,9.22655998781694,0.125,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,2,8,6.97240497368934,9.4654939288484,5.26765730790908,11.9274342273539,0.125,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,3,5,4.99059359054206,4.39712568817264,3.24214669780886,6.04635793780328,0.2,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,4,5,6.22651827136671,6.47379149575138,3.74253074732492,8.57200515517538,0,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,5,5,5.42826438128434,8.715349776122,4.48350762799834,15.9994386920389,0,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,6,4,11.4824793358441,12.0218697903936,4.73454771180255,18.7698014144352,0.25,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,7,4,10.2630804046414,11.576626079473,4.89453716173803,16.9451693223763,0.25,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,opening,8,4,8.92512736805715,9.28812892636299,4.01965195769873,14.1936043367214,0.25,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,-5,13,0.544563822619054,0.981438699442668,-0.400027447760124,2.31429822043177,0.384615384615385,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,-4,13,-0.105835374633273,2.10101088203893,-1.18485468961357,1.4594644243914,0.615384615384615,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,-3,13,1.40173714184679,4.19258367234947,-0.265041251523854,2.59080486633978,0.307692307692308,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,-2,13,0.357080238928347,0.475842575023496,-1.35072776618873,1.94610038066625,0.461538461538462,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,-1,13,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,0,13,-4.30684455817755,-5.66023751391144,-7.57518288362344,0.107321796896855,0.692307692307692,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,1,13,-8.8553807992724,-11.7653789576998,-13.901391516337,-6.64807416871612,1,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,2,13,-6.98120006321173,-9.9983459439268,-9.70223069276268,-4.32714561849934,0.923076923076923,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,3,13,-6.4108724531128,-8.53594125572801,-13.9249437795656,0.845916734634201,0.615384615384615,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,4,13,-10.2326492304228,-9.89592473133672,-14.1075976468735,-0.957677808304794,0.923076923076923,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,5,12,-8.55204112934875,-9.14677638330165,-12.30248724163,-1.88257438224843,0.916666666666667,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,6,12,-7.41598723387168,-9.71520084446724,-13.2303890972005,-4.29552272783134,0.833333333333333,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,7,12,-6.34617696638946,-8.74534388466625,-14.4626430940639,-2.22531620683803,0.833333333333333,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,closure,8,12,-5.76930841573831,-8.56251105500384,-14.4920562110423,0.347354220168924,0.666666666666667,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,-5,8,-0.0599358127269198,-0.498810739918639,-1.07461001510135,0.578789394789048,0.625,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,-4,8,-0.817908232221001,-1.94998072244784,-3.13042399297019,-0.198149700229319,0.875,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,-3,8,-0.252954301337645,0.600977986563299,-0.6139519874964,0.488370000143167,0.625,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,-2,8,-0.899609109658037,-0.160774347570706,-1.72924339584258,0.161420835556296,0.75,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,-1,8,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,0,8,3.29907628763712,4.03512671701519,0.105689820755291,6.19326340968113,0.25,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,1,8,26.6072209067262,26.4958099779929,10.5621009965611,34.141704497092,0,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,2,8,33.4088183046628,39.6134722380996,18.2873314831268,56.4899597053661,0,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,3,5,30.7483039327441,25.8203706449029,10.9520540958722,34.3477532563964,0,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,4,5,35.3374134747698,28.4485706987687,10.3855106645359,43.1642555250475,0,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,5,5,42.4190057505143,34.9951900222075,17.1611360598439,56.000700969317,0.2,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,6,3,35.8221996924312,33.9077649076181,12.4524030868223,56.3203441208204,0.333333333333333,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,7,4,24.1819294474364,29.732715197884,6.68618604345299,47.2284586018674,0.25,Counties vs 10 pre-trend-matched counties (national)
+Manufacturing employment,opening,8,4,21.7147584483047,25.8481963468781,3.94223183245711,43.6207229627256,0.25,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,-5,12,0.753359796098302,0.70785392181044,0.414028264248106,1.27571842229375,0.25,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,-4,12,0.161543303125725,-0.0198605013708229,-0.380185983202225,0.584058485590077,0.333333333333333,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,-3,12,0.383363669601664,0.393983249528845,-0.287020717238828,1.03698215571243,0.416666666666667,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,-2,12,0.127530835092763,0.128585640823637,-0.154318147995046,0.479260030174455,0.5,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,-1,12,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,0,12,-0.106319417998208,-0.800675948943045,-1.71263312579427,0.939045864748248,0.583333333333333,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,1,12,-0.620412991296398,-1.20567380053281,-3.31686714654038,0.793671602448455,0.583333333333333,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,2,12,-1.52747314529471,-2.13950562858241,-5.10116619598999,0.427983698373765,0.583333333333333,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,3,12,-3.25605364171177,-2.83591492472877,-6.01238162785656,0.8299533312934,0.666666666666667,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,4,12,-4.557230405478,-3.4598622517779,-6.8559162586065,0.608907877773437,0.666666666666667,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,5,11,-2.55230018428776,-2.86012250479509,-5.60490533084329,0.403721851075375,0.636363636363636,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,6,10,-5.20588915402973,-4.1075356753036,-7.55595168628747,-0.387988200399512,0.7,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,7,10,-4.82367046547712,-3.73614036119897,-7.9844340884444,-0.770587718894813,0.8,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",closure,8,9,-5.76517232077532,-4.33004662140002,-8.16584828366835,-0.703065842854173,0.888888888888889,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,-5,4,-0.740276433343389,-0.392835832382016,-1.01979447894252,-0.11331778678289,0.75,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,-4,4,-0.31529528357958,-0.260846781248475,-1.42720934709722,0.851067282269163,0.5,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,-3,4,0.0504512589442996,0.139791479436813,-0.248186759339678,0.43842949772079,0.5,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,-2,4,1.8121533638775,1.70094495296801,1.02732095490715,2.48577736193835,0.25,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,-1,4,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,0,4,1.22834491914861,1.35280417304879,0.716214515962033,1.86493457623537,0,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,1,4,3.59980572697293,3.40117173364166,1.5951668733524,5.4058105872622,0,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,2,4,2.50159600401347,3.55845315892263,1.06869238481941,4.9913567781167,0.25,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,3,4,2.8903940267874,0.381497566050083,-3.2454750463472,6.51736663918468,0.5,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,4,4,-3.9810471781929,-4.02543385175992,-8.44214941235004,0.435668382397225,0.75,Counties vs 10 pre-trend-matched counties (national)
+"Non-auto manufacturing establishments, to 2016",opening,5,4,-2.08977037640831,-2.44709104709478,-8.4353626251983,3.89850120169521,0.5,Counties vs 10 pre-trend-matched counties (national)
+All-industry employment,closure,-5,12,2.22375805045967,2.72902978407125,-0.110508572902297,4.03256694946947,0.333333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,-4,12,0.987172316807595,1.37672071367464,-0.560200482357761,2.04363047127767,0.416666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,-3,12,1.33661156632894,1.56945985925474,-0.0618050649300734,2.34333711932275,0.333333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,-2,12,-0.322979625855041,-0.0149342776541666,-0.933037213335002,0.484274882090418,0.583333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,-1,12,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,0,12,-1.06667463478031,-1.90206417824439,-2.68986155021272,0.644670111182347,0.583333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,1,12,-3.23275520212483,-3.68189887303134,-6.26805763132647,-0.873304614705742,0.75,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,2,12,-5.13383480787206,-5.26832195739803,-9.29025136326478,-0.378546506475232,0.833333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,3,12,-4.51980150620606,-4.55492750786667,-7.0370697112061,-0.247814273192304,0.75,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,4,12,-4.53006619026805,-5.41481188081381,-8.39718529954144,-0.0451992189549308,0.75,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,5,11,-5.43631071352434,-5.72915325554631,-8.24601373436046,-0.00588121905843053,0.727272727272727,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,6,11,-2.27624739268123,-6.26464454516372,-8.71314903671937,-1.98402265949124,0.818181818181818,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,7,11,-3.4353322273159,-6.3768243224179,-10.2116959613314,-0.3907536207875,0.727272727272727,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,8,11,-2.81779939539145,-6.38950332604119,-10.1327753227623,0.582439317702573,0.636363636363636,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,-5,8,-0.369186972915166,-0.715642622156308,-1.45363142008442,0.569540328793551,0.5,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,-4,8,-0.306266724280185,-1.38674127822602,-3.27785750967956,0.395369475414704,0.625,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,-3,8,-0.500721910566064,0.0261404253282027,-1.56210007882642,1.17504040686068,0.625,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,-2,8,0.144984273490458,-0.0516407371519634,-0.492660042765102,0.890111845667622,0.5,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,-1,8,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,0,8,0.782359217428571,0.54268614278779,-0.509509805080807,2.49065723708476,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,1,8,6.65986962719116,6.38625264068271,1.61845639006678,9.97091721803061,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,2,8,9.03975630504868,10.3005991500398,4.21564350369511,13.7075596490711,0.125,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,3,5,4.27758671289003,4.70667135684866,3.24214669780886,6.33967135406996,0.2,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,4,5,5.05763594076885,5.80131872638935,4.58140337952571,7.07057617764933,0,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,5,5,6.09594048418967,8.27220736869413,4.25037173757023,13.2027065664104,0,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,6,4,9.02994984716187,10.7014695346864,5.40057702112114,14.3308423607271,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,7,4,8.53815945910569,10.7295417195493,5.46839658339018,13.7993045952648,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,opening,8,4,6.24846882539412,7.93977686447246,0.0731557087227444,14.1150899811438,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,-5,13,0.9566719794459,3.20345262709828,-0.906217823779073,5.84084012416898,0.461538461538462,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,-4,13,-1.12591759430902,3.47248581528994,-2.239645022688,4.28828446249372,0.615384615384615,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,-3,13,1.40173714184679,4.82537721491372,-0.767594196327451,3.87520647851102,0.384615384615385,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,-2,13,0.609617984722192,1.10357745900459,-0.145490100125983,2.49085758370225,0.307692307692308,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,-1,13,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,0,13,-4.79423184115497,-5.66145957827384,-6.27582644667612,-0.0812967484944807,0.846153846153846,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,1,13,-10.1053739832199,-12.6991888275753,-15.3551120186311,-7.80051019098134,0.923076923076923,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,2,13,-6.93361737108138,-11.1327672375136,-17.187202536765,-5.06098420150148,0.923076923076923,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,3,13,-6.51762080890738,-10.4145678780422,-18.7670323230936,-0.16482185442942,0.769230769230769,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,4,13,-9.63875096951327,-10.2540578780674,-15.0315670376503,-5.61789312535443,0.846153846153846,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,5,12,-10.8060024880182,-10.8047116689538,-15.4978194897202,-1.84893020297934,0.833333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,6,12,-11.5417948214921,-12.7082975639981,-16.741711829041,-4.62924105400981,0.916666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,7,12,-11.1842592934313,-11.7909700709483,-19.7494075569553,-3.28580566864839,0.916666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,closure,8,12,-13.0203915398532,-13.6512841030203,-20.9079344428362,-7.00134759667639,0.833333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,-5,8,2.67417234129935,2.38532702413253,-0.792903183528164,4.24777190339076,0.375,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,-4,8,-1.68655134117073,-2.27216826090198,-5.85188339028674,-0.55749737867524,0.875,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,-3,8,-0.337987343843942,-0.0932965889048329,-1.91354914970263,0.427470376024449,0.5,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,-2,8,-0.152457901522304,0.324868782493144,-2.98066671352528,1.30666594521558,0.625,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,-1,8,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,0,8,1.30712329624024,1.33477066677583,-1.08304410806209,3.80876771550387,0.375,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,1,8,21.6846527216402,23.0675551368711,9.16901497991887,31.403018813399,0,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,2,8,32.5393421520368,37.1238606663843,12.0584910680994,55.3580817418253,0,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,3,5,33.3171633537133,24.2827454916289,4.69431218896145,37.6262975185323,0,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,4,5,35.5782149400914,27.420474489961,7.6805712149948,40.5882423269218,0,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,5,5,43.1399311937695,31.358788395745,12.5032094693338,44.6096939927555,0.2,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,6,3,46.9115163600807,34.0342571918567,21.7045638018966,52.8025801659288,0.333333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,7,4,26.7218614582001,29.8392671972289,3.64508858141004,52.9160400740189,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+Manufacturing employment,opening,8,4,25.9374269525729,25.8022101246869,3.87707849580559,47.8625585814543,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,-5,12,1.52145607774082,1.73313362229055,0.188982942723019,3.23777744502069,0.166666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,-4,12,0.81262636189539,0.786356473034653,-0.22790437024636,2.25289907274264,0.416666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,-3,12,0.405077415958615,0.197030944304768,-0.621597383418557,1.3497156385139,0.333333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,-2,12,-0.198573541697762,-0.0827083230867925,-0.592181425574633,0.546679344711599,0.583333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,-1,12,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,0,12,-1.12353646111251,-1.06421689548408,-2.08201010084896,1.09041804064535,0.666666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,1,12,-1.18509635639179,-1.99655740321028,-2.54919219347049,-0.153412547187134,0.833333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,2,12,-1.9765830981611,-3.64957811042758,-6.5292525321658,-0.80530087115131,0.833333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,3,12,-2.33093562150237,-3.18054786155997,-4.60123853813627,1.03493422988737,0.666666666666667,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,4,12,-2.11094687055185,-3.56270342187109,-6.22978736485443,1.08569225944052,0.583333333333333,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,5,11,-3.33754866425024,-3.82761957299812,-6.89609287071412,0.775113945852397,0.545454545454545,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,6,10,-5.25254727878122,-5.11840969252724,-10.6035613950875,1.03987284673133,0.7,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,7,10,-4.63900453903946,-5.75189899652572,-8.28916497563613,-1.03478455994908,0.8,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",closure,8,9,-6.93325465950686,-5.76545998855823,-8.00676240507555,-0.151099767697389,0.777777777777778,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,-5,4,-0.113856600631479,-0.041625777214982,-0.777422566698412,0.621940188851951,0.5,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,-4,4,1.03648873518815,0.107175244203276,-0.0112215691196411,1.15488554851107,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,-3,4,-0.84522918865887,-0.505207643831415,-0.992660249866905,-0.35777658262338,0.75,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,-2,4,1.06060606060606,1.51453906736926,-0.357232704402513,2.93237783237784,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,-1,4,0,0,0,0,0,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,0,4,2.40637519018921,2.0490581722725,0.317310047554876,4.13812331490683,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,1,4,5.71418918047791,4.53052713619625,2.93899784160086,7.30571847507331,0.25,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,2,4,1.67921411020454,3.60437945109986,0.863086640081757,4.42050692122264,0,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,3,4,-0.348966078960693,0.151107270712618,-2.52260503194814,2.32474622370006,0.5,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,4,4,-5.05368544431964,-3.50180460514057,-6.96774344959258,-1.58774659986763,0.75,Counties vs 10 pre-trend-matched counties (same Census region)
+"Non-auto manufacturing establishments, to 2016",opening,5,4,-2.59437475461817,-2.57906744731278,-7.35595322542511,2.18251102349416,0.5,Counties vs 10 pre-trend-matched counties (same Census region)
+All-industry employment,closure,-5,5,-0.0490242074596381,0.488248399919695,-0.0529455809513308,2.30502526223489,0.6,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,-4,5,0.731223438098041,0.182119479284307,-1.45238170814591,0.818624407142679,0.4,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,-3,5,1.67635293541332,0.871621332371524,-0.538809703982096,1.82185544673025,0.4,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,-2,5,-0.443114591385239,-0.0397067723163758,-1.86214139621187,0.915356752210087,0.6,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,-1,5,0,0,0,0,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,0,4,-0.976252253598346,-0.156828782330457,-1.45933424673452,0.326253210805717,0.75,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,1,4,-3.26992345981918,-1.52434268139882,-3.73820185005523,-1.05606429116277,0.75,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,2,4,-4.05265592875588,-1.68361088990879,-4.87428829406008,-0.861978524604588,0.75,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,3,4,-3.43473580974307,-1.58510372057039,-4.42772454689695,-0.592114983416508,0.75,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,4,4,-3.86049569435299,-2.77475939292827,-5.84383081977412,-0.791424267507139,0.75,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,5,3,-2.27233473464358,-2.27901697253286,-7.59441083704121,3.03971801092013,0.666666666666667,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,6,3,-2.87278138864555,-1.66049703245642,-7.85051282640071,3.92337658339331,0.666666666666667,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,7,3,-3.43434206039061,-0.440405115409912,-7.18509377560404,4.80731507229387,0.666666666666667,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,8,4,-4.25256091149641,-2.08279567765295,-7.87330610952392,1.53794952037456,0.75,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,-5,6,0.570216303532952,0.104009971337113,-1.97494136206821,1.47763661552921,0.333333333333333,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,-4,6,-0.258254350299431,-0.0504241986873713,-1.26015070910212,0.774919244477076,0.5,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,-3,6,-0.413127122085967,0.702001355580985,-1.56061104252527,2.2449183216271,0.5,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,-2,6,-0.230572162740195,0.000289554984973961,-0.724668899151798,0.716822092749251,0.666666666666667,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,-1,6,0,0,0,0,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,0,6,0.520064213114878,1.32849937240503,-0.161458745550892,1.92549172967367,0.5,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,1,6,1.80543827654544,2.50415952391723,0.53467952587183,4.01406233804075,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,2,6,1.89874226916611,2.47921735501613,1.42044541150647,4.07147286912689,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,3,5,3.08707193521798,3.65139239920649,2.84030541053484,6.67928315409273,0.2,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,4,5,2.56165390308946,5.68057336695858,1.80077676193577,6.64729896898678,0.2,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,5,5,3.68694044631626,6.67067543465806,2.44785225478492,6.66349546476438,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,6,4,6.82022541247341,8.3540120419947,4.77754596455964,10.3966914899085,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,7,3,9.12242488177159,9.74454558633881,7.08032904199387,12.0977017784001,0,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,opening,8,3,10.1837263509354,9.30482479009881,8.23378579262529,10.8153145679906,0,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,-5,4,0.937093938949324,6.7943260770944,-0.437022911776666,8.16844292782039,0.5,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,-4,4,2.3338114020114,3.44728090974703,-0.264076498618049,6.04516881037647,0.25,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,-3,4,0.670223221782948,5.86495485494024,-0.780278357279965,7.31545643400316,0.25,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,-2,4,0.228046332212458,5.72477766473089,-1.19768917525854,7.15051317220189,0.5,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,-1,4,0,0,0,0,0,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,0,4,2.67481996850518,5.2549102798917,-0.013377783070613,7.94310803146749,0.25,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,1,4,11.4577299981577,14.2445397368281,7.76324650699835,17.9390232279875,0,Commuting zones vs 10 pre-trend-matched CZs
+Manufacturing employment,opening,2,4,14.6378498871409,13.6334394647699,10.2598032364882,18.0114861154226,0,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,-5,4,-0.0309053709329632,1.30676509885092,-0.114154382704253,1.39001411062221,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,-4,4,0.306549794658288,1.71448778347929,-0.00623168169030919,2.02726925982789,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,-3,4,0.0304135690036702,1.29947129387526,-0.482553695941402,1.81243855882033,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,-2,4,0.277045198111452,0.832819003005813,-0.0434413570719201,1.15330555818919,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,-1,4,0,0,0,0,0,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,0,4,-0.335474749486416,-0.79811011070495,-2.48693033142918,1.35334547123781,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,1,4,0.986001430529043,-0.661422301623791,-1.00042594503654,1.32500507394179,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,2,4,-0.605692388992537,-1.81825548893857,-4.28830274726973,1.86435486933862,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,3,4,0.382673893670535,-0.987939654564723,-3.76209055952931,3.15682479863512,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,4,4,-1.51886700318678,-2.28027271226715,-6.54126293439197,2.74212321893804,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,5,3,0.916327991409474,0.77569098589664,-1.42803237907124,3.04973285362094,0.333333333333333,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,6,3,1.27648311900371,0.357592144652225,-1.34737084782049,2.52200062430068,0.333333333333333,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,7,3,-1.75852889680809,-1.7554939792788,-3.84482930230722,0.33232388498498,0.666666666666667,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",closure,8,3,-1.58672409690097,-0.0343984699133083,-2.54319039857029,1.69823064524984,0.666666666666667,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,-5,4,0.0444333364592069,0.17044108500205,-0.0761540427735348,0.291028464234792,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,-4,4,-0.101594268060815,0.0714043112567566,-0.865872636391757,0.835682679587698,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,-3,4,-1.06796384083946,-0.940114668345139,-1.60204901000099,-0.406029499183607,0.75,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,-2,4,0.673469144692618,0.59717632442397,0.111872929486051,1.15877253963054,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,-1,4,0,0,0,0,0,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,0,4,1.25844938706814,2.29856272366769,0.203725265850029,3.3532868448858,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,1,4,2.77488342399277,3.22308981606534,1.73061038152321,4.2673628585349,0,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,2,4,0.673606045449688,1.71564912612556,-0.335293650908636,2.72454882248389,0.25,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,3,4,0.91697324172457,2.45382288592532,-1.29740309891574,4.66819922656563,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,4,4,-1.18775674609457,0.720699900539824,-2.8339091251951,2.36685227964036,0.5,Commuting zones vs 10 pre-trend-matched CZs
+"Non-auto manufacturing establishments, to 2016",opening,5,4,2.06800373753722,2.42797994424462,-0.826558096345131,5.32254177812697,0.25,Commuting zones vs 10 pre-trend-matched CZs
+All-industry employment,closure,-5,9,0.32257232490683,0.642120652857282,0.107146993085294,1.16883318561339,0.222222222222222,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,-4,9,-0.625310328331537,0.163329859976781,-0.718372738105373,0.449184183117168,0.666666666666667,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,-3,9,0.295045445092384,0.821471701941128,-0.233199984558567,1.70920432006842,0.333333333333333,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,-2,9,-0.893073979394231,-0.708386666311024,-1.20526389940775,-0.474790639194083,0.888888888888889,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,-1,9,0,0,0,0,0,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,0,9,-1.39865972200555,-2.31811487846299,-5.67824327171314,0.490081491396751,0.666666666666667,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,1,9,-2.16911291050087,-2.98947037104403,-4.78543898522734,-1.39994542020189,0.777777777777778,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,2,9,-4.08139169722088,-4.27177908953707,-6.40155059929073,-1.74592495933641,0.888888888888889,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,3,9,-4.07296757792659,-3.87178113957506,-6.18308370016706,-0.643355787928641,0.888888888888889,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,4,9,-4.19151698666603,-4.46419081029186,-6.98697009455319,-0.259710856100298,0.777777777777778,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,5,8,-3.43196457689452,-4.69818422336605,-7.51609728812689,0.53223870684743,0.75,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,6,8,-2.44238583840736,-5.15112063556977,-6.96054950950604,0.333776531490624,0.75,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,7,8,-2.16470665668487,-4.06739034970372,-6.52230726872538,1.19541634950926,0.75,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,closure,8,8,-1.58830712171139,-4.16876432782044,-7.43783056846883,2.78907857056992,0.625,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,-5,8,-0.0584662460109655,-0.377720903690642,-1.18119582522946,0.343424196818894,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,-4,8,-0.794334341872542,-0.91195550717263,-2.08892011217454,0.621726333425507,0.625,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,-3,8,0.255074828210169,0.58234548017483,-0.84719114500286,1.0854779511954,0.375,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,-2,8,0.171397714258262,0.152082596748427,-0.56405565417262,1.31982101548713,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,-1,8,0,0,0,0,0,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,0,8,1.83164370561984,0.767952657127225,-0.523864420237981,3.20217645379367,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,1,8,6.73305776769681,6.47356716096725,2.33975464897692,9.22655998781694,0.125,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,2,8,6.97240497368934,9.4654939288484,5.26765730790908,11.9274342273539,0.125,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,3,5,4.99059359054206,4.39712568817264,3.24214669780886,6.04635793780328,0.2,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,4,5,6.22651827136671,6.47379149575138,3.74253074732492,8.57200515517538,0,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,5,5,5.42826438128434,8.715349776122,4.48350762799834,15.9994386920389,0,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,6,4,11.4824793358441,12.0218697903936,4.73454771180255,18.7698014144352,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,7,4,10.2630804046414,11.576626079473,4.89453716173803,16.9451693223763,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+All-industry employment,opening,8,4,8.92512736805715,9.28812892636299,4.01965195769873,14.1936043367214,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,-5,9,0.953060678993722,1.66980212852076,0.544563822619054,2.55825423572358,0.111111111111111,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,-4,9,-0.611024642401574,2.85147106696605,-1.45567314439639,1.4594644243914,0.555555555555556,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,-3,9,2.52399967499058,5.40217463520992,-0.290898108033431,2.93278698486012,0.444444444444444,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,-2,9,0.377930782486118,0.395701964251591,-0.0281526731412356,1.94610038066625,0.333333333333333,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,-1,9,0,0,0,0,0,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,0,9,-6.45188094498545,-9.57167194810656,-16.5242914203149,-4.30684455817755,1,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,1,9,-12.2609799494797,-14.3232448113556,-19.787912997252,-7.62598426799548,1,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,2,9,-9.51441055855047,-13.0964917647946,-21.7264874194112,-5.52020852884773,1,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,3,9,-8.70137418661412,-10.7498090849376,-21.5687894303139,0.350824120302292,0.666666666666667,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,4,9,-10.5129939151269,-12.0366273250331,-16.5455760252328,-9.43409377065969,0.888888888888889,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,5,8,-8.97753562196192,-10.499918430152,-12.30248724163,-3.9730871826956,0.875,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,6,8,-7.13292566510914,-11.1375755316928,-15.1915737444884,-4.29552272783134,0.875,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,7,8,-5.89734318362319,-8.91114766570232,-14.9948885113087,-2.22531620683803,0.875,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,closure,8,8,-3.40195963085416,-6.3573029794193,-9.06063244591547,0.347354220168924,0.625,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,-5,8,-0.0599358127269198,-0.498810739918639,-1.07461001510135,0.578789394789048,0.625,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,-4,8,-0.817908232221001,-1.94998072244784,-3.13042399297019,-0.198149700229319,0.875,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,-3,8,-0.252954301337645,0.600977986563299,-0.6139519874964,0.488370000143167,0.625,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,-2,8,-0.899609109658037,-0.160774347570706,-1.72924339584258,0.161420835556296,0.75,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,-1,8,0,0,0,0,0,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,0,8,3.29907628763712,4.03512671701519,0.105689820755291,6.19326340968113,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,1,8,26.6072209067262,26.4958099779929,10.5621009965611,34.141704497092,0,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,2,8,33.4088183046628,39.6134722380996,18.2873314831268,56.4899597053661,0,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,3,5,30.7483039327441,25.8203706449029,10.9520540958722,34.3477532563964,0,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,4,5,35.3374134747698,28.4485706987687,10.3855106645359,43.1642555250475,0,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,5,5,42.4190057505143,34.9951900222075,17.1611360598439,56.000700969317,0.2,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,6,3,35.8221996924312,33.9077649076181,12.4524030868223,56.3203441208204,0.333333333333333,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,7,4,24.1819294474364,29.732715197884,6.68618604345299,47.2284586018674,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+Manufacturing employment,opening,8,4,21.7147584483047,25.8481963468781,3.94223183245711,43.6207229627256,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,-5,8,0.737800885632325,0.434984920870006,-0.275814151067081,1.17832481882994,0.375,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,-4,8,0.161543303125725,0.0154544888059327,-0.380185983202225,0.584058485590077,0.375,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,-3,8,0.211950652616402,0.350311972927772,-0.293695498879366,1.03698215571243,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,-2,8,-0.124279880799556,0.0189297318667894,-0.154318147995046,0.389298574837746,0.625,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,-1,8,0,0,0,0,0,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,0,8,0.455871796660887,-0.966482078181672,-3.08411561061582,1.12979475479101,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,1,8,0.220959317057378,0.374617389851855,-0.369557769635026,2.11092836887917,0.375,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,2,8,0.327054310312356,-0.984000417954679,-1.43876530440976,0.800947613931463,0.375,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,3,8,0.122772928148557,-1.08447672105212,-2.96595408687136,0.962280270846968,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,4,8,0.00566822632847419,-1.23021281949534,-4.14187168267823,1.10869750223687,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,5,7,0.0924291086812588,-0.913434829011341,-2.2544617799302,1.12939741925711,0.428571428571429,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,6,6,-1.14868078002965,-1.91123164524263,-4.37865394984194,1.03878933115406,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,7,6,-2.3917755148688,-2.21997989839512,-7.21931283443761,2.35141251176419,0.666666666666667,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",closure,8,5,-4.54607265326578,-3.30020175804526,-8.16584828366835,-0.337851933012217,0.8,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,-5,4,-0.740276433343389,-0.392835832382016,-1.01979447894252,-0.11331778678289,0.75,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,-4,4,-0.31529528357958,-0.260846781248475,-1.42720934709722,0.851067282269163,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,-3,4,0.0504512589442996,0.139791479436813,-0.248186759339678,0.43842949772079,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,-2,4,1.8121533638775,1.70094495296801,1.02732095490715,2.48577736193835,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,-1,4,0,0,0,0,0,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,0,4,1.22834491914861,1.35280417304879,0.716214515962033,1.86493457623537,0,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,1,4,3.59980572697293,3.40117173364166,1.5951668733524,5.4058105872622,0,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,2,4,2.50159600401347,3.55845315892263,1.06869238481941,4.9913567781167,0.25,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,3,4,2.8903940267874,0.381497566050083,-3.2454750463472,6.51736663918468,0.5,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,4,4,-3.9810471781929,-4.02543385175992,-8.44214941235004,0.435668382397225,0.75,"Counties vs 10 matched counties, CZ-clean events only"
+"Non-auto manufacturing establishments, to 2016",opening,5,4,-2.08977037640831,-2.44709104709478,-8.4353626251983,3.89850120169521,0.5,"Counties vs 10 matched counties, CZ-clean events only"

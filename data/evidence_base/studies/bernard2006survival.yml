@@ -1,0 +1,203 @@
+study:
+  study_id: bernard2006survival
+  title: "Survival of the best fit: Exposure to low-wage countries and the (uneven) growth of U.S. manufacturing plants"
+  authors: ["Bernard, Andrew B.", "Jensen, J. Bradford", "Schott, Peter K."]
+  year: 2006
+  journal_or_publisher: "Journal of International Economics 68(1): 219-237"
+  doi: "10.1016/j.jinteco.2005.06.002"
+  working_paper_id: "NBER w9170; US Census CES 05-19"
+  url: "https://doi.org/10.1016/j.jinteco.2005.06.002"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 9170 (2002)", url: "https://doi.org/10.3386/w9170", relation: earlier_working_paper}
+    - {label: "US Census CES Working Paper 05-19 (October 2005; version read)", url: "https://doi.org/10.1016/j.jinteco.2005.06.002", relation: earlier_working_paper}
+  summary: "Uses the US Census Longitudinal Research Database (four five-year panels, 1977-1997) to relate plant death, employment growth and industry switching to the share of an industry's imports coming from low-wage countries. Exposure to low-wage imports is associated with higher plant death and slower employment growth, but the effect is uneven inside industries: capital- and skill-intensive plants are relatively more likely to survive and grow. Plants also switch into industries that are more capital and skill intensive and less exposed to low-wage imports. The paper is read in this evidence base as evidence that import competition reallocates activity toward plants with different factor mixes (a selection channel), not as a test of within-plant upgrading. Identification is industry-level variation with fixed effects; IV versions instrument penetration with tariffs and freight costs."
+  research_designs: [observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [sectors]
+  themes: []
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "1977-1997"
+  funding_conflicts: "Bernard and Schott acknowledge National Science Foundation support (SES-0241474) (title-page footnote of version read)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "US Census CES Working Paper 05-19 (local PDF copy)"
+    - "https://api.crossref.org/works/10.1016/j.jinteco.2005.06.002"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the CES 05-19 working paper (Sections 5-6, Tables 3-5). The JIE version was not read; coefficients may differ. Plant-level panel of US manufacturing, 1977-1997."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Industry exposure is plausibly exogenous to individual plants but correlated with industry trends; industry and year FE."}
+    identification_strategy: {rating: low, note: "Main estimates are conditional correlations; IV uses tariff and freight rates, which may themselves respond to industry conditions."}
+    measurement_quality: {rating: high, note: "Census plant microdata."}
+    counterfactual_credibility: {rating: moderate, note: "Within-industry comparisons of plant types are more credible than the level effect."}
+    sample_coverage: {rating: high, note: "Near-universe of US manufacturing plants."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs; employment regressions cluster by plant only, not by industry, although exposure varies at industry level."}
+    robustness: {rating: moderate, note: "OLS and IV agree on sign; IV magnitudes much larger, which the authors attribute to measurement error."}
+    external_validity: {rating: moderate, note: "Pre-China-WTO period; low-wage import share was small (2 to 6 percent of the market)."}
+    transparency_reproducibility: {rating: low, note: "Confidential Census data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Selection and reallocation channel of import competition in US manufacturing."}
+  bias_risks:
+    selection_bias: {level: low, note: "Near-universe of plants."}
+    policy_endogeneity: {level: some_concerns, note: "Tariff instruments may reflect lobbying by declining industries."}
+    reverse_causality: {level: some_concerns, note: "Low-wage imports may enter industries where US plants are already declining."}
+    omitted_variables: {level: some_concerns, note: "Industry technology shocks correlated with import exposure."}
+    pre_trend_violation: {level: unclear, note: "Not an event design."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Heterogeneity by factor intensity is the object of study."}
+    spillovers_to_controls: {level: some_concerns, note: "Authors note that efficiency gains in other industries are not captured."}
+    survivorship_bias: {level: low, note: "Death is modelled explicitly."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "IV magnitudes differ by an order of magnitude from logit estimates."}
+  us_applicability: {rating: high, note: "US plants; but exposure is to low-wage (mostly labor-intensive) imports, unlike current Chinese EV competition in a capital- and technology-intensive industry."}
+
+policy_cases: []
+
+findings:
+  - finding_id: bernard2006survival-f1
+    policy_case_id: ""
+    research_question: "Is plant death more likely in industries more exposed to imports from low-wage countries?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "A one-SD (4.7 percentage point) rise in low-wage import penetration is associated with a 2.2 percentage point higher five-year probability of plant death for the mean plant, an 8.3 percent increase over the baseline death rate; IV estimates are larger."
+    mechanism: "Comparative-advantage reallocation: labor-intensive plants in low-wage-exposed industries exit."
+    conditions: "US manufacturing plants, four five-year panels 1977-1997; year and industry FE; logit."
+    limitations: "Industry-level exposure; IV magnitudes an order of magnitude larger and the authors use the conservative logit estimates. Assessment marked mechanism_only because exit is neither good nor bad per se for this evidence base."
+    design_features_tested: []
+    source_location: "Section 5.1 text and Table 3 col. 2 (CES 05-19, pp. 13-14 and p. 24)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bernard2006survival-f2
+    policy_case_id: ""
+    research_question: "Are capital- and skill-intensive plants more likely to survive low-wage import exposure?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "The interaction of low-wage penetration with plant capital intensity is negative and significant in the death regression: a plant one SD above mean capital intensity has a death probability 1.3 pp below the average plant at mean exposure, widening to 2.8 pp when exposure rises one SD, offsetting about two thirds of the direct effect. The productivity (TFP) interaction is positive but insignificant."
+    mechanism: "Survival of plants whose factor mix differs from the low-wage exporters' comparative advantage."
+    conditions: "As f1; Table 3 col. 3."
+    limitations: "The TFP interaction is not significant, so the selection is on factor intensity, not measured productivity."
+    design_features_tested: []
+    source_location: "Section 5.1 text p. 14 and Table 3 col. 3 (CES 05-19, p. 24)"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bernard2006survival-f3
+    policy_case_id: ""
+    research_question: "Does low-wage import exposure slow employment growth at surviving plants?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "A one-SD rise in low-wage penetration is associated with about 2 percentage points lower plant employment growth among survivors; the authors attribute 14 percent of 1977-1997 manufacturing job losses in the sample to rising low-wage penetration, a figure that excludes shutdowns and offsetting expansion elsewhere."
+    mechanism: "Contraction of exposed plants, smaller for capital-intensive plants (OLS interaction positive; not significant in IV)."
+    conditions: "Surviving plants; plant and year FE."
+    limitations: "Plant-clustered SEs with industry-level regressor; the 14 percent attribution is partial by the authors' own caveat."
+    design_features_tested: []
+    source_location: "Section 5.2 text pp. 15-16 and Table 4 cols. 2-3 (CES 05-19, p. 25)"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bernard2006survival-f4
+    policy_case_id: ""
+    research_question: "Do plants change product lines in response to low-wage import exposure?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "Plants that switch four-digit industry move into industries that are on average 2.0 percent more capital intensive, 6.7 percent more skill intensive and have 5.6 percentage points lower low-wage penetration (all significant at 1 percent); switching probability rises with exposure in the logit (IV larger but insignificant)."
+    mechanism: "Within-firm product-mix reallocation toward comparative-advantage activities."
+    conditions: "26,796 switching plants across four panels."
+    limitations: "No outcome id for product-mix change; competitiveness used as closest. Table 6 coefficients not extracted."
+    design_features_tested: []
+    source_location: "Section 6 text and Table 5 (CES 05-19, pp. 16-17 and p. 26)"
+    strategic_choices: [preserve, catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bernard2006survival-e1
+    finding_id: bernard2006survival-f1
+    outcome_measure: "Plant death between t and t+5 (indicator)"
+    treatment_measure: "Industry low-wage country import penetration (LWPEN), t-1"
+    estimate: 2.394
+    unit: "logit coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.252
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "448,485 plant-panel observations"
+    estimation_method: "Logit with industry and year FE, controlling for other-country penetration"
+    specification: "Table 3 col. 2"
+    time_horizon: "Five years"
+    baseline: "Authors: one-SD rise = +2.2 pp, +8.3 percent of mean death probability"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, col. 2 (CES 05-19, p. 24)"
+    verification_status: draft_extraction
+  - estimate_id: bernard2006survival-e2
+    finding_id: bernard2006survival-f2
+    outcome_measure: "Plant death between t and t+5 (indicator)"
+    treatment_measure: "LWPEN x log plant capital intensity (K/P)"
+    estimate: -2.007
+    unit: "logit interaction coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.184
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "448,486 plant-panel observations"
+    estimation_method: "Logit with industry and year FE"
+    specification: "Table 3 col. 3 (IV col. 6: -12.557, SE 0.813)"
+    time_horizon: "Five years"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, col. 3 (CES 05-19, p. 24)"
+    verification_status: draft_extraction
+  - estimate_id: bernard2006survival-e3
+    finding_id: bernard2006survival-f3
+    outcome_measure: "Log change in plant employment, t to t+5 (survivors)"
+    treatment_measure: "Industry low-wage country import penetration (LWPEN)"
+    estimate: -0.423
+    unit: "OLS coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.045
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "323,569 plant-panel observations"
+    estimation_method: "OLS with plant and year FE, plant-clustered SEs"
+    specification: "Table 4 col. 2 (IV col. 5: -0.500, SE 0.079)"
+    time_horizon: "Five years"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, col. 2 (CES 05-19, p. 25)"
+    verification_status: draft_extraction

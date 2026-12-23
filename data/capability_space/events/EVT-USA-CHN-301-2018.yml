@@ -1,0 +1,48 @@
+event_id: EVT-USA-CHN-301-2018
+name: "US Section 301 tariffs on Chinese vehicles including EVs (List 1, 25 percent, July 2018)"
+geo_ids: [USA]
+counterpart_geo_ids: [CHN]
+event_types: [tariff_change, trade_restriction]
+policy_or_market_change: >-
+  Following the Section 301 investigation of China's technology-transfer and IP practices, USTR imposed an
+  additional 25 percent ad valorem duty on Chinese products in Annex A (List 1), effective 6 July 2018. Annex A
+  includes passenger-vehicle subheadings 8703.21.01 through 8703.90.01, among them 8703.80.00 (vehicles with
+  only electric motors for propulsion). The size of affected US vehicle imports from China is not measured here;
+  later lists extended duties to many parts.
+start_date: "2018-07-06"
+end_date: ""
+key_dates:
+  - {date: "2018-06-20", what: "Notice of action published (83 FR 28710), 25 percent on Annex A products", source: "Federal Register 2018-13248"}
+  - {date: "2018-07-06", what: "Additional duties apply to entries on or after 12:01 a.m. EDT", source: "Federal Register 2018-13248, pp. 28710-28711"}
+  - {date: "2024-09-27", what: "Rate on EVs raised to 100 percent (see EVT-USA-CHN-301-2024)", source: "Federal Register 2024-21217"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["336111", "3363"]}
+affected_products:
+  - {system: HS, version: "HTSUS 2018", description: "8703.21.01-8703.90.01 including 8703.40.00, 8703.50.00, 8703.60.00, 8703.70.00, 8703.80.00 (Annex A list, 83 FR 28717-28718)"}
+affected_firms: ["Producers of Chinese-built vehicles for US sale", "US importers"]
+competition_measures:
+  - "Additional duty 25 percent on Chinese passenger vehicles incl. 8703.80.00 from 6 July 2018 [83 FR 28710; curated auto_hist.us_section301_additional_duty_cn_ev]."
+data_available:
+  - {dataset: "Census trade by HS (US imports from CHN, 8703 and HS10 unit values)", coverage: "2013-2025", pre_event: "2013-2017", post_event: "2018-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Census trade by NAICS (3361/3363 from CHN)", coverage: "2013-2025", pre_event: "2013-2017", post_event: "2018-2025", source_id_or_url: census_trade_naics, in_module: "yes"}
+  - {dataset: "Section 301 product lists and exclusions", coverage: "2018-", pre_event: "n/a", post_event: "yes", source_id_or_url: "USTR / Federal Register", in_module: "no"}
+treatment_groups: ["HS lines on List 1 (vehicles) and later lists (parts)"]
+comparison_groups: ["HS lines not on any list or added later", "Imports of the same lines from other countries"]
+potential_identification:
+  - {strategy: "Product x origin DiD on prices and quantities (Amiti-Redding-Weinstein; Fajgelbaum et al.)", why_might_fail: "Vehicle imports from China concentrated in few models (to be checked in census_trade_hs); retaliation and later lists overlap."}
+  - {strategy: "Trade diversion analysis (imports from third countries)", why_might_fail: "Vehicle model sourcing decisions are multi-year; COVID-19 from 2020."}
+confounders: ["Chinese retaliatory tariffs on US vehicles", "Section 232 steel/aluminium tariffs", "USMCA (2020)", "COVID-19 and chip shortage", "IRA 30D (2022)"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Tariffs on Chinese parts (later lists) raise US input costs (input liberalisation in reverse) - possible productivity loss downstream or re-sourcing to allies."}
+  - {family: CAP-MFG, mechanism: "Protection of US vehicle assembly from a potential entrant; capability effect depends on whether it supports scale or reduces competitive pressure (contested)."}
+existing_studies:
+  - {citation: "Amiti, M., Redding, S. J. and Weinstein, D. E. (2019). The Impact of the 2018 Tariffs on Prices and Welfare. Journal of Economic Perspectives 33(4): 187-210.", study_id: amiti2019impact}
+  - {citation: "Fajgelbaum, P. D., Goldberg, P. K., Kennedy, P. J. and Khandelwal, A. K. (2020). The Return to Protectionism. Quarterly Journal of Economics 135(1): 1-55.", study_id: fajgelbaum2020return}
+  - {citation: "Freund, C., Mattoo, A., Mulabdic, A. and Ruta, M. (2024). Is US trade policy reshaping global supply chains? Journal of International Economics 152: 104011.", study_id: freund2024us}
+suitability: causal_candidate
+suitability_reason: >-
+  Product-level timing variation across lists is well suited to DiD on trade flows and prices for parts; for
+  finished vehicles the treated flows need checking (census_trade_hs), and the 2018 action is better treated as part of a broader
+  trade-war shock than as an EV-specific experiment.
+sources:
+  - {citation: "USTR (2018). Notice of Action and Request for Public Comment Concerning Proposed Determination of Action Pursuant to Section 301. 83 FR 28710-28756, 20 June 2018.", url: "https://www.govinfo.gov/content/pkg/FR-2018-06-20/pdf/2018-13248.pdf", accessed: "2026-12-15"}

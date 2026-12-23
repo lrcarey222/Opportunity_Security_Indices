@@ -1,0 +1,210 @@
+source:
+  source_id: census_trade_hs
+  name: "US international trade in goods by HS6 commodity and partner country (Census international trade API)"
+  publisher: "U.S. Census Bureau, Economic Indicators Division"
+  url: "https://api.census.gov/data/timeseries/intltrade/imports/hs"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "U.S. Census Bureau (2026). International Trade API, timeseries/intltrade/imports/hs and exports/hs, December year-to-date values. Retrieved 2026-12-18 (automotive basket headings) and 2026-12-21 (21 headings added for the battery chain)."
+  acquisition_script: scripts/capability_space/fetch_trade.R
+  coverage: "USA reporter x all Census partner codes (countries, EU, Census groupings, world total) x the automotive HS6 basket (data/capability_space/concordances/auto_trade_hs6.csv: 315 codes since 2026-12-21, of which 35 battery-chain codes in the battery_chain_* groups) x 2013-2025, annual (December YTD). HS10 heading 8703 for passenger-vehicle unit values."
+  workstream: "Trade and competition"
+  status: acquired
+  notes: >-
+    Annual totals are the December year-to-date variables (GEN_VAL_YR, CON_VAL_YR, ALL_VAL_YR) as revised
+    in the current API vintage. HS version follows the US tariff schedule of each year (HS2012 2013-2016,
+    HS2017 2017-2021, HS2022 2022+): codes created in a revision have no rows before it (e.g. 870340-870380
+    from 2017; 870441-870460 and the restructured 8462/8541 codes from 2022); no cross-version
+    concordance is applied. The API omits zero cells: a missing code x partner x year row means no
+    recorded trade (or a value too small to publish), not a suppressed value, and no zero rows are
+    created. HS6 quantities are not published by the API (reported as 0 with unit '-'), so unit values
+    are computed only for 8703 from HS10 lines with quantity unit NO (vehicles). Partner codes are mapped
+    to ISO3 with data/capability_space/concordances/trade_census_cty_iso3.csv; 0003 = EU (labelled EU27;
+    Census defines the aggregate by the membership of the reference period, so it includes GBR before
+    2020); other Census groupings are kept as CENSUS-<code> (country_group). Exports are total exports
+    (domestic + foreign/re-exports), imports are general imports unless stated (consumption imports in
+    imports_consumption). Pre-2013 US partner detail (UN Comtrade, reporter USA, 1991-2012) was not
+    acquired in this run; Atlas HS92 (atlas_hs92) supplies US totals by product for 1995-2012 without
+    partner detail. Query method: one call per HS heading (4-digit wildcard) and flow covering all
+    partners and all years (time=from 2013-12 to 2025-12, MONTH=12); chapter-level wildcards time out
+    (HTTP 524). The basket concordance is enumerated from the same responses (every HS6 code reported in
+    any year under a basket heading, filtered by the curated prefix rules).
+    Battery chain (2026-12-21): 35 HS6 codes of the eight-stage battery chain
+    (data/capability_space/concordances/battery_chain_hs6.csv, which stages all 58 battery-chain codes of the
+    basket) were appended to the basket with `fetch_trade.R --extend-basket` (existing rows unchanged) in four new
+    product groups, battery_chain_minerals / _materials / _recycling / _equipment, so the sums of the earlier
+    groups did not change. Their group sums are dominated by broad codes (aluminium and copper foil, dryers,
+    measuring instruments, residual chemical subheadings) and are not battery-chain trade totals; the stage file's
+    `specificity` says how much of each code is battery content. 8549.13/14/19 (battery waste without lead,
+    cadmium or mercury) exist only from HS2022 (US rows 2022-2025; 854914 world totals 2023-2025 only); their
+    HS2002-2017 predecessor 854810 (all battery scrap incl. lead-acid, rows 2013-2021) is pulled separately and
+    never summed with them in one year. 285390 (pCAM among other inorganic compounds) starts in 2017; its
+    predecessor 285300 covers 2013-2016. 854912 (waste containing lead, cadmium or mercury) is not a
+    battery-chain code.
+    Vintages: the battery-chain run (OPSI_CS_VINTAGE=2026-12-21, --reuse-vintage=2026-12-18) read the 116
+    heading and 2 HS10 responses cached on 2026-12-18 in place from that folder and downloaded only the 42
+    responses of the 21 new headings (2530, 2602, 2604, 2605, 2620, 2820, 2826, 2827, 2835, 2853, 2920, 3904,
+    7410, 7503, 7607, 8419, 8420, 8548, 8549, 9030, 9031) into the 2026-12-21 folder. Each observation's
+    `vintage` is the folder of the raw file it comes from: rows of codes under the earlier headings (incl. the
+    new 280519, 283329, 283699, 284169, 380190, 810530) keep 2026-12-18; rows of codes under the new headings
+    are 2026-12-21; derived rows (basket groups, balances) take the latest vintage of their inputs. Responses
+    of the two dates are not a single API snapshot: the Census API revises recent months, so values of the
+    same year read on different dates can differ slightly.
+indicators:
+  - indicator_id: trade_hs.imports_general
+    name: "US general imports by HS6 and partner, customs value"
+    measures: "Customs value of goods entering the US (general imports: entries into consumption plus into bonded warehouses and FTZs), by HS6 and country of origin, calendar year."
+    does_not_measure: "Domestic content, value added, final destination use, or the share of a multi-use code going into vehicles; country of origin is not the country of the firm owning the plant."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA (reporter) x all partners"
+    time_coverage: "2013-2025"
+    method: "As published (GEN_VAL_YR, December YTD)."
+    known_biases: "Multi-use codes (850760, 850440, 8541/8542, machine tools, steel) include non-automotive trade; origin rules and transshipment (e.g. via Mexico, Southeast Asia) can misattribute origin; customs value excludes freight and duties."
+    intl_comparability: "HS6 is internationally harmonised; partner values differ from mirror exports (CIF/FOB, timing, origin)."
+    evidence_type: observed
+  - indicator_id: trade_hs.imports_consumption
+    name: "US imports for consumption by HS6 and partner, customs value"
+    measures: "Customs value of goods entering US consumption (excludes goods held in bonded warehouses/FTZs not yet released)."
+    does_not_measure: "Same as general imports; not the import measure used for tariff revenue analysis by itself."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "As published (CON_VAL_YR, December YTD)."
+    known_biases: "As general imports; FTZ timing differences make CON and GEN diverge for vehicles and parts."
+    intl_comparability: "US-specific concept."
+    evidence_type: observed
+  - indicator_id: trade_hs.exports_total
+    name: "US total exports by HS6 (Schedule B) and partner, f.a.s. value"
+    measures: "Free-alongside-ship value of US exports of domestic and foreign merchandise, by HS6 and country of destination."
+    does_not_measure: "US-made content only (re-exports are included); export competitiveness net of re-exports."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "As published (ALL_VAL_YR, December YTD)."
+    known_biases: "Includes re-exports (foreign merchandise); US exports to Canada are measured from Canadian import data; low-value shipments estimated."
+    intl_comparability: "HS6 harmonised; FOB valuation."
+    evidence_type: observed
+  - indicator_id: trade_hs.basket_imports_general
+    name: "US general imports by automotive basket product group and partner"
+    measures: "Sum of general imports over the HS6 codes of one product group of the auto_trade_hs6 basket, by partner and year."
+    does_not_measure: "Automotive content of multi-use codes; a consistent product set across HS revisions (the group's codes change with HS2017 and HS2022)."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "Sum of trade_hs.imports_general over basket codes with product_group = g (codes present in the year's HS version)."
+    known_biases: "Group totals inherit multi-use bias; breaks at 2017 and 2022 are classification changes within the group, but group totals are mostly continuous because new codes split old ones."
+    intl_comparability: "Basket is OSI-defined."
+    evidence_type: derived
+  - indicator_id: trade_hs.basket_imports_consumption
+    name: "US imports for consumption by automotive basket product group and partner"
+    measures: "Sum of imports for consumption over the HS6 codes of one basket product group."
+    does_not_measure: "As basket_imports_general."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "Sum of trade_hs.imports_consumption over basket codes in the group."
+    known_biases: "As basket_imports_general."
+    intl_comparability: "Basket is OSI-defined."
+    evidence_type: derived
+  - indicator_id: trade_hs.basket_exports_total
+    name: "US total exports by automotive basket product group and partner"
+    measures: "Sum of total exports over the HS6 codes of one basket product group."
+    does_not_measure: "Domestic-only exports; automotive share of multi-use codes."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "Sum of trade_hs.exports_total over basket codes in the group."
+    known_biases: "Includes re-exports."
+    intl_comparability: "Basket is OSI-defined."
+    evidence_type: derived
+  - indicator_id: trade_hs.import_share_partner
+    name: "Partner share of US general imports (HS6 or basket group)"
+    measures: "Partner's share (0-1) of US general imports of the code or group in the year, for CHN, JPN, KOR, MEX, CAN, DEU and EU27."
+    does_not_measure: "Market share in US consumption (domestic production is not in the denominator); value chain origin of content."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "share (0-1)"
+    geo_coverage: "USA x 7 partners"
+    time_coverage: "2013-2025"
+    method: "GEN_VAL_YR(partner) / GEN_VAL_YR(world total, CTY_CODE '-')."
+    known_biases: "Transshipment and origin rules; EU27 aggregate membership changes in 2020 (GBR)."
+    intl_comparability: "Comparable concept for any reporter."
+    evidence_type: derived
+  - indicator_id: trade_hs.import_source_hhi
+    name: "Source-country concentration of US imports (HHI, 0-1)"
+    measures: "Herfindahl-Hirschman index of partner-country shares of US general imports of the code or group (country-level partners only; groupings excluded)."
+    does_not_measure: "Firm-level concentration, substitutability of suppliers, or supply risk by itself."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "index (0-1)"
+    geo_coverage: "USA"
+    time_coverage: "2013-2025"
+    method: "sum_c (m_c / sum_c m_c)^2 over partners with positive imports."
+    known_biases: "Sensitive to partner coding (Taiwan, territories) and transshipment; small totals give noisy values."
+    intl_comparability: "Comparable concept for any reporter."
+    evidence_type: derived
+  - indicator_id: trade_hs.import_growth_yoy
+    name: "Year-on-year growth of US general imports (world total)"
+    measures: "Fractional change in US general imports of the code or group from the previous year."
+    does_not_measure: "Real (volume) growth: values are nominal; growth across an HS revision can reflect reclassification."
+    concept_dimension: economic_security
+    capability_dimensions: []
+    unit: "fraction"
+    geo_coverage: "USA"
+    time_coverage: "2014-2025"
+    method: "value_t / value_{t-1} - 1 where both years exist and value_{t-1} > 0."
+    known_biases: "Nominal; codes created in 2017/2022 start without a base year; codes split by a revision show artificial falls."
+    intl_comparability: "n/a"
+    evidence_type: derived
+  - indicator_id: trade_hs.trade_balance
+    name: "US trade balance by HS6 or basket group and partner"
+    measures: "Total exports minus general imports (USD) for the world total and CHN, JPN, KOR, MEX, CAN, DEU, EU27."
+    does_not_measure: "Value-added balance; competitiveness (re-exports included on the export side)."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD"
+    geo_coverage: "USA x 8 partners"
+    time_coverage: "2013-2025"
+    method: "ALL_VAL_YR - GEN_VAL_YR; a side absent from the API is treated as 0 when the other side exists (the API omits zero cells)."
+    known_biases: "FAS exports vs customs-value imports; re-exports; export data to Canada from Canadian imports."
+    intl_comparability: "n/a"
+    evidence_type: derived
+  - indicator_id: trade_hs.import_unit_value
+    name: "US import unit value of passenger vehicles (HS6 under 8703, per vehicle)"
+    measures: "General import value divided by number of vehicles, summed over HS10 lines of the HS6 whose quantity unit is NO, by partner."
+    does_not_measure: "Price or quality: unit values move with product mix (size, trim, segment), not only with prices."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD per vehicle"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "sum(GEN_VAL_YR)/sum(GEN_QY1_YR) over HS10 lines of the HS6 with UNIT_QY1 = NO."
+    known_biases: "Composition effects; small flows give extreme values; lines with other quantity units excluded."
+    intl_comparability: "n/a"
+    evidence_type: derived
+  - indicator_id: trade_hs.export_unit_value
+    name: "US export unit value of passenger vehicles (HS6 under 8703, per vehicle)"
+    measures: "Total export value divided by number of vehicles over Schedule B 10-digit lines of the HS6 with quantity unit NO, by partner."
+    does_not_measure: "Price or quality (product mix); includes re-exported vehicles."
+    concept_dimension: performance
+    capability_dimensions: []
+    unit: "USD per vehicle"
+    geo_coverage: "USA x all partners"
+    time_coverage: "2013-2025"
+    method: "sum(ALL_VAL_YR)/sum(QTY_1_YR) over Schedule B lines of the HS6 with UNIT_QY1 = NO."
+    known_biases: "Composition effects; used vehicles are in separate lines only from some years."
+    intl_comparability: "n/a"
+    evidence_type: derived

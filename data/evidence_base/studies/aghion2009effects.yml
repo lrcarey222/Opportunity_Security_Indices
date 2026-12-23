@@ -1,0 +1,154 @@
+study:
+  study_id: aghion2009effects
+  title: "The Effects of Entry on Incumbent Innovation and Productivity"
+  authors: ["Aghion, Philippe", "Blundell, Richard", "Griffith, Rachel", "Howitt, Peter", "Prantl, Susanne"]
+  year: 2009
+  journal_or_publisher: "Review of Economics and Statistics 91(1): 20-32"
+  doi: "10.1162/rest.91.1.20"
+  working_paper_id: "NBER w12027"
+  url: "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-8419-6bd4-e053-0100007fdf3b/content"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 12027 (2006)", url: "https://www.nber.org/papers/w12027", relation: earlier_working_paper}
+  summary: "Asks how the threat of technologically advanced entry changes incumbents' incentives to innovate, using UK establishment and firm panels (1987-1993) and greenfield foreign firm entry as the measure of frontier entry. The model predicts that entry threat spurs innovation in industries near the world technology frontier, where incumbents can survive by innovating, and discourages it in laggard industries, where entry erodes the expected rents from innovating. Entry is instrumented with EU Single Market Programme and UK policy reforms (privatisations, competition-authority cases); distance to frontier is measured against the US industry. Labour and total factor productivity growth and patent counts of incumbents rise more with foreign entry the closer the industry is to the frontier. Greenfield domestic entry has no detectable effect, and import penetration shows similar but weaker patterns. It is a key reference for the claim that entry effects on incumbents depend on their distance to the frontier."
+  research_designs: [instrumental_variables, observational_regression, theoretical]
+  primary_design: instrumental_variables
+  pillars: [sectors]
+  themes: []
+  countries: [GBR]
+  technologies: [manufacturing_general]
+  study_period: "1987-1993"
+  funding_conflicts: "Not reported in the sections read; academic authors."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-8419-6bd4-e053-0100007fdf3b/content"
+    - "https://api.crossref.org/works/10.1162/rest.91.1.20"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "Read the published article (Harvard DASH copy): introduction, Section IV text on productivity growth, patenting and extensions. Tables 2-4 are two-column layouts that extract poorly; coefficients were not taken from them, only the authors' stated magnitudes in the text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "IV with policy reforms; distance to frontier also treated as endogenous with US-input instruments."}
+    identification_strategy: {rating: moderate, note: "Differential exposure to SMP and UK reforms."}
+    measurement_quality: {rating: moderate, note: "Greenfield foreign entry proxies frontier entry threat; distance to frontier by UK/US labour productivity."}
+    counterfactual_credibility: {rating: moderate, note: "Industry and year effects; no explicit control group."}
+    sample_coverage: {rating: moderate, note: "About 5,161 incumbent establishments in the productivity sample."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs reported in tables."}
+    robustness: {rating: moderate, note: "Holds for LP and TFP growth and patents, across instrument subsets."}
+    external_validity: {rating: moderate, note: "UK 1987-1993; mechanism generalises, magnitudes may not."}
+    transparency_reproducibility: {rating: low, note: "Confidential ONS establishment data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly addresses how foreign entry affects incumbents conditional on capability gap."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Foreign entrants choose industries."}
+    policy_endogeneity: {level: some_concerns, note: "Reforms may target underperforming industries."}
+    reverse_causality: {level: some_concerns, note: "Addressed with IV; authors find negative covariance of entry and error near frontier."}
+    omitted_variables: {level: some_concerns, note: "Industry shocks."}
+    pre_trend_violation: {level: unclear, note: "Not an event design."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: high, note: "Effect varies with distance to frontier by design."}
+    spillovers_to_controls: {level: unclear, note: "Not assessed."}
+    survivorship_bias: {level: some_concerns, note: "Incumbents observed conditional on survival."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Linear interaction with distance to frontier."}
+  us_applicability: {rating: moderate, note: "Relevant to foreign entrants into US autos; the US is near the frontier in some auto capabilities and behind in others (e.g. battery cells), so the sign may differ by segment."}
+
+policy_cases: []
+
+findings:
+  - finding_id: aghion2009effects-f1
+    policy_case_id: ""
+    research_question: "Does technologically advanced (foreign) entry raise incumbent productivity growth, and does it depend on distance to the frontier?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Greenfield foreign entry raises subsequent labour productivity growth of domestic incumbent establishments, with a negative interaction with distance to frontier: per one-standard-deviation rise in entry, about 2 percentage points near the frontier (10th percentile of distance), 0.7 at the median and 0.6 far from the frontier (90th percentile); the authors summarise that frontier entry can discourage growth far from the frontier."
+    mechanism: "Escape-entry: incumbents near the frontier innovate to survive; laggards' expected innovation rents fall."
+    conditions: "UK manufacturing establishments 1987-1993; sample mean incumbent LP growth 1.1 percent (SD 13.8 pp)."
+    limitations: "Magnitudes at the 90th percentile remain positive in the authors' calculation; 'discourage' applies further out. Distance measured against the US."
+    design_features_tested: []
+    source_location: "Section IV.B text, p. 27 (magnitudes from Table 2 col. 5); Table 2, p. 26"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: aghion2009effects-f2
+    policy_case_id: ""
+    research_question: "Does frontier entry raise incumbent patenting?"
+    pillar: sectors
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Foreign entry is positively associated with incumbent patent counts, and its interaction with distance to frontier is negative; the pattern holds with SMP-only, UK-reform-only and pooled instruments. The same specification shows an inverted U between competition and patents."
+    mechanism: "Entry-induced innovation rather than imitation or reallocation drives the productivity result."
+    conditions: "UK listed firms; zero-inflated Poisson with control functions."
+    limitations: "Coefficients not extracted (table layout); patents of UK listed firms only."
+    design_features_tested: []
+    source_location: "Section IV.C text and Table 3, p. 28"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: aghion2009effects-f3
+    policy_case_id: ""
+    research_question: "Does greenfield domestic entry affect incumbents?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Greenfield domestic firm entry has no detectable effect on incumbent labour productivity growth or patenting; linear and interaction terms are insignificant, which the authors attribute to domestic entrants usually entering behind the frontier."
+    mechanism: "Entry behind the frontier poses little threat to incumbents."
+    conditions: "UK, 1987-1993."
+    limitations: "Instrumentation of domestic entry not verified in the text read."
+    design_features_tested: []
+    source_location: "Section IV.D text and Table 4 cols. 1 and 5, pp. 29-30"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: aghion2009effects-f4
+    policy_case_id: ""
+    research_question: "Does import penetration act like frontier entry?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Import penetration shows similar but weaker effects than greenfield foreign entry; the authors describe import penetration as a much noisier measure of frontier entry because imports include less advanced products, and report positive level effects with interaction terms that are less robust."
+    mechanism: "Imports mix frontier and non-frontier products."
+    conditions: "UK, 1987-1993."
+    limitations: "Import penetration endogeneity handled only in extensions; coefficients not extracted."
+    design_features_tested: []
+    source_location: "Section IV.D text, pp. 29-30"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: aghion2009effects-e1
+    finding_id: aghion2009effects-f1
+    outcome_measure: "Annual labour productivity growth of domestic incumbent establishments"
+    treatment_measure: "One-SD (0.5 pp) increase in greenfield foreign firm entry rate, industry at 10th percentile of distance to frontier"
+    estimate: 2.0
+    unit: "percentage points of LP growth"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "25,388 observations on 5,161 establishments"
+    estimation_method: "IV (policy-reform instruments), authors' calculation from Table 2 col. 5"
+    specification: "At median distance 0.7 pp; at 90th percentile 0.6 pp"
+    time_horizon: "Subsequent annual growth"
+    baseline: "Sample mean LP growth 1.1 percent"
+    geography: GBR
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Section IV.B text, p. 27"
+    verification_status: draft_extraction

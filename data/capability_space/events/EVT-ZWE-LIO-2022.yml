@@ -1,0 +1,54 @@
+event_id: EVT-ZWE-LIO-2022
+name: "Zimbabwe lithium export restrictions: raw ore ban (2022), suspension and quotas (2026), planned concentrate ban (2027)"
+geo_ids: [ZWE]
+counterpart_geo_ids: []
+event_types: [trade_restriction]
+policy_or_market_change: >-
+  On 20 December 2022 Zimbabwe banned the export of unprocessed (raw) lithium ore, with immediate effect; lithium
+  concentrates remained exportable, subject to a 10 percent export tax, until 2026. On 25 February 2026 the mines
+  ministry suspended exports of all raw minerals and lithium concentrates. Exports resumed only under producer
+  quotas, granted to some Chinese-owned producers from April 2026. Whether quotas were lifted for all producers is
+  not confirmed, and mid- and late-2026 status is unverified. A ban on lithium concentrate exports from 1 January
+  2027 was announced on 10 June 2025 and reaffirmed in an April 2026 letter; producers must commit to lithium
+  sulphate plants before that date. Whether the date holds as of December 2026 is not verified. The ledger's
+  evidence confidence is moderate for all three measures, and the instrument numbers were not found.
+start_date: "2022-12-20"
+end_date: ""
+affected_stages: [BSC-S1]
+stage_note: "Lithium ore and spodumene concentrate (mining and extraction). The 2027 condition on lithium sulphate plants concerns BSC-S2 investment in Zimbabwe."
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2022-12-20", what: "Ban on export of unprocessed lithium ore", source: "export_controls_ledger.csv ZWE-2022-LIORE"}
+  - {date: "2025-06-10", what: "Planned ban on lithium concentrate exports from 1 Jan 2027 announced", source: "export_controls_ledger.csv ZWE-2027-CONC"}
+  - {date: "2026-02-25", what: "Suspension of exports of all raw minerals and lithium concentrates; resumption only under producer quotas (from Apr 2026)", source: "export_controls_ledger.csv ZWE-2026-SUSP"}
+  - {date: "2027-01-01", what: "Scheduled start of the lithium concentrate export ban (status legislated_not_in_force)", source: "export_controls_ledger.csv ZWE-2027-CONC"}
+affected_industries: []
+affected_products:
+  - {system: NONE, version: "", description: "Unprocessed lithium ore; lithium (spodumene) concentrate. No HS codes in the ledger (ore rows for foreign measures are uncoded by design)."}
+affected_firms: ["Lithium miners in Zimbabwe, including Chinese-owned producers granted quotas in 2026", "Lithium converters outside Zimbabwe"]
+competition_measures:
+  - "10 percent export tax on concentrates until 2026; producer quotas from April 2026 (sizes not in the repo) [export_controls_ledger.csv]."
+data_available:
+  - {dataset: "Export controls ledger", coverage: "25 measures as of 1 Dec 2026", pre_event: "n/a", post_event: "n/a", source_id_or_url: "data/reference/export_controls/export_controls_ledger.csv", in_module: "no"}
+  - {dataset: "Lithium ownership by project (OSI lithium_ownership_projects.csv; one Zimbabwe row)", coverage: "39 projects, 2030/2035 classes", pre_event: "n/a", post_event: "n/a", source_id_or_url: "outputs/portfolio/pilot_us/battery_chain/research/lithium_ownership_projects.csv", in_module: "no"}
+  - {dataset: "USGS Mineral Commodity Summaries 2026 data release: lithium mine production by country (production, not trade)", coverage: "2024 and 2025 (2025 mostly USGS estimates); Zimbabwe listed", pre_event: "no", post_event: "yes (2024-2025)", source_id_or_url: usgs_mcs, in_module: "yes"}
+  - {dataset: "IEA Critical Minerals Dataset 2026: lithium mining supply by country (production, not trade)", coverage: "base year 2025 and base case projections 2030, 2035, 2040; Zimbabwe listed", pre_event: "no", post_event: "2025 base year; 2030-2040 projections", source_id_or_url: iea_critical_minerals, in_module: "yes"}
+treatment_groups: ["Lithium ore and concentrate exports from Zimbabwe"]
+comparison_groups: ["Lithium concentrate exports from other origins"]
+potential_identification:
+  - {strategy: "Phase comparison (2022 ore ban; 2026 suspension and quotas; 2027 concentrate ban)", why_might_fail: "Spodumene concentrate falls under 253090, a residual heading for many minerals, which is in the module as Census US imports by partner (annual, 2013-2025) only; Zimbabwe's exports by destination are not in the module; quota sizes and 2026 status are unverified."}
+confounders: ["Lithium price cycle"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Records upstream (BSC-S1) export restrictions tied to domestic processing conditions; no effect is estimated or implied here."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A sequence of dated upstream restrictions. Spodumene concentrate trade is visible only inside the residual heading
+  253090 (Census US imports), the mineral production series (USGS 2024-2025, IEA 2025 base year) start after the
+  2022 ban, and the ledger's 2026 status entries are unverified.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_ids ZWE-2022-LIORE, ZWE-2026-SUSP, ZWE-2027-CONC"}
+sources:
+  - {citation: "Bloomberg 20 Dec 2022; IEA Policies: Export control on lithium ore in Zimbabwe, as coded in data/reference/export_controls/export_controls_ledger.csv (evidence_confidence moderate).", url: "https://www.iea.org/policies/28974-export-control-on-lithium-ore-in-zimbabwe", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "Al Jazeera 25 Feb 2026; Reuters via Mining.com 8 Apr 2026, as coded in the same ledger (ZWE-2026-SUSP).", url: "https://www.mining.com/web/zimbabwe-to-introduce-lithium-export-quotas-sets-conditions-for-resumption-of-shipments", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "Bloomberg 10 Jun 2025; Mining Weekly, as coded in the same ledger (ZWE-2027-CONC).", url: "https://www.mining.com/web/zimbabwe-to-ban-export-of-lithium-concentrates-from-2027/", accessed: "2026-12-21 (repo file read)"}

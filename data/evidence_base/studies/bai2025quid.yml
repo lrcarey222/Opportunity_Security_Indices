@@ -1,0 +1,131 @@
+study:
+  study_id: bai2025quid
+  title: "Quid Pro Quo, Knowledge Spillovers, and Industrial Quality Upgrading: Evidence from the Chinese Auto Industry"
+  authors: ["Bai, Jie", "Barwick, Panle Jia", "Cao, Shengmao", "Li, Shanjun"]
+  year: 2025
+  journal_or_publisher: "American Economic Review 115(11): 3825-3852"
+  doi: "10.1257/aer.20221501"
+  working_paper_id: "NBER w27644"
+  url: "https://www.aeaweb.org/articles?id=10.1257/aer.20221501"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 27644 (2020; title 'Knowledge Spillover'), abstract read on IDEAS; PDF blocked", url: "https://ideas.repec.org/p/nbr/nberwo/27644.html", relation: earlier_working_paper}
+    - {label: "Harvard CID Faculty Working Paper 368 (2019), 'Quid Pro Quo, Knowledge Spillover and Industrial Upgrading', not retrieved", url: "https://www.hks.harvard.edu/centers/cid/publications/faculty-working-papers/quid-pro-quo", relation: earlier_working_paper}
+  summary: >-
+    Tests whether China's requirement that foreign automakers form joint ventures with domestic firms ('technology for
+    market access') produced knowledge spillovers to the Chinese partners' own-brand vehicles. Identification uses
+    within-product variation across many detailed quality dimensions: affiliated domestic automakers' models come to
+    share the specific quality strengths of their JV partners. Per the abstracts, alternative explanations (endogenous
+    JV formation, proximity, shared customers, brand image, patent transfer) are ruled out in the WP, worker flows and
+    supplier networks mediate the spillover, and an equilibrium model quantifies the contribution. Only abstracts were
+    read, so no estimates are recorded.
+  research_designs: [observational_regression, structural_model]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [CHN]
+  technologies: [automotive]
+  study_period: "2001-2014 (per AER abstract)"
+  funding_conflicts: "Not read."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://www.aeaweb.org/articles?id=10.1257/aer.20221501"
+    - "https://ideas.repec.org/p/nbr/nberwo/27644.html"
+    - "https://api.crossref.org/works/10.1257/aer.20221501"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-15", notes: "AER full text paywalled; NBER PDF and NBER conference copy blocked (403 / connection refused); CID 2019 PDF returned HTML. Recorded from the AER abstract (published version) and the NBER WP abstract. Magnitudes differ between versions and are quoted only in principal_result, attributed to the abstract; no effect estimates."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; within-product, across-dimension design described in abstract is a credible approach."}
+    identification_strategy: {rating: unclear, note: "Not assessed beyond abstract."}
+    measurement_quality: {rating: unclear, note: "Detailed vehicle quality measures per abstract."}
+    counterfactual_credibility: {rating: unclear, note: "Not read."}
+    sample_coverage: {rating: unclear, note: "Chinese auto industry; coverage not verified."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "WP abstract lists alternative explanations ruled out."}
+    external_validity: {rating: moderate, note: "Specific to China's JV mandate and large domestic market."}
+    transparency_reproducibility: {rating: moderate, note: "AEA replication archive listed (not inspected)."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Central to whether forced JVs build domestic auto capability, relevant to proposals to condition Chinese EV/battery investment in the US."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "WP abstract says endogenous JV formation is addressed."}
+    policy_endogeneity: {level: unclear, note: "Not read."}
+    reverse_causality: {level: unclear, note: "Not read."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: unclear, note: "Industry-wide spillovers would bias affiliated-vs-nonaffiliated contrasts toward zero; AER abstract frames the estimate relative to nonaffiliated models."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "Quantification uses an equilibrium model."}
+  us_applicability: {rating: moderate, note: "Mechanism bears on JV/licensing conditions for foreign (e.g. Chinese battery) investment in the US, with the roles reversed."}
+
+policy_cases:
+  - policy_case_id: bai2025quid-pc1
+    program: "China's joint-venture requirement for foreign automakers in exchange for market access"
+    legislation: []
+    instrument_ids: [investment_screening, technology_transfer]
+    primary_instrument: investment_screening
+    objective: "Upgrade domestic automakers' capabilities through technology transfer."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "The study tests for spillovers, which is the premise of the rationale."
+    barriers: [limited_production_experience]
+    country: CHN
+    geographic_scale: national
+    technologies: [automotive]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Chinese domestic brands behind foreign brands on quality."
+    implementation_period: "1980s-2022 (study period 2001-2014)"
+    policy_intensity: ""
+    eligibility: "Foreign automakers producing in China."
+    conditionality: "Market access conditional on a JV with a domestic automaker."
+    design_features: [foreign_investment_treatment]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: bai2025quid-f1
+    policy_case_id: bai2025quid-pc1
+    research_question: "Did forced joint ventures transfer quality capabilities to Chinese automakers?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Per the AER abstract, affiliated domestic automakers adopt the quality strengths of their JV partners, and ownership-affiliation spillovers contributed 8.3 percent of affiliated domestic models' quality improvement from 2001 to 2014 relative to nonaffiliated domestic models. The 2020 NBER abstract instead reported a 3.8-12.7 percent quality improvement and 1.0-3.5 percent profit gain over 2007-2014."
+    mechanism: "Knowledge spillover within ownership affiliation; per the WP abstract, quid pro quo facilitates learning but is not described as a prerequisite."
+    conditions: "Chinese passenger-vehicle market; JV partners are large state-linked groups."
+    limitations: "Abstract-level only; causal_designation set conservatively to associational because the design could not be checked. outcome_id cross_border_spillovers is the closest available for quality upgrading. Version magnitudes differ."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "JV affiliation associated with partner-specific quality spillovers; magnitude modest relative to total upgrading."}]
+    source_location: "AER abstract; NBER w27644 abstract (IDEAS)"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: bai2025quid-f2
+    policy_case_id: bai2025quid-pc1
+    research_question: "Through which channels do JV spillovers travel?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Per both abstracts, worker flows and supplier networks mediate the knowledge spillovers."
+    mechanism: "Engineers moving between JV and domestic brand; shared suppliers carrying specifications and process know-how."
+    conditions: "As f1."
+    limitations: "Abstract-level only."
+    design_features_tested: []
+    source_location: "AER abstract; NBER w27644 abstract (IDEAS)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

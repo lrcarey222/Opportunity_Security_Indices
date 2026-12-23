@@ -1,0 +1,151 @@
+study:
+  study_id: pisano2009restoring
+  title: Restoring American Competitiveness
+  authors:
+  - Pisano, Gary P.
+  - Shih, Willy C.
+  year: 2009
+  journal_or_publisher: Harvard Business Review 87(7/8), July-August 2009
+  doi: ''
+  working_paper_id: ''
+  url: https://store.hbr.org/product/restoring-american-competitiveness/R0907S
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+  - label: 'Book: Producing Prosperity: Why America Needs a Manufacturing Renaissance (Harvard Business Review Press, 2012);
+      excerpt read on HBS Working Knowledge, 17 Oct 2012'
+    url: https://www.library.hbs.edu/working-knowledge/america-needs-a-manufacturing-renaissance
+    relation: related_work
+  summary: 'Argues that US competitiveness rests on an ''industrial commons'': webs of technological know-how, operational
+    capabilities and specialised skills spread across firms, suppliers, workers and universities, often local. Outsourcing
+    manufacturing can raise short-run earnings but weakens suppliers and investment in technology and workers, making further
+    offshoring more attractive, a self-reinforcing erosion. Examples include semiconductors and consumer electronics moving
+    to Asia (later anchoring lithium-ion battery innovation there) and the auto industry''s decline eroding casting and precision-machining
+    capabilities. The argument is supported by cases, not systematic data, and the authors do not call for returning mature
+    or modular manufacturing.'
+  research_designs:
+  - qualitative
+  - institutional_case_study
+  primary_design: qualitative
+  pillars:
+  - sectors
+  themes:
+  - complementarity
+  - place_based
+  countries:
+  - USA
+  technologies:
+  - manufacturing_general
+  - batteries
+  - semiconductors
+  - automotive
+  study_period: 1980s-2012
+  funding_conflicts: Not checked.
+  full_text_availability: abstract_only
+  sources_consulted:
+  - https://www.library.hbs.edu/working-knowledge/america-needs-a-manufacturing-renaissance
+  - https://store.hbr.org/product/restoring-american-competitiveness/R0907S
+  review_status: abstract_reviewed
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: HBR article paywalled; read the authorised HBS Working Knowledge book excerpt (2012). Unauthorised copies found
+      online were not used. Modularity/process-maturity framework (book ch. 4) not read.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: very_low
+      note: Case-based argument.
+    identification_strategy:
+      rating: very_low
+      note: No identification.
+    measurement_quality:
+      rating: low
+      note: No systematic measurement in sections read.
+    counterfactual_credibility:
+      rating: very_low
+      note: No counterfactual.
+    sample_coverage:
+      rating: low
+      note: Selected illustrative cases.
+    statistical_uncertainty:
+      rating: not_applicable
+      note: No statistics.
+    robustness:
+      rating: unclear
+      note: Not assessable.
+    external_validity:
+      rating: moderate
+      note: US-focused; claims about co-location vary by product type (authors' own caveat).
+    transparency_reproducibility:
+      rating: low
+      note: Narrative.
+    conflicts_of_interest:
+      rating: high
+      note: high = no concern identified in the sections read
+    neis_relevance:
+      rating: high
+      note: Central framing for industrial-commons arguments about US EV and battery capability.
+  bias_risks:
+    selection_bias:
+      level: high
+      note: Cases chosen to illustrate the argument.
+    policy_endogeneity:
+      level: not_applicable
+      note: No policy evaluated.
+    reverse_causality:
+      level: some_concerns
+      note: Offshoring may follow capability loss rather than cause it.
+    omitted_variables:
+      level: high
+      note: Many confounders (exchange rates, demand, policy).
+    pre_trend_violation:
+      level: not_applicable
+      note: Not applicable.
+    anticipation_effects:
+      level: not_applicable
+      note: Not applicable.
+    treatment_heterogeneity:
+      level: some_concerns
+      note: Authors exempt mature/modular products.
+    spillovers_to_controls:
+      level: not_applicable
+      note: Not applicable.
+    survivorship_bias:
+      level: high
+      note: Only declining industries highlighted.
+    publication_bias:
+      level: unclear
+      note: Not applicable.
+    model_dependence:
+      level: not_applicable
+      note: Not applicable.
+  us_applicability:
+    rating: high
+    note: Hypothesis directly about US manufacturing, autos and batteries, but evidence base is illustrative; treat as a hypothesis
+      to test, not a finding.
+policy_cases: []
+findings:
+- finding_id: pisano2009restoring-f1
+  policy_case_id: ''
+  research_question: Does offshoring production erode the capabilities needed for future innovation?
+  pillar: sectors
+  outcome_id: supplier_capability
+  effect_sign: decrease
+  assessment: adverse
+  causal_designation: qualitative_mechanism
+  principal_result: The authors argue that offshoring weakens local suppliers and investment in technology and workers, a
+    'vicious circle' that erodes the industrial commons, citing semiconductors, consumer electronics/lithium-ion batteries
+    and auto-related casting and machining.
+  mechanism: Know-how is local and shared; when production leaves, supplier and skill ecosystems atrophy.
+  conditions: Products where innovation is not separable from manufacturing (per the authors).
+  limitations: Illustrative cases only; no systematic evidence in the excerpt read; reverse causation possible.
+  design_features_tested: []
+  source_location: HBS Working Knowledge excerpt (Producing Prosperity, ch. 1), 17 Oct 2012
+  strategic_choices:
+  - preserve
+  - secure
+  relevance: high
+  verification_status: abstract_reviewed
+effect_estimates: []

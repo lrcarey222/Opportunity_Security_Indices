@@ -584,15 +584,15 @@ is thin before 2025; GSP partnership documents (92-171 a year, 2015-2020) show p
 
 | Chart | Version | Title | Principal finding |
 |---|---|---|---|
-| [`05B_policy_strength_spending_matrix`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix.png) | publication **(recommended)** | The US pairs big budgets with strong design; China spends where the index sees little need | Spending is concentrated: the US alone is 41% of measured spending in these technologies, and the largest bubbles (China EVs, US Solar, US EVs, US Batteries, US Wind) are mostly deployment subsidies. Strength and log spending are positively related (Spearman r = 0.62, n = 126), led by the US; China (central budget, mostly EV deployment) is the big-spend, low-strength exception. 0 pairs score 40+ with no measurable spending (mostly trade, regulatory or mandate-based support). |
+| [`05B_policy_strength_spending_matrix`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix.png) | publication **(recommended)** | The US pairs big budgets with strong design; China spends where the index sees little need | Spending is concentrated: the US alone is 43% of measured spending in these technologies, and the largest bubbles (China EVs, US Solar, US EVs, US Batteries, US Wind) are mostly deployment subsidies. Strength and log spending are positively related (Spearman r = 0.61, n = 126), led by the US; China (central budget, mostly EV deployment) is the big-spend, low-strength exception. 0 pairs score 40+ with no measurable spending (mostly trade, regulatory or mandate-based support). |
 | [`05B_policy_strength_spending_matrix_analytical`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_analytical.png) | analytical | All 11 technologies, including fossil fuels | Fossil producer support is large where strength is low (Mexico oil $20.4bn a year). |
-| [`05B_policy_strength_spending_matrix_pctgdp`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_pctgdp.png) | analytical | Relative to GDP, smaller economies' budgets come into view | Largest shares of GDP: China EVs, South Africa Grid, Italy Wind, Germany Wind, Germany Solar. |
+| [`05B_policy_strength_spending_matrix_pctgdp`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_pctgdp.png) | analytical | Relative to GDP, smaller economies' budgets come into view | Largest shares of GDP: China EVs, South Africa Grid, Germany Solar, Germany Wind, US Solar. |
 | [`05B_policy_strength_spending_matrix_per_trade`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_per_trade.png) | analytical | Per dollar of trade, manufacturing support is thin almost everywhere | Highest ratios: Argentina Batteries, France Critical minerals, Argentina Critical minerals, Argentina Nuclear, France Batteries. |
-| [`05C_spending_vs_strength`](figures/05_industrial_policy/white/05C_spending_vs_strength.png) | publication | Where governments spend more, policy design also tends to score higher | Spending and strength are positively related (Spearman r = 0.62, n = 126), and the sign survives every variant (r 0.43-0.69). 0 pairs combine strength >= 35 with bottom-third spending; 19 pairs have top-third spending but strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany and France; Italian grid and wind). |
-| [`05C_spending_vs_strength_by_country`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_country.png) | analytical | Within countries, money and design often point at different technologies | USA 0.86; CHN 0.29; DEU 0.54; FRA 0.21; ITA 0.18; JPN 0.68; KOR -0.29; IND 0.14; AUS 0.57; CAN 0.75; GBR 0.36; BRA 0.00; MEX 0.52; IDN 0.71; TUR 0.63; ZAF -0.04; ARG 0.00; SAU 0.20 |
-| [`05C_spending_vs_strength_by_tech`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.png) | analytical | The spending-strength link differs by technology | Batteries r = 0.67; Solar r = 0.62; Grid r = 0.51; Nuclear r = 0.74; Wind r = 0.37; EVs r = 0.71; Hydrogen r = 0.84 |
-| [`05C_spending_vs_strength_money_free`](figures/05_industrial_policy/white/05C_spending_vs_strength_money_free.png) | analytical | Removing every money-based input leaves the picture unchanged | Mean absolute change in pair strength 0.07 points; Spearman r with spending 0.62 vs 0.62. |
-| [`05C_spending_vs_strength_pctgdp`](figures/05_industrial_policy/white/05C_spending_vs_strength_pctgdp.png) | analytical | Scaled to GDP, the relationship is no tighter | Spearman r = 0.50. |
+| [`05C_spending_vs_strength`](figures/05_industrial_policy/white/05C_spending_vs_strength.png) | publication | Where governments spend more, policy design also tends to score higher | Spending and strength are positively related (Spearman r = 0.61, n = 126), and the sign survives every variant (r 0.42-0.67). 0 pairs combine strength >= 35 with bottom-third spending; 19 pairs have top-third spending but strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany, France and Italy; Italian grid). |
+| [`05C_spending_vs_strength_by_country`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_country.png) | analytical | Within countries, money and design often point at different technologies | USA 0.86; CHN 0.29; DEU 0.50; FRA 0.21; ITA 0.16; JPN 0.68; KOR -0.29; IND 0.14; AUS 0.57; CAN 0.82; GBR 0.86; BRA 0.00; MEX 0.52; IDN 0.71; TUR 0.63; ZAF -0.04; ARG 0.00; SAU 0.20 |
+| [`05C_spending_vs_strength_by_tech`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.png) | analytical | The spending-strength link differs by technology | Batteries r = 0.67; Solar r = 0.61; Grid r = 0.49; Nuclear r = 0.74; Wind r = 0.28; EVs r = 0.71; Hydrogen r = 0.84 |
+| [`05C_spending_vs_strength_money_free`](figures/05_industrial_policy/white/05C_spending_vs_strength_money_free.png) | analytical | Removing every money-based input leaves the picture unchanged | Mean absolute change in pair strength 0.07 points; Spearman r with spending 0.61 vs 0.61. |
+| [`05C_spending_vs_strength_pctgdp`](figures/05_industrial_policy/white/05C_spending_vs_strength_pctgdp.png) | analytical | Scaled to GDP, the relationship is no tighter | Spearman r = 0.49. |
 | [`05C_spending_vs_strength_per_trade`](figures/05_industrial_policy/white/05C_spending_vs_strength_per_trade.png) | analytical | Relative to the sector's trade, manufacturing support is scattered | Spearman r = 0.47. |
 | [`05D_policy_bets_heatmap`](figures/05_industrial_policy/white/05D_policy_bets_heatmap.png) | publication | The US scores highest in seven of eight technologies, on the deepest record set | Highest pairs: US EVs 50, US Batteries 48, US Solar 43, France Batteries 43, US Grid 42. Technology means: Batteries 22, EVs 21, Critical minerals 17, Wind 16, Solar 16, Grid 13, Nuclear 10, Hydrogen 7. Hydrogen and geothermal are weakest. |
 | [`05D_priority_tech_stages`](figures/05_industrial_policy/white/05D_priority_tech_stages.png) | publication | Policy is strongest at deployment and thinnest upstream and in recycling | Mean strength by stage (8 clean technologies, 19 countries): Extraction 9, Refining 12, Components 15, Assembly 17, Deployment 24, Recovery 4 |
@@ -637,7 +637,7 @@ Common fields for all 5B-5G charts:
 - **Why it matters:** it separates how well instruments fit binding constraints from how much money is spent, in one
   picture.
 - **Finding:** the US is dark and large across the board. China's large EV, solar and wind bubbles sit on
-  pale tiles. EU-level money is mainly grid, solar and hydrogen. Spearman r = 0.62.
+  pale tiles. EU-level money is mainly grid, solar and wind. Spearman r = 0.61.
 - **2027 question:** will the 2026 strategies (Japan's Growth Strategy, K-GX, EU IAA) gain funded, operational
   instruments that move strength?
 - **Originality:** high. It is the first joint view of NEIS design strength and CEEPR-basis subsidy value at
@@ -661,7 +661,7 @@ Common fields for all 5B-5G charts:
     imports, AIB trade benchmark).
   - analytical: all 11 technologies, including gas, oil and coal.
 - **Finding:**
-  - Relative to GDP, China EVs (0.15%), South Africa grid, Italy wind and Germany wind and solar stand out.
+  - Relative to GDP, China EVs (0.15%), South Africa grid, and Germany solar and wind stand out.
   - Per $100 of trade, manufacturing support is thin almost everywhere. The highest ratios are on tiny trade
     bases (Argentina batteries and minerals).
   - Fossil producer support is large where strength is low; Mexico oil is $20.4bn a year.
@@ -677,10 +677,10 @@ Common fields for all 5B-5G charts:
 - **What it shows:** each country-technology pair (7 clean technologies, 18 countries with a ledger) plotted with
   spending on a log x-axis and strength on y. A grey strip marks zero spending. Colour picks out the US, China,
   EU members, Japan, Korea, India and Australia.
-- **Finding:** Spearman r = 0.62 (n = 126).
-  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.71, batteries 0.67, solar 0.62, grid 0.51 and wind 0.37.
-  - Within countries (n = 7 each, noisy): US 0.86, Canada 0.75 and Japan 0.68; Korea -0.29.
-  - Money-free strength gives r = 0.62, and per cent of GDP gives r = 0.50.
+- **Finding:** Spearman r = 0.61 (n = 126).
+  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.71, batteries 0.67, solar 0.61, grid 0.49 and wind 0.28.
+  - Within countries (n = 7 each, noisy): US 0.86, UK 0.86, Canada 0.82 and Japan 0.68; Korea -0.29.
+  - Money-free strength gives r = 0.61, and per cent of GDP gives r = 0.49.
   - Divergent pairs are listed in `data/processed/05_industrial_policy/divergence_pairs.csv`.
 - **2027 question:** does China's spending shift upstream (refining, recovery) where the index sees need?
 - **Originality:** medium-high. **Suitability:** high for analysts and medium for general readers.

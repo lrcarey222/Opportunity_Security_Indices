@@ -1,0 +1,35 @@
+category,causal_credibility,n_links,n_studies,n_with_estimate,n_flagged_conflict
+Agglomeration effects,credible_causal,4,2,2,1
+Agglomeration effects,descriptive_correlation,9,6,5,0
+Agglomeration effects,plausibly_causal,4,2,3,1
+Agglomeration effects,theoretical,2,2,0,1
+Competition effects on innovation,descriptive_correlation,8,6,3,2
+Competition effects on innovation,plausibly_causal,10,6,6,3
+Competition effects on innovation,structural_model,1,1,1,0
+Competition effects on innovation,theoretical,2,2,0,0
+Competition effects on productivity,descriptive_correlation,9,4,5,0
+Competition effects on productivity,plausibly_causal,4,3,4,0
+Competition effects on productivity,structural_model,2,1,0,0
+Competition effects on productivity,theoretical,1,1,0,0
+Foreign investment spillovers,credible_causal,2,2,0,2
+Foreign investment spillovers,descriptive_correlation,14,7,7,5
+Foreign investment spillovers,structural_model,1,1,1,0
+Industrial exit and capability loss,descriptive_correlation,8,6,1,1
+Industrial exit and capability loss,plausibly_causal,6,4,6,3
+Industrial exit and capability loss,qualitative,4,4,0,1
+Industrial exit and capability loss,theoretical,2,2,0,0
+Industrial policy outcomes,credible_causal,2,2,1,1
+Industrial policy outcomes,descriptive_correlation,4,3,2,0
+Industrial policy outcomes,plausibly_causal,1,1,0,0
+Industrial policy outcomes,structural_model,9,5,4,0
+Industrial policy outcomes,theoretical,1,1,0,0
+Learning by doing,descriptive_correlation,6,3,2,1
+Learning by doing,qualitative,1,1,0,0
+Learning by doing,structural_model,2,1,1,0
+Production networks,credible_causal,2,2,0,1
+Production networks,descriptive_correlation,2,2,1,1
+Production networks,plausibly_causal,1,1,1,1
+Production networks,structural_model,4,3,2,0
+Production networks,theoretical,3,3,0,1
+Supplier development and absorptive capacity,descriptive_correlation,2,2,0,0
+Supplier development and absorptive capacity,theoretical,3,3,0,0

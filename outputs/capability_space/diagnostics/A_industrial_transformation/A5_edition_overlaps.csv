@@ -1,0 +1,6 @@
+year,series_a,value_a,series_b,value_b,ratio_b_over_a,source_id
+1948,"SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",766,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",757,0.988250652741514,bea_nipa_industry_employment
+1987,"SIC 1972 edition (NIPA 6.5B, 1948-1987)",844,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",844,1,bea_nipa_industry_employment
+1998,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",987,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",1258,1.27456940222898,bea_nipa_industry_employment
+1999,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",1015,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",1300,1.2807881773399,bea_nipa_industry_employment
+2000,"SIC 1987 edition (NIPA 6.5C, 1987-2000)",1012,"NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)",1301,1.28557312252964,bea_nipa_industry_employment
