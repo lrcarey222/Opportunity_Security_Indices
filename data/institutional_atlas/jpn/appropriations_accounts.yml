@@ -1,0 +1,981 @@
+# Japanese Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: JP-FILP-GUARANTEE-JBIC
+  title: FILP government guarantees for the Japan Bank for International Cooperation
+  title_ja: 財政投融資 政府保証（株式会社国際協力銀行）
+  institution_id: jp_jbic
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Government guarantees of JBIC borrowing and bonds within the FILP plan.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); government
+    guarantee of debt (art. 5(2)(iii)); guarantee limits set in the budget
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 9,010; FY2024 5,880; FY2025 6,480, supplementary +18,750 (25,230); FY2026 41,650.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 1 (JBIC row), pp. 2-3
+    - source_id: jp_mof_filp_supp_fy2025_table_pdf
+      location: JBIC row
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-GUARANTEE-JIC
+  title: FILP government guarantees for the Japan Investment Corporation
+  title_ja: 財政投融資 政府保証（株式会社産業革新投資機構）
+  institution_id: jp_jic
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Government guarantees of JIC borrowing within the FILP plan.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); government
+    guarantee of debt (art. 5(2)(iii))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2026 600 (none FY2023-FY2025).'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 3 (JIC row)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-INVESTMENT-DBJ
+  title: FILP industrial investment to the Development Bank of Japan
+  title_ja: 財政投融資 産業投資（株式会社日本政策投資銀行）
+  institution_id: jp_dbj
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Equity (industrial investment) to DBJ; MOF FILP explanations tie DBJ industrial investment to the Specified
+    Investment Operations (特定投資業務).
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); industrial
+    investment paid from the FILP Special Account Investment Account (art. 5(2)(ii))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 400, supplementary +500 (stated in the FY2024 FILP explanation to be FY2024 initial
+    brought forward); FY2024 850, supplementary +100; FY2025 700; FY2026 650. DBJ also receives fiscal loans (3,000 each year;
+    FY2023 supplementary +1,000; FY2024 supplementary +3,000; FY2025 supplementary +1,000) and government guarantees (3,500
+    each year), not linked to a program here. Specified Investment Operations business scale (100 million yen): FY2022 1,000,
+    FY2023 800, FY2024 1,700, FY2025 1,400.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 3 (DBJ row)
+    - source_id: jp_mof_filp_points_fy2024_pdf
+      location: DBJ page
+    - source_id: jp_mof_filp_points_fy2025_pdf
+      location: DBJ page
+    - source_id: jp_mof_filp_supp_fy2023_table_pdf
+      location: DBJ row
+    - source_id: jp_mof_filp_supp_fy2024_table_pdf
+      location: DBJ row
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-INVESTMENT-JBIC
+  title: FILP industrial investment to the Japan Bank for International Cooperation
+  title_ja: 財政投融資 産業投資（株式会社国際協力銀行）
+  institution_id: jp_jbic
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Equity (industrial investment) from the FILP Special Account Investment Account to JBIC.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); industrial
+    investment paid from the FILP Special Account Investment Account (art. 5(2)(ii))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 900, supplementary +230 (1,130); FY2024 1,160, supplementary +100 (1,260); FY2025
+    1,000, supplementary +2,700 (3,700); FY2026 1,650. The FY2025 supplementary addition supports the Japan Strategic Investment
+    Facility created at JBIC for the Japan-US strategic investment initiative.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 1 (JBIC row), pp. 2-3
+    - source_id: jp_mof_filp_supp_fy2023_table_pdf
+      location: JBIC row
+    - source_id: jp_mof_filp_supp_fy2024_table_pdf
+      location: JBIC row
+    - source_id: jp_mof_filp_supp_fy2025_table_pdf
+      location: JBIC row
+    - source_id: jp_mof_filp_supp_fy2025_points_pdf
+      location: p. 1, section III
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-INVESTMENT-JIC
+  title: FILP industrial investment to the Japan Investment Corporation
+  title_ja: 財政投融資 産業投資（株式会社産業革新投資機構）
+  institution_id: jp_jic
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Equity (industrial investment) to JIC.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); industrial
+    investment paid from the FILP Special Account Investment Account (art. 5(2)(ii))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 none; FY2024 800, supplementary +105 (905; for risk money to regional university
+    start-ups); FY2025 800; FY2026 600. Plan note 2: if JIC takes over all government-held shares of a specified government-invested
+    company under the Industrial Competitiveness Enhancement Act, the unpaid plan amount of that company passes to JIC.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 3 (JIC row and note 2)
+    - source_id: jp_mof_filp_supp_fy2024_table_pdf
+      location: JIC row
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-INVESTMENT-JOGMEC
+  title: FILP industrial investment to JOGMEC
+  title_ja: 財政投融資 産業投資（独立行政法人エネルギー・金属鉱物資源機構）
+  institution_id: jp_jogmec
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Equity (industrial investment) to JOGMEC, used by JOGMEC for equity and loans to projects securing natural
+    gas, hydrogen (including ammonia, synthetic methane and synthetic fuels) and metal mineral resources.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); industrial
+    investment paid from the FILP Special Account Investment Account (art. 5(2)(ii))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 1,392; FY2024 848; FY2025 1,117; FY2026 1,044 (no supplementary additions found).
+    JOGMEC also receives fiscal loans of 4 hundred million yen each year (not linked to a program here). JOGMEC business scale
+    (100 million yen): FY2023 2,199, FY2024 1,889, FY2025 2,118, FY2026 2,200.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 2 (JOGMEC row)
+    - source_id: jp_mof_filp_points_fy2025_pdf
+      location: JOGMEC page (business scale and FILP, support examples)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-LOAN-JBIC
+  title: FILP fiscal loans to the Japan Bank for International Cooperation
+  title_ja: 財政投融資 財政融資（株式会社国際協力銀行）
+  institution_id: jp_jbic
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Loans from the Fiscal Loan Fund (FILP Special Account, Fiscal Loan Fund Account) to JBIC.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); fiscal
+    loans from the Fiscal Loan Fund (art. 5(2)(i)); the long-term operation amount is also set in the special account budget
+    general provisions
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 9,810, supplementary +2,770 (12,580); FY2024 4,000, supplementary +900 (4,900);
+    FY2025 7,200, supplementary +19,400 (26,600); FY2026 42,527. The FY2023 supplementary special account budget amended the
+    JBIC long-term operation amount in the general provisions from 981,000,000 to 1,258,000,000 thousand yen.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 1 (JBIC row), pp. 2-3
+    - source_id: jp_mof_filp_supp_fy2023_table_pdf
+      location: JBIC row
+    - source_id: jp_mof_filp_supp_fy2024_table_pdf
+      location: JBIC row
+    - source_id: jp_mof_filp_supp_fy2025_table_pdf
+      location: JBIC row
+    - source_id: jp_mof_budget_fy2023_supp1_sa_pdf
+      location: Budget general provisions amendment, art. 11 (p. 3 of the book)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-LOAN-JFC
+  title: FILP fiscal loans to the Japan Finance Corporation
+  title_ja: 財政投融資 財政融資（株式会社日本政策金融公庫）
+  institution_id: jp_jfc
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: 'Loans from the Fiscal Loan Fund to JFC (all JFC operations: micro and small business, SME, agriculture,
+    forestry and fisheries, crisis response).'
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); fiscal
+    loans from the Fiscal Loan Fund (art. 5(2)(i))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2023 60,687; FY2024 40,075, supplementary +300 (for farmers and fishers affected by
+    disasters and prices); FY2025 31,608; FY2026 28,793. JFC also received FILP industrial investment of 288 in FY2023 (not
+    linked here).'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2024_tables_pdf
+      location: pp. 1-3
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 1 (JFC row)
+    - source_id: jp_mof_filp_supp_fy2024_table_pdf
+      location: JFC row
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FILP-LOAN-OCCTO
+  title: FILP fiscal loans to the Organization for Cross-regional Coordination of Transmission Operators
+  title_ja: 財政投融資 財政融資（電力広域的運営推進機関）
+  institution_id: jp_occto
+  agency_code: Ministry of Finance (Financial Bureau, FILP)
+  budget_function: Loans from the Fiscal Loan Fund to OCCTO; first appears in the FY2026 plan.
+  funding_type: filp
+  appropriations_bill: FILP plan presented with the budget (財政融資資金の長期運用に対する特別措置に関する法律 (Act No. 7 of 1973) art. 5(2)); fiscal
+    loans from the Fiscal Loan Fund (art. 5(2)(i))
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'FILP plan (100 million yen): FY2025 none; FY2026 540. MOF FY2026 FILP explanation: long-term funds that private finance
+    alone cannot supply, lent on by OCCTO to electricity businesses for large, long-term generation investment (examples:
+    nuclear plant safety works, new offshore wind) and grid investment (intra-regional grids, interregional interconnectors).
+    The 2026 Electricity Business Act amendment (Act No. 68 of 2026, promulgated 2026-07-24) creates OCCTO lending for transmission
+    facilities and large-scale maintenance of generating facilities.'
+  provenance:
+    sources:
+    - source_id: jp_mof_filp_plan_fy2026_tables_pdf
+      location: p. 2 (OCCTO row)
+    - source_id: jp_mof_filp_points_fy2026_pdf
+      location: OCCTO page (PDF p. 6, rendered image)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'FILP plan amounts in 100 million yen as printed (rounded), converted to yen. FILP fiscal loans and government
+      guarantees are lending or guarantee authority (exposure), not spending; industrial investment is expenditure of the
+      FILP Special Account Investment Account. Fiscal loans and government guarantees (not industrial investment) may be increased
+      within the limits voted by the Diet (plan note 1). Agency-wide amounts: the share used by any one program is not established.'
+- account_id: JP-FUND-JOGMEC-ESPA
+  title: 'Supply Assurance Support Fund (JOGMEC): critical minerals, combustible natural gas'
+  title_ja: 安定供給確保支援基金（独立行政法人エネルギー・金属鉱物資源機構）
+  institution_id: jp_jogmec
+  agency_code: Ministry of Economy, Trade and Industry (fund held by JOGMEC)
+  budget_function: Fund at JOGMEC for supply-assurance support for specified critical materials under the Economic Security
+    Promotion Act (ESPA art. 43; JOGMEC Act art. 19-2).
+  funding_type: multi_year_fund
+  appropriations_bill: Fund-creation grants in general account and Energy Measures Special Account budgets
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'JOGMEC Act art. 19-2: JOGMEC establishes the fund when the METI Minister sets supply-assurance support work in its
+    mid-term objectives; the government may subsidise the fund within the budget. MOF fund lists (100 million yen): FY2024
+    supplementary 150 (Energy Special Account; combustible natural gas); FY2026 initial 125 (general account; critical minerals).
+    The FY2026 METI points document lists 安定供給確保支援事業（重要鉱物） 125.0 hundred million yen (new) for grants to certified plans for
+    critical mineral capital investment and R&D.'
+  provenance:
+    sources:
+    - source_id: jp_egov_jogmec_act_text
+      location: art. 19-2
+    - source_id: jp_egov_ld_504ac0000000043_text
+      location: art. 43
+    - source_id: jp_mof_fy2024_supp1_funds_list_pdf
+      location: METI Energy Special Account row 安定供給確保支援基金（可燃性天然ガス）
+    - source_id: jp_mof_fy2026_funds_list_pdf
+      location: METI row 安定供給確保支援基金（重要鉱物）
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: p. 6, critical minerals
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Fund appropriations are recorded in the year the money was appropriated into the fund (grant for fund creation),
+      not when the fund spends it. MOF fund lists round to 100 million yen and are based on hearings with ministries. Fund
+      balances, commitments and payments were not read.
+- account_id: JP-FUND-K-PROGRAM
+  title: Economic Security Critical Technology Development Funds at JST and NEDO (K Program designated funds)
+  title_ja: 経済安全保障重要技術育成基金（JST・NEDO）
+  institution_id: jp_cao
+  agency_code: Cabinet Office (with MEXT for JST and METI for NEDO)
+  budget_function: Funds designated under ESPA art 63(1) for the K Program
+  funding_type: multi_year_fund
+  appropriations_bill: FY2021 supplementary budget and FY2022 second supplementary budget (subsidies to JST and NEDO)
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'Two funds: JST fund built under MEXT subsidy guidelines of 2022-03-10 and NEDO fund under METI guidelines of 2022-03-08
+    (CAO Notice No. 103). Total 500 billion yen (250 billion yen in each supplementary budget); the Cabinet Office diagram
+    shows a fund of 2,500 oku yen beside each of JST and NEDO (layout reading, not a stated split by budget).'
+  provenance:
+    sources:
+    - source_id: jp_cao_notice_103_2022
+      location: full text
+    - source_id: jp_cao_kprogram_eval_2026
+      location: p. 3
+    effective_date: '2022-10-18'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Institution recorded as the Cabinet Office (designating authority); the funds are held by JST and NEDO. Split
+      by fund not read.
+- account_id: JP-FUND-NEDO-ESPA
+  title: 'Supply Assurance Support Fund (NEDO): storage batteries, advanced electronic components, permanent magnets'
+  title_ja: 安定供給確保支援基金（国立研究開発法人新エネルギー・産業技術総合開発機構）
+  institution_id: jp_nedo
+  agency_code: Ministry of Economy, Trade and Industry (fund held by NEDO)
+  budget_function: Fund at NEDO for supply-assurance support for specified critical materials under the Economic Security
+    Promotion Act (ESPA art. 43; NEDO Act art. 16-6).
+  funding_type: multi_year_fund
+  appropriations_bill: Fund-creation grants in Energy Measures Special Account (GX item) and general account budgets
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'ESPA art. 43 allows a designated supply-assurance support incorporated administrative agency to establish a fund
+    under its own Act; NEDO Act art. 16-6 provides for this fund, financed by government grants within the budget. MOF fund
+    lists (100 million yen): FY2024 initial 2,300 (Energy Special Account; storage batteries); FY2024 supplementary 1,829
+    (general account and Energy Special Account; storage batteries, advanced electronic components and permanent magnets);
+    FY2025 supplementary 170 (general account; permanent magnets) and 12 (general account; electronic components); none in
+    FY2025 or FY2026 initial lists. The MOF FY2024 METI points document records 2,658.0 hundred million yen for the battery
+    supply-chain project in the FY2023 supplementary budget, which the FY2023 supplementary budget book describes as a NEDO
+    fund.'
+  provenance:
+    sources:
+    - source_id: jp_egov_ld_504ac0000000043_text
+      location: art. 43
+    - source_id: jp_egov_nedo_act_text
+      location: art. 16-6
+    - source_id: jp_mof_fy2024_funds_list_pdf
+      location: METI Energy Special Account row 安定供給確保支援基金（蓄電池）
+    - source_id: jp_mof_fy2024_supp1_funds_list_pdf
+      location: METI row 安定供給確保支援基金（蓄電池、先端電子部品、永久磁石）
+    - source_id: jp_mof_fy2025_supp1_funds_list_pdf
+      location: METI rows 安定供給確保支援基金（永久磁石）（電子部品）
+    effective_date: '2025-12-16'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Fund appropriations are recorded in the year the money was appropriated into the fund (grant for fund creation),
+      not when the fund spends it. MOF fund lists round to 100 million yen and are based on hearings with ministries. Fund
+      balances, commitments and payments were not read.
+- account_id: JP-FUND-NEDO-GI
+  title: Green Innovation Fund (NEDO)
+  title_ja: グリーンイノベーション基金
+  institution_id: jp_nedo
+  agency_code: Ministry of Economy, Trade and Industry (fund held by NEDO)
+  budget_function: Multi-year fund at NEDO supporting R&D through demonstration and social implementation for 2050 carbon
+    neutrality, conditional on company management commitments.
+  funding_type: multi_year_fund
+  appropriations_bill: FY2020 third supplementary budget (fund creation); FY2022 second supplementary budget; FY2023 initial
+    special account budget (GX item, Energy Supply and Demand Account)
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'NEDO: about 2 trillion yen created in March 2021; 300 billion yen added by the FY2022 second supplementary budget
+    and 456.4 billion yen by the FY2023 initial budget; total 2,756.4 billion yen as of May 2026. The MOF FY2023 points document
+    lists the FY2023 addition (4,564.0 hundred million yen) under GX measures financed by GX Climate Transition Bonds. No
+    addition appears in the MOF fund lists for the FY2024, FY2025 or FY2026 initial budgets or the FY2024 and FY2025 supplementary
+    budgets. Legal basis of the fund inside the NEDO Act (possibly art. 16-3, specified public-offering R&D fund) not confirmed.
+    The FY2020 and FY2022 amounts are general account money; the FY2023 amount is Energy Special Account GX money.'
+  provenance:
+    sources:
+    - source_id: jp_nedo_gi_about_page
+      location: fund overview paragraph
+    - source_id: jp_mof_budget_points_fy2023_meti
+      location: 'p. 5, IV GX measures: グリーンイノベーション基金 4,564.0 hundred million yen'
+    - source_id: jp_mof_fy2024_funds_list_pdf
+      location: METI rows
+    - source_id: jp_mof_fy2026_funds_list_pdf
+      location: METI rows
+    effective_date: '2023-03-28'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Fund appropriations are recorded in the year the money was appropriated into the fund (grant for fund creation),
+      not when the fund spends it. MOF fund lists round to 100 million yen and are based on hearings with ministries. Fund
+      balances, commitments and payments were not read.
+- account_id: JP-FUND-NEDO-POST5G
+  title: Post-5G Information and Communication System Infrastructure Enhancement R&D Fund (NEDO)
+  title_ja: ポスト５Ｇ情報通信システム基盤強化研究開発基金
+  institution_id: jp_nedo
+  agency_code: Ministry of Economy, Trade and Industry (fund held by NEDO)
+  budget_function: Multi-year fund at NEDO for R&D on post-5G information and communication systems, advanced semiconductors
+    and (from FY2025) AI foundation models and quantum computing.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Fund-creation grants in general account and Energy Measures Special Account budgets (FY2024 supplementary:
+    general account and Energy Special Account; FY2025 and FY2026 initial: Energy Special Account)'
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'MOF fund lists (100 million yen): FY2024 initial none listed; FY2024 supplementary 10,500 (general account and Energy
+    Special Account); FY2025 initial 1,617 (Energy Special Account); FY2025 supplementary 1,537 (Energy Special Account; AI
+    foundation models and advanced semiconductor technology) and 772 (general account; quantum computer industrialisation);
+    FY2026 initial 6,738 (Energy Special Account; AI foundation models and advanced semiconductor technology). The MOF FY2026
+    METI points document gives 6,738.2 (FY2025: 1,617.0). The FY2023 supplementary budget book describes GX-item spending
+    for NEDO funds for the post-5G project, the semiconductor supply-chain project and the battery supply-chain project, without
+    amounts per fund. Legal basis of the fund in the NEDO Act not confirmed.'
+  provenance:
+    sources:
+    - source_id: jp_mof_fy2024_supp1_funds_list_pdf
+      location: METI row ポスト5G情報通信システム基盤強化研究開発基金
+    - source_id: jp_mof_fy2025_funds_list_pdf
+      location: METI Energy Special Account row
+    - source_id: jp_mof_fy2025_supp1_funds_list_pdf
+      location: METI rows
+    - source_id: jp_mof_fy2026_funds_list_pdf
+      location: METI Energy Special Account row
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: p. 3
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Fund appropriations are recorded in the year the money was appropriated into the fund (grant for fund creation),
+      not when the fund spends it. MOF fund lists round to 100 million yen and are based on hearings with ministries. Fund
+      balances, commitments and payments were not read.
+- account_id: JP-FUND-NEDO-SPECIFIED-SEMICONDUCTOR
+  title: Specified Semiconductor Fund (NEDO)
+  title_ja: 特定半導体基金
+  institution_id: jp_nedo
+  agency_code: Ministry of Economy, Trade and Industry (fund held by NEDO)
+  budget_function: Fund at NEDO for grants to certified advanced semiconductor production facilities under the Act on Promotion
+    of Development, Supply and Introduction of Specified Advanced Information and Communication Technology Utilization Systems
+    (NEDO Act art. 16-4).
+  funding_type: multi_year_fund
+  appropriations_bill: 'Fund-creation grants in general account budgets (FY2024 supplementary: general account)'
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'NEDO Act art. 16-4: NEDO establishes the Specified Semiconductor Fund for the work under 5G Promotion Act art. 29
+    items (i) and (iii) (item (iii) only as far as it relates to item (i)) and finances it with government grants; art. 16-5
+    requires an annual report that the Minister submits to the Diet with comments. MOF fund lists (100 million yen): FY2024
+    supplementary 4,714 (general account); not listed in FY2024-FY2026 initial or FY2025 supplementary lists. Earlier appropriations
+    (FY2021 and FY2022 supplementary, FY2023 supplementary) were not read in MOF fund lists.'
+  provenance:
+    sources:
+    - source_id: jp_egov_nedo_act_text
+      location: arts 16-4, 16-5
+    - source_id: jp_mof_fy2024_supp1_funds_list_pdf
+      location: METI row 特定半導体基金
+    effective_date: '2024-12-17'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Fund appropriations are recorded in the year the money was appropriated into the fund (grant for fund creation),
+      not when the fund spends it. MOF fund lists round to 100 million yen and are based on hearings with ministries. Fund
+      balances, commitments and payments were not read.
+- account_id: JP-GA-METI-CEV
+  title: 'General account (METI): clean energy vehicle introduction support, supplementary budget line'
+  title_ja: 一般会計（経済産業省） クリーンエネルギー自動車の導入支援
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry
+  budget_function: Purchase subsidies for clean energy vehicles (EV, PHEV, FCV).
+  funding_type: supplementary_budget
+  appropriations_bill: FY2021 general account supplementary budget (No. 1); FY2022 general account supplementary budget (No.
+    2)
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'General account purchase subsidy lines: 37.5 billion yen (FY2021 supplementary, vehicles and infrastructure together)
+    and 69.999 billion yen (FY2022 second supplementary). The 36.0 billion yen general account part of the FY2024 supplementary
+    line is the charging infrastructure project, not purchase subsidy. Other CEV money is a GX item in the Energy Special
+    Account (see JP-SA-ENERGY-SUPPLY-DEMAND-GX).'
+  provenance:
+    sources:
+    - source_id: jp_mof_fy2021_supp1_explanation_ga_pdf
+      location: PDF p. 8
+    - source_id: jp_mof_fy2022_supp2_explanation_ga_pdf
+      location: PDF p. 11
+    - source_id: jp_mof_fy2024_supp1_outline_pdf
+      location: p. 2, II.2
+    effective_date: '2022-12-02'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The MOF outline lists policy lines, not budget items (項); the general account item carrying the line and
+      the implementing body were not identified. Amounts are as printed in 100 million yen.
+- account_id: JP-GA-METI-CRITICAL-MINERALS
+  title: 'General account (METI): critical mineral supply lines in supplementary budgets'
+  title_ja: 一般会計（経済産業省） 重要鉱物の安定供給確保
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry
+  budget_function: Supplementary-budget lines for diversifying supply sources of rare metals and copper (FY2024) and securing
+    stable supply of critical minerals (FY2025), as listed in the MOF outlines.
+  funding_type: supplementary_budget
+  appropriations_bill: FY2024 and FY2025 general account supplementary budgets (No. 1)
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'FY2024 supplementary: レアメタルや銅の供給源の多角化支援 922 hundred million yen. FY2025 supplementary: 重要鉱物の安定供給確保 937 hundred million
+    yen. Neither appears as a JOGMEC fund in the MOF supplementary fund lists, so the channel (for example equity to JOGMEC)
+    was not identified. FY2026 initial general account critical-mineral lines (METI points document): supply-assurance grants
+    125.0 (fund, see JP-FUND-JOGMEC-ESPA) and supply-chain resilience project 49.7 hundred million yen, together the 175 hundred
+    million yen described as the critical-mineral budget; separately, a JOGMEC grant of 44 and about 15 hundred million yen
+    for the rare-metal development base and similar projects. The budget item is 鉱物サプライチェーン多角化・安定化事業費: 92,166 million yen
+    (FY2024 supplementary) and 93,672 million yen (FY2025 supplementary, excluding permanent magnets).'
+  provenance:
+    sources:
+    - source_id: jp_mof_fy2024_supp1_outline_pdf
+      location: p. 1, I.3
+    - source_id: jp_mof_fy2025_supp1_outline_pdf
+      location: p. 1, II.1
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: p. 6, critical minerals
+    effective_date: '2025-12-16'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The MOF outline lists policy lines, not budget items (項); the general account item carrying the line and
+      the implementing body were not identified. Amounts are as printed in 100 million yen.
+- account_id: JP-GA-METI-NEXI-EQUITY
+  title: 'General account (METI): equity contribution to Nippon Export and Investment Insurance (NEXI), supplementary budget
+    line'
+  title_ja: 一般会計（経済産業省） 株式会社日本貿易保険出資金
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry
+  budget_function: Strengthening of NEXI finances for the Japan-US strategic investment initiative.
+  funding_type: supplementary_budget
+  appropriations_bill: FY2025 general account supplementary budget (No. 1)
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 100,000 million yen in the FY2025 supplementary budget; no FY2025 initial amount is shown. The government bonds that
+    may be delivered to NEXI from FY2026 are a separate measure and are not part of this line.
+  provenance:
+    sources:
+    - source_id: jp_mof_fy2025_supp1_explanation_pdf
+      location: printed pp. 34 and 47 (PDF pp. 38 and 51)
+    - source_id: jp_egov_nexi_act_text
+      location: Trade and Investment Insurance Act, supplementary provisions (as amended by Act No. 29 of 2026), art. 2
+    effective_date: '2025-12-16'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The general account item (項) carrying the line was not identified. METI as the budget-holding ministry follows
+      from its responsibility for NEXI and the position of the line in the table; the table does not head it by ministry.
+  as_of: '2026-12-21'
+- account_id: JP-GA-METI-SC-DIVERSIFICATION
+  title: METI general account contribution for overseas supply chain diversification support (via AMEICC)
+  title_ja: 海外サプライチェーン多元化等支援事業（経済産業省一般会計）
+  institution_id: jp_meti
+  agency_code: METI (Trade and Economic Cooperation Bureau, Trade Promotion Division, per the 2020 outline)
+  budget_function: Subsidies for diversification of production bases in ASEAN and other countries
+  funding_type: supplementary_budget
+  appropriations_bill: FY2020 supplementary budget (first) and FY2020 third supplementary budget
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 23.5 billion yen (FY2020 first supplementary) and 11.67 billion yen (FY2020 third supplementary) according to JETRO
+    outlines. MOF documents give the sub-item as 日アセアン経済産業協力拠出金 and the FY2020 third supplementary amount as 11,666 million
+    yen.
+  provenance:
+    sources:
+    - source_id: jp_jetro_scd_outline_2020
+      location: slides 1-2
+    - source_id: jp_jetro_scd_outline_2022
+      location: PDF p. 7
+    effective_date: '2020-05-26'
+    date_accessed: '2026-12-21'
+    geography: Japan (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Budget item names and account structure were not read in MOF budget documents; the account is reconstructed
+      from the JETRO outlines. The money is contributed to the AMEICC secretariat, not paid directly by METI to firms.
+- account_id: JP-SA-ENERGY
+  title: Energy Measures Special Account (whole account)
+  title_ja: エネルギー対策特別会計
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry (overall accounting); managed by the Prime Minister (Cabinet Office),
+    MEXT, METI and the Minister of the Environment
+  budget_function: Accounting for fuel supply stability, energy supply-demand structure advancement, power-source siting,
+    power-source use, nuclear safety regulation, nuclear damage compensation support and advanced semiconductor and AI-related
+    technology measures (Special Accounts Act art. 85(1)).
+  funding_type: special_account
+  appropriations_bill: Special account budget of each fiscal year (特別会計予算) and supplementary special account budgets
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'Divided into four accounts (art. 87): JP-SA-ENERGY-SUPPLY-DEMAND, JP-SA-ENERGY-POWER-DEVELOPMENT, JP-SA-ENERGY-NUCLEAR-DAMAGE
+    and JP-SA-ENERGY-AISEMI. Managed jointly by the Prime Minister, the Minister of Education, Culture, Sports, Science and
+    Technology, the Minister of Economy, Trade and Industry and the Minister of the Environment; overall accounting by the
+    Minister of Economy, Trade and Industry (art. 86). FY2026 budget: total expenditure 169,209 hundred million yen (+10,132
+    on FY2025 initial), net expenditure 28,989 hundred million yen; GX Climate Transition Bond (GX経済移行債) revenue 10,484 hundred
+    million yen and advanced semiconductor and AI technology bond revenue 7,872 hundred million yen. GX measures are not a
+    separate account: GX-bond-financed items (脱炭素成長型経済構造移行推進...) sit inside the Energy Supply and Demand, Power Development
+    Promotion and Advanced Semiconductor and AI accounts.'
+  provenance:
+    sources:
+    - source_id: jp_egov_sa_act_text
+      location: arts 85(1), 86, 87
+    - source_id: jp_mof_fy2026_special_accounts_pdf
+      location: p. 1 note; p. 2 breakdown of 8.3 trillion yen
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: Reference materials p. 18 (Energy Measures Special Account by account)
+    - source_id: jp_mof_budget_fy2026_page
+      location: enactment dates (budget 2026-04-07; supplementary No. 1 2026-06-05)
+    - source_id: jp_mof_budget_fy2025_page
+      location: enactment dates (2025-03-31; 2025-12-16)
+    - source_id: jp_mof_budget_fy2024_page
+      location: enactment dates (2024-03-28; 2024-12-17)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts.
+- account_id: JP-SA-ENERGY-AISEMI
+  title: Energy Measures Special Account, Advanced Semiconductor and AI-related Technology Account
+  title_ja: エネルギー対策特別会計 先端半導体・人工知能関連技術勘定
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry
+  budget_function: 'Advanced semiconductor and AI-related technology measures under the Information-technology Promotion Act
+    art. 69(1): equity contributions and grants to the Information-technology Promotion Agency (IPA) and subsidies (Special
+    Accounts Act art. 85(8)); first appears in the FY2025 budget.'
+  funding_type: special_account
+  appropriations_bill: Special account budget of each fiscal year; financed by transfers from the FILP Special Account Investment
+    Account, transfers from the Energy Supply and Demand Account (including GX-bond-financed amounts) and, from the FY2025
+    supplementary budget, advanced semiconductor and AI technology bonds (先端半導体・人工知能関連技術公債)
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'Account totals (million yen): FY2025 initial 332,800, supplementary +252,488 (585,288); FY2026 1,239,004. FY2026
+    items: advanced semiconductor and AI technology measures 674,804; NEDO operating grant financed from GX transfers 387,300
+    (the MOF points document lists a 3,873.0 hundred million yen multimodal foundation model development project for AI robotics);
+    IPA equity 150,000 (FY2025: 100,000), described as equity for next-generation semiconductor mass production (IPA reports
+    investing 100,000 on 2026-02-27 and 150,000 on 2026-06-05 in Rapidus Corporation); debt service 20,243. Revenue FY2026:
+    semiconductor and AI technology bonds 787,213, FILP Investment Account transfer 57,833, transfers from the Energy Supply
+    and Demand Account 393,958. The FY2025 explanation shows the account under a provisional name (仮称); the amending Act is
+    recorded separately.'
+  provenance:
+    sources:
+    - source_id: jp_egov_sa_act_text
+      location: arts 85(8), 86(2), 87
+    - source_id: jp_mof_budget_explanation_fy2025_sa
+      location: Energy Measures Special Account (4) table (printed p. 70)
+    - source_id: jp_mof_budget_explanation_fy2026_sa
+      location: Energy Measures Special Account (4) table (printed p. 74)
+    - source_id: jp_mof_fy2025_supp1_explanation_pdf
+      location: printed pp. 55-56
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: p. 3 (AI and semiconductor items)
+    - source_id: jp_ipa_rapidus_press_20260227
+      location: overview (概要)
+    - source_id: jp_ipa_rapidus_press_20260605
+      location: overview (概要)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts.
+- account_id: JP-SA-ENERGY-NUCLEAR-DAMAGE
+  title: Energy Measures Special Account, Nuclear Damage Compensation Support Account
+  title_ja: エネルギー対策特別会計 原子力損害賠償支援勘定
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry
+  budget_function: 'Financial measures for nuclear damage compensation support under the Nuclear Damage Compensation and Decommissioning
+    Facilitation Corporation Act (Act No. 94 of 2011): redemption of delivered government bonds (交付国債) via the Debt Consolidation
+    Fund Special Account and related transfers (Special Accounts Act art. 85(7)).'
+  funding_type: special_account
+  appropriations_bill: Special account budget of each fiscal year; the issuance limit for bonds delivered to the Nuclear Damage
+    Compensation and Decommissioning Facilitation Corporation is set in the budget
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'Account totals (million yen): FY2025 12,169,336; FY2026 11,967,206 (mostly transfers to the Debt Consolidation Fund
+    Special Account financed by borrowing). The MOF FY2024 points document states that the issuance limit for bonds delivered
+    to the Corporation was raised from 13.5 trillion yen to 15.4 trillion yen in the FY2024 budget. Recorded for completeness
+    of the special account; no program is linked.'
+  provenance:
+    sources:
+    - source_id: jp_egov_sa_act_text
+      location: arts 85(7), 87
+    - source_id: jp_mof_budget_explanation_fy2026_sa
+      location: Energy Measures Special Account (3) table (printed pp. 73-74)
+    - source_id: jp_mof_budget_points_fy2024_meti
+      location: p. 2 note below the Energy Measures Special Account table
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts.
+- account_id: JP-SA-ENERGY-POWER-DEVELOPMENT
+  title: Energy Measures Special Account, Power Development Promotion Account
+  title_ja: エネルギー対策特別会計 電源開発促進勘定
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry; MEXT; Nuclear Regulation Authority and Cabinet Office (nuclear safety
+    regulation and disaster prevention items)
+  budget_function: Power-source siting, power-source use (including JAEA operating grants) and nuclear safety regulation measures
+    financed from the power development promotion tax via the general account, and GX transition measures financed by transfers
+    from the Energy Supply and Demand Account (Special Accounts Act art. 85(4)-(6)).
+  funding_type: special_account
+  appropriations_bill: Special account budget of each fiscal year; supplementary special account budgets
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'Account totals (million yen): FY2023 initial 334,458, after supplementary 359,357; FY2024 390,081 (supplementary
+    net +34,043, to 424,125; on the revenue side +45,189 and -11,145); FY2025 420,929, supplementary +86,761 (507,691); FY2026
+    473,227. GX item (脱炭素成長型経済構造移行推進対策費, million yen): FY2023 12,345; FY2024 56,310; FY2025 88,906, supplementary +6,020;
+    FY2026 122,005; the MOF points documents show a next-generation reactor line of almost the same size for FY2023, FY2025
+    and FY2026 (12,340, 88,900 and 121,990; fast reactor and high-temperature gas reactor demonstration). GX Acceleration
+    Agency equity from this account: FY2025 supplementary 45,000; FY2026 20,000. The general account transfer formula (power
+    development promotion tax revenue x 161/375, 146/375 and 68/375 bases) is described in the FY2026 explanation.'
+  provenance:
+    sources:
+    - source_id: jp_egov_sa_act_text
+      location: arts 85, 87
+    - source_id: jp_mof_budget_explanation_fy2024_sa
+      location: Energy Measures Special Account (2) Power Development Promotion Account table (printed p. 70)
+    - source_id: jp_mof_budget_explanation_fy2026_sa
+      location: Energy Measures Special Account (2) table (printed p. 73)
+    - source_id: jp_mof_fy2025_supp1_explanation_pdf
+      location: printed p. 55
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: p. 3 (next-generation reactors 1,219.9 hundred million yen); reference p. 18
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts.
+- account_id: JP-SA-ENERGY-SUPPLY-DEMAND
+  title: Energy Measures Special Account, Energy Supply and Demand Account
+  title_ja: エネルギー対策特別会計 エネルギー需給勘定
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry; Ministry of the Environment (items for energy-origin CO2 measures);
+    MEXT and Cabinet Office as co-managers of the special account
+  budget_function: Fuel supply stability measures (oil stockpiling, oil, gas and coal development, JOGMEC equity and grants)
+    and energy supply-demand structure advancement measures (non-fossil energy, efficiency, JOGMEC, NEDO and GX Acceleration
+    Agency equity or grants); since FY2023 also GX transition measures financed by GX Climate Transition Bonds (Special Accounts
+    Act art. 85(2)-(3)).
+  funding_type: special_account
+  appropriations_bill: Special account budget of each fiscal year; financed by petroleum and coal tax transfers from the general
+    account, GX Climate Transition Bond revenue (GX Promotion Act art. 7(1)), oil securities and borrowing, and surplus
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'Account totals (million yen): FY2023 initial 2,787,144, after supplementary No. 1 4,099,518; FY2024 initial 3,006,707,
+    supplementary +1,014,133 (4,020,841); FY2025 initial 2,984,637, supplementary +817,632 (3,802,269); FY2026 initial 3,241,496.
+    GX Climate Transition Bond revenue (脱炭素成長型経済構造移行公債金, million yen): FY2023 506,149 initial, +1,041,634 supplementary; FY2024
+    663,281, +737,888; FY2025 725,803, +628,325; FY2026 1,048,419. Items include fuel supply stability expenditure (FY2026
+    275,410), supply-demand structure advancement expenditure (234,667), the GX item (JP-SA-ENERGY-SUPPLY-DEMAND-GX), NEDO
+    and JOGMEC operating grants, JOGMEC equity, GX Acceleration Agency equity, transfers to the Power Development Promotion
+    and Advanced Semiconductor and AI accounts, and debt service to the Debt Consolidation Fund Special Account.'
+  provenance:
+    sources:
+    - source_id: jp_egov_sa_act_text
+      location: arts 85(2)-(3), 87
+    - source_id: jp_mof_budget_explanation_fy2024_sa
+      location: Energy Measures Special Account (1) Energy Supply and Demand Account tables (printed pp. 69-70)
+    - source_id: jp_mof_budget_explanation_fy2026_sa
+      location: Energy Measures Special Account (1) tables (printed pp. 72-73)
+    - source_id: jp_mof_fy2025_supp1_explanation_pdf
+      location: Part 3, 4 Energy Measures Special Account (1) (printed pp. 53-54)
+    - source_id: jp_mof_fy2024_supp1_explanation_pdf
+      location: Part 3, 4 Energy Measures Special Account (1) (printed pp. 51-52)
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts.
+- account_id: JP-SA-ENERGY-SUPPLY-DEMAND-GX
+  title: 'Energy Supply and Demand Account: decarbonised growth-oriented economic structure transition promotion expenditure
+    (GX item)'
+  title_ja: エネルギー対策特別会計エネルギー需給勘定 脱炭素成長型経済構造移行推進対策費
+  institution_id: jp_meti
+  agency_code: Ministry of Economy, Trade and Industry; Ministry of the Environment
+  budget_function: Budget item (項) of the Energy Supply and Demand Account for GX measures financed by GX Climate Transition
+    Bonds under the GX Promotion Act (Act No. 32 of 2023).
+  funding_type: special_account
+  appropriations_bill: Special account budget of each fiscal year (item 脱炭素成長型経済構造移行推進対策費); supplementary special account
+    budgets
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: none
+  note: 'A budget item inside JP-SA-ENERGY-SUPPLY-DEMAND, not a separate account (the Special Accounts Act divides the special
+    account into four accounts only). Item amounts (million yen): FY2023 initial 493,054 (493,054,084 thousand yen), supplementary
+    +1,039,598; FY2024 386,412, +771,091; FY2025 304,064, +524,687; FY2026 421,120. Other GX-bond-financed items sit elsewhere:
+    NEDO GX operating grant, GX Acceleration Agency equity, and transfers to the Power Development Promotion Account (next-generation
+    reactors) and to the Advanced Semiconductor and AI Account. Uses named in the MOF explanations include the Green Innovation
+    Fund (FY2023 initial 456.4 billion yen), clean energy vehicle purchase subsidy (FY2023 initial 19.98 billion yen), battery
+    supply-chain support (FY2024 230.0 billion yen), next-generation solar supply chain, and steel and chemicals process conversion.'
+  provenance:
+    sources:
+    - source_id: jp_mof_budget_fy2023_supp1_sa_pdf
+      location: Special account supplementary budget, Energy Measures, Energy Supply and Demand Account item 脱炭素成長型経済構造移行推進対策費
+        (pp. 16, 77)
+    - source_id: jp_mof_budget_explanation_fy2025_sa
+      location: Energy Supply and Demand Account table (printed p. 69)
+    - source_id: jp_mof_budget_explanation_fy2026_sa
+      location: Energy Supply and Demand Account table (printed p. 72)
+    - source_id: jp_mof_fy2025_supp1_explanation_pdf
+      location: printed p. 54
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts. The item total is not the total of GX-bond-financed spending.
+- account_id: JP-SA-FILP-INVESTMENT
+  title: Fiscal Investment and Loan Program Special Account, Investment Account (industrial investment)
+  title_ja: 財政投融資特別会計 投資勘定（産業投資）
+  institution_id: jp_mof_filp
+  agency_code: Ministry of Finance (Financial Bureau)
+  budget_function: Investment (equity contributions and loans) with national fiscal funds for industrial development and trade
+    promotion (Special Accounts Act art. 50); source of FILP industrial investment (産業投資) to JBIC, DBJ, JIC, JOGMEC and other
+    agencies.
+  funding_type: filp
+  appropriations_bill: FILP Special Account budget (Investment Account) of each fiscal year; FILP plan presented with the
+    budget
+  house_subcommittee_id: jp_hr_budget
+  senate_subcommittee_id: jp_hc_budget
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Industrial investment expenditure (million yen): FY2023 initial 429,800, after supplementary 502,800; FY2024 474,700,
+    supplementary +30,500 (505,200); FY2025 initial 479,900, after supplementary 749,900; FY2026 500,300. The FY2026 budget
+    also transfers 57,833 million yen to the Energy Measures Special Account (Advanced Semiconductor and AI account) (FY2025:
+    143,300, supplementary +60,380). Revenue is mainly dividends (e.g. NTT, Japan Tobacco) and payments from JBIC and other
+    bodies. Investment plan items (million yen): JBIC equity FY2023 90,000 initial (113,000 after supplementary), FY2024 116,000;
+    JOGMEC equity FY2023 139,200, FY2024 84,800.'
+  provenance:
+    sources:
+    - source_id: jp_egov_sa_act_text
+      location: arts 50-52
+    - source_id: jp_mof_budget_explanation_fy2024_sa
+      location: 5 FILP Special Account (2) Investment Account, table and investment plan (printed pp. 66-67)
+    - source_id: jp_mof_budget_explanation_fy2026_sa
+      location: 5 FILP Special Account investment plan total (printed p. 71)
+    - source_id: jp_mof_fy2025_supp1_explanation_pdf
+      location: Part 3 FILP Special Account (2) Investment Account (printed p. 52)
+    - source_id: jp_mof_budget_points_fy2026_meti
+      location: Reference materials p. 17
+    effective_date: '2026-04-07'
+    date_accessed: '2026-12-22'
+    geography: Japan (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Describes the budget structure only. Amounts in the note are enacted budget amounts or FILP plan amounts
+      in JPY as printed (rounded where the source rounds), not commitments or payments, and are never added across measures
+      or accounts.

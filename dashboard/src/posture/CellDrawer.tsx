@@ -25,6 +25,8 @@
 // - POLICY ALIGNMENT: observed policy intensity, support and protection, momentum (each a percentile rank
 //   within the country, never a share or a change; protection "none recorded" where the records hold none),
 //   sources, the alignment and its confidence; observed policy is a comparator, never an input.
+// Under the questions, collapsed and only where a file covers the step (US batteries, 2026-12-23): what it would take to
+// build it here, from the Portfolio Allocation Model (BuildHereSection.tsx). Shown, never read by the five answers.
 // The core cell gives the headline values at once; the detail document (fetched on first open) the rest.
 // A side panel on wide screens, a bottom sheet on phones; Escape or the close button dismisses it.
 // PostureNodeDrawer is the connected one the pages mount once, for every entry point (spec XIX).
@@ -50,6 +52,7 @@ import { postureMomentum } from './momentum.ts';
 import { catchUpPositionWords, countryRankWords, manufacturingPriority, manufacturingPriorityWord, policyMomentumWords, protectionWords, remoteCommandWords, watchReasons } from './sections.ts';
 import { Swatch } from './PostureLegend.tsx';
 import { PartnerEligibilityList } from './PartnerEligibilityList.tsx';
+import { BuildHereSection } from './BuildHereSection.tsx';
 import { LAYER_KEY, NODE_KEY } from './selection.ts';
 import { usePostureCore, usePostureDetail } from './store.ts';
 import type { MetricRef } from '../review/model.ts';
@@ -782,6 +785,7 @@ export function CellDrawer({ cell, detail, detailStatus, detailError, country, c
       <Question q={DRAWER_QUESTIONS[4]}>
         <PolicyAnswer cell={cell} d={d} status={status} />
       </Question>
+      <BuildHereSection key={key} cell={cell} layer={layer} />
     </div>
   );
 }

@@ -54,37 +54,42 @@ plants:
 packages:
   counterfactual:
     label: "Existing policy only: 45X electrode active materials credit (10% of production costs)"
-    production_incentive_share_of_var_cost: 0.0875 # [S] 45X(b)(1)(J) electrode active materials 10% of costs; P.L. 119-21 phases it to 75/50/25% in 2030-32 and 0 from 2033
-    incentive_years: 4                             # [D] ~3.5 full-year equivalents for first production in 2028-29, modelled as 4 years x 0.875 (research/current_law.md); was 6 years at 10% before 2026-12-12
+    production_incentive_share_of_var_cost: 0.10 # [S] 45X(b)(1)(J) electrode active materials 10% of costs; P.L. 119-21 phases it to 75/50/25% in 2030-32 and 0 from 2033
+    credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}   # [S] applied from the year the plant first produces (research/current_law.md); was 4 years x 0.875 before 2026-12-22
   US_GRA_LPO:
     label: "DOE loan (73% of investment, Treasury-based rate) + 45X"
-    production_incentive_share_of_var_cost: 0.0875
-    incentive_years: 4
+    production_incentive_share_of_var_cost: 0.10
+    credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}
     public_loan_rate: 0.045        # [J] FFB rate ~ Treasury + small spread
     debt_share: 0.733              # [D] 692 / 943.6 for Novonix (principal / eligible investment)
     loan_tenor: 15
     credit_subsidy_rate_observed: 0.078   # [S] FS_AWARDS
   US_GRA_PF:
     label: "Price floor (6,000/t on merchant output, 10 years) + 50% offtake at 6,000/t + 45X"
-    production_incentive_share_of_var_cost: 0.0875
-    incentive_years: 4
+    production_incentive_share_of_var_cost: 0.10
+    credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}
     price_floor: 6000              # [J] floor design choice
     floor_years: 10
     offtake_share: 0.5             # [J]
     offtake_price: 6000            # [J]
   US_GRA_GRANT:
     label: "Capital grant 30% + 45X (MESC-style)"
-    production_incentive_share_of_var_cost: 0.0875
-    incentive_years: 4
+    production_incentive_share_of_var_cost: 0.10
+    credit_phase: {2030: 0.75, 2031: 0.5, 2032: 0.25, 2033: 0}
     grant_share: 0.30              # [J]
 
 # National value is computed at this price: a protected US premium is a transfer from domestic buyers, not a gain.
 social_price_scenario: china_parity
 
+competitiveness: {margin: 0.10}    # unsupported break-even within 10% of the market price counts as competitive capacity [user decision 2026-12-16]
+
 price_scenarios:                   # [J] US delivered price for domestic AAM; no public US price exists
   china_parity: 4000
   protected_premium: 6000          # with AD/CVD + FEOC rules shifting buyers
   high_premium: 8000
+  tariff_current: 5084             # [D] china_parity + duty pass-through under battery_chain.yml trade regime "current": 0.7 x 0.94 x 41.2% x 4,000
+  tariff_excess: 5282             # [D] regime "excess_capacity" (48.7%, corrected 2026-12-20 from 61.2%): 0.7 x 0.94 x 48.7% x 4,000
+  tariff_nofl: 4755                # [D] regime "current_no_fl" (28.7%): 0.7 x 0.94 x 28.7% x 4,000
 
 response:                          # [J] illustrative behavioural parameters (evidence register EV-RESP-LOGIT)
   theta: 0.05

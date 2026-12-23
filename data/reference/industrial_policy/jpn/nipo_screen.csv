@@ -125,7 +125,10 @@ entry_id,decision,record_id,reason
 158187,programme,JPN-ECONSEC-BATTERY,
 158284,programme,JPN-GI-PEROVSKITE,
 158452,programme,JPN-ECONSEC-MINERALS,
-158617,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
-158659,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 160053,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
 161410,excluded,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells"
+162724,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+162728,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+163102,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+163279,programme,JPN-ECONSEC-BATTERY,
+163281,programme,JPN-ECONSEC-BATTERY,

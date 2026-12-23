@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of South Africa's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 16 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 40 South Africa NIPO measures linked to these cells (December 2026 extract): 28 folded, 12 excluded. |
+| `nipo_screen.csv` | All 40 South Africa NIPO measures linked to these cells (January 2027 extract): 28 folded, 12 excluded. |
 | `pams_screen.csv` | All 34 IEA PAMS candidates: 5 folded, 29 excluded. |
 
 REIPPPP and BESIPPPP carry Deployment; Eskom debt relief is recorded as support for the coal-heavy utility.

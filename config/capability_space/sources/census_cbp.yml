@@ -1,0 +1,137 @@
+# Generated for the census_structure workstream (2026-12-15). Edit freely; keep ids stable.
+source:
+  source_id: census_cbp
+  name: County Business Patterns (Census Data API, NAICS-based years)
+  publisher: U.S. Census Bureau
+  url: https://api.census.gov/data/2022/cbp
+  access: api_key_free
+  licence: Public domain (US Government work)
+  redistribution: open
+  citation: U.S. Census Bureau (2026). County Business Patterns, 1998-2023, Census
+    Data API (<year>/cbp). Retrieved 2026-12-15.
+  acquisition_script: scripts/capability_space/fetch_census_structure.R
+  coverage: USA, 50 states + DC (all manufacturing NAICS 3-6 digit, '00' total, '31-33');
+    counties for pilot codes 3361, 336111, 336112, 336120, 3362, 3363, 33631-33639,
+    335911, 335312, 334413, 3364, 3353, 333514, 333511 ; 1998-2023 (NAICS1997 1998-2002,
+    NAICS2002 2003-2007, NAICS2007 2008-2011, NAICS2012 2012-2016, NAICS2017 2017-2023)
+  workstream: WS1 industrial structure and productivity
+  status: acquired
+  notes: 'Normalized files keep every industry (all NAICS levels, national + state)
+    for later cross-sector relatedness: outputs/capability_space/normalized/census_cbp/cbp_us_state_all_industries.csv.gz
+    and cbp_county_pilot_industries.csv.gz; observations keep the ''00'' total, ''31-33''
+    and all 3-6 digit manufacturing codes plus the county pilot codes. classification_version
+    records the NAICS vintage used by each CBP year. The noise-range flags (EMP_N,
+    PAYANN_N) are not requested: the API returns 0 for every cell, and requesting them
+    makes the 2006 queries fail (HTTP 500).
+    Pre-2017 county queries are split into code groups because of the API cell limit.
+    2017+ absent cells are not turned into rows (absence cannot be told apart from
+    no establishments).
+    Since 2026-12-22 national and state observations also keep every code in the industries
+    list of config/capability_space/module.yml that lies outside 31-33 (the battery_chain
+    mining, recycling and scrap-wholesale codes: 21223, 212230, 212234, 21229, 212299, 21239,
+    212393, 212399, 213114, 213115, 562920, 423930), matched exactly (cs_census_structure_keep).
+    They were rebuilt from the cached 2026-12-15 responses (fetch_census_structure.R --only=cbp
+    --cache-only with OPSI_CS_VINTAGE=2026-12-15), so they carry vintage 2026-12-15; no API call
+    was made. Status rules are unchanged and identical for these codes (flags 1998-2011; inferred
+    withheld from 2012). NAICS 2022 codes 212290 and 212390 do not occur: CBP 2017-2023 is on a
+    NAICS 2017 basis. County rows still cover the pilot codes only.'
+indicators:
+  - indicator_id: census_cbp.establishments
+    name: Establishments (CBP)
+    measures: Number of employer establishments in the NAICS industry and area (mid-March
+      reference).
+    does_not_measure: Firms (multi-unit firms count once per establishment); production
+      capacity or output.
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: establishments
+    geo_coverage: USA, 50 states + DC (all manufacturing NAICS 3-6 digit, '00' total,
+      '31-33'); counties for pilot codes 3361, 336111, 336112, 336120, 3362, 3363,
+      33631-33639, 335911, 335312, 334413, 3364, 3353, 333514, 333511
+    time_coverage: 1998-2023 (NAICS1997 1998-2002, NAICS2002 2003-2007, NAICS2007
+      2008-2011, NAICS2012 2012-2016, NAICS2017 2017-2023)
+    method: As published (ESTAB, all employment-size classes EMPSZES=001; all legal
+      forms LFO=001 where offered).
+    known_biases: 'Covers private non-farm employer establishments only (excludes
+      self-employed, government, most agricultural production). Establishment-based:
+      a plant is classified by its primary activity, so EV, battery and ICE output
+      are mixed within 3361/3363. Disclosure: 1998-2011 cells are flagged (D or employment-size
+      letter); 2012-2016 withheld cells show 0 employment and payroll (inferred withheld
+      here when establishments > 0); from 2017 cells failing disclosure are simply
+      not published (absent rows) and all values carry noise infusion, so small county
+      cells are missing rather than flagged. NAICS revisions (2002, 2007, 2012, 2017,
+      2022) move some 6-digit codes; compare across breaks only at stable codes.'
+    intl_comparability: US-specific; NAICS is shared with Canada/Mexico but CBP coverage
+      rules are not.
+    evidence_type: observed
+  - indicator_id: census_cbp.employment
+    name: Paid employment, mid-March (CBP)
+    measures: Paid employees in the pay period including March 12.
+    does_not_measure: Capability or skill; output; hours; contract or temporary agency
+      workers (classified to staffing services).
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: persons
+    geo_coverage: USA, 50 states + DC (all manufacturing NAICS 3-6 digit, '00' total,
+      '31-33'); counties for pilot codes 3361, 336111, 336112, 336120, 3362, 3363,
+      33631-33639, 335911, 335312, 334413, 3364, 3353, 333514, 333511
+    time_coverage: 1998-2023 (NAICS1997 1998-2002, NAICS2002 2003-2007, NAICS2007
+      2008-2011, NAICS2012 2012-2016, NAICS2017 2017-2023)
+    method: As published (EMP). Withheld cells -> status withheld_disclosure, value
+      NA; the 1998-2011 employment-size letter is kept in quality_note.
+    known_biases: 'Covers private non-farm employer establishments only (excludes
+      self-employed, government, most agricultural production). Establishment-based:
+      a plant is classified by its primary activity, so EV, battery and ICE output
+      are mixed within 3361/3363. Disclosure: 1998-2011 cells are flagged (D or employment-size
+      letter); 2012-2016 withheld cells show 0 employment and payroll (inferred withheld
+      here when establishments > 0); from 2017 cells failing disclosure are simply
+      not published (absent rows) and all values carry noise infusion, so small county
+      cells are missing rather than flagged. NAICS revisions (2002, 2007, 2012, 2017,
+      2022) move some 6-digit codes; compare across breaks only at stable codes.'
+    intl_comparability: Comparable in concept to establishment surveys elsewhere;
+      coverage differs.
+    evidence_type: observed
+  - indicator_id: census_cbp.annual_payroll
+    name: Annual payroll (CBP)
+    measures: Total annual payroll of employer establishments, nominal USD thousands.
+    does_not_measure: Total compensation (excludes employer benefits); value added.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD thousands
+    geo_coverage: USA, 50 states + DC (all manufacturing NAICS 3-6 digit, '00' total,
+      '31-33'); counties for pilot codes 3361, 336111, 336112, 336120, 3362, 3363,
+      33631-33639, 335911, 335312, 334413, 3364, 3353, 333514, 333511
+    time_coverage: 1998-2023 (NAICS1997 1998-2002, NAICS2002 2003-2007, NAICS2007
+      2008-2011, NAICS2012 2012-2016, NAICS2017 2017-2023)
+    method: As published (PAYANN), nominal.
+    known_biases: 'Covers private non-farm employer establishments only (excludes
+      self-employed, government, most agricultural production). Establishment-based:
+      a plant is classified by its primary activity, so EV, battery and ICE output
+      are mixed within 3361/3363. Disclosure: 1998-2011 cells are flagged (D or employment-size
+      letter); 2012-2016 withheld cells show 0 employment and payroll (inferred withheld
+      here when establishments > 0); from 2017 cells failing disclosure are simply
+      not published (absent rows) and all values carry noise infusion, so small county
+      cells are missing rather than flagged. NAICS revisions (2002, 2007, 2012, 2017,
+      2022) move some 6-digit codes; compare across breaks only at stable codes.'
+    intl_comparability: Nominal USD; no deflation applied.
+    evidence_type: observed
+  - indicator_id: census_cbp.annual_payroll_per_employee
+    name: Annual payroll per mid-March employee (CBP)
+    measures: PAYANN / EMP for the same area, industry and year, in USD per employee
+      (nominal).
+    does_not_measure: Wage rate per hour; productivity; compensation incl. benefits.
+    concept_dimension: economic_value
+    capability_dimensions: []
+    unit: USD per employee
+    geo_coverage: USA, 50 states + DC (all manufacturing NAICS 3-6 digit, '00' total,
+      '31-33'); counties for pilot codes 3361, 336111, 336112, 336120, 3362, 3363,
+      33631-33639, 335911, 335312, 334413, 3364, 3353, 333514, 333511
+    time_coverage: 1998-2023 (NAICS1997 1998-2002, NAICS2002 2003-2007, NAICS2007
+      2008-2011, NAICS2012 2012-2016, NAICS2017 2017-2023)
+    method: 'Derived: PAYANN (USD thousands) * 1000 / EMP, only where both are reported
+      and EMP > 0.'
+    known_biases: 'Mixes annual payroll with a single mid-March headcount: seasonal
+      or growing/shrinking cells are biased; noise infusion (2017+) affects both terms.'
+    intl_comparability: Nominal; not PPP-adjusted.
+    evidence_type: derived
+

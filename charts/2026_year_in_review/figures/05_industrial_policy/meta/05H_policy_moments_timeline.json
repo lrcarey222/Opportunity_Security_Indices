@@ -1,0 +1,38 @@
+{
+  "id": "05H_policy_moments_timeline",
+  "family": "05_industrial_policy",
+  "title": "Electro-industrial policy in 2026: 1,107 new industrial policy measures by mid-December, ahead of 2025's pace",
+  "subtitle": "Running total of interventions announced in 2026 that Global Trade Alert assesses as distortive and that name electro-industrial products, against 2025 (941 by the same date). Numbered: twelve of the year's biggest moments.",
+  "notes": [
+    "Note: One count per GTA intervention, not weighted by trade or money; same scope rules as the trade-fence explainer (chart 00e): electro-industrial HS6 codes named, economy-wide lists and multilateral banks excluded. Both years come from the January 2027 extract; 2026 will rise as GTA records late entries (2025 grew from 682 in the February 2026 extract to 1,037).",
+    "India accounts for much of the rise: GTA now records Indian local-content tenders (9 in 2025, 94 in 2026). Excluding India, 2026 is +6% above 2025 over the same 1 Jan-14 Dec window.",
+    "Moments chosen by NEIS among national and EU-level measures; dates are GTA announcement dates. Marker colour follows GTA's instrument flags."
+  ],
+  "source": "Source: Global Trade Alert, New Industrial Policy Observatory (January 2027 extract, entries to 14 December 2026); NEIS analysis.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05H_policy_moments_timeline.png",
+      "svg": "figures/05_industrial_policy/white/05H_policy_moments_timeline.svg",
+      "pdf": "figures/05_industrial_policy/white/05H_policy_moments_timeline.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05H_policy_moments_timeline.png",
+      "svg": "figures/05_industrial_policy/blue/05H_policy_moments_timeline.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05H_policy_moments_timeline.csv"
+  },
+  "height_in": {
+    "white": 9.8631,
+    "blue": 9.8631
+  },
+  "rendered": "2026-12-18 14:55",
+  "coverage": "Worldwide; 2025 and 2026 to 2026-12-14",
+  "vintage": "GTA NIPO January 2027",
+  "caveats": [
+    "Counts, not trade- or money-weighted.",
+    "Recent weeks are incomplete until GTA back-fills.",
+    "India's 2026 count is inflated by newly tracked local-content tenders."
+  ],
+  "data_quality": "medium: counts are robust to the scope rules but sensitive to GTA's coverage drives",
+  "originality": "medium-high"
+}

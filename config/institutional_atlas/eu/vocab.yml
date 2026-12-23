@@ -1,0 +1,540 @@
+# EU Industrial Policy Institutional Atlas: controlled vocabularies (country = eu).
+#
+# Same engine and same descriptive rules as the US Atlas (config/institutional_atlas/vocab.yml). Only the
+# jurisdiction-specific vocabularies differ: EU institutions, Commission directorates-general, agencies and the EIB Group;
+# European Parliament committees and Council configurations instead of Congress; EU budget lines, NextGenerationEU, funds fed
+# by emission allowances and EIB resources instead of federal budget accounts; EUR amounts; EU source types.
+# None of these vocabularies scores, ranks or recommends.
+#
+# Reused taxonomies (never redefined here): IPS instruments (config/industrial_policy/instruments.csv), the six stages,
+# the 11 technologies and sectors (exact copies, enforced by a test), AIB chain nodes, Evidence Base ids,
+# programs = EU-level IPS policy_id (EU-*, held in the member state sets deu, fra and ita) plus Atlas-minted EU- ids,
+# fiscal = NEIS EU subsidy-value ledger (scripts/52 --country eu, data/processed/eu_subsidies),
+# accounts = EU-BUD-* EU budget lines, EU-NGEU-* NextGenerationEU, EU-ETS-* funds fed by emission allowances,
+# EU-EIB-* EIB Group own resources and mandates, committees = eu_ep_<slug> and eu_co_<slug>,
+# arrangements = ids shared with the US, Australian, Japanese and Korean Atlases where the same arrangement exists.
+# Money of member states (State aid, national co-financing) is never EU money.
+
+schema_version: "0.1.0"
+as_of: "2026-12-23"
+baseline_congress: 10        # field name kept from the US schema: here the parliamentary term (10th, July 2024 to 2029)
+
+country:
+  iso3: EU
+  name: European Union
+  name_in_text: the European Union
+  atlas_title: EU Industrial Policy Institutional Atlas
+  government_label: EU-level
+  government_adjective: EU
+  geography_default: European Union (EU level)
+  currency: EUR
+  currency_symbol: "€"
+  legislature: European Parliament and Council
+  formal_jurisdiction_source: authority_committee   # formal responsibility only from the Parliament's Annex VI and the Council configuration links
+  session_label: parliamentary term
+  tab_label: Parliament and Council
+  review_legal_question: "Check citation, amendments, legal status, decision maker and limits against the consolidated text and later amending acts on EUR-Lex; consolidated texts are documentation tools without legal effect."
+  review_committee_question: "Confirm against Annex VI of the Parliament's Rules of Procedure, the list of Council configurations and actual referral practice."
+  chambers: [European Parliament, Council of the European Union]
+  appropriations_label: EU budget, NextGenerationEU and emission allowance funds
+  appropriations_committee_label: Committee on Budgets and Budget Committee of the Council
+  fiscal_year_label: budget year (calendar year)
+  ips_set: eu
+  ips_member_sets: [deu, fra, ita]     # no EU set exists: EU-level records are held in the member state sets
+  ips_id_prefix: "^EU-"
+  fiscal_source: eu_subsidy_ledger
+  ips_source_id: neis_ips_eu
+  fiscal_source_id: neis_eu_subsidy_ledger
+  fiscal_label: NEIS EU subsidy ledger
+  value_labels:                        # explorer labels where the shared schema value reads wrongly for the EU
+    federal: EU level
+    federal_state: EU and member states
+    state: Member state
+    subnational: Member states
+    legislative_branch_agency: Parliament service
+    inspector_general: Audit institution
+    executive_department: Commission directorate-general or service
+    executive_office_component: EU institution
+    independent_agency: EU agency or body
+    government_corporation: EIB Group
+    sub_agency_office: Commission executive agency
+    interagency_body: Board, platform or partnership body
+    intergovernmental_body: Body of national authorities or operators
+    federal_laboratory_system: Research centre or programme body
+    federal_policy: EU policy
+    standing_committee: Parliament standing committee
+    council_configuration: Council configuration
+    preparatory_body: Council preparatory body
+    executive_action: Commission decision, communication or guidelines
+    congressional_rule: Rules of Procedure of the Parliament or Council
+    congressional_record: Legislative procedure record
+    score_estimate: Proposed amount or estimate (not adopted)
+    passed_one_chamber: Position adopted by one institution, or provisional agreement (not law)
+    observed_use: Observed use (awards, recognition or documented cases)
+    funding_under_management: Funding under management
+  separate_proposals: true             # sector counts and exhibits leave out programs that exist only as proposals
+  evidence_gap_all_programs: true
+  evidence_note_pattern: "^(eca|INST)"  # the crosswalk note names the Court of Auditors and the subject of the finding
+  observed_use_note: "Observed use also counts recognition as a strategic project under EU law, which brings no EU money, and State aid approvals, where the money is that of the member states."
+  observed_view_note: "One award can count for more than one sector, so do not add across sectors either. Modernisation Fund and Horizon Europe commitments are not split by institution and are left out here, as are ledger awards for energy in general and for transport other than electric vehicles"
+  limited_query_note: "Budget lines start in 2021 and ledger awards in 2018, so the periods differ."
+  net_ledger_adjustments: true         # the ledger holds later reductions as negative amounts
+  account_link_means_funded: true
+  readable_amounts: true
+  position_notes: true
+  responsibilities_from_arrangements: true
+  profile_money_programs: [EU-MODERNISATION-FUND, EU-HORIZON-CLUSTER5]
+  profile_money_note: "Ledger commitments of the Modernisation Fund and of Horizon Europe are not split by institution and are not in this table. Program totals are in the program funding tables."
+  line_note_length: 900
+  support_notes:                       # Appendix D: whose money the listed form of support is
+    EU-IPCEI: grants are paid by member states
+    EU-ELECTRICITY-MARKET-DESIGN: capacity contracts are made by member states
+  chart_labels:                        # shorter names in charts only (patterns, in order)
+    - {from: "^Directorate-General for (the )?", to: ""}
+    - {from: "^Treaty on the Functioning of the European Union: ", to: "EU Treaty: "}
+    - {from: " \\(generic category\\)$", to: ""}
+    - {from: "^Communication on important projects of common European interest", to: "Communication on important common projects"}
+    - {from: "^Guidelines on State aid for climate, environmental protection and energy", to: "Climate and energy State aid guidelines"}
+  financial_note: "Recovery and Resilience Facility payments are not included: the ledger holds only an estimate of their energy share. Cohesion amounts are the EU share of spending declared under the 2014-2020 programmes."
+  ledger_agencies:                     # ledger agency label -> body that signs the award (Exhibit 4); a plain label where several bodies share the money
+    "European Commission (DG CLIMA / CINEA) - Innovation Fund": eu_cinea
+    "European Commission (DG ENER / CINEA, formerly INEA) - Connecting Europe Facility Energy": eu_cinea
+    "European Commission (CINEA) - LIFE Programme": eu_cinea
+    "European Commission / EIB - Innovation Fund blending operations": eu_eib
+    "European Investment Bank": eu_eib
+    "European Investment Bank Group (EIB + EIF)": eu_eib
+    "European Investment Bank Group": eu_eib
+    "European Investment Bank (InvestEU)": eu_eib
+    "European Commission (DG REGIO) - ERDF and Cohesion Fund 2014-2020": eu_dg_regio
+    "European Commission (DG REGIO) - Just Transition Fund": eu_dg_regio
+    "European Innovation Council (EIC Fund)": eu_eismea
+    "European Commission (DG CLIMA) / EIB - Modernisation Fund": Modernisation Fund (EIB, Commission)   # the EIB pays out on Commission decisions
+    "European Commission (DG RTD / CINEA / Joint Undertakings) - Horizon Europe": Horizon Europe bodies   # grants signed by CINEA, joint undertakings and others; the ledger does not split them
+  # sources that name individual awards: Commission press releases and Q&A, EIB loan releases, recognition decisions, award pages
+  award_source_pattern: "_ip_[0-9]{2}_|_qanda_[0-9]|_eib_[0-9]{4}_|eu_eib_energy_page|eu_eib_critical_raw|32025d0840|32026d2349|52025dc0945|battery_signed|chips_facilities|if_heat_hydrogen"
+  finance_query_roles: [financier, allocator, administrator]
+  policy_function_labels:
+    - {from: "Defense production, procurement and stockpiling", to: "Procurement and stockpiling"}
+  handbook_eyebrow: "EU Industrial Policy Institutional Atlas | Companion to Handbook Part III"
+  handbook_first_chapter: 1
+  handbook:
+    title: "# European Union: institutions, authorities, and Parliament and Council responsibilities (draft v0.1, companion to the US Industrial Policy Handbook 2027 Part III)\n"
+    evidence_intro: "The Atlas links %d evidence records to %d programs and institutions. Many linked findings are cross-country or concern comparable instruments outside the EU; they are labelled where quoted. Findings about the own instrument of one member state are labelled as such and are not evidence about the EU program. The records include findings quoted directly from special reports of the European Court of Auditors that are not yet in the Evidence Base; they are given in the auditors' own terms. Audits document what happened and whether rules were followed; they are not causal estimates of effectiveness and do not show that another institutional design would have performed better.\n"
+    landscape: "The Atlas records %d EU-level institutions and bodies across eight functions and general categories of member state institutions. %d are recorded as operating after a reorganisation or renaming, among them %s.\n"
+    finance_intro: "Programme envelopes, budgeted commitments, signed commitments, payments and exposure are different measures. They are reported side by side and never added. Loan principal, equity and guarantees are exposure, not spending. The Innovation Fund and the Modernisation Fund are financed by the sale of emission allowances, not by contributions to the EU budget. The Recovery and Resilience Facility is financed by common borrowing. European Investment Bank lending comes from the Bank's own borrowing. State aid that the Commission approves is money of the member states: approval is a regulatory act, and approved amounts are not EU funding.\n"
+    fig4: "EU-level financial commitments by institution, award years 2022-2025 (NEIS EU subsidy ledger)"
+    congress_intro: "This layer is a baseline for the %dth parliamentary term (from July 2024). Under the ordinary legislative procedure the Commission proposes, and the European Parliament and the Council adopt the act together. Annex VI of the Parliament's Rules of Procedure sets the subjects of each standing committee. The Council is one legal body that meets in configurations by subject; its files are prepared by working parties and Coreper. The Parliament and the Council also adopt the annual budget together. The layers recorded are formal responsibility, budget, oversight, and actual referrals and votes. A referral does not establish exclusive responsibility, and any Council configuration can adopt any act. Many decisions on tariffs, State aid and implementing rules are taken by the Commission under powers delegated or conferred on it, with committees of member state representatives.\n"
+    congress_contested: "- Open readings (for example shared responsibility between the energy, environment and internal market committees) are recorded with the readings found and flagged for review.\n"
+    benchmark_intro: "Programme envelopes, budget lines and announced amounts are listed line by line in Appendix F, because lines for one program differ in measure, year and instrument and cannot be summed. Commitments, loan principal and equity are sums of award years 2022-2025 from the NEIS EU subsidy ledger, which records grants at award value and loans, equity and guarantees at face value. Blank means not recorded, not zero. Columns are different measures and are not added.\n\n"
+  l10n_ui:   # explorer wording (text-node replacements in the browser); longest first
+    - {from: "US Industrial Policy Institutional Atlas", to: "EU Industrial Policy Institutional Atlas"}
+    - {from: "The Atlas links federal institutions, the statutes that empower them, the programs they run, the money behind those programs and the congressional committees that oversee them", to: "The Atlas links EU institutions, the Treaty articles and EU acts that empower them, the programs they run, the money behind those programs and the Parliament committees and Council configurations that deal with them"}
+    - {from: "Institutions, Authorities, Programs and Congress list", to: "Institutions, Authorities, Programs and Parliament and Council list"}
+    - {from: "Federal departments, offices, independent agencies, government corporations, legislative-branch agencies and general categories of state institutions.", to: "EU institutions, Commission directorates-general, executive agencies, EU agencies, the EIB Group, boards and partnerships, audit bodies and general categories of member state institutions."}
+    - {from: "permit federal industrial policy action", to: "permit EU-level industrial policy action"}
+    - {from: "Formal jurisdiction from House Rule X and Senate Rule XXV, with the statutory authorities each committee oversees.", to: "Responsibilities from Annex VI of the Parliament's Rules of Procedure and the list of Council configurations, with the authorities linked to each."}
+    - {from: "Congressional committees", to: "Parliament committees and Council configurations"}
+    - {from: "Congressional jurisdiction", to: "Parliament committees and Council configurations"}
+    - {from: "United States Code citation", to: "Legal citation"}
+    - {from: "Legislative branch agency", to: "Parliament service"}
+    - {from: "Federal regional commission", to: "Regional body"}
+    - {from: "State institutions (general category)", to: "Member state institutions (general category)"}
+    - {from: "Federal and state", to: "EU and member states"}
+    - {from: "the federal spending tracker program map", to: "the NEIS subsidy ledger"}
+    - {from: "Obligated (spending data)", to: "Committed (subsidy ledger)"}
+    - {from: "Outlaid (spending data)", to: "Paid (subsidy ledger)"}
+    - {from: "Which federal institutions", to: "Which EU institutions"}
+    - {from: "Which congressional committees", to: "Which Parliament committees and Council configurations"}
+    - {from: "Passed both chambers", to: "Agreed by Parliament and Council"}
+    - {from: "Instruments the statute permits", to: "Instruments the law permits"}
+    - {from: "Decision maker named in statute", to: "Decision maker named in the law"}
+    - {from: "From statute or program documents", to: "From EU acts or program documents"}
+    - {from: "Referral of a bill", to: "Referral of a proposal"}
+    - {from: "Committees and subcommittees", to: "Parliament committees and Council bodies"}
+    - {from: "Appropriations accounts", to: "Budget lines and funds"}
+    - {from: "Bills", to: "EU acts, budgets and proposals"}
+  l10n:   # ordered literal replacements applied to generated text (charts, profiles, chapters); longest first
+    - {from: "NEIS US Industrial Policy Institutional Atlas v0.2", to: "NEIS EU Industrial Policy Institutional Atlas v0.1"}
+    - {from: "(statute, regulations or solicitations make the sector eligible)", to: "(EU acts, implementing rules or calls for proposals make the sector eligible)"}
+    - {from: "(statute or program documents name it as a purpose)", to: "(an EU act or program document names it as a purpose)"}
+    - {from: "Programs whose statute, regulations or solicitations make", to: "Programs whose EU acts, implementing rules or calls for proposals make"}
+    - {from: " bills with ", to: " EU acts, budgets and proposals with "}
+    - {from: "(full committees; rule text", to: "(Parliament committees and Council bodies; rule text"}
+    - {from: "sub-agency offices indented under their parent", to: "bodies that belong to another body are indented under it"}
+    - {from: "**How to read Part III.**", to: "**How to read these chapters.**"}
+    - {from: "`scripts/73_atlas_handbook_exhibits.R`", to: "`scripts/73_atlas_handbook_exhibits.R --country eu`"}
+    - {from: "what Congress has authorized and appropriated", to: "what the Parliament and the Council have legislated and budgeted"}
+    - {from: "committee and subcommittee records for the", to: "Parliament committee and Council configuration records for the"}
+    - {from: "appropriations accounts and", to: "budget lines, emission allowance funds, EIB Group resources and"}
+    - {from: "US institutions, mandates and authorities", to: "EU institutions, mandates and authorities"}
+    - {from: "Themes with no linked US finding", to: "Themes with no linked finding"}
+    - {from: "US industrial policy institutional architecture", to: "EU industrial policy institutional architecture"}
+    - {from: "Federal industrial policy instruments", to: "EU-level industrial policy instruments"}
+    - {from: "Federal institutions in the Atlas", to: "EU-level institutions in the Atlas"}
+    - {from: "restructured covers 2025-26 renamings and reorganisations", to: "restructured covers machinery-of-government changes and renamings"}
+    - {from: "Federal financial resources by institution, FY2022-FY2025", to: "EU-level financial commitments by institution, award years 2022-2025"}
+    - {from: "NEIS federal spending tracker attributed to Atlas programs", to: "NEIS EU subsidy ledger awards attributed to Atlas programs"}
+    - {from: "US$ billion (nominal, sum FY2022-FY2025)", to: "€ billion (nominal, sum of award years 2022-2025)"}
+    - {from: "Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.", to: "Note: Loan principal, equity and guarantees are face value committed (exposure), not spending. Grants and funding agreements are commitments at award value."}
+    - {from: "Obligations (spending)", to: "Grant commitments (spending)"}
+    - {from: "Loan principal (exposure, not spending)", to: "Loan principal (exposure)"}
+    - {from: "Guarantees (exposure, not spending)", to: "Guarantees (exposure)"}
+    - {from: "Equity (exposure, not spending)", to: "Equity (exposure)"}
+    - {from: "\nFY2025 amounts attributed by the NEIS federal spending tracker", to: "\nAward-year 2025 amounts attributed by the NEIS EU subsidy ledger"}
+    - {from: "observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls)", to: "observed use is limited to awards in the NEIS EU subsidy ledger that the Atlas links to a program (grants, EIB loans, guarantees) and to awards the research batches documented"}
+    - {from: "Award data, announcements, spending tracker", to: "Award data, announcements, subsidy ledger"}
+    - {from: "award data, announcements, spending tracker", to: "award data, announcements, subsidy ledger"}
+    - {from: "H = House, S = Senate, J = Joint", to: "EP = European Parliament"}
+    - {from: "Congressional jurisdictions by policy instrument", to: "Parliament committees and Council configurations by policy instrument"}
+    - {from: "Congressional jurisdictions by sector", to: "Parliament committees and Council configurations by sector"}
+    - {from: "Congressional jurisdictions", to: "Parliament and Council responsibilities, legislation and budgets"}
+    - {from: "each committee's jurisdiction (formal rule, interpretation or inferred", to: "the subjects of each committee or configuration (formal rule, interpretation or inferred"}
+    - {from: "await congressional review", to: "await review by a researcher"}
+    - {from: "for congressional review", to: "for researcher review"}
+    - {from: "reported or markup", to: "voted on or reported by the committee"}
+    - {from: "(GovInfo BILLSTATUS, Atlas bill list)", to: "(Legislative Observatory procedure files, Atlas list of acts)"}
+    - {from: "## Congressional committee jurisdictions", to: "## Parliament committees and Council configurations"}
+    - {from: "## Congressional jurisdiction", to: "## Parliament committees and Council configurations"}
+    - {from: "Authorization, appropriation, obligation and outlay for benchmark programs", to: "Legislation, appropriation, commitment and payment for benchmark programs"}
+    - {from: "| Obligated | Outlaid |", to: "| Committed | Paid |"}
+    - {from: "Appendix E. Committees and formal jurisdiction", to: "Appendix E. Parliament committees and Council configurations"}
+    - {from: "State programs are recorded at a general level only.", to: "Member state programs are recorded at a general level only."}
+    - {from: "## Federal programs", to: "## EU-level programs"}
+    - {from: "Federal programs", to: "EU-level programs"}
+    - {from: "federal programs", to: "EU-level programs"}
+    - {from: "federal institutions", to: "EU-level institutions"}
+    - {from: "Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program)", to: "Descriptive ratio of ledger payments (award years 2018-2025, ledger awards linked to the program)"}
+    - {from: "Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions.", to: "Ledger attribution, award years 2018-2025: commitments (`obligated`), loan principal and equity at face value, and paid production or underwriting payments (`outlaid`); cell shares rest on the ledger's classification rules."}
+    - {from: "Program-level tracker total", to: "Program-level ledger total"}
+    - {from: "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal)", to: "Ledger commitments for award years 2018-2025 (obligated), or loan and equity face value"}
+    - {from: "spending tracker", to: "subsidy ledger"}
+    - {from: "tracker", to: "ledger"}
+    - {from: "outputs/institutional_atlas/", to: "outputs/institutional_atlas/eu/"}
+    - {from: "th Congress", to: "th parliamentary term"}
+    - {from: "st Congress", to: "st parliamentary term"}
+    - {from: "nd Congress", to: "nd parliamentary term"}
+    - {from: "rd Congress", to: "rd parliamentary term"}
+    - {from: "10 Congress)", to: "10th parliamentary term)"}
+    - {from: "Congressional", to: "Parliament and Council"}
+    - {from: "congressional", to: "Parliament and Council"}
+  benchmarks:
+    - {benchmark: Net-Zero Industry Act, authority_id: eu_nzia_2024, program_id: EU-NZIA-PERMITTING}
+    - {benchmark: Critical Raw Materials Act (strategic projects), authority_id: eu_crma_2024, program_id: EU-CRMA}
+    - {benchmark: Innovation Fund, authority_id: eu_innovation_fund_regulation, program_id: EU-INNOVATION-FUND}
+    - {benchmark: Recovery and Resilience Facility, authority_id: eu_rrf_regulation, program_id: EU-RRF}
+    - {benchmark: InvestEU, authority_id: eu_investeu_regulation, program_id: EU-INVESTEU}
+    - {benchmark: Connecting Europe Facility for energy, authority_id: eu_cef_regulation, program_id: EU-CEF-ENERGY}
+    - {benchmark: State aid rules for clean industry, authority_id: eu_cisaf_2025, program_id: EU-STATE-AID-FRAMEWORKS}
+    - {benchmark: Carbon Border Adjustment Mechanism, authority_id: eu_cbam_regulation, program_id: EU-CBAM}
+    - {benchmark: Chips Act, authority_id: eu_chips_act_2023, program_id: EU-CHIPS-ACT}
+    - {benchmark: Foreign investment screening, authority_id: eu_fdi_screening_regulation, program_id: EU-FDI-SCREENING}
+
+# ---------------------------------------------------------------------------------------------
+# Provenance (every material record and relationship)
+# ---------------------------------------------------------------------------------------------
+verification_statuses:
+  # ordered from weakest to strongest. Only a named person may set researcher_verified.
+  - ai_extracted        # drafted by an AI agent from knowledge or secondary text; not checked against a primary source
+  - source_checked      # an agent fetched the cited primary/official source and confirmed the field values
+  - researcher_verified # a named NEIS researcher confirmed it (verified_by required)
+conflict_flag_values: [none, conflict_flagged]  # sources disagree; both values kept, see review_queue
+
+source_types:
+  - statute             # Treaty article, regulation, directive or decision (Official Journal, EUR-Lex; consolidated texts)
+  - regulation          # delegated or implementing act of the Commission
+  - executive_action    # Commission decision, communication, guidelines, framework, action plan; European Council conclusions
+  - congressional_rule  # Rules of Procedure of the Parliament (Annex VI) or the Council
+  - congressional_record # Legislative Observatory, Parliament and Council documents
+  - budget_document     # adopted EU budget, amending budgets, draft budget working documents
+  - fiscal_data         # budget implementation data, Financial Transparency System, EIB project data, annual accounts
+  - agency_document     # Commission, agency or EIB website, call documents, work programmes, annual reports
+  - audit_evaluation    # European Court of Auditors reports, Commission evaluations (analysis, not authority)
+  - reference_manual    # organisation charts, EU Whoiswho
+  - secondary           # press, law firm note, think tank; allowed only for status leads, never as sole source of a legal fact
+  - repository          # an existing NEIS dataset in this repository
+
+# ---------------------------------------------------------------------------------------------
+# Institutions
+# ---------------------------------------------------------------------------------------------
+institution_types:
+  - executive_office_component     # European Council, Council, European Commission (College), European External Action Service, Court of Justice
+  - executive_department           # Commission directorate-general or service (DG GROW, DG ENER, DG CLIMA, DG TRADE, DG COMP ...)
+  - sub_agency_office              # executive agency run by the Commission (CINEA, HaDEA, EISMEA)
+  - independent_agency             # decentralised agency or body with legal personality (ACER, ECHA, EEA, Euratom Supply Agency, Fusion for Energy)
+  - government_corporation         # EIB Group (European Investment Bank, European Investment Fund)
+  - commonwealth_company           # (not used for the EU)
+  - independent_regulatory_commission # (rarely used)
+  - statutory_office_holder        # (rarely used)
+  - federal_laboratory_system      # Joint Research Centre, joint undertakings, European Institute of Innovation and Technology
+  - interagency_body               # boards and platforms set up by an EU act (Critical Raw Materials Board, Net-Zero Europe Platform, European Semiconductor Board)
+  - intergovernmental_body         # bodies of national authorities or operators set up by an EU act (ENTSO-E, ENTSOG, ENNOH)
+  - legislative_branch_agency      # European Parliament research and analysis services
+  - inspector_general              # European Court of Auditors
+  - subnational_category           # generic categories of member state institutions
+
+
+functional_groups:                 # the brief's eight groupings, used for display only
+  - executive_coordination
+  - industrial_energy_policy
+  - economic_national_security
+  - trade
+  - public_finance
+  - infrastructure_regulation_deployment
+  - innovation_workforce_regional
+  - evaluation_oversight
+  - subnational
+
+operational_statuses:
+  - active
+  - active_restructured   # operating under a reorganisation, renaming or reduced remit (state the change)
+  - suspended
+  - terminated
+  - proposed              # created by pending legislation or announced but not yet established
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Statutory authorities
+# ---------------------------------------------------------------------------------------------
+authority_types:
+  - organic_mandate          # establishes or empowers an institution (Treaty article, founding regulation or decision)
+  - tax_provision            # tax rule (Energy Taxation Directive ...)
+  - credit_authority         # loan / guarantee / insurance authority
+  - equity_authority
+  - grant_authority          # grant or subsidy power
+  - procurement_authority    # purchase, offtake, underwriting, contracting authority
+  - priorities_allocations   # powers over supply in a crisis (priority-rated orders, solidarity, export authorisation)
+  - stockpile_authority
+  - trade_authority          # tariffs, anti-dumping and countervailing duties, safeguards, tariff suspensions, quotas
+  - export_control_authority
+  - investment_screening_authority
+  - domestic_preference      # non-price criteria, EU content or origin conditions in auctions, procurement or support
+  - regulatory_authority     # market rules, emissions schemes, standards, approvals and licensing
+  - coordination_authority   # Treaty coordination powers, boards, governance and planning duties
+  - appropriation_authority  # Treaty or financial rules under which money is budgeted (MFF, Financial Regulation)
+  - research_authority       # R&D and demonstration programme authority
+
+legal_statuses:
+  - in_force
+  - in_force_amended         # in force as amended (list the amendments)
+  - in_force_phasing_out     # in force, but the law sets a termination / phase-down date that has not passed
+  - enacted_not_in_force     # adopted and published, but its main provisions apply after the as-of date
+  - expired                  # sunset passed (may still administer legacy commitments)
+  - repealed
+  - terminated
+  - enjoined_or_litigated    # in force on paper but suspended or annulled in whole or part by the Court of Justice
+  - proposed                 # proposal or announcement only; never treat as authority
+  - unknown
+
+authority_institution_relations:
+  - decision_maker           # body or official the act empowers to decide (Commission, Council, Governing Board)
+  - delegated_implementer    # receives tasks by delegation, contribution agreement or establishment decision (cite)
+  - administrator
+  - regulator
+  - consulted_party
+  - reviewer                 # e.g. a comitology committee or expert board giving an opinion
+  - oversight_body
+
+# ---------------------------------------------------------------------------------------------
+# Programs
+# ---------------------------------------------------------------------------------------------
+program_origins:
+  - ips_record               # one IPS record = one program
+  - ips_package              # program assembled from several IPS records; slices kept in ips_policy_ids
+  - atlas                    # program not (yet) in IPS; minted by the Atlas with the same EU- id style
+
+jurisdiction_levels: [federal, federal_state, state, regional, local]   # 'federal' = EU level; 'federal_state' = EU money or rules carried out by member states (shared management, directives); 'state' = member state
+
+implementation_statuses:
+  - active
+  - active_legacy_only
+  - closed_to_new_awards
+  - funding_exhausted
+  - suspended
+  - terminated
+  - expired
+  - authorized_not_funded    # legislated, no appropriation or funding made available
+  - funded_not_launched      # funded or legislated to start on a future date; no awards or claims yet
+  - proposed                 # announced or in a bill only
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Financial form: what the government actually provides. Kept apart from the IPS instrument (what the
+# policy does economically). A program can have several.
+financial_forms:
+  - grant                    # grant / cooperative agreement / cost-share
+  - tax_credit               # tax expenditure (credit), incl. elective pay / transferability
+  - tax_other                # deduction, exclusion, depreciation, exemption
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  - equity                   # equity, warrants, convertible instruments
+  - procurement              # government purchase, contract, offtake, price floor contract
+  - stockpile_purchase
+  - capacity_contract        # e.g. DOE capacity contracts (TFP)
+  - technical_assistance
+  - regulatory               # rule, standard, permit, licence, market design
+  - trade_measure            # tariff, quota, remedy, import ban
+  - export_control
+  - investment_screening
+  - domestic_preference
+  - coordination             # strategy, council, convening, information
+  - none                     # e.g. a determination with no funds attached
+
+# Fiscal measure types. NEVER add across types.
+fiscal_measures:
+  - authorized               # financial envelope or ceiling in a legal act (programme envelope, guarantee ceiling); not itself a budget appropriation
+  - appropriated             # commitment appropriations in the adopted annual budget or an amending budget
+  - budget_estimate          # budget figure reported by the Commission where the budget line was not identified
+  - forward_estimate         # announced or planned multi-year amount, call budget not yet awarded, estimate of allowance revenue
+  - rescinded
+  - obligated                # legal commitment: grant agreements, award decisions, RRF grants agreed
+  - outlaid                  # payments made
+  - tax_expenditure_revenue_loss   # (rarely used for the EU: the EU has no general tax power)
+  - tax_expenditure_outlays
+  - score_estimate           # draft budget, Commission proposal, impact assessment estimate
+  - loan_authority           # loan ceiling (e.g. RRF loans, Euratom loans) or lending mandate
+  - loan_principal           # face value signed (exposure, not spending)
+  - loan_subsidy_cost
+  - guarantee_exposure
+  - equity_exposure
+
+
+funding_types:
+  - annual_appropriation     # EU budget line financed from own resources
+  - supplementary_budget     # amending budget
+  - special_account          # external assigned revenue
+  - special_appropriation    # NextGenerationEU (common borrowing)
+  - filp                     # (not used for the EU)
+  - multi_year_fund          # fund fed by the sale of emission allowances, outside own resources (Innovation Fund, Modernisation Fund, Social Climate Fund)
+  - own_source               # EIB Group lending, equity or guarantees from its own resources
+  - national_interest_account # EIB Group lending under an EU mandate backed by the EU budget (InvestEU, NDICI guarantee)
+  - tax_expenditure
+  - levy_funded              # fees and charges
+  - mixed
+  - none
+  - unknown
+
+
+# ---------------------------------------------------------------------------------------------
+# Institution x program roles (the brief's minimum list). Several roles != duplication.
+# ---------------------------------------------------------------------------------------------
+roles:
+  authorizer:     "The Parliament and the Council adopting the act that establishes the program; recorded against the Parliament committee responsible and, where documented, the Council configuration"
+  appropriator:   "The Parliament and the Council adopting the EU budget; recorded against the Committee on Budgets and the Council's Budget Committee"
+  policymaker:    "Proposes and sets program policy, rules or work programmes (normally the lead Commission directorate-general)"
+  administrator:  "Runs day-to-day operation (calls, grant agreements, registries), including executive agencies and national authorities"
+  allocator:      "Selects recipients or allocates a capped amount (award decisions, auctions, selection of strategic projects)"
+  financier:      "Provides or commits the money, credit or equity (EU budget and funds through the Commission, EIB, EIF)"
+  purchaser:      "Buys goods or services, holds offtake, power purchase or stockpile contracts"
+  regulator:      "Issues or enforces binding rules that define program eligibility or market conditions"
+  coordinator:    "Coordinates across institutions or member states (Council, boards, platforms, Commission services)"
+  evaluator:      "Produces performance or program evaluation (Commission evaluations, Joint Research Centre, European Court of Auditors when evaluating)"
+  oversight_body: "Audits or oversees (European Court of Auditors, Parliament committees in budget discharge or scrutiny, Court of Justice when reviewing legality)"
+
+# ---------------------------------------------------------------------------------------------
+# Sector / supply-chain coverage
+# ---------------------------------------------------------------------------------------------
+coverage_types:
+  explicit_sector:       "Statute/rules name the technology or sector"
+  explicit_node:         "Statute/rules name a supply-chain stage or component (e.g. electrode active materials)"
+  multi_sector:          "Eligibility lists several named sectors"
+  horizontal:            "Eligibility is economy-wide or sector-neutral; sector cells shown only where eligible"
+  indirect_enabling:     "Supports an enabling input (workforce, infrastructure, R&D) used by the sector"
+  regulatory:            "Binding rule that covers the sector (no funds)"
+coverage_bases:
+  # v0.2: five independently sourced bases. Only these count as Atlas coverage.
+  formal_eligibility:    "Statute, regulations or solicitations make the sector or node eligible. Never evidence of use."
+  explicit_targeting:    "Statute, rules or program documents name the sector or node as a purpose or priority"
+  observed_use:          "Documented awards, obligations, loans or claims in the sector (award data, agency announcements, NEIS EU subsidy ledger)"
+  indirect_enabling:     "Supports an input the sector depends on (workforce, infrastructure, R&D, permitting) without targeting it"
+  potential_applicability: "Broadly available instrument that could apply on its terms; no targeting and no documented use"
+  # Legacy / comparison values (not coverage):
+  stated_targeting:      "v0.1 name for explicit_targeting (kept so old rows validate; migrated in v0.2)"
+  ips_mapping:           "Imported from the IPS record mapping; analyst judgement, kept for comparison only, not independently verified"
+ips_review_verdicts:     # outcome of comparing an IPS mapping with independently sourced evidence
+  - confirmed            # an independent basis supports the same tech x stage
+  - reclassified         # supported, but as indirect_enabling / potential_applicability rather than direct coverage
+  - too_broad            # IPS maps more cells than the evidence supports
+  - outdated             # was supported, no longer (terminated, expired, restricted)
+  - unsupported          # no evidence found for the cell
+  - not_reviewed
+snapshot_changes: [new, expanded, unchanged, restricted, suspended, discontinued, not_yet_in_force, not_applicable, unknown]
+snapshot_dates: ["2021-01-01", "2024-01-01", "2026-12-23"]
+financial_position_measures:   # institution resources; never add across measures
+  - statutory_ceiling          # exposure / lending / commitment ceiling set in statute
+  - available_funding          # appropriated or credit-subsidy budget authority available for new commitments
+  - outstanding_commitments    # portfolio exposure: loans, guarantees, insurance, equity outstanding
+  - funding_under_management   # grants and other EU support in projects an agency manages; not loan or guarantee exposure
+  - remaining_authority        # unused commitment authority
+  - historical_deployment      # cumulative commitments or disbursements over a stated period
+  - annual_appropriation
+  - credit_subsidy_available
+  - staffing
+  - paid_in_capital            # capital contributed to the institution by the government or shareholders; not money deployed to businesses
+  - paid_in_to_funds           # cumulative amounts paid into investee funds, within commitments already recorded
+  - guarantee_ceiling          # total frame for guarantees, including guarantees already outstanding
+  - budget_request             # government budget proposal: not enacted, never an appropriation or ceiling
+# ---------------------------------------------------------------------------------------------
+# Parliament and Council (field names kept from the US schema: congress = parliamentary term, chamber = European Parliament / Council of the European Union)
+# ---------------------------------------------------------------------------------------------
+committee_kinds: [authorizing, appropriations, appropriations_subcommittee, budget, tax, oversight, joint, select, subcommittee,
+                  standing_committee, special_committee, council_configuration, preparatory_body]
+# standing_committee: Rules of Procedure of the Parliament, Annex VI. council_configuration: list adopted under art. 236 TFEU (European Council
+#   Decision 2009/878/EU as amended). preparatory_body: Coreper, Budget Committee and working parties of the Council.
+# The two arms of the budgetary authority: program_appropriations.house_subcommittee_id = eu_ep_budg; senate_subcommittee_id = eu_co_budget.
+jurisdiction_bases:
+  formal_rule:         "Annex VI of the Parliament's Rules of Procedure, or the list of Council configurations, naming the subject (cite the item)"
+  rule_interpretation: "Documented decision on responsibility (Conference of Presidents, Council agenda or adoption record) (cite)"
+  referral:            "File was referred to the committee or configuration (Legislative Observatory). Not exclusive responsibility."
+  reported_or_markup:  "Committee voted on or reported the file"
+  appropriations_allocation: "Budget procedure (art. 314 TFEU): Committee on Budgets and the Council's Budget Committee"
+  inferred:            "AI inference from rule text; needs review (always in review_queue)"
+
+legislative_statuses: [enacted, signed_awaiting_public_law, passed_both_chambers, budget_approved, passed_one_chamber, reported, introduced, vetoed, failed, proposed_draft, lapsed]
+# enacted = adopted and published in the Official Journal (public_law holds the act number, e.g. "Regulation (EU) 2024/1735");
+# passed_both_chambers = adopted by Parliament and Council, awaiting signature or publication; passed_one_chamber = first reading position adopted by one
+# institution, or provisional agreement not yet adopted (say which); reported = Parliament committee report adopted; introduced = Commission proposal submitted;
+# proposed_draft = announced, not yet proposed; budget_approved = annual or amending budget definitively adopted; failed = withdrawn or rejected; lapsed = lapsed at the end of a term.
+provision_effects: [establishes, amends, extends, appropriates, rescinds, repeals, terminates, phases_out, conditions, directs_study, proposed_amendment]
+
+# ---------------------------------------------------------------------------------------------
+# Evidence (Industrial Policy Evidence Base)
+# ---------------------------------------------------------------------------------------------
+evidence_classes:
+  statutory_fact:          "From statute or regulation"
+  administrative_record:   "Agency records, award data, fiscal data"
+  associational_research:  "Descriptive or associational research (including regressions without a causal design); not an official record"
+  descriptive_audit:       "European Court of Auditors or Commission descriptive or audit evidence (not causal)"
+  causal_research:         "Research design that supports a causal claim"
+  modelled_result:         "Model or simulation output"
+  qualitative_institutional: "Case study, interviews, institutional analysis"
+evidence_themes:
+  - administrative_capacity
+  - staffing
+  - program_implementation
+  - disbursement_delivery
+  - public_finance_performance
+  - monitoring_evaluation
+  - interagency_coordination
+  - procurement
+  - conditionality_enforcement
+  - political_durability
+  - institutional_capture
+  - international_cooperation
+
+# ---------------------------------------------------------------------------------------------
+# International functions (section 7 of the brief)
+# ---------------------------------------------------------------------------------------------
+international_functions:
+  - export_finance
+  - development_finance
+  - international_procurement
+  - trade_negotiation
+  - export_controls
+  - technology_partnership
+  - research_collaboration
+  - critical_minerals_agreement
+  - investment_screening
+  - trusted_sourcing
+  - standards_cooperation
+geographic_scopes: [domestic_only, domestic_and_foreign, foreign_only, unknown]

@@ -55,6 +55,9 @@ pams.excl("Horizontal or general measure (critical entities, windfall levy, powe
 pams.excl("Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, "
           "2001 loan guarantees)", [826, 2639, 2250, 94, 2641, 764])
 
+# January 2027 extract (as of 2026-12-14): entries new to the candidates
+nipo.fold("FRA-CRITICAL-METALS", [161427])
+
 if __name__ == "__main__":
     a = sys.argv
     nipo.run(a[1], "Entry ID", a[5] + "/nipo_screen.csv", "entry_id", value_col="Size of Subsidy (USD Million)", title_col="Title")

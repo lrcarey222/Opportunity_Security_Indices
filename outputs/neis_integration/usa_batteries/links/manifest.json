@@ -1,0 +1,220 @@
+{
+  "schema": "neis-integration-links/0.2.0",
+  "contract_version": "0.2.0",
+  "status": "draft",
+  "inputs_id": "ni-d85475ed09b2",
+  "inputs": [
+    {
+      "id": "aib_brief",
+      "module": "aib",
+      "path": "dashboard/country-memos/USA/brief.facts.json",
+      "vintage": "2026-12-16T14:41:38Z",
+      "md5": "md5:a8c0b7d5ca28e6622ee0f2feb930c2c1"
+    },
+    {
+      "id": "aib_posture",
+      "module": "aib",
+      "path": "dashboard/public/data/posture/manifest.json",
+      "vintage": "2026-12-16T14:41:38Z",
+      "md5": "md5:cab3c452fdbdecb9186d35fd25dd2635"
+    },
+    {
+      "id": "aib_partners",
+      "module": "aib",
+      "path": "diagnostics/strategic_position/partner_recs_review.csv",
+      "vintage": "2026-12-11T12:21:10-05:00",
+      "md5": "md5:a41cefb2589c3c6bf82ed4805cb1af6e"
+    },
+    {
+      "id": "cap_mapping",
+      "module": "capability",
+      "path": "data/capability_space/mappings/extension_battery_supply_chain.yml",
+      "vintage": "2026-12-23T06:57:52-05:00",
+      "md5": "md5:6ea1f4519fee0701e9753dd3d382f24c"
+    },
+    {
+      "id": "cap_pilot",
+      "module": "capability",
+      "path": "data/capability_space/mappings/pilot_activities.yml",
+      "vintage": "2026-12-23T06:57:52-05:00",
+      "md5": "md5:ce05e8a01a0e3aea1488c628c0317319"
+    },
+    {
+      "id": "cap_cells",
+      "module": "capability",
+      "path": "data/capability_space/curated/us_battery_cell_plants_ownership.csv",
+      "vintage": "2026-12-16T15:46:36-05:00",
+      "md5": "md5:beead7d5b44d86d7c6093b0c3935d2cb"
+    },
+    {
+      "id": "cap_facts",
+      "module": "capability",
+      "path": "data/capability_space/curated/mfg_performance_facts.csv",
+      "vintage": "2026-12-16T15:46:36-05:00",
+      "md5": "md5:aeaaf7fe7fc87b6edd3be9ef3c9b2544"
+    },
+    {
+      "id": "cap_patents",
+      "module": "capability",
+      "path": "data/neis_integration/snapshots/us_patent_share_by_step.csv",
+      "vintage": "2026-12-23T01:08:32-05:00",
+      "md5": "md5:33b2c715bb42ad61f9b165187018161f"
+    },
+    {
+      "id": "evidence_params",
+      "module": "evidence_base",
+      "path": "data/evidence_base/curated/parameters.yml",
+      "vintage": "2026-12-12T23:59:51-05:00",
+      "md5": "md5:36ee4e7b5af9893af6f2a125a3877159"
+    },
+    {
+      "id": "atlas_export",
+      "module": "atlas",
+      "path": "outputs/institutional_atlas/exports/pam_institutional_export.json",
+      "vintage": "2026-12-13",
+      "md5": "md5:7e25e28cb852dde417fb9aa31d19c4bb"
+    },
+    {
+      "id": "atlas_money",
+      "module": "atlas",
+      "path": "outputs/institutional_atlas/tables/v02_financial_positions.csv",
+      "vintage": "2026-12-21T14:21:56-05:00",
+      "md5": "md5:e341c1d9b0b071cb5ec9f19ed03f9bae"
+    },
+    {
+      "id": "atlas_law",
+      "module": "atlas",
+      "path": "data/institutional_atlas/legislation.yml",
+      "vintage": "2026-12-14T13:54:37-05:00",
+      "md5": "md5:465033db365feeffe547ef27386f0747"
+    },
+    {
+      "id": "pam_config",
+      "module": "pam",
+      "path": "config/portfolio/pilot_us/battery_chain.yml",
+      "vintage": "2026-12-23T01:08:32-05:00",
+      "md5": "md5:a7cdaa69421aabebe6bf2f4a718de1de"
+    },
+    {
+      "id": "pam_graphite",
+      "module": "pam",
+      "path": "config/portfolio/pilot_us/graphite_plants.yml",
+      "vintage": "2026-12-22T17:57:52-05:00",
+      "md5": "md5:b233363e8b3a944330973a2978840ca8"
+    },
+    {
+      "id": "pam_pipeline",
+      "module": "pam",
+      "path": "outputs/portfolio/pilot_us/battery_chain/research/pipeline_plants.csv",
+      "vintage": "2026-12-13T19:14:05-05:00",
+      "md5": "md5:b618024ece34d8e2e803d63ce852d4c2"
+    },
+    {
+      "id": "graphite_trade",
+      "module": "pam",
+      "path": "outputs/portfolio/pilot_us/graphite/us_graphite_imports_by_origin_2024.csv",
+      "vintage": "2026-12-10T13:39:22-05:00",
+      "md5": "md5:8144fda1ac2da7053f519255f663513d"
+    },
+    {
+      "id": "graphite_world",
+      "module": "pam",
+      "path": "outputs/portfolio/pilot_us/graphite/iea_battery_grade_graphite_supply.csv",
+      "vintage": "2026-12-11T19:37:40-05:00",
+      "md5": "md5:fa93e94c1cef72aab9d60ad5cebd956b"
+    },
+    {
+      "id": "pam_uncertainty",
+      "module": "pam",
+      "path": "outputs/portfolio/pilot_us/battery_chain/uncertainty_summary.csv",
+      "vintage": "2026-12-22T17:57:52-05:00",
+      "md5": "md5:7246e3cc149d1c85f4d466d080cf48c5"
+    },
+    {
+      "id": "pam_trade",
+      "module": "pam",
+      "path": "outputs/portfolio/pilot_us/battery_chain/trade_choice.csv",
+      "vintage": "2026-12-22T17:57:52-05:00",
+      "md5": "md5:04bdd327ddaa1c53735a9fcddf39d10c"
+    },
+    {
+      "id": "memo_support",
+      "module": "pam",
+      "path": "docs/portfolio/pam_battery_memo/data/economics_minimum_support.csv",
+      "vintage": "2026-12-22T17:58:00-05:00",
+      "md5": "md5:d3d1e252f1b90e028bab4c4831c0c0d3"
+    },
+    {
+      "id": "memo_layers",
+      "module": "pam",
+      "path": "docs/portfolio/pam_battery_memo/data/economics_layers.csv",
+      "vintage": "2026-12-22T17:58:00-05:00",
+      "md5": "md5:b9e04bf417f20465436ef504e3ea72fb"
+    },
+    {
+      "id": "chain",
+      "module": "integration",
+      "path": "config/neis_integration/usa_batteries/chain.yml",
+      "vintage": "2026-12-23T07:58:37-05:00",
+      "md5": "md5:260df3cc706bac80a60aa77ebf6e8759"
+    },
+    {
+      "id": "instruments",
+      "module": "integration",
+      "path": "config/neis_integration/usa_batteries/instruments.yml",
+      "vintage": "2026-12-23T07:58:37-05:00",
+      "md5": "md5:69b7915c8abb71cdd4a5c98c21052ecf"
+    },
+    {
+      "id": "parameters",
+      "module": "integration",
+      "path": "config/neis_integration/usa_batteries/parameters.yml",
+      "vintage": "2026-12-23T01:08:32-05:00",
+      "md5": "md5:07ec02513958f869587490d99914faed"
+    },
+    {
+      "id": "portfolios",
+      "module": "integration",
+      "path": "config/neis_integration/usa_batteries/portfolios.yml",
+      "vintage": "2026-12-23T07:58:37-05:00",
+      "md5": "md5:84d32c10774ad04368ac6e7c1d41e3e2"
+    },
+    {
+      "id": "supply_ladder",
+      "module": "integration",
+      "path": "config/neis_integration/usa_batteries/supply_ladder.csv",
+      "vintage": "2026-12-23T07:58:37-05:00",
+      "md5": "md5:aba635a18c5f8e2f9ac2f2e8d628aa0c"
+    }
+  ],
+  "tables": [
+    {
+      "file": "capability_links.csv",
+      "md5": "md5:8ee2bf3e05239bff6109a555f27fbf8c"
+    },
+    {
+      "file": "requirement_links.csv",
+      "md5": "md5:b34e4b49e6eb03917515a6e1850c91b6"
+    },
+    {
+      "file": "us_base.csv",
+      "md5": "md5:63fbd3fbe1111e591b2774fba334a1ea"
+    },
+    {
+      "file": "project_links.csv",
+      "md5": "md5:70acfc2b8fbbec1a8b76be8de8c5b3ee"
+    },
+    {
+      "file": "instrument_links.csv",
+      "md5": "md5:4efb2f27dc47fc6ad1f828d41177caf2"
+    },
+    {
+      "file": "money.csv",
+      "md5": "md5:04aed24bfab26df40724c6836dea048f"
+    },
+    {
+      "file": "supply_ladder.csv",
+      "md5": "md5:f185f2e7074a35d3ed87ee90f8386a42"
+    }
+  ]
+}

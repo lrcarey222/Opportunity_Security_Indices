@@ -1,0 +1,77 @@
+# Portfolios compared in the US battery assessment, and the evidence cases each is run under. Every portfolio is a PAM scenario
+# with some existing options switched off; the engine, demand and costs are PAM's. Coverage targets are test levels, not
+# targets the Explorer sets: no strategic choice is turned into a number here (tested).
+#   goal:     what the portfolio is solved for. Each serves a different one, so the comparison shows trade-offs, not one score
+#   options:  all | us_build (US plants only) | us_and_stockpile | allied_and_stockpile. The committed pipeline always stays
+#   scenario: a PAM scenario; budget ($m a year) or floor (share of cell demand kept in a cutoff) replaces its own
+#   plants:   build one plant of each programme named and nothing else
+#   money:    recorded = only what current appropriations allow, so signing stops when the money does
+#   no_new_appropriations: the yearly budget is zero after the recorded money ends. PAM's own budget line assumes $100m a year of
+#             base defense appropriations goes on after 2029 (battery_chain.yml, existing_budget_by_year, a judgement)
+portfolios:
+  no_new_money:        {label: "No new money", goal: baseline, options: all, scenario: B0_2035, question: "What does the plant pipeline already deliver?"}
+  car_output:          {label: "Protect 70% of car output, least cost", goal: value, options: all, scenario: EVLOSS30_2035, question: "What is the cheapest protection for car makers?"}
+  value_led:           {label: "Worth its cost at PAM's 5% odds", goal: value, options: all, scenario: EVVALUE_EXPECTED_2035, question: "What pays for itself on car output alone?"}
+  buy_and_store:       {label: "Buy from allies and store, $500m a year", goal: security, options: allied_and_stockpile, scenario: B500_2035, budget: 500, question: "How far do purchases go without new US plants?"}
+  build_us:            {label: "Build in the US, $500m a year", goal: security, options: us_build, scenario: B500_2035, budget: 500, question: "How far do US plants alone go for the same money?"}
+  mixed:               {label: "Best mix, $500m a year", goal: security, options: all, scenario: B500_2035, budget: 500, question: "What does the model pick when it may use every tool?"}
+  half_cover:          {label: "Half of cell demand, least cost", goal: fiscal cost, options: all, scenario: CELLS80_2035, floor: 0.5, question: "What does a moderate security level cost?"}
+  half_cover_us:       {label: "Half of cell demand, no allied purchases", goal: fiscal cost, options: us_and_stockpile, scenario: CELLS80_2035, floor: 0.5, question: "What does doing it at home add?"}
+  high_cover:          {label: "80% of cell demand, least cost", goal: fiscal cost, options: all, scenario: CELLS80_2035, floor: 0.8, question: "What does a high security level cost?"}
+  durable_plants:      {label: "One plant at each step where it would last", goal: capability, options: us_build, scenario: B500_2035, budget: 500, plants: [LI_DOM_CFD, CAMN_DOM_CFD], question: "What does lasting capability cost, and does it add security?"}   # started in 2027. Rule: a first plant keeps running after support on measured learning, and US demand has room for it (tested)
+  existing_law_label:  {label: "Existing powers, today's money", goal: security, options: all, scenario: EXISTING_BUDGET_MAXRES_2035, money: recorded, question: "What can be done with no new law and no new money?"}
+  existing_law_lapse:  {label: "Existing powers, today's money, nothing appropriated after 2029", goal: security, options: all, scenario: EXISTING_BUDGET_MAXRES_2035, money: recorded, no_new_appropriations: true, question: "Does today's money cover contracts that are paid out later?"}
+  existing_law_funded: {label: "Existing powers, $500m a year", goal: security, options: all, scenario: EXISTING_BUDGET_MAXRES_2035, budget: 500, question: "Is the limit the law or the money?"}
+# evidence cases: what each changes from PAM's central inputs. Every case buys whole US plants. PAM itself does so only where it
+# assumes learning, which would make the evidence-only cases look cheaper (ni_scenario)
+cases:
+  central:             {label: "PAM central", learning: model_central}
+  evidence_learning:   {label: "Learning only where evidence exists", learning: evidence_only}
+  graphite_recorded:   {label: "Allied graphite at recorded 2024 imports", learning: model_central, partner_graphite: recorded}
+  graphite_high:       {label: "Allied graphite, high screen", learning: model_central, partner_graphite: screen_high}
+  graphite_low:        {label: "Allied graphite, low screen", learning: model_central, partner_graphite: screen_low}
+  precursor_once:      {label: "Partner precursor not counted twice", learning: model_central, partner_precursor: none, options_off: [PCAM_ALLY_OFFTAKE]}   # the option buys from Korean precursor plants that already supply partner cathode, so it would count them again
+  strict:              {label: "All three at once: evidence-only learning, low allied graphite, precursor counted once", learning: evidence_only, partner_graphite: screen_low, partner_precursor: none, options_off: [PCAM_ALLY_OFFTAKE]}
+  # what existing powers reach is an open legal question, so each reading is run (law_readings below)
+  law_stockpile:       {label: "Powers reach the stockpile only", learning: model_central, law: stockpile_only}
+  law_us:              {label: "Powers reach US material plants", learning: model_central, law: us_materials}
+  law_us_allied:       {label: "Powers also reach allied purchases", learning: model_central, law: us_and_allied}
+  law_us_cells:        {label: "Powers also reach US cell plants", learning: model_central, law: us_and_cells}
+  law_all:             {label: "Powers reach every use the statute lists", learning: model_central, law: all_listed}
+  # one limit changed at a time, from law_us
+  law_us_longer:       {label: "US material plants, 15-year contracts", learning: model_central, law: us_longer_contracts}
+  law_us_loan:         {label: "US material plants, 70% federal loan", learning: model_central, law: us_bigger_loan}
+  law_us_2029:         {label: "US material plants, nothing signed after 2029", learning: model_central, law: us_money_ends}
+runs:
+  - {cases: [central, evidence_learning, graphite_high, graphite_low, strict, precursor_once], portfolios: [no_new_money, car_output, value_led, buy_and_store, build_us, mixed, half_cover, half_cover_us, high_cover, durable_plants]}
+  - {cases: [graphite_recorded], portfolios: [no_new_money, mixed, half_cover, high_cover]}
+  - {cases: [central], portfolios: [existing_law_label, existing_law_funded]}
+  - {cases: [law_stockpile, law_us_cells], portfolios: [no_new_money, existing_law_label, existing_law_funded]}
+  - {cases: [law_us, law_us_allied, law_all], portfolios: [no_new_money, existing_law_label, existing_law_funded, half_cover]}
+  - {cases: [law_us_longer, law_us_loan, law_us_2029], portfolios: [no_new_money, existing_law_funded]}
+  - {cases: [law_all], portfolios: [existing_law_lapse]}   # the widest reading, so no narrower one can do better
+# The limits on record, applied to PAM inputs in the law cases (instruments.yml has the sources). The price contract stands alone:
+# the federal loan ends in 2028 and nearly all its subsidy money was expected to be used by the end of fiscal 2026.
+# Contract length and loan share must equal instruments.yml (step 1 stops otherwise).
+existing_law:
+  contract_years: 10            # 10 U.S.C. 4817(i)(2)(A); 50 U.S.C. 4533(b)
+  federal_loan_share: 0         # in the portfolios
+  matching_loan_share: 0.2      # in the policy matrix, beside the contract alone: 10 U.S.C. 149(d), 80% of capital from non-federal sources
+  total_debt_share: 0.5         # PAM's private financing share; a federal loan replaces part of it
+  osc_subsidy_rate: 0.0997      # Atlas, 097-0362, FY2026 estimate
+law_readings:   # excluded = instrument families the reading leaves out; sign_until: power (new money is found) | money (only what is appropriated)
+  stockpile_only:       {excluded: [materials, cells, offtake, allied_jv]}
+  us_materials:         {excluded: [cells, offtake, allied_jv]}
+  us_and_allied:        {excluded: [cells, allied_jv]}
+  us_and_cells:         {excluded: [offtake, allied_jv]}
+  all_listed:           {excluded: []}
+  us_longer_contracts:  {excluded: [cells, offtake, allied_jv], contract_years: 15}
+  us_bigger_loan:       {excluded: [cells, offtake, allied_jv], federal_loan_share: 0.7, total_debt_share: 0.7}
+  us_money_ends:        {excluded: [cells, offtake, allied_jv], sign_until: money}
+# annual cutoff odds at which federal cost equals the expected value of protected EV output
+value_test:
+  discount: 0.03
+  base_year: 2027
+  protection_years: {long: [2034, 2052], short: [2034, 2043]}   # purchases lapse after ten years
+  pam_cutoff_odds: 0.05          # battery_chain.yml, cutoff_probability_annual, a judgement (tested to agree)
+  car_value_usd: {used: 19100, low: 12000}   # battery_chain.yml, vehicles.value_added_usd (tested to agree) and the low end its note gives. PAM uses the top of its range

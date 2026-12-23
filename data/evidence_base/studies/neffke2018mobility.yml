@@ -1,0 +1,111 @@
+study:
+  study_id: neffke2018mobility
+  title: "The mobility of displaced workers: How the local industry mix affects job search"
+  authors: ["Neffke, Frank M. H.", "Otto, Anne", "Hidalgo, Cesar A."]
+  year: 2018
+  journal_or_publisher: "Journal of Urban Economics 108: 124-140"
+  doi: "10.1016/j.jue.2018.09.006"
+  working_paper_id: "Papers in Evolutionary Economic Geography 16.05 (Utrecht, 2016)"
+  url: "http://econ.geo.uu.nl/peeg/peeg1605.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Papers in Evolutionary Economic Geography 16.05, 28 January 2016, 'The mobility of displaced workers: How the local industry mix affects job search strategies' (the version read)", url: "http://econ.geo.uu.nl/peeg/peeg1605.pdf", relation: earlier_working_paper}
+  summary: "Follows about 20 million German workers' social-security histories (1999-2008) and compares men aged 25-50 displaced by establishment closures (10+ employees) with matched non-displaced statistical twins. Displacement brings large earnings losses and makes workers much more likely to switch industry and region. The paper's contribution is how the local industry mix moderates this: where the worker's old industry has a large local employment share, earnings losses and long-term non-employment are smaller and fewer workers switch industry or leave; where skill-related industries are large, wage losses are not smaller but workers are much less likely to leave the region, switching into related industries instead. The authors read this as clusters of related activities anchoring talent and preventing erosion of a region's skill base when a local firm closes. The displacement effect is quasi-experimental; the moderation by industry mix is associational."
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [sectors]
+  themes: [place_based, resilience]
+  countries: [DEU]
+  technologies: [manufacturing_general, economy_wide]
+  study_period: "1999-2008; workers followed from six years before to three years after displacement"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["http://econ.geo.uu.nl/peeg/peeg1605.pdf", "https://api.openalex.org/works/doi:10.1016/j.jue.2018.09.006"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read the PEEG 16.05 working paper (January 2016): abstract, introduction (pp. 2-3), data (p. 11), findings (p. 19), conclusions (p. 32). Page numbers are the working paper's printed pages. Published JUE version not read; numbers may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Displacement effect from matched closures is credible; moderation by industry mix is not randomly assigned."}
+    identification_strategy: {rating: moderate, note: "Closures as displacement shocks, statistical-twin matching, DiD."}
+    measurement_quality: {rating: high, note: "Administrative employment histories; relatedness from labour flows."}
+    counterfactual_credibility: {rating: moderate, note: "Matched non-displaced twins, balanced on pre-displacement wages."}
+    sample_coverage: {rating: moderate, note: "Men 25-50 with stable attachment; excludes civil servants and self-employed."}
+    statistical_uncertainty: {rating: high, note: "Very large sample."}
+    robustness: {rating: moderate, note: "Results hold after controlling worker heterogeneity."}
+    external_validity: {rating: moderate, note: "German labour market; mechanism generalises, magnitudes may not."}
+    transparency_reproducibility: {rating: low, note: "Restricted IAB data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Shows how the surrounding industry mix determines whether skills released by a closure stay in the region."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Workers sort across regions by industry mix."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: low, note: "Closure precedes outcomes."}
+    omitted_variables: {level: some_concerns, note: "Regional conditions correlated with industry mix."}
+    pre_trend_violation: {level: low, note: "Twins matched on pre-displacement histories."}
+    anticipation_effects: {level: some_concerns, note: "Workers may leave before closure; sample conditions on leaving in the closure year."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ by education type."}
+    spillovers_to_controls: {level: some_concerns, note: "Twins may compete for the same local jobs."}
+    survivorship_bias: {level: some_concerns, note: "Mobility analysis drops pairs not re-employed within three years."}
+    publication_bias: {level: unclear, note: ""}
+    model_dependence: {level: low, note: "Tercile interactions."}
+  us_applicability: {rating: moderate, note: "Mechanism applies to US auto regions where supplier and related industries co-locate; US mobility is higher and benefits differ."}
+
+policy_cases: []
+
+findings:
+  - finding_id: neffke2018mobility-f1
+    policy_case_id: ""
+    research_question: "What does displacement by an establishment closure do to workers' earnings and mobility?"
+    pillar: sectors
+    outcome_id: earnings
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Displaced workers lose about 41 percent of earnings on average relative to their statistical twins, and those re-employed are more likely to change industry (about 66 points) and region (about 32 points); the introduction states these as percent, the findings section as percentage points."
+    mechanism: "Loss of industry-specific matches; search across industries and regions."
+    conditions: "Men 25-50 displaced by closures of 10+ employee establishments, Germany 1999-2008."
+    limitations: "Three-year post-displacement window."
+    design_features_tested: []
+    source_location: "Introduction p. 3; findings p. 19 (Tables 6-7)"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: neffke2018mobility-f2
+    policy_case_id: ""
+    research_question: "Does a large local presence of the closing plant's industry cushion displaced workers?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Where the old industry's local employment share is high, the displacement earnings drop is reduced by about 16 percent (41 to 35 percent), long-term non-employment by about 21 percent, industry switching by 27 percent and region switching by 9 percent, compared with regions where the old industry is small."
+    mechanism: "Thick local labour markets in the same industry (Marshallian labour pooling)."
+    conditions: "Top versus bottom tercile of the old industry's local employment share."
+    limitations: "Moderation is associational; workers may sort into regions."
+    design_features_tested: []
+    source_location: "Introduction p. 3; findings p. 19; Tables 2, 5, 6, 7 (pp. 20-25); conclusions p. 32"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: neffke2018mobility-f3
+    policy_case_id: ""
+    research_question: "Do related industries keep skills released by a closure in the region?"
+    pillar: sectors
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "A large local share of skill-related industries does not reduce wage losses but cuts displacement-related region switching by about 21 percent while raising industry switching by about 10 percent, so workers move into related local industries instead of leaving."
+    mechanism: "Clusters of related industries offer local alternatives that retain human capital."
+    conditions: "Top versus bottom tercile of related-industry employment share."
+    limitations: "Associational; relatedness measured from labour flows."
+    design_features_tested: []
+    source_location: "Introduction p. 3; findings p. 19 (Tables 6-7); conclusions p. 32"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates: []

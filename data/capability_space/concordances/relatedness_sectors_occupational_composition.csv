@@ -1,0 +1,9 @@
+sector_id,native_system,native_code,mapping_quality,note
+auto_vehicles,OEWS_industry,336100,exact,OEWS NAICS 3361
+auto_bodies,OEWS_industry,336200,exact,OEWS NAICS 3362
+auto_parts,OEWS_industry,336300,exact,OEWS NAICS 3363
+grid_equipment,OEWS_industry,335300,exact,OEWS NAICS 3353 (includes 335312 motors and generators)
+electronic_components,OEWS_industry,334400,exact,OEWS NAICS 3344 (includes 334413 semiconductors)
+instruments_controls,OEWS_industry,334500,exact,OEWS NAICS 3345
+aerospace,OEWS_industry,336400,exact,OEWS NAICS 3364
+metalworking_machinery,OEWS_industry,333500,exact,OEWS NAICS 3335

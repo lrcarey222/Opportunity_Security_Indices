@@ -1,0 +1,3 @@
+"regime","scenario","metric","p05","p50","p95","n_ok","n_infeasible","n_time_limited","n_failed"
+"none","CELLS80_2035","fiscal_pv",10280.0957150669,22150.5616180829,35350.491503201,68,32,0,0
+"none","CELLS50_2035","fiscal_pv",1802.62867078076,4933.33748426,18722.2225406696,100,0,0,0

@@ -64,7 +64,7 @@ rend("05C_spending_vs_strength", FAMD, function() leg(pol_scatter(d, "fiscal_usd
   subtitle = sprintf("Industrial policy strength vs annual spending, country-technology pairs (Spearman r = %.2f)", cr("fiscal_usd2024")),
   notes = c(NOTE, key_text), source = SRC, data = d,
   meta = c(cm, list(measures = "Strength (y) against annual subsidy value (x, log) for each country-technology pair.",
-    finding = sprintf("Spending and strength are positively related (Spearman r = %.2f, n = %d), and the sign survives every variant (r 0.43-0.69). %d pairs combine strength >= 35 with bottom-third spending; %d pairs have top-third spending but strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany and France; Italian grid and wind).",
+    finding = sprintf("Spending and strength are positively related (Spearman r = %.2f, n = %d), and the sign survives every variant (r 0.42-0.67). %d pairs combine strength >= 35 with bottom-third spending; %d pairs have top-third spending but strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany, France and Italy; Italian grid).",
                       cr("fiscal_usd2024"), nrow(d), sum(div$class == "strong design, little spending"), sum(div$class == "large spending, weak design")),
     publication = TRUE, recommended = FALSE, variant_of = NULL, headline = "Where governments spend more, policy design also tends to score higher",
     subhead = "Policy strength vs annual spending, country-technology pairs")))

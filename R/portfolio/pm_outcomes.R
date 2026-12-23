@@ -7,6 +7,8 @@
 # Two emissions channels are kept apart and never summed:
 #   production_emissions_avoided_mt   lifetime emissions avoided by producing in the US instead of importing from China
 #                                     (intervention column emissions_mt; per tranche, expected)
+#   transition_potential_expected_mt_per_yr  cutoff_probability_annual x transition_potential_mt (if set)
+#   trade_*                           trade-regime effects from scripts/61 --trade (same on every row; see pm_trade.R)
 #   transition_potential_mt           avoided emissions from deployment that the portfolio keeps going during a disruption:
 #                                     sum over capabilities with deploy_avoided_mt_per_unit of
 #                                     (trusted supply - baseline supply) x disruption_years x forgone_share x avoided per unit, where
@@ -24,6 +26,45 @@ pm_outcome_param <- function(data, key, cid = "*") {
   hit <- op[op$key == key & op$capability_id == cid, , drop = FALSE]
   if (!nrow(hit)) hit <- op[op$key == key & op$capability_id == "*", , drop = FALSE]
   if (nrow(hit)) hit$value[1] else NA_real_
+}
+
+# Transition-potential weight of one unit of trusted supply of a capability during a disruption (Mt CO2e per unit):
+# disruption_years x forgone_share x avoided Mt per unit. NA if the capability has no deployment-emissions value.
+# The same weight drives the climate objective term, the climate/baseline reporting LPs and transition_potential_mt.
+# A year-specific deploy_avoided_mt_per_unit_<yr> (segment mix of that year) takes precedence when yr is given.
+pm_deploy_avoided <- function(data, cid, yr = NA) {
+  a <- if (!is.na(yr)) pm_outcome_param(data, paste0("deploy_avoided_mt_per_unit_", yr), cid) else NA_real_
+  op <- data$outcome_params   # a "*" year-specific row must not override a capability's own base value
+  if (!is.na(a) && !is.null(op) && !any(op$key == paste0("deploy_avoided_mt_per_unit_", yr) & op$capability_id == cid)) a <- NA_real_
+  if (is.na(a)) a <- pm_outcome_param(data, "deploy_avoided_mt_per_unit", cid)
+  a
+}
+pm_tp_coef <- function(data, cid, yr = NA) {
+  a <- pm_deploy_avoided(data, cid, yr)
+  if (is.na(a)) return(NA_real_)
+  dy <- pm_outcome_param(data, "disruption_years"); ls <- pm_outcome_param(data, "forgone_share", cid)
+  (if (is.na(dy)) 1 else dy) * (if (is.na(ls)) 1 else ls) * a
+}
+
+# EV assembly value at risk (docs/portfolio/EV_ASSEMBLY_DESIGN.md). Cells reach US vehicle lines in proportion to demand
+# (EV share of the stage's demand), so a cell shortfall stops the EV share of it. Per GWh of cell shortfall in resilience
+# year yr, over the whole cutoff:
+#   vehicles lost (thousand) = disruption_years x vehicle_lost_share x vehicles_k_per_unit_<yr>
+#   value lost ($m)          = vehicles lost x vehicle_value_usd_m_per_k x vehicle_social_share
+# vehicles_k_per_unit_<yr> (per capability) = EV share of demand x 1000 / kWh per vehicle; vehicle_lost_share nets catch-up
+# production; vehicle_social_share is the part of value added that is a real loss (idle labour and plant), not a transfer.
+# Returns c(vehicles = , value = ), or NA values if the capability has no vehicle parameter.
+pm_vehicle_coef <- function(data, cid, yr) {
+  vk <- pm_outcome_param(data, paste0("vehicles_k_per_unit_", yr), cid)
+  if (is.na(vk)) {   # nearest configured year
+    op <- data$outcome_params
+    ys <- if (is.null(op)) integer(0) else as.integer(sub("^vehicles_k_per_unit_", "", unique(op$key[grepl("^vehicles_k_per_unit_", op$key) & op$capability_id == cid])))
+    if (length(ys) && !is.na(yr)) vk <- pm_outcome_param(data, paste0("vehicles_k_per_unit_", ys[which.min(abs(ys - as.integer(yr)))]), cid)
+  }
+  if (is.na(vk)) return(c(vehicles = NA_real_, value = NA_real_))
+  P <- function(k, d = 1) { v <- pm_outcome_param(data, k); if (is.na(v)) d else v }
+  veh <- P("disruption_years") * P("vehicle_lost_share") * vk
+  c(vehicles = veh, value = veh * P("vehicle_value_usd_m_per_k", NA_real_) * P("vehicle_social_share"))
 }
 
 pm_outcomes <- function(results, data) {
@@ -62,7 +103,7 @@ pm_outcomes <- function(results, data) {
     if (!is.na(keys$disruption[q])) {
       cv <- cov[cov$disruption == keys$disruption[q] & cov$year == keys$year[q], , drop = FALSE]
       for (j in seq_len(nrow(cv))) {
-        a <- pm_outcome_param(data, "deploy_avoided_mt_per_unit", cv$capability_id[j])
+        a <- pm_deploy_avoided(data, cv$capability_id[j], cv$year[j])
         if (is.na(a)) next
         any_cap <- TRUE
         ls <- pm_outcome_param(data, "forgone_share", cv$capability_id[j]); if (is.na(ls)) ls <- 1
@@ -73,9 +114,28 @@ pm_outcomes <- function(results, data) {
       }
     }
     tp <- if (any_cap) tp else NA_real_
+    # EV assembly at risk (results$vehicle, pm_vehicle_report): only on the row of its disruption and year
+    vr <- results$vehicle
+    hit <- if (!is.null(vr) && !is.na(keys$disruption[q])) vr[vr$disruption == keys$disruption[q] & vr$year == keys$year[q], , drop = FALSE] else NULL
+    vl <- if (!is.null(hit) && nrow(hit)) c(vehicles = hit$vehicles_lost, value = hit$value_lost, vehicles_base = hit$vehicles_lost_baseline,
+                                            value_base = hit$value_lost_baseline, at_risk = hit$value_at_risk) else
+      c(vehicles = NA_real_, value = NA_real_, vehicles_base = NA_real_, value_base = NA_real_, at_risk = NA_real_)
     cbind(base, disruption = keys$disruption[q], year = keys$year[q], transition_potential_mt = tp,
           transition_efficiency_mt_per_bn_investment = if (!is.na(tp) && inv > 0) tp / (inv / 1000) else NA_real_,
-          transition_efficiency_mt_per_bn_federal = if (!is.na(tp) && pm_num0(tt$fiscal_pv) > 0) tp / (tt$fiscal_pv / 1000) else NA_real_)
+          transition_efficiency_mt_per_bn_federal = if (!is.na(tp) && pm_num0(tt$fiscal_pv) > 0) tp / (tt$fiscal_pv / 1000) else NA_real_,
+          ev_value_at_risk_usd_m = vl[["at_risk"]], ev_vehicles_lost_k = vl[["vehicles"]], ev_value_lost_usd_m = vl[["value"]],
+          ev_vehicles_lost_baseline_k = vl[["vehicles_base"]], ev_value_lost_baseline_usd_m = vl[["value_base"]],
+          ev_value_protected_usd_m = vl[["value_base"]] - vl[["value"]])
   })
-  do.call(rbind, rows)
+  out <- do.call(rbind, rows)
+  # expected transition potential per year (insurance value) next to the trade regime's certain deployment emissions
+  pc <- pm_outcome_param(data, "cutoff_probability_annual")
+  if (!is.na(pc)) {
+    out$transition_potential_expected_mt_per_yr <- pc * out$transition_potential_mt
+    out$ev_value_lost_expected_usd_m_per_yr <- pc * out$ev_value_lost_usd_m   # a cutoff starting in a given year
+  }
+  # trade regime effects (scripts/61 --trade): scenario-invariant; they depend on the regime and demand, not the portfolio
+  op <- data$outcome_params
+  if (!is.null(op) && nrow(op)) for (k in unique(op$key[grepl("^trade_", op$key) & op$capability_id == "*"])) out[[k]] <- pm_outcome_param(data, k)
+  out
 }

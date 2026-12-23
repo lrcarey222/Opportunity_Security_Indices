@@ -1,0 +1,2098 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-20",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "All|All",
+      "tech": "All",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "AUS-RDTI",
+          "name": "Research and Development Tax Incentive (ITAA 1997 Division 355)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-FIRB-SCREENING",
+          "name": "Foreign investment screening under the Foreign Acquisitions and Takeovers Act 1975 (FIRB process)",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-DEFENCE-EXPORT-CONTROLS",
+          "name": "Defence and dual-use export controls (Defence Trade Controls Act 2012 and Customs (Prohibited Exports) Regulations 1958 reg 13E)",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CPR-PROCUREMENT",
+          "name": "Commonwealth Procurement Rules (including Australian-business invitation rule and economic-benefit test; Buy Australian Plan)",
+          "status": "active",
+          "financial_forms": ["procurement", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-AIP-PLANS",
+          "name": "Australian Industry Participation plans for major projects (Australian Jobs Act 2013)",
+          "status": "active",
+          "financial_forms": ["regulatory", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-EFA-NATIONAL-INTEREST",
+          "name": "Export Finance Australia National Interest Account (Part 5 transactions)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-AIFFP",
+          "name": "Australian Infrastructure Financing Facility for the Pacific (AIFFP)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-SEA-IFF",
+          "name": "Southeast Asia Investment Financing Facility (SEAIFF)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity", "insurance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-TARIFF-CONCESSIONS",
+          "name": "Tariff Concession System (Tariff Concession Orders)",
+          "status": "active",
+          "financial_forms": ["trade_measure", "tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-EMDG",
+          "name": "Export Market Development Grants (EMDG)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-ACCU-SCHEME",
+          "name": "Australian Carbon Credit Unit (ACCU) Scheme (formerly the Emissions Reduction Fund)",
+          "status": "active",
+          "financial_forms": ["procurement", "regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_abf", "au_anao", "au_ato", "au_austrade", "au_cca", "au_cer", "au_dcceew", "au_defence", "au_defence_dec", "au_dfat", "au_dfat_aiffp", "au_disr", "au_disr_ausindustry", "au_ditrdca", "au_efa", "au_finance", "au_firb", "au_iisa", "au_naif", "au_pmc", "au_treasury"],
+      "authorities": ["au_australian_jobs_act_2013", "au_cca_act_2011", "au_cer_act_2011", "au_cfi_act_2011", "au_customs_act_pt_xva", "au_customs_pe_regs_13e", "au_customs_tariff_act_1995", "au_dtca_2012", "au_efic_act_1991", "au_emdg_act_1997", "au_fata_1975", "au_ffsp_act_1997", "au_fmia_act_2024", "au_irda_1986", "au_itaa97_div355_rdti", "au_naif_act_2016", "au_pgpa_act_2013", "au_soci_act_2018"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus47_sen_lca_leg", "aus47_sen_rrat_leg", "aus47_sen_sdl", "aus48_hor_econ", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg", "aus48_sen_lca_leg", "aus48_sen_rrat_leg", "aus48_sen_sdl"],
+      "instruments": ["carbon_pricing", "concessional_loan", "domestic_content_rule", "enabling_infrastructure", "export_finance_promotion", "export_investment_controls", "government_procurement", "import_tariff_or_restriction", "loan_guarantee", "price_floor_cfd", "public_equity", "rd_grant_mission", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "AUS-BATTERY-BREAKTHROUGH",
+          "name": "Battery Breakthrough Initiative (ARENA)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-FMIA-INNOVATION-FUND",
+          "name": "Future Made in Australia Innovation Fund (ARENA)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "AUS-QLD-MANUFACTURING",
+          "name": "Queensland critical minerals and battery manufacturing support (Critical Minerals and Battery Technology Fund, Industry Partnership Program awards, flow-battery purchases)",
+          "status": "unknown",
+          "financial_forms": ["grant", "equity", "procurement"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+          "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-INTL-PARTNERSHIPS-CRITICAL-MINERALS",
+          "name": "International Partnerships in Critical Minerals Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_disr", "au_disr_ausindustry", "au_iisa", "au_sub_investment_vehicles", "au_sub_state_govts"],
+      "authorities": ["au_arena_act_2011", "au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "demonstration_funding", "foak_commercial_support", "government_procurement", "production_incentive", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-BATTERY-BREAKTHROUGH",
+          "name": "Battery Breakthrough Initiative (ARENA)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-PTI",
+          "name": "Critical Minerals Production Tax Incentive (ITAA 1997 Division 419)",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-FINANCE",
+          "name": "Critical Minerals Facility (Export Finance Australia, National Interest Account) and related public lending to critical-mineral projects",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+          "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-QLD-MANUFACTURING",
+          "name": "Queensland critical minerals and battery manufacturing support (Critical Minerals and Battery Technology Fund, Industry Partnership Program awards, flow-battery purchases)",
+          "status": "unknown",
+          "financial_forms": ["grant", "equity", "procurement"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_ato", "au_dcceew", "au_dfat", "au_disr", "au_disr_ausindustry", "au_disr_cmo", "au_ditrdca", "au_efa", "au_finance", "au_naif", "au_nrfc", "au_sub_investment_vehicles", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_efic_act_1991", "au_irda_1986", "au_itaa97_critmin_pti", "au_naif_act_2016", "au_nrfc_act_2023", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_econ", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "government_procurement", "loan_guarantee", "production_incentive", "public_data_information", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-ARENA-STORAGE",
+          "name": "ARENA Large Scale Battery Storage Funding Round (grid-forming inverter batteries)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-REWIRING-THE-NATION",
+          "name": "Rewiring the Nation (CEFC Rewiring the Nation Fund and Rewiring the Nation Special Account)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-POWERING-THE-REGIONS",
+          "name": "Powering the Regions Fund (Safeguard Transformation, Industrial Transformation and Critical Inputs to Clean Energy Industries streams)",
+          "status": "active",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-COMMUNITY-ENERGY",
+          "name": "Community Batteries for Household Solar and Community Solar Banks",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-HOME-BATTERIES",
+          "name": "Cheaper Home Batteries Program (battery STCs under the Small-scale Renewable Energy Scheme)",
+          "status": "active",
+          "financial_forms": ["procurement", "regulatory"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-SNOWY-2-EQUITY",
+          "name": "Commonwealth equity and loans to Snowy Hydro Limited for Snowy 2.0",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CIS",
+          "name": "Capacity Investment Scheme",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-RET",
+          "name": "Renewable Energy Target: large-scale generation certificates and small-scale technology certificates",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NEM-MARKET-RULES",
+          "name": "National Electricity Rules changes for demand response and storage (wholesale demand response mechanism; integrated resource provider)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-DER-STANDARDS",
+          "name": "Technical standards for distributed energy resources (AS/NZS 4777.2:2020 inverter requirements)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-STATE-ENERGY-AGREEMENTS",
+          "name": "Commonwealth-state energy agreements and FFA Environment schedules for transmission, interconnectors and firming",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-STATE-RENEWABLE-AUCTIONS",
+          "name": "State renewable energy reverse auctions and long-term contracts (ACT auctions, Victorian VRET auctions, NSW LTESAs)",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER",
+          "name": "Australian Energy Infrastructure Commissioner (formerly National Wind Farm Commissioner)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-QLD-MANUFACTURING",
+          "name": "Queensland critical minerals and battery manufacturing support (Critical Minerals and Battery Technology Fund, Industry Partnership Program awards, flow-battery purchases)",
+          "status": "unknown",
+          "financial_forms": ["grant", "equity", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-QLD-NORTH-WEST-ENERGY-FUND",
+          "name": "Queensland North West Energy Fund ($200m, QIC)",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_accc", "au_aeic", "au_aemc", "au_aemo", "au_aer", "au_arena", "au_asl", "au_cca", "au_cefc", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_ditrdca", "au_ecmc", "au_efa", "au_finance", "au_iisa", "au_naif", "au_sub_energy_agencies", "au_sub_investment_vehicles", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_aem_act_2004", "au_arena_act_2011", "au_cefc_act_2012", "au_cer_act_2011", "au_cis_authority", "au_climate_change_act_2022", "au_ffsp_act_1997", "au_irda_1986", "au_naif_act_2016", "au_nel", "au_nger_act_2007", "au_pgpa_act_2013", "au_ret_act_2000", "au_snowy_act_1997"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "demonstration_funding", "enabling_infrastructure", "government_procurement", "interconnection_access_rules", "loan_guarantee", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_data_information", "public_equity", "rd_grant_mission", "standards_certification_testing", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-FINANCE",
+          "name": "Critical Minerals Facility (Export Finance Australia, National Interest Account) and related public lending to critical-mineral projects",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+          "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-WA-LITHIUM-SUPPORT",
+          "name": "Western Australia Lithium Industry Support Program (fee waivers and interest-free loans)",
+          "status": "active",
+          "financial_forms": ["tax_other", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cca", "au_cefc", "au_cer", "au_dcceew", "au_dfat", "au_disr", "au_disr_ausindustry", "au_disr_cmo", "au_ditrdca", "au_efa", "au_finance", "au_naif", "au_nrfc", "au_sub_energy_agencies", "au_sub_state_govts"],
+      "authorities": ["au_cefc_act_2012", "au_cer_act_2011", "au_climate_change_act_2022", "au_efic_act_1991", "au_irda_1986", "au_naif_act_2016", "au_nger_act_2007", "au_nrfc_act_2023", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "loan_guarantee", "performance_standard", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cefc", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_finance", "au_iisa"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_ffsp_act_1997", "au_irda_1986", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["concessional_loan", "demonstration_funding", "loan_guarantee", "public_data_information", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-BATTERY-BREAKTHROUGH",
+          "name": "Battery Breakthrough Initiative (ARENA)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-PTI",
+          "name": "Critical Minerals Production Tax Incentive (ITAA 1997 Division 419)",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-RESERVE",
+          "name": "Critical Minerals Strategic Reserve (Export Finance Australia Strategic Reserve function)",
+          "status": "unknown",
+          "financial_forms": ["stockpile_purchase", "procurement", "direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+          "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-WA-LITHIUM-SUPPORT",
+          "name": "Western Australia Lithium Industry Support Program (fee waivers and interest-free loans)",
+          "status": "active",
+          "financial_forms": ["tax_other", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CCUS-HUBS",
+          "name": "Carbon Capture, Use and Storage Hubs and Technologies Program (and successor Carbon Capture Technologies Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-INTL-PARTNERSHIPS-CRITICAL-MINERALS",
+          "name": "International Partnerships in Critical Minerals Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_ato", "au_cca", "au_cefc", "au_cer", "au_dcceew", "au_dfat", "au_disr", "au_disr_ausindustry", "au_disr_cmo", "au_efa", "au_finance", "au_iisa", "au_pmc", "au_sub_energy_agencies", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_cer_act_2011", "au_climate_change_act_2022", "au_crit_min_reserve_authority", "au_efic_act_1991", "au_ffsp_act_1997", "au_irda_1986", "au_itaa97_critmin_pti", "au_nger_act_2007", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_econ", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "loan_guarantee", "long_term_offtake", "performance_standard", "production_incentive", "public_data_information", "public_equity", "rd_grant_mission", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_cca", "au_cer", "au_dcceew"],
+      "authorities": ["au_cer_act_2011", "au_climate_change_act_2022", "au_nger_act_2007"],
+      "committees": ["aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ec_leg"],
+      "instruments": ["carbon_pricing", "performance_standard"]
+    },
+    {
+      "cell": "Coal|Extraction",
+      "tech": "Coal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "AUS-POWERING-THE-REGIONS",
+          "name": "Powering the Regions Fund (Safeguard Transformation, Industrial Transformation and Critical Inputs to Clean Energy Industries streams)",
+          "status": "active",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-EPBC-APPROVALS",
+          "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cca", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_ditrdca", "au_efa", "au_finance", "au_iisa", "au_naif", "au_sub_state_govts"],
+      "authorities": ["au_arena_act_2011", "au_cer_act_2011", "au_climate_change_act_2022", "au_epbc_act_1999", "au_ffsp_act_1997", "au_irda_1986", "au_naif_act_2016", "au_nger_act_2007"],
+      "committees": ["aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_hor_rdit", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "enabling_infrastructure", "government_procurement", "performance_standard", "permitting_reform", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Grid|Assembly",
+      "tech": "Electric Grid",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+          "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_disr", "au_iisa"],
+      "authorities": ["au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["foak_commercial_support", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Grid|Components",
+      "tech": "Electric Grid",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-ADCVD-CABLES",
+          "name": "Anti-dumping measures on PVC flat electric cables from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_abf", "au_adc", "au_disr", "au_finance", "au_nrfc"],
+      "authorities": ["au_customs_act_pt_xvb", "au_customs_tariff_ad_act_1975", "au_nrfc_act_2023", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["concessional_loan", "loan_guarantee", "public_equity", "trade_remedy"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-ARENA-STORAGE",
+          "name": "ARENA Large Scale Battery Storage Funding Round (grid-forming inverter batteries)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-REWIRING-THE-NATION",
+          "name": "Rewiring the Nation (CEFC Rewiring the Nation Fund and Rewiring the Nation Special Account)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-SNOWY-2-EQUITY",
+          "name": "Commonwealth equity and loans to Snowy Hydro Limited for Snowy 2.0",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-STATE-ENERGY-AGREEMENTS",
+          "name": "Commonwealth-state energy agreements and FFA Environment schedules for transmission, interconnectors and firming",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-OFFSHORE-WIND-ACT",
+          "name": "Offshore Electricity Infrastructure Act 2021: declared areas and offshore renewable energy licensing",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER",
+          "name": "Australian Energy Infrastructure Commissioner (formerly National Wind Farm Commissioner)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-EPBC-APPROVALS",
+          "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-SOCI-REGIME",
+          "name": "Security of Critical Infrastructure regime (register, risk management programs, incident reporting, directions and government assistance)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_aeic", "au_aemo", "au_arena", "au_cefc", "au_cisc", "au_dcceew", "au_disr", "au_ecmc", "au_finance", "au_homeaffairs", "au_nrfc", "au_oir", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_cis_authority", "au_epbc_act_1999", "au_ffsp_act_1997", "au_nrfc_act_2023", "au_oei_act_2021", "au_pgpa_act_2013", "au_snowy_act_1997", "au_soci_act_2018"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_lca_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_lca_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "export_investment_controls", "loan_guarantee", "performance_standard", "permitting_reform", "price_floor_cfd", "public_data_information", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Grid|Extraction",
+      "tech": "Electric Grid",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "AUS-COPPER-SMELTER-SUPPORT",
+          "name": "Mount Isa copper smelter and Townsville copper refinery support (Commonwealth and Queensland, up to $600m)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_disr", "au_disr_ausindustry", "au_iisa", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Grid|Refining",
+      "tech": "Electric Grid",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-ALUMINIUM-SUPPORT",
+          "name": "Aluminium smelter support (Portland Aluminium Smelter Program, Green Aluminium Production Credits, Boyne, Bell Bay and Tomago packages)",
+          "status": "funded_not_launched",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-COPPER-SMELTER-SUPPORT",
+          "name": "Mount Isa copper smelter and Townsville copper refinery support (Commonwealth and Queensland, up to $600m)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_dcceew", "au_disr", "au_disr_ausindustry", "au_iisa", "au_snowy", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "production_incentive", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_disr", "au_iisa"],
+      "authorities": ["au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus48_hor_isr", "aus48_sen_econ_leg"],
+      "instruments": ["capital_grant", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-POWERING-THE-REGIONS",
+          "name": "Powering the Regions Fund (Safeguard Transformation, Industrial Transformation and Critical Inputs to Clean Energy Industries streams)",
+          "status": "active",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-NVES",
+          "name": "New Vehicle Efficiency Standard",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-EV-FBT-EXEMPTION",
+          "name": "Electric Car Discount: fringe benefits tax exemption for zero or low emissions cars (FBTAA s 8A)",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-DRIVING-THE-NATION",
+          "name": "Driving the Nation Fund (ARENA Driving the Nation Program, National EV Charging Network with NRMA, Hydrogen Highways)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_ato", "au_cefc", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_ditrdca", "au_finance", "au_iisa", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_customs_tariff_act_1995", "au_fbtaa86_s8a_ev", "au_ffsp_act_1997", "au_irda_1986", "au_nger_act_2007", "au_nves_act_2024", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_lca_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_lca_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "government_procurement", "investment_tax_credit", "loan_guarantee", "performance_standard", "public_data_information", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Vehicles|Refining",
+      "tech": "Electric Vehicles",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-PTI",
+          "name": "Critical Minerals Production Tax Incentive (ITAA 1997 Division 419)",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-RESERVE",
+          "name": "Critical Minerals Strategic Reserve (Export Finance Australia Strategic Reserve function)",
+          "status": "unknown",
+          "financial_forms": ["stockpile_purchase", "procurement", "direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-FINANCE",
+          "name": "Critical Minerals Facility (Export Finance Australia, National Interest Account) and related public lending to critical-mineral projects",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+          "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-RD-HUB",
+          "name": "Australian Critical Minerals Research and Development Hub",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-INTL-PARTNERSHIPS-CRITICAL-MINERALS",
+          "name": "International Partnerships in Critical Minerals Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_ansto", "au_ato", "au_csiro", "au_dfat", "au_disr", "au_disr_ausindustry", "au_disr_cmo", "au_efa", "au_finance", "au_ga", "au_iisa", "au_naif", "au_nrfc", "au_pmc", "au_treasury"],
+      "authorities": ["au_crit_min_reserve_authority", "au_efic_act_1991", "au_ffsp_act_1997", "au_irda_1986", "au_itaa97_critmin_pti", "au_naif_act_2016", "au_nrfc_act_2023", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_econ", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "loan_guarantee", "long_term_offtake", "production_incentive", "public_equity", "rd_grant_mission", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-QLD-NORTH-WEST-ENERGY-FUND",
+          "name": "Queensland North West Energy Fund ($200m, QIC)",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-SOCI-REGIME",
+          "name": "Security of Critical Infrastructure regime (register, risk management programs, incident reporting, directions and government assistance)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-KURRI-KURRI",
+          "name": "Hunter Power Project (Kurri Kurri Power Station, Snowy Hydro Limited)",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-GAS-SUPPLY-INTERVENTIONS",
+          "name": "Domestic gas supply interventions (Australian Domestic Gas Security Mechanism, Gas Market Code reasonable price, gas supply grants)",
+          "status": "active",
+          "financial_forms": ["export_control", "regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-GAS-RESERVATION",
+          "name": "Domestic gas reservation scheme (Domestic Gas Reservation Act 2026)",
+          "status": "funded_not_launched",
+          "financial_forms": ["export_control", "regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-UNGI",
+          "name": "Underwriting New Generation Investments (UNGI)",
+          "status": "terminated",
+          "financial_forms": ["procurement", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["au_accc", "au_aer", "au_cca", "au_cer", "au_cisc", "au_dcceew", "au_disr", "au_ditrdca", "au_efa", "au_finance", "au_homeaffairs", "au_naif", "au_snowy", "au_sub_investment_vehicles", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_adgsm", "au_cca_2010", "au_cer_act_2011", "au_climate_change_act_2022", "au_dgr_act_2026", "au_irda_1986", "au_naif_act_2016", "au_nger_act_2007", "au_pgpa_act_2013", "au_snowy_act_1997", "au_soci_act_2018"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_lca_leg", "aus47_sen_rrat_leg", "aus47_sen_sdl", "aus48_hor_cceew", "aus48_hor_econ", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_lca_leg", "aus48_sen_rrat_leg", "aus48_sen_sdl"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "demand_mandate", "enabling_infrastructure", "export_investment_controls", "government_procurement", "market_design_reform", "performance_standard", "price_floor_cfd", "public_equity"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-EPBC-APPROVALS",
+          "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-PRECOMPETITIVE-GEOSCIENCE",
+          "name": "Geoscience Australia precompetitive geoscience (Exploring for the Future, Resourcing Australia’s Prosperity)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-GAS-SUPPLY-INTERVENTIONS",
+          "name": "Domestic gas supply interventions (Australian Domestic Gas Security Mechanism, Gas Market Code reasonable price, gas supply grants)",
+          "status": "active",
+          "financial_forms": ["export_control", "regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CCUS-HUBS",
+          "name": "Carbon Capture, Use and Storage Hubs and Technologies Program (and successor Carbon Capture Technologies Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_accc", "au_cca", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_ga", "au_iisa", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_adgsm", "au_cca_2010", "au_cer_act_2011", "au_climate_change_act_2022", "au_epbc_act_1999", "au_ffsp_act_1997", "au_irda_1986", "au_nger_act_2007"],
+      "committees": ["aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_lca_leg", "aus47_sen_sdl", "aus48_hor_cceew", "aus48_hor_econ", "aus48_hor_isr", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_lca_leg", "aus48_sen_sdl"],
+      "instruments": ["capital_grant", "carbon_pricing", "demonstration_funding", "enabling_infrastructure", "export_investment_controls", "market_design_reform", "performance_standard", "permitting_reform", "public_data_information", "rd_grant_mission"]
+    },
+    {
+      "cell": "Gas|NA",
+      "tech": "Gas",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+          "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["au_disr", "au_iisa"],
+      "authorities": ["au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["foak_commercial_support", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Gas|Refining",
+      "tech": "Gas",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-SOCI-REGIME",
+          "name": "Security of Critical Infrastructure regime (register, risk management programs, incident reporting, directions and government assistance)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-GAS-SUPPLY-INTERVENTIONS",
+          "name": "Domestic gas supply interventions (Australian Domestic Gas Security Mechanism, Gas Market Code reasonable price, gas supply grants)",
+          "status": "active",
+          "financial_forms": ["export_control", "regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-GAS-RESERVATION",
+          "name": "Domestic gas reservation scheme (Domestic Gas Reservation Act 2026)",
+          "status": "funded_not_launched",
+          "financial_forms": ["export_control", "regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_accc", "au_aer", "au_cca", "au_cer", "au_cisc", "au_dcceew", "au_disr", "au_homeaffairs", "au_treasury"],
+      "authorities": ["au_adgsm", "au_cca_2010", "au_cer_act_2011", "au_climate_change_act_2022", "au_dgr_act_2026", "au_nger_act_2007", "au_soci_act_2018"],
+      "committees": ["aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_lca_leg", "aus47_sen_sdl", "aus48_hor_cceew", "aus48_hor_econ", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_lca_leg", "aus48_sen_sdl"],
+      "instruments": ["capital_grant", "carbon_pricing", "demand_mandate", "export_investment_controls", "market_design_reform", "performance_standard"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-RET",
+          "name": "Renewable Energy Target: large-scale generation certificates and small-scale technology certificates",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cer", "au_dcceew"],
+      "authorities": ["au_arena_act_2011", "au_cer_act_2011", "au_pgpa_act_2013", "au_ret_act_2000"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["demand_mandate", "demonstration_funding", "public_data_information", "rd_grant_mission", "standards_certification_testing"]
+    },
+    {
+      "cell": "Green Hydrogen|Assembly",
+      "tech": "Green Hydrogen",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cefc", "au_dcceew", "au_disr", "au_finance", "au_iisa"],
+      "authorities": ["au_cefc_act_2012", "au_irda_1986", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee", "public_equity", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cefc", "au_dcceew", "au_finance"],
+      "authorities": ["au_cefc_act_2012", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["concessional_loan", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-HYDROGEN-PTI",
+          "name": "Hydrogen Production Tax Incentive (ITAA 1997 Division 421 hydrogen production tax offset)",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-HYDROGEN-HEADSTART",
+          "name": "Hydrogen Headstart (ARENA): 10-year production credits for large-scale renewable hydrogen projects",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-H2-HUBS",
+          "name": "Regional Hydrogen Hubs program (incl. Townsville Hydrogen Hub)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-STATE-H2",
+          "name": "State and territory hydrogen measures (South Australia Hydrogen and Renewable Energy Act 2023; WA and NT measures)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-GUARANTEE-OF-ORIGIN",
+          "name": "Guarantee of Origin scheme (REGO and PGO certificates)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-DRIVING-THE-NATION",
+          "name": "Driving the Nation Fund (ARENA Driving the Nation Program, National EV Charging Network with NRMA, Hydrogen Highways)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_ato", "au_cefc", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_ditrdca", "au_finance", "au_iisa", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_cer_act_2011", "au_ffsp_act_1997", "au_go_act_2024", "au_irda_1986", "au_itaa97_hydrogen_pti", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_econ", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "loan_guarantee", "permitting_reform", "price_floor_cfd", "production_incentive", "public_data_information", "public_equity", "rd_grant_mission", "standards_certification_testing", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Green Hydrogen|Refining",
+      "tech": "Green Hydrogen",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_cca", "au_cer", "au_dcceew"],
+      "authorities": ["au_cer_act_2011", "au_climate_change_act_2022", "au_nger_act_2007"],
+      "committees": ["aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ec_leg"],
+      "instruments": ["carbon_pricing", "performance_standard"]
+    },
+    {
+      "cell": "Nuclear|Components",
+      "tech": "Nuclear",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "AUS-NUCLEAR-PROHIBITION",
+          "name": "Commonwealth prohibitions on nuclear power and fuel-cycle installations (EPBC Act s 140A; ARPANS Act s 10) and state bans",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_annpsr", "au_arpansa", "au_dcceew", "au_sub_state_govts"],
+      "authorities": ["au_arpans_act_1998", "au_epbc_act_1999", "au_epbc_s140a"],
+      "committees": ["aus47_sen_ca_leg", "aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ca_leg", "aus48_sen_ec_leg"],
+      "instruments": ["permitting_reform"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-NUCLEAR-PROHIBITION",
+          "name": "Commonwealth prohibitions on nuclear power and fuel-cycle installations (EPBC Act s 140A; ARPANS Act s 10) and state bans",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_annpsr", "au_arpansa", "au_dcceew", "au_sub_state_govts"],
+      "authorities": ["au_arpans_act_1998", "au_epbc_act_1999", "au_epbc_s140a"],
+      "committees": ["aus47_sen_ca_leg", "aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ca_leg", "aus48_sen_ec_leg"],
+      "instruments": ["permitting_reform"]
+    },
+    {
+      "cell": "Nuclear|Extraction",
+      "tech": "Nuclear",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "AUS-EPBC-APPROVALS",
+          "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NUCLEAR-PROHIBITION",
+          "name": "Commonwealth prohibitions on nuclear power and fuel-cycle installations (EPBC Act s 140A; ARPANS Act s 10) and state bans",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_annpsr", "au_arpansa", "au_dcceew", "au_sub_state_govts"],
+      "authorities": ["au_arpans_act_1998", "au_epbc_act_1999", "au_epbc_s140a"],
+      "committees": ["aus47_sen_ca_leg", "aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ca_leg", "aus48_sen_ec_leg"],
+      "instruments": ["permitting_reform"]
+    },
+    {
+      "cell": "Nuclear|NA",
+      "tech": "Nuclear",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "AUS-DEFENCE-EXPORT-CONTROLS",
+          "name": "Defence and dual-use export controls (Defence Trade Controls Act 2012 and Customs (Prohibited Exports) Regulations 1958 reg 13E)",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["au_defence", "au_defence_dec"],
+      "authorities": ["au_customs_pe_regs_13e", "au_dtca_2012"],
+      "committees": ["aus47_sen_fadt_leg", "aus47_sen_lca_leg", "aus47_sen_sdl", "aus48_sen_fadt_leg", "aus48_sen_lca_leg", "aus48_sen_sdl"],
+      "instruments": ["export_investment_controls"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "AUS-NUCLEAR-PROHIBITION",
+          "name": "Commonwealth prohibitions on nuclear power and fuel-cycle installations (EPBC Act s 140A; ARPANS Act s 10) and state bans",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_annpsr", "au_arpansa", "au_dcceew", "au_sub_state_govts"],
+      "authorities": ["au_arpans_act_1998", "au_epbc_act_1999", "au_epbc_s140a"],
+      "committees": ["aus47_sen_ca_leg", "aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ca_leg", "aus48_sen_ec_leg"],
+      "instruments": ["permitting_reform"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-NUCLEAR-PROHIBITION",
+          "name": "Commonwealth prohibitions on nuclear power and fuel-cycle installations (EPBC Act s 140A; ARPANS Act s 10) and state bans",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_annpsr", "au_arpansa", "au_dcceew", "au_sub_state_govts"],
+      "authorities": ["au_arpans_act_1998", "au_epbc_act_1999", "au_epbc_s140a"],
+      "committees": ["aus47_sen_ca_leg", "aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ca_leg", "aus48_sen_ec_leg"],
+      "instruments": ["permitting_reform"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-SOCI-REGIME",
+          "name": "Security of Critical Infrastructure regime (register, risk management programs, incident reporting, directions and government assistance)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NVES",
+          "name": "New Vehicle Efficiency Standard",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-REFINERY-PRODUCTION-PAYMENT",
+          "name": "Fuel Security Services Payment and minimum stockholding obligation (Fuel Security Act 2021)",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-FUEL-SECURITY-FACILITY",
+          "name": "Fuel and Fertiliser Security Facility (Export Finance Australia, Strategic Reserve function)",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "insurance", "procurement"],
+          "basis": ["explicit_targeting", "observed_use"]
+        }
+      ],
+      "institutions": ["au_cer", "au_cisc", "au_dcceew", "au_dfat", "au_ditrdca", "au_efa", "au_finance", "au_homeaffairs"],
+      "authorities": ["au_crit_min_reserve_authority", "au_efic_act_1991", "au_fuel_security_act_2021", "au_nves_act_2024", "au_soci_act_2018"],
+      "committees": ["aus47_sen_ec_leg", "aus47_sen_fadt_leg", "aus47_sen_lca_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_rdit", "aus48_sen_ec_leg", "aus48_sen_fadt_leg", "aus48_sen_lca_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["export_investment_controls", "loan_guarantee", "performance_standard", "production_incentive", "strategic_stockpile"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_cca", "au_cer", "au_dcceew"],
+      "authorities": ["au_cer_act_2011", "au_climate_change_act_2022", "au_nger_act_2007"],
+      "committees": ["aus47_sen_ec_leg", "aus48_hor_cceew", "aus48_sen_ec_leg"],
+      "instruments": ["carbon_pricing", "performance_standard"]
+    },
+    {
+      "cell": "Oil|NA",
+      "tech": "Oil",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "AUS-EFA-NATIONAL-INTEREST",
+          "name": "Export Finance Australia National Interest Account (Part 5 transactions)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+          "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["au_dfat", "au_disr", "au_efa", "au_finance", "au_iisa"],
+      "authorities": ["au_efic_act_1991", "au_ffsp_act_1997", "au_fmia_act_2024", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["concessional_loan", "export_finance_promotion", "foak_commercial_support", "loan_guarantee", "price_floor_cfd", "public_equity", "strategic_stockpile", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Oil|Refining",
+      "tech": "Oil",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-SOCI-REGIME",
+          "name": "Security of Critical Infrastructure regime (register, risk management programs, incident reporting, directions and government assistance)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-REFINERY-PRODUCTION-PAYMENT",
+          "name": "Fuel Security Services Payment and minimum stockholding obligation (Fuel Security Act 2021)",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_cisc", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_homeaffairs", "au_iisa"],
+      "authorities": ["au_ffsp_act_1997", "au_fuel_security_act_2021", "au_irda_1986", "au_soci_act_2018"],
+      "committees": ["aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_lca_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_lca_leg"],
+      "instruments": ["export_investment_controls", "performance_standard", "production_incentive", "rd_grant_mission", "strategic_stockpile"]
+    },
+    {
+      "cell": "Solar|Assembly",
+      "tech": "Solar",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "AUS-SOLAR-SUNSHOT",
+          "name": "Solar Sunshot Program (ARENA): solar PV manufacturing support",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+          "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_arena", "au_cefc", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_finance", "au_iisa"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_ffsp_act_1997", "au_irda_1986", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "loan_guarantee", "production_incentive", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Solar|Components",
+      "tech": "Solar",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-SOLAR-SUNSHOT",
+          "name": "Solar Sunshot Program (ARENA): solar PV manufacturing support",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting", "observed_use"]
+        },
+        {
+          "program_id": "AUS-FMIA-INNOVATION-FUND",
+          "name": "Future Made in Australia Innovation Fund (ARENA)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-DER-STANDARDS",
+          "name": "Technical standards for distributed energy resources (AS/NZS 4777.2:2020 inverter requirements)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-ENTREPRENEURS-PROGRAMME",
+          "name": "Entrepreneurs' Programme (business management, Innovation Connections, Accelerating Commercialisation and Incubator Support)",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_aemc", "au_aemo", "au_arena", "au_cefc", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_finance", "au_iisa", "au_nrfc"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_ffsp_act_1997", "au_irda_1986", "au_nel", "au_nrfc_act_2023", "au_pgpa_act_2013", "au_ret_act_2000"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "foak_commercial_support", "interconnection_access_rules", "loan_guarantee", "production_incentive", "public_data_information", "public_equity", "rd_grant_mission", "standards_certification_testing", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-REWIRING-THE-NATION",
+          "name": "Rewiring the Nation (CEFC Rewiring the Nation Fund and Rewiring the Nation Special Account)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-GUARANTEE-OF-ORIGIN",
+          "name": "Guarantee of Origin scheme (REGO and PGO certificates)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-COMMUNITY-ENERGY",
+          "name": "Community Batteries for Household Solar and Community Solar Banks",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-HOME-BATTERIES",
+          "name": "Cheaper Home Batteries Program (battery STCs under the Small-scale Renewable Energy Scheme)",
+          "status": "active",
+          "financial_forms": ["procurement", "regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-CIS",
+          "name": "Capacity Investment Scheme",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-RET",
+          "name": "Renewable Energy Target: large-scale generation certificates and small-scale technology certificates",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-DER-STANDARDS",
+          "name": "Technical standards for distributed energy resources (AS/NZS 4777.2:2020 inverter requirements)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-STATE-RENEWABLE-AUCTIONS",
+          "name": "State renewable energy reverse auctions and long-term contracts (ACT auctions, Victorian VRET auctions, NSW LTESAs)",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER",
+          "name": "Australian Energy Infrastructure Commissioner (formerly National Wind Farm Commissioner)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-EPBC-APPROVALS",
+          "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "AUS-QLD-NORTH-WEST-ENERGY-FUND",
+          "name": "Queensland North West Energy Fund ($200m, QIC)",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-NAIF-LOANS",
+          "name": "Northern Australia Infrastructure Facility financial assistance",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CLEAN-ENERGY-WORKFORCE",
+          "name": "Clean energy workforce programs (New Energy Apprenticeships, New Energy Skills Program, Free TAFE places; state initiatives noted)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_accc", "au_aeic", "au_aemc", "au_aemo", "au_arena", "au_asl", "au_cca", "au_cefc", "au_cer", "au_dcceew", "au_dewr", "au_disr", "au_disr_ausindustry", "au_ditrdca", "au_ecmc", "au_efa", "au_finance", "au_iisa", "au_jsa", "au_jscs", "au_naif", "au_sub_energy_agencies", "au_sub_investment_vehicles", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_cer_act_2011", "au_cis_authority", "au_climate_change_act_2022", "au_epbc_act_1999", "au_ffsp_act_1997", "au_go_act_2024", "au_irda_1986", "au_naif_act_2016", "au_nel", "au_pgpa_act_2013", "au_ret_act_2000"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "demonstration_funding", "enabling_infrastructure", "interconnection_access_rules", "loan_guarantee", "permitting_reform", "price_floor_cfd", "public_data_information", "public_equity", "rd_grant_mission", "standards_certification_testing", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Solar|Recovery",
+      "tech": "Solar",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_disr", "au_disr_ausindustry", "au_iisa"],
+      "authorities": ["au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Solar|Refining",
+      "tech": "Solar",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-SOLAR-SUNSHOT",
+          "name": "Solar Sunshot Program (ARENA): solar PV manufacturing support",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-SAFEGUARD-MECHANISM",
+          "name": "Safeguard Mechanism (reformed 2023): declining baselines for large-emitting facilities and safeguard mechanism credit units",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-PTI",
+          "name": "Critical Minerals Production Tax Incentive (ITAA 1997 Division 419)",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+          "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-ADCVD-SILICON-METAL",
+          "name": "Anti-dumping and countervailing measures on silicon metal from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_abf", "au_adc", "au_arena", "au_ato", "au_cca", "au_cer", "au_dcceew", "au_disr", "au_disr_ausindustry", "au_disr_cmo", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cer_act_2011", "au_climate_change_act_2022", "au_customs_act_pt_xvb", "au_customs_tariff_ad_act_1975", "au_irda_1986", "au_itaa97_critmin_pti", "au_nger_act_2007", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_econ", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "carbon_pricing", "demonstration_funding", "foak_commercial_support", "performance_standard", "production_incentive", "rd_grant_mission", "trade_remedy"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["au_disr", "au_finance", "au_nrfc"],
+      "authorities": ["au_nrfc_act_2023", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["concessional_loan", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "AUS-ARENA-RDD",
+          "name": "ARENA financial assistance for renewable energy, electrification and energy efficiency technologies (core funding; Advancing Renewables Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CEFC",
+          "name": "Clean Energy Finance Corporation investment function (General Portfolio and specialised funds)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-REWIRING-THE-NATION",
+          "name": "Rewiring the Nation (CEFC Rewiring the Nation Fund and Rewiring the Nation Special Account)",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-GUARANTEE-OF-ORIGIN",
+          "name": "Guarantee of Origin scheme (REGO and PGO certificates)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CIS",
+          "name": "Capacity Investment Scheme",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility", "observed_use"]
+        },
+        {
+          "program_id": "AUS-RET",
+          "name": "Renewable Energy Target: large-scale generation certificates and small-scale technology certificates",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-STATE-ENERGY-AGREEMENTS",
+          "name": "Commonwealth-state energy agreements and FFA Environment schedules for transmission, interconnectors and firming",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-STATE-RENEWABLE-AUCTIONS",
+          "name": "State renewable energy reverse auctions and long-term contracts (ACT auctions, Victorian VRET auctions, NSW LTESAs)",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-OFFSHORE-WIND-ACT",
+          "name": "Offshore Electricity Infrastructure Act 2021: declared areas and offshore renewable energy licensing",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER",
+          "name": "Australian Energy Infrastructure Commissioner (formerly National Wind Farm Commissioner)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-EPBC-APPROVALS",
+          "name": "EPBC Act environmental assessment and approval of actions (as reformed by the Environment Protection Reform Act 2025)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "AUS-QLD-NORTH-WEST-ENERGY-FUND",
+          "name": "Queensland North West Energy Fund ($200m, QIC)",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-PRECOMPETITIVE-GEOSCIENCE",
+          "name": "Geoscience Australia precompetitive geoscience (Exploring for the Future, Resourcing Australia’s Prosperity)",
+          "status": "active",
+          "financial_forms": ["coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CLEAN-ENERGY-WORKFORCE",
+          "name": "Clean energy workforce programs (New Energy Apprenticeships, New Energy Skills Program, Free TAFE places; state initiatives noted)",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_aeic", "au_aemo", "au_arena", "au_asl", "au_cca", "au_cefc", "au_cer", "au_dcceew", "au_dewr", "au_disr", "au_disr_ausindustry", "au_ecmc", "au_finance", "au_ga", "au_iisa", "au_jsa", "au_jscs", "au_oir", "au_sub_energy_agencies", "au_sub_investment_vehicles", "au_sub_state_govts", "au_treasury"],
+      "authorities": ["au_arena_act_2011", "au_cefc_act_2012", "au_cer_act_2011", "au_cis_authority", "au_climate_change_act_2022", "au_epbc_act_1999", "au_ffsp_act_1997", "au_go_act_2024", "au_irda_1986", "au_oei_act_2021", "au_pgpa_act_2013", "au_ret_act_2000"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_ec_leg", "aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_cceew", "aus48_hor_isr", "aus48_jnt_jcpaa", "aus48_sen_ec_leg", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "demonstration_funding", "enabling_infrastructure", "loan_guarantee", "permitting_reform", "price_floor_cfd", "public_data_information", "public_equity", "rd_grant_mission", "standards_certification_testing", "supplier_development_cluster", "workforce_skills"]
+    },
+    {
+      "cell": "Wind|Recovery",
+      "tech": "Wind",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_disr", "au_disr_ausindustry", "au_iisa"],
+      "authorities": ["au_ffsp_act_1997", "au_irda_1986"],
+      "committees": ["aus47_sen_econ_leg", "aus47_sen_fpa_leg", "aus48_hor_isr", "aus48_sen_econ_leg", "aus48_sen_fpa_leg"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Wind|Refining",
+      "tech": "Wind",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-PTI",
+          "name": "Critical Minerals Production Tax Incentive (ITAA 1997 Division 419)",
+          "status": "funded_not_launched",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-RESERVE",
+          "name": "Critical Minerals Strategic Reserve (Export Finance Australia Strategic Reserve function)",
+          "status": "unknown",
+          "financial_forms": ["stockpile_purchase", "procurement", "direct_loan", "loan_guarantee", "insurance", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-FINANCE",
+          "name": "Critical Minerals Facility (Export Finance Australia, National Interest Account) and related public lending to critical-mineral projects",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-GRANTS",
+          "name": "Critical minerals grant programs (Critical Minerals Development Program, Critical Minerals Accelerator Initiative, related IR&D Act programs)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-NRFC",
+          "name": "National Reconstruction Fund Corporation investments (loans, equity, guarantees in priority areas)",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-MODERN-MANUFACTURING-INITIATIVE",
+          "name": "Modern Manufacturing Initiative (MMI)",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRC",
+          "name": "Cooperative Research Centres Program (CRC grants and CRC Projects)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-CRITICAL-MINERALS-RD-HUB",
+          "name": "Australian Critical Minerals Research and Development Hub",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "AUS-INTL-PARTNERSHIPS-CRITICAL-MINERALS",
+          "name": "International Partnerships in Critical Minerals Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["au_ansto", "au_ato", "au_csiro", "au_dfat", "au_disr", "au_disr_ausindustry", "au_disr_cmo", "au_efa", "au_finance", "au_ga", "au_iisa", "au_naif", "au_nrfc", "au_pmc", "au_treasury"],
+      "authorities": ["au_crit_min_reserve_authority", "au_efic_act_1991", "au_ffsp_act_1997", "au_irda_1986", "au_itaa97_critmin_pti", "au_naif_act_2016", "au_nrfc_act_2023", "au_pgpa_act_2013"],
+      "committees": ["aus47_jnt_jcpaa", "aus47_sen_econ_leg", "aus47_sen_fadt_leg", "aus47_sen_fpa_leg", "aus47_sen_rrat_leg", "aus48_hor_econ", "aus48_hor_isr", "aus48_hor_rdit", "aus48_jnt_jcpaa", "aus48_sen_econ_leg", "aus48_sen_fadt_leg", "aus48_sen_fpa_leg", "aus48_sen_rrat_leg"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "loan_guarantee", "long_term_offtake", "production_incentive", "public_equity", "rd_grant_mission", "strategic_stockpile", "supplier_development_cluster"]
+    }
+  ]
+}

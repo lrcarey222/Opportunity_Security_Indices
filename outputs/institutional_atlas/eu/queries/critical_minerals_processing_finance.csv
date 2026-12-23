@@ -1,0 +1,7 @@
+"institution_id","institution_name","roles","n_programs","programs","bases"
+"eu_eib","European Investment Bank","allocator; financier",3,"EU-EIB-CLEAN-ENERGY [active]; EU-GLOBAL-GATEWAY [active]; EU-INNOVATION-FUND [active]","explicit_targeting; observed_use"
+"eu_commission","European Commission","allocator; financier",2,"EU-GLOBAL-GATEWAY [active]; EU-INNOVATION-FUND [active]","explicit_targeting; observed_use"
+"eu_cinea","European Climate, Infrastructure and Environment Executive Agency","administrator",1,"EU-INNOVATION-FUND [active]","observed_use"
+"eu_eif","European Investment Fund","financier",1,"EU-EIB-CLEAN-ENERGY [active]","observed_use"
+"eu_ms_governments","Member state governments (generic category)","financier",1,"EU-GLOBAL-GATEWAY [active]","explicit_targeting"
+"eu_ms_promotional_banks","Member state promotional banks and institutions (generic category)","financier",1,"EU-GLOBAL-GATEWAY [active]","explicit_targeting"

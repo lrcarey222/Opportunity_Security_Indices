@@ -1,0 +1,220 @@
+source:
+  source_id: curated_mfg_performance
+  name: "Curated manufacturing-performance facts: vehicle assembly labor productivity and battery-cell manufacturing cost, yield, scale and ramp"
+  publisher: "OSI curation of public sources (Harbour Consulting via trade press; MIT IMVP via MacDuffie & Pil; BloombergNEF; US DOE VTO; Argonne National Laboratory; Ford; Panasonic Energy; OSI battery-chain pipeline)"
+  url: "data/capability_space/curated/mfg_performance_facts.csv"
+  access: open_bulk
+  licence: "Mixed: facts cited from public pages; BNEF and Harbour full reports are proprietary and were not read"
+  redistribution: cite_only
+  citation: "See source_citation / source_url / source_location on each row of data/capability_space/curated/mfg_performance_facts.csv (curated 2026-12-15)."
+  acquisition_script: scripts/66_build_capability_space.R
+  coverage: "North America and comparison regions; vehicle assembly 1989-2007; battery packs 2008-2035 (projections flagged); US cell plants 2017-2026"
+  workstream: "WS6 physical manufacturing performance"
+  status: partial
+  notes: >-
+    Hand-curated rows; every value has a source_location that was read. evidence_type separates
+    observed values (survey prices, reported HPV, company-announced capex/capacity/dates) from
+    engineering_estimate (DOE VTO and ANL BatPaC model outputs and model INPUT assumptions such as cell yield)
+    and modeled (forward-looking company claims). Harbour HPV values come from trade-press accounts of a
+    proprietary report; Harbour and IMVP adjust hours for vertical integration and content differently, so the
+    two HPV series must not be spliced. BNEF prices (rated kWh) and DOE VTO costs (usable kWh) are on different
+    energy bases. No ratios (e.g. USD per GWh, months to SOP) are stored: compute them downstream from the
+    raw announced values and record the derivation. Gaps: Krafcik (1988) plant figures, Harbour 2009+ by OEM,
+    cell-manufacturing energy intensity, observed cell yields/scrap, vehicle development cycle times, recall
+    counts, IEA capex-per-GWh comparisons (IEA pages blocked to the fetch tool).
+indicators:
+  - indicator_id: mfgperf.total_mfg_hpv
+    name: "Total manufacturing labor hours per vehicle (Harbour)"
+    measures: "Labor hours per vehicle across assembly, stamping, engine and transmission plants of an OEM in North America, as published by Harbour Consulting."
+    does_not_measure: "Total factor productivity, quality, cost per vehicle, or supplier labor (outsourced content lowers HPV)."
+    concept_dimension: productivity
+    capability_dimensions: [CAP-MFG, CAP-PRO]
+    unit: "labor hours per vehicle"
+    geo_coverage: "North America (US, Canada, Mexico plants)"
+    time_coverage: "2005-2007 (selected)"
+    method: "As reported in trade press accounts of the Harbour Report."
+    known_biases: "Proprietary adjustments; participation voluntary (Honda/Nissan absent 2008; Nissan estimated 2007)."
+    intl_comparability: "North America only."
+    evidence_type: observed
+  - indicator_id: mfgperf.assembly_hpv
+    name: "Assembly labor hours per vehicle (Harbour)"
+    measures: "Assembly-plant labor hours per vehicle, by plant or OEM average."
+    does_not_measure: "Upstream stamping/powertrain hours; differences in outsourcing of modules."
+    concept_dimension: productivity
+    capability_dimensions: [CAP-MFG]
+    unit: "labor hours per vehicle"
+    geo_coverage: "North America"
+    time_coverage: "2006-2007"
+    method: "As reported."
+    known_biases: "Supplier-park plants (e.g. Toledo) report low HPV partly because work is done by suppliers."
+    intl_comparability: "None."
+    evidence_type: observed
+  - indicator_id: mfgperf.hpv_gap_best_worst
+    name: "Gap between most and least productive OEM (Harbour)"
+    measures: "Difference in total manufacturing HPV between the most and least productive participating companies."
+    does_not_measure: "Plant-level dispersion."
+    concept_dimension: productivity
+    capability_dimensions: [CAP-MFG]
+    unit: "labor hours per vehicle"
+    geo_coverage: "North America"
+    time_coverage: "1998-2007 (selected)"
+    method: "As reported; company set differs across editions."
+    known_biases: "Participant set changes."
+    intl_comparability: "None."
+    evidence_type: observed
+  - indicator_id: mfgperf.assembly_hpv_imvp
+    name: "Adjusted assembly hours per vehicle (MIT IMVP International Assembly Plant Study)"
+    measures: "Standardised assembly labor hours per vehicle, regional means and extremes, 1989-1990 survey."
+    does_not_measure: "Quality, flexibility, wages."
+    concept_dimension: productivity
+    capability_dimensions: [CAP-MFG, CAP-ORG]
+    unit: "adjusted labor hours per vehicle"
+    geo_coverage: "Japan, North America, Europe (by owner-region x plant-region)"
+    time_coverage: "1989-1990"
+    method: "As reported by MacDuffie & Pil (Lean Work ch. 9)."
+    known_biases: "Adjustment methodology contested in the literature (critiques answered in the chapter)."
+    intl_comparability: "Designed for international comparison."
+    evidence_type: observed
+  - indicator_id: mfgperf.pack_cost_survey
+    name: "Li-ion battery pack price (BNEF survey)"
+    measures: "Volume-weighted average pack price from BNEF's annual survey."
+    does_not_measure: "Manufacturing cost; margins, subsidies and overcapacity are embedded."
+    concept_dimension: performance
+    capability_dimensions: [CAP-SCL, CAP-MFG]
+    unit: "USD per kWh"
+    geo_coverage: "World; China"
+    time_coverage: "2025"
+    method: "Press-release values."
+    known_biases: "Survey sample and weighting not public."
+    intl_comparability: "Regional values published only selectively."
+    evidence_type: observed
+  - indicator_id: mfgperf.pack_price_premium_vs_china
+    name: "Regional pack price premium over China (BNEF)"
+    measures: "Percent by which a region's average pack price exceeds China's."
+    does_not_measure: "Cost or capability gap as such."
+    concept_dimension: economic_security
+    capability_dimensions: [CAP-SCL]
+    unit: "percent"
+    geo_coverage: "North America vs China"
+    time_coverage: "2025"
+    method: "As reported."
+    known_biases: "See pack_cost_survey."
+    intl_comparability: "Yes, by construction."
+    evidence_type: observed
+  - indicator_id: mfgperf.pack_cost_engineering
+    name: "Battery pack cost, engineering estimate (DOE VTO / ANL BatPaC)"
+    measures: "Bottom-up modeled manufacturing cost of EV battery packs at scale."
+    does_not_measure: "Observed prices or any specific plant's cost."
+    concept_dimension: performance
+    capability_dimensions: [CAP-PRO, CAP-SCL]
+    unit: "USD per kWh (usable for VTO; rated for ANL)"
+    geo_coverage: "USA (US-manufactured assumptions)"
+    time_coverage: "2008-2035 (projections MY2026+)"
+    method: "Model outputs as published."
+    known_biases: "Assumes mature, high-volume plants and given material prices."
+    intl_comparability: "Model can be run for other regions; values here are US."
+    evidence_type: engineering_estimate
+  - indicator_id: mfgperf.labor_rate_sensitivity
+    name: "Pack cost sensitivity to doubling the labor rate (BatPaC)"
+    measures: "Percent change in modeled pack cost from $25/h to $50/h."
+    does_not_measure: "Observed labor productivity."
+    concept_dimension: performance
+    capability_dimensions: [CAP-MFG]
+    unit: "percent"
+    geo_coverage: "USA"
+    time_coverage: "MY2023-2035"
+    method: "As published (ANL Tables 16-17)."
+    known_biases: "Model labor requirements are engineering assumptions."
+    intl_comparability: "Indicative."
+    evidence_type: engineering_estimate
+  - indicator_id: mfgperf.cell_yield_assumption
+    name: "Cell manufacturing yield assumed in BatPaC"
+    measures: "Share of cells passing, as a model input."
+    does_not_measure: "Any observed plant yield or scrap rate."
+    concept_dimension: capability
+    capability_dimensions: [CAP-PRO, CAP-TST]
+    unit: "percent"
+    geo_coverage: "USA (model)"
+    time_coverage: "MY2023-2035"
+    method: "As published."
+    known_biases: "Assumption for a mature plant; ramp-phase yields are lower and undisclosed."
+    intl_comparability: "None."
+    evidence_type: engineering_estimate
+  - indicator_id: mfgperf.cell_plant_scale_assumption
+    name: "Reference cell plant capacity assumed in BatPaC"
+    measures: "Plant scale used in cost modeling."
+    does_not_measure: "Actual plant sizes (see us_battery_cell_plants_ownership.csv)."
+    concept_dimension: activity
+    capability_dimensions: [CAP-SCL]
+    unit: "GWh per year"
+    geo_coverage: "USA (model)"
+    time_coverage: "MY2023-2035"
+    method: "As published."
+    known_biases: "n/a"
+    intl_comparability: "n/a"
+    evidence_type: engineering_estimate
+  - indicator_id: mfgperf.plant_capex_announced
+    name: "Announced plant investment"
+    measures: "Investment announced for a named plant at announcement."
+    does_not_measure: "Outturn capex; cost per unit when capacity is later changed."
+    concept_dimension: economic_value
+    capability_dimensions: [CAP-SCL]
+    unit: "USD million"
+    geo_coverage: "US states"
+    time_coverage: "2023"
+    method: "Company release."
+    known_biases: "Announcements are promotional and often revised."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: mfgperf.plant_capacity_announced
+    name: "Announced or company-stated plant capacity"
+    measures: "Nameplate/annual capacity stated by the company."
+    does_not_measure: "Output or utilisation."
+    concept_dimension: activity
+    capability_dimensions: [CAP-SCL]
+    unit: "GWh per year"
+    geo_coverage: "US states"
+    time_coverage: "2023-2025"
+    method: "Company release."
+    known_biases: "Targets often cut (Ford Marshall 35 -> ~20 GWh)."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: mfgperf.plant_jobs_announced
+    name: "Announced direct jobs at a plant"
+    measures: "Company-announced employment."
+    does_not_measure: "Realised employment."
+    concept_dimension: activity
+    capability_dimensions: [CAP-SCL]
+    unit: "jobs"
+    geo_coverage: "US states"
+    time_coverage: "2023-2025"
+    method: "Company release."
+    known_biases: "Upper bounds."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: mfgperf.plant_milestone_year
+    name: "Plant milestone year (planned or realised start of production)"
+    measures: "Calendar year of a dated plant milestone; period holds the date of the statement/event."
+    does_not_measure: "Time to full ramp."
+    concept_dimension: performance
+    capability_dimensions: [CAP-SCL, CAP-OPS]
+    unit: "calendar year"
+    geo_coverage: "US states"
+    time_coverage: "2022-2026"
+    method: "Company releases and the OSI battery-chain pipeline file."
+    known_biases: "SOP definitions vary (first cell vs mass production)."
+    intl_comparability: "Low."
+    evidence_type: observed
+  - indicator_id: mfgperf.plant_productivity_claim
+    name: "Company-claimed productivity improvement of a new plant"
+    measures: "Forward-looking productivity claim relative to a sister plant."
+    does_not_measure: "Measured productivity."
+    concept_dimension: productivity
+    capability_dimensions: [CAP-EQP, CAP-PRO]
+    unit: "percent"
+    geo_coverage: "US states"
+    time_coverage: "2025"
+    method: "Company release; metric undefined."
+    known_biases: "Promotional."
+    intl_comparability: "None."
+    evidence_type: modeled

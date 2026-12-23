@@ -1,0 +1,7 @@
+focal,method_a,method_b,n_common,spearman
+auto_parts,occupational_composition,occupational_composition_acs,5,-0.5
+auto_parts,occupational_composition,onet_knowledge_profile,5,0.4
+auto_parts,occupational_composition_acs,onet_knowledge_profile,18,0.0526315789473684
+auto_vehicles,occupational_composition,occupational_composition_acs,5,-0.5
+auto_vehicles,occupational_composition,onet_knowledge_profile,5,-0.6
+auto_vehicles,occupational_composition_acs,onet_knowledge_profile,18,0.0526315789473684

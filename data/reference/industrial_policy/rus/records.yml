@@ -215,7 +215,7 @@ records:
     policy_name: "Public procurement localisation for electrical equipment (2026)"
     source_database: gta_nipo
     source_ids: ["Government decree on procurement"]
-    nipo_ids: [157565, 161089, 161667]
+    nipo_ids: [157565, 161089, 161666, 161667]
     status: in_force
     instrument_type_raw: "domestic content rule"
     instrument_archetype: domestic_content_rule

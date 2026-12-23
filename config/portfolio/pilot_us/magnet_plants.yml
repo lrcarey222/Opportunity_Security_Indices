@@ -63,19 +63,26 @@ plants:
     loan_tenor: 15
     external_benefit_per_unit: 0
 
+# 45X does not pay for finished magnets [S: 26 USC 45X(c)(1), as amended through P.L. 119-21, lists solar, wind, inverter and
+# qualifying battery components and applicable critical minerals; (c)(6) covers purified rare earths such as NdPr oxide, not
+# magnets]. Until 2026-12-22 this pilot gave magnet plants 10% of costs for 6 years. Final regulations not checked [verify].
+# A credit on the oxide would lower the price of materials, which are a pass-through here.
 packages:
   counterfactual:
-    label: "Existing policy only: 45X (magnets, critical-mineral components) - 10% of production costs [verify]"
-    production_incentive_share_of_var_cost: 0.10
-    incentive_years: 6
+    label: "Existing policy only: no production credit for finished magnets"
+    production_incentive_share_of_var_cost: 0
+    incentive_years: 0
   US_MAG_LPO:
-    label: "DOE/DoD loan + 45X"
-    production_incentive_share_of_var_cost: 0.10
-    incentive_years: 6
+    label: "DOE/DoD loan"
+    production_incentive_share_of_var_cost: 0
+    incentive_years: 0
     public_loan_rate: 0.045
     debt_share: 0.7
     loan_tenor: 15
     credit_subsidy_rate_observed: 0.078
+
+credit_cases:                    # what-if (--credit=mineral): magnets earn 10% of costs on the critical-mineral schedule
+  mineral: {production_incentive_share_of_var_cost: 0.10, incentive_years: null, credit_phase: {2031: 0.75, 2032: 0.5, 2033: 0.25, 2034: 0}}   # [S] 45X(b)(3)(C) schedule
 
 stockpile:                       # strategic stock of finished magnets / magnet-equivalent NdPr alloy held by DLA
   label: "NDS strategic stockpile of magnets / NdPr alloy (1 kt-per-year tranches)"

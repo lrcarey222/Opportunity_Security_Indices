@@ -1,0 +1,58 @@
+event_id: EVT-AUS-EXIT-2013
+name: "Australia's exit from passenger-vehicle manufacturing (announced 2013-2014, closures 2016-2017)"
+geo_ids: [AUS]
+counterpart_geo_ids: [USA, JPN]
+event_types: [industry_exit, subsidy_program]
+policy_or_market_change: >-
+  Ford announced in May 2013 that it would cease manufacturing in Australia by October 2016; General Motors
+  announced on 11 December 2013 that Holden would cease by the end of 2017; Toyota followed on 10 February 2014.
+  Production had already fallen from about 300,000 vehicles in 2006 to about 200,000 in 2013 amid lower
+  assistance and changing market conditions (Productivity Commission 2014). The last large-scale plant closed in
+  October 2017 (Irving et al. 2022); OICA records 98,632 vehicles in 2017 and 5,000-7,000 a year since 2019.
+start_date: "2013-05"
+end_date: "2017-10"
+key_dates:
+  - {date: "2013-05", what: "Ford announces it will cease manufacturing by October 2016", source: "Productivity Commission (2014), PDF p. 17"}
+  - {date: "2013-12-11", what: "GM announces Holden will cease manufacturing by end-2017", source: "Productivity Commission (2014), PDF p. 17"}
+  - {date: "2014-02-10", what: "Toyota announces it will cease manufacturing by end-2017", source: "Productivity Commission (2014), PDF p. 17"}
+  - {date: "2017-10", what: "Closure of Australia's last large-scale vehicle production plant", source: "Irving et al. (2022), p. 5-6 (introduction)"}
+affected_industries:
+  - {system: ANZSIC, version: "2006", codes: ["2311 Motor vehicle manufacturing", "2319 Other motor vehicle parts manufacturing"]}
+  - {system: ISIC, version: "Rev.4", codes: ["2910", "2930"]}
+affected_products:
+  - {system: HS, version: "HS2012", description: "8703 passenger vehicles; 8708 parts"}
+affected_firms: [Ford Australia, "Holden (GM)", Toyota Australia, "Mitsubishi (earlier closure)", "component manufacturers"]
+competition_measures:
+  - "Vehicles produced in Australia: about 300,000 (2006) to about 200,000 (2013) [Productivity Commission 2014, PDF p. 23]."
+  - "2012 production by firm: Toyota just over 100,000, Holden just over 80,000, Ford under 40,000 [Productivity Commission 2014, PDF p. 75]."
+  - "OICA total vehicle production: 224,193 (2011), 209,730 (2012), 173,009 (2015), 161,294 (2016), 98,632 (2017), 5,606 (2019), 7,238 (2024) [curated auto_hist.motor_vehicle_production]."
+  - "Automotive manufacturing employment fell about 40 percent over 2006-2013 vs 5.7 percent for other manufacturing; closures to directly affect about 1,600 employees in South Australia and 5,000 in Victoria [Productivity Commission 2014, PDF p. 23]."
+data_available:
+  - {dataset: "OICA production (AUS)", coverage: "curated 2011-2012, 2015-2017, 2019-2024", pre_event: "2011-2012", post_event: "2015-2024", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral trade (AUS imports/exports 8703, 8708)", coverage: "1995-2024", pre_event: "1995-2012", post_event: "2013-2024", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "ABS Labour Force / Australian Industry by ANZSIC", coverage: "not checked", pre_event: "yes", post_event: "yes", source_id_or_url: "https://www.abs.gov.au (not accessed)", in_module: "no"}
+  - {dataset: "Retrenched-worker surveys (Irving et al.; MMAL study)", coverage: "worker-level, post-closure", pre_event: "no", post_event: "yes", source_id_or_url: "Irving et al. 2022", in_module: "no"}
+  - {dataset: "BLADE / ATO firm microdata", coverage: "restricted", pre_event: "yes", post_event: "yes", source_id_or_url: "restricted (ABS DataLab)", in_module: "no"}
+treatment_groups: ["Firms and workers in South Australian (Holden) and Victorian (Geelong, Melbourne north) automotive clusters", "Component suppliers dependent on the three OEMs"]
+comparison_groups: ["Other manufacturing regions in Australia", "Synthetic controls from non-automotive manufacturing industries"]
+potential_identification:
+  - {strategy: "Event study of supplier exit/diversification around announcement and closure dates", why_might_fail: "Announcements anticipated by declining assistance; restricted microdata needed."}
+  - {strategy: "Synthetic control for South Australia / Victoria manufacturing", why_might_fail: "Mining boom and exchange-rate swings hit regions differently; few treated regions."}
+  - {strategy: "Worker displacement DiD (matched retrenched vs non-retrenched)", why_might_fail: "Requires linked employer-employee data; survey samples small and self-selected."}
+confounders: ["Mining-boom exchange-rate appreciation", "Declining government assistance (Automotive Transformation Scheme)", "Tariff reductions and FTAs", "Global OEM restructuring (GM, Ford)", "Small domestic market and model fragmentation"]
+capability_mechanisms:
+  - {family: CAP-MFG, mechanism: "Exit of vehicle assembly: possible depreciation of manufacturing execution capability, or redeployment of workers and firms to other industries (exit_capability_depreciation)."}
+  - {family: CAP-DES, mechanism: "Fate of design and engineering capability (Holden, Ford engineering centres) after assembly exit - partial retention vs erosion is an open question."}
+  - {family: CAP-SCN, mechanism: "Collapse of component supplier base that depended on local OEM scale."}
+existing_studies:
+  - {citation: "Productivity Commission (2014). Australia's Automotive Manufacturing Industry. Inquiry Report No. 70, Canberra.", study_id: productivitycommission2014australias}
+  - {citation: "Irving, J., Beer, A., Weller, S. and Barnes, T. (2022). Plant closures in Australia's automotive industry: continuity and change. Regional Studies, Regional Science 9(1): 5-22.", study_id: irving2022plant}
+suitability: causal_candidate
+suitability_reason: >-
+  Dated, announced exit of an entire industry with three to four years' notice is the best available case for
+  studying capability depreciation after exit. It is not clean: exit was endogenous to declining assistance,
+  the exchange rate and global OEM strategy, and outcome data for firms and workers are restricted.
+sources:
+  - {citation: "Productivity Commission (2014). Australia's Automotive Manufacturing Industry. Inquiry Report No. 70.", url: "https://assets.pc.gov.au/inquiries/completed/automotive/report/automotive.pdf", accessed: "2026-12-15"}
+  - {citation: "Irving, J., Beer, A., Weller, S. and Barnes, T. (2022). Regional Studies, Regional Science 9(1): 5-22. doi:10.1080/21681376.2021.2016071.", url: "https://doi.org/10.1080/21681376.2021.2016071", accessed: "2026-12-15"}
+  - {citation: "OICA production statistics (curated_auto_history).", url: "https://oica.net/production-statistics/", accessed: "2026-12-15"}

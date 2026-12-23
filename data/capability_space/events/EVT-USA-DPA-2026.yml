@@ -1,0 +1,54 @@
+event_id: EVT-USA-DPA-2026
+name: "US Defense Production Act determination and DPAS allocation order on recoverable critical minerals: black mass and battery scrap (2026)"
+geo_ids: [USA]
+counterpart_geo_ids: []
+event_types: [trade_restriction, regulatory_change]
+policy_or_market_change: >-
+  A Presidential Determination on recoverable critical minerals and materials (30 July 2026 in the intervention
+  table; announced 31 July 2026 in the export controls ledger) delegated Defense Production Act authority to
+  Commerce over black mass, battery scrap, magnet scrap and other scrap; copper scrap was excluded. A DPAS directive
+  allocation order followed as a temporary final rule (FR Doc 2026-16078, 91 FR 50702) covering black mass and
+  tungsten waste and scrap, with a 100 percent domestic sales requirement. The rule states: 'This temporary rule is
+  necessary to immediately secure the supply of certain recoverable CMMs to ensure an adequate supply of these
+  materials deemed essential to the national defense'. The tracked files give no HS codes for the covered black mass
+  and scrap, and no effective date for the rule.
+start_date: "2026-07-30"
+end_date: ""
+affected_stages: [BSC-S7]
+stage_note: "Black mass and battery scrap are the inputs and outputs of battery recycling and recovery (the ledger's Batteries Recovery layer)."
+stage_tag_status: "DRAFT, AI-drafted 2026-12-21, not expert reviewed (affected_stages and stage_note)"
+key_dates:
+  - {date: "2026-07-30", what: "Presidential Determination on Recoverable CMMs (30 Jul per Resource Recycling; 31 Jul per S&P)", source: "intervention_objectives.csv S34 legal_authority; export_controls_ledger.csv USA-2026-DPA notes"}
+  - {date: "2026-07-31", what: "White House fact sheet; ledger announced_date", source: "export_controls_ledger.csv USA-2026-DPA"}
+affected_industries: []
+affected_products:
+  - {system: NONE, version: "", description: "Black mass and battery scrap (and tungsten waste and scrap, not battery-related). HS codes are not listed in the tracked non-GTA files."}
+affected_firms: ["US battery recyclers and black-mass producers", "Foreign buyers of US black mass"]
+competition_measures:
+  - "100 percent domestic sales requirement for the covered black mass and tungsten scrap [intervention_objectives.csv S34 policy text]."
+data_available:
+  - {dataset: "Curated US battery supply-chain facilities", coverage: "one BSC-S7 record (L03); US recyclers are not in the tracked inputs", pre_event: "n/a", post_event: "n/a", source_id_or_url: curated_battery_chain_facilities, in_module: "partial"}
+  - {dataset: "Census trade by HS (US exports of battery waste and scrap, HS 8549.1x)", coverage: "854913 and 854919 are in concordances/auto_trade_hs6.csv with Census annual rows from 2022, 854914 from 2023, all to 2025; predecessor 854810 (all battery scrap) 2013-2021", pre_event: "yes", post_event: "no (annual rows end in 2025)", source_id_or_url: census_trade_hs, in_module: "yes"}
+treatment_groups: ["US exports of black mass and battery scrap"]
+comparison_groups: []
+potential_identification:
+  - {strategy: "None identified with module data", why_might_fail: "Recent (mid-2026) while Census annual rows end in 2025; black mass has no HS6 line of its own (battery_chain_hs6.csv lists it under residual 262099, declared there by some traders); US recycler output data are not in the module."}
+confounders: ["US prohibited-foreign-entity rules for 45X (EVT-USA-PFE-2025)", "Redwood Materials pivot to energy storage (pipeline.md)"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Records a domestic-sales requirement on recycling feedstock (BSC-S7); no effect is estimated or implied here."}
+existing_studies: []
+suitability: neither
+suitability_reason: >-
+  Too recent, with no black-mass trade or recycler output series in the module. Kept as a dated marker for the
+  recovery stage.
+conflicts_in_sources: >-
+  export_controls_ledger.csv (USA-2026-DPA) records status legislated_not_in_force, notes that no restrictions had
+  been imposed as of August 2026 reports, and says later Commerce rules were not checked. intervention_objectives.csv
+  (S34, primary text read) records the DPAS temporary final rule, FR Doc 2026-16078. The ledger status therefore
+  predates the rule. The rule's effective date is not in the tracked non-GTA files.
+source_rows:
+  - {file: "data/reference/export_controls/export_controls_ledger.csv", rows: "measure_id USA-2026-DPA"}
+  - {file: "data/reference/trade_fence_explainer/intervention_objectives.csv", rows: "ref S34"}
+sources:
+  - {citation: "White House fact sheet (Jul 2026) on delegating DPA authority for recoverable critical minerals and materials, as coded in data/reference/export_controls/export_controls_ledger.csv (evidence_confidence moderate).", url: "https://www.whitehouse.gov/fact-sheets/2026/07/fact-sheet-president-donald-j-trump-delegates-defense-production-act-authority-with-respect-to-recoverable-critical-minerals-and-materials-that-are-essential-to-our-national-defense/", accessed: "2026-12-21 (repo file read)"}
+  - {citation: "DPAS temporary final rule, FR Doc 2026-16078 (91 FR 50702), preamble Sec. II, as quoted in data/reference/trade_fence_explainer/intervention_objectives.csv S34 (primary text read; confidence high).", url: "https://www.federalregister.gov/d/2026-16078", accessed: "2026-12-21 (repo file read)"}

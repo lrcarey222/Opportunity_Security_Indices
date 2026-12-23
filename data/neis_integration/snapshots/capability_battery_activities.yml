@@ -1,0 +1,207 @@
+# Pinned copy of the four Capability activities the US battery demonstration needs (lithium, purified graphite, cathode, anode).
+# The module's own file has been on main since 23 December 2026 and is the one read (ni_capability_file()). This copy is what the
+# integration was first built on. A test fails if the two disagree, so that a change to these needs is noticed and reviewed.
+snapshot_of: data/capability_space/mappings/extension_battery_supply_chain.yml
+snapshot_date: '2026-12-23'
+source_sha256: d893be19706b223b4cbd3755bcef29cf412b08c0b66371a56bd6be8e05037250
+source_state: uncommitted working copy on feat/capability-space-batteries (d966a6ac plus changes, file dated 2026-12-22 16:00)
+status: draft, AI-drafted, not reviewed by a domain expert
+unmapped_requirements:
+- activity: BSC-04
+  need: Trace-impurity analytical chemistry (ICP-OES/MS, moisture, particle analysis) to battery-grade specifications, and qualification of the plant as a supplier by its customers
+  nearest_existing_cap: CAP-TST-002
+  why_not_covered: CAP-TST-002 is electrical and electrochemical testing of cells and devices; chemical analysis at ppm levels and being qualified as a supplier by customers are not described by any capability. Plant ramp-up
+    is mapped separately to CAP-SCL-002 (complementary).
+- activity: BSC-08
+  need: Trace-impurity analytical chemistry, and qualification of the plant as a supplier by its cell-maker customers (as BSC-04)
+  nearest_existing_cap: CAP-SCN-001
+  why_not_covered: CAP-SCN-001 is the buyer qualifying and developing suppliers; being qualified as a material supplier by customers, and the analytical chemistry behind it, is not covered. Plant ramp-up is mapped separately
+    to CAP-SCL-002 (complementary).
+- activity: BSC-09
+  need: Needle-coke and pitch precursor production for synthetic graphite
+  nearest_existing_cap: CAP-PRO-004
+  why_not_covered: Coke and pitch come from petroleum refining and coal-tar distillation; CAP-PRO-004 is metal and battery-chemical refining and does not describe them.
+- activity: BSC-09
+  need: Silicon-based anode material synthesis (silicon-carbon composites by chemical vapour deposition, silicon oxide)
+  nearest_existing_cap: CAP-PRO-004-graphite-anode
+  why_not_covered: The graphite manifestation covers graphitisation, spheronisation and purification; gas-phase deposition of silicon into porous carbon is a different process with no capability in the registry.
+activities:
+- id: BSC-04
+  name: Lithium chemical conversion and refining (hydroxide, carbonate, metal)
+  stage: BSC-S2
+  aib_nodes:
+  - lithium-chemicals
+  naics:
+  - '325180'
+  hs6:
+  - '283691'
+  - '282520'
+  - '280519'
+  requires:
+  - cap: CAP-PRO-004-lithium-conversion
+    name: Lithium chemical conversion to battery-grade hydroxide and carbonate
+    nature: process_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: high
+    evidence: Spodumene concentrate is calcined to convert alpha- to beta-spodumene, leached, purified and crystallised to battery-grade hydroxide or carbonate; brine-derived feed is purified and carbonated.
+  - cap: CAP-PRO-004
+    name: Metallurgical and chemical refining process engineering
+    nature: process_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: medium
+    evidence: Leaching, ion exchange, evaporation, crystallisation and solid-liquid separation are standard inorganic-chemical unit operations.
+  - cap: CAP-SCI-001
+    name: Electrochemistry and electrochemical materials science
+    nature: materials_knowledge
+    need: complementary
+    basis: engineering_literature
+    confidence: medium
+    evidence: Lithium metal is produced by molten-salt electrolysis of lithium chloride.
+  - cap: CAP-SCL-002
+    name: Production launch and ramp-up management
+    nature: organizational_routine
+    need: complementary
+    basis: expert_judgement
+    confidence: low
+    evidence: A new converter commissions its lines and ramps them to rated output and consistent battery-grade yield; ramp-up duration as a bottleneck is a hypothesis to evidence with plant histories.
+  - cap: CAP-SCL-001
+    name: Industrial facility design and construction
+    nature: infrastructure
+    need: complementary
+    basis: engineering_literature
+    confidence: medium
+    evidence: Conversion plants need reagent supply (acids, soda ash, lime), steam and outlets for by-products such as sodium sulphate.
+- id: BSC-07
+  name: Natural graphite purification and spheronisation
+  stage: BSC-S2
+  aib_nodes:
+  - natural-graphite
+  - synthetic-graphite-anode-grade
+  naics:
+  - '327992'
+  - '335991'
+  hs6:
+  - '250410'
+  - '380190'
+  requires:
+  - cap: CAP-PRO-004-graphite-anode
+    name: Graphite anode material production (synthetic graphitisation, natural graphite spheronisation and purification, coating)
+    nature: process_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: high
+    evidence: Flake concentrate is micronised and rounded in mill-classifier lines, then purified to battery grade with hydrofluoric acid, alkaline roasting or high-temperature thermal treatment.
+  - cap: CAP-PRO-010
+    name: Mineral extraction and beneficiation process engineering
+    nature: process_knowledge
+    need: complementary
+    basis: expert_judgement
+    confidence: low
+    evidence: Spheronisation is comminution and air classification, unit operations shared with mineral processing; the much lower yield to spherical product is graphite-specific.
+  - cap: CAP-SCL-001
+    name: Industrial facility design and construction
+    nature: infrastructure
+    need: complementary
+    basis: engineering_literature
+    confidence: medium
+    evidence: Acid purification requires hydrofluoric-acid handling and fluoride effluent treatment, which constrain siting and permitting.
+- id: BSC-08
+  name: Cathode active material and precursor production (pCAM, NMC/NCA, LFP/LMFP, LMO)
+  stage: BSC-S3
+  aib_nodes:
+  - cathode-materials-and-precursors
+  naics:
+  - '325180'
+  - '335911'
+  hs6:
+  - '285390'
+  - '284190'
+  - '284290'
+  - '284169'
+  - '283529'
+  - '282540'
+  requires:
+  - cap: CAP-PRO-004-cathode-synthesis
+    name: Cathode active material and precursor synthesis
+    nature: process_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: high
+    evidence: Precursor hydroxides are co-precipitated under controlled pH and ammonia, then mixed with lithium hydroxide or carbonate and calcined; LFP is made by solid-state or hydrothermal synthesis with carbon coating.
+  - cap: CAP-SCI-001
+    name: Electrochemistry and electrochemical materials science
+    nature: materials_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: high
+    evidence: Composition, dopants, particle morphology and surface coatings set capacity, cycle life and safety of the cathode.
+  - cap: CAP-TST-002
+    name: Electrical, electrochemical and power-device testing
+    nature: testing_qualification
+    need: essential
+    basis: engineering_literature
+    confidence: medium
+    evidence: Lots are released on electrochemical tests in coin or pouch cells as well as on chemical and particle-size specifications.
+  - cap: CAP-MFG-004
+    name: Manufacturing quality management
+    nature: organizational_routine
+    need: essential
+    basis: engineering_literature
+    confidence: medium
+    evidence: Cell makers require lot-to-lot consistency under statistical process control and change notification.
+  - cap: CAP-SCL-002
+    name: Production launch and ramp-up management
+    nature: organizational_routine
+    need: complementary
+    basis: expert_judgement
+    confidence: low
+    evidence: A new cathode or precursor plant commissions its lines and ramps them to rated output and consistent yield; ramp-up duration as a bottleneck is a hypothesis to evidence with plant histories.
+- id: BSC-09
+  name: Anode active material production (synthetic graphite, coated natural spherical graphite, silicon-based)
+  stage: BSC-S3
+  aib_nodes:
+  - synthetic-graphite-anode-grade
+  naics:
+  - '335991'
+  - '327992'
+  hs6:
+  - '380110'
+  - '380190'
+  requires:
+  - cap: CAP-PRO-004-graphite-anode
+    name: Graphite anode material production (synthetic graphitisation, natural graphite spheronisation and purification, coating)
+    nature: process_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: high
+    evidence: Synthetic anode is made by shaping coke, graphitising at about 3,000 C and coating; natural anode by coating purified spherical graphite with pitch or carbon.
+  - cap: CAP-SCI-001
+    name: Electrochemistry and electrochemical materials science
+    nature: materials_knowledge
+    need: essential
+    basis: engineering_literature
+    confidence: medium
+    evidence: Particle shape, surface area and coating control first-cycle loss and the solid-electrolyte interphase.
+  - cap: CAP-SCL-001
+    name: Industrial facility design and construction
+    nature: infrastructure
+    need: complementary
+    basis: engineering_literature
+    confidence: medium
+    evidence: Graphitisation is electricity-intensive, so plants need large firm grid connections.
+  - cap: CAP-TST-002
+    name: Electrical, electrochemical and power-device testing
+    nature: testing_qualification
+    need: complementary
+    basis: engineering_literature
+    confidence: medium
+    evidence: Half-cell capacity and first-cycle efficiency tests are part of lot release.
+capability_names:
+  CAP-PRO-002-electrode-coating: Battery electrode coating and calendering
+  CAP-PRO-003: Electrochemical cell manufacturing process engineering
+  CAP-EQP-004: Battery manufacturing equipment design and building
+  CAP-SCL-002: Production launch and ramp-up management
+  CAP-TST-002: Electrical, electrochemical and power-device testing
+  CAP-SCI-001: Electrochemistry and electrochemical materials science

@@ -17,7 +17,7 @@ Executive department established by 10 U.S.C. 111 and headed by the Secretary of
 | specialty_metals_10usc4863 | Requirement to buy strategic materials critical to national security from American sources (specialty metals) | 10 U.S.C. 4863 | decision_maker | in_force | ai_extracted |
 | magnets_10usc4872 | Acquisition of sensitive materials from non-allied foreign nations: prohibition (magnets, tungsten, tantalum) | 10 U.S.C. 4872 | decision_maker | in_force_amended | source_checked |
 | ndaa26_battery_feoc_10usc4865 | Prohibition on acquisition of advanced batteries composed of materials from certain foreign sources (10 U.S.C. 4865) | 10 U.S.C. 4865 | decision_maker | in_force | source_checked |
-| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act |  | delegated_implementer | expired | ai_extracted |
+| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | P.L. 117-169 sec. 30001 (uncodified) | delegated_implementer | expired | ai_extracted |
 | darpa_organic | Defense Advanced Research Projects Agency: organic authority | 10 U.S.C. 191; 10 U.S.C. 4001 | decision_maker | in_force | ai_extracted |
 | tea1962_232 | Trade Expansion Act of 1962 sec. 232: Safeguarding national security | 19 U.S.C. 1862 | consulted_party | in_force_amended | source_checked |
 | ecra_2018 | Export Control Reform Act of 2018 | 50 U.S.C. 4801 et seq. | consulted_party | in_force | source_checked |
@@ -97,7 +97,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 |---|---|---|---|---|
 | procurement | causal_research | howell2025opening-f1 | howell2025opening: Journal of Political Economy 133(11): 3605-3651 (2025) | Winning an Open Phase 1 award raises the chance of a later non-SBIR DoD contract above USD 50,000 by about 11.4 percentage points (69 percent of the mean), significantly more than a Conventional award. |
 | procurement | causal_research | howell2025opening-f3 | howell2025opening: Journal of Political Economy 133(11): 3605-3651 (2025) | Winning a Conventional award has no positive effect on later DoD contracts, VC or patents; point estimates on contracts and patenting are negative, and pre-2018 cohorts also show no effect, so the null is not explained by longer horizons or crowding out by Open. |
-| public_finance_performance | qualitative_institutional | INST-046 |  | Curated institutional case: A bespoke firm-specific deal versus an authorised market-wide programme (DoD-MP Materials price floor, equity and offtake, 2025). |
+| public_finance_performance | qualitative_institutional | INST-046 | Curated institutional case | Curated institutional case: A bespoke firm-specific deal versus an authorised market-wide programme (DoD-MP Materials price floor, equity and offtake, 2025). |
 
 ## Sources
 uscode_10_111; uscode_10_113; eo_14347; eo_14241; crs_r47833; pl_119_21; uscode_50_4565; uscode_19_1862; uscode_50_4813; uscode_50_4564; govinfo_bills_119hr1520eah; wh_hr1520_signed_2026_12_12

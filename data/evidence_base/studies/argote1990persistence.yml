@@ -1,0 +1,159 @@
+study:
+  study_id: argote1990persistence
+  title: The Persistence and Transfer of Learning in Industrial Settings
+  authors:
+  - Argote, Linda
+  - Beckman, Sara L.
+  - Epple, Dennis
+  year: 1990
+  journal_or_publisher: 'Management Science 36(2): 140-154'
+  doi: 10.1287/mnsc.36.2.140
+  working_paper_id: ''
+  url: https://ideas.repec.org/a/inm/ormnsc/v36y1990i2p140-154.html
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: Studies the persistence of learning within production organisations and its transfer across them. Per the abstract,
+    knowledge acquired through production depreciates rapidly, cumulative output overstates the persistence of learning, organisations
+    starting production later were more productive (some transfer across organisations), but once producing they did not appear
+    to benefit from other organisations' learning. Full text was not accessible, so the setting details and depreciation rates
+    are not recorded.
+  research_designs:
+  - observational_regression
+  primary_design: observational_regression
+  pillars:
+  - sectors
+  themes:
+  - resilience
+  countries:
+  - WLD
+  technologies:
+  - manufacturing_general
+  study_period: Not verified (full text not read)
+  funding_conflicts: Not verified.
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+  - https://ideas.repec.org/a/inm/ormnsc/v36y1990i2p140-154.html
+  - https://api.crossref.org/works/10.1287/mnsc.36.2.140
+  review_status: abstract_reviewed
+  extraction:
+    extracted_by: ai_agent
+    extraction_date: '2026-12-15'
+    notes: INFORMS full text paywalled; a scanned copy on a third-party site was not used. Country/technology left generic
+      because the setting was not verified.
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity:
+      rating: unclear
+      note: Full text not read.
+    identification_strategy:
+      rating: unclear
+      note: Full text not read.
+    measurement_quality:
+      rating: unclear
+      note: Full text not read.
+    counterfactual_credibility:
+      rating: unclear
+      note: Full text not read.
+    sample_coverage:
+      rating: unclear
+      note: Full text not read.
+    statistical_uncertainty:
+      rating: unclear
+      note: Full text not read.
+    robustness:
+      rating: unclear
+      note: Full text not read.
+    external_validity:
+      rating: unclear
+      note: Full text not read.
+    transparency_reproducibility:
+      rating: unclear
+      note: Full text not read.
+    conflicts_of_interest:
+      rating: unclear
+      note: Full text not read.
+    neis_relevance:
+      rating: high
+      note: Direct evidence on knowledge depreciation and cross-organisation transfer.
+  bias_risks:
+    selection_bias:
+      level: unclear
+      note: Full text not read.
+    policy_endogeneity:
+      level: unclear
+      note: Full text not read.
+    reverse_causality:
+      level: unclear
+      note: Full text not read.
+    omitted_variables:
+      level: unclear
+      note: Full text not read.
+    pre_trend_violation:
+      level: unclear
+      note: Full text not read.
+    anticipation_effects:
+      level: unclear
+      note: Full text not read.
+    treatment_heterogeneity:
+      level: unclear
+      note: Full text not read.
+    spillovers_to_controls:
+      level: unclear
+      note: Full text not read.
+    survivorship_bias:
+      level: unclear
+      note: Full text not read.
+    publication_bias:
+      level: unclear
+      note: Full text not read.
+    model_dependence:
+      level: unclear
+      note: Full text not read.
+  us_applicability:
+    rating: unclear
+    note: Setting not verified; mechanism relevant to capability loss after US plant closures and transfer between plants.
+policy_cases: []
+findings:
+- finding_id: argote1990persistence-f1
+  policy_case_id: ''
+  research_question: Does production knowledge persist?
+  pillar: sectors
+  outcome_id: learning
+  effect_sign: decrease
+  assessment: adverse
+  causal_designation: associational
+  principal_result: Per the abstract, knowledge acquired through production depreciates rapidly and cumulative output significantly
+    overstates the persistence of learning.
+  mechanism: 'Organisational forgetting: turnover and lost routines.'
+  conditions: Not verified.
+  limitations: Abstract only.
+  design_features_tested: []
+  source_location: Abstract (RePEc)
+  strategic_choices:
+  - preserve
+  relevance: high
+  verification_status: abstract_reviewed
+- finding_id: argote1990persistence-f2
+  policy_case_id: ''
+  research_question: Does learning transfer across production organisations?
+  pillar: sectors
+  outcome_id: cross_border_spillovers
+  effect_sign: mixed
+  assessment: mixed
+  causal_designation: associational
+  principal_result: Per the abstract, organisations that began production later were more productive than early starters (some
+    transfer), but once production began they did not appear to benefit from learning elsewhere.
+  mechanism: Embodied knowledge in designs and methods transfers at start-up; ongoing operational learning does not.
+  conditions: Not verified.
+  limitations: Abstract only; 'cross_border_spillovers' is the closest outcome id for between-organisation transfer and may
+    not be cross-border.
+  design_features_tested: []
+  source_location: Abstract (RePEc)
+  strategic_choices:
+  - partner
+  - catch_up
+  relevance: medium
+  verification_status: abstract_reviewed
+effect_estimates: []

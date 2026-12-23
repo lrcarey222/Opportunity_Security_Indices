@@ -1,0 +1,11 @@
+"intervention_id","label","p_invest","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","equity_gross","resource_cost_pv","n_tranches"
+"MAG_COMMITTED_MP_DOD","MP Materials Independence expansion + 10X plant (DoD 2025 agreement; existing policy) [existing policy, zero additional cost]",1,,6.75,0,0,0,0,0,1
+"MAG_COMMITTED_EVAC","e-VAC Sumter (operating from late 2025) [existing policy, zero additional cost]",1,,1.35,0,0,0,0,0,1
+"MAG_DOM_LPO","New US NdFeB sintered magnet plant (10X scale) - loan + 45X",3.51128659010893e-05,,0.000140451463604357,0.0175494103773644,0,0.000161164684308082,0,0.0297223357193742,8
+"MAG_DOM_CFD","New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD (conversion margin $61,600/t) + 45X",0.900066181295397,61604.4232350576,3.60026472518159,449.853077411439,158.787599197657,5.62535534236865,0,1037.44006166413,8
+"MAG_DOM_CFD_F1","Second wave after 1 finished: New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD at 57,730 + 45X",0.900006132091381,57733.9656500788,3.60002452836552,415.934869686939,144.8432632137,3.4674749855617,0,906.92312745189,7
+"MAG_DOM_CFD_F2","Second wave after 2 finished: New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD at 55,250 + 45X",0.900028558704794,55245.9460563111,3.60011423481917,397.317633635536,135.889717704042,3.3122708787231,0,835.241465566844,6
+"MAG_DOM_CFD_F4","Second wave after 4 finished: New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD at 52,270 + 45X",0.900016203592271,52267.5715381531,3.60006481436909,375.027374685455,125.165510975565,3.12644631538649,0,749.447857983283,4
+"MAG_STOCKPILE","NDS strategic stockpile of magnets / NdPr alloy (1 kt-per-year tranches)",1,,1,0,1.8,0,60,36,12
+"MAG_ALLY_OFFTAKE","Allied magnet offtake (Japan, Germany/VAC, Estonia/Neo), existing output beyond 2024 imports",1,,1,0,20,0,0,160,2
+"MAG_ALLY_JV","Allied magnet plant (Japan/Korea/EU maker), US co-funded - co-funded CfD (conversion margin $53,760/t)",0.899993181777314,53763.1588722119,1.79998636355463,191.172051707228,65.2731914693965,0,0,388.812685034154,3

@@ -49,8 +49,24 @@ rounds, annual renewals, routine deals by existing state banks); everything else
 
 Sources of links: the IPS NIPO screens (`data/reference/industrial_policy/<set>/nipo_screen.csv`, entry -> record),
 ledger records that carry an IPS `policy_id`, the US tax-expenditure map (`us_tax_expenditure_map.csv`, provision x
-technology -> IPS record) and `policy_links_manual.csv`. `link_candidates.csv` lists fuzzy name matches between NIPO
+technology -> IPS record), the ledger programme map (below) and `policy_links_manual.csv`. `link_candidates.csv` lists fuzzy name matches between NIPO
 policies and funding programmes for review; only reviewed ones go into the manual file.
+
+### Linking ledger programmes to IPS records
+
+Most ledgers carry no IPS id, so `ledger_programme_map.csv` links their programmes to records (country, programme regex,
+technology regex; the first matching row wins). It is read only for rows that no other source has linked. `basis` says why:
+
+| Basis | Meaning | Dollars |
+|---|---|---|
+| `named` | the record names the programme, or is the same scheme | go to the IPS record |
+| `component` | the programme is one part of a record that bundles several | go to the IPS record |
+| `predecessor` | the record's scheme replaced this one (iZEV, FAME, Umweltbonus) | stay with the funding programme, labelled "replaced by an IPS record's scheme" |
+
+A record only receives dollars in technologies it maps. Money the ledger files under another technology stays with the
+funding programme, so a wrong tag in a ledger cannot inflate a record. A programme with no row in the map has no IPS record that
+clearly covers it. Leave out programmes that `policy_links_manual.csv` already ties to a NIPO policy: mapping them would remove the
+`FUND-` unit those links point to, and the build warns. The build stops if the map names an unknown record and warns when a row matches nothing.
 
 ### Screening the register's policies into IPS
 
@@ -66,6 +82,15 @@ record adds an instrument to a cell.
 Screened so far (2026-12-08): Australia, Japan, Korea, the UK, Canada and the US. Germany, France, Italy and the EU
 layer (whose records sit in the France and Germany sets) wait for the review of those sets; the 83 policies of EU
 members without an IPS set are not screened.
+
+**January 2027 NIPO extract (2026-12-18).** The register was rebuilt on the January 2027 extract (entries announced to
+14 December 2026): 1,127 entries in scope give 525 policies, 419 of them new (was 1,063 / 505 / 400 on the December
+extract). The 22 new groupings have reviewed names in `nipo_policy_names.csv` (the Section 301 excess-capacity investigation
+now shares a state act with the proposed tariffs and keeps its name); the chromium trioxide case left the scope because
+GTA no longer flags it. In the screened sets, six new policies were decided: five excluded (investigations without a
+measure, a bill, an export-control list update, an energy-cost relief scheme) and the BIS connected-vehicle rule marked
+`review` (a possible US Electric Vehicles Assembly restriction record, to be fact-checked before scoring). Funding totals
+do not change (the ledgers end in 2025).
 
 `ips_granularity_worklist.csv` lists the `part_of` and `contains` cases: IPS records to split (bundles) or to treat as
 a package. Splitting records changes IPS scores, so it needs NEIS review.

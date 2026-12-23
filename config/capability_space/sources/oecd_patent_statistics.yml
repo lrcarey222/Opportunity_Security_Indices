@@ -1,0 +1,38 @@
+source:
+  source_id: oecd_patent_statistics
+  name: "OECD Patent Statistics (DSD_PATENTS dataflows: patents by technology, WIPO fields, co-invention, ownership)"
+  publisher: "OECD Directorate for Science, Technology and Innovation"
+  url: "https://sdmx.oecd.org/public/rest/dataflow/OECD.STI.PIE"
+  access: open_api
+  licence: "OECD terms (CC BY 4.0 for OECD data since 2024)"
+  redistribution: cite_only
+  citation: "OECD (2026). Patents by technology (DSD_PATENTS@DF_PATENTS) and related dataflows, OECD Data Explorer."
+  acquisition_script: scripts/capability_space/fetch_patents.R
+  coverage: "Countries (incl. economies and aggregates) x patent authority (EPO, USPTO, PCT, IP5 families) x date type (priority/application/grant) x OECD technology domain or WIPO 35-field"
+  workstream: "Patents (innovation activity by technology and inventor geography)"
+  status: documented_not_acquired
+  notes: >-
+    Checked 2026-12-15: sdmx.oecd.org answers (no key). Dataflows DF_PATENTS, DF_PATENTS_COINVENTOR,
+    DF_PATENTS_DOMESTIC, DF_PATENTS_FOREIGN, DF_PATENTS_ENVIROMENT, DF_PATENTS_INDICATORS,
+    DF_PATENTS_OECDSPECIFIC, DF_PATENTS_WIPO. Technology dimension (CL_OECD_TECHNOLOGY_PATENT) has only 22
+    domain aggregates (e.g. CCM, ENE, TRA = climate-mitigation technologies related to transportation,
+    GOODS, ICT, AI) and CL_WIPO has the 35 WIPO technology fields (e.g. WIPO_01 electrical machinery,
+    apparatus, energy); no CPC subclass or main-group detail, so it cannot reproduce the automotive/EV scope.
+    Not acquired in this pass: its value is a non-US-office benchmark (EPO, PCT, IP5 families by inventor
+    country) for the US-grant home bias in uspto_patentsview; pull DF_PATENTS for TRA, ENE, CCM and WIPO
+    fields 1, 27, 29, 31 (electrical machinery, machine tools, other special machines, transport) when that
+    benchmark is needed. EPO PATSTAT (CPC-level, worldwide) requires a paid licence: not attempted.
+indicators:
+  - indicator_id: oecd_pat.patents_by_technology
+    name: "Patent counts by OECD technology domain or WIPO field, inventor country, authority (not acquired)"
+    measures: "Fractional counts of patent applications/families by inventor or applicant country, priority/application/grant date, for OECD domains (e.g. TRA) and WIPO's 35 fields, at EPO, USPTO, PCT and IP5 family level."
+    does_not_measure: "CPC subclass or group detail (no automotive, battery or power-electronics split beyond the Y02-based TRA/ENE domains); capability; patent value."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "patents"
+    geo_coverage: "OECD and partner economies, aggregates"
+    time_coverage: "Priority years ~1980-latest (recent years nowcast)"
+    method: "Not acquired (documented). As published by OECD from PATSTAT."
+    known_biases: "Domain-level only; recent years nowcast; office-specific propensities differ."
+    intl_comparability: "Better than single-office counts when using IP5 families or PCT."
+    evidence_type: observed

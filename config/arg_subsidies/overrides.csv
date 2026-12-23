@@ -9,3 +9,4 @@ FODER,,,,,,0,"FODER guarantee-fund capital: guarantee value not costed (memo, 0 
 Regimen de Inversiones Mineras,Batteries|Extraction:0.6;Electric Grid|Extraction:0.4,,,,,0.3,"Lithium and copper share of the all-metal mining-regime tax expenditure (gold and silver dominate): 30% assumed, verify",,,All-metal mining line scaled to an assumed in-scope share
 Carboniferos Rio,Coal|Extraction:0.5;Coal|Deployment:0.5,,,,,,,,,YCRT coal mine and 240 MW coal power plant
 ENARSA|IEASA|Gasoduc|gas natural|Gas Natural,Gas|Deployment,,,,,,,,,"Gas pipelines and infrastructure (GPNK, Gasoducto Norte reversal)"
+Efficiency and clean-energy household programmes,Buildings efficiency|Deployment,,,,,,,,,"Household efficiency: appliances, LED lighting, building efficiency; solar water heaters are one component"

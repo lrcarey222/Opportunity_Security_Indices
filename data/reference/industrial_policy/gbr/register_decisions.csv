@@ -37,3 +37,5 @@ NIPO-GBR-TSUK-ECONOMIC-GROWTH-AND-INVESTMENT-FUND-NEATH-P,TSUK Economic Growth a
 NIPO-GBR-ZERO-EMISSION-MARITIME-TECHNOLOGIES-COMPETITION,Zero-emission maritime technologies competition,exclude,,Not one of the 11 technologies (maritime)
 NIPO-GBR-CLEAN-ENERGY-INVESTMENT-AND-SCALE-SCHEME,Clean Energy Investment and Scale scheme,new,UK-CEIS,No-mapping record until eligible technologies are published
 NIPO-GBR-CRITICAL-GOODS-EXPORT-DEVELOPMENT-GUARANTEE,Critical Goods Export Development Guarantee,fold,UK-CRITICAL-MINERALS,UKEF 80% guarantee for UK suppliers of critical minerals to UK exporters
+NIPO-GBR-BRITISH-INDUSTRIAL-COMPETITIVENESS-SCHEME,British Industrial Competitiveness Scheme,exclude,,Electricity-cost relief for energy-intensive industry; not a cell instrument
+NIPO-GBR-STRATEGIC-EXPORT-CONTROL-LIST-UPDATE-2026,Strategic export control list update (2026),exclude,,Strategic (military and dual-use) export control list update; not a cell instrument

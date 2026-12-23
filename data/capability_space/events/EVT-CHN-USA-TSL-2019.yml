@@ -1,0 +1,49 @@
+event_id: EVT-CHN-USA-TSL-2019
+name: "Tesla Gigafactory Shanghai: first wholly foreign-owned car plant in China (2019)"
+geo_ids: [CHN]
+counterpart_geo_ids: [USA]
+event_types: [fdi_entry, ownership_change]
+policy_or_market_change: >-
+  Tesla Shanghai Co., Ltd. was established in May 2018 as a wholly owned subsidiary, described as the first time
+  China allowed such an arrangement for a foreign automaker. Ground was broken on 7 January 2019, first cars were
+  delivered to employees on 30 December 2019 and to Chinese customers on 7 January 2020; exports began in 2020.
+  The plant tests whether a foreign EV entrant raises local competition and supplier capability. Dates are from a
+  secondary source (Wikipedia) and should be confirmed against Tesla filings.
+start_date: "2019-01-07"
+end_date: ""
+key_dates:
+  - {date: "2018-05-08", what: "Tesla Shanghai Co., Ltd. established (wholly owned)", source: "Wikipedia, Gigafactory Shanghai (secondary)"}
+  - {date: "2019-01-07", what: "Groundbreaking", source: "Wikipedia, Gigafactory Shanghai (secondary)"}
+  - {date: "2019-12-30", what: "First 15 cars delivered to employees", source: "Wikipedia, Gigafactory Shanghai (secondary)"}
+  - {date: "2020-01-07", what: "First deliveries to Chinese customers", source: "Wikipedia, Gigafactory Shanghai (secondary)"}
+  - {date: "2024-10-29", what: "EU definitive CVD assigns Tesla (Shanghai) an individual rate of 7.8 percent", source: "Regulation (EU) 2024/2754, Article 1"}
+affected_industries:
+  - {system: ISIC, version: "Rev.4", codes: ["2910", "2720"]}
+affected_products:
+  - {system: HS, version: "HS2017", description: "8703.80 BEVs (Model 3, Model Y)"}
+affected_firms: [Tesla, "Chinese EV makers (BYD, NIO, Xpeng)", "Chinese battery and parts suppliers"]
+competition_measures:
+  - "Tesla (Shanghai) definitive EU countervailing duty 7.8 percent vs 17.0-35.3 percent for sampled Chinese groups [Regulation (EU) 2024/2754, Article 1]."
+data_available:
+  - {dataset: "OICA production (CHN)", coverage: "2015-2024 curated", pre_event: "2015-2018", post_event: "2019-2024", source_id_or_url: curated_auto_history, in_module: "yes"}
+  - {dataset: "Atlas HS92 bilateral exports from CHN (8703.80)", coverage: "to 2024", pre_event: "yes", post_event: "yes", source_id_or_url: atlas_hs92, in_module: "yes"}
+  - {dataset: "Tesla 10-K production/delivery disclosures", coverage: "firm-level, not plant-level for all years", pre_event: "n/a", post_event: "yes", source_id_or_url: "SEC EDGAR (not collected)", in_module: "no"}
+  - {dataset: "Chinese supplier firm data (listed suppliers' filings)", coverage: "not collected", pre_event: "yes", post_event: "yes", source_id_or_url: "not collected", in_module: "no"}
+treatment_groups: ["Chinese suppliers that entered Tesla Shanghai's supply chain", "Chinese EV makers competing in the Model 3/Y price band"]
+comparison_groups: ["Suppliers of similar size not supplying Tesla", "EV makers in other price segments"]
+potential_identification:
+  - {strategy: "Supplier event study (Javorcik-style vertical spillovers)", why_might_fail: "Tesla selected suppliers with existing capability; listed-firm data only; NEV subsidies and dual credits change at the same time."}
+  - {strategy: "Price/entry response of Chinese EV makers in the same segment", why_might_fail: "Simultaneous subsidy phase-down and COVID-19; single treated plant."}
+confounders: ["NEV subsidies and dual-credit policy", "COVID-19 lockdowns in Shanghai", "Battery cost declines", "US-China trade war"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Vertical spillover: local sourcing requirements in practice could upgrade Chinese suppliers (fdi_supplier_productivity)."}
+  - {family: CAP-MFG, mechanism: "Demonstration of high-speed EV manufacturing execution in China; diffusion via worker mobility (hypothesis)."}
+  - {family: CAP-SFT, mechanism: "Competitive pressure on software-defined vehicle features for Chinese rivals ('catfish effect' hypothesis; direction unmeasured)."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A single plant with a known date; supplier-spillover designs are possible in principle, but selection of
+  suppliers, concurrent NEV policy and COVID-19 make clean identification unlikely with public data.
+sources:
+  - {citation: "Wikipedia. Gigafactory Shanghai (secondary source).", url: "https://en.wikipedia.org/wiki/Gigafactory_Shanghai", accessed: "2026-12-15"}
+  - {citation: "European Commission (2024). Commission Implementing Regulation (EU) 2024/2754 of 29 October 2024.", url: "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj", accessed: "2026-12-15"}

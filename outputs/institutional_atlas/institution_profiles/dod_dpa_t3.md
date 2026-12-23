@@ -41,7 +41,7 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 |---|---|---|---|
 | US-DPA-T3-MATERIALS | obligated | $1.02bn | FALSE |
 | US-DPA-T3-MATERIALS | outlaid | $996.2m | FALSE |
-| US-DPA-DETERMINATIONS | obligated | $            1 | TRUE |
+| US-DPA-DETERMINATIONS | obligated | $1 | TRUE |
 | US-DPA-DETERMINATIONS | outlaid | $17.3m | TRUE |
 
 ### Financial position (measures are not additive)
@@ -89,7 +89,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 |---|---|---|---|---|
 | conditionality_enforcement | descriptive_audit | gao2025defense-f5 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | Recipients contributed about 28 percent of total spending on DOD Title III awards, which DOD officials believe improves outcomes; the domestic-source definition was broadened to firms in Canada, Australia and the United Kingdom, and five recipients were Canadian. |
 | disbursement_delivery | descriptive_audit | gao2025defense-f3 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD struggled to obligate funds on time because a single executive agent limited contracting staff, mid-year supplementals counted against a USD 750 million balance cap, and continuing resolutions delayed awards; DOD lacks in-house expertise for DPA loans, and HHS found its first civilian presidential determination slow and difficult. |
-| interagency_coordination | qualitative_institutional | INST-023 |  | Curated institutional case: Defense Production Act Title III awards (DOD executive agent; FEMA coordination). |
+| interagency_coordination | qualitative_institutional | INST-023 | Curated institutional case | Curated institutional case: Defense Production Act Title III awards (DOD executive agent; FEMA coordination). |
 | monitoring_evaluation | descriptive_audit | gao2025defense-f2 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD monitors only selected awards for up to five years after performance ends and lacks consistent insight beyond that; GAO cites a COVID swab maker that closed a site in 2023 when demand fell, against a military-aircraft part supplier whose demand rose over 40 percent. |
 | program_implementation | descriptive_audit | gao2025defense-f1 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD made 208 of 222 Title III awards; the largest category was pandemic support to financially distressed firms rather than new strategic capacity. Of the awards, 85 were completed, 130 ongoing and 7 cancelled or undisclosed, and outcome information covered 74 completed awards as examples relative to needs at award. |
 
