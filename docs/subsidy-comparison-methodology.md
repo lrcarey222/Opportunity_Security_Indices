@@ -69,12 +69,12 @@ the ledgers already hold them.
 | Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.000% | 0.044% | 0.254% | **0.211%** |
 | South Africa | 0.000% | 0.000% | 0.015% | 0.011% | 0.180% | 0.414% | 0.622% | 1.241% | **0.206%** |
 | Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.000% | 0.001% | 0.198% | **0.197%** |
+| United Kingdom | 0.049% | 0.072% | 0.000% | 0.036% | 0.000% | 0.000% | 0.000% | 0.158% | **0.158%** |
 | Australia incl. subnational | 0.015% | 0.026% | 0.001% | 0.064% | 0.047% | 0.000% | 0.008% | 0.161% | **0.153%** |
 | Brazil incl. subnational (partial) | 0.039% | 0.000% | 0.096% | 0.001% | 0.013% | 0.054% | 0.119% | 0.322% | **0.149%** |
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | 0.000% | 0.145% | **0.145%** |
 | Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.000% | 0.246% | 0.387% | **0.141%** |
 | Brazil | 0.039% | 0.000% | 0.087% | 0.000% | 0.013% | 0.053% | 0.118% | 0.310% | **0.139%** |
-| United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | 0.000% | 0.130% | **0.130%** |
 | Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.000% | 0.007% | 0.125% | **0.118%** |
 | European Union | 0.011% | 0.068% | 0.000% | 0.021% | 0.007% | 0.000% | 0.004% | 0.110% | **0.106%** |
 | India incl. subnational (partial) | 0.010% | 0.019% | 0.000% | 0.019% | 0.005% | 0.000% | 0.007% | 0.059% | **0.052%** |
@@ -100,12 +100,12 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | Canada | 0.020% | 0.018% | 0.109% (0.153%) | 0.063% |
 | South Africa | 0.000% | 0.000% | 0.206% (0.827%) | 0.000% (0.414%) |
 | Japan | 0.002% | 0.030% | 0.071% (0.072%) | 0.094% |
+| United Kingdom | 0.000% | 0.004% | 0.097% | 0.057% |
 | Australia incl. subnational | 0.008% (0.014%) | 0.003% | 0.121% (0.123%) | 0.022% |
 | Brazil incl. subnational (partial) | 0.000% (0.009%) | 0.004% | 0.096% (0.206%) | 0.049% (0.103%) |
 | Korea | 0.001% | 0.002% | 0.108% | 0.035% |
 | Argentina | 0.016% (0.037%) | 0.000% | 0.058% (0.282%) | 0.068% |
 | Brazil | 0.000% (0.008%) | 0.004% | 0.092% (0.202%) | 0.042% (0.095%) |
-| United Kingdom | 0.000% | 0.004% | 0.070% | 0.057% |
 | Australia | 0.006% (0.010%) | 0.003% | 0.091% (0.093%) | 0.019% |
 | European Union | 0.001% | 0.004% | 0.082% (0.086%) | 0.020% |
 | India incl. subnational (partial) | 0.000% (0.004%) | 0.000% | 0.042% (0.044%) | 0.010% |
@@ -125,6 +125,8 @@ By supply-chain stage, net (total including set-aside segments in brackets where
   incentives are mostly BEG building grants and the Umweltbonus.
 - **France:** grants include renewable support paid from the State budget, net of the 2022-23 paybacks.
 - **United Kingdom:** CfDs and the Renewables Obligation are consumer levies (not counted); NWF finance for Sizewell C is on commercial terms (0%).
+  Corrected 2026-12-23 (0.130% before): 21 council grants had been counted at 5%. Warm Homes grants for FY2025-28 count in
+  full in 2025, the year of allocation, like other awards; spread over the funding years the UK would be 0.148%.
 - **Italy:** purchase incentives are dominated by the Superbonus and Ecobonus building tax credits (1.70% of GDP). Any bar above twice the next in its panel is drawn to 1.5x that bar and labelled "axis cut".
 - **Brazil:** almost all tax expenditures (REPETRO oil and gas relief, regional income-tax relief at assumed energy
   shares, automotive regimes); BNDES loans at subsidy value. REPETRO has no figure for 2022, 2024 or 2025; filling them

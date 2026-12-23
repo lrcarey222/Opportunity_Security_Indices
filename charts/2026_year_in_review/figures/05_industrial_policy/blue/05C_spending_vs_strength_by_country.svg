@@ -147,8 +147,8 @@
 <circle cx='76.30' cy='439.33' r='2.17' style='stroke-width: 0.71; stroke: #F5B829; stroke-opacity: 0.85; fill: #F5B829; fill-opacity: 0.85;' />
 <circle cx='71.65' cy='435.63' r='2.17' style='stroke-width: 0.71; stroke: #B4E7FE; stroke-opacity: 0.85; fill: #B4E7FE; fill-opacity: 0.85;' />
 <circle cx='81.83' cy='425.88' r='2.17' style='stroke-width: 0.71; stroke: #B39DDB; stroke-opacity: 0.85; fill: #B39DDB; fill-opacity: 0.85;' />
-<circle cx='77.06' cy='429.65' r='2.17' style='stroke-width: 0.71; stroke: #55C4C5; stroke-opacity: 0.85; fill: #55C4C5; fill-opacity: 0.85;' />
-<circle cx='81.00' cy='428.51' r='2.17' style='stroke-width: 0.71; stroke: #B4E7FE; stroke-opacity: 0.85; fill: #B4E7FE; fill-opacity: 0.85;' />
+<circle cx='77.09' cy='429.65' r='2.17' style='stroke-width: 0.71; stroke: #55C4C5; stroke-opacity: 0.85; fill: #55C4C5; fill-opacity: 0.85;' />
+<circle cx='82.25' cy='428.51' r='2.17' style='stroke-width: 0.71; stroke: #B4E7FE; stroke-opacity: 0.85; fill: #B4E7FE; fill-opacity: 0.85;' />
 <circle cx='71.53' cy='447.56' r='2.17' style='stroke-width: 0.71; stroke: #A3B63B; stroke-opacity: 0.85; fill: #A3B63B; fill-opacity: 0.85;' />
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw2OTEuNjM=)'>
@@ -724,7 +724,7 @@
 </defs>
 <g clip-path='url(#cpMzEuMzN8MTEyLjA5fDM0OS43NHwzNzYuNTc=)'>
 <text x='35.12' y='361.40' style='font-size: 9.50px; font-weight: bold;fill: #FFFFFF; font-family: "Roboto";' textLength='12.28px' lengthAdjust='spacingAndGlyphs'>UK</text>
-<text x='35.12' y='371.66' style='font-size: 9.50px; font-weight: bold;fill: #FFFFFF; font-family: "Roboto";' textLength='32.73px' lengthAdjust='spacingAndGlyphs'>r = 0.86</text>
+<text x='35.12' y='371.66' style='font-size: 9.50px; font-weight: bold;fill: #FFFFFF; font-family: "Roboto";' textLength='32.73px' lengthAdjust='spacingAndGlyphs'>r = 0.82</text>
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw2OTEuNjM=)'>
 </g>
