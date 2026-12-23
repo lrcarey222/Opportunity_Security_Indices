@@ -295,6 +295,7 @@ Browsers: current Chrome, Edge, Firefox and Safari. Gzip is decoded natively whe
 |---|---|---|
 | `public/data/` | `scripts/85` | yes (the maintainers' decision; the Pages build and the real-data tests read it) |
 | `public/data/posture/` | `scripts/91` | as `public/data/` |
+| `public/data/portfolio-feedback/` | `scripts/neis_integration/04_feedback.R` (shown in the posture drawer, never scored) | as `public/data/` |
 | `public/data/review/` | `node scripts/review/build-review-data.mjs` | as `public/data/` |
 | `public/data/sector/` | `scripts/87` | as `public/data/` |
 | `tests/fixtures/sector/synthetic/` | `scripts/87 --synthetic` | yes (small; the Sector tests and `dev:fixture`) |

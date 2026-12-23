@@ -30,7 +30,7 @@ The backlog is ordered by expected effect on what the model selects, divided by 
 | P22 | Plant locations: county, commuting zone, prime-age employment rate, QCEW industry wage, grid factor | Bartik job benefits differ about 4x between booming and distressed places, and production emissions flip sign on coal-heavy grids | Coordinates for 80 of 85 pipeline plants now in research/naatbatt_locations.csv (scripts/62; 15 site conflicts to check), + ACS + QCEW + eGRID; site list for candidate plants | M | jobs and emissions outcomes |
 
 Engineering backlog:
-- **Solver availability:** add Rglpk, or the `highs` R package, to the CI package list so the solver tests run in CI.
+- **Solver availability:** done (2026-12-16). HiGHS backend; `highs` in r-tests.yml.
 - **Explorer export:** JSON export and a `/lab/portfolio` route (spec §12).
 - **Scale-up:** move to a sparse model builder if instances grow past roughly 5,000 variables.
 - **Uncertainty:** add Monte Carlo over parameters that have defensible distributions (price paths), and only those.

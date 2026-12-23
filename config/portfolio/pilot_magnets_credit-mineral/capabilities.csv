@@ -1,0 +1,2 @@
+"capability_id","label","family","tech_id","stage_id","aib_posture","strategic_choice","unit","evidence_quality","param_status","source_ids","demand_target","baseline_domestic","baseline_partner","baseline_adversary","demand_sensitive"
+"US_REE_MAG","NdFeB permanent magnets (US direct magnet use)","rare_earth_magnets","Electric Vehicles","Components","secure","secure","kt/yr","low","estimated","EV-COMTRADE-MAG;EV-IEA-CM2026;EV-JUDG-MAG",10.58,1,2.33,7.25,TRUE

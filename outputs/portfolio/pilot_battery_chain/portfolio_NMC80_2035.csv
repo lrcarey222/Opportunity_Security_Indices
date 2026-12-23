@@ -8,4 +8,3 @@
 "LITHIUM_COMMITTED_DOM",2031,0,0,0,0,0,0,0,0,0,0,0,0,1,"Pipeline additions US_LI_CHEM 2030 -> 2035 (domestic) [existing policy, zero additional cost]","US_LI_CHEM","existing_policy","domestic","","existing","existing","low","estimated",0
 "PCAM_COMMITTED_DOM",2031,0,0,0,0,0,0,0,0,0,0,0,0,1,"Pipeline additions US_PCAM 2030 -> 2035 (domestic) [existing policy, zero additional cost]","US_PCAM","existing_policy","domestic","","existing","existing","low","estimated",0
 "PCAM_COMMITTED_PAR",2031,0,0,0,0,0,0,0,0,0,0,0,0,1,"Pipeline additions US_PCAM 2030 -> 2035 (sourcing) [existing policy, zero additional cost]","US_PCAM","existing_policy","sourcing","KOR","existing","existing","low","estimated",0
-"GRA_STOCKPILE",2033,82.4229454639099,125.354700585,0,57.7404235326769,0,0,0,0,0,0,0,0,2.08924500975,"NDS stockpile of anode graphite (10 kt tranches); covers a 1-year disruption","US_GRAPHITE","stockpile","stockpile","","DLA","existing","low","illustrative",-74.2250126254589

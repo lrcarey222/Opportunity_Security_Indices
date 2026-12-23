@@ -1,5 +1,6 @@
 # Portfolio allocation model: run all scenarios and analyses for one dataset and write machine-readable outputs + charts.
-# Method: docs/portfolio/PORTFOLIO_MODEL_SPEC.md. Engine: R/portfolio/ (pure). Solver: GLPK via Rglpk.
+# Method: docs/portfolio/PORTFOLIO_MODEL_SPEC.md. Engine: R/portfolio/ (pure). Solver: HiGHS (highs) if installed, else GLPK (Rglpk);
+# force one with OPSI_PM_SOLVER=highs|glpk.
 #
 # Usage:
 #   Rscript scripts/55_build_portfolio_model.R                 # synthetic demonstration dataset (default)
@@ -45,7 +46,8 @@ out_dir <- file.path(Sys.getenv("OPSI_PM_OUT_DIR", file.path(repo_root, "outputs
 dir.create(file.path(out_dir, "charts"), recursive = TRUE, showWarnings = FALSE)
 # clear per-scenario files from earlier runs so a scenario that is now infeasible leaves no stale portfolio behind
 unlink(list.files(out_dir, "^(portfolio|constraints)_.*\\.csv$", full.names = TRUE))
-if (!pm_solver_available()) stop("Rglpk is required: install.packages('Rglpk')")
+options(pm.solver = Sys.getenv("OPSI_PM_SOLVER", "auto"))
+if (!pm_solver_available()) stop("A MILP solver is required: install.packages('highs') (preferred) or install.packages('Rglpk')")
 
 read_dataset <- function(dir) {
   fs <- list.files(dir, "\\.csv$", full.names = TRUE)
@@ -100,6 +102,7 @@ if (!quick && !is.null(cfg$frontiers)) {
   fr <- cfg$frontiers
   if (!is.null(fr$resilience_cost)) { x <- pm_frontier_resilience(data, cfg, fr$resilience_cost); wcsv(x, "frontier_resilience_cost.csv"); save_chart(pm_chart_resilience_frontier(x, status), "frontier_resilience_cost.png") }
   if (!is.null(fr$budget_value)) { x <- pm_frontier_budget(data, cfg, fr$budget_value); wcsv(x, "frontier_budget_value.csv"); save_chart(pm_chart_budget_frontier(x, status), "frontier_budget_value.png") }
+  if (!is.null(fr$cost_transition)) { x <- pm_frontier_transition(data, cfg, fr$cost_transition); wcsv(x, "frontier_cost_transition.csv") }
   if (!is.null(fr$value_emissions)) { x <- pm_frontier_epsilon(data, cfg, fr$value_emissions); wcsv(x, "frontier_value_emissions.csv"); save_chart(pm_chart_epsilon(x, status), "frontier_value_emissions.png") }
 }
 if (!quick && !is.null(cfg$dividend)) { x <- pm_dividend(data, cfg); wcsv(x, "interoperability_dividend.csv"); save_chart(pm_chart_dividend(x, status), "interoperability_dividend.png", w = 10) }
@@ -115,7 +118,7 @@ hash_inputs <- function(dir) {
 digest_file <- function(f) { b <- readBin(f, "raw", file.info(f)$size); sprintf("%08x", sum(as.integer(b) * seq_along(b)) %% 2^31) }
 commit <- tryCatch(system2("git", c("-C", shQuote(repo_root), "rev-parse", "--short", "HEAD"), stdout = TRUE), error = function(e) NA)
 manifest <- list(dataset = dataset, data_status = status, inputs_checksum = hash_inputs(in_dir), git_commit = commit,
-                 solver = paste("GLPK via Rglpk", as.character(utils::packageVersion("Rglpk"))), r_version = R.version.string,
+                 solver = if (pm_solver_backend() == "highs") paste("HiGHS via highs", as.character(utils::packageVersion("highs"))) else paste("GLPK via Rglpk", as.character(utils::packageVersion("Rglpk"))), r_version = R.version.string,
                  quick = quick, runtime_seconds = round(as.numeric(difftime(Sys.time(), t_start, units = "secs")), 1),
                  note = if (status == "synthetic") "ILLUSTRATIVE ONLY: synthetic inputs; outputs demonstrate model logic, not empirical findings." else "Pilot: see data_gaps.csv")
 jsonlite::write_json(manifest, file.path(out_dir, "run_manifest.json"), auto_unbox = TRUE, pretty = TRUE)

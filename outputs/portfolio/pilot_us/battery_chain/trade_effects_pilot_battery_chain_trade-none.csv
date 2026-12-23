@@ -1,0 +1,5 @@
+"year","segment","price_rise_usd_kwh","gwh_configured","gwh_untariffed","gwh_after","demand_mult","gwh_lost","buyer_cost_usd_m","deadweight_usd_m","deployment_emissions_mt","regime"
+2030,"ev",0,150,153.046382374423,153.046382374423,1.02030921582949,0,0,0,0,"none"
+2030,"storage",0,130,137.89927255972,137.89927255972,1.06076363507477,0,0,0,0,"none"
+2035,"ev",0,230,235.812418831585,235.812418831585,1.02527138622428,0,0,0,0,"none"
+2035,"storage",0,150,167.626106049369,167.626106049369,1.11750737366246,0,0,0,0,"none"
