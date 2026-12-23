@@ -66,19 +66,19 @@ gaps:
      gap: "No record of process engineers and technicians needed or available for each step.",
      effect: "PAM caps plant starts by agency, not by skilled people.",
      closes_with: "Staffing plans in award documents. State training programs."}
-  - {id: EG-17, topic: "Partner precursor counted twice", owner: pam, questions: [1, 5], capabilities: [US_PCAM, US_CAM_NMC], priority: high,
-     gap: "PAM lets US cathode plants use 110 kt of partner precursor that is already inside partner cathode, and buy 40 kt more from the same plants. How much they could really buy is not recorded.",
-     effect: "Without it, 1% of precursor need is met in a cutoff, not 95%, and 52% of nickel cathode need, not 89%. A graphite stockpile alone then protects little car output. The cheapest route also needs US precursor plants and allied cathode.",
-     tested: {case: precursor_once, portfolio: car_output, metric: fiscal_pv}, closes_with: "Contracts between US cathode plants and Korean or Japanese precursor makers."}
+  - {id: EG-17, topic: "Precursor open to US cathode plants", owner: pam, questions: [1, 5], capabilities: [US_PCAM, US_CAM_NMC], priority: high,
+     gap: "No record shows how much Korean or Japanese precursor US cathode plants could buy. PAM counts none, because the supply on record is already inside the cathode those countries ship.",
+     effect: "With none, 1% of precursor need and 52% of nickel cathode need is met in a cutoff. Protecting car output then takes US precursor plants and allied cathode. With the 110 kt PAM counted until 23 December 2026, a graphite stockpile alone would do it.",
+     tested: {case: precursor_twice, portfolio: car_output, metric: fiscal_pv}, closes_with: "Contracts between US cathode plants and Korean or Japanese precursor makers."}
   - {id: EG-18, topic: "When the ten-year limit starts", owner: atlas, questions: [4, 6], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP], priority: medium,
      gap: "The statute counts ten years from when the purchase was initially made. That could mean the first delivery or the signing.",
      effect: "If it is the signing, building time uses up two to four of the ten years and the guaranteed price must be higher.",
      closes_with: "The legal opinion above, or past contract terms."}
   - {id: EG-19, topic: "Value of a lost car, and the odds of a cutoff", owner: pam, questions: [5], capabilities: [US_GRAPHITE, US_CAM_NMC, US_CELLS_NMC], priority: high,
      gap: "PAM values a lost US car at $19,100, the top of its own range of $12,000 to $19,000. Its 5% yearly chance of a cutoff is a judgment.",
-     effect: "At $12,000 every break-even chance is 59% higher. Protecting car output still passes in the central case. With precursor counted once it is borderline.",
+     effect: "At $12,000 every break-even chance is 59% higher. Protecting car output is borderline at $19,100 and nearly fails at $12,000.",
      closes_with: "Carmakers' losses in past stoppages, and a stated basis for the cutoff odds."}
   - {id: EG-20, topic: "What a stockpile can be sold for", owner: pam, questions: [5, 6], capabilities: [US_GRAPHITE], priority: medium,
      gap: "PAM charges a graphite stockpile 10% of its purchase price plus 3% a year to hold it. The other 90% is assumed to come back on resale. No source is given for either share.",
-     effect: "If nothing came back, protecting car output would cost $523m, not $244m, and break even at 1.3% to 2.2%. Half of cells would cost $3.4bn, not $3.1bn. The full price must also be appropriated when the graphite is bought.",
+     effect: "If nothing came back, protecting car output would cost $2.9bn, not $2.6bn, and break even at 3.4% to 5.7%. Half of cells would cost $3.4bn, not $3.1bn. The full price must also be appropriated when the graphite is bought.",
      closes_with: "Prices from past stockpile sales, and how long anode graphite keeps in storage."}

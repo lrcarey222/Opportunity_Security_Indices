@@ -19,11 +19,11 @@ Information moves forward only. The feedback is a read-only export. No module ma
 |---|---|---|
 | 1. Links | `scripts/neis_integration/01_build_links.R` | `links/`: identifiers, US base, legal limits, money, allied supply ladder, input hashes |
 | 2. PAM dataset | `scripts/59_…R`, `scripts/61_…R` | `config/portfolio/pilot_battery_chain/` (labels and legal end dates now come from step 1) |
-| 3. Portfolios | `scripts/neis_integration/02_run_portfolios.R` | `portfolios/`: every portfolio and case in `portfolios.yml`, 91 runs |
+| 3. Portfolios | `scripts/neis_integration/02_run_portfolios.R` | `portfolios/`: every portfolio and case in `portfolios.yml`, 85 runs |
 | 4. Assessment | `scripts/neis_integration/03_assess.R` | `assessment/`: the tables behind the six answers |
 | 5. Feedback | `scripts/neis_integration/04_feedback.R` | `feedback/`: `current.json` and every past release. Also the short file the Explorer shows beside a battery cell |
 | 6. Page | `scripts/neis_integration/06_build_page.py` | `docs/integration/us_battery_assessment/index.html` |
-| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Three were removed in every order, two were tested alone |
+| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Four were removed in every order, two were tested alone. Rerun it when PAM's engine changes |
 
 Rebuild everything:
 
@@ -48,13 +48,15 @@ Rscript -e "testthat::test_file('tests/testthat/test-neis-integration.R')"
 - **Inputs, code and results are hashed.** If a source, PAM's engine, the run set-up or a result table changes, the next step stops, names what changed and says which step to rerun. A test fails too. The page records what it was built from, so an old page is caught as well. A feedback release is named after a hash of its whole content, so any change gives a new release.
 - **Copied numbers are checked.** Step 1 stops if a learning rate or cutoff chance typed here differs from its owner's value. Partner supply is read from PAM, not typed.
 
-## Known problem in PAM's inputs
+## Partner precursor
 
-PAM lets US cathode plants use 110 kt of Korean and Japanese precursor that is already inside the cathode those countries ship, and buy 40 kt more from the same plants. The central case keeps this, so results stay comparable with the battery memo. The `precursor_once` case takes both out. It leaves the cost of keeping half of cells unchanged, but raises the cost of protecting car output about tenfold. PAM should be corrected before the central case is quoted for that goal.
+Until 23 December 2026 PAM let US cathode plants use 110 kt of Korean and Japanese precursor that is already inside the cathode those countries ship, and buy 40 kt more from the same plants. This integration found the double count, and PAM no longer makes it. The central case here is PAM's own dataset, with no special treatment.
+
+The old treatment is a named case in PAM's settings (`settings_cases` in `battery_chain.yml`, `scripts/61 --case=precursor_twice`). Four portfolios are run under it to show what the correction moved: the cost of keeping half of cells is unchanged, and the cost of protecting car output is about ten times higher. [`BATTERY_CHAIN.md`](../portfolio/BATTERY_CHAIN.md) has the full before-and-after table.
 
 ## What changed inside PAM
 
-Defaults are the same, and the central dataset's numbers are identical. The additions are switches.
+Apart from the precursor correction above, defaults are the same and the central dataset's numbers are identical. The additions are switches.
 
 - `learning$by_capability` lets a step have its own learning rate.
 - `contract$years` sets contract length. The default is 15.
