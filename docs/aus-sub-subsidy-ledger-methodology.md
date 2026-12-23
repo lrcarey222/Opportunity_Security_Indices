@@ -28,7 +28,10 @@ the NSW budget site were blocked, so several rows cite news reports.
 
 ## Results (2021-2025, share of GDP)
 
-Australia incl. subnational: **0.161% of GDP, 0.153% net** (federal only 0.125% / 0.118%), almost all deployment
+Corrected 2026-12-23: Griffin Coal support (AUD 220m) and the Port Bonython hub share (AUD 30m) are grants and count in full;
+they had taken the Synergy equity (30%) and Whyalla steelworks (90%) ratios because their descriptions name those places.
+
+Australia incl. subnational: **0.162% of GDP, 0.153% net** (federal only 0.125% / 0.118%), almost all deployment
 (Solar Homes, state grid and storage capital).
 
 ## Gaps

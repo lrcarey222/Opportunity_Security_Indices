@@ -23,7 +23,7 @@
     "white": 10.0079,
     "blue": 10.0079
   },
-  "rendered": "2026-12-23 07:09",
+  "rendered": "2026-12-23 08:00",
   "coverage": "19 IPS country sets (G20 ex-EU, all 11 IPS technologies x 6 stages) + EU-level fiscal row; spending 2021-25",
   "vintage": "IPS methodology 0.9.0 (ipstrength 38bc8312, outputs 2026-11-30); ledgers ausub 7f9aeca6; US tracker fedspend; IMF WEO NGDPD as cached 2026-11",
   "caveats": [

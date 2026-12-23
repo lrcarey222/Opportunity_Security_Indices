@@ -304,6 +304,8 @@ Common fields for all 5B-5G charts:
   authorities also hit 21 grants paid to or through councils (home upgrades, heat networks, public chargers).
   They now count in full, which adds $1.0bn a year to the UK in 2021-25: $0.9bn in buildings efficiency (outside the
   chart) and $0.08bn in EVs ($0.27bn to $0.35bn). Multi-year grants count in full in the year of award.
+  A Northvolt Poland Innovation Fund grant, counted at the 25% ratio of the EIB's Northvolt loans, also counts in full
+  now (EU batteries $0.37bn to $0.38bn a year).
 - **Not measured:** sub-national support (including Chinese provinces), state-bank credit, below-market land and
   energy, equity stakes at fair value, and loan guarantees at face value. Russia has no ledger ("?").
 
