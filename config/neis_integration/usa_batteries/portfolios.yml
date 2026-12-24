@@ -30,8 +30,8 @@ cases:
   graphite_recorded:   {label: "Allied graphite at recorded 2024 imports", learning: model_central, partner_graphite: recorded}
   graphite_high:       {label: "Allied graphite, high screen", learning: model_central, partner_graphite: screen_high}
   graphite_low:        {label: "Allied graphite, low screen", learning: model_central, partner_graphite: screen_low}
-  precursor_once:      {label: "Partner precursor not counted twice", learning: model_central, partner_precursor: none, options_off: [PCAM_ALLY_OFFTAKE]}   # the option buys from Korean precursor plants that already supply partner cathode, so it would count them again
-  strict:              {label: "All three at once: evidence-only learning, low allied graphite, precursor counted once", learning: evidence_only, partner_graphite: screen_low, partner_precursor: none, options_off: [PCAM_ALLY_OFFTAKE]}
+  strict:              {label: "Both at once: evidence-only learning and low allied graphite", learning: evidence_only, partner_graphite: screen_low}
+  precursor_twice:     {label: "Partner precursor counted twice, as PAM did until 23 December 2026", learning: model_central, pam_case: precursor_twice}   # pam_case: a named case in PAM's own settings (battery_chain.yml, settings_cases). Kept to show what the correction moved
   # what existing powers reach is an open legal question, so each reading is run (law_readings below)
   law_stockpile:       {label: "Powers reach the stockpile only", learning: model_central, law: stockpile_only}
   law_us:              {label: "Powers reach US material plants", learning: model_central, law: us_materials}
@@ -43,8 +43,9 @@ cases:
   law_us_loan:         {label: "US material plants, 70% federal loan", learning: model_central, law: us_bigger_loan}
   law_us_2029:         {label: "US material plants, nothing signed after 2029", learning: model_central, law: us_money_ends}
 runs:
-  - {cases: [central, evidence_learning, graphite_high, graphite_low, strict, precursor_once], portfolios: [no_new_money, car_output, value_led, buy_and_store, build_us, mixed, half_cover, half_cover_us, high_cover, durable_plants]}
+  - {cases: [central, evidence_learning, graphite_high, graphite_low, strict], portfolios: [no_new_money, car_output, value_led, buy_and_store, build_us, mixed, half_cover, half_cover_us, high_cover, durable_plants]}
   - {cases: [graphite_recorded], portfolios: [no_new_money, mixed, half_cover, high_cover]}
+  - {cases: [precursor_twice], portfolios: [no_new_money, car_output, half_cover, high_cover]}
   - {cases: [central], portfolios: [existing_law_label, existing_law_funded]}
   - {cases: [law_stockpile, law_us_cells], portfolios: [no_new_money, existing_law_label, existing_law_funded]}
   - {cases: [law_us, law_us_allied, law_all], portfolios: [no_new_money, existing_law_label, existing_law_funded, half_cover]}

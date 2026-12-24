@@ -59,7 +59,7 @@ crisis_survival_partner: 0.9   # [J] share of US-contracted allied output delive
 baseline:
   central:
     lithium:   {dom: {"2030": 80,  "2035": 122.6}, par: {"2030": 16, "2035": 16}}   # [D] kt LCE; partner = 2024 US imports Chile/Argentina, <0.1 kt from China
-    pcam:      {dom: {"2030": 0,   "2035": 1.0}, par: {"2030": 85, "2035": 110}}  # [D] dom; [J] partner = non-China pCAM inside US-bound CAM (KOR ~40, JPN ~45)
+    pcam:      {dom: {"2030": 0,   "2035": 1.0}, par: {"2030": 0, "2035": 0}}  # [D] dom; [J] partner = 0 since 2026-12-23: the 85 / 110 kt here before (KOR ~40, JPN ~45) is precursor inside US-bound partner CAM, already counted in cam_nmc.par, so US cathode plants cannot use it as well. No record shows how much partner precursor US cathode plants could buy (settings_cases.precursor_twice puts it back)
     cam_nmc:   {dom: {"2030": 73.9, "2035": 96.2}, par: {"2030": 136, "2035": 166}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
     cam_lfp:   {dom: {"2030": 8.8, "2035": 10.5}, par: {"2030": 65, "2035": 100}}   # [D] dom; [J] partner = Korean LFP CAM ~50% to US
     graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 84.3, "2035": 84.3}} # [D] dom; [J] partner = 73.8 kt recorded 2024 non-China imports (all grades) + 10.5 kt added 2026-12-21 with no derivation on file (docs/integration/audit/04_portfolio_model.md)
@@ -225,7 +225,7 @@ programmes:   # CfD programmes (strike at 90% investment probability), domestic 
 allied:       # [J] unless stated
   LI_ALLY_OFFTAKE:    {capability: US_LI_CHEM, cap: 30, tranche: 10, premium_per_unit: 1000, partner: CHL, label: "Lithium chemicals offtake (Chile/Argentina, trusted owners), first 30 kt"}
   LI_ALLY_OFFTAKE_2:  {capability: US_LI_CHEM, cap: 15, tranche: 5,  premium_per_unit: 3000, partner: CHL, label: "Lithium chemicals offtake, next 15 kt (pulled from other contracts)"}   # research/lithium_ownership.md: contracts-hold surplus 69 kt (2030) / 44 kt (2035)
-  PCAM_ALLY_OFFTAKE:  {capability: US_PCAM,    cap: 40, tranche: 10, premium_per_unit: 1000, partner: KOR, label: "Korean/Japanese pCAM offtake for US CAM plants"}
+  PCAM_ALLY_OFFTAKE:  {capability: US_PCAM,    cap: 40, tranche: 10, premium_per_unit: 1000, partner: KOR, enabled: false, label: "Korean/Japanese pCAM offtake for US CAM plants"}   # off since 2026-12-23: the same Korean and Japanese plants already supply partner CAM, so buying from them would count their output twice. enabled: false leaves an option out of the dataset
   CAMN_ALLY_OFFTAKE:  {capability: US_CAM_NMC, cap: 60, tranche: 10, premium_per_unit: 2000, partner: KOR, label: "Korean/Japanese NMC CAM offtake beyond baseline"}
   CAML_ALLY_OFFTAKE:  {capability: US_CAM_LFP, cap: 60, tranche: 10, premium_per_unit: 1000, partner: KOR, label: "Korean LFP CAM offtake beyond baseline"}
   CELLN_ALLY_OFFTAKE: {capability: US_CELLS_NMC, cap: 30, tranche: 10, premium_per_unit: 10000000, partner: KOR, label: "Korean/Japanese NMC cell offtake ($10/kWh premium)"}
@@ -418,7 +418,7 @@ uncertainty:
     - {path: trade.china_price.cells_lfp, low: 40, mode: 50, high: 60, group: china_price}
     - {path: trade.china_price.cells_nmc, low: 60, mode: 70, high: 83, group: china_price}
     - {path: crisis_survival_partner, low: 0.75, mode: 0.9, high: 1.0}
-    - {path: pcam_partner_survival.1, low: 0.65, mode: 0.8, high: 0.95}
+    - {path: pcam_partner_survival.1, low: 0.65, mode: 0.8, high: 0.95}   # no effect while partner precursor is 0; kept so that every other input draws the same values as before 2026-12-23
     - {path: partner_china_share.1.cells_nmc_cam, low: 0.55, mode: 0.70, high: 0.85, group: partner_china}
     - {path: partner_china_share.1.cells_lfp_cam, low: 0.75, mode: 0.90, high: 1.0, group: partner_china}
     - {path: partner_china_share.1.cells_aam, low: 0.60, mode: 0.75, high: 0.90, group: partner_china}
@@ -439,3 +439,10 @@ uncertainty:
     - {path: trade.price_setting_share.cells_nmc, low: 0.05, mode: 0.1, high: 0.25, group: price_setting}
     - {path: trade.price_setting_share.cells_lfp, low: 0.5, mode: 0.8, high: 1.0, group: price_setting}
     - {path: trade.market_response_scale, low: 0, mode: 1, high: 2}
+
+# ---- named settings cases (scripts/61 --case=<name>): dotted config paths -> values, applied before anything else, so the case
+# is the configured world and not a change to it (no market response, unlike --override). The dataset name ends in the case name.
+settings_cases:
+  precursor_twice:   # PAM as it was until 2026-12-23. Reproduces results published before then, such as the first battery memo
+    label: "Partner precursor counted twice: inside partner cathode, and again as supply for US cathode plants"
+    set: {baseline.central.pcam.par.2030: 85, baseline.central.pcam.par.2035: 110, allied.PCAM_ALLY_OFFTAKE.enabled: true}

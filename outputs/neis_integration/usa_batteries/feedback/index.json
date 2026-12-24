@@ -1,9 +1,9 @@
 {
-  "current": "fb-b73f6f36a335",
+  "current": "fb-3bedd327756b",
   "made_from": {
-    "outputs/neis_integration/usa_batteries/assessment/manifest.json": "md5:a2aaddee2cc9f76c6fff557184f132ba",
-    "config/neis_integration/usa_batteries/feedback_requests.yml": "md5:3b3210a6e26cca857cb2f2125450ed03",
-    "R/neis_integration/ni_feedback.R": "md5:5d48122e0bca7b45304fb55e265975c4",
+    "outputs/neis_integration/usa_batteries/assessment/manifest.json": "md5:54f5a78475fc1bad5f1454264ae301b8",
+    "config/neis_integration/usa_batteries/feedback_requests.yml": "md5:f1032ae04c8c8ce63105b7de9948b3ba",
+    "R/neis_integration/ni_feedback.R": "md5:4ab0aea067dd9e5bb1be82b49338d528",
     "scripts/neis_integration/04_feedback.R": "md5:aa41cb04f48dcdfdd7bcb4e747d63a61"
   },
   "releases": [
@@ -23,9 +23,14 @@
       "md5": "md5:4145c141fb41546e1d3127fb4dc55042"
     },
     {
-      "release_id": "fb-b73f6f36a335",
-      "inputs_id": "ni-e5d1a4d6ba8d",
-      "md5": "md5:950e7714f33234b010f3a747c4dca8a6"
+      "release_id": "fb-df4ce994def3",
+      "inputs_id": "ni-6755aa3d4071",
+      "md5": "md5:1d9314de3026c7007e07acd0d4a1fe54"
+    },
+    {
+      "release_id": "fb-3bedd327756b",
+      "inputs_id": "ni-fea7f499eb0e",
+      "md5": "md5:000937735e791f8b94e4f5938c4b6a2e"
     }
   ]
 }

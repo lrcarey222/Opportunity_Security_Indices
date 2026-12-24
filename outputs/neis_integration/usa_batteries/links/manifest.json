@@ -2,7 +2,7 @@
   "schema": "neis-integration-links/0.2.0",
   "contract_version": "0.2.0",
   "status": "draft",
-  "inputs_id": "ni-e5d1a4d6ba8d",
+  "inputs_id": "ni-fea7f499eb0e",
   "inputs": [
     {
       "id": "aib_brief",
@@ -93,7 +93,7 @@
       "module": "pam",
       "path": "config/portfolio/pilot_us/battery_chain.yml",
       "vintage": "2026-12-23T01:08:32-05:00",
-      "md5": "md5:a7cdaa69421aabebe6bf2f4a718de1de"
+      "md5": "md5:aa1362dc2ed1b2cc9898ddb3b8feb9b3"
     },
     {
       "id": "pam_graphite",
@@ -128,14 +128,14 @@
       "module": "pam",
       "path": "outputs/portfolio/pilot_us/battery_chain/uncertainty_summary.csv",
       "vintage": "2026-12-22T17:57:52-05:00",
-      "md5": "md5:7246e3cc149d1c85f4d466d080cf48c5"
+      "md5": "md5:b3cad5ff67e6a217806a9fc4cc54b245"
     },
     {
       "id": "pam_trade",
       "module": "pam",
       "path": "outputs/portfolio/pilot_us/battery_chain/trade_choice.csv",
       "vintage": "2026-12-22T17:57:52-05:00",
-      "md5": "md5:04bdd327ddaa1c53735a9fcddf39d10c"
+      "md5": "md5:b8c2d70c48083d1897485178f1129491"
     },
     {
       "id": "memo_support",
@@ -177,14 +177,14 @@
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/portfolios.yml",
       "vintage": "2026-12-23T07:58:37-05:00",
-      "md5": "md5:84d32c10774ad04368ac6e7c1d41e3e2"
+      "md5": "md5:9fd7639748ee0b72dbbb5f3660a6b4bc"
     },
     {
       "id": "supply_ladder",
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/supply_ladder.csv",
       "vintage": "2026-12-23T07:58:37-05:00",
-      "md5": "md5:aba635a18c5f8e2f9ac2f2e8d628aa0c"
+      "md5": "md5:61f3dd1cb1cd031b8454dfda53cce784"
     }
   ],
   "tables": [
@@ -214,7 +214,7 @@
     },
     {
       "file": "supply_ladder.csv",
-      "md5": "md5:f185f2e7074a35d3ed87ee90f8386a42"
+      "md5": "md5:5dd65f88f0edfcee41bbe31877926012"
     }
   ]
 }
