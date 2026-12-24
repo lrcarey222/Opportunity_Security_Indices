@@ -1,9 +1,9 @@
 {
   "schema": "neis-integration-assessment/0.2.0",
-  "inputs_id": "ni-6755aa3d4071",
+  "inputs_id": "ni-fea7f499eb0e",
   "made_from": {
-    "outputs/neis_integration/usa_batteries/links/manifest.json": "md5:e0515d4923f0660ce7c1b8ac5f188be1",
-    "outputs/neis_integration/usa_batteries/portfolios/run_manifest.json": "md5:bd3e4bcd93e0e87a6d29923d855bb04e",
+    "outputs/neis_integration/usa_batteries/links/manifest.json": "md5:c36a7cb3a0de76b95ae96046b87dd198",
+    "outputs/neis_integration/usa_batteries/portfolios/run_manifest.json": "md5:5366824a86abbfbe03f77c7843655010",
     "outputs/neis_integration/usa_batteries/pam_faults/manifest.json": "md5:447803f146b712f570225eadb08b375a",
     "config/neis_integration/usa_batteries/evidence_gaps.yml": "md5:2f8b9e67e0b44ff8d4275e65361b3e7e",
     "config/portfolio/pilot_battery_chain/interventions.csv": "md5:c163b14dd440367c2f4385116d3f61a3",
@@ -42,7 +42,7 @@
     },
     {
       "file": "facts.json",
-      "md5": "md5:3235e4912bf7d59605538064374dfd88"
+      "md5": "md5:1268728845aa94e75749b407280588af"
     },
     {
       "file": "faults_alone.csv",

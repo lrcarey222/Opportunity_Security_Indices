@@ -43,7 +43,8 @@ export const DEVPART_INTRO = {
 export const NO_DEVELOPMENT_SOLUTION = 'No credible development-led supply solution identified.';
 
 const choiceName = (c: string | null): string => (c && c in CHOICE_NAME ? CHOICE_NAME[c as keyof typeof CHOICE_NAME] : c ? cap(c.replace(/_/g, ' ')) : '—');
-const aibWords = (s: string | null): string => (s === 'gap' ? 'allied supply falls short' : s === 'covered' ? 'allied supply covers the need' : 'not assessed for this step');
+const AIB_WORDS: Record<string, string> = { gap: 'allied supply falls short', covered: 'allied supply covers the need', not_measured: 'allied supply not measured' };
+export const aibWords = (s: string | null): string => (s !== null && AIB_WORDS[s]) || 'not assessed for this step';
 
 /** An economy's name: a link to its Country profile when it has one (the AIB scenario toggle carried; as PartnersSection's PartnerName). */
 function PartnerName({ iso3, name }: { iso3: string; name: string }) {

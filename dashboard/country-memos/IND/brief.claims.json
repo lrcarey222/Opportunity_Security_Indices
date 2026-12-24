@@ -162,7 +162,7 @@
       "id": "c14",
       "section": 1,
       "sentence_id": "s1.18",
-      "sentence": "Battery components from makers such as South Korea, Japan and Poland, where allied supply also covers the need.",
+      "sentence": "Battery components from makers such as South Korea, Japan and Poland, where allied supply covers the need.",
       "path": "cells.batteries-components.partners",
       "filter": null,
       "v": ["South Korea", "Japan", "Poland"],
@@ -1517,7 +1517,7 @@
     {
       "id": "c127",
       "section": 3,
-      "sentence_id": "s3.46",
+      "sentence_id": "s3.47",
       "sentence": "Its seat in Industrial Electrification & Hydrogen rests on direct-reduced iron, a product the national choices do not assess.",
       "path": "aib.compacts.SC-INDUSTRY.name",
       "filter": null,
@@ -1529,7 +1529,7 @@
     {
       "id": "c128",
       "section": 3,
-      "sentence_id": "s3.47",
+      "sentence_id": "s3.48",
       "sentence": "In Solar Manufacturing it is a demand anchor and a host for new module capacity, with no supplier role in the AIB.",
       "path": "aib.compacts.SC-SOLAR.name",
       "filter": null,
@@ -2586,11 +2586,11 @@
       "id": "c216",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -2922,7 +2922,7 @@
       "id": "c244",
       "section": 0,
       "sentence_id": "a.51",
-      "sentence": "Supply from producers India trusts covers its rare-earth need, although they hold only 5% of world supply, and India's imports are modest, though the data do not show that as the reason.",
+      "sentence": "Supply from producers India trusts falls short of its need in rare-earth and battery-metal refining: in graphite they hold only 5% of world refining, and India's imports are modest.",
       "path": "cells.electric-vehicles-refining.trusted_share",
       "filter": null,
       "v": 0.0546,
@@ -10734,11 +10734,11 @@
       "id": "c895",
       "section": 0,
       "sentence_id": "a.735",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.batteries-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers battery mineral mining"
     },
@@ -10854,11 +10854,11 @@
       "id": "c905",
       "section": 0,
       "sentence_id": "a.745",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.electric-vehicles-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers EV mineral mining"
     },
@@ -11562,11 +11562,11 @@
       "id": "c964",
       "section": 0,
       "sentence_id": "a.814",
-      "sentence": "16 December 2026",
+      "sentence": "23 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -11744,13 +11744,13 @@
       "id": "s1.17",
       "section": 1,
       "kind": "choice",
-      "text": "Their supply already covers India's need, so the task is terms and diversification."
+      "text": "The task is to agree terms, diversify, and establish how much of India's need they can meet, which is not measured."
     },
     {
       "id": "s1.18",
       "section": 1,
       "kind": "choice",
-      "text": "Battery components from makers such as South Korea, Japan and Poland, where allied supply also covers the need."
+      "text": "Battery components from makers such as South Korea, Japan and Poland, where allied supply covers the need."
     },
     {
       "id": "s1.19",
@@ -12704,16 +12704,22 @@
       "id": "s3.45",
       "section": 3,
       "kind": "p",
-      "text": "Wherever India relies on partners, supply from producers it trusts covers its need, so its bargains are about terms and diversification more than missing capacity."
+      "text": "In battery components, supply from producers India trusts covers its need, so the bargain is about terms and diversification more than missing capacity."
     },
     {
       "id": "s3.46",
       "section": 3,
       "kind": "p",
-      "text": "Its seat in Industrial Electrification & Hydrogen rests on direct-reduced iron, a product the national choices do not assess."
+      "text": "In battery and EV minerals that supply is not measured, and in rare earths it falls short."
     },
     {
       "id": "s3.47",
+      "section": 3,
+      "kind": "p",
+      "text": "Its seat in Industrial Electrification & Hydrogen rests on direct-reduced iron, a product the national choices do not assess."
+    },
+    {
+      "id": "s3.48",
       "section": 3,
       "kind": "p",
       "text": "In Solar Manufacturing it is a demand anchor and a host for new module capacity, with no supplier role in the AIB."
@@ -13526,7 +13532,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -13820,7 +13826,7 @@
       "id": "a.51",
       "section": 0,
       "kind": "p",
-      "text": "Supply from producers India trusts covers its rare-earth need, although they hold only 5% of world supply, and India's imports are modest, though the data do not show that as the reason."
+      "text": "Supply from producers India trusts falls short of its need in rare-earth and battery-metal refining: in graphite they hold only 5% of world refining, and India's imports are modest."
     },
     {
       "id": "a.52",
@@ -17924,7 +17930,7 @@
       "id": "a.735",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.736",
@@ -17984,7 +17990,7 @@
       "id": "a.745",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.746",
@@ -18398,7 +18404,7 @@
       "id": "a.814",
       "section": 0,
       "kind": "gtd",
-      "text": "16 December 2026"
+      "text": "23 December 2026"
     },
     {
       "id": "a.815",

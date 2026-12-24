@@ -16,16 +16,16 @@
     },
     "iso3": "AUS",
     "as_of_label": {
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "src": ["neis_strategy"],
       "m": "the date of the data release"
     },
-    "posture_created": "2026-12-16T14:41:38Z",
+    "posture_created": "2026-12-23T17:53:57Z",
     "aib_created": "2026-12-15T13:13:12Z",
-    "git_commit": "e1df2b32",
+    "git_commit": "95851d89",
     "editions": {
-      "posture_edition": "dashboard data of 16 December 2026",
+      "posture_edition": "dashboard data of 23 December 2026",
       "aib_edition": "run of 15 December 2026",
       "ips_edition": "methodology 0.9.0; records screened from the GTA NIPO, December 2026 extract (as of 23 November 2026)"
     },
@@ -1800,8 +1800,8 @@
         "m": "best-placed trusted partner for battery recycling"
       },
       "aib_status": {
-        "v": "covered",
-        "d": "allied supply covers the need",
+        "v": "not_measured",
+        "d": "allied supply not measured",
         "src": ["neis_strategy", "neis_aib"],
         "m": "whether allied supply covers battery recycling"
       },
