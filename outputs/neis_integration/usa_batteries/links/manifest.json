@@ -2,28 +2,28 @@
   "schema": "neis-integration-links/0.2.0",
   "contract_version": "0.2.0",
   "status": "draft",
-  "inputs_id": "ni-40314a1830a5",
+  "inputs_id": "ni-d7bf1067af4b",
   "inputs": [
     {
       "id": "aib_brief",
       "module": "aib",
       "path": "dashboard/country-memos/USA/brief.facts.json",
-      "vintage": "2026-12-16T14:41:38Z",
-      "md5": "md5:a8c0b7d5ca28e6622ee0f2feb930c2c1"
+      "vintage": "2026-12-23T17:53:57Z",
+      "md5": "md5:2426dbb589263b0f3d150abe52b333a8"
     },
     {
       "id": "aib_posture",
       "module": "aib",
       "path": "dashboard/public/data/posture/manifest.json",
-      "vintage": "2026-12-16T14:41:38Z",
-      "md5": "md5:cab3c452fdbdecb9186d35fd25dd2635"
+      "vintage": "2026-12-23T17:53:57Z",
+      "md5": "md5:d71472923ca27a268e383c377ba4eed6"
     },
     {
       "id": "aib_partners",
       "module": "aib",
       "path": "diagnostics/strategic_position/partner_recs_review.csv",
-      "vintage": "2026-12-11T12:21:10-05:00",
-      "md5": "md5:a41cefb2589c3c6bf82ed4805cb1af6e"
+      "vintage": "2026-12-23T16:07:27-05:00",
+      "md5": "md5:e7903046d5cf9e831c301e56df6e1b52"
     },
     {
       "id": "cap_mapping",
@@ -127,15 +127,15 @@
       "id": "pam_uncertainty",
       "module": "pam",
       "path": "outputs/portfolio/pilot_us/battery_chain/uncertainty_summary.csv",
-      "vintage": "2026-12-23T14:18:31-05:00",
-      "md5": "md5:a370f6b0ec38949a0238b635b4551741"
+      "vintage": "2026-12-24T07:31:28-05:00",
+      "md5": "md5:801d15ac175101f897ad690cbae2b567"
     },
     {
       "id": "pam_trade",
       "module": "pam",
       "path": "outputs/portfolio/pilot_us/battery_chain/trade_choice.csv",
-      "vintage": "2026-12-23T14:18:31-05:00",
-      "md5": "md5:bfc73e7f6537c9872b2599e393ae4778"
+      "vintage": "2026-12-24T07:31:28-05:00",
+      "md5": "md5:380350d3707631cd9d9ea96993520d69"
     },
     {
       "id": "memo_support",
@@ -176,7 +176,7 @@
       "id": "portfolios",
       "module": "integration",
       "path": "config/neis_integration/usa_batteries/portfolios.yml",
-      "vintage": "2026-12-23T14:18:31-05:00",
+      "vintage": "2026-12-24T07:31:28-05:00",
       "md5": "md5:ae9780bf7549a36168c6565c8ee60bc6"
     },
     {
@@ -190,7 +190,7 @@
   "tables": [
     {
       "file": "capability_links.csv",
-      "md5": "md5:8ee2bf3e05239bff6109a555f27fbf8c"
+      "md5": "md5:c581fce993661aa919d1a9962a211d07"
     },
     {
       "file": "requirement_links.csv",
