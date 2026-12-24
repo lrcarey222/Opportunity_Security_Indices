@@ -1,21 +1,21 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "DEU",
-  "src_sha256": "36503b5be025805f356166666623537514f9af0baed64a61b7b92560e16073ad",
-  "facts_sha256": "d4a42bcc171620630742ae0f249722b65036c50ec0b52e7e8f3f93f92755b3aa",
-  "claims_sha256": "1558ee06212dff8ecc4f48316bb8dd474b49fdff8a88d021ef6403eff1b49dd7",
-  "words": 2615,
+  "src_sha256": "4759114057615b95bc9809da934682993b6a73f91dbaaa470c4e33eafe5ef93d",
+  "facts_sha256": "8bedbe372197ec97e7381f434f0b2667422eb4731727b4e842637b76ebcd4137",
+  "claims_sha256": "1b1496513ed3f2e774f31294d3481192e3887db44ed2e127ec4f64cdda504583",
+  "words": 2625,
   "words_tables": 1866,
   "words_sections": {
-    "1": 467,
+    "1": 472,
     "2": 776,
-    "3": 288,
+    "3": 293,
     "4": 382,
     "5": 218,
     "6": 139,
     "7": 345
   },
-  "n_claims": 1163,
+  "n_claims": 1164,
   "n_sentences": 1251,
   "n_errors": 0,
   "n_warnings": 9,
@@ -88,7 +88,7 @@
       "id": "l9",
       "severity": "warning",
       "check": "words",
-      "detail": "main text 2615 words (aim 1800-2600)",
+      "detail": "main text 2625 words (aim 1800-2600)",
       "section": null,
       "sentence_id": null
     }

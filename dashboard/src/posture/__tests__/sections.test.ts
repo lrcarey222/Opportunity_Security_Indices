@@ -231,6 +231,16 @@ describe('Allied Strategy (spec XVI)', () => {
     expect([own.status, own.gaps]).toEqual(['gap', ['only one credible supplier exists', 'capability evidence is weak']]);
   });
 
+  it('a node with no figure for allied capacity reads not measured, never covered', () => {
+    const doc = fixtureDetail();
+    Object.assign((doc.cells as Record<string, unknown>[])[0], { partner_gap_reasons: 'excessive_concentration', partner_aib_status: 'not_measured' });
+    const [row] = alliedRows(aaa, checkPostureDetail(doc), core.division, names, net);
+    expect([row.key, row.status, row.gaps]).toEqual(['Batteries|Extraction', 'not_measured', ['concentration remains excessive']]);
+    // before the detail is in, the allied division decides: a blank world share is not cover either, a measured one is
+    const division = (alliedWorldShare: number | null) => core.division.map((n) => (n.tech === 'Batteries' && n.stage === 'Extraction' ? { ...n, alliedWorldShare } : n));
+    expect([null, 0.6].map((v) => alliedRows(aaa, null, division(v), names, net)[0].status)).toEqual(['not_measured', 'covered']);
+  });
+
   it('the opening sentence is computed from the rows', () => {
     expect(alliedSentence('Aland', aaa, alliedRows(aaa, detail, core.division, names, net))).toBe(
       "1 of Aland's 7 priority nodes is better solved through allies; 2 Secure nodes also depend on trusted foreign capacity.",

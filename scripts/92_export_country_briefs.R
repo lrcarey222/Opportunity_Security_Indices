@@ -12,7 +12,9 @@
 #
 # Options: --memo-dir (dashboard/country-memos), --out-dir (dashboard/public/data/country), --posture-dir
 # (dashboard/public/data/posture), --aib-dir (dashboard/public/data/aib), --edge <msedge.exe>, --python
-# <python.exe>. Inputs are the published dashboard bundles (run after scripts/84, 88 and 91). Per country,
+# <python.exe>, --policy-dir (dashboard/public/data/policy-strength/explorer) and --policy-records-dir
+# (data/reference/industrial_policy): pass both, from one commit, to keep a brief on an earlier policy edition.
+# Inputs are the published dashboard bundles (run after scripts/84, 88 and 91). Per country,
 # dashboard/country-memos/<ISO3>/ holds brief.src.md (the writer's), brief.facts.json, brief.lint.json and
 # brief.claims.json (written here) and brief.verify.json (the verifier's). Publication writes
 # memo-<ISO3>.<h8>.{json,pdf,docx,md} and the figures memo-<ISO3>-f<n>.<h8>.{svg,png} into --out-dir and
@@ -107,13 +109,14 @@ treat_as_allied <- as.character(unlist(yaml::read_yaml(file.path(repo_root, "con
 # by default the versioned snapshot in outputs/federal_spending (gzipped, see its README)
 pol_in <- NULL
 ps_dir <- abs_path(arg_value("--policy-dir", "dashboard/public/data/policy-strength/explorer"))
+records_dir <- abs_path(arg_value("--policy-records-dir", "data/reference/industrial_policy"))
 ps_ix_p <- file.path(ps_dir, "index.json")
 if (file.exists(ps_ix_p)) {
   ps_ix <- read_json(ps_ix_p)
   if (!is.null(ps_ix$countries[[iso3]])) {
     slice <- read_json(file.path(ps_dir, ps_ix$countries[[iso3]]))
     means <- vapply(names(ps_ix$countries), function(k) as.numeric(read_json(file.path(ps_dir, ps_ix$countries[[k]]))$mean_strength %||% NA), 0)
-    rec_p <- file.path(repo_root, "data", "reference", "industrial_policy", slice$set, "records.yml")
+    rec_p <- file.path(records_dir, slice$set, "records.yml")
     records <- if (file.exists(rec_p)) yaml::read_yaml(rec_p)$records else list()
     lenses <- yaml::read_yaml(file.path(repo_root, "config", "policy_module", "goal_lenses.yml"))
     pol_in <- list(slice = slice, means = means, records = records, lenses = lenses)

@@ -90,7 +90,7 @@
       "id": "c8",
       "section": 1,
       "sentence_id": "s1.20",
-      "sentence": "Battery and EV minerals from trusted producers such as Canada, the United States and Australia; allied supply covers the need.",
+      "sentence": "Battery and EV minerals from trusted producers such as Canada, the United States and Australia; how much of the need they can meet is not measured.",
       "path": "cells.batteries-extraction.partners",
       "filter": null,
       "v": ["Canada", "the United States", "Australia"],
@@ -270,7 +270,7 @@
       "id": "c23",
       "section": 2,
       "sentence_id": "s2.17",
-      "sentence": "Offtake and co-investment with allies such as Australia, the United States and Japan, where allied supply covers the need; stockpiles; adversary-source limits, phased in as trusted supply qualifies.",
+      "sentence": "Offtake and co-investment with allies such as Australia, the United States and Japan, where allied supply falls short; stockpiles; adversary-source limits, phased in as trusted supply qualifies.",
       "path": "cells.electric-vehicles-refining.partners",
       "filter": null,
       "v": ["Australia", "the United States", "Japan"],
@@ -1026,7 +1026,7 @@
       "id": "c86",
       "section": 2,
       "sentence_id": "s2.57",
-      "sentence": "France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia; allied supply covers the need.",
+      "sentence": "France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia.",
       "path": "cells.batteries-extraction.share",
       "filter": null,
       "v": 0,
@@ -1038,7 +1038,7 @@
       "id": "c87",
       "section": 2,
       "sentence_id": "s2.57",
-      "sentence": "France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia; allied supply covers the need.",
+      "sentence": "France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia.",
       "path": "cells.batteries-extraction.partners",
       "filter": null,
       "v": ["Canada", "the United States", "Australia"],
@@ -1049,8 +1049,8 @@
     {
       "id": "c88",
       "section": 2,
-      "sentence_id": "s2.58",
-      "sentence": "Its largest supplier today, Gabon, a member of the trusted network, is not among them.",
+      "sentence_id": "s2.59",
+      "sentence": "France's largest supplier today, Gabon, a member of the trusted network, is not among them.",
       "path": "cells.batteries-extraction.top_supplier",
       "filter": null,
       "v": "GAB",
@@ -1061,7 +1061,7 @@
     {
       "id": "c89",
       "section": 2,
-      "sentence_id": "s2.59",
+      "sentence_id": "s2.60",
       "sentence": "Waste-oil recovery reads Partner on low confidence, a review case.",
       "path": "cells.oil-recovery.name",
       "filter": "cap",
@@ -1073,7 +1073,7 @@
     {
       "id": "c90",
       "section": 2,
-      "sentence_id": "s2.59",
+      "sentence_id": "s2.60",
       "sentence": "Waste-oil recovery reads Partner on low confidence, a review case.",
       "path": "cells.oil-recovery.review",
       "filter": null,
@@ -1085,7 +1085,7 @@
     {
       "id": "c91",
       "section": 2,
-      "sentence_id": "s2.66",
+      "sentence_id": "s2.67",
       "sentence": "Uranium conversion & enrichment",
       "path": "shared.uranium-conversion-and-enrichment.label",
       "filter": "cap",
@@ -1097,7 +1097,7 @@
     {
       "id": "c92",
       "section": 2,
-      "sentence_id": "s2.67",
+      "sentence_id": "s2.68",
       "sentence": "uranium mining (Watch) and uranium conversion and enrichment (Preserve)",
       "path": "shared.uranium-conversion-and-enrichment.steps",
       "filter": null,
@@ -1109,7 +1109,7 @@
     {
       "id": "c93",
       "section": 2,
-      "sentence_id": "s2.68",
+      "sentence_id": "s2.69",
       "sentence": "The choices differ within the same technology with each step's own measures (uranium mining: need 99, value 43, position 0; uranium conversion and enrichment: need 61, value 64, position 95)",
       "path": "shared.uranium-conversion-and-enrichment.reading",
       "filter": "cap",
@@ -1121,7 +1121,7 @@
     {
       "id": "c94",
       "section": 2,
-      "sentence_id": "s2.69",
+      "sentence_id": "s2.70",
       "sentence": "Supplier: 12% of world exports or production of uranium conversion & enrichment (the AIB measure of the product, not a step's share)",
       "path": "shared.uranium-conversion-and-enrichment.aib_role",
       "filter": "cap",
@@ -1133,7 +1133,7 @@
     {
       "id": "c95",
       "section": 2,
-      "sentence_id": "s2.70",
+      "sentence_id": "s2.71",
       "sentence": "AC generators",
       "path": "shared.ac-generators.label",
       "filter": "cap",
@@ -1145,7 +1145,7 @@
     {
       "id": "c96",
       "section": 2,
-      "sentence_id": "s2.71",
+      "sentence_id": "s2.72",
       "sentence": "drilling rigs, tankers and oil equipment (Watch) and blades, towers and nacelle parts (Preserve)",
       "path": "shared.ac-generators.steps",
       "filter": null,
@@ -1157,7 +1157,7 @@
     {
       "id": "c97",
       "section": 2,
-      "sentence_id": "s2.72",
+      "sentence_id": "s2.73",
       "sentence": "The choices differ across technologies with each step's own measures (drilling rigs, tankers and oil equipment: need 42, value 54, position 46; blades, towers and nacelle parts: need 33, value 71, position 86)",
       "path": "shared.ac-generators.reading",
       "filter": "cap",
@@ -1169,7 +1169,7 @@
     {
       "id": "c98",
       "section": 2,
-      "sentence_id": "s2.73",
+      "sentence_id": "s2.74",
       "sentence": "Allies need new capacity here (BUILD); supplier: 6% of world exports or production of AC generators (the product behind its lead role in Permanent Magnets & Drive Systems)",
       "path": "shared.ac-generators.aib_role",
       "filter": "cap",
@@ -1181,7 +1181,7 @@
     {
       "id": "c99",
       "section": 2,
-      "sentence_id": "s2.74",
+      "sentence_id": "s2.75",
       "sentence": "Accumulator parts & separators",
       "path": "shared.accumulator-parts-and-separators.label",
       "filter": "cap",
@@ -1193,7 +1193,7 @@
     {
       "id": "c100",
       "section": 2,
-      "sentence_id": "s2.75",
+      "sentence_id": "s2.76",
       "sentence": "battery components (Preserve, review: low confidence) and EV drivetrain components (Catch Up)",
       "path": "shared.accumulator-parts-and-separators.steps",
       "filter": null,
@@ -1205,7 +1205,7 @@
     {
       "id": "c101",
       "section": 2,
-      "sentence_id": "s2.76",
+      "sentence_id": "s2.77",
       "sentence": "Catch Up; the Preserve call is a review case",
       "path": "shared.accumulator-parts-and-separators.reading",
       "filter": "cap",
@@ -1217,7 +1217,7 @@
     {
       "id": "c102",
       "section": 2,
-      "sentence_id": "s2.77",
+      "sentence_id": "s2.78",
       "sentence": "Allies need new capacity here (BUILD); no supplier role",
       "path": "shared.accumulator-parts-and-separators.aib_role",
       "filter": "cap",
@@ -1229,7 +1229,7 @@
     {
       "id": "c103",
       "section": 2,
-      "sentence_id": "s2.78",
+      "sentence_id": "s2.79",
       "sentence": "Electricity meters",
       "path": "shared.electricity-meters.label",
       "filter": "cap",
@@ -1241,7 +1241,7 @@
     {
       "id": "c104",
       "section": 2,
-      "sentence_id": "s2.79",
+      "sentence_id": "s2.80",
       "sentence": "transformers, switchgear and cables (Catch Up, review: low confidence); PV modules and inverters (Catch Up, review: low confidence); and wind turbines (Preserve)",
       "path": "shared.electricity-meters.steps",
       "filter": null,
@@ -1253,7 +1253,7 @@
     {
       "id": "c105",
       "section": 2,
-      "sentence_id": "s2.80",
+      "sentence_id": "s2.81",
       "sentence": "Preserve; the Catch Up calls are a review case",
       "path": "shared.electricity-meters.reading",
       "filter": "cap",
@@ -1265,7 +1265,7 @@
     {
       "id": "c106",
       "section": 2,
-      "sentence_id": "s2.81",
+      "sentence_id": "s2.82",
       "sentence": "Allies need new capacity here (BUILD); no supplier role",
       "path": "shared.electricity-meters.aib_role",
       "filter": "cap",
@@ -1277,7 +1277,7 @@
     {
       "id": "c107",
       "section": 2,
-      "sentence_id": "s2.83",
+      "sentence_id": "s2.84",
       "sentence": "Dashed lines mark the value bar (60) and the top quarter (75).",
       "path": "meta.bars.prize",
       "filter": null,
@@ -1289,7 +1289,7 @@
     {
       "id": "c108",
       "section": 2,
-      "sentence_id": "s2.83",
+      "sentence_id": "s2.84",
       "sentence": "Dashed lines mark the value bar (60) and the top quarter (75).",
       "path": "meta.bars.cp",
       "filter": null,
@@ -1301,7 +1301,7 @@
     {
       "id": "c109",
       "section": 2,
-      "sentence_id": "s2.85",
+      "sentence_id": "s2.86",
       "sentence": "Wafers and PV cells hold a top-quarter position (85) but read Watch on low need and a value just under the bar.",
       "path": "cells.solar-components.name",
       "filter": "cap",
@@ -1313,7 +1313,7 @@
     {
       "id": "c110",
       "section": 2,
-      "sentence_id": "s2.85",
+      "sentence_id": "s2.86",
       "sentence": "Wafers and PV cells hold a top-quarter position (85) but read Watch on low need and a value just under the bar.",
       "path": "cells.solar-components.cp",
       "filter": null,
@@ -1325,7 +1325,7 @@
     {
       "id": "c111",
       "section": 2,
-      "sentence_id": "s2.91",
+      "sentence_id": "s2.92",
       "sentence": "Need for wafers and cells is low (18), their trade codes include chip-industry codes, and their cell layers read Preserve only on the step's position (85), which those codes inflate.",
       "path": "cells.solar-components.need",
       "filter": null,
@@ -1337,7 +1337,7 @@
     {
       "id": "c112",
       "section": 2,
-      "sentence_id": "s2.91",
+      "sentence_id": "s2.92",
       "sentence": "Need for wafers and cells is low (18), their trade codes include chip-industry codes, and their cell layers read Preserve only on the step's position (85), which those codes inflate.",
       "path": "cells.solar-components.cp",
       "filter": null,
@@ -1349,7 +1349,7 @@
     {
       "id": "c113",
       "section": 2,
-      "sentence_id": "s2.92",
+      "sentence_id": "s2.93",
       "sentence": "France has no measurable position in polysilicon refining (0), and its solar-grade layer's Catch Up rests on the step's export share alone.",
       "path": "cells.solar-refining.cp",
       "filter": null,
@@ -1361,7 +1361,7 @@
     {
       "id": "c114",
       "section": 2,
-      "sentence_id": "s2.95",
+      "sentence_id": "s2.96",
       "sentence": "Yet 7 economies count France as their best-placed trusted partner for coal-plant equipment, where it holds 9% of world supply: a supplier role to keep reliable through competition, not a fence.",
       "path": "aib.recommended_by.coal-assembly.n",
       "filter": null,
@@ -1373,7 +1373,7 @@
     {
       "id": "c115",
       "section": 2,
-      "sentence_id": "s2.95",
+      "sentence_id": "s2.96",
       "sentence": "Yet 7 economies count France as their best-placed trusted partner for coal-plant equipment, where it holds 9% of world supply: a supplier role to keep reliable through competition, not a fence.",
       "path": "cells.coal-assembly.name",
       "filter": null,
@@ -1385,7 +1385,7 @@
     {
       "id": "c116",
       "section": 2,
-      "sentence_id": "s2.95",
+      "sentence_id": "s2.96",
       "sentence": "Yet 7 economies count France as their best-placed trusted partner for coal-plant equipment, where it holds 9% of world supply: a supplier role to keep reliable through competition, not a fence.",
       "path": "cells.coal-assembly.share",
       "filter": null,
@@ -1397,7 +1397,7 @@
     {
       "id": "c117",
       "section": 2,
-      "sentence_id": "s2.97",
+      "sentence_id": "s2.98",
       "sentence": "Need is very high (99), and Kazakhstan, the largest potentially coercive supplier, provides 34% of imports.",
       "path": "cells.nuclear-extraction.need",
       "filter": null,
@@ -1409,7 +1409,7 @@
     {
       "id": "c118",
       "section": 2,
-      "sentence_id": "s2.97",
+      "sentence_id": "s2.98",
       "sentence": "Need is very high (99), and Kazakhstan, the largest potentially coercive supplier, provides 34% of imports.",
       "path": "cells.nuclear-extraction.top_supplier",
       "filter": null,
@@ -1421,7 +1421,7 @@
     {
       "id": "c119",
       "section": 2,
-      "sentence_id": "s2.97",
+      "sentence_id": "s2.98",
       "sentence": "Need is very high (99), and Kazakhstan, the largest potentially coercive supplier, provides 34% of imports.",
       "path": "cells.nuclear-extraction.top_supplier_share",
       "filter": null,
@@ -1926,7 +1926,7 @@
       "id": "c161",
       "section": 3,
       "sentence_id": "s3.43",
-      "sentence": "France relies on partners in battery minerals and in magnets, and in both the AIB finds that allied supply covers the need, for magnets from Australia, the United States and Japan.",
+      "sentence": "France relies on partners in battery minerals, where allied supply is not measured, and in magnets, where it falls short and comes from Australia, the United States and Japan.",
       "path": "cells.electric-vehicles-refining.partners",
       "filter": null,
       "v": ["Australia", "the United States", "Japan"],
@@ -3882,11 +3882,11 @@
       "id": "c324",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -13134,11 +13134,11 @@
       "id": "c1095",
       "section": 0,
       "sentence_id": "a.834",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.batteries-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers battery mineral mining"
     },
@@ -13254,11 +13254,11 @@
       "id": "c1105",
       "section": 0,
       "sentence_id": "a.844",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.electric-vehicles-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers EV mineral mining"
     },
@@ -13974,11 +13974,11 @@
       "id": "c1165",
       "section": 0,
       "sentence_id": "a.914",
-      "sentence": "16 December 2026",
+      "sentence": "23 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -14174,7 +14174,7 @@
       "id": "s1.20",
       "section": 1,
       "kind": "choice",
-      "text": "Battery and EV minerals from trusted producers such as Canada, the United States and Australia; allied supply covers the need."
+      "text": "Battery and EV minerals from trusted producers such as Canada, the United States and Australia; how much of the need they can meet is not measured."
     },
     {
       "id": "s1.21",
@@ -14360,7 +14360,7 @@
       "id": "s2.17",
       "section": 2,
       "kind": "td",
-      "text": "Offtake and co-investment with allies such as Australia, the United States and Japan, where allied supply covers the need; stockpiles; adversary-source limits, phased in as trusted supply qualifies."
+      "text": "Offtake and co-investment with allies such as Australia, the United States and Japan, where allied supply falls short; stockpiles; adversary-source limits, phased in as trusted supply qualifies."
     },
     {
       "id": "s2.18",
@@ -14600,250 +14600,256 @@
       "id": "s2.57",
       "section": 2,
       "kind": "p",
-      "text": "France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia; allied supply covers the need."
+      "text": "France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia."
     },
     {
       "id": "s2.58",
       "section": 2,
       "kind": "p",
-      "text": "Its largest supplier today, Gabon, a member of the trusted network, is not among them."
+      "text": "How much of the need they can meet is not measured."
     },
     {
       "id": "s2.59",
       "section": 2,
       "kind": "p",
-      "text": "Waste-oil recovery reads Partner on low confidence, a review case."
+      "text": "France's largest supplier today, Gabon, a member of the trusted network, is not among them."
     },
     {
       "id": "s2.60",
       "section": 2,
       "kind": "p",
-      "text": "Shared capabilities."
+      "text": "Waste-oil recovery reads Partner on low confidence, a review case."
     },
     {
       "id": "s2.61",
       "section": 2,
       "kind": "p",
-      "text": "Some capabilities sit in several technology chains with different calls; the table keeps the national reading apart from what allies rely on France for."
+      "text": "Shared capabilities."
     },
     {
       "id": "s2.62",
       "section": 2,
-      "kind": "th",
-      "text": "Shared capability"
+      "kind": "p",
+      "text": "Some capabilities sit in several technology chains with different calls; the table keeps the national reading apart from what allies rely on France for."
     },
     {
       "id": "s2.63",
       "section": 2,
       "kind": "th",
-      "text": "Steps and their choices"
+      "text": "Shared capability"
     },
     {
       "id": "s2.64",
       "section": 2,
       "kind": "th",
-      "text": "National reading"
+      "text": "Steps and their choices"
     },
     {
       "id": "s2.65",
       "section": 2,
       "kind": "th",
-      "text": "AIB role"
+      "text": "National reading"
     },
     {
       "id": "s2.66",
       "section": 2,
-      "kind": "gtd",
-      "text": "Uranium conversion & enrichment"
+      "kind": "th",
+      "text": "AIB role"
     },
     {
       "id": "s2.67",
       "section": 2,
       "kind": "gtd",
-      "text": "uranium mining (Watch) and uranium conversion and enrichment (Preserve)"
+      "text": "Uranium conversion & enrichment"
     },
     {
       "id": "s2.68",
       "section": 2,
       "kind": "gtd",
-      "text": "The choices differ within the same technology with each step's own measures (uranium mining: need 99, value 43, position 0; uranium conversion and enrichment: need 61, value 64, position 95)"
+      "text": "uranium mining (Watch) and uranium conversion and enrichment (Preserve)"
     },
     {
       "id": "s2.69",
       "section": 2,
       "kind": "gtd",
-      "text": "Supplier: 12% of world exports or production of uranium conversion & enrichment (the AIB measure of the product, not a step's share)"
+      "text": "The choices differ within the same technology with each step's own measures (uranium mining: need 99, value 43, position 0; uranium conversion and enrichment: need 61, value 64, position 95)"
     },
     {
       "id": "s2.70",
       "section": 2,
       "kind": "gtd",
-      "text": "AC generators"
+      "text": "Supplier: 12% of world exports or production of uranium conversion & enrichment (the AIB measure of the product, not a step's share)"
     },
     {
       "id": "s2.71",
       "section": 2,
       "kind": "gtd",
-      "text": "drilling rigs, tankers and oil equipment (Watch) and blades, towers and nacelle parts (Preserve)"
+      "text": "AC generators"
     },
     {
       "id": "s2.72",
       "section": 2,
       "kind": "gtd",
-      "text": "The choices differ across technologies with each step's own measures (drilling rigs, tankers and oil equipment: need 42, value 54, position 46; blades, towers and nacelle parts: need 33, value 71, position 86)"
+      "text": "drilling rigs, tankers and oil equipment (Watch) and blades, towers and nacelle parts (Preserve)"
     },
     {
       "id": "s2.73",
       "section": 2,
       "kind": "gtd",
-      "text": "Allies need new capacity here (BUILD); supplier: 6% of world exports or production of AC generators (the product behind its lead role in Permanent Magnets & Drive Systems)"
+      "text": "The choices differ across technologies with each step's own measures (drilling rigs, tankers and oil equipment: need 42, value 54, position 46; blades, towers and nacelle parts: need 33, value 71, position 86)"
     },
     {
       "id": "s2.74",
       "section": 2,
       "kind": "gtd",
-      "text": "Accumulator parts & separators"
+      "text": "Allies need new capacity here (BUILD); supplier: 6% of world exports or production of AC generators (the product behind its lead role in Permanent Magnets & Drive Systems)"
     },
     {
       "id": "s2.75",
       "section": 2,
       "kind": "gtd",
-      "text": "battery components (Preserve, review: low confidence) and EV drivetrain components (Catch Up)"
+      "text": "Accumulator parts & separators"
     },
     {
       "id": "s2.76",
       "section": 2,
       "kind": "gtd",
-      "text": "Catch Up; the Preserve call is a review case"
+      "text": "battery components (Preserve, review: low confidence) and EV drivetrain components (Catch Up)"
     },
     {
       "id": "s2.77",
       "section": 2,
       "kind": "gtd",
-      "text": "Allies need new capacity here (BUILD); no supplier role"
+      "text": "Catch Up; the Preserve call is a review case"
     },
     {
       "id": "s2.78",
       "section": 2,
       "kind": "gtd",
-      "text": "Electricity meters"
+      "text": "Allies need new capacity here (BUILD); no supplier role"
     },
     {
       "id": "s2.79",
       "section": 2,
       "kind": "gtd",
-      "text": "transformers, switchgear and cables (Catch Up, review: low confidence); PV modules and inverters (Catch Up, review: low confidence); and wind turbines (Preserve)"
+      "text": "Electricity meters"
     },
     {
       "id": "s2.80",
       "section": 2,
       "kind": "gtd",
-      "text": "Preserve; the Catch Up calls are a review case"
+      "text": "transformers, switchgear and cables (Catch Up, review: low confidence); PV modules and inverters (Catch Up, review: low confidence); and wind turbines (Preserve)"
     },
     {
       "id": "s2.81",
       "section": 2,
       "kind": "gtd",
-      "text": "Allies need new capacity here (BUILD); no supplier role"
+      "text": "Preserve; the Catch Up calls are a review case"
     },
     {
       "id": "s2.82",
       "section": 2,
-      "kind": "caption",
-      "text": "Producing steps with both measures (recovery has no position measure)."
+      "kind": "gtd",
+      "text": "Allies need new capacity here (BUILD); no supplier role"
     },
     {
       "id": "s2.83",
       "section": 2,
       "kind": "caption",
-      "text": "Dashed lines mark the value bar (60) and the top quarter (75)."
+      "text": "Producing steps with both measures (recovery has no position measure)."
     },
     {
       "id": "s2.84",
       "section": 2,
       "kind": "caption",
-      "text": "Enrichment, the nuclear manufacturing steps and the wind steps sit in the upper right; battery materials and rare-earth refining sit on the bottom axis, with no measurable position."
+      "text": "Dashed lines mark the value bar (60) and the top quarter (75)."
     },
     {
       "id": "s2.85",
       "section": 2,
       "kind": "caption",
-      "text": "Wafers and PV cells hold a top-quarter position (85) but read Watch on low need and a value just under the bar."
+      "text": "Enrichment, the nuclear manufacturing steps and the wind steps sit in the upper right; battery materials and rare-earth refining sit on the bottom axis, with no measurable position."
     },
     {
       "id": "s2.86",
       "section": 2,
       "kind": "caption",
-      "text": "Hollow markers are review cases."
+      "text": "Wafers and PV cells hold a top-quarter position (85) but read Watch on low need and a value just under the bar."
     },
     {
       "id": "s2.87",
+      "section": 2,
+      "kind": "caption",
+      "text": "Hollow markers are review cases."
+    },
+    {
+      "id": "s2.88",
       "section": 2,
       "kind": "h3",
       "text": "Low fence — what not to prioritize"
     },
     {
-      "id": "s2.88",
+      "id": "s2.89",
       "section": 2,
       "kind": "p",
       "text": "A credible strategy also says what not to localize."
     },
     {
-      "id": "s2.89",
+      "id": "s2.90",
       "section": 2,
       "kind": "p",
       "text": "Watch is not a failure: it means affordable, diversified access matters more than domestic production."
     },
     {
-      "id": "s2.90",
+      "id": "s2.91",
       "section": 2,
       "kind": "li",
       "text": "Wafers and PV cells, and polysilicon refining."
     },
     {
-      "id": "s2.91",
+      "id": "s2.92",
       "section": 2,
       "kind": "li",
       "text": "Need for wafers and cells is low (18), their trade codes include chip-industry codes, and their cell layers read Preserve only on the step's position (85), which those codes inflate."
     },
     {
-      "id": "s2.92",
+      "id": "s2.93",
       "section": 2,
       "kind": "li",
       "text": "France has no measurable position in polysilicon refining (0), and its solar-grade layer's Catch Up rests on the step's export share alone."
     },
     {
-      "id": "s2.93",
+      "id": "s2.94",
       "section": 2,
       "kind": "li",
       "text": "Gas, oil and coal plant equipment."
     },
     {
-      "id": "s2.94",
+      "id": "s2.95",
       "section": 2,
       "kind": "li",
       "text": "Need is low, value below the bar and positions below the top quarter."
     },
     {
-      "id": "s2.95",
+      "id": "s2.96",
       "section": 2,
       "kind": "li",
       "text": "Yet 7 economies count France as their best-placed trusted partner for coal-plant equipment, where it holds 9% of world supply: a supplier role to keep reliable through competition, not a fence."
     },
     {
-      "id": "s2.96",
+      "id": "s2.97",
       "section": 2,
       "kind": "li",
       "text": "Uranium mining."
     },
     {
-      "id": "s2.97",
+      "id": "s2.98",
       "section": 2,
       "kind": "li",
       "text": "Need is very high (99), and Kazakhstan, the largest potentially coercive supplier, provides 34% of imports."
     },
     {
-      "id": "s2.98",
+      "id": "s2.99",
       "section": 2,
       "kind": "li",
       "text": "Yet the step reads Watch, a large, commoditized yard where France has no mines: buy from a diversified base of trusted producers."
@@ -15104,7 +15110,7 @@
       "id": "s3.43",
       "section": 3,
       "kind": "p",
-      "text": "France relies on partners in battery minerals and in magnets, and in both the AIB finds that allied supply covers the need, for magnets from Australia, the United States and Japan."
+      "text": "France relies on partners in battery minerals, where allied supply is not measured, and in magnets, where it falls short and comes from Australia, the United States and Japan."
     },
     {
       "id": "s3.44",
@@ -15974,7 +15980,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -20966,7 +20972,7 @@
       "id": "a.834",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.835",
@@ -21026,7 +21032,7 @@
       "id": "a.844",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.845",
@@ -21446,7 +21452,7 @@
       "id": "a.914",
       "section": 0,
       "kind": "gtd",
-      "text": "16 December 2026"
+      "text": "23 December 2026"
     },
     {
       "id": "a.915",

@@ -1,7 +1,7 @@
 // Allied Strategy (spec XVI; design 5b), presentational: the economy's needs that allies should meet. It
 // opens with a sentence computed from the outputs ("2 of Aland's priority nodes are better solved through
 // allies; 1 Secure node also depends on trusted foreign capacity"), then one row per node: country need ->
-// recommended partner(s) -> why -> AIB status (covered or gap), with the gap logic in words (no trusted
+// recommended partner(s) -> why -> AIB status (covered, gap or not measured), with the gap logic in words (no trusted
 // supplier, only one credible supplier, weak capability evidence, insufficient allied capacity, excessive
 // concentration) and an honest "no credible allied solution yet" where there is none: not every Partner
 // choice has a solution. The rows are the canonical partner outputs (sections.ts alliedRows over the core,
@@ -23,7 +23,7 @@ import { countryNames, pct, postureCsvText, postureProvenance } from './derive.t
 import { deliveryWords, RATIONALE_LABEL, stageDisplay } from './grammar.ts';
 import { Swatch } from './PostureLegend.tsx';
 import { networkOf, noEligibleWords, OUTSIDE_NETWORK, OUTSIDE_SUPPLIERS_LABEL } from './partnerEligibility.ts';
-import { alliedRows, alliedSentence, type AlliedRow } from './sections.ts';
+import { alliedRows, alliedSentence, NO_CAPACITY_FIGURE, type AlliedRow } from './sections.ts';
 
 export const ALLIED_STRATEGY_TITLE = 'Allied Strategy';
 export const EXPLORE_PARTNERSHIPS = 'Explore all partnership analysis';
@@ -51,13 +51,14 @@ export interface AlliedStrategyProps {
   className?: string;
 }
 
-const STATUS_WORD: Record<AlliedRow['status'], string> = { covered: 'Covered', gap: 'Gap', not_mapped: 'Not mapped' };
+const STATUS_WORD: Record<AlliedRow['status'], string> = { covered: 'Covered', gap: 'Gap', not_measured: 'Not measured', not_mapped: 'Not mapped' };
 
 /** The AIB status of a row in words, with its gap logic. */
 export function alliedStatusWords(r: AlliedRow): string {
   if (r.noSolution) return `Gap: no credible allied solution yet${r.gaps.length ? ` (${r.gaps.join('; ')})` : ''}`;
   if (r.status === 'gap') return `Gap${r.gaps.length ? `: ${r.gaps.join('; ')}` : ''}`;
   if (r.status === 'covered') return `Covered${r.gaps.length ? ` (note: ${r.gaps.join('; ')})` : ''}`;
+  if (r.status === 'not_measured') return `Not measured: ${NO_CAPACITY_FIGURE}${r.gaps.length ? ` (note: ${r.gaps.join('; ')})` : ''}`;
   return 'Not mapped in the allied division';
 }
 
@@ -89,6 +90,7 @@ export function AlliedStrategy({
     statusWords: alliedStatusWords(r),
   }));
   const gaps = rows.filter((r) => r.status === 'gap').length;
+  const unmeasured = rows.filter((r) => r.status === 'not_measured').length;
   const prov = postureProvenance(core);
   return (
     <div className={className}>
@@ -97,7 +99,7 @@ export function AlliedStrategy({
         title={title}
         badge={showBasis ? <PostureBasisTag note={null} /> : undefined}
         sub={<span data-testid="allied-sentence">{sentence}</span>}
-        summary={`${sentence} ${rows.length} nodes listed; ${gaps} with an AIB gap.`}
+        summary={`${sentence} ${rows.length} nodes listed; ${gaps} with an AIB gap${unmeasured ? `; ${unmeasured} not measured` : ''}.`}
         table={() => <TableView rows={rows} cols={COLS} caption={`${name}: needs met with allies`} rowKey={(r) => r.key} onRowClick={(r) => onOpen(r.key)} selectedKey={selected} pageSize={50} />}
         csv={() => ({
           name: `${name} allied strategy`,
@@ -116,7 +118,8 @@ export function AlliedStrategy({
           <p>
             Rows: every Partner node, and every Secure node whose delivery leans on trusted foreign capacity (allied or mixed). Only members of the trusted network are recommended;
             other suppliers the model ranks are listed as {OUTSIDE_NETWORK}. AIB status is the{' '}
-            <Term id={POSTURE_TERMS.aibGap}>allied division&apos;s</Term> coverage of the node: covered when a credible trusted holder and backups exist.
+            <Term id={POSTURE_TERMS.aibGap}>allied division&apos;s</Term> coverage of the node: covered when a credible trusted holder and backups exist, not measured when there is{' '}
+            {NO_CAPACITY_FIGURE}.
           </p>
         }
       >
@@ -181,6 +184,7 @@ export function AlliedStrategy({
                       <p className={`text-sm ${r.status === 'gap' ? 'text-signal' : 'text-paper'}`} data-testid="allied-status">
                         {r.noSolution ? 'Gap · no credible allied solution yet' : STATUS_WORD[r.status]}
                       </p>
+                      {r.status === 'not_measured' && <p className="text-xs text-paper-dim">{NO_CAPACITY_FIGURE}</p>}
                       {r.gaps.length > 0 && (
                         <ul className="text-xs text-paper-dim" data-testid="allied-gaps">
                           {r.gaps.map((g) => (
