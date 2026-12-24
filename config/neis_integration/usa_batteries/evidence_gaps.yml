@@ -50,10 +50,10 @@ gaps:
      gap: "The Explorer gives both chemistries one choice for cathode and one for cells.",
      effect: "Preserve fits nickel cells, which are established. Most US LFP lines opened after 2024.",
      closes_with: "Split both layers by chemistry."}
-  - {id: EG-13, topic: "Blank allied capacity read as covered", owner: aib, questions: [1], capabilities: [US_GRAPHITE], priority: medium,
-     gap: "Where no capacity figure exists, the Explorer reports allied supply as covered.",
-     effect: "This produced the graphite conflict in the battery memo. It is fixed for refining only.",
-     closes_with: "Report a blank as not measured."}
+  - {id: EG-13, topic: "Allied mining capacity", owner: aib, questions: [1], capabilities: [US_GRAPHITE], priority: medium,
+     gap: "The Explorer has no figure for how much battery and electric car minerals trusted partners could supply. Since 23 December 2026 it says so.",
+     effect: "Nobody can say whether allied mining covers the US need. Reading an earlier blank as covered produced the graphite conflict in the battery memo.",
+     closes_with: "World supply shares by trusted producer, for each battery mineral."}
   - {id: EG-14, topic: "Allied purchase limits", owner: pam, questions: [3, 4], capabilities: [US_CAM_LFP, US_GRAPHITE], priority: medium,
      gap: "The largest allied purchases PAM allows rest on an old demand forecast and no supplier offers.",
      effect: "They cap how much of the target can be met without US plants.",
