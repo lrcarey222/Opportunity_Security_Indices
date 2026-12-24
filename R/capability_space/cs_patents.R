@@ -31,7 +31,8 @@ cs_patents_subclass <- function(cpc_group) substr(as.character(cpc_group), 1, 4)
 
 # Longest-prefix match of CPC group codes (e.g. 'Y02T10/64') against the scope list
 # (data/capability_space/concordances/patents_cpc_scope.csv: cpc_prefix, scope_id, ...).
-# Returns the scope_id of the most specific matching prefix, NA when out of scope.
+# Returns the scope_id of the most specific matching prefix, NA when out of scope. Pass only the core set
+# (cs_patents_scope_set(scope, "core")): overlay sets are matched with cs_patents_scope_match_all.
 cs_patents_scope_match <- function(cpc_group, scope) {
   cpc_group <- as.character(cpc_group)
   out <- rep(NA_character_, length(cpc_group))
@@ -42,6 +43,60 @@ cs_patents_scope_match <- function(cpc_group, scope) {
     out[hit] <- scope$scope_id[i]
   }
   out
+}
+
+# Rows of one scope set. The scope file holds the original longest-prefix partition (scope_set 'core', also
+# blank/NA or a file without the column) and overlay sets such as 'battery_stage' that are matched
+# separately (cs_patents_scope_match_all), so adding an overlay never changes the core scope counts.
+cs_patents_scope_set <- function(scope, set = "core") {
+  if (!"scope_set" %in% names(scope)) return(if (identical(set, "core")) scope else scope[0, , drop = FALSE])
+  s <- as.character(scope$scope_set)
+  s[is.na(s) | !nzchar(s)] <- "core"
+  scope[s == set, , drop = FALSE]
+}
+
+# Sort key for a CPC subgroup number. CPC subgroups order as decimal fractions ('36' < '362' < '38' <
+# '5825' < '583' < '62'), so the digits are right-padded with zeros to a fixed width and compared as strings.
+cs_patents_subgroup_key <- function(sub, width = 12L) {
+  sub <- as.character(sub)
+  out <- rep(NA_character_, length(sub))
+  ok <- !is.na(sub) & grepl("^[0-9]+$", sub) & nchar(sub) <= width
+  out[ok] <- paste0(sub[ok], strrep("0", width - nchar(sub[ok])))
+  out
+}
+
+# All scopes that each CPC group code falls in (overlapping scopes allowed). Scope rows need scope_id,
+# cpc_prefix and prefix_level; rows with prefix_level 'subtree' or 'range' also use cpc_range_end:
+# - subtree / range: same main group as cpc_prefix and subgroup in [cpc_prefix, cpc_range_end) in CPC
+#   decimal order; a blank cpc_range_end runs to the end of the main group. 'subtree' marks ranges checked
+#   to equal one group plus all its CPC descendants; 'range' marks other contiguous runs of groups.
+# - any other level: plain prefix match (startsWith), as in cs_patents_scope_match.
+# Returns a data.frame(row = index into cpc_group, scope_id), one row per (code, matching scope).
+cs_patents_scope_match_all <- function(cpc_group, scope) {
+  cpc_group <- as.character(cpc_group)
+  mg <- sub("/.*$", "", cpc_group)
+  key <- cs_patents_subgroup_key(ifelse(grepl("/", cpc_group, fixed = TRUE), sub("^[^/]*/", "", cpc_group), NA_character_))
+  end <- if ("cpc_range_end" %in% names(scope)) as.character(scope$cpc_range_end) else rep(NA_character_, nrow(scope))
+  lvl <- as.character(scope$prefix_level)
+  rows <- list()
+  for (i in seq_len(nrow(scope))) {
+    p <- as.character(scope$cpc_prefix[i])
+    if (lvl[i] %in% c("subtree", "range")) {
+      lo <- cs_patents_subgroup_key(sub("^[^/]*/", "", p))
+      hit <- mg == sub("/.*$", "", p) & !is.na(key) & key >= lo
+      if (!is.na(end[i]) && nzchar(end[i])) {
+        if (sub("/.*$", "", end[i]) != sub("/.*$", "", p)) stop("cpc_range_end outside the main group of ", p)
+        hit <- hit & key < cs_patents_subgroup_key(sub("^[^/]*/", "", end[i]))
+      }
+    } else {
+      hit <- startsWith(cpc_group, p)
+    }
+    hit[is.na(hit)] <- FALSE
+    if (any(hit)) rows[[length(rows) + 1]] <- data.frame(row = which(hit), scope_id = scope$scope_id[i], stringsAsFactors = FALSE)
+  }
+  if (!length(rows)) return(data.frame(row = integer(), scope_id = character(), stringsAsFactors = FALSE))
+  out <- do.call(rbind, rows)
+  out[order(out$row, out$scope_id), , drop = FALSE]
 }
 
 # ISO2 -> ISO3 with the curated concordance (iso2, iso3). Unknown or missing -> `unknown` ('XXX').
@@ -172,7 +227,10 @@ cs_patents_modal_country <- function(id, country, w = NULL) {
 # scope id (longest prefix); across layers it can match one per layer, so overlapping rows (e.g.
 # ADJ-H02J3 and GRD-H02J3, MAT-C22C and GRD-C22C38) never steal codes from each other. Domains must
 # belong to a single layer (cs_patents_scope_check), so domain counts never count a patent twice.
-cs_patents_scope_layer <- function(scope_id, prefixes = c(`GRD-` = "grid"), default = "auto") {
+# Layers divide the core scope set only: take cs_patents_scope_set(scope, "core") first. The battery supply-chain
+# overlay (scope_set battery_stage, ids BSC-) is matched separately and may overlap; its ids get their own label
+# here so that they can never be read as auto rows, even from the unfiltered file.
+cs_patents_scope_layer <- function(scope_id, prefixes = c(`GRD-` = "grid", `BSC-` = "battery_stage"), default = "auto") {
   scope_id <- as.character(scope_id)
   out <- rep(default, length(scope_id))
   for (p in names(prefixes)) out[!is.na(scope_id) & startsWith(scope_id, p)] <- prefixes[[p]]

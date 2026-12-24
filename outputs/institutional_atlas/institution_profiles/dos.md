@@ -11,7 +11,7 @@ Executive department; 22 U.S.C. 2651a provides its organisation (Secretary, Depu
 |---|---|---|---|---|---|
 | build_act_2018 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | 22 U.S.C. 9601 et seq. | consulted_party | in_force_amended | source_checked |
 | ustda_faa_661 | Foreign Assistance Act of 1961 section 661: Trade and Development Agency | 22 U.S.C. 2421 | consulted_party | in_force | source_checked |
-| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund |  | decision_maker | in_force | source_checked |
+| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund | P.L. 117-167 div. A sec. 102(c) | decision_maker | in_force | source_checked |
 | ecra_2018 | Export Control Reform Act of 2018 | 50 U.S.C. 4801 et seq. | consulted_party | in_force | source_checked |
 | advance_act_2024 | ADVANCE Act of 2024 (Accelerating Deployment of Versatile, Advanced Nuclear for Clean Energy) | 42 U.S.C. 2011 note | consulted_party | in_force | ai_extracted |
 | dpa_721_cfius | Defense Production Act sec. 721: Review of foreign investment (CFIUS) | 50 U.S.C. 4565 | reviewer | in_force_amended | source_checked |

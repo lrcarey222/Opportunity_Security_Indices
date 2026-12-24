@@ -1,0 +1,990 @@
+# EU Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: eu_co_agrifish
+  congress: 10
+  chamber: Council of the European Union
+  name: Agriculture and Fisheries Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 8 of the list: "Agriculture and fisheries". Its preparatory bodies cover agricultural
+    products, plants, animals, forestry and fisheries.'
+  rule_citation: Decision 2009/878/EU, annex, point 8
+  relevant_policy_functions:
+  - Agriculture
+  - Fisheries
+  - Forestry
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 8
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: F. Agriculture/Fisheries
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act. It is recorded here because it formally adopted laws in this
+      Atlas.
+- committee_id: eu_co_budget
+  congress: 10
+  chamber: Council of the European Union
+  name: Budget Committee of the Council
+  committee_kind: preparatory_body
+  formal_jurisdiction: Preparatory body D.8 of the Council, in the list of bodies of the Economic and Financial Affairs configuration.
+    The list gives its name and place, not a detailed mandate.
+  rule_citation: List of Council preparatory bodies, D.8
+  relevant_policy_functions:
+  - Annual EU budget
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2026-07-09'
+  valid_from: ''
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: D.8
+    effective_date: '2026-07-09'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is that of the list used. The start date of the body is not recorded.
+- committee_id: eu_co_comp
+  congress: 10
+  chamber: Council of the European Union
+  name: Competitiveness Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 6 of the list: "Competitiveness (internal market, industry, research and space)", including
+    tourism. Its preparatory bodies include working parties on competitiveness and growth, technical harmonisation, competition,
+    research and space.'
+  rule_citation: Decision 2009/878/EU, annex, point 6
+  relevant_policy_functions:
+  - Industry
+  - Internal market
+  - Research
+  - Space
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2010-09-16'
+  valid_from: '2010-09-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 6
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: G. Competitiveness
+    effective_date: '2010-09-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_co_coreper
+  congress: 10
+  chamber: Council of the European Union
+  name: Permanent Representatives Committee (Coreper)
+  committee_kind: preparatory_body
+  formal_jurisdiction: 'Article 19 of the Rules of Procedure of the Council: Coreper is responsible for preparing the work
+    of all the meetings of the Council and for carrying out the tasks the Council gives it. It meets as Part I and Part II.'
+  rule_citation: Decision 2009/937/EU, Annex (Rules of Procedure of the Council), art. 19
+  relevant_policy_functions:
+  - Preparation of all Council meetings
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0937_20260101
+      location: art. 19
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: A.2 and A.3
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Coreper prepares Council decisions. It does not adopt acts.
+- committee_id: eu_co_ecofin
+  congress: 10
+  chamber: Council of the European Union
+  name: Economic and Financial Affairs Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 3 of the list: "Economic and financial affairs", including budget. Its preparatory bodies
+    include the Budget Committee, working parties on own resources, taxation and the customs union, and an ad hoc working
+    party on the Carbon Border Adjustment Mechanism.'
+  rule_citation: Decision 2009/878/EU, annex, point 3
+  relevant_policy_functions:
+  - Economic policy
+  - Taxation
+  - EU budget
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 3
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: D. Ecofin/Budget
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_co_env
+  congress: 10
+  chamber: Council of the European Union
+  name: Environment Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 9 of the list: "Environment". Its preparatory bodies are the Working Party on the Environment,
+    the Working Party on International Environment Issues and an ad hoc working party on the rules of the European Chemicals
+    Agency.'
+  rule_citation: Decision 2009/878/EU, annex, point 9
+  relevant_policy_functions:
+  - Environment and climate
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 9
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: J. Environment
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_co_epsco
+  congress: 10
+  chamber: Council of the European Union
+  name: Employment, Social Policy, Health and Consumer Affairs Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 5 of the list: "Employment, social policy, health and consumer affairs". Its preparatory
+    bodies include working parties on social questions, public health, and pharmaceuticals and medical devices.'
+  rule_citation: Decision 2009/878/EU, annex, point 5
+  relevant_policy_functions:
+  - Employment and social policy
+  - Health
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 5
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: I. Employment/Social Policy/Health/Consumer Affairs
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_co_eyc
+  congress: 10
+  chamber: Council of the European Union
+  name: Education, Youth, Culture and Sport Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 10 of the list: "Education, youth, culture and sport", including audiovisual affairs.
+    Its preparatory bodies are the Education Committee, the Youth Working Party, the Cultural Affairs Committee, the Audiovisual
+    and Media Working Party and the Working Party on Sport.'
+  rule_citation: Decision 2009/878/EU, annex, point 10
+  relevant_policy_functions:
+  - Education and youth
+  - Culture, audiovisual affairs and sport
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2010-09-16'
+  valid_from: '2010-09-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 10
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: K. Education/Youth/Culture/Sport
+    effective_date: '2010-09-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act. It is recorded here because it formally adopted laws in this
+      Atlas.
+- committee_id: eu_co_fac
+  congress: 10
+  chamber: Council of the European Union
+  name: Foreign Affairs Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 2 of the list: "Foreign affairs", set up by Article 16(6) of the Treaty on European
+    Union. Its preparatory bodies include working parties on trade questions, dual-use goods, sanctions and development cooperation,
+    so it also covers trade and development.'
+  rule_citation: Decision 2009/878/EU, annex, point 2
+  relevant_policy_functions:
+  - Foreign and security policy
+  - Trade
+  - Development cooperation
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 2
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: C. Foreign Affairs
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_co_gac
+  congress: 10
+  chamber: Council of the European Union
+  name: General Affairs Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 1 of the list: "General affairs", set up by Article 16(6) of the Treaty on European
+    Union. It ensures that the work of the configurations is consistent and prepares meetings of the European Council. Its
+    preparatory bodies include the working party on structural measures (cohesion) and the ad hoc working party on the multiannual
+    financial framework.'
+  rule_citation: Decision 2009/878/EU, annex, point 1
+  relevant_policy_functions:
+  - Coordination of Council work
+  - Cohesion policy
+  - Long-term budget
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 1
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: B. General Affairs
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_co_jha
+  congress: 10
+  chamber: Council of the European Union
+  name: Justice and Home Affairs Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 4 of the list: "Justice and home affairs", including civil protection. Its preparatory
+    bodies cover migration, borders, judicial cooperation, law enforcement and civil protection.'
+  rule_citation: Decision 2009/878/EU, annex, point 4
+  relevant_policy_functions:
+  - Justice and home affairs
+  - Civil protection
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 4
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: E. Justice and Home Affairs
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act. It is recorded here because it formally adopted laws in this
+      Atlas.
+- committee_id: eu_co_trade_policy_committee
+  congress: 10
+  chamber: Council of the European Union
+  name: Trade Policy Committee
+  committee_kind: preparatory_body
+  formal_jurisdiction: Special committee provided for in Article 207(3), third subparagraph, of the Treaty on the Functioning
+    of the European Union. The Council appoints it to assist the Commission in trade negotiations.
+  rule_citation: Treaty on the Functioning of the European Union, art. 207(3)
+  relevant_policy_functions:
+  - Trade negotiations
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2026-07-09'
+  valid_from: ''
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: A.7 and footnote 5
+    effective_date: '2026-07-09'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is that of the list used. The start date of the body is not recorded.
+- committee_id: eu_co_tte
+  congress: 10
+  chamber: Council of the European Union
+  name: Transport, Telecommunications and Energy Council
+  committee_kind: council_configuration
+  formal_jurisdiction: 'Configuration 7 of the list: "Transport, telecommunications and energy". Its preparatory bodies include
+    working parties on transport, on telecommunications and on energy, and an ad hoc working party on the Connecting Europe
+    Facility.'
+  rule_citation: Decision 2009/878/EU, annex, point 7
+  relevant_policy_functions:
+  - Energy
+  - Transport
+  - Telecommunications
+  members: null
+  chair: ''
+  chair_as_of: ''
+  effective_date: '2009-12-01'
+  valid_from: '2009-12-01'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_celex_02009d0878_20100916
+      location: point 7
+    - source_id: eu_council_preparatory_bodies_2026_text
+      location: H. Transport/Telecommunications/Energy
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The official list names the configuration without defining its subjects. Its preparatory bodies show the
+      subjects it handles. Any configuration can adopt any act.
+- committee_id: eu_ep_afet
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Foreign Affairs
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section I, extract: (1) the common foreign and security policy (CFSP);
+    (3) oversight of the European External Action Service; (4) the strengthening of political relations with third countries
+    by means of comprehensive cooperation and assistance programmes or international agreements such as association and partnership
+    agreements; (6) all legislation, programming and scrutiny of actions carried out under the European Instrument for Democracy
+    and Human Rights, the European Neighbourhood Instrument, the Instrument for Pre-Accession Assistance, the Instrument contributing
+    to Stability and Peace and the Partnership Instrument for cooperation with third countries, and the policies underpinning
+    them.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section I
+  relevant_policy_functions:
+  - Foreign and security policy
+  - European External Action Service
+  - Association and partnership agreements
+  members: 79
+  chair: David McAllister
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section I
+    - source_id: eu_ep_open_data_afet_page
+      location: current members, offices and start dates
+    - source_id: eu_celex_52024dp0064
+      location: decision on committees
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Security and defence went to its own committee in January 2025. Item
+      6 uses the names of older external instruments. Chair since 23 July 2024.
+- committee_id: eu_ep_budg
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Budgets
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section V, extract: (1) the multiannual financial framework of the Union''s
+    revenue and expenditure and the Union''s system of own resources; (2) Parliament''s budgetary prerogatives, namely the
+    budget of the Union as well as the negotiation and implementation of interinstitutional agreements in this field; (4)
+    the budget of the decentralised bodies; (5) the financial activities of the European Investment Bank which are not part
+    of European economic governance; (9) the Financial Regulation, excluding matters relating to the implementation, management
+    and control of the budget.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section V
+  relevant_policy_functions:
+  - Long-term budget and own resources
+  - Annual budget
+  - Financial Regulation
+  members: 40
+  chair: Johan Van Overtveldt
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section V
+    - source_id: eu_ep_open_data_budg_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_cont
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Budgetary Control
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section VI, extract: (1) the control of the implementation of the budget
+    of the Union and of the European Development Fund, and the decisions on discharge to be taken by Parliament, including
+    the internal discharge procedure and all other measures accompanying or implementing such decisions; (3) the control of
+    the financial activities of the European Investment Bank; (5, summarised) fraud and irregularities in the implementation
+    of the budget, relations with the European Anti-Fraud Office and the actions of the European Public Prosecutor; (6) relations
+    with the Court of Auditors, the appointment of its members and consideration of its reports; (7) the Financial Regulation
+    as far as the implementation, management and control of the budget are concerned.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section VI
+  relevant_policy_functions:
+  - Discharge of the budget
+  - European Court of Auditors
+  - Control of the European Investment Bank
+  members: 30
+  chair: Andreas Schwab
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section VI
+    - source_id: eu_ep_open_data_cont_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 24 February 2026.
+- committee_id: eu_ep_deve
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Development
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section III, extract: (1) the promotion, implementation and monitoring
+    of the development and cooperation policy of the Union, notably; (1)(b) aid to, and cooperation agreements with, developing
+    countries, notably oversight of effective aid funding and evaluation of output, including in relation to poverty eradication;
+    (1)(e) the implementation, monitoring and advancement of policy coherence with regard to development policy; (2) all legislation,
+    programming and scrutiny of actions carried out under the Development Cooperation Instrument (DCI), the European Development
+    Fund (EDF) - in close cooperation with national parliaments - and the Humanitarian Aid Instrument, as well as all matters
+    related to humanitarian aid in developing countries and the policy underpinning them.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section III
+  relevant_policy_functions:
+  - Development cooperation and aid
+  members: 25
+  chair: Barry Andrews
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section III
+    - source_id: eu_ep_open_data_deve_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Item 2 uses the names of older development instruments. Chair since
+      23 July 2024.
+- committee_id: eu_ep_econ
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Economic and Monetary Affairs
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section VII, extract: (1) the economic and monetary policies of the
+    Union, the functioning of Economic and Monetary Union and the European monetary and financial system (including relations
+    with the relevant institutions or organisations); (2) the free movement of capital and payments (cross-border payments,
+    single payment area, balance of payments, capital movements and borrowing and lending policy, control of movements of
+    capital originating in third countries, measures to encourage the export of the Union''s capital); (4) rules on competition
+    and State or public aid; (5) tax provisions; (7) the relevant financial activities of the European Investment Bank as
+    part of European economic governance in the euro area.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section VII
+  relevant_policy_functions:
+  - Competition and State aid
+  - Taxation
+  - Economic policy
+  members: 60
+  chair: Aurore Lalucq
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section VII
+    - source_id: eu_ep_open_data_econ_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_empl
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Employment and Social Affairs
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section VIII, extract: (1) employment policy and all aspects of social
+    policy including working conditions, social security, social inclusion and social protection; (4) the European Social
+    Fund; (5) vocational training policy, including professional qualifications.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section VIII
+  relevant_policy_functions:
+  - Employment and social policy
+  - European Social Fund
+  - Vocational training
+  members: 60
+  chair: Li Andersson
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section VIII
+    - source_id: eu_ep_open_data_empl_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_envi
+  congress: 10
+  chamber: European Parliament
+  name: Committee on the Environment, Climate and Food Safety
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section IX, extract: (1) environmental and climate policy and protection
+    measures, in particular concerning; (1)(a) climate change, adaptation, resilience and preparedness; (1)(c) air, soil and
+    water pollution, waste management and recycling, noise levels and the protection of biodiversity; (1)(d) chemicals, dangerous
+    substances and preparations, pesticides and maximum residue levels, and cosmetics; (1)(i) the European Environment Agency
+    and the European Chemicals Agency.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section IX
+  relevant_policy_functions:
+  - Climate policy and emissions trading
+  - Waste and recycling
+  - Chemicals
+  members: 89
+  chair: Pierfrancesco Maran
+  chair_as_of: '2026-12-23'
+  effective_date: '2025-01-20'
+  valid_from: '2025-01-20'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section IX
+    - source_id: eu_ep_open_data_envi_page
+      location: current members, offices and start dates
+    - source_id: eu_celex_52024dp0064
+      location: decision on committees
+    effective_date: '2025-01-20'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Until January 2025 the committee was called Environment, Public Health
+      and Food Safety. Public health then went to a new Committee on Public Health, which has its own record. Chair since
+      9 February 2026.
+- committee_id: eu_ep_imco
+  congress: 10
+  chamber: European Parliament
+  name: Committee on the Internal Market and Consumer Protection
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section XII, extract: (1) coordination at Union level of national legislation
+    in the sphere of the internal market and for the customs union, in particular; (1)(a) the free movement of goods including
+    the harmonisation of technical standards; (2) the functioning of the Single Market, including measures aimed at the identification
+    and removal of potential obstacles to the implementation of the Single Market, including the Digital Single Market; (4)
+    policy and legislation regarding the enforcement of Single Market rules and consumer rights.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section XII
+  relevant_policy_functions:
+  - Internal market and technical standards
+  - Customs union
+  members: 52
+  chair: Anna Cavazzini
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section XII
+    - source_id: eu_ep_open_data_imco_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_inta
+  congress: 10
+  chamber: European Parliament
+  name: Committee on International Trade
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section IV, extract: (1) financial, economic and trade relations with
+    third countries and regional organisations; (2) the common external tariff and trade facilitation as well as the external
+    aspects of customs provisions and management; (3) the opening, monitoring, conclusion and follow-up of bilateral, multilateral
+    and plurilateral trade agreements governing economic, trade and investment relations with third countries and regional
+    organisations; (6) relations with the WTO, including its parliamentary dimension.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section IV
+  relevant_policy_functions:
+  - Common commercial policy
+  - Trade agreements
+  - External tariff
+  members: 43
+  chair: Bernd Lange
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section IV
+    - source_id: eu_ep_open_data_inta_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_itre
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Industry, Research and Energy
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section XI, extract: (1) the Union''s industrial policy and related
+    measures, and the application of new technologies, including measures related to SMEs; (2) the Union''s research and innovation
+    policy, including science and technology as well as the dissemination and exploitation of research findings; (4) the activities
+    of the Joint Research Centre, the European Research Council, the European Institute of Innovation and Technology and the
+    Institute for Reference Materials and Measurements, as well as JET, ITER and other projects in the same area; (5) Union
+    measures relating to energy policy in general and in the context of the establishment and functioning of the internal
+    energy market, including measures relating to; (5)(a) the security of energy supply in the Union; (5)(b) the promotion
+    of energy efficiency and energy saving and the development of new and renewable forms of energy; (5)(c) the promotion
+    of interconnection of energy networks and energy efficiency including the establishment and development of trans-European
+    networks in the energy infrastructure sector; (6) the Euratom Treaty and Euratom Supply Agency; nuclear safety, decommissioning
+    and waste disposal in the nuclear sector; (7) the information society, information technology and communications networks
+    and services, including technologies and security aspects and the establishment and development of trans-European networks
+    in the telecommunication infrastructure sector as well as the activities of the European Union Agency for Network and
+    Information Security (ENISA).'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section XI
+  relevant_policy_functions:
+  - Industrial policy
+  - Research and innovation
+  - Energy policy
+  - Nuclear safety and Euratom
+  - Information technology
+  members: 89
+  chair: Borys Budka
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section XI
+    - source_id: eu_ep_open_data_itre_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_juri
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Legal Affairs
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section XVIII, extract: (1) the interpretation, application and monitoring
+    of Union law and compliance of Union acts with primary law, notably the choice of legal bases and respect for the principles
+    of subsidiarity and proportionality; (3) better law-making and the simplification of Union law; (5) Union acts which affect
+    the Member States'' legal order, namely in the fields of; (5)(c) intellectual property law; (11) the organisation and
+    statute of the Court of Justice of the European Union.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section XVIII
+  relevant_policy_functions:
+  - Choice of legal bases
+  - Intellectual property
+  - Statute of the Court of Justice
+  members: 25
+  chair: Ilhan Kyuchyuk
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section XVIII
+    - source_id: eu_ep_open_data_juri_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_regi
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Regional Development
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section XIV, extract: (1) the operation and development of the Union''s
+    regional development and cohesion policy, as established in the Treaties; (2) the European Regional Development Fund,
+    the Cohesion Fund and the other instruments of the Union''s regional policy; (3) assessment of the impact of other Union
+    policies on economic and social cohesion; (4) coordination of the Union''s structural instruments.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section XIV
+  relevant_policy_functions:
+  - Cohesion policy
+  - European Regional Development Fund and Cohesion Fund
+  members: 41
+  chair: Dragoş Benea
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section XIV
+    - source_id: eu_ep_open_data_regi_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.
+- committee_id: eu_ep_sant
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Public Health
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section X: public health matters related to (1) pharmaceuticals and
+    medical devices; (2) programmes and specific actions in the field of public health; (3) health crisis preparedness and
+    response; (4) mental health and patients'' rights; (5) health aspects of bioterrorism; (6) the European Medicines Agency
+    and the European Centre for Disease Prevention and Control; (7) relations with the World Health Organization on these
+    matters.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section X
+  relevant_policy_functions:
+  - Public health
+  - Pharmaceuticals and medical devices
+  members: 43
+  chair: Adam Jarubas
+  chair_as_of: '2026-12-23'
+  effective_date: '2025-01-20'
+  valid_from: '2025-01-20'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section X
+    - source_id: eu_ep_open_data_sant_page
+      location: current body, start date, members and offices
+    - source_id: eu_celex_52024dp0064
+      location: decision on committees
+    effective_date: '2025-01-20'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members includes the chair and vice-chairs, not the substitutes. The rules give chemicals policy
+      and the European Chemicals Agency to the environment committee. Chair since 29 January 2025.
+- committee_id: eu_ep_sede
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Security and Defence
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section II, extract: (6) the defence capabilities, preparedness and
+    resilience of the Union and its Member States, including defence-specific research, development and innovation, joint
+    production and life-cycle management; (7) the measures, activities and instruments related to Union defence industrial
+    integration and cooperation in pursuit of a single market for defence; (10) initiatives, programmes and policies insofar
+    as they aim to strengthen the European defence technological and industrial base and consolidate defence industrial cooperation
+    aimed for exclusively military use by Member States and relevant Union capacities; (11) defence-specific international
+    agreements, depending on their content and scope, on security and defence, the external dimension of counter-terrorism,
+    cyber defence, arms exports and control, disarmament and non-proliferation.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section II
+  relevant_policy_functions:
+  - Defence industry and defence research
+  - Arms exports and control
+  members: 43
+  chair: Marie-Agnes Strack-Zimmermann
+  chair_as_of: '2026-12-23'
+  effective_date: '2025-01-20'
+  valid_from: '2025-01-20'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section II
+    - source_id: eu_ep_open_data_sede_page
+      location: current members, offices and start dates
+    - source_id: eu_celex_52024dp0064
+      location: decision on committees
+    effective_date: '2025-01-20'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Until January 2025 this was a subcommittee of the Committee on Foreign
+      Affairs. Chair since 27 January 2025.
+- committee_id: eu_ep_tran
+  congress: 10
+  chamber: European Parliament
+  name: Committee on Transport and Tourism
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Rules of Procedure, Annex VI, section XIII, extract: (1) matters relating to the development of a
+    common policy for rail, road, inland waterway, maritime and air transport, in particular; (1)(b) the establishment and
+    development of trans-European networks in the area of transport infrastructure.'
+  rule_citation: Rules of Procedure of the European Parliament, Annex VI, section XIII
+  relevant_policy_functions:
+  - Transport policy
+  - Trans-European transport networks
+  members: 45
+  chair: Elissavet Vozemberg-Vrionidi
+  chair_as_of: '2026-12-23'
+  effective_date: '2024-07-16'
+  valid_from: '2024-07-16'
+  valid_to: ''
+  as_of: '2026-12-23'
+  provenance:
+    sources:
+    - source_id: eu_ep_rules_of_procedure_2025_07_text
+      location: Annex VI, section XIII
+    - source_id: eu_ep_open_data_tran_page
+      location: current members, offices and start dates
+    effective_date: '2024-07-16'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The jurisdiction text is an extract. Other items of the section are left out. The number of members includes
+      the chair and vice-chairs, not the substitutes. Chair since 23 July 2024.

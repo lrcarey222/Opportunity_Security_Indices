@@ -1,0 +1,121 @@
+# STATUS: DRAFT. AI-drafted (Claude, 2026-12-20). NOT REVIEWED by a domain expert; do not cite.
+# Purpose: option-value measurement for the anchor-role phase. A third technology, industrial robots and
+# factory automation equipment, is mapped onto the EXISTING capability registry so the module can measure how
+# much of its requirement set US auto-anchored capabilities already supply. No
+# new capability is defined: every `cap` below is an existing capability_id from
+# outputs/capability_space/tables/capabilities.csv. Requirements with no adequate existing capability are NOT
+# forced onto one; they are listed under `unmapped_requirements` (in that list `need` is a free-text description
+# of the requirement, with its essentiality in brackets, not a vocab value).
+# Activity ids use the ROB prefix so they never collide with the auto pilot (ACT-) or the grid pilot (GRD-).
+# Fields follow pilot_activities.yml (vocab in config/capability_space/vocab.yml). ice_ev is not_vehicle_specific
+# throughout: robots serve all of manufacturing and none of these requirements is vehicle-specific.
+# Codes: naics = NAICS 2017; hs6 = indicative HS 2017 codes. Most codes are broader than the activity (noted in
+# comments); robots built into a dedicated machine are classified with that machine, not under 847950.
+# Confidence is deliberately conservative; no importance weights are assigned.
+technology: industrial_robotics
+activities:
+
+- id: ROB-01
+  name: Robot arm, servo motor, reducer and drive design
+  scope: not_vehicle
+  osi_technology: []
+  # Both AIB nodes are broader than robotics: electric-motors covers all HS 8501 motors; static-converters-and-
+  # inverters is the whole of HS 850440 (servo drives are one use among many).
+  aib_nodes: [electric-motors, static-converters-and-inverters]
+  # 333249 = industrial robots (as in application_domains.yml); 335312 (all motors and generators), 333612 (all
+  # speed changers and gears) and 541330 (all engineering services) are broader than the activity.
+  naics: ["333249", "335312", "333612", "541330"]
+  # 847950 = industrial robots n.e.s. (robots classified with the machine they serve are elsewhere).
+  # 850151/850152 = all multi-phase AC motors up to 75 kW (servo motors are a subset); 848340 = all gears,
+  # gearboxes and ball screws; 850440 = all static converters. All three are much broader than the activity.
+  hs6: ["847950", "850151", "850152", "848340", "850440"]
+  requires:
+    - {cap: CAP-DES-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Arm links, joints and wrist are mechanisms designed for stiffness-to-mass, deflection under payload and fatigue life, which set positional accuracy and payload rating."}
+    - {cap: CAP-DES-004, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Joint actuators are permanent-magnet servo motors designed for low rotor inertia, low cogging torque and high peak-to-continuous torque ratio."}
+    - {cap: CAP-DES-003-industrial-drive, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Servo amplifiers are inverter-based motor drives; they add high-bandwidth current, velocity and position loops to the VFD topology."}
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Servo loop firmware and safety functions such as safe torque off run as real-time embedded software developed under functional-safety standards (IEC 61508 / ISO 13849)."}
+    - {cap: CAP-SFT-004, nature: software_controls, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "FEA of arm structures and multibody dynamic simulation are used to size links, motors and reducers before prototypes."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: low, evidence: "Lightweight cast aluminium arm members and rare-earth magnet grades affect payload-to-mass ratio and motor torque density."}
+
+- id: ROB-02
+  name: Robot controller, motion-control and programming software
+  scope: not_vehicle
+  osi_technology: []
+  # automatic-controllers (HS 903289) is broader than robot controllers.
+  aib_nodes: [automatic-controllers]
+  # 335314 (all relay and industrial controls) and 511210 (all software publishers) are broader than the activity;
+  # robot controllers sold with the robot fall in 333249.
+  naics: ["333249", "335314", "511210"]
+  # 853710 = all control panels and consoles <= 1000 V, including PLCs and numerical controls; 903289 = all
+  # automatic regulating/controlling instruments. Both are broader than robot controllers.
+  hs6: ["853710", "903289"]
+  requires:
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "The controller runs deterministic multi-axis interpolation and servo set-point generation on a real-time operating system at millisecond or faster cycle times."}
+    - {cap: CAP-SFT-003, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Controllers must exchange I/O and status with cell PLCs over industrial fieldbuses (EtherNet/IP, PROFINET, EtherCAT) and support offline programming against a digital model of the cell."}
+    - {cap: CAP-TST-003, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "ISO 10218-1 requires safety-rated monitored stop, speed and separation monitoring and power and force limiting functions with a documented safety case."}
+    - {cap: CAP-SYS-002, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "The controller integrates drives, encoders, safety I/O, vision and teach pendant on one electronics and network architecture."}
+
+- id: ROB-03
+  name: Machine vision and sensing for robot guidance and inspection
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: []
+  # No NAICS 2017 code isolates machine vision. 333314 (optical instruments and lenses) and 334519 (other
+  # measuring and controlling devices) are the nearest manufacturing industries and are much broader; the
+  # assignment of vision cameras to them is not verified against the NAICS index (flag for review). 541512 covers
+  # vision software and integration services and is much broader.
+  naics: ["333314", "334519", "541512"]
+  # 852580 = television/digital cameras (HS 2017; split into 852581-852589 in HS 2022); 903149 = other optical
+  # measuring or checking instruments; 903180 = other measuring or checking instruments. All broader than the activity.
+  hs6: ["852580", "903149", "903180"]
+  requires:
+    - {cap: CAP-TST-001, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Vision inspection and robot guidance depend on camera calibration, measurement-system analysis and gauge repeatability at the tolerance being checked."}
+    - {cap: CAP-SFT-003, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Vision results must be passed to the robot controller and PLC in the cell cycle time and logged to manufacturing data systems."}
+
+- id: ROB-04
+  name: Precision machining and assembly of robots and their components
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: []
+  # 333249 = industrial robots; 335312 (all motors), 333612 (all gears and speed changers) and 332991 (all ball and
+  # roller bearings; crossed-roller joint bearings are a subset) are broader than the activity.
+  naics: ["333249", "335312", "333612", "332991"]
+  # 847950 = industrial robots n.e.s.; 847990 = parts of all HS 8479 machines (broader); 848340 = all gears and
+  # gearboxes (broader).
+  hs6: ["847950", "847990", "848340"]
+  requires:
+    - {cap: CAP-PRO-005, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Reducer gears, bearing seats and joint housings are machined and ground to micrometre-level tolerances that set backlash and repeatability."}
+    - {cap: CAP-PRO-008, nature: process_knowledge, need: substitutable, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: medium, evidence: "Arm members and bases are aluminium or ductile-iron castings that can be bought from merchant foundries."}
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Servo motor production uses lamination stacking, stator winding, magnet bonding and end-of-line back-EMF testing."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Robot assembly routes motor power and encoder cables through rotating joints and mounts motors, encoders and brakes with electrical test at each stage."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Quality systems with traceability of reducers, motors and encoders per axis support warranty and field-failure analysis."}
+    - {cap: CAP-TST-001, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "Pose accuracy and repeatability are measured to ISO 9283 with laser trackers and used to calibrate kinematic parameters of each unit."}
+    - {cap: CAP-PRO-001, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: low, evidence: "Robot assembly is low-to-medium volume cell or line assembly where layout and work design set cost and lead time."}
+
+- id: ROB-05
+  name: Robot system integration and commissioning at customer plants
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: []
+  # Service activity: 541330 (all engineering services), 238290 (other building equipment contractors, incl.
+  # machinery installation) and 811310 (commercial and industrial machinery repair and maintenance) are all much
+  # broader than robot integration. No HS code: the activity is a service.
+  naics: ["541330", "238290", "811310"]
+  hs6: []
+  requires:
+    - {cap: CAP-EQP-003, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Integration means specifying robots, programming paths, and building PLC-controlled cells with conveyors and material handling."}
+    - {cap: CAP-SFT-003, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Cell PLC logic, HMI, safety PLC and line-level network configuration are written and debugged by the integrator."}
+    - {cap: CAP-EQP-002, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Each cell needs part-specific fixtures, jigs and end-of-arm tooling (grippers, weld guns, dispensers) designed and built for the application."}
+    - {cap: CAP-PRO-001, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Cell layout, reach studies and cycle-time balancing against line takt determine the number of robots and stations."}
+    - {cap: CAP-SCL-002, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Factory and site acceptance testing, commissioning and ramp to rated cycle time and first-pass yield are part of the integrator's scope."}
+    - {cap: CAP-TST-003, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "ISO 10218-2 requires a risk assessment and safeguarding (fencing, light curtains, area scanners) for every installed robot cell."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Welding, dispensing and fastening cells need application process knowledge (weld parameters, bead geometry, torque control) beyond robot programming."}
+    - {cap: CAP-OPS-001, nature: skilled_labor, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "After-sales service covers preventive maintenance, reducer and cable replacement, and fault diagnosis of installed cells."}
+
+# Requirements with no adequate existing capability. Not mapped, so option-value coverage does not credit them.
+unmapped_requirements:
+  - {activity: ROB-01, need: "Design of high-ratio, near-zero-backlash precision reducers (strain-wave flexspline and cycloidal / RV pin-gear profiles) [essential]", nearest_existing_cap: CAP-DES-008, why_not_covered: "CAP-DES-008 is defined around vehicle gearing, transmissions, differentials and axles; flexspline fatigue design, cycloidal tooth profiles and torsional-stiffness targets are a distinct specialism that the definition does not evidence."}
+  - {activity: ROB-01, need: "Design of high-resolution absolute rotary encoders and joint sensors (optical or magnetic) [essential]", nearest_existing_cap: CAP-SYS-002, why_not_covered: "CAP-SYS-002 integrates sensors into an architecture; no capability in the registry covers design of the sensors themselves."}
+  - {activity: ROB-02, need: "Robot kinematics, dynamics and motion-planning algorithms (inverse kinematics, trajectory optimisation, collision avoidance) [essential]", nearest_existing_cap: CAP-SFT-001, why_not_covered: "CAP-SFT-001 covers real-time embedded control and functional safety, not the robotics-specific algorithms that compute joint trajectories from task-space paths."}
+  - {activity: ROB-03, need: "Camera, optics and illumination design for machine vision [essential]", nearest_existing_cap: CAP-TST-001, why_not_covered: "CAP-TST-001 covers using measurement systems at production tolerance; no capability covers designing imaging sensors, lenses or structured-light projectors."}
+  - {activity: ROB-03, need: "Image-processing and machine-learning vision algorithms (feature detection, 3D pose estimation, defect classification) [essential]", nearest_existing_cap: CAP-SFT-003, why_not_covered: "CAP-SFT-003 covers PLC/SCADA/MES and manufacturing data systems, not computer-vision algorithm development."}

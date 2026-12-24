@@ -1,0 +1,2258 @@
+# Japanese Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-CEM
+  name: Clean Energy Ministerial (CEM)
+  arrangement_type: multilateral
+  partners:
+  - CEM members
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - CEM Secretariat
+  - Energy ministries of CEM member governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors: []
+  description: Forum of energy ministries with year-round technical work. The CEM page on Japan lists its initiatives, including
+    the Electric Vehicles Initiative and work on hydrogen, carbon capture, smart grids, nuclear energy and industrial decarbonisation.
+  status_note: 'Id shared with the Australian Atlas. No sector tag: the CEM covers clean energy generally.'
+  provenance:
+    sources:
+    - source_id: jp_cem_country_japan_page
+      location: country page (initiatives and campaigns)
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Membership and initiatives checked on the CEM website. The lead ministry is not named there; METI is inferred.
+      Joining date not stated.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-IPHE
+  name: International Partnership for Hydrogen and Fuel Cells in the Economy (IPHE)
+  arrangement_type: multilateral
+  partners:
+  - IPHE members (29 countries and the European Commission)
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - IPHE Secretariat
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - hydrogen
+  description: Partnership for cooperation and exchange of practice on hydrogen and fuel cells. IPHE keeps a Japan country
+    page with deployment data and targets (updated March 2024).
+  status_note: Id shared with the Australian Atlas. The membership page gives a count but no named list in the text read.
+  provenance:
+    sources:
+    - source_id: jp_iphe_country_japan_page
+      location: country page
+    - source_id: jp_iphe_membership_page
+      location: membership text
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Membership is inferred from the country page for Japan. Lead ministry inferred; joining date not stated.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-JPN-CRITMIN
+  name: Japan-Australia Critical Minerals Partnership (2022), elevated by the Joint Statement on Elevated Critical Minerals
+    Cooperation (2026)
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - export_finance
+  institution_ids:
+  - jp_meti
+  - jp_jogmec
+  foreign_counterparts:
+  - Department of Industry, Science and Resources
+  - DFAT
+  - Export Finance Australia
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2022-10-22'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - batteries
+  bilateral_mechanism_id: JPAU-M2
+  description: 'Australian record: partnership signed 22 Oct 2022; 4 May 2026 joint statement names six projects with up to
+    A$1.3 billion of Australian support and about A$370 million of JOGMEC investments and grants.'
+  status_note: JOGMEC amounts are aggregates in a joint statement, not checked per project.
+  provenance:
+    sources:
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-JPN-CRITMIN
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M2
+    effective_date: '2022-10-22'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the Australian Atlas (2026 statement read there only in a reproduction).
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-JPN-DECARB-TECH
+  name: Japan-Australia Partnership on Decarbonisation through Technology (and Energy and Resources Dialogue)
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - DCCEEW
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: 2021-06
+  sectors:
+  - hydrogen
+  - fossil
+  bilateral_mechanism_id: JPAU-M5
+  description: 'Australian record: 2021 partnership on clean hydrogen and ammonia, CCUS and low-emission steel, with the Energy
+    and Resources Dialogue.'
+  status_note: No primary text fetched.
+  provenance:
+    sources:
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-JPN-DECARB-TECH
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M5
+    effective_date: 2021-06
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the Australian Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-JPN-ECONSEC
+  name: Japan-Australia Joint Declaration on Economic Security Cooperation
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - trusted_sourcing
+  - investment_screening
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_mofa
+  foreign_counterparts:
+  - Government of Australia (DFAT)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-05-04'
+  sectors:
+  - critical_minerals
+  - advanced_manufacturing
+  bilateral_mechanism_id: JPAU-M3
+  description: 'Australian record: joint declaration (4 May 2026) on consultation over economic-security contingencies, policy
+    alignment and investment screening; cited as the frame of the 2026 strategic financing MoC.'
+  status_note: Text not fetched.
+  provenance:
+    sources:
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-JPN-ECONSEC
+    - source_id: jp_mof_jpn_aus_stratfin_moc_text
+      location: Vision paragraph
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M3
+    effective_date: '2026-05-04'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the Australian Atlas; existence corroborated in the MoC.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-JPN-EPA
+  name: 'Agreement between Australia and Japan for an Economic Partnership (JAEPA): energy and mineral resources content'
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - DFAT
+  - DISR
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2014-07-08'
+  valid_from: '2015-01-15'
+  sectors:
+  - critical_minerals
+  - fossil
+  bilateral_mechanism_id: JPAU-M1
+  description: 'Australian record: signed at Canberra 8 Jul 2014, in force 15 Jan 2015 (UNTS No. 53784, registered by Japan);
+    Chapter 8 on Energy and Mineral Resources.'
+  status_note: Diet approval date not checked.
+  provenance:
+    sources:
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-JPN-EPA
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M1
+    effective_date: '2014-07-08'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the Australian Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-JPN-STRATFIN-MOC
+  name: Japan-Australia Joint Strategic Financing Memorandum of Cooperation
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - export_finance
+  - development_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_mof
+  - jp_mofa
+  - jp_meti
+  - jp_jbic
+  - jp_jica
+  - jp_jogmec
+  - jp_nexi
+  foreign_counterparts:
+  - Department of Finance (Australia)
+  - DFAT
+  - Export Finance Australia
+  - ARENA
+  - AIFFP
+  - National Reconstruction Fund Corporation
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-10-02'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: JPAU-M4
+  description: Signed in duplicate at the Australian Embassy, Tokyo on 2 Oct 2026 by the Government of Japan (MOF, MOFA, METI)
+    and the Government of Australia (Department of Finance, DFAT), under the Japan-Australia Joint Declaration on Economic
+    Security Cooperation. Lists JBIC, JICA, JOGMEC and NEXI among strategic financing agencies; areas include joint business
+    outreach and use of the Japanese Government's Overseas Economic Security Arrangement (OESA) Account under which JBIC finances
+    strategically significant projects, alongside Australia's National Interest Account; does not create legally binding rights
+    or obligations.
+  status_note: The legal basis of the OESA Account (JBIC Act or Cabinet Order) is not stated in the MoC and was not checked;
+    no authority linked.
+  provenance:
+    sources:
+    - source_id: jp_mof_jpn_aus_stratfin_moc_text
+      location: 'MoC text: opening paragraph, footnote 1, Areas of Cooperation 1-5, Status, signature line'
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-JPN-STRATFIN-MOC
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPAU-M4
+    effective_date: '2026-10-02'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked in the MOF PDF (fetched 2026-12-22).
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-MI
+  name: Mission Innovation (MI 1.0 from 2015; MI 2.0 from 2021)
+  arrangement_type: multilateral
+  partners:
+  - Mission Innovation members
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - Mission Innovation Secretariat
+  - Member government energy and innovation ministries
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - hydrogen
+  - research_testing
+  description: Japan is a member, represented by the METI Minister. It sits on the Steering Committee and Secretariat, is
+    vice-chair of the Technical Advisory Group, is a member of the Clean Hydrogen and Carbon Dioxide Removal Missions and
+    supports the Green Powered Future Mission. Under MI 1.0 it reported a baseline of EUR 222.6 million (FY2013) and a doubling
+    target of EUR 445.3 million (FY2021).
+  status_note: Id shared with the Australian Atlas. MI figures are reported public clean energy R&D, not appropriations. Japan
+    joined the launch of MI 2.0 on 2 June 2021.
+  provenance:
+    sources:
+    - source_id: jp_mi_member_japan_page
+      location: member page (representatives, roles, MI 1.0 figures)
+    effective_date: '2021-06-02'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Page date not stated; roles may have changed.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-SCMA
+  name: Sustainable Critical Minerals Alliance
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - AUS
+  - FRA
+  - DEU
+  - GBR
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - Natural Resources Canada (lead proponent)
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2022-12-12'
+  sectors:
+  - critical_minerals
+  description: 'Australian record: launched 12 Dec 2022 in Montreal (COP15) by Canada, Australia, France, Germany, Japan,
+    the UK and the US; voluntary sustainability principles.'
+  status_note: Japanese participating ministry not checked.
+  provenance:
+    sources:
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-SCMA
+    - source_id: jp_gac_can_jpn_battery_moc_text
+      location: preamble
+    effective_date: '2022-12-12'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the Australian Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: AUS-ARR-TRI-INFRA
+  name: Trilateral Partnership for Infrastructure Investment in the Indo-Pacific (Australia, Japan, United States)
+  arrangement_type: plurilateral
+  partners:
+  - AUS
+  - USA
+  international_functions:
+  - development_finance
+  - export_finance
+  institution_ids:
+  - jp_jbic
+  foreign_counterparts:
+  - DFAT
+  - Export Finance Australia
+  - US DFC (formerly OPIC)
+  authority_ids:
+  - jp_jbic_act_2011
+  legal_form: mou
+  status: signed
+  signed_date: '2018-11-12'
+  sectors:
+  - capital_mobilization
+  - industrial_infrastructure
+  - critical_minerals
+  description: JBIC signed an MOU with OPIC, DFAT and Efic in Nov 2018 and a further MOU with DFC, DFAT and EFA in Oct 2022
+    increasing areas of cooperation (JBIC 2024 release); the Australian Atlas records the 2018 signing on 12 Nov 2018 and
+    the 2022 MOU on 14 Oct 2022 with sectors including critical minerals. The 2026 strategic financing MoC cites the 2018
+    Trilateral Infrastructure Partnership.
+  status_note: Projects financed not checked.
+  provenance:
+    sources:
+    - source_id: jp_jbic_dfc_mou_2024_release
+      location: later paragraphs
+    - source_id: jp_aus_atlas_arrangements
+      location: record AUS-ARR-TRI-INFRA
+    - source_id: jp_mof_jpn_aus_stratfin_moc_text
+      location: Vision paragraph
+    effective_date: '2018-11-12'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: JBIC role checked in the JBIC release (fetched 2026-12-22); exact dates from the Australian Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership (MSP)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - KOR
+  - AUS
+  - CAN
+  - DEU
+  - FRA
+  - GBR
+  - IND
+  - EUU
+  - other MSP members
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - US Department of State (convenor)
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: '2022-06-14'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: 'US record: State Department-led MSP launched June 2022, relaunched as FORGE on 4 Feb 2026. Japan is a founding
+    MSP partner; the G7 Five-Point Plan (2023) and the Canada-Japan battery MOC (2023) refer to MSP.'
+  status_note: Japanese participation and lead not checked against a Japanese source.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record CCRM-M1
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M1
+    - source_id: jp_env_g7_five_point_plan_2023
+      location: Point 2
+    effective_date: '2022-06-14'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: CCRM-M2
+  name: Minerals Security Partnership Finance Network
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - CAN
+  - KOR
+  - NOR
+  - other MSP members
+  international_functions:
+  - development_finance
+  - export_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_jbic
+  - jp_jica
+  foreign_counterparts:
+  - Export Development Canada
+  - KEXIM
+  - Eksfin (Norway)
+  - US DFC and EXIM
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2024-09-23'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: CCRM-M2
+  description: 'US record: information-sharing and co-financing network of ECAs, DFIs and state funds set up by joint statement
+    (Sept 2024); finance stays with each institution.'
+  status_note: Japanese membership (JBIC, JICA; JOGMEC or NEXI) not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record CCRM-M2
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M2
+    effective_date: '2024-09-23'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: CCRM-M3
+  name: Agreement on Trade in Critical Minerals (ATCM) negotiations under Proclamation 11001
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - MEX
+  - EUU
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - jp_meti
+  - jp_mofa
+  foreign_counterparts:
+  - USTR
+  - US Department of Commerce
+  authority_ids: []
+  legal_form: statutory_program
+  status: under_negotiation
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M3
+  description: 'US record: Proclamation 11001 (14 Jan 2026) directs negotiation of agreements on processed critical minerals
+    with price floors; USTR describes the Japan action plan (USJ-CMAP) as a foundation.'
+  status_note: legal_form statutory_program describes the US mandate; no agreement text.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record CCRM-M3
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M3
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (and Critical Minerals Production Alliance)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - ITA
+  - GBR
+  - USA
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  institution_ids:
+  - jp_cabinet
+  - jp_meti
+  foreign_counterparts:
+  - G7 governments (Canadian presidency)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: 'US record: Kananaskis leaders'' plan (17 Jun 2025) for standards-based markets, ECA/DFI collaboration and
+    R&D; builds on the 2023 Five-Point Plan made under Japan''s presidency (JPN-ARR-G7-CM-FIVE-POINT).'
+  status_note: Japanese participation in Production Alliance rounds not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record CCRM-M4
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M4
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: CCRM-M5
+  name: IEA Critical Minerals Security Programme
+  arrangement_type: multilateral
+  partners:
+  - IEA members
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - International Energy Agency Secretariat
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M5
+  description: Voluntary IEA programme on critical minerals security, including support for stockpiling and table-top exercises.
+    Ministers supported it in a declaration of 19 February 2026.
+  status_note: Id shared with the US and Australian Atlases. iea.org, METI and MOFA pages returned 403. The declaration text
+    was read in an academic database that cites MOFA.
+  provenance:
+    sources:
+    - source_id: jp_worldjpn_iea_cm_declaration_2026_text
+      location: declaration text
+    effective_date: '2026-02-19'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The declaration was adopted by the IEA Governing Board at ministerial level and does not name countries;
+      participation in the programme is voluntary, and no official text naming Japan as a participant was found. METI attendance
+      at the February 2026 ministerial is a search lead only.
+  as_of: '2026-12-21'
+- arrangement_id: CSOL-M1
+  name: Quad Clean Energy Supply Chains Initiative and Diversification Program
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - IND
+  - AUS
+  international_functions:
+  - trusted_sourcing
+  - development_finance
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - Australian Government (Diversification Program funder)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-05-20'
+  sectors:
+  - solar
+  - batteries
+  - hydrogen
+  bilateral_mechanism_id: CSOL-M1
+  description: 'US record: leaders'' initiative (Hiroshima, May 2023) with Clean Energy Supply Chain Principles; Australia
+    funds the Diversification Program. No Japanese funding line recorded.'
+  status_note: Japanese role not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record CSOL-M1
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CSOL-M1
+    effective_date: '2023-05-20'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: IA-IPEF-SUPPLY-CHAIN
+  name: Indo-Pacific Economic Framework for Prosperity Agreement Relating to Supply Chain Resilience
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - AUS
+  - BRN
+  - FJI
+  - IND
+  - IDN
+  - KOR
+  - MYS
+  - NZL
+  - PHL
+  - SGP
+  - THA
+  - VNM
+  international_functions:
+  - trusted_sourcing
+  - trade_negotiation
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - IPEF partner trade and economy ministries
+  authority_ids: []
+  legal_form: executive_agreement
+  status: unknown
+  signed_date: '2023-11-14'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - advanced_manufacturing
+  description: 'US record: signed 14 Nov 2023; in force 24 Feb 2024 after the fifth deposit (Japan among the first five);
+    establishes a Supply Chain Council, a Crisis Response Network and a Labor Rights Advisory Board. The 2025 India-Japan
+    fact sheet cites IPEF as a channel of critical minerals cooperation.'
+  status_note: Japanese domestic procedure (whether Diet approval was given) and Japanese representative bodies not checked;
+    legal_form kept from the US Atlas.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record IA-IPEF-SUPPLY-CHAIN
+    - source_id: jp_pmindia_econsec_factsheet_2025
+      location: Critical Minerals section
+    effective_date: '2023-11-14'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: IA-PAX-SILICA
+  name: Pax Silica declaration on trusted AI, semiconductor and critical mineral supply chains
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - other signatories listed by the State Department
+  international_functions:
+  - trusted_sourcing
+  - technology_partnership
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_mofa
+  foreign_counterparts:
+  - U.S. Department of State
+  - Signatory governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2025-12-12'
+  sectors:
+  - semiconductors
+  - critical_minerals
+  description: Declaration led by the US State Department on supply chains from critical minerals and energy to advanced manufacturing,
+    semiconductors, AI infrastructure and logistics. The State Department page lists Japan among the signatories.
+  status_note: Id shared with the US Atlas. The signature date (12 December 2025, Washington) comes from a search summary
+    of a MOFA release that could not be opened. Japan also signed the San Francisco Declaration on the Secure Foundations
+    of Enduring Prosperity on 15 November 2026 (State Department release). No funding commitment is stated on the pages read.
+  provenance:
+    sources:
+    - source_id: jp_us_state_pax_silica_page
+      location: Signatories list (Japan)
+    - source_id: jp_us_state_sf_declaration_page
+      location: opening paragraphs and signatory list
+    effective_date: '2025-12-12'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Japan as a signatory is confirmed on the State Department page. The December 2025 date and MOFA as the Japanese
+      signatory ministry are search leads only.
+  as_of: '2026-12-21'
+- arrangement_id: IA-SEMI-EXPORT-CONTROLS-NLD-JPN
+  name: US-Netherlands-Japan coordination on semiconductor manufacturing equipment export controls
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - NLD
+  international_functions:
+  - export_controls
+  institution_ids:
+  - jp_meti_tesb
+  foreign_counterparts:
+  - US Department of Commerce (BIS)
+  - Government of the Netherlands
+  authority_ids:
+  - jp_fefta_1949
+  legal_form: joint_statement
+  status: unknown
+  signed_date: 2023-01
+  sectors:
+  - semiconductors
+  description: 'US record: reported Jan 2023 understanding under which Japan and the Netherlands adopted national controls
+    on advanced semiconductor manufacturing equipment broadly aligned with US rules. Japan''s controls were adopted by amending
+    METI ordinances under the Foreign Exchange and Foreign Trade Act (2023; date not checked).'
+  status_note: No published instrument; legal_form joint_statement is a placeholder (the US record leaves it blank). Ordinance
+    amendment not read on e-Gov.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record IA-SEMI-EXPORT-CONTROLS-NLD-JPN
+    effective_date: 2023-01
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas; Japanese ordinance not checked.
+  as_of: '2026-12-21'
+- arrangement_id: JPKR-M6
+  name: US-Japan-ROK trilateral supply chain early warning and critical minerals dialogue
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - KOR
+  international_functions:
+  - trusted_sourcing
+  - critical_minerals_agreement
+  - development_finance
+  institution_ids:
+  - jp_mofa
+  - jp_jbic
+  foreign_counterparts:
+  - Governments of the United States and Korea
+  - DFC
+  - Export-Import Bank of Korea
+  authority_ids: []
+  legal_form: joint_statement
+  status: announced
+  signed_date: '2023-08-18'
+  sectors:
+  - critical_minerals
+  - batteries
+  - semiconductors
+  bilateral_mechanism_id: JPKR-M6
+  description: 'US record: Camp David (Aug 2023) commitment to pilot supply-chain early-warning systems; Sept 2025 senior-officials
+    commitment on critical minerals. JBIC signed an MOU with DFC and KEXIM on 18 Aug 2023 on that occasion.'
+  status_note: Japanese lead for the early-warning pilot not identified.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record JPKR-M6
+    - source_id: jp_jbic_dfc_kexim_mou_2023_release
+      location: whole release
+    - source_id: jp_jbic_digi_2024_release
+      location: whole release
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPKR-M6
+    effective_date: '2023-08-18'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: JBIC MOU checked (fetched 2026-12-22); dialogue content carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-AZEC
+  name: Asia Zero Emission Community (AZEC)
+  name_ja: アジア・ゼロエミッション共同体（AZEC）
+  arrangement_type: plurilateral
+  partners:
+  - AUS
+  - BRN
+  - KHM
+  - IDN
+  - LAO
+  - MYS
+  - PHL
+  - SGP
+  - THA
+  - VNM
+  international_functions:
+  - development_finance
+  - export_finance
+  - technology_partnership
+  - standards_cooperation
+  institution_ids:
+  - jp_cabinet
+  - jp_meti
+  - jp_jbic
+  - jp_jica
+  - jp_jetro
+  - jp_jogmec
+  - jp_nedo
+  - jp_nexi
+  - jp_mlit
+  foreign_counterparts:
+  - Governments of the ten AZEC partner countries
+  - 'Economic Research Institute for ASEAN and East Asia (ERIA): Asia Zero Emission Center'
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-12-18'
+  sectors:
+  - capital_mobilization
+  - solar
+  - wind
+  - geothermal
+  - hydrogen
+  - fossil
+  - industrial_infrastructure
+  description: 'Leaders'' platform of Japan, Australia and nine ASEAN members built on the "AZEC principles" (a "triple breakthrough"
+    of climate action, inclusive growth and energy security; "one goal, various pathways"). The 2nd Leaders Meeting (Vientiane,
+    11 Oct 2024) adopted an "Action Plan for the Next Decade" and noted the Asia Zero Emission Center launched in ERIA at
+    the 2nd AZEC Ministerial Meeting (Indonesia, Aug 2024). The attachment lists Japanese support channels: ODA, JBIC dialogue
+    frameworks and project finance (3-1-2), and JETRO, JOGMEC, NEDO and NEXI project development (3-1-4), and states that
+    over 350 cooperation projects were under way. The 3rd Leaders Meeting (Kuala Lumpur, 26 Oct 2025, co-chaired by PM Takaichi
+    and PM Anwar) welcomed the 3rd Ministerial Meeting (17 Oct 2025) and reported around 120 additional projects, some with
+    Japanese institutional support and signed memorandums.'
+  status_note: Non-binding leaders' statements; no pooled fund or amounts for Japan. The first Leaders Meeting (Tokyo, 18
+    Dec 2023) and the first Ministerial Meeting (Tokyo, Mar 2023) are from search leads (kantei 2023 page 404, MOFA and METI
+    403). A 4th Leaders Meeting with a joint statement dated 17 Nov 2026 is reported by a MOFA page seen only in a search
+    summary; not checked.
+  history:
+  - date: '2024-10-11'
+    change: 2nd Leaders Meeting adopts the Action Plan for the Next Decade
+    source_id: jp_kantei_azec_2024_statement
+    location: p. 1 and section 5
+  - date: '2025-10-26'
+    change: 3rd Leaders Meeting (Kuala Lumpur) reports progress under the Action Plan
+    source_id: jp_kantei_azec_2025_statement
+    location: p. 1
+  provenance:
+    sources:
+    - source_id: jp_kantei_azec_2024_statement
+      location: pp. 1-3 (participants, principles, Action Plan, Asia Zero Emission Center); attachment 3-1 to 3-1-5 (pp. 8-10)
+    - source_id: jp_kantei_azec_2025_statement
+      location: p. 1 (participants, co-chairs, 3rd Ministerial); progress attachment pp. 1-4
+    - source_id: jp_websearch_leads_intl_2026_12_21
+      location: 'AZEC search: MOFA statement dates (18 Dec 2023; 17 Nov 2026)'
+    effective_date: '2023-12-18'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The 2024 and 2025 statements were read on kantei.go.jp (fetched 2026-12-21) and support the description and
+      most institution rows; the founding date and METI's convening role are search leads, so the record stays ai_extracted.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-CAN-BATTERY-MOC
+  name: Canada-Japan Memorandum of Cooperation concerning Battery Supply Chains
+  name_ja: 日加バッテリー・サプライチェーンに関する協力覚書
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - standards_cooperation
+  - research_collaboration
+  institution_ids:
+  - jp_meti
+  - jp_mofa
+  foreign_counterparts:
+  - Department of Industry of Canada (ISED)
+  - Natural Resources Canada
+  - Global Affairs Canada
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-09-21'
+  sectors:
+  - batteries
+  - critical_minerals
+  - evs
+  description: Non-legally binding MOC among three Canadian departments and METI and MOFA to support sustainable and reliable
+    battery supply chains from upstream to downstream. Areas include promoting existing public support (including financial
+    support) for exploration, production, refining and processing of lithium, nickel, cobalt, graphite, manganese and copper;
+    collaboration in emergencies; promoting support for investment in Canada by Japanese battery companies; Indigenous relationships;
+    renewable energy use; R&D; and standards on carbon footprints and recycling. A Dialogue co-chaired by a METI Bureau Director-General
+    and a rotating Canadian Assistant Deputy Minister meets annually. Comes into operation on the last date of signature;
+    may be discontinued on three months' written notice. Its preamble notes the 600 GWh/yr 2030 target of Japan's 2022 Battery
+    Industry Strategy.
+  status_note: Signed at a ceremony in Ottawa on 21 Sep 2023 attended by METI Minister Nishimura and Canadian Ministers Ng,
+    Champagne and Wilkinson (Canadian release; signatories not named). Dialogue meetings after 2023 not checked.
+  provenance:
+    sources:
+    - source_id: jp_gac_can_jpn_battery_moc_text
+      location: 'MOC text: title, preamble, Objective, Areas of Cooperation, Governance, Status, Final Dispositions'
+    - source_id: jp_gac_can_jpn_battery_moc_release
+      location: Global Affairs Canada release, 21 Sep 2023
+    effective_date: '2023-09-21'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Participants, content, governance and status checked in the Global Affairs Canada text and release (fetched
+      2026-12-21).
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-CHL-JBIC-CODELCO
+  name: JBIC-CODELCO Memorandum of Understanding on critical minerals and decarbonisation
+  arrangement_type: institutional_mou
+  partners:
+  - CHL
+  international_functions:
+  - export_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_jbic
+  foreign_counterparts:
+  - Corporacion Nacional del Cobre de Chile (CODELCO)
+  authority_ids:
+  - jp_jbic_act_2011
+  legal_form: mou
+  status: signed
+  signed_date: '2023-11-07'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: JBIC signed an MOU with CODELCO (state-owned; world's largest copper mine operator) on 7 Nov 2023 to promote
+    cooperation in critical minerals and decarbonisation; JBIC notes CODELCO's lead role under Chile's 2023 National Lithium
+    Strategy.
+  status_note: No transactions under the MOU checked. JBIC Act link is the general basis of JBIC operations, not cited in
+    the release.
+  provenance:
+    sources:
+    - source_id: jp_jbic_codelco_mou_2023_release
+      location: whole release
+    effective_date: '2023-11-07'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked in the JBIC release (fetched 2026-12-21).
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-CHL-JOGMEC-CODELCO
+  name: JOGMEC-CODELCO cooperation agreement on technology to reduce impurities in copper raw materials
+  arrangement_type: institutional_mou
+  partners:
+  - CHL
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_jogmec
+  foreign_counterparts:
+  - CODELCO
+  authority_ids:
+  - jp_jogmec_act_2002
+  legal_form: mou
+  status: signed
+  signed_date: '2025-12-05'
+  sectors:
+  - critical_minerals
+  description: Cooperation agreement signed 5 Dec 2025 for joint research to apply JOGMEC's flotation technology separating
+    arsenic-bearing copper minerals at CODELCO operations.
+  status_note: legal_form mou approximates a cooperation agreement between two state bodies; terms not read.
+  provenance:
+    sources:
+    - source_id: jp_jogmec_codelco_2025_release
+      location: whole release
+    effective_date: '2025-12-05'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked in the JOGMEC release (fetched 2026-12-21).
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-CHL-MINING
+  name: Japan-Chile Memorandum of Cooperation on mining and mineral resources (METI and Chilean Ministry of Mining, 2024)
+  arrangement_type: bilateral
+  partners:
+  - CHL
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  institution_ids:
+  - jp_meti
+  - jp_jogmec
+  foreign_counterparts:
+  - Ministry of Mining of Chile
+  - InvestChile
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2024-06
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Memorandum of Cooperation signed in Tokyo by Chile's Mining Minister Aurora Williams and METI (Minister Ken
+    Saito) during her June 2024 visit, promoting knowledge exchange on technology and innovation and collaboration on mining
+    and critical minerals. JOGMEC and the Chilean Embassy held a "Critical Minerals in Chile and Lithium Sustainable Development
+    Strategy Seminar" during the visit.
+  status_note: A search summary of a METI release (0614_001) describes the MoC as a revised MoC; the earlier instrument and
+    exact day of signature were not checked. Text not read.
+  provenance:
+    sources:
+    - source_id: jp_investchile_meti_moc_2024
+      location: release, 14 Jun 2024
+    - source_id: jp_jogmec_chile_seminar_2024_release
+      location: event report, 5 Jul 2024
+    - source_id: jp_websearch_leads_intl_2026_12_21
+      location: 'Chile search: METI 0614_001 summary'
+    effective_date: 2024-06
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signing parties and purpose checked in the InvestChile (Chilean government agency) release; JOGMEC seminar
+      checked. Text not read.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-CPTPP
+  name: 'Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP): export duties, export restrictions
+    and procurement provisions'
+  name_ja: 環太平洋パートナーシップに関する包括的及び先進的な協定
+  arrangement_type: plurilateral
+  partners:
+  - CPTPP Parties
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - jp_cas
+  - jp_mof_customs
+  foreign_counterparts:
+  - CPTPP Parties
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2018-03
+  valid_from: 2018-12
+  sectors: []
+  description: 'Goods chapter: import and export restrictions are limited (art. 2.10) and export duties are barred except
+    as listed in Annex 2-C (art. 2.15). Procurement: the Annex 15-A schedule for Japan covers central bodies (goods threshold
+    100,000 SDR), sub-central bodies (200,000 SDR) and other entities (130,000 SDR), including NEDO and JOGMEC. JOGMEC geological
+    and geophysical surveys are excluded, as is sub-central procurement for producing, transporting or distributing electricity.'
+  status_note: 'In force for Japan from December 2018; in force for the United Kingdom from December 2024. Only provisions
+    relevant to the Atlas are recorded. No sector tag: the provisions read are not specific to energy goods. '
+  provenance:
+    sources:
+    - source_id: jp_customs_cptpp_page
+      location: signature and entry into force
+    - source_id: jp_cas_tpp_text_page
+      location: text index
+    - source_id: jp_cas_tpp_ch2_text
+      location: arts 2.10, 2.15
+    - source_id: jp_cas_tpp_ch15a_japan_text
+      location: Sections A-C and notes
+    effective_date: 2018-12
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The customs page gives the month only. Tariff schedules for energy goods were not read. The CPTPP annex listing
+      suspended TPP provisions was not read, so the current effect of each procurement provision was not checked.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-EU-EPA
+  name: 'Japan-EU Economic Partnership Agreement: procurement, subsidies and state-owned enterprise chapters'
+  name_ja: 経済上の連携に関する日本国と欧州連合との間の協定
+  arrangement_type: bilateral
+  partners:
+  - EU
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - jp_mofa
+  - jp_mof_customs
+  foreign_counterparts:
+  - European Commission (DG Trade)
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2018-07
+  valid_from: '2019-02-01'
+  sectors: []
+  description: The agreement has chapters on trade in goods (2), trade remedies (5), government procurement (10), subsidies
+    (12), state-owned enterprises (13) and trade and sustainable development (16).
+  status_note: 'In force from 1 February 2019. Chapter titles only: article text could not be opened, so no provision is described.'
+  provenance:
+    sources:
+    - source_id: jp_ec_eu_japan_epa_page
+      location: entry into force
+    - source_id: jp_ec_eu_japan_epa_chapters_page
+      location: chapter list
+    - source_id: jp_customs_eu_epa_page
+      location: signature month
+    effective_date: '2019-02-01'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: EUR-Lex and MOFA texts were not readable. Rules on export duties, energy goods and critical minerals were
+      not checked.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-EU-GREEN-ALLIANCE
+  name: Japan-EU Green Alliance
+  name_ja: 日EUグリーン・アライアンス
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - technology_partnership
+  - standards_cooperation
+  - research_collaboration
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  - jp_moe
+  foreign_counterparts:
+  - European Commission
+  - European Council
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021-05-27'
+  sectors:
+  - hydrogen
+  - solar
+  - wind
+  - batteries
+  description: 'Launched at the EU-Japan Summit of 27 May 2021, when the partners announced their intention to form a Green
+    Alliance (the Commission states the agreement was finalised during the Summit) to accelerate the transition of both economies
+    to climate neutrality. Priority areas named by the Commission: a cost-effective, safe and sustainable energy transition
+    with low-carbon technologies (renewable energy, renewable hydrogen, energy storage, CCUS), environmental protection and
+    circular practices, regulatory cooperation and business exchange to drive global uptake of low-carbon technologies, research
+    and development on decarbonisation, and sustainable finance.'
+  status_note: Batteries enter only via energy storage. The founding document ("Towards a Green Alliance...") and the later
+    operational work plan are MOFA PDFs (403 to); search summaries only. Later Japan-EU instruments (e.g. a 2025 competitiveness
+    alliance) not checked and not recorded here.
+  provenance:
+    sources:
+    - source_id: jp_ec_eu_japan_green_alliance_2021
+      location: news item, 27 May 2021 (date, intention, priority areas)
+    - source_id: jp_websearch_leads_intl_2026_12_21
+      location: 'Green Alliance search: MOFA document titles and work plan'
+    effective_date: '2021-05-27'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Date and priority areas checked in the European Commission news item (fetched 2026-12-21); Japanese institutional
+      roles are inferred, so the record stays ai_extracted.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-G7-CM-FIVE-POINT
+  name: G7 Five-Point Plan for Critical Minerals Security (Sapporo, 2023)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - ITA
+  - GBR
+  - USA
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  - research_collaboration
+  institution_ids:
+  - jp_meti
+  - jp_moe
+  foreign_counterparts:
+  - G7 climate, energy and environment ministers
+  - International Energy Agency
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-04-16'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: 'Annex to the G7 Climate, Energy and Environment Ministers'' Communique (Sapporo, 16 Apr 2023; communique para.
+    28). Five points: forecast long-term supply and demand (IEA task force); develop resources and supply chains responsibly
+    (support for MSP and PGII, co-investment; states that USD 13 billion of fiscal support usable for domestic and foreign
+    projects is prepared across G7 countries); recycle more and share capabilities (e-waste, lithium-ion batteries, neodymium
+    magnets); save with innovations; and prepare for supply disruptions. The Canada-Japan battery MOC records that the plan
+    was welcomed in the G7 Hiroshima Leaders'' Communique.'
+  status_note: USD 13 billion is a G7-wide statement of available support, not a Japanese appropriation. Follow-up under later
+    presidencies is recorded under CCRM-M4.
+  provenance:
+    sources:
+    - source_id: jp_env_g7_five_point_plan_2023
+      location: annex pp. 1-2 (communique para. 28 excerpt; Points 1-5)
+    - source_id: jp_gac_can_jpn_battery_moc_text
+      location: preamble ("Reaffirming" clause)
+    effective_date: '2023-04-16'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Plan content checked in the MOE-hosted annex PDF (fetched 2026-12-22); Japanese ministerial roles inferred.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-GBR-CEPA
+  name: 'Japan-UK Comprehensive Economic Partnership Agreement (CEPA): export duties, procurement and subsidies provisions'
+  name_ja: 包括的な経済上の連携に関する日本国とグレートブリテン及び北アイルランド連合王国との間の協定
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - jp_mofa
+  - jp_mof_customs
+  foreign_counterparts:
+  - UK Government
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2020-10
+  valid_from: 2021-01
+  sectors: []
+  description: 'No export duties (art. 2.12). Limits and notice for export restrictions on goods listed in Annex 2-B (art.
+    2.15(2)). The WTO Government Procurement Agreement is incorporated (art. 10.1). Subsidies: notification every two years
+    (art. 12.5), consultations (art. 12.6), and a ban, where they have or could have a significant negative effect on trade
+    or investment between the Parties, on unlimited guarantees and on restructuring aid without a credible plan (art. 12.7;
+    sub-central subsidies are exempt). Art. 13.1 refers to the export credits Arrangement. Art. 16.5 covers environmental
+    and low-carbon goods.'
+  status_note: In force from January 2021. Only provisions relevant to the Atlas are recorded.
+  provenance:
+    sources:
+    - source_id: jp_uk_cepa_text
+      location: arts 2.12, 2.15, 10.1-10.2, 12.1-12.10, 13.1, 16.5
+    - source_id: jp_customs_uk_cepa_page
+      location: signature and entry into force
+    effective_date: 2021-01
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The customs page gives the month only. Annex 2-B goods were not listed here.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-GBR-HIROSHIMA-ACCORD
+  name: 'Hiroshima Accord: an enhanced UK-Japan global strategic partnership (energy, critical minerals and semiconductor
+    items)'
+  name_ja: 広島アコード：強化された日英グローバル戦略的パートナーシップ
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - technology_partnership
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - export_controls
+  - standards_cooperation
+  institution_ids:
+  - jp_cabinet
+  - jp_meti
+  foreign_counterparts:
+  - UK Prime Minister
+  - Department for Business and Trade (DBT)
+  - Department for Energy Security and Net Zero (DESNZ)
+  - Department for Science, Innovation and Technology (DSIT)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-05-18'
+  sectors:
+  - nuclear
+  - wind
+  - critical_minerals
+  - semiconductors
+  description: 'Leaders'' partnership statement of 18 May 2023. Energy and industrial items: launch of a DBT-METI Ministerial
+    dialogue; economic security cooperation through the Economic Security Dialogue (supply chain resilience, possible consultation
+    when supply chain shocks occur, export controls); a Memorandum of Cooperation between relevant ministries on critical
+    minerals by the end of 2023 (information sharing, joint investment, ESG standards); an upcoming Semiconductor Partnership
+    (joint R&D and supply chain resilience); accelerated deployment of clean energy, particularly offshore wind and nuclear,
+    with a newly announced Renewable Energy Partnership and a Partnership for RISE (supply chains of clean energy products
+    in low- and middle-income countries) by end-2023; and nuclear cooperation including SMRs, next-generation reactors, fuels,
+    decommissioning, waste, fusion and supply chain.'
+  status_note: Whether the critical minerals MOC, Semiconductor Partnership and Renewable Energy Partnership were later signed,
+    and by which Japanese ministry, was not checked. Status "signed" refers to the Accord.
+  provenance:
+    sources:
+    - source_id: jp_govuk_hiroshima_accord_text
+      location: 'Accord text: opening; section 2 (DBT-METI dialogue, Economic Security Dialogue, critical minerals MOC, Semiconductor
+        Partnership); section 3 (clean energy, RISE, nuclear)'
+    effective_date: '2023-05-18'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Commitments and Japanese signatory checked in the GOV.UK HTML text (fetched 2026-12-21). Follow-on instruments
+      not checked.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-IND-CLEAN-ENERGY
+  name: India-Japan Clean Energy Partnership (2022) and Energy Dialogue, with the JCM MoC and the Joint Declaration of Intent
+    on Clean Hydrogen and Ammonia (2025)
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - technology_partnership
+  - development_finance
+  - export_finance
+  institution_ids:
+  - jp_meti
+  - jp_moe
+  - jp_jbic
+  foreign_counterparts:
+  - Ministry of New and Renewable Energy (MNRE)
+  - Ministry of Petroleum and Natural Gas (MoPNG)
+  - Ministry of Power
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2022'
+  sectors:
+  - hydrogen
+  - solar
+  - batteries
+  - fossil
+  bilateral_mechanism_id: JPIN-M4
+  description: Clean Energy Partnership launched in 2022; the 15th Annual Summit (29 Aug 2025) welcomed the Memorandum of
+    Cooperation on the Joint Crediting Mechanism and the Joint Declaration of Intent on Clean Hydrogen and Ammonia (MNRE and
+    METI), and the fact sheet welcomes the 11th India-Japan Energy Dialogue (Aug 2025) and JETRO-organised battery and critical
+    minerals supply chain matchmaking. The 16th Summit (2 Jul 2026) lists a Joint Statement on Energy Resilience between MoPNG
+    and METI (crude oil and petroleum product stockpiling and reserves; maritime energy transport investment).
+  status_note: Partnership launch document (2022) not read; Energy Dialogue members inferred. Amounts listed are individual
+    JBIC transactions, not program totals.
+  history:
+  - date: '2025-08-29'
+    change: JCM MoC and hydrogen/ammonia JDI welcomed at the 15th Summit
+    source_id: jp_pmindia_15th_summit_js
+    location: clean energy paragraph
+  - date: '2026-07-02'
+    change: MoPNG-METI Joint Statement on Energy Resilience
+    source_id: jp_pmindia_16th_summit_outcomes
+    location: item 3
+  provenance:
+    sources:
+    - source_id: jp_pmindia_15th_summit_js
+      location: clean energy paragraph
+    - source_id: jp_pmindia_econsec_factsheet_2025
+      location: Clean Energy section
+    - source_id: jp_pmindia_16th_summit_outcomes
+      location: item 3
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPIN-M4
+    effective_date: '2022'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Instrument names, parties and dates checked on PMIndia pages (fetched 2026-12-21); 2022 launch text not read.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-IND-CRITMIN
+  name: 'India-Japan critical minerals cooperation: Memorandum of Cooperation in the Field of Mineral Resources (2025), MoC
+    in the Field of Geology and Mineral Exploration and MoC in the Field of Batteries (2026)'
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - research_collaboration
+  institution_ids:
+  - jp_meti
+  - jp_jogmec
+  foreign_counterparts:
+  - Ministry of Mines of India
+  - Geological Survey of India
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2025-08
+  sectors:
+  - critical_minerals
+  - batteries
+  bilateral_mechanism_id: JPIN-M3
+  description: The Ministry of Mines of India and METI signed a Memorandum of Cooperation in the Field of Mineral Resources
+    in August 2025, welcomed at the 15th Annual Summit (29 Aug 2025). The list of outcomes of the 16th Annual Summit (2 Jul
+    2026) includes a Memorandum of Cooperation in the Field of Geology and Mineral Exploration (upstream exploration expertise)
+    and a Memorandum of Cooperation in the Field of Batteries (trusted battery supply chain). JOGMEC signed a MoC with the
+    Geological Survey of India on 30 Jun 2026. The 2025 fact sheet also notes India-Japan cooperation through MSP, IPEF and
+    the Quad Critical Minerals Initiative.
+  status_note: Exact signing date of the 2025 MoC is reported as 28 Aug 2025 (METI release, search lead; not fetched). Japanese
+    parties to the 2026 Geology and Batteries MoCs are not named in the outcomes list. Texts not read.
+  history:
+  - date: '2026-06-30'
+    change: JOGMEC-GSI MoC on mineral exploration signed
+    source_id: jp_jogmec_gsi_moc_2026_release
+    location: first paragraph
+  - date: '2026-07-02'
+    change: Geology and Mineral Exploration MoC and Batteries MoC listed as 16th Summit outcomes
+    source_id: jp_pmindia_16th_summit_outcomes
+    location: items 6, 8
+  provenance:
+    sources:
+    - source_id: jp_pmindia_econsec_factsheet_2025
+      location: Critical Minerals section
+    - source_id: jp_pmindia_16th_summit_outcomes
+      location: items 6 and 8
+    - source_id: jp_jogmec_gsi_moc_2026_release
+      location: whole release
+    - source_id: jp_websearch_leads_intl_2026_12_21
+      location: 'India MoC search: METI release 0829_004 (signing date)'
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPIN-M3
+    effective_date: 2025-08
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Existence, parties of the 2025 MoC, 2026 outcome items and the JOGMEC-GSI MoC checked on PMIndia and JOGMEC
+      pages (fetched 2026-12-21). Day of signature and MoC texts not checked.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-IND-ECONSEC
+  name: India-Japan Economic Security Initiative (2025), Dialogue on Economic Security including Strategic Trade and Technology
+    (2024) and Joint Declaration on Economic Security (2026)
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - trusted_sourcing
+  - technology_partnership
+  - export_controls
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  - jp_jbic
+  foreign_counterparts:
+  - Ministry of External Affairs of India
+  - Ministry of Electronics and Information Technology (MeitY)
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: 2024-11
+  sectors:
+  - semiconductors
+  - critical_minerals
+  - advanced_manufacturing
+  bilateral_mechanism_id: JPIN-M2
+  description: First round of the Dialogue on Economic Security including Strategic Trade and Technology held in Nov 2024
+    at Vice Foreign Minister / Foreign Secretary level. The 15th Annual Summit (29 Aug 2025) announced the India-Japan Economic
+    Security Initiative with priority sectors telecommunications, pharmaceuticals, critical minerals, semiconductors and clean
+    energy, with a fact sheet; MeitY and METI signed a MoC on a Semiconductor Supply Chain Partnership in Jul 2023. The 16th
+    Summit (2 Jul 2026) adopted an India-Japan Joint Declaration on Economic Security promoting project-based collaboration,
+    with a Fact Sheet 2.0.
+  status_note: Joint Declaration text and Fact Sheet 2.0 not read.
+  history:
+  - date: '2025-08-29'
+    change: Economic Security Initiative announced
+    source_id: jp_pmindia_15th_summit_js
+    location: Economic Security Initiative paragraph
+  - date: '2026-07-02'
+    change: Joint Declaration on Economic Security
+    source_id: jp_pmindia_16th_summit_outcomes
+    location: item 1
+  provenance:
+    sources:
+    - source_id: jp_pmindia_econsec_factsheet_2025
+      location: whole fact sheet
+    - source_id: jp_pmindia_15th_summit_js
+      location: Economic Security Initiative paragraph
+    - source_id: jp_pmindia_16th_summit_outcomes
+      location: item 1
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPIN-M2
+    effective_date: 2024-11
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked on PMIndia pages (fetched 2026-12-21).
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-JCM
+  name: Joint Crediting Mechanism (JCM) bilateral crediting arrangements
+  name_ja: 二国間クレジット制度（JCM）
+  arrangement_type: bilateral
+  partners:
+  - 32 partner countries (separate bilateral documents)
+  international_functions:
+  - technology_partnership
+  - development_finance
+  - standards_cooperation
+  institution_ids:
+  - jp_moe
+  - jp_meti
+  - jp_mofa
+  - jp_maff
+  - jp_mlit
+  foreign_counterparts:
+  - Partner-country governments (Joint Committees under each bilateral document)
+  - Asian Development Bank (Japan Fund for the JCM)
+  - EBRD (Japan-EBRD JCM Cooperation Fund)
+  - UNIDO
+  authority_ids:
+  - jp_global_warming_act
+  legal_form: framework
+  status: operating
+  valid_from: '2025-04-01'
+  sectors:
+  - capital_mobilization
+  description: 'Japan implements the JCM (二国間クレジット制度) with partner countries: Japanese companies and the government cooperate
+    with partners on technology and finance, and the resulting greenhouse gas reductions or removals are allocated between
+    the two countries according to their contributions; transfers to Japan follow Paris Agreement Article 6 (credits approved
+    by both governments, counted toward Japan''s NDC with corresponding adjustment). MOE states that Japan has signed bilateral
+    JCM documents with 32 countries. The JCM was put on a statutory footing by the 2024 amendment of the Act on Promotion
+    of Global Warming Countermeasures (Act No. 56 of 2024): the Act defines internationally cooperative emission reductions
+    (国際協力排出削減量) as reductions under an arrangement between the Government of Japan and a partner government as voluntary cooperation
+    under Article 6.1 (art. 2(8)), provides for their recording in a registry (Chapter 9) and for a single designated implementing
+    body (art. 57-4); the JCM Agency (JCMA) began on 1 Apr 2025 as that body. The Plan for Global Warming Countermeasures
+    (Cabinet decision, 18 Feb 2025) sets a public-private target of about 100 million t-CO2 cumulative international reductions
+    and removals by FY2030 and about 200 million t-CO2 by FY2040. India-Japan JCM Memorandum of Cooperation welcomed at the
+    15th India-Japan Annual Summit (29 Aug 2025).'
+  status_note: Each partner has its own bilateral document; the record covers the mechanism as a whole. Partner list, first
+    signing (reported as Mongolia, January 2013) and per-country dates not checked. The 100 and 200 million t-CO2 figures
+    are targets in a Cabinet-decided plan, not appropriations. JCMA is operated by the Global Environment Centre Foundation
+    (email domain gec.jp on the MOE page); no Atlas institution id exists for it.
+  history:
+  - date: '2022-01-11'
+    change: JCM Promotion and Utilization Council set up by MOE, METI, MOFA, MAFF and MLIT
+    source_id: jp_moe_jcm_page
+    location: section 3.1
+  - date: '2024-06-19'
+    change: Amending Act (Act No. 56 of 2024) promulgated, putting the JCM on a statutory basis
+    source_id: jp_global_warming_act_text
+    location: revision_info (amendment_law_num, promulgation date)
+  - date: '2025-04-01'
+    change: JCM implemented under the amended Act; JCMA designated implementing body starts
+    source_id: jp_moe_jcm_page
+    location: section 3.1
+  provenance:
+    sources:
+    - source_id: jp_moe_jcm_page
+      location: sections 1-4 (concept, 32 partners, legal basis from 1 Apr 2025, JCMA, council, targets)
+    - source_id: jp_global_warming_act_text
+      location: art. 2(8); Chapter 9 (arts. 47-57-18); art. 57-4 (designated implementing body)
+    - source_id: jp_pmindia_15th_summit_js
+      location: clean energy paragraph (JCM MoC welcomed)
+    effective_date: '2025-04-01'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Mechanism description, partner count, legal basis, JCMA start date, council members and targets checked on
+      the MOE page (fetched 2026-12-21); statutory articles checked in the e-Gov text (revision in force 1 Jan 2026). Partner-by-partner
+      documents not read.
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-JOGMEC-SOUTHERN-AFRICA-2023
+  name: JOGMEC critical minerals instruments with Namibia, the Democratic Republic of the Congo and Zambia (Aug 2023)
+  arrangement_type: institutional_mou
+  partners:
+  - NAM
+  - COD
+  - ZMB
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  institution_ids:
+  - jp_jogmec
+  - jp_meti
+  foreign_counterparts:
+  - Ministry of Mines and Energy of Namibia
+  - Ministry of Mines of the DRC
+  - Ministry of Mines and Minerals Development of Zambia (Geological Survey Department)
+  authority_ids:
+  - jp_jogmec_act_2002
+  legal_form: mou
+  status: signed
+  signed_date: '2023-08-08'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: During METI Minister Nishimura's August 2023 visit, JOGMEC signed a scope of work with Namibia's Ministry of
+    Mines and Energy (8 Aug; rare earth supply chain research under a 2022 MOU), a scope of work with the DRC Ministry of
+    Mines (10 Aug; exploration and environmental monitoring under a Feb 2012 MOU), and an MOU with Zambia's Ministry of Mines
+    and Minerals Development (11 Aug; updating a 2018 exploration MOU).
+  status_note: Three separate instruments grouped by occasion. Later activity not checked.
+  provenance:
+    sources:
+    - source_id: jp_jogmec_southern_africa_2023_release
+      location: sections 1-3
+    effective_date: '2023-08-08'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked in the JOGMEC release (fetched 2026-12-21).
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-PER-JOGMEC-MINEM
+  name: JOGMEC-Ministry of Energy and Mines of Peru Memorandum of Cooperation on mining and mineral resources
+  arrangement_type: institutional_mou
+  partners:
+  - PER
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  institution_ids:
+  - jp_jogmec
+  foreign_counterparts:
+  - Ministry of Energy and Mines of Peru (MINEM)
+  authority_ids:
+  - jp_jogmec_act_2002
+  legal_form: mou
+  status: signed
+  signed_date: '2024-11-16'
+  sectors:
+  - critical_minerals
+  description: New MOC signed in Lima on 16 Nov 2024 and presented on 17 Nov 2024 in the presence of PM Ishiba and President
+    Boluarte during APEC; cooperation includes remote-sensing analysis for mine environment monitoring and removal of impurities
+    from copper ores.
+  status_note: Text not read.
+  provenance:
+    sources:
+    - source_id: jp_jogmec_peru_moc_2024_release
+      location: whole release
+    effective_date: '2024-11-16'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Checked in the JOGMEC release (fetched 2026-12-21).
+  as_of: '2026-12-21'
+- arrangement_id: JPN-ARR-RCEP
+  name: 'Regional Comprehensive Economic Partnership (RCEP): export restriction and procurement provisions'
+  name_ja: 地域的な包括的経済連携協定
+  arrangement_type: plurilateral
+  partners:
+  - RCEP Parties
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - jp_mofa
+  - jp_mof_customs
+  foreign_counterparts:
+  - RCEP Parties
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2020-11
+  valid_from: 2022-01
+  sectors: []
+  description: 'Goods chapter: general elimination of quantitative restrictions, including on exports (art. 2.17). No ban
+    on export duties was found in Chapter 2. The procurement chapter covers transparency and cooperation and is outside dispute
+    settlement (art. 16.8). Security exceptions are in art. 17.13.'
+  status_note: In force from January 2022. Only provisions relevant to the Atlas are recorded.
+  provenance:
+    sources:
+    - source_id: jp_customs_rcep_page
+      location: signature and entry into force
+    - source_id: jp_rcep_ch2_text
+      location: art. 2.17
+    - source_id: jp_rcep_ch16_text
+      location: arts 16.1-16.8
+    - source_id: jp_rcep_ch17_text
+      location: art. 17.13
+    effective_date: 2022-01
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The customs page gives the month only. Tariff schedules and the other chapters (including any subsidy rules)
+      were not read. The absence of an export-duty rule is based on reading Chapter 2 only.
+  as_of: '2026-12-21'
+- arrangement_id: QUAD-M3
+  name: Quad export credit agencies Memorandum of Cooperation (EXIM, EFA, ECGC, NEXI)
+  arrangement_type: institutional_mou
+  partners:
+  - USA
+  - AUS
+  - IND
+  international_functions:
+  - export_finance
+  institution_ids:
+  - jp_nexi
+  foreign_counterparts:
+  - Export-Import Bank of the United States
+  - Export Finance Australia
+  - ECGC Limited (India)
+  authority_ids:
+  - jp_nexi_act
+  legal_form: mou
+  status: operating
+  signed_date: '2024-04-23'
+  sectors:
+  - critical_minerals
+  - capital_mobilization
+  bilateral_mechanism_id: QUAD-M3
+  description: 'MoC of 2024 among the four Quad ECAs (US record: signed at the Berne Union meeting in Oslo, 23 Apr 2024).
+    NEXI hosted a Quad ECA leaders meeting in Tokyo on 18 Nov 2026 reviewing technical exchanges, reinsurance and risk-sharing
+    arrangements and third-country cooperation; NEXI notes the Quad Critical Minerals Initiative Framework (May 2026) names
+    the Quad ECAs among supporting institutions.'
+  status_note: Reinsurance arrangements not itemised.
+  provenance:
+    sources:
+    - source_id: jp_nexi_quad_eca_meeting_2026
+      location: whole release
+    - source_id: jp_us_atlas_arrangements
+      location: record QUAD-M3
+    effective_date: '2024-04-23'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Meeting and MoC reference checked in the NEXI release (fetched 2026-12-22); signing details from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: QUAD-M6
+  name: Quad Semiconductor Supply Chains Contingency Network Memorandum of Cooperation
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - IND
+  - AUS
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - Quad partner governments
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-09-21'
+  sectors:
+  - semiconductors
+  bilateral_mechanism_id: QUAD-M6
+  description: 'US record: information-sharing contingency network on semiconductor supply-chain risks; the 2025 India-Japan
+    fact sheet cites it as a channel of cooperation.'
+  status_note: Japanese signatory not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record QUAD-M6
+    - source_id: jp_pmindia_econsec_factsheet_2025
+      location: Semiconductors section
+    effective_date: '2024-09-21'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: QUAD-M7
+  name: Quad Critical Minerals Initiative (Jul 2025) and Quad Critical Minerals Initiative Framework (May 2026)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - IND
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - investment_screening
+  - development_finance
+  institution_ids:
+  - jp_mofa
+  - jp_nexi
+  foreign_counterparts:
+  - Foreign ministries of the US, India and Australia
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2026-05-26'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: QUAD-M7
+  description: Framework issued at the Quad Foreign Ministers' Meeting in Delhi in May 2026 (NEXI) with pillars on investment,
+    regulatory alignment and recycling (US record); initiative launched 1 Jul 2025.
+  status_note: Framework text read only in a reproduction (US/AUS records).
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record QUAD-M7
+    - source_id: jp_nexi_quad_eca_meeting_2026
+      location: second paragraph
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row QUAD-M7
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas; NEXI reference checked.
+  as_of: '2026-12-21'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - ARG
+  - AUS
+  - CAN
+  - EUU
+  - FRA
+  - DEU
+  - IND
+  - ITA
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - Trade ministers of the signatory economies
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: 'US record: signed 7 Oct 2026 on the margins of the OECD Trade Committee; signatories commit to sectoral platforms
+    on structural excess capacity.'
+  status_note: Japanese signatory not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record USAU-M7
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: USJ-CMA
+  name: Agreement between the United States and Japan on Strengthening Critical Minerals Supply Chains (US-Japan Critical
+    Minerals Agreement)
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - trade_negotiation
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - USTR
+  authority_ids: []
+  legal_form: executive_agreement
+  status: in_force
+  signed_date: '2023-03-28'
+  sectors:
+  - critical_minerals
+  - batteries
+  - evs
+  bilateral_mechanism_id: USJ-CMA
+  description: 'US record: signed 28 Mar 2023 by USTR Tai and Ambassador Tomita; builds on the 2019 US-Japan Trade Agreement
+    and covers EV battery critical minerals.'
+  status_note: Japanese treatment (no Diet approval identified) not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-CMA
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-CMA
+    effective_date: '2023-03-28'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: USJ-CMAP
+  name: US-Japan Action Plan on Critical Minerals
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  institution_ids:
+  - jp_meti
+  foreign_counterparts:
+  - USTR
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2026-03-19'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: USJ-CMAP
+  description: 'US record: announced by USTR 19 Mar 2026; strategic trade policies and border mechanisms, foundation for a
+    plurilateral agreement with price floors (see CCRM-M3).'
+  status_note: Plan text not published; Japanese party not identified.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-CMAP
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-CMAP
+    effective_date: '2026-03-19'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: USJ-CMF
+  name: United States-Japan Framework for Securing the Supply of Critical Minerals and Rare Earths through Mining and Processing
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - investment_screening
+  institution_ids:
+  - jp_cabinet
+  - jp_meti
+  foreign_counterparts:
+  - US President
+  - US Secretary of Energy
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2025-10-28'
+  sectors:
+  - critical_minerals
+  - batteries
+  - evs
+  - semiconductors
+  bilateral_mechanism_id: USJ-CMF
+  description: 'US record (White House text): signed in Tokyo by President Trump and PM Takaichi; participants intend to mobilise
+    grants, loans, equity and offtake for selected projects, cooperate on permitting, pricing, asset-sale review, recycling
+    and stockpiling, and set up a Rapid Response Group led by the US Secretary of Energy and Japan''s METI Minister; not legally
+    binding.'
+  status_note: Japanese text (MOFA/METI) not fetched (403). Japanese financing institutions for selected projects not identified.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-CMF
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-CMF
+    effective_date: '2025-10-28'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas (source_checked there).
+  as_of: '2026-12-21'
+- arrangement_id: USJ-DFCJBIC
+  name: DFC-JBIC Memorandum of Understanding on cooperation (renewed)
+  arrangement_type: institutional_mou
+  partners:
+  - USA
+  international_functions:
+  - development_finance
+  institution_ids:
+  - jp_jbic
+  foreign_counterparts:
+  - US International Development Finance Corporation (DFC)
+  authority_ids:
+  - jp_jbic_act_2011
+  legal_form: mou
+  status: signed
+  signed_date: '2024-04-10'
+  sectors:
+  - capital_mobilization
+  - critical_minerals
+  bilateral_mechanism_id: USJ-DFCJBIC
+  description: JBIC signed the MOU with DFC on 10 Apr 2024 on the occasion of the Japan-US Summit, building on a Nov 2017
+    MOU with OPIC and a Jan 2021 MOU with DFC; sectors include quality infrastructure, resilient supply chains and energy
+    transitions.
+  status_note: The JBIC release says signed on 10 April 2024. The US Atlas record has 11 Apr 2024, which is the date of the
+    DFC release; the DFC release (re-fetched 2026-12-22) gives no signing date ("signed on the sidelines of the White House
+    Official Visit"), so the two values are a signing date and a release date, not conflicting sources. The DFC release names
+    "supply chains, particularly for critical minerals"; the JBIC release names quality infrastructure, resilient supply chains
+    and energy transitions.
+  provenance:
+    sources:
+    - source_id: jp_jbic_dfc_mou_2024_release
+      location: whole release
+    - source_id: jp_dfc_jbic_mou_2024_release
+      location: DFC release, 11 Apr 2024 (focus areas; no signing date)
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-DFCJBIC (signed_date 2024-04-11)
+    effective_date: '2024-04-10'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Signature date and scope checked in the JBIC release (fetched 2026-12-22); critical minerals focus checked
+      in the DFC release (fetched 2026-12-22).
+  as_of: '2026-12-21'
+- arrangement_id: USJ-EPC
+  name: US-Japan Economic Policy Consultative Committee (Economic 2+2)
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - export_controls
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - US Department of State
+  - US Department of Commerce
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: 2022-01
+  sectors:
+  - semiconductors
+  - critical_minerals
+  bilateral_mechanism_id: USJ-EPC
+  description: 'US record: ministerial economic-security dialogue launched in 2022; 2024 meeting agreed to meet periodically.'
+  status_note: No 2025-2026 meeting found.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-EPC
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-EPC
+    effective_date: 2022-01
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas.
+  as_of: '2026-12-21'
+- arrangement_id: USJ-SII
+  name: Memorandum of Understanding on US-Japan Strategic Investment (Japan-US Strategic Investment Initiative)
+  name_ja: 日米間の投資に関する了解覚書（戦略的投資イニシアティブ）
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - export_finance
+  - trusted_sourcing
+  - development_finance
+  institution_ids:
+  - jp_jbic
+  - jp_nexi
+  - jp_mof
+  - jp_meti
+  - jp_mofa
+  - jp_mof_filp
+  foreign_counterparts:
+  - US Government investment committee (chaired by the Secretary of Commerce)
+  - US-Japan consultation committee
+  authority_ids:
+  - jp_jbic_act_2011
+  - jp_nexi_act
+  legal_form: mou
+  status: operating
+  signed_date: '2025-09-04'
+  sectors:
+  - fossil
+  - semiconductors
+  - critical_minerals
+  - capital_mobilization
+  - advanced_manufacturing
+  bilateral_mechanism_id: USJ-SII
+  description: On 4 Sep 2025 the two governments concluded a memorandum of understanding under which Japan will provide up
+    to USD 550 billion in investment and loans to US projects. JBIC created a "Japan Strategic Investment Facility" from 1
+    Oct 2025 (sectors such as semiconductors, pharmaceuticals, steel, shipbuilding, critical minerals, aviation, energy, autos,
+    AI and quantum), related Cabinet Order amendments added eligible sectors for export and investment finance to developed
+    countries, and JBIC sits on the consultation committee set up by the MOU. JBIC reports a business scale of 7.15 trillion
+    yen and industrial investment capital of 270 billion yen recorded (計上) in the FY2025 supplementary budget for the initiative,
+    and 14.35 trillion yen and 50 billion yen in the revised FY2026 budget request. On 18 Feb 2026 the governments agreed
+    a first batch of three projects (synthetic industrial diamonds about USD 0.6 billion, crude oil export infrastructure
+    about USD 2.1 billion, gas-fired power for AI data centres about USD 33.3 billion). JBIC loans signed include about USD
+    630 million to Japan Invest 3 LLC (17 Apr 2026, gas generation; total co-financing about USD 1,885 million, NEXI insuring
+    private lenders) and up to about USD 137 million to Japan Invest 6 LLC (30 Nov 2026, GlobalFoundries mature-node fab in
+    New York; total about USD 412 million).
+  status_note: USD 550 billion is a ceiling commitment, not an appropriation. The business-scale figures are lending-programme
+    sizes; the 270 billion yen capital is the budget line, which belongs in program_appropriations (another batch) once the
+    enacted supplementary budget is checked; the FY2026 figures are a request. JBIC's overview diagram (p. 13) shows cash
+    flows from project SPVs split 50:50 until amounts equivalent to principal and interest on Japan's funding are secured,
+    then 90% US and 10% Japan, and the USD 550 billion ceiling as the total of JBIC investment and loans and NEXI-insured
+    private loans. MOU text not read; the Cabinet Secretariat role was not checked (cas.go.jp PDF returned 404 on re-fetch).
+  history:
+  - date: '2025-10-01'
+    change: JBIC Japan Strategic Investment Facility created
+    source_id: jp_jbic_sii_pr_2026_02
+    location: p. 13
+  - date: '2026-02-18'
+    change: First batch of three projects agreed
+    source_id: jp_jbic_sii_pr_2026_02
+    location: p. 14
+  - date: '2026-04-17'
+    change: JBIC loan to Japan Invest 3 LLC (gas generation)
+    source_id: jp_jbic_sii_gas_loan_2026_05
+    location: first paragraph
+  - date: '2026-11-30'
+    change: JBIC loan to Japan Invest 6 LLC (semiconductors)
+    source_id: jp_jbic_sii_semis_loan_2026_12
+    location: first paragraph
+  provenance:
+    sources:
+    - source_id: jp_jbic_sii_pr_2026_02
+      location: JBIC press conference material, 26 Feb 2026, pp. 13-14
+    - source_id: jp_jbic_sii_gas_loan_2026_05
+      location: JBIC release press_00014, 1 May 2026
+    - source_id: jp_jbic_sii_semis_loan_2026_12
+      location: JBIC release press_00135, 18 Dec 2026
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-SII
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-SII
+    effective_date: '2025-09-04'
+    date_accessed: '2026-12-22'
+    geography: Japan and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: MOU date, ceiling, JBIC facility, budget figures as reported by JBIC, first batch and two loans checked in
+      JBIC documents (fetched 2026-12-21/22). Budget enactment and MOU text not checked. Verifier re-read pp. 13-14 as rendered
+      images 2026-12-22 (all figures confirmed).
+  as_of: '2026-12-21'
+- arrangement_id: USJ-TRADE
+  name: US-Japan framework agreement on trade (22 Jul 2025) implemented by EO 14345, with the 2019 US-Japan Trade Agreement
+    and Digital Trade Agreement
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - jp_cas
+  - jp_mofa
+  - jp_meti
+  foreign_counterparts:
+  - USTR
+  - US Department of Commerce
+  authority_ids: []
+  legal_form: framework
+  status: in_force
+  signed_date: '2025-07-22'
+  sectors:
+  - evs
+  - semiconductors
+  - advanced_manufacturing
+  bilateral_mechanism_id: USJ-TRADE
+  description: 'US record: EO 14345 (4 Sep 2025) implements a 15% all-in tariff on most Japanese goods and a 15% Section 232
+    structure for autos and parts and records Japan''s USD 550 billion investment commitment (see USJ-SII). Recorded here
+    from the Japanese side.'
+  status_note: IEEPA-based element lost its legal basis after the Feb 2026 Supreme Court ruling (US record). Japanese legal
+    and institutional basis (no Diet approval identified) not checked.
+  provenance:
+    sources:
+    - source_id: jp_us_atlas_arrangements
+      location: record USJ-TRADE
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row USJ-TRADE
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-21'
+    geography: Japan and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried from the US Atlas; no Japanese source fetched.
+  as_of: '2026-12-21'

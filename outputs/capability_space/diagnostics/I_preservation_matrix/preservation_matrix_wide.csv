@@ -1,5 +1,5 @@
 capability_id,name,direct_productivity,cross_sector_transferability,knowledge_spillovers,dependence_on_domestic_auto,dependence_on_scale,obsolescence_exposure,recoverability,competition_benefits,competition_risks,international_partnership_access
-CAP-SCI,Scientific and technological knowledge,hypothesized,unknown,partially_evidenced,unknown,hypothesized,unknown,unknown,contested,contested,partially_evidenced
+CAP-SCI,Scientific and technological knowledge,hypothesized,unknown,partially_evidenced,unknown,hypothesized,unknown,partially_evidenced,contested,contested,partially_evidenced
 CAP-DES,Product design and engineering,hypothesized,unknown,partially_evidenced,unknown,hypothesized,unknown,hypothesized,contested,contested,partially_evidenced
 CAP-PRO,Process and production engineering,contested,unknown,contested,unknown,contested,unknown,hypothesized,partially_evidenced,partially_evidenced,contested
 CAP-MFG,Manufacturing execution,contested,unknown,contested,unknown,contested,unknown,contested,partially_evidenced,contested,contested
@@ -7,14 +7,14 @@ CAP-EQP,Production technology and equipment,hypothesized,unknown,hypothesized,un
 CAP-SFT,Software and digital systems,unknown,unknown,unknown,unknown,unknown,unknown,unknown,contested,unknown,unknown
 CAP-SYS,Systems integration,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
 CAP-TST,"Testing, qualification and metrology",hypothesized,unknown,contested,unknown,hypothesized,unknown,unknown,unknown,unknown,contested
-CAP-SCL,Industrial scaling and delivery,contested,unknown,contested,unknown,partially_evidenced,unknown,hypothesized,unknown,hypothesized,unknown
-CAP-SCN,Supply-chain and ecosystem coordination,contested,unknown,contested,unknown,unknown,unknown,hypothesized,partially_evidenced,hypothesized,contested
+CAP-SCL,Industrial scaling and delivery,contested,unknown,contested,unknown,partially_evidenced,unknown,partially_evidenced,unknown,partially_evidenced,unknown
+CAP-SCN,Supply-chain and ecosystem coordination,contested,unknown,contested,unknown,unknown,unknown,contested,partially_evidenced,contested,contested
 CAP-OPS,Operations and lifecycle management,unknown,unknown,unknown,unknown,unknown,unknown,hypothesized,unknown,unknown,unknown
 CAP-ORG,Commercialization and organizational capability,contested,unknown,contested,unknown,contested,unknown,contested,partially_evidenced,contested,hypothesized
-CAP-SCI-001,Electrochemistry and electrochemical materials science,hypothesized,partially_evidenced,partially_evidenced,hypothesized,hypothesized,hypothesized,unknown,contested,contested,partially_evidenced
-CAP-SCI-002,"Materials science and engineering (metals, polymers, composites, magnetic materials)",hypothesized,hypothesized,partially_evidenced,hypothesized,hypothesized,hypothesized,unknown,contested,contested,partially_evidenced
-CAP-SCI-003,Power semiconductor device physics,hypothesized,partially_evidenced,partially_evidenced,hypothesized,hypothesized,hypothesized,unknown,contested,contested,partially_evidenced
-CAP-SCI-004,Applied research and technology absorption,hypothesized,partially_evidenced,partially_evidenced,hypothesized,hypothesized,hypothesized,unknown,contested,contested,partially_evidenced
+CAP-SCI-001,Electrochemistry and electrochemical materials science,hypothesized,partially_evidenced,unknown,hypothesized,hypothesized,hypothesized,partially_evidenced,contested,contested,unknown
+CAP-SCI-002,"Materials science and engineering (metals, polymers, composites, magnetic materials)",hypothesized,hypothesized,unknown,hypothesized,hypothesized,hypothesized,partially_evidenced,contested,contested,unknown
+CAP-SCI-003,Power semiconductor device physics,hypothesized,partially_evidenced,unknown,hypothesized,hypothesized,hypothesized,partially_evidenced,contested,contested,unknown
+CAP-SCI-004,Applied research and technology absorption,hypothesized,partially_evidenced,partially_evidenced,hypothesized,hypothesized,hypothesized,partially_evidenced,contested,contested,partially_evidenced
 CAP-DES-001,Mechanical and structural design,hypothesized,partially_evidenced,partially_evidenced,hypothesized,hypothesized,hypothesized,hypothesized,contested,contested,partially_evidenced
 CAP-DES-002,Vehicle architecture and platform engineering,hypothesized,hypothesized,partially_evidenced,hypothesized,hypothesized,hypothesized,hypothesized,contested,contested,partially_evidenced
 CAP-DES-003,Power electronics design,hypothesized,partially_evidenced,partially_evidenced,hypothesized,hypothesized,hypothesized,hypothesized,contested,contested,partially_evidenced
@@ -24,19 +24,20 @@ CAP-DES-006,Thermal systems design,hypothesized,hypothesized,partially_evidenced
 CAP-DES-007,Combustion powertrain engineering,hypothesized,hypothesized,partially_evidenced,hypothesized,hypothesized,hypothesized,hypothesized,contested,contested,partially_evidenced
 CAP-DES-008,Mechanical driveline and transmission design,hypothesized,hypothesized,partially_evidenced,hypothesized,hypothesized,hypothesized,hypothesized,contested,contested,partially_evidenced
 CAP-PRO-001,Manufacturing and industrial engineering,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-PRO-002,High-volume precision coating and film processing,contested,hypothesized,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-002,High-volume precision coating and film processing,contested,hypothesized,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
 CAP-PRO-003,Electrochemical cell manufacturing process engineering,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,hypothesized,partially_evidenced,partially_evidenced,partially_evidenced
-CAP-PRO-004,Metallurgical and chemical refining process engineering,contested,hypothesized,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-PRO-005,Precision machining process engineering,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-PRO-006,Semiconductor wafer and device process engineering,contested,hypothesized,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-PRO-007,Electric machine and magnetics manufacturing process engineering,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-PRO-008,Metal casting and die-casting process engineering,contested,hypothesized,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-PRO-009,"Joining process engineering (welding, bonding, fastening)",contested,partially_evidenced,contested,hypothesized,contested,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
-CAP-MFG-001,High-volume sheet-metal forming and stamping operations,contested,hypothesized,contested,hypothesized,contested,hypothesized,contested,partially_evidenced,contested,contested
+CAP-PRO-004,Metallurgical and chemical refining process engineering,contested,hypothesized,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-005,Precision machining process engineering,contested,partially_evidenced,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-006,Semiconductor wafer and device process engineering,contested,hypothesized,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-007,Electric machine and magnetics manufacturing process engineering,contested,partially_evidenced,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-008,Metal casting and die-casting process engineering,contested,hypothesized,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-009,"Joining process engineering (welding, bonding, fastening)",contested,partially_evidenced,contested,hypothesized,hypothesized,hypothesized,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-PRO-010,Mineral extraction and beneficiation process engineering,contested,hypothesized,contested,hypothesized,hypothesized,unknown,hypothesized,partially_evidenced,partially_evidenced,contested
+CAP-MFG-001,High-volume sheet-metal forming and stamping operations,contested,hypothesized,contested,hypothesized,partially_evidenced,hypothesized,contested,partially_evidenced,contested,contested
 CAP-MFG-002,High-volume assembly operations and production control,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,contested,partially_evidenced,contested,contested
-CAP-MFG-003,Electrical and electromechanical assembly,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,contested,partially_evidenced,contested,contested
+CAP-MFG-003,Electrical and electromechanical assembly,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,contested,partially_evidenced,contested,contested
 CAP-MFG-004,Manufacturing quality management,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,contested,partially_evidenced,contested,contested
-CAP-MFG-005,Painting and surface finishing operations,contested,hypothesized,contested,hypothesized,contested,hypothesized,contested,partially_evidenced,contested,contested
+CAP-MFG-005,Painting and surface finishing operations,contested,hypothesized,contested,hypothesized,partially_evidenced,hypothesized,contested,partially_evidenced,contested,contested
 CAP-EQP-001,Machine tool design and building,hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,hypothesized,hypothesized,unknown,hypothesized,unknown
 CAP-EQP-002,"Precision tooling, dies and molds",hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,hypothesized,hypothesized,unknown,hypothesized,unknown
 CAP-EQP-003,Industrial automation and robotics integration,hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,hypothesized,hypothesized,unknown,hypothesized,unknown
@@ -53,16 +54,16 @@ CAP-TST-001,Dimensional metrology and inspection,hypothesized,partially_evidence
 CAP-TST-002,"Electrical, electrochemical and power-device testing",hypothesized,hypothesized,contested,hypothesized,hypothesized,hypothesized,unknown,unknown,unknown,contested
 CAP-TST-003,Safety assurance and abuse testing,hypothesized,hypothesized,contested,hypothesized,hypothesized,hypothesized,unknown,unknown,unknown,contested
 CAP-TST-004,"Product validation, homologation and certification",hypothesized,hypothesized,contested,hypothesized,hypothesized,hypothesized,unknown,unknown,unknown,contested
-CAP-SCL-001,Industrial facility design and construction,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,hypothesized,unknown
-CAP-SCL-002,Production launch and ramp-up management,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,hypothesized,unknown
-CAP-SCL-003,Plant replication and capacity scaling,contested,hypothesized,contested,hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,hypothesized,unknown
-CAP-SCN-001,Supplier development and supplier quality engineering,contested,partially_evidenced,contested,hypothesized,unknown,hypothesized,hypothesized,partially_evidenced,hypothesized,contested
-CAP-SCN-002,Procurement engineering and cost engineering,contested,hypothesized,contested,hypothesized,unknown,hypothesized,hypothesized,partially_evidenced,hypothesized,contested
-CAP-SCN-003,Production logistics and just-in-time sequencing,contested,partially_evidenced,contested,hypothesized,unknown,hypothesized,hypothesized,partially_evidenced,hypothesized,contested
-CAP-SCN-004,Industrial ecosystem and cluster coordination,contested,hypothesized,contested,hypothesized,unknown,hypothesized,partially_evidenced,partially_evidenced,hypothesized,contested
+CAP-SCL-001,Industrial facility design and construction,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,partially_evidenced,unknown,partially_evidenced,unknown
+CAP-SCL-002,Production launch and ramp-up management,contested,partially_evidenced,contested,hypothesized,partially_evidenced,hypothesized,hypothesized,unknown,partially_evidenced,unknown
+CAP-SCL-003,Plant replication and capacity scaling,contested,hypothesized,contested,hypothesized,partially_evidenced,hypothesized,partially_evidenced,unknown,partially_evidenced,unknown
+CAP-SCN-001,Supplier development and supplier quality engineering,partially_evidenced,partially_evidenced,contested,hypothesized,unknown,hypothesized,contested,partially_evidenced,contested,contested
+CAP-SCN-002,Procurement engineering and cost engineering,partially_evidenced,hypothesized,contested,hypothesized,unknown,hypothesized,contested,partially_evidenced,contested,contested
+CAP-SCN-003,Production logistics and just-in-time sequencing,partially_evidenced,partially_evidenced,contested,hypothesized,unknown,hypothesized,contested,partially_evidenced,contested,contested
+CAP-SCN-004,Industrial ecosystem and cluster coordination,contested,hypothesized,contested,hypothesized,unknown,hypothesized,partially_evidenced,partially_evidenced,contested,contested
 CAP-OPS-001,Industrial equipment maintenance and reliability engineering,unknown,partially_evidenced,unknown,hypothesized,unknown,hypothesized,hypothesized,unknown,unknown,unknown
 CAP-OPS-002,"Vehicle service, diagnostics and repair",unknown,hypothesized,unknown,hypothesized,unknown,hypothesized,hypothesized,unknown,unknown,unknown
 CAP-OPS-003,"Remanufacturing, repurposing and recycling",unknown,hypothesized,unknown,hypothesized,unknown,hypothesized,hypothesized,unknown,unknown,unknown
-CAP-ORG-001,Product development programme management,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,contested,partially_evidenced,contested,hypothesized
-CAP-ORG-002,Technology commercialization and licensing,contested,hypothesized,contested,hypothesized,contested,unknown,contested,partially_evidenced,contested,hypothesized
+CAP-ORG-001,Product development programme management,contested,partially_evidenced,contested,hypothesized,unknown,hypothesized,contested,partially_evidenced,contested,hypothesized
+CAP-ORG-002,Technology commercialization and licensing,contested,hypothesized,contested,hypothesized,unknown,unknown,contested,partially_evidenced,contested,hypothesized
 CAP-ORG-003,Management practices and organizational routines,contested,partially_evidenced,contested,hypothesized,contested,hypothesized,contested,partially_evidenced,contested,hypothesized

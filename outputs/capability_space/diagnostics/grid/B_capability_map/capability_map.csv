@@ -19,9 +19,9 @@ CAP-PRO-006,Semiconductor wafer and device process engineering,CAP-PRO,capabilit
 CAP-PRO-007,Electric machine and magnetics manufacturing process engineering,CAP-PRO,capability,5,5,GRD-02;GRD-03;GRD-04;GRD-06;GRD-07,modernization_increasing;shared,process_knowledge,0,5,0,0,partially_evidenced
 CAP-PRO-007-transformer-core,Transformer core cutting and step-lap stacking,CAP-PRO,manifestation,1,1,GRD-03,shared,process_knowledge,0,1,0,0,
 CAP-PRO-009,"Joining process engineering (welding, bonding, fastening)",CAP-PRO,capability,2,2,GRD-06;GRD-07,shared,process_knowledge,0,2,0,0,partially_evidenced
-CAP-PRO-010,Flat-rolled specialty and electrical steel process engineering,CAP-PRO,capability,2,2,GRD-01;GRD-02,modernization_increasing;shared,process_knowledge,0,1,1,1,hypothesized
-CAP-PRO-010-goes,Grain-oriented electrical steel (GOES) production,CAP-PRO,manifestation,1,1,GRD-01,modernization_increasing,process_knowledge,1,0,0,0,
 CAP-PRO-011,Wire and cable manufacturing process engineering,CAP-PRO,capability,3,2,GRD-04;GRD-10;GRD-11,modernization_increasing;shared,process_knowledge,0,3,0,0,hypothesized
+CAP-PRO-012,Flat-rolled specialty and electrical steel process engineering,CAP-PRO,capability,2,2,GRD-01;GRD-02,modernization_increasing;shared,process_knowledge,0,1,1,1,hypothesized
+CAP-PRO-012-goes,Grain-oriented electrical steel (GOES) production,CAP-PRO,manifestation,1,1,GRD-01,modernization_increasing,process_knowledge,1,0,0,0,
 CAP-SCI-002,"Materials science and engineering (metals, polymers, composites, magnetic materials)",CAP-SCI,capability,5,4,GRD-01;GRD-02;GRD-08;GRD-09;GRD-11,modernization_increasing;shared,materials_knowledge,0,5,0,0,hypothesized
 CAP-SCI-003,Power semiconductor device physics,CAP-SCI,capability,2,2,GRD-14;GRD-15,modernization_increasing,design_knowledge,0,2,0,0,partially_evidenced
 CAP-SCL-001,Industrial facility design and construction,CAP-SCL,capability,2,2,GRD-06;GRD-10,modernization_increasing,infrastructure,0,1,1,0,partially_evidenced

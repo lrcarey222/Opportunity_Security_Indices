@@ -2,6 +2,8 @@
 
 The second pilot of the Industrial Capability Space, after US auto/EV. It maps the US grid equipment manufacturing chain to capabilities and runs the same descriptive diagnostics (Outputs A–I) on it. The code paths are shared with the auto pilot; a technology is selected with `--technology=grid`. The shared code reproduces the auto outputs from the same inputs. The committed auto outputs did change where shared inputs changed: Outputs B, C, E (OEWS occupational method) and I, and the ontology tables. See "Changes to the auto outputs" in `DIAGNOSTICS.md`.
 
+**Merged with main 2026-12-23.** Rebuilt together with the anchor role (J) and the battery chain (K). Every grid CSV keeps its values from the 2026-12-22 build. The only change is the electrical-steel capability id, now CAP-PRO-012 and CAP-PRO-012-goes (CAP-PRO-010 is mineral extraction, from the battery chain).
+
 **Status (2026-12-22):** research draft. The activity mapping and the eight new capabilities are AI-drafted from engineering literature and DOE/industry reports. No sector expert has reviewed them yet, and confidence is set conservatively. Descriptive only: no scores, no rankings, no recommendations.
 
 ## Scope decision (2026-12-21)
@@ -44,7 +46,7 @@ The definitions are in `data/capability_space/ontology/capabilities.yml` under "
 
 | Id | Capability | G1: uses and signature | G2: why not an existing capability | Confidence |
 |---|---|---|---|---|
-| CAP-PRO-010 | Flat-rolled specialty and electrical steel process engineering | GOES (transformers), non-oriented steel (motors, including EV traction motors), advanced high-strength steel. NAICS 331110/331221; SOC 51-4021/51-4023/17-2131; CPC C21D8/12, H01F1/147. | CAP-PRO-004 is chemical refining (reactors, solvent extraction). Rolling and annealing lines differ in equipment and occupations, and transfer differently. | High on the need; medium on scope (whether amorphous ribbon belongs here) |
+| CAP-PRO-012 | Flat-rolled specialty and electrical steel process engineering | GOES (transformers), non-oriented steel (motors, including EV traction motors), advanced high-strength steel. NAICS 331110/331221; SOC 51-4021/51-4023/17-2131; CPC C21D8/12, H01F1/147. | CAP-PRO-004 is chemical refining (reactors, solvent extraction). Rolling and annealing lines differ in equipment and occupations, and transfer differently. | High on the need; medium on scope (whether amorphous ribbon belongs here) |
 | CAP-PRO-011 | Wire and cable manufacturing process engineering | Power cable, building wire, magnet wire, automotive harness wire, telecom. NAICS 335929/331420/331318/332618; CPC H01B13, B21C1. | CAP-PRO-002 is coating and film processing; drawing, stranding and extrusion lines are different equipment. | Medium |
 | CAP-DES-009 | High-voltage insulation and dielectric systems engineering | Transformers, cables, GIS, bushings, HV rotating machines, HVDC, rail traction. CPC H01B3/17/19, H01F27/32, H02G; NAICS 335311/335929/335932/327110; partial-discharge and impulse labs. | CAP-SYS-003 covers vehicle systems at 1 kV or below. kV-to-MV dielectric design uses different tools and labs and has not been shown to transfer from 800 V vehicles. | Medium-high; the main doubt is the family (DES or SCI) |
 | CAP-DES-010 | Static electromagnetic apparatus (transformer and reactor) design | Power, distribution, converter and traction transformers; reactors. CPC H01F27/H01F30/H01F38; NAICS 335311. | CAP-DES-004 covers rotating machines (H02K, NAICS 335312). Patent groups and design tools differ, and short-circuit-force and stray-loss know-how is specific to static apparatus. | Medium; see Q4 |
@@ -55,7 +57,7 @@ The definitions are in `data/capability_space/ontology/capabilities.yml` under "
 
 **Manifestations (G3, now worded for any technology):**
 - **CAP-PRO-007-transformer-core.** Step-lap stacking and burr control. It could also stay within CAP-PRO-007.
-- **CAP-PRO-010-goes.** One US producer, a historically licensed process, and a transformer bottleneck.
+- **CAP-PRO-012-goes.** One US producer, a historically licensed process, and a transformer bottleneck.
 - **CAP-DES-011-sf6-free.** Required as the EU F-gas Regulation 2024/573 phases out SF6.
 
 **Considered and not proposed:**
@@ -65,7 +67,7 @@ The definitions are in `data/capability_space/ontology/capabilities.yml` under "
 ## Open questions for a sector-expert reviewer
 
 1. **Large power transformer design (Q4).** Should CAP-DES-010 be its own capability, or a manifestation of CAP-DES-004 (rotating machines)? This is the most judgement-heavy split.
-2. **Amorphous ribbon (Q5).** Should it be its own activity (GRD-02) or part of GRD-01? Does planar-flow casting belong in CAP-PRO-010? Ribbon has no HS6 code or AIB node, so the trade outputs are empty for GRD-02, and its NAICS placement (331110) is uncertain.
+2. **Amorphous ribbon (Q5).** Should it be its own activity (GRD-02) or part of GRD-01? Does planar-flow casting belong in CAP-PRO-012? Ribbon has no HS6 code or AIB node, so the trade outputs are empty for GRD-02, and its NAICS placement (331110) is uncertain.
 3. **SF6 (Q6).** Should the declining SF6-handling requirement be represented at all? The mapping currently has no `legacy_declining` row. The draft placeholder that mapped SF6 handling to CAP-SFT-001 was dropped as wrong.
 4. **Family fit (Q7).** CAP-SCL-001 (dry rooms, cleanrooms), CAP-TST-004 (FMVSS/EPA/UNECE homologation) and CAP-SYS-003 (vehicle HV systems) are written in vehicle or battery terms. The grid mapping uses SCL-001 for large power transformer and cable plants (GRD-06, GRD-10) and TST-004 for test and certification (GRD-19), both loosely; SYS-003 is not used. Should their definitions be broadened, or should these rows move? A technical-ceramics capability is a related open point.
 5. **Scope of services (Q10).** Should substation EPC and O&M, grid software and meters come into scope? They would need a services and software evidence base, because neither trade nor manufacturing statistics cover them.
@@ -91,14 +93,14 @@ All coverage notes are printed on the grid charts.
   - 331110 covers all iron and steel; electrical steel is a small part.
   - 327110 includes pottery and plumbing fixtures.
   - 334515 covers all electrical test instruments.
-  - The grid industries have `role: extension` in `module.yml`. 3353, 335311 and 335313 are shared with the auto pilot's comparators.
+  - The grid industries have `role: extension` in `module.yml`. 3353, 335311 and 335313 are shared with the auto pilot's comparators; 335999 and 334515 are listed once, under `role: battery_chain`.
 - **Trade** (`concordances/grid_trade_hs6.csv`: 46 HS6 codes in 16 product groups; derived groups `basket:grid:<group>`):
   - **Shared codes.** 850440 (static converters), 850490 (parts) and 854129 (power transistors) also serve EVs, data centres and consumer electronics. Generators 850161–850164 are context only.
   - **Ambiguous codes.** Relays 853641/853649 are tagged `ambiguous`.
   - **Atlas.** Some grid HS6 codes have no HS92 code of their own and map to a broader one (e.g. 722511 and 722611 to 722510).
   - **Census.** The new Census calls are in the 2026-12-21 vintage; the rest are read from the 2026-12-18 cache.
 - **Patents.** Seven grid domains: grid_transformers, grid_switchgear_protection, grid_cables_insulation, grid_power_electronics, smart_grid, electrical_steel and grid_steel_alloys_broad.
-  - **Matching.** The CPC scope rows (`GRD-` ids) are matched in their own layer, separate from the auto layer. A patent counts at most once per domain, but it can count in both a grid and an auto domain.
+  - **Matching.** The CPC scope rows (`GRD-` ids) belong to the `core` scope set and are matched in their own layer, separate from the auto layer and from the battery-stage overlay (`BSC-` ids). A patent counts at most once per domain, but it can count in both a grid and an auto domain.
   - **Steel alloys.** C22C38 covers all steel alloys, so it has its own broad domain.
   - **Source.** US grants only, so expect home bias.
 - **Prices** (`bls_ppi_via_fred`, new source). 29 FRED producer-price series, including transformers, switchgear, energy wire and steel mills.
@@ -114,7 +116,7 @@ All coverage notes are printed on the grid charts.
 
 ```
 # 1. Acquire or refresh (cached by vintage; pin dates with OPSI_CS_VINTAGE)
-Rscript scripts/capability_space/fetch_trade.R --only=basket,hs        # OPSI_CS_TRADE_CACHE_FROM=<older vintage> reuses its files
+Rscript scripts/capability_space/fetch_trade.R --only=basket,hs        # --reuse-vintage=<older vintage> reads its files first
 Rscript scripts/capability_space/fetch_trade.R --only=naics
 Rscript scripts/capability_space/fetch_trade.R --only=atlas
 Rscript scripts/capability_space/fetch_patents.R                       # build stage; grid CPC rows are a separate layer

@@ -37,6 +37,8 @@ outputs/*
 !outputs/federal_spending/
 # Portfolio allocation model outputs are versioned (docs/portfolio/README.md); synthetic ones are illustrative only.
 !outputs/portfolio/
+# NEIS integration links, solved portfolios, assessment and feedback releases are versioned (docs/integration/README.md)
+!outputs/neis_integration/
 # Institutional Atlas outputs are versioned (Handbook Part III exhibits; docs/institutional_atlas/README.md).
 !outputs/institutional_atlas/
 # Industrial Capability Space: validated tables, QA and diagnostics are versioned; raw, normalized and the
@@ -100,3 +102,14 @@ outputs/portfolio/pilot_us/battery_chain/research/_work/
 data/reference/handbook/bnef_capacity_updates.csv
 docs/handbook_research_pack/_work/
 docs/handbook_research_pack/BRIEF_*.txt
+# Australian Institutional Atlas research staging (notes archived in data/institutional_atlas/aus/review_queue/batch_notes)
+data/institutional_atlas/aus/_staging/
+# Japanese Institutional Atlas research staging (notes archived in data/institutional_atlas/jpn/review_queue/batch_notes)
+data/institutional_atlas/jpn/_staging/
+
+# portfolio long-run checkpoints (scripts/63, 64, 65)
+outputs/portfolio/pilot_us/battery_chain/_runs/
+# Korean Institutional Atlas research staging (notes archived in data/institutional_atlas/kor/review_queue/batch_notes)
+data/institutional_atlas/kor/_staging/
+# EU Institutional Atlas research staging (notes archived in data/institutional_atlas/eu/review_queue/batch_notes)
+data/institutional_atlas/eu/_staging/

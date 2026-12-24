@@ -20,6 +20,8 @@ preservation:
   relation_basis: pilot_mapping_ice_ev
   # true = keep only capabilities the technology's activities require (plus their families)
   restrict_to_required: false
+  # Draft capability-level resolution of the family tags of the links (data/capability_space/literature/). Omit = none.
+  link_capability_tags: link_capability_tags.csv
 charts:
   caption: "Source: RMI NEIS Industrial Capability Space (pilot mapping and literature registry). Descriptive; no scores."
   B_title: "Output B. Capabilities required by US auto/EV production activities"
@@ -27,5 +29,5 @@ charts:
   B_fill: "ICE/EV relation"
   B_size: [13, 15]
   I_title: "Output I. Capability preservation research matrix: state of evidence"
-  I_subtitle: "Each cell says what is known, not how much a capability is worth. x = curated override. Family-level literature is inherited by its capabilities."
+  I_subtitle: "Each cell says what is known, not how much a capability is worth. x = curated override. Family-level links reach the capabilities named in the draft tag file, else the whole family."
   I_size: [11, 12]

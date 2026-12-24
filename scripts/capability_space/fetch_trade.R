@@ -5,13 +5,19 @@
 # census_trade_naics, atlas_hs92.
 #
 # Usage (from the repo root):
-#   Rscript scripts/capability_space/fetch_trade.R [--only=basket,hs,naics,atlas] [--rebuild-basket[=auto,grid]]
+#   Rscript scripts/capability_space/fetch_trade.R [--only=basket,hs,naics,atlas]
+#     [--rebuild-basket[=auto,grid] | --extend-basket[=auto,grid]]
+#     [--reuse-vintage=YYYY-MM-DD[,YYYY-MM-DD]]
+#   --extend-basket appends rows for codes matched by the basket rules (cs_trade_basket_rules) that are not yet in
+#     <technology>_trade_hs6.csv, leaving the existing rows unchanged (--rebuild-basket rewrites the whole file).
+#     Both take a list of technologies; without one they apply to every basket.
+#   --reuse-vintage (or OPSI_CS_TRADE_REUSE_VINTAGE) lets a request whose response is not cached in the current
+#     vintage folder use the same file cached under an earlier vintage folder, read in place (never copied or
+#     relabelled); only requests found in neither are downloaded, into the current vintage. Each observation keeps
+#     the vintage of the raw file it comes from (derived rows: the latest vintage of their inputs).
 # Environment: CENSUS_API_KEY (see config/capability_space/module.yml); OPSI_ATLAS_HS92_DIR = folder holding
 #   hs92_country_product_year_6.csv and hs92_product_year_6.csv (default: <root>/data/raw, then the sibling
 #   'stages' worktree's data/raw). The Atlas file is read in place (never copied).
-#   OPSI_CS_TRADE_CACHE_FROM = comma-separated earlier vintages whose cached Census responses are read in
-#   place when the current vintage folder lacks the file (only missing files are downloaded, into the current
-#   vintage; raw observations keep the vintage of the file they came from).
 # Outputs: data/capability_space/concordances/<technology>_trade_hs6.csv (one basket per technology in
 #   cs_trade_basket_technologies(), each built once from cs_trade_basket_rules(<technology>)), raw JSON under
 #   data/raw/capability_space/<source_id>/<vintage>/, normalized tables and observations/<source_id>.csv.gz.
@@ -34,12 +40,19 @@ only <- sub("^--only=", "", grep("^--only=", args, value = TRUE))
 steps <- if (length(only)) strsplit(only, ",")[[1]] else c("basket", "hs", "naics", "atlas")
 basket_techs <- intersect(names(cfg$technologies), cs_trade_basket_technologies())
 if (!length(basket_techs)) basket_techs <- cs_trade_basket_technologies()
-rb <- grep("^--rebuild-basket", args, value = TRUE)
-rebuild_basket <- if (!length(rb)) character() else if (any(rb == "--rebuild-basket")) basket_techs else
-  intersect(basket_techs, unlist(strsplit(sub("^--rebuild-basket=", "", rb), ",")))
+# Technologies named by --<flag>=a,b; every basket technology for a bare --<flag>; none without the flag.
+flag_techs <- function(flag) {
+  x <- grep(paste0("^--", flag, "(=|$)"), args, value = TRUE)
+  if (!length(x)) character() else if (any(x == paste0("--", flag))) basket_techs else
+    intersect(basket_techs, unlist(strsplit(sub("^[^=]*=", "", x), ",")))
+}
+rebuild_basket <- flag_techs("rebuild-basket")
+extend_basket <- setdiff(flag_techs("extend-basket"), rebuild_basket)
 vintage <- cs_vintage()
-cache_from <- trimws(strsplit(Sys.getenv("OPSI_CS_TRADE_CACHE_FROM", ""), ",")[[1]])
-cache_from <- setdiff(cache_from[nzchar(cache_from)], vintage)
+reuse <- c(sub("^--reuse-vintage=", "", grep("^--reuse-vintage=", args, value = TRUE)), Sys.getenv("OPSI_CS_TRADE_REUSE_VINTAGE", ""))
+reuse <- setdiff(unique(trimws(unlist(strsplit(reuse[nzchar(reuse)], ",")))), vintage)
+if (any(!grepl("^[0-9]{4}-[0-9]{2}-[0-9]{2}$", reuse))) stop("--reuse-vintage takes YYYY-MM-DD dates")
+reuse <- sort(reuse, decreasing = TRUE)
 today <- format(Sys.Date(), "%Y-%m-%d")
 years <- 2013:as.integer(Sys.getenv("OPSI_CS_TRADE_LAST_YEAR", "2025"))
 api <- "https://api.census.gov/data/timeseries/intltrade"
@@ -61,17 +74,23 @@ key <- if (needs_census) cs_key(cfg, "census") else ""
 
 # Local variant of cs_download (same cache, manifest and redaction) with a longer connect timeout:
 # from this machine the TLS handshake with api.census.gov often exceeds curl's 10 s connect default.
-cache_used <- new.env()
+# Vintage of every raw file read, keyed '<source_id> <file>' (see --reuse-vintage).
+file_vintage <- new.env(parent = emptyenv())
+fv <- function(source_id, file) get0(paste(source_id, file), envir = file_vintage, inherits = FALSE, ifnotfound = NA_character_)
+log_vintages <- function(source_id) {
+  k <- ls(file_vintage); k <- k[startsWith(k, paste0(source_id, " "))]
+  if (!length(k)) return(invisible())
+  tb <- table(unlist(mget(k, envir = file_vintage)))
+  cs_log(cfg, source_id, paste("raw files read by vintage:", paste(names(tb), tb, sep = " = ", collapse = "; ")))
+}
 trade_download <- function(source_id, url, file, attempts = 4) {
-  for (v in cache_from) {
-    old <- cs_path(cfg, "raw", source_id, v, file)
-    if (!file.exists(cs_path(cfg, "raw", source_id, vintage, file)) && file.exists(old) && file.size(old) > 0) {
-      cache_used[[old]] <- v; attr(old, "vintage") <- v; return(old)
-    }
+  dest <- cs_path(cfg, "raw", source_id, vintage, file)
+  if (file.exists(dest) && file.size(dest) > 0) { assign(paste(source_id, file), vintage, envir = file_vintage); return(dest) }
+  for (rv in reuse) {
+    old <- cs_path(cfg, "raw", source_id, rv, file)
+    if (file.exists(old) && file.size(old) > 0) { assign(paste(source_id, file), rv, envir = file_vintage); return(old) }
   }
   dir <- cs_raw_dir(cfg, source_id, vintage)
-  dest <- file.path(dir, file)
-  if (file.exists(dest) && file.size(dest) > 0) return(dest)
   msg <- ""
   for (i in seq_len(attempts)) {
     Sys.sleep(cfg$http$pause_seconds)
@@ -79,7 +98,8 @@ trade_download <- function(source_id, url, file, attempts = 4) {
     tmp <- paste0(dest, ".part")
     res <- tryCatch(curl::curl_fetch_disk(url, tmp, handle = h), error = function(e) e)
     if (!inherits(res, "error") && res$status_code < 400) {
-      file.rename(tmp, dest); cs_manifest_append(dir, dest, url, res$status_code); return(dest)
+      file.rename(tmp, dest); cs_manifest_append(dir, dest, url, res$status_code)
+      assign(paste(source_id, file), vintage, envir = file_vintage); return(dest)
     }
     if (file.exists(tmp)) unlink(tmp)
     msg <- if (inherits(res, "error")) conditionMessage(res) else paste("HTTP", res$status_code)
@@ -96,9 +116,7 @@ get_json <- function(source_id, url, file) {
   txt <- readLines(p, warn = FALSE)
   m <- tryCatch(jsonlite::fromJSON(paste(txt, collapse = "\n")), error = function(e) NULL)
   if (is.null(m)) { cs_log(cfg, source_id, paste("unparseable response:", file)); return(data.frame()) }
-  d <- cs_trade_parse_census(m)
-  attr(d, "vintage") <- if (is.null(attr(p, "vintage"))) vintage else attr(p, "vintage")
-  d
+  cs_trade_parse_census(m)
 }
 census_url <- function(endpoint, get, preds) {
   q <- paste(c(paste0("get=", paste(get, collapse = ",")), preds, paste0("key=", key)), collapse = "&")
@@ -142,16 +160,12 @@ if (any(c("basket", "hs") %in% steps)) {
     message("hs heading ", hd, ": ", nrow(raw_i[[hd]]), " import rows, ", nrow(raw_e[[hd]]), " export rows")
   }
   raw_i <- raw_i[vapply(raw_i, nrow, 1L) > 0]; raw_e <- raw_e[vapply(raw_e, nrow, 1L) > 0]
-  # Raw vintage of each heading response (current vintage, or an OPSI_CS_TRADE_CACHE_FROM vintage read in place).
-  vint_i <- vapply(raw_i, function(d) attr(d, "vintage"), ""); vint_e <- vapply(raw_e, function(d) attr(d, "vintage"), "")
-  vt <- table(c(vint_i, vint_e))
-  cs_log(cfg, sid, paste("heading responses by raw vintage:", paste(names(vt), vt, sep = "=", collapse = ", ")))
   ri <- do.call(rbind, lapply(raw_i, function(d) d[, c("I_COMMODITY", "I_COMMODITY_SDESC", "GEN_VAL_YR", "CON_VAL_YR", "CTY_CODE", "CTY_NAME", "time")]))
   re <- do.call(rbind, lapply(raw_e, function(d) d[, c("E_COMMODITY", "E_COMMODITY_SDESC", "ALL_VAL_YR", "CTY_CODE", "CTY_NAME", "time")]))
   missing_heads <- setdiff(heads, union(names(raw_i), names(raw_e)))
   if (length(missing_heads)) cs_log(cfg, sid, paste("headings with no data / failed:", paste(missing_heads, collapse = ",")))
 
-  to_build <- basket_techs[vapply(baskets, is.null, TRUE) | basket_techs %in% rebuild_basket]
+  to_build <- basket_techs[vapply(baskets, is.null, TRUE) | basket_techs %in% c(rebuild_basket, extend_basket)]
   if (length(to_build)) {
     if (is.na(atlas_dir)) stop("Atlas HS92 folder not found (set OPSI_ATLAS_HS92_DIR).")
     ce <- cs_trade_codes_from_census(re, "E_COMMODITY", "E_COMMODITY_SDESC")
@@ -165,6 +179,12 @@ if (any(c("basket", "hs") %in% steps)) {
     for (tech in to_build) {
       # The auto basket keeps its v1 columns (no activity_ids); other technologies list their mapping activities.
       b <- cs_trade_build_basket(codes, rules_by_tech[[tech]], osi, eid, hs92, activities = if (tech == "auto") NULL else map_acts(tech))
+      if (tech %in% extend_basket && !is.null(baskets[[tech]])) {
+        added <- setdiff(b$hs6, baskets[[tech]]$hs6)
+        b <- cs_trade_extend_basket(baskets[[tech]], b)
+        b$osi_in_basket <- as.logical(b$osi_in_basket)
+        cs_log(cfg, sid, sprintf("basket %s extended by %d HS6 codes: %s", tech, length(added), paste(added, collapse = ",")))
+      }
       write.csv(b, basket_file_for(tech), row.names = FALSE, na = "")
       baskets[[tech]] <- read_basket(tech)
       cs_log(cfg, sid, sprintf("basket %s: %d HS6 codes in %d groups", tech, nrow(b), length(unique(b$product_group))))
@@ -209,10 +229,6 @@ if ("hs" %in% steps) {
   ver <- cs_trade_hs_version(long$year)
   o1 <- cs_trade_census_obs(long, "trade_hs", sid, ver, paste0("intltrade/", long$flow, "/hs COMM_LVL=HS6"), defaults(sid))
   o1$technology_id <- single_tech(o1$classification_code)
-  # Product-level rows carry the vintage of the raw heading response they came from.
-  hd <- substr(long$code, 1, 4)
-  o1$vintage <- ifelse(long$flow == "imports", unname(vint_i[hd]), unname(vint_e[hd]))
-  o1$vintage[is.na(o1$vintage)] <- vintage
 
   # Basket product-group sums (derived), one set per technology basket
   g <- do.call(rbind, lapply(names(baskets), function(tech) if (!is.null(baskets[[tech]])) cs_trade_group_sum(long, baskets[[tech]], tech)))
@@ -253,6 +269,18 @@ if ("hs" %in% steps) {
   od <- mk(od, sid)
   od$technology_id <- single_tech(od$classification_code)
   obs <- rbind(o1, og, od)
+  # Vintage of each row = vintage of the raw heading file(s) it comes from (see --reuse-vintage).
+  hf <- function(fl, hd) sprintf("hs6_%s_%s_%d_%d.json", fl, hd, min(years), max(years))
+  hv <- rbind(data.frame(flow = "imports", heading = heads, vintage = vapply(hf("imports", heads), function(f) fv(sid, f), "")),
+              data.frame(flow = "exports", heading = heads, vintage = vapply(hf("exports", heads), function(f) fv(sid, f), "")))
+  flow_of <- ifelse(grepl("trade_balance$", obs$indicator_id), "both", ifelse(grepl("export", obs$indicator_id), "exports", "imports"))
+  rv <- cs_trade_hs_row_vintage(obs$classification_code, flow_of, hv, baskets)
+  uvr <- grepl("unit_value$", obs$indicator_id)
+  rv[uvr] <- ifelse(flow_of[uvr] == "exports", fv(sid, sprintf("hs10_8703_exports_%d_%d.json", min(years), max(years))),
+                    fv(sid, sprintf("hs10_8703_imports_%d_%d.json", min(years), max(years))))
+  obs$vintage <- ifelse(is.na(rv), vintage, rv)
+  cs_log(cfg, sid, paste("observations by vintage:", paste(names(table(obs$vintage)), table(obs$vintage), sep = " = ", collapse = "; ")))
+  log_vintages(sid)
   validate(obs, sid)
   cs_write_observations(cfg, obs, sid)
 }
@@ -299,6 +327,12 @@ if ("naics" %in% steps) {
     der("trade_naics.import_growth_yoy", gr$code, "WLD", gr$year, gr$growth, "fraction", "ratio", "CON_VAL_YR CTY_CODE=- year / previous year - 1"),
     der("trade_naics.trade_balance", ba$code, ba$counterpart_geo_id, ba$year, ba$balance, "USD", "nominal", "ALL_VAL_YR - GEN_VAL_YR")), sid)
   obs <- rbind(o1, od)
+  # One vintage per run of this step: the latest of the raw files read (all from one folder unless a reuse run
+  # downloaded some of them; that case is logged).
+  k <- ls(file_vintage); nv <- unique(unlist(mget(k[startsWith(k, paste0(sid, " "))], envir = file_vintage)))
+  if (length(nv)) obs$vintage <- cs_trade_latest_vintage(nv)
+  if (length(nv) > 1) cs_log(cfg, sid, paste("raw files from several vintages; observations labelled with the latest:", paste(sort(nv), collapse = ", ")))
+  log_vintages(sid)
   validate(obs, sid)
   cs_write_observations(cfg, obs, sid)
 }

@@ -78,7 +78,7 @@ say("D: patents")
 PV <- "uspto_patentsview"
 PV_CLASS <- "CPC current (PatentsView release 2026-03-12); domains from patents_cpc_scope.csv (inferred)"
 LAST_FILING_COMPLETE <- 2021L   # grants run to 2025-12-31; applications filed 2022+ are largely still pending
-scope <- fread(conc("patents_cpc_scope.csv"))
+scope <- cs_patents_scope_set(fread(conc("patents_cpc_scope.csv")), "core")   # without the battery-stage overlay (Output K)
 MAIN_DOMAINS <- unlist(SD$main_domains)
 CSV_DOMAINS <- cs_diag_networks_csv_domains(scope, SD$csv_domains, SD$csv_domain_layers, cs_patents_scope_layer(scope$scope_id))
 csv_dom <- function(d) d[domain %in% CSV_DOMAINS]

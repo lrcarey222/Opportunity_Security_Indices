@@ -309,6 +309,25 @@ capabilities:
       technology: Batteries
       note: Cathode/anode slurry coating on foil, drying with solvent recovery, calendering.
       ice_ev_relation: ev_new
+    # Battery supply-chain additions (DRAFT, AI-drafted 2026-12-21, not expert reviewed; used by
+    # data/capability_space/mappings/extension_battery_supply_chain.yml). `note` is the definition and ends with
+    # what the manifestation is not. Manifestations carry no classification codes: cs_compile_capability_concordances
+    # reads soc/cpc/naics/knowledge/skills of capabilities only, so the codes stay on the parent. Candidate codes are
+    # recorded in a comment for review; they are inferred and not loaded.
+    - id: CAP-PRO-002-separator-film
+      name: Battery separator film manufacturing (microporous polyolefin film and ceramic coating)
+      technology: Batteries
+      note: "Wet-process (extrusion with a plasticiser, biaxial stretching, solvent extraction) or dry-process (extrusion, annealing, uniaxial stretching) production of microporous polyethylene or polypropylene film at micrometre thickness, then ceramic or polymer coating and slitting. Not: cutting separators to size or inserting them in cells (CAP-PRO-003), and not polymer resin synthesis."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Film extrusion and stretching are shared with packaging and capacitor film makers; porosity control, shutdown behaviour and cell-maker qualification are battery-specific. EV demand raises volume on a product that consumer cells already used (hypothesis)."}
+      # Candidate codes (inferred, not loaded): CPC H01M50/40-50/497 (separators), B29C55 (stretching); NAICS 326113.
+    - id: CAP-PRO-002-current-collector-foil
+      name: Battery current-collector foil production (electrodeposited copper foil, rolled aluminium foil)
+      technology: Batteries
+      note: "Continuous production of thin copper foil by electrodeposition on a rotating drum, and of aluminium foil by multi-pass cold rolling, followed by surface treatment, inspection for thickness and pinholes, and slitting to battery widths. Not: refining of copper or aluminium metal (CAP-PRO-004), and not coating electrode slurry onto the foil (CAP-PRO-002-electrode-coating). The electrodeposition step is closer to electrowinning (CAP-PRO-004) than to film coating; the fit to CAP-PRO-002 rests on continuous thin-gauge web processing and is partial."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Electrodeposited copper foil is also made for printed circuit boards and rolled aluminium foil for packaging; battery grades are thinner and need tighter tensile and surface specifications (hypothesis to check against producer disclosures)."}
+      # Candidate codes (inferred, not loaded): CPC C25D1/04 (electroforming of foil), B21B (rolling); NAICS 331420, 331315.
 
 - id: CAP-PRO-003
   name: Electrochemical cell manufacturing process engineering
@@ -349,6 +368,43 @@ capabilities:
       technology: Batteries
       note: Co-precipitation of pCAM and lithiation/calcination to CAM (NMC, LFP).
       ice_ev_relation: ev_new
+    # Battery supply-chain additions (DRAFT, AI-drafted 2026-12-21, not expert reviewed). See the note above the
+    # CAP-PRO-002 additions: `note` is the definition; candidate codes are comments, not loaded.
+    - id: CAP-PRO-004-lithium-conversion
+      name: Lithium chemical conversion to battery-grade hydroxide and carbonate
+      technology: Batteries
+      note: "Conversion of spodumene concentrate (calcination to beta-spodumene, acid or alkaline leaching), of brine (concentration, impurity removal, direct lithium extraction by sorbents or ion exchange) and of other feeds into battery-grade lithium hydroxide or carbonate by purification and crystallisation; lithium metal by molten-salt electrolysis is adjacent. Not: mining or concentrating the ore (CAP-PRO-010), and not cathode synthesis (CAP-PRO-004-cathode-synthesis)."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Unit operations are standard inorganic-chemical engineering; battery-grade impurity limits and feed-specific flowsheets (spodumene versus brine versus clay) are the specialised part. Lithium chemicals served glass, ceramics, greases and consumer cells before EVs, so the relation is ev_increasing, not ev_new (hypothesis)."}
+      # Candidate codes (inferred, not loaded): CPC C01D15, C22B26/12; NAICS 325180; SOC 17-2041, 51-8091.
+    - id: CAP-PRO-004-battery-metal-sulphates
+      name: Nickel, cobalt and manganese refining to battery-grade intermediates and sulphates
+      technology: Batteries
+      note: "High-pressure acid leaching of laterite to mixed hydroxide precipitate, re-leaching of matte or intermediates, solvent-extraction separation of nickel, cobalt and manganese, impurity removal and crystallisation of battery-grade sulphates; electrolytic manganese dioxide and high-purity manganese sulphate. Not: smelting for stainless-steel feed (nickel pig iron, ferronickel), which stays with the parent, and not precursor co-precipitation (CAP-PRO-004-cathode-synthesis)."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Hydrometallurgical refining of nickel and cobalt predates EVs (plating, superalloys, catalysts); sulphate purity for precursors and the HPAL route are the battery-driven part (hypothesis)."}
+      # Candidate codes (inferred, not loaded): CPC C22B23 (Ni, Co), C22B3 (hydrometallurgy), C01G53, C01G51, C01G45; NAICS 331410, 325180.
+    - id: CAP-PRO-004-graphite-anode
+      name: Graphite anode material production (synthetic graphitisation, natural graphite spheronisation and purification, coating)
+      technology: Batteries
+      note: "Synthetic route: milling and shaping of needle or petroleum coke, graphitisation in Acheson or box furnaces at about 3,000 C, and surface coating. Natural route: micronising and spheronisation of flake concentrate, chemical (acid or alkaline) or thermal purification, and carbon coating. Not: mining or flotation of flake graphite (CAP-PRO-010), coke or pitch production upstream, graphite electrodes for arc furnaces, or silicon-based anode materials."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Graphitisation is shared with graphite electrode and isostatic graphite makers (NAICS 335991); spheronisation, purification to battery grade and coating are battery-specific. Consumer cells used the same materials before EVs (hypothesis)."}
+      # Candidate codes (inferred, not loaded): CPC C01B32/20-32/225 (graphite), H01M4/583-4/587 (carbon anodes); NAICS 335991, 327992.
+    - id: CAP-PRO-004-electrolyte-chemicals
+      name: Electrolyte salt synthesis, solvent purification and electrolyte formulation
+      technology: Batteries
+      note: "Synthesis of lithium hexafluorophosphate and other lithium salts from hydrogen fluoride and phosphorus halides under strict moisture control, purification of carbonate solvents to battery grade, and blending of salt, solvents and additives into formulated electrolyte. Not: hydrogen fluoride or fluorspar production upstream, and not electrolyte filling in cell assembly (CAP-PRO-003)."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Fluorine and fine-chemical process skills are shared with refrigerant, fluoropolymer and electronic-chemical makers; ppm-level water and acid limits are battery-specific (hypothesis)."}
+      # Candidate codes (inferred, not loaded): CPC H01M10/0564-10/0569 (electrolytes), C01D15/005 (LiPF6); NAICS 325180, 325199, 325998.
+    - id: CAP-PRO-004-black-mass-hydromet
+      name: Black-mass hydrometallurgical recycling to battery-grade salts
+      technology: Batteries
+      note: "Leaching of black mass (shredded electrode material from spent cells and production scrap), removal of copper, aluminium, iron and fluoride, solvent-extraction separation of nickel, cobalt and manganese, and recovery of lithium as carbonate or hydroxide; pyrometallurgical smelting to an alloy before leaching is the adjacent route. Not: CAP-OPS-003 covers recovering value from used products, including material recycling as an activity, while this manifestation is the hydrometallurgical chemistry used to recover battery-grade metal salts from black mass; collection, discharge, dismantling and shredding are within CAP-OPS-003's broader scope, and repurposing for second life is not part of this manifestation."
+      ice_ev_relation: ev_increasing
+      transferability: {status: hypothesized, note: "Shares the solvent-extraction and crystallisation back end with primary nickel and cobalt refining (CAP-PRO-004-battery-metal-sulphates); feed variability across chemistries and lithium recovery are the recycling-specific part (hypothesis)."}
+      # Candidate codes (inferred, not loaded): CPC H01M10/54, C22B7/007, Y02W30/84; NAICS 331492, 562920.
 
 - id: CAP-PRO-005
   name: Precision machining process engineering
@@ -452,6 +508,31 @@ capabilities:
       technology: Batteries
       note: High-volume dissimilar-metal laser welding in module/pack assembly.
       ice_ev_relation: ev_new
+
+# Added for the battery supply-chain extension (DRAFT, AI-drafted 2026-12-21, not expert reviewed). No existing
+# capability covers extracting and physically concentrating ore: CAP-PRO-004 starts at the concentrate (chemical
+# conversion), CAP-SCL-001 is facility construction and CAP-OPS-001 is equipment maintenance. Mining (extraction)
+# and mineral processing (beneficiation) are kept as ONE capability: their occupations partly differ (mining
+# machine operators vs crushing and separating machine operators) but G2 also needs different transferability, and
+# both transfer across mined commodities in the same way (hypothesis), so they are merged until data say otherwise.
+# Codes are curated and inferred (mapping_quality 'inferred' at build). Brine wellfields are included as extraction;
+# direct lithium extraction from brine is chemical conversion (CAP-PRO-004-lithium-conversion).
+- id: CAP-PRO-010
+  name: Mineral extraction and beneficiation process engineering
+  definition: "Planning and running the extraction of mineral resources (open-pit and underground mining, brine wellfields and evaporation ponds) and their physical concentration into saleable concentrates: comminution, gravity, dense-media, magnetic and flotation separation, dewatering and tailings handling. It does not cover chemical conversion or refining of concentrates (CAP-PRO-004), construction of the mine and plant (CAP-SCL-001), maintenance of the equipment fleet (CAP-OPS-001) or design and manufacture of mining machinery."
+  family: CAP-PRO
+  knowledge: [Engineering and Technology, Production and Processing, Physics, Chemistry, Mechanical]
+  skills: [Operations Analysis, Operations Monitoring, Operation and Control, Quality Control Analysis]
+  soc: ["17-2151", "47-5022", "51-9021", "51-9012"]
+  equipment: [drill rigs, excavators and haul trucks, crushers and grinding mills, dense-media and flotation circuits, thickeners and filters, evaporation ponds]
+  processes: [mine planning, drilling and blasting, comminution, dense-media separation, froth flotation, magnetic separation, dewatering, tailings disposal]
+  cpc: [E21C, B02C, B03B, B03D, C22B1]
+  naics: ["2122", "21239", "213114", "213115"]
+  applications: [critical_minerals, chemicals]
+  related: [CAP-PRO-004, CAP-OPS-001]
+  complements: [CAP-PRO-004, CAP-SCL-001]
+  transferability: {status: hypothesized, note: "The same unit operations concentrate copper, nickel, spodumene, phosphate and flake graphite, and mining engineers and operators move between commodities (hypothesis; checkable with OEWS staffing patterns for NAICS 2122 and 2123). Ore-specific flowsheets (spodumene dense-media separation, preserving large graphite flakes) need testwork and do not transfer directly. No auto pilot activity requires this capability; the application vocabulary has no mining or metals domain, so applications lists only critical_minerals and chemicals."}
+  refs: []
 
 # ---------------------------------------------------------------- CAP-MFG Manufacturing execution
 - id: CAP-MFG-001
@@ -1055,7 +1136,7 @@ capabilities:
 # ---------------------------------------------------------------- Grid pilot additions (2026-12-21)
 # AI-drafted for the grid equipment pilot (mappings/grid_activities.yml) from engineering literature and DOE/industry
 # reports; NOT yet reviewed by a sector expert. G1/G2 justifications are in docs/capability_space/GRID_PILOT.md.
-- id: CAP-PRO-010
+- id: CAP-PRO-012
   name: Flat-rolled specialty and electrical steel process engineering
   definition: Process engineering for hot and cold rolling, continuous and box annealing, decarburising, insulating coatings and domain refinement of specialty flat steels, including grain-oriented (GOES) and non-oriented electrical steel.
   family: CAP-PRO
@@ -1072,7 +1153,7 @@ capabilities:
   transferability: {status: hypothesized, note: "Used for GOES (transformers), non-oriented steel (motors, incl. EV traction motors) and advanced high-strength steel; whether capability transfers between grades is untested."}
   refs: []
   manifestations:
-    - id: CAP-PRO-010-goes
+    - id: CAP-PRO-012-goes
       name: Grain-oriented electrical steel (GOES) production
       technology: Electric Grid
       note: Goss-texture secondary recrystallisation and high-permeability grades; one US producer; a transformer supply bottleneck.

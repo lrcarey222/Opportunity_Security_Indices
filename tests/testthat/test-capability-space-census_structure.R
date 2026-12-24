@@ -81,3 +81,68 @@ test_that("grid county codes follow the NAICS 2012 steel-mill merge and pre-2012
   expect_true(all(lengths(g) <= 3))
   expect_equal(length(cs_census_structure_cbp_county_groups(cs_census_structure_cbp_grid_codes(2020), 2020)), 1)
 })
+
+test_that("module-listed codes outside manufacturing are kept, matched exactly", {
+  ind <- list(list(naics = "3361", role = "focal"), list(naics = "212230", role = "battery_chain"),
+              list(naics = "21223", role = "battery_chain"), list(naics = "562920", role = "battery_chain"),
+              list(naics = "31-33", role = "benchmark"), list(label = "no code"))
+  listed <- cs_census_structure_listed_codes(ind)
+  expect_equal(listed, c("3361", "212230", "21223", "562920", "31-33"))
+  expect_equal(cs_census_structure_listed_codes(list()), character())
+  codes <- c("00", "31-33", "336111", "212230", "21223", "212231", "562920", "56292", "42", "2122")
+  expect_equal(cs_census_structure_keep(codes, listed),
+               c(TRUE, TRUE, TRUE, TRUE, TRUE, FALSE, TRUE, FALSE, FALSE, FALSE))
+  # without a list the filter is the manufacturing filter
+  expect_equal(cs_census_structure_keep(codes), cs_census_structure_is_mfg(codes))
+  expect_equal(cs_census_structure_keep(c("00", "212230", "336"), listed, include_totals = FALSE), c(FALSE, TRUE, TRUE))
+})
+
+test_that("module.yml battery_chain industries load and include the mining and recycling codes", {
+  y <- yaml::read_yaml(file.path(root, "config", "capability_space", "module.yml"))
+  roles <- vapply(y$industries, function(z) z$role, "")
+  expect_true(all(roles %in% c("focal", "ev_adjacent", "comparator", "benchmark", "battery_chain", "extension")))
+  codes <- cs_census_structure_listed_codes(y$industries)
+  expect_false(any(duplicated(vapply(y$industries, function(z) z$naics, ""))))
+  bc <- codes[roles == "battery_chain"]
+  expect_true(all(c("212230", "212299", "212393", "212399", "325180", "331410", "331420", "331315", "326113",
+                    "325998", "335991", "335912", "331492", "562920") %in% bc))
+  # existing roles are not reclassified
+  expect_equal(roles[codes == "335911"], "ev_adjacent")
+  expect_equal(roles[codes == "333249"], "comparator")
+  st <- unlist(lapply(y$industries[roles == "battery_chain"], function(z) z$stages))
+  expect_true(all(grepl("^BSC-S[1-8]$", st)))
+})
+
+test_that("Economic Census rows outside manufacturing keep only the variables their sector publishes", {
+  expect_equal(cs_census_structure_ecn_sector(c("31-33", "336111", "212230", "21223", "562920", "423930")),
+               c("31-33", "31-33", "21", "21", "other", "other"))
+  expect_equal(nrow(cs_census_structure_ecn_vars("31-33")), nrow(CS_CENSUS_MFG_VARS))
+  mi <- cs_census_structure_ecn_vars("21")
+  expect_true(all(c("RCPTOT", "VALADD", "HOURS", "CSTMTOT") %in% mi$var))
+  expect_false(any(c("EMPAVPW", "CEXBLD", "CEXMCH", "DPRTOT") %in% mi$var))
+  expect_equal(cs_census_structure_ecn_vars("other")$var, c("ESTAB", "EMP", "PAYANN"))
+  expect_equal(cs_census_structure_ecn_vars("56")$var, c("ESTAB", "EMP", "PAYANN"))
+  # a waste-management row: VALADD (not collected, API 0) produces no observation; counts keep their status rules
+  d <- data.frame(NAICS2017 = "562920", ESTAB = "1442", EMP = "21630", PAYANN = "769513", VALADD = "0", RCPTOT = "5639304",
+                  stringsAsFactors = FALSE)
+  long <- cs_census_structure_long(d, cs_census_structure_ecn_vars(cs_census_structure_ecn_sector(d$NAICS2017)),
+                                   "census_ecn", "NAICS2017", 2017, "NAICS2017", "2017/ecnbasic", zero_rule = "ambiguous")
+  expect_setequal(long$indicator_id, c("census_ecn.establishments", "census_ecn.employment", "census_ecn.annual_payroll"))
+  expect_true(all(long$status == "reported"))
+  # a mining row: an unflagged 0 stays not_available, as for manufacturing
+  m <- data.frame(NAICS2017 = "212299", ESTAB = "0", EMP = "2205", VALADD = "0", RCPTOT = "0", stringsAsFactors = FALSE)
+  lm <- cs_census_structure_long(m, cs_census_structure_ecn_vars("21"), "census_ecn", "NAICS2017", 2017, "NAICS2017",
+                                 "2017/ecnbasic", zero_rule = "ambiguous")
+  expect_equal(lm$status[lm$indicator_id == "census_ecn.shipments"], "not_available")
+  expect_equal(lm$status[lm$indicator_id == "census_ecn.employment"], "reported")
+})
+
+test_that("CBP rows of listed non-manufacturing codes follow the same withheld rule", {
+  d <- data.frame(naics = c("212230", "562920"), state = c("32", "00"), ESTAB = c("3", "1442"), EMP = c("0", "21630"),
+                  PAYANN = c("0", "769513"), stringsAsFactors = FALSE)
+  long <- cs_census_structure_long(d, CS_CENSUS_CBP_VARS, "census_cbp", "naics", 2022, "NAICS2017", "cbp/2022",
+                                   zero_rule = "zero", withheld_fun = cs_census_structure_cbp_withheld)
+  e <- long[long$indicator_id == "census_cbp.employment", ]
+  expect_equal(e$status, c("withheld_disclosure", "reported"))
+  expect_equal(long$status[long$indicator_id == "census_cbp.establishments"], c("reported", "reported"))
+})

@@ -1,0 +1,135 @@
+study:
+  study_id: helper2012why
+  title: "Why Does Manufacturing Matter? Which Manufacturing Matters? A Policy Framework"
+  authors: ["Helper, Susan", "Krueger, Timothy", "Wial, Howard"]
+  year: 2012
+  journal_or_publisher: "Brookings Institution, Metropolitan Policy Program"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.brookings.edu/wp-content/uploads/2016/06/0222_manufacturing_helper_krueger_wial.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "SSRN record 3798089 (posted 2021) of the same report, not read", url: "https://doi.org/10.2139/ssrn.3798089", relation: same_working_paper_other_series}
+  summary: "Policy framework report from the Brookings Metropolitan Policy Program arguing that manufacturing matters to the US because it supplies high-wage jobs (especially for less-educated workers), most business R&D and commercial innovation, most traded goods, and a large share of clean-economy output, and that some industries (computers and electronics, chemicals, transportation equipment including motor vehicles and parts, machinery) matter most. Evidence is descriptive: CPS wage regressions, NSF business R&D and innovation survey shares, patent counts and productivity statistics, plus case examples (batteries, thin-film deposition, rare earths, e-readers) offered to show that offshoring production erodes later R&D and innovation capability (the argument Pisano and Shih call the 'industrial commons'; the term is not used in the pages read). The co-location claim rests on cited studies and cases, not on new causal estimates; the authors themselves note that in many industries it is difficult to show that offshoring caused the decline rather than followed lagging capability, and claim a clean case only for rare earths. It is advocacy-oriented ('unabashedly but not uncritically pro-manufacturing')."
+  research_designs: [descriptive_statistics, literature_review, institutional_case_study]
+  primary_design: descriptive_statistics
+  pillars: [sectors]
+  themes: [complementarity]
+  countries: [USA]
+  technologies: [manufacturing_general, automotive, batteries, electronics]
+  study_period: "Data mainly 2006-2010"
+  funding_conflicts: "Not reported in the sections read; Brookings Metropolitan Policy Program report with an explicitly pro-manufacturing framing (p. 3)."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.brookings.edu/wp-content/uploads/2016/06/0222_manufacturing_helper_krueger_wial.pdf", "https://api.openalex.org/works?search=Why%20Does%20Manufacturing%20Matter%3F%20Which%20Manufacturing%20Matters"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-20", notes: "Anchor-role evidence wave (Capability Space). Read pp. 1-9 of the February 2012 report (summary, introduction, Sections A.1-A.2 on wages and innovation, Boxes 1-2). Later sections on trade, environment, 'which manufacturing matters' and German policy not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: very_low, note: "No identification; the innovation-loss claim relies on cases and cited work."}
+    identification_strategy: {rating: very_low, note: "Descriptive comparisons and examples."}
+    measurement_quality: {rating: moderate, note: "Official CPS, NSF BRDIS and USPTO data; productivity adjustments are the authors' own."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "National statistics across manufacturing industries."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive shares."}
+    robustness: {rating: low, note: "Cases selected to illustrate the argument."}
+    external_validity: {rating: moderate, note: "US-specific descriptive facts, now over a decade old."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources cited."}
+    conflicts_of_interest: {rating: moderate, note: "Advocacy framing stated by the authors."}
+    neis_relevance: {rating: high, note: "Canonical statement of the industrial-commons rationale that the anchor-role dimension tests."}
+  bias_risks:
+    selection_bias: {level: high, note: "Illustrative cases chosen to support the thesis."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: high, note: "Authors acknowledge offshoring may follow, not cause, lagging capability except in the rare-earth case."}
+    omitted_variables: {level: high, note: "Descriptive."}
+    pre_trend_violation: {level: not_applicable, note: ""}
+    anticipation_effects: {level: not_applicable, note: ""}
+    treatment_heterogeneity: {level: some_concerns, note: "Large differences across industries acknowledged."}
+    spillovers_to_controls: {level: not_applicable, note: ""}
+    survivorship_bias: {level: unclear, note: ""}
+    publication_bias: {level: some_concerns, note: "Policy report with a stated position."}
+    model_dependence: {level: low, note: "Simple regressions and shares."}
+  us_applicability: {rating: high, note: "US data and policy framing; motor vehicles and parts named among the most important industries."}
+
+policy_cases: []
+
+findings:
+  - finding_id: helper2012why-f1
+    policy_case_id: ""
+    research_question: "Is manufacturing a disproportionate source of US business R&D and innovation?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Manufacturers accounted for 68 percent of US domestic company R&D spending while making up about 11 percent of GDP; 22 percent of manufacturing firms versus 8 percent of non-manufacturing firms introduced a new product in 2006-2008; R&D intensity in motor vehicles, trailers and parts exceeds the non-manufacturing average."
+    mechanism: "R&D and engineering employment concentrate in manufacturing."
+    conditions: "NSF 2008 Business R&D and Innovation Survey."
+    limitations: "Descriptive shares, not effects."
+    design_features_tested: []
+    source_location: "pp. 5-6; Figure 2"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: helper2012why-f2
+    policy_case_id: ""
+    research_question: "Does losing domestic production erode later innovation capability (industrial commons)?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The report argues from cases that offshoring production often precedes loss of R&D capability, citing batteries and electronics (East Asian production advantage feeding battery innovation), thin-film deposition for solar, and rare-earth technology, where the US patent application rate fell after China became the main producer; the authors concede that in many industries it is difficult to show offshoring caused the decline rather than followed lagging capability."
+    mechanism: "Making products exposes engineers to process problems and new applications; losing production removes that exposure."
+    conditions: "Illustrative cases drawn from cited studies."
+    limitations: "No systematic test; selection of cases; reverse causality acknowledged except in the rare-earth case."
+    design_features_tested: []
+    source_location: "pp. 8-9"
+    strategic_choices: [preserve, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: helper2012why-f3
+    policy_case_id: ""
+    research_question: "Does manufacturing pay a wage premium after controlling for worker characteristics?"
+    pillar: sectors
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Controlling for worker and job characteristics, manufacturing weekly earnings in 2008-2010 averaged 8.4 percent above non-manufacturing (unadjusted 19.9 percent); motor vehicles and iron and steel pay above the manufacturing average."
+    mechanism: "Efficiency wages linked to capital intensity and large plants."
+    conditions: "CPS outgoing rotation groups 2008-2010."
+    limitations: "Regression adjustment does not remove selection of workers into manufacturing."
+    design_features_tested: []
+    source_location: "pp. 4-5; Figure 1"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: helper2012why-e1
+    finding_id: helper2012why-f1
+    outcome_measure: "Manufacturing share of US domestic company R&D spending"
+    treatment_measure: "Not applicable (descriptive share)"
+    estimate: 68
+    unit: "percent of domestic company R&D"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "National survey totals"
+    estimation_method: "Descriptive"
+    specification: ""
+    time_horizon: "2006-2008"
+    baseline: "Manufacturing about 11 percent of GDP"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "p. 6"
+    verification_status: draft_extraction

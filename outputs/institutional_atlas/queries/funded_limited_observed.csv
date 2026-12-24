@@ -1,4 +1,4 @@
-"program_id","appropriated_registry_usd","amount_usd.obligated","amount_usd.outlaid","outlay_to_appropriation","note"
+"program_id","appropriated_registry_usd","amount.obligated","amount.outlaid","outlay_to_appropriation","note"
 "US-GRIP",1.3e+10,9220989079.76,264182637.88,0.02,"Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"
 "US-CHIPS-RD",1.1e+10,1071384300.49,337140316.85,0.031,"Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"
 "US-BIL-BATTERY-GRANTS",6.325e+09,4684589418.49,613501487.27,0.097,"Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program) to appropriations recorded in the Atlas registry; periods differ and linkage is partial - a low ratio is not evidence of non-delivery"

@@ -607,6 +607,376 @@
 2026-12-18T15:31:08	census_trade_naics	validated 271423 observations, 0 issues
 2026-12-18T15:31:11	census_trade_naics	wrote 271423 observations to census_trade_naics.csv.gz
 2026-12-18T15:31:11	census_trade_hs	fetch_trade.R finished steps: hs,naics
+2026-12-20T12:24:05	census_cbp_county_totals	1998: 6263 county total rows
+2026-12-20T12:24:09	census_cbp_county_totals	1999: 6258 county total rows
+2026-12-20T12:24:12	census_cbp_county_totals	2000: 6254 county total rows
+2026-12-20T12:24:15	census_cbp_county_totals	2001: 6259 county total rows
+2026-12-20T12:24:22	census_cbp_county_totals	2002: 6268 county total rows
+2026-12-20T12:24:26	census_cbp_county_totals	2003: 6429 county total rows
+2026-12-20T12:24:29	census_cbp_county_totals	2004: 6592 county total rows
+2026-12-20T12:24:33	census_cbp_county_totals	2005: 6430 county total rows
+2026-12-20T12:24:36	census_cbp_county_totals	2006: 6429 county total rows
+2026-12-20T12:24:40	census_cbp_county_totals	2007: 6426 county total rows
+2026-12-20T12:24:43	census_cbp_county_totals	2008: 6474 county total rows
+2026-12-20T12:24:47	census_cbp_county_totals	2009: 6467 county total rows
+2026-12-20T12:24:51	census_cbp_county_totals	2010: 6472 county total rows
+2026-12-20T12:24:55	census_cbp_county_totals	2011: 6467 county total rows
+2026-12-20T12:25:01	census_cbp_county_totals	2012: 6415 county total rows
+2026-12-20T12:25:07	census_cbp_county_totals	2013: 6410 county total rows
+2026-12-20T12:25:13	census_cbp_county_totals	2014: 6414 county total rows
+2026-12-20T12:25:21	census_cbp_county_totals	2015: 6412 county total rows
+2026-12-20T12:25:27	census_cbp_county_totals	2016: 6413 county total rows
+2026-12-20T12:25:32	census_cbp_county_totals	2017: 6213 county total rows
+2026-12-20T12:25:36	census_cbp_county_totals	2018: 6213 county total rows
+2026-12-20T12:25:40	census_cbp_county_totals	2019: 6208 county total rows
+2026-12-20T12:25:44	census_cbp_county_totals	2020: 6207 county total rows
+2026-12-20T12:25:48	census_cbp_county_totals	2021: 6212 county total rows
+2026-12-20T12:25:52	census_cbp_county_totals	2022: 6211 county total rows
+2026-12-20T12:25:56	census_cbp_county_totals	2023: 6218 county total rows
+2026-12-20T12:27:05	census_cbp_county_totals	wrote 495102 observations to census_cbp_county_totals.csv.gz
+2026-12-20T12:27:05	census_structure	done
+2026-12-20T12:27:56	census_cbp_county_totals	1998: 6263 county total rows
+2026-12-20T12:27:57	census_cbp_county_totals	1999: 6258 county total rows
+2026-12-20T12:27:58	census_cbp_county_totals	2000: 6254 county total rows
+2026-12-20T12:27:58	census_cbp_county_totals	2001: 6259 county total rows
+2026-12-20T12:27:59	census_cbp_county_totals	2002: 6268 county total rows
+2026-12-20T12:28:00	census_cbp_county_totals	2003: 6429 county total rows
+2026-12-20T12:28:00	census_cbp_county_totals	2004: dropped 158 exact duplicate API rows
+2026-12-20T12:28:01	census_cbp_county_totals	2004: 6434 county total rows
+2026-12-20T12:28:01	census_cbp_county_totals	2005: 6430 county total rows
+2026-12-20T12:28:02	census_cbp_county_totals	2006: 6429 county total rows
+2026-12-20T12:28:03	census_cbp_county_totals	2007: 6426 county total rows
+2026-12-20T12:28:03	census_cbp_county_totals	2008: 6474 county total rows
+2026-12-20T12:28:04	census_cbp_county_totals	2009: 6467 county total rows
+2026-12-20T12:28:05	census_cbp_county_totals	2010: 6472 county total rows
+2026-12-20T12:28:06	census_cbp_county_totals	2011: 6467 county total rows
+2026-12-20T12:28:06	census_cbp_county_totals	2012: 6415 county total rows
+2026-12-20T12:28:07	census_cbp_county_totals	2013: 6410 county total rows
+2026-12-20T12:28:08	census_cbp_county_totals	2014: 6414 county total rows
+2026-12-20T12:28:09	census_cbp_county_totals	2015: 6412 county total rows
+2026-12-20T12:28:09	census_cbp_county_totals	2016: 6413 county total rows
+2026-12-20T12:28:10	census_cbp_county_totals	2017: 6213 county total rows
+2026-12-20T12:28:11	census_cbp_county_totals	2018: 6213 county total rows
+2026-12-20T12:28:12	census_cbp_county_totals	2019: 6208 county total rows
+2026-12-20T12:28:13	census_cbp_county_totals	2020: 6207 county total rows
+2026-12-20T12:28:13	census_cbp_county_totals	2021: 6212 county total rows
+2026-12-20T12:28:14	census_cbp_county_totals	2022: 6211 county total rows
+2026-12-20T12:28:15	census_cbp_county_totals	2023: 6218 county total rows
+2026-12-20T12:29:09	census_cbp_county_totals	wrote 494628 observations to census_cbp_county_totals.csv.gz
+2026-12-20T12:29:09	census_structure	done
+2026-12-20T12:32:30	census_cbp_county_totals	download failed: cbp_1998_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:30	census_cbp_county_totals	no data: cbp_1998_county_sizeclass_3361.json
+2026-12-20T12:32:30	census_cbp_county_totals	1998 3361: no size-class rows
+2026-12-20T12:32:30	census_cbp_county_totals	download failed: cbp_1998_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:30	census_cbp_county_totals	no data: cbp_1998_county_sizeclass_3362.json
+2026-12-20T12:32:30	census_cbp_county_totals	1998 3362: no size-class rows
+2026-12-20T12:32:31	census_cbp_county_totals	download failed: cbp_1998_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:31	census_cbp_county_totals	no data: cbp_1998_county_sizeclass_3363.json
+2026-12-20T12:32:31	census_cbp_county_totals	1998 3363: no size-class rows
+2026-12-20T12:32:31	census_cbp_county_totals	1998: size classes fetched
+2026-12-20T12:32:32	census_cbp_county_totals	download failed: cbp_1999_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:32	census_cbp_county_totals	no data: cbp_1999_county_sizeclass_3361.json
+2026-12-20T12:32:32	census_cbp_county_totals	1999 3361: no size-class rows
+2026-12-20T12:32:32	census_cbp_county_totals	download failed: cbp_1999_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:32	census_cbp_county_totals	no data: cbp_1999_county_sizeclass_3362.json
+2026-12-20T12:32:32	census_cbp_county_totals	1999 3362: no size-class rows
+2026-12-20T12:32:33	census_cbp_county_totals	download failed: cbp_1999_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:33	census_cbp_county_totals	no data: cbp_1999_county_sizeclass_3363.json
+2026-12-20T12:32:33	census_cbp_county_totals	1999 3363: no size-class rows
+2026-12-20T12:32:33	census_cbp_county_totals	1999: size classes fetched
+2026-12-20T12:32:33	census_cbp_county_totals	download failed: cbp_2000_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:33	census_cbp_county_totals	no data: cbp_2000_county_sizeclass_3361.json
+2026-12-20T12:32:33	census_cbp_county_totals	2000 3361: no size-class rows
+2026-12-20T12:32:34	census_cbp_county_totals	download failed: cbp_2000_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:34	census_cbp_county_totals	no data: cbp_2000_county_sizeclass_3362.json
+2026-12-20T12:32:34	census_cbp_county_totals	2000 3362: no size-class rows
+2026-12-20T12:32:34	census_cbp_county_totals	download failed: cbp_2000_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:34	census_cbp_county_totals	no data: cbp_2000_county_sizeclass_3363.json
+2026-12-20T12:32:34	census_cbp_county_totals	2000 3363: no size-class rows
+2026-12-20T12:32:34	census_cbp_county_totals	2000: size classes fetched
+2026-12-20T12:32:35	census_cbp_county_totals	download failed: cbp_2001_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:35	census_cbp_county_totals	no data: cbp_2001_county_sizeclass_3361.json
+2026-12-20T12:32:35	census_cbp_county_totals	2001 3361: no size-class rows
+2026-12-20T12:32:36	census_cbp_county_totals	download failed: cbp_2001_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:36	census_cbp_county_totals	no data: cbp_2001_county_sizeclass_3362.json
+2026-12-20T12:32:36	census_cbp_county_totals	2001 3362: no size-class rows
+2026-12-20T12:32:38	census_cbp_county_totals	download failed: cbp_2001_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:38	census_cbp_county_totals	no data: cbp_2001_county_sizeclass_3363.json
+2026-12-20T12:32:38	census_cbp_county_totals	2001 3363: no size-class rows
+2026-12-20T12:32:38	census_cbp_county_totals	2001: size classes fetched
+2026-12-20T12:32:39	census_cbp_county_totals	download failed: cbp_2002_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:39	census_cbp_county_totals	no data: cbp_2002_county_sizeclass_3361.json
+2026-12-20T12:32:39	census_cbp_county_totals	2002 3361: no size-class rows
+2026-12-20T12:32:43	census_cbp_county_totals	download failed: cbp_2002_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:43	census_cbp_county_totals	no data: cbp_2002_county_sizeclass_3362.json
+2026-12-20T12:32:43	census_cbp_county_totals	2002 3362: no size-class rows
+2026-12-20T12:32:45	census_cbp_county_totals	download failed: cbp_2002_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:45	census_cbp_county_totals	no data: cbp_2002_county_sizeclass_3363.json
+2026-12-20T12:32:45	census_cbp_county_totals	2002 3363: no size-class rows
+2026-12-20T12:32:45	census_cbp_county_totals	2002: size classes fetched
+2026-12-20T12:32:46	census_cbp_county_totals	download failed: cbp_2003_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:46	census_cbp_county_totals	no data: cbp_2003_county_sizeclass_3361.json
+2026-12-20T12:32:46	census_cbp_county_totals	2003 3361: no size-class rows
+2026-12-20T12:32:47	census_cbp_county_totals	download failed: cbp_2003_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:47	census_cbp_county_totals	no data: cbp_2003_county_sizeclass_3362.json
+2026-12-20T12:32:47	census_cbp_county_totals	2003 3362: no size-class rows
+2026-12-20T12:32:48	census_cbp_county_totals	download failed: cbp_2003_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:48	census_cbp_county_totals	no data: cbp_2003_county_sizeclass_3363.json
+2026-12-20T12:32:48	census_cbp_county_totals	2003 3363: no size-class rows
+2026-12-20T12:32:48	census_cbp_county_totals	2003: size classes fetched
+2026-12-20T12:32:48	census_cbp_county_totals	download failed: cbp_2004_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:48	census_cbp_county_totals	no data: cbp_2004_county_sizeclass_3361.json
+2026-12-20T12:32:48	census_cbp_county_totals	2004 3361: no size-class rows
+2026-12-20T12:32:49	census_cbp_county_totals	download failed: cbp_2004_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:49	census_cbp_county_totals	no data: cbp_2004_county_sizeclass_3362.json
+2026-12-20T12:32:49	census_cbp_county_totals	2004 3362: no size-class rows
+2026-12-20T12:32:49	census_cbp_county_totals	download failed: cbp_2004_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:49	census_cbp_county_totals	no data: cbp_2004_county_sizeclass_3363.json
+2026-12-20T12:32:49	census_cbp_county_totals	2004 3363: no size-class rows
+2026-12-20T12:32:49	census_cbp_county_totals	2004: size classes fetched
+2026-12-20T12:32:50	census_cbp_county_totals	download failed: cbp_2005_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:50	census_cbp_county_totals	no data: cbp_2005_county_sizeclass_3361.json
+2026-12-20T12:32:50	census_cbp_county_totals	2005 3361: no size-class rows
+2026-12-20T12:32:51	census_cbp_county_totals	download failed: cbp_2005_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:51	census_cbp_county_totals	no data: cbp_2005_county_sizeclass_3362.json
+2026-12-20T12:32:51	census_cbp_county_totals	2005 3362: no size-class rows
+2026-12-20T12:32:51	census_cbp_county_totals	download failed: cbp_2005_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:51	census_cbp_county_totals	no data: cbp_2005_county_sizeclass_3363.json
+2026-12-20T12:32:51	census_cbp_county_totals	2005 3363: no size-class rows
+2026-12-20T12:32:51	census_cbp_county_totals	2005: size classes fetched
+2026-12-20T12:32:52	census_cbp_county_totals	download failed: cbp_2006_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:52	census_cbp_county_totals	no data: cbp_2006_county_sizeclass_3361.json
+2026-12-20T12:32:52	census_cbp_county_totals	2006 3361: no size-class rows
+2026-12-20T12:32:52	census_cbp_county_totals	download failed: cbp_2006_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:52	census_cbp_county_totals	no data: cbp_2006_county_sizeclass_3362.json
+2026-12-20T12:32:52	census_cbp_county_totals	2006 3362: no size-class rows
+2026-12-20T12:32:53	census_cbp_county_totals	download failed: cbp_2006_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:53	census_cbp_county_totals	no data: cbp_2006_county_sizeclass_3363.json
+2026-12-20T12:32:53	census_cbp_county_totals	2006 3363: no size-class rows
+2026-12-20T12:32:53	census_cbp_county_totals	2006: size classes fetched
+2026-12-20T12:32:53	census_cbp_county_totals	download failed: cbp_2007_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:53	census_cbp_county_totals	no data: cbp_2007_county_sizeclass_3361.json
+2026-12-20T12:32:53	census_cbp_county_totals	2007 3361: no size-class rows
+2026-12-20T12:32:54	census_cbp_county_totals	download failed: cbp_2007_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:54	census_cbp_county_totals	no data: cbp_2007_county_sizeclass_3362.json
+2026-12-20T12:32:54	census_cbp_county_totals	2007 3362: no size-class rows
+2026-12-20T12:32:55	census_cbp_county_totals	download failed: cbp_2007_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:55	census_cbp_county_totals	no data: cbp_2007_county_sizeclass_3363.json
+2026-12-20T12:32:55	census_cbp_county_totals	2007 3363: no size-class rows
+2026-12-20T12:32:55	census_cbp_county_totals	2007: size classes fetched
+2026-12-20T12:32:55	census_cbp_county_totals	download failed: cbp_2008_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:55	census_cbp_county_totals	no data: cbp_2008_county_sizeclass_3361.json
+2026-12-20T12:32:55	census_cbp_county_totals	2008 3361: no size-class rows
+2026-12-20T12:32:56	census_cbp_county_totals	download failed: cbp_2008_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:56	census_cbp_county_totals	no data: cbp_2008_county_sizeclass_3362.json
+2026-12-20T12:32:56	census_cbp_county_totals	2008 3362: no size-class rows
+2026-12-20T12:32:56	census_cbp_county_totals	download failed: cbp_2008_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:56	census_cbp_county_totals	no data: cbp_2008_county_sizeclass_3363.json
+2026-12-20T12:32:56	census_cbp_county_totals	2008 3363: no size-class rows
+2026-12-20T12:32:56	census_cbp_county_totals	2008: size classes fetched
+2026-12-20T12:32:57	census_cbp_county_totals	download failed: cbp_2009_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:57	census_cbp_county_totals	no data: cbp_2009_county_sizeclass_3361.json
+2026-12-20T12:32:57	census_cbp_county_totals	2009 3361: no size-class rows
+2026-12-20T12:32:58	census_cbp_county_totals	download failed: cbp_2009_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:58	census_cbp_county_totals	no data: cbp_2009_county_sizeclass_3362.json
+2026-12-20T12:32:58	census_cbp_county_totals	2009 3362: no size-class rows
+2026-12-20T12:32:58	census_cbp_county_totals	download failed: cbp_2009_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:32:58	census_cbp_county_totals	no data: cbp_2009_county_sizeclass_3363.json
+2026-12-20T12:32:58	census_cbp_county_totals	2009 3363: no size-class rows
+2026-12-20T12:32:58	census_cbp_county_totals	2009: size classes fetched
+2026-12-20T12:32:59	census_cbp_county_totals	download failed: cbp_2010_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:32:59	census_cbp_county_totals	no data: cbp_2010_county_sizeclass_3361.json
+2026-12-20T12:32:59	census_cbp_county_totals	2010 3361: no size-class rows
+2026-12-20T12:32:59	census_cbp_county_totals	download failed: cbp_2010_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:32:59	census_cbp_county_totals	no data: cbp_2010_county_sizeclass_3362.json
+2026-12-20T12:32:59	census_cbp_county_totals	2010 3362: no size-class rows
+2026-12-20T12:33:00	census_cbp_county_totals	download failed: cbp_2010_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:00	census_cbp_county_totals	no data: cbp_2010_county_sizeclass_3363.json
+2026-12-20T12:33:00	census_cbp_county_totals	2010 3363: no size-class rows
+2026-12-20T12:33:00	census_cbp_county_totals	2010: size classes fetched
+2026-12-20T12:33:01	census_cbp_county_totals	download failed: cbp_2011_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:01	census_cbp_county_totals	no data: cbp_2011_county_sizeclass_3361.json
+2026-12-20T12:33:01	census_cbp_county_totals	2011 3361: no size-class rows
+2026-12-20T12:33:01	census_cbp_county_totals	download failed: cbp_2011_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:01	census_cbp_county_totals	no data: cbp_2011_county_sizeclass_3362.json
+2026-12-20T12:33:01	census_cbp_county_totals	2011 3362: no size-class rows
+2026-12-20T12:33:02	census_cbp_county_totals	download failed: cbp_2011_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:02	census_cbp_county_totals	no data: cbp_2011_county_sizeclass_3363.json
+2026-12-20T12:33:02	census_cbp_county_totals	2011 3363: no size-class rows
+2026-12-20T12:33:02	census_cbp_county_totals	2011: size classes fetched
+2026-12-20T12:33:06	census_cbp_county_totals	2012: size classes fetched
+2026-12-20T12:33:11	census_cbp_county_totals	2013: size classes fetched
+2026-12-20T12:33:11	census_cbp_county_totals	download failed: cbp_2014_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:11	census_cbp_county_totals	no data: cbp_2014_county_sizeclass_3361.json
+2026-12-20T12:33:11	census_cbp_county_totals	2014 3361: no size-class rows
+2026-12-20T12:33:13	census_cbp_county_totals	download failed: cbp_2014_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:13	census_cbp_county_totals	no data: cbp_2014_county_sizeclass_3362.json
+2026-12-20T12:33:13	census_cbp_county_totals	2014 3362: no size-class rows
+2026-12-20T12:33:13	census_cbp_county_totals	download failed: cbp_2014_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:13	census_cbp_county_totals	no data: cbp_2014_county_sizeclass_3363.json
+2026-12-20T12:33:13	census_cbp_county_totals	2014 3363: no size-class rows
+2026-12-20T12:33:13	census_cbp_county_totals	2014: size classes fetched
+2026-12-20T12:33:22	census_cbp_county_totals	2015: size classes fetched
+2026-12-20T12:33:29	census_cbp_county_totals	2016: size classes fetched
+2026-12-20T12:33:30	census_cbp_county_totals	download failed: cbp_2017_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:30	census_cbp_county_totals	no data: cbp_2017_county_sizeclass_3361.json
+2026-12-20T12:33:30	census_cbp_county_totals	2017 3361: no size-class rows
+2026-12-20T12:33:31	census_cbp_county_totals	download failed: cbp_2017_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:31	census_cbp_county_totals	no data: cbp_2017_county_sizeclass_3362.json
+2026-12-20T12:33:31	census_cbp_county_totals	2017 3362: no size-class rows
+2026-12-20T12:33:31	census_cbp_county_totals	download failed: cbp_2017_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:31	census_cbp_county_totals	no data: cbp_2017_county_sizeclass_3363.json
+2026-12-20T12:33:31	census_cbp_county_totals	2017 3363: no size-class rows
+2026-12-20T12:33:31	census_cbp_county_totals	2017: size classes fetched
+2026-12-20T12:33:32	census_cbp_county_totals	download failed: cbp_2018_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:32	census_cbp_county_totals	no data: cbp_2018_county_sizeclass_3361.json
+2026-12-20T12:33:32	census_cbp_county_totals	2018 3361: no size-class rows
+2026-12-20T12:33:32	census_cbp_county_totals	download failed: cbp_2018_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:32	census_cbp_county_totals	no data: cbp_2018_county_sizeclass_3362.json
+2026-12-20T12:33:32	census_cbp_county_totals	2018 3362: no size-class rows
+2026-12-20T12:33:33	census_cbp_county_totals	download failed: cbp_2018_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:33	census_cbp_county_totals	no data: cbp_2018_county_sizeclass_3363.json
+2026-12-20T12:33:33	census_cbp_county_totals	2018 3363: no size-class rows
+2026-12-20T12:33:33	census_cbp_county_totals	2018: size classes fetched
+2026-12-20T12:33:34	census_cbp_county_totals	download failed: cbp_2019_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:34	census_cbp_county_totals	no data: cbp_2019_county_sizeclass_3361.json
+2026-12-20T12:33:34	census_cbp_county_totals	2019 3361: no size-class rows
+2026-12-20T12:33:34	census_cbp_county_totals	download failed: cbp_2019_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:34	census_cbp_county_totals	no data: cbp_2019_county_sizeclass_3362.json
+2026-12-20T12:33:34	census_cbp_county_totals	2019 3362: no size-class rows
+2026-12-20T12:33:35	census_cbp_county_totals	download failed: cbp_2019_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:35	census_cbp_county_totals	no data: cbp_2019_county_sizeclass_3363.json
+2026-12-20T12:33:35	census_cbp_county_totals	2019 3363: no size-class rows
+2026-12-20T12:33:35	census_cbp_county_totals	2019: size classes fetched
+2026-12-20T12:33:35	census_cbp_county_totals	download failed: cbp_2020_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:35	census_cbp_county_totals	no data: cbp_2020_county_sizeclass_3361.json
+2026-12-20T12:33:35	census_cbp_county_totals	2020 3361: no size-class rows
+2026-12-20T12:33:36	census_cbp_county_totals	download failed: cbp_2020_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:36	census_cbp_county_totals	no data: cbp_2020_county_sizeclass_3362.json
+2026-12-20T12:33:36	census_cbp_county_totals	2020 3362: no size-class rows
+2026-12-20T12:33:37	census_cbp_county_totals	download failed: cbp_2020_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:37	census_cbp_county_totals	no data: cbp_2020_county_sizeclass_3363.json
+2026-12-20T12:33:37	census_cbp_county_totals	2020 3363: no size-class rows
+2026-12-20T12:33:37	census_cbp_county_totals	2020: size classes fetched
+2026-12-20T12:33:37	census_cbp_county_totals	download failed: cbp_2021_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:37	census_cbp_county_totals	no data: cbp_2021_county_sizeclass_3361.json
+2026-12-20T12:33:37	census_cbp_county_totals	2021 3361: no size-class rows
+2026-12-20T12:33:38	census_cbp_county_totals	download failed: cbp_2021_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:38	census_cbp_county_totals	no data: cbp_2021_county_sizeclass_3362.json
+2026-12-20T12:33:38	census_cbp_county_totals	2021 3362: no size-class rows
+2026-12-20T12:33:39	census_cbp_county_totals	download failed: cbp_2021_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:39	census_cbp_county_totals	no data: cbp_2021_county_sizeclass_3363.json
+2026-12-20T12:33:39	census_cbp_county_totals	2021 3363: no size-class rows
+2026-12-20T12:33:39	census_cbp_county_totals	2021: size classes fetched
+2026-12-20T12:33:40	census_cbp_county_totals	download failed: cbp_2022_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:40	census_cbp_county_totals	no data: cbp_2022_county_sizeclass_3361.json
+2026-12-20T12:33:40	census_cbp_county_totals	2022 3361: no size-class rows
+2026-12-20T12:33:40	census_cbp_county_totals	download failed: cbp_2022_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:40	census_cbp_county_totals	no data: cbp_2022_county_sizeclass_3362.json
+2026-12-20T12:33:40	census_cbp_county_totals	2022 3362: no size-class rows
+2026-12-20T12:33:43	census_cbp_county_totals	download failed: cbp_2022_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:43	census_cbp_county_totals	no data: cbp_2022_county_sizeclass_3363.json
+2026-12-20T12:33:43	census_cbp_county_totals	2022 3363: no size-class rows
+2026-12-20T12:33:43	census_cbp_county_totals	2022: size classes fetched
+2026-12-20T12:33:44	census_cbp_county_totals	download failed: cbp_2023_county_sizeclass_3361.json - HTTP 400
+2026-12-20T12:33:44	census_cbp_county_totals	no data: cbp_2023_county_sizeclass_3361.json
+2026-12-20T12:33:44	census_cbp_county_totals	2023 3361: no size-class rows
+2026-12-20T12:33:44	census_cbp_county_totals	download failed: cbp_2023_county_sizeclass_3362.json - HTTP 400
+2026-12-20T12:33:44	census_cbp_county_totals	no data: cbp_2023_county_sizeclass_3362.json
+2026-12-20T12:33:44	census_cbp_county_totals	2023 3362: no size-class rows
+2026-12-20T12:33:48	census_cbp_county_totals	download failed: cbp_2023_county_sizeclass_3363.json - HTTP 400
+2026-12-20T12:33:48	census_cbp_county_totals	no data: cbp_2023_county_sizeclass_3363.json
+2026-12-20T12:33:48	census_cbp_county_totals	2023 3363: no size-class rows
+2026-12-20T12:33:48	census_cbp_county_totals	2023: size classes fetched
+2026-12-20T12:33:49	census_cbp_county_totals	size classes per year: 2012=1 2013=1 2015=10 2016=10
+2026-12-20T12:33:49	census_structure	done
+2026-12-20T12:36:10	census_cbp_county_totals	download failed: cbp_1998_county_sz_3361.json - HTTP 400
+2026-12-20T12:36:10	census_cbp_county_totals	no data: cbp_1998_county_sz_3361.json
+2026-12-20T12:37:27	census_cbp_county_totals	download failed: cbp_1998_county_sz_3361.json - HTTP 400
+2026-12-20T12:37:27	census_cbp_county_totals	no data: cbp_1998_county_sz_3361.json
+2026-12-20T12:37:40	census_cbp_county_totals	download failed: cbp_1998_county_sz_3362.json - HTTP 400
+2026-12-20T12:37:40	census_cbp_county_totals	no data: cbp_1998_county_sz_3362.json
+2026-12-20T12:37:54	census_cbp_county_totals	download failed: cbp_1998_county_sz_3363.json - HTTP 400
+2026-12-20T12:37:54	census_cbp_county_totals	no data: cbp_1998_county_sz_3363.json
+2026-12-20T12:38:07	census_cbp_county_totals	1998: size classes fetched
+2026-12-20T12:38:07	census_cbp_county_totals	download failed: cbp_1999_county_sz_3361.json - HTTP 400
+2026-12-20T12:38:07	census_cbp_county_totals	no data: cbp_1999_county_sz_3361.json
+2026-12-20T12:38:20	census_cbp_county_totals	download failed: cbp_1999_county_sz_3362.json - HTTP 400
+2026-12-20T12:38:20	census_cbp_county_totals	no data: cbp_1999_county_sz_3362.json
+2026-12-20T12:38:33	census_cbp_county_totals	download failed: cbp_1999_county_sz_3363.json - HTTP 400
+2026-12-20T12:38:33	census_cbp_county_totals	no data: cbp_1999_county_sz_3363.json
+2026-12-20T12:38:47	census_cbp_county_totals	1999: size classes fetched
+2026-12-20T12:38:47	census_cbp_county_totals	download failed: cbp_2000_county_sz_3361.json - HTTP 400
+2026-12-20T12:38:47	census_cbp_county_totals	no data: cbp_2000_county_sz_3361.json
+2026-12-20T12:39:00	census_cbp_county_totals	download failed: cbp_2000_county_sz_3362.json - HTTP 400
+2026-12-20T12:39:00	census_cbp_county_totals	no data: cbp_2000_county_sz_3362.json
+2026-12-20T12:39:15	census_cbp_county_totals	download failed: cbp_2000_county_sz_3363.json - HTTP 400
+2026-12-20T12:39:15	census_cbp_county_totals	no data: cbp_2000_county_sz_3363.json
+2026-12-20T12:39:28	census_cbp_county_totals	2000: size classes fetched
+2026-12-20T12:39:29	census_cbp_county_totals	download failed: cbp_2001_county_sz_3361.json - HTTP 400
+2026-12-20T12:39:29	census_cbp_county_totals	no data: cbp_2001_county_sz_3361.json
+2026-12-20T12:39:44	census_cbp_county_totals	download failed: cbp_2001_county_sz_3362.json - HTTP 400
+2026-12-20T12:39:44	census_cbp_county_totals	no data: cbp_2001_county_sz_3362.json
+2026-12-20T12:39:58	census_cbp_county_totals	download failed: cbp_2001_county_sz_3363.json - HTTP 400
+2026-12-20T12:39:58	census_cbp_county_totals	no data: cbp_2001_county_sz_3363.json
+2026-12-20T12:40:13	census_cbp_county_totals	2001: size classes fetched
+2026-12-20T12:40:14	census_cbp_county_totals	download failed: cbp_2002_county_sz_3361.json - HTTP 400
+2026-12-20T12:40:14	census_cbp_county_totals	no data: cbp_2002_county_sz_3361.json
+2026-12-20T12:40:28	census_cbp_county_totals	download failed: cbp_2002_county_sz_3362.json - HTTP 400
+2026-12-20T12:40:28	census_cbp_county_totals	no data: cbp_2002_county_sz_3362.json
+2026-12-20T12:40:42	census_cbp_county_totals	download failed: cbp_2002_county_sz_3363.json - HTTP 400
+2026-12-20T12:40:42	census_cbp_county_totals	no data: cbp_2002_county_sz_3363.json
+2026-12-20T12:40:56	census_cbp_county_totals	2002: size classes fetched
+2026-12-20T12:40:57	census_cbp_county_totals	download failed: cbp_2003_county_sz_3361.json - HTTP 400
+2026-12-20T12:40:57	census_cbp_county_totals	no data: cbp_2003_county_sz_3361.json
+2026-12-20T12:41:11	census_cbp_county_totals	download failed: cbp_2003_county_sz_3362.json - HTTP 400
+2026-12-20T12:41:11	census_cbp_county_totals	no data: cbp_2003_county_sz_3362.json
+2026-12-20T12:41:26	census_cbp_county_totals	download failed: cbp_2003_county_sz_3363.json - HTTP 400
+2026-12-20T12:41:26	census_cbp_county_totals	no data: cbp_2003_county_sz_3363.json
+2026-12-20T12:41:41	census_cbp_county_totals	2003: size classes fetched
+2026-12-20T12:41:41	census_cbp_county_totals	download failed: cbp_2004_county_sz_3361.json - HTTP 400
+2026-12-20T12:41:41	census_cbp_county_totals	no data: cbp_2004_county_sz_3361.json
+2026-12-20T12:41:54	census_cbp_county_totals	download failed: cbp_2004_county_sz_3362.json - HTTP 400
+2026-12-20T12:41:54	census_cbp_county_totals	no data: cbp_2004_county_sz_3362.json
+2026-12-20T12:42:08	census_cbp_county_totals	download failed: cbp_2004_county_sz_3363.json - HTTP 400
+2026-12-20T12:42:08	census_cbp_county_totals	no data: cbp_2004_county_sz_3363.json
+2026-12-20T12:42:22	census_cbp_county_totals	2004: size classes fetched
+2026-12-20T12:42:23	census_cbp_county_totals	download failed: cbp_2005_county_sz_3361.json - HTTP 400
+2026-12-20T12:42:23	census_cbp_county_totals	no data: cbp_2005_county_sz_3361.json
+2026-12-20T12:42:39	census_cbp_county_totals	download failed: cbp_2005_county_sz_3362.json - HTTP 400
+2026-12-20T12:42:39	census_cbp_county_totals	no data: cbp_2005_county_sz_3362.json
+2026-12-20T12:42:56	census_cbp_county_totals	download failed: cbp_2005_county_sz_3363.json - HTTP 400
+2026-12-20T12:42:56	census_cbp_county_totals	no data: cbp_2005_county_sz_3363.json
+2026-12-20T12:43:11	census_cbp_county_totals	2005: size classes fetched
+2026-12-20T12:43:19	census_cbp_county_totals	2006: size classes fetched
+2026-12-20T12:43:28	census_cbp_county_totals	2007: size classes fetched
+2026-12-20T12:43:36	census_cbp_county_totals	2008: size classes fetched
+2026-12-20T12:43:44	census_cbp_county_totals	2009: size classes fetched
+2026-12-20T12:43:52	census_cbp_county_totals	2010: size classes fetched
+2026-12-20T12:44:00	census_cbp_county_totals	2011: size classes fetched
+2026-12-20T12:44:04	census_cbp_county_totals	2012: size classes fetched
+2026-12-20T12:44:27	census_cbp_county_totals	2013: size classes fetched
+2026-12-20T12:44:28	census_cbp_county_totals	download failed: cbp_2014_county_sz_3361.json - HTTP 400
+2026-12-20T12:44:28	census_cbp_county_totals	no data: cbp_2014_county_sz_3361.json
+2026-12-20T12:44:49	census_cbp_county_totals	download failed: cbp_2014_county_sz_3362.json - HTTP 400
+2026-12-20T12:44:49	census_cbp_county_totals	no data: cbp_2014_county_sz_3362.json
+2026-12-20T12:45:19	census_cbp_county_totals	download failed: cbp_2014_county_sz_3363.json - HTTP 400
+2026-12-20T12:45:19	census_cbp_county_totals	no data: cbp_2014_county_sz_3363.json
+2026-12-20T12:45:38	census_cbp_county_totals	2014: size classes fetched
+2026-12-20T12:45:43	census_cbp_county_totals	2015: size classes fetched
+2026-12-20T12:45:48	census_cbp_county_totals	2016: size classes fetched
+2026-12-20T12:45:51	census_cbp_county_totals	2017: size classes fetched
+2026-12-20T12:45:54	census_cbp_county_totals	2018: size classes fetched
+2026-12-20T12:45:57	census_cbp_county_totals	2019: size classes fetched
+2026-12-20T12:46:01	census_cbp_county_totals	2020: size classes fetched
+2026-12-20T12:46:04	census_cbp_county_totals	2021: size classes fetched
+2026-12-20T12:46:07	census_cbp_county_totals	2022: size classes fetched
+2026-12-20T12:46:11	census_cbp_county_totals	2023: size classes fetched
+2026-12-20T12:46:12	census_cbp_county_totals	size classes per year: 1998=13 1999=13 2000=13 2001=13 2002=13 2003=13 2004=13 2005=13 2006=14 2007=14 2008=14 2009=14 2010=14 2011=14 2012=1 2013=1 2014=9 2015=10 2016=10 2017=10 2018=10 2019=10 2020=13 2021=13 2022=12 2023=11
+2026-12-20T12:46:16	census_structure	done
+2026-12-20T13:04:33	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-20T13:04:33	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-20T13:41:40	usda_ers_commuting_zones	county_cz2020.csv: 3239 counties (17 legacy codes) in 598 commuting zones
 2026-12-21T08:44:24	census_trade_hs	HS6 kept from mapping files (outside the auto basket): 741011, 760711, 820730, 841520, 847989, 848340, 850421, 850422, 850423, 850431, 850490, 853710, 854912, 902480, 903180, 903289
 2026-12-21T08:44:24	census_trade_hs	mapping HS6 under headings not pulled (add to the basket rules to fetch them): 8483, 8207, 7410, 7607, 8415, 9032, 8537, 9031, 9024, 8549
 2026-12-21T08:46:08	census_trade_hs	validated 712884 observations, 0 issues
@@ -614,6 +984,33 @@
 2026-12-21T08:49:37	census_trade_naics	validated 280659 observations, 0 issues
 2026-12-21T08:49:41	census_trade_naics	wrote 280659 observations to census_trade_naics.csv.gz
 2026-12-21T08:49:41	census_trade_hs	fetch_trade.R finished steps: hs,naics
+2026-12-21T14:03:39	census_trade_hs	validated 690707 observations, 0 issues
+2026-12-21T14:04:07	census_trade_hs	wrote 690707 observations to census_trade_hs.csv.gz
+2026-12-21T14:09:15	census_trade_naics	validated 265107 observations, 0 issues
+2026-12-21T14:09:38	census_trade_naics	wrote 265107 observations to census_trade_naics.csv.gz
+2026-12-21T14:09:38	census_trade_hs	fetch_trade.R finished steps: hs,naics
+2026-12-21T15:16:09	nsf_berd	Table 58: 73 industry rows x 17 years
+2026-12-21T15:16:09	nsf_berd	autos rd_performed: 2008=NA, 2009=NA, 2010=D, 2011=D, 2012=D, 2013=16733, 2014=18518, 2015=19113, 2016=0 - 47,558, 2017=23542, 2018=25393, 2019=24223, 2020=23,516 - 23,521, 2021=30144, 2022=33720, 2023=32574, 2024=31812
+2026-12-21T15:16:09	nsf_berd	autos employees: 2015=899, 2016=1088, 2017=852, 2018=957, 2019=1040, 2020=832, 2021=889, 2022=896, 2023=918, 2024=946
+2026-12-21T15:16:09	nsf_berd	autos rd_employees: 2015=101, 2016=92, 2017=92, 2018=110, 2019=108, 2020=101, 2021=108, 2022=110, 2023=108, 2024=111
+2026-12-21T15:16:09	nsf_berd	autos rd_employee_share: 2015=11.3, 2016=8.5, 2017=10.8, 2018=11.5, 2019=10.4, 2020=12.1, 2021=12.1, 2022=12.3, 2023=11.8, 2024=11.7
+2026-12-21T15:16:09	nsf_berd	autos rd_per_rd_employee: 2015=188, 2016=238, 2017=260, 2018=233, 2019=223.2, 2020=229.3, 2021=244.8, 2022=297.6, 2023=301.8, 2024=286.4
+2026-12-21T15:16:11	nsf_berd	wrote 4141 observations to nsf_berd.csv.gz
+2026-12-21T15:16:11	bea_nipa_rd_investment	T50605 R&D block: 20 lines, years 1929-2025; motor vehicles line 13, 2025 = 36,187
+2026-12-21T15:16:11	bea_nipa_rd_investment	wrote 1118 observations to bea_nipa_rd_investment.csv.gz
+2026-12-21T15:16:48	bea_fixed_assets_detail	detailnonres_inv1.xlsx: 7326 series, 74 industries, 99 asset codes, years 1901-2025 (kept from 1947); Updated September 30, 2026
+2026-12-21T15:17:13	bea_fixed_assets_detail	detailnonres_inv2.xlsx: 7326 series, 74 industries, 99 asset codes, years 1901-2025 (kept from 1947); Updated September 30, 2026
+2026-12-21T15:17:42	bea_fixed_assets_detail	validation: warning implausible_negative 14 negative values in count/value units
+2026-12-21T15:17:54	bea_fixed_assets_detail	wrote 1157508 observations to bea_fixed_assets_detail.csv.gz
+2026-12-21T15:17:56	bea_capital_flow_1997	180 commodities x 123 using industries; 0 commodity rows where the published Total differs from the row sum by more than $1m
+2026-12-21T15:17:58	bea_capital_flow_1997	wrote 22320 observations to bea_capital_flow_1997.csv.gz
+2026-12-21T15:23:02	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-21T15:23:03	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-21T16:09:00	census_aces_robotics	2019: 151 industry lines; symbols D=11, X=17
+2026-12-21T16:09:00	census_aces_robotics	2020: 152 industry lines; symbols D=4, Z=8
+2026-12-21T16:09:00	census_aces_robotics	2021: 152 industry lines; symbols Z=21
+2026-12-21T16:09:01	census_aces_robotics	2022: 152 industry lines; symbols D=3, Z=14
+2026-12-21T16:09:01	census_aces_robotics	wrote 607 observations to census_aces_robotics.csv.gz
 2026-12-21T18:02:53	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
 2026-12-21T18:02:54	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
 2026-12-21T18:17:14	uspto_patentsview	[1.2 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
@@ -707,12 +1104,140 @@
 2026-12-21T19:26:19	census_cbp	2017: 90333 national+state rows (23229 manufacturing), 2212 county rows (343 grid)
 2026-12-21T19:26:25	census_cbp	2018: 90189 national+state rows (23264 manufacturing), 2194 county rows (343 grid)
 2026-12-21T19:26:30	census_cbp	2019: 90220 national+state rows (23209 manufacturing), 2141 county rows (327 grid)
+2026-12-21T19:26:33	iea_critical_minerals	raw copy IEA Critical Minerals Dataset 2026.xlsx (sha256 05e0b244058c1f5f55b60842db1c5f077ec0ee22686204c91167abb9ae3637c8)
+2026-12-21T19:26:34	iea_critical_minerals	Notice sheet: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer If you have any feedback or questions, or would like to suggest a specific project to be added to the database, please contact: IEACriticalMinerals@iea.org.
+2026-12-21T19:26:34	iea_critical_minerals	sheet '2 Total supply for key minerals': 12 blocks, years 2025,2030,2035,2040; base year 2025
+2026-12-21T19:26:34	iea_critical_minerals	arithmetic checks: 48 block-years; max |sum-total|/total 0.0044; max |top3 computed-published| 0.0038; 7 outside tolerance
+2026-12-21T19:26:34	iea_critical_minerals	check outside tolerance: Cobalt - Mining 2035
+2026-12-21T19:26:34	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Mining 2035
+2026-12-21T19:26:34	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Mining 2040
 2026-12-21T19:26:35	census_cbp	2020: 90099 national+state rows (23092 manufacturing), 2100 county rows (318 grid)
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Cobalt - Refining 2030
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Refining 2030
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Refining 2035
+2026-12-21T19:26:35	iea_critical_minerals	check outside tolerance: Magnet rare earth elements - Refining 2040
+2026-12-21T19:26:35	iea_critical_minerals	Cobalt - Mining 2025: top3 COD;IDN;RUS = 83.1%; top1 COD = 65.6%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Cobalt - Refining 2025: top3 CHN;FIN;CAN = 86.8%; top1 CHN = 75.6%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Graphite - Battery grade 2025: top3 CHN;JPN;IDN = 98.8%; top1 CHN = 94.4%; USA 0.6% (rank 4 among listed)
+2026-12-21T19:26:35	iea_critical_minerals	Graphite - Mining (natural) 2025: top3 CHN;MDG;MOZ = 88.1%; top1 CHN = 80.4%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Lithium - Mining 2025: top3 AUS;CHN;CHL = 74.8%; top1 AUS = 34.4%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Lithium - Refining 2025: top3 CHN;CHL;ARG = 94.9%; top1 CHN = 73.7%; USA 0.4% (rank 6 among listed)
+2026-12-21T19:26:35	iea_critical_minerals	Nickel - Mining 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 62.7%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:35	iea_critical_minerals	Nickel - Refining 2025: top3 IDN;CHN;CAN = 79.5%; top1 IDN = 45.1%; USA USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:26:36	iea_critical_minerals	wrote 264 observations to iea_critical_minerals.csv.gz
+2026-12-21T19:26:36	usgs_mcs	MCS2026_Commodities_Data.csv md5 36185ff3742087e1dd90c52fe634fe12 (matches the MD5 listed on the ScienceBase item on 2026-12-21)
+2026-12-21T19:26:37	usgs_mcs	136 world mine production rows: COBALT=28, GRAPHITE (NATURAL)=40, LITHIUM=24, MANGANESE=22, NICKEL=22
+2026-12-21T19:26:37	usgs_mcs	LITHIUM 2024: top3 AUS;CHL;CHN = 77.9%; top1 AUS = 37.3%; USA USA row status withheld_disclosure
+2026-12-21T19:26:37	usgs_mcs	LITHIUM 2025: top3 AUS;CHN;CHL = 72.4%; top1 AUS = 31.7%; USA USA row status withheld_disclosure
+2026-12-21T19:26:37	usgs_mcs	NICKEL 2024: top3 IDN;PHL;RUS = 77.3%; top1 IDN = 62.3%; USA 0.2% (rank 9 among listed)
+2026-12-21T19:26:37	usgs_mcs	NICKEL 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 66.7%; USA 0.3% (rank 9 among listed)
+2026-12-21T19:26:37	usgs_mcs	COBALT 2024: top3 COD;IDN;RUS = 89.1%; top1 COD = 74.8%; USA 0.1% (rank 12 among listed)
+2026-12-21T19:26:37	usgs_mcs	COBALT 2025: top3 COD;IDN;RUS = 90.9%; top1 COD = 74.2%; USA 0.1% (rank 12 among listed)
+2026-12-21T19:26:37	usgs_mcs	GRAPHITE (NATURAL) 2024: top3 CHN;MDG;BRA = 91.2%; top1 CHN = 81.9%; USA 0.0% (rank 19 among listed)
+2026-12-21T19:26:37	usgs_mcs	GRAPHITE (NATURAL) 2025: top3 CHN;MDG;TZA = 86.4%; top1 CHN = 77.8%; USA 0.0% (rank 19 among listed)
+2026-12-21T19:26:37	usgs_mcs	MANGANESE 2024: top3 ZAF;GAB;AUS = 73.4%; top1 ZAF = 40.1%; USA 0.0% (rank 9 among listed)
+2026-12-21T19:26:37	usgs_mcs	MANGANESE 2025: top3 ZAF;GAB;GHA = 73.0%; top1 ZAF = 38.0%; USA 0.0% (rank 9 among listed)
+2026-12-21T19:26:38	usgs_mcs	wrote 136 observations to usgs_mcs.csv.gz
 2026-12-21T19:26:42	census_cbp	2021: 90238 national+state rows (23088 manufacturing), 2068 county rows (300 grid)
 2026-12-21T19:26:46	census_cbp	2022: 90379 national+state rows (23132 manufacturing), 2095 county rows (304 grid)
 2026-12-21T19:26:55	census_cbp	2023: 90215 national+state rows (22979 manufacturing), 2093 county rows (301 grid)
+2026-12-21T19:28:36	census_trade_hs	basket extended by 35 HS6 codes: 253090,260200,260400,260500,262099,280519,282010,282090,282690,282739,283329,283529,283699,284169,285300,285390,292090,380190,390469,741011,741012,741021,741022,750300,760711,760719,810530,841939,842010,854810,854913,854914,854919,903033,903180
+2026-12-21T19:28:36	census_trade_hs	basket: 315 HS6 codes in 12 groups
+2026-12-21T19:28:57	iea_critical_minerals	raw copy IEA Critical Minerals Dataset 2026.xlsx (sha256 05e0b244058c1f5f55b60842db1c5f077ec0ee22686204c91167abb9ae3637c8)
+2026-12-21T19:28:58	iea_critical_minerals	Notice sheet: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer If you have any feedback or questions, or would like to suggest a specific project to be added to the database, please contact: IEACriticalMinerals@iea.org.
+2026-12-21T19:28:58	iea_critical_minerals	sheet '2 Total supply for key minerals': 12 blocks, years 2025,2030,2035,2040; base year 2025
+2026-12-21T19:28:59	iea_critical_minerals	arithmetic checks: 48 block-years; max |sum-total|/total 0.0044; max |top3 computed-published| 0.0038; 0 outside tolerance
+2026-12-21T19:28:59	iea_critical_minerals	Cobalt - Mining 2025: top3 COD;IDN;RUS = 83.1%; top1 COD = 65.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Cobalt - Refining 2025: top3 CHN;FIN;CAN = 86.8%; top1 CHN = 75.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Graphite - Battery grade 2025: top3 CHN;JPN;IDN = 98.8%; top1 CHN = 94.4%; USA: 0.6% (rank 4 among listed)
+2026-12-21T19:29:00	iea_critical_minerals	Graphite - Mining (natural) 2025: top3 CHN;MDG;MOZ = 88.1%; top1 CHN = 80.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Lithium - Mining 2025: top3 AUS;CHN;CHL = 74.8%; top1 AUS = 34.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Lithium - Refining 2025: top3 CHN;CHL;ARG = 94.9%; top1 CHN = 73.7%; USA: 0.4% (rank 6 among listed)
+2026-12-21T19:29:00	iea_critical_minerals	Nickel - Mining 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 62.7%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:00	iea_critical_minerals	Nickel - Refining 2025: top3 IDN;CHN;CAN = 79.5%; top1 IDN = 45.1%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-21T19:29:02	iea_critical_minerals	wrote 264 observations to iea_critical_minerals.csv.gz
+2026-12-21T19:29:02	usgs_mcs	MCS2026_Commodities_Data.csv md5 36185ff3742087e1dd90c52fe634fe12 (matches the MD5 listed on the ScienceBase item on 2026-12-21)
+2026-12-21T19:29:04	usgs_mcs	136 world mine production rows: COBALT=28, GRAPHITE (NATURAL)=40, LITHIUM=24, MANGANESE=22, NICKEL=22
+2026-12-21T19:29:04	usgs_mcs	LITHIUM 2024: top3 AUS;CHL;CHN = 77.9%; top1 AUS = 37.3%; USA: USA row status withheld_disclosure
+2026-12-21T19:29:04	usgs_mcs	LITHIUM 2025: top3 AUS;CHN;CHL = 72.4%; top1 AUS = 31.7%; USA: USA row status withheld_disclosure
+2026-12-21T19:29:04	usgs_mcs	NICKEL 2024: top3 IDN;PHL;RUS = 77.3%; top1 IDN = 62.3%; USA: 0.2% (rank 9 among listed)
+2026-12-21T19:29:04	usgs_mcs	NICKEL 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 66.7%; USA: 0.3% (rank 9 among listed)
+2026-12-21T19:29:04	usgs_mcs	COBALT 2024: top3 COD;IDN;RUS = 89.1%; top1 COD = 74.8%; USA: 0.1% (rank 12 among listed)
+2026-12-21T19:29:04	usgs_mcs	COBALT 2025: top3 COD;IDN;RUS = 90.9%; top1 COD = 74.2%; USA: 0.1% (rank 12 among listed)
+2026-12-21T19:29:04	usgs_mcs	GRAPHITE (NATURAL) 2024: top3 CHN;MDG;BRA = 91.2%; top1 CHN = 81.9%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	GRAPHITE (NATURAL) 2025: top3 CHN;MDG;TZA = 86.4%; top1 CHN = 77.8%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	MANGANESE 2024: top3 ZAF;GAB;AUS = 73.4%; top1 ZAF = 40.1%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	MANGANESE 2025: top3 ZAF;GAB;GHA = 73.0%; top1 ZAF = 38.0%; USA: USA row is zero
+2026-12-21T19:29:04	usgs_mcs	wrote 136 observations to usgs_mcs.csv.gz
+2026-12-21T19:30:43	census_trade_hs	observations by vintage: 2026-12-18 = 701904; 2026-12-21 = 77214
+2026-12-21T19:30:43	census_trade_hs	raw files read by vintage: 2026-12-18 = 118; 2026-12-21 = 42
+2026-12-21T19:31:16	census_trade_hs	validated 779118 observations, 0 issues
+2026-12-21T19:31:33	census_trade_hs	wrote 779118 observations to census_trade_hs.csv.gz
+2026-12-21T19:31:33	census_trade_hs	fetch_trade.R finished steps: basket,hs
+2026-12-21T19:39:34	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-21T19:39:50	census_trade_naics	validated 265107 observations, 0 issues
+2026-12-21T19:39:55	census_trade_naics	wrote 265107 observations to census_trade_naics.csv.gz
+2026-12-21T19:39:55	census_trade_hs	fetch_trade.R finished steps: naics
 2026-12-21T19:40:11	census_cbp	wrote 3489324 observations to census_cbp.csv.gz
 2026-12-21T19:40:14	census_structure	done
+2026-12-21T19:41:06	atlas_hs92	atlas: 1294506 basket rows, 6755 country-years; file read in place: hs92_country_product_year_6.csv
+2026-12-21T19:45:39	atlas_hs92	validated 1040707 observations, 0 issues
+2026-12-21T19:45:48	atlas_hs92	wrote 1040707 observations to atlas_hs92.csv.gz
+2026-12-21T19:45:48	census_trade_hs	fetch_trade.R finished steps: atlas
+2026-12-22T07:23:39	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_1998_county_pilot.json
+2026-12-22T07:23:39	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-22T07:23:44	census_cbp	1998: 100230 national+state rows (32585 kept: 32244 manufacturing, 341 module-listed outside 31-33), 9368 county rows
+2026-12-22T07:23:53	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_1999_county_pilot.json
+2026-12-22T07:23:53	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-22T07:23:59	census_cbp	1999: 100615 national+state rows (32818 kept: 32480 manufacturing, 338 module-listed outside 31-33), 9284 county rows
+2026-12-22T07:24:11	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2000_county_pilot.json
+2026-12-22T07:24:11	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-22T07:24:15	census_cbp	2000: 100677 national+state rows (32878 kept: 32543 manufacturing, 335 module-listed outside 31-33), 9170 county rows
+2026-12-22T07:24:24	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2001_county_pilot.json
+2026-12-22T07:24:24	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-22T07:24:28	census_cbp	2001: 100799 national+state rows (32888 kept: 32556 manufacturing, 332 module-listed outside 31-33), 9075 county rows
+2026-12-22T07:24:37	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2002_county_pilot.json
+2026-12-22T07:24:37	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-22T07:24:41	census_cbp	2002: 100579 national+state rows (32581 kept: 32250 manufacturing, 331 module-listed outside 31-33), 8953 county rows
+2026-12-22T07:24:51	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2003_county_pilot.json
+2026-12-22T07:24:51	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-22T07:24:56	census_cbp	2003: 101545 national+state rows (32623 kept: 32244 manufacturing, 379 module-listed outside 31-33), 8951 county rows
+2026-12-22T07:25:04	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2004_county_pilot.json
+2026-12-22T07:25:04	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-22T07:25:08	census_cbp	2004: 101433 national+state rows (32535 kept: 32162 manufacturing, 373 module-listed outside 31-33), 9012 county rows
+2026-12-22T07:25:19	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2005_county_pilot.json
+2026-12-22T07:25:19	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-22T07:25:23	census_cbp	2005: 103143 national+state rows (33009 kept: 32627 manufacturing, 382 module-listed outside 31-33), 9041 county rows
+2026-12-22T07:25:34	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2006_county_pilot.json
+2026-12-22T07:25:34	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-22T07:25:42	census_cbp	2006: 103093 national+state rows (32953 kept: 32568 manufacturing, 385 module-listed outside 31-33), 9017 county rows
+2026-12-22T07:25:55	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2007_county_pilot.json
+2026-12-22T07:25:55	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-22T07:26:01	census_cbp	2007: 103204 national+state rows (32981 kept: 32605 manufacturing, 376 module-listed outside 31-33), 9078 county rows
+2026-12-22T07:26:20	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2008_county_pilot.json
+2026-12-22T07:26:20	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-22T07:26:27	census_cbp	2008: 105747 national+state rows (33248 kept: 32860 manufacturing, 388 module-listed outside 31-33), 9105 county rows
+2026-12-22T07:26:41	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2009_county_pilot.json
+2026-12-22T07:26:41	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-22T07:26:48	census_cbp	2009: 105447 national+state rows (33099 kept: 32719 manufacturing, 380 module-listed outside 31-33), 8759 county rows
+2026-12-22T07:27:00	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2010_county_pilot.json
+2026-12-22T07:27:00	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-22T07:27:05	census_cbp	2010: 105339 national+state rows (33044 kept: 32666 manufacturing, 378 module-listed outside 31-33), 8686 county rows
+2026-12-22T07:27:15	census_cbp	cache-only run: not cached in 2026-12-15 and not requested: cbp_2011_county_pilot.json
+2026-12-22T07:27:15	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-22T07:27:18	census_cbp	2011: 105381 national+state rows (32991 kept: 32618 manufacturing, 373 module-listed outside 31-33), 8562 county rows
+2026-12-22T07:27:30	census_cbp	2012: 101809 national+state rows (29883 kept: 29507 manufacturing, 376 module-listed outside 31-33), 8652 county rows
+2026-12-22T07:27:44	census_cbp	2013: 101682 national+state rows (29866 kept: 29499 manufacturing, 367 module-listed outside 31-33), 8562 county rows
+2026-12-22T07:27:57	census_cbp	2014: 101693 national+state rows (29925 kept: 29544 manufacturing, 381 module-listed outside 31-33), 8504 county rows
+2026-12-22T07:28:07	census_cbp	2015: 101730 national+state rows (29931 kept: 29552 manufacturing, 379 module-listed outside 31-33), 8465 county rows
+2026-12-22T07:28:18	census_cbp	2016: 101693 national+state rows (29858 kept: 29478 manufacturing, 380 module-listed outside 31-33), 8366 county rows
+2026-12-22T07:28:29	census_cbp	2017: 90333 national+state rows (23458 kept: 23229 manufacturing, 229 module-listed outside 31-33), 1869 county rows
+2026-12-22T07:28:42	census_cbp	2018: 90189 national+state rows (23500 kept: 23264 manufacturing, 236 module-listed outside 31-33), 1851 county rows
+2026-12-22T07:28:54	census_cbp	2019: 90220 national+state rows (23444 kept: 23209 manufacturing, 235 module-listed outside 31-33), 1814 county rows
+2026-12-22T07:29:04	census_cbp	2020: 90099 national+state rows (23330 kept: 23092 manufacturing, 238 module-listed outside 31-33), 1782 county rows
+2026-12-22T07:29:12	census_cbp	2021: 90238 national+state rows (23328 kept: 23088 manufacturing, 240 module-listed outside 31-33), 1768 county rows
+2026-12-22T07:29:20	census_cbp	2022: 90379 national+state rows (23376 kept: 23132 manufacturing, 244 module-listed outside 31-33), 1791 county rows
+2026-12-22T07:29:28	census_cbp	2023: 90215 national+state rows (23232 kept: 22979 manufacturing, 253 module-listed outside 31-33), 1792 county rows
 2026-12-22T07:32:34	bea_io_mne	downloads done (0.4 min)
 2026-12-22T07:38:43	bea_io_mne	summary matrices parsed
 2026-12-22T07:40:42	bea_io_mne	detail matrices parsed
@@ -726,18 +1251,57 @@
 2026-12-22T07:47:17	cs_derived_bea_io	wrote 13982 observations to cs_derived_bea_io.csv.gz
 2026-12-22T07:47:17	bea_io_mne	cs_derived_bea_io: 13982 observations, 9 indicators
 2026-12-22T07:47:17	bea_io_mne	done in 15.2 min
+2026-12-22T07:57:07	census_cbp	wrote 3376814 observations to census_cbp.csv.gz
+2026-12-22T07:57:18	census_ecn	ecnbasic_2012_us: 394 rows (386 manufacturing, 8 module-listed outside 31-33)
+2026-12-22T07:58:30	census_ecn	ecnbasic_2012_state: 22465 rows (22238 manufacturing, 227 module-listed outside 31-33)
+2026-12-22T07:58:31	census_ecn	ecnbasic_2017_us: 659 rows (648 manufacturing, 11 module-listed outside 31-33)
+2026-12-22T08:00:34	census_ecn	ecnbasic_2017_state: 22023 rows (21818 manufacturing, 205 module-listed outside 31-33)
+2026-12-22T08:00:36	census_ecn	ecnbasic_2022_us: 640 rows (630 manufacturing, 10 module-listed outside 31-33)
+2026-12-22T08:01:44	census_ecn	ecnbasic_2022_state: 21457 rows (21258 manufacturing, 199 module-listed outside 31-33)
+2026-12-22T08:12:34	census_ecn	wrote 1267437 observations to census_ecn.csv.gz
+2026-12-22T08:12:34	census_structure	done
 2026-12-22T11:56:02	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
 2026-12-22T11:56:02	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-22T11:59:41	census_trade_naics	module industries absent from the Census NAICS trade data: 213114, 213115, 562920, 423930
+2026-12-22T12:02:26	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-22T12:03:04	census_trade_naics	validated 356676 observations, 0 issues
+2026-12-22T12:03:53	census_trade_naics	wrote 356676 observations to census_trade_naics.csv.gz
+2026-12-22T12:03:53	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-22T12:26:37	uspto_patentsview	[3.5 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
 2026-12-22T12:27:17	uspto_patentsview	[2.1 min] utility patents: 8512829; grant dates 1976-01-06 to 2025-12-30
+2026-12-22T12:28:01	uspto_patentsview	[4.9 min] filing dates matched: 8512784; last complete grant year 2025
 2026-12-22T12:28:34	uspto_patentsview	[3.4 min] filing dates matched: 8512784; last complete grant year 2025
 2026-12-22T12:42:01	uspto_patentsview	[16.8 min] CPC subclass pairs: 18185601; in-scope CPC rows 6492316 on 1511576 patents; by scope set: auto 1437893, auto+grid 1511576
+2026-12-22T12:43:30	uspto_patentsview	[20.4 min] in-scope CPC rows 6125361 on 1437893 patents; battery-stage overlay patent x scope pairs 275208 on 94436 patents
 2026-12-22T12:47:36	uspto_patentsview	[22.4 min] inventor rows: 22258463; share of inventors with unknown country 0.0071
+2026-12-22T12:48:41	uspto_patentsview	[25.6 min] inventor rows: 22258463; share of inventors with unknown country 0.0071
+2026-12-22T12:49:26	uspto_patentsview	[26.3 min] battery-stage overlay: 94436 patents; 47 of 47 scopes matched; patents per stage (all years) BSC-ANY=94436, BSC-S2=5396, BSC-S3=42991, BSC-S4=35724, BSC-S5=47474, BSC-S6=12359, BSC-S7=871, BSC-S8=1753
+2026-12-22T12:49:56	uspto_patentsview	[26.8 min] core scope counts vs existing counts_scope_grant_year: 57550 cells, 0 differ
+2026-12-22T12:49:56	uspto_patentsview	[26.8 min] done (stage=scopes)
 2026-12-22T13:08:55	uspto_patentsview	[43.7 min] counts built: subclass x grant year x country rows 575231
 2026-12-22T13:15:47	uspto_patentsview	[50.6 min] co-classification pairs: 245704
 2026-12-22T13:18:39	uspto_patentsview	[53.5 min] co-classification pairs_auto_grid: 254089
 2026-12-22T14:37:44	uspto_patentsview	[132.5 min] patent-level in-scope table: 1437893
 2026-12-22T16:06:55	uspto_patentsview	[221.7 min] patent-level in-scope table_auto_grid: 1511576
 2026-12-22T16:07:14	uspto_patentsview	[222.1 min] assignee tables written
+2026-12-22T16:22:15	census_trade_naics	module industries absent from the Census NAICS trade data: 213114, 213115, 562920, 423930
+2026-12-22T16:23:11	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-22T16:23:34	census_trade_naics	validated 356676 observations, 0 issues
+2026-12-22T16:24:01	census_trade_naics	wrote 356676 observations to census_trade_naics.csv.gz
+2026-12-22T16:24:01	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-22T17:18:44	iea_critical_minerals	raw copy IEA Critical Minerals Dataset 2026.xlsx (sha256 05e0b244058c1f5f55b60842db1c5f077ec0ee22686204c91167abb9ae3637c8)
+2026-12-22T17:18:44	iea_critical_minerals	Notice sheet: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer If you have any feedback or questions, or would like to suggest a specific project to be added to the database, please contact: IEACriticalMinerals@iea.org.
+2026-12-22T17:18:45	iea_critical_minerals	sheet '2 Total supply for key minerals': 12 blocks, years 2025,2030,2035,2040; base year 2025
+2026-12-22T17:18:45	iea_critical_minerals	arithmetic checks: 48 block-years; max |sum-total|/total 0.0044; max |top3 computed-published| 0.0038; 0 outside tolerance
+2026-12-22T17:18:46	iea_critical_minerals	Cobalt - Mining 2025: top3 COD;IDN;RUS = 83.1%; top1 COD = 65.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Cobalt - Refining 2025: top3 CHN;FIN;CAN = 86.8%; top1 CHN = 75.6%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Graphite - Battery grade 2025: top3 CHN;JPN;IDN = 98.8%; top1 CHN = 94.4%; USA: 0.6% (rank 4 among listed)
+2026-12-22T17:18:46	iea_critical_minerals	Graphite - Mining (natural) 2025: top3 CHN;MDG;MOZ = 88.1%; top1 CHN = 80.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Lithium - Mining 2025: top3 AUS;CHN;CHL = 74.8%; top1 AUS = 34.4%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Lithium - Refining 2025: top3 CHN;CHL;ARG = 94.9%; top1 CHN = 73.7%; USA: 0.4% (rank 6 among listed)
+2026-12-22T17:18:46	iea_critical_minerals	Nickel - Mining 2025: top3 IDN;PHL;RUS = 78.7%; top1 IDN = 62.7%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:46	iea_critical_minerals	Nickel - Refining 2025: top3 IDN;CHN;CAN = 79.5%; top1 IDN = 45.1%; USA: USA not listed separately (inside the residual row, or absent from the table)
+2026-12-22T17:18:47	iea_critical_minerals	wrote 264 observations to iea_critical_minerals.csv.gz
 2026-12-22T17:23:32	uspto_patentsview	[298.3 min] citations made by in-scope patents: 20754716 (cited id non-utility: 257763)
 2026-12-22T17:26:01	uspto_patentsview	[300.8 min] citation flow rows: 204794
 2026-12-22T17:27:51	uspto_patentsview	[302.7 min] citation flow rows_auto_grid: 232476
@@ -746,9 +1310,95 @@
 2026-12-22T17:32:52	uspto_patentsview	[307.7 min] spot: utility grants 2023 = 312067; with CPC H01M 2023 = 5580; US-inventor fractional 2023 = 145804
 2026-12-22T17:32:52	uspto_patentsview	[307.7 min] spot (grid): H02B 2015-2024 frac world/US = 2557/1239; GRD-H02B = 2557/1239
 2026-12-22T17:32:52	uspto_patentsview	[307.7 min] done
+2026-12-22T17:33:19	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-22T17:33:19	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
 2026-12-22T22:12:10	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
 2026-12-22T22:12:11	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
 2026-12-23T01:24:40	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
 2026-12-23T01:24:41	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
 2026-12-23T03:57:37	curated_auto_history	wrote 29 observations to curated_auto_history.csv.gz
 2026-12-23T03:57:37	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-23T15:10:24	census_ecn	ecnbasic_2012_us: 394 rows (386 manufacturing, 8 module-listed outside 31-33)
+2026-12-23T15:13:00	census_ecn	ecnbasic_2012_state: 22465 rows (22238 manufacturing, 227 module-listed outside 31-33)
+2026-12-23T15:13:06	census_ecn	ecnbasic_2017_us: 659 rows (648 manufacturing, 11 module-listed outside 31-33)
+2026-12-23T15:15:26	census_ecn	ecnbasic_2017_state: 22023 rows (21818 manufacturing, 205 module-listed outside 31-33)
+2026-12-23T15:15:32	census_ecn	ecnbasic_2022_us: 640 rows (630 manufacturing, 10 module-listed outside 31-33)
+2026-12-23T15:16:18	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-23T15:16:22	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz
+2026-12-23T15:17:29	census_ecn	ecnbasic_2022_state: 21457 rows (21258 manufacturing, 199 module-listed outside 31-33)
+2026-12-23T15:23:12	census_trade_naics	module industries absent from the Census NAICS trade data: 213114, 213115, 562920, 423930
+2026-12-23T15:24:50	census_trade_naics	raw files read by vintage: 2026-12-18 = 27
+2026-12-23T15:25:48	census_trade_naics	validated 414845 observations, 0 issues
+2026-12-23T15:26:16	census_trade_naics	wrote 414845 observations to census_trade_naics.csv.gz
+2026-12-23T15:26:16	census_trade_hs	fetch_trade.R finished steps: naics
+2026-12-23T15:27:13	census_ecn	wrote 1267437 observations to census_ecn.csv.gz
+2026-12-23T15:27:13	census_structure	done
+2026-12-23T15:27:29	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_1998_county_pilot.json
+2026-12-23T15:27:29	census_cbp	no data: cbp_1998_county_pilot.json
+2026-12-23T15:27:39	census_cbp	1998: 100230 national+state rows (32585 kept: 32244 manufacturing, 341 module-listed outside 31-33), 11588 county rows (2220 grid)
+2026-12-23T15:27:55	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_1999_county_pilot.json
+2026-12-23T15:27:55	census_cbp	no data: cbp_1999_county_pilot.json
+2026-12-23T15:28:03	census_cbp	1999: 100615 national+state rows (32818 kept: 32480 manufacturing, 338 module-listed outside 31-33), 11664 county rows (2380 grid)
+2026-12-23T15:28:19	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2000_county_pilot.json
+2026-12-23T15:28:19	census_cbp	no data: cbp_2000_county_pilot.json
+2026-12-23T15:28:30	census_cbp	2000: 100677 national+state rows (32878 kept: 32543 manufacturing, 335 module-listed outside 31-33), 11661 county rows (2491 grid)
+2026-12-23T15:28:49	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2001_county_pilot.json
+2026-12-23T15:28:49	census_cbp	no data: cbp_2001_county_pilot.json
+2026-12-23T15:28:57	census_cbp	2001: 100799 national+state rows (32888 kept: 32556 manufacturing, 332 module-listed outside 31-33), 11671 county rows (2596 grid)
+2026-12-23T15:29:11	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2002_county_pilot.json
+2026-12-23T15:29:11	census_cbp	no data: cbp_2002_county_pilot.json
+2026-12-23T15:29:17	census_cbp	2002: 100579 national+state rows (32581 kept: 32250 manufacturing, 331 module-listed outside 31-33), 11427 county rows (2474 grid)
+2026-12-23T15:29:25	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2003_county_pilot.json
+2026-12-23T15:29:25	census_cbp	no data: cbp_2003_county_pilot.json
+2026-12-23T15:29:31	census_cbp	2003: 101545 national+state rows (32623 kept: 32244 manufacturing, 379 module-listed outside 31-33), 11284 county rows (2333 grid)
+2026-12-23T15:29:38	census_trade_hs	HS6 kept from mapping files (outside every basket): 280300, 391231, 740811, 741300, 750210, 750400, 760511, 761410, 761490, 811100, 820730, 841430, 841510, 841520, 841581, 841582, 841590, 841861, 841869, 841899, 841950, 841959, 847981, 847982, 847989, 847990, 848340, 852580, 853210, 860900, 871000, 902480, 903039, 903089, 903149, 903210, 903289
+2026-12-23T15:29:38	census_trade_hs	mapping HS6 under headings not pulled (add to the basket rules to fetch them): 7502, 7504, 8111, 3912, 2803, 8710, 8414, 9032, 8415, 8418, 8483, 8525, 8609, 7408, 7614, 7413, 7605, 8532, 8207, 9024
+2026-12-23T15:29:39	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2004_county_pilot.json
+2026-12-23T15:29:39	census_cbp	no data: cbp_2004_county_pilot.json
+2026-12-23T15:29:48	census_cbp	2004: 101433 national+state rows (32535 kept: 32162 manufacturing, 373 module-listed outside 31-33), 11285 county rows (2273 grid)
+2026-12-23T15:30:03	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2005_county_pilot.json
+2026-12-23T15:30:03	census_cbp	no data: cbp_2005_county_pilot.json
+2026-12-23T15:30:08	census_cbp	2005: 103143 national+state rows (33009 kept: 32627 manufacturing, 382 module-listed outside 31-33), 11373 county rows (2332 grid)
+2026-12-23T15:30:24	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2006_county_pilot.json
+2026-12-23T15:30:24	census_cbp	no data: cbp_2006_county_pilot.json
+2026-12-23T15:30:32	census_cbp	2006: 103093 national+state rows (32953 kept: 32568 manufacturing, 385 module-listed outside 31-33), 11323 county rows (2306 grid)
+2026-12-23T15:30:49	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2007_county_pilot.json
+2026-12-23T15:30:49	census_cbp	no data: cbp_2007_county_pilot.json
+2026-12-23T15:31:04	census_cbp	2007: 103204 national+state rows (32981 kept: 32605 manufacturing, 376 module-listed outside 31-33), 11434 county rows (2356 grid)
+2026-12-23T15:31:23	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2008_county_pilot.json
+2026-12-23T15:31:23	census_cbp	no data: cbp_2008_county_pilot.json
+2026-12-23T15:31:30	census_cbp	2008: 105747 national+state rows (33248 kept: 32860 manufacturing, 388 module-listed outside 31-33), 11404 county rows (2299 grid)
+2026-12-23T15:31:49	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2009_county_pilot.json
+2026-12-23T15:31:49	census_cbp	no data: cbp_2009_county_pilot.json
+2026-12-23T15:31:59	census_cbp	2009: 105447 national+state rows (33099 kept: 32719 manufacturing, 380 module-listed outside 31-33), 10980 county rows (2221 grid)
+2026-12-23T15:32:19	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2010_county_pilot.json
+2026-12-23T15:32:19	census_cbp	no data: cbp_2010_county_pilot.json
+2026-12-23T15:32:27	census_cbp	2010: 105339 national+state rows (33044 kept: 32666 manufacturing, 378 module-listed outside 31-33), 10904 county rows (2218 grid)
+2026-12-23T15:32:44	census_cbp	cache-only run: not cached in 2026-12-15 or 2026-12-21 and not requested: cbp_2011_county_pilot.json
+2026-12-23T15:32:44	census_cbp	no data: cbp_2011_county_pilot.json
+2026-12-23T15:32:50	census_cbp	2011: 105381 national+state rows (32991 kept: 32618 manufacturing, 373 module-listed outside 31-33), 10749 county rows (2187 grid)
+2026-12-23T15:33:14	census_cbp	2012: 101809 national+state rows (29883 kept: 29507 manufacturing, 376 module-listed outside 31-33), 10821 county rows (2169 grid)
+2026-12-23T15:33:37	census_cbp	2013: 101682 national+state rows (29866 kept: 29499 manufacturing, 367 module-listed outside 31-33), 10715 county rows (2153 grid)
+2026-12-23T15:34:01	census_cbp	2014: 101693 national+state rows (29925 kept: 29544 manufacturing, 381 module-listed outside 31-33), 10670 county rows (2166 grid)
+2026-12-23T15:34:41	census_cbp	2015: 101730 national+state rows (29931 kept: 29552 manufacturing, 379 module-listed outside 31-33), 10613 county rows (2148 grid)
+2026-12-23T15:35:22	census_cbp	2016: 101693 national+state rows (29858 kept: 29478 manufacturing, 380 module-listed outside 31-33), 10511 county rows (2145 grid)
+2026-12-23T15:36:20	census_cbp	2017: 90333 national+state rows (23458 kept: 23229 manufacturing, 229 module-listed outside 31-33), 2212 county rows (343 grid)
+2026-12-23T15:36:38	census_trade_hs	observations by vintage: 2026-12-18 = 827373; 2026-12-21 = 205852
+2026-12-23T15:36:41	census_trade_hs	raw files read by vintage: 2026-12-18 = 118; 2026-12-21 = 54
+2026-12-23T15:36:51	census_cbp	2018: 90189 national+state rows (23500 kept: 23264 manufacturing, 236 module-listed outside 31-33), 2194 county rows (343 grid)
+2026-12-23T15:37:15	census_cbp	2019: 90220 national+state rows (23444 kept: 23209 manufacturing, 235 module-listed outside 31-33), 2141 county rows (327 grid)
+2026-12-23T15:38:58	census_cbp	2020: 90099 national+state rows (23330 kept: 23092 manufacturing, 238 module-listed outside 31-33), 2100 county rows (318 grid)
+2026-12-23T15:39:21	census_cbp	2021: 90238 national+state rows (23328 kept: 23088 manufacturing, 240 module-listed outside 31-33), 2068 county rows (300 grid)
+2026-12-23T15:39:49	census_trade_hs	validated 1033225 observations, 0 issues
+2026-12-23T15:39:52	census_cbp	2022: 90379 national+state rows (23376 kept: 23132 manufacturing, 244 module-listed outside 31-33), 2095 county rows (304 grid)
+2026-12-23T15:40:37	census_cbp	2023: 90215 national+state rows (23232 kept: 22979 manufacturing, 253 module-listed outside 31-33), 2093 county rows (301 grid)
+2026-12-23T15:41:29	census_trade_hs	wrote 1033225 observations to census_trade_hs.csv.gz
+2026-12-23T15:41:29	census_trade_hs	fetch_trade.R finished steps: hs
+2026-12-23T15:44:34	atlas_hs92	atlas: 1510716 basket rows, 6755 country-years; file read in place: hs92_country_product_year_6.csv
+2026-12-23T16:02:53	atlas_hs92	validated 1554255 observations, 0 issues
+2026-12-23T16:03:53	atlas_hs92	wrote 1554255 observations to atlas_hs92.csv.gz
+2026-12-23T16:03:53	census_trade_hs	fetch_trade.R finished steps: atlas
+2026-12-23T16:10:27	census_cbp	wrote 3519427 observations to census_cbp.csv.gz
+2026-12-23T16:10:32	census_structure	done
+2026-12-23T16:11:52	curated_auto_history	wrote 111 observations to curated_auto_history.csv.gz
+2026-12-23T16:11:52	curated_mfg_performance	wrote 56 observations to curated_mfg_performance.csv.gz

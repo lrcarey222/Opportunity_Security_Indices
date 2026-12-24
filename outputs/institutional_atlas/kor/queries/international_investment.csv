@@ -1,0 +1,23 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"kr_foreign_investment_committee","Foreign Investment Committee","investment_screening","active",
+"kr_ibk","Industrial Bank of Korea",,"active","KOR-BATTERY-POLICY-FINANCE"
+"kr_kdb","Korea Development Bank","development_finance","active","KOR-BATTERY-POLICY-FINANCE; KOR-KNOC-UPSTREAM; KOR-US-STRATEGIC-INVESTMENT"
+"kr_kexim","Export-Import Bank of Korea","export_finance; development_finance","active_restructured","KOR-BATTERY-POLICY-FINANCE; KOR-EXPORT-FINANCE; KOR-KNOC-UPSTREAM; KOR-SUPPLY-CHAIN-STABILIZATION-FUND; KOR-US-STRATEGIC-INVESTMENT"
+"kr_kibo","Korea Technology Finance Corporation",,"active","KOR-BATTERY-POLICY-FINANCE"
+"kr_kind","Korea Overseas Infrastructure and Urban Development Corporation","development_finance","active",
+"kr_knoc","Korea National Oil Corporation",,"active","KOR-KNOC-UPSTREAM"
+"kr_kodit","Korea Credit Guarantee Fund",,"active","KOR-BATTERY-POLICY-FINANCE"
+"kr_kogas","Korea Gas Corporation",,"active","KOR-KOGAS-LNG"
+"kr_koica","Korea International Cooperation Agency","development_finance","active",
+"kr_komir","Korea Mine Rehabilitation and Mineral Resources Corporation",,"active","KOR-MINERALS-SUPPLY"
+"kr_kosti","Korean Security Agency of Trade and Industry","export_controls","active","KOR-STRATEGIC-ITEMS-EXPORT-CONTROL"
+"kr_ksure","Korea Trade Insurance Corporation","export_finance","active","KOR-BATTERY-POLICY-FINANCE; KOR-EXPORT-FINANCE; KOR-US-STRATEGIC-INVESTMENT"
+"kr_kusic","Korea-U.S. Strategic Investment Corporation","development_finance","active","KOR-US-STRATEGIC-INVESTMENT"
+"kr_mofa","Ministry of Foreign Affairs","development_finance; technology_partnership","active",
+"kr_mofe","Ministry of Finance and Economy","development_finance","active_restructured","KOR-BATTERY-POLICY-FINANCE; KOR-SUPPLY-CHAIN-STABILIZATION-FUND; KOR-US-STRATEGIC-INVESTMENT"
+"kr_mofe_econsec","Director-General for Economic Supply Chains",,"active","KOR-SUPPLY-CHAIN-STABILIZATION-FUND"
+"kr_motir","Ministry of Trade, Industry and Resources","trade_negotiation; export_controls; investment_screening; export_finance; standards_cooperation","active_restructured","KOR-BATTERY-POLICY-FINANCE; KOR-EXPORT-FINANCE; KOR-KNOC-UPSTREAM; KOR-KOGAS-LNG; KOR-MINERALS-SUPPLY; KOR-STRATEGIC-ITEMS-EXPORT-CONTROL; KOR-SUPPLY-CHAIN-STABILIZATION-FUND; KOR-TECH-PROTECTION-ACT; KOR-US-STRATEGIC-INVESTMENT"
+"kr_motir_resources","Industry and Resource Security Office","export_controls","active","KOR-STRATEGIC-ITEMS-EXPORT-CONTROL"
+"kr_motir_trade","Office of the Minister for Trade","trade_negotiation; investment_screening","active",
+"kr_opc","Office for Government Policy Coordination","development_finance","active",
+"kr_tech_protection_committee","Industrial Technology Protection Committee","export_controls; investment_screening","active",

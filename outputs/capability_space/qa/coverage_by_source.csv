@@ -1,33 +1,42 @@
 source_id,indicators,n,pct_reported,pct_suppressed,pct_missing,geo_levels,first,last,access,licence,redistribution,status
 acs_pums_ind_occ,5,617690,82.5,17.4,0.1,country,2005,2024,api_key_free,Public domain (US Government work),open,acquired
-atlas_hs92,9,1329979,100,0,0,country,1995,2024,open_bulk,"CC0 1.0 (Harvard Dataverse dataset licence, V18 checked 2026-12-15); citation requested",open,acquired
+atlas_hs92,9,1554255,100,0,0,country,1995,2024,open_bulk,"CC0 1.0 (Harvard Dataverse dataset licence, V18 checked 2026-12-15); citation requested",open,acquired
 bea_amne_inward,9,177975,72.8,26.8,0.4,country,1997,2025,api_key_free,Public domain (US Government work),open,partial
+bea_capital_flow_1997,2,22320,100,0,0,country,1997,1997,open_bulk,Public domain (US Government work),open,acquired
 bea_fixed_assets,24,182016,100,0,0,country,1947,2025,api_key_free,Public domain (US Government work),open,acquired
 bea_fixed_assets_detail,2,1157508,100,0,0,country,1947,2025,open_bulk,Public domain (US Government work),open,acquired
 bea_gdp_by_industry,25,72471,100,0,0,country,1997,2025,api_key_free,Public domain (US Government work),open,acquired
 bea_io_detail,67,80796,100,0,0,country,2007,2017,api_key_free,Public domain (US Government work),open,acquired
 bea_io_summary,12,24472,100,0,0,country,1997,2025,api_key_free,Public domain (US Government work),open,acquired
 bea_nipa_industry_employment,20,45742,100,0,0,country,1929,2025,api_key_free,Public domain (US Government work),open,partial
+bea_nipa_rd_investment,1,1118,100,0,0,country,1929,2025,api_key_free,Public domain (US Government work),open,acquired
 bea_underlying_gdp_by_industry,16,114115,100,0,0,country,1997,2025,api_key_free,Public domain (US Government work),open,acquired
 bls_ces,18,57576,100,0,0,country,1990,2026,api_key_free,Public domain (US Government work),open,partial
 bls_ip_via_fred,24,134801,99.7,0,0.3,country,1987,2025,open_bulk,Public domain (US Government work); FRED terms of use for the mirror,open,acquired
 bls_oews,4,6972,74.8,0,25.2,country,2025,2025,api_key_free,Public domain (US Government work),open,partial
 bls_ppi_via_fred,4,16967,99.9,0,0.1,country,1939,2026,open_bulk,Public domain (US Government work); FRED terms of use for the mirror,open,acquired
+census_aces_robotics,1,607,87.1,12.9,0,country,2019,2022,open_bulk,Public domain (US Government work),open,acquired
 census_asm,31,1184895,76.3,5.2,17.9,country/state,2002,2021,api_key_free,Public domain (US Government work),open,partial
 census_bds,27,601956,100,0,0,country/state,1978,2023,api_key_free,Public domain (US Government work),open,acquired
-census_cbp,4,3489324,73.1,26.9,0,country/county/state,1998,2023,api_key_free,Public domain (US Government work),open,acquired
-census_ecn,20,1261196,56,0,44,country/state,2012,2022,api_key_free,Public domain (US Government work),open,partial
-census_trade_hs,12,916779,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
-census_trade_naics,7,337880,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
+census_cbp,4,3519427,73.1,26.9,0,country/county/state,1998,2023,api_key_free,Public domain (US Government work),open,acquired
+census_cbp_county_totals,3,494628,95.5,4.5,0,county,1998,2023,api_key_free,Public domain (US Government work),open,acquired
+census_ecn,20,1267437,56,0,44,country/state,2012,2022,api_key_free,Public domain (US Government work),open,partial
+census_trade_hs,12,1033225,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
+census_trade_naics,7,414845,100,0,0,country,2013,2025,api_key_free,Public domain (US Government work),open,acquired
 cs_derived_bea_io,9,13982,99.9,0,0,country,1997,2025,api_key_free,Derived from public-domain BEA data,open,acquired
-curated_auto_history,6,29,100,0,0,country,2011,2024,open_bulk,"Mixed: Federal Register and USTR notices public domain; EU Official Journal reusable with attribution; OICA statistics free to consult, cite OICA; Atsumi (2017) academic note, figures from Ward's Automotive Yearbook (licensed) and JAMA - cite, do not redistribute the underlying Ward's series.",cite_only,partial
+curated_auto_history,12,111,100,0,0,country,1974,2024,open_bulk,"Mixed: Federal Register and USTR notices public domain; EU Official Journal reusable with attribution; OICA statistics free to consult, cite OICA; Atsumi (2017) academic note, figures from Ward's Automotive Yearbook (licensed) and JAMA - cite, do not redistribute the underlying Ward's series.",cite_only,partial
+curated_battery_chain_facilities,,,,,,,,,open_bulk,"Per input. OSI pipeline and research files (pipeline_plants.csv, pcam_lfp_plants.csv, lithium_ownership_projects.csv, us_battery_cell_plants_ownership.csv): OSI curation, facts with their own source citations. GCIM-linked fields (gcim_facility_id; capacities whose pipeline tag cites GCIM): per the GCIM (Rhodium Group / MIT-CEEPR) terms, redistribution unsettled, kept exactly as the existing curated_ownership precedent keeps them. NAATBatt rows and coordinates (naatbatt_components.csv, naatbatt_locations.csv): use and copying are free provided the notice is kept; in any publication credit NAATBatt International, the National Laboratory of the Rockies (NLR, formerly NREL), Alliance for Sustainable Energy and the U.S. Department of Energy (naatbatt.md: 'Credit DOE/NLR/Alliance/NAATBatt in any publication. Do not use their names to endorse products.'). redistribution cite_only follows the curated_ownership precedent; it does NOT settle the GCIM-linked fields (gcim_facility_id and GCIM-derived capacity), whose redistribution terms are unsettled and are flagged per row (data_licence gcim_terms_unsettled; capacity_gcim_flag).",cite_only,partial
 curated_mfg_performance,15,56,100,0,0,country/region_custom/state/world,1989,2035,open_bulk,Mixed: facts cited from public pages; BNEF and Harbour full reports are proprietary and were not read,cite_only,partial
 curated_ownership,,,,,,,,,open_bulk,"Wikipedia text CC BY-SA 4.0 (facts extracted, attribution via source_url); GCIM-derived pipeline rows per that project's terms",cite_only,partial
 epa_auto_trends,15,634,88.8,0,11.2,country,1975,2025,open_bulk,Public domain (US Government work),open,partial
 frb_g17_via_fred,14,106360,100,0,0,country,1948,2026,open_bulk,Public domain (Federal Reserve Board data); FRED terms of use for the mirror,open,acquired
+iea_critical_minerals,16,264,100,0,0,country/region_custom/world,2025,2040,registration_free,"CC BY 4.0. Notice sheet text: This work is available under the Creative Commons Attribution 4.0 license (CC BY 4.0). Please cite this as: IEA (2024), Critical Minerals Data Explorer, IEA, Paris https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer",open,acquired
 kosis_mining_manufacturing,,,,,,,,,registration_free,KOSIS terms of use (Korea Open Government License type 1 for most KOSTAT tables: attribution); confirm per table,unknown,documented_not_acquired
 nber_ces,,,,,,,,,open_bulk,"Free for research use with citation (Becker, Gray and Marvakov 2021)",cite_only,documented_not_acquired
+nsf_berd,5,4141,92.5,5.3,2.2,country,2008,2024,open_bulk,Public domain (US Government work),open,acquired
 oecd_patent_statistics,,,,,,,,,open_api,OECD terms (CC BY 4.0 for OECD data since 2024),cite_only,documented_not_acquired
 oecd_stan,16,858834,100,0,0,country,1990,2025,open_api,CC BY 4.0 (OECD data published from July 2024),open,acquired
 onet_db,11,294025,100,0,0,country,2004,2026,open_bulk,CC BY 4.0 (O*NET Resource Center licence); attribution required,open,acquired
+usda_ers_commuting_zones,,,,,,,,,open_bulk,Public domain (US Government work),open,acquired
+usgs_mcs,5,136,98.5,1.5,0,country/region_custom/world,2024,2025,open_bulk,CC0 1.0 (ScienceBase item rights: This work is marked with the Creative Commons Zero v1.0 Universal (CC0-1.0) public domain dedication),open,acquired
 uspto_patentsview,3,2390369,100,0,0,country,1901,2025,api_key_free,PatentsView data are released under CC BY 4.0; underlying USPTO grant records are US Government works,cite_only,acquired

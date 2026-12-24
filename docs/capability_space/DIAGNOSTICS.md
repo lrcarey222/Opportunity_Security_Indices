@@ -1,4 +1,4 @@
-# Diagnostics (brief Outputs A–I)
+# Diagnostics (brief Outputs A–I, anchor role J, battery chain K)
 
 All outputs are descriptive. None is a score, an index or a recommendation. Each output folder under `outputs/capability_space/diagnostics/` has its own CSVs, PNGs and (auto: A, C, D, E, F, G; grid: A, C, G, H) a README with method notes and caveats. Run everything with `Rscript scripts/67_capability_space_diagnostics.R` after the fetchers, `scripts/50` and `scripts/66`.
 
@@ -11,8 +11,28 @@ All outputs are descriptive. None is a score, an index or a recommendation. Each
 | E. Relatedness | `E_relatedness/` | `diag_occupations.R`, `diag_networks.R` | Seven methods kept separate (OEWS and ACS occupational composition, O*NET knowledge profile, patent co-classification, patent citation, I-O input similarity, county co-location) plus a method-agreement table (Spearman on shared sectors). No combined relatedness score. |
 | F. Production network | `F_production_network/` | `diag_networks.R` | Upstream suppliers and import content of motor-vehicle manufacturing (detail 2017; summary 1997–2023), users of auto parts, industries' dependence on MV demand, Rasmussen backward linkages, industries sharing inputs with autos. |
 | G. Competitive exposure | `G_competitive_exposure/` | `diag_industry.R` | Import penetration (three denominators kept separate: ASM, Economic Census, BEA gross output), partner shares of US imports by product group, Atlas world export share and RCA, curated history (VERs, transplants, market shares; G4 is local only because its rows are Ward's-derived and git-ignored, and it is skipped on a clone), foreign-owned affiliate employment, events marked. Grid: `grid/G_competitive_exposure/`, where G4 is producer prices and reported lead times. |
-| H. Evidence inventory | `H_evidence_inventory/` | `diag_registry.R` | One row per literature relationship link (117 links, 50 studies) joined to the Evidence Base study, finding and estimate; summary by brief category × research design; conflicting findings flagged side by side. Grid: `grid/H_evidence_inventory/`, an explicit empty state (no grid links yet). |
+| H. Evidence inventory | `H_evidence_inventory/` | `diag_registry.R` | One row per literature relationship link (136 links, 58 studies) joined to the Evidence Base study, finding and estimate; summary by brief category × research design; conflicting findings flagged side by side. Grid: `grid/H_evidence_inventory/`, an explicit empty state (no grid links yet). |
 | I. Preservation matrix | `I_preservation_matrix/` | `diag_registry.R` | Capability × 10 dimensions, each cell an evidence status (measured / partially evidenced / contested / hypothesized / unknown) with its basis, links and studies. No scores; nothing summed across dimensions. Grid: `grid/I_preservation_matrix/`. |
+| J. Anchor role | `J_anchor_role/` | `diag_anchor_customers.R`, `diag_anchor_regions.R`, `diag_option_value.R`, `diag_anchor_events.R`, `diag_anchor_rd.R`, `diag_anchor_capex.R` | How much the wider economy leans on US auto manufacturing, channel by channel:
+- J1: supplier industries for which autos are the largest buyer of their intermediate sales (BEA 2017).
+- J2: counties and 2020 commuting zones where autos are certainly, possibly or unknowably a large share of manufacturing jobs. County employment is bounded from CBP size classes because it is withheld in plant counties; 1998-2011 and 2014-2016 only. A sensitivity excludes 3362 (RVs, trailers).
+- J3: overlap between other technologies' AI-drafted capability mappings and the auto pilot. This is largely built in, so read the unmapped needs.
+- J4: descriptive event study of county outcomes around 14 assembly-plant closures and 10 openings, under five comparison designs (same-state; pre-trend-matched national and within-region; commuting zones; CZ-clean events) with a size-matched placebo. Total county employment falls a few points after closures, beyond the placebo range; spillover to other manufacturers is not detectable with this many events.
+- J5: R&D anchor. Autos' share of US business R&D performed (NCSES BERD, 2008-2024, coverage break at 2018) and funded (BEA R&D investment, 1959-2025), kept apart; rank bounds among non-overlapping BERD rows, capped by published parent totals; R&D employment intensity.
+- J6: buyer of production equipment. Autos' share of investment in BEA's metalworking-machinery asset type (partly modelled detail, 1947-2025), the 1997 capital flow table by equipment commodity, and Census ACES robotic equipment (2019-2022), set against J1's intermediate-sales shares.
+
+No score; nothing causal. |
+| K. Battery supply chain | `K_battery_supply_chain/` | `diag_battery_chain.R` | The lithium-ion battery chain in eight stages: mining, refining, components, cells, packs, end uses, recycling and production equipment.
+- K0: what the module holds per stage (activities, capabilities, trade, industry and patent codes, facilities, minerals, events), with counts before the extension.
+- K1: country shares of mining and refining for lithium, nickel, cobalt, graphite and manganese (IEA, USGS). IEA projections are in separate files.
+- K2: US imports by stage, with the shares of China, the largest partners and FTA partners (Census, 2013-2025).
+- K3: export RCA by stage for 25 countries (Atlas HS92; only codes with a meaningful HS92 equivalent).
+- K4: US establishments, employment and shipments for battery-chain NAICS codes, all of them broader than their stage.
+- K5: 135 US facility records by stage, status and owner headquarters.
+- K6: US patent grants by stage and the US inventor share.
+- K7: policy and market events by stage.
+
+Packs and battery management have no trade or industry code of their own. Most trade codes are mixed or broad headings, so battery-specific codes are always shown separately. The stage tags are AI-drafted and unreviewed. |
 | Extensibility (Phase 6) | `X_extensibility/` | `scripts/68` | Grid power-electronics capability reuse. Korea vs US export RCA and patent specialization. OECD STAN labour-productivity growth (C29, C29_30, C27, C26) and motor vehicles' share of manufacturing, labour share and investment rate against 14 OECD peers, as within-country ratios with no currency conversion (X3, X4). STAN does not publish C29 volumes for KOR or JPN (use the C29_30 panel) or GFCF by activity for KOR. `stan_ratio_coverage.csv` lists the gaps, and `stan_ratios_by_country.csv` flags ratios built from OECD estimates (`ingredient_status`). Architecture validation only. Grid power-electronics data pilot (X5–X7, 2026-12-21): US industry structure, import penetration and partner shares of US imports; see below. |
 
 ## Grid power-electronics data pilot (X5–X7, 2026-12-21)
@@ -56,13 +76,30 @@ The grid extension's US industries and HS6 codes go through the same fetchers as
 - **I.** 46 capabilities and families (those the grid activities require, plus their base capabilities and families) × 10 dimensions, 460 cells. The focal-dependence dimension is `dependence_on_domestic_grid` against `technologies.grid.focal_domains`. Obsolescence comes from `tables/capability_transition_summary_grid.csv` (basis `pilot_mapping_transition`). With no links, every link-based cell is `unknown`. Among the mapping-based cells, 15 cross-sector transferability cells are `partially_evidenced` (from the ontology); the rest are `hypothesized` or `unknown`.
 - Every grid chart carries the coverage caveat: manufacturing chain only; NAICS broader than grid; some HS codes shared with EVs and data centres.
 
-## Changes to the auto outputs (2026-12-22)
+## Changes to the auto outputs (2026-12-22, merged build 2026-12-23)
 
-Outputs A, D, F and G have the same auto CSVs as before the grid pilot. These changed because shared inputs changed:
+The grid pilot was merged with the anchor role (J) and the battery chain (K), and everything was rebuilt from cached raw files on 2026-12-23. Compared with the outputs committed on main before the merge, value by value (relative tolerance 1e-8), Outputs A, B, D, F, G, H, I, J1, J2, J4, J5, J6 and K have the same CSV values. The differences are in C, E and J3 and in the shared `tables/`:
 
 - **Ontology additions.** The eight grid capabilities are in the shared `tables/`. They are left out of the auto Output I, C8 and the occupation validation (`technologies.auto.exclude_capabilities` in `module.yml`): no auto activity requires them, and in Output I they would inherit family-level links from automotive studies.
-- **Demo mapping removed.** The two GPE activities (11 requirement rows) left the auto matrix (Output B) when the grid pilot replaced the demo. Some capabilities therefore lost their `not_vehicle_specific` relation.
-- **OEWS refresh.** SOC 51-2090 (miscellaneous assemblers) was requested only for 3361, 3362 and 3363 before; it is now requested for the comparator industries too, and missing cells count as 0 in the similarity. OEWS similarities and the rank agreements that use them moved: auto_vehicles to aerospace from 0.12 to 0.32; the auto_parts agreement between the OEWS and ACS methods from -0.5 to 0.7 (5 sectors).
+- **Demo mapping removed.** The grid pilot (`grid_activities.yml`, `GRD-*`) replaced the Phase 6 demo mapping (`GPE-*`: 3 activities, 11 requirement rows). Output B of the auto pilot shows `ACT-*` activities only and is the same as before. `tables/capability_matrix.csv` now holds the auto activities only (81 rows; it also held the extension mappings before); every mapping is in `tables/capability_applications.csv`.
+- **OEWS refresh.** SOC 51-2090 (miscellaneous assemblers) was requested only for 3361, 3362 and 3363 before; it is now requested for the comparator industries too, and missing cells count as 0 in the similarity. OEWS similarities and the rank agreements that use them moved: auto_vehicles to aerospace from 0.12 to 0.32. The agreement between the OEWS and ACS methods went from -0.5 to 0.7 for auto_parts and from -0.5 to 0.9 for auto_vehicles (5 sectors each).
+- **Mineral extraction in Output C.** C8 and the occupation validation gain rows for CAP-PRO-010 (mineral extraction and beneficiation, added with the battery chain): 13 rows and 1 row. Main's Output C had not been rerun after that capability was added; its Output I already had it. No auto activity requires it. The scored occupation concordance (`tables/capability_concordances_scored.csv`) gains 15 rows for it.
+- **Capability id.** The grid pilot's electrical-steel capability is CAP-PRO-012 (and CAP-PRO-012-goes). It was CAP-PRO-010 on the pilot branch, an id main had already given to mineral extraction.
+- **Output J3.** The grid row now comes from the pilot's 16 activities instead of the demo's 3. The registry also grew from 76 to 87 capabilities and manifestations (62 of them required by an auto activity, as before), because the grid pilot added 11. The class counts of the five draft extensions did not change.
+
+| J3, grid row | Before (GPE demo) | After (GRD pilot) |
+|---|---|---|
+| Activities | 3 | 16 |
+| Mapped requirements (essential) | 11 (8) | 82 (64) |
+| Distinct capabilities | 10 | 38 |
+| Same capability, essential to an auto activity | 8 (73%) | 37 (45%) |
+| Same capability, auto uses it only as non-essential | 2 (18%) | 13 (16%) |
+| Same base capability only | 1 (9%) | 2 (2%) |
+| Not used by auto | 0 (0%) | 30 (37%) |
+| Same capability or same base as auto | 11 (100%) | 52 (63%) |
+| Unmapped requirements | not recorded | not recorded |
+
+The lower overlap follows from the mapping, not from new data: the grid pilot added its own capabilities to the registry, so its needs can now land in `not_in_auto`. Compare it with the draft extensions with care, because only the battery extension added any of its own (one capability and seven sub-capabilities).
 
 ## Grid pilot: Outputs A and G (2026-12-22)
 
@@ -134,7 +171,11 @@ Imports in 33592 and 335929 (wire and cable) fall by half or more in 2022, when 
 
 The matrix records what the registries say, and how. For each capability and dimension:
 
-1. **Link-based dimensions** (direct productivity, knowledge spillovers, dependence on scale, recoverability, competition benefits and risks, international partnership access) take the relationship links whose `relationship_type` belongs to the dimension (`CS_PRESERVATION_RELATIONSHIPS` in `R/capability_space/cs_diag_registry.R`). A link tagged with the capability id takes precedence; otherwise the capability inherits its family's links (`basis = family_links`). All 117 current links are family-level, so most cells are inherited.
+1. **Link-based dimensions** (direct productivity, knowledge spillovers, dependence on scale, recoverability, competition benefits and risks, international partnership access) take the relationship links whose `relationship_type` belongs to the dimension (`CS_PRESERVATION_RELATIONSHIPS` in `R/capability_space/cs_diag_registry.R`). A link tagged directly with the capability id takes precedence (`basis = capability_links`). All 136 links are tagged at family level (auto pilot; the grid pilot has no links and no tag file). The draft file `data/capability_space/literature/link_capability_tags.csv` then resolves each (link, family) pair:
+   - `specific`: the link reaches only the listed capabilities (`basis = capability_tags_draft`).
+   - `family_general`, `family_tag_doubtful`, or no row: the link reaches every capability of the family (`basis = family_links`). Doubtful tags are kept until a reviewer removes the family from the link, and they are flagged on the review packet.
+
+   The tags are AI-drafted and adversarially AI-checked (`tag_status`), not expert-reviewed. `I_preservation_matrix/preservation_tag_effect.csv` lists every cell they change against pure family inheritance.
 2. **Competition benefits vs risks** split competition-type links by the Evidence Base finding's `effect_sign` (increase / mixed / no detectable effect for benefits; decrease / mixed / no detectable effect for risks; exit studies count only as risks). Sign meaning depends on the outcome, so this split is a reading aid, not a classification; the raw signs are in `effect_signs`.
 3. **Status:** no links → `unknown`; any link with a curated `conflicts_with` → `contested`; any credible-causal, plausibly-causal or structural-model link → `partially_evidenced`; otherwise `hypothesized`. Opposing effect signs alone never make a cell contested (fewer defects is a "decrease").
 4. **Mapping-based dimensions:** cross-sector transferability takes the ontology's curated `transferability` status; obsolescence exposure the pilot mapping's ICE/EV relations (grid: transition relations); dependence on domestic auto (grid: `dependence_on_domestic_grid`) the ontology's application domains outside the technology's `focal_domains`. Obsolescence exposure and dependence on domestic auto are mapping facts and stay `hypothesized` at most; cross-sector transferability carries the ontology's curated status as is (29 capabilities are `partially_evidenced`).

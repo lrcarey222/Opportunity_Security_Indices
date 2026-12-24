@@ -7,13 +7,15 @@ ia_review_queue <- function(comp, inp, issues) {
                                      issue = issue, question_for_reviewer = question, suggested_reviewer = reviewer,
                                      status = "open", stringsAsFactors = FALSE)
   }
-  bm_a <- IA_BENCHMARKS$authority_id; bm_p <- IA_BENCHMARKS$program_id
+  bm <- ia_benchmarks(comp$vocab); bm_a <- bm$authority_id; bm_p <- bm$program_id
+  us <- ia_is_us(comp$vocab); cq <- ia_country(comp$vocab)
   A <- comp$registries$authorities; P <- comp$registries$programs
   for (id in bm_a) {
     vs <- A$verification_status[A$authority_id == id]
     if (!length(vs)) next
     if (!identical(vs, "researcher_verified")) add(1, "authorities", id, "*", "benchmark authority not researcher-verified",
-      "Check citation, amendments (incl. P.L. 119-21), legal status, decision maker and limits against the U.S. Code.", "legal")
+      if (us) "Check citation, amendments (incl. P.L. 119-21), legal status, decision maker and limits against the U.S. Code." else
+        cq$review_legal_question %||% "Check citation, amendments, legal status, decision maker and limits against the compiled Act on the Federal Register of Legislation.", "legal")
   }
   for (id in bm_p) {
     vs <- P$verification_status[P$program_id == id]
@@ -30,11 +32,12 @@ ia_review_queue <- function(comp, inp, issues) {
   ac <- comp$xw$authority_committee
   inf <- ac[ac$jurisdiction_basis %in% "inferred", ]
   for (i in seq_len(nrow(inf))) add(2, "authority_committee", paste(inf$authority_id[i], inf$committee_id[i], sep = " -> "), "jurisdiction_basis",
-                                    "inferred committee jurisdiction", "Confirm against House Rule X / Senate Rule XXV and referral precedent.", "congressional")
+                                    "inferred committee jurisdiction", if (us) "Confirm against House Rule X / Senate Rule XXV and referral precedent." else
+                                    cq$review_committee_question %||% "Confirm against the Senate allocation of portfolios to committees, House standing order 215 and committee practice.", "congressional")
   st <- comp$registries$institutions
   for (i in which(st$operational_status %in% c("unknown", "active_restructured")))
     add(2, "institutions", st$institution_id[i], "operational_status", paste0("status ", st$operational_status[i]),
-        "Confirm current organisation and remit (2025-26 reorganisations).", "subject")
+        if (us) "Confirm current organisation and remit (2025-26 reorganisations)." else "Confirm current organisation and remit (machinery-of-government changes).", "subject")
   for (i in which(A$legal_status %in% c("unknown", "enjoined_or_litigated")))
     add(1, "authorities", A$authority_id[i], "legal_status", paste0("legal status ", A$legal_status[i]), "Confirm current legal status.", "legal")
   for (i in which(P$implementation_status %in% "unknown"))
@@ -59,13 +62,13 @@ ia_coverage_stats <- function(comp, inp, fiscal) {
   reg_stats <- do.call(rbind, Filter(Negate(is.null), lapply(names(reg), function(n) vs_tab(reg[[n]], n))))
   xw_stats <- do.call(rbind, Filter(Negate(is.null), lapply(names(comp$xw), function(n) vs_tab(comp$xw[[n]], n))))
   ips_ids <- vapply(inp$ips_records, function(r) r[["policy_id"]] %||% NA_character_, "")
-  ips_fed <- vapply(inp$ips_records, function(r) !grepl("^US-(STATE|CA-|RGGI|NJ-)", r[["policy_id"]] %||% ""), logical(1))
+  ips_fed <- vapply(inp$ips_records, function(r) !grepl("^US-(STATE|CA-|RGGI|NJ-)|^AUS-(STATE|WA-|QLD-|NSW-|VIC-|SA-)", r[["policy_id"]] %||% ""), logical(1))
   P <- reg$programs
   sec <- ia_explode_sectors(comp$program_sector_all, comp$sectors)
   sector_cov <- do.call(rbind, lapply(unique(comp$sectors$sector_id), function(s) {
     d <- sec[sec$sector %in% s, ]
     data.frame(sector = s, programs = length(unique(d$program_id)),
-               programs_formal_or_stated = length(unique(d$program_id[d$basis %in% c("formal_eligibility", "stated_targeting")])),
+               programs_formal_or_stated = length(unique(d$program_id[d$basis %in% c(IA_BASIS_GROUPS$formal_targeting, "stated_targeting")])),
                programs_ips_mapping = length(unique(d$program_id[d$basis == "ips_mapping"])), stringsAsFactors = FALSE)
   }))
   list(

@@ -708,25 +708,6 @@ sources:
       - data/raw/capability_space/frb_g17_via_fred
     status: integrated
 
-  - source_id: bea_fixed_assets_detail
-    name: BEA Fixed Assets detailed estimates, investment in private nonresidential fixed assets by industry and asset type
-    publisher: U.S. Bureau of Economic Analysis
-    url: https://apps.bea.gov/national/FA2004/Details/xls/
-    licence: Public domain (US Government work)
-    redistribution: open
-    retrieved: '2026-12-21'
-    coverage: USA, 74 BEA Fixed Assets industries x about 100 asset types, annual 1947-2025 (current and fixed-cost
-      2017 dollars).
-    limitations: BEA does not publish this detail in its tables because its quality is lower than the aggregates;
-      every observation is quality caution; ownership basis (leased equipment under the lessor).
-    consumers:
-      - script:capability_space/fetch_capex.R
-      - script:capability_space/diag_networks.R
-      - script:66_build_capability_space.R
-    location:
-      - data/raw/capability_space/bea_fixed_assets_detail
-    status: integrated
-
   - source_id: bls_ppi_via_fred
     name: BLS Producer Price Indexes, industry (PCU) and commodity (WPU) series for grid
       equipment and steel (FRED mirror)
@@ -832,6 +813,41 @@ sources:
       - data/raw/capability_space/uspto_patentsview
     status: integrated
 
+  - source_id: census_cbp_county_totals
+    name: County Business Patterns, county totals ('00', '31-33') and county establishments by size class for NAICS 3361-3363
+    publisher: U.S. Census Bureau
+    url: https://api.census.gov/data/2022/cbp
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-20'
+    coverage: USA counties, 1998-2023 (size classes 1998-2011 and 2014-2023; none published for 2012-2013).
+    limitations: County manufacturing employment withheld in small counties before 2017 and noise-infused from 2007;
+      from 2017 county size classes are published only for disclosable cells.
+    consumers:
+      - script:capability_space/fetch_census_structure.R
+      - script:capability_space/diag_anchor_regions.R
+      - script:capability_space/diag_anchor_events.R
+    location:
+      - data/raw/capability_space/census_cbp_county_totals
+    status: integrated
+
+  - source_id: usda_ers_commuting_zones
+    name: USDA ERS Commuting Zones and Labor Market Areas, 2020 commuting zones
+    publisher: USDA Economic Research Service
+    url: https://www.ers.usda.gov/data-products/commuting-zones-and-labor-market-areas
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-20'
+    coverage: 3,222 US counties and county equivalents (incl. Puerto Rico; Connecticut planning regions) in 598 2020 commuting zones.
+    limitations: 2020 definitions applied to all years 1998-2023; three Alaska legacy splits are mapped partially; territories other than Puerto Rico are not covered.
+    consumers:
+      - script:capability_space/fetch_commuting_zones.R
+      - script:capability_space/diag_anchor_regions.R
+      - script:capability_space/diag_anchor_events.R
+    location:
+      - data/raw/capability_space/usda_ers_commuting_zones
+    status: integrated
+
   - source_id: oecd_stan
     name: OECD STAN Database for Structural Analysis, 2025 edition (ISIC Rev. 4)
     publisher: OECD Directorate for Science, Technology and Innovation
@@ -849,6 +865,137 @@ sources:
       - script:68_capability_space_extensibility_demo.R
     location:
       - data/raw/capability_space/oecd_stan
+    status: integrated
+
+  - source_id: nsf_berd
+    name: NCSES Business Enterprise Research and Development Survey (BERD) data tables
+    publisher: National Center for Science and Engineering Statistics (NSF)
+    url: https://ncses.nsf.gov/surveys/business-enterprise-research-development
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA business R&D by NAICS industry row; domestic R&D performed 2008-2024 (2024 release Table 58);
+      domestic and R&D employment and R&D per R&D employee for survey years 2015-2024 (each year's own release).
+    limitations: Coverage break before 2018 (not comparable with 2018+); company-level industry coding; autos
+      withheld 2010-2012 and published as ranges in 2016 and 2020; flag r (RSE above 50%) read from a page summary.
+    consumers:
+      - script:capability_space/fetch_rd.R
+      - script:capability_space/diag_anchor_rd.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/nsf_berd
+    status: integrated
+
+  - source_id: bea_nipa_rd_investment
+    name: BEA NIPA Table 5.6.5, private fixed investment in intellectual property products by type (R&D lines)
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://apps.bea.gov/api/data
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA, annual 1959-2025; R&D investment by funding industry group, current dollars.
+    limitations: Funder and owner basis (not where R&D is performed); never combined with BERD; key-based API (the
+      key is scrubbed from saved responses).
+    consumers:
+      - script:capability_space/fetch_rd.R
+      - script:capability_space/diag_anchor_rd.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bea_nipa_rd_investment
+    status: integrated
+
+  - source_id: bea_fixed_assets_detail
+    name: BEA Fixed Assets detailed estimates, investment in private nonresidential fixed assets by industry and asset type
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://apps.bea.gov/national/FA2004/Details/xls/
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA, 74 BEA Fixed Assets industries x about 100 asset types, annual 1947-2025 (current and fixed-cost
+      2017 dollars).
+    limitations: BEA does not publish this detail in its tables because its quality is lower than the aggregates;
+      every observation is quality caution; ownership basis (leased equipment under the lessor).
+    consumers:
+      - script:capability_space/fetch_capex.R
+      - script:capability_space/diag_anchor_capex.R
+      - script:capability_space/diag_networks.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bea_fixed_assets_detail
+    status: integrated
+
+  - source_id: bea_capital_flow_1997
+    name: BEA 1997 Capital Flow Table (180 commodities x 123 using industries)
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://apps.bea.gov/industry/xls/flow1997.xls
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA, 1997 benchmark only; equipment, software and structures investment by commodity and using industry.
+    limitations: Single benchmark year (BEA produced no later NAICS-basis table); 1997 commodity codes differ from 2017
+      I-O codes.
+    consumers:
+      - script:capability_space/fetch_capex.R
+      - script:capability_space/diag_anchor_capex.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bea_capital_flow_1997
+    status: integrated
+
+  - source_id: census_aces_robotics
+    name: Census Annual Capital Expenditures Survey (ACES), robotic equipment tables 2a and 2b
+    publisher: U.S. Census Bureau
+    url: https://www2.census.gov/programs-surveys/aces/visualizations/
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: USA employer companies, about 150 ACES industry lines, 2019-2022.
+    limitations: Four years only; autos line combines 3361-3363; 2019 symbol use differs from 2020-2022 (noted per
+      observation); RSE-based quality flags are a module rule.
+    consumers:
+      - script:capability_space/fetch_capex.R
+      - script:capability_space/diag_anchor_capex.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/census_aces_robotics
+    status: integrated
+
+  - source_id: usgs_mcs
+    name: USGS Mineral Commodity Summaries 2026 Data Release, world mine production
+    publisher: U.S. Geological Survey, National Minerals Information Center
+    url: https://doi.org/10.5066/P1WKQ63T
+    licence: CC0 1.0 (public domain dedication)
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: Mine production by country, other countries and world, 2024-2025, for lithium, nickel, cobalt, natural
+      graphite and manganese.
+    limitations: Two years only; US lithium production withheld and excluded from the world total; 2025 values are
+      USGS estimates; reserves and other chapters not parsed.
+    consumers:
+      - script:capability_space/fetch_minerals.R
+      - script:capability_space/diag_battery_chain.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/usgs_mcs
+    status: integrated
+
+  - source_id: curated_battery_chain_facilities
+    name: Curated US battery supply-chain facilities (lithium chemicals, cathode and precursor, anode, electrolyte,
+      separator, foil, cells, recovery)
+    publisher: OSI curation from the battery-chain plant pipeline and NAATBatt Lithium-Ion Battery Supply Chain Database
+    url: data/capability_space/curated/us_battery_chain_facilities.csv
+    licence: Per input; NAATBatt rows free to use and copy with its notice; GCIM-linked fields keep the curated
+      ownership precedent and their redistribution terms are unsettled (flagged per row).
+    redistribution: cite_only
+    retrieved: '2026-12-21'
+    coverage: 135 US facility records across stages S2-S4 and S7 (no stand-alone mines, Ni/Co/Mn refineries, binder
+      or can plants in the tracked inputs).
+    limitations: Re-keyed from tracked repo files only; GCIM-derived capacities flagged; capacity only where published.
+    consumers:
+      - script:capability_space/diag_battery_chain.R
+      - script:66_build_capability_space.R
+    location:
+      - data/capability_space/curated/us_battery_chain_facilities.csv
     status: integrated
 
   # --- Staged only on unmerged branches ----------------------------------------------------

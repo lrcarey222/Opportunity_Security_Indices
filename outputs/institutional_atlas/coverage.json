@@ -247,85 +247,85 @@
     {
       "sector": "critical_minerals",
       "programs": 36,
-      "programs_formal_or_stated": 18,
+      "programs_formal_or_stated": 29,
       "programs_ips_mapping": 0
     },
     {
       "sector": "batteries",
       "programs": 38,
-      "programs_formal_or_stated": 22,
+      "programs_formal_or_stated": 30,
       "programs_ips_mapping": 0
     },
     {
       "sector": "evs",
       "programs": 33,
-      "programs_formal_or_stated": 18,
+      "programs_formal_or_stated": 24,
       "programs_ips_mapping": 0
     },
     {
       "sector": "grid_equipment",
       "programs": 31,
-      "programs_formal_or_stated": 21,
+      "programs_formal_or_stated": 25,
       "programs_ips_mapping": 0
     },
     {
       "sector": "nuclear",
       "programs": 22,
-      "programs_formal_or_stated": 10,
+      "programs_formal_or_stated": 18,
       "programs_ips_mapping": 0
     },
     {
       "sector": "solar",
       "programs": 32,
-      "programs_formal_or_stated": 23,
+      "programs_formal_or_stated": 29,
       "programs_ips_mapping": 0
     },
     {
       "sector": "wind",
       "programs": 25,
-      "programs_formal_or_stated": 12,
+      "programs_formal_or_stated": 19,
       "programs_ips_mapping": 0
     },
     {
       "sector": "semiconductors",
       "programs": 15,
-      "programs_formal_or_stated": 7,
+      "programs_formal_or_stated": 12,
       "programs_ips_mapping": 0
     },
     {
       "sector": "power_electronics",
       "programs": 16,
-      "programs_formal_or_stated": 12,
+      "programs_formal_or_stated": 13,
       "programs_ips_mapping": 0
     },
     {
       "sector": "advanced_manufacturing",
       "programs": 11,
-      "programs_formal_or_stated": 9,
+      "programs_formal_or_stated": 11,
       "programs_ips_mapping": 0
     },
     {
       "sector": "industrial_infrastructure",
       "programs": 11,
-      "programs_formal_or_stated": 9,
+      "programs_formal_or_stated": 10,
       "programs_ips_mapping": 0
     },
     {
       "sector": "workforce",
       "programs": 5,
-      "programs_formal_or_stated": 0,
+      "programs_formal_or_stated": 4,
       "programs_ips_mapping": 0
     },
     {
       "sector": "research_testing",
       "programs": 8,
-      "programs_formal_or_stated": 0,
+      "programs_formal_or_stated": 3,
       "programs_ips_mapping": 0
     },
     {
       "sector": "clusters",
       "programs": 3,
-      "programs_formal_or_stated": 2,
+      "programs_formal_or_stated": 3,
       "programs_ips_mapping": 0
     },
     {
@@ -337,19 +337,19 @@
     {
       "sector": "hydrogen",
       "programs": 17,
-      "programs_formal_or_stated": 14,
+      "programs_formal_or_stated": 17,
       "programs_ips_mapping": 0
     },
     {
       "sector": "geothermal",
       "programs": 12,
-      "programs_formal_or_stated": 8,
+      "programs_formal_or_stated": 12,
       "programs_ips_mapping": 0
     },
     {
       "sector": "fossil",
       "programs": 33,
-      "programs_formal_or_stated": 19,
+      "programs_formal_or_stated": 27,
       "programs_ips_mapping": 0
     }
   ]

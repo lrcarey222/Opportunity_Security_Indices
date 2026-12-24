@@ -1,0 +1,19 @@
+sector_id,label,kind,profile_id,reused_from,techs,stages,compacts,eb_tech_ids,fedspend_techs,note
+critical_minerals,Critical minerals and rare earths,priority,critical_minerals,config/partnership_agreements.yml,Batteries;Electric Vehicles;Electric Grid;Wind;Solar,Extraction;Refining;Recovery,SC-BATTERIES;SC-MAGNETS;SC-SEMIS,critical_minerals;rare_earths,Critical minerals (other),Cells reused from the partnership sector; magnets sit in Electric Vehicles/Wind Components (SC-MAGNETS)
+batteries,Batteries and energy storage,priority,batteries,config/partnership_agreements.yml,Batteries,Extraction;Refining;Components;Assembly;Deployment;Recovery,SC-BATTERIES,batteries,,Stationary storage deployment is Batteries|Deployment
+evs,Electric vehicles,priority,evs,config/partnership_agreements.yml,Electric Vehicles,Extraction;Refining;Components;Assembly;Deployment;Recovery,SC-EV,electric_vehicles,,Charging infrastructure is Electric Vehicles|Deployment
+grid_equipment,Grid equipment and electrical infrastructure,priority,grid_equipment,config/partnership_agreements.yml,Electric Grid,Refining;Components;Assembly;Deployment,SC-GRID,electric_grid,,Partnership sector covers Components/Assembly; Atlas profile adds GOES (Refining) and transmission (Deployment) from the transformers/transmission sectors
+nuclear,Nuclear energy,priority,nuclear,config/partnership_agreements.yml,Nuclear,Extraction;Refining;Components;Assembly;Deployment;Recovery,SC-NUCLEAR,nuclear,Fusion,Fusion shown separately as fedspend pseudo-tech
+solar,Solar,priority,solar_wind,config/partnership_agreements.yml,Solar,Extraction;Refining;Components;Assembly;Deployment;Recovery,SC-SOLAR,solar,,Profiled with wind
+wind,Wind,priority,solar_wind,config/partnership_agreements.yml,Wind,Extraction;Refining;Components;Assembly;Deployment;Recovery,SC-WIND,wind,,Profiled with solar
+semiconductors,Power electronics and semiconductors,cross_cutting,,config/partnership_agreements.yml,,,SC-SEMIS,semiconductors,Semiconductors,No tech cell in the 11 technologies; power_electronics cells below
+power_electronics,Power electronics,cross_cutting,,config/partnership_agreements.yml,Electric Grid;Solar,Components,SC-GRID;SC-SOLAR,electric_grid,,
+advanced_manufacturing,Advanced manufacturing,cross_cutting,,atlas,,,,manufacturing_general,Industrial decarbonisation,Atlas-only cross-cutting id (no existing id); evidence join via EB manufacturing_general
+industrial_infrastructure,Industrial electricity and infrastructure,cross_cutting,,atlas,Electric Grid,Deployment,,electric_grid,,Atlas-only cross-cutting id
+workforce,Workforce and engineering,cross_cutting,,atlas,,,,,,Atlas-only; no workforce vocabulary existed in the repository
+research_testing,Research and testing facilities,cross_cutting,,atlas,,,,,Basic science,Atlas-only; joins the ledger label Basic science
+clusters,Industrial clusters and shared infrastructure,cross_cutting,,atlas,,,,manufacturing_general,,Atlas-only (regional hubs; place-based programs)
+capital_mobilization,Public and private capital mobilization,cross_cutting,,atlas,,,,economy_wide,,Atlas-only (credit/equity/guarantee platforms not tied to one sector)
+hydrogen,Hydrogen,other,,config/partnership_agreements.yml,Green Hydrogen,,,green_hydrogen,,Outside the six priority profiles
+geothermal,Geothermal,other,,config/partnership_agreements.yml,Geothermal,,,geothermal,,Outside the six priority profiles
+fossil,Oil gas and coal,other,,atlas,Oil;Gas;Coal,,,oil;gas;coal,,Recorded for completeness where programs cover them; outside the electro-industrial priority profiles

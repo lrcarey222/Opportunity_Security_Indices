@@ -1,0 +1,105 @@
+# Technology extension: stationary battery energy storage systems (BESS), cell-to-system and grid connection.
+# Status: DRAFT. AI-drafted (2026-12-20); NOT reviewed by a domain expert. Treat every row as a hypothesis.
+# Purpose: option-value measurement for the anchor-role phase. The question is how much of what a stationary
+# storage industry requires is already supplied by capabilities the US auto/EV pilot anchors. This file only
+# records requirements; it makes no claim about US capability levels, and it assigns no weights or scores.
+# Rules followed: every `cap` is an existing capability_id (outputs/capability_space/tables/capabilities.csv);
+# no new capability is defined. Requirements with no adequate existing capability are NOT forced onto one; they
+# are listed under `unmapped_requirements` with the nearest existing id and why it does not cover them.
+# Scope: cell manufacturing and upstream materials are out of scope here (they are pilot activities ACT-08/ACT-09);
+# this file starts at the purchased cell. Activity ids use the BES prefix so they never collide with ACT/GRD.
+# ice_ev is not_vehicle_specific throughout: no requirement below is specific to vehicles.
+# Codes: naics = NAICS 2017 (checked against Census CBP 2022 US file); hs6 = HS 2017/2022 (checked against
+# data/reference/electro_industrial_hs6_dictionary.csv or repo trade outputs). Every code is broader than the
+# activity unless a comment says otherwise; no NAICS or HS6 code isolates stationary storage.
+# Confidence is deliberately conservative.
+technology: stationary_storage
+activities:
+
+- id: BES-01
+  name: Stationary storage system design and cell-to-system integration
+  scope: not_vehicle
+  osi_technology: [Batteries, Electric Grid]
+  aib_nodes: [li-ion-cells-and-packs]
+  # 335911 = all storage battery manufacturing (cells, EV packs, lead-acid); 541330 = all engineering services.
+  naics: ["335911", "541330"]
+  # 850760 = Li-ion accumulators of every use (cells, modules, EV packs, complete BESS; HS92 join 850780);
+  # 850790 = accumulator parts. Stationary systems are not separable within either code.
+  hs6: ["850760", "850790"]
+  requires:
+    - {cap: CAP-DES-005-stationary, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Rack, string and container design: series strings sized to the PCS DC voltage window (up to 1500 V), parallel-string fault-current protection, and cell selection (mostly LFP) for cycle life rather than energy density."}
+    - {cap: CAP-DES-005, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Module design (cell format, compression fixtures, busbar layout, venting path) uses the same mechanical, electrical and thermal integration methods as traction packs, with different cost and life targets."}
+    - {cap: CAP-SCI-001, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Chemistry choice and calendar/cycle degradation modelling set usable capacity, warranty terms and augmentation schedules over a 15-20 year asset life."}
+    - {cap: CAP-SFT-002, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Rack-level BMS performs SOC/SOH estimation, cell balancing, contactor control and fault isolation across thousands of series-connected cells."}
+    - {cap: CAP-DES-006, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Liquid-cooled or forced-air thermal design keeps the cell temperature spread inside an enclosure within a few kelvin, which governs differential ageing."}
+    - {cap: CAP-SYS-003, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "DC-side integration: insulation monitoring, DC fusing and disconnects, pre-charge and the DC interface to the power conversion system."}
+    - {cap: CAP-TST-003, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: high, evidence: "UL 9540A thermal-runaway propagation testing at cell, module, unit and installation level sets spacing and fire-protection requirements under NFPA 855."}
+    - {cap: CAP-TST-004, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "Complete systems are listed to UL 9540 (with UL 1973 for the battery) before permitting authorities accept them."}
+
+- id: BES-02
+  name: Power conversion system and plant controls
+  scope: not_vehicle
+  osi_technology: [Batteries, Electric Grid]
+  aib_nodes: [static-converters-and-inverters, automatic-controllers]
+  # 335999 = all other miscellaneous electrical equipment, including static power converters of every use.
+  naics: ["335999"]
+  # 850440 = static converters of every use (PV, storage, EV chargers, drives, UPS); 850490 = their parts and
+  # transformer parts. The dictionary files storage PCS under 850440 as a secondary, non-separable use.
+  hs6: ["850440", "850490"]
+  requires:
+    - {cap: CAP-DES-003-grid-inverter, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Bidirectional four-quadrant inverter design with grid-following and grid-forming control, fault ride-through and harmonic limits."}
+    - {cap: CAP-SCI-003, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "IGBT modules (and increasingly SiC) are the switching devices; device selection and derating set efficiency and lifetime."}
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Real-time converter firmware: current and voltage loops, phase-locked loop, protection trips and grid-code functions."}
+    - {cap: CAP-SFT-003, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "A plant controller coordinates many PCS blocks to meet point-of-interconnection setpoints over industrial protocols (Modbus, DNP3, IEC 61850); the skills are SCADA/PLC skills, the application is not manufacturing."}
+    - {cap: CAP-DES-006, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Thermal design of outdoor PCS cabinets and power stacks for ambient extremes."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "Type testing to UL 1741 (including SB) and IEEE 1547.1, plus factory acceptance power tests of each unit."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Assembly of power stacks, laminated busbars, filters and control wiring, with end-of-line hi-pot and power testing."}
+
+- id: BES-03
+  name: Rack, enclosure and container manufacturing and system assembly
+  scope: not_vehicle
+  osi_technology: [Batteries]
+  aib_nodes: [li-ion-cells-and-packs]
+  # 335911 = all storage battery manufacturing; 332439 = other metal containers (drums, bins, intermodal cargo
+  # containers); 333415 = all air-conditioning and refrigeration equipment (enclosure HVAC and chillers).
+  naics: ["335911", "332439", "333415"]
+  # 850760/850790 as BES-01 (an integrated container ships as an accumulator). 860900 = transport containers of
+  # every kind (bare enclosures only). 841582 = packaged AC units and 841869 = other refrigerating equipment
+  # incl. chillers, all uses (enclosure air and liquid cooling units).
+  hs6: ["850760", "850790", "860900", "841582", "841869"]
+  requires:
+    - {cap: CAP-PRO-009-battery-laser-welding, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Module assembly laser-welds prismatic cell terminals to aluminium or copper busbars, the same process used on traction module lines."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "MIG/spot welding of steel rack frames and container structures; sealing and bonding of enclosure joints to the required ingress rating."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Installation of HV busbars, harnesses, BMS boards, contactors and fuses under DC electrical-safety discipline."}
+    - {cap: CAP-MFG-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Container lines run at hundreds to low thousands of units a year, so paced high-volume assembly routines help module lines more than final container integration."}
+    - {cap: CAP-DES-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Racks and enclosures are load-bearing structures designed for seismic loads, transport shock and internal deflagration pressure."}
+    - {cap: CAP-MFG-005, nature: process_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Corrosion-protection coating of outdoor steel enclosures for coastal and industrial atmospheres over a 20-year life."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Automated cell stacking, insulation-check and welding cells on module lines."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Cell-level traceability, incoming cell grading and process control behind long performance warranties."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "End-of-line insulation resistance, hi-pot, weld contact-resistance and BMS functional tests of every rack and container."}
+
+- id: BES-04
+  name: Grid interconnection, site construction and commissioning
+  scope: not_vehicle
+  osi_technology: [Electric Grid, Batteries]
+  aib_nodes: [transformers, switchgear-and-protection]
+  # 237130 = all power and communication line and related structures construction; 238210 = all electrical
+  # contractors (buildings included); 541330 = all engineering services.
+  naics: ["237130", "238210", "541330"]
+  # Site equipment, all grid uses: 850422 (liquid transformers 650 kVA-10 MVA, MV step-up), 850423 (>10 MVA,
+  # main power transformer), 853720 (control/distribution boards >1 kV), 853521 (circuit breakers 1-72.5 kV).
+  hs6: ["850422", "850423", "853720", "853521"]
+  requires:
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Site acceptance tests: insulation resistance, protection-relay injection tests, capacity and round-trip-efficiency tests before commercial operation."}
+    - {cap: CAP-SFT-003, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Commissioning integrates site SCADA, revenue metering and the utility RTU over DNP3 or IEC 61850 and verifies setpoint response end to end."}
+    - {cap: CAP-SCN-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Procurement strategy for long-lead transformers and switchgear sets project schedules; this is commodity strategy and technical negotiation, applied to project rather than production purchasing."}
+
+# Requirements with no adequate existing capability. Listed, not mapped: forcing them onto the nearest id would
+# overstate how much of stationary storage the auto-anchored capabilities already supply.
+unmapped_requirements:
+  - {activity: BES-01, need: "Fire and explosion protection system design (deflagration venting and explosion control per NFPA 68/69, off-gas detection, suppression) for battery enclosures", nearest_existing_cap: CAP-TST-003, why_not_covered: "CAP-TST-003 covers abuse testing and safety cases; engineering the protection systems of an enclosure is fire-protection engineering, which the registry does not define."}
+  - {activity: BES-02, need: "Plant energy management and market dispatch optimisation (price forecasting, bidding into ISO energy and ancillary-service markets, degradation-aware scheduling)", nearest_existing_cap: CAP-SFT-002, why_not_covered: "CAP-SFT-002 is cell-level state estimation, balancing and safety control; revenue optimisation against market rules and grid-service obligations is a different software domain."}
+  - {activity: BES-04, need: "Interconnection power-system studies and grid-code compliance (load flow, short circuit, dynamic and EMT models, utility queue requirements, IEEE 2800)", nearest_existing_cap: CAP-DES-003-grid-inverter, why_not_covered: "Inverter design covers the converter itself; studying the host grid and meeting utility interconnection procedures is power-systems engineering not represented in the registry."}
+  - {activity: BES-04, need: "Utility-scale site construction: civil works and foundations, MV collection system, project substation and transmission tie-line", nearest_existing_cap: CAP-SCL-001, why_not_covered: "CAP-SCL-001 is defined for manufacturing facilities and their utilities; substation and high-voltage line construction are different work with different trades."}
+  - {activity: BES-04, need: "Field electrical installation and termination by licensed electricians (NEC Article 706, NFPA 70E)", nearest_existing_cap: CAP-MFG-003, why_not_covered: "CAP-MFG-003 is factory electrical assembly under plant work rules; field installation is construction work under electrical licensing and site safety rules."}
+  - {activity: BES-04, need: "Energisation and commissioning management with the utility (protection settings approval, witness testing, staged energisation to commercial operation)", nearest_existing_cap: CAP-SCL-002, why_not_covered: "CAP-SCL-002 is commissioning and ramp-up of production lines; bringing a generating or storage asset into service on a utility network follows utility procedures it does not cover."}

@@ -113,6 +113,9 @@ activities:
     - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: ev_increasing, basis: engineering_literature, confidence: medium, evidence: "AEC-Q qualification and power-module reliability testing."}
     - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: ev_increasing, basis: engineering_literature, confidence: medium, evidence: "Module assembly and EOL test."}
 
+# ACT-08 lumps every battery material and component; extension_battery_supply_chain.yml (BSC-01..BSC-18,
+# DRAFT) splits mining, refining, materials, recycling and equipment into separate activities by stage.
+# ACT-08 is kept unchanged for the auto pilot.
 - id: ACT-08
   name: Battery materials and components
   scope: ev
@@ -273,7 +276,11 @@ activities:
   osi_technology: [Electric Vehicles, Batteries]
   aib_nodes: [battery-recycling-feed]
   naics: ["8111", "336390", "562920"]
-  hs6: ["854912"]
+  # HS 2022 8549.13 / 8549.14 = waste and scrap of cells and accumulators NOT containing lead, cadmium or mercury
+  # (sorted / unsorted; where spent Li-ion packs are declared). Replaced 854912 on 2026-12-21: 8549.12 is waste
+  # containing lead, cadmium or mercury, so it did not describe EV batteries. Both codes are HS 2022-only (no meaningful HS92
+  # equivalent). Recycling as such is mapped in extension_battery_supply_chain.yml (BSC-15, BSC-16).
+  hs6: ["854913", "854914"]
   requires:
     - {cap: CAP-OPS-002, nature: skilled_labor, need: essential, ice_ev: shared, basis: official_classification_text, confidence: high, evidence: "Service and repair of the vehicle stock."}
     - {cap: CAP-OPS-002-ev-hv-service, nature: skilled_labor, need: essential, ice_ev: ev_new, basis: engineering_literature, confidence: medium, evidence: "HV-safe service."}

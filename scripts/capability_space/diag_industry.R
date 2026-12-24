@@ -531,8 +531,10 @@ save_png(add_events(p, 2013, 2025, ev_us[ev_us$year >= 2013, ]) + labs(caption =
 ctry <- u(S$G3$countries)
 at <- read_obs("atlas_hs92", indicators = c("atlas_hs92.basket_world_export_share", "atlas_hs92.basket_rca"),
                extra = quote(geo_id %in% ctry))
-# only this technology's basket groups (the Atlas observations also hold basket:grid:<group>)
+# Only this technology's basket groups: the Atlas observations also hold basket:grid:<group> (grid pilot) and
+# basket:battery_chain_* (battery supply-chain extension, read by Output K).
 at <- at[grepl(S$G3$basket_regex, classification_code)]
+if (!is.null(S$G3$basket_exclude_regex)) at <- at[!grepl(S$G3$basket_exclude_regex, classification_code)]
 at[, year := as.integer(period)]
 at[, basket := sub(paste0("^", S$G3$basket_prefix), "", classification_code)]
 write_tab(at[, .(geo_id, indicator_id, classification_system, classification_version, classification_code, basket, year, value,

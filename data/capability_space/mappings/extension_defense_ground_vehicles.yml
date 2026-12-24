@@ -1,0 +1,134 @@
+# Technology extension: defense tactical and combat ground vehicles (wheeled and tracked; conventional diesel and
+# hybrid-electric drive). Activity ids use the DGV prefix so they never collide with the auto pilot (ACT-) or the
+# grid equipment pilot (GRD-).
+# Status: DRAFT. AI-drafted (Claude, 2026-12-20). NOT REVIEWED: every row needs expert review before use.
+# Purpose: option-value measurement for the anchor-role phase. The rows say which requirements of defense ground
+#   vehicle work are met by capabilities already in the registry (and so may be supplied by the US automotive
+#   capability base) and which are not. Requirements with no adequate existing capability are listed under
+#   unmapped_requirements below rather than forced onto the nearest id. No new capability is defined here.
+# Field conventions follow pilot_activities.yml. Notes specific to this file:
+#   scope        both = the activity covers conventional (diesel-mechanical) and hybrid-electric vehicles. These
+#                are military vehicles, not the light-vehicle pilot; filter on the DGV- prefix to separate them.
+#   ice_ev       not_vehicle_specific unless the requirement is vehicle-specific. Vehicle-level requirements needed
+#                whatever the powertrain are 'shared'; requirements that exist only because of a hybrid-electric
+#                drive are 'ev_new'; the diesel engine requirement is 'ice_declining', mirroring the pilot's
+#                hypothesis for CAP-DES-007 (a statement about the capability's civil base, not about defense demand).
+#   osi_technology  [] throughout: defense vehicles are not an OSI technology (energy_hs6_master `tech`).
+#   aib_nodes    [] throughout: the AIB basket covers electro-industrial technologies, not defense vehicles.
+#   naics        NAICS 2017 (all codes present in Census CBP 2023). hs6: HS2017/HS2022. Breadth noted per activity.
+#   evidence     engineering statements about what the activity requires, not claims about US industry.
+# Confidence is deliberately conservative: no row has been checked by a defense-vehicle engineer.
+technology: defense_ground_vehicles
+activities:
+
+- id: DGV-01
+  name: Combat and tactical vehicle design and systems integration
+  scope: both
+  osi_technology: []
+  aib_nodes: []
+  # 336992 = military armored vehicles, tanks and tank components (design done in-house by primes is counted here).
+  # 541330 = all engineering services; much broader than defense vehicle engineering.
+  naics: ["336992", "541330"]
+  hs6: []
+  requires:
+    - {cap: CAP-DES-002, nature: design_knowledge, need: essential, ice_ev: shared, basis: engineering_literature, confidence: medium, evidence: "Fixing the architecture (wheeled or tracked, protection level versus mass and mobility, weight and power growth margin for later upgrades) is the first design task; the trade-off method resembles civil platform engineering but the binding constraints differ."}
+    - {cap: CAP-SYS-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "The prime integrates powertrain, armor, weapons, sensors and communications from many suppliers against system-level budgets for weight, electrical power, cooling and protection."}
+    - {cap: CAP-DES-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Hull, mounts and suspension attachment structures carry high gross vehicle weight and repeated off-road loads; strength, stiffness and fatigue design methods are general. Blast and ballistic loads are not covered (see unmapped_requirements)."}
+    - {cap: CAP-SFT-004, nature: software_controls, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Multi-body mobility simulation and structural finite-element analysis reduce the number of prototype builds and test events."}
+    - {cap: CAP-ORG-001, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Development runs as a multi-year programme with gated design reviews (preliminary and critical design review) against cost and schedule baselines."}
+    - {cap: CAP-TST-004, nature: testing_qualification, need: essential, ice_ev: shared, basis: engineering_literature, confidence: low, evidence: "Vehicles pass durability, mobility, reliability-growth and environmental qualification (MIL-STD-810 environments) before fielding. Civil homologation content in the capability definition (FMVSS, EPA, UNECE) does not apply; only the durability and validation test practice carries over."}
+
+- id: DGV-02
+  name: Armored hull and structure fabrication
+  scope: both
+  osi_technology: []
+  aib_nodes: []
+  # 336992 covers the whole vehicle, not hull fabrication alone. 332313 = plate work (all fabricated plate products,
+  # e.g. vessels and hoppers); broader than armor hulls and indicative only.
+  naics: ["336992", "332313"]
+  # 871000 = tanks and other armored fighting vehicles AND their parts; there is no separate hull code, so it is
+  # broader than the activity (complete vehicles dominate). Armored tactical trucks of heading 8704 are not in it.
+  hs6: ["871000"]
+  requires:
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Hulls are welded from high-hardness armor steel or armor aluminum plate; armor steel needs preheat control, low-hydrogen consumables and qualified weld procedures to avoid hydrogen cracking, and weld sequencing to limit distortion."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Material and weld design depend on armor steel and aluminum alloy behaviour, in particular heat-affected-zone softening and toughness loss next to welds."}
+    - {cap: CAP-PRO-005, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Large welded hulls are machined after welding (turret ring, suspension and final-drive mounts) on large-envelope machining centres to hold interface tolerances."}
+    - {cap: CAP-TST-001, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Large weldments are measured with laser trackers or portable CMMs to check welding distortion against interface tolerances."}
+    - {cap: CAP-EQP-002, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Weld fixtures and positioners hold plates during hull assembly and control distortion."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Robotic or mechanised welding is used for long hull seams; low build rates limit the case for automation beyond that."}
+    - {cap: CAP-MFG-005, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: low, evidence: "Hulls receive pretreatment, primer and chemical-agent-resistant coating (CARC); this is batch booth work at low volume, not the high-volume line in the capability definition."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Weld procedure qualification, welder certification and nondestructive-testing records are held under a quality management system (ISO 9001 or AS9100)."}
+
+- id: DGV-03
+  name: Powertrain and mobility systems, including hybrid-electric drive
+  scope: both
+  osi_technology: []
+  aib_nodes: []
+  # All three are broader than military vehicle powertrains: 333618 = engines other than automotive gasoline
+  # (most heavy diesels); 336350 = motor vehicle transmission and power-train parts; 335312 = all motors and generators.
+  naics: ["333618", "336350", "335312"]
+  # All broader than the activity. 840820 = compression-ignition engines for any chapter 87 vehicle; 850153 = all AC
+  # multi-phase motors over 75 kW; 850760 = all lithium-ion accumulators. Transmissions and running gear for tracked
+  # combat vehicles are classed as parts of heading 8710 (871000, under DGV-02), not 870840.
+  hs6: ["840820", "850153", "850760"]
+  requires:
+    - {cap: CAP-DES-007, nature: design_knowledge, need: essential, ice_ev: ice_declining, basis: engineering_literature, confidence: medium, evidence: "Ground combat and tactical vehicles use high-power-density diesel engines that run on military fuels (JP-8); hybrid-electric architectures keep a diesel engine to drive the generator."}
+    - {cap: CAP-DES-008, nature: design_knowledge, need: essential, ice_ev: shared, basis: engineering_literature, confidence: medium, evidence: "Transmission, transfer-case, axle and final-drive design; tracked vehicles use cross-drive transmissions that combine propulsion, skid steering and braking."}
+    - {cap: CAP-DES-006, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Engine, power-electronics and battery heat must be rejected through armored grilles with limited airflow, so cooling-system packaging constrains the hull layout."}
+    - {cap: CAP-DES-004-ev-traction-motor, nature: design_knowledge, need: essential, ice_ev: ev_new, basis: engineering_literature, confidence: medium, evidence: "Series-hybrid drives use high-torque traction motors (sprocket-mounted or in-hub) packaged in confined, high-temperature compartments."}
+    - {cap: CAP-DES-003, nature: design_knowledge, need: essential, ice_ev: ev_new, basis: engineering_literature, confidence: medium, evidence: "Traction inverters, DC-DC converters and export-power inverters condition power between generator, battery, traction motors and external loads."}
+    - {cap: CAP-DES-005, nature: design_knowledge, need: essential, ice_ev: ev_new, basis: engineering_literature, confidence: medium, evidence: "Hybrid packs are sized for power and engine-off (silent watch) operation rather than driving range, and must meet shock, vibration and wide temperature-range requirements."}
+    - {cap: CAP-SYS-003, nature: design_knowledge, need: essential, ice_ev: ev_new, basis: engineering_literature, confidence: medium, evidence: "The high-voltage bus links generator, battery, inverters and motors with isolation monitoring, protection and EMC control."}
+    - {cap: CAP-SFT-002, nature: software_controls, need: essential, ice_ev: ev_new, basis: engineering_literature, confidence: medium, evidence: "Battery state estimation, thermal limits and safety interlocks govern pack operation in the hybrid drive."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Dynamometer and electrical testing of generators, motors, inverters and packs before vehicle integration."}
+
+- id: DGV-04
+  name: Vetronics and electrical/electronic integration
+  scope: both
+  osi_technology: []
+  aib_nodes: []
+  # Both broader than the activity: 336320 = motor vehicle electrical and electronic equipment (civil automotive);
+  # 334511 = search, detection, navigation and guidance systems (covers vehicle sensors among much else).
+  naics: ["336320", "334511"]
+  # 854430 = wiring sets for vehicles, aircraft and ships; broader than military vehicle harnesses.
+  hs6: ["854430"]
+  requires:
+    - {cap: CAP-SYS-002, nature: design_knowledge, need: essential, ice_ev: shared, basis: engineering_literature, confidence: medium, evidence: "Vetronics integrates power distribution, data buses (CAN, MIL-STD-1553, Ethernet), crew displays and sensors on one architecture with spare power and data capacity for later upgrades."}
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Real-time embedded software for vehicle management, power management and crew-station functions, developed to a safety process."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Fabrication and installation of shielded harnesses, connectors and line-replaceable electronic units, with continuity and insulation testing."}
+    - {cap: CAP-DES-003, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: low, evidence: "Power conditioning and EMC design keep vehicle electrical noise out of radios and sensors."}
+
+- id: DGV-05
+  name: Low-rate production, depot overhaul and sustainment
+  scope: both
+  osi_technology: []
+  aib_nodes: []
+  # 336992 = armored vehicle production (whether contractor factory rebuild is counted here needs checking against
+  # the NAICS index). 336120 = heavy-duty trucks; covers tactical trucks only and is dominated by civil trucks.
+  # 811111 = civil general automotive repair; indicative only. Government-owned depot work is outside CBP coverage.
+  naics: ["336992", "336120", "811111"]
+  hs6: []
+  requires:
+    - {cap: CAP-PRO-001, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Layout, work design and flow planning for fixed-station or pulse-line builds of tens to hundreds of vehicles a year, including surge planning."}
+    - {cap: CAP-MFG-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Standard work, in-station quality checks and material-flow control carry over to pulse-line builds; paced high-volume line balancing does not (see unmapped_requirements)."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Quality systems with configuration control, first-article inspection and serial traceability (ISO 9001 or AS9100)."}
+    - {cap: CAP-SCN-001, nature: supplier_network, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Qualifying and sustaining small-lot sub-tier suppliers, including single-source castings, forgings and electronics."}
+    - {cap: CAP-SCL-002, nature: organizational_routine, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Moving from low-rate initial production to full-rate production, or to surge orders, requires line expansion and requalification of processes."}
+    - {cap: CAP-OPS-002, nature: skilled_labor, need: essential, ice_ev: shared, basis: engineering_literature, confidence: medium, evidence: "Field-level diagnosis and repair using built-in diagnostics and replacement of line-replaceable units."}
+    - {cap: CAP-OPS-002-ev-hv-service, nature: skilled_labor, need: complementary, ice_ev: ev_new, basis: engineering_literature, confidence: low, evidence: "Hybrid-electric variants need high-voltage-safe maintenance procedures and pack diagnostics."}
+    - {cap: CAP-OPS-003, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Depot overhaul strips vehicles to the hull, remanufactures engines, transmissions and other components, and rebuilds the vehicle to a zero-hour standard."}
+
+# Requirements with no adequate existing capability. nearest_existing_cap is the closest registry id, for the
+# reviewer; it is NOT a mapping and is not counted in capability_applications.
+unmapped_requirements:
+  - {activity: DGV-01, need: "Survivability design: ballistic protection, underbody mine and IED blast mitigation, crew seating and spall protection", nearest_existing_cap: CAP-DES-001, why_not_covered: "CAP-DES-001 covers crashworthiness and structural design; terminal ballistics, blast loading and armor system design use different physics, threat data and test evidence."}
+  - {activity: DGV-01, need: "Weapon, turret and fire-control integration", nearest_existing_cap: CAP-SYS-001, why_not_covered: "No registry capability covers weapon-station, turret drive, stabilisation or fire-control design; general product integration does not include weapon-system safety."}
+  - {activity: DGV-01, need: "Defense acquisition and compliance routines: government contracting and cost accounting, export control, classified information and technical-data rights", nearest_existing_cap: CAP-ORG-001, why_not_covered: "CAP-ORG-001 covers programme management to cost and timing gates, not the contracting, security and export-control routines a defense prime must run."}
+  - {activity: DGV-01, need: "Live-fire, ballistic and blast qualification testing of the vehicle", nearest_existing_cap: CAP-TST-003, why_not_covered: "CAP-TST-003 covers crash, fire, thermal-runaway and functional-safety testing; ballistic and blast tests need ranges, instrumentation and threat simulants outside its scope."}
+  - {activity: DGV-02, need: "Ballistic acceptance testing of armor plate and welded joints (penetration and ballistic shock tests on first articles)", nearest_existing_cap: CAP-TST-003, why_not_covered: "Same gap as the vehicle-level case: the registry has no ballistic test capability."}
+  - {activity: DGV-02, need: "Ceramic and composite add-on armor manufacture (sintered or hot-pressed ceramic tiles, fibre-reinforced backing laminates)", nearest_existing_cap: CAP-SCI-002, why_not_covered: "CAP-SCI-002 is materials knowledge; no registry process capability covers technical-ceramic sintering or ballistic laminate processing."}
+  - {activity: DGV-03, need: "Tracked running gear and off-road suspension design (track, road wheels, idlers, torsion-bar or hydropneumatic suspension)", nearest_existing_cap: CAP-DES-008, why_not_covered: "CAP-DES-008 covers gearing, transmissions, axles and power transfer; track systems and off-road suspension are not in its definition or in CAP-DES-001."}
+  - {activity: DGV-04, need: "Mission-systems integration: communications, sensors and weapons on open architecture standards (e.g. VICTORY), with communications security and cyber-hardening", nearest_existing_cap: CAP-SYS-002, why_not_covered: "CAP-SYS-002 covers vehicle E/E architecture (ECUs, networks, power distribution); C4ISR integration and communications security are outside it."}
+  - {activity: DGV-04, need: "Electromagnetic-interference and environmental qualification of ruggedised electronics (MIL-STD-461, MIL-STD-810)", nearest_existing_cap: CAP-TST-002, why_not_covered: "CAP-TST-002 covers characterisation, end-of-line and reliability testing of cells, power electronics, motors and HV systems, not system-level EMI or environmental qualification."}
+  - {activity: DGV-05, need: "Low-rate, high-mix final assembly (fixed-station or pulse build of tens to hundreds of vehicles a year)", nearest_existing_cap: CAP-MFG-002, why_not_covered: "CAP-MFG-002 is defined as paced high-volume assembly; the routines that make low-rate builds efficient (skilled multi-trade stations, kitting, rework) are not described in the registry."}
+  - {activity: DGV-05, need: "Integrated logistics support: spares provisioning, technical manuals and data packages, and configuration management over a service life of several decades", nearest_existing_cap: CAP-SCN-003, why_not_covered: "CAP-SCN-003 covers just-in-time production logistics, not lifecycle supportability engineering."}

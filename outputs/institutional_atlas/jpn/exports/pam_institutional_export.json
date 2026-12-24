@@ -1,0 +1,1935 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-21",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "JPN-ADCVD-EMD",
+      "name": "Anti-dumping duty on electrolytic manganese dioxide from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti", "jp_mof", "jp_mof_customs"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_customs_tariff_act",
+          "relation": "establishes",
+          "citation": "Act No. 54 of 1910 arts 6, 7, 8, 9; Cabinet Order on Anti-Dumping Duties (Cabinet Order No. 416 of 1994) arts 7, 18",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Current Cabinet Order and the 2024 MOF council material read (re-read 2026-12-22). The current order covers China only; the transitional provisions of the 2014 and 2019 amending orders show that goods of Australian origin (to 2014) and of Spanish and South African origin (to 2019) were previously covered; the amending orders themselves and the original 2008 scope were not read in full. Amending orders of 2008 (No. 267) and 2011 (No. 88) are not described. The MOF material gives the main use as battery cathode material and illustrates alkaline batteries. Customs revenue collected was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-BATTERY-COLLECTION",
+      "name": "Collection and recycling of small sealed rechargeable batteries under the Act on the Promotion of Effective Utilization of Resources",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["circularity_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Recovery"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["jp_meti", "jp_moe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_resource_effective_use_act",
+          "relation": "establishes",
+          "citation": "Act No. 48 of 1991 arts 1, 2(11)-(14), 21-23, 29-30, 53-59, 65; Cabinet Order No. 327 of 1991 art 7, Appended Tables 5 (item 7), 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_resource_effective_use_act",
+          "relation": "amends",
+          "citation": "Act No. 48 of 1991 arts 1, 2(11)-(14), 21-23, 29-30, 53-59, 65; Cabinet Order No. 327 of 1991 art 7, Appended Tables 5 (item 7), 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Current texts read (re-read 2026-12-22; the researcher's reading of the 2-million-unit threshold as defining designated recycling businesses was corrected to the art. 59 recommendation threshold). When sealed batteries and lithium-battery power devices were designated, collection rates and the role of JBRC were not checked. EV traction batteries are handled under the automobile recycling system per the IPS record (not examined).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-BATTERY-PRODUCTION-BASE-FY2021",
+      "name": "FY2021 supplementary-budget subsidy for advanced production technology and the domestic production base for storage batteries",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_subsidies_act_1955",
+          "relation": "governs",
+          "citation": "Act No. 179 of 1955 arts. 1-3, 5-8, 11, 15, 17, 18, 22, 26",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Only the NRI first-round adoption list was read. The ¥100bn FY2021 supplementary amount, subsidy rates and the 22-project count come from the IPS record and the NEIS ledger (METI budget PR pages returned HTTP 403). The legal basis is a budget subsidy (no program Act); the subsidy-procedure law and the granting body (METI direct or a fund) were not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-CCS-BUSINESS-ACT",
+      "name": "Carbon dioxide storage business regime under the CCS Business Act (specified areas, test drilling and storage permits, pipeline transport, JOGMEC post-closure management)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["indirect_enabling"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti", "jp_moe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_ccs_business_act_2024",
+          "relation": "establishes",
+          "citation": "Act No. 38 of 2024 arts 1, 3-5, 45, 54; Chapter 3 (pipeline transport business)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "governs",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act and revision list read on e-Gov; Chiba and JOGMEC pages read. The Environment Minister consent for sea-area designations is in art. 3(3). The Tomakomai designation date comes from search summaries of METI council material (meti.go.jp HTTP 403). Permits issued, contribution rates and budgets for JOGMEC advanced CCS studies were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-CEV-SUBSIDY",
+      "name": "Clean Energy Vehicle (CEV) purchase subsidy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Assembly", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_subsidies_act_1955",
+          "relation": "governs",
+          "citation": "Act No. 179 of 1955 arts. 1-3, 5-8, 11, 15, 17, 18, 22, 26",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Per-vehicle maxima source_checked on NeV table 1 (2026-01-01 to 2026-03-31). Budget amounts and the maker-commitment scoring come from METI pages that returned HTTP 403 (web-search summary only). The IPS 'JPY 900,000 before' maximum was not confirmed (the 2025-12-16 to 2025-12-31 table could not be extracted). The program's start year and legal basis (budget subsidy under the subsidy-procedure law) not confirmed. Official sources give different budget figures for this program (scope and account differ); see the limitations on its budget rows.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-CN-INVESTMENT-TAX",
+      "name": "Carbon neutrality investment promotion tax (special depreciation or tax credit for production-process efficiency equipment under certified energy-use environmental-load reduction plans)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit", "tax_other"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["jp_meti", "jp_mof", "jp_nta"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_stma_other",
+          "relation": "establishes",
+          "citation": "Act on Special Measures Concerning Taxation (Act No. 26 of 1957) arts 10-5-5, 42-12-6(1)-(2), 90-12",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Carbon neutrality investment tax: certification window to 2028-03-31. Eco-car exemption: first inspections to 2028-04-30.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_ice_act",
+          "relation": "conditions",
+          "citation": "Industrial Competitiveness Enhancement Act (Act No. 98 of 2013) arts 1, 2(12)-(14), 21-20 to 21-35, 147",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Current STMA text read on e-Gov (Japanese); earlier versions (rates and deadlines before 2026-04-01, original 2021 rates) were not read, so the 2021 and 2024 snapshots do not state terms. The start date (enforcement of Act No. 70 of 2021) was not read. Revenue-loss estimates were not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-COAL-EFFICIENCY-STANDARD",
+      "name": "Thermal power generation efficiency benchmark under the Act on the Rational Use of Energy and the Shift to Non-fossil Energy (coal-fired generation)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti_anre"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_energy_conservation_act",
+          "relation": "establishes",
+          "citation": "Act No. 49 of 1979 arts 1, 3, 5, 7, 15, 149",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Only the enabling articles of the Act were read (e-Gov). The benchmark value, co-firing treatment, fleet averaging and start date come from the IPS record; the METI public notice on judgment standards for power generation and enecho pages were not read (meti.go.jp and enecho.meti.go.jp return HTTP 403 to scripts).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-DBJ-SPECIFIED-INVESTMENT",
+      "name": "Development Bank of Japan Special Investment Operations (incl. the Green Investment Promotion Fund)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["jp_dbj", "jp_mof"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_dbj_act",
+          "relation": "establishes",
+          "citation": "Development Bank of Japan Inc. Act (Act No. 85 of 2007) arts 1, 3, 29; suppl. provisions arts 2, 2-12 to 2-18",
+          "legal_status": "in_force_amended",
+          "expiration": "Specified investment decisions until 2031-03-31.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Operations began in June 2015 (day not stated); effective_date is the promulgation and entry into force of Act No. 23 of 2015 (e-Gov supplementary provisions, verified 2026-12-22). geographic_scope reflects the statutory reference to Japanese businesses; investee asset locations were not checked. GX share of decisions not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-ECO-CAR-TAX",
+      "name": "Eco-car tax measures: motor vehicle weight tax exemption and reductions; former environmental performance levies",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["jp_mlit", "jp_mof", "jp_sub_prefectures"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_stma_other",
+          "relation": "establishes",
+          "citation": "Act on Special Measures Concerning Taxation (Act No. 26 of 1957) arts 10-5-5, 42-12-6(1)-(2), 90-12",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "Carbon neutrality investment tax: certification window to 2028-03-31. Eco-car exemption: first inspections to 2028-04-30.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_local_tax_act",
+          "relation": "terminates",
+          "citation": "Act No. 226 of 1950 arts. 4, 145, 146, 442, 443; Supplementary Provisions arts. 12-3 and 30; Act No. 2 of 2026 Supplementary Provisions arts. 1, 10(2), 22",
+          "legal_status": "in_force_amended",
+          "expiration": "Reduced rates for electric, qualifying natural gas and plug-in hybrid vehicles apply to first registration up to 2028-03-31; those for the commercial passenger vehicles in art. 12-3(3) ended with registration up to 2026-03-31.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Current texts read on e-Gov (re-read 2026-12-22, with the STMA text in force 2026-04-01 for comparison). The 2026-05-01 to 2028-04-30 period is attributed to Act No. 12 of 2026 by the e-Gov revision history; the amending Act and its Diet referral were not read. Earlier periods, the green vehicle tax special measure on the annual automobile tax (グリーン化特例) and revenue-loss figures were not examined. The environmental performance levies were local taxes under the Ministry of Internal Affairs and Communications; their abolition is recorded because the IPS record covers them.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-ECONSEC-BATTERY",
+      "name": "Economic Security Promotion Act supply-assurance support for storage batteries (certified supply-assurance plans, NEDO supply-assurance support fund)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "rd_grant_mission"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Refining", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_meti_commerce_info", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "ESPA, Cabinet Order and NEDO Act read on e-Gov; NEDO overview PDF and Cabinet Office results page read. METI's battery page (certified plan list, policy for stable supply) returned HTTP 403 and was not read; award amounts come from the NEIS ledger and are grant ceilings, not payments. The Cabinet Office (44, 2026-12-04) and NEDO (42, end March 2026) counts differ by date and are both kept. The IPS name's 'JPY 350bn+ rounds 2022-25' was not matched to a source. Two-step loans under ESPA arts 13-14 are a formal option; no battery use was examined.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-ECONSEC-MINERALS",
+      "name": "Economic Security Promotion Act supply-assurance support for critical minerals (JOGMEC critical-minerals grants) and permanent magnets (NEDO)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Components", "Electric Vehicles|Recovery", "Electric Vehicles|Refining", "Nuclear|Refining", "Wind|Components", "Wind|Recovery", "Wind|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti", "jp_meti_mib", "jp_nedo"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "funds",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutes on e-Gov; JOGMEC grant table read in full (2026-12-22; Japanese company names on the page; English renderings are translations; the FY2026 tungsten hydrometallurgy grantee is 日本新金属株式会社). The JOGMEC page gives Mitsubishi Materials ~¥1.2bn; the NEIS ledger records ¥1.1bn: both kept (conflict_flagged). The JOGMEC critical-minerals budget total was not found. Permanent-magnet plans come from the NEIS ledger (METI magnet page HTTP 403). The ledger also files eight JOGMEC equity or guarantee rows and one JBIC loan under this policy id; the Atlas counts them under JPN-JOGMEC-MINERALS and JPN-JBIC-NEXI-ENERGY-EXPORTS.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-ESPA-INFRA-SCREENING",
+      "name": "Economic Security Promotion Act prior screening of specified critical equipment of designated core infrastructure operators (electricity, gas, oil and other listed businesses)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment", "Electric Grid|Deployment", "Gas|Deployment", "Nuclear|Deployment", "Oil|Refining", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["jp_cabinet", "jp_cao", "jp_meti", "jp_meti_anre"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "conditions",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_oil_stockpiling_act",
+          "relation": "conditions",
+          "citation": "Act No. 96 of 1975 arts 1, 4, 5, 7, 29, 31-33, 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute, METI ordinance and Cabinet Office pages read (e-Gov API v2 and cao.go.jp). Ordinances of other ministries (gas pipeline thresholds were read only in the METI ordinance) and the basic guideline (Cabinet decision) were not read. Funding type unknown: administrative budgets of CAO and ministries not identified. The 2027 date conflict is between an e-Gov placeholder and a CAO schedule, not between two enacted dates.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-ESPA-SPECIFIED-TECHNOLOGY",
+      "name": "Development support for specified critical technologies under the Economic Security Promotion Act and the Key and Advanced Technology R&D through Cross Community Collaboration Program (K Program)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["jp_cao", "jp_jst", "jp_meti", "jp_mext", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Cabinet Office pages and documents read. The JST Act and the Act on Activation of Science, Technology and Innovation Creation, on which the funds rest, were not read. Award amounts per project not compiled; JST and NEDO K Program pages not read. ESPA art 64 (deleted in the current text) was not traced.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-EV-CHARGING",
+      "name": "Subsidies for EV charging and hydrogen refuelling infrastructure",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_subsidies_act_1955",
+          "relation": "governs",
+          "citation": "Act No. 179 of 1955 arts. 1-3, 5-8, 11, 15, 17, 18, 22, 26",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "NeV pages read through a summarising fetch; METI pages HTTP 403. Whether hydrogen supply equipment is a separate subsidy item or part of the 510億円 line was not established. Start year and legal basis not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-FEFTA-EXPORT-CONTROLS",
+      "name": "Security export controls on goods and technology under the Foreign Exchange and Foreign Trade Act (export licences, technology transfer licences)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": ["All|All", "Nuclear|NA"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["jp_meti", "jp_meti_tesb", "jp_mof_customs"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_fefta_1949",
+          "relation": "establishes",
+          "citation": "Act No. 228 of 1949 arts 10, 25, 26-28, 27-2, 48, 55-5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute text and the e-Gov revision list read; the Cabinet Orders and control lists were not read, and METI pages (meti.go.jp) return HTTP 403. The content of list amendments, including any semiconductor equipment or critical mineral items, is unverified. Funding type unknown.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-FEFTA-INWARD-SCREENING",
+      "name": "Inward direct investment screening under the Foreign Exchange and Foreign Trade Act (prior notification and review)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Refining", "Electric Grid|Deployment", "Electric Vehicles|Components", "Gas|Deployment", "Gas|Extraction", "Nuclear|NA", "Oil|Extraction", "Oil|Refining", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti", "jp_mof", "jp_mof_ib"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_fefta_1949",
+          "relation": "establishes",
+          "citation": "Act No. 228 of 1949 arts 10, 25, 26-28, 27-2, 48, 55-5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute and MOF documents read. The public notices listing designated sectors were not read; the sector list and the dates of core-sector additions are MOF's summary in the FY2025 annual report (pp. 7-9). Effective date is FEFTA's promulgation; the present inward-investment procedure dates from later amendments not traced here. Funding type unknown (MOF and ministry administrative budgets not identified).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-FIT-FIP",
+      "name": "Feed-in tariff (from 2012), feed-in premium (from 2022) and price auctions under the Renewable Energy Special Measures Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "price_floor_cfd"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Electric Grid|Deployment", "Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti", "jp_occto"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_re_special_measures_act_2011",
+          "relation": "establishes",
+          "citation": "Act No. 108 of 2011 arts 1, 2-2, 2-6, 2-7, 4, 7, 9, 15-2, 15-5, 31, 36, 37, 43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "governs",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_gx_power_supply_act_2023",
+          "relation": "amends",
+          "citation": "Act No. 44 of 2023, arts 1 (Electricity Business Act), 2 (Reactor Regulation Act), 3 (Spent Fuel Reprocessing Act), 4 (Renewable Energy Electricity Act), 5 (Atomic Energy Basic Act); Supplementary Provisions arts 1, 2, 7-13, 18",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Legal facts read on e-Gov (current text and revision list) and the House of Representatives bill page. The date the title changed is inferred from the revision list (2022-04-01 enforcement of Act No. 49 of 2020); the 2017 and 2022 texts were not compared. Tariff levels, procurement periods (IPS: 20 years; 15 geothermal; 10 small residential solar), surcharge rates and auction results are set by METI notices (meti.go.jp, HTTP 403) and were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GI-AUTO",
+      "name": "Green Innovation Fund projects: next-generation storage batteries and motors; building a smart mobility society",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Recovery", "Electric Vehicles|Components", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "NEDO pages read through a summarising fetch. Implementers, project end years (IPS: FY2030, some materials projects FY2027-28) and amounts committed or paid were not checked. The legal basis of the GI Fund at NEDO (the specified public-offering R&D fund, NEDO Act art. 16-3, is the likely provision) is not stated on the pages read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GI-HYDROGEN",
+      "name": "Green Innovation Fund hydrogen projects (large-scale hydrogen supply chain; water electrolysis using renewable power; fuel ammonia supply chain)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Basic policy, NEDO fund and project pages and the 2021 NEDO release read. The FY2020 third supplementary budget as origin of the 2 trillion yen comes from a search summary of an MOF document (PDF not text-extractable). Water electrolysis and fuel ammonia ceilings, recipients and the fund statutory basis were not confirmed. Whether the fuel ammonia project belongs in this program or a separate GI program is an open question.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GI-OFFSHORE-WIND",
+      "name": "Green Innovation Fund project: reducing the cost of offshore wind power (next-generation turbines, floating foundations, electrical systems, O&M and floating demonstrations)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Wind|Assembly", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Read on NEDO pages. Implementer list read only for the first themes (page is long); demonstration-phase implementers, adoption contents of 2024-2026 and amounts not compiled. METI R&D plan PDF not fetched (403).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GI-PEROVSKITE",
+      "name": "Green Innovation Fund project: development of next-generation solar cells (perovskite single-junction and tandem)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Solar|Assembly", "Solar|Components", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Objective, targets, ceiling, implementers and adoption dates read on NEDO pages. METI R&D plan PDFs (meti.go.jp) not fetched (HTTP 403). Per-implementer grant amounts and NEDO contract dates not compiled. The legal basis (NEDO Act art. 16-3 specified public-offering R&D fund) is the Atlas's reading; NEDO pages do not cite the article.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GRID-STORAGE-SUBSIDY",
+      "name": "Support for grid-connected battery storage and other large-scale power storage (incl. water electrolysers) to expand renewables",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["jp_meti_anre"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "funds",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Budget lines and purpose read on MOF sheets (source-checked); pre-FY2024 line names, award counts and amounts come from the NEIS ledger (not re-read at SII, sii.or.jp 403); FY2021-FY2023 appropriation amounts not found. Subsidy caps and project-size thresholds not checked. Tokyo subsidy not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GX-BONDS",
+      "name": "GX Economy Transition Bonds (Japan Climate Transition Bonds)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["capital_grant", "production_incentive", "public_equity", "rd_grant_mission"],
+      "financial_forms": ["grant", "equity", "tax_credit"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Deployment", "Electric Vehicles|Deployment", "Green Hydrogen|Components", "Green Hydrogen|Deployment", "Solar|Components", "Solar|Deployment", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_mof"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "establishes",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_public_finance_act",
+          "relation": "conditions",
+          "citation": "Public Finance Act (Act No. 34 of 1947) arts 4, 12, 14-2, 14-3, 15, 29, 44",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "governs",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Allocation tables in the MOF PDFs were read from a text extraction whose columns are misaligned; only totals stated in the narrative are recorded, not per-project allocations. FY2025 actual issuance and the FY2025 allocation report were not found. The issuance ceiling set in the special account budget general provisions for each year was not read; the planned issuance figures are MOF planning figures. The art. 7 objective is translated from the e-Gov Japanese text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GX-ETS",
+      "name": "GX emissions trading (allocation of emission allowances to large emitters), fossil fuel levy and specified operator burden charge under the GX Promotion Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["All|All", "Coal|Deployment", "Coal|Extraction", "Gas|Deployment", "Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["jp_gx_org", "jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "establishes",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute and Cabinet Order read on e-Gov (Japanese). The reference upper price, adjustment reference price, the implementation guideline (実施指針), the list of specified operators and the number of covered operators were not read. GX League facts are not verified. The 2024-01-01 snapshot status is an approximation: the Act was in force but its pricing provisions applied only from later years.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GX-ORG-FINANCE",
+      "name": "GX Acceleration Agency financial support (debt guarantees and equity investment)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee", "public_equity"],
+      "financial_forms": ["loan_guarantee", "equity"],
+      "eligible_cells": ["All|All", "Batteries|Assembly", "Green Hydrogen|Deployment", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_gx_org", "jp_meti", "jp_moe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "establishes",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Support criteria cite the pre-2025 article numbers (art. 57 for criteria, art. 23 for government capital); the current numbering after Act No. 52 of 2025 is art. 118 and art. 80. The Act text read does not state a location restriction on supported activities; geographic_scope domestic_only reflects the criteria (Japan's GX) and the decisions read (TeraWatt and SUN METALON are US-incorporated with development and production by their Japanese companies). Kyoto Fusioneering, JEPLAN and SUN METALON releases were read only for title and company overview. Whether the news page lists every decision was not checked. Capital contributions are recorded as appropriations from the budget documents.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GX-POWER-SUPPLY-ACT",
+      "name": "GX Decarbonisation Power Supply Act (2023): nuclear operating-period rules in the Electricity Business Act, state responsibilities in the Atomic Energy Basic Act and decommissioning contributions",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Nuclear|Deployment", "Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["jp_meti", "jp_nra"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_power_supply_act_2023",
+          "relation": "establishes",
+          "citation": "Act No. 44 of 2023, arts 1 (Electricity Business Act), 2 (Reactor Regulation Act), 3 (Spent Fuel Reprocessing Act), 4 (Renewable Energy Electricity Act), 5 (Atomic Energy Basic Act); Supplementary Provisions arts 1, 2, 7-13, 18",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "governs",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_reactor_regulation_act",
+          "relation": "governs",
+          "citation": "Act No. 166 of 1957 arts 1, 43-3-5, 43-3-6, 43-3-32",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_atomic_energy_basic_act",
+          "relation": "governs",
+          "citation": "Act No. 186 of 1955 arts. 1, 2, 2-2, 2-3, 3-2, 4, 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_reprocessing_act_2016",
+          "relation": "governs",
+          "citation": "Act No. 48 of 2005 arts 1, 5, 10, 11, 49, 54, 55",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutory text read in Japanese on e-Gov (current revisions); no official English translation of the amended text was read. Reactor Regulation Act art 43-3-32 (long-term facility management plans) was not re-read. Supplementary Provision article numbers of Act No. 44 of 2023 are as reproduced in the amended Acts.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-GX-RE-SUPPLY-CHAIN",
+      "name": "GX supply-chain build-out support (capital subsidies for domestic manufacturing of electrolysers, floating offshore wind equipment, perovskite solar cells, fuel cells, HVDC cables and their parts)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "supplier_development_cluster"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Components", "Green Hydrogen|Assembly", "Green Hydrogen|Components", "Solar|Assembly", "Solar|Components", "Wind|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_meti_anre"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "funds",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Objective, eligibility, amounts and targets read on MOF Climate Transition Bond sheets (PDF text extraction; project sheets legible, summary table misaligned and not used). The FY2024 sheet gives the budget-proposal amount; the FY2025 sheet gives the same figure as the FY2024 initial amount, and budget enactment dates were read on the MOF budget pages (checked 2026-12-22). Budget books (予算書) not read. METI public-offering guidelines and adoption lists (meti.go.jp) not fetched (HTTP 403); application periods and subsidy-rate details per field not read. Award details rely on the NEIS ledger. Official sources give different budget figures for this program (scope and account differ); see the limitations on its budget rows.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-H2-CFD",
+      "name": "Price-gap support for low-carbon hydrogen and ammonia supply under the Hydrogen Society Promotion Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["price_floor_cfd"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Coal|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti_anre", "jp_mlit"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_hydrogen_society_act_2024",
+          "relation": "establishes",
+          "citation": "Act No. 37 of 2024 arts 1-3, 7, 8, 10, 11, 32-34, 42; Supplementary Provisions art 2",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "governs",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "funds",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act, rule and JOGMEC pages read. Certifications other than JERA rest on search summaries of company, municipal and METI releases (enecho.meti.go.jp list of certified plans not read: HTTP 403). The 15-year envelope, GX-bond financing, budget lines, standard and reference price formula, and grant amounts were not read in a primary source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-H2-HUB-INFRA",
+      "name": "Hub (shared infrastructure) support for low-carbon hydrogen and ammonia under the Hydrogen Society Promotion Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti_anre", "jp_mlit"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_hydrogen_society_act_2024",
+          "relation": "establishes",
+          "citation": "Act No. 37 of 2024 arts 1-3, 7, 8, 10, 11, 32-34, 42; Supplementary Provisions art 2",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "governs",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Act, ordinance, JOGMEC pages and Mitsui release read. The METI list of certified hub plans, FS/FEED/infrastructure stage rules, grant amounts and budget lines were not read (meti/enecho HTTP 403). The IPS source (IEA PAMS 11645) was not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JBIC-NEXI-ENERGY-EXPORTS",
+      "name": "JBIC and NEXI export and overseas investment finance for energy (power-equipment exports, overseas energy projects and Japan-US Strategic Investment Initiative vehicles)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "insurance", "equity"],
+      "eligible_cells": ["All|All", "Batteries|Deployment", "Gas|Components", "Gas|Deployment", "Geothermal|Components", "Green Hydrogen|Deployment", "Oil|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_cao", "jp_jbic", "jp_meti", "jp_mof", "jp_nexi"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jbic_act_2011",
+          "relation": "establishes",
+          "citation": "Japan Bank for International Cooperation Act (Act No. 39 of 2011) arts 1, 11, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_nexi_act",
+          "relation": "establishes",
+          "citation": "Trade and Investment Insurance Act (Act No. 67 of 1950) arts 1, 3-4, 12, 16-2 to 16-4, 20-2, 28; Chapter 3 (arts 39-78)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "conditions",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutes read on e-Gov (current text, Japanese); JBIC and NEXI releases read in English. The JBIC releases for the Mexico CFE buyer's credits did not load, so their loan amounts are not recorded. Which intergovernmental arrangements the METI Minister has designated under NEXI Act art. 16-2 was not checked. Ledger rows were not re-checked against JBIC releases. The date JBIC began operating as a separate company (2012) and the competent ministers (JBIC Act art. 43-2) were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JBIC-STRATEGIC-INVESTMENT-FACILITY",
+      "name": "Japan Strategic Investment Facility (JBIC), including the Japan-US Strategic Investment Initiative loans and the POWERR Asia FAST Window",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion", "public_equity"],
+      "financial_forms": ["direct_loan", "equity", "insurance"],
+      "eligible_cells": ["All|All", "Gas|Deployment", "Oil|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_jbic", "jp_meti", "jp_mof", "jp_mof_filp", "jp_nexi"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jbic_act_2011",
+          "relation": "governs",
+          "citation": "Japan Bank for International Cooperation Act (Act No. 39 of 2011) arts 1, 11, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_nexi_act",
+          "relation": "governs",
+          "citation": "Trade and Investment Insurance Act (Act No. 67 of 1950) arts 1, 3-4, 12, 16-2 to 16-4, 20-2, 28; Chapter 3 (arts 39-78)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The memorandum of understanding text was not read. The expiration date is the signing deadline in the financing conditions, not a legal end date. The facility share of the FY2026 FILP lines is not stated. JBIC gives 1 October and the Cabinet Order 2 October 2025; both dates are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JETRO-SUPPLY-CHAIN-DIVERSIFICATION",
+      "name": "Overseas supply chain diversification support (subsidies for diversifying Japanese firms' production bases in ASEAN and other countries; JETRO secretariat)",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["All|All", "Batteries|Assembly", "Batteries|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use", "potential_applicability"],
+      "implementing_institutions": ["jp_jetro", "jp_meti"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jetro_act",
+          "relation": "governs",
+          "citation": "JETRO Act (Act No. 172 of 2002) arts 3, 12, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "JETRO pages and outlines read; METI pages (HTTP 403) and MOF budget documents for the FY2020 supplementary budgets were not read, so the budget amounts rest on the JETRO/METI outlines. Total amounts awarded and paid not found. No Act specific to the program was identified; it is a budget program implemented through a contribution to AMEICC.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JFC-SME-FINANCE",
+      "name": "Japan Finance Corporation Environment and Energy Measures Fund loans (GX, non-fossil energy and energy-saving windows)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["All|All", "Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["jp_jfc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jfc_act",
+          "relation": "establishes",
+          "citation": "Japan Finance Corporation Act (Act No. 57 of 2007) arts 1, 11, 64; annexed tables 1-2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Window terms read on JFC pages (current version; the SME pamphlets dated 2026-05-01 are image PDFs and were not read). Introduction dates, lending volumes and the Appended Table 1 item of the JFC Act under which each window sits were not established. funding_type filp is the institution-level source (FILP Overview 2026); per-window funding not identified.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JIC-INVESTMENT",
+      "name": "Japan Investment Corporation (JIC) investment in specified business activities",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity", "direct_loan", "loan_guarantee"],
+      "eligible_cells": ["All|All", "Batteries|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_jic", "jp_meti"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jic_act",
+          "relation": "establishes",
+          "citation": "Industrial Competitiveness Enhancement Act (Act No. 98 of 2013) arts 80-125 (esp. arts 80, 81, 101, 102, 110, 124)",
+          "legal_status": "in_force_amended",
+          "expiration": "Disposal target 2050-03-31 (art 110(2)).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "geographic_scope domestic_and_foreign reflects observed LP investments in foreign-domiciled funds; the statute aims at promoting specified business activities in Japan. The 2018 reorganisation date and the investment criteria text were not read. Whether the TeraWatt investment was made by JIC directly or through JIC Venture Growth Investments is not stated in the FILP Overview caption.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JOGMEC-GEOTHERMAL",
+      "name": "JOGMEC geothermal resource development support: surveys, survey grants, equity and debt guarantees",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "loan_guarantee", "public_data_information", "public_equity"],
+      "financial_forms": ["technical_assistance", "grant", "equity", "loan_guarantee"],
+      "eligible_cells": ["Geothermal|Deployment", "Geothermal|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "establishes",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutory functions read on e-Gov. Awards from the NEIS ledger, not re-checked against JOGMEC releases. Natural Parks guidance, capacity targets, annual budgets and survey grant recipients were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JOGMEC-MINERALS",
+      "name": "JOGMEC risk money for metal mineral exploration, mining, smelting and refining (equity and debt guarantees)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee", "public_equity"],
+      "financial_forms": ["equity", "loan_guarantee"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Refining", "Electric Vehicles|Extraction", "Electric Vehicles|Refining", "Wind|Extraction", "Wind|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "establishes",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Statutory scope source_checked on e-Gov; award list from the NEIS ledger (JOGMEC releases not re-read). JOGMEC establishment date not recorded. The IPS name's '2023 policy for stable supply of important minerals' and the 2011 USD 250m Lynas investment were not checked. The ledger files 12 JBIC copper and lithium loans under this policy id; the Atlas counts them under JPN-JBIC-NEXI-ENERGY-EXPORTS because JBIC made them. Funding sources (Energy Special Account investment, FILP industrial investment) were not identified line by line.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-JOGMEC-UPSTREAM",
+      "name": "JOGMEC risk money for oil, natural gas and coal: equity, debt guarantees, rights acquisition and geological surveys",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee", "public_data_information", "public_equity"],
+      "financial_forms": ["equity", "loan_guarantee", "technical_assistance"],
+      "eligible_cells": ["Coal|Extraction", "Gas|Extraction", "Gas|Refining", "Oil|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti_anre"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "establishes",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutory text read on e-Gov (Japanese; no official English translation of the current text was read). Award rows are from the NEIS ledger and were not re-checked against JOGMEC releases. JOGMEC selection guidelines, annual risk-money budgets and the outstanding portfolio were not read. The 60% self-developed supply target in the IPS title was not verified. The commencement date of Act No. 94 of 2026 is set by Cabinet Order; 2027-03-15 is the e-Gov placeholder, not a confirmed date.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-LTDA",
+      "name": "Long-Term Decarbonisation Power Source Auction (capacity market): 20-year fixed-cost capacity revenue for new decarbonised capacity, storage, nuclear safety investment and transitional LNG",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["market_design_reform", "price_floor_cfd"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Coal|Deployment", "Gas|Deployment", "Geothermal|Deployment", "Green Hydrogen|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_occto"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "establishes",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Read on OCCTO pages and result PDFs (layout text; some per-type awarded capacities derived from bid capacity and award rate and rounded). The program start date (2023-04-01) is the start of FY2023 from \"2023年度より開始\"; the METI institutional design documents (meti.go.jp, 403) and the OCCTO guidelines (募集要綱) were not read. Fuel of retrofit units (coal) is identified from unit names, not stated in the lists.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-NEDO-RDD-GENERAL",
+      "name": "NEDO energy and industrial technology research, development and demonstration (operating-grant projects, excluding the separately recorded multi-year funds)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["All|All", "Coal|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["jp_meti", "jp_nedo"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "establishes",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "NEDO Act text is the e-Gov version in force from 2025-06-01 (last amended by Act No. 68 of 2022). The non-fossil energy sources covered by art. 15(1)(i)(a) are defined by reference to another Act that was not read. NEDO's budget figure is self-reported and not an appropriation.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-NEXTGEN-REACTOR-RDD",
+      "name": "Next-generation reactor development: fast reactor and high-temperature gas-cooled reactor demonstration projects and support for innovative and small light-water reactors (GX budget)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission", "supplier_development_cluster"],
+      "financial_forms": ["procurement", "grant"],
+      "eligible_cells": ["Nuclear|Assembly", "Nuclear|Components", "Nuclear|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_jaea", "jp_meti_anre", "jp_mof"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "funds",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_atomic_energy_basic_act",
+          "relation": "governs",
+          "citation": "Act No. 186 of 1955 arts. 1, 2, 2-2, 2-3, 3-2, 4, 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget amounts are project-level amounts shown in the RS review sheets; the Diet appropriates by item (項), here 脱炭素成長型経済構造移行促進対策費 of the Electric Power Development Promotion Account, which also funds other projects. Reading of the RS fields: finalized amount = initial budget of the review year, requested amount = next-year request (cross-checked: the FY2025 sheet request equals the FY2026 sheet initial amount for both projects). METI budget PR documents (meti.go.jp) returned HTTP 403 and were not read. Item name: the free-text budget-purpose field of the 007143/007141 sheets reads 脱炭素成長型経済構造移行促進対策費, while the structured item of the 021358 sheet reads 脱炭素成長型経済構造移行推進対策費 (sub-item 脱炭素成長型経済構造移行推進対策費補助金); the official item name was not compared with the MOF budget document. The 021358 FY2025 supplementary amount (JPY 6.02bn) is the RS 第1次補正予算 finalized amount. The FY2025 first supplementary budget was approved on 2025-12-16.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-NUCLEAR-COST-RECOVERY",
+      "name": "Long-Term Decarbonisation Power Source Auction: contract price adjustment for post-award cost increases caused by regulation (applies to nuclear new build)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["capacity_contract", "regulatory"],
+      "eligible_cells": ["Nuclear|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["jp_meti", "jp_occto"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "governs",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "OCCTO contract terms and guidelines read (PDF text). The METI working-group material behind the rule (meti.go.jp, HTTP 403) was not read. The IPS description (recover cost increases up to 50% from the market) simplifies the caps: 0.5 times bid construction cost, 10% provider share and a 1.5 times contract price ceiling with period extension.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-NUCLEAR-FUEL",
+      "name": "Economic Security Promotion Act supply-assurance grant to Japan Nuclear Fuel Limited for expansion of uranium enrichment at Rokkasho",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Nuclear|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "funds",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Facts from the recipient release and the JOGMEC grant page; the METI certification notice and the ESPA cabinet order designating uranium were not read (METI returns 403). Amount is approximate (約100億円).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-NUCLEAR-SUPPLY-CHAIN",
+      "name": "Nuclear industrial base strengthening subsidies and the Nuclear Supply Chain Platform: supplier technology, business succession, workforce and uranium exploration support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_data_information", "supplier_development_cluster", "workforce_skills"],
+      "financial_forms": ["grant", "procurement", "coordination"],
+      "eligible_cells": ["Nuclear|Assembly", "Nuclear|Components", "Nuclear|Deployment", "Nuclear|Extraction"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti_anre"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_atomic_energy_basic_act",
+          "relation": "governs",
+          "citation": "Act No. 186 of 1955 arts. 1, 2, 2-2, 2-3, 3-2, 4, 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "IPS cites a METI English press release (meti.go.jp, HTTP 403, not read); NSCP facts come from the JAIF release. The IPS figure of about 200 platform members (2025) was not verified; JAIF stated about 400 nuclear-related companies as the target population in 2023. The RS planned end of project 021357 is FY2029; this is a planning date, not a statutory sunset, so expiration_date is left null.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-NUMO-DISPOSAL",
+      "name": "High-level radioactive waste final disposal siting process under the Final Disposal Act: NUMO literature surveys and disposal contributions",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform", "public_data_information"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_cabinet", "jp_meti", "jp_numo"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_final_disposal_act_2000",
+          "relation": "establishes",
+          "citation": "Act No. 117 of 2000 arts 1, 3-6, 11, 34, 56",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_atomic_energy_basic_act",
+          "relation": "governs",
+          "citation": "Act No. 186 of 1955 arts. 1, 2, 2-2, 2-3, 3-2, 4, 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute and NUMO publications read. The Suttsu/Kamoenai start date (2020), the Hokkaido governor's position, the Hitachiomiya start and the host-municipality grant amounts are not source-checked (secondary or IPS). Commencement of NUMO's establishment provisions within three months of promulgation (Suppl. Prov. art 1(ii)) was not dated.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-OCCTO-MASTER-PLAN",
+      "name": "OCCTO wide-area grid master plan (2023) and statutory wide-area grid development plans with grant and loan cost-recovery",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "enabling_infrastructure"],
+      "financial_forms": ["coordination", "grant", "direct_loan", "regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["jp_meti", "jp_occto"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "establishes",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_gx_power_supply_act_2023",
+          "relation": "amends",
+          "citation": "Act No. 44 of 2023, arts 1 (Electricity Business Act), 2 (Reactor Regulation Act), 3 (Spent Fuel Reprocessing Act), 4 (Renewable Energy Electricity Act), 5 (Atomic Energy Basic Act); Supplementary Provisions arts 1, 2, 7-13, 18",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_re_special_measures_act_2011",
+          "relation": "funds",
+          "citation": "Act No. 108 of 2011 arts 1, 2-2, 2-6, 2-7, 4, 7, 9, 15-2, 15-5, 31, 36, 37, 43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Read on OCCTO pages and PDFs and on e-Gov texts. The 7 trillion yen figure is a planning estimate. Grant, loan and subsidy amounts, the national-pooling of grid costs and the interconnector plan costs other than the Japan Sea route were not compiled. The first enforcement date of the RE Act grid-installation grant (art. 28) is inferred (2022-04-01).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-OFFSHORE-WIND-ACT",
+      "name": "Offshore renewable energy act: promotion zones, centralised public tenders with up to 30-year occupancy, and (from 2026) EEZ siting",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["permitting_reform", "price_floor_cfd"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti", "jp_mlit"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_offshore_wind_act_2018",
+          "relation": "establishes",
+          "citation": "Act No. 89 of 2018 arts 1, 6, 10, 13, 31-33, 49",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_re_special_measures_act_2011",
+          "relation": "conditions",
+          "citation": "Act No. 108 of 2011 arts 1, 2-2, 2-6, 2-7, 4, 7, 9, 15-2, 15-5, 31, 36, 37, 43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Legal facts read on e-Gov and House of Representatives pages. Designated zones, tender rounds, evaluation criteria (including any supply-chain criteria), the Round 1 Choshi withdrawal and any re-tendering were not checked (METI and MLIT pages not fetched). IPS targets (10 GW by 2030, 30-45 GW by 2040) are from the 2020 industry vision and are not statutory.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-OFFSHORE-WIND-INDUSTRY-VISION",
+      "name": "Offshore Wind Industry Vision (first, December 2020; second, August 2025): deployment and domestic procurement targets",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategy_or_announcement"],
+      "financial_forms": ["coordination"],
+      "eligible_cells": ["Wind|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": [],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "The vision documents themselves were not read (meti.go.jp 403); only the procurement targets as cited in MOF sheets are source-checked. Day of the first vision and council name from the IPS record.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-OIL-STOCKPILE",
+      "name": "Oil stockpiling under the Oil Stockpiling Act: national stockpile and mandatory private stocks of oil and LP gas",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["concessional_loan", "strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "regulatory", "direct_loan"],
+      "eligible_cells": ["Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling", "observed_use"],
+      "implementing_institutions": ["jp_dbj", "jp_jogmec", "jp_meti_anre"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_oil_stockpiling_act",
+          "relation": "establishes",
+          "citation": "Act No. 96 of 1975 arts 1, 4, 5, 7, 29, 31-33, 42",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "governs",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutory provisions read on e-Gov. The 2026 releases and obligation reduction rest on a secondary trade-press article and web-search summaries of METI releases (meti.go.jp returned HTTP 403); volumes and dates are ai_extracted. Annual stockpiling targets, stock levels and special-account budget lines for stockpiling were not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-PEROVSKITE-DEPLOYMENT",
+      "name": "Next-generation solar cell strategy (2024) and support for perovskite solar cell deployment (social implementation models)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "strategy_or_announcement"],
+      "financial_forms": ["grant", "coordination"],
+      "eligible_cells": ["Solar|Assembly", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["jp_meti_anre", "jp_moe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_gx_promotion_act_2023",
+          "relation": "funds",
+          "citation": "Act on Promotion of a Smooth Transition to a Decarbonised Growth-Oriented Economic Structure (Act No. 32 of 2023) arts 6-11, 27-28, 32-36, 77, 111",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2032 (令和十四年度); the Act itself has no sunset.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Subsidy facts read on MOF sheets (source-checked). Strategy date, 20 GW target, public-building procurement and any FIT/FIP category are unverified (METI pages 403; search lead only).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-RAPIDUS",
+      "name": "Financial support by the Information-technology Promotion Agency for mass production of designated high-speed information-processing semiconductors by the selected operator (Rapidus) under the 2025 IPA Act amendments",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["equity", "loan_guarantee", "direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_ipa", "jp_meti", "jp_mof_filp"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_ipa_act",
+          "relation": "establishes",
+          "citation": "Act on Facilitation of Information Processing (Act No. 90 of 1970) arts 47(1)(xiii)-(xvi), 59, 61-73",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2030; redemption by FY2050.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_ipa_act",
+          "relation": "funds",
+          "citation": "Act on Facilitation of Information Processing (Act No. 90 of 1970) arts 47(1)(xiii)-(xvi), 59, 61-73",
+          "legal_status": "in_force_amended",
+          "expiration": "Bond issuance authority ends with FY2030; redemption by FY2050.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_special_accounts_act",
+          "relation": "funds",
+          "citation": "Special Accounts Act (Act No. 23 of 2007) arts 2, 50-52, 85-88",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_filp_act",
+          "relation": "funds",
+          "citation": "Fiscal Loan Fund Act (Act No. 100 of 1951) arts 1, 10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute, Diet bill page, IPA releases and MOF documents read. The FY2026 line is from MOF's explanation of the submitted FY2026 special account budget, which the House of Councillors bill page shows passed both Houses without amendment on 2026-04-07 (checked 2026-12-22). The 10 trillion yen framework and the 400 billion yen FILP intention are announced or requested amounts, never appropriations. The Special Accounts Act amendment text was not read (its content is taken from the House of Councillors bill summary).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-RARE-METAL-STOCKPILE",
+      "name": "National rare-metal stockpile held by JOGMEC",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase"],
+      "eligible_cells": ["Batteries|Refining", "Electric Vehicles|Refining", "Wind|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["jp_jogmec", "jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "establishes",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Legal basis and function confirmed (e-Gov; JOGMEC page through a summarising fetch). Start year, metals, target days, release decision procedure, budget and holdings not found. The 2020 stockpile policy revision cited in secondary material was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-REPROCESSING-FUND",
+      "name": "Reprocessing and decommissioning contribution system: mandatory contributions by reactor operators to the Nuclear Reprocessing and Decommissioning Facilitation Organization (NuRO)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["circularity_mandate"],
+      "financial_forms": ["regulatory", "procurement"],
+      "eligible_cells": ["Nuclear|Components", "Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_nuro"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_reprocessing_act_2016",
+          "relation": "establishes",
+          "citation": "Act No. 48 of 2005 arts 1, 5, 10, 11, 49, 54, 55",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_gx_power_supply_act_2023",
+          "relation": "amends",
+          "citation": "Act No. 44 of 2023, arts 1 (Electricity Business Act), 2 (Reactor Regulation Act), 3 (Spent Fuel Reprocessing Act), 4 (Renewable Energy Electricity Act), 5 (Atomic Energy Basic Act); Supplementary Provisions arts 1, 2, 7-13, 18",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statute read on e-Gov. Contribution amounts, unit prices and the reprocessing implementation mid-term plan were not read. The Rokkasho delay is from a press summary (not verified). Base Act year is 2005, not 2016 as in the IPS name; the master authority id jp_reprocessing_act_2016 is used.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-SEMICONDUCTOR-FUNDS",
+      "name": "Support for advanced semiconductor production facilities under the 5G Promotion Act (NEDO Specified Semiconductor Fund) and the NEDO Post-5G information and communication systems R&D fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti", "jp_meti_commerce_info", "jp_nedo"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_5g_promotion_act",
+          "relation": "establishes",
+          "citation": "5G Promotion Act (Act No. 37 of 2020) arts 1, 2(4)-(5), 6, 7-12, 13-24, 29, 34; NEDO Act arts 15(xiv), 16-4, 16-5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_nedo_act_2002",
+          "relation": "funds",
+          "citation": "NEDO Act (Act No. 145 of 2002) arts 4, 6, 15, 16-3 to 16-6, 17, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Fund figures are from NEDO's FY2024 fund reports as submitted to the Diet (November 2025); FY2025 figures in them are projections. The budget vehicle behind each national payment is not stated in the reports and was not traced to budget documents, so payments are recorded as outlaid (paid into the fund), not as appropriations. Certification details other than TSMC/JASM rest on METI pages that returned HTTP 403 and are ai_extracted. The ESPA supply-assurance support for semiconductors (power semiconductors and others) is a different program and is not included here. Official sources give different budget figures for this program (scope and account differ); see the limitations on its budget rows.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-STRATEGIC-BUFFER-LNG",
+      "name": "Strategic Buffer LNG (SBL): supply assurance plan for combustible natural gas under the Economic Security Promotion Act",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["jp_meti"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_espa_2022",
+          "relation": "establishes",
+          "citation": "Act on the Promotion of Ensuring National Security through Integrated Implementation of Economic Measures (Act No. 43 of 2022) arts 2, 7-12, 13-25, 31-45, 49-59, 60-64, 65-85, 85-2 to 85-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_jogmec_act_2002",
+          "relation": "funds",
+          "citation": "JOGMEC Act (Act No. 94 of 2002) arts 3, 5, 11, 14-15, 18, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "ESPA and its Cabinet Order were read on e-Gov. All program-specific facts (certification dates, start, maximum grant, grant mechanics) come from web-search summaries of METI documents; meti.go.jp returned HTTP 403 so no METI document was read. The funding body, fund account and cargo volumes were not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-STRATEGIC-PRODUCTION-TAX",
+      "name": "Strategic sectors domestic production promotion tax credit (industrial competitiveness foundation strengthening goods)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["jp_meti", "jp_mof", "jp_nta"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_stma_strategic_production_credit",
+          "relation": "establishes",
+          "citation": "Act on Special Measures Concerning Taxation (Act No. 26 of 1957) art 42-12-6(3)-(8), (13); Industrial Competitiveness Enhancement Act (Act No. 98 of 2013) arts 2(14), 21-20, 21-22, 21-35",
+          "legal_status": "in_force",
+          "expiration": "Certification window ends 2027-03-31; credit runs up to ten years from certification.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "jp_ice_act",
+          "relation": "conditions",
+          "citation": "Industrial Competitiveness Enhancement Act (Act No. 98 of 2013) arts 1, 2(12)-(14), 21-20 to 21-35, 147",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Current STMA text read (re-read 2026-12-22: per-unit amounts, 40%/20% caps and the 75/50/25% step-down confirmed): the credit sits in art. 42-12-6 (the IPS and earlier commentary cite art. 42-12-7; the article was renumbered by a later amendment not identified). Valid_from is the commencement of Act No. 45 of 2024 (2024-09-02) taken from the e-Gov revision list for the ICE Act; the commencement Cabinet Order itself was not read. Goods listed by Cabinet Order (e.g. SAF) and the semiconductor amounts not recorded. Tax expenditure estimates and certifications not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "JPN-TSO-REVENUE-CAP",
+      "name": "Revenue-cap regulation of general transmission and distribution operators (approval of revenue outlook for wheeling tariffs)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "market_design_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["jp_meti"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "jp_electricity_business_act_1964",
+          "relation": "establishes",
+          "citation": "Electricity Business Act (Act No. 170 of 1964) arts 1, 2-12, 17-2, 18, 27-3-2, 27-3-3, 27-28-2, 27-29-2, 27-29-7, 28-4, 28-40, 28-41, 28-48 to 28-50, 28-56-2, 66-2, 97-99",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Statutory mechanism read on e-Gov. Regulatory period length, start date, approved revenue amounts, EGC review role and any grid-investment incentives in the METI guideline were not read (METI and EGC pages not fetched).",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

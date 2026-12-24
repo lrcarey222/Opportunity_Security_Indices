@@ -168,11 +168,34 @@ run_registry <- function(tech) {
   if (length(tcfg$exclude_capabilities))
     keep_ids <- setdiff(if (is.null(keep_ids)) capabilities$capability_id else keep_ids, unlist(tcfg$exclude_capabilities))
   overrides <- cs_preservation_overrides_for(overrides_all, tech)
-  pm <- cs_preservation_matrix(capabilities, links, ice_ev, overrides, auto_domains = unlist(tcfg$focal_domains),
-                               focal_dimension = pspec$focal_dimension, focal_label = pspec$focal_label,
-                               relation_label = pspec$relation_label, relation_basis = pspec$relation_basis,
-                               capability_ids = keep_ids)
+  pmat <- function(tags) cs_preservation_matrix(capabilities, links, ice_ev, overrides, auto_domains = unlist(tcfg$focal_domains),
+    focal_dimension = pspec$focal_dimension, focal_label = pspec$focal_label, relation_label = pspec$relation_label,
+    relation_basis = pspec$relation_basis, capability_ids = keep_ids, tags = tags)
+  # Draft capability-level resolution of the family tags (AI-drafted, adversarially checked, awaiting expert review);
+  # named by the technology's spec (auto only: the grid pilot has no literature links).
+  tags <- NULL
+  if (!is.null(pspec$link_capability_tags)) {
+    tag_file <- file.path(lit_dir, pspec$link_capability_tags)
+    if (!file.exists(tag_file)) stop("Missing link tag file: ", tag_file)
+    tags <- read.csv(tag_file, colClasses = "character", na.strings = "")
+    tags$capability_ids[is.na(tags$capability_ids)] <- ""
+    tag_issues <- cs_validate_link_tags(tags, links, capabilities)
+    if (nrow(tag_issues)) { print(tag_issues); stop(basename(tag_file), " has ", nrow(tag_issues), " problem(s)") }
+  }
+  pm <- pmat(tags)
   pm$name <- capabilities$name[match(pm$capability_id, capabilities$capability_id)]
+  if (!is.null(tags)) {
+    # What the draft tags change relative to pure family inheritance (cells, not scores).
+    pm0 <- pmat(NULL)
+    k <- match(paste(pm$capability_id, pm$dimension), paste(pm0$capability_id, pm0$dimension))
+    chg <- pm$link_ids != pm0$link_ids[k] | pm$evidence_status != pm0$evidence_status[k]
+    eff <- data.frame(capability_id = pm$capability_id, name = pm$name, dimension = pm$dimension,
+                      status_family_only = pm0$evidence_status[k], status_with_tags = pm$evidence_status,
+                      links_family_only = pm0$link_ids[k], links_with_tags = pm$link_ids, basis = pm$basis)[chg, ]
+    wcsv(eff, dI, "preservation_tag_effect.csv")
+    cat("Draft tags:", nrow(tags), "(link, family) pairs;", sum(tags$resolution == "specific"), "specific;",
+        sum(chg), "cells change,", sum(chg & pm$evidence_status != pm0$evidence_status[k]), "change status\n")
+  }
   wcsv(pm, dI, "preservation_matrix_long.csv")
   wide <- cs_preservation_wide(pm, dims)
   wide$name <- capabilities$name[match(wide$capability_id, capabilities$capability_id)]

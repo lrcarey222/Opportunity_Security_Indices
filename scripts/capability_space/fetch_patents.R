@@ -6,6 +6,9 @@
 #   Rscript scripts/capability_space/fetch_patents.R                 # download (cached) + build
 #   Rscript scripts/capability_space/fetch_patents.R --stage=download
 #   Rscript scripts/capability_space/fetch_patents.R --stage=build [--skip-citations]
+#   Rscript scripts/capability_space/fetch_patents.R --stage=scopes   # cached raw only: battery-stage overlay
+#     tables (counts_battery_stage_*) + a check that the core scope counts still equal counts_scope_grant_year;
+#     writes no other table and no observations (~25 min).
 # Needs USPTO_KEY (config/capability_space/module.yml api_keys$uspto). Raw zips are read in place
 # by extracting one member at a time to the R session temp dir (outside the repo), reading it in fread
 # row chunks and deleting the temp copy.
@@ -17,6 +20,8 @@ suppressPackageStartupMessages({
 args <- commandArgs(trailingOnly = TRUE)
 stage <- sub("^--stage=", "", c(grep("^--stage=", args, value = TRUE), "--stage=all")[1])
 skip_citations <- "--skip-citations" %in% args
+if (!stage %in% c("download", "build", "all", "scopes")) stop("Unknown --stage: ", stage)
+scopes_only <- stage == "scopes"
 
 root <- local({
   fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -118,8 +123,12 @@ stream_tsv <- function(zipfile, select, fun, chunk = 5e6) {
   n
 }
 
-scope <- data.table::fread(file.path(conc_dir, "patents_cpc_scope.csv"), na.strings = "")
-# Scope layers (auto rows; GRD- rows = grid pilot): longest-prefix matching runs within each layer, so a CPC
+scope_all <- data.table::fread(file.path(conc_dir, "patents_cpc_scope.csv"), na.strings = "")
+# Core scopes: longest-prefix partition per layer. Battery supply-chain stage overlay (scope_set battery_stage,
+# BSC-S1..S8): matched separately, scopes may overlap, never alters core results and never enters a layer.
+scope <- data.table::copy(cs_patents_scope_set(scope_all, "core"))
+bsc <- cs_patents_scope_set(scope_all, "battery_stage")
+# Scope layers of the core set (auto rows; GRD- rows = grid pilot): longest-prefix matching runs within each layer, so a CPC
 # row can carry one scope id per layer and overlapping rows across layers never steal codes from each other.
 scope[, layer := cs_patents_scope_layer(scope_id)]
 scope_issues <- cs_patents_scope_check(scope, scope$layer)
@@ -157,28 +166,42 @@ last_full_grant_year <- if (max(pat$grant_date) >= sprintf("%d-12-20", max_grant
 say("filing dates matched: ", sum(!is.na(pat$filing_year)), "; last complete grant year ", last_full_grant_year)
 
 # 2. CPC current: all subclasses of every utility patent + in-scope CPC rows ------------------------------
-sub_l <- list(); scope_l <- list()
+sub_l <- list(); scope_l <- list(); bsc_l <- list()
 scope_first3 <- unique(substr(scope$cpc_prefix, 1, 3))
+bsc_sub <- unique(substr(bsc$cpc_prefix, 1, 4))
 stream_tsv(zip_path("g_cpc_current.tsv.zip"), c("patent_id", "cpc_sequence", "cpc_subclass", "cpc_group", "cpc_type"), function(d) {
   pid <- cs_patents_numeric_id(d$patent_id)
   keep <- !is.na(pid) & !is.na(d$cpc_group)
   d <- d[keep]; pid <- pid[keep]
-  sub_l[[length(sub_l) + 1]] <<- unique(data.table::data.table(patent_id = pid, code = d$cpc_subclass))
+  if (!scopes_only) sub_l[[length(sub_l) + 1]] <<- unique(data.table::data.table(patent_id = pid, code = d$cpc_subclass))
+  cb <- which(substr(d$cpc_group, 1, 4) %in% bsc_sub)
+  if (length(cb)) {
+    m <- cs_patents_scope_match_all(d$cpc_group[cb], bsc)
+    if (nrow(m)) bsc_l[[length(bsc_l) + 1]] <<- unique(data.table::data.table(patent_id = pid[cb][m$row], scope_id = m$scope_id))
+  }
   cand <- which(substr(d$cpc_group, 1, 3) %in% scope_first3)
   m <- cs_patents_scope_match_layered(d$cpc_group[cand], scope, scope$layer)
   hit <- cand[m$row]
   scope_l[[length(scope_l) + 1]] <<- data.table::data.table(patent_id = pid[hit], cpc_group = d$cpc_group[hit],
     scope_id = m$scope_id, cpc_type = d$cpc_type[hit], cpc_sequence = as.integer(d$cpc_sequence[hit]))
 })
-sub_all <- unique(data.table::rbindlist(sub_l)); rm(sub_l)
-sub_all <- sub_all[patent_id %in% pat$patent_id]
+if (!scopes_only) {
+  sub_all <- unique(data.table::rbindlist(sub_l))
+  sub_all <- sub_all[patent_id %in% pat$patent_id]
+}
+rm(sub_l)
+bsc_hits <- unique(data.table::rbindlist(bsc_l))
+if (nrow(bsc_hits)) bsc_hits <- bsc_hits[patent_id %in% pat$patent_id]
+rm(bsc_l)
 sc <- data.table::rbindlist(scope_l)[patent_id %in% pat$patent_id]; rm(scope_l); invisible(gc())
 sc <- merge(sc, scope[, .(scope_id, domain, innovation_type_hint, vehicle_specific, layer)], by = "scope_id")
 in_scope <- sort(unique(sc$patent_id))   # any layer
 set_rows <- function(st) sc[layer %in% st$layers]
 set_ids <- lapply(scope_sets, function(st) sort(unique(set_rows(st)$patent_id)))
-say("CPC subclass pairs: ", nrow(sub_all), "; in-scope CPC rows ", nrow(sc), " on ", length(in_scope), " patents; by scope set: ",
-    paste0(vapply(scope_sets, function(st) paste(st$layers, collapse = "+"), ""), " ", lengths(set_ids), collapse = ", "))
+say(if (!scopes_only) paste0("CPC subclass pairs: ", nrow(sub_all), "; ") else "", "in-scope CPC rows ", nrow(sc), " on ",
+    length(in_scope), " patents; by scope set: ",
+    paste0(vapply(scope_sets, function(st) paste(st$layers, collapse = "+"), ""), " ", lengths(set_ids), collapse = ", "),
+    "; battery-stage overlay patent x scope pairs ", nrow(bsc_hits), " on ", data.table::uniqueN(bsc_hits$patent_id), " patents")
 
 # 3. Inventor countries ----------------------------------------------------------------------------------
 loc <- local({
@@ -198,12 +221,52 @@ inv <- data.table::rbindlist(inv)[patent_id %in% pat$patent_id]
 inv[is.na(country), country := "XXX"]
 shares <- cs_patents_inventor_shares(inv)
 say("inventor rows: ", nrow(inv), "; share of inventors with unknown country ", round(mean(inv$country == "XXX"), 4))
-inv_summary <- inv[, .(n_inventors = .N, inventor_countries = paste(sort(unique(country)), collapse = ";")), by = patent_id]
+if (!scopes_only)
+  inv_summary <- inv[, .(n_inventors = .N, inventor_countries = paste(sort(unique(country)), collapse = ";")), by = patent_id]
 rm(inv); invisible(gc())
 
 # 4. Counts ---------------------------------------------------------------------------------------------
 yrs_grant <- pat[, .(patent_id, year = grant_year)]
 yrs_filing <- pat[, .(patent_id, year = filing_year)]
+
+# 4a. Battery supply-chain stage overlay: counts by overlay scope and by stage (a patent counts once per scope
+# and once per stage it touches; BSC-ANY = any overlay scope), grant and filing year, plus a patent-level list.
+write_battery_stage <- function() {
+  if (!nrow(bsc_hits)) { say("battery-stage overlay: no CPC rows matched; tables not written"); return(invisible()) }
+  meta <- bsc[, .(code = scope_id, stage_id, stage, cpc_prefix, prefix_level, cpc_range_end, label, confidence)]
+  ps <- unique(bsc_hits[, .(patent_id, code = scope_id)])
+  pst <- unique(merge(ps, meta[, .(code, stage_id)], by = "code")[, .(patent_id, code = stage_id)])
+  pst <- rbind(pst, unique(pst[, .(patent_id, code = "BSC-ANY")]))
+  st_lab <- rbind(unique(meta[, .(code = stage_id, stage)]), data.table::data.table(code = "BSC-ANY", stage = "any_battery_stage_scope"))
+  cnt_bs_g <- cs_patents_count_by(ps, yrs_grant, shares)
+  cnt_st_g <- cs_patents_count_by(pst, yrs_grant, shares)
+  cnt_st_f <- cs_patents_count_by(pst, yrs_filing, shares)
+  cs_write_normalized(cfg, merge(cnt_bs_g, meta, by = "code"), SOURCE_ID, "counts_battery_stage_scope_grant_year")
+  cs_write_normalized(cfg, merge(cnt_st_g, st_lab, by = "code"), SOURCE_ID, "counts_battery_stage_grant_year")
+  cs_write_normalized(cfg, merge(cnt_st_f, st_lab, by = "code"), SOURCE_ID, "counts_battery_stage_filing_year")
+  bp <- merge(ps[, .(scope_ids = paste(sort(unique(code)), collapse = ";")), by = patent_id],
+              pst[code != "BSC-ANY", .(stage_ids = paste(sort(unique(code)), collapse = ";")), by = patent_id], by = "patent_id")
+  bp <- merge(bp, pat[, .(patent_id, grant_date, grant_year, filing_year)], by = "patent_id")
+  cs_write_normalized(cfg, bp[order(patent_id)], SOURCE_ID, "battery_stage_patents")
+  say("battery-stage overlay: ", nrow(bp), " patents; ", data.table::uniqueN(ps$code), " of ", nrow(bsc), " scopes matched; ",
+      "patents per stage (all years) ", paste(pst[, .N, by = code][order(code), paste0(code, "=", N)], collapse = ", "))
+}
+write_battery_stage()
+
+if (scopes_only) {
+  # Check that the overlay left the core scope counts unchanged (compares with the table of the last full build).
+  cnt_scope_g <- cs_patents_count_by(unique(sc[, .(patent_id, code = scope_id)]), yrs_grant, shares)
+  f_old <- cs_path(cfg, "normalized", SOURCE_ID, "counts_scope_grant_year.csv.gz")
+  if (file.exists(f_old)) {
+    old <- data.table::fread(f_old, select = c("code", "year", "country", "whole", "frac"), na.strings = "", keepLeadingZeros = TRUE)
+    cmp <- merge(old, cnt_scope_g, by = c("code", "year", "country"), all = TRUE, suffixes = c("_old", "_new"))
+    n_diff <- cmp[is.na(whole_old) | is.na(whole_new) | whole_old != whole_new | abs(frac_old - frac_new) > 1e-6, .N]
+    say("core scope counts vs existing counts_scope_grant_year: ", nrow(cmp), " cells, ", n_diff, " differ")
+  } else say("core scope check skipped: no existing counts_scope_grant_year")
+  say("done (stage=scopes)")
+  quit(save = "no")
+}
+
 cnt_total_g <- cs_patents_count_by(pat[, .(patent_id, code = "ALL")], yrs_grant, shares)
 cnt_total_f <- cs_patents_count_by(pat[, .(patent_id, code = "ALL")], yrs_filing, shares)
 cnt_sub_g <- cs_patents_count_by(sub_all, yrs_grant, shares)

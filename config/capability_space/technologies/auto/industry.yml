@@ -134,6 +134,7 @@ G3:
   countries: [USA, CHN, JPN, KOR, DEU, MEX]
   basket_prefix: "basket:"
   basket_regex: "^basket:[^:]+$"   # auto groups have no technology segment (grid ones are basket:grid:<group>)
+  basket_exclude_regex: "^basket:battery_chain_"   # battery supply-chain groups of the same concordance (Output K)
   country_colours: {USA: "#1b6ca8", CHN: "#d7301f", JPN: "#7570b3", KOR: "#1b9e77", DEU: "#666666", MEX: "#e6ab02"}
   title_rca: "Revealed comparative advantage in automotive basket groups, 1995-2024"
   title_share: "World export shares in automotive basket groups, 1995-2024"

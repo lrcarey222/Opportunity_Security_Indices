@@ -2,10 +2,10 @@
 # second empirical pilot, and no conclusion about Korea or grid power electronics should be drawn from it.
 #
 # Technology: grid equipment, the second technology pilot, data/capability_space/mappings/grid_activities.yml
-#   (no new capability ids). Output: how each requirement reuses capabilities the auto pilot already maps.
+#   (it reuses registry capabilities and adds eight). Output: how each requirement reuses capabilities the auto pilot already maps.
 # Country: Korea, added by filtering observations the acquisition scripts already hold for every country
 #   (Atlas HS92 exports, USPTO PatentsView inventor-country counts). Output: Korea vs the United States on
-#   export RCA for the pilot's product groups plus the grid power-electronics HS6 codes, and patent
+#   export RCA for the pilot's product groups plus the grid mapping's HS6 codes, and patent
 #   specialization in the CPC subclasses that the grid mapping and the auto pilot share.
 #   Plus OECD STAN (fetch_oecd_stan.R): labour productivity growth and the motor-vehicle industry's place in
 #   manufacturing, as within-country ratios against 14 OECD peers (no currency conversion).
@@ -29,7 +29,8 @@ note <- "Source: RMI NEIS Industrial Capability Space; Growth Lab Atlas (HS92); 
 # --- 1. Technology extension: capability reuse ----------------------------------------------------------
 apps <- read.csv(file.path(cs_path(cfg, "tables"), "capability_applications.csv"), colClasses = "character", na.strings = "")
 if (!any(startsWith(apps$activity_id, "GRD-"))) stop("No GRD activities in capability_applications.csv: rerun scripts/66 first.")
-reuse <- cs_capability_reuse(apps, "GRD-")
+# compared with the auto pilot (ACT-) only: the other extensions (BES, BSC, DGV, HPC, ROB) are not the pilot
+reuse <- cs_capability_reuse(apps[grepl("^(ACT|GRD)-", apps$activity_id), ], "GRD-")
 wcsv(reuse, "grid_capability_reuse.csv")
 cat("Grid equipment pilot:", nrow(reuse), "requirements;", paste(names(table(reuse$reuse)), table(reuse$reuse), collapse = ", "), "\n")
 
@@ -43,6 +44,9 @@ read_obs <- function(source_id, keep) {
 cols <- c("indicator_id", "geo_id", "classification_code", "period", "value", "status")
 atlas <- read_obs("atlas_hs92", cols)
 auto_hs <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character")
+# The auto pilot's product groups only: the battery supply-chain extension adds battery_chain_* groups to the same
+# concordance (for the trade pull); they are not part of this demonstration.
+auto_hs <- auto_hs[!startsWith(auto_hs$product_group, "battery_chain_"), ]
 gpe <- yaml::read_yaml(file.path(root, "data", "capability_space", "mappings", "grid_activities.yml"))$activities
 groups <- rbind(unique(data.frame(code = auto_hs$hs92_code, group = auto_hs$product_group)),
                 data.frame(code = unique(unlist(lapply(gpe, `[[`, "hs6"))), group = "grid equipment (GRD pilot)"))
@@ -66,7 +70,7 @@ wcsv(rca_c, "export_rca_by_group.csv")
 p1 <- ggplot(rca_c, aes(period, rca, colour = geo_id)) + geom_hline(yintercept = 1, colour = "grey60") + geom_line() +
   facet_wrap(~ group, scales = "free_y") +
   labs(title = sprintf("Extensibility demo: export RCA by product group, %s", paste(countries, collapse = " vs ")),
-       subtitle = "Same code path as the US pilot; the grid power-electronics group comes from the extension mapping file.",
+       subtitle = "Same code path as the US pilot; the grid equipment group comes from the grid mapping file.",
        x = NULL, y = "Revealed comparative advantage (1 = world average)", colour = NULL, caption = note) +
   theme_minimal(base_size = 9)
 ggsave(file.path(d, "X1_export_rca.png"), p1, width = 12, height = 7, dpi = 150, bg = "white")

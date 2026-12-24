@@ -1,4 +1,4 @@
-"actor_id","inst","fiscal_measure","amount_usd"
+"actor_id","inst","fiscal_measure","amount"
 "dod_dpa_t3","DPA Title III","obligated",250037692.03
 "doc_nist","NIST","obligated",1071384300.49
 "doe","DOE","obligated",1440645995.93

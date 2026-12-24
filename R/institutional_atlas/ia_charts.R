@@ -20,7 +20,7 @@ IA_VS_COL <- c(ai_extracted = "#d1d5db", source_checked = "#1889b0", researcher_
 IA_CARD_STD <- 6.5
 IA_CARD_WIDE <- 10
 
-IA_SOURCE <- "Source: NEIS US Industrial Policy Institutional Atlas v0.1 (AI-provisional; not researcher-verified), as of %s."
+IA_SOURCE <- "Source: NEIS %s v0.1 (AI-provisional; not researcher-verified), as of %s."
 
 ia_pt <- function(x) x / ggplot2::.pt
 
@@ -45,15 +45,20 @@ ia_theme <- function(base = 9.5, family = "", grid = c("none", "x", "y", "both")
 }
 
 ia_card <- function(plot, data, body_h, width, title, subtitle, as_of, notes = character()) {
+  title <- ia_l10n(title); subtitle <- ia_l10n(subtitle); notes <- ia_l10n(notes)
+  if (!is.null(plot$labels$x)) plot$labels$x <- ia_l10n(plot$labels$x)
   list(plot = plot, data = data, body_h = body_h, width = width, title = title, subtitle = subtitle,
-       notes = c(notes, sprintf(IA_SOURCE, as_of)))
+       notes = c(notes, sprintf(IA_SOURCE, getOption("ia.atlas_title", "US Industrial Policy Institutional Atlas"), as_of)))
 }
+
+# Shorter chart labels for a country's own names (vocab country$chart_labels, ordered list of {from, to} patterns).
+ia_chart_names <- function(comp, x) { for (r in comp$country$chart_labels %||% list()) x <- sub(r$from, r$to, x); x }
 
 ia_inst_label <- function(comp, ids) {
   I <- comp$registries$institutions
   a <- I$acronym[match(ids, I$institution_id)]
   nm <- sub(" \\(category\\)$", "", I$name[match(ids, I$institution_id)])
-  ifelse(!is.na(a), a, ifelse(!is.na(nm), nm, ids))
+  ifelse(!is.na(a), a, ifelse(!is.na(nm), ia_chart_names(comp, nm), ids))
 }
 
 # Instrument display names from config/industrial_policy/instruments.csv (ids unchanged in the data).
@@ -93,7 +98,7 @@ ia_chart_architecture <- function(comp, as_of, family = "") {
            infrastructure_regulation_deployment = "Infrastructure, regulation & deployment",
            innovation_workforce_regional = "Innovation, workforce & regional", evaluation_oversight = "Evaluation & oversight")
   I$group <- factor(grp[I$functional_group], levels = grp)
-  I$label <- ifelse(is.na(I$acronym), I$name, paste0(I$acronym, ": ", I$name))
+  I$label <- ifelse(is.na(I$acronym) | startsWith(I$name, I$acronym), I$name, paste0(I$acronym, ": ", ia_chart_names(comp, I$name)))
   I$label <- ifelse(nchar(I$label) > 40, paste0(trimws(substr(I$label, 1, 38)), "\u2026"), I$label)
   same <- !is.na(I$parent_id) & I$parent_id %in% I$institution_id &
     I$functional_group == I$functional_group[match(I$parent_id, I$institution_id)]
@@ -126,7 +131,7 @@ ia_chart_architecture <- function(comp, as_of, family = "") {
     ggplot2::geom_text(ggplot2::aes(x = x + 0.04, label = label), hjust = 0, size = ia_pt(7), family = family,
                        colour = IA_INK[["primary"]]) +
     ggplot2::scale_colour_manual(values = c(Active = IA_NEIS[["blue"]], Restructured = IA_NEIS[["orange"]],
-                                            `Other / unknown` = IA_NEIS[["grey"]]), drop = FALSE) +
+                                            `Other / unknown` = IA_NEIS[["grey"]]), drop = TRUE) +
     ggplot2::scale_x_continuous(limits = c(-0.03, 4), expand = c(0, 0)) +
     ggplot2::scale_y_continuous(expand = ggplot2::expansion(add = c(0.6, 0.6))) +
     ggplot2::labs(x = NULL, y = NULL) +
@@ -164,7 +169,13 @@ ia_chart_authorities <- function(comp, views, as_of, family = "") {
   w$basis <- factor(w$basis, levels = c("statutory_permission", "program_use", "program_use+statutory_permission"),
                     labels = c("Permitted by statute", "Used by a program (not listed as permitted)", "Permitted and used"))
   A <- comp$registries$authorities
-  w$auth <- paste0(w$authority_id, " [", A$legal_status[match(w$authority_id, A$authority_id)], "]")
+  k <- match(w$authority_id, A$authority_id)
+  w$auth <- if (is.null(comp$vocab[["country"]])) paste0(w$authority_id, " [", A$legal_status[k], "]") else {
+    ttl <- ifelse(is.na(A$title[k]), w$authority_id, A$title[k])   # country Atlases: Act titles, not ids
+    ttl <- ia_chart_names(comp, ttl)
+    ttl <- ifelse(nchar(ttl) > 62, paste0(substr(ttl, 1, 60), "\u2026"), ttl)
+    paste0(ttl, " [", gsub("_", " ", A$legal_status[k]), "]")
+  }
   w$instrument <- ia_instr_label(comp, w$instrument_id)
   w$auth <- factor(w$auth, levels = rev(sort(unique(w$auth))))
   p <- ggplot2::ggplot(w, ggplot2::aes(instrument, auth, fill = basis)) +
@@ -182,40 +193,54 @@ ia_chart_authorities <- function(comp, views, as_of, family = "") {
 }
 
 # 4. Federal financial resources by institution (tracker, by measure; never summed across measures)
-ia_chart_financial <- function(comp, fiscal, as_of, family = "") {
+# `by_inst` (optional, ia_ledger_by_institution()): money whose providing institution the ledger names goes to that institution.
+ia_chart_financial <- function(comp, fiscal, as_of, family = "", by_inst = NULL) {
   if (is.null(fiscal) || !nrow(fiscal)) return(NULL)
   r <- comp$xw$institution_program_role
   r <- r[r$actor_type == "institution" & r$role %in% c("financier", "administrator", "allocator"), c("actor_id", "program_id", "role")]
-  f <- fiscal[as.integer(fiscal$fiscal_year) %in% 2022:2025 & fiscal$fiscal_measure %in% c("obligated", "loan_principal", "tax_expenditure_revenue_loss"), ]
+  f <- fiscal[as.integer(fiscal$fiscal_year) %in% 2022:2025 & fiscal$fiscal_measure %in% c("obligated", "loan_principal", "equity_exposure", "guarantee_exposure", "tax_expenditure_revenue_loss"), ]
   if (!nrow(f)) return(NULL)
-  pf <- ia_agg(amount_usd ~ program_id + fiscal_measure, data = f, FUN = sum)
+  pf <- ia_agg(amount ~ program_id + fiscal_measure, data = f, FUN = sum)
   # attribute each program to ONE institution (financier, else administrator, else allocator; ties alphabetical)
   r <- r[order(r$program_id, match(r$role, c("financier", "administrator", "allocator")), r$actor_id), ]
   first <- r[!duplicated(r$program_id), ]
-  d <- merge(pf, first, by = "program_id")
-  d <- ia_agg(amount_usd ~ actor_id + fiscal_measure, data = d, FUN = sum)
+  named <- if (is.null(by_inst)) NULL else by_inst[as.integer(by_inst$fiscal_year) %in% 2022:2025 & by_inst$fiscal_measure %in% f$fiscal_measure, ]
+  if (!is.null(named) && nrow(named)) {
+    named <- ia_agg(amount ~ program_id + fiscal_measure + actor_id, data = named, FUN = sum)
+    taken <- ia_agg(amount ~ program_id + fiscal_measure, data = named, FUN = sum)
+    k <- match(paste(pf$program_id, pf$fiscal_measure), paste(taken$program_id, taken$fiscal_measure))
+    pf$amount <- pf$amount - ifelse(is.na(k), 0, taken$amount[k])
+    pf <- pf[pf$amount > 1, ]
+  } else named <- NULL
+  d <- merge(pf, first, by = "program_id")[c("actor_id", "fiscal_measure", "amount")]
+  if (!is.null(named)) d <- rbind(d, named[c("actor_id", "fiscal_measure", "amount")])
+  d <- ia_agg(amount ~ actor_id + fiscal_measure, data = d, FUN = sum)
   d$inst <- ia_inst_label(comp, d$actor_id)
-  d$measure <- factor(d$fiscal_measure, levels = c("obligated", "loan_principal", "tax_expenditure_revenue_loss"),
-                      labels = c("Obligations (spending)", "Loan principal (exposure, not spending)", "Tax expenditure (revenue loss)"))
-  d <- d[d$amount_usd > 0, ]
-  d <- d[order(d$measure, d$amount_usd), ]
+  lv <- c("obligated", "loan_principal", "equity_exposure", "guarantee_exposure", "tax_expenditure_revenue_loss")
+  lb <- c("Obligations (spending)", "Loan principal (exposure, not spending)", "Equity (exposure, not spending)", "Guarantees (exposure, not spending)", "Tax expenditure (revenue loss)")
+  keep <- lv %in% d$fiscal_measure
+  d$measure <- factor(d$fiscal_measure, levels = lv[keep], labels = ia_l10n(lb[keep]))
+  d <- d[d$amount > 0, ]
+  d <- d[order(d$measure, d$amount), ]
   d$key <- factor(paste(d$inst, d$measure, sep = "___"), levels = unique(paste(d$inst, d$measure, sep = "___")))
-  d$lab <- ifelse(d$amount_usd >= 1e9, sprintf("$%.1fbn", d$amount_usd / 1e9), sprintf("$%.0fm", d$amount_usd / 1e6))
-  mcol <- c(`Obligations (spending)` = IA_NEIS[["blue"]], `Loan principal (exposure, not spending)` = IA_NEIS[["orange"]],
-            `Tax expenditure (revenue loss)` = IA_NEIS[["green"]])
-  p <- ggplot2::ggplot(d, ggplot2::aes(amount_usd / 1e9, key, fill = measure)) +
+  sym <- getOption("ia.currency_symbol", "$")
+  d$lab <- ifelse(sym == "\u20a9" & d$amount >= 1e12, sprintf("%s%.1ftn", sym, d$amount / 1e12), ifelse(d$amount >= 1e9, sprintf("%s%.1fbn", sym, d$amount / 1e9), sprintf("%s%.0fm", sym, d$amount / 1e6)))
+  np <- nlevels(droplevels(d$measure)); ncol <- if (np > 3) 2 else np   # four panels in one row cut off headings and labels
+  mcol <- stats::setNames(c(IA_NEIS[["blue"]], IA_NEIS[["orange"]], IA_NEIS[["teal"]], IA_NEIS[["gold"]], IA_NEIS[["green"]])[keep], ia_l10n(lb[keep]))
+  p <- ggplot2::ggplot(d, ggplot2::aes(amount / 1e9, key, fill = measure)) +
     ggplot2::geom_col(width = 0.68) +
     ggplot2::geom_text(ggplot2::aes(label = lab), hjust = -0.12, size = ia_pt(7), family = family, colour = IA_INK[["secondary"]]) +
-    ggplot2::facet_wrap(~measure, scales = "free", ncol = 3) +
+    ggplot2::facet_wrap(~measure, scales = "free", ncol = ncol) +
     ggplot2::scale_y_discrete(labels = function(x) sub("___.*$", "", x)) +
-    ggplot2::scale_x_continuous(expand = ggplot2::expansion(mult = c(0, 0.28))) +
+    ggplot2::scale_x_continuous(expand = ggplot2::expansion(mult = c(0, 0.36))) +
     ggplot2::scale_fill_manual(values = mcol, guide = "none") +
     ggplot2::labs(x = "US$ billion (nominal, sum FY2022-FY2025)", y = NULL) +
     ia_theme(9, family, "x")
-  ia_card(p, d[c("actor_id", "inst", "fiscal_measure", "amount_usd")], body_h = 0.17 * max(table(d$measure)) + 1.1,
+  ia_card(p, d[c("actor_id", "inst", "fiscal_measure", "amount")], body_h = if (np > ncol) sum(tapply(table(d$measure), (seq_along(levels(d$measure)) - 1) %/% ncol, max)) * 0.19 + 1.9 else 0.17 * max(table(d$measure)) + 1.1,
           width = IA_CARD_WIDE, title = "Federal financial resources by institution, FY2022-FY2025",
           subtitle = "NEIS federal spending tracker attributed to Atlas programs (each program counted once, under its financier or administrator); panels are different measures and must not be added",
-          as_of = as_of, notes = "Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.")
+          as_of = as_of, notes = c("Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.",
+            if (!is.null(named)) "Where the ledger names the body that provided the money, the amount is shown under that body.", comp$country$financial_note))
 }
 
 # 5. Institutional coverage of the electro-industrial stack
@@ -252,6 +277,7 @@ ia_chart_sector_map <- function(comp, profile_id, as_of, family = "") {
   if (!nrow(d)) return(NULL)
   d <- ia_agg(program_id ~ actor_id + stage, data = d, FUN = function(x) length(unique(x)))
   names(d)[3] <- "n"
+  nostage <- length(setdiff(cells$program_id, cells$program_id[!is.na(cells$stage)]))
   d$inst <- ia_inst_label(comp, d$actor_id)
   d$stage <- factor(d$stage, levels = c(SUPPLY_CHAIN_STAGES, "All"))
   lab <- paste(S$label[S$sector_id %in% sids], collapse = " / ")
@@ -259,17 +285,24 @@ ia_chart_sector_map <- function(comp, profile_id, as_of, family = "") {
   ia_card(p, d, body_h = 0.2 * length(unique(d$inst)) + 0.5, width = IA_CARD_STD,
           title = sprintf("Institutional map: %s", lab),
           subtitle = "Programs by supply-chain stage and institution with a delivery role (formal eligibility, explicit targeting or observed use; independently sourced)",
-          as_of = as_of)
+          as_of = as_of, notes = if (nostage) sprintf("Note: %d %s mapped to the sector without a supply-chain stage and %s not shown.", nostage, if (nostage == 1) "program is" else "programs are", if (nostage == 1) "is" else "are") else character())
 }
 
 ia_committee_labels <- function(comp, ids) {
   C <- comp$registries$committees
-  short <- function(x) sub("^Committee on (the )?", "", sub(" Committee$", "", x))
+  short <- function(x) sub("^(Senate |House )?Standing Committee (on|for) (the )?", "", sub("^Committee on (the )?", "", sub(" Committee$", "", x)))
   nm <- short(C$name[match(ids, C$committee_id)])
   par <- C$parent_id[match(ids, C$committee_id)]
   pn <- short(C$name[match(par, C$committee_id)])
   nm <- ifelse(!is.na(par) & !is.na(pn), paste0(pn, ": ", sub("^Subcommittee on ", "", nm)), nm)
-  paste0(ifelse(is.na(nm), ids, nm), " (", toupper(substr(ids, 1, 1)), ")")
+  ch <- C$chamber[match(ids, C$committee_id)]
+  letter <- ifelse(is.na(ch), toupper(substr(ids, 1, 1)), toupper(substr(ch, 1, 1)))   # House / Senate / Joint
+  if (any(C$chamber %in% "House of Councillors"))   # Japan: both Houses start with "H"
+    letter <- ifelse(ch %in% "House of Councillors", "HC", ifelse(ch %in% "House of Representatives", "HR", letter))
+  if (any(C$chamber %in% "European Parliament"))   # EU: Parliament committees and Council configurations
+    { letter <- ifelse(ch %in% "European Parliament", "EP", "Council"); nm <- ifelse(C$committee_kind[match(ids, C$committee_id)] %in% "preparatory_body", sub(" of the Council$", "", C$name[match(ids, C$committee_id)]), sub("( of the)? Council$", "", nm)) }
+  if (length(unique(stats::na.omit(C$chamber))) == 1) return(ifelse(is.na(nm), ids, nm))   # one chamber: no letter needed
+  paste0(ifelse(is.na(nm), ids, nm), " (", letter, ")")
 }
 
 ia_chart_committee <- function(comp, views, what, as_of, family = "") {
@@ -302,13 +335,13 @@ ia_chart_evidence <- function(comp, as_of, family = "") {
   d$theme_label <- stats::reorder(d$theme_label, d$Freq, sum)
   cls <- c(descriptive_audit = "Descriptive / audit", causal_research = "Causal research", modelled_result = "Modelled result",
            qualitative_institutional = "Qualitative institutional", administrative_record = "Administrative record",
-           statutory_fact = "Statutory fact")
+           associational_research = "Associational research", statutory_fact = "Statutory fact")
   d$class_label <- factor(cls[d$evidence_class], levels = cls)
   p <- ggplot2::ggplot(d, ggplot2::aes(Freq, theme_label, fill = class_label)) +
     ggplot2::geom_col(width = 0.68, colour = IA_INK[["surface"]], linewidth = 0.25) +
     ggplot2::scale_fill_manual(values = c(`Descriptive / audit` = IA_NEIS[["blue"]], `Causal research` = IA_NEIS[["navy"]],
                                           `Modelled result` = IA_NEIS[["green"]], `Qualitative institutional` = IA_NEIS[["orange"]],
-                                          `Administrative record` = IA_NEIS[["grey"]], `Statutory fact` = IA_NEIS[["purple"]])) +
+                                          `Administrative record` = IA_NEIS[["grey"]], `Associational research` = IA_NEIS[["grey"]], `Statutory fact` = IA_NEIS[["purple"]])) +
     ggplot2::scale_x_continuous(expand = ggplot2::expansion(mult = c(0, 0.05))) +
     ggplot2::guides(fill = ggplot2::guide_legend(nrow = 2)) +
     ggplot2::labs(x = "Linked findings", y = NULL) + ia_theme(9.5, family, "x")
@@ -346,6 +379,8 @@ ia_chart_coverage_group <- function(comp, views, group, as_of, family = "") {
   if (is.null(v) || !nrow(v)) return(NULL)
   d <- v[v$tech %in% comp$technologies$tech, c("tech", "stage", "n_programs")]
   names(d)[3] <- "n"
+  S <- comp$program_sector_all; S <- S[S$basis %in% IA_BASIS_GROUPS[[group]] & !S$tech %in% "All" & !S$coverage_type %in% "horizontal", ]
+  nocell <- length(setdiff(S$program_id, S$program_id[!is.na(S$tech) & !is.na(S$stage)]))   # sector named, no technology or stage
   d$stage <- factor(d$stage, levels = c(SUPPLY_CHAIN_STAGES, "All"))
   ord <- c("Batteries", "Electric Vehicles", "Electric Grid", "Nuclear", "Solar", "Wind", "Green Hydrogen", "Geothermal", "Gas", "Oil", "Coal")
   d$tech <- factor(d$tech, levels = rev(ord[ord %in% d$tech]))
@@ -356,5 +391,7 @@ ia_chart_coverage_group <- function(comp, views, group, as_of, family = "") {
            indirect_potential = "Programs supporting an input the cell depends on, or broadly available programs that could apply on their terms")[[group]]
   ia_card(p, d, body_h = 0.3 * length(unique(d$tech)) + 0.6, width = IA_CARD_STD,
           title = sprintf("Sector coverage: %s", tolower(IA_BASIS_GROUP_LABEL[[group]])), subtitle = sub, as_of = as_of,
-          notes = "Note: Horizontal programs (eligibility not limited by sector) are counted separately and not spread across cells. Inherited NEIS Industrial Policy Strength mappings are excluded.")
+          notes = paste0("Note: Horizontal programs (eligibility not limited by sector) are counted separately and not spread across cells. Inherited NEIS Industrial Policy Strength mappings are excluded.",
+            if (nocell) sprintf(" %d %s to a sector but no technology and stage (for example critical minerals in general) and %s not shown.", nocell, if (nocell == 1) "program is mapped" else "programs are mapped", if (nocell == 1) "is" else "are") else "",
+            if (group == "observed" && !is.null(comp$country$observed_use_note)) paste0(" ", comp$country$observed_use_note) else ""))
 }

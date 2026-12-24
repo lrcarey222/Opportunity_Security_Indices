@@ -29,7 +29,7 @@ Built by `Rscript scripts/capability_space/diag_occupations.R --technology=grid`
   - ACS: appliances (0.91), instruments (0.76), electronic components (0.73).
   - O*NET profiles: computers_datacenter (0.58), rail_equipment (0.57), instruments (0.56).
   - Rank agreement: rho 0.8 for OEWS vs each ACS method (only 5 common sectors); 0.47 for ACS vs O*NET (18 sectors).
-- Validation: 34 of the 38 grid capabilities have scored occupations. The other 4 are manifestations with no O*NET elements: CAP-DES-003-grid-inverter, CAP-DES-011-sf6-free, CAP-PRO-007-transformer-core and CAP-PRO-010-goes. On average, 36% of curated SOC codes are in the top 15, and the median curated code sits at the 96th percentile. 5 capabilities have no overlap.
+- Validation: 34 of the 38 grid capabilities have scored occupations. The other 4 are manifestations with no O*NET elements: CAP-DES-003-grid-inverter, CAP-DES-011-sf6-free, CAP-PRO-007-transformer-core and CAP-PRO-012-goes. On average, 36% of curated SOC codes are in the top 15, and the median curated code sits at the 96th percentile. 5 capabilities have no overlap.
 - C8: NAICS 3353 is 0.10% of all OEWS employment. Among top-scored occupations with published cells, its share ranges from 0.02% to 2.7% (electrical engineers). 234 of 421 occupation rows are NA because the 3353 cell is suppressed.
 
 **What this does not show.** Employment is not capability. O*NET ratings are national occupation averages. Relatedness shows potential overlap, not whether workers can move. Nothing here supports a policy conclusion.

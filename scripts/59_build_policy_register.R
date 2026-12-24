@@ -4,7 +4,7 @@
 # Reads
 #   --nipo     GTA NIPO workbook (xlsx); entries from advanced economies announced since --start are grouped into policies
 #   data/reference/policy_register/   nipo_policy_families.csv, nipo_policy_names.csv, nipo_policy_novelty.csv,
-#              us_tax_expenditure_map.csv, policy_links_manual.csv
+#              us_tax_expenditure_map.csv, ledger_programme_map.csv, policy_links_manual.csv
 #   data/reference/industrial_policy/<set>/records.yml, nipo_screen.csv and nipo_screen_register.csv (IPS records and
 #              their NIPO links; the second screen holds the register's policies, scripts/utils/ips_register_screen.py)
 #   --ips-dir  IPS outputs (<set>/policy_scores.csv from scripts/44)
@@ -77,8 +77,13 @@ st$policy_id <- nipo_units$policy_id[match(st$policy_key, nipo_units$policy_key)
 ips_ref <- file.path(repo_root, "data", "reference", "industrial_policy")
 sets <- basename(list.dirs(ips_ref, recursive = FALSE))
 sets <- sets[file.exists(file.path(ips_ref, sets, "records.yml"))]
+ips_yaml <- lapply(stats::setNames(sets, sets), function(s) yaml::read_yaml(file.path(ips_ref, s, "records.yml"))$records)
+ips_techs <- unique(do.call(rbind, lapply(unlist(unname(ips_yaml), recursive = FALSE), function(r) {
+  t <- unique(vapply(r[["mappings"]], function(m) as.character(m[["tech"]]), character(1)))
+  if (length(t)) data.frame(policy_id = r[["policy_id"]], tech = t, stringsAsFactors = FALSE)
+})))
 records <- do.call(rbind, lapply(sets, function(s) {
-  y <- yaml::read_yaml(file.path(ips_ref, s, "records.yml"))$records
+  y <- ips_yaml[[s]]
   if (!length(y)) return(NULL)
   g <- function(r, k) { v <- r[[k]]; if (is.null(v)) NA_character_ else as.character(v)[1] }
   data.frame(set = s, policy_id = vapply(y, g, "", "policy_id"), policy_name = vapply(y, g, "", "policy_name"),
@@ -146,7 +151,15 @@ ledger_map <- do.call(rbind, lapply(ledger_files, function(f) {
   t <- t[order(t$program, -t[[3]]), ]; t <- t[!duplicated(t$program), ]
   data.frame(country = iso, program = t$program, policy_id = t$policy_id, stringsAsFactors = FALSE)
 }))
-attr_rows <- pr_attribute_funding(fiscal2, ledger_map, rd(file.path(ref, "us_tax_expenditure_map.csv")), unique(records$policy_id))
+# Reviewed links from ledger programmes to IPS records, for ledgers whose rows carry no IPS id.
+prog_map <- rd(file.path(ref, "ledger_programme_map.csv"))
+bad_map <- setdiff(prog_map$policy_id, records$policy_id)
+if (length(bad_map)) stop("ledger_programme_map.csv names unknown IPS records: ", paste(bad_map, collapse = ", "))
+unused_map <- setdiff(seq_len(nrow(prog_map)), pr_match_programmes(fiscal2, prog_map))
+if (length(unused_map)) warning("ledger_programme_map.csv rows matching no programme: ",
+                                paste(prog_map$country[unused_map], prog_map$program_regex[unused_map], collapse = "; "))
+attr_rows <- pr_attribute_funding(fiscal2, ledger_map, rd(file.path(ref, "us_tax_expenditure_map.csv")), unique(records$policy_id),
+                                  prog_map, ips_techs)
 funding <- pr_funding_by_policy(attr_rows, years = window)
 
 fund_units <- unique(attr_rows[grepl("^(FUND|AGG)-", attr_rows$policy_id), c("policy_id", "program", "country", "source")])

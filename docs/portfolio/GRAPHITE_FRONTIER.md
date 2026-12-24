@@ -4,6 +4,8 @@
 
 > **2026-12-12 correction.** 45X now follows current law (P.L. 119-21: 10% of costs at full rate to 2029, phased down 2030–32, about 3.5 full-year equivalents). The tax cost is now counted only for those years, not for the 15-year CfD. All `pilot_graphite_*` datasets were rebuilt and rerun, and their costs fell by 2–4%. For example, 80% by 2035 with central learning and allied access went from $23.4bn to $22.8bn; G80_2035 without learning went from $28.7bn to $27.8bn. The tables below keep the earlier values; `outputs/portfolio/pilot_graphite_*/scenario_summary.csv` has the current ones.
 
+> **2026-12-22 correction.** Four changes in the shared plant builder raise graphite costs: a contract now pays its price for 15 years, not the plant's whole life; plants started together no longer share learning (later plants learn through a second wave); 45X follows the calendar from each plant's first year of production; and additionality is measured against no programme. Only the four `_learn-central_allied-central` datasets the battery chain reads were rebuilt. The tables below, and the other `pilot_graphite_*` datasets and outputs, predate this. The first synthetic plant's strike is now about $12,900/t and the first natural plant's about $7,800/t.
+
 ## Set-up
 
 - **Question.** What is the minimum federal cost (PV, 3%) of keeping a share of US cell-plant anode-graphite demand supplied if China's supply is cut off, by 2030 or by 2035?

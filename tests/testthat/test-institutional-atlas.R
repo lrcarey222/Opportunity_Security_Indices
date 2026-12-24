@@ -183,12 +183,12 @@ test_that("fiscal attribution flags shared lines and never sources exposure from
   expect_true(all(fis$fiscal_measure %in% c("obligated", "outlaid")))
   shared <- fis[fis$fiscal_measure == "obligated" & fis$shared, ]
   expect_setequal(shared$program_id, c("US-DOE-LPO-1706", "US-IRC-45X"))
-  expect_equal(sum(fis$amount_usd[fis$fiscal_measure == "obligated" & !fis$shared]), 0)
+  expect_equal(sum(fis$amount[fis$fiscal_measure == "obligated" & !fis$shared]), 0)
   tx <- data.frame(edition = c("FY2026", "FY2027", "FY2027"), table = "revenue_loss", fiscal_year = c("2024", "2025", "2026"),
                    first_year = c("TRUE", "TRUE", "FALSE"), provision = "45X", amount = c("1", "2", "3"),
                    tech = "Batteries", stage = "Components", stringsAsFactors = FALSE)
   fis <- ia_program_fiscal(comp, list(file_b = NULL, awards = NULL, tax = tx))
-  expect_equal(sort(fis$amount_usd), c(1, 2, 3))
+  expect_equal(sort(fis$amount), c(1, 2, 3))
   expect_true(all(fis$fiscal_measure == "tax_expenditure_revenue_loss"))
 })
 
@@ -257,8 +257,8 @@ test_that("registry funding counts a line once when both programs.yml and the cr
                    stringsAsFactors = FALSE)
   f <- ia_registry_funding(inp$programs, xa)
   ap <- f[f$program_id == "US-DOE-LPO-1706" & f$fiscal_measure == "appropriated", ]
-  expect_equal(sum(ap$amount_usd), 5e9)
-  expect_equal(sum(f$amount_usd[f$program_id == "US-DOE-LPO-1706" & f$fiscal_measure == "loan_authority"]), 2.5e11)
+  expect_equal(sum(ap$amount), 5e9)
+  expect_equal(sum(f$amount[f$program_id == "US-DOE-LPO-1706" & f$fiscal_measure == "loan_authority"]), 2.5e11)
 })
 
 test_that("sectors without a stage list match every stage of their technologies", {

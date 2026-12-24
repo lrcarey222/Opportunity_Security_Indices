@@ -834,7 +834,7 @@ inputs:
   required_by:
   - scripts/10_build_themes.R
 - id: gta_nipo
-  path: GTA NIPO - February 2026.xlsx
+  path: GTA NIPO - January 2027.xlsx
   pattern: ^GTA NIPO - .*\.xlsx$
   resolve: newest
   source_type: manual
@@ -842,7 +842,7 @@ inputs:
   url: https://www.globaltradealert.org/
   cadence: monthly
   owner: lcarey@rmi.org
-  vintage: February 2026
+  vintage: January 2027 (entries announced to 14 December 2026)
   licence: subscription
   staged_from: sharepoint
   required_by:
@@ -968,6 +968,8 @@ inputs:
   - scripts/40_build_index_vintages.R
   - scripts/87_export_sector_data.R
   - scripts/paper/fig_es.R
+  - scripts/capability_space/fetch_minerals.R
+  - scripts/capability_space/diag_battery_chain.R
 - id: iea_ev_outlook
   path: EV data by country 2026.csv
   pattern: ^EV data by country \d{4}\.csv$|^IEA_EVDataExplorer\d{4}\.xlsx$

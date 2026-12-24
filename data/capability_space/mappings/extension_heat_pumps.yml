@@ -1,0 +1,133 @@
+# STATUS: DRAFT. AI-drafted (Claude, 2026-12-20). NOT REVIEWED: needs expert review before any result built on it
+# is reported.
+# Purpose: a third technology, heat pumps and HVAC equipment, mapped onto the EXISTING capability registry so the
+# module can measure "option value": how much of this technology's requirements US auto-anchored capabilities
+# already supply. No new capability is defined here. Activity ids use the HPC prefix so they never collide with the
+# auto pilot (ACT-) or the grid equipment pilot (GRD-).
+# Structure copies pilot_activities.yml. Field values come from config/capability_space/vocab.yml
+# (requirement_nature, essentiality, ice_ev_relation, mapping_basis, confidence) and are already used in the other
+# mapping files. ice_ev is not_vehicle_specific throughout: none of these requirements is vehicle-specific.
+# Requirements with no adequate existing capability are NOT forced onto one; they are listed under
+# unmapped_requirements at the end (scripts/66 reads only `activities:`, so that key is ignored by the build).
+# Confidence is deliberately conservative. Evidence strings are engineering statements about the activity, not
+# claims about US capability.
+#
+# Codes: naics = NAICS 2017; hs6 = HS6 (dictionary rows in data/reference/electro_industrial_hs6_dictionary.csv
+# where they exist). Refrigeration and air-conditioning compressors are classified in NAICS 333415, NOT in 333912
+# (air and gas compressors), so 333912 is deliberately absent. osi_technology is [] because the OSI energy
+# HS6 master has no heat-pump technology; the AIB nodes are those of SC-HEAT (config/aib_strategic_compacts.yml)
+# plus the motor, converter and controller nodes the activities draw on.
+technology: heat_pumps
+activities:
+
+- id: HPC-01
+  name: Heat pump and HVAC system design and refrigerant-circuit engineering
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: [heat-pumps-and-ac-units]
+  # 333415 is the producing industry (design is done in-house by HVAC OEMs); 541330 (engineering services) is far
+  # broader than this activity.
+  naics: ["333415", "541330"]
+  hs6: []
+  requires:
+    - {cap: CAP-DES-006, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Sizing the vapour-compression cycle (compressor displacement, evaporator and condenser area, expansion device) and the defrost strategy is thermal-system design; the capability definition names heat pumps."}
+    - {cap: CAP-SFT-004, nature: software_controls, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Cycle simulation and coil/airflow CFD are used to size components and cut the number of physical prototypes."}
+    - {cap: CAP-TST-004, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: medium, evidence: "Rated capacity and seasonal efficiency must be measured under standard test procedures (AHRI 210/240, AHRI 550/590) in psychrometric or calorimeter rooms, and units listed to UL/IEC 60335-2-40."}
+    - {cap: CAP-TST-003, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: official_classification_text, confidence: low, evidence: "Mildly flammable A2L refrigerants (R-32, R-454B) require refrigerant-leak detection, charge limits and ignition-risk assessment under UL 60335-2-40; the registry capability centres on crash and thermal runaway, so the fit is partial."}
+
+- id: HPC-02
+  name: Compressor and motor manufacturing (hermetic rotary and scroll compressors, fan motors)
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: [refrigeration-and-heat-pump-compressors, electric-motors]
+  # 333415 is the industry that makes refrigeration compressors but is broader (it is the whole AC/refrigeration
+  # equipment industry). 335312 (all motors and generators) is broader than HVAC fan and compressor motors.
+  naics: ["333415", "335312"]
+  # 841430 is the compressor line (all refrigerating equipment, not only heat pumps). 850140 (single-phase AC motors)
+  # and 850131 (DC motors <= 750 W, incl. EC/BLDC fan motors) are broader than HVAC motors.
+  hs6: ["841430", "850140", "850131"]
+  requires:
+    - {cap: CAP-DES-001, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Compression-mechanism design (scroll involute geometry, rolling-piston rotary, bearings, discharge valves) is mechanism design for wear, fatigue and leakage."}
+    - {cap: CAP-DES-004, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Variable-speed compressors use permanent-magnet (BLDC/PMSM) motors sealed inside the refrigerant shell; motor efficiency across the speed range drives seasonal efficiency."}
+    - {cap: CAP-PRO-005, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Scroll wraps, rotary cylinders, rollers and crankshafts are machined to micrometre clearances that set volumetric efficiency and internal leakage."}
+    - {cap: CAP-PRO-007, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Lamination stamping and stacking, stator winding, rotor magnet insertion and varnish impregnation for compressor and fan motors use the same process families as traction motors."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Hermetic shells are welded closed and suction and discharge tubes brazed to the shell; joints must stay leak-tight under refrigerant pressure for the product life."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Compressor life depends on statistical control of machined clearances, internal cleanliness (particulates, moisture) and leak rate."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "End-of-line hi-pot, insulation-resistance and winding tests of the hermetic motor."}
+
+- id: HPC-03
+  name: Variable-speed drives and unit controls for heat pumps
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: [static-converters-and-inverters, automatic-controllers]
+  # 335314 (relay and industrial control, which includes motor drives) and 334512 (automatic environmental controls,
+  # incl. thermostats and HVAC controls) are both broader than heat-pump drives and controllers.
+  naics: ["335314", "334512"]
+  # 850440 (all static converters) and 903289 (all automatic regulators) are far broader than this activity;
+  # 903210 is thermostats (incl. appliance thermostats). Drives built into an outdoor unit trade inside 8415/8418.
+  hs6: ["850440", "903289", "903210"]
+  requires:
+    - {cap: CAP-DES-003-industrial-drive, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Inverter-driven compressors and EC fans need variable-frequency drives with sensorless permanent-magnet motor control, power-factor-correction front ends and EMC filtering."}
+    - {cap: CAP-SCI-003, nature: design_knowledge, need: substitutable, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Drives use merchant IGBT or MOSFET intelligent power modules; device knowledge informs derating and thermal margins but the devices are bought in."}
+    - {cap: CAP-SFT-001, nature: software_controls, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Unit-controller firmware runs superheat control through electronic expansion valves, compressor speed modulation, defrost logic and compressor protection in real time."}
+    - {cap: CAP-SYS-002, nature: design_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Indoor and outdoor controllers, drive, sensors and thermostat must share a communication architecture (proprietary bus, Modbus/BACnet, demand-response signals)."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Drive and controller boards are populated, conformally coated, wired and electrically tested before fitting to the unit."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Drive end-of-line test plus thermal-cycling and EMC (conducted and radiated emission) qualification."}
+
+- id: HPC-04
+  name: Heat exchanger (coil) fabrication
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: [heat-pumps-and-ac-units]
+  # Most HVAC coils are made inside 333415 by unit makers; 332410 (power boiler and heat exchanger) is broader and
+  # mostly industrial process heat exchangers.
+  naics: ["333415", "332410"]
+  # 841950 is the HS2012/HS2017 heat-exchange-unit line; HS2022 split it into 841951 (fluoropolymer) and 841959
+  # (other), so 841959 is listed as the HS2022 successor. Both cover all heat exchangers, not only HVAC coils.
+  # 841590 and 841899 are parts of AC and refrigerating equipment (coils trade there too, mixed with other parts).
+  hs6: ["841950", "841959", "841590", "841899"]
+  requires:
+    - {cap: CAP-DES-006, nature: design_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Fin-and-tube and microchannel coil design trades heat-transfer area against air-side pressure drop, refrigerant distribution across circuits and frosting behaviour."}
+    - {cap: CAP-MFG-001, nature: production_equipment, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Coil fins are produced from thin aluminium strip on high-speed progressive fin presses."}
+    - {cap: CAP-EQP-002, nature: production_equipment, need: substitutable, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Fin dies and tube-expansion tooling are precision progressive tooling, commonly bought from specialist die makers."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Return bends are brazed to expanded hairpin tubes, and all-aluminium microchannel coils are controlled-atmosphere brazed, the same process used for automotive radiators and condensers; braze quality sets leak rate."}
+    - {cap: CAP-SCI-002, nature: materials_knowledge, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Galvanic corrosion between copper tube and aluminium fin, and fin coatings, determine coil life in outdoor and coastal service."}
+
+- id: HPC-05
+  name: High-volume unit assembly, refrigerant charging and end-of-line testing
+  scope: not_vehicle
+  osi_technology: []
+  aib_nodes: [heat-pumps-and-ac-units]
+  naics: ["333415"]
+  # 841861 (heat pumps other than 8415 machines) and 841581 (reversible heat pumps) are the heat-pump lines;
+  # 841582 and 841510 also cover cooling-only air conditioners, so they are broader than heat pumps.
+  hs6: ["841861", "841581", "841582", "841510"]
+  requires:
+    - {cap: CAP-MFG-002, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: high, evidence: "Split and packaged units are built on paced assembly lines with standard work and in-station quality checks."}
+    - {cap: CAP-PRO-001, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Line balancing and takt design for mixed-model unit lines with many capacity variants."}
+    - {cap: CAP-PRO-009, nature: process_knowledge, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "In-line brazing of the refrigerant piping that joins compressor, coils, valves and accumulator."}
+    - {cap: CAP-MFG-003, nature: skilled_labor, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Wiring of compressor, fan motors, drive and controller, with electrical-safety discipline."}
+    - {cap: CAP-TST-002, nature: testing_qualification, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "End-of-line hi-pot and ground-continuity tests and a powered run test of each unit."}
+    - {cap: CAP-MFG-004, nature: organizational_routine, need: essential, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Quality systems control braze quality, leak rate, residual moisture and charge accuracy, the main causes of field failures."}
+    - {cap: CAP-EQP-003, nature: production_equipment, need: complementary, ice_ev: not_vehicle_specific, basis: engineering_literature, confidence: medium, evidence: "Automated evacuation and charging stations, robotic brazing and automated leak detection integrated into the line."}
+    - {cap: CAP-SCN-003, nature: supplier_network, need: complementary, ice_ev: not_vehicle_specific, basis: expert_judgement, confidence: low, evidence: "Seasonal demand peaks require build-ahead inventory and sequenced inbound supply of coils, compressors and drives."}
+
+# Requirements no existing capability adequately covers. Listed instead of being forced onto a near miss; each is a
+# candidate for a new capability or manifestation if review confirms it matters for option value.
+unmapped_requirements:
+  - activity: HPC-01
+    need: "Refrigerant and lubricant knowledge: thermophysical properties, low-GWP refrigerant selection (A2L, R-290, CO2 transcritical), oil miscibility and material compatibility"
+    nearest_existing_cap: CAP-SCI-002
+    why_not_covered: "CAP-SCI-002 covers solid engineering materials (metals, polymers, composites, magnetic materials), not working fluids; CAP-DES-006 uses refrigerant data but does not cover refrigerant chemistry or the refrigerant transition."
+  - activity: HPC-02
+    need: "Compressor tribology and lubrication in a refrigerant atmosphere (oil circulation, boundary lubrication of scroll tips and bearings)"
+    nearest_existing_cap: CAP-DES-001
+    why_not_covered: "CAP-DES-001 covers structural and mechanism design for strength and durability; no registry capability covers tribology or lubrication in a refrigerant-oil environment."
+  - activity: HPC-04
+    need: "Leak testing and pressure-integrity verification of refrigerant circuits (helium or hydrogen tracer leak detection, pressure and burst testing)"
+    nearest_existing_cap: CAP-TST-002
+    why_not_covered: "CAP-TST-002 is electrical, electrochemical and power-device testing and CAP-TST-001 is dimensional metrology; neither covers tracer-gas leak detection or pressure testing."
+  - activity: HPC-05
+    need: "Refrigerant handling in production: vacuum dehydration, accurate charging and ignition-safe handling of flammable refrigerants in the plant"
+    nearest_existing_cap: CAP-PRO-001
+    why_not_covered: "CAP-PRO-001 is generic line and work design; no capability covers refrigerant evacuation and charging processes or flammable-refrigerant plant safety."

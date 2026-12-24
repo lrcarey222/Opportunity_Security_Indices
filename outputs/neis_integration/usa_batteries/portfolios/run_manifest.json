@@ -1,0 +1,66 @@
+{
+  "inputs_id": "ni-d85475ed09b2",
+  "solver": "HiGHS",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "runs": 91,
+  "not_solved": 0,
+  "time_limited": 0,
+  "tables": [
+    {
+      "file": "runs.csv",
+      "md5": "md5:45ab06814847f7520c1a5a45d3b536a8"
+    },
+    {
+      "file": "stages.csv",
+      "md5": "md5:fcd9a359e0d12ec607e3b89a0b1f605f"
+    },
+    {
+      "file": "projects.csv",
+      "md5": "md5:c3b963b93b15dcfc2925c70a7134fb03"
+    },
+    {
+      "file": "packages.csv",
+      "md5": "md5:af2b783139e501b1a5d24d56f76183e9"
+    }
+  ],
+  "engine": {
+    "R/portfolio/pm_analysis.R": "md5:b1bd6cc1d98b5554e4c90567ae86dee3",
+    "R/portfolio/pm_build.R": "md5:134f5399f99ca5c33a65e2e89f9ebc6d",
+    "R/portfolio/pm_charts.R": "md5:bfcc08f0bf9a45421a98f02a23756018",
+    "R/portfolio/pm_data.R": "md5:d23f2111004ecaa0cc2c0cbc81e07bdc",
+    "R/portfolio/pm_econ.R": "md5:becf147d1d7f4c8177e951f7fd223c1c",
+    "R/portfolio/pm_inputs.R": "md5:f1b6fc98e8b1b6dda1e452be21719e1d",
+    "R/portfolio/pm_model.R": "md5:f12f2b85f21d38f0fdd4402fbb942861",
+    "R/portfolio/pm_naatbatt.R": "md5:cc14c50d2453f114ee02e16a221238ac",
+    "R/portfolio/pm_outcomes.R": "md5:08cfabd5cee10288d086dd2a14c3a51f",
+    "R/portfolio/pm_pilot.R": "md5:0e6a99e8907417867668ab1c820ed288",
+    "R/portfolio/pm_scenario.R": "md5:430b4f4b32d03e38ae067bdca57ff42a",
+    "R/portfolio/pm_solve.R": "md5:316b0836e69ae3f7e6c5cda883cb2a92",
+    "R/portfolio/pm_trade.R": "md5:29391141a289a782c6a155b047b1e091",
+    "scripts/59_build_portfolio_graphite_dataset.R": "md5:feff85ad79aac65de250cfe14d4c64c6",
+    "scripts/61_build_portfolio_battery_chain.R": "md5:53483d77eb5ef149f142c7b747273eac",
+    "config/portfolio/pilot_us/battery_chain_scenarios.yml": "md5:4b211e12e29af5532826da170e33d3cc",
+    "outputs/portfolio/pilot_us/graphite/graphite_demand_paths.csv": "md5:b2d51718b5f6998a7b2e9cd64f92505c",
+    "outputs/portfolio/pilot_us/graphite/us_graphite_import_split_2024.csv": "md5:b114340e2d777c6a2ee6e5c4582bfcbd"
+  },
+  "functions": {
+    "R/neis_integration/ni_contract.R:ni_or": "md5:b26440fa7f352ab56776447569f0322d",
+    "R/neis_integration/ni_contract.R:ni_num": "md5:ff26e1bab918142f5c34f164400a89d2",
+    "R/neis_integration/ni_evaluate.R:ni_portfolio_options": "md5:5c2d66149f324af582bd4d33dfc4547e",
+    "R/neis_integration/ni_evaluate.R:ni_set": "md5:7837d7d0beaf1c081786765755247125",
+    "R/neis_integration/ni_evaluate.R:ni_scenario": "md5:5529e77184976d9082e21a2755018e35",
+    "R/neis_integration/ni_evaluate.R:ni_read_run": "md5:d9a1a24831c7f1f0997f0a3dcfea24a6",
+    "R/neis_integration/ni_institutions.R:ni_law_terms": "md5:df3ef873193c4d00b682847c30d9c66e",
+    "R/neis_integration/ni_institutions.R:ni_existing_law_inputs": "md5:e41c2c0f4f1480bc71dda2a1580c6582",
+    "R/neis_integration/ni_institutions.R:ni_family_of": "md5:ae31175ee9ed0bb0312ff04e38fd7ac6",
+    "R/neis_integration/ni_capability.R:ni_learning_override": "md5:b910207633a1e82c3aedf7026fa9c6bb",
+    "R/neis_integration/ni_diagnosis.R:ni_partner_graphite": "md5:fadeb5b279914486ae046a39acfe385f",
+    "scripts/neis_integration/_common.R:ni_pam_copy": "md5:ca3049c7d508c96fedec81c940e954cc",
+    "scripts/neis_integration/_common.R:ni_write_override": "md5:0e6e26c065b18acffd26d7b13f6ca8c8",
+    "scripts/neis_integration/_common.R:ni_pam_script": "md5:6ec89ca20d00c3727ada76aee9e6de53",
+    "scripts/neis_integration/_common.R:ni_pam_load": "md5:b7460fa88d71be25c737b161eb361779"
+  },
+  "made_from": {
+    "scripts/neis_integration/02_run_portfolios.R": "md5:3ed2384844a1e8c53410c06009f44237"
+  }
+}

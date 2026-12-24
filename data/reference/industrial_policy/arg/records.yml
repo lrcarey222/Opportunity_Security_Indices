@@ -12,7 +12,7 @@ records:
     policy_name: "Large Investment Incentive Regime (RIGI, Law 27.742 of 2024): 30 years of tax, customs and FX stability, 25% income tax and accelerated depreciation for projects over USD 200m; approved for lithium, copper, oil, gas export pipeline and LNG projects"
     source_database: gta_nipo
     source_ids: ["Law 27.742 (Ley Bases), Title VII"]
-    nipo_ids: [138391, 144085, 145006, 145827, 145828, 149107, 154290, 156081, 156248, 156953, 157765, 158053, 158213, 159201, 161097, 161658, 161899, 162676]
+    nipo_ids: [138391, 144085, 145006, 145827, 145828, 149107, 154290, 156081, 156248, 156953, 157765, 158053, 158213, 159201, 161097, 161658, 161899, 162676, 163131]
     announcement_date: 2024-07-08
     status: in_force
     instrument_type_raw: "investment tax credit"

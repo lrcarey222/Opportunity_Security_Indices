@@ -97,25 +97,6 @@ entry_id,decision,record_id,reason
 121523,programme,BRA-TARIFFS-CLEANTECH,
 123318,excluded,,"Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments"
 123319,excluded,,"Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments"
-128652,programme,BRA-BNDES-RENEWABLES-LC,
-128654,programme,BRA-BNDES-RENEWABLES-LC,
-128656,programme,BRA-BNDES-RENEWABLES-LC,
-128658,programme,BRA-BNDES-RENEWABLES-LC,
-128660,programme,BRA-BNDES-RENEWABLES-LC,
-128662,programme,BRA-BNDES-RENEWABLES-LC,
-128664,programme,BRA-BNDES-RENEWABLES-LC,
-128666,programme,BRA-BNDES-RENEWABLES-LC,
-128668,programme,BRA-BNDES-RENEWABLES-LC,
-128670,programme,BRA-BNDES-RENEWABLES-LC,
-128672,programme,BRA-BNDES-RENEWABLES-LC,
-128674,programme,BRA-BNDES-RENEWABLES-LC,
-128704,excluded,,"Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments"
-128706,programme,BRA-BNDES-RENEWABLES-LC,
-128708,programme,BRA-BNDES-RENEWABLES-LC,
-128714,programme,BRA-BNDES-RENEWABLES-LC,
-128716,programme,BRA-BNDES-RENEWABLES-LC,
-128718,programme,BRA-BNDES-RENEWABLES-LC,
-128720,programme,BRA-BNDES-RENEWABLES-LC,
 128738,programme,BRA-TRANSMISSION-AUCTIONS,
 128754,programme,BRA-TRANSMISSION-AUCTIONS,
 128758,programme,BRA-TRANSMISSION-AUCTIONS,
@@ -183,6 +164,7 @@ entry_id,decision,record_id,reason
 150225,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 150344,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
 150345,programme,BRA-MOVER,
+150672,programme,BRA-ADCVD-PIPES,
 150719,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
 150841,programme,BRA-CRITICAL-MINERALS-FINANCE,
 150851,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
@@ -220,3 +202,5 @@ entry_id,decision,record_id,reason
 161311,programme,BRA-MOVER,
 162178,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 162271,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
+163201,programme,BRA-FUNDO-CLIMA,
+163202,programme,BRA-FUNDO-CLIMA,

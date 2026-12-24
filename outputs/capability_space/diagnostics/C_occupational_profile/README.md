@@ -22,7 +22,7 @@ Sector mappings are in `relatedness_sectors_<method>.csv`. ACS cannot represent 
 - In INDP 3570, engineering is 12.0% (all manufacturing 9.4%), STEM 17.5% (15.9%) and production 42.8% (35.6%).
 - Engineering share in 3570 rose from 8.1% (2005) to 12.2% (2024). Production fell from 52.3% to 41.9%. The 2017->2019 step spans a code break.
 - OEWS production LQ vs cross-industry: 12.7 (336100), 11.2 (336300).
-- Validation: curated SOC codes in the top 15, mean 40%. The median curated code sits at the 96th percentile of scores. 7 of 63 capabilities have no overlap (rebuilt 2026-12-22 with the 8 grid capabilities added to the ontology).
+- Validation: curated SOC codes in the top 15, mean 41%. In the median capability, the median curated code sits at the 97th percentile of scores. 6 of 56 capabilities have no overlap (rebuilt 2026-12-23; CAP-PRO-010, mineral extraction, is new and is one of the 6; the 8 grid capabilities are left out).
 - Transferability (C8): see the occupation-level table; most top-scored occupations have an auto share far below their share in production-specific occupations. Unpublished cells are left out, not set to 0.
 
 Code lists and labels: `config/capability_space/technologies/auto/occupations.yml`. The grid pilot (`--technology=grid`) writes to `diagnostics/grid/C_occupational_profile`.

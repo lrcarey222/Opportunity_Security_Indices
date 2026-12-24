@@ -201,7 +201,7 @@ records:
     policy_name: "Strategic Innovation Fund and Ontario/Quebec support for the EV and battery supply chain (Ultium CAM, Electra, Volta, E3 Lithium, Mangrove, Magna, Linamar, Stellantis, Ford, Honda, RTFT)"
     source_database: gta_nipo
     source_ids: ["Strategic Innovation Fund"]
-    nipo_ids: [100808, 103090, 103091, 103096, 103097, 107060, 107061, 109937, 112539, 114388, 120315, 134132, 142725, 142858, 142859, 149263, 154639, 155018, 158098, 161352, 162687, 162688]
+    nipo_ids: [103090, 103091, 103096, 103097, 107060, 107061, 109937, 112539, 114388, 120315, 134132, 142725, 142858, 142859, 149263, 154639, 155018, 158098, 161352, 162687, 162688]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -255,7 +255,7 @@ records:
     policy_name: "Canada Infrastructure Bank: loans for clean power, transmission, zero-emission buses, charging and minerals (Nouveau Monde, Torngat)"
     source_database: gta_nipo
     source_ids: ["Canada Infrastructure Bank Act"]
-    nipo_ids: [131502, 143540, 146363, 153787]
+    nipo_ids: [131502, 143540, 146363, 153787, 163399]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -669,7 +669,7 @@ records:
     policy_name: "Export Development Canada lending to Canadian oil and gas producers (Paramount, Vermilion, Whitecap, Surge, Yangarra)"
     source_database: gta_nipo
     source_ids: ["Export Development Canada"]
-    nipo_ids: [112943, 112996, 113000, 113038, 113047, 122453]
+    nipo_ids: [112943, 112996, 113038, 113047, 122453]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan

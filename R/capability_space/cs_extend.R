@@ -8,7 +8,7 @@ cs_base_capability <- function(id) sub("^(CAP-[A-Z]{3}-[0-9]{3}).*$", "\\1", id)
 # For every requirement of the activities whose id starts with `prefix`, list the other activities that
 # require the same capability or the same base capability. Shows how much of a new technology the registry
 # already describes.
-cs_capability_reuse <- function(apps, prefix = "GPE-") {
+cs_capability_reuse <- function(apps, prefix = "GRD-") {
   apps$base <- cs_base_capability(apps$capability_id)
   new <- apps[startsWith(apps$activity_id, prefix), ]
   old <- apps[!startsWith(apps$activity_id, prefix), ]

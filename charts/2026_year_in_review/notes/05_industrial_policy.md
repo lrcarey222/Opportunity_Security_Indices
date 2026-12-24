@@ -14,16 +14,16 @@ Processed tables are in `data/processed/05_industrial_policy/`.
 
 - **The US leads on both axes.** It has the highest mean strength across seven clean technologies (38, against
   France 25, India 24, Korea 20, Germany 20 and Japan 19). It also has the largest spending, $58bn a year in
-  2021-25 (2024 USD), or about 40% of the measured total of about $150bn. US EVs (50), batteries (48), solar (43) and
+  2021-25 (2024 USD), or about 40% of the measured total of about $145bn. US EVs (50), batteries (48), solar (43) and
   grid (42) are four of the five strongest country-technology pairs. The fifth is France batteries (43).
 - **China is the big-spend, low-strength exception.** It spends $37bn a year at central level, of which $28.5bn
   goes to EVs, mostly deployment. Its mean strength is 14. This is by design of the index: China's leading, mature
   industries have little import need, and deployment subsidies to mature sectors earn little fit.
-- **Spending and strength are positively related.** Spearman r = 0.62 across 126 country-technology pairs. The
-  sign holds in every variant (r 0.43-0.69): per cent of GDP, per $100 of trade, deployment-only, producing-stage-only,
+- **Spending and strength are positively related.** Spearman r = 0.61 across 126 country-technology pairs. The
+  sign holds in every variant (r 0.42-0.67): per cent of GDP, per $100 of trade, deployment-only, producing-stage-only,
   excluding RD&D, need-weighted strength, and strength with all money-based evidence removed. **No pair** combines
   strength 35+ with bottom-third spending. 19 pairs have top-third spending and strength below 20, among them China
-  solar, wind and EVs, hydrogen in the US, Germany and France, and Italian grid and wind.
+  solar, wind and EVs, hydrogen in the US, Germany, France and Italy, and Italian grid.
 - **Policy is strongest at deployment and thin upstream and in recycling.** Mean strength by stage across 8 clean
   technologies and 19 countries: Extraction 9, Refining 12, Components 15, Assembly 17, Deployment 24, Recovery 4.
   Deployment carries the largest share of strength in most countries: 49% in Argentina, against 21% in the US.
@@ -92,7 +92,7 @@ Common fields for all 5B-5G charts:
 - **Why it matters:** it separates how well instruments fit binding constraints from how much money is spent, in one
   picture.
 - **Finding:** the US is dark and large across the board. China's large EV, solar and wind bubbles sit on
-  pale tiles. EU-level money is mainly grid, solar and hydrogen. Spearman r = 0.62.
+  pale tiles. EU-level money is mainly grid, solar and wind. Spearman r = 0.61.
 - **2027 question:** will the 2026 strategies (Japan's Growth Strategy, K-GX, EU IAA) gain funded, operational
   instruments that move strength?
 - **Originality:** high. It is the first joint view of NEIS design strength and CEEPR-basis subsidy value at
@@ -116,7 +116,7 @@ Common fields for all 5B-5G charts:
     imports, AIB trade benchmark).
   - analytical: all 11 technologies, including gas, oil and coal.
 - **Finding:**
-  - Relative to GDP, China EVs (0.15%), South Africa grid, Italy wind and Germany wind and solar stand out.
+  - Relative to GDP, China EVs (0.15%), South Africa grid, and Germany solar and wind stand out.
   - Per $100 of trade, manufacturing support is thin almost everywhere. The highest ratios are on tiny trade
     bases (Argentina batteries and minerals).
   - Fossil producer support is large where strength is low; Mexico oil is $20.4bn a year.
@@ -132,10 +132,10 @@ Common fields for all 5B-5G charts:
 - **What it shows:** each country-technology pair (7 clean technologies, 18 countries with a ledger) plotted with
   spending on a log x-axis and strength on y. A grey strip marks zero spending. Colour picks out the US, China,
   EU members, Japan, Korea, India and Australia.
-- **Finding:** Spearman r = 0.62 (n = 126).
-  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.71, batteries 0.67, solar 0.62, grid 0.51 and wind 0.37.
-  - Within countries (n = 7 each, noisy): US 0.86, Canada 0.75 and Japan 0.68; Korea -0.29.
-  - Money-free strength gives r = 0.62, and per cent of GDP gives r = 0.50.
+- **Finding:** Spearman r = 0.61 (n = 126).
+  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.71, batteries 0.67, solar 0.61, grid 0.49 and wind 0.28.
+  - Within countries (n = 7 each, noisy): US 0.86, UK 0.86, Canada 0.82 and Japan 0.68; Korea -0.29.
+  - Money-free strength gives r = 0.61, and per cent of GDP gives r = 0.49.
   - Divergent pairs are listed in `data/processed/05_industrial_policy/divergence_pairs.csv`.
 - **2027 question:** does China's spending shift upstream (refining, recovery) where the index sees need?
 - **Originality:** medium-high. **Suitability:** high for analysts and medium for general readers.
@@ -261,7 +261,7 @@ Common fields for all 5B-5G charts:
   Strength is therefore close to expenditure-independent by construction. The money-free rerun confirms it
   (mean |Δ| 0.05).
 - **Intensity (0.9.0):** a separate measure of how hard support is pushed. It correlates more with spending
-  (r = 0.69) and is used only as a sensitivity.
+  (r = 0.67) and is used only as a sensitivity.
 - **Need weighting and China:** cells with low import need weigh little, so China (and leading incumbents)
   scores low by design.
 - **Coverage:** 19 sets covering 670 records (US 123, others 10-55); there is no EU set. EU-wide records (EU-*)
@@ -293,6 +293,13 @@ Common fields for all 5B-5G charts:
 - **Project-level adjustment:** Italy's Superbonus ($34.5bn a year), which the ledger files entirely as
   Solar | Deployment, is moved to buildings efficiency (outside the chart). The `*_as_filed` columns keep the
   original.
+- **Technology tags corrected (2026-12-23):** a ledger rule matched "wind" inside "windows" and "wind-down", so Italy's
+  building Ecobonus ($2.3bn a year) and Germany's hard-coal subsidies ($0.13bn a year) counted as wind. The ledgers
+  for ARG, BRA, CAN, DEU, FRA, GBR, ITA and the EU were rebuilt. Other moves: the UK Renewable Heat Incentive out of
+  solar, Italy's Transizione 5.0 credit out of solar, Canada's clean-technology and clean-electricity credits out of EVs
+  and grid, gas networks and CO2 pipelines out of grid, and some EU hydrogen-steel awards out of hydrogen. Country
+  totals are unchanged except Germany batteries (-$0.05bn a year: the KfW Northvolt loss now counts only the federal
+  half). China and the other ledgers keep the 2 December 2026 vintage.
 - **Not measured:** sub-national support (including Chinese provinces), state-bank credit, below-market land and
   energy, equity stakes at fair value, and loan guarantees at face value. Russia has no ledger ("?").
 
@@ -329,12 +336,12 @@ The records dated between Dec 2025 and Dec 2026 are listed in
 | Need-weighted or max stage aggregation | country-mean rank r 0.99 / 0.91; top 3 US, France, India in all | no |
 | Money-free strength (gap_coverage and fiscal_intensity evidence removed) | rank r 0.998; mean cell change 0.05 | no |
 | Enacted-only records | rank r 0.99; mean country change -0.4 | no |
-| Spending as % of GDP | r 0.50 (vs 0.62) | weaker, same sign |
+| Spending as % of GDP | r 0.49 (vs 0.61) | weaker, same sign |
 | Manufacturing support per $100 trade | r 0.47 | weaker, same sign |
-| Deployment-only / producing-only / excl. RD&D spending | r 0.43 / 0.57 / 0.58 | same sign |
-| Need-weighted strength | r 0.57 | no |
-| IPS intensity instead of strength | r 0.69 | stronger |
-| Italy Superbonus as filed | Italy solar $1.0bn → $35.5bn, the largest bubble in the matrix | yes, hence the adjustment |
+| Deployment-only / producing-only / excl. RD&D spending | r 0.42 / 0.57 / 0.57 | same sign |
+| Need-weighted strength | r 0.56 | no |
+| IPS intensity instead of strength | r 0.67 | stronger |
+| Italy Superbonus as filed | Italy solar $0.5bn → $35.0bn, the largest bubble in the matrix | yes, hence the adjustment |
 | Similarity: centred / uncentred / 42 stage cells | 0.47 / 0.86 / 0.37 | uncentred inflated |
 | Capability: within-sample rank / AIB global percentile | r 0.52 / 0.65 | no |
 

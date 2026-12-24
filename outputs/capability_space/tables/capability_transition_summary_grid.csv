@@ -23,8 +23,8 @@ CAP-DES-011,2,modernization_new;shared,"shared, increasingly important with grid
 CAP-MFG-002,1,modernization_increasing,"shared, increasingly important with grid modernization",High-volume assembly operations and production control
 CAP-PRO-006,1,modernization_increasing,"shared, increasingly important with grid modernization",Semiconductor wafer and device process engineering
 CAP-PRO-007,5,modernization_increasing;shared,"shared, increasingly important with grid modernization",Electric machine and magnetics manufacturing process engineering
-CAP-PRO-010,2,modernization_increasing;shared,"shared, increasingly important with grid modernization",Flat-rolled specialty and electrical steel process engineering
 CAP-PRO-011,3,modernization_increasing;shared,"shared, increasingly important with grid modernization",Wire and cable manufacturing process engineering
+CAP-PRO-012,2,modernization_increasing;shared,"shared, increasingly important with grid modernization",Flat-rolled specialty and electrical steel process engineering
 CAP-SCI-002,5,modernization_increasing;shared,"shared, increasingly important with grid modernization","Materials science and engineering (metals, polymers, composites, magnetic materials)"
 CAP-SCI-003,2,modernization_increasing,"shared, increasingly important with grid modernization",Power semiconductor device physics
 CAP-SCL-001,2,modernization_increasing,"shared, increasingly important with grid modernization",Industrial facility design and construction

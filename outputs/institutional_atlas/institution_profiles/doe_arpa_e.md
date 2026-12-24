@@ -67,7 +67,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 
 | Theme | Evidence class | Ref | Study | What it documents |
 |---|---|---|---|---|
-| administrative_capacity | qualitative_institutional | INST-002 |  | Curated institutional case: Autonomous mission R&D agencies with empowered programme managers (DARPA, ARPA-E). |
+| administrative_capacity | qualitative_institutional | INST-002 | Curated institutional case | Curated institutional case: Autonomous mission R&D agencies with empowered programme managers (DARPA, ARPA-E). |
 | interagency_coordination | descriptive_audit | doeoig2013department-f3 | doeoig2013department: U.S. Department of Energy Office of Inspector General, Audit Report OAS-RA-13-08 (2013) | A recipient held a $14 million smart grid award and a $2 million ARPA-E award for similar storage work, reported the same accomplishments under both, and the two programmes had not coordinated oversight; no double charging was found in limited testing. |
 | program_implementation | administrative_record | goldstein2018simultaneous-f1 | goldstein2018simultaneous: Research Policy (2018) | ARPA-E awards have about five times the odds of producing at least one patent and one publication compared with similar EERE or Office of Science awards, about 10 percentage points in the linear model. |
 | program_implementation | administrative_record | goldstein2018simultaneous-f3 | goldstein2018simultaneous: Research Policy (2018) | Office of Science awards have the same odds of producing a publication as comparable ARPA-E awards, while EERE awards are less likely to publish; no trade-off between patenting and publishing is detected, but ARPA-E also shows no scientific-output advantage over the basic-science office. |

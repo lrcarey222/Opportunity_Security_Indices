@@ -1,0 +1,9 @@
+"actor_id","inst","fiscal_measure","amount"
+"jp_jogmec","JOGMEC","obligated",7.39e+10
+"jp_meti_anre","ANRE","obligated",103571828881
+"jp_meti","METI","obligated",368005526406
+"jp_nedo","NEDO","obligated",6.24e+11
+"jp_jbic","JBIC","loan_principal",1860126457956.6
+"jp_jogmec","JOGMEC","equity_exposure",38321361323.93
+"jp_jbic","JBIC","equity_exposure",39688656769.1197
+"jp_jogmec","JOGMEC","guarantee_exposure",29960054400

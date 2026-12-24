@@ -75,7 +75,30 @@ cs_trade_basket_rules_auto <- function() {
     r("280530", "materials", "partial", "Rare-earth metals, scandium and yttrium (magnet feedstock)"),
     r(c("760110", "760120", "760612"), "materials", "partial", "Unwrought aluminium and aluminium-alloy plates/sheets (body sheet among many uses)"),
     r(c("7208", "7209", "7210", "7211", "7212"), "materials", "partial", "Flat-rolled iron and non-alloy steel (hot-rolled, cold-rolled, coated): autos are a major but minority use"),
-    r(c("722550", "722611", "722619"), "materials", "partial", "Alloy flat-rolled steel: cold-rolled (722550) and silicon-electrical steel (722611 grain-oriented, 722619 non-oriented: motor laminations)")
+    r(c("722550", "722611", "722619"), "materials", "partial", "Alloy flat-rolled steel: cold-rolled (722550) and silicon-electrical steel (722611 grain-oriented, 722619 non-oriented: motor laminations)"),
+    # Battery chain extension (2026-12-21). Codes of the eight-stage battery chain (concordances/battery_chain_hs6.csv)
+    # not already in the basket. They sit in separate battery_chain_* groups so that the existing groups (and their
+    # sums) are unchanged; group sums of these codes are dominated by their broad codes and are not battery-chain totals.
+    r("253090", "battery_chain_minerals", "ambiguous", "Mineral substances n.e.s.: residual heading in which spodumene and other lithium-mineral concentrates are declared among many other minerals"),
+    r(c("260400", "260500"), "battery_chain_minerals", "partial", "Nickel ores and concentrates (stainless steel is the larger use) and cobalt ores and concentrates"),
+    r("260200", "battery_chain_minerals", "partial", "Manganese ores and concentrates: steelmaking is the dominant use; batteries are a minor one"),
+    r(c("283329", "282010", "282090"), "battery_chain_materials", "partial", "Sulphates n.e.s. (cobalt and manganese sulphates among others), manganese dioxide (EMD; mostly primary cells) and other manganese oxides"),
+    r("280519", "battery_chain_materials", "partial", "Alkali or alkaline-earth metals other than sodium and calcium (lithium metal among them)"),
+    r(c("282739", "283699"), "battery_chain_materials", "ambiguous", "Chlorides n.e.s. and carbonates n.e.s. (lithium/cobalt chlorides; cobalt, manganese and nickel carbonates): residual subheadings"),
+    r(c("282690", "292090"), "battery_chain_materials", "ambiguous", "Complex fluorine salts n.e.s. (LiPF6 electrolyte salt) and esters of other inorganic acids (carbonate electrolyte solvents): residual subheadings"),
+    r("390469", "battery_chain_materials", "partial", "Fluoro-polymers other than PTFE, primary forms (PVDF electrode binder among them)"),
+    r(c("285390", "285300"), "battery_chain_materials", "ambiguous", "Other inorganic compounds n.e.s. (HS2017+ 285390; HS2007-2012 285300): mixed nickel-cobalt-manganese hydroxide (pCAM) is declared here by some importers; residual subheading"),
+    r(c("283529", "284169"), "battery_chain_materials", "partial", "Phosphates n.e.s. (iron phosphate, LFP precursor, among others) and manganites/manganates n.e.s. (LMO cathode material among others)"),
+    r("380190", "battery_chain_materials", "partial", "Graphite or carbon-based preparations and semi-manufactures (anode graphite preparations among electrodes, pastes and blocks)"),
+    r(c("741011", "741012"), "battery_chain_materials", "partial", "Copper foil not backed, <= 0.15 mm (anode current collector foil among other uses)"),
+    r(c("741021", "741022"), "battery_chain_materials", "ambiguous", "Copper foil backed (mainly printed-circuit laminates; battery current collectors are unbacked foil)"),
+    r(c("760711", "760719"), "battery_chain_materials", "partial", "Aluminium foil not backed, <= 0.2 mm (cathode current collector foil; mostly packaging foil)"),
+    r(c("854913", "854914", "854919"), "battery_chain_recycling", "partial", "Waste and scrap of batteries not containing lead, cadmium or mercury (sorted, unsorted, other): HS2022 codes, no rows before 2022"),
+    r("854810", "battery_chain_recycling", "ambiguous", "Waste and scrap of primary cells, batteries and accumulators, all chemistries incl. lead-acid (HS2002-HS2017 predecessor of 8549.11-19; US rows 2013-2021)"),
+    r("262099", "battery_chain_recycling", "ambiguous", "Slag, ash and residues containing metals n.e.s. (black mass is declared here by some traders): residual subheading"),
+    r(c("810530", "750300"), "battery_chain_recycling", "partial", "Cobalt waste and scrap; nickel waste and scrap (mostly alloy and stainless scrap)"),
+    r(c("841939", "842010"), "battery_chain_equipment", "partial", "Dryers n.e.s. (electrode and cell drying among many uses) and calendering/rolling machines other than for metal or glass (electrode calendering among others)"),
+    r(c("903180", "903033"), "battery_chain_equipment", "partial", "Measuring and checking instruments n.e.s. and electrical test instruments without recording device (cell formation and test equipment among many uses)")
   )
 }
 
@@ -143,6 +166,37 @@ cs_trade_basket_tech <- function(code) {
   out
 }
 
+# Eight battery supply-chain stages (stage ids used across the module's battery work).
+cs_trade_battery_stages <- function() {
+  data.frame(
+    stage_id = paste0("BSC-S", 1:8),
+    stage = c("mining_extraction", "refining_conversion", "components_materials", "cell_manufacturing",
+              "modules_packs_bms", "end_uses", "recycling_recovery", "production_equipment"),
+    stringsAsFactors = FALSE)
+}
+
+# Checks of data/capability_space/concordances/battery_chain_hs6.csv against the stage list and the trade basket.
+# Returns a data.frame(check, hs6, detail); empty when consistent.
+cs_trade_check_battery_chain <- function(bc, basket) {
+  out <- list()
+  add <- function(check, hs6, detail) if (length(hs6)) out[[length(out) + 1]] <<- data.frame(check = check, hs6 = hs6, detail = detail, stringsAsFactors = FALSE)
+  st <- cs_trade_battery_stages()
+  add("duplicate_hs6", bc$hs6[duplicated(bc$hs6)], "one row per HS6 code")
+  add("bad_hs6", bc$hs6[!grepl("^[0-9]{6}$", bc$hs6)], "six digits")
+  bad <- !(bc$stage_id %in% st$stage_id) | st$stage[match(bc$stage_id, st$stage_id)] != bc$stage
+  add("bad_stage", bc$hs6[is.na(bad) | bad], "stage_id and stage must match cs_trade_battery_stages()")
+  add("bad_specificity", bc$hs6[!bc$specificity %in% c("battery-specific", "mixed heading", "broad")], "battery-specific / mixed heading / broad")
+  add("bad_hs92_meaningful", bc$hs6[!bc$hs92_meaningful %in% c("yes", "weak", "no")], "yes / weak / no")
+  add("not_in_trade_basket", bc$hs6[!bc$hs6 %in% basket$hs6], "every battery-chain code is pulled through concordances/auto_trade_hs6.csv")
+  hs22 <- bc$hs6[startsWith(bc$hs6, "8549")]
+  add("hs2022_code_not_flagged", hs22[bc$hs_version_first[match(hs22, bc$hs6)] != "HS2022"], "8549.xx codes exist only from HS2022")
+  m <- match(bc$hs6, basket$hs6)
+  dif <- !is.na(m) & !is.na(basket$hs92_code[m]) & bc$hs92_meaningful != "no" & bc$hs92_equivalent != basket$hs92_code[m]
+  add("hs92_differs_from_basket", bc$hs6[dif], "hs92_equivalent should equal the basket's hs92_code unless hs92_meaningful = no")
+  if (!length(out)) return(data.frame(check = character(), hs6 = character(), detail = character()))
+  do.call(rbind, out)
+}
+
 # Index of the longest matching rule prefix for each code (NA when none matches).
 cs_trade_match_rules <- function(codes, prefixes) {
   vapply(codes, function(cd) {
@@ -195,6 +249,16 @@ cs_trade_hs92_manual <- function() {
   )
 }
 
+# Codes whose dictionary HS92 join is not used for the Atlas pull: the HS92 code is a residual heading in which the
+# basket good cannot be found, so Atlas rows under it would describe something else. hs92_code is left empty.
+cs_trade_hs92_not_used <- function() {
+  data.frame(
+    hs6 = c("854913", "854914", "854919", "285390"),
+    note = c(rep("no usable HS92 equivalent: the electro-industrial dictionary joins 8549.13-19 to 382390 (n:n; residual chemical products), in which battery waste cannot be identified; Atlas not used", 3),
+             "no usable HS92 equivalent: the electro-industrial dictionary joins 285390 to 285100 (n:n; other inorganic compounds, residual), in which pCAM cannot be identified; Atlas not used"),
+    stringsAsFactors = FALSE)
+}
+
 # Build the basket table. `codes` = data.frame(hs6, description, hs_versions) enumerated from the source;
 # `osi_master` = data/reference/energy_hs6_master.csv; `eid` = electro-industrial dictionary;
 # `hs92_codes` = character vector of HS92 6-digit codes present in the Atlas. `activities` (optional) =
@@ -234,6 +298,8 @@ cs_trade_build_basket <- function(codes, rules, osi_master, eid, hs92_codes, act
   mi <- match(b$hs6, man$hs6); use <- !is.na(mi) & is.na(b$hs92_code)
   b$hs92_code[use] <- man$hs92_manual[mi[use]]; b$hs92_relationship[use] <- man$rel_manual[mi[use]]
   b$hs92_relationship[is.na(b$hs92_code) & is.na(b$hs92_relationship)] <- "no HS92 equivalent identified"
+  nu <- cs_trade_hs92_not_used(); k <- match(b$hs6, nu$hs6)
+  b$hs92_code[!is.na(k)] <- NA_character_; b$hs92_relationship[!is.na(k)] <- nu$note[k[!is.na(k)]]
   b <- b[order(b$hs6), c("hs6", "hs_versions", "description", "product_group", "mapping_quality",
                          if (!is.null(activities)) "activity_ids", "osi_in_basket",
                          "osi_tech", "osi_sub_sector", "eid_sector", "eid_segment", "hs92_code", "hs92_relationship",
@@ -320,6 +386,46 @@ cs_trade_census_obs <- function(long, prefix, source_id, system_version, endpoin
 cs_trade_hs_version <- function(year) {
   y <- as.integer(year)
   ifelse(y >= 2022, "HS2022", ifelse(y >= 2017, "HS2017", ifelse(y >= 2012, "HS2012", ifelse(y >= 2007, "HS2007", "HS2002"))))
+}
+
+# Retrieval vintages. A fetch may read raw files cached under an earlier vintage folder next to files downloaded
+# today (fetch_trade.R --reuse-vintage); each observation then keeps the vintage of the raw file it comes from.
+# Latest of a set of vintages (YYYY-MM-DD strings compare in date order); NA when none.
+cs_trade_latest_vintage <- function(v) {
+  v <- v[!is.na(v) & nzchar(v)]
+  if (length(v)) max(v) else NA_character_
+}
+
+# Vintage of Census HS rows from the heading file their code came from. `flow` is 'imports', 'exports' or 'both'
+# (derived rows using both files); `hv` = data.frame(flow, heading, vintage), one row per raw heading file read;
+# basket-group codes take the latest vintage over the headings of the group's codes. `basket` is the auto basket
+# (codes 'basket:<group>') or a list of baskets named by technology ('basket:<technology>:<group>' codes are looked
+# up in that technology's basket).
+cs_trade_hs_row_vintage <- function(code, flow, hv, basket) {
+  baskets <- if (is.data.frame(basket)) list(auto = basket) else basket
+  lut <- stats::setNames(hv$vintage, paste(hv$flow, hv$heading))
+  heads_of <- function(cd) {
+    if (!startsWith(cd, "basket:")) return(substr(cd, 1, 4))
+    b <- baskets[[cs_trade_basket_tech(cd)]]
+    unique(substr(b$hs6[b$product_group == sub("^.*:", "", cd)], 1, 4))
+  }
+  k <- paste(code, flow, sep = "\r")
+  u <- !duplicated(k)
+  v <- vapply(which(u), function(i) {
+    fl <- if (flow[i] == "both") c("imports", "exports") else flow[i]
+    hd <- heads_of(code[i])
+    cs_trade_latest_vintage(unname(lut[paste(rep(fl, each = length(hd)), rep(hd, times = length(fl)))]))
+  }, character(1))
+  unname(v[match(k, k[u])])
+}
+
+# Append basket rows for codes not yet in the basket (existing rows are kept as they are); sorted by hs6.
+cs_trade_extend_basket <- function(basket, rows) {
+  add <- rows[!rows$hs6 %in% basket$hs6, names(basket), drop = FALSE]
+  out <- rbind(basket, add)
+  out <- out[order(out$hs6), , drop = FALSE]
+  rownames(out) <- NULL
+  out
 }
 
 # --- 3. Derived indicators (Census HS and NAICS) -------------------------------------------------------

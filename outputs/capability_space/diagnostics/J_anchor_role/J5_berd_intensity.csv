@@ -1,0 +1,131 @@
+"naics_code","industry_label","year","release_id","employees","rd_employees","rd_employee_share","rd_per_rd_employee","employees_status","rd_employees_status","rd_employee_share_status","rd_per_rd_employee_status","coverage_note"
+"21-23, 31-33, 42-81","All industries",2015,"nsf18313",18915,1543,8.2,231,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"21-23, 31-33, 42-81","All industries",2016,"nsf19318",19293,1522,7.9,246,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"21-23, 31-33, 42-81","All industries",2017,"nsf20311",19893,1609,8.1,249,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"21-23, 31-33, 42-81","All industries",2018,"nsf21312",20645,1766,8.6,250,"reported","reported","reported","reported",
+"21-23, 31-33, 42-81","All industries",2019,"nsf22329",21213,1832,8.6,269,"reported","reported","reported","reported",
+"21-23, 31-33, 42-81","All industries",2020,"nsf23314",22034,1936,8.8,277.6,"reported","reported","reported","reported",
+"21-23, 31-33, 42-81","All industries",2021,"nsf23351",23654,2132,9,282.6,"reported","reported","reported","reported",
+"21-23, 31-33, 42-81","All industries",2022,"nsf24335",24092,2110,8.8,327.8,"reported","reported","reported","reported",
+"21-23, 31-33, 42-81","All industries",2023,"nsf25354",23003,2126,9.2,339.4,"reported","reported","reported","reported",
+"21-23, 31-33, 42-81","All industries",2024,"nsf27300",23145,2130,9.2,359.2,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2015,"nsf18313",10151,916,9,258,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"31-33","Manufacturing industries",2016,"nsf19318",9879,912,9.2,275,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"31-33","Manufacturing industries",2017,"nsf20311",9919,916,9.2,281,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"31-33","Manufacturing industries",2018,"nsf21312",10013,981,9.8,279,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2019,"nsf22329",10100,962,9.5,297,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2020,"nsf23314",10065,985,9.8,313.3,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2021,"nsf23351",10334,1015,9.8,321.3,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2022,"nsf24335",10251,1008,9.8,369.4,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2023,"nsf25354",10202,1047,10.3,376.1,"reported","reported","reported","reported",
+"31-33","Manufacturing industries",2024,"nsf27300",10183,1032,10.1,392.6,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2015,"nsf18313",899,101,11.3,188,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3361-63","Motor vehicles, bodies, trailers, and parts",2016,"nsf19318",1088,92,8.5,238,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3361-63","Motor vehicles, bodies, trailers, and parts",2017,"nsf20311",852,92,10.8,260,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"3361-63","Motor vehicles, bodies, trailers, and parts",2018,"nsf21312",957,110,11.5,233,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2019,"nsf22329",1040,108,10.4,223.2,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2020,"nsf23314",832,101,12.1,229.3,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2021,"nsf23351",889,108,12.1,244.8,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2022,"nsf24335",896,110,12.3,297.6,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2023,"nsf25354",918,108,11.8,301.8,"reported","reported","reported","reported",
+"3361-63","Motor vehicles, bodies, trailers, and parts",2024,"nsf27300",946,111,11.7,286.4,"reported","reported","reported","reported",
+"336","Transportation equipment",2015,"nsf18313",1754,185,10.5,267,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"336","Transportation equipment",2016,"nsf19318",1953,168,8.6,305,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"336","Transportation equipment",2017,"nsf20311",1771,172,9.7,311,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"336","Transportation equipment",2018,"nsf21312",1881,197,10.5,267,"reported","reported","reported","reported",
+"336","Transportation equipment",2019,"nsf22329",1835,183,9.9,248.5,"reported","reported","reported","reported",
+"336","Transportation equipment",2020,"nsf23314",1638,174,10.6,280.9,"reported","reported","reported","reported",
+"336","Transportation equipment",2021,"nsf23351",1863,196,10.5,259.6,"reported","reported","reported","reported",
+"336","Transportation equipment",2022,"nsf24335",1856,195,10.5,366.2,"reported","reported","reported","reported",
+"336","Transportation equipment",2023,"nsf25354",1886,198,10.5,373.8,"reported","reported","reported","reported",
+"336","Transportation equipment",2024,"nsf27300",1929,197,10.2,360.7,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2015,"nsf18313",671,70,10.5,391,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3364","Aerospace products and parts",2016,"nsf19318",643,61,9.5,438,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3364","Aerospace products and parts",2017,"nsf20311",710,67,9.5,393,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"3364","Aerospace products and parts",2018,"nsf21312",745,75,10.1,323,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2019,"nsf22329",612,61,10,298.8,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2020,"nsf23314",636,62,9.7,372.3,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2021,"nsf23351",794,75,9.5,285.6,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2022,"nsf24335",766,71,9.3,495.7,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2023,"nsf25354",767,76,9.9,497,"reported","reported","reported","reported",
+"3364","Aerospace products and parts",2024,"nsf27300",790,73,9.2,494.2,"reported","reported","reported","reported",
+"333","Machinery",2015,"nsf18313",989,82,8.3,163,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"333","Machinery",2016,"nsf19318",824,78,9.5,161,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"333","Machinery",2017,"nsf20311",839,85,10.1,156,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"333","Machinery",2018,"nsf21312",902,93,10.3,159,"reported","reported","reported","reported",
+"333","Machinery",2019,"nsf22329",869,95,10.9,159.8,"reported","reported","reported","reported",
+"333","Machinery",2020,"nsf23314",899,101,11.2,160.8,"reported","reported","reported","reported",
+"333","Machinery",2021,"nsf23351",932,100,10.8,176.9,"reported","reported","reported","reported",
+"333","Machinery",2022,"nsf24335",941,105,11.1,185.6,"reported","reported","reported","reported",
+"333","Machinery",2023,"nsf25354",1010,115,11.4,197.8,"reported","reported","reported","reported",
+"333","Machinery",2024,"nsf27300",996,101,10.2,217.2,"reported","reported","reported","reported",
+"334","Computer and electronic products",2015,"nsf18313",1355,263,19.4,274,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"334","Computer and electronic products",2016,"nsf19318",1336,264,19.7,294,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"334","Computer and electronic products",2017,"nsf20311",1200,258,21.5,304,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"334","Computer and electronic products",2018,"nsf21312",1296,277,21.4,303,"reported","reported","reported","reported",
+"334","Computer and electronic products",2019,"nsf22329",1167,264,22.6,328.5,"reported","reported","reported","reported",
+"334","Computer and electronic products",2020,"nsf23314",1337,264,19.7,377.4,"reported","reported","reported","reported",
+"334","Computer and electronic products",2021,"nsf23351",1058,256,24.2,394.7,"reported","reported","reported","reported",
+"334","Computer and electronic products",2022,"nsf24335",1033,245,23.7,427.2,"reported","reported","reported","reported",
+"334","Computer and electronic products",2023,"nsf25354",1099,270,24.6,409.1,"reported","reported","reported","reported",
+"334","Computer and electronic products",2024,"nsf27300",1059,272,25.7,424.7,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2015,"nsf18313",411,97,23.5,315,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3344","Semiconductor and other electronic components",2016,"nsf19318",410,96,23.4,328,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3344","Semiconductor and other electronic components",2017,"nsf20311",276,88,31.8,343,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"3344","Semiconductor and other electronic components",2018,"nsf21312",358,100,27.9,311,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2019,"nsf22329",309,95,30.8,369.2,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2020,"nsf23314",275,91,33.2,473.2,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2021,"nsf23351",270,93,34.5,509,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2022,"nsf24335",311,93,29.9,531,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2023,"nsf25354",370,113,30.5,443.9,"reported","reported","reported","reported",
+"3344","Semiconductor and other electronic components",2024,"nsf27300",291,104,35.8,502,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2015,"nsf18313",330,28,8.6,152,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"335","Electrical equipment, appliances, and components",2016,"nsf19318",306,28,9,173,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"335","Electrical equipment, appliances, and components",2017,"nsf20311",291,29,10.1,146,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"335","Electrical equipment, appliances, and components",2018,"nsf21312",289,24,8.4,184,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2019,"nsf22329",319,25,7.8,212.3,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2020,"nsf23314",296,27,9,187.4,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2021,"nsf23351",271,26,9.8,208,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2022,"nsf24335",373,27,7.3,260.3,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2023,"nsf25354",279,28,10,258,"reported","reported","reported","reported",
+"335","Electrical equipment, appliances, and components",2024,"nsf27300",297,25,8.4,280.1,"reported","reported","reported","reported",
+"325","Chemicals",2015,"nsf18313",1373,167,12.2,407,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"325","Chemicals",2016,"nsf19318",1257,173,13.8,426,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"325","Chemicals",2017,"nsf20311",1234,174,14.1,430,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"325","Chemicals",2018,"nsf21312",1383,189,13.6,446,"reported","reported","reported","reported",
+"325","Chemicals",2019,"nsf22329",1451,186,12.8,523.1,"reported","reported","reported","reported",
+"325","Chemicals",2020,"nsf23314",1459,193,13.2,524.8,"reported","reported","reported","reported",
+"325","Chemicals",2021,"nsf23351",1392,201,14.4,546,"reported","reported","reported","reported",
+"325","Chemicals",2022,"nsf24335",1446,217,15,578.4,"reported","reported","reported","reported",
+"325","Chemicals",2023,"nsf25354",1425,231,16.2,593.4,"reported","reported","reported","reported",
+"325","Chemicals",2024,"nsf27300",1397,227,16.3,632.9,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2015,"nsf18313",553,120,21.6,490,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3254","Pharmaceuticals and medicines",2016,"nsf19318",562,123,21.8,527,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"3254","Pharmaceuticals and medicines",2017,"nsf20311",518,127,24.6,521,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"3254","Pharmaceuticals and medicines",2018,"nsf21312",624,138,22.1,541,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2019,"nsf22329",648,139,21.5,630.1,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2020,"nsf23314",606,146,24.1,627.9,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2021,"nsf23351",638,157,24.6,637.9,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2022,"nsf24335",664,172,25.9,676,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2023,"nsf25354",694,185,26.6,682.6,"reported","reported","reported","reported",
+"3254","Pharmaceuticals and medicines",2024,"nsf27300",691,176,25.5,758,"reported","reported","reported","reported",
+"5112","Software publishers",2015,"nsf18313",634,145,22.9,229,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"5112","Software publishers",2016,"nsf19318",630,142,22.5,236,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"5112","Software publishers",2017,"nsf20311",572,134,23.4,256,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"5112","Software publishers",2018,"nsf21312",535,114,21.4,285,"reported","reported","reported","reported",
+"5112","Software publishers",2019,"nsf22329",355,109,30.8,301.9,"reported","reported","reported","reported",
+"5112","Software publishers",2020,"nsf23314",447,113,25.2,310.2,"reported","reported","reported","reported",
+"5112","Software publishers",2021,"nsf23351",454,125,27.7,311.3,"reported","reported","reported","reported",
+"5112","Software publishers",2022,"nsf24335",475,144,30.3,348.8,"reported","reported","reported","reported",
+"5112","Software publishers",2023,"nsf25354",499,149,29.8,349.4,"reported","reported","reported","reported",
+"5112","Software publishers",2024,"nsf27300",487,148,30.4,425.6,"reported","reported","reported","reported",
+"5417","Scientific research and development services",2015,"nsf18313",264,82,31.2,198,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"5417","Scientific research and development services",2016,"nsf19318",264,79,29.8,189,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 5+ domestic employees; not comparable with 2018+ estimates, which represent companies with 10+ domestic employees performing or funding $50,000+ of R&D)"
+"5417","Scientific research and development services",2017,"nsf20311",283,86,30.5,200,"reported","reported","reported","reported","coverage break: survey year before 2018 (companies with 10+ domestic employees; not comparable with 2018+ estimates, which represent companies performing or funding $50,000+ of R&D)"
+"5417","Scientific research and development services",2018,"nsf21312",300,97,32.4,208,"reported","reported","reported","reported",
+"5417","Scientific research and development services",2019,"nsf22329",300,98,32.8,220.5,"reported","reported","reported","reported",
+"5417","Scientific research and development services",2020,"nsf23314",257,107,41.8,238.3,"reported","reported","reported","reported",
+"5417","Scientific research and development services",2021,"nsf23351",277,130,46.8,262.8,"reported","reported","reported","reported",
+"5417","Scientific research and development services",2022,"nsf24335",406,149,36.7,265.7,"reported","reported","reported","reported",
+"5417","Scientific research and development services",2023,"nsf25354",469,133,28.4,257,"reported","estimated_by_source","reported","reported",
+"5417","Scientific research and development services",2024,"nsf27300",352,124,35.2,273.8,"reported","reported","reported","reported",

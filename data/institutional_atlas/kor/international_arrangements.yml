@@ -1,0 +1,1637 @@
+# KOR Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-KOR-CLEANTECH-CRITMIN
+  name: Australia-Korea cooperation on clean technology and critical minerals (December 2021)
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - technology_partnership
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Government of Australia
+  authority_ids: []
+  legal_form: mou
+  status: unknown
+  signed_date: '2021-12-13'
+  sectors:
+  - hydrogen
+  - critical_minerals
+  bilateral_mechanism_id: KRAU-M2
+  description: Low and zero emissions technology partnership and critical minerals supply chain cooperation announced by the
+    two leaders in December 2021.
+  status_note: No statement on current operation was found.
+  provenance:
+    sources:
+    - source_id: au_pmt_kor_2021
+      location: leaders statement
+    - source_id: kr_aus_atlas_arrangements
+      location: record AUS-ARR-KOR-CLEANTECH-CRITMIN
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried over from the Australian Atlas; not checked against a Korean source.
+  as_of: '2026-12-22'
+- arrangement_id: AUS-ARR-KOR-EFA-KEXIM
+  name: Export-Import Bank of Korea and Export Finance Australia memorandum of understanding
+  arrangement_type: institutional_mou
+  partners:
+  - AUS
+  international_functions:
+  - export_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_kexim
+  foreign_counterparts:
+  - Export Finance Australia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-09-07'
+  sectors:
+  - critical_minerals
+  - hydrogen
+  bilateral_mechanism_id: KRAU-M3
+  description: Memorandum between the two export credit agencies on cooperation in financing projects of mutual interest.
+  provenance:
+    sources:
+    - source_id: au_efa_kexim_mou_2023
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is that of the Australian release, which says the memorandum was signed "today".
+  as_of: '2026-12-22'
+- arrangement_id: AUS-ARR-MI
+  name: Mission Innovation
+  arrangement_type: multilateral
+  partners:
+  - Mission Innovation members
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - kr_mcee
+  foreign_counterparts:
+  - Mission Innovation Secretariat
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - research_testing
+  - hydrogen
+  description: Global initiative of governments on clean energy research and innovation. Korea is a member and joined the
+    launch of its second phase on 2 June 2021.
+  provenance:
+    sources:
+    - source_id: mission_innovation_korea_page
+      location: member page
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The page names the climate minister and a vice minister as the Korean representatives. It does not list other
+      Korean ministries that may take part.
+  as_of: '2026-12-22'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - AUS
+  - GBR
+  - FRA
+  - CAN
+  - DEU
+  - ITA
+  - BEL
+  - IND
+  - NZL
+  - SWE
+  - NOR
+  - FIN
+  - EST
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - kr_mofa
+  - kr_motir
+  - kr_komir
+  foreign_counterparts:
+  - US Department of State
+  - FORGE member governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2022-06
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: Grouping of governments that supports critical mineral projects across the supply chain. The Minerals Security
+    Partnership was created in June 2022; Korea chaired it from July 2024. FORGE was launched in February 2026 and Korea was
+    its first chair.
+  status_note: Korea handed the chair to the United States on 1 July 2026. Another ministry statement describes the Korean
+    term as lasting until June 2026.
+  provenance:
+    sources:
+    - source_id: kr_mofa_us_forge_handover_page
+      location: chair handover, membership and history
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The membership list is the one in the July 2026 statement and may have changed since.
+  as_of: '2026-12-22'
+- arrangement_id: CCRM-M2
+  name: Minerals Security Partnership Finance Network
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - CAN
+  - JPN
+  - NOR
+  - other MSP members
+  international_functions:
+  - development_finance
+  - export_finance
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_kexim
+  foreign_counterparts:
+  - US International Development Finance Corporation
+  - Export-Import Bank of the United States
+  - JBIC
+  - Export Development Canada
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2024-09-23'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M2
+  description: Network of development finance institutions and export credit agencies of partnership members that share information
+    and may co-finance critical mineral projects.
+  status_note: Status after the partnership was succeeded by FORGE in 2026 is not established here.
+  provenance:
+    sources:
+    - source_id: kr_us_atlas_arrangements
+      location: record CCRM-M2
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M2
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried over from the US Atlas; not checked against an official source.
+  as_of: '2026-12-22'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  - EUU
+  - AUS
+  - IND
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - standards_cooperation
+  institution_ids:
+  - kr_president_office
+  foreign_counterparts:
+  - G7 leaders
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: Plan agreed by G7 leaders on standards-based markets, capital mobilisation and innovation for critical minerals.
+    Korea is not a G7 member; its leader endorsed the plan together with those of Australia and India.
+  provenance:
+    sources:
+    - source_id: au_pm_ca_g7_cmap_2025
+      location: text and endorsement paragraph
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The endorsement does not state which Korean ministry follows up the plan.
+  as_of: '2026-12-22'
+- arrangement_id: CCRM-M5
+  name: IEA Critical Minerals Security Programme
+  arrangement_type: multilateral
+  partners:
+  - IEA members
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - International Energy Agency Secretariat
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M5
+  description: International Energy Agency programme for market monitoring, emergency-response exercises and technical support
+    for national stockpiles. It coordinates rather than funds.
+  status_note: Korea is an IEA member. Its specific part in the programme is not established here.
+  provenance:
+    sources:
+    - source_id: kr_us_atlas_arrangements
+      location: record CCRM-M5
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M5
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Carried over from the US Atlas; the agency's own page could not be read.
+  as_of: '2026-12-22'
+- arrangement_id: CSOL-M2
+  name: 'US Section 232 action on polysilicon: treatment of trade agreement partners'
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - TWN
+  - CHE
+  - LIE
+  - EUU
+  - GBR
+  international_functions:
+  - trusted_sourcing
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - The White House
+  - US Department of Commerce
+  authority_ids: []
+  legal_form: statutory_program
+  status: in_force
+  signed_date: '2026-08-06'
+  sectors:
+  - solar
+  - semiconductors
+  bilateral_mechanism_id: CSOL-M2
+  description: US proclamation adjusting imports of polysilicon and its derivatives. For products of Korea and other named
+    partners, the ordinary duty and the additional Section 232 tariff together equal 15 percent. Korea is also listed among
+    the Trade Agreement Partners.
+  status_note: This is a unilateral US measure that names Korea; it is not an agreement signed by Korea. It took effect on
+    4 December 2026.
+  provenance:
+    sources:
+    - source_id: whitehouse_procl_polysilicon_2026
+      location: partner provisions
+    effective_date: '2026-12-04'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No Korean official source on this measure is cited.
+  as_of: '2026-12-22'
+- arrangement_id: IA-IPEF-SUPPLY-CHAIN
+  name: IPEF Agreement Relating to Supply Chain Resilience
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - SGP
+  - FJI
+  - IND
+  - other IPEF partners
+  international_functions:
+  - trusted_sourcing
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  - kr_mofa
+  foreign_counterparts:
+  - IPEF partner governments
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2023-11-14'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - batteries
+  description: Agreement on supply chain coordination, with a Crisis Response Network that can meet in emergency session within
+    15 days of a request.
+  status_note: First in force on 24 February 2024. Korea deposited its instrument on 18 March 2024 and the agreement entered
+    into force for Korea on 17 April 2024. Korea chaired the Crisis Response Network in May 2025; the current chair is not
+    recorded here.
+  provenance:
+    sources:
+    - source_id: kr_mofa_ipef_supply_chain_page
+      location: ratification and entry into force
+    - source_id: kr_briefing_ipef_crn_2025_page
+      location: network chair and exercise
+    effective_date: '2024-04-17'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Ratification and entry into force were checked in the Korean release. The signature date is carried over
+      from the US Atlas.
+  as_of: '2026-12-22'
+- arrangement_id: IA-PAX-SILICA
+  name: Pax Silica declaration on trusted AI, semiconductor and critical mineral supply chains
+  name_ko: 팍스 실리카(Pax Silica) 선언
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - other signatories listed by the State Department
+  international_functions:
+  - trusted_sourcing
+  - technology_partnership
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_mofa
+  - kr_msit
+  - kr_motir
+  foreign_counterparts:
+  - U.S. Department of State
+  - Signatory governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2025-12-12'
+  sectors:
+  - semiconductors
+  - critical_minerals
+  description: Declaration led by the US State Department on supply chains for AI, semiconductors and critical minerals. The
+    State Department page lists the Republic of Korea among the signatories. Korean officials joined a meeting in June 2026
+    that issued a joint statement on AI. On 15 November 2026 in San Francisco, Korea and nine other countries signed a declaration
+    on AI growth and the protection of sensitive technology and critical infrastructure.
+  status_note: Id shared with the US and Japanese atlases. The pages read state no funding commitment.
+  provenance:
+    sources:
+    - source_id: kr_us_state_pax_silica_page
+      location: list of signatories
+    - source_id: kr_mofa_pax_silica_2026_06_page
+      location: release text
+    - source_id: kr_mofa_pax_silica_2026_11_page
+      location: release text
+    - source_id: kr_koreatimes_pax_silica_page
+      location: article text (first declaration)
+    effective_date: '2025-12-12'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The signing date of the first declaration comes from a press report. It says seven countries including Korea
+      signed, with Second Vice Foreign Minister Kim Jina representing Korea. No official page read states the date.
+  as_of: '2026-12-22'
+- arrangement_id: JPKR-M6
+  name: Korea-US-Japan trilateral cooperation and the KEXIM-JBIC-DFC memorandum
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  international_functions:
+  - development_finance
+  - export_finance
+  - trusted_sourcing
+  institution_ids:
+  - kr_kexim
+  - kr_president_office
+  - kr_mofa
+  foreign_counterparts:
+  - US International Development Finance Corporation
+  - Japan Bank for International Cooperation
+  authority_ids: []
+  legal_form: mou
+  status: unknown
+  signed_date: '2023-08-18'
+  sectors:
+  - critical_minerals
+  - industrial_infrastructure
+  bilateral_mechanism_id: JPKR-M6
+  description: The Export-Import Bank of Korea, the Japan Bank for International Cooperation and the US International Development
+    Finance Corporation signed a memorandum of understanding on 18 August 2023, the day of the trilateral leaders' meeting
+    at Camp David.
+  status_note: No statement on current operation was found.
+  provenance:
+    sources:
+    - source_id: jp_jbic_dfc_kexim_mou_2023_release
+      location: signature
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row JPKR-M6
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The signature was checked in the Japanese bank's release, which does not mention the leaders' meeting. The
+      wider trilateral record is carried over from existing NEIS records.
+  as_of: '2026-12-22'
+- arrangement_id: JPN-ARR-RCEP
+  name: Regional Comprehensive Economic Partnership (RCEP)
+  name_ko: 역내포괄적경제동반자협정
+  arrangement_type: plurilateral
+  partners:
+  - RCEP Parties
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - RCEP Parties
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2020-11
+  sectors: []
+  description: 'Free trade agreement among 15 countries: the ten ASEAN members, Australia, China, Japan, Korea and New Zealand.'
+  status_note: In force for Korea from 1 February 2022.
+  provenance:
+    sources:
+    - source_id: kr_motir_rcep_2022_page
+      location: whole release
+    effective_date: '2022-02-01'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read for this record.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-AFRICA-CRITMIN-DIALOGUE
+  name: Korea-Africa Critical Minerals Dialogue
+  arrangement_type: plurilateral
+  partners:
+  - African partner governments
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_mofa
+  - kr_motir
+  - kr_komir
+  foreign_counterparts:
+  - African governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2024-06-04'
+  sectors:
+  - critical_minerals
+  description: Dialogue agreed in the joint declaration of the first Korea-Africa Summit. The first meeting was held in Cape
+    Town on 4 February 2025 with 11 governments.
+  status_note: Later meetings were not found.
+  provenance:
+    sources:
+    - source_id: kr_mofa_africa_declaration_2024_text
+      location: para. 15
+    - source_id: kr_mofa_africa_dialogue_2025_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The list of participating governments is not recorded here.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-ARG-CRITMIN
+  name: Korea-Argentina memorandum of understanding on critical minerals
+  arrangement_type: bilateral
+  partners:
+  - ARG
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Ministry of Economy (Argentina)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-07-31'
+  sectors:
+  - critical_minerals
+  description: Cooperation on critical minerals including lithium and geological surveys. The ministry describes it as the
+    first official resource document between the two governments.
+  provenance:
+    sources:
+    - source_id: kr_motir_argentina_critmin_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-CAN-CRITMIN
+  name: Korea-Canada memorandum of understanding on critical mineral supply chains, clean energy transition and energy security
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  - kr_research_institutes
+  foreign_counterparts:
+  - Natural Resources Canada
+  - Innovation, Science and Economic Development Canada
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: 2023-05
+  sectors:
+  - critical_minerals
+  - hydrogen
+  bilateral_mechanism_id: KRCA-M2
+  description: Non-binding memorandum on critical minerals, clean energy and energy security. It is valid for five years and
+    does not oblige either side to spend money.
+  status_note: In June 2026 the two sides said they would prepare a joint critical minerals stockpiling plan by the end of
+    2026.
+  provenance:
+    sources:
+    - source_id: ca_gac_korea_critmin_mou_2023_text
+      location: paras. 1, 2, 5, 8 and 9
+    - source_id: ca_nrcan_korea_critmin_2026_page
+      location: whole release
+    - source_id: repo_partnership_bilateral_mechanisms
+      location: row KRCA-M2 (signature date)
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published text does not state the day of signature. The page is dated 16 May 2023, and existing NEIS
+      records give the same date.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-CAN-INDUSTRY
+  name: Korea-Canada memorandum of understanding on industrial cooperation
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Innovation, Science and Economic Development Canada
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2026-01
+  sectors:
+  - evs
+  - batteries
+  - advanced_manufacturing
+  bilateral_mechanism_id: KRCA-M3
+  description: Creates a Canada-Korea Industrial Cooperation Committee and covers future mobility.
+  provenance:
+    sources:
+    - source_id: ca_ised_korea_industry_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The release of 29 January 2026 says the memorandum was signed earlier that week and does not give the day.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-CENTRAL-ASIA-SUPPLY-CHAIN
+  name: Korea-Central Asia memorandum of understanding on industry and supply chain cooperation
+  arrangement_type: plurilateral
+  partners:
+  - KAZ
+  - KGZ
+  - TJK
+  - TKM
+  - UZB
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Industry ministries of the five Central Asian states
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-09-14'
+  sectors:
+  - critical_minerals
+  - advanced_manufacturing
+  description: Memorandum signed at the first Korea-Central Asia industry ministers' meeting.
+  provenance:
+    sources:
+    - source_id: kr_motir_central_asia_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-CFE-INITIATIVE
+  name: Carbon-Free Energy (CFE) Initiative and global working group
+  name_ko: 무탄소에너지(CFE) 이니셔티브
+  arrangement_type: plurilateral
+  partners:
+  - JPN
+  - ARE
+  - CZE
+  - other supporting countries
+  international_functions:
+  - standards_cooperation
+  - technology_partnership
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Supporting governments
+  - International Energy Agency
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: 2023-09
+  sectors:
+  - nuclear
+  - hydrogen
+  - solar
+  - wind
+  description: Initiative proposed by Korea at the United Nations in September 2023 to count nuclear, hydrogen and renewable
+    energy together as carbon-free energy used by firms. Eight countries had expressed support by July 2024.
+  status_note: A global working group was launched in October 2024. Activity after that date was not found.
+  provenance:
+    sources:
+    - source_id: kr_motir_cfe_initiative_2024_page
+      location: proposal and support
+    - source_id: kr_briefing_cfe_workstream_2024_page
+      location: launch
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is that of the proposal. The partner list for the working group comes from secondary summaries of
+      the launch.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-CHL-MINERALS
+  name: Korea-Chile Mineral Resources Partnership memorandum of understanding
+  arrangement_type: bilateral
+  partners:
+  - CHL
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  - kr_komir
+  foreign_counterparts:
+  - Ministry of Economy and Ministry of Mining (Chile)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-07-30'
+  sectors:
+  - critical_minerals
+  description: Raises cooperation under a 2004 memorandum to a partnership covering exploration, development, processing,
+    recycling, trade and investment. The joint committee moves from vice-ministerial to ministerial level.
+  status_note: The first ministerial committee meeting had not been announced in the source.
+  provenance:
+    sources:
+    - source_id: kr_motir_chile_minerals_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-CZE-DUKOVANY
+  name: KHNP contract for new units at Dukovany (Czechia)
+  arrangement_type: institutional_mou
+  partners:
+  - CZE
+  international_functions:
+  - technology_partnership
+  - international_procurement
+  institution_ids:
+  - kr_khnp
+  - kr_motir
+  foreign_counterparts:
+  - Elektrarna Dukovany II (EDU II)
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2025-06-04'
+  sectors:
+  - nuclear
+  description: Contract for the supply of two APR1000 reactors at Dukovany (units 5 and 6).
+  status_note: This is a commercial supply contract with a project company, not an agreement between governments. The start
+    of construction of unit 5 is targeted for 2029.
+  provenance:
+    sources:
+    - source_id: kr_khnp_dukovany_contract_page
+      location: whole release
+    - source_id: kr_briefing_czech_2025_page
+      location: leaders on the contract
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Contract value and financing terms are not recorded here.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-EU-DTA
+  name: Korea-EU Digital Trade Agreement
+  name_ko: 한-EU 디지털통상협정
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: treaty
+  status: signed
+  signed_date: '2026-06-10'
+  sectors: []
+  description: Agreement on digital trade rules, signed in Brussels.
+  status_note: Signed; entry into force was not found.
+  provenance:
+    sources:
+    - source_id: kr_motir_eu_dta_2026_page
+      location: signature
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The agreement text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-EU-GREEN
+  name: Korea-EU Green Partnership
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - kr_mofa
+  - kr_mcee
+  - kr_motir
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-05-22'
+  sectors:
+  - hydrogen
+  - batteries
+  - wind
+  - solar
+  description: Partnership on climate, environment and clean energy, including carbon pricing, hydrogen, renewable energy,
+    carbon capture and batteries.
+  status_note: The text states that it creates no rights or obligations under international or domestic law and no financing
+    commitment.
+  provenance:
+    sources:
+    - source_id: eu_korea_green_partnership_text
+      location: whole text
+    - source_id: kr_briefing_eu_green_2023_page
+      location: summit outcomes
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Korean lead ministry is not established here.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-GBR-CLEAN-ENERGY
+  name: Korea-UK Clean Energy Partnership and nuclear cooperation memorandum
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  - kr_mcee
+  foreign_counterparts:
+  - Department for Energy Security and Net Zero (United Kingdom)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-11-22'
+  sectors:
+  - nuclear
+  - wind
+  - hydrogen
+  description: Clean energy partnership together with an intergovernmental memorandum on nuclear cooperation from design and
+    fuel to operation and decommissioning.
+  status_note: No statement on current operation was found.
+  provenance:
+    sources:
+    - source_id: kr_briefing_uk_clean_energy_2023_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The texts were not read. The current Korean lead after the 2025 reorganisation is not established.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-GBR-SUPPLY-CHAIN
+  name: Korea-UK memorandum of understanding on critical supply chains
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - trusted_sourcing
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Department for International Trade (United Kingdom)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2022-02-07'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  description: Strategic cooperation on critical supply chains through a Supply Chains Dialogue.
+  status_note: Negotiations to upgrade the free trade agreement, with a supply chain chapter, were concluded in December 2025.
+    Signature of the upgraded agreement was not found.
+  provenance:
+    sources:
+    - source_id: kr_motir_uk_supply_chain_mou_2022_text
+      location: whole text
+    - source_id: kr_briefing_uk_fta_upgrade_2025_page
+      location: conclusion of negotiations
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The UK department is given under its name in 2022.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-IDN-CRITMIN
+  name: Korea-Indonesia memorandum of understanding on critical minerals cooperation
+  arrangement_type: bilateral
+  partners:
+  - IDN
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Ministry of Energy and Mineral Resources (Indonesia)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-04-01'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Raises a 2022 memorandum to ministerial level and sets up a working group of directors-general.
+  status_note: An Economic Cooperation 2.0 memorandum with the Indonesian coordinating ministry for economic affairs was signed
+    the same day.
+  provenance:
+    sources:
+    - source_id: kr_briefing_idn_critmin_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-JPN-HYDROGEN
+  name: Japan-Korea Hydrogen and Ammonia Cooperation Dialogue
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - technology_partnership
+  - standards_cooperation
+  institution_ids:
+  - kr_motir
+  - kr_mcee
+  foreign_counterparts:
+  - Ministry of Economy, Trade and Industry (Japan)
+  authority_ids: []
+  legal_form: framework
+  status: unknown
+  signed_date: '2024-06-14'
+  sectors:
+  - hydrogen
+  bilateral_mechanism_id: JPKR-M3
+  description: Government dialogue on hydrogen and ammonia with four working groups. Meetings were held on 14 June 2024 and
+    26 March 2025.
+  status_note: Meetings after March 2025 were not found. The date is that of the first meeting.
+  provenance:
+    sources:
+    - source_id: jp_meti_korea_hydrogen_dialogue_2025
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: ''
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-JPN-SCPA
+  name: Korea-Japan Supply Chain Partnership Arrangement
+  name_ko: 한·일 공급망 파트너십
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trusted_sourcing
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Ministry of Economy, Trade and Industry (Japan)
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2026-03-14'
+  sectors:
+  - critical_minerals
+  - fossil
+  bilateral_mechanism_id: JPKR-M1
+  description: Covers joint response to supply chain disruption, critical minerals and resources, and coordination on trade
+    issues.
+  status_note: The first implementation meeting was held in Tokyo on 2 September 2026. On the day of signature the Korea Gas
+    Corporation and JERA of Japan signed a separate agreement on liquefied natural gas supply that includes swaps.
+  provenance:
+    sources:
+    - source_id: kr_motir_japan_scpa_2026_page
+      location: signature
+    - source_id: kr_motir_japan_scpa_meeting_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The arrangement text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-KAZ-CRITMIN
+  name: Korea-Kazakhstan memorandum of understanding on critical mineral supply chains
+  arrangement_type: bilateral
+  partners:
+  - KAZ
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Government of Kazakhstan
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-06-12'
+  sectors:
+  - critical_minerals
+  description: Cooperation from exploration to smelting. Korean firms are to have priority to take part in development where
+    minerals prove economic.
+  provenance:
+    sources:
+    - source_id: kr_briefing_kaz_critmin_2024_page
+      location: summit outcomes
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-MNG-RARE-METALS
+  name: Korea-Mongolia memorandum of understanding on rare metal supply chains
+  arrangement_type: bilateral
+  partners:
+  - MNG
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Ministry of Industry and Mineral Resources (Mongolia)
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: 2023-02
+  sectors:
+  - critical_minerals
+  description: Basis for a joint committee on rare metals and for the Korea-Mongolia Rare Metals Cooperation Center.
+  status_note: In July 2026 the ministers agreed to raise the committee to ministerial level, to meet in the second half of
+    2026 and to revise the memorandum then. Whether this has happened was not established.
+  provenance:
+    sources:
+    - source_id: kr_motir_mongolia_2026_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-UAE-CEPA
+  name: Korea-UAE Comprehensive Economic Partnership Agreement
+  name_ko: 한-UAE 포괄적경제동반자협정
+  arrangement_type: bilateral
+  partners:
+  - ARE
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Ministry of Foreign Trade (United Arab Emirates)
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: 2024-05
+  sectors:
+  - fossil
+  - hydrogen
+  description: Trade agreement with energy and resource cooperation provisions.
+  status_note: The National Assembly consented on 31 March 2026 and Korea notified the UAE on 2 April 2026. The agreement
+    entered into force on 1 May 2026.
+  provenance:
+    sources:
+    - source_id: kr_fta_portal_uae_cepa_page
+      location: agreements in force; date 1 May 2026
+    - source_id: kr_motir_uae_cepa_2026_page
+      location: entry into force paragraph
+    - source_id: kr_briefing_uae_mou_2025_page
+      location: signature in May 2024
+    effective_date: '2026-05-01'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The portal lists the agreement among those in force and shows the date 1 May 2026. The agreement text was
+      not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-UAE-NUCLEAR
+  name: KEPCO-Emirates Nuclear Energy Company memorandum on nuclear technology and third markets
+  arrangement_type: institutional_mou
+  partners:
+  - ARE
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - kr_kepco
+  - kr_motir
+  foreign_counterparts:
+  - Emirates Nuclear Energy Company
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2025-11-18'
+  sectors:
+  - nuclear
+  description: Cooperation on new nuclear technology, use of artificial intelligence and joint work in third countries, building
+    on the Barakah plant.
+  status_note: The two governments discussed Barakah fuel, maintenance and third-country projects again in June 2026.
+  provenance:
+    sources:
+    - source_id: kr_briefing_uae_mou_2025_page
+      location: nuclear memorandum
+    - source_id: kr_briefing_uae_2026_page
+      location: nuclear items
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a company-level memorandum and is separate from the Barakah supply contracts.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-USA-123
+  name: Korea-US agreement for cooperation on the peaceful uses of nuclear energy (Section 123 agreement)
+  name_ko: 대한민국 정부와 미합중국 정부 간의 원자력의 평화적 이용에 관한 협력 협정
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - technology_partnership
+  - export_controls
+  institution_ids:
+  - kr_mofa
+  - kr_msit
+  - kr_mcee
+  - kr_motir
+  - kr_nssc
+  - kr_kaeri
+  - kr_khnp
+  foreign_counterparts:
+  - US Department of State
+  - US Department of Energy
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2015-06-15'
+  sectors:
+  - nuclear
+  bilateral_mechanism_id: USKR-M4
+  description: Agreement governing nuclear trade and cooperation. Initial term of 20 years, extended once for five years unless
+    a party gives at least two years' notice, with consultations after the seventeenth year. It created a High-Level Bilateral
+    Commission.
+  status_note: The joint fact sheet of November 2025 says the United States supports the process that will lead to Korean
+    civil enrichment and spent fuel reprocessing for peaceful uses, consistent with the agreement. No agreement on enrichment
+    or reprocessing was found; a Korean inter-agency task force has worked on it since 9 January 2026.
+  provenance:
+    sources:
+    - source_id: whitehouse_123_message_2015
+      location: terms of the agreement
+    - source_id: kr_mofa_123_entry_into_force_2015_page
+      location: signature and entry into force
+    - source_id: whitehouse_us_korea_joint_fact_sheet_2025
+      location: nuclear paragraph
+    - source_id: kr_briefing_enrichment_tf_2026_page
+      location: task force lead and members
+    effective_date: '2015-11-25'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The terms are from the US message to Congress of 2015 and the dates from the Korean foreign ministry. The
+      institutions other than the foreign ministry are recorded as members of the 2026 task force, not as parties.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-USA-JPN-SMR
+  name: Korea-US-Japan memorandum of cooperation on small modular reactor deployment in other countries
+  name_ko: 한미일 소형모듈원자로(SMR) 배치에 관한 협력각서
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - kr_mofa
+  foreign_counterparts:
+  - U.S. Department of State
+  - Ministry of Foreign Affairs of Japan
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-07-07'
+  sectors:
+  - nuclear
+  description: The three foreign ministers signed the memorandum in Ankara on 7 July 2026. It sets a framework to speed up
+    small modular reactors in other countries, starting in the Indo-Pacific. It aims to lower project risk, reach economies
+    of scale, draw private investment, simplify licensing and improve supply chains, while keeping high standards of safety,
+    security and non-proliferation.
+  status_note: The release names no project, host country or funding.
+  provenance:
+    sources:
+    - source_id: kr_mofa_smr_moc_2026_page
+      location: release text
+    effective_date: '2026-07-07'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Based on the Korean release. The text of the memorandum was not read.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-USA-NUCLEAR-EXPORT-MOU
+  name: Korea-US memorandum of understanding on nuclear exports and cooperation
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - export_controls
+  - technology_partnership
+  institution_ids:
+  - kr_motir
+  - kr_mofa
+  foreign_counterparts:
+  - US Department of Energy
+  - US Department of State
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2025-01-08'
+  sectors:
+  - nuclear
+  description: Principles for cooperation on civil nuclear exports, including information sharing on technology transfers
+    to third countries and cooperation on export controls.
+  status_note: Initialled in November 2024 and signed on 8 January 2025 (US time).
+  provenance:
+    sources:
+    - source_id: kr_mofa_nuclear_export_mou_2025_page
+      location: whole release
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not found in public sources.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-USA-NUCLEAR-FRAMEWORK
+  name: Korea-US nuclear framework under the strategic investment memorandum
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - development_finance
+  - technology_partnership
+  institution_ids:
+  - kr_motir
+  - kr_kepco
+  - kr_khnp
+  foreign_counterparts:
+  - Government of the United States
+  - Westinghouse
+  authority_ids: []
+  legal_form: framework
+  status: announced
+  sectors:
+  - nuclear
+  bilateral_mechanism_id: USKR-M8
+  description: Framework for Korean participation in eight reactors in the United States (two APR1400 and six AP1000), with
+    up to USD 120 billion of strategic investment money, of which USD 20 billion is contingency.
+  status_note: Announced on 30 September 2026 (US time). The ministry said it was still to be signed by the two governments,
+    Westinghouse, KEPCO and KHNP, and that no specific project had been decided. The amount is an announced ceiling, not a
+    commitment or payment.
+  provenance:
+    sources:
+    - source_id: kr_motir_us_projects_2026_page
+      location: nuclear section
+    - source_id: kr_motir_nuclear_export_committee_2026_page
+      location: framework note
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Later signature or changes were not found.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-UZB-CRITMIN
+  name: Korea-Uzbekistan arrangement on a critical mineral supply chain partnership
+  arrangement_type: bilateral
+  partners:
+  - UZB
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - kr_motir
+  - kr_research_institutes
+  foreign_counterparts:
+  - Government of Uzbekistan
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2024-06-14'
+  sectors:
+  - critical_minerals
+  description: Partnership covering exploration, development and processing of critical minerals.
+  status_note: A further memorandum on a full-cycle minerals cooperation platform was reported in September 2026.
+  provenance:
+    sources:
+    - source_id: kr_briefing_central_asia_2024_page
+      location: Uzbekistan section
+    - source_id: kr_motir_central_asia_2026_page
+      location: Uzbekistan item
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The arrangement text was not read; the legal form is described only in general terms.
+  as_of: '2026-12-22'
+- arrangement_id: KOR-ARR-VNM-CRITMIN
+  name: Korea-Vietnam memorandum of understanding on critical mineral supply chains
+  arrangement_type: bilateral
+  partners:
+  - VNM
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  - research_collaboration
+  institution_ids:
+  - kr_motir
+  - kr_kiat
+  foreign_counterparts:
+  - Ministry of Industry and Trade (Vietnam)
+  - National Institute of Mining-Metallurgy Science and Technology (Vietnam)
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2022-12-05'
+  sectors:
+  - critical_minerals
+  description: Cooperation on critical mineral supply chains. In August 2025 the two sides signed a record of discussions
+    for a Critical Minerals Supply Chain Technology Center, planned as development assistance of KRW 16.6 billion over five
+    years.
+  status_note: The amount is a planned project value, not a payment.
+  provenance:
+    sources:
+    - source_id: kr_briefing_vnm_critmin_2022_page
+      location: signature
+    - source_id: kr_briefing_vnm_2025_page
+      location: minerals centre
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The memorandum text was not read. The English name of the Vietnamese institute is a translation.
+  as_of: '2026-12-22'
+- arrangement_id: USAU-M7
+  name: Joint statement on structural excess capacity (OECD, Paris, October 2026)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - ARG
+  - AUS
+  - CAN
+  - EUU
+  - FRA
+  - DEU
+  - IND
+  - ITA
+  - JPN
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - Signatory governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: Statement by 15 countries including Korea on structural excess capacity in sectors such as automobiles and
+    electric vehicles, batteries, chemicals, foundational semiconductors and solar panels.
+  status_note: The US record dates the statement 7 October 2026; the Korean ministry lists it under 8 October 2026.
+  provenance:
+    sources:
+    - source_id: kr_motir_achievements_page
+      location: entry for October 2026
+    - source_id: kr_us_atlas_arrangements
+      location: record USAU-M7
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Based on a short entry in the ministry's list; the statement text is not cited here. The partner list is
+      carried over from the US Atlas.
+  as_of: '2026-12-22'
+- arrangement_id: USKR-M1
+  name: Korea-US Free Trade Agreement (KORUS FTA)
+  name_ko: 대한민국과 미합중국 간의 자유무역협정
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  - kr_mofa
+  foreign_counterparts:
+  - Office of the United States Trade Representative
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2007-06-30'
+  sectors: []
+  bilateral_mechanism_id: USKR-M1
+  description: Free trade agreement between Korea and the United States. Entered into force on 15 March 2012.
+  status_note: In Korean law the agreement is a ratified treaty; the US Atlas records it as an executive agreement approved
+    by Congress.
+  provenance:
+    sources:
+    - source_id: ustr_korus_fta_page
+      location: signature and entry into force
+    - source_id: kr_us_atlas_arrangements
+      location: record USKR-M1 (legal form)
+    effective_date: '2012-03-15'
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Korean ministries are recorded from their general responsibilities; the US page does not name them.
+  as_of: '2026-12-22'
+- arrangement_id: USKR-M2
+  name: Korea-US memorandum of understanding on strategic investment (14 November 2025)
+  name_ko: 한미 전략적 투자에 관한 양해각서
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - development_finance
+  - technology_partnership
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  - kr_mofe
+  - kr_kusic
+  - kr_ksure
+  - kr_kdb
+  - kr_kexim
+  foreign_counterparts:
+  - US Department of Commerce
+  - US Investment Committee
+  authority_ids:
+  - kr_kus_investment_act_2026
+  legal_form: mou
+  status: operating
+  signed_date: '2025-11-14'
+  sectors:
+  - semiconductors
+  - critical_minerals
+  - nuclear
+  - fossil
+  - advanced_manufacturing
+  bilateral_mechanism_id: USKR-M2
+  description: Provides for USD 200 billion of investment and USD 150 billion of shipbuilding cooperation (direct investment,
+    guarantees and ship finance). The US President selects projects on the recommendation of a US Investment Committee after
+    consultation with a committee chaired by the Korean industry minister, until January 2029. Capital calls are limited to
+    USD 20 billion a year. Net proceeds are shared equally until principal and interest are repaid, then 10 percent to Korea
+    and 90 percent to the United States.
+  status_note: The amounts are ceilings agreed in the memorandum, not appropriations or payments. The Korean implementing
+    Act (Act No. 21486) took effect on 18 June 2026. On 1 October 2026 the ministry named a Texas gas power plant (USD 22.3
+    billion) as the first official project, and also announced the nuclear framework and an Alaska natural gas project.
+  provenance:
+    sources:
+    - source_id: kr_motir_us_investment_mou_2025_page
+      location: main terms
+    - source_id: kr_law_284615
+      location: arts 1, 2, 34-43
+    - source_id: kr_motir_us_projects_2026_page
+      location: project list
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The terms are those summarised by the ministry; the memorandum itself was not compared line by line.
+  as_of: '2026-12-22'
+- arrangement_id: USKR-M3
+  name: Korea-US tariff arrangement (joint fact sheet of 13 November 2025)
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - kr_motir
+  - kr_president_office
+  foreign_counterparts:
+  - The White House
+  - Office of the United States Trade Representative
+  - US Department of Commerce
+  authority_ids: []
+  legal_form: joint_statement
+  status: in_force
+  signed_date: '2025-11-13'
+  sectors:
+  - evs
+  - semiconductors
+  - advanced_manufacturing
+  bilateral_mechanism_id: USKR-M3
+  description: The United States stated it would apply the higher of the existing tariff rate or 15 percent to Korean goods
+    under the reciprocal tariff, and reduce its Section 232 tariffs on Korean automobiles, auto parts, timber, lumber and
+    wood products to 15 percent.
+  status_note: The US legal basis for the reciprocal tariff changed during 2026. The current rate on Korean goods should be
+    read from US sources.
+  provenance:
+    sources:
+    - source_id: whitehouse_us_korea_joint_fact_sheet_2025
+      location: tariff paragraphs
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The fact sheet was checked. Later changes to the US tariff basis were not checked for this record, and the
+      status is carried over from the US Atlas.
+  as_of: '2026-12-22'
+- arrangement_id: USKR-M7
+  name: Korea-US Shipbuilding Partnership Initiative (KUSPI)
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - kr_motir
+  foreign_counterparts:
+  - US Department of Commerce
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: '2026-05-08'
+  sectors:
+  - advanced_manufacturing
+  - workforce
+  bilateral_mechanism_id: USKR-M7
+  description: Memorandum on shipbuilding cooperation between the Korean industry ministry and the US Department of Commerce,
+    with a partnership centre in Washington.
+  status_note: The centre opened in Washington on 23 July 2026.
+  provenance:
+    sources:
+    - source_id: kr_motir_kuspi_page
+      location: memorandum date and centre opening
+    effective_date: null
+    date_accessed: '2026-12-22'
+    geography: Korea and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: ''
+  as_of: '2026-12-22'

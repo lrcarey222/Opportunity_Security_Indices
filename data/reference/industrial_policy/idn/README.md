@@ -10,7 +10,7 @@ carry `position_source = analyst` and the item number in `context_note`).
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Indonesia's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 18 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
-| `nipo_screen.csv` | All 45 Indonesia NIPO measures linked to these cells (December 2026 extract): 27 folded, 18 excluded. |
+| `nipo_screen.csv` | All 45 Indonesia NIPO measures linked to these cells (January 2027 extract): 27 folded, 18 excluded. |
 | `pams_screen.csv` | All 44 IEA PAMS candidates: 18 folded, 26 excluded. |
 
 Mineral export bans and smelter tax holidays drive the battery and grid refining cells; the carbon-pricing record is intensity-based and weak.

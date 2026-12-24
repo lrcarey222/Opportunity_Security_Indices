@@ -174,3 +174,78 @@ test_that("basket codes round-trip by technology", {
   g <- cs_trade_group_sum(l, data.frame(hs6 = c("853641", "853649"), product_group = "relays"), "grid")
   expect_equal(g$code, "basket:grid:relays"); expect_equal(g$value, 3)
 })
+
+test_that("battery-chain rules add separate groups and leave existing basket rows unchanged", {
+  rules <- cs_trade_basket_rules()
+  i <- cs_trade_match_rules(c("854913", "854912", "283329", "283324", "741011", "903033"), rules$prefix)
+  expect_equal(rules$product_group[i[1]], "battery_chain_recycling")
+  expect_true(is.na(i[2]))                                       # 854912 = waste containing Pb/Cd/Hg: not in the chain
+  expect_equal(rules$product_group[i[3]], "battery_chain_materials")
+  expect_equal(rules$product_group[i[4]], "materials")           # pre-existing battery codes keep their group
+  expect_equal(rules$product_group[i[5]], "battery_chain_materials")
+  expect_equal(rules$product_group[i[6]], "battery_chain_equipment")
+  expect_true(all(c("2530", "8549", "8548", "7410", "7607", "9031") %in% cs_trade_basket_headings()))
+  basket <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character", na.strings = "")
+  j <- cs_trade_match_rules(basket$hs6, rules$prefix)
+  expect_false(any(is.na(j)))
+  expect_equal(rules$product_group[j], basket$product_group)    # every row still follows the rules
+  expect_equal(rules$prefix[j], basket$rule_prefix)
+  expect_false(any(duplicated(basket$hs6)))
+})
+
+test_that("dictionary HS92 joins judged unusable are not used for the Atlas pull", {
+  codes <- data.frame(hs6 = c("854913", "283329"), description = c("battery waste", "sulphates nesoi"),
+                      hs_versions = c("HS2022", "HS2012;HS2017;HS2022"), stringsAsFactors = FALSE)
+  osi <- data.frame(tech = "Batteries", sub_sector = "x", hs6 = "854913", excluded = "FALSE", stringsAsFactors = FALSE)
+  eid <- data.frame(hs6 = c("854913", "283329"), sector = "s", segment = "g", hs1992_join = c("382390", "283329"),
+                    hs1992_relationship = c("n:n", "1:n"), stringsAsFactors = FALSE)
+  b <- cs_trade_build_basket(codes, cs_trade_basket_rules(), osi, eid, hs92_codes = c("382390", "283329"))
+  expect_true(is.na(b$hs92_code[b$hs6 == "854913"]))
+  expect_match(b$hs92_relationship[b$hs6 == "854913"], "no usable HS92 equivalent")
+  expect_equal(b$hs92_code[b$hs6 == "283329"], "283329")
+  expect_equal(b$product_group, c("battery_chain_materials", "battery_chain_recycling"))
+})
+
+test_that("rows keep the vintage of the raw file they come from", {
+  hv <- data.frame(flow = c("imports", "exports", "imports", "exports"), heading = c("2833", "2833", "8549", "8549"),
+                   vintage = c("2026-12-18", "2026-12-18", "2026-12-21", NA), stringsAsFactors = FALSE)
+  basket <- data.frame(hs6 = c("283329", "854913"), product_group = "g", stringsAsFactors = FALSE)
+  v <- cs_trade_hs_row_vintage(c("283329", "854913", "854913", "283329", "basket:g", "854913"),
+                               c("imports", "imports", "exports", "both", "imports", "both"), hv, basket)
+  expect_equal(v, c("2026-12-18", "2026-12-21", NA, "2026-12-18", "2026-12-21", "2026-12-21"))
+  # one basket per technology: group codes look up their own basket, single codes need none
+  grid <- data.frame(hs6 = "283329", product_group = "g", stringsAsFactors = FALSE)
+  bs <- list(auto = basket, grid = grid)
+  expect_equal(cs_trade_hs_row_vintage(c("basket:g", "basket:grid:g", "854913"), rep("imports", 3), hv, bs),
+               c("2026-12-21", "2026-12-18", "2026-12-21"))
+  expect_true(is.na(cs_trade_hs_row_vintage("basket:grid:none", "imports", hv, bs)))
+  expect_true(is.na(cs_trade_latest_vintage(c(NA, ""))))
+  expect_equal(cs_trade_latest_vintage(c("2026-12-18", "2026-12-21")), "2026-12-21")
+})
+
+test_that("extending the basket appends new codes only", {
+  old <- data.frame(hs6 = c("850760", "870380"), product_group = c("ev_components", "finished_vehicles_ev"), stringsAsFactors = FALSE)
+  new <- data.frame(hs6 = c("854913", "850760"), product_group = c("battery_chain_recycling", "CHANGED"), extra = 1, stringsAsFactors = FALSE)
+  x <- cs_trade_extend_basket(old, new)
+  expect_equal(x$hs6, c("850760", "854913", "870380"))
+  expect_equal(x$product_group[x$hs6 == "850760"], "ev_components")
+  expect_equal(names(x), names(old))
+})
+
+test_that("battery-chain stage concordance is complete and consistent with the trade basket", {
+  bc <- read.csv(file.path(root, "data", "capability_space", "concordances", "battery_chain_hs6.csv"), colClasses = "character", na.strings = "")
+  basket <- read.csv(file.path(root, "data", "capability_space", "concordances", "auto_trade_hs6.csv"), colClasses = "character", na.strings = "")
+  expect_equal(nrow(cs_trade_check_battery_chain(bc, basket)), 0)
+  audit <- c("253090", "260400", "260500", "260200", "283329", "282739", "282010", "282090", "280519", "283699", "282690",
+             "292090", "390469", "285390", "283529", "284169", "380190", "741011", "741012", "741021", "741022", "760711",
+             "760719", "854913", "854914", "854919", "262099", "810530", "750300", "841939", "842010", "903180", "903033")
+  expect_true(all(audit %in% bc$hs6))
+  expect_equal(bc$hs_version_first[bc$hs6 %in% c("854913", "854914", "854919")], rep("HS2022", 3))
+  expect_false("854912" %in% bc$hs6)
+  expect_true(all(bc$mapping_status == "DRAFT"))
+  expect_true(all(bc$confidence %in% c("high", "medium", "low")))
+  expect_true(all(setdiff(cs_trade_battery_stages()$stage_id, "BSC-S5") %in% bc$stage_id))
+  # a bad stage is caught
+  bc$stage[1] <- "cell_manufacturing"
+  expect_true("bad_stage" %in% cs_trade_check_battery_chain(bc, basket)$check)
+})

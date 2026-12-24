@@ -1,0 +1,58 @@
+# Curated US battery supply-chain facility records (stages BSC-S2, S3, S4, S7). Reference table, not observations.
+source:
+  source_id: curated_battery_chain_facilities
+  name: "Curated US battery supply-chain facilities: lithium chemicals, cathode and precursor, anode material, electrolyte, separator, foil, cells and recovery"
+  publisher: "OSI curation (OSI battery-chain plant pipeline built on GCIM Q4-2025 and news; NAATBatt International / National Laboratory of the Rockies for US DOE, Lithium-Ion Battery Supply Chain Database)"
+  url: "data/capability_space/curated/us_battery_chain_facilities.csv"
+  access: open_bulk
+  licence: >-
+    Per input. OSI pipeline and research files (pipeline_plants.csv, pcam_lfp_plants.csv, lithium_ownership_projects.csv,
+    us_battery_cell_plants_ownership.csv): OSI curation, facts with their own source citations. GCIM-linked fields
+    (gcim_facility_id; capacities whose pipeline tag cites GCIM): per the GCIM (Rhodium Group / MIT-CEEPR) terms,
+    redistribution unsettled, kept exactly as the existing curated_ownership precedent keeps them. NAATBatt rows and
+    coordinates (naatbatt_components.csv, naatbatt_locations.csv): use and copying are free provided the notice is
+    kept; in any publication credit NAATBatt International, the National Laboratory of the Rockies (NLR, formerly
+    NREL), Alliance for Sustainable Energy and the U.S. Department of Energy (naatbatt.md: 'Credit
+    DOE/NLR/Alliance/NAATBatt in any publication. Do not use their names to endorse products.').
+    redistribution cite_only follows the curated_ownership precedent; it does NOT settle
+    the GCIM-linked fields (gcim_facility_id and GCIM-derived capacity), whose redistribution terms are unsettled and
+    are flagged per row (data_licence gcim_terms_unsettled; capacity_gcim_flag).
+  redistribution: cite_only
+  citation: >-
+    OSI battery-chain research files outputs/portfolio/pilot_us/battery_chain/research/pipeline_plants.csv
+    (2026-12-11, NAATBatt-based edits 2026-12-13), pcam_lfp_plants.csv (2026-12-12), lithium_ownership_projects.csv
+    (2026-12-11); data/capability_space/curated/us_battery_cell_plants_ownership.csv (2026-12-15); NAATBatt
+    International and the National Laboratory of the Rockies (formerly NREL) for the U.S. Department of Energy,
+    Lithium-Ion Battery Supply Chain Database, current as of 22 September 2026 (extracts naatbatt_components.csv and
+    naatbatt_locations.csv). Credit: NAATBatt International; National Laboratory of the Rockies (NLR); Alliance for
+    Sustainable Energy; U.S. Department of Energy.
+  acquisition_script: "none (generated from tracked files by cs_bf_build() in R/capability_space/cs_battery_facilities.R; see data/capability_space/curated/us_battery_chain_facilities.md)"
+  coverage: "135 US facility records: 23 at BSC-S2 (lithium chemicals), 73 at BSC-S3 (13 CAM, 1 pCAM, 9 anode material, 26 electrolyte, 16 separator, 8 foil), 38 at BSC-S4 (cells), 1 at BSC-S7 (recovered lithium carbonate); statuses operating to cancelled as of Dec 2026 (NAATBatt rows Sept 2026)"
+  workstream: "WS8 ownership and control; battery supply-chain stages"
+  status: partial
+  notes: >-
+    Plant-level reference table, not observations; joined to other sources by state, city or coordinates. Built from
+    tracked files only: pipeline_plants.csv is the primary record; US rows of pcam_lfp_plants.csv and
+    lithium_ownership_projects.csv are cross-references (hand crosswalk CS_BF_SECONDARY_XREF), never new records;
+    NAATBatt electrolyte, separator and foil rows are new records; cell rows reference us_battery_cell_plants_ownership.csv
+    by plant_id and copy its operator, owner and owner HQ (a test checks the two tables agree). Capacities keep the
+    source unit and are never summed across units; NAATBatt unit labels are unreliable (naatbatt.md). NAATBatt
+    'planned' is kept apart from the pipeline's 'announced' and 'pre_fid'. Owner HQ is the owner's domicile at the
+    access date; NAATBatt gives HQ country only. ultimate_owner is filled only where an input states it. Gaps: no
+    stand-alone mines (BSC-S1 appears only as integrated brine/clay/DLE lithium projects in stages_covered), no
+    Ni/Co/Mn refining, no binder or can plants, one recovery record (no US battery recycling plants in the tracked
+    files), no county FIPS. Pipeline row C33 has an internal stage/product conflict flagged in notes.
+indicators:
+  - indicator_id: facilities.battery_chain_facility
+    name: "US battery supply-chain facility record"
+    measures: "Location, stage, product, operator, owner HQ (and ultimate owner where stated), status, online year, and nameplate capacity in the source's unit, for US battery-chain facilities and projects from operating to cancelled."
+    does_not_measure: "Output, utilisation, employment, realised capacity, costs, capability, or where design, R&D and IP sit. Absence of a facility is not evidence of absence (see the coverage gaps)."
+    concept_dimension: activity
+    capability_dimensions: []
+    unit: "facility record"
+    geo_coverage: "USA (state, city; coordinates where NAATBatt locates the plant)"
+    time_coverage: "status as of Dec 2026 (NAATBatt rows Sept 2026); online years 2012-2032"
+    method: "Generated by cs_bf_build() from the tracked OSI battery-chain research files and NAATBatt extracts, with documented de-duplication and stage rules."
+    known_biases: "Announced projects change quickly; several pipeline values are judgement-tagged [J]; NAATBatt statuses lag for rows not QC'd in 2026 and its units are unreliable; GCIM US rows have no company names, so pipeline matches to GCIM are OSI's and some are uncertain."
+    intl_comparability: "None (US only)."
+    evidence_type: curated_fact

@@ -149,7 +149,11 @@ ia_validate <- function(comp, inp, refs) {
   for (xn in c("program_evidence", "institution_evidence")) {
     d <- xw[[xn]]
     if (!nrow(d) || is.null(refs$evidence_ids)) next
-    bad <- which(!d$evidence_ref %in% refs$evidence_ids)
+    audit <- d$evidence_ref_type %in% "audit_report"   # cites an official audit report directly instead of an Evidence Base record
+    ast <- comp$sources$source_type[match(d$source_id, comp$sources$source_id)]
+    bad <- which(audit & !ast %in% "audit_evaluation")
+    if (length(bad)) add(ia_issue("error", "referential_integrity", xn, paste0("row ", bad + 1), "evidence_ref", paste0("audit_report without an audit_evaluation source: ", d$evidence_ref[bad])))
+    bad <- which(!audit & !d$evidence_ref %in% refs$evidence_ids)
     if (length(bad)) add(ia_issue("error", "referential_integrity", xn, paste0("row ", bad + 1), "evidence_ref", paste0("not in Evidence Base: ", d$evidence_ref[bad])))
     chk <- function(col, allowed) { b <- which(!is.na(d[[col]]) & !d[[col]] %in% allowed)
       if (length(b)) add(ia_issue("error", "invalid_vocabulary", xn, paste0("row ", b + 1), col, paste0("not in vocab: ", d[[col]][b]))) }
@@ -192,8 +196,8 @@ ia_validate <- function(comp, inp, refs) {
   a <- reg$authorities
   if (nrow(a)) {
     cit <- if ("citation_other" %in% names(a)) a$citation_other else rep(NA, nrow(a))
-    b <- which(is.na(a$usc_citation) & is.na(cit))
-    if (length(b)) add(ia_issue("error", "missing_legal_citation", "authorities", a$authority_id[b], "usc_citation", "no U.S. Code or other legal citation"))
+    b <- which(is.na(a$citation) & is.na(cit))
+    if (length(b)) add(ia_issue("error", "missing_legal_citation", "authorities", a$authority_id[b], "citation", "no statutory or other legal citation"))
   }
   if (nrow(reg$programs)) {
     fed <- reg$programs$jurisdiction_level %in% c("federal", "federal_state")
@@ -215,14 +219,16 @@ ia_validate <- function(comp, inp, refs) {
     }
   }
   for (r in inp$authorities %||% list()) {
-    exp_d <- dt(r[["expiration"]]$date %||% NA)
+    fld <- function(x, k) if (is.list(x)) x[[k]] %||% NA else NA   # tolerate scalar fields
+    ex <- r[["expiration"]]
+    exp_d <- dt(if (is.list(ex)) ex[["date"]] %||% NA else if (is.character(ex) && grepl("^\\d{4}-\\d{2}-\\d{2}$", ex[1])) ex[1] else NA)
     st <- r[["legal_status"]] %||% NA
     if (!is.na(exp_d) && exp_d < as_of && st %in% c("in_force", "in_force_amended", "in_force_phasing_out"))
       add(ia_issue("error", "expired_recorded_active", "authorities", r$authority_id, "legal_status",
                    paste0("expiration ", exp_d, " is before as_of but status is ", st)))
-    en <- dt(r[["enacting_law"]]$date %||% NA)
+    en <- dt(fld(r[["enacting_law"]], "date"))
     if (!is.na(exp_d) && !is.na(en) && exp_d < en) add(ia_issue("error", "inconsistent_dates", "authorities", r$authority_id, "expiration", "expires before enactment"))
-    leg <- r[["enacting_law"]]$legislation_id %||% NA
+    leg <- fld(r[["enacting_law"]], "legislation_id")
     if (!is.na(leg)) {
       L <- reg$legislation[reg$legislation$legislation_id == leg, ]
       if (nrow(L) && !L$legislative_status[1] %in% IA_ENACTED_STATUSES && st != "proposed")
@@ -272,7 +278,7 @@ ia_validate <- function(comp, inp, refs) {
   if (nrow(pap)) {
     # the same money entered twice (e.g. fiscal_year "2022" vs "FY2022", account given vs blank) is double counting
     fy <- gsub("[^0-9-]", "", pap$fiscal_year)
-    amt <- suppressWarnings(as.numeric(pap$amount_usd))
+    amt <- suppressWarnings(as.numeric(pap$amount))
     loc <- tolower(gsub("[^A-Za-z0-9]", "", ifelse(is.na(pap$source_location), "", pap$source_location)))
     acct <- ifelse(is.na(pap$account_id), "", pap$account_id)
     k <- paste(pap$program_id, pap$fiscal_measure, fy, format(amt, scientific = FALSE), pap$legislation_id, sep = "|")
@@ -281,8 +287,8 @@ ia_validate <- function(comp, inp, refs) {
     b <- which(duplicated(k) & !is.na(amt))
     if (length(b)) add(ia_issue("error", "double_counting", "program_appropriations", paste0("row ", b + 1), "*",
                                 paste0("same program/measure/year/amount/law entered twice: ", pap$program_id[b])))
-    b <- which(!is.na(pap$fiscal_year) & !grepl("^[0-9]{4}(-[0-9]{4})?$", pap$fiscal_year))
-    if (length(b)) add(ia_issue("error", "invalid_vocabulary", "program_appropriations", paste0("row ", b + 1), "fiscal_year", "fiscal_year must be YYYY or YYYY-YYYY"))
+    b <- which(!is.na(pap$fiscal_year) & !grepl("^[0-9]{4}(-[0-9]{2}|-[0-9]{4})?$", pap$fiscal_year))
+    if (length(b)) add(ia_issue("error", "invalid_vocabulary", "program_appropriations", paste0("row ", b + 1), "fiscal_year", "fiscal_year must be YYYY, YYYY-YY (Australian financial year) or YYYY-YYYY"))
     b <- which(pap$fiscal_measure %in% c("authorized", "score_estimate", "obligated", "outlaid"))
     if (length(b)) add(ia_issue("error", "authorization_vs_appropriation", "program_appropriations", paste0("row ", b + 1), "fiscal_measure", "program_appropriations holds appropriations/rescissions/credit authority only"))
   }
@@ -300,8 +306,8 @@ ia_validate <- function(comp, inp, refs) {
       if (identical(e$fiscal_measure, "appropriated") && grepl("loan (authority|volume|limitation)|commitment authority", txt))
         add(ia_issue("warning", "loan_principal_vs_subsidy", "programs", r$program_id, "funding", "credit authority recorded as appropriation"))
     }
-    sub <- sum(vapply(f, function(e) if (identical(e$fiscal_measure, "loan_subsidy_cost")) suppressWarnings(as.numeric(e$amount_usd %||% 0)) else 0, 0), na.rm = TRUE)
-    pri <- sum(vapply(f, function(e) if (isTRUE(e$fiscal_measure %in% c("loan_principal", "loan_authority"))) suppressWarnings(as.numeric(e$amount_usd %||% 0)) else 0, 0), na.rm = TRUE)
+    sub <- sum(vapply(f, function(e) if (identical(e$fiscal_measure, "loan_subsidy_cost")) ia_amt(e, 0) else 0, 0), na.rm = TRUE)
+    pri <- sum(vapply(f, function(e) if (isTRUE(e$fiscal_measure %in% c("loan_principal", "loan_authority"))) ia_amt(e, 0) else 0, 0), na.rm = TRUE)
     if (pri > 0 && sub > pri) add(ia_issue("error", "loan_principal_vs_subsidy", "programs", r$program_id, "funding", "subsidy cost exceeds loan principal/authority"))
   }
   fis <- refs$fiscal
@@ -310,7 +316,7 @@ ia_validate <- function(comp, inp, refs) {
     if (length(b)) add(ia_issue("error", "loan_principal_vs_subsidy", "fiscal", unique(fis$program_id[b]), "fiscal_measure", "exposure measure sourced from account lines"))
     # double counting: unshared program totals may not exceed the tracker lines they come from
     if (!is.null(refs$file_b_total)) {
-      tot <- sum(fis$amount_usd[fis$fiscal_measure == "obligated" & !fis$shared])
+      tot <- sum(fis$amount[fis$fiscal_measure == "obligated" & !fis$shared])
       if (tot > refs$file_b_total + 1) add(ia_issue("error", "double_counting", "fiscal", "all", "obligated", "unshared program obligations exceed tracker total"))
     }
   }
@@ -335,7 +341,8 @@ ia_validate <- function(comp, inp, refs) {
   if (nrow(sn)) {
     b <- which(is.na(sn$basis) | is.na(sn$coverage_type) & sn$basis != "observed_use")
     if (length(b)) add(ia_issue("error", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis/coverage_type", "sector row without basis or coverage type"))
-    b <- which(sn$basis == "observed_use" & !grepl("award|usaspending|federal_spending|recipient|announcement|selection", paste(sn$source_id, sn$source_location), ignore.case = TRUE))
+    extra <- if (length(comp$country$award_source_pattern)) paste0("|", comp$country$award_source_pattern) else ""   # award notices named differently in a country's sources
+    b <- which(sn$basis == "observed_use" & !grepl(paste0("award|usaspending|federal_spending|subsidy_ledger|grantconnect|recipient|approval|announcement|selection|project|investment|portfolio|ledger|news|release|media|_payees|_winners|_adoption|ltda_results|supply_chain_results|critical_grant_page|ctb_alloc", extra), paste(sn$source_id, sn$source_location), ignore.case = TRUE))
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis", "observed_use row not citing award/fiscal data"))
     b <- which(sn$coverage_type == "horizontal" & sn$basis == "stated_targeting")
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "coverage_type", "horizontal coverage cannot be stated targeting"))
@@ -391,7 +398,7 @@ ia_validate <- function(comp, inp, refs) {
   b <- setdiff(comp$prog_ips$policy_id, ips_ids)
   if (length(b)) add(ia_issue("error", "referential_integrity", "programs", b, "ips_policy_ids", "IPS policy id not in records.yml"))
   uncovered <- setdiff(ips_ids, comp$prog_ips$policy_id)
-  if (length(uncovered)) add(ia_issue("warning", "coverage", "ips_records", uncovered, "program", "IPS US record not covered by any Atlas program"))
+  if (length(uncovered)) add(ia_issue("warning", "coverage", "ips_records", uncovered, "program", "IPS record not covered by any Atlas program"))
   atl <- reg$programs$program_id[reg$programs$program_origin == "atlas"]
   b <- intersect(atl, ips_ids)
   if (length(b)) add(ia_issue("error", "duplicates", "programs", b, "program_id", "atlas-minted id collides with an IPS policy_id"))
@@ -418,9 +425,10 @@ ia_validate <- function(comp, inp, refs) {
   }
 
   # ---- benchmarks present ----
-  b <- setdiff(IA_BENCHMARKS$authority_id, ids$authority)
+  bm <- ia_benchmarks(v)
+  b <- setdiff(bm$authority_id, ids$authority)
   if (length(b)) add(ia_issue("error", "benchmarks", "authorities", b, "authority_id", "benchmark authority missing"))
-  b <- setdiff(IA_BENCHMARKS$program_id, ids$program)
+  b <- setdiff(bm$program_id, ids$program)
   if (length(b)) add(ia_issue("warning", "benchmarks", "programs", b, "program_id", "benchmark program missing"))
 
   if (!length(iss)) return(ia_issue("info", "none", "all", "all", "", "no issues")[0, ])

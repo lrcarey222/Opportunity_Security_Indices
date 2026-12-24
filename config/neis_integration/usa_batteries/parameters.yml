@@ -1,0 +1,38 @@
+# PAM assumptions that capability evidence bears on, and what this integration did about each.
+#   verdict: replace   better evidence exists; PAM's value changes
+#            range     no better value exists; PAM's value stays and a range is run beside it
+#            keep      evidence agrees, or none bears on it
+# Nothing was replaced. The one battery estimate (P-learning_rate) already sits in PAM for cells, and its own usage restriction
+# rules out using it for the four material steps. So the material steps run with learning on (PAM's judgement) and off (evidence only).
+parameters:
+  - {id: learning_cells, pam_path: "learning.b, cell steps", pam_value: -0.113, evidence_id: P-learning_rate, evidence_value: -0.113, low: -0.215, high: -0.011, verdict: keep,
+     applies_to: [US_CELLS_NMC, US_CELLS_LFP],
+     reading: "Unit cost falls 7.5% per doubling of one supplier's own output, for global EV battery suppliers in 2013 to 2020. PAM applies it per doubling of finished US plants across all owners, which is generous.",
+     effect: "Run at the estimate and at both ends of its 95% range."}
+  - {id: learning_materials, pam_path: "learning.b, material steps", pam_value: -0.113, evidence_id: null, evidence_value: null, low: -0.2, high: 0, verdict: range,
+     applies_to: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE],
+     reading: "No estimate exists for lithium, precursor, cathode or anode plants. The cell estimate says not to use it for other technologies.",
+     effect: "Run with it (PAM's judgement) and without it (evidence only)."}
+  - {id: within_plant_learning, pam_path: "learning.opex_learning_annual", pam_value: 0.03, evidence_id: null, evidence_value: null, low: 0, high: 0.05, verdict: range,
+     applies_to: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP],
+     reading: "A 3% yearly fall in running cost for five years has no source, covers bought-in materials too, and may repeat the cell estimate, which is about a supplier's own output.",
+     effect: "Run with it and without it."}
+  - {id: cell_yield, pam_path: "utilization; var_cost", pam_value: null, evidence_id: MPF041, evidence_value: null, low: null, high: null, verdict: keep,
+     applies_to: [US_CELLS_NMC, US_CELLS_LFP],
+     reading: "Argonne's cost model assumes 89% of cells pass in 2023 and 95% by 2035. That is a model input, not an observed US yield. At most it would save about 6% of material per good cell.",
+     effect: "None. No observed US yield is on file."}
+  - {id: investment_response, pam_path: "response.theta, sigma, risk_premium", pam_value: null, evidence_id: P-investment_additionality, evidence_value: null, low: null, high: null, verdict: keep,
+     applies_to: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP],
+     reading: "The additionality estimate on file is for US solar and is marked not for manufacturing. PAM's investment response stays a judgement; the battery memo tested it.",
+     effect: "None."}
+# learning cases run through PAM. b by step; opex = yearly fall in running cost for five years
+learning_cases:
+  model_central:   {label: "PAM central", cells_b: -0.113, materials_b: -0.113, opex: 0.03, graphite_case: central}
+  evidence_only:   {label: "Evidence only", cells_b: -0.113, materials_b: 0, opex: 0, graphite_case: none}
+  evidence_existing: {label: "Evidence only, counting plants already running", cells_b: -0.113, materials_b: 0, opex: 0, graphite_case: none, count_existing: true, plant_test_only: true}   # doublings start from today's US plants
+  cells_slow:      {label: "Low end for cells, none for materials", cells_b: -0.011, materials_b: 0, opex: 0, graphite_case: none}
+  fast:            {label: "Fast", cells_b: -0.215, materials_b: -0.2, opex: 0.05, graphite_case: high}
+# plant tests (R/neis_integration/ni_capability.R)
+tests:
+  plants: [1, 2, 4, 8, 16, 32]        # finished US plants before the one being tested, plus one
+  near_market_margin: 0.10             # PAM's competitive margin (user decision 2026-12-16)

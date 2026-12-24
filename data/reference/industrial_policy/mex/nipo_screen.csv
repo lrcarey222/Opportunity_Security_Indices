@@ -28,5 +28,6 @@ entry_id,decision,record_id,reason
 129259,programme,MEX-LITHIUM-NATIONALISATION,
 138586,programme,MEX-PEMEX-STATE,
 149475,programme,MEX-PEMEX-STATE,
+149675,excluded,,Outside these cells (steel wire ropes)
 154202,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"
-162948,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"
+162708,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"

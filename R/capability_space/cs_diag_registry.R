@@ -78,8 +78,10 @@ cs_preservation_wide <- function(pm, dimensions = CS_PRESERVATION_DIMENSIONS) {
 # one dimension, and how it got there. Nothing is scored or summed across dimensions. Derivation rules
 # (docs/capability_space/DIAGNOSTICS.md, Output I):
 #   * link-based dimensions take the relationship links whose capability_ids name the capability or its
-#     family. All current links are family-level, so capability cells inherit them (basis
-#     "family_links"); a capability-level link takes precedence (basis "capability_links").
+#     family. All links are tagged at family level; the draft capability-level resolution in
+#     link_capability_tags.csv narrows a link to named capabilities (basis "capability_tags_draft"), otherwise
+#     capability cells inherit it (basis "family_links"); a link naming the capability directly in its own
+#     capability_ids takes precedence (basis "capability_links").
 #   * status: no links -> unknown; a link with a conflicts_with flag (a curated, explicit disagreement) ->
 #     contested; effect signs are reported but never used to infer conflict, because their meaning depends on
 #     the outcome (fewer defects is a "decrease");
@@ -134,6 +136,12 @@ CS_PRESERVATION_SIGNS <- list(competition_benefits = c("increase", "mixed", "no_
 #   transferability_evidence, applications ';'-collapsed). links: relationship links with effect_sign joined
 #   from the Evidence Base findings. ice_ev: the technology's transition summary (auto:
 #   capability_ice_ev_summary; grid: capability_transition_summary_grid). overrides: curated cells or NULL.
+#   tags: optional capability-level resolution of family tags (data/capability_space/literature/
+#   link_capability_tags.csv: link_id, family_id, resolution, capability_ids). A (link, family) pair resolved
+#   "specific" reaches only the listed capabilities (basis "capability_tags_draft"); "family_general",
+#   "family_tag_doubtful" or no tag row keep the family-wide inheritance (basis "family_links"). Links that name
+#   a capability directly in capability_ids (basis "capability_links") take precedence over both. Family rows
+#   are unchanged: they take every link tagged with the family.
 # The defaults reproduce the auto pilot. Another technology passes its focal_dimension, focal_domains (module.yml
 # technologies.<id>.focal_domains), focal_label (used in notes), relation_label / relation_basis (the
 # obsolescence note and basis) and, optionally, capability_ids to keep (e.g. those its activities require, plus
@@ -141,24 +149,35 @@ CS_PRESERVATION_SIGNS <- list(competition_benefits = c("increase", "mixed", "no_
 cs_preservation_matrix <- function(capabilities, links, ice_ev, overrides = NULL, auto_domains = "automotive",
                                    focal_dimension = "dependence_on_domestic_auto", focal_label = "automotive",
                                    relation_label = "ICE/EV", relation_basis = "pilot_mapping_ice_ev",
-                                   capability_ids = NULL) {
+                                   capability_ids = NULL, tags = NULL) {
   dims <- cs_preservation_dimensions(focal_dimension)
   spec <- list(focal_dimension = focal_dimension, focal_domains = auto_domains, focal_label = focal_label,
                relation_label = relation_label, relation_basis = relation_basis)
   caps <- capabilities[capabilities$level %in% c("family", "capability"), ]
   if (!is.null(capability_ids)) caps <- caps[caps$capability_id %in% capability_ids, ]
   lk_ids <- strsplit(links$capability_ids, ";", fixed = TRUE)
+  tag_spec <- if (!is.null(tags) && nrow(tags)) tags[tags$resolution == "specific", ] else NULL   # not `spec` (above)
+  tag_key <- if (is.null(tag_spec)) character() else paste(tag_spec$link_id, tag_spec$family_id)
+  tag_ids <- if (is.null(tag_spec)) list() else strsplit(tag_spec$capability_ids, ";", fixed = TRUE)
   rows <- list()
   for (i in seq_len(nrow(caps))) {
     cid <- caps$capability_id[i]; fam <- caps$family_id[i]
     own <- vapply(lk_ids, function(x) cid %in% x, logical(1))
-    inh <- vapply(lk_ids, function(x) fam %in% x, logical(1)) & !own
+    in_fam <- vapply(lk_ids, function(x) fam %in% x, logical(1)) & !own
+    tagged <- rep(FALSE, nrow(links)); general <- in_fam
+    if (caps$level[i] == "capability" && length(tag_key)) {
+      m <- match(paste(links$link_id, fam), tag_key)
+      resolved <- in_fam & !is.na(m)
+      tagged <- resolved & vapply(seq_along(m), function(k) !is.na(m[k]) && cid %in% tag_ids[[m[k]]], logical(1))
+      general <- in_fam & is.na(m)
+    }
     for (dim in dims) {
       if (dim %in% names(CS_PRESERVATION_RELATIONSHIPS)) {
         keep <- links$relationship_type %in% CS_PRESERVATION_RELATIONSHIPS[[dim]]
         if (dim %in% names(CS_PRESERVATION_SIGNS)) keep <- keep & links$effect_sign %in% CS_PRESERVATION_SIGNS[[dim]]
-        use <- if (any(own & keep)) own & keep else inh & keep
-        basis <- if (any(own & keep)) "capability_links" else if (any(inh & keep)) "family_links" else "none"
+        use <- if (any(own & keep)) own & keep else (tagged | general) & keep
+        basis <- if (any(own & keep)) "capability_links" else if (any(tagged & keep)) "capability_tags_draft" else
+          if (any(general & keep)) "family_links" else "none"
         cell <- .cs_link_cell(links[use, , drop = FALSE])
         rows[[length(rows) + 1]] <- data.frame(capability_id = cid, level = caps$level[i], dimension = dim,
           evidence_status = cell$status, basis = basis, n_links = cell$n, best_design = cell$best,
@@ -185,6 +204,33 @@ cs_preservation_matrix <- function(capabilities, links, ice_ev, overrides = NULL
   }
   rownames(out) <- NULL
   out
+}
+
+# Checks a link_capability_tags table against the links and the compiled capabilities. Returns a data frame of
+# problems (empty when clean): unknown link, family not tagged on the link, resolution outside the vocabulary,
+# "specific" without ids or other resolutions with ids, ids that are not capability-level members of the family,
+# duplicate (link, family) rows.
+CS_LINK_TAG_RESOLUTIONS <- c("specific", "family_general", "family_tag_doubtful")
+cs_validate_link_tags <- function(tags, links, capabilities) {
+  bad <- list()
+  add <- function(i, issue) bad[[length(bad) + 1]] <<- data.frame(link_id = tags$link_id[i], family_id = tags$family_id[i],
+                                                                   issue = issue)
+  lk_ids <- setNames(strsplit(links$capability_ids, ";", fixed = TRUE), links$link_id)
+  capl <- capabilities[capabilities$level == "capability", ]
+  dup <- duplicated(paste(tags$link_id, tags$family_id))
+  for (i in seq_len(nrow(tags))) {
+    if (dup[i]) add(i, "duplicate (link, family) row")
+    if (!tags$link_id[i] %in% names(lk_ids)) { add(i, "unknown link_id"); next }
+    if (!tags$family_id[i] %in% lk_ids[[tags$link_id[i]]]) add(i, "family is not tagged on this link")
+    if (!tags$resolution[i] %in% CS_LINK_TAG_RESOLUTIONS) { add(i, paste("unknown resolution", tags$resolution[i])); next }
+    ids <- if (is.na(tags$capability_ids[i]) || !nzchar(tags$capability_ids[i])) character() else
+      strsplit(tags$capability_ids[i], ";", fixed = TRUE)[[1]]
+    if (tags$resolution[i] == "specific" && !length(ids)) add(i, "specific resolution without capability_ids")
+    if (tags$resolution[i] != "specific" && length(ids)) add(i, "capability_ids given for a non-specific resolution")
+    wrong <- setdiff(ids, capl$capability_id[capl$family_id == tags$family_id[i]])
+    if (length(wrong)) add(i, paste("not a capability of the family:", paste(wrong, collapse = ", ")))
+  }
+  if (length(bad)) do.call(rbind, bad) else data.frame(link_id = character(), family_id = character(), issue = character())
 }
 
 .cs_mapping_cell <- function(cap, dim, ice_ev, spec) {
