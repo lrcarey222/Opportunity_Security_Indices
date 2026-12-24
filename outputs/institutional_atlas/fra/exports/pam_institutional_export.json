@@ -1,0 +1,1572 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-24",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "FRA-APER",
+      "name": "Renewables Acceleration Law (2023)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_dgec", "fr_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_aper_law_2023",
+          "relation": "establishes",
+          "citation": "Law 2023-175 of 10 March 2023",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The dates and the course of the law come from the legislative file. The text of the law was not read, so the acceleration areas are described from the NEIS policy record.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-BATTERY-GIGAFACTORY-AID",
+      "name": "France 2030 aid to battery factories",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "foak_commercial_support", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_bpifrance", "fr_dge"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Budget documents state aid of EUR 1.4 million for ProLogium, which appears to be a typing error for EUR 1.4 billion. The start of building work at ProLogium comes from the NEIS policy record. Aid to other cell makers was not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-BATTERY-RECYCLING",
+      "name": "Battery recycling support and producer responsibility",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "circularity_mandate", "demonstration_funding"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Batteries|Recovery", "Batteries|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_ademe", "fr_min_ecology"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_code_environnement_waste",
+          "relation": "governs",
+          "citation": "Environment Code arts L.541-1 and following, including L.541-4-5 and L.541-10 and following",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The present state of each project was not found in an official source. Press reports of delays were not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-BIOMETHANE",
+      "name": "Biomethane Support and Production Certificates",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demand_mandate", "long_term_offtake"],
+      "financial_forms": ["capacity_contract", "regulatory"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_cre", "fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_renewables",
+          "relation": "governs",
+          "citation": "Energy Code arts L.121-7, L.311-10 and following, L.314-1 to L.314-13, L.314-18 to L.314-27, L.446-1 and following",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_climate_resilience_law_2021",
+          "relation": "establishes",
+          "citation": "Law 2021-1104 of 22 August 2021",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The plant size limit for purchase contracts differs between texts (19.5 and 25 GWh a year) because they describe different contract types.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-C3IV",
+      "name": "Green industry investment tax credit (C3IV)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Refining", "Solar|Components", "Solar|Refining", "Wind|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_ademe", "fr_dge", "fr_dgfip", "fr_min_economy"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_cgi_c3iv",
+          "relation": "establishes",
+          "citation": "General Tax Code art 244 quater I",
+          "legal_status": "in_force_amended",
+          "expiration": "Aid may be granted until 31 December 2028.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tctf_2023",
+          "relation": "conditions",
+          "citation": "Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European Union art 107(3)(b), (c)",
+          "legal_status": "repealed",
+          "expiration": "date: 2025-06-25; rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cisaf_2025",
+          "relation": "conditions",
+          "citation": "Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216; Annex II; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by then.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_green_industry_law_2023",
+          "relation": "governs",
+          "citation": "Law 2023-973 of 23 October 2023",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The tax code article itself was not read. Rates and limits come from the 2026 finance law. The two cost series differ and both are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-CAPACITY-MECHANISM",
+      "name": "Electricity Capacity Mechanism",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Coal|Deployment", "Gas|Deployment", "Nuclear|Deployment", "Oil|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_rte"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_capacity",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.316-1 to L.316-13 and R.316-1 to R.316-42; Goods and Services Tax Code arts L.322-5 to L.322-21",
+          "legal_status": "in_force",
+          "expiration": "State aid approval covers 1 November 2026 to 31 March 2036.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_electricity_market_acts",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2019/943 arts 19a-19h, 21-23, 28-30, 48, 58-61; Directive (EU) 2019/944 arts 6a, 31, 51, 57-59, 66a",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The code articles and the decree were read through the opinion of the regulator, not in the code itself. The RTE table includes 550 MW labelled coal, although plants above 550 g of CO2 per kWh are not eligible; the reason was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-CEA-ENERGY-RESEARCH",
+      "name": "State Funding of CEA Energy Research",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|NA", "Green Hydrogen|NA", "Nuclear|Assembly", "Nuclear|Recovery", "Solar|NA"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_cea", "fr_dgri"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_cea_statute",
+          "relation": "governs",
+          "citation": "Research Code arts L.332-1 and following",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The grant is not split by technology in the table. Part of the CEA grant pays for clean-up rather than research.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-CO2-STORAGE",
+      "name": "Carbon Capture and Storage Strategy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["strategy_or_announcement"],
+      "financial_forms": ["coordination", "regulatory", "grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_dgec"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_ccs_directive",
+          "relation": "governs",
+          "citation": "Directive 2009/31/EC arts 6, 8, 10, 18-21",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_code_minier",
+          "relation": "governs",
+          "citation": "Mining Code, including arts L.100-3 and following, L.114-1, L.142-2-1 and L.155-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_code_environnement_permitting",
+          "relation": "governs",
+          "citation": "Environment Code arts L.181-1 and following, L.181-10-1 and L.411-2-1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "An application for a first research permit for storage was reported in the press; its result is not known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-COAL-EXIT",
+      "name": "Coal Power Phase-Out and Plant Conversion",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory", "capacity_contract"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["fr_dgec", "fr_edf"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_supply_security",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.421-3 to L.421-7, L.431-9, L.311-1-1, L.311-1-2 and L.311-6-1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_code_energie_capacity",
+          "relation": "conditions",
+          "citation": "Energy Code arts L.316-1 to L.316-13 and R.316-1 to R.316-42; Goods and Services Tax Code arts L.322-5 to L.322-21",
+          "legal_status": "in_force",
+          "expiration": "State aid approval covers 1 November 2026 to 31 March 2036.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The publication of the 2025 law is confirmed by a public bank page, not by the official journal. The capacity auction of July 2026 lists 550 MW labelled coal.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-CRITICAL-METALS",
+      "name": "Critical metals support: calls, investment fund and rare earth plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "public_equity"],
+      "financial_forms": ["grant", "equity"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Components", "Electric Vehicles|Recovery", "Electric Vehicles|Refining", "Wind|Components", "Wind|Recovery", "Wind|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_bpifrance", "fr_cdc", "fr_dge", "fr_min_economy"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The page of the third call was not read, so its dates are not confirmed. The first investments of the fund were not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-DUAL-USE-CONTROLS",
+      "name": "Dual-use export controls",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": ["All|All", "Nuclear|All"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["fr_dgddi", "fr_dge"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_dual_use_decrees",
+          "relation": "establishes",
+          "citation": "Decree 2001-1192 of 13 December 2001 and Decree 2010-292 of 18 March 2010",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The French decrees were not read. They are cited from the report to Parliament.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-EDF-STATE-OWNERSHIP",
+      "name": "State Ownership of EDF",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Nuclear|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_ape"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_edf_public_ownership_law",
+          "relation": "establishes",
+          "citation": "Law 2024-330 of 11 April 2024; Energy Code art L.111-67",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_state_shareholding_ordinance_2014",
+          "relation": "governs",
+          "citation": "Ordinance 2014-948 of 20 August 2014",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The two share amounts come from the NEIS ledger and were not checked in an official source. The text read is the version adopted by the National Assembly in February 2024.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-ENERGY-PLANNING",
+      "name": "Multiannual Energy Plan (PPE)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategy_or_announcement"],
+      "financial_forms": ["coordination", "regulatory"],
+      "eligible_cells": ["Green Hydrogen|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_dgec", "fr_prime_minister"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_planning",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.100-1 A, L.100-1, L.100-2, L.100-4 and L.141-1 to L.141-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The decree itself was not read. Targets come from a National Assembly report.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-ENERGY-SAVINGS-CERTIFICATES",
+      "name": "Energy Savings Certificates",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demand_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_savings_certificates",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.221-1 and following, including L.221-3",
+          "legal_status": "in_force_amended",
+          "expiration": "The current period ends on 31 December 2030.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_energy_efficiency_directive",
+          "relation": "governs",
+          "citation": "Directive (EU) 2023/1791 arts 3-8, 12, 25, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Lifetime savings are discounted sums and cannot be compared with yearly energy use.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-EPR2",
+      "name": "EPR2 New Reactor Program (six reactors)",
+      "implementation_status": "proposed",
+      "existing_statutory_authority": "no_proposed_only",
+      "required_legislative_changes": "new or renewed authorization required (descriptive; see authorities)",
+      "appropriation_status": "proposed_amounts_only",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "price_floor_cfd"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "capacity_contract", "regulatory"],
+      "eligible_cells": ["Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["eu_commission", "fr_asnr", "fr_cdc", "fr_dgec", "fr_edf"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_nuclear_acceleration_law_2023",
+          "relation": "governs",
+          "citation": "Law 2023-491 of 22 June 2023",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Sources differ on total capacity (9,900 MW in the National Assembly report, 9,990 MW at the Commission) and on the last start date (2043 or 2044). Both are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-ETS-COMPENSATION",
+      "name": "Compensation for indirect carbon costs in electricity prices",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["eu_commission", "fr_asp", "fr_dge"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_ets_transposition",
+          "relation": "governs",
+          "citation": "Environment Code arts L.229-5 to L.229-19",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Energy Code article was not read. The effect of the 2026 repeal was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-EV-BONUS-ECOSCORE",
+      "name": "Electric car purchase support with environmental score, and social leasing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "domestic_content_rule", "performance_standard"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|Assembly", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["fr_ademe", "fr_asp", "fr_dgec", "fr_min_ecology"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_vehicle_aid",
+          "relation": "governs",
+          "citation": "Energy Code arts L.251-1, D.251-1 and following",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "New budget-funded car bonuses ended on 1 July 2025. Bonuses for other vehicle types ended on 1 December 2024.",
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_code_energie_savings_certificates",
+          "relation": "funds",
+          "citation": "Energy Code arts L.221-1 and following, including L.221-3",
+          "legal_status": "in_force_amended",
+          "expiration": "The current period ends on 31 December 2030.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The decrees were not read. The score threshold, the price and weight limits come from official summaries. The start date of the bonus was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-EV-CHARGING",
+      "name": "Support for electric vehicle charging points",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["grant", "tax_credit", "tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_dgec", "fr_dgfip", "fr_min_ecology"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_savings_certificates",
+          "relation": "funds",
+          "citation": "Energy Code arts L.221-1 and following, including L.221-3",
+          "legal_status": "in_force_amended",
+          "expiration": "The current period ends on 31 December 2030.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_mobility_law_2019",
+          "relation": "governs",
+          "citation": "Law 2019-1428 of 24 December 2019",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Only the start year of Advenir is known. The Advenir site still states 140,000 points financed and a budget of EUR 520 million, which is older than the figure used here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-EV-TAX",
+      "name": "Tax advantages for electric company cars and zero-interest car loans",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other", "tax_credit"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["fr_dgfip", "fr_min_economy"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_cgi_vehicle_taxes",
+          "relation": "governs",
+          "citation": "Goods and Services Tax Code arts L.421-62 (CO2), L.421-75 (weight), L.421-95 and following (company vehicles), L.421-99-1 and L.421-132-1 and following (incentive tax)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The order of 25 February 2025 and the social security guidance was not read. The rate and dates of the company car rule come from a secondary summary.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-EXPORT-FINANCE",
+      "name": "State export guarantees and strategic projects guarantee",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee"],
+      "financial_forms": ["insurance", "loan_guarantee"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["fr_bpifrance_ae", "fr_dg_tresor", "fr_min_economy"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_export_guarantee_code_assurances",
+          "relation": "establishes",
+          "citation": "Insurance Code arts L.432-1 to L.432-6; Law 97-1239 of 29 December 1997 art 41 (interest rate stabilisation)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_bpifrance_ordinance_2005",
+          "relation": "governs",
+          "citation": "Ordinance 2005-722 of 29 June 2005",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Insurance Code was not read. The start date is the first full year of management by Bpifrance Assurance Export, read from an indicator note. The total amount guaranteed was not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-FDI-SCREENING",
+      "name": "Foreign investment screening",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": ["All|All", "Batteries|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["fr_dg_tresor", "fr_min_economy"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_cmf_fdi",
+          "relation": "establishes",
+          "citation": "Monetary and Financial Code arts L.151-3, L.151-6 and R.151-1 to R.151-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Monetary and Financial Code was not read. The decree of July 2026 is known only from press reports.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-FLEET-MANDATE",
+      "name": "Low-emission vehicle duties for public and company fleets",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["demand_mandate", "government_procurement"],
+      "financial_forms": ["regulatory", "tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["fr_dgfip", "fr_min_ecology"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_environnement_vehicle_fleets",
+          "relation": "establishes",
+          "citation": "Environment Code arts L.224-7 to L.224-12-1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_mobility_law_2019",
+          "relation": "amends",
+          "citation": "Law 2019-1428 of 24 December 2019",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_climate_resilience_law_2021",
+          "relation": "amends",
+          "citation": "Law 2021-1104 of 22 August 2021",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_cgi_vehicle_taxes",
+          "relation": "governs",
+          "citation": "Goods and Services Tax Code arts L.421-62 (CO2), L.421-75 (weight), L.421-95 and following (company vehicles), L.421-99-1 and L.421-132-1 and following (incentive tax)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The code articles were not read. The shares and rates come from the ministry page. The date of the first public fleet duties is earlier than the 2019 law and was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-FRANCE-2030",
+      "name": "France 2030 investment plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "demonstration_funding", "public_equity", "rd_grant_mission"],
+      "financial_forms": ["grant", "direct_loan", "equity"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|All", "Green Hydrogen|All", "Nuclear|All", "Solar|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_ademe", "fr_anr", "fr_bpifrance", "fr_cdc", "fr_prime_minister"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "establishes",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_lolf",
+          "relation": "governs",
+          "citation": "Organic Law 2001-692 of 1 August 2001",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Amounts by objective come from a table that leaves out operator costs. The announcement date was read in a secondary official page.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-GAS-SUPPLY-SECURITY",
+      "name": "Gas Storage and Supply Security",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_cre", "fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_supply_security",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.421-3 to L.421-7, L.431-9, L.311-1-1, L.311-1-2 and L.311-6-1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_gas_security_regulation",
+          "relation": "governs",
+          "citation": "Regulation (EU) 2017/1938 arts 6a-6d, 11-13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_russian_gas_phaseout_regulation",
+          "relation": "conditions",
+          "citation": "Regulation (EU) 2026/261 arts 3-5, 8-10",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The recovery of storage costs was not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-GEOTHERMAL-GUARANTEE",
+      "name": "Geothermal Drilling Risk Guarantee",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["loan_guarantee"],
+      "financial_forms": ["insurance"],
+      "eligible_cells": ["Geothermal|Deployment", "Geothermal|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_ademe_statute",
+          "relation": "governs",
+          "citation": "Environment Code art L.131-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "No official figure for the money in the fund was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-GREEN-INDUSTRY-LAW",
+      "name": "Green industry law",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["government_procurement", "permitting_reform"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["fr_min_economy", "fr_sub_prefects"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_green_industry_law_2023",
+          "relation": "establishes",
+          "citation": "Law 2023-973 of 23 October 2023",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_simplification_law",
+          "relation": "amends",
+          "citation": "Law 2026-403 of 26 May 2026",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The text of the law was not read. Its content is summarised from legislative files. The list of articles changed in 2026 is not complete.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-GRID-PLAN",
+      "name": "Ten-Year Transmission Grid Plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["fr_cre", "fr_rte"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_grids",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.321-6, L.322-8, L.341-2, L.342-1 and following",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_code_energie_cre",
+          "relation": "governs",
+          "citation": "Energy Code arts L.131-1 and following, L.134-1 and following, L.134-25",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The tariff decision was read only in a summary. The plan itself was not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-H2-SUPPORT",
+      "name": "Hydrogen Production Support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_ademe", "fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_hydrogen",
+          "relation": "establishes",
+          "citation": "Energy Code Book VIII, arts L.811-1 and following, L.812-1 and following, and art L.100-4",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Sources differ on the start of the first round: 19 December 2024 in the National Assembly report, December 2025 at the Directorate-General for Enterprises. Factory aid under European projects is recorded with other programs.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-HEAT-FUND",
+      "name": "Heat Fund",
+      "implementation_status": "suspended",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Geothermal|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_ademe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_ademe_statute",
+          "relation": "governs",
+          "citation": "Environment Code art L.131-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The amounts for past years come from the NEIS ledger, and the 2025 results from a summary of a public bank page. The page of the fund at ADEME was closed for maintenance. The date of the suspension and whether it has ended are not known. The amount for 2027 is that of the draft budget. The final amount was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-HYDROCARBON-PHASEOUT",
+      "name": "End of Oil and Gas Exploration and Production",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Extraction", "Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_hydrocarbons_law_2017",
+          "relation": "establishes",
+          "citation": "Law 2017-1839 of 30 December 2017; Mining Code arts L.111-4 to L.111-12",
+          "legal_status": "in_force_amended",
+          "expiration": "Concessions may not run past 1 January 2040, with an exception to recover costs.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_code_minier",
+          "relation": "governs",
+          "citation": "Mining Code, including arts L.100-3 and following, L.114-1, L.142-2-1 and L.155-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Some titles can run past 2040 under exceptions in the law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-INDUSTRY-DECARBONISATION",
+      "name": "Support for industrial decarbonisation",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "foak_commercial_support", "price_floor_cfd"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_ademe", "fr_dge"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ceeag_2022",
+          "relation": "conditions",
+          "citation": "Commission Communication 2022/C 80/01 points 70, 76, 139-148, 177, 241-243, 466-468; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Only the start year of the first calls is confirmed. The start date is that of the recovery plan and was not checked. Totals from different documents cover different calls and should not be added.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-IPCEI",
+      "name": "French participation in important projects of common European interest",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "foak_commercial_support", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Recovery", "Batteries|Refining", "Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_bpifrance", "fr_dge"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_ipcei_communication_2021",
+          "relation": "governs",
+          "citation": "Commission Communication on important projects of common European interest (OJ C 528, 30.12.2021) points 16-22, 33-37, 53-55; Treaty on the Functioning of the European Union art 107(3)(b)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Aid paid to each French company was not found in an official source. Health projects are outside this Atlas.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-MINING-CODE-REFORM",
+      "name": "Mining code reform and national mineral inventory",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["permitting_reform", "public_data_information"],
+      "financial_forms": ["regulatory", "technical_assistance"],
+      "eligible_cells": ["Batteries|Extraction", "Geothermal|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["fr_brgm", "fr_dgaln", "fr_min_economy", "fr_sub_prefects"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_minier",
+          "relation": "establishes",
+          "citation": "Mining Code, including arts L.100-3 and following, L.114-1, L.142-2-1 and L.155-3",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_climate_resilience_law_2021",
+          "relation": "establishes",
+          "citation": "Law 2021-1104 of 22 August 2021",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "fr_simplification_law",
+          "relation": "amends",
+          "citation": "Law 2026-403 of 26 May 2026",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The mining code, the 2022 ordinances and the text of article 43 were not read. Their content comes from official summaries. The start date is that of the first ordinance. The two amounts for the inventory differ and both are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-NICKEL-NEW-CALEDONIA",
+      "name": "State loans to the nickel industry in New Caledonia",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["Batteries|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_dg_tresor", "fr_min_economy", "fr_sub_new_caledonia"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_lolf",
+          "relation": "governs",
+          "citation": "Organic Law 2001-692 of 1 August 2001",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Only the year of the loans of 2021 and 2025 is known. Press reports of a loan in 2024 and of support for other nickel companies were not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-NUCLEAR-ACCELERATION-LAW",
+      "name": "Nuclear Acceleration Law (2023)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_asnr", "fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_nuclear_acceleration_law_2023",
+          "relation": "establishes",
+          "citation": "Law 2023-491 of 22 June 2023",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The published law itself was not read; the record rests on the legislative file and on the Constitutional Council decision. The state of the 2026 bill in Parliament was not confirmed from an official page.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-NUCLEAR-PRICE-FRAMEWORK",
+      "name": "Price Framework for Existing Nuclear Power",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["tax_other", "regulatory"],
+      "eligible_cells": ["Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_cre", "fr_dgec", "fr_rte"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_nuclear_pricing",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.336-1 to L.336-16 and L.337-3 to L.337-3-6; Goods and Services Tax Code arts L.322-66 to L.322-80",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The finance laws and orders are cited as described in a National Assembly report.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-NUCLEAR-WASTE",
+      "name": "Radioactive Waste Management and Cigéo",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["circularity_mandate", "enabling_infrastructure"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_andra", "fr_asnr", "fr_dgec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_environnement_radioactive_waste",
+          "relation": "establishes",
+          "citation": "Environment Code arts L.542-1 and following",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_nuclear_safety_governance_law_2024",
+          "relation": "governs",
+          "citation": "Law 2024-450 of 21 May 2024; Environment Code arts L.592-1 and following",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_nuclear_safety_waste_directives",
+          "relation": "governs",
+          "citation": "Council Directive 2009/71/Euratom arts 5, 8a, 8e; Council Directive 2011/70/Euratom arts 9, 11, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The site of the waste agency could not be reached. The payment duty of waste producers and the legal basis were not checked in an official text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-OIL-STOCKS",
+      "name": "Strategic Oil Stocks",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "regulatory"],
+      "eligible_cells": ["Oil|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["fr_dgec", "fr_sagess"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_oil_stocks",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.642-1 to L.642-10; Defence Code",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "eu_oil_stocks_directive",
+          "relation": "governs",
+          "citation": "Council Directive 2009/119/EC arts 3, 7, 9, 20",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The diesel release comes from a news agency. The volume in fact released was not established.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-ORANO-STATE",
+      "name": "State Ownership and Capital of Orano",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Nuclear|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_ape", "fr_orano"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_state_shareholding_ordinance_2014",
+          "relation": "governs",
+          "citation": "Ordinance 2014-948 of 20 August 2014",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The NEIS policy record dates the capital increase to 2025; the company dates it to 24 October 2024. The company date is used.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-RENEWABLE-TENDERS",
+      "name": "Renewable electricity support: tenders, contracts for difference and feed-in tariffs",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["price_floor_cfd"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_edf"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_code_energie_renewables",
+          "relation": "establishes",
+          "citation": "Energy Code arts L.121-7, L.311-10 and following, L.314-1 to L.314-13, L.314-18 to L.314-27, L.446-1 and following",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        },
+        {
+          "authority_id": "fr_code_energie_planning",
+          "relation": "governs",
+          "citation": "Energy Code arts L.100-1 A, L.100-1, L.100-2, L.100-4 and L.141-1 to L.141-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cisaf_2025",
+          "relation": "conditions",
+          "citation": "Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216; Annex II; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by then.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The State aid ceiling for offshore wind is taken from a National Assembly report, because the Commission page was not read. The start date of the present support rules was not established. The Finance Bill for 2027 would end some old solar contracts; it was not promulgated on 24 December 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-RENOVATION-AID",
+      "name": "Home Renovation Grant (MaPrimeRénov')",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["fr_anah", "fr_dgaln"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "eu_rrf_regulation",
+          "relation": "funds",
+          "citation": "Regulation (EU) 2021/241 arts 4, 6, 8, 11-14, 16, 18-20, 21a, 23, 24, 30-32",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "rule: Milestones and targets by 2026-08-31; payments by 2026-12-31 (arts 18, 20, 24). Amounts not paid by then are decommitted, subject to open obligations.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The government page on the grant was not read. The budget figures come from a news agency. The part paid by the EU recovery fund was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-RESEARCH-TAX-CREDIT",
+      "name": "Research tax credit (CIR)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["fr_dgfip", "fr_min_research"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_cgi_research_credit",
+          "relation": "establishes",
+          "citation": "General Tax Code art 244 quater B, with arts 244 quater B bis (collaborative research)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The tax code article was not read. The credit dates from the early 1980s, but the exact start date was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-SEMICONDUCTOR-AID",
+      "name": "State aid for semiconductor factories (Crolles)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "foak_commercial_support"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["eu_commission", "fr_bpifrance", "fr_dge"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The payments made so far were not found in an official source. The statement on GlobalFoundries is that of a member of parliament quoting the Court of Accounts.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-SMR-SUPPORT",
+      "name": "France 2030 Support for Innovative and Small Reactors",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant", "technical_assistance"],
+      "eligible_cells": ["Nuclear|Assembly"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["fr_bpifrance", "fr_cea"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The objective may include projects beyond the reactor call. Support for the Nuward design is in the NEIS policy record but was not confirmed from an official page.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "FRA-SOLAR-MFG",
+      "name": "France 2030 support for solar manufacturing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Solar|Components", "Wind|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["fr_ademe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "fr_france2030_finance_law",
+          "relation": "funds",
+          "citation": "Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The amounts were read in the official budget annex. The start date and the solar share of the wider call were not found.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

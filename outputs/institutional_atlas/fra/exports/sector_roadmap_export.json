@@ -1,0 +1,1063 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-24",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "All|All",
+      "tech": "All",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "FRA-GREEN-INDUSTRY-LAW",
+          "name": "Green industry law",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-RESEARCH-TAX-CREDIT",
+          "name": "Research tax credit (CIR)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-EXPORT-FINANCE",
+          "name": "State export guarantees and strategic projects guarantee",
+          "status": "active",
+          "financial_forms": ["insurance", "loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-FDI-SCREENING",
+          "name": "Foreign investment screening",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-DUAL-USE-CONTROLS",
+          "name": "Dual-use export controls",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["fr_bpifrance_ae", "fr_dg_tresor", "fr_dgddi", "fr_dge", "fr_dgfip", "fr_min_economy", "fr_min_foreign", "fr_min_research", "fr_sisse", "fr_sub_prefects"],
+      "authorities": ["fr_bpifrance_ordinance_2005", "fr_cgi_research_credit", "fr_cmf_fdi", "fr_dual_use_decrees", "fr_export_guarantee_code_assurances", "fr_green_industry_law_2023", "fr_simplification_law"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_defense", "fr_an_finances", "fr_an_lois", "fr_se_affaires_economiques", "fr_se_affaires_etrangeres_defense", "fr_se_finances", "fr_se_lois"],
+      "instruments": ["export_finance_promotion", "export_investment_controls", "government_procurement", "investment_tax_credit", "loan_guarantee", "permitting_reform"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "FRA-FRANCE-2030",
+          "name": "France 2030 investment plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-IPCEI",
+          "name": "French participation in important projects of common European interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-C3IV",
+          "name": "Green industry investment tax credit (C3IV)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-BATTERY-GIGAFACTORY-AID",
+          "name": "France 2030 aid to battery factories",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-EV-BONUS-ECOSCORE",
+          "name": "Electric car purchase support with environmental score, and social leasing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-FDI-SCREENING",
+          "name": "Foreign investment screening",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_anr", "fr_asp", "fr_bpifrance", "fr_cdc", "fr_dg_tresor", "fr_dge", "fr_dgec", "fr_dgfip", "fr_min_ecology", "fr_min_economy", "fr_prime_minister", "fr_sgpi", "fr_sisse"],
+      "authorities": ["eu_cisaf_2025", "eu_ipcei_communication_2021", "eu_tctf_2023", "eu_tfeu_state_aid", "fr_cgi_c3iv", "fr_cmf_fdi", "fr_code_energie_savings_certificates", "fr_code_energie_vehicle_aid", "fr_france2030_finance_law", "fr_green_industry_law_2023", "fr_lolf"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["capital_grant", "demonstration_funding", "domestic_content_rule", "export_investment_controls", "foak_commercial_support", "investment_tax_credit", "performance_standard", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_rte"],
+      "authorities": ["eu_electricity_market_acts", "eu_tfeu_state_aid", "fr_code_energie_capacity"],
+      "committees": ["fr_an_affaires_economiques", "fr_se_affaires_economiques"],
+      "instruments": ["market_design_reform"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-MINING-CODE-REFORM",
+          "name": "Mining code reform and national mineral inventory",
+          "status": "active",
+          "financial_forms": ["regulatory", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_brgm", "fr_cdc", "fr_dgaln", "fr_dge", "fr_diamms", "fr_min_economy", "fr_sgpi", "fr_sub_prefects"],
+      "authorities": ["fr_climate_resilience_law_2021", "fr_code_minier", "fr_france2030_finance_law", "fr_simplification_law"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_an_finances", "fr_an_lois", "fr_se_affaires_economiques", "fr_se_developpement_durable", "fr_se_finances", "fr_se_lois"],
+      "instruments": ["capital_grant", "permitting_reform", "public_data_information", "public_equity"]
+    },
+    {
+      "cell": "Batteries|NA",
+      "tech": "Batteries",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "FRA-CEA-ENERGY-RESEARCH",
+          "name": "State Funding of CEA Energy Research",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_cea", "fr_dgri"],
+      "authorities": ["fr_cea_statute"],
+      "committees": ["fr_an_affaires_culturelles", "fr_an_affaires_economiques", "fr_se_culture_education"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "FRA-IPCEI",
+          "name": "French participation in important projects of common European interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-BATTERY-RECYCLING",
+          "name": "Battery recycling support and producer responsibility",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_bpifrance", "fr_cdc", "fr_dge", "fr_diamms", "fr_min_ecology", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["eu_ipcei_communication_2021", "fr_code_environnement_waste", "fr_france2030_finance_law"],
+      "committees": ["fr_an_developpement_durable", "fr_an_finances", "fr_se_developpement_durable", "fr_se_finances"],
+      "instruments": ["capital_grant", "circularity_mandate", "demonstration_funding", "foak_commercial_support", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "FRA-IPCEI",
+          "name": "French participation in important projects of common European interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-C3IV",
+          "name": "Green industry investment tax credit (C3IV)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-BATTERY-RECYCLING",
+          "name": "Battery recycling support and producer responsibility",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-NICKEL-NEW-CALEDONIA",
+          "name": "State loans to the nickel industry in New Caledonia",
+          "status": "active",
+          "financial_forms": ["direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_bpifrance", "fr_cdc", "fr_dg_tresor", "fr_dge", "fr_dgfip", "fr_diamms", "fr_min_ecology", "fr_min_economy", "fr_sgpi", "fr_sub_new_caledonia"],
+      "authorities": ["eu_cisaf_2025", "eu_ipcei_communication_2021", "eu_tctf_2023", "fr_cgi_c3iv", "fr_code_environnement_waste", "fr_france2030_finance_law", "fr_green_industry_law_2023", "fr_lolf"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_developpement_durable", "fr_se_finances"],
+      "instruments": ["capital_grant", "circularity_mandate", "concessional_loan", "demonstration_funding", "foak_commercial_support", "investment_tax_credit", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-COAL-EXIT",
+          "name": "Coal Power Phase-Out and Plant Conversion",
+          "status": "active",
+          "financial_forms": ["regulatory", "capacity_contract"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_edf", "fr_rte"],
+      "authorities": ["eu_electricity_market_acts", "eu_tfeu_state_aid", "fr_code_energie_capacity", "fr_code_energie_supply_security"],
+      "committees": ["fr_an_affaires_economiques", "fr_se_affaires_economiques"],
+      "instruments": ["market_design_reform", "performance_standard"]
+    },
+    {
+      "cell": "Coal|Extraction",
+      "tech": "Coal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "FRA-HYDROCARBON-PHASEOUT",
+          "name": "End of Oil and Gas Exploration and Production",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_dgec"],
+      "authorities": ["fr_code_minier", "fr_hydrocarbons_law_2017"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_affaires_economiques", "fr_se_developpement_durable"],
+      "instruments": ["performance_standard"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-GRID-PLAN",
+          "name": "Ten-Year Transmission Grid Plan",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_cre", "fr_rte"],
+      "authorities": ["fr_code_energie_cre", "fr_code_energie_grids"],
+      "committees": ["fr_an_affaires_economiques", "fr_se_affaires_economiques"],
+      "instruments": ["enabling_infrastructure"]
+    },
+    {
+      "cell": "Electric Vehicles|All",
+      "tech": "Electric Vehicles",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "FRA-FRANCE-2030",
+          "name": "France 2030 investment plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_anr", "fr_bpifrance", "fr_cdc", "fr_prime_minister", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law", "fr_lolf"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "demonstration_funding", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "FRA-EV-BONUS-ECOSCORE",
+          "name": "Electric car purchase support with environmental score, and social leasing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_asp", "fr_dgec", "fr_min_ecology"],
+      "authorities": ["fr_code_energie_savings_certificates", "fr_code_energie_vehicle_aid"],
+      "committees": ["fr_an_affaires_economiques", "fr_se_affaires_economiques"],
+      "instruments": ["capital_grant", "domestic_content_rule", "performance_standard"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_cdc", "fr_dge", "fr_diamms", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "public_equity"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-EV-BONUS-ECOSCORE",
+          "name": "Electric car purchase support with environmental score, and social leasing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-EV-TAX",
+          "name": "Tax advantages for electric company cars and zero-interest car loans",
+          "status": "active",
+          "financial_forms": ["tax_other", "tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-EV-CHARGING",
+          "name": "Support for electric vehicle charging points",
+          "status": "active",
+          "financial_forms": ["grant", "tax_credit", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-FLEET-MANDATE",
+          "name": "Low-emission vehicle duties for public and company fleets",
+          "status": "active",
+          "financial_forms": ["regulatory", "tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_asp", "fr_dgec", "fr_dgfip", "fr_min_ecology", "fr_min_economy"],
+      "authorities": ["fr_cgi_vehicle_taxes", "fr_climate_resilience_law_2021", "fr_code_energie_savings_certificates", "fr_code_energie_vehicle_aid", "fr_code_environnement_vehicle_fleets", "fr_mobility_law_2019"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_developpement_durable", "fr_se_finances"],
+      "instruments": ["capital_grant", "demand_mandate", "domestic_content_rule", "enabling_infrastructure", "government_procurement", "investment_tax_credit", "performance_standard"]
+    },
+    {
+      "cell": "Electric Vehicles|Recovery",
+      "tech": "Electric Vehicles",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_cdc", "fr_dge", "fr_diamms", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "public_equity"]
+    },
+    {
+      "cell": "Electric Vehicles|Refining",
+      "tech": "Electric Vehicles",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_cdc", "fr_dge", "fr_diamms", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "public_equity"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-COAL-EXIT",
+          "name": "Coal Power Phase-Out and Plant Conversion",
+          "status": "active",
+          "financial_forms": ["regulatory", "capacity_contract"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-GAS-SUPPLY-SECURITY",
+          "name": "Gas Storage and Supply Security",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-BIOMETHANE",
+          "name": "Biomethane Support and Production Certificates",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "regulatory"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_edf", "fr_rte"],
+      "authorities": ["eu_electricity_market_acts", "eu_gas_security_regulation", "eu_russian_gas_phaseout_regulation", "eu_tfeu_state_aid", "fr_climate_resilience_law_2021", "fr_code_energie_capacity", "fr_code_energie_renewables", "fr_code_energie_supply_security"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_affaires_economiques", "fr_se_developpement_durable"],
+      "instruments": ["demand_mandate", "long_term_offtake", "market_design_reform", "performance_standard", "strategic_stockpile"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "FRA-HYDROCARBON-PHASEOUT",
+          "name": "End of Oil and Gas Exploration and Production",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_dgec"],
+      "authorities": ["fr_code_minier", "fr_hydrocarbons_law_2017"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_affaires_economiques", "fr_se_developpement_durable"],
+      "instruments": ["performance_standard"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-GEOTHERMAL-GUARANTEE",
+          "name": "Geothermal Drilling Risk Guarantee",
+          "status": "active",
+          "financial_forms": ["insurance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-HEAT-FUND",
+          "name": "Heat Fund",
+          "status": "suspended",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_dgec"],
+      "authorities": ["fr_ademe_statute"],
+      "committees": ["fr_an_developpement_durable", "fr_se_developpement_durable"],
+      "instruments": ["capital_grant", "loan_guarantee"]
+    },
+    {
+      "cell": "Geothermal|Extraction",
+      "tech": "Geothermal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "FRA-GEOTHERMAL-GUARANTEE",
+          "name": "Geothermal Drilling Risk Guarantee",
+          "status": "active",
+          "financial_forms": ["insurance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-MINING-CODE-REFORM",
+          "name": "Mining code reform and national mineral inventory",
+          "status": "active",
+          "financial_forms": ["regulatory", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_brgm", "fr_dgaln", "fr_dgec", "fr_min_economy", "fr_sub_prefects"],
+      "authorities": ["fr_ademe_statute", "fr_climate_resilience_law_2021", "fr_code_minier", "fr_simplification_law"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_an_lois", "fr_se_affaires_economiques", "fr_se_developpement_durable", "fr_se_lois"],
+      "instruments": ["loan_guarantee", "permitting_reform", "public_data_information"]
+    },
+    {
+      "cell": "Green Hydrogen|All",
+      "tech": "Green Hydrogen",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "FRA-FRANCE-2030",
+          "name": "France 2030 investment plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_anr", "fr_bpifrance", "fr_cdc", "fr_prime_minister", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law", "fr_lolf"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "demonstration_funding", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "FRA-IPCEI",
+          "name": "French participation in important projects of common European interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_bpifrance", "fr_dge", "fr_sgpi"],
+      "authorities": ["eu_ipcei_communication_2021", "fr_france2030_finance_law"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "foak_commercial_support", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-H2-SUPPORT",
+          "name": "Hydrogen Production Support",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-ENERGY-PLANNING",
+          "name": "Multiannual Energy Plan (PPE)",
+          "status": "active",
+          "financial_forms": ["coordination", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-IPCEI",
+          "name": "French participation in important projects of common European interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_bpifrance", "fr_dge", "fr_dgec", "fr_prime_minister", "fr_sgpi"],
+      "authorities": ["eu_ipcei_communication_2021", "eu_tfeu_state_aid", "fr_code_energie_hydrogen", "fr_code_energie_planning", "fr_france2030_finance_law"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["capital_grant", "foak_commercial_support", "production_incentive", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Green Hydrogen|NA",
+      "tech": "Green Hydrogen",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "FRA-CEA-ENERGY-RESEARCH",
+          "name": "State Funding of CEA Energy Research",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_cea", "fr_dgri"],
+      "authorities": ["fr_cea_statute"],
+      "committees": ["fr_an_affaires_culturelles", "fr_an_affaires_economiques", "fr_se_culture_education"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|All",
+      "tech": "Nuclear",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "FRA-FRANCE-2030",
+          "name": "France 2030 investment plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-DUAL-USE-CONTROLS",
+          "name": "Dual-use export controls",
+          "status": "active",
+          "financial_forms": ["export_control"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_ademe", "fr_anr", "fr_bpifrance", "fr_cdc", "fr_dgddi", "fr_dge", "fr_min_foreign", "fr_prime_minister", "fr_sgpi"],
+      "authorities": ["fr_dual_use_decrees", "fr_france2030_finance_law", "fr_lolf"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_defense", "fr_an_finances", "fr_se_affaires_etrangeres_defense", "fr_se_finances"],
+      "instruments": ["capital_grant", "demonstration_funding", "export_investment_controls", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|Assembly",
+      "tech": "Nuclear",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "FRA-SMR-SUPPORT",
+          "name": "France 2030 Support for Innovative and Small Reactors",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-CEA-ENERGY-RESEARCH",
+          "name": "State Funding of CEA Energy Research",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_cea", "fr_dgri", "fr_sgpi"],
+      "authorities": ["fr_cea_statute", "fr_france2030_finance_law"],
+      "committees": ["fr_an_affaires_culturelles", "fr_an_affaires_economiques", "fr_an_finances", "fr_se_culture_education", "fr_se_finances"],
+      "instruments": ["demonstration_funding", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-NUCLEAR-ACCELERATION-LAW",
+          "name": "Nuclear Acceleration Law (2023)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-EPR2",
+          "name": "EPR2 New Reactor Program (six reactors)",
+          "status": "proposed",
+          "financial_forms": ["direct_loan", "loan_guarantee", "capacity_contract", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-EDF-STATE-OWNERSHIP",
+          "name": "State Ownership of EDF",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-NUCLEAR-PRICE-FRAMEWORK",
+          "name": "Price Framework for Existing Nuclear Power",
+          "status": "active",
+          "financial_forms": ["tax_other", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-ENERGY-PLANNING",
+          "name": "Multiannual Energy Plan (PPE)",
+          "status": "active",
+          "financial_forms": ["coordination", "regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ape", "fr_asnr", "fr_cdc", "fr_cre", "fr_dgec", "fr_dinn", "fr_edf", "fr_prime_minister", "fr_rte"],
+      "authorities": ["eu_electricity_market_acts", "eu_tfeu_state_aid", "fr_code_energie_capacity", "fr_code_energie_nuclear_pricing", "fr_code_energie_planning", "fr_edf_public_ownership_law", "fr_nuclear_acceleration_law_2023", "fr_state_shareholding_ordinance_2014"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["concessional_loan", "loan_guarantee", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_equity", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "FRA-CEA-ENERGY-RESEARCH",
+          "name": "State Funding of CEA Energy Research",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-NUCLEAR-WASTE",
+          "name": "Radioactive Waste Management and Cigéo",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_andra", "fr_asnr", "fr_cea", "fr_dgec", "fr_dgri"],
+      "authorities": ["eu_nuclear_safety_waste_directives", "fr_cea_statute", "fr_code_environnement_radioactive_waste", "fr_nuclear_safety_governance_law_2024"],
+      "committees": ["fr_an_affaires_culturelles", "fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_culture_education", "fr_se_developpement_durable"],
+      "instruments": ["circularity_mandate", "enabling_infrastructure", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "FRA-ORANO-STATE",
+          "name": "State Ownership and Capital of Orano",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_ape", "fr_orano"],
+      "authorities": ["fr_state_shareholding_ordinance_2014"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["public_equity"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-OIL-STOCKS",
+          "name": "Strategic Oil Stocks",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_rte", "fr_sagess"],
+      "authorities": ["eu_electricity_market_acts", "eu_oil_stocks_directive", "eu_tfeu_state_aid", "fr_code_energie_capacity", "fr_code_energie_oil_stocks"],
+      "committees": ["fr_an_affaires_economiques", "fr_se_affaires_economiques"],
+      "instruments": ["market_design_reform", "strategic_stockpile"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "FRA-HYDROCARBON-PHASEOUT",
+          "name": "End of Oil and Gas Exploration and Production",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_dgec"],
+      "authorities": ["fr_code_minier", "fr_hydrocarbons_law_2017"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_affaires_economiques", "fr_se_developpement_durable"],
+      "instruments": ["performance_standard"]
+    },
+    {
+      "cell": "Solar|Components",
+      "tech": "Solar",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "FRA-FRANCE-2030",
+          "name": "France 2030 investment plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-C3IV",
+          "name": "Green industry investment tax credit (C3IV)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-SOLAR-MFG",
+          "name": "France 2030 support for solar manufacturing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_anr", "fr_bpifrance", "fr_cdc", "fr_dge", "fr_dgfip", "fr_min_economy", "fr_prime_minister", "fr_sgpi"],
+      "authorities": ["eu_cisaf_2025", "eu_tctf_2023", "fr_cgi_c3iv", "fr_france2030_finance_law", "fr_green_industry_law_2023", "fr_lolf"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["capital_grant", "demonstration_funding", "investment_tax_credit", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-RENEWABLE-TENDERS",
+          "name": "Renewable electricity support: tenders, contracts for difference and feed-in tariffs",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-APER",
+          "name": "Renewables Acceleration Law (2023)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-HEAT-FUND",
+          "name": "Heat Fund",
+          "status": "suspended",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-ENERGY-PLANNING",
+          "name": "Multiannual Energy Plan (PPE)",
+          "status": "active",
+          "financial_forms": ["coordination", "regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_cre", "fr_dgec", "fr_edf", "fr_prime_minister", "fr_rte", "fr_sub_municipalities"],
+      "authorities": ["eu_cisaf_2025", "eu_electricity_market_acts", "eu_tfeu_state_aid", "fr_ademe_statute", "fr_aper_law_2023", "fr_code_energie_capacity", "fr_code_energie_planning", "fr_code_energie_renewables"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_affaires_economiques", "fr_se_developpement_durable"],
+      "instruments": ["capital_grant", "market_design_reform", "permitting_reform", "price_floor_cfd", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Solar|NA",
+      "tech": "Solar",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "FRA-CEA-ENERGY-RESEARCH",
+          "name": "State Funding of CEA Energy Research",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["fr_cea", "fr_dgri"],
+      "authorities": ["fr_cea_statute"],
+      "committees": ["fr_an_affaires_culturelles", "fr_an_affaires_economiques", "fr_se_culture_education"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Solar|Refining",
+      "tech": "Solar",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "FRA-C3IV",
+          "name": "Green industry investment tax credit (C3IV)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_dge", "fr_dgfip", "fr_min_economy"],
+      "authorities": ["eu_cisaf_2025", "eu_tctf_2023", "fr_cgi_c3iv", "fr_green_industry_law_2023"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["investment_tax_credit"]
+    },
+    {
+      "cell": "Wind|Assembly",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "FRA-C3IV",
+          "name": "Green industry investment tax credit (C3IV)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_dge", "fr_dgfip", "fr_min_economy"],
+      "authorities": ["eu_cisaf_2025", "eu_tctf_2023", "fr_cgi_c3iv", "fr_green_industry_law_2023"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["investment_tax_credit"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "FRA-C3IV",
+          "name": "Green industry investment tax credit (C3IV)",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-SOLAR-MFG",
+          "name": "France 2030 support for solar manufacturing",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_ademe", "fr_bpifrance", "fr_cdc", "fr_dge", "fr_dgfip", "fr_diamms", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["eu_cisaf_2025", "eu_tctf_2023", "fr_cgi_c3iv", "fr_france2030_finance_law", "fr_green_industry_law_2023"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_finances", "fr_se_affaires_economiques", "fr_se_finances"],
+      "instruments": ["capital_grant", "demonstration_funding", "investment_tax_credit", "public_equity"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "FRA-RENEWABLE-TENDERS",
+          "name": "Renewable electricity support: tenders, contracts for difference and feed-in tariffs",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-APER",
+          "name": "Renewables Acceleration Law (2023)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "FRA-CAPACITY-MECHANISM",
+          "name": "Electricity Capacity Mechanism",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "FRA-GRID-PLAN",
+          "name": "Ten-Year Transmission Grid Plan",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "FRA-ENERGY-PLANNING",
+          "name": "Multiannual Energy Plan (PPE)",
+          "status": "active",
+          "financial_forms": ["coordination", "regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["eu_commission", "fr_cre", "fr_dgec", "fr_edf", "fr_prime_minister", "fr_rte", "fr_sub_municipalities"],
+      "authorities": ["eu_cisaf_2025", "eu_electricity_market_acts", "eu_tfeu_state_aid", "fr_aper_law_2023", "fr_code_energie_capacity", "fr_code_energie_cre", "fr_code_energie_grids", "fr_code_energie_planning", "fr_code_energie_renewables"],
+      "committees": ["fr_an_affaires_economiques", "fr_an_developpement_durable", "fr_se_affaires_economiques", "fr_se_developpement_durable"],
+      "instruments": ["enabling_infrastructure", "market_design_reform", "permitting_reform", "price_floor_cfd", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Wind|Recovery",
+      "tech": "Wind",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_cdc", "fr_dge", "fr_diamms", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "public_equity"]
+    },
+    {
+      "cell": "Wind|Refining",
+      "tech": "Wind",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "FRA-CRITICAL-METALS",
+          "name": "Critical metals support: calls, investment fund and rare earth plan",
+          "status": "active",
+          "financial_forms": ["grant", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["fr_bpifrance", "fr_cdc", "fr_dge", "fr_diamms", "fr_min_economy", "fr_sgpi"],
+      "authorities": ["fr_france2030_finance_law"],
+      "committees": ["fr_an_finances", "fr_se_finances"],
+      "instruments": ["capital_grant", "public_equity"]
+    }
+  ]
+}

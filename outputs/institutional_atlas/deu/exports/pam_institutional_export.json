@@ -1,0 +1,2036 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-24",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "DEU-BUILDING-EFFICIENCY-SUPPORT",
+      "name": "Federal Funding for Efficient Buildings",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Geothermal|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_kfw"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_geg",
+          "relation": "governs",
+          "citation": "Buildings Energy Act (GEG) §§ 10, 42-43, 89-90",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-CCFD",
+      "name": "CO2 contracts for difference",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["price_floor_cfd"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["de_bmwe", "de_project_agencies", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The number of contracts of the first round comes from repository records.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-CO2-STORAGE",
+      "name": "Carbon dioxide storage and transport",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "permitting_reform"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmwe", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_ksptg",
+          "relation": "establishes",
+          "citation": "Carbon Dioxide Storage and Transport Act (KSpTG) §§ 2, 4, 11, 30, 33, 35, 39, 44",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The wording of the Act before 2025 was not read. The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-COAL-EXIT",
+      "name": "Coal power phase-out",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Coal|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_bnetza"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_kvbg",
+          "relation": "establishes",
+          "citation": "Coal Phase-Out Act (KVBG) §§ 2, 4, 10, 19, 27-40, 44, 49, 50, 53-57",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2038-12-31; rule: Coal power ends on this date at the latest. An end up to three years earlier is examined in the reviews (§ 56).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-COAL-REGIONS",
+      "name": "Structural support for coal regions",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "supplier_development_cluster"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Coal|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["de_bmftr", "de_bmv", "de_sub_laender", "de_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_coal_regions_act",
+          "relation": "establishes",
+          "citation": "Coal Regions Investment Act (InvKG) §§ 1, 3, 6, 7, 10, 15, 25-27",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2038-12-31; rule: Aid and federal measures run until 2038.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_gg",
+          "relation": "conditions",
+          "citation": "Basic Law arts 20a, 30, 65, 70, 72-74, 83, 86-87, 91a, 91b, 94, 109, 110, 114, 115, 143h",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-COMBINED-HEAT-POWER",
+      "name": "Combined heat and power support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_bnetza"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_kwkg",
+          "relation": "establishes",
+          "citation": "Combined Heat and Power Act (KWKG) §§ 6-8b, 10, 18, 34",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2026-12-31; rule: A plant must be running by 31 December 2026. It also qualifies if it has a permit or a binding order by that date and starts within four years (§ 6).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Total yearly support payments were not found. The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-DEUTSCHLANDFONDS",
+      "name": "Germany Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["loan_guarantee", "direct_loan", "equity"],
+      "eligible_cells": ["Electric Grid|Deployment", "Geothermal|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["de_kfw"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_kfw_act",
+          "relation": "governs",
+          "citation": "KfW Act §§ 1-7a, 12, 12a, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_budget_act_guarantees",
+          "relation": "funds",
+          "citation": "Budget Act 2026 § 3; Budget Act 2027 § 3; Federal Budget Code § 39; Basic Law art 115(1)",
+          "legal_status": "in_force",
+          "expiration": "date: 2026-12-31; rule: The Budget Act covers the 2026 budget year. The Budget Act 2027 follows on 1 January 2027.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The aim of about EUR 130 billion of total investment is a government expectation, not a result.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EEG",
+      "name": "Renewable Energy Sources Act support (market premium and auctions)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["market_design_reform", "price_floor_cfd"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Batteries|Deployment", "Geothermal|Deployment", "Solar|Assembly", "Solar|Deployment", "Wind|Assembly", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_tso_stakes", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_eeg",
+          "relation": "establishes",
+          "citation": "Renewable Energy Sources Act (EEG 2023) §§ 1, 2, 4, 28-28f, 85, 88-88f, 98, 99, 101",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_enwg",
+          "relation": "conditions",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date on which the surcharge ended was not read in the text of the repealing act.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-ELECTRICITY-PRICE-COMPENSATION",
+      "name": "Electricity price compensation",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmwe", "de_uba", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ets_directive",
+          "relation": "conditions",
+          "citation": "Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Whether more sectors were added in 2026 was reported but not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-ELECTRICITY-TAX-RELIEF",
+      "name": "Electricity tax relief for manufacturing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmf", "de_zoll"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_electricity_tax_act",
+          "relation": "establishes",
+          "citation": "Electricity Tax Act (StromStG) §§ 3, 9, 9b, 9c, 16",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-12-31; rule: Applies to the EUR 1.00 rate only (§ 16).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Revenue losses are estimates of the Federal Government.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EMOBILITY-BATTERY-RD",
+      "name": "Research and development for electric mobility and batteries",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|Components", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmftr", "de_bmv", "de_bmwe", "de_project_agencies"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the line was not checked. The lines hold many separate calls.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-ENERGY-RESEARCH",
+      "name": "Federal Energy Research Programme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Deployment", "Geothermal|Deployment", "Green Hydrogen|Deployment", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["de_bmftr", "de_bmwe", "de_project_agencies"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the 8th program was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EV-CHARGING",
+      "name": "Support for charging infrastructure",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "government_procurement"],
+      "financial_forms": ["grant", "procurement"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmv", "de_now_gmbh"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_charging_rules",
+          "relation": "establishes",
+          "citation": "Fast Charging Act (SchnellLG) §§ 3, 6, 8, 9; Buildings Electric Mobility Infrastructure Act (GEIG) §§ 6, 8, 10, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The budget line also covers refuelling stations, so it is wider than charging.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EV-COMPANY-CAR-TAX",
+      "name": "Tax advantages for electric vehicles",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmf", "de_sub_laender", "de_zoll"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_ev_tax_provisions",
+          "relation": "establishes",
+          "citation": "Motor Vehicle Tax Act (KraftStG) § 3d; Income Tax Act (EStG) §§ 3 no 46, 6(1) no 4, 7(2a)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: Last date for first registration (vehicle tax) and for company cars. Faster depreciation ends for vehicles bought after 31 December 2027.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_investment_booster_2025",
+          "relation": "amends",
+          "citation": "Investment Booster Act arts 1-3; Income Tax Act (EStG) §§ 6, 7; Corporation Tax Act (KStG) § 23",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-12-31; rule: Last day for buying assets that qualify for the faster depreciation. The corporation tax steps have no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Revenue losses are estimates of the Federal Government.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EV-PROCUREMENT",
+      "name": "Purchase support for electric buses and trucks",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "demand_mandate"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmv", "de_project_agencies", "de_sub_laender", "de_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_saubfahrzeugbeschg",
+          "relation": "governs",
+          "citation": "Clean Vehicles Procurement Act (SaubFahrzeugBeschG) §§ 3, 5, 6, 9",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: The last period with minimum shares ends on this date.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Whether new calls for trucks will open was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EV-PURCHASE-2026",
+      "name": "Electric car support for households",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bafa", "de_bmukn"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The end of the earlier bonus in December 2023 was not checked again.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EXPORT-CONTROLS",
+      "name": "Export controls",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_zoll"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_awg_awv",
+          "relation": "establishes",
+          "citation": "Foreign Trade and Payments Act (AWG) §§ 1, 4-6, 12-15; Foreign Trade and Payments Ordinance (AWV) §§ 8, 9, 55-62",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Changes to the national list between the dates shown were not compared.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-EXPORT-CREDIT-ENERGY",
+      "name": "Export credit guarantees for energy equipment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["export_finance_promotion"],
+      "financial_forms": ["loan_guarantee", "insurance"],
+      "eligible_cells": ["Wind|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["de_bmf", "de_bmwe", "de_export_mandatary"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_budget_act_guarantees",
+          "relation": "establishes",
+          "citation": "Budget Act 2026 § 3; Budget Act 2027 § 3; Federal Budget Code § 39; Basic Law art 115(1)",
+          "legal_status": "in_force",
+          "expiration": "date: 2026-12-31; rule: The Budget Act covers the 2026 budget year. The Budget Act 2027 follows on 1 January 2027.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The report gives sectors, not technology stages.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-FDI-SCREENING",
+      "name": "Screening of foreign investment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": ["Electric Grid|Deployment", "Nuclear|All"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmwe", "de_federal_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_awg_awv",
+          "relation": "establishes",
+          "citation": "Foreign Trade and Payments Act (AWG) §§ 1, 4-6, 12-15; Foreign Trade and Payments Ordinance (AWV) §§ 8, 9, 55-62",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Earlier versions of the list were not compared with the current text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-GAS-STORAGE",
+      "name": "Gas storage filling rules and support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["regulatory", "procurement"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_enwg",
+          "relation": "establishes",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-GEOTHERMAL-ACCELERATION",
+      "name": "Faster permits and drilling risk cover for geothermal energy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "permitting_reform"],
+      "financial_forms": ["regulatory", "direct_loan", "loan_guarantee"],
+      "eligible_cells": ["Geothermal|Deployment", "Geothermal|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_kfw", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_geobg",
+          "relation": "establishes",
+          "citation": "Geothermal and Heat Acceleration Act (GeoBG) §§ 1, 2, 4-10",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bbergg",
+          "relation": "governs",
+          "citation": "Federal Mining Act (BBergG) §§ 6, 30, 31, 57e, 142",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_svikg",
+          "relation": "funds",
+          "citation": "Act on the Special Fund for Infrastructure and Climate Neutrality (SVIKG) §§ 2-11; Basic Law art 143h",
+          "legal_status": "in_force",
+          "expiration": "date: 2036-12-31; rule: Investments can be approved until 31 December 2036. Repayment starts on 1 January 2044 at the latest (§ 11).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the loan was not confirmed in a page that could be opened. The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-GRID-EXPANSION",
+      "name": "Expansion of the transmission grid",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_sub_laender", "de_tso_stakes"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_grid_expansion_acts",
+          "relation": "establishes",
+          "citation": "Federal Requirements Plan Act (BBPlG) § 1 and Annex; Grid Expansion Acceleration Act (NABEG) §§ 5, 12, 18, 24, 31; Power Grid Expansion Act (EnLAG)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_enwg",
+          "relation": "governs",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Amendments between 2021 and 2024 were not traced one by one.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-GRID-FEE-SUBSIDY",
+      "name": "Federal subsidy to transmission grid charges",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_enwg",
+          "relation": "establishes",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-H2-CORE-NETWORK",
+      "name": "Hydrogen core network",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "enabling_infrastructure", "loan_guarantee"],
+      "financial_forms": ["regulatory", "direct_loan", "loan_guarantee"],
+      "eligible_cells": ["Gas|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_kfw", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_enwg",
+          "relation": "establishes",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_wasserstoffbg",
+          "relation": "governs",
+          "citation": "Hydrogen Acceleration Act (WasserstoffBG) §§ 2, 4, 6-9",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The loan amounts cover five operators only. The Federal Court of Audit reports a first payout of EUR 172 million to operators in March 2025; the records list EUR 138 million for five operators under 2024.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-H2-FLAGSHIPS",
+      "name": "Hydrogen flagship research projects",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Assembly", "Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmftr", "de_project_agencies"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "End dates of single grants were not checked. The state in January 2021 is inferred from the start year. Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-H2GLOBAL",
+      "name": "H2Global double auctions and international hydrogen support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "long_term_offtake"],
+      "financial_forms": ["procurement", "grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_hintco", "eu_commission"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The contract facts of the pilot lot come from NEIS records. The dates of the second tender were not found. Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-HEAT-NETWORKS",
+      "name": "Federal Funding for Efficient Heat Networks",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Geothermal|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_sub_municipalities"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_svikg",
+          "relation": "funds",
+          "citation": "Act on the Special Fund for Infrastructure and Climate Neutrality (SVIKG) §§ 2-11; Basic Law art 143h",
+          "legal_status": "in_force",
+          "expiration": "date: 2036-12-31; rule: Investments can be approved until 31 December 2036. Repayment starts on 1 January 2044 at the latest (§ 11).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-INDUSTRIAL-POWER-PRICE",
+      "name": "Industrial electricity price",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cisaf_2025",
+          "relation": "conditions",
+          "citation": "Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216; Annex II; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by then.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date of the Commission approval comes from press reports, not from the page cited.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-INDUSTRY-DECARBONISATION",
+      "name": "Federal grants for decarbonising industry",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["de_bmwe", "de_project_agencies", "de_sub_laender", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tctf_2023",
+          "relation": "conditions",
+          "citation": "Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European Union art 107(3)(b), (c)",
+          "legal_status": "repealed",
+          "expiration": "date: 2025-06-25; rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The end date is that of the current scheme; single projects run on other dates. How much has been paid to each steel project is not public. No official source was found that says whether ArcelorMittal received any money before the withdrawal. The link between the steel grants and the budget line for hydrogen use is read from the text of the budget, which names steel projects from the 2021 call but no companies.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-INDUSTRY-EFFICIENCY",
+      "name": "Energy and resource efficiency support for companies",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_kfw"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date and the history of the guidelines were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-INVESTMENT-BOOSTER",
+      "name": "Investment booster: faster write-off",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmf", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_investment_booster_2025",
+          "relation": "establishes",
+          "citation": "Investment Booster Act arts 1-3; Income Tax Act (EStG) §§ 6, 7; Corporation Tax Act (KStG) § 23",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-12-31; rule: Last day for buying assets that qualify for the faster depreciation. The corporation tax steps have no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The estimated revenue loss is not recorded here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-IPCEI",
+      "name": "German part of Important Projects of Common European Interest",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "foak_commercial_support", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Recovery", "Batteries|Refining", "Green Hydrogen|Assembly", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_project_agencies", "de_sub_laender", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_ipcei_communication_2021",
+          "relation": "conditions",
+          "citation": "Commission Communication on important projects of common European interest (OJ C 528, 30.12.2021) points 16-22, 33-37, 53-55; Treaty on the Functioning of the European Union art 107(3)(b)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "Award sums come from the subsidy ledger and are partial. Payments can be lower than the approved aid.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-KTF",
+      "name": "Climate and Transformation Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["All|All"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmf", "de_bmwe"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_ktfg",
+          "relation": "establishes",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Totals are plan or outturn figures of the whole Fund and must not be added to the amounts of single programs.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-LNG-TERMINALS",
+      "name": "Liquefied natural gas terminals",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "permitting_reform", "public_equity"],
+      "financial_forms": ["procurement", "equity", "regulatory"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_kfw"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_lngg",
+          "relation": "establishes",
+          "citation": "LNG Acceleration Act (LNGG) §§ 5, 9, 11-14",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "{\"date\":null,\"rule\":\"Most sections ended on 30 June 2025. § 13 ends on 30 June 2027. § 5(2) and parts of § 9 stay in force (§ 14).\"}",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_svikg",
+          "relation": "funds",
+          "citation": "Act on the Special Fund for Infrastructure and Climate Neutrality (SVIKG) §§ 2-11; Basic Law art 143h",
+          "legal_status": "in_force",
+          "expiration": "date: 2036-12-31; rule: Investments can be approved until 31 December 2036. Repayment starts on 1 January 2044 at the latest (§ 11).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-NATIONAL-ETS",
+      "name": "National emissions trading for fuels",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment", "Oil|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmukn", "de_uba"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_behg",
+          "relation": "establishes",
+          "citation": "Fuel Emissions Trading Act (BEHG) §§ 8, 10, 11, 13, 24",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-12-31; rule: Duties end for fuels placed on the market after this date if they fall under EU trading from 1 January 2028 (§ 24).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_tehg",
+          "relation": "conditions",
+          "citation": "Greenhouse Gas Emissions Trading Act (TEHG) §§ 2, 7, 10, 11",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-NIP-HYDROGEN",
+      "name": "National Innovation Programme Hydrogen and Fuel Cell Technology",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["de_bmv", "de_project_agencies"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The program end in 2026 is the planned period. Whether it is extended is not known. Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-NORTHVOLT-BOND",
+      "name": "KfW convertible bond for Northvolt",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["Batteries|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmf", "de_bmwe", "de_kfw"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_kfw_act",
+          "relation": "governs",
+          "citation": "KfW Act §§ 1-7a, 12, 12a, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "conditions",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The insolvency and the share of Schleswig-Holstein come from repository records.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-NUCLEAR-PHASEOUT",
+      "name": "End of nuclear power",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Nuclear|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_base", "de_bge", "de_bmukn", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_atg",
+          "relation": "establishes",
+          "citation": "Atomic Energy Act (AtG) §§ 1, 7, 9a, 19, 22, 23d, 24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_standag",
+          "relation": "governs",
+          "citation": "Repository Site Selection Act (StandAG) §§ 1, 3, 4, 8, 20, 28",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The first date of the phase-out rule was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-OIL-STOCKS",
+      "name": "Oil stockholding",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["stockpile_purchase", "regulatory"],
+      "eligible_cells": ["Oil|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bafa", "de_bmwe", "de_ebv"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_erdoelbevg",
+          "relation": "establishes",
+          "citation": "Oil Stockholding Act (ErdölBevG) §§ 2, 3, 12, 13, 23, 35",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published. How far the association has used the lower limit was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-ONSHORE-WIND-LAND",
+      "name": "Land targets and faster permits for onshore wind",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmwe", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_windbg",
+          "relation": "establishes",
+          "citation": "Wind Energy Land Requirements Act (WindBG) §§ 3, 6-6b, 7 and Annex",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_bimschg",
+          "relation": "governs",
+          "citation": "Federal Immission Control Act (BImSchG) §§ 4, 6, 10, 16b, 37a-37h, 48",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-POWER-PLANT-STRATEGY",
+      "name": "Tenders for new power plant and storage capacity",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["domestic_content_rule", "market_design_reform", "performance_standard"],
+      "financial_forms": ["capacity_contract", "regulatory", "domestic_preference"],
+      "eligible_cells": ["Batteries|Deployment", "Gas|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_tso_stakes", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_power_plant_act",
+          "relation": "establishes",
+          "citation": "Electricity Supply Security and New Capacity Act (StromVKG) §§ 1, 3-6, 9, 14, 15, 17, 39, 73, 74, 85-87",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_enwg",
+          "relation": "governs",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The state of the strategy on 1 January 2024 was not checked in a source of that date. The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-RAW-MATERIALS-FUND",
+      "name": "Raw Materials Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Refining", "Electric Vehicles|Extraction", "Wind|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_kfw"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_kfw_act",
+          "relation": "governs",
+          "citation": "KfW Act §§ 1-7a, 12, 12a, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_budget_act_guarantees",
+          "relation": "funds",
+          "citation": "Budget Act 2026 § 3; Budget Act 2027 § 3; Federal Budget Code § 39; Basic Law art 115(1)",
+          "legal_status": "in_force",
+          "expiration": "date: 2026-12-31; rule: The Budget Act covers the 2026 budget year. The Budget Act 2027 follows on 1 January 2027.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The exact start date was not found. Budget lines show costs, not the money invested.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-REALLABORE",
+      "name": "Living Labs of the Energy Transition",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["de_bmwe", "de_project_agencies"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_coal_regions_act",
+          "relation": "governs",
+          "citation": "Coal Regions Investment Act (InvKG) §§ 1, 3, 6, 7, 10, 15, 25-27",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2038-12-31; rule: Aid and federal measures run until 2038.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-REGIONAL-AID-GRW",
+      "name": "Joint task for regional economic structure",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure"],
+      "financial_forms": ["grant", "direct_loan", "loan_guarantee"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmf", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_grw_act",
+          "relation": "establishes",
+          "citation": "Joint Task Act (WiStruktG) §§ 1, 4-6; Basic Law art 91a",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_gg",
+          "relation": "conditions",
+          "citation": "Basic Law arts 20a, 30, 65, 70, 72-74, 83, 86-87, 91a, 91b, 94, 109, 110, 114, 115, 143h",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Changes to the common rules between the dates shown were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-RESEARCH-ALLOWANCE",
+      "name": "Research allowance",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmf", "de_bmftr", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_fzulg",
+          "relation": "establishes",
+          "citation": "Research Allowance Act (FZulG) §§ 1-6, 10, 14, 17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The revenue estimate is from 2023 and does not reflect later changes.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-SEFE-RECAPITALISATION",
+      "name": "Rescue and state ownership of SEFE",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_kfw", "de_sefe", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_ensig",
+          "relation": "establishes",
+          "citation": "Energy Security Act (EnSiG) §§ 1, 3, 4, 17-18, 20, 24, 26, 29, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_awg_awv",
+          "relation": "establishes",
+          "citation": "Foreign Trade and Payments Act (AWG) §§ 1, 4-6, 12-15; Foreign Trade and Payments Ordinance (AWV) §§ 8, 9, 55-62",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Repayments and the end of the credit line come from the company. The day on which the loans became equity is not confirmed. The full decision of the European Commission was not opened; its press release and a research paper of the Bundestag were read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-SEMICONDUCTOR-AID",
+      "name": "Aid for semiconductor factories",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_project_agencies", "de_sub_laender", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_svikg",
+          "relation": "funds",
+          "citation": "Act on the Special Fund for Infrastructure and Climate Neutrality (SVIKG) §§ 2-11; Basic Law art 143h",
+          "legal_status": "in_force",
+          "expiration": "date: 2036-12-31; rule: Investments can be approved until 31 December 2036. Repayment starts on 1 January 2044 at the latest (§ 11).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tfeu_state_aid",
+          "relation": "conditions",
+          "citation": "Treaty on the Functioning of the European Union arts 107, 108, 109",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Chips are outside the technology grid of the Atlas and are recorded by sector only. Paid amounts by factory were not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-SIEMENS-ENERGY-GUARANTEE",
+      "name": "Federal guarantee for Siemens Energy",
+      "implementation_status": "terminated",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["loan_guarantee"],
+      "financial_forms": ["loan_guarantee"],
+      "eligible_cells": ["Electric Grid|Assembly", "Gas|Assembly", "Wind|Assembly"],
+      "eligible_cells_basis": ["indirect_enabling"],
+      "implementing_institutions": ["de_bmf", "de_bmwe"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_budget_act_guarantees",
+          "relation": "governs",
+          "citation": "Budget Act 2026 § 3; Budget Act 2027 § 3; Federal Budget Code § 39; Basic Law art 115(1)",
+          "legal_status": "in_force",
+          "expiration": "date: 2026-12-31; rule: The Budget Act covers the 2026 budget year. The Budget Act 2027 follows on 1 January 2027.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The details come from the company, not from the Government. The repository record also names a KfW guarantee line for Enercon, which was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-SVIK",
+      "name": "Special Fund for Infrastructure and Climate Neutrality",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["de_bmf", "de_sub_laender"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_svikg",
+          "relation": "establishes",
+          "citation": "Act on the Special Fund for Infrastructure and Climate Neutrality (SVIKG) §§ 2-11; Basic Law art 143h",
+          "legal_status": "in_force",
+          "expiration": "date: 2036-12-31; rule: Investments can be approved until 31 December 2036. Repayment starts on 1 January 2044 at the latest (§ 11).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_gg",
+          "relation": "conditions",
+          "citation": "Basic Law arts 20a, 30, 65, 70, 72-74, 83, 86-87, 91a, 91b, 94, 109, 110, 114, 115, 143h",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Totals must not be added to the amounts of single programs or to the Climate and Transformation Fund.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+      "name": "Grants for battery and net-zero technology factories",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "loan_guarantee"],
+      "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Grid|Assembly", "Green Hydrogen|Assembly", "Solar|Components", "Wind|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_project_agencies", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_bho_funding_guidelines",
+          "relation": "governs",
+          "citation": "Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tctf_2023",
+          "relation": "conditions",
+          "citation": "Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European Union art 107(3)(b), (c)",
+          "legal_status": "repealed",
+          "expiration": "date: 2025-06-25; rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_cisaf_2025",
+          "relation": "conditions",
+          "citation": "Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216; Annex II; Treaty on the Functioning of the European Union art 107(3)(c)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by then.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ktfg",
+          "relation": "funds",
+          "citation": "Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Award sums come from the subsidy ledger and are partial.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-TSO-STAKES",
+      "name": "Federal stakes in transmission system operators",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Electric Grid|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_kfw"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_kfw_act",
+          "relation": "governs",
+          "citation": "KfW Act §§ 1-7a, 12, 12a, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The closing date and price of the TenneT stake were not confirmed in an official page that could be opened. Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-UNIPER-RESCUE",
+      "name": "Rescue and state ownership of Uniper",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["de_bmf", "de_bmwe", "de_kfw", "de_uniper", "eu_commission"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_stabfondsg",
+          "relation": "governs",
+          "citation": "Stabilisation Fund Act §§ 3a, 16, 20-23, 26-26g",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "{\"date\":null,\"rule\":\"New stabilisation measures ended on 30 June 2022 (§ 26). Energy crisis measures ended on 31 December 2023 (§ 26g). Existing holdings are being wound up.\"}",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_ensig",
+          "relation": "establishes",
+          "citation": "Energy Security Act (EnSiG) §§ 1, 3, 4, 17-18, 20, 24, 26, 29, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The decision of the European Commission could not be opened. The EU facts come from a press report found by search. The approved ceiling is not the amount paid. Only the approximate start is known.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-UNTIED-LOAN-GUARANTEES",
+      "name": "Guarantees for untied loans",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["loan_guarantee"],
+      "financial_forms": ["loan_guarantee"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["de_bmf", "de_bmwe", "de_export_mandatary"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_budget_act_guarantees",
+          "relation": "establishes",
+          "citation": "Budget Act 2026 § 3; Budget Act 2027 § 3; Federal Budget Code § 39; Basic Law art 115(1)",
+          "legal_status": "in_force",
+          "expiration": "date: 2026-12-31; rule: The Budget Act covers the 2026 budget year. The Budget Act 2027 follows on 1 January 2027.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The month in which the climate variant began comes from a search result for the ministry page, which could not be opened.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-VULCAN-LITHIUM",
+      "name": "Public finance for the Lionheart lithium project",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "grant", "direct_loan"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Refining", "Geothermal|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["de_bmwe", "de_kfw", "de_sub_laender", "eu_eib"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "de_kfw_act",
+          "relation": "governs",
+          "citation": "KfW Act §§ 1-7a, 12, 12a, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "eu_tctf_2023",
+          "relation": "conditions",
+          "citation": "Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European Union art 107(3)(b), (c)",
+          "legal_status": "repealed",
+          "expiration": "date: 2025-06-25; rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The grant amount comes from repository records. Other public support for the geothermal part was reported in the press but not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "DEU-WINDSEEG",
+      "name": "Offshore wind site planning and auctions",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["market_design_reform", "permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["de_bmwe", "de_bnetza", "de_bsh"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "de_windseeg",
+          "relation": "establishes",
+          "citation": "Offshore Wind Energy Act (WindSeeG) §§ 1, 2a, 5, 14, 17, 66",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "de_enwg",
+          "relation": "conditions",
+          "citation": "Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends on 31 December 2027 (§ 35i).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date shown is the day the act or guideline was signed or published.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

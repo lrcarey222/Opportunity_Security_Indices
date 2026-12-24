@@ -1,0 +1,20 @@
+"tech","stage","n"
+"Batteries","Assembly",3
+"Batteries","Components",4
+"Batteries","Deployment",1
+"Batteries","Extraction",3
+"Batteries","Recovery",2
+"Batteries","Refining",4
+"Coal","Deployment",1
+"Electric Grid","Deployment",1
+"Electric Vehicles","Deployment",4
+"Electric Vehicles","Extraction",1
+"Gas","Deployment",3
+"Geothermal","Extraction",1
+"Green Hydrogen","Assembly",2
+"Green Hydrogen","Deployment",6
+"Oil","Deployment",1
+"Solar","Deployment",2
+"Wind","Assembly",1
+"Wind","Deployment",2
+"Wind","Extraction",1

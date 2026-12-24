@@ -1,0 +1,12 @@
+"actor_id","inst","fiscal_measure","amount"
+"fr_dgec","DGEC","obligated",6e+07
+"Bpifrance and ADEME","Bpifrance and ADEME","obligated",288600000
+"France 2030 operators","France 2030 operators","obligated",5.41e+08
+"ADEME and ASP","ADEME and ASP","obligated",5.7e+08
+"Bpifrance and the State","Bpifrance and the State","obligated",2841600000
+"fr_ademe","ADEME","obligated",3.23e+09
+"fr_cdc","CDC","loan_principal",1.5e+08
+"fr_sgpi","SGPI","equity_exposure",5e+08
+"fr_ape","APE","equity_exposure",12353860000
+"fr_bpifrance_ae","Bpifrance AE","guarantee_exposure",6e+09
+"fr_dgfip","DGFiP","tax_expenditure_revenue_loss",3.2e+07

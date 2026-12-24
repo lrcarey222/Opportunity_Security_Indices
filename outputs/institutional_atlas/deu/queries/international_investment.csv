@@ -1,0 +1,14 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"de_aa","Federal Foreign Office","export_controls; investment_screening","active",
+"de_bafa","Federal Office for Economic Affairs and Export Control","export_controls; trusted_sourcing","active","DEU-EXPORT-CONTROLS"
+"de_bmf","Federal Ministry of Finance",,"active","DEU-EXPORT-CREDIT-ENERGY; DEU-KTF; DEU-SIEMENS-ENERGY-GUARANTEE; DEU-UNTIED-LOAN-GUARANTEES"
+"de_bmvg","Federal Ministry of Defence","export_controls; investment_screening","active",
+"de_bmwe","Federal Ministry for Economic Affairs and Energy","investment_screening; export_controls; export_finance; trusted_sourcing","active_restructured","DEU-EXPORT-CONTROLS; DEU-EXPORT-CREDIT-ENERGY; DEU-H2GLOBAL; DEU-KTF; DEU-RAW-MATERIALS-FUND; DEU-SIEMENS-ENERGY-GUARANTEE; DEU-UNTIED-LOAN-GUARANTEES"
+"de_bmz","Federal Ministry for Economic Cooperation and Development","development_finance","active",
+"de_deg","German Investment Corporation","development_finance","active",
+"de_export_mandatary","Federal export guarantee mandatary (Euler Hermes)","export_finance; trusted_sourcing","active","DEU-EXPORT-CREDIT-ENERGY; DEU-UNTIED-LOAN-GUARANTEES"
+"de_hintco","Hintco","international_procurement","active","DEU-H2GLOBAL"
+"de_kfw","KfW","development_finance; export_finance","active","DEU-DEUTSCHLANDFONDS; DEU-RAW-MATERIALS-FUND"
+"de_zoll","Customs Administration","export_controls","active","DEU-EXPORT-CONTROLS"
+"eu_commission","European Commission","trade_negotiation; critical_minerals_agreement; technology_partnership","active_restructured","DEU-H2GLOBAL"
+"eu_eib","European Investment Bank","development_finance","active",
