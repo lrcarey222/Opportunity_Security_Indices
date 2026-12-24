@@ -41,7 +41,6 @@
 "one_start[CELLN_DOM_CFD_U4]","one_start","<=",1,0,1,FALSE,0
 "one_start[LI_ALLY_OFFTAKE]","one_start","<=",1,0,1,FALSE,0
 "one_start[LI_ALLY_OFFTAKE_2]","one_start","<=",1,0,1,FALSE,0
-"one_start[PCAM_ALLY_OFFTAKE]","one_start","<=",1,0,1,FALSE,0
 "one_start[CAMN_ALLY_OFFTAKE]","one_start","<=",1,0,1,FALSE,0
 "one_start[CAML_ALLY_OFFTAKE]","one_start","<=",1,0,1,FALSE,0
 "one_start[CELLN_ALLY_OFFTAKE]","one_start","<=",1,0,1,FALSE,0
@@ -51,7 +50,6 @@
 "one_start[GRA_STOCKPILE]","one_start","<=",1,0,1,FALSE,0
 "one_start[LITHIUM_COMMITTED_DOM]","one_start","<=",1,1,0,TRUE,0
 "one_start[PCAM_COMMITTED_DOM]","one_start","<=",1,1,0,TRUE,0
-"one_start[PCAM_COMMITTED_PAR]","one_start","<=",1,1,0,TRUE,0
 "one_start[CAM_NMC_COMMITTED_DOM]","one_start","<=",1,1,0,TRUE,0
 "one_start[CAM_NMC_COMMITTED_PAR]","one_start","<=",1,1,0,TRUE,0
 "one_start[CAM_LFP_COMMITTED_DOM]","one_start","<=",1,1,0,TRUE,0
@@ -285,27 +283,6 @@
 "tranche[z[LI_ALLY_OFFTAKE_2,2032,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_ALLY_OFFTAKE_2,2033,2]]","tranche","<=",0,0,0,TRUE,1.15140053570572e-06
 "tranche[z[LI_ALLY_OFFTAKE_2,2033,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2027,2]]","tranche","<=",0,0,0,TRUE,9.48322312045341e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2027,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2027,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2028,2]]","tranche","<=",0,0,0,TRUE,9.20701273830428e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2028,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2028,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2029,2]]","tranche","<=",0,0,0,TRUE,8.93884731874202e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2029,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2029,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2030,2]]","tranche","<=",0,0,0,TRUE,8.67849254246798e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2030,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2030,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2031,2]]","tranche","<=",0,0,0,TRUE,8.42572091501746e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2031,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2031,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2032,2]]","tranche","<=",0,0,0,TRUE,8.18031156797811e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2032,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2032,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2033,2]]","tranche","<=",0,0,0,TRUE,7.94205006599817e-07
-"tranche[z[PCAM_ALLY_OFFTAKE,2033,3]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[PCAM_ALLY_OFFTAKE,2033,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[CAMN_ALLY_OFFTAKE,2027,2]]","tranche","<=",0,0,0,TRUE,1.80134259572292e-06
 "tranche[z[CAMN_ALLY_OFFTAKE,2027,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[CAMN_ALLY_OFFTAKE,2027,4]]","tranche","<=",0,0,0,TRUE,0
@@ -418,7 +395,7 @@
 "tranche[z[CAMN_ALLY_JV,2033,2]]","tranche","<=",0,0,0,TRUE,1.67100290026762e-07
 "tranche[z[CAMN_ALLY_JV,2033,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[CAMN_ALLY_JV,2033,4]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2027,2]]","tranche","<=",0,0,0,TRUE,6.50927299966535e-07
+"tranche[z[LI_STOCKPILE,2027,2]]","tranche","<=",0,0,0,TRUE,1.11207003991206e-06
 "tranche[z[LI_STOCKPILE,2027,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2027,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2027,5]]","tranche","<=",0,0,0,TRUE,0
@@ -429,7 +406,7 @@
 "tranche[z[LI_STOCKPILE,2027,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2027,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2027,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2028,2]]","tranche","<=",0,0,0,TRUE,6.16898173752943e-07
+"tranche[z[LI_STOCKPILE,2028,2]]","tranche","<=",0,0,0,TRUE,1.06460957175831e-06
 "tranche[z[LI_STOCKPILE,2028,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2028,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2028,5]]","tranche","<=",0,0,0,TRUE,0
@@ -440,7 +417,7 @@
 "tranche[z[LI_STOCKPILE,2028,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2028,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2028,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2029,2]]","tranche","<=",0,0,0,TRUE,5.83860187137805e-07
+"tranche[z[LI_STOCKPILE,2029,2]]","tranche","<=",0,0,0,TRUE,1.01853144733719e-06
 "tranche[z[LI_STOCKPILE,2029,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2029,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2029,5]]","tranche","<=",0,0,0,TRUE,0
@@ -451,7 +428,7 @@
 "tranche[z[LI_STOCKPILE,2029,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2029,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2029,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2030,2]]","tranche","<=",0,0,0,TRUE,5.51784471977477e-07
+"tranche[z[LI_STOCKPILE,2030,2]]","tranche","<=",0,0,0,TRUE,9.7379540420989e-07
 "tranche[z[LI_STOCKPILE,2030,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2030,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2030,5]]","tranche","<=",0,0,0,TRUE,0
@@ -462,7 +439,7 @@
 "tranche[z[LI_STOCKPILE,2030,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2030,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2030,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2031,2]]","tranche","<=",0,0,0,TRUE,5.20643000948032e-07
+"tranche[z[LI_STOCKPILE,2031,2]]","tranche","<=",0,0,0,TRUE,9.30362352629987e-07
 "tranche[z[LI_STOCKPILE,2031,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2031,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2031,5]]","tranche","<=",0,0,0,TRUE,0
@@ -473,7 +450,7 @@
 "tranche[z[LI_STOCKPILE,2031,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2031,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2031,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2032,2]]","tranche","<=",0,0,0,TRUE,4.90408563055367e-07
+"tranche[z[LI_STOCKPILE,2032,2]]","tranche","<=",0,0,0,TRUE,8.88194341387362e-07
 "tranche[z[LI_STOCKPILE,2032,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2032,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2032,5]]","tranche","<=",0,0,0,TRUE,0
@@ -484,7 +461,7 @@
 "tranche[z[LI_STOCKPILE,2032,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2032,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2032,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[LI_STOCKPILE,2033,2]]","tranche","<=",0,0,0,TRUE,4.61054739858605e-07
+"tranche[z[LI_STOCKPILE,2033,2]]","tranche","<=",0,0,0,TRUE,8.4725452464695e-07
 "tranche[z[LI_STOCKPILE,2033,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2033,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2033,5]]","tranche","<=",0,0,0,TRUE,0
@@ -495,7 +472,7 @@
 "tranche[z[LI_STOCKPILE,2033,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2033,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[LI_STOCKPILE,2033,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2027,2]]","tranche","<=",0,0,0,TRUE,5.57568135355784e-07
+"tranche[z[GRA_STOCKPILE,2027,2]]","tranche","<=",0,0,0,TRUE,9.26482327312207e-07
 "tranche[z[GRA_STOCKPILE,2027,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2027,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2027,5]]","tranche","<=",0,0,0,TRUE,0
@@ -509,7 +486,7 @@
 "tranche[z[GRA_STOCKPILE,2027,13]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2027,14]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2027,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2028,2]]","tranche","<=",0,0,0,TRUE,5.28344834384911e-07
+"tranche[z[GRA_STOCKPILE,2028,2]]","tranche","<=",0,0,0,TRUE,8.86513952789205e-07
 "tranche[z[GRA_STOCKPILE,2028,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2028,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2028,5]]","tranche","<=",0,0,0,TRUE,0
@@ -523,7 +500,7 @@
 "tranche[z[GRA_STOCKPILE,2028,13]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2028,14]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2028,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2029,2]]","tranche","<=",0,0,0,TRUE,4.99972697519985e-07
+"tranche[z[GRA_STOCKPILE,2029,2]]","tranche","<=",0,0,0,TRUE,8.47709705679493e-07
 "tranche[z[GRA_STOCKPILE,2029,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2029,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2029,5]]","tranche","<=",0,0,0,TRUE,0
@@ -537,7 +514,7 @@
 "tranche[z[GRA_STOCKPILE,2029,13]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2029,14]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2029,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2030,2]]","tranche","<=",0,0,0,TRUE,4.72426933573454e-07
+"tranche[z[GRA_STOCKPILE,2030,2]]","tranche","<=",0,0,0,TRUE,8.10035679359385e-07
 "tranche[z[GRA_STOCKPILE,2030,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2030,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2030,5]]","tranche","<=",0,0,0,TRUE,0
@@ -551,7 +528,7 @@
 "tranche[z[GRA_STOCKPILE,2030,13]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2030,14]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2030,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2031,2]]","tranche","<=",0,0,0,TRUE,4.45683473431192e-07
+"tranche[z[GRA_STOCKPILE,2031,2]]","tranche","<=",0,0,0,TRUE,7.73458954776756e-07
 "tranche[z[GRA_STOCKPILE,2031,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2031,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2031,5]]","tranche","<=",0,0,0,TRUE,0
@@ -565,7 +542,7 @@
 "tranche[z[GRA_STOCKPILE,2031,13]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2031,14]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2031,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2032,2]]","tranche","<=",0,0,0,TRUE,4.19718949021229e-07
+"tranche[z[GRA_STOCKPILE,2032,2]]","tranche","<=",0,0,0,TRUE,7.37947571686825e-07
 "tranche[z[GRA_STOCKPILE,2032,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2032,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2032,5]]","tranche","<=",0,0,0,TRUE,0
@@ -579,7 +556,7 @@
 "tranche[z[GRA_STOCKPILE,2032,13]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2032,14]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2032,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_STOCKPILE,2033,2]]","tranche","<=",0,0,0,TRUE,3.94510672895051e-07
+"tranche[z[GRA_STOCKPILE,2033,2]]","tranche","<=",0,0,0,TRUE,7.03470500725727e-07
 "tranche[z[GRA_STOCKPILE,2033,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2033,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_STOCKPILE,2033,5]]","tranche","<=",0,0,0,TRUE,0
@@ -1355,7 +1332,7 @@
 "coverage[US_CELLS_LFP,ADV_CUTOFF,2035]","coverage",">=",0,-2.66453525910038e-15,-2.66453525910038e-15,TRUE,-0.0048309458798795
 "vehicle_cap[US_CELLS_NMC,ADV_CUTOFF,2035]","chain","<=",0,-45.399239707809,45.399239707809,FALSE,0
 "vehicle_cap[US_CELLS_LFP,ADV_CUTOFF,2035]","chain","<=",0,-54.323202772517,54.323202772517,FALSE,0
-"chain_pool[US_PCAM|ADV_CUTOFF|2035]","chain","<=",76.5,-23.5,100,FALSE,0
+"chain_pool[US_PCAM|ADV_CUTOFF|2035]","chain","<=",0,-1,1,FALSE,0
 "chain_pool[US_LI_CHEM|ADV_CUTOFF|2035]","chain","<=",96,96,1.4210854715202e-14,TRUE,0
 "chain_pool[US_CAM_NMC|ADV_CUTOFF|2035]","chain","<=",0,-68.877870491405,68.877870491405,FALSE,0
 "chain_pool[US_GRAPHITE|ADV_CUTOFF|2035]","chain","<=",113.9,78.3607228651303,35.5392771348697,FALSE,0

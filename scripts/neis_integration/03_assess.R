@@ -64,7 +64,7 @@ used <- function(kind) paste(unique(pj$portfolio[pj$case == "central" & (pj$fami
 gr <- ni_gap_register(gaps, runs); ni_write(gr, A("evidence_gaps.csv"))
 
 # since 11afa2d9: the four faults one by one, the timing rule, the strict market test; then this integration's own additions
-at <- FT("attribution.csv"); lb <- c(learning = "Learning in large programs counted once", contract = "Contracts of 15 years, not longer", credit45x = "45X falls on its legal schedule", scoring = "45X scored for the years it is paid", precursor = "Partner precursor counted once")
+at <- FT("attribution.csv"); lb <- c(learning = "Learning in large programs counted once", contract = "Contracts of 15 years, not longer", credit45x = "45X falls on its legal schedule", scoring = "45X scored for the years it is paid", precursor = "Partner precursor counted once", stockpile = "Stockpile resale counted when it comes")
 name <- c(CELLS80_2035 = "Cost of keeping 80% of cells ($m)", CELLS50_2035 = "Cost of keeping half of cells ($m)", B500_2035 = "Cells kept at $500m a year (share)")
 v <- do.call(rbind, lapply(names(name), function(s) { d <- at[at$scenario == s, ]; now <- runs[runs$case == "central" & runs$portfolio == c(CELLS80_2035 = "high_cover", CELLS50_2035 = "half_cover", B500_2035 = "mixed")[[s]], ]
   data.frame(result = name[[s]], step = c("Commit 11afa2d9", unname(lb[d$correction]), "Corrected model", "This integration, central case"), value = c(d$all_faults[1], d$effect_average, d$corrected[1], if (s == "B500_2035") now$coverage_cells_min else now$fiscal_pv),

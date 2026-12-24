@@ -7,7 +7,7 @@
 PAM charged 10% of the purchase price and gave the other 90% back on the day of purchase, with no source. A stockpile is held until it is no longer needed, so any sale comes years later.
 
 - **Rule:** net cost = 1 − resale share × 1.03^−years held (`pm_stockpile_net_share`). Holding costs of 3% a year are charged separately, as before.
-- **Years held: 19.** PAM buys in 2033 and holds to the end of its horizon in 2052. Even 90% back would then leave a net cost of 49%.
+- **Years held: 19.** PAM buys in 2033 and holds to the end of its horizon in 2052. Even 90% back would then leave a net cost of 49%. The 19 years are fixed: a few budget, 2030-target and side runs buy as early as 2027, where holding to 2052 would mean 72–76%, not 71%.
 - **Resale share: 50%, range 0 to 90%.** This is a judgement. Fastmarkets put spherical graphite at $2,500–2,800 a tonne at the start of 2023; SMM quotes for a similar but not identical product were $1,500–1,600 in 2025. Battery grades also go out of date. By law, money from rotating stock can only buy replacement stock (50 USC 98h(c)).
 - **Range of net cost: 49% to 100%.**
 - **Not found:** what the National Defense Stockpile has lost or gained on its own sales. The Defense Logistics Agency's accounts could not be opened. GAO reports stockpile market value above cost in 1998 and 1999, but for metals and ores, not battery materials.
@@ -44,7 +44,7 @@ The old basis was the auto industry's value added divided by US vehicles built, 
 
 ## 3. The 5% cutoff odds remain a judgement
 
-No evidence can settle this one, so quote break-even odds next to any result that uses it. The settled stockpile cost raises them by about 7–8%: from 3.2–5.4% to about 3.4–5.8% for PAM's own choice, and from 3.0–5.1% to about 3.2–5.5% for the 70% portfolio (scaled from the earlier figures, not re-run). **5% falls inside both ranges, so whether protecting car output pays is still a close call.**
+No evidence can settle this one, so quote break-even odds next to any result that uses it. The settled stockpile cost raises them from 3.2–5.4% to 3.4–5.7% for PAM's own choice, and from 3.0–5.1% to 3.3–5.5% for the 70% portfolio. **5% falls inside both ranges, so whether protecting car output pays is still a close call.**
 
 ## Checks
 
@@ -52,6 +52,13 @@ No evidence can settle this one, so quote break-even odds next to any result tha
 - In the new dataset only the two stockpile rows differ.
 - A hand calculation of the 65 kt stockpile gives $468m against PAM's $458m; PAM starts holding costs slightly later.
 
-## Not yet rebuilt
+## What was rebuilt
 
-The battery memo, the NEIS battery page, the uncertainty and tariff runs, the 3-year, slip, export and climate cases, and the GDP, jobs and trade results in pull request 455 all still use the old stockpile cost. The NEIS page's freshness tests fail until it is rebuilt, and its low car value (`portfolios.yml`, $12,000) should become $10,000. The magnet model has the same fault (`magnet_plants.yml`, 15%).
+Everything that uses the battery dataset now carries the settled values:
+
+- the battery memo and the NEIS battery page, whose low car value is now $10,000;
+- the uncertainty, tariff, 3-year, slip, export and net-zero cases ([BATTERY_CHAIN.md](BATTERY_CHAIN.md));
+- the GDP, jobs, trade and interest-rate results ([ECONOMIC_IMPACT.md](ECONOMIC_IMPACT.md));
+- the political profile ([POLITICAL_PROFILE.md](POLITICAL_PROFILE.md)).
+
+**Not changed:** the magnet model has the same fault (`magnet_plants.yml`, which charges 15%).

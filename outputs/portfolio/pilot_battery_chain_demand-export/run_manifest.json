@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_battery_chain_demand-export",
   "data_status": "pilot",
-  "inputs_checksum": "07114c9502cc9257000acf1c017aa9970002a3bf0003b767000dcfc809789cfa1744fdd30004f35000017a4d00017640470b7f3b",
-  "git_commit": "ecbff66f",
+  "inputs_checksum": "0716872402cc9257000acf1c017aa9970002a3bf0003b767000dcfc870b739ff1744fdd30004f35000017a4d00017640470b7f3b",
+  "git_commit": "f2b209f8",
   "solver": "HiGHS via highs 1.15.1.2",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
-  "quick": true,
-  "runtime_seconds": 1125.1,
+  "quick": false,
+  "runtime_seconds": 9234.1,
   "note": "Pilot: see data_gaps.csv"
 }

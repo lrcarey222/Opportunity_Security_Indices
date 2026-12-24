@@ -41,7 +41,6 @@
 "CELLN_DOM_CFD_U4","existing","existing","existing","existing",TRUE
 "LI_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
 "LI_ALLY_OFFTAKE_2","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
-"PCAM_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
 "CAMN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
 "CAML_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
 "CELLN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","existing",TRUE
@@ -50,7 +49,6 @@
 "LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","existing",TRUE
 "GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","existing",TRUE
 "LITHIUM_COMMITTED_DOM","existing","existing","existing","existing",TRUE
-"PCAM_COMMITTED_PAR","existing","existing","existing","existing",TRUE
 "CAM_NMC_COMMITTED_DOM","existing","existing","existing","existing",TRUE
 "CAM_NMC_COMMITTED_PAR","existing","existing","existing","existing",TRUE
 "CAM_LFP_COMMITTED_DOM","existing","existing","existing","existing",TRUE
@@ -115,7 +113,6 @@
 "CELLN_DOM_CFD_U4","existing","existing","existing","incremental",TRUE
 "LI_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
 "LI_ALLY_OFFTAKE_2","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
-"PCAM_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
 "CAMN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
 "CAML_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
 "CELLN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","incremental",TRUE
@@ -124,7 +121,6 @@
 "LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","incremental",TRUE
 "GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","incremental",TRUE
 "LITHIUM_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
-"PCAM_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
 "CAM_NMC_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
 "CAM_NMC_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
 "CAM_LFP_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
@@ -189,7 +185,6 @@
 "CELLN_DOM_CFD_U4","existing","existing","existing","comprehensive",TRUE
 "LI_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
 "LI_ALLY_OFFTAKE_2","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
-"PCAM_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
 "CAMN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
 "CAML_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
 "CELLN_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitment / IBF offtake","existing","comprehensive",TRUE
@@ -198,7 +193,6 @@
 "LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","comprehensive",TRUE
 "GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","comprehensive",TRUE
 "LITHIUM_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
-"PCAM_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE
 "CAM_NMC_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
 "CAM_NMC_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE
 "CAM_LFP_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE

@@ -1,5 +1,7 @@
 # Partner precursor counted once: what moved
 
+*Later the same day the stockpile's resale value was corrected too, which moves most costs here by a further $0.1–0.5bn. Current figures: [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md) and [BATTERY_CHAIN.md](BATTERY_CHAIN.md).*
+
 Correction of 23 December 2026 to PAM's US battery results. Before is commit `001804dd`, on `main` since pull request 452; after is the branch `fix/pam-precursor-once`. Costs are federal, present value 2027–52, with no US duties on Chinese goods unless stated.
 
 ## The fault and the fix
@@ -7,7 +9,7 @@ Correction of 23 December 2026 to PAM's US battery results. Before is commit `00
 PAM gave US cathode plants 85 kt of Korean and Japanese precursor in 2030 and 110 kt in 2035 (`baseline.central.pcam.par`). That precursor was already inside the finished cathode PAM counts from the same countries (`baseline.central.cam_nmc.par`). An option, `PCAM_ALLY_OFFTAKE`, let PAM buy 40 kt more from the same plants.
 
 - **Baseline:** partner precursor is now zero, and the option is off (`enabled: false`).
-- **Old treatment:** kept as the named case `precursor_twice` in `config/portfolio/pilot_us/battery_chain.yml`. Rebuilding it gives the earlier battery dataset exactly, file for file.
+- **Old treatment:** kept as the named case `precursor_twice` in `config/portfolio/pilot_us/battery_chain.yml`. When this note was written, rebuilding it gave the earlier battery dataset exactly. Since the stockpile correction, use `--case=before_2026_12_23` for that; `precursor_twice` now undoes only the precursor change.
 - **Judgement on record:** `EV-JUDG-PCAM-PARTNER` in the evidence register: central 0, range 0 to 110 kt a year. Korea makes more non-Chinese precursor than its US-bound cathode needs, but no record shows any on offer to US cathode plants.
 
 ## What moved most
@@ -274,9 +276,9 @@ Federal cost rises under every set of duties. National cost falls slightly under
 
 The integration's special case `precursor_once` is gone: its central case and PAM's stored results now give the same cost for every portfolio both solve, and a test checks it. The inverted case `precursor_twice` puts the old figures back in the runs where it matters.
 
-## Not rebuilt
+## Side runs rebuilt later
 
-These older side runs still carry the double count: the `_dy3`, `_slip`, `_nolinks`, `_demand-*` and `_progx4` datasets and outputs, `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv` (`scripts/63`) and the political profile. The memo uses one of them, the unlinked coverage of 53%, which depends only on LFP cells.
+These side runs still carried the double count when this note was written. They were rebuilt with the stockpile correction: the `_dy3`, `_slip`, `_nolinks`, `_demand-*` and `_progx4` datasets and outputs, `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv` (`scripts/63`) and the political profile. The memo uses one of them, the unlinked coverage of 53%, which depends only on LFP cells.
 
 ## Rebuild it
 
@@ -292,4 +294,4 @@ python scripts/pam_memo/04_build_memo.py
 python scripts/pam_memo/05_pdf.py
 ```
 
-The old results: add `--case=precursor_twice` to `scripts/61`, then run `scripts/55` on `pilot_battery_chain_precursor_twice`.
+The old results: add `--case=before_2026_12_23` to `scripts/61`, then run `scripts/55` on `pilot_battery_chain_before_2026_12_23`.

@@ -150,59 +150,102 @@ Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets
 | 80% cells: federal cost, where reachable | 8.0–25.5 (15.7) | 10.3–35.4 (22.2) | 1.0–11.7 (5.9) | 2.2–17.0 (7.9) |
 | 50% cells: federal cost | 1.6–14.0 (4.1) | 1.8–18.7 (4.9) | 0.1–4.4 (0.9) | 0.1–5.9 (1.0) |
 
-- **The central run is on the low side.** Untariffed, 80% cells cost $17.9bn at central values and $22.2bn in the median draw.
-- **Duties still save the government far less than they cost buyers.** In the same draw they save $7.0–20.6bn (median $14.5bn) on 80% cells; buyers pay $49–106bn (median $75bn).
+- **The central run is on the low side.** Untariffed, 80% cells cost $20.0bn at central values and $23.9bn in the median draw.
+- **Duties still save the government far less than they cost buyers.** In the same draw they save $7.2–21.2bn (median $15.3bn) on 80% cells; buyers pay $49–106bn (median $75bn).
 - **Demand is the largest driver** of cost and of whether 80% can be reached: storage demand most of all for the latter.
 - **What to buy first is unchanged:** LFP cathode and graphite, then LFP cells.
-- **A ten-year 45X at full rate** cuts the other support needed for 80% cells to $8.3bn, but adds about $78bn in credits, mostly to plants already coming.
-- **Rebuilt 2026-12-23:** the `_dy3`, `_slip` and `_demand-export` datasets and outputs (table below).
-- **Not rebuilt:** the `_nolinks`, `_demand-net_zero*` (including `_progx4`) datasets and outputs, the per-regime folders `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv`, and the political profile.
+- **A ten-year 45X at full rate** cuts the other support needed for 80% cells to $10.2bn, but adds about $78bn in credits, mostly to plants already coming.
+- **Everything was rebuilt on 2026-12-23** on the settled model, including the side cases, the per-regime folders, `trade_sensitivity*.csv` and the political profile.
 - **Magnets pilot:** its builder (`scripts/60`) had the same learning, contract and 45X faults. It was fixed and rerun on the same day; see [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md).
 - **Remaining limits:** learning counts from the first supported plant, although US LFP cell plants are already being built. Material plants last 20 years, so the few started in 2027 are credited slightly past their retirement in the 2045 test.
 
-### Other cases on the corrected model (2026-12-23)
+### Other cases on the settled model (2026-12-23)
 
-Federal cost, PV ($bn), untariffed. Before the fixes in brackets.
+Rebuilt after all three corrections: the faults of 2026-12-22, [partner precursor counted once](PRECURSOR_COUNTED_ONCE.md) and [the stockpile's real cost](STOCKPILE_AND_CAR_VALUE.md). Federal cost, PV ($bn), untariffed. In brackets: the same case after the 2026-12-22 fixes only.
 
 | Scenario | 1-year cutoff | 3-year cutoff | Pipeline slips, 1-year | More EV exports, 1-year |
 |---|---|---|---|---|
-| Cells 50% by 2030 | 3.7 (2.9) | 2.2 (2.2) | 5.7 (4.3) | 4.6 (3.4) |
+| Cells 50% by 2030 | 3.8 (3.7) | 2.2 (2.2) | 5.8 (5.7) | 4.7 (4.6) |
 | Cells 80% by 2030 | infeasible | infeasible | infeasible | infeasible |
-| Cells 50% by 2035 | 3.1 (2.6) | 3.5 (2.9) | 6.4 (5.5) | 3.3 (2.7) |
-| **Cells 80% by 2035** | **17.9** (12.8) | **20.5** (15.2) | **25.6** (17.8) | **20.2** (14.3) |
-| Every stage 80% by 2035 (except pCAM) | 18.4 (13.3) | 21.9 (16.2) | 26.6 (18.6) | 21.3 (14.9) |
-| Cells 80%, China cuts off the US only | 15.6 (11.5) | 18.7 (14.1) | 22.7 (15.7) | 17.8 (12.6) |
-| Cells 80%, no stockpiles | 22.8 (17.0) | 21.8 (16.4) | 30.6 (22.2) | 25.1 (18.6) |
-| EV value weighed at 5% a year | 0.4 (1.0) | 1.6 (3.3) | 0.2 (3.1) | 0.6 (1.4) |
+| Cells 50% by 2035 | 3.3 (3.1) | 3.8 (3.5) | 6.6 (6.4) | 3.6 (3.3) |
+| **Cells 80% by 2035** | **20.0** (17.9) | **21.8** (20.5) | **27.5** (25.6) | **22.8** (20.2) |
+| Every stage 80% by 2035 (except pCAM) | 20.7 (18.4) | 23.7 (21.9) | 29.4 (26.6) | 24.1 (21.3) |
+| Cells 80%, China cuts off the US only | 16.2 (15.6) | 19.3 (18.7) | 23.2 (22.7) | 18.7 (17.8) |
+| Cells 80%, no stockpiles | 24.4 (22.8) | 22.6 (21.8) | 32.1 (30.6) | 27.3 (25.1) |
+| Keep 70% of EV output | 2.8 (0.2) | 2.9 (0.5) | 4.8 (2.7) | 3.4 (0.5) |
+| EV value weighed at 5% a year | 3.3 (0.4) | 4.3 (1.6) | 1.8 (0.2) | 3.8 (0.6) |
 
 | Annual budget: lowest cell coverage | 1-year | 3-year | Slip | Exports |
 |---|---|---|---|---|
 | $0 | 25% | 26% | 23% | 24% |
-| $250m | 48% | 46% | 39% | 46% |
-| $500m | 56% | 53% | 48% | 53% |
-| $1bn | 67% | 65% | 57% | 65% |
-| $2bn | 85% | 81% | 74% | 81% |
+| $250m | 48% | 45% | 39% | 46% |
+| $500m | 54% | 53% | 48% | 52% |
+| $1bn | 66% | 65% | 56% | 63% |
+| $2bn | 82% | 79% | 72% | 78% |
 | $4bn | 98% | 99% | 86% | 94% |
 
-- **A pipeline slip is the most expensive risk here:** it adds $7.7bn to the cost of 80% cells. A 3-year instead of a 1-year cutoff adds $2.6bn, and higher EV exports $2.3bn.
-- **The 3-year portfolio adds natural graphite:** three natural-graphite plants, one fewer LFP cathode plant and more allied graphite.
-- **The slip portfolio needs nine LFP cell plants** instead of five, plus one natural-graphite plant and allied NMC cells.
+- **A pipeline slip is still the most expensive risk here:** it adds $7.5bn to the cost of 80% cells. Higher EV exports add $2.8bn, and a 3-year instead of a 1-year cutoff $1.8bn.
+- **Precursor plants now appear in the 80% portfolios:** one in the 1-year and slip cases, two with higher exports, none in the 3-year case.
+- **The 3-year portfolio adds four natural-graphite plants** and builds one fewer LFP cathode plant.
+- **The slip portfolio needs nine LFP cell plants** instead of five, plus one natural-graphite plant and allied NMC cells and lithium.
 
-Security, climate and cost together, on the corrected model. Minimum federal cost ($bn PV) for each pair of floors, 1-year cutoff, with the 3-year cutoff in brackets. This replaces the table under "Security, climate and cost together".
+Security, climate and cost together. Minimum federal cost ($bn PV) for each pair of floors, 1-year cutoff, with the 3-year cutoff in brackets. This replaces the table under "Security, climate and cost together".
 
 | Transition potential floor | No cell floor | Cells ≥ 50% | Cells ≥ 80% |
 |---|---|---|---|
-| None | 0 | 3.2, delivers 8 Mt (3.5, 40 Mt) | 17.9, delivers 19 Mt (20.5, 98 Mt) |
-| 10 Mt | 0.4 (0.1) | 3.3 (3.9) | 17.9 (20.5) |
-| 20 Mt | 4.3 (0.2) | 5.0 (4.2) | 18.4 (20.5) |
-| 30 Mt | 10.1 (0.4) | 11.3 (4.5) | 23.3 (20.5) |
-| 35 Mt | 13.6 (0.5) | 14.7 (4.7) | 26.5 (20.5) |
-| 100 Mt (3-year only) | – (6.6) | – (7.9) | – (21.0) |
-| 150 Mt (3-year only) | – (11.8) | – (13.6) | – (25.5) |
+| None | 0 | 3.3, delivers 6 Mt (3.8, 26 Mt) | 20.0, delivers 23 Mt (21.8, 105 Mt) |
+| 10 Mt | 1.7 (0.4) | 4.0 (3.8) | 20.0 (21.8) |
+| 20 Mt | 4.3 (0.8) | 6.0 (3.9) | 20.0 (21.8) |
+| 30 Mt | 8.9 (1.2) | 10.4 (4.3) | 22.7 (21.8) |
+| 35 Mt | 11.3 (1.4) | 13.3 (4.4) | 25.0 (21.8) |
+| 50 Mt | 34.5 (2.3) | 34.5 (5.2) | 34.5 (21.8) |
+| 100 Mt (3-year only) | – (6.5) | – (8.5) | – (21.8) |
+| 150 Mt (3-year only) | – (12.7) | – (14.7) | – (25.3) |
 
-- **High climate targets got cheaper while security got dearer.** Without a cell floor, 30 Mt costs $10.1bn instead of $17.8bn. The corrected model credits support with 71% of a US NMC cell plant (24% before), so these portfolios now buy NMC cell, cathode and precursor plants instead of LFP plants. NMC cells avoid more emissions each.
-- **Climate and security pull further apart.** That 30 Mt portfolio leaves the weaker cell type at only 38% coverage. Reaching 30 Mt and 80% cells together costs $23.3bn.
+- **Small climate targets cost more than before, and large ones less.** Without a cell floor, 10 Mt costs $1.7bn, not $0.4bn, because NMC cathode plants no longer have free precursor. Getting to 30 Mt costs $8.9bn, not $10.1bn.
+- **Climate and security still pull apart.** The $8.9bn portfolio that reaches 30 Mt leaves the weaker cell type at 36% coverage. Reaching 30 Mt and 80% cells together costs $22.7bn.
+- **Security buys more climate value than before:** the 80% portfolio delivers 23 Mt at no extra cost, up from 19 Mt.
 - **This rests on a judgement:** the share of NMC plants that would not be built without support.
+
+**Net-zero demand** (`--demand=net_zero`, about 1,040 GWh of cells in 2035). This replaces the results under "Net-zero demand" below; the demand path and its sources are unchanged.
+
+| Annual budget: lowest cell coverage (federal cost, PV $bn) | 1-year | 3-year | 1-year, option sizes × 4 |
+|---|---|---|---|
+| $0 | 9% | 9% | 9% |
+| $250m | 17% (2.6) | 16% (2.7) | 19% (2.1) |
+| $500m | 20% (5.0) | 20% (5.1) | 23% (4.0) |
+| $1bn | 24% (9.6) | 24% (10.6) | 29% (7.9) |
+| $2bn | 30% (22.3) | 29% (21.9) | 36% (18.3) |
+| $4bn | 35% (31.5) | 36% (33.9) | 51% (45.3) |
+
+- **No cell floor can be met with today's option sizes,** in either cutoff length. In a 1-year cutoff, 50% by 2035 leaves LFP 15 points short, and 80% leaves NMC 23 points and LFP 45 points short.
+- **With every option size multiplied by 4,** 50% cells by 2035 costs $41.5bn and 80% costs $84.1bn. NMC-only 80% costs $12.5bn and LFP-only 80% $67.1bn. Before the corrections these were $27.5bn, $59.3bn, $11.8bn and $45bn.
+- **Weighing EV value at 5% a year** spends $6.6bn (1-year), and $63.6bn of the $95.9bn of EV value at risk is still lost. For a 3-year cutoff it spends $11.9bn.
+
+**Duties** (80% cells by 2035, 1-year cutoff, $bn PV). This replaces the federal and national costs in the two duty sections below.
+
+| Regime | Federal cost | Buyer cost | National cost | National cost, 50% cells |
+|---|---|---|---|---|
+| No tariffs | 24.6 | – | **17.4** | **3.3** |
+| MFN only | 23.1 | 7.1 | 18.2 | 4.4 |
+| Cells only | 12.5 | 61.5 | 18.3 | 5.8 |
+| Storage LFP only | 8.5 | 59.4 | 20.5 | 8.7 |
+| Current without forced-labour 301 | 12.0 | 56.5 | 25.5 | 12.7 |
+| Materials only | 18.2 | 20.5 | 26.7 | 13.2 |
+| Current (Dec 2026) | 8.0 | 73.9 | 27.4 | 15.6 |
+| + excess-capacity 301 | 5.9 | 89.0 | 34.0 | 21.9 |
+
+- **No tariffs is still the cheapest choice for the country,** at 50% and at 80%. Current duties cost it $10.1bn more for 80% cells.
+- **Duties shift the bill:** current duties cut the federal cost of 80% cells by $16.6bn, and buyers pay $73.9bn more.
+- **With no new money,** duties raise the lowest cell coverage from 23% to 27% (current) or 29% (excess-capacity).
+
+**Joint uncertainty,** 100 draws of 40 inputs, p05–p95 with the median in brackets ($bn PV):
+
+| | No tariffs | Current duties |
+|---|---|---|
+| 80% cells: draws where the floor can be reached | 66 | 76 |
+| 80% cells: federal cost, where reachable | 10.9–34.3 (23.9) | 2.4–18.3 (9.3) |
+| 50% cells: federal cost | 1.9–19.8 (5.4) | 0.1–6.3 (1.2) |
 
 ## Correction of 2026-12-23: partner precursor counted once
 
@@ -214,7 +257,7 @@ Security, climate and cost together, on the corrected model. Minimum federal cos
 
 **Stockpile costs changed again the same day:** a stockpile now costs about 71% of its price, not 10%, which adds $0.1-0.5bn to portfolios that hold one. See [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md).
 
-Every table before and after, and why each figure moved: [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md). **It overrides the 2026-12-22 tables above and the tables below.**
+Every table before and after, and why each figure moved: [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md). **It overrides the before-and-after tables of 2026-12-22 above and the tables below.** The "Other cases on the settled model" tables are current; the text further down was updated on 2026-12-24 where it carries no note.
 
 ## Results: minimum additional federal cost (PV, $bn)
 
@@ -308,18 +351,20 @@ With the rebased EV demand, LFP cells and LFP cathode set the lowest cell covera
 
 See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
 
-- **Investment:** $7.5bn of US plants, of which $2.2bn is private.
+- **Investment:** $8.3bn of US plants, of which $2.5bn is private.
 - **Jobs:**
-  - about 3,100 additional direct jobs;
-  - about 4,700 total local jobs;
-  - 160–2,200 national net jobs (a judgement range).
+  - about 3,300 additional direct jobs;
+  - about 4,900 total local jobs;
+  - 160–2,300 national net jobs (a judgement range).
 - **Emissions:**
-  - production location: about 2 Mt CO2e avoided over plant lifetimes;
-  - deployment kept going if the cutoff happens: about 19 Mt (98 Mt for a 3-year cutoff).
+  - production location: about 2.6 Mt CO2e avoided over plant lifetimes;
+  - deployment kept going if the cutoff happens: about 23 Mt (105 Mt for a 3-year cutoff).
 - **EV output:** see "EV assembly at risk".
-- **GDP, supplier jobs and trade:** about $1.0bn of GDP a year and 6,000 gross jobs, including US suppliers. Imports from China fall by $3.6bn a year, and the battery trade deficit narrows by $0.9bn. See [ECONOMIC_IMPACT.md](ECONOMIC_IMPACT.md).
+- **GDP, supplier jobs and trade:** about $1.1bn of GDP a year and 6,300 gross jobs, including US suppliers. Imports from China fall by $3.6bn a year, and the battery trade deficit narrows by $0.9bn. See [ECONOMIC_IMPACT.md](ECONOMIC_IMPACT.md).
 
 ### Who pays: trade regimes (`--trade=none|current|excess_capacity`)
+
+*Federal cost, coverage and transition figures in this section predate the corrections of 2026-12-22 and 2026-12-23. For current figures see [Other cases on the settled model](#other-cases-on-the-settled-model-2026-12-23). Buyer cost and lost deployment do not depend on them and still stand; gross tariff revenue is now about $45bn. The sensitivity table was rerun on 2026-12-24 and is current.*
 
 *Refreshed 2026-12-21 on the rebased EV demand and the corrected duties: Chinese LFP storage cells pay 40.9% under current duties, and the excess-capacity 301 adds 7.5 points on lines already paying the forced-labour 301. The 2026-12-16 values are in brackets. The national-cost comparison is in "Tariffs as a choice" below.*
 
@@ -358,34 +403,34 @@ What it says:
 - **Storage carries most of the lost GWh; EVs most of the lost emissions.** Of the 23 GWh lost in 2035, 17.6 GWh is storage. EVs account for 3.8 of the 5.5 Mt, because an EV GWh avoids more. Storage is mostly Chinese LFP, while US EV cells are mostly NMC from Korean- and Japanese-owned US plants.
 
 **Sensitivity** (`scripts/63_portfolio_trade_sensitivity.R`; `trade_sensitivity_summary.csv`).
-- **Rerun 2026-12-20** with the US-assembled EV demand and the corrected duties: LFP storage cells now pay 40.9% under current duties.
+- **Rerun 2026-12-24** on the settled model, with the US-assembled EV demand and the corrected duties: LFP storage cells now pay 40.9% under current duties.
 - **Method.** Each judgement parameter moves to its low and high value one at a time, under current duties against untariffed, for 2035 with a 1-year cutoff.
 - **Solves.** All are optimal, and none hit the time limit.
 
 | Case | Federal cost, 80% cells: untariffed → current ($bn) | Buyer cost PV ($bn) | Of which revenue ($bn) | Deployment lost 2035 (GWh) | Emissions (Mt per year) |
 |---|---|---|---|---|---|
-| Central | 15.2 → 5.0 | 74 | 43 | 23 | 5.5 |
-| EV demand elasticity −0.9 / −2.8 | 14.9 / 15.3 → 5.0 | 74 | 43 | 20 / 26 | 3.4 / 7.1 |
-| EV pass-through 0.5 / 1.0 | 15.0 / 15.2 → 5.0 | 74 | 43 | 21 / 24 | 3.8 / 5.9 |
-| Storage elasticity low / high | 14.2 / 17.7 → 5.0 | 74 | 43 | 15 / 46 | 4.6 / 7.7 |
-| Border pass-through 0.8 / 1.0 | 14.8 / 15.3 → 6.1 / 4.9 | 63 / 79 | 44 / 42 | 20 / 25 | 4.7 / 5.9 |
-| Chinese price-setting share low / high | 14.3 / 15.9 → 6.7 / 4.4 | 49 / 96 | 44 / 41 | 15 / 30 | 3.5 / 7.6 |
-| Market response none / double | 15.2 → 6.5 / 4.3 | 74 | 45 / 41 | 23 | 5.5 |
-| Chinese cell price low / high | 14.7 / 15.9 → 6.0 / 3.3 | 62 / 86 | 38 / 45 | 19 / 28 | 4.7 / 6.4 |
-| Forced-labour 301 struck down | 15.2 → 5.5 | 72 | 38 | 23 | 5.3 |
+| Central | 24.6 → 8.0 | 74 | 45 | 23 | 5.5 |
+| EV demand elasticity −0.9 / −2.8 | 24.4 / 24.7 → 8.0 | 74 | 45 | 20 / 26 | 3.4 / 7.1 |
+| EV pass-through 0.5 / 1.0 | 24.4 / 24.6 → 8.0 | 74 | 45 | 21 / 24 | 3.8 / 5.9 |
+| Storage elasticity low / high | 22.7 / 28.9 → 8.0 | 74 | 45 | 15 / 46 | 4.6 / 7.7 |
+| Border pass-through 0.8 / 1.0 | 24.2 / 24.7 → 9.5 / 7.4 | 63 / 79 | 45 / 45 | 20 / 25 | 4.7 / 5.9 |
+| Chinese price-setting share low / high | 22.9 / 26.2 → 11.4 / 6.1 | 49 / 96 | 45 / 44 | 15 / 30 | 3.5 / 7.6 |
+| Market response none / double | 24.6 → 8.0 / 8.0 | 74 | 45 / 45 | 23 | 5.5 |
+| Chinese cell price low / high | 24.2 / 25.3 → 9.2 / 6.7 | 62 / 86 | 38 / 51 | 19 / 28 | 4.7 / 6.4 |
+| Forced-labour 301 struck down | 24.5 → 9.0 | 72 | 41 | 23 | 5.3 |
 
 The 2026-12-18 run, on the sales-based demand with LFP cells at 28.4%, had a central case of 16.6 → 7.6, with $62bn of buyer cost and 17 GWh lost.
 
 What holds across every case:
 
-- **Today's duties cut the federal cost of 80% trusted cells by $7.6–12.6bn**: from $14–18bn untariffed to $3.3–6.7bn.
-- **Buyers pay $49–96bn PV more**, 6–8 times the federal saving.
-  - Tariff revenue returns $38–45bn of that, gross, before netting the imports the portfolio displaces.
+- **Today's duties cut the federal cost of 80% trusted cells by $11.5–20.9bn**: from $23–29bn untariffed to $6–11bn.
+- **Buyers pay $49–96bn PV more**, 3.5–5 times the federal saving.
+  - Tariff revenue returns $38–51bn of that, gross, before netting the imports the portfolio displaces.
   - The rest is a transfer to US and allied producers and an efficiency loss.
 - **Lost deployment is 15–46 GWh in 2035**, worth 3.4–7.7 Mt of lifetime emissions a year.
   - Storage elasticity and Chinese supply's share in setting the price move it most.
   - The demand elasticities move only the lost deployment, not buyer cost, because demand is anchored on today's duties.
-- **The market response matters for federal cost.** Without it, current duties save $8.7bn rather than $10.2bn, because duty-protected plants the market builds anyway count towards the floor.
+- **The market response no longer matters for the cost of 80% cells.** Current duties save $16.6bn with or without it. It still moves coverage with no new money under current duties: 25% without it, 27% central and 28% with it doubled.
 
 Caveats:
 - **Judgements, tested one at a time only.** Pass-through to vehicle and storage prices, the storage demand responses, Chinese supply's share in setting each price, and the investment-response calibration behind the market response are all judgements. They are tested one at a time above, not in combination. The `no_forced_labour_301` case keeps graphite options at the tariffed graphite price.
@@ -394,6 +439,8 @@ Caveats:
 - **Solver limits.** With HiGHS, no solve in the refreshed runs hit the time limit (`scenario_summary.csv`, `time_limited`).
 
 ### Tariffs as a choice: which trade regime is best? (phase 2, 2026-12-18)
+
+*Federal and national costs in this section predate the corrections of 2026-12-22 and 2026-12-23. For current figures see [Other cases on the settled model](#other-cases-on-the-settled-model-2026-12-23). The ranking has changed in one place: today's duties without the forced-labour 301 now cost less than materials-only duties.*
 
 `scripts/65_portfolio_trade_choice.R` builds each regime on a menu of eight and solves the security floors under each. It then compares the regimes on national cost: the real cost to the US.
 - **National cost counts:**
@@ -505,14 +552,14 @@ With the export opportunity (`--demand=export`), the no-policy loss is $14.4bn a
 
 What it says:
 
-- **Protecting US EV production is cheap. Protecting storage cells is what costs money.** *Superseded by the [correction of 2026-12-23](PRECURSOR_COUNTED_ONCE.md): keeping 70% of EV output now costs $2.6bn, not $0.2bn, because US cathode plants need US precursor.*
+- **Protecting US EV production is cheap. Protecting storage cells is what costs money.** *Superseded by the [correction of 2026-12-23](PRECURSOR_COUNTED_ONCE.md): keeping 70% of EV output now costs $2.8bn, not $0.2bn, because US cathode plants need US precursor. Figures in the bullets below are from before the corrections. Now the expected-value optimum spends $3.3bn on US precursor plants and a stockpile and protects $8.0bn of $15.1bn; the 80% floor costs $20.0bn and protects $9.7bn; and going from a 20% to a 10% loss cap costs $10.6bn more to protect $2.7bn more.*
   - Most EV value is in NMC cells. Their pipeline already covers about half of demand in a cutoff, and graphite is what binds.
   - The expected-value optimum spends about $1bn: a graphite stockpile, allied LFP cathode and pCAM offtake. That lifts NMC cell coverage to 96%, halves the EV output lost, and protects $5.4bn of value in a 1-year cutoff.
   - The cells-80% floor costs $12.8bn but protects only $1.8bn more. Most of that money buys LFP capacity, which is two-thirds storage.
 - **Returns fall steeply.**
   - Going from a 20% to a 10% loss cap costs $8.3bn more to protect $2.7bn more.
   - The extra money buys LFP cathode and cell CfDs, and the vehicles they protect are mostly LFP EVs.
-- **The weight is a judgement.** `EVVALUE_EXPECTED` uses a 5% annual cutoff probability on cutoffs from 2031, discounted at 3% (weight 0.73 per $ of value kept). The value per vehicle uses judgement-based lost and social shares, so treat the $1bn as an order of magnitude.
+- **The weight is a judgement.** `EVVALUE_EXPECTED` uses a 5% annual cutoff probability on cutoffs from 2034 to 2052, discounted at 3% (weight 0.60 per $ of value kept). The value per vehicle uses judgement-based lost and social shares, so treat its cost as an order of magnitude.
 - **Not counted:**
   - storage value;
   - EV deployment emissions, which the climate term covers;
@@ -521,6 +568,8 @@ What it says:
   Reported EV losses allocate shared inputs to EV cells first. They can differ from `stage_coverage.csv`, which weights every flow equally.
 
 ### Net-zero demand (`--demand=net_zero`)
+
+*The results here predate the corrections of 2026-12-22 and 2026-12-23. For current figures see [Other cases on the settled model](#other-cases-on-the-settled-model-2026-12-23).*
 
 US cell demand in 2035 on a path to net zero by 2050 is about 1,040 GWh. That is EV 810, on the US-assembled basis, plus storage 230, against 380 GWh in the central case. Source: `research/net_zero_demand.md`, rebased in `research/ev_demand_basis.md`. No US-specific source exists; the figure scales global IEA NZE. Everything else (pipeline, partners, options) stays at the central case, and domestic NMC cells are capped at the pipeline's output (`pipeline_dom`). Refreshed 2026-12-21; the sales-based figures were 1,430 GWh and the results in brackets.
 
@@ -538,6 +587,8 @@ US cell demand in 2035 on a path to net zero by 2050 is about 1,040 GWh. That is
 - **EV value** (`EVVALUE_EXPECTED_2035`): the expected-value optimum spends $5.7bn. In a 1-year cutoff, $59bn of the $96bn of EV value at risk is still lost.
 
 ### Security, climate and cost together (`frontier_cost_transition.csv`)
+
+*The table and trade-offs here predate the corrections of 2026-12-22 and 2026-12-23. For current figures see [Other cases on the settled model](#other-cases-on-the-settled-model-2026-12-23).*
 
 The optimiser can now target climate directly. The climate measure is transition potential: emissions avoided because EV and storage deployment continues during a cutoff, in Mt CO2e net of the no-new-policy baseline. It is conditional on the cutoff and not probability-weighted. Each cell below is the minimum federal PV for a common cell floor and a transition-potential floor, for 2035. The 3-year cutoff is shown in brackets. Method: [PORTFOLIO_MODEL_SPEC.md](PORTFOLIO_MODEL_SPEC.md), "Climate term".
 
@@ -573,18 +624,18 @@ The trade-offs:
 2. **LFP is the gap, and storage drives it.**
    - LFP demand rises to 207 GWh by 2035, two-thirds stationary storage.
    - Domestic LFP cathode is almost nil: 9–11 kt, against 445 kt of demand. With Korean partner supply, trusted LFP cathode covers 25%.
-   - LFP accounts for about $12bn of the $12.8bn cost of 80% trusted cells.
+   - LFP drives the cost of 80% trusted cells: 80% of LFP alone costs $17.2bn, against $20.0bn for both cell types.
    - Conversions of EV lines to LFP for storage (StarPlus Kokomo, Samsung SDI New Carlisle, LGES Lansing) raised the LFP cell pipeline by about 12 GWh.
-   - A lower floor for storage cells (cells 50%: $2.6bn), a deferral plan for storage deployment in a cutoff, or valuing EV output directly (`EVVALUE_EXPECTED`: $3.1bn since 2026-12-23) would cost far less. That trade-off is a policy choice, not a model output.
+   - A lower floor for storage cells (cells 50%: $3.3bn), a deferral plan for storage deployment in a cutoff, or valuing EV output directly (`EVVALUE_EXPECTED`: $3.3bn) would cost far less. That trade-off is a policy choice, not a model output.
 3. **Graphite still binds the whole chain with no new money.** It covers 35%, and the 80% cell floor needs a graphite stockpile and allied graphite offtake. Natural-graphite plants are needed only for a 3-year cutoff.
-4. **Embedded China content matters.** Ignoring it understates the cost of 80% cells by nearly half ($7.0bn vs $12.8bn) and overstates no-money coverage (53% vs 25%).
+4. **Embedded China content matters.** Ignoring it understates the cost of 80% cells by about half ($9.8bn vs $20.0bn) and overstates no-money coverage (53% vs 25%).
 5. **Existing authorities are not enough.**
    - There is no authority for cell CfDs.
    - The appropriated money ($0.67bn in FY27, falling to about $0.1bn after FY29) buys 39% coverage for about $0.5bn PV: LFP cathode offtake and a graphite stockpile.
 6. **Disruption length and scope move the cost moderately:**
-   - a 3-year cutoff adds about $2.4bn;
-   - a US-only cutoff saves about $1.3bn.
-7. **If the pipeline slips, 80% by 2035 costs $17.8bn** ($20.1bn before the rebase), and 50% costs $5.5bn instead of $2.6bn.
+   - a 3-year cutoff adds about $1.8bn;
+   - a US-only cutoff saves about $3.8bn.
+7. **If the pipeline slips, 80% by 2035 costs $27.5bn** instead of $20.0bn, and 50% costs $6.6bn instead of $3.3bn.
 
 ## Caveats
 

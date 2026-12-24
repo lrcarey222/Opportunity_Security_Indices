@@ -52,7 +52,7 @@ _b = buys("EVLOSS30_2035"); assert set(_b) == {"PCAM_DOM_CFD", "CAML_ALLY_OFFTAK
 _b = buys("EVVALUE_EXPECTED_2035"); assert set(_b) == {"PCAM_DOM_CFD", "GRA_STOCKPILE"} and round(_b["PCAM_DOM_CFD"]) == 5, _b
 _b = buys("NMC80_2035"); assert set(_b) == {"PCAM_DOM_CFD", "CAMN_ALLY_OFFTAKE"} and round(_b["PCAM_DOM_CFD"]) == 1, _b
 _b = buys("CELLS50_2035"); assert set(_b) == {"CAML_DOM_CFD", "CAML_ALLY_OFFTAKE", "GRA_STOCKPILE"} and round(_b["CAML_DOM_CFD"]) == 3, _b
-_lo, _hi = odds("EVLOSS30_2035"); _l2, _h2 = odds("EVVALUE_EXPECTED_2035"); assert _lo < 5 < _hi and _l2 < 5 < _h2 and 1.6 * _lo < 5 < 1.6 * _l2   # section 4: both straddle 5%, and a 60% rise tips them
+_lo, _hi = odds("EVLOSS30_2035"); _l2, _h2 = odds("EVVALUE_EXPECTED_2035"); assert _lo < 5 < _hi and _l2 < 5 < _h2 and min(_lo, _l2) * 19100 / 10000 > 5   # section 4: both straddle 5%, and both fail with a lost car worth $10,000
 _s = LO[("EVVALUE_EXPECTED_2035", "ALL_BUT_STOCKPILES")]; _p = num(O["B0_2035"]["ev_value_lost_usd_m"]) - num(_s["ev_value_lost"]); F["stock_cost"], F["stock_prot"], F["stock_odds"] = f'${num(_s["fiscal_pv"]):.0f}m', bn(_p), f'{be(num(_s["fiscal_pv"]), _p, 2052):.1f}%'
 F["nmc80"], F["camn0"] = bn(fp("NMC80_2035")), f'{100*num(cov["US_CAM_NMC"]["coverage"]):.0f}%'; assert num(cov["US_PCAM"]["coverage"]) < 0.02 and 0.48 < num(cov["US_CELLS_NMC"]["coverage"]) < 0.53
 TL = ["Loan + price contract", "Loan + ten-year production credit", "Loan + capital grant", "Price contract only", "Ten-year production credit"]
@@ -62,7 +62,8 @@ RC = {(r["plant"], r["basis"], r["response"]): num(r["strike90"]) for r in rd(os
 F["cath_45x_cut"] = f'{100*(1 - g("LFP cathode","untariffed","45X","breakeven")/g("LFP cathode","untariffed","No federal support","breakeven")):.0f}%'
 _gc = (g("LFP cathode","duties","45X","market_price") - g("LFP cathode","untariffed","45X","market_price")) / (mm("LFP cathode","untariffed",LP,"setting") - g("LFP cathode","untariffed","45X","market_price")); assert 0.52 < _gc < 0.62, _gc; F["gap_closed"] = "just over half"
 F["icl_d"] = f'{100*num(rd(os.path.join(D, "icl_check.csv"))[1]["p_invest"]):.0f}%'; F["us_more"] = f'{round(100*(num(ST[("us_build", "floor:0.8")]["fiscal_pv"])/fp("CELLS80_2035") - 1), -1):.0f}%'; F["old80"], F["old500"] = "$12.8bn", "59%"   # same runs at commit 11afa2d9
-F["twice80"], F["twice_car"] = "$17.9bn", "$0.2bn"   # same runs at commit 001804dd, with partner precursor counted twice; rebuild with script 61 --case=precursor_twice
+F["twice80"], F["twice_car"] = "$17.9bn", "$0.2bn"   # same runs at commit 001804dd, with partner precursor counted twice; rebuild with script 61 --case=before_2026_12_23
+F["once80"], F["once_car"] = "$19.6bn", "$2.6bn"   # precursor fixed, stockpile still at 10% of its price; rebuild with script 61 --case=stockpile_undiscounted
 F["n_runs"] = str(len(ST) + len(SX) + len(LO))
 assert all(r["time_limited"] == "FALSE" for q in (ST, SX, LO) for r in q.values())
 F["cell_45x"] = bn(mm("LFP cells", "untariffed", LP, "fed_45x_law_m"))
