@@ -65,7 +65,7 @@ The formula is GWh = [LDV sales × EV share × (1 − import share) + exports] �
 | Partner NMC cathode | 0.55 | 0.80 | LiOH in Japan, pCAM in Korea |
 | Partner cells | 0.25 | 0.50 | graphite: China supplies 87% of Korea's graphite and 74% of Japan's |
 | Partner LFP cathode | 0.40 | 0.65 | Chinese lithium and FePO4 `[J]` |
-| Partner pCAM | 0.80 | 0.90 | Chinese-owned Indonesian nickel `[J]` |
+| Partner pCAM (no effect while the partner baseline is zero) | 0.80 | 0.90 | Chinese-owned Indonesian nickel `[J]` |
 
 - **Two disruptions:**
   - `ADV_CUTOFF`: the cutoff reaches partners' Chinese inputs. This is the main case; China controlled precursors, graphite anode and cells in October 2025 (Decision 58, suspended to January 2027).
@@ -80,7 +80,7 @@ Updated 2026-12-13 after a cross-check against the NAATBatt/NLR facility databas
 | Stage | Domestic 2030 → 2035 | Partner (2030 → 2035) | "Slip" case, domestic |
 |---|---|---|---|
 | Lithium | 80 → 123 kt LCE (76 → 101) | 16 kt (Chile/Argentina, trusted owners) | 28 → 60 |
-| pCAM | 0 → 1 kt (7.6 → 8.1; Ascend Apex 1 sold in bankruptcy) | 85 → 110 kt | 0 → 0 |
+| pCAM | 0 → 1 kt (7.6 → 8.1; Ascend Apex 1 sold in bankruptcy) | none on record (85 → 110 kt until 2026-12-23, which was precursor already inside partner NMC CAM) | 0 → 0 |
 | NMC CAM | 74 → 96 kt (75 → 97) | 140 → 170 kt | 38 → 50 |
 | LFP CAM | 8.8 → 10.5 kt (4.6 → 4.9) | 65 → 100 kt | 0 → 2.5 |
 | Graphite | 30 → 45 kt (28 → 42) | 74 kt | 5 → 15 |
@@ -104,7 +104,7 @@ The 2031–35 additions are committed capacity at zero additional cost. They are
 | Stage | Options |
 |---|---|
 | Lithium | DLE plant CfD; allied offtake, 30 kt at +$1,000/t then 15 kt at +$3,000/t (`research/lithium_ownership.md`: the trusted surplus is 69 kt in 2030 and 44 kt in 2035 once Chinese-controlled Argentine projects and existing contracts are removed); stockpile |
-| pCAM | 30 kt US plant CfD ($480m; strike $15.7k vs $13k/t); Korean/Japanese offtake |
+| pCAM | 30 kt US plant CfD ($480m; strike $15.7k vs $13k/t). Korean/Japanese offtake is switched off (`enabled: false`): it bought from plants whose output is already inside partner cathode |
 | NMC CAM | Ultium-scale CfD; Korean offtake; co-funded Korean plant |
 | LFP CAM | ICL-scale plant CfD ($494m, EA-2229; strike $11.7k vs $8k/t); Korean offtake |
 | Graphite | From the graphite pilot (learning, data-based allied access) |
@@ -158,6 +158,16 @@ Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets
 - **Not rebuilt:** the `_dy3`, `_slip`, `_nolinks`, `_demand-*` and `_progx4` datasets and outputs, the per-regime folders `outputs/portfolio/pilot_battery_chain_trade-*`, `trade_sensitivity*.csv`, and the political profile.
 - **Magnets pilot:** its builder (`scripts/60`) had the same learning, contract and 45X faults. It was fixed and rerun on the same day; see [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md).
 - **Remaining limits:** learning counts from the first supported plant, although US LFP cell plants are already being built. Material plants last 20 years, so the few started in 2027 are credited slightly past their retirement in the 2045 test.
+
+## Correction of 2026-12-23: partner precursor counted once
+
+`baseline.central.pcam.par` credited 85–110 kt a year of Korean and Japanese pCAM to US cathode plants. The same precursor was already inside partner NMC cathode (`cam_nmc.par`), and `PCAM_ALLY_OFFTAKE` could buy 40 kt more of it. The baseline is now zero and the option is off. The old treatment is the named case `precursor_twice` (`scripts/61 --case=precursor_twice`).
+
+- **Protecting EV output is no longer cheap.** Keeping 70% of it costs $2.6bn, not $0.2bn.
+- **80% NMC cells now cost $1.7bn, not nothing.** 80% of both cell types costs $19.6bn, not $17.9bn.
+- **50% cells and coverage with no new money are unchanged:** $3.1bn and 25%. LFP sets both.
+
+Every table before and after, and why each figure moved: [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md). **It overrides the 2026-12-22 tables above and the tables below.**
 
 ## Results: minimum additional federal cost (PV, $bn)
 
@@ -237,15 +247,15 @@ Source: `stage_coverage.csv`, `trusted_supply`. This is the trusted supply each 
 
 | Stage | Trusted share of demand |
 |---|---|
-| pCAM (for US cathode plants; partner supply) | 95% |
-| NMC CAM | 89% |
 | Lithium | 69% |
+| NMC CAM | 52% (89% until 2026-12-23) |
 | NMC cells | 51% |
 | Graphite | 35% |
 | LFP cells | 25% |
 | LFP CAM | 25% |
+| pCAM (for US cathode plants) | 1% (95% until 2026-12-23) |
 
-With the rebased EV demand, NMC cells no longer bind: LFP cells and LFP cathode set the lowest coverage.
+With the rebased EV demand, LFP cells and LFP cathode set the lowest cell coverage. NMC cells reached 51% before the precursor correction too, but then graphite was the limit and could be redirected to them. Now NMC cathode is a second limit, and redirecting graphite no longer helps.
 
 ### Investment, jobs and emissions
 
@@ -385,7 +395,7 @@ What it says:
 
 Limits:
 - **The revenue adjustment is approximate.** Imports displaced are measured as trusted supply in the cutoff state, against the same regime's no-new-money run, and phase in linearly to 2035.
-- **Some rents are not counted.** Duty-driven rents on allied joint-venture output (`CAMN_ALLY_JV`) and on partner pCAM bought by US cathode plants are not netted precisely.
+- **Some rents are not counted.** Duty-driven rents on allied joint-venture output (`CAMN_ALLY_JV`) are not netted precisely.
 - **The ranking holds with the judgement parameters at their central values.** The parameters were tested one at a time in phase 1, but the regime menu has not been run across them.
 
 #### Joint uncertainty (`scripts/64`, 100 draws, rerun 2026-12-20)
@@ -447,7 +457,7 @@ With the export opportunity (`--demand=export`), the no-policy loss is $14.4bn a
 
 What it says:
 
-- **Protecting US EV production is cheap. Protecting storage cells is what costs money.**
+- **Protecting US EV production is cheap. Protecting storage cells is what costs money.** *Superseded by the [correction of 2026-12-23](PRECURSOR_COUNTED_ONCE.md): keeping 70% of EV output now costs $2.6bn, not $0.2bn, because US cathode plants need US precursor.*
   - Most EV value is in NMC cells. Their pipeline already covers about half of demand in a cutoff, and graphite is what binds.
   - The expected-value optimum spends about $1bn: a graphite stockpile, allied LFP cathode and pCAM offtake. That lifts NMC cell coverage to 96%, halves the EV output lost, and protects $5.4bn of value in a 1-year cutoff.
   - The cells-80% floor costs $12.8bn but protects only $1.8bn more. Most of that money buys LFP capacity, which is two-thirds storage.
@@ -497,7 +507,7 @@ Refreshed 2026-12-21. Transition potential is lower than before (19 Mt against 2
 
 The trade-offs:
 
-- **Climate and security buy different things.**
+- **Climate and security buy different things.** *The allied pCAM offtake named below is switched off since the [correction of 2026-12-23](PRECURSOR_COUNTED_ONCE.md).*
   - The cheapest climate portfolio protects NMC deployment first, through a graphite stockpile and allied pCAM and LFP cathode offtake. NMC cathode offtake and an LFP cathode CfD join from 20 Mt. NMC cells avoid more emissions per GWh than storage LFP cells.
   - It reaches 15 Mt for $1.8bn and 20 Mt for $4.1bn. That brackets the 80% portfolio's 19 Mt, which costs $12.8bn. At 20 Mt the lowest cell coverage is only 44%, because LFP storage is left exposed.
 - **Security already buys most of the climate value.**
@@ -508,16 +518,16 @@ The trade-offs:
 
 ## What it says
 
-1. **The NMC chain is nearly secure on today's pipeline.**
-   - With the rebased EV demand, 80% trusted NMC cells by 2035 costs nothing extra. In a cutoff the trusted NMC pipeline (about 146 GWh) covers more than 80% of NMC demand (173 GWh in 2035) once graphite goes to NMC cells first.
-   - Korean and Japanese cathode survives at 55–80%.
-   - US cathode plants need only about 93 kt of pCAM, which partners cover. Domestic pCAM is now about zero: Ascend's Kentucky plant was sold in bankruptcy.
+1. **The NMC chain has enough cell plants but not enough trusted cathode.** *Rewritten 2026-12-23; before then this said the chain was nearly secure, which rested on counting partner precursor twice ([correction of 2026-12-23](PRECURSOR_COUNTED_ONCE.md)).*
+   - Trusted NMC cells reach about half of 2035 demand (173 GWh) in a cutoff with no new money. 80% costs $1.7bn: one US pCAM plant and 57 kt a year of Korean or Japanese cathode.
+   - Korean and Japanese cathode survives at 55–80%, and supplies nearly all the trusted NMC cathode.
+   - US cathode plants need about 93 kt of pCAM and have about 1 kt of trusted supply. Ascend's Kentucky plant was sold in bankruptcy, and no record shows partner pCAM on offer to them.
 2. **LFP is the gap, and storage drives it.**
    - LFP demand rises to 207 GWh by 2035, two-thirds stationary storage.
    - Domestic LFP cathode is almost nil: 9–11 kt, against 445 kt of demand. With Korean partner supply, trusted LFP cathode covers 25%.
    - LFP accounts for about $12bn of the $12.8bn cost of 80% trusted cells.
    - Conversions of EV lines to LFP for storage (StarPlus Kokomo, Samsung SDI New Carlisle, LGES Lansing) raised the LFP cell pipeline by about 12 GWh.
-   - A lower floor for storage cells (cells 50%: $2.6bn), a deferral plan for storage deployment in a cutoff, or valuing EV output directly (`EVVALUE_EXPECTED`: about $1bn) would cost far less. That trade-off is a policy choice, not a model output.
+   - A lower floor for storage cells (cells 50%: $2.6bn), a deferral plan for storage deployment in a cutoff, or valuing EV output directly (`EVVALUE_EXPECTED`: $3.1bn since 2026-12-23) would cost far less. That trade-off is a policy choice, not a model output.
 3. **Graphite still binds the whole chain with no new money.** It covers 35%, and the 80% cell floor needs a graphite stockpile and allied graphite offtake. Natural-graphite plants are needed only for a 3-year cutoff.
 4. **Embedded China content matters.** Ignoring it understates the cost of 80% cells by nearly half ($7.0bn vs $12.8bn) and overstates no-money coverage (53% vs 25%).
 5. **Existing authorities are not enough.**
@@ -534,7 +544,7 @@ The trade-offs:
 - **Survival factors** for partner inputs are judgements calibrated on 2025 trade, which is partly destocking. With 2024 trade they would be lower.
   - Electrolyte (LiPF6), separators, copper foil and nickel/cobalt sulphates are not traced.
   - Chinese ownership of Indonesian nickel intermediates is folded into the pCAM factor only.
-- **Partner baselines** (pCAM 85 kt, LFP CAM 65 kt, NMC CAM 140 kt to the US) are judgements; no dataset tracks them.
+- **Partner baselines** (LFP CAM 65 kt, NMC CAM 140 kt to the US, no pCAM for US cathode plants) are judgements; no dataset tracks them. Zero pCAM is the strict reading: Korea makes more non-China pCAM than its US-bound cathode needs (about 103 kt against 47 kt), but no record shows any of it open to US cathode plants.
 - **US plants that depend on Chinese inputs** do not qualify for 45X after the material-assistance thresholds rise (60% in 2026, 85% from 2030). The model assumes CfD plants comply. Compliant inputs may cost more than assumed.
 - **Programme caps** (10 LFP cell plants, 12 LFP cathode plants) set the coverage ceiling. They are throughput judgements.
 - **Lithium.** Hydroxide-ready supply is tighter than total lithium: about 20 kt of the allied surplus. The model has one lithium stage.

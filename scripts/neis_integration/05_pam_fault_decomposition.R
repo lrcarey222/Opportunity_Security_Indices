@@ -1,5 +1,5 @@
-# NEIS integration, step 5: what each PAM correction of 2026-12-22 changed, one fault at a time.
-# The fixes landed in one commit (11ae8eaf), so no intermediate version exists. This script copies today's engine, config and
+# NEIS integration, step 5: what each PAM correction of 2026-12-22 and 2026-12-23 changed, one fault at a time.
+# The first four fixes landed in one commit (11ae8eaf), so no intermediate version exists. This script copies today's engine, config and
 # builders to a scratch tree, puts ONE OR MORE old behaviours back, rebuilds the battery dataset and solves it. The legacy
 # pieces are read from git (11afa2d9), never kept in R/portfolio.
 #
@@ -8,6 +8,7 @@
 #   contract   sponsors were paid the contract price for the plant's life, taxpayers were charged 15 years
 #   credit45x  every plant got about 3.5 years of 45X (cells, electrode materials; 4.5 lithium) whatever year it opened
 #   scoring    45X was charged in full for supported plants, including the part unsupported plants would have claimed anyway
+#   precursor  partner precursor counted twice: inside partner cathode, and as supply for US cathode plants (PAM's named case precursor_twice)
 # Tested on their own, because they cannot move the central cost of a coverage floor:
 #   timing     cutoff protection counted from 2031 (EVVALUE_EXPECTED scenario only)
 #   market     plants the market builds under a better 45X were not added (only when the credit is changed, --override)
@@ -83,8 +84,9 @@ old_packages <- function(path, file) {
   new <- readLines(file, warn = FALSE); old <- git_file(path); i <- block(new); j <- block(old)
   writeLines(c(new[seq_len(i[1] - 1)], old[j[1]:j[2]], new[-seq_len(i[2])]), file, useBytes = TRUE)
 }
+ds_name <- function(st) paste0("pilot_battery_chain", if (st$precursor) "_precursor_twice" else "")   # scripts/61 adds the case to the name
 build_state <- function(root, st, args = character(0)) {
-  copy_tree(root)
+  copy_tree(root); if (st$precursor) args <- c(args, "--case=precursor_twice")
   if (st$contract) append_text(file.path(root, "R/portfolio/pm_econ.R"), pieces$cashflows)
   if (st$credit45x) for (f in c("battery_chain.yml", "graphite_plants.yml")) { writeLines(pieces[[f]], file.path(root, "config/portfolio/pilot_us", f), useBytes = TRUE) }
   if (st$scoring) {
@@ -117,23 +119,23 @@ pieces <- local({
   p
 })
 
-FAC <- c("learning", "contract", "credit45x", "scoring")
-grid <- expand.grid(rep(list(c(FALSE, TRUE)), 4)); names(grid) <- FAC
+FAC <- c("learning", "contract", "credit45x", "scoring", "precursor"); NF <- length(FAC)
+grid <- expand.grid(rep(list(c(FALSE, TRUE)), NF)); names(grid) <- FAC
 key <- function(st) if (any(unlist(st))) paste(FAC[unlist(st)], collapse = "+") else "corrected"
 scen <- c("CELLS50_2035", "CELLS80_2035", "B500_2035")
 jobs <- list()
 if (part %in% c("factorial", "all")) for (i in seq_len(nrow(grid))) jobs[[length(jobs) + 1]] <- list(kind = "factorial", st = as.list(grid[i, ]))
-if (part %in% c("timing", "all")) for (old in c(FALSE, TRUE)) for (n in c(FALSE, TRUE)) jobs[[length(jobs) + 1]] <- list(kind = "timing", st = as.list(stats::setNames(rep(n, 4), FAC)), old = old)
-if (part %in% c("market", "all")) for (old in c(FALSE, TRUE)) jobs[[length(jobs) + 1]] <- list(kind = "market", st = as.list(stats::setNames(rep(FALSE, 4), FAC)), old = old)
+if (part %in% c("timing", "all")) for (old in c(FALSE, TRUE)) for (n in c(FALSE, TRUE)) jobs[[length(jobs) + 1]] <- list(kind = "timing", st = as.list(stats::setNames(rep(n, NF), FAC)), old = old)
+if (part %in% c("market", "all")) for (old in c(FALSE, TRUE)) jobs[[length(jobs) + 1]] <- list(kind = "market", st = as.list(stats::setNames(rep(FALSE, NF), FAC)), old = old)
 
 job <- function(j, id) {
   root <- file.path(work, sprintf("s%02d", id)); t0 <- Sys.time(); on.exit(unlink(root, recursive = TRUE))
-  if (j$kind == "factorial") { build_state(root, j$st); r <- solve_state(root, scen) }
+  if (j$kind == "factorial") { build_state(root, j$st); r <- solve_state(root, scen, name = ds_name(j$st)) }
   if (j$kind == "timing") {
     build_state(root, j$st); bc <- yaml::read_yaml(file.path(root, "config/portfolio/pilot_us/battery_chain.yml")); pv <- bc$trade$pv
     w <- as.numeric(bc$trade$cutoff_probability_annual) * sum((1 + pv$discount)^-(seq(max(pv$first_year, 2031), pv$last_year) - pv$base_year))
     ed <- if (j$old) function(data, sc) { sc$objective$weights$vehicle_value <- round(w, 4); sc$objective$vehicle_periods <- NULL; list(data = data, sc = sc) }
-    r <- solve_state(root, "EVVALUE_EXPECTED_2035", edit = ed)
+    r <- solve_state(root, "EVVALUE_EXPECTED_2035", name = ds_name(j$st), edit = ed)
   }
   if (j$kind == "market") {
     bc <- yaml::read_yaml(file.path(repo_root, "config/portfolio/pilot_us/battery_chain.yml")); o <- list()   # today's rates for ten years, no phase-down
@@ -157,13 +159,13 @@ fa <- d[d$kind == "factorial" & !bad, setdiff(names(d), c("kind", "old_rule"))];
 w(d[d$kind == "timing" & !bad, c("state", "old_rule", "scenario", "status", "fiscal_pv", "coverage_min", "selected")], "timing.csv")
 w(d[d$kind == "market" & !bad, c("state", "old_rule", "scenario", "status", "fiscal_pv", "coverage_min", "credit_change_pv", "selected")], "market.csv")
 
-# Shapley share of each correction: average effect of fixing it over every order in which the four could have been fixed
-if (nrow(fa) == 16 * length(scen)) {
+# Shapley share of each correction: average effect of fixing it over every order in which the five could have been fixed
+if (nrow(fa) == 2^NF * length(scen)) {
   att <- do.call(rbind, lapply(scen, function(s) {
     x <- fa[fa$scenario == s, ]; metric <- if (s == "B500_2035") "coverage_min" else "fiscal_pv"
     v <- function(fixed) x[[metric]][apply(x[, FAC], 1, function(r) identical(unname(!as.logical(r)), FAC %in% fixed))]
-    phi <- vapply(FAC, function(f) { oth <- setdiff(FAC, f); sum(vapply(0:15, function(m) { S <- FAC[bitwAnd(m, 2^(0:3)) > 0]; if (f %in% S) return(0)
-      factorial(length(S)) * factorial(3 - length(S)) / factorial(4) * (v(c(S, f)) - v(S)) }, numeric(1))) }, numeric(1))
+    phi <- vapply(FAC, function(f) { oth <- setdiff(FAC, f); sum(vapply(0:(2^NF - 1), function(m) { S <- FAC[bitwAnd(m, 2^(seq_len(NF) - 1)) > 0]; if (f %in% S) return(0)
+      factorial(length(S)) * factorial(NF - 1 - length(S)) / factorial(NF) * (v(c(S, f)) - v(S)) }, numeric(1))) }, numeric(1))
     alone <- vapply(FAC, function(f) v(f) - v(character(0)), numeric(1)); last <- vapply(FAC, function(f) v(FAC) - v(setdiff(FAC, f)), numeric(1))
     data.frame(scenario = s, metric = metric, correction = FAC, effect_average = phi, effect_if_fixed_first = alone, effect_if_fixed_last = last, all_faults = v(character(0)), corrected = v(FAC))
   }))

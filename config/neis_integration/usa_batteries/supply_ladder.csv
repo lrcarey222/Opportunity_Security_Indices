@@ -8,7 +8,7 @@ US_GRAPHITE,Qualified and contracted,6,,kt,2035,not known,not known,none,No publ
 US_LI_CHEM,Reaching the United States,2,16.1,kt,2024,recorded trade,recorded,pam_config,Imports from Chile and Argentina. All grades
 US_LI_CHEM,Counted by PAM as partner supply,3,,kt,2035,PAM baseline,consistent,pam_config,Up to 6.8 kt may be counted again as output of a US plant that converts Argentine carbonate
 US_LI_CHEM,Qualified and contracted,6,,kt,2035,not known,not known,none,No public record
-US_PCAM,Counted by PAM as partner supply,3,,kt,2035,PAM baseline,counted twice,pam_config,Precursor already inside partner cathode sold to the United States. US cathode plants cannot buy it
+US_PCAM,Counted by PAM as partner supply,3,,kt,2035,PAM baseline,consistent,pam_config,None. The partner precursor on record is already inside the cathode those countries sell to the United States. PAM counted 110 kt of it twice until 23 December 2026
 US_PCAM,Qualified and contracted,6,,kt,2035,not known,not known,none,No public record
 US_CAM_NMC,Reaching the United States,2,115,kt,2025,recorded trade,recorded,pam_config,"South Korean and Japanese shipments, as those countries declare them. Under contract today"
 US_CAM_NMC,Counted by PAM as partner supply,3,,kt,2035,PAM baseline,judgement,pam_config,Adds growth and Canadian output
