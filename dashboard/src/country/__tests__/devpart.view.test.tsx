@@ -11,7 +11,7 @@ import { MemoryRouter } from 'react-router';
 import { CountryStore, setCountryStoreForTests, type CountrySource } from '../data/store.ts';
 import { aidWords, byRoute, checkDevpartDoc, compactRoleWords, constraintWords, devpartPairs, devpartRows, tieWords, type DevpartDoc, type DevpartPair } from '../devpart.ts';
 import { ProfileProvider, type ProfileCtx } from '../views/profile/common.tsx';
-import { DEVPART_QUESTION, DevelopmentPartnershipsSection, DevelopmentPartnershipsSummary, NO_DEVELOPMENT_SOLUTION } from '../views/profile/DevelopmentPartnerships.tsx';
+import { aibWords, DEVPART_QUESTION, DevelopmentPartnershipsSection, DevelopmentPartnershipsSummary, NO_DEVELOPMENT_SOLUTION } from '../views/profile/DevelopmentPartnerships.tsx';
 
 const DATA = resolve(__dirname, '../../../public/data/country');
 const manifest = existsSync(resolve(DATA, 'manifest.json')) ? (JSON.parse(readFileSync(resolve(DATA, 'manifest.json'), 'utf8')) as { countries: { iso3: string; name: string; devpart?: string | null; status: string; file: string | null }[] }) : null;
@@ -119,6 +119,12 @@ afterEach(() => {
 });
 
 describe('the Development partnerships section', () => {
+  it('names each allied-supply status, a missing capacity figure as not measured', () => {
+    expect(['covered', 'gap', 'not_measured', null].map(aibWords)).toEqual([
+      'allied supply covers the need', 'allied supply falls short', 'allied supply not measured', 'not assessed for this step',
+    ]);
+  });
+
   it.skipIf(!haveReal('AUS'))('reads as the donor view for Australia, without a score', async () => {
     renderSection('AUS');
     const sec = await screen.findByTestId('devpart-donor', {}, { timeout: 10_000 });

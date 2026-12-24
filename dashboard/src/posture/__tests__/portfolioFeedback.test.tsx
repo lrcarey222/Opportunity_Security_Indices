@@ -22,12 +22,12 @@ const FILE = 'portfolio-feedback/usa-batteries.json';
 
 const step = (over: Partial<FeedbackStep>): FeedbackStep => ({
   id: 'A', label: 'Lithium chemicals', cell: 'batteries-refining', layer: 'li-chemicals', unit: '$/t', market_price: 15000, full_cost: 16500, gap_share: 0.1,
-  after_support: 'keeps running', after_support_with_learning: 'keeps running', chance_running: 0.98, tool: 'Capital grant', tool_cost_usd_m: 205, tool_legal: 'needs new money', last_signing_year: null, kept_in_cutoff: 0.694, kept_in_cutoff_low: 0.694, kept_in_cutoff_once: 0.694, ...over,
+  after_support: 'keeps running', after_support_with_learning: 'keeps running', chance_running: 0.98, tool: 'Capital grant', tool_cost_usd_m: 205, tool_legal: 'needs new money', last_signing_year: null, kept_in_cutoff: 0.694, kept_in_cutoff_low: 0.694, ...over,
 });
 const STEPS = [
   step({}),
-  step({ id: 'B', label: 'LFP cathode material', layer: 'bess-cathode', market_price: 8000, full_cost: 11900, gap_share: 0.491, after_support: 'stops', chance_running: 0.21, tool: 'Price contract alone', tool_cost_usd_m: 1434, tool_legal: 'existing power, reach unsettled', last_signing_year: 2029, kept_in_cutoff: 0.351, kept_in_cutoff_low: 0.144, kept_in_cutoff_once: 0.012 }),
-  step({ id: 'C', label: 'Anode graphite', layer: 'bess-anode', after_support: 'stops', after_support_with_learning: 'stops', tool: null, tool_cost_usd_m: null, tool_legal: null, kept_in_cutoff: null, kept_in_cutoff_low: null, kept_in_cutoff_once: null }),
+  step({ id: 'B', label: 'LFP cathode material', layer: 'bess-cathode', market_price: 8000, full_cost: 11900, gap_share: 0.491, after_support: 'stops', chance_running: 0.21, tool: 'Price contract alone', tool_cost_usd_m: 1434, tool_legal: 'existing power, reach unsettled', last_signing_year: 2029, kept_in_cutoff: 0.351, kept_in_cutoff_low: 0.144 }),
+  step({ id: 'C', label: 'Anode graphite', layer: 'bess-anode', after_support: 'stops', after_support_with_learning: 'stops', tool: null, tool_cost_usd_m: null, tool_legal: null, kept_in_cutoff: null, kept_in_cutoff_low: null }),
   step({ id: 'D', label: 'Nickel-based cells', cell: 'batteries-assembly', layer: 'bess-cells', unit: '$/kWh', market_price: 90, full_cost: 81.6, gap_share: -0.093, after_support: 'stands alone', after_support_with_learning: 'stands alone', tool_legal: 'legal basis not shown' }),
 ];
 const doc = (over: Record<string, unknown> = {}) => ({ schema: FEEDBACK_SCHEMA, release_id: 'fb-test', status: 'descriptive_unreviewed', iso3: 'USA', technology: 'Batteries', steps: STEPS, ...over });
@@ -112,7 +112,7 @@ describe('the drawer section', () => {
       '49% above the market price before tariffs$11,900 against $8,000 a tonne',
       'No, on measured cost declines alone21% chance that the price covers its running cost. Yes, if costs fall as the Portfolio Allocation Model assumes',
       "Price contract alone$1.4bn new federal cost a plant, on top of the 45X tax credit in today's law, in 2027 dollars. Legal reading: a power exists, but it is unsettled whether it covers plants that sell mostly to commercial buyers. Can be signed until 2029 under today's law and money.",
-      'At most 35%14% if little allied graphite proves usable. 1% if allied precursor already used in allied cathode is not counted again',
+      'At most 35%14% if little allied graphite proves usable',
     ]);
     expect(rows(c).slice(1)).toEqual(['No, on measured cost declines alone98% chance that the price covers its running cost', 'None of the tools tested is strong enough', 'not assessed']);
     expect(sec.textContent).not.toMatch(AVOID_RE);

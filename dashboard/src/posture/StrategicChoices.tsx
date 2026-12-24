@@ -22,7 +22,7 @@ import { networkOf, noEligibleWords, splitPartners } from './partnerEligibility.
 import { Swatch } from './PostureLegend.tsx';
 import {
   alliedRows, catchUpPositionWords, choiceGroups, detailByKey, diversificationWords, domesticCase, manufacturingPriority, manufacturingPriorityWord, secureRisk, secureTreatment, watchReasons,
-  type AlliedRow,
+  NO_CAPACITY_FIGURE, type AlliedRow,
 } from './sections.ts';
 
 export const STRATEGIC_CHOICES_TITLE = 'Strategic Choices';
@@ -84,6 +84,7 @@ function aibStatusWords(a: AlliedRow | undefined): string {
   if (!a) return 'not mapped';
   if (a.noSolution) return `gap: no credible allied solution yet${a.gaps.length ? ` (${a.gaps.join('; ')})` : ''}`;
   if (a.status === 'gap') return `gap${a.gaps.length ? `: ${a.gaps.join('; ')}` : ''}`;
+  if (a.status === 'not_measured') return `not measured: ${NO_CAPACITY_FIGURE}`;
   return a.status === 'covered' ? 'covered' : 'not mapped in the allied division';
 }
 

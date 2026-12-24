@@ -8,10 +8,11 @@
 #
 # Usage: Rscript scripts/61_build_portfolio_battery_chain.R [--demand=low|central|high|net_zero] [--disruption-years=1|3]
 #          [--pipeline=central|slip] [--links=on|off] [--programme-scale=1] [--trade=<regime>] [--trade-case=<case>]
-#          [--override=<draw.yml>] [--tag=<suffix>] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
+#          [--case=<settings case>] [--override=<draw.yml>] [--tag=<suffix>] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
 # AIB Explorer labels (stage, strategic choice) and the last year each legal power can be used come from the integration links
 # (outputs/neis_integration/usa_batteries/links/, written by scripts/neis_integration/01_build_links.R): run that first if they change.
-# Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks]/ (GENERATED),
+# --case=precursor_twice gives PAM as it was until 2026-12-23, with partner precursor counted twice (settings_cases).
+# Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks][_<settings case>]/ (GENERATED),
 #        config/portfolio/scenarios_<that name>.yml (GENERATED from pilot_us/battery_chain_scenarios.yml) and
 #        outputs/portfolio/pilot_us/battery_chain/chain_packages_<name>.csv
 
@@ -30,18 +31,24 @@ case <- opt("demand", "central"); dy <- opt("disruption-years", "1"); pipe <- op
 gds <- opt("graphite-dataset", "pilot_graphite_china_parity_learn-central_allied-central")
 trade <- opt("trade", "")   # trade regime (battery_chain.yml trade$regimes); empty = untariffed Chinese prices, fixed demand
 tcase <- opt("trade-case", "")   # sensitivity case (battery_chain.yml trade$sensitivity$cases)
+scase <- opt("case", "")         # named settings case (battery_chain.yml settings_cases), such as precursor_twice
 ovr <- opt("override", "")       # YAML file of dotted config paths -> values (joint-uncertainty draws, scripts/64)
 tag <- opt("tag", "")            # dataset name suffix for override runs
 psk <- as.numeric(opt("programme-scale", "1"))   # multiplies every option size cap (plants, offtake, stockpile, graphite tranches)
 stopifnot(dy %in% c("1", "3"), pipe %in% c("central", "slip"))
 cfg_dir <- file.path(repo_root, "config", "portfolio")
 bc <- yaml::read_yaml(file.path(cfg_dir, "pilot_us", "battery_chain.yml"))
+if (nzchar(scase)) {
+  sc_set <- bc$settings_cases[[scase]]$set; if (is.null(sc_set)) stop("unknown --case: ", scase, " (battery_chain.yml settings_cases)")
+  for (pth in names(sc_set)) bc <- pm_set_path(bc, pth, sc_set[[pth]])
+}
 bc_ref <- bc   # the configured world (no overrides, no duties): what the plant pipeline already reflects
 if (nzchar(ovr)) { ov <- yaml::read_yaml(ovr); for (pth in names(ov)) bc <- pm_set_path(bc, pth, ov[[pth]]) }
 if (nzchar(tcase)) {
   cs <- bc$trade$sensitivity$cases[[tcase]]; if (is.null(cs)) stop("unknown --trade-case: ", tcase)
   bc$trade <- pm_trade_case(bc$trade, cs)
 }
+bc$allied <- Filter(function(a) !identical(a$enabled, FALSE), bc$allied)   # options switched off in the settings
 max_plants_cfg <- vapply(bc$programmes, function(pg) as.numeric(pg$max_plants), numeric(1))   # before --programme-scale
 if (nzchar(trade) && !any(grepl("^--graphite-dataset=", commandArgs(trailingOnly = TRUE))) && !is.null(bc$trade$graphite_dataset[[trade]]))
   gds <- bc$trade$graphite_dataset[[trade]]   # graphite options priced at the regime's US AAM price
@@ -54,7 +61,7 @@ if (psk != 1) {
 }
 if (!case %in% names(bc$segments$ev$gwh[["2030"]])) stop("--demand must be one of: ", paste(names(bc$segments$ev$gwh[["2030"]]), collapse = ", "))
 name <- paste0("pilot_battery_chain", if (case != "central") paste0("_demand-", case) else "", if (dy != "1") paste0("_dy", dy) else "",
-               if (pipe != "central") paste0("_", pipe) else "", if (!links_on) "_nolinks" else "", if (psk != 1) paste0("_progx", psk) else "", if (nzchar(trade)) paste0("_trade-", trade) else "", if (nzchar(tcase)) paste0("_case-", tcase) else "", if (nzchar(tag)) paste0("_", tag) else "")
+               if (pipe != "central") paste0("_", pipe) else "", if (!links_on) "_nolinks" else "", if (psk != 1) paste0("_progx", psk) else "", if (nzchar(trade)) paste0("_trade-", trade) else "", if (nzchar(tcase)) paste0("_case-", tcase) else "", if (nzchar(scase)) paste0("_", scase) else "", if (nzchar(tag)) paste0("_", tag) else "")
 out_dir <- file.path(cfg_dir, name); dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 od <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "battery_chain"); dir.create(od, recursive = TRUE, showWarnings = FALSE)
 
@@ -343,7 +350,8 @@ if (!is.null(trade_tab)) {
   # tariff revenue on Chinese supply still imported (baseline adversary volume, 2035 scaled by demand growth)
   stg <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_GRAPHITE = "aam", US_CELLS_NMC = "cells_nmc", US_CELLS_LFP = "cells_lfp")
   # direct imports only: Chinese cells, plus LFP CAM and AAM net of what is inside imported cells (tariffed as cells). Lithium,
-  # pCAM and NMC CAM imports from China are small (Chile/Argentina, Korea/Japan) and are left out [J].
+  # pCAM and NMC CAM imports from China are small (Chile/Argentina, Korea/Japan) and are left out [J]. The precursor US cathode
+  # plants need has no trusted supply on record, but nothing shows it comes from China either, so no revenue is counted on it.
   direct_imports <- function(v) {
     c(cells_nmc = v[["cells_nmc"]], cells_lfp = v[["cells_lfp"]],
       cam_lfp = max(0, v[["cam_lfp"]] - v[["cells_lfp"]] * it$cam_lfp_t_per_gwh / 1000),

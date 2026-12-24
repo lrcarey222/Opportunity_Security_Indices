@@ -659,7 +659,7 @@ export const GLOSSARY_TEMPLATES: readonly GlossaryEntry[] = [
     term: 'Partner gap',
     short: "A supply-chain step where a country's choice is Partner but no credible allied answer exists yet: no trusted supplier, only one, weak capability evidence, too little allied capacity or concentration that stays excessive.",
     more:
-      "Elsewhere a Partner step names up to three best-placed trusted partners, ranked on capability, relationship strength and how much they would diversify the country's supply. A genuine gap is reported, never forced into a solution.",
+      "Elsewhere a Partner step names up to three best-placed trusted partners, ranked on capability, relationship strength and how much they would diversify the country's supply. A genuine gap is reported, never forced into a solution. Where there is no figure for how much trusted suppliers hold, allied supply reads Not measured, never covered.",
     modules: EVERY,
     related: ['choice_partner', 'aib_gap', 'trusted_network'],
   },

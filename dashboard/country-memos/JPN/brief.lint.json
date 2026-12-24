@@ -1,14 +1,14 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "JPN",
-  "src_sha256": "8bca1d29f4b41f6c696aa7c4ab6b69dcd8346efb88bdf81154d67ebfb3a30cb4",
-  "facts_sha256": "3747210b5fc7a3f21dbf8ea2b67e281789f4cf19885532eeeaa8c0669a9f5dfd",
-  "claims_sha256": "fe9fbb5b258ba6bb112d19a104bbba039a0eb6ac987fc1950ef13d8f9a3883b9",
-  "words": 2523,
+  "src_sha256": "1c717d195f84b69d292295a265f0ac967855035169c941edbbce23a4e5a802e0",
+  "facts_sha256": "a1aa22f958cc93dd6667dda377c6125a154991db670c7d2c981664425afea0fd",
+  "claims_sha256": "d94cdb5b1af532f56a5d287bd27538d405b44101b4970855c66b9d695598b703",
+  "words": 2539,
   "words_tables": 2049,
   "words_sections": {
-    "1": 501,
-    "2": 708,
+    "1": 511,
+    "2": 714,
     "3": 320,
     "4": 419,
     "5": 204,
@@ -16,7 +16,7 @@
     "7": 307
   },
   "n_claims": 1181,
-  "n_sentences": 1274,
+  "n_sentences": 1275,
   "n_errors": 0,
   "n_warnings": 12,
   "items": [
@@ -42,7 +42,7 @@
       "check": "number_word",
       "detail": "'one' outside a token: \"Push nuclear and solar power and EV adoption, a High deployment priority, and deploy more \"",
       "section": 1,
-      "sentence_id": "s1.21"
+      "sentence_id": "s1.22"
     },
     {
       "id": "l4",
