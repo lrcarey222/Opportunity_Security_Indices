@@ -7,7 +7,7 @@
 "solar","Solar","priority",0,0,0,14,6,2,9
 "wind","Wind","priority",0,0,0,13,5,1,9
 "semiconductors","Power electronics and semiconductors","cross_cutting",0,0,0,3,2,0,0
-"power_electronics","Power electronics","cross_cutting",0,0,0,0,1,0,5
+"power_electronics","Power electronics","cross_cutting",0,0,0,0,1,0,4
 "advanced_manufacturing","Advanced manufacturing","cross_cutting",0,0,0,6,0,0,0
 "industrial_infrastructure","Industrial electricity and infrastructure","cross_cutting",0,0,0,7,1,0,2
 "workforce","Workforce and engineering","cross_cutting",0,0,0,2,0,1,0

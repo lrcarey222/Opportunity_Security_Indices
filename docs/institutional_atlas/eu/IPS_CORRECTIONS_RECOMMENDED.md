@@ -1,10 +1,12 @@
-# Recommended corrections to the EU-level IPS records (not applied)
+# Recommended corrections to the EU-level IPS records (partly applied)
 
 Generated from `outputs/institutional_atlas/eu/tables/v02_ips_comparison.csv` and the research notes in
 `data/institutional_atlas/eu/review_queue/batch_notes/`. No EU set of Industrial Policy Strength (IPS) records exists: the
-EU-level records sit inside the German, French and Italian sets, and they are identical there. The IPS scoring method, the
-record files and the EU subsidy ledger are unchanged. These are leads for their maintainers, found by AI agents and not
-verified by a researcher.
+EU-level records sit inside the German, French and Italian sets. Most are the same in all three; five differ, mainly
+EU-INNOVATION-FUND, EU-IPCEI and EU-EIB-CLEAN-ENERGY, which list projects in each country. The clear errors were corrected
+on 23 December 2026 (`docs/industrial_policy_strength_eu_corrections.md`). The tables below show the state before that. The
+IPS scoring method and the EU subsidy ledger are unchanged. These are leads found by AI agents and not verified by a
+researcher.
 
 Verdicts: unsupported = no independent evidence found for the mapped cell; reclassified = supported on a different
 basis or stage; too_broad = the mapping covers more than the evidence supports; outdated = true earlier but overtaken;
