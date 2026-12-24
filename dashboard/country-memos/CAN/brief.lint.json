@@ -1,9 +1,9 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "CAN",
-  "src_sha256": "79859e39499e6721853ea35439b34de978876a571c607d8dc930b25b4f4b7f5d",
-  "facts_sha256": "c226bd101bc033ecbfa11e86a88576ba83a1f0ab71cb2e572378c11a8c194f8c",
-  "claims_sha256": "b2b6e1e3fca7fe8cf0ff40e6c68f9b847731a264e212f169581869b6f5cdffd7",
+  "src_sha256": "98f0ef9a22f4bd9d74bf398f0ed37581d940f3e227e70455513d40fb4b784154",
+  "facts_sha256": "e33daab43ce2b2c628b4fb39edf03a5a803485bcf456e9e86e1786229c4cc046",
+  "claims_sha256": "d3b0182e57035c740da5c45606811c86d5a43908ba9f7bcaa03e6f9c19ca5743",
   "words": 2798,
   "words_tables": 1783,
   "words_sections": {
@@ -16,9 +16,9 @@
     "7": 426
   },
   "n_claims": 1141,
-  "n_sentences": 1222,
+  "n_sentences": 1223,
   "n_errors": 0,
-  "n_warnings": 5,
+  "n_warnings": 6,
   "items": [
     {
       "id": "l1",
@@ -54,6 +54,14 @@
     },
     {
       "id": "l5",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"In battery and EV mineral mining the trusted share reads 0% because it covers one mineral,\"",
+      "section": 0,
+      "sentence_id": "a.41"
+    },
+    {
+      "id": "l6",
       "severity": "warning",
       "check": "words",
       "detail": "main text 2798 words (aim 1800-2600)",

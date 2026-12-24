@@ -249,6 +249,8 @@ export interface DivisionNode {
   coerciveShare: number | null;
   leader: string | null;
   leaderShare: number | null;
+  /** the allied holders' combined share of world supply; null: not measured; undefined: the bundle has no such column */
+  alliedWorldShare?: number | null;
   gap: AibGap;
   gaps: AibGap[];
   source: string | null;
@@ -630,6 +632,7 @@ export function decodeCore(doc: unknown): PostureCore {
       primary: str(dc('primary')[i]), primaryShare: num(dc('primary_share')[i]), backups,
       redundancy: num(dc('redundancy')[i]) ?? 0, alliedShare: num(dc('allied_share')[i]), coerciveShare: num(dc('coercive_share')[i]),
       leader: str(dc('leader')[i]), leaderShare: num(dc('leader_share')[i]), gap: gap as AibGap,
+      ...(Array.isArray(d.allied_world_share) ? { alliedWorldShare: num(d.allied_world_share[i]) } : {}),
       gaps: gaps as AibGap[], source: str(dc('source')[i]), aibNodes: num(dc('aib_nodes')[i]),
       partnerDemand: num(dc('partner_demand')[i]) ?? 0, secureDemand: num(dc('secure_demand')[i]) ?? 0,
       partnerGaps: num(dc('partner_gaps')[i]) ?? 0, memberPartnerDemand: num(dc('member_partner_demand')[i]) ?? 0,

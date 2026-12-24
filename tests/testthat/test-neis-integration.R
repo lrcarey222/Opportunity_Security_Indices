@@ -115,15 +115,26 @@ test_that("every case buys whole US plants, so costs can be compared across lear
   o <- ni_scenario(cfg, Y(CF, "portfolios.yml")$portfolios$mixed, list(), iv)$overrides; w <- Filter(function(x) identical(x$column, "tranche_cost_mult"), o); expect_length(w, 1); expect_identical(w[[1]]$id, c("A_CFD", "A_GRANT"))
 })
 
-test_that("counting partner precursor once raises the cost of 80% and leaves half unchanged, and buys none of the same precursor back", {
-  r <- C(O, "portfolios/runs.csv"); f <- function(cs, p) r$fiscal_pv[r$case == cs & r$portfolio == p]; expect_gt(f("precursor_once", "high_cover"), 1.02 * f("central", "high_cover")); expect_equal(f("precursor_once", "half_cover"), f("central", "half_cover"), tolerance = 1e-3); expect_gt(f("precursor_once", "car_output"), 5 * f("central", "car_output"))
-  pj <- C(O, "portfolios/projects.csv"); expect_false(any(pj$case %in% c("precursor_once", "strict") & pj$intervention_id == "PCAM_ALLY_OFFTAKE"))
-  s <- C(O, "portfolios/stages.csv"); s <- s[s$portfolio == "no_new_money" & s$pam_capability == "US_PCAM", ]; expect_lt(s$coverage[s$case == "precursor_once"], 0.05); expect_gt(s$coverage[s$case == "central"], 0.9)
+test_that("PAM counts partner precursor once in every case but its own named case, which brings the old treatment back", {
+  bc <- Y("config/portfolio/pilot_us/battery_chain.yml"); pf <- Y(CF, "portfolios.yml"); expect_equal(unlist(bc$baseline$central$pcam[["par"]]), c("2030" = 0, "2035" = 0)); expect_false(bc$allied$PCAM_ALLY_OFFTAKE$enabled)
+  old <- bc$settings_cases$precursor_twice$set; expect_equal(old[["baseline.central.pcam.par.2030"]], 85); expect_equal(old[["baseline.central.pcam.par.2035"]], 110); expect_true(old[["allied.PCAM_ALLY_OFFTAKE.enabled"]])
+  iv <- C("config/portfolio/pilot_battery_chain/interventions.csv"); expect_false(any(c("PCAM_ALLY_OFFTAKE", "PCAM_COMMITTED_PAR") %in% iv$intervention_id))
+  named <- Filter(Negate(is.null), lapply(pf$cases, function(k) k$pam_case)); expect_identical(named, list(precursor_twice = "precursor_twice")); expect_true(all(unlist(named) %in% names(bc$settings_cases)))
+  r <- C(O, "portfolios/runs.csv"); f <- function(cs, p) r$fiscal_pv[r$case == cs & r$portfolio == p]; expect_gt(f("central", "high_cover"), 1.02 * f("precursor_twice", "high_cover")); expect_equal(f("central", "half_cover"), f("precursor_twice", "half_cover"), tolerance = 1e-3); expect_gt(f("central", "car_output"), 5 * f("precursor_twice", "car_output"))
+  s <- C(O, "portfolios/stages.csv"); s <- s[s$portfolio == "no_new_money" & s$pam_capability == "US_PCAM", ]; expect_true(all(s$coverage[s$case != "precursor_twice"] < 0.05)); expect_gt(s$coverage[s$case == "precursor_twice"], 0.9)
+  k <- C(O, "portfolios/stages.csv"); k <- k[k$case == "central" & k$portfolio == "no_new_money", ]; g <- Filter(function(x) x$id == "EG-17", Y(CF, "evidence_gaps.yml")$gaps)[[1]]$effect
+  for (t in sprintf(c("%.0f%% of precursor need", "%.0f%% of nickel cathode need"), 100 * k$coverage[match(c("US_PCAM", "US_CAM_NMC"), k$pam_capability)])) expect_true(grepl(t, g, fixed = TRUE), info = t)
 })
 
-test_that("the four faults explain the whole move from commit 11afa2d9", {
+test_that("PAM's stored results and the central case agree with no special case", {
+  s <- C("outputs/portfolio/pilot_battery_chain/scenario_summary.csv"); r <- C(O, "portfolios/runs.csv"); r <- r[r$case == "central", ]; p <- function(x) s$fiscal_pv[s$scenario == x]; f <- function(x) r$fiscal_pv[r$portfolio == x]
+  expect_equal(f("half_cover"), p("CELLS50_2035"), tolerance = 1e-3); expect_equal(f("high_cover"), p("CELLS80_2035"), tolerance = 1e-3)
+  expect_equal(f("car_output"), p("EVLOSS30_2035"), tolerance = 0.02); expect_equal(f("value_led"), p("EVVALUE_EXPECTED_2035"), tolerance = 0.02)   # PAM may buy part of a precursor plant, this integration only whole ones
+})
+
+test_that("the five faults explain the whole move from commit 11afa2d9", {
   a <- C(O, "pam_faults/attribution.csv"); for (s in unique(a$scenario)) { d <- a[a$scenario == s, ]; expect_equal(sum(d$effect_average), d$corrected[1] - d$all_faults[1], tolerance = 1e-6) }
-  expect_equal(a$all_faults[a$scenario == "CELLS80_2035"][1], 12823.84, tolerance = 1e-4)
+  expect_equal(a$all_faults[a$scenario == "CELLS80_2035"][1], 12823.84, tolerance = 1e-4); expect_equal(sum(a$scenario == "CELLS80_2035"), 5)
 })
 
 test_that("each reading of the law binds: nothing signed after its power or money ends, no family it leaves out, and a wider reach never does worse", {
@@ -199,7 +210,7 @@ test_that("a stockpile that cannot be resold costs its full price, and the gap r
   d <- ni_stockpile_no_resale(data.frame(case = "c", portfolio = "p", intervention_id = c("S", "P"), capacity = c(20, 5), start_year = c(2028, 2027)), iv, data.frame(case = "c", portfolio = "p", fiscal_pv = 100, odds_fiscal_low = 0.01, odds_fiscal_high = 0.02))
   expect_equal(nrow(d), 1); expect_equal(d$purchase_price, 120); expect_equal(d$yearly_carrying_cost, 5.6); expect_equal(d$fiscal_pv_no_resale, 100 + 108 / 1.03); expect_equal(d$odds_high, 0.02 * d$fiscal_pv_no_resale / 100)
   s <- C(O, "assessment/stockpile_no_resale.csv"); k <- function(p, m) s[[m]][s$case == "central" & s$portfolio == p]; g <- Filter(function(x) x$id == "EG-20", Y(CF, "evidence_gaps.yml")$gaps)[[1]]$effect
-  for (t in c(sprintf("$%.0fm, not $%.0fm", k("car_output", "fiscal_pv_no_resale"), k("car_output", "fiscal_pv")), sprintf("%.1f%% to %.1f%%", 100 * k("car_output", "odds_low"), 100 * k("car_output", "odds_high")), sprintf("$%.1fbn, not $%.1fbn", k("half_cover", "fiscal_pv_no_resale") / 1000, k("half_cover", "fiscal_pv") / 1000))) expect_true(grepl(t, g, fixed = TRUE), info = t)
+  for (t in c(sprintf("$%.1fbn, not $%.1fbn", k("car_output", "fiscal_pv_no_resale") / 1000, k("car_output", "fiscal_pv") / 1000), sprintf("%.1f%% to %.1f%%", 100 * k("car_output", "odds_low"), 100 * k("car_output", "odds_high")), sprintf("$%.1fbn, not $%.1fbn", k("half_cover", "fiscal_pv_no_resale") / 1000, k("half_cover", "fiscal_pv") / 1000))) expect_true(grepl(t, g, fixed = TRUE), info = t)
 })
 
 test_that("sources that copy PAM are declared, so agreement with them is not counted as confirmation", {
@@ -210,6 +221,6 @@ test_that("a portfolio re-solved from the dataset gives the stored answer", {
   skip_if_not_installed("highs"); d <- P("config/portfolio/pilot_battery_chain"); fs <- list.files(d, "\\.csv$", full.names = TRUE)
   x <- stats::setNames(lapply(fs, function(f) utils::read.csv(f, colClasses = "character", na.strings = "", check.names = FALSE)), sub("\\.csv$", "", basename(fs))); data <- pm_coerce(x[intersect(names(x), names(pm_schema()))])
   pf <- Y(CF, "portfolios.yml"); cfg <- Y("config/portfolio/scenarios_pilot_battery_chain.yml"); q <- pf$portfolios$buy_and_store; sc <- ni_scenario(cfg, q, pf$cases$central, data$interventions, pf$law_readings, C(O, "links/instrument_links.csv"))
-  data$interventions <- data$interventions[data$interventions$intervention_id %in% ni_portfolio_options(data$interventions, q$options, q$plants, pf$cases$central$options_off), ]; z <- ni_read_run(pm_run(data, sc, duals = FALSE), data, sc, list(case = "central", portfolio = "buy_and_store"))$run
+  data$interventions <- data$interventions[data$interventions$intervention_id %in% ni_portfolio_options(data$interventions, q$options, q$plants), ]; z <- ni_read_run(pm_run(data, sc, duals = FALSE), data, sc, list(case = "central", portfolio = "buy_and_store"))$run
   r <- C(O, "portfolios/runs.csv"); r <- r[r$case == "central" & r$portfolio == "buy_and_store", ]; expect_equal(z$fiscal_pv, r$fiscal_pv, tolerance = 2e-3); expect_equal(z$coverage_cells_min, r$coverage_cells_min, tolerance = 2e-3)
 })

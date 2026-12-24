@@ -16,19 +16,18 @@ build_case <- function(cs) {
   o <- list(); go <- list()
   if (k$learning != "model_central") o <- ni_learning_override(lc, names(chain$capabilities))
   g <- ni_partner_graphite(ladder, k$partner_graphite); if (!is.null(g)) { o[["baseline.central.graphite.par.2030"]] <- g; o[["baseline.central.graphite.par.2035"]] <- g }
-  if (identical(k$partner_precursor, "none")) { o[["baseline.central.pcam.par.2030"]] <- 0; o[["baseline.central.pcam.par.2035"]] <- 0 }
   if (!is.null(k$law)) { x <- ni_existing_law_inputs(ni_law_terms(law, pc$law_readings[[k$law]])); o <- c(o, x$chain); go <- x$graphite }
   ga <- c(paste0("--learning=", lc$graphite_case), "--allied=central"); if (length(go)) ga <- c(ga, paste0("--override=", shQuote(ni_write_override(go, file.path(root, "graphite_override.yml")))))
   ni_pam_script(root, "59_build_portfolio_graphite_dataset.R", ga)
   gds <- list.files(file.path(root, "config/portfolio"), "^pilot_graphite_china_parity.*allied-central$"); stopifnot(length(gds) == 1)
-  a <- c(paste0("--graphite-dataset=", gds), if (length(o)) c(paste0("--override=", shQuote(ni_write_override(o, file.path(root, "override.yml")))), paste0("--tag=", gsub("_", "-", cs))))
+  a <- c(paste0("--graphite-dataset=", gds), if (length(o)) c(paste0("--override=", shQuote(ni_write_override(o, file.path(root, "override.yml")))), paste0("--tag=", gsub("_", "-", cs))), if (!is.null(k$pam_case)) paste0("--case=", k$pam_case))
   ni_pam_script(root, "61_build_portfolio_battery_chain.R", a)
   nm <- list.files(file.path(root, "config/portfolio"), "^pilot_battery_chain"); stopifnot(length(nm) == 1); c(root = root, name = nm)
 }
 solve_one <- function(i) {
   g <- grid[i, ]; b <- built[[g$case]]; ds <- ni_pam_load(b[["root"]], b[["name"]]); pf <- pc$portfolios[[g$portfolio]]; t0 <- Sys.time()
   sc <- ni_scenario(ds$cfg, pf, pc$cases[[g$case]], ds$data$interventions, pc$law_readings, il)
-  d <- ds$data; d$interventions <- d$interventions[d$interventions$intervention_id %in% ni_portfolio_options(d$interventions, pf$options, pf$plants, pc$cases[[g$case]]$options_off), ]
+  d <- ds$data; d$interventions <- d$interventions[d$interventions$intervention_id %in% ni_portfolio_options(d$interventions, pf$options, pf$plants), ]
   r <- pm_run(d, sc, duals = FALSE); z <- ni_read_run(r, pm_apply_overrides(d, sc), sc, list(case = g$case, portfolio = g$portfolio))
   z$run$seconds <- round(as.numeric(difftime(Sys.time(), t0, units = "secs"))); z
 }

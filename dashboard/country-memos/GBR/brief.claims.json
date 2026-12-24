@@ -1780,18 +1780,6 @@
     },
     {
       "id": "c149",
-      "section": 3,
-      "sentence_id": "s3.44",
-      "sentence": "In magnets the AIB finds that allied supply covers the need, though trusted suppliers hold only 4% of world refining supply.",
-      "path": "cells.electric-vehicles-refining.trusted_share",
-      "filter": null,
-      "v": 0.0404,
-      "d": "4%",
-      "source": ["comtrade_matrix"],
-      "meaning": "share of world supply of rare-earth and battery-metal refining held by suppliers the economy trusts"
-    },
-    {
-      "id": "c150",
       "section": 4,
       "sentence_id": "s4.3",
       "sentence": "47 pairs qualify, with 16 developing partners across 12 steps.",
@@ -1803,7 +1791,7 @@
       "meaning": "development partnerships: donor steps with a strategic reason matched with a developing partner's credible Catch Up in the same step"
     },
     {
-      "id": "c151",
+      "id": "c150",
       "section": 4,
       "sentence_id": "s4.3",
       "sentence": "47 pairs qualify, with 16 developing partners across 12 steps.",
@@ -1815,7 +1803,7 @@
       "meaning": "developing partners in the development partnerships"
     },
     {
-      "id": "c152",
+      "id": "c151",
       "section": 4,
       "sentence_id": "s4.3",
       "sentence": "47 pairs qualify, with 16 developing partners across 12 steps.",
@@ -1827,7 +1815,7 @@
       "meaning": "supply-chain steps with a development partnership"
     },
     {
-      "id": "c153",
+      "id": "c152",
       "section": 4,
       "sentence_id": "s4.4",
       "sentence": "The United Kingdom's own supply chain supports 15 pairs with 10 partners across four steps, and the table leads with them: battery materials refining; rare-earth and wind materials refining; battery cells and packs; and battery components.",
@@ -1839,7 +1827,7 @@
       "meaning": "development partnerships where the donor's own supply chain needs more trusted capacity (tiers 1-4)"
     },
     {
-      "id": "c154",
+      "id": "c153",
       "section": 4,
       "sentence_id": "s4.4",
       "sentence": "The United Kingdom's own supply chain supports 15 pairs with 10 partners across four steps, and the table leads with them: battery materials refining; rare-earth and wind materials refining; battery cells and packs; and battery components.",
@@ -1851,7 +1839,7 @@
       "meaning": "developing partners in the donor's own-need partnerships"
     },
     {
-      "id": "c155",
+      "id": "c154",
       "section": 4,
       "sentence_id": "s4.4",
       "sentence": "The United Kingdom's own supply chain supports 15 pairs with 10 partners across four steps, and the table leads with them: battery materials refining; rare-earth and wind materials refining; battery cells and packs; and battery components.",
@@ -1863,7 +1851,7 @@
       "meaning": "supply-chain steps with an own-need partnership"
     },
     {
-      "id": "c156",
+      "id": "c155",
       "section": 4,
       "sentence_id": "s4.4",
       "sentence": "The United Kingdom's own supply chain supports 15 pairs with 10 partners across four steps, and the table leads with them: battery materials refining; rare-earth and wind materials refining; battery cells and packs; and battery components.",
@@ -1875,7 +1863,7 @@
       "meaning": "the steps of the donor's own-need partnerships, in rank order"
     },
     {
-      "id": "c157",
+      "id": "c156",
       "section": 4,
       "sentence_id": "s4.5",
       "sentence": "Another 32 rest on the allied gap alone, a reason that is the same for every donor in scope.",
@@ -1887,7 +1875,7 @@
       "meaning": "development partnerships that rest on the allied gap alone (tier 5: allies need new capacity, the same for every donor in scope)"
     },
     {
-      "id": "c158",
+      "id": "c157",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1899,7 +1887,7 @@
       "meaning": "the developing partner in battery materials refining"
     },
     {
-      "id": "c159",
+      "id": "c158",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1911,7 +1899,7 @@
       "meaning": "the income group of the Philippines"
     },
     {
-      "id": "c160",
+      "id": "c159",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1923,7 +1911,7 @@
       "meaning": "the Philippines's Competitive Position in battery materials refining (0-100)"
     },
     {
-      "id": "c161",
+      "id": "c160",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1935,7 +1923,7 @@
       "meaning": "the supply-chain step of the partnership (battery materials refining)"
     },
     {
-      "id": "c162",
+      "id": "c161",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1947,7 +1935,7 @@
       "meaning": "the developing partner in rare-earth and wind materials refining"
     },
     {
-      "id": "c163",
+      "id": "c162",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1959,7 +1947,7 @@
       "meaning": "the income group of Viet Nam"
     },
     {
-      "id": "c164",
+      "id": "c163",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1971,7 +1959,7 @@
       "meaning": "Viet Nam's Competitive Position in rare-earth and wind materials refining (0-100)"
     },
     {
-      "id": "c165",
+      "id": "c164",
       "section": 4,
       "sentence_id": "s4.6",
       "sentence": "the Philippines (lower middle income, position 0) in battery materials refining and Viet Nam (lower middle income, position 10) in rare-earth and wind materials refining need groundwork first.",
@@ -1983,7 +1971,7 @@
       "meaning": "the supply-chain step of the partnership (rare-earth and wind materials refining)"
     },
     {
-      "id": "c166",
+      "id": "c165",
       "section": 4,
       "sentence_id": "s4.7",
       "sentence": "Malaysia, Indonesia and Thailand, upper-middle-income economies, suit finance, guarantees and offtake; the Thailand pair rests on the allied gap alone.",
@@ -1995,7 +1983,7 @@
       "meaning": "the developing partner in battery cells and packs"
     },
     {
-      "id": "c167",
+      "id": "c166",
       "section": 4,
       "sentence_id": "s4.7",
       "sentence": "Malaysia, Indonesia and Thailand, upper-middle-income economies, suit finance, guarantees and offtake; the Thailand pair rests on the allied gap alone.",
@@ -2005,6 +1993,18 @@
       "d": "Indonesia",
       "source": ["neis_strategy", "neis_aib", "oecd_crs"],
       "meaning": "the developing partner in battery components"
+    },
+    {
+      "id": "c167",
+      "section": 4,
+      "sentence_id": "s4.7",
+      "sentence": "Malaysia, Indonesia and Thailand, upper-middle-income economies, suit finance, guarantees and offtake; the Thailand pair rests on the allied gap alone.",
+      "path": "dev.rows.r5.partner",
+      "filter": null,
+      "v": "THA",
+      "d": "Thailand",
+      "source": ["neis_strategy", "neis_aib", "oecd_crs"],
+      "meaning": "the developing partner in EV drivetrain components"
     },
     {
       "id": "c168",
@@ -2021,18 +2021,6 @@
     {
       "id": "c169",
       "section": 4,
-      "sentence_id": "s4.7",
-      "sentence": "Malaysia, Indonesia and Thailand, upper-middle-income economies, suit finance, guarantees and offtake; the Thailand pair rests on the allied gap alone.",
-      "path": "dev.rows.r5.partner",
-      "filter": null,
-      "v": "THA",
-      "d": "Thailand",
-      "source": ["neis_strategy", "neis_aib", "oecd_crs"],
-      "meaning": "the developing partner in EV drivetrain components"
-    },
-    {
-      "id": "c170",
-      "section": 4,
       "sentence_id": "s4.14",
       "sentence": "Battery materials refining: Secure with allied delivery, few trusted alternatives, allied supply falls short and new allied capacity needed",
       "path": "dev.rows.r1.capability",
@@ -2043,7 +2031,7 @@
       "meaning": "the supply-chain step of the partnership (battery materials refining)"
     },
     {
-      "id": "c171",
+      "id": "c170",
       "section": 4,
       "sentence_id": "s4.14",
       "sentence": "Battery materials refining: Secure with allied delivery, few trusted alternatives, allied supply falls short and new allied capacity needed",
@@ -2055,7 +2043,7 @@
       "meaning": "the donor's reasons for more allied capacity in battery materials refining"
     },
     {
-      "id": "c172",
+      "id": "c171",
       "section": 4,
       "sentence_id": "s4.15",
       "sentence": "the Philippines (lower middle income)",
@@ -2067,7 +2055,7 @@
       "meaning": "the developing partner in battery materials refining"
     },
     {
-      "id": "c173",
+      "id": "c172",
       "section": 4,
       "sentence_id": "s4.15",
       "sentence": "the Philippines (lower middle income)",
@@ -2079,7 +2067,7 @@
       "meaning": "the income group of the Philippines"
     },
     {
-      "id": "c174",
+      "id": "c173",
       "section": 4,
       "sentence_id": "s4.16",
       "sentence": "A share of world exports and operating capacity; corroborated by feasibility, specialization in the adjacent step and industrial learning",
@@ -2091,7 +2079,7 @@
       "meaning": "the capability anchors of the Philippines's Catch Up in battery materials refining"
     },
     {
-      "id": "c175",
+      "id": "c174",
       "section": 4,
       "sentence_id": "s4.16",
       "sentence": "A share of world exports and operating capacity; corroborated by feasibility, specialization in the adjacent step and industrial learning",
@@ -2103,7 +2091,7 @@
       "meaning": "the corroborating evidence of the Philippines's pathway in battery materials refining"
     },
     {
-      "id": "c176",
+      "id": "c175",
       "section": 4,
       "sentence_id": "s4.17",
       "sentence": "Constraint: input costs outside the cheapest quarter.",
@@ -2115,7 +2103,7 @@
       "meaning": "what the data say constrains the Philippines's scale in battery materials refining (pathway inputs the engine observed below its bars)"
     },
     {
-      "id": "c177",
+      "id": "c176",
       "section": 4,
       "sentence_id": "s4.18",
       "sentence": "Industrial infrastructure, feasibility studies and project preparation, environmental and permitting capability, workforce development; then, at scale, offtake, market access, investment guarantees",
@@ -2127,7 +2115,7 @@
       "meaning": "the development tools for the Philippines in battery materials refining (by stage and constraint; income-aware)"
     },
     {
-      "id": "c178",
+      "id": "c177",
       "section": 4,
       "sentence_id": "s4.19",
       "sentence": "Trusted supply of a High-fence input and allied capacity where allied supply falls short (allies need new capacity in 6 product groups of the step)",
@@ -2139,7 +2127,7 @@
       "meaning": "what the donor gains from the partnership in battery materials refining"
     },
     {
-      "id": "c179",
+      "id": "c178",
       "section": 4,
       "sentence_id": "s4.19",
       "sentence": "Trusted supply of a High-fence input and allied capacity where allied supply falls short (allies need new capacity in 6 product groups of the step)",
@@ -2151,7 +2139,7 @@
       "meaning": "product groups (AIB nodes) of battery materials refining where allies need new capacity (BUILD)"
     },
     {
-      "id": "c180",
+      "id": "c179",
       "section": 4,
       "sentence_id": "s4.20",
       "sentence": "Processing capacity at home, with the skills, standards and value capture of a refinery",
@@ -2163,7 +2151,7 @@
       "meaning": "what the Philippines builds in battery materials refining"
     },
     {
-      "id": "c181",
+      "id": "c180",
       "section": 4,
       "sentence_id": "s4.21",
       "sentence": "Rare-earth and wind materials refining: high need, allied supply falls short and new allied capacity needed",
@@ -2175,7 +2163,7 @@
       "meaning": "the supply-chain step of the partnership (rare-earth and wind materials refining)"
     },
     {
-      "id": "c182",
+      "id": "c181",
       "section": 4,
       "sentence_id": "s4.21",
       "sentence": "Rare-earth and wind materials refining: high need, allied supply falls short and new allied capacity needed",
@@ -2187,7 +2175,7 @@
       "meaning": "the donor's reasons for more allied capacity in rare-earth and wind materials refining"
     },
     {
-      "id": "c183",
+      "id": "c182",
       "section": 4,
       "sentence_id": "s4.22",
       "sentence": "Viet Nam (lower middle income)",
@@ -2199,7 +2187,7 @@
       "meaning": "the developing partner in rare-earth and wind materials refining"
     },
     {
-      "id": "c184",
+      "id": "c183",
       "section": 4,
       "sentence_id": "s4.22",
       "sentence": "Viet Nam (lower middle income)",
@@ -2211,7 +2199,7 @@
       "meaning": "the income group of Viet Nam"
     },
     {
-      "id": "c185",
+      "id": "c184",
       "section": 4,
       "sentence_id": "s4.23",
       "sentence": "A share of world supply and a share of world exports; corroborated by feasibility, specialization in the adjacent step and industrial learning",
@@ -2223,7 +2211,7 @@
       "meaning": "the capability anchors of Viet Nam's Catch Up in rare-earth and wind materials refining"
     },
     {
-      "id": "c186",
+      "id": "c185",
       "section": 4,
       "sentence_id": "s4.23",
       "sentence": "A share of world supply and a share of world exports; corroborated by feasibility, specialization in the adjacent step and industrial learning",
@@ -2235,7 +2223,7 @@
       "meaning": "the corroborating evidence of Viet Nam's pathway in rare-earth and wind materials refining"
     },
     {
-      "id": "c187",
+      "id": "c186",
       "section": 4,
       "sentence_id": "s4.24",
       "sentence": "Plant capacity not covered by the data and input costs not covered by the data.",
@@ -2247,7 +2235,7 @@
       "meaning": "pathway inputs of Viet Nam in rare-earth and wind materials refining that the data do not cover (not stated as constraints)"
     },
     {
-      "id": "c188",
+      "id": "c187",
       "section": 4,
       "sentence_id": "s4.25",
       "sentence": "Feasibility studies and project preparation, industrial infrastructure, environmental and permitting capability, workforce development; then, at scale, offtake, market access, investment guarantees",
@@ -2259,7 +2247,7 @@
       "meaning": "the development tools for Viet Nam in rare-earth and wind materials refining (by stage and constraint; income-aware)"
     },
     {
-      "id": "c189",
+      "id": "c188",
       "section": 4,
       "sentence_id": "s4.26",
       "sentence": "A trusted second source and allied capacity where allied supply falls short (allies need new capacity in 2 product groups of the step)",
@@ -2271,7 +2259,7 @@
       "meaning": "what the donor gains from the partnership in rare-earth and wind materials refining"
     },
     {
-      "id": "c190",
+      "id": "c189",
       "section": 4,
       "sentence_id": "s4.26",
       "sentence": "A trusted second source and allied capacity where allied supply falls short (allies need new capacity in 2 product groups of the step)",
@@ -2283,7 +2271,7 @@
       "meaning": "product groups (AIB nodes) of rare-earth and wind materials refining where allies need new capacity (BUILD)"
     },
     {
-      "id": "c191",
+      "id": "c190",
       "section": 4,
       "sentence_id": "s4.27",
       "sentence": "Processing capacity at home, with the skills, standards and value capture of a refinery",
@@ -2295,7 +2283,7 @@
       "meaning": "what Viet Nam builds in rare-earth and wind materials refining"
     },
     {
-      "id": "c192",
+      "id": "c191",
       "section": 4,
       "sentence_id": "s4.28",
       "sentence": "Battery cells and packs: high need and new allied capacity needed",
@@ -2307,7 +2295,7 @@
       "meaning": "the supply-chain step of the partnership (battery cells and packs)"
     },
     {
-      "id": "c193",
+      "id": "c192",
       "section": 4,
       "sentence_id": "s4.28",
       "sentence": "Battery cells and packs: high need and new allied capacity needed",
@@ -2319,7 +2307,7 @@
       "meaning": "the donor's reasons for more allied capacity in battery cells and packs"
     },
     {
-      "id": "c194",
+      "id": "c193",
       "section": 4,
       "sentence_id": "s4.29",
       "sentence": "Malaysia (upper middle income)",
@@ -2331,7 +2319,7 @@
       "meaning": "the developing partner in battery cells and packs"
     },
     {
-      "id": "c195",
+      "id": "c194",
       "section": 4,
       "sentence_id": "s4.29",
       "sentence": "Malaysia (upper middle income)",
@@ -2343,7 +2331,7 @@
       "meaning": "the income group of Malaysia"
     },
     {
-      "id": "c196",
+      "id": "c195",
       "section": 4,
       "sentence_id": "s4.30",
       "sentence": "A share of world supply, a share of world exports and committed investment; corroborated by feasibility, input costs, specialization in the adjacent step and industrial learning",
@@ -2355,7 +2343,7 @@
       "meaning": "the capability anchors of Malaysia's Catch Up in battery cells and packs"
     },
     {
-      "id": "c197",
+      "id": "c196",
       "section": 4,
       "sentence_id": "s4.30",
       "sentence": "A share of world supply, a share of world exports and committed investment; corroborated by feasibility, input costs, specialization in the adjacent step and industrial learning",
@@ -2367,7 +2355,7 @@
       "meaning": "the corroborating evidence of Malaysia's pathway in battery cells and packs"
     },
     {
-      "id": "c198",
+      "id": "c197",
       "section": 4,
       "sentence_id": "s4.31",
       "sentence": "Constraint: committed projects not yet operating.",
@@ -2379,7 +2367,7 @@
       "meaning": "what the data say constrains Malaysia's scale in battery cells and packs (pathway inputs the engine observed below its bars)"
     },
     {
-      "id": "c199",
+      "id": "c198",
       "section": 4,
       "sentence_id": "s4.32",
       "sentence": "Lead with development finance, guarantees, offtake, equity and joint ventures; public support for project preparation and supplier development",
@@ -2391,7 +2379,7 @@
       "meaning": "the development tools for Malaysia in battery cells and packs (by stage and constraint; income-aware)"
     },
     {
-      "id": "c200",
+      "id": "c199",
       "section": 4,
       "sentence_id": "s4.33",
       "sentence": "Diversified supply for a high-need step and new allied capacity where the AIB finds a gap (allies need new capacity in 2 product groups of the step)",
@@ -2403,7 +2391,7 @@
       "meaning": "what the donor gains from the partnership in battery cells and packs"
     },
     {
-      "id": "c201",
+      "id": "c200",
       "section": 4,
       "sentence_id": "s4.33",
       "sentence": "Diversified supply for a high-need step and new allied capacity where the AIB finds a gap (allies need new capacity in 2 product groups of the step)",
@@ -2415,7 +2403,7 @@
       "meaning": "product groups (AIB nodes) of battery cells and packs where allies need new capacity (BUILD)"
     },
     {
-      "id": "c202",
+      "id": "c201",
       "section": 4,
       "sentence_id": "s4.34",
       "sentence": "Factory capacity, skills and export sales of finished equipment",
@@ -2427,7 +2415,7 @@
       "meaning": "what Malaysia builds in battery cells and packs"
     },
     {
-      "id": "c203",
+      "id": "c202",
       "section": 4,
       "sentence_id": "s4.35",
       "sentence": "Battery components: high need and new allied capacity needed",
@@ -2439,7 +2427,7 @@
       "meaning": "the supply-chain step of the partnership (battery components)"
     },
     {
-      "id": "c204",
+      "id": "c203",
       "section": 4,
       "sentence_id": "s4.35",
       "sentence": "Battery components: high need and new allied capacity needed",
@@ -2451,7 +2439,7 @@
       "meaning": "the donor's reasons for more allied capacity in battery components"
     },
     {
-      "id": "c205",
+      "id": "c204",
       "section": 4,
       "sentence_id": "s4.36",
       "sentence": "Indonesia (upper middle income)",
@@ -2463,7 +2451,7 @@
       "meaning": "the developing partner in battery components"
     },
     {
-      "id": "c206",
+      "id": "c205",
       "section": 4,
       "sentence_id": "s4.36",
       "sentence": "Indonesia (upper middle income)",
@@ -2475,7 +2463,7 @@
       "meaning": "the income group of Indonesia"
     },
     {
-      "id": "c207",
+      "id": "c206",
       "section": 4,
       "sentence_id": "s4.37",
       "sentence": "A share of world exports; corroborated by feasibility, input costs, specialization in the adjacent step and industrial learning",
@@ -2487,7 +2475,7 @@
       "meaning": "the capability anchors of Indonesia's Catch Up in battery components"
     },
     {
-      "id": "c208",
+      "id": "c207",
       "section": 4,
       "sentence_id": "s4.37",
       "sentence": "A share of world exports; corroborated by feasibility, input costs, specialization in the adjacent step and industrial learning",
@@ -2499,7 +2487,7 @@
       "meaning": "the corroborating evidence of Indonesia's pathway in battery components"
     },
     {
-      "id": "c209",
+      "id": "c208",
       "section": 4,
       "sentence_id": "s4.38",
       "sentence": "Plant capacity not covered by the data.",
@@ -2511,7 +2499,7 @@
       "meaning": "pathway inputs of Indonesia in battery components that the data do not cover (not stated as constraints)"
     },
     {
-      "id": "c210",
+      "id": "c209",
       "section": 4,
       "sentence_id": "s4.39",
       "sentence": "Lead with development finance, guarantees, offtake, equity and joint ventures; public support for supplier development and technical and vocational skills",
@@ -2523,7 +2511,7 @@
       "meaning": "the development tools for Indonesia in battery components (by stage and constraint; income-aware)"
     },
     {
-      "id": "c211",
+      "id": "c210",
       "section": 4,
       "sentence_id": "s4.40",
       "sentence": "Diversified supply for a high-need step and new allied capacity where the AIB finds a gap (allies need new capacity in 1 product group of the step)",
@@ -2535,7 +2523,7 @@
       "meaning": "what the donor gains from the partnership in battery components"
     },
     {
-      "id": "c212",
+      "id": "c211",
       "section": 4,
       "sentence_id": "s4.40",
       "sentence": "Diversified supply for a high-need step and new allied capacity where the AIB finds a gap (allies need new capacity in 1 product group of the step)",
@@ -2547,7 +2535,7 @@
       "meaning": "product groups (AIB nodes) of battery components where allies need new capacity (BUILD)"
     },
     {
-      "id": "c213",
+      "id": "c212",
       "section": 4,
       "sentence_id": "s4.41",
       "sentence": "A certified supplier base and export sales of components",
@@ -2559,7 +2547,7 @@
       "meaning": "what Indonesia builds in battery components"
     },
     {
-      "id": "c214",
+      "id": "c213",
       "section": 4,
       "sentence_id": "s4.42",
       "sentence": "EV drivetrain components: new allied capacity needed",
@@ -2571,7 +2559,7 @@
       "meaning": "the supply-chain step of the partnership (EV drivetrain components)"
     },
     {
-      "id": "c215",
+      "id": "c214",
       "section": 4,
       "sentence_id": "s4.42",
       "sentence": "EV drivetrain components: new allied capacity needed",
@@ -2583,7 +2571,7 @@
       "meaning": "the donor's reasons for more allied capacity in EV drivetrain components"
     },
     {
-      "id": "c216",
+      "id": "c215",
       "section": 4,
       "sentence_id": "s4.43",
       "sentence": "Thailand (upper middle income)",
@@ -2595,7 +2583,7 @@
       "meaning": "the developing partner in EV drivetrain components"
     },
     {
-      "id": "c217",
+      "id": "c216",
       "section": 4,
       "sentence_id": "s4.43",
       "sentence": "Thailand (upper middle income)",
@@ -2607,7 +2595,7 @@
       "meaning": "the income group of Thailand"
     },
     {
-      "id": "c218",
+      "id": "c217",
       "section": 4,
       "sentence_id": "s4.44",
       "sentence": "A share of world supply and a share of world exports; corroborated by feasibility, input costs, specialization in the adjacent step and industrial learning",
@@ -2619,7 +2607,7 @@
       "meaning": "the capability anchors of Thailand's Catch Up in EV drivetrain components"
     },
     {
-      "id": "c219",
+      "id": "c218",
       "section": 4,
       "sentence_id": "s4.44",
       "sentence": "A share of world supply and a share of world exports; corroborated by feasibility, input costs, specialization in the adjacent step and industrial learning",
@@ -2631,7 +2619,7 @@
       "meaning": "the corroborating evidence of Thailand's pathway in EV drivetrain components"
     },
     {
-      "id": "c220",
+      "id": "c219",
       "section": 4,
       "sentence_id": "s4.45",
       "sentence": "Plant capacity not covered by the data.",
@@ -2643,7 +2631,7 @@
       "meaning": "pathway inputs of Thailand in EV drivetrain components that the data do not cover (not stated as constraints)"
     },
     {
-      "id": "c221",
+      "id": "c220",
       "section": 4,
       "sentence_id": "s4.46",
       "sentence": "Lead with development finance, guarantees, offtake, equity and joint ventures; public support for supplier development and technical and vocational skills",
@@ -2655,7 +2643,7 @@
       "meaning": "the development tools for Thailand in EV drivetrain components (by stage and constraint; income-aware)"
     },
     {
-      "id": "c222",
+      "id": "c221",
       "section": 4,
       "sentence_id": "s4.47",
       "sentence": "New allied capacity where the AIB finds a gap (allies need new capacity in 7 product groups of the step)",
@@ -2667,7 +2655,7 @@
       "meaning": "what the donor gains from the partnership in EV drivetrain components"
     },
     {
-      "id": "c223",
+      "id": "c222",
       "section": 4,
       "sentence_id": "s4.47",
       "sentence": "New allied capacity where the AIB finds a gap (allies need new capacity in 7 product groups of the step)",
@@ -2679,7 +2667,7 @@
       "meaning": "product groups (AIB nodes) of EV drivetrain components where allies need new capacity (BUILD)"
     },
     {
-      "id": "c224",
+      "id": "c223",
       "section": 4,
       "sentence_id": "s4.48",
       "sentence": "A certified supplier base and export sales of components",
@@ -2691,7 +2679,7 @@
       "meaning": "what Thailand builds in EV drivetrain components"
     },
     {
-      "id": "c225",
+      "id": "c224",
       "section": 4,
       "sentence_id": "s4.51",
       "sentence": "Aid is the 2020 to 2024 total; the direct investment position is economy-wide, not tied to the step.",
@@ -2703,7 +2691,7 @@
       "meaning": "the years of the aid data"
     },
     {
-      "id": "c226",
+      "id": "c225",
       "section": 4,
       "sentence_id": "s4.55",
       "sentence": "the Philippines: battery materials refining",
@@ -2715,7 +2703,7 @@
       "meaning": "the developing partner in battery materials refining"
     },
     {
-      "id": "c227",
+      "id": "c226",
       "section": 4,
       "sentence_id": "s4.55",
       "sentence": "the Philippines: battery materials refining",
@@ -2727,7 +2715,7 @@
       "meaning": "the supply-chain step of the partnership (battery materials refining)"
     },
     {
-      "id": "c228",
+      "id": "c227",
       "section": 4,
       "sentence_id": "s4.56",
       "sentence": "$1.3 million of energy, industry and mining aid, none at this step; a direct investment position of $581 million (economy-wide); and no export-credit or lender finance recorded at the step",
@@ -2739,7 +2727,7 @@
       "meaning": "the relationship today between the donor and the Philippines (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
     },
     {
-      "id": "c229",
+      "id": "c228",
       "section": 4,
       "sentence_id": "s4.57",
       "sentence": "Long-term offtake and investment guarantees as the capability scales; the partner's role as Bridge / coordination partner in the Battery Materials & Cells compact; the partner's own deployment demand for the technology (a High or Medium deployment priority)",
@@ -2751,7 +2739,7 @@
       "meaning": "what makes the supply relationship with the Philippines in battery materials refining durable"
     },
     {
-      "id": "c230",
+      "id": "c229",
       "section": 4,
       "sentence_id": "s4.58",
       "sentence": "Viet Nam: rare-earth and wind materials refining",
@@ -2763,7 +2751,7 @@
       "meaning": "the developing partner in rare-earth and wind materials refining"
     },
     {
-      "id": "c231",
+      "id": "c230",
       "section": 4,
       "sentence_id": "s4.58",
       "sentence": "Viet Nam: rare-earth and wind materials refining",
@@ -2775,7 +2763,7 @@
       "meaning": "the supply-chain step of the partnership (rare-earth and wind materials refining)"
     },
     {
-      "id": "c232",
+      "id": "c231",
       "section": 4,
       "sentence_id": "s4.59",
       "sentence": "Under $0.1 million at this step, under stage-wide codes (the technology is not identified) and a direct investment position of $325 million (economy-wide)",
@@ -2787,7 +2775,7 @@
       "meaning": "the relationship today between the donor and Viet Nam (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
     },
     {
-      "id": "c233",
+      "id": "c232",
       "section": 4,
       "sentence_id": "s4.60",
       "sentence": "Long-term offtake and investment guarantees as the capability scales; the partner's role as Scale manufacturer in the Wind & Hydropower Equipment compact; the United Kingdom's own deployment demand for the technology (a High or Medium deployment priority); the partner's own deployment demand for the technology (a High or Medium deployment priority)",
@@ -2799,7 +2787,7 @@
       "meaning": "what makes the supply relationship with Viet Nam in rare-earth and wind materials refining durable"
     },
     {
-      "id": "c234",
+      "id": "c233",
       "section": 4,
       "sentence_id": "s4.61",
       "sentence": "Malaysia: battery cells and packs",
@@ -2811,7 +2799,7 @@
       "meaning": "the developing partner in battery cells and packs"
     },
     {
-      "id": "c235",
+      "id": "c234",
       "section": 4,
       "sentence_id": "s4.61",
       "sentence": "Malaysia: battery cells and packs",
@@ -2823,7 +2811,7 @@
       "meaning": "the supply-chain step of the partnership (battery cells and packs)"
     },
     {
-      "id": "c236",
+      "id": "c235",
       "section": 4,
       "sentence_id": "s4.62",
       "sentence": "$0.2 million at this step, under stage-wide codes (the technology is not identified); a direct investment position of $4,294 million (economy-wide); no factory projects by firms from the United Kingdom recorded in the technology; and no export-credit or lender finance recorded at the step",
@@ -2835,7 +2823,7 @@
       "meaning": "the relationship today between the donor and Malaysia (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
     },
     {
-      "id": "c237",
+      "id": "c236",
       "section": 4,
       "sentence_id": "s4.63",
       "sentence": "Long-term offtake, joint ventures and investment guarantees as the capability scales; the partner's role as Specialized technology supplier in the Battery Materials & Cells compact; the partner's own deployment demand for the technology (a High or Medium deployment priority)",
@@ -2847,7 +2835,7 @@
       "meaning": "what makes the supply relationship with Malaysia in battery cells and packs durable"
     },
     {
-      "id": "c238",
+      "id": "c237",
       "section": 4,
       "sentence_id": "s4.64",
       "sentence": "Indonesia: battery components",
@@ -2859,7 +2847,7 @@
       "meaning": "the developing partner in battery components"
     },
     {
-      "id": "c239",
+      "id": "c238",
       "section": 4,
       "sentence_id": "s4.64",
       "sentence": "Indonesia: battery components",
@@ -2871,7 +2859,7 @@
       "meaning": "the supply-chain step of the partnership (battery components)"
     },
     {
-      "id": "c240",
+      "id": "c239",
       "section": 4,
       "sentence_id": "s4.65",
       "sentence": "$0.4 million at this step, under stage-wide codes (the technology is not identified); a direct investment position of $7,610 million (economy-wide); no factory projects by firms from the United Kingdom recorded in the technology; and no export-credit or lender finance recorded at the step",
@@ -2883,7 +2871,7 @@
       "meaning": "the relationship today between the donor and Indonesia (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
     },
     {
-      "id": "c241",
+      "id": "c240",
       "section": 4,
       "sentence_id": "s4.66",
       "sentence": "Long-term offtake, joint ventures and investment guarantees as the capability scales; the partner's role as Processing anchor in the Battery Materials & Cells compact; the partner's own deployment demand for the technology (a High or Medium deployment priority)",
@@ -2895,7 +2883,7 @@
       "meaning": "what makes the supply relationship with Indonesia in battery components durable"
     },
     {
-      "id": "c242",
+      "id": "c241",
       "section": 4,
       "sentence_id": "s4.67",
       "sentence": "Thailand: EV drivetrain components",
@@ -2907,7 +2895,7 @@
       "meaning": "the developing partner in EV drivetrain components"
     },
     {
-      "id": "c243",
+      "id": "c242",
       "section": 4,
       "sentence_id": "s4.67",
       "sentence": "Thailand: EV drivetrain components",
@@ -2919,7 +2907,7 @@
       "meaning": "the supply-chain step of the partnership (EV drivetrain components)"
     },
     {
-      "id": "c244",
+      "id": "c243",
       "section": 4,
       "sentence_id": "s4.68",
       "sentence": "Under $0.1 million at this step, under stage-wide codes (the technology is not identified); a direct investment position of $2,871 million (economy-wide); and no factory projects by firms from the United Kingdom recorded in the technology",
@@ -2931,7 +2919,7 @@
       "meaning": "the relationship today between the donor and Thailand (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
     },
     {
-      "id": "c245",
+      "id": "c244",
       "section": 4,
       "sentence_id": "s4.69",
       "sentence": "Long-term offtake, joint ventures and investment guarantees as the capability scales; the partner's role as Resource supplier in the Permanent Magnets & Drive Systems compact; the United Kingdom's own deployment demand for the technology (a High or Medium deployment priority); the partner's own deployment demand for the technology (a High or Medium deployment priority)",
@@ -2943,7 +2931,7 @@
       "meaning": "what makes the supply relationship with Thailand in EV drivetrain components durable"
     },
     {
-      "id": "c246",
+      "id": "c245",
       "section": 4,
       "sentence_id": "s4.70",
       "sentence": "EV drivetrain components is a broad strand, with 7 developing economies led by Indonesia and Thailand, all resting on the allied gap alone; battery materials refining has 5, led by the Philippines and Madagascar.",
@@ -2955,7 +2943,7 @@
       "meaning": "developing partners with a credible Catch Up in EV drivetrain components"
     },
     {
-      "id": "c247",
+      "id": "c246",
       "section": 4,
       "sentence_id": "s4.70",
       "sentence": "EV drivetrain components is a broad strand, with 7 developing economies led by Indonesia and Thailand, all resting on the allied gap alone; battery materials refining has 5, led by the Philippines and Madagascar.",
@@ -2967,7 +2955,7 @@
       "meaning": "the first-ranked developing partners in EV drivetrain components"
     },
     {
-      "id": "c248",
+      "id": "c247",
       "section": 4,
       "sentence_id": "s4.70",
       "sentence": "EV drivetrain components is a broad strand, with 7 developing economies led by Indonesia and Thailand, all resting on the allied gap alone; battery materials refining has 5, led by the Philippines and Madagascar.",
@@ -2979,7 +2967,7 @@
       "meaning": "developing partners with a credible Catch Up in battery materials refining"
     },
     {
-      "id": "c249",
+      "id": "c248",
       "section": 4,
       "sentence_id": "s4.70",
       "sentence": "EV drivetrain components is a broad strand, with 7 developing economies led by Indonesia and Thailand, all resting on the allied gap alone; battery materials refining has 5, led by the Philippines and Madagascar.",
@@ -2991,7 +2979,7 @@
       "meaning": "the first-ranked developing partners in battery materials refining"
     },
     {
-      "id": "c250",
+      "id": "c249",
       "section": 4,
       "sentence_id": "s4.71",
       "sentence": "For battery mineral mining; coal-plant equipment; EV mineral mining; rare-earth and battery-metal refining; gas production; and oil production: No credible development-led supply solution identified.",
@@ -3003,7 +2991,7 @@
       "meaning": "the donor's Partner and Secure steps for which no developing partner passes the tests"
     },
     {
-      "id": "c251",
+      "id": "c250",
       "section": 4,
       "sentence_id": "s4.72",
       "sentence": "In rare-earth refining, Malaysia and Thailand host new capacity in the AIB, a commercial route; the other candidates rest on battery-metal capacity data or a thin anchor.",
@@ -3015,7 +3003,7 @@
       "meaning": "developing partners that already host new capacity in rare-earth and battery-metal refining in the AIB (the commercial route)"
     },
     {
-      "id": "c252",
+      "id": "c251",
       "section": 4,
       "sentence_id": "s4.73",
       "sentence": "Another 34 pairs are commercial, where trade, offtake and investment fit better than aid.",
@@ -3027,7 +3015,7 @@
       "meaning": "pairs on the commercial route (the partner already hosts the step's new capacity in the AIB, or Preserves it)"
     },
     {
-      "id": "c253",
+      "id": "c252",
       "section": 4,
       "sentence_id": "s4.75",
       "sentence": "Of the partners, 7 receive British aid at the step, only under stage-wide codes; 6 receive it at other steps and 3 at no supply-chain step.",
@@ -3039,7 +3027,7 @@
       "meaning": "development partners whose aid from the donor at the step is under stage-wide codes only (the technology is not identified)"
     },
     {
-      "id": "c254",
+      "id": "c253",
       "section": 4,
       "sentence_id": "s4.75",
       "sentence": "Of the partners, 7 receive British aid at the step, only under stage-wide codes; 6 receive it at other steps and 3 at no supply-chain step.",
@@ -3051,7 +3039,7 @@
       "meaning": "development partners whose aid from the donor sits at other steps only"
     },
     {
-      "id": "c255",
+      "id": "c254",
       "section": 4,
       "sentence_id": "s4.75",
       "sentence": "Of the partners, 7 receive British aid at the step, only under stage-wide codes; 6 receive it at other steps and 3 at no supply-chain step.",
@@ -3063,7 +3051,7 @@
       "meaning": "development partners with no aid from the donor recorded at any supply-chain step (energy, industry and mining purpose codes only)"
     },
     {
-      "id": "c256",
+      "id": "c255",
       "section": 4,
       "sentence_id": "s4.76",
       "sentence": "The largest recipient of energy, industry and mining aid, Ukraine ($132 million over 2020 to 2024), has a Catch Up case in EV drivetrain components on a single supply-share anchor, but none of that aid sits at the step.",
@@ -3075,7 +3063,7 @@
       "meaning": "the donor's largest recipient of energy, industry and mining aid"
     },
     {
-      "id": "c257",
+      "id": "c256",
       "section": 4,
       "sentence_id": "s4.76",
       "sentence": "The largest recipient of energy, industry and mining aid, Ukraine ($132 million over 2020 to 2024), has a Catch Up case in EV drivetrain components on a single supply-share anchor, but none of that aid sits at the step.",
@@ -3087,7 +3075,7 @@
       "meaning": "the donor's energy, industry and mining aid to its largest recipient, 2020-2024"
     },
     {
-      "id": "c258",
+      "id": "c257",
       "section": 4,
       "sentence_id": "s4.76",
       "sentence": "The largest recipient of energy, industry and mining aid, Ukraine ($132 million over 2020 to 2024), has a Catch Up case in EV drivetrain components on a single supply-share anchor, but none of that aid sits at the step.",
@@ -3099,7 +3087,7 @@
       "meaning": "the years of the aid data"
     },
     {
-      "id": "c259",
+      "id": "c258",
       "section": 4,
       "sentence_id": "s4.76",
       "sentence": "The largest recipient of energy, industry and mining aid, Ukraine ($132 million over 2020 to 2024), has a Catch Up case in EV drivetrain components on a single supply-share anchor, but none of that aid sits at the step.",
@@ -3111,7 +3099,7 @@
       "meaning": "the supply-chain step"
     },
     {
-      "id": "c260",
+      "id": "c259",
       "section": 5,
       "sentence_id": "s5.2",
       "sentence": "EV adoption and charging is the one High priority, with strong security and demand cases.",
@@ -3123,7 +3111,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c261",
+      "id": "c260",
       "section": 5,
       "sentence_id": "s5.2",
       "sentence": "EV adoption and charging is the one High priority, with strong security and demand cases.",
@@ -3135,7 +3123,7 @@
       "meaning": "the strong cases for deploying more of EV adoption and charging"
     },
     {
-      "id": "c262",
+      "id": "c261",
       "section": 5,
       "sentence_id": "s5.3",
       "sentence": "Wind power, solar power, nuclear power and geothermal are Medium on a strong security case; on the national clean-energy outlook the climate case for wind and solar is not strong.",
@@ -3147,7 +3135,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c263",
+      "id": "c262",
       "section": 5,
       "sentence_id": "s5.3",
       "sentence": "Wind power, solar power, nuclear power and geothermal are Medium on a strong security case; on the national clean-energy outlook the climate case for wind and solar is not strong.",
@@ -3159,7 +3147,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c264",
+      "id": "c263",
       "section": 5,
       "sentence_id": "s5.4",
       "sentence": "The renewables target of 153 GW by 2030 compares with 64 GW installed in 2025, a shortfall of about 69 GW at the recent build rate.",
@@ -3171,7 +3159,7 @@
       "meaning": "national renewables target, GW"
     },
     {
-      "id": "c265",
+      "id": "c264",
       "section": 5,
       "sentence_id": "s5.4",
       "sentence": "The renewables target of 153 GW by 2030 compares with 64 GW installed in 2025, a shortfall of about 69 GW at the recent build rate.",
@@ -3183,7 +3171,7 @@
       "meaning": "the year of the national renewables target"
     },
     {
-      "id": "c266",
+      "id": "c265",
       "section": 5,
       "sentence_id": "s5.4",
       "sentence": "The renewables target of 153 GW by 2030 compares with 64 GW installed in 2025, a shortfall of about 69 GW at the recent build rate.",
@@ -3195,7 +3183,7 @@
       "meaning": "renewable capacity installed in 2025, GW"
     },
     {
-      "id": "c267",
+      "id": "c266",
       "section": 5,
       "sentence_id": "s5.4",
       "sentence": "The renewables target of 153 GW by 2030 compares with 64 GW installed in 2025, a shortfall of about 69 GW at the recent build rate.",
@@ -3207,7 +3195,7 @@
       "meaning": "the year of the installed capacity"
     },
     {
-      "id": "c268",
+      "id": "c267",
       "section": 5,
       "sentence_id": "s5.4",
       "sentence": "The renewables target of 153 GW by 2030 compares with 64 GW installed in 2025, a shortfall of about 69 GW at the recent build rate.",
@@ -3219,7 +3207,7 @@
       "meaning": "projected shortfall against the target at the recent build rate by 2030, GW"
     },
     {
-      "id": "c269",
+      "id": "c268",
       "section": 5,
       "sentence_id": "s5.5",
       "sentence": "Between 2020 and 2025, wind grew from 24.5 to 33.4 GW and storage from 1.5 to 9.0 GW.",
@@ -3231,7 +3219,7 @@
       "meaning": "the first and last years of the observed deployment of wind power"
     },
     {
-      "id": "c270",
+      "id": "c269",
       "section": 5,
       "sentence_id": "s5.5",
       "sentence": "Between 2020 and 2025, wind grew from 24.5 to 33.4 GW and storage from 1.5 to 9.0 GW.",
@@ -3243,7 +3231,7 @@
       "meaning": "observed deployment of wind power"
     },
     {
-      "id": "c271",
+      "id": "c270",
       "section": 5,
       "sentence_id": "s5.5",
       "sentence": "Between 2020 and 2025, wind grew from 24.5 to 33.4 GW and storage from 1.5 to 9.0 GW.",
@@ -3255,7 +3243,7 @@
       "meaning": "observed deployment of battery storage"
     },
     {
-      "id": "c272",
+      "id": "c271",
       "section": 5,
       "sentence_id": "s5.8",
       "sentence": "Battery storage (69) and grid networks (64) have a high deployment need but a Low priority: their demand case is weak, and their climate case, which follows the strongest of solar and wind, is not strong.",
@@ -3267,7 +3255,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c273",
+      "id": "c272",
       "section": 5,
       "sentence_id": "s5.8",
       "sentence": "Battery storage (69) and grid networks (64) have a high deployment need but a Low priority: their demand case is weak, and their climate case, which follows the strongest of solar and wind, is not strong.",
@@ -3279,7 +3267,7 @@
       "meaning": "deployment need of battery storage (0-100; context for the deployment priority)"
     },
     {
-      "id": "c274",
+      "id": "c273",
       "section": 5,
       "sentence_id": "s5.8",
       "sentence": "Battery storage (69) and grid networks (64) have a high deployment need but a Low priority: their demand case is weak, and their climate case, which follows the strongest of solar and wind, is not strong.",
@@ -3291,7 +3279,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c275",
+      "id": "c274",
       "section": 5,
       "sentence_id": "s5.8",
       "sentence": "Battery storage (69) and grid networks (64) have a high deployment need but a Low priority: their demand case is weak, and their climate case, which follows the strongest of solar and wind, is not strong.",
@@ -3303,7 +3291,7 @@
       "meaning": "deployment need of grid networks (0-100; context for the deployment priority)"
     },
     {
-      "id": "c276",
+      "id": "c275",
       "section": 6,
       "sentence_id": "s6.7",
       "sentence": "Battery materials refining",
@@ -3315,7 +3303,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c277",
+      "id": "c276",
       "section": 6,
       "sentence_id": "s6.8",
       "sentence": "Secure",
@@ -3327,7 +3315,7 @@
       "meaning": "the strategic choice for battery materials refining"
     },
     {
-      "id": "c278",
+      "id": "c277",
       "section": 6,
       "sentence_id": "s6.9",
       "sentence": "Needs more attention",
@@ -3339,7 +3327,7 @@
       "meaning": "policy alignment of battery materials refining"
     },
     {
-      "id": "c279",
+      "id": "c278",
       "section": 6,
       "sentence_id": "s6.10",
       "sentence": "Vulnerability without enough policy attention",
@@ -3351,7 +3339,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for battery materials refining means"
     },
     {
-      "id": "c280",
+      "id": "c279",
       "section": 6,
       "sentence_id": "s6.11",
       "sentence": "Oil production",
@@ -3363,7 +3351,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c281",
+      "id": "c280",
       "section": 6,
       "sentence_id": "s6.12",
       "sentence": "Secure",
@@ -3375,7 +3363,7 @@
       "meaning": "the strategic choice for oil production"
     },
     {
-      "id": "c282",
+      "id": "c281",
       "section": 6,
       "sentence_id": "s6.13",
       "sentence": "Needs more attention",
@@ -3387,7 +3375,7 @@
       "meaning": "policy alignment of oil production"
     },
     {
-      "id": "c283",
+      "id": "c282",
       "section": 6,
       "sentence_id": "s6.14",
       "sentence": "Vulnerability without enough policy attention",
@@ -3399,7 +3387,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for oil production means"
     },
     {
-      "id": "c284",
+      "id": "c283",
       "section": 6,
       "sentence_id": "s6.15",
       "sentence": "Gas production",
@@ -3411,7 +3399,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c285",
+      "id": "c284",
       "section": 6,
       "sentence_id": "s6.16",
       "sentence": "Secure",
@@ -3423,7 +3411,7 @@
       "meaning": "the strategic choice for gas production"
     },
     {
-      "id": "c286",
+      "id": "c285",
       "section": 6,
       "sentence_id": "s6.17",
       "sentence": "Needs more attention",
@@ -3435,7 +3423,7 @@
       "meaning": "policy alignment of gas production"
     },
     {
-      "id": "c287",
+      "id": "c286",
       "section": 6,
       "sentence_id": "s6.18",
       "sentence": "Vulnerability without enough policy attention",
@@ -3447,7 +3435,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for gas production means"
     },
     {
-      "id": "c288",
+      "id": "c287",
       "section": 6,
       "sentence_id": "s6.19",
       "sentence": "EV mineral mining",
@@ -3459,7 +3447,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c289",
+      "id": "c288",
       "section": 6,
       "sentence_id": "s6.20",
       "sentence": "Partner",
@@ -3471,7 +3459,7 @@
       "meaning": "the strategic choice for EV mineral mining"
     },
     {
-      "id": "c290",
+      "id": "c289",
       "section": 6,
       "sentence_id": "s6.21",
       "sentence": "Protection or localization in the top third",
@@ -3483,7 +3471,7 @@
       "meaning": "the policy-alignment note of EV mineral mining"
     },
     {
-      "id": "c291",
+      "id": "c290",
       "section": 6,
       "sentence_id": "s6.22",
       "sentence": "Domestic duplication where trusted specialization is the answer",
@@ -3495,7 +3483,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for EV mineral mining means"
     },
     {
-      "id": "c292",
+      "id": "c291",
       "section": 6,
       "sentence_id": "s6.23",
       "sentence": "Wind power",
@@ -3507,7 +3495,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c293",
+      "id": "c292",
       "section": 6,
       "sentence_id": "s6.24",
       "sentence": "Medium deployment priority",
@@ -3519,7 +3507,7 @@
       "meaning": "the strategic choice for wind power"
     },
     {
-      "id": "c294",
+      "id": "c293",
       "section": 6,
       "sentence_id": "s6.25",
       "sentence": "Deployment policy below the middle",
@@ -3531,7 +3519,7 @@
       "meaning": "the policy-alignment note of wind power"
     },
     {
-      "id": "c295",
+      "id": "c294",
       "section": 6,
       "sentence_id": "s6.26",
       "sentence": "Deployment needed faster than policy supports",
@@ -3543,7 +3531,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for wind power means"
     },
     {
-      "id": "c296",
+      "id": "c295",
       "section": 6,
       "sentence_id": "s6.27",
       "sentence": "Solar power",
@@ -3555,7 +3543,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c297",
+      "id": "c296",
       "section": 6,
       "sentence_id": "s6.28",
       "sentence": "Medium deployment priority",
@@ -3567,7 +3555,7 @@
       "meaning": "the strategic choice for solar power"
     },
     {
-      "id": "c298",
+      "id": "c297",
       "section": 6,
       "sentence_id": "s6.29",
       "sentence": "Deployment policy below the middle",
@@ -3579,7 +3567,7 @@
       "meaning": "the policy-alignment note of solar power"
     },
     {
-      "id": "c299",
+      "id": "c298",
       "section": 6,
       "sentence_id": "s6.30",
       "sentence": "Deployment needed faster than policy supports",
@@ -3591,7 +3579,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for solar power means"
     },
     {
-      "id": "c300",
+      "id": "c299",
       "section": 6,
       "sentence_id": "s6.31",
       "sentence": "Geothermal power and heat",
@@ -3603,7 +3591,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c301",
+      "id": "c300",
       "section": 6,
       "sentence_id": "s6.32",
       "sentence": "Medium deployment priority",
@@ -3615,7 +3603,7 @@
       "meaning": "the strategic choice for geothermal power and heat"
     },
     {
-      "id": "c302",
+      "id": "c301",
       "section": 6,
       "sentence_id": "s6.33",
       "sentence": "Deployment policy below the middle",
@@ -3627,7 +3615,7 @@
       "meaning": "the policy-alignment note of geothermal power and heat"
     },
     {
-      "id": "c303",
+      "id": "c302",
       "section": 6,
       "sentence_id": "s6.34",
       "sentence": "Deployment needed faster than policy supports",
@@ -3639,7 +3627,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for geothermal power and heat means"
     },
     {
-      "id": "c304",
+      "id": "c303",
       "section": 6,
       "sentence_id": "s6.35",
       "sentence": "Wafers and PV cells",
@@ -3651,7 +3639,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c305",
+      "id": "c304",
       "section": 6,
       "sentence_id": "s6.36",
       "sentence": "Watch",
@@ -3663,7 +3651,7 @@
       "meaning": "the strategic choice for wafers and PV cells"
     },
     {
-      "id": "c306",
+      "id": "c305",
       "section": 6,
       "sentence_id": "s6.37",
       "sentence": "Heavy protection or localization",
@@ -3675,7 +3663,7 @@
       "meaning": "the policy-alignment note of wafers and PV cells"
     },
     {
-      "id": "c307",
+      "id": "c306",
       "section": 6,
       "sentence_id": "s6.38",
       "sentence": "Localizing what is not a domestic priority",
@@ -3687,7 +3675,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for wafers and PV cells means"
     },
     {
-      "id": "c308",
+      "id": "c307",
       "section": 6,
       "sentence_id": "s6.39",
       "sentence": "Grid metals refining",
@@ -3699,7 +3687,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c309",
+      "id": "c308",
       "section": 6,
       "sentence_id": "s6.40",
       "sentence": "Watch",
@@ -3711,7 +3699,7 @@
       "meaning": "the strategic choice for grid metals refining"
     },
     {
-      "id": "c310",
+      "id": "c309",
       "section": 6,
       "sentence_id": "s6.41",
       "sentence": "Heavy protection or localization",
@@ -3723,7 +3711,7 @@
       "meaning": "the policy-alignment note of grid metals refining"
     },
     {
-      "id": "c311",
+      "id": "c310",
       "section": 6,
       "sentence_id": "s6.42",
       "sentence": "Localizing what is not a domestic priority",
@@ -3735,7 +3723,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for grid metals refining means"
     },
     {
-      "id": "c312",
+      "id": "c311",
       "section": 6,
       "sentence_id": "s6.43",
       "sentence": "Oil refining",
@@ -3747,7 +3735,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c313",
+      "id": "c312",
       "section": 6,
       "sentence_id": "s6.44",
       "sentence": "Watch",
@@ -3759,7 +3747,7 @@
       "meaning": "the strategic choice for oil refining"
     },
     {
-      "id": "c314",
+      "id": "c313",
       "section": 6,
       "sentence_id": "s6.45",
       "sentence": "Heavy protection or localization",
@@ -3771,7 +3759,7 @@
       "meaning": "the policy-alignment note of oil refining"
     },
     {
-      "id": "c315",
+      "id": "c314",
       "section": 6,
       "sentence_id": "s6.46",
       "sentence": "Localizing what is not a domestic priority",
@@ -3783,7 +3771,7 @@
       "meaning": "what the mismatch between the choice and recorded policy for oil refining means"
     },
     {
-      "id": "c316",
+      "id": "c315",
       "section": 6,
       "sentence_id": "s6.48",
       "sentence": "First, gas and oil supply are Secure but rank low among the country's recorded measures (19 and 14).",
@@ -3795,7 +3783,7 @@
       "meaning": "observed policy priority of gas production (0-100, within the country)"
     },
     {
-      "id": "c317",
+      "id": "c316",
       "section": 6,
       "sentence_id": "s6.48",
       "sentence": "First, gas and oil supply are Secure but rank low among the country's recorded measures (19 and 14).",
@@ -3807,7 +3795,7 @@
       "meaning": "observed policy priority of oil production (0-100, within the country)"
     },
     {
-      "id": "c318",
+      "id": "c317",
       "section": 6,
       "sentence_id": "s6.52",
       "sentence": "In grid metals refining (96), the data cannot tell whether the measures target electrical steel, a Partner layer, or the wider basket.",
@@ -3819,7 +3807,7 @@
       "meaning": "observed protection of grid metals refining (0-100, within the country)"
     },
     {
-      "id": "c319",
+      "id": "c318",
       "section": 7,
       "sentence_id": "s7.3",
       "sentence": "Gas and oil are Secure for resilience: they are essential and imported, and supply takes one to three years to rebuild.",
@@ -3831,7 +3819,7 @@
       "meaning": "time to rebuild supply of oil production"
     },
     {
-      "id": "c320",
+      "id": "c319",
       "section": 7,
       "sentence_id": "s7.4",
       "sentence": "Size stocks to that time, sign long-term and capacity-reservation contracts with trusted suppliers such as the United States, Australia and Canada for gas and Canada, the United States and Norway for oil, and stress-test the loss of the largest supplier.",
@@ -3843,7 +3831,7 @@
       "meaning": "trusted partners recommended for gas production, best placed first"
     },
     {
-      "id": "c321",
+      "id": "c320",
       "section": 7,
       "sentence_id": "s7.4",
       "sentence": "Size stocks to that time, sign long-term and capacity-reservation contracts with trusted suppliers such as the United States, Australia and Canada for gas and Canada, the United States and Norway for oil, and stress-test the loss of the largest supplier.",
@@ -3855,7 +3843,7 @@
       "meaning": "trusted partners recommended for oil production, best placed first"
     },
     {
-      "id": "c322",
+      "id": "c321",
       "section": 7,
       "sentence_id": "s7.5",
       "sentence": "Partner evidence is weak, so test the terms.",
@@ -3867,7 +3855,7 @@
       "meaning": "evidence behind the partner recommendation for gas production"
     },
     {
-      "id": "c323",
+      "id": "c322",
       "section": 7,
       "sentence_id": "s7.8",
       "sentence": "Add trusted separation, metal and magnet capacity with allies such as Japan, Australia and the United States through co-investment and offtake, and at home only where announced projects can qualify.",
@@ -3879,7 +3867,7 @@
       "meaning": "trusted partners recommended for rare-earth and battery-metal refining, best placed first"
     },
     {
-      "id": "c324",
+      "id": "c323",
       "section": 7,
       "sentence_id": "s7.10",
       "sentence": "Do the same for lithium chemicals and graphite with refiners such as South Korea, Canada and Finland.",
@@ -3891,7 +3879,7 @@
       "meaning": "trusted partners recommended for battery materials refining, best placed first"
     },
     {
-      "id": "c325",
+      "id": "c324",
       "section": 7,
       "sentence_id": "s7.11",
       "sentence": "No developing partner qualifies in this step; Malaysia and Thailand host new capacity on commercial terms.",
@@ -3903,7 +3891,7 @@
       "meaning": "developing partners that already host new capacity in rare-earth and battery-metal refining in the AIB (the commercial route)"
     },
     {
-      "id": "c326",
+      "id": "c325",
       "section": 7,
       "sentence_id": "s7.15",
       "sentence": "Until the announced cell plants qualify, source cells through offtake and co-investment, including with the battery compact's maker, South Korea.",
@@ -3915,7 +3903,7 @@
       "meaning": "the other core countries of Battery Materials & Cells that manufacture its components and systems"
     },
     {
-      "id": "c327",
+      "id": "c326",
       "section": 7,
       "sentence_id": "s7.19",
       "sentence": "Meet that need through co-investment and joint ventures that transfer capability with the nuclear compact's makers, the United States, Sweden and France, rather than a domestic build alone.",
@@ -3927,7 +3915,7 @@
       "meaning": "the other core countries of Nuclear Fuel & Reactor Systems that manufacture its components and systems"
     },
     {
-      "id": "c328",
+      "id": "c327",
       "section": 7,
       "sentence_id": "s7.23",
       "sentence": "Start with Malaysia in battery cells and packs, through development finance, guarantees and offtake.",
@@ -3939,7 +3927,7 @@
       "meaning": "the developing partner in battery cells and packs"
     },
     {
-      "id": "c329",
+      "id": "c328",
       "section": 7,
       "sentence_id": "s7.23",
       "sentence": "Start with Malaysia in battery cells and packs, through development finance, guarantees and offtake.",
@@ -3951,7 +3939,7 @@
       "meaning": "the supply-chain step of the partnership (battery cells and packs)"
     },
     {
-      "id": "c330",
+      "id": "c329",
       "section": 7,
       "sentence_id": "s7.24",
       "sentence": "Prepare the Philippines in battery materials refining and Viet Nam in rare-earth and wind materials refining over a longer horizon, with project preparation, infrastructure and skills.",
@@ -3963,7 +3951,7 @@
       "meaning": "the developing partner in battery materials refining"
     },
     {
-      "id": "c331",
+      "id": "c330",
       "section": 7,
       "sentence_id": "s7.24",
       "sentence": "Prepare the Philippines in battery materials refining and Viet Nam in rare-earth and wind materials refining over a longer horizon, with project preparation, infrastructure and skills.",
@@ -3975,7 +3963,7 @@
       "meaning": "the supply-chain step of the partnership (battery materials refining)"
     },
     {
-      "id": "c332",
+      "id": "c331",
       "section": 7,
       "sentence_id": "s7.24",
       "sentence": "Prepare the Philippines in battery materials refining and Viet Nam in rare-earth and wind materials refining over a longer horizon, with project preparation, infrastructure and skills.",
@@ -3987,7 +3975,7 @@
       "meaning": "the developing partner in rare-earth and wind materials refining"
     },
     {
-      "id": "c333",
+      "id": "c332",
       "section": 7,
       "sentence_id": "s7.24",
       "sentence": "Prepare the Philippines in battery materials refining and Viet Nam in rare-earth and wind materials refining over a longer horizon, with project preparation, infrastructure and skills.",
@@ -3999,7 +3987,7 @@
       "meaning": "the supply-chain step of the partnership (rare-earth and wind materials refining)"
     },
     {
-      "id": "c334",
+      "id": "c333",
       "section": 7,
       "sentence_id": "s7.28",
       "sentence": "Deploy faster through infrastructure, permitting and procurement, buying from trusted suppliers such as the wind compact's makers, India, Germany and Denmark.",
@@ -4011,19 +3999,19 @@
       "meaning": "the other core countries of Wind & Hydropower Equipment that manufacture its components and systems"
     },
     {
-      "id": "c335",
+      "id": "c334",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
     {
-      "id": "c336",
+      "id": "c335",
       "section": 0,
       "sentence_id": "a.7",
       "sentence": "Preserve where Competitive Position is in the top quarter (75) and either Strategic Industrial Value (bar 60) or supply-chain need (bar 67) is high;",
@@ -4035,7 +4023,7 @@
       "meaning": "the bar of a top-quarter Competitive Position (0-100)"
     },
     {
-      "id": "c337",
+      "id": "c336",
       "section": 0,
       "sentence_id": "a.7",
       "sentence": "Preserve where Competitive Position is in the top quarter (75) and either Strategic Industrial Value (bar 60) or supply-chain need (bar 67) is high;",
@@ -4047,7 +4035,7 @@
       "meaning": "the bar of high Strategic Industrial Value (0-100)"
     },
     {
-      "id": "c338",
+      "id": "c337",
       "section": 0,
       "sentence_id": "a.7",
       "sentence": "Preserve where Competitive Position is in the top quarter (75) and either Strategic Industrial Value (bar 60) or supply-chain need (bar 67) is high;",
@@ -4059,7 +4047,7 @@
       "meaning": "the bar of high supply-chain need (0-100)"
     },
     {
-      "id": "c339",
+      "id": "c338",
       "section": 0,
       "sentence_id": "a.17",
       "sentence": "3 steps are review cases.",
@@ -4071,7 +4059,7 @@
       "meaning": "steps whose call is a review case (insufficient evidence for a headline)"
     },
     {
-      "id": "c340",
+      "id": "c339",
       "section": 0,
       "sentence_id": "a.21",
       "sentence": "Clean hydrogen production and use",
@@ -4083,7 +4071,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c341",
+      "id": "c340",
       "section": 0,
       "sentence_id": "a.22",
       "sentence": "Medium deployment priority",
@@ -4095,7 +4083,7 @@
       "meaning": "the strategic choice for clean hydrogen production and use"
     },
     {
-      "id": "c342",
+      "id": "c341",
       "section": 0,
       "sentence_id": "a.23",
       "sentence": "A single indicator of low confidence",
@@ -4107,7 +4095,7 @@
       "meaning": "why the call on clean hydrogen production and use is a review case (insufficient evidence for a headline)"
     },
     {
-      "id": "c343",
+      "id": "c342",
       "section": 0,
       "sentence_id": "a.24",
       "sentence": "Oil use",
@@ -4119,7 +4107,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c344",
+      "id": "c343",
       "section": 0,
       "sentence_id": "a.25",
       "sentence": "Low deployment priority",
@@ -4131,7 +4119,7 @@
       "meaning": "the strategic choice for oil use"
     },
     {
-      "id": "c345",
+      "id": "c344",
       "section": 0,
       "sentence_id": "a.26",
       "sentence": "A single indicator of low confidence",
@@ -4143,7 +4131,7 @@
       "meaning": "why the call on oil use is a review case (insufficient evidence for a headline)"
     },
     {
-      "id": "c346",
+      "id": "c345",
       "section": 0,
       "sentence_id": "a.27",
       "sentence": "Waste-oil recovery",
@@ -4155,7 +4143,7 @@
       "meaning": "the supply-chain step's name"
     },
     {
-      "id": "c347",
+      "id": "c346",
       "section": 0,
       "sentence_id": "a.28",
       "sentence": "Partner",
@@ -4167,7 +4155,7 @@
       "meaning": "the strategic choice for waste-oil recovery"
     },
     {
-      "id": "c348",
+      "id": "c347",
       "section": 0,
       "sentence_id": "a.29",
       "sentence": "Low confidence",
@@ -4179,10 +4167,22 @@
       "meaning": "why the call on waste-oil recovery is a review case (insufficient evidence for a headline)"
     },
     {
+      "id": "c348",
+      "section": 0,
+      "sentence_id": "a.31",
+      "sentence": "In rare-earth and battery-metal refining allied supply falls short: in graphite, where China's hold is strongest, trusted suppliers hold only 4% of world refining.",
+      "path": "cells.electric-vehicles-refining.coercive_top",
+      "filter": null,
+      "v": "CHN",
+      "d": "China",
+      "source": ["comtrade_matrix"],
+      "meaning": "largest potentially coercive supplier of rare-earth and battery-metal refining"
+    },
+    {
       "id": "c349",
       "section": 0,
       "sentence_id": "a.31",
-      "sentence": "The AIB status \"allied supply covers the need\" for rare-earth and battery-metal refining describes the allied analysis, not ample trusted supply: trusted suppliers hold 4% of world supply.",
+      "sentence": "In rare-earth and battery-metal refining allied supply falls short: in graphite, where China's hold is strongest, trusted suppliers hold only 4% of world refining.",
       "path": "cells.electric-vehicles-refining.trusted_share",
       "filter": null,
       "v": 0.0404,
@@ -13098,11 +13098,11 @@
       "id": "c1092",
       "section": 0,
       "sentence_id": "a.809",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.batteries-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers battery mineral mining"
     },
@@ -13278,11 +13278,11 @@
       "id": "c1107",
       "section": 0,
       "sentence_id": "a.824",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.electric-vehicles-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers EV mineral mining"
     },
@@ -13986,11 +13986,11 @@
       "id": "c1166",
       "section": 0,
       "sentence_id": "a.893",
-      "sentence": "16 December 2026",
+      "sentence": "23 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -15116,7 +15116,7 @@
       "id": "s3.44",
       "section": 3,
       "kind": "p",
-      "text": "In magnets the AIB finds that allied supply covers the need, though trusted suppliers hold only 4% of world refining supply."
+      "text": "In magnets allied supply also falls short."
     },
     {
       "id": "s4.1",
@@ -16148,7 +16148,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -16322,7 +16322,7 @@
       "id": "a.31",
       "section": 0,
       "kind": "p",
-      "text": "The AIB status \"allied supply covers the need\" for rare-earth and battery-metal refining describes the allied analysis, not ample trusted supply: trusted suppliers hold 4% of world supply."
+      "text": "In rare-earth and battery-metal refining allied supply falls short: in graphite, where China's hold is strongest, trusted suppliers hold only 4% of world refining."
     },
     {
       "id": "a.32",
@@ -20990,7 +20990,7 @@
       "id": "a.809",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.810",
@@ -21080,7 +21080,7 @@
       "id": "a.824",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.825",
@@ -21494,7 +21494,7 @@
       "id": "a.893",
       "section": 0,
       "kind": "gtd",
-      "text": "16 December 2026"
+      "text": "23 December 2026"
     },
     {
       "id": "a.894",

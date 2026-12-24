@@ -6,9 +6,8 @@
 #   fiscal        federal present value, by instrument
 # They are never added into one score.
 
-#   off: options a case takes out because they would count the same supply twice
-ni_portfolio_options <- function(iv, options, plants = NULL, off = NULL) {
-  iv <- iv[!iv$intervention_id %in% unlist(off), ]; id <- iv$intervention_id; if (!is.null(plants)) return(id[grepl("_COMMITTED_", id) | id %in% unlist(plants)]); keep <- grepl("_COMMITTED_|^MARKET_", id)
+ni_portfolio_options <- function(iv, options, plants = NULL) {
+  id <- iv$intervention_id; if (!is.null(plants)) return(id[grepl("_COMMITTED_", id) | id %in% unlist(plants)]); keep <- grepl("_COMMITTED_|^MARKET_", id)
   id[switch(options, all = rep(TRUE, length(id)), us_build = keep | iv$delivery == "domestic", us_and_stockpile = keep | iv$delivery %in% c("domestic", "stockpile"),
             allied_and_stockpile = keep | iv$delivery %in% c("sourcing", "partner", "stockpile"), stop("unknown options: ", options))]
 }

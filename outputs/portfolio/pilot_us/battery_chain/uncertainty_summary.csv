@@ -1,14 +1,14 @@
 "regime","scenario","metric","p05","p50","p95","n_ok","n_infeasible","n_time_limited","n_failed"
-"none","CELLS80_2035","fiscal_pv",10280.0957150669,22150.5616180829,35350.491503201,68,32,0,0
-"none","CELLS80_2035","coverage_min",,,,68,32,0,0
-"none","CELLS80_2035","transition_potential_mt",7.89018595148673,19.8201298080671,43.6610148615874,68,32,0,0
-"none","CELLS80_2035","trade_buyer_cost_pv_usd_m",0,0,0,68,32,0,0
-"none","CELLS80_2035","trade_revenue_pv_usd_m",0,0,0,68,32,0,0
-"none","CELLS80_2035","trade_gwh_lost_2035",0,0,0,68,32,0,0
-"none","CELLS80_2035","trade_deployment_emissions_mt_2035",0,0,0,68,32,0,0
-"none","CELLS50_2035","fiscal_pv",1802.62867078076,4933.33748426,18722.2225406696,100,0,0,0
+"none","CELLS80_2035","fiscal_pv",10581.2152348924,23452.7280162635,33871.8366871927,66,34,0,0
+"none","CELLS80_2035","coverage_min",,,,66,34,0,0
+"none","CELLS80_2035","transition_potential_mt",8.14790383166481,23.9059453018402,44.7644231938024,66,34,0,0
+"none","CELLS80_2035","trade_buyer_cost_pv_usd_m",0,0,0,66,34,0,0
+"none","CELLS80_2035","trade_revenue_pv_usd_m",0,0,0,66,34,0,0
+"none","CELLS80_2035","trade_gwh_lost_2035",0,0,0,66,34,0,0
+"none","CELLS80_2035","trade_deployment_emissions_mt_2035",0,0,0,66,34,0,0
+"none","CELLS50_2035","fiscal_pv",1802.62867078076,5202.1478141998,19371.4473881624,100,0,0,0
 "none","CELLS50_2035","coverage_min",,,,100,0,0,0
-"none","CELLS50_2035","transition_potential_mt",1.60428055579009,8.6988844174957,18.299934488178,100,0,0,0
+"none","CELLS50_2035","transition_potential_mt",1.60115935976449,7.79727382027206,22.982122694495,100,0,0,0
 "none","CELLS50_2035","trade_buyer_cost_pv_usd_m",0,0,0,100,0,0,0
 "none","CELLS50_2035","trade_revenue_pv_usd_m",0,0,0,100,0,0,0
 "none","CELLS50_2035","trade_gwh_lost_2035",0,0,0,100,0,0,0
@@ -20,16 +20,16 @@
 "none","B0_2035","trade_revenue_pv_usd_m",0,0,0,100,0,0,0
 "none","B0_2035","trade_gwh_lost_2035",0,0,0,100,0,0,0
 "none","B0_2035","trade_deployment_emissions_mt_2035",0,0,0,100,0,0,0
-"current","CELLS80_2035","fiscal_pv",2194.14605461476,7948.02522200522,16984.8359476216,77,23,0,0
-"current","CELLS80_2035","coverage_min",,,,77,23,0,0
-"current","CELLS80_2035","transition_potential_mt",6.97836000367375,19.3598373211134,37.4494126235829,77,23,0,0
-"current","CELLS80_2035","trade_buyer_cost_pv_usd_m",48876.8064136307,75419.6337359823,105513.376268022,77,23,0,0
-"current","CELLS80_2035","trade_revenue_pv_usd_m",28994.6261369799,48408.5525572329,74355.7856361822,77,23,0,0
-"current","CELLS80_2035","trade_gwh_lost_2035",14.5697816515533,24.5696103082587,41.2278918795327,77,23,0,0
-"current","CELLS80_2035","trade_deployment_emissions_mt_2035",3.01869023305231,5.19123726219834,9.30793664363905,77,23,0,0
-"current","CELLS50_2035","fiscal_pv",82.6197469553495,1023.67259248646,5916.05155057783,100,0,0,0
+"current","CELLS80_2035","fiscal_pv",2180.84956329362,8884.21464325775,17883.1266309252,76,24,0,0
+"current","CELLS80_2035","coverage_min",,,,76,24,0,0
+"current","CELLS80_2035","transition_potential_mt",7.48865949878389,22.4291585669019,42.9188027523162,76,24,0,0
+"current","CELLS80_2035","trade_buyer_cost_pv_usd_m",48876.8064136307,75419.6337359823,105513.376268022,76,24,0,0
+"current","CELLS80_2035","trade_revenue_pv_usd_m",28994.6261369799,48408.5525572329,74355.7856361822,76,24,0,0
+"current","CELLS80_2035","trade_gwh_lost_2035",14.5697816515533,24.5696103082587,41.2278918795327,76,24,0,0
+"current","CELLS80_2035","trade_deployment_emissions_mt_2035",3.01869023305231,5.19123726219834,9.30793664363905,76,24,0,0
+"current","CELLS50_2035","fiscal_pv",82.6197469553493,1046.43196048409,5929.15872211508,100,0,0,0
 "current","CELLS50_2035","coverage_min",,,,100,0,0,0
-"current","CELLS50_2035","transition_potential_mt",0.823946984435798,7.81429464249197,16.4221754422959,100,0,0,0
+"current","CELLS50_2035","transition_potential_mt",0.823946984435798,6.880375286651,21.0392885215562,100,0,0,0
 "current","CELLS50_2035","trade_buyer_cost_pv_usd_m",48876.8064136307,75419.6337359823,105513.376268022,100,0,0,0
 "current","CELLS50_2035","trade_revenue_pv_usd_m",28994.6261369799,48408.5525572329,74355.7856361822,100,0,0,0
 "current","CELLS50_2035","trade_gwh_lost_2035",14.5697816515533,24.5696103082587,41.2278918795327,100,0,0,0
@@ -41,6 +41,6 @@
 "current","B0_2035","trade_revenue_pv_usd_m",28994.6261369799,48408.5525572329,74355.7856361822,100,0,0,0
 "current","B0_2035","trade_gwh_lost_2035",14.5697816515533,24.5696103082587,41.2278918795327,100,0,0,0
 "current","B0_2035","trade_deployment_emissions_mt_2035",3.01869023305231,5.19123726219834,9.30793664363905,100,0,0,0
-"none - current","CELLS80_2035","federal_saving_from_duties",6994.5692704608,14486.7150516489,20570.0853584432,64,,,
-"none - current","CELLS50_2035","federal_saving_from_duties",1381.03871961677,3667.36916006422,12880.0101637619,100,,,
+"none - current","CELLS80_2035","federal_saving_from_duties",7208.03900141062,15299.7113600226,21176.8107881482,63,,,
+"none - current","CELLS50_2035","federal_saving_from_duties",1384.20330315402,4114.28369836881,13528.2287546837,100,,,
 "none - current","B0_2035","federal_saving_from_duties",0,0,0,100,,,

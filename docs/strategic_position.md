@@ -988,11 +988,13 @@ trusted capacity agreements). Secure does not mean reshoring: delivery follows w
   weak_evidence (no AIB node, or under half of its weight high-confidence), else none; with the Partner
   and Secure demand on the node.
 
-AIB status (spec XVI.1): `partner_aib_status` covered | gap with `partner_gap_reasons`: no_trusted_supplier,
+AIB status (spec XVI.1): `partner_aib_status` covered | gap | not_measured with `partner_gap_reasons`: no_trusted_supplier,
 single_credible_supplier, weak_evidence, insufficient_allied_capacity (credible trusted partners together
 below 30% of world supply, `partner_trusted_capacity`), excessive_concentration (a coercive supplier with
 50% or more of world supply). A gap is no trusted supplier, a single credible one, or insufficient allied
-capacity; weak evidence and excessive concentration are reported reasons, not gaps by themselves. A
+capacity; weak evidence and excessive concentration are reported reasons, not gaps by themselves. Where two or
+more credible partners exist but no share of world supply is measured for them (`partner_trusted_capacity` blank), the status is
+not_measured, never covered (`sp_partner_aib_status()`; until December 2026 such cells read covered). A
 genuine "no credible allied solution yet" is reported, never forced (current run: Partner 692 covered /
 782 gap; Secure 110 / 96; two-leg run: Partner 1,003 / 847, Secure 56 / 118). The division matrix adds `allied_world_share`, `coercive_world_share` and the
 same two capacity reasons after the original four in `aib_gaps` (the primary `aib_gap` is unchanged where
