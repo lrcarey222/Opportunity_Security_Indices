@@ -1,0 +1,6 @@
+"institution_id","sector","n_programs","program_ids","authority_ids","source_ids","bases","view"
+"fr_anah","industrial_infrastructure",1,"FRA-RENOVATION-AID",,"fr_an_housing_report_2027_text","potential_applicability","coverage_indirect_potential_institution_sector"
+"fr_cre","wind",1,"FRA-GRID-PLAN",,"fr_cre_grid_plan_page","indirect_enabling","coverage_indirect_potential_institution_sector"
+"fr_dgaln","industrial_infrastructure",1,"FRA-RENOVATION-AID",,"fr_an_housing_report_2027_text","potential_applicability","coverage_indirect_potential_institution_sector"
+"fr_dgec","industrial_infrastructure",1,"FRA-ENERGY-SAVINGS-CERTIFICATES",,"fr_eco_savings_certificates_page","potential_applicability","coverage_indirect_potential_institution_sector"
+"fr_rte","wind",1,"FRA-GRID-PLAN",,"fr_cre_grid_plan_page","indirect_enabling","coverage_indirect_potential_institution_sector"

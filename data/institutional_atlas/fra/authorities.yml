@@ -1,0 +1,3478 @@
+# French Industrial Policy Institutional Atlas: authorities. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+authorities:
+- authority_id: eu_ccs_directive
+  title: CO2 Storage Directive
+  authority_type: regulatory_authority
+  citation: Directive 2009/31/EC arts 6, 8, 10, 18-21
+  enacting_law:
+    act: Directive on the geological storage of carbon dioxide (CO2 Storage Directive)
+    act_number: Directive 2009/31/EC
+    section: whole act
+    date: '2009-04-23'
+  amendments:
+  - act: Environmental Impact Assessment Directive
+    act_number: Directive 2011/92/EU
+    date: '2011-12-13'
+    summary: Consequential change.
+  - act: Reporting decision
+    act_number: Decision (EU) 2018/853
+    date: '2018-05-30'
+    summary: Changes reporting rules.
+  - act: Energy Union Governance Regulation
+    act_number: Regulation (EU) 2018/1999
+    date: '2018-12-11'
+    summary: Changes reporting rules.
+  statutory_purpose: To set a legal framework for the safe geological storage of CO2.
+  permitted_instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Storage only with a permit (arts 6, 8).
+  - Transfer of responsibility to the state after closure (art 18), financial security (art 19) and a financial contribution
+    (art 20).
+  - Fair access to transport networks and storage sites (art 21).
+  decision_maker: National authorities grant storage permits. The Commission may issue a non-binding opinion on draft permits
+    (art 10).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  - eu_ms_regulators
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Operators provide financial security and a contribution (arts 19-20). The act sets rules and creates
+    no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Member states send permit applications and draft permits to the Commission (art 10).
+  legal_status: in_force_amended
+  status_note: In force since 2009-06-25.
+  interpretation_flags:
+  - The Net-Zero Industry Act sets a separate Union target for CO2 injection capacity.
+  provenance:
+    sources:
+    - source_id: eu_celex_02009l0031_20181224
+      location: arts 6, 8, 10, 18-21; list of amendments
+    effective_date: '2009-06-25'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: National transposition was not checked. Articles that are not cited were not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_ceeag_2022
+  title: Guidelines on State aid for climate, environmental protection and energy 2022 (CEEAG)
+  authority_type: regulatory_authority
+  citation: Commission Communication 2022/C 80/01 points 70, 76, 139-148, 177, 241-243, 466-468; Treaty on the Functioning
+    of the European Union art 107(3)(c)
+  enacting_law:
+    act: 'Communication from the Commission: Guidelines on State aid for climate, environmental protection and energy 2022'
+    act_number: 2022/C 80/01
+    section: whole Communication
+    date: '2022-01-27'
+  amendments: []
+  statutory_purpose: Sets out how the Commission assesses notified State aid for climate, environmental protection and energy.
+  permitted_instruments:
+  - capital_grant
+  - price_floor_cfd
+  - market_design_reform
+  - enabling_infrastructure
+  - circularity_mandate
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid to cut greenhouse gas emissions, including renewable energy (section 4.1).
+  - Energy performance of buildings, clean mobility and charging infrastructure (sections 4.2, 4.3).
+  - Resource efficiency and the circular economy (section 4.4).
+  - Security of electricity supply, energy infrastructure and other energy measures (later sections of chapter 4).
+  authorization_limits: 'The Commission approves measures for at most 10 years (point 70). Aid intensities in some categories,
+    before bonuses: energy performance of buildings 30% or 25% (point 147); clean vehicles 40% (point 177); resource efficiency
+    and circular economy 40% (point 241).'
+  decision_maker: The Commission decides on notified aid. Member states design, notify and fund the measures.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid is national money.
+  reauthorization_required: false
+  reporting_oversight:
+  - Ex post evaluation may be required, and schemes then normally last four years or less (point 76).
+  legal_status: in_force
+  status_note: Applied to aid awarded from 2022-01-27. No end date and no later amendment were found.
+  interpretation_flags:
+  - A Communication binds the Commission in its assessment. It is not legislation.
+  provenance:
+    sources:
+    - source_id: eu_celex_52022xc0218_03
+      location: points 70, 76, 139-148, 177, 241-243, 466-468
+    - source_id: eu_celex_12016e107
+      location: art 107(3)
+    effective_date: '2022-01-27'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Guidelines are long and were read in part. The general rule for proportionate aid under section 4.1 is
+      not summarised here.
+  as_of: '2026-12-23'
+- authority_id: eu_cisaf_2025
+  title: Clean Industrial Deal State Aid Framework (CISAF)
+  authority_type: regulatory_authority
+  citation: Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216;
+    Annex II; Treaty on the Functioning of the European Union art 107(3)(c)
+  enacting_law:
+    act: 'Communication from the Commission: Framework for State Aid measures to support the Clean Industrial Deal'
+    act_number: C/2025/3602
+    section: whole Communication
+    date: '2025-06-25'
+  amendments:
+  - act: Commission Communication (temporary derogation)
+    act_number: Middle East Crisis Temporary State Aid Framework
+    date: '2026'
+    summary: 'Temporary derogation: price relief may reach 70% instead of 50% of the wholesale price, with wider cumulation
+      with compensation for indirect emission costs. Published on 2026-05-05.'
+  - act: Commission Communication (temporary derogation)
+    act_number: Amendment to the Middle East Crisis Temporary State Aid Framework
+    date: '2026'
+    summary: Extended the derogation from 2026-12-31 to 2027-06-30. Published on 2026-11-27.
+  statutory_purpose: Sets the conditions under which the Commission finds State aid for clean energy, industrial decarbonisation
+    and clean technology manufacturing compatible with the internal market.
+  permitted_instruments:
+  - capital_grant
+  - investment_tax_credit
+  - concessional_loan
+  - loan_guarantee
+  - public_equity
+  - price_floor_cfd
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid schemes for renewable energy and storage, low-carbon fuels, non-fossil flexibility and capacity mechanisms (sections
+    4.1-4.4).
+  - Temporary electricity price relief for energy-intensive users (section 4.5).
+  - Aid for decarbonisation of industry (section 5).
+  - Aid for new manufacturing capacity in clean technologies, their main components and related critical raw materials (section
+    6).
+  - Accelerated depreciation for buying or leasing clean technology equipment (section 6.3).
+  - Aid for projects with a Sovereignty Seal under the Innovation Fund (section 7) and aid that lowers the risk of private
+    investment (section 8).
+  eligibility: 'Goods in Annex II: final products, main specific components and related critical raw materials.'
+  authorization_limits: 'Manufacturing schemes (point 167): 15% of eligible costs and EUR 150 million per project outside
+    assisted areas; 20% and EUR 200 million in "c" areas; 35% and EUR 350 million in "a" areas; 20 percentage points more
+    for small and 10 for medium-sized enterprises. Ad hoc aid: at most the lower of the subsidy available outside the EEA
+    and the funding gap (point 174). Industrial decarbonisation up to EUR 200 million per project: 60% for hydrogen use, 45%
+    for renewables, storage, flexible electrification and carbon capture, 35% for use of low-carbon fuels, 20% for their production,
+    30% for other technologies. Renewable energy aid granted administratively: 45%; low-carbon fuels: 20%. Electricity price
+    relief: at most 50% of the yearly average wholesale price for at most 50% of consumption, and not below EUR 50 per MWh,
+    for at most three years.'
+  decision_maker: The Commission decides on notified schemes and individual aid. Member states design, notify and fund the
+    measures.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid is national money.
+  expiration:
+    date: '2030-12-31'
+    rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by
+      then.
+  reauthorization_required: false
+  reporting_oversight:
+  - Publication of individual aid above EUR 100 000 within six months of granting (section 9).
+  legal_status: in_force_amended
+  status_note: Applies from 2025-06-25 to 2030-12-31. A temporary derogation for electricity price relief, set in 2026, runs
+    until 2027-06-30.
+  interpretation_flags:
+  - A Communication binds the Commission in its assessment. It is not legislation.
+  - The aid may not be used to move production within the European Economic Area (point 172).
+  provenance:
+    sources:
+    - source_id: eu_celex_52025xc03602
+      location: sections 3-9, Annex II
+    - source_id: eu_celex_52026xc02593
+      location: section 3 and final provisions
+    - source_id: eu_celex_52026xc06284
+      location: amendments on points (120) and (125) of the framework
+    - source_id: eu_celex_12016e107
+      location: art 107(3)
+    effective_date: '2025-06-25'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bonuses and exceptions are given in part. The exact adoption dates of the two 2026 Communications are not
+      stated here; the dates given are those of publication. Schemes approved so far are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_electricity_market_acts
+  title: Electricity Regulation and Electricity Directive
+  authority_type: regulatory_authority
+  citation: Regulation (EU) 2019/943 arts 19a-19h, 21-23, 28-30, 48, 58-61; Directive (EU) 2019/944 arts 6a, 31, 51, 57-59,
+    66a
+  enacting_law:
+    act: Electricity Regulation and Electricity Directive
+    act_number: Regulation (EU) 2019/943; Directive (EU) 2019/944
+    section: whole acts
+    date: '2019-06-05'
+  amendments:
+  - act: Regulation on trans-European energy networks
+    act_number: Regulation (EU) 2022/869
+    date: '2022-05-30'
+    summary: Consequential change.
+  - act: Electricity market design regulation
+    act_number: Regulation (EU) 2024/1747
+    date: '2024-06-13'
+    summary: Adds rules on power purchase agreements, two-way contracts for difference and flexibility.
+  - act: Electricity market design directive
+    act_number: Directive (EU) 2024/1711
+    date: '2024-06-13'
+    summary: Adds flexible connections and a price crisis procedure. Transposition by 2025-01-17.
+  statutory_purpose: To set rules for an integrated electricity market, networks and consumer rights.
+  permitted_instruments:
+  - market_design_reform
+  - price_floor_cfd
+  - long_term_offtake
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  - capacity_contract
+  authorized_activities:
+  - Measures to help power purchase agreements (Regulation art 19a).
+  - Two-way contracts for difference for direct price support to certain new plants, for contracts from 2027-07-17, and 2029-07-17
+    for some offshore projects (Regulation art 19d).
+  - Flexibility needs and support (Regulation arts 19e-19h) and capacity mechanisms (arts 21-22).
+  - Network codes (Regulation arts 58-61) and the Union-wide ten-year network plan (art 48).
+  - Flexible grid connections (Directive art 6a); distribution and transmission operators (arts 31, 51).
+  decision_maker: National regulators set network tariffs and oversee the market (Directive arts 57-59). The Commission adopts
+    network codes (Regulation arts 58-61). The Council may declare a price crisis on a proposal from the Commission (Directive
+    art 66a).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_council
+  - eu_ms_governments
+  - eu_ms_regulators
+  - eu_acer
+  - eu_entso_bodies
+  implementing_regulations:
+  - Delegated Regulation (EU) 2024/1366 (network code on cybersecurity)
+  geographic_scope: domestic_only
+  funding_requirements: Contracts for difference and capacity payments are national measures. The act sets rules and creates
+    no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - ACER and national regulators monitor the market.
+  legal_status: in_force_amended
+  status_note: In force since 2019-07-04; the Regulation applies since 2020-01-01. COM(2026)600 of 2026-07-17 and COM(2025)1007
+    would amend these acts and are not adopted.
+  interpretation_flags:
+  - The record covers two linked acts.
+  provenance:
+    sources:
+    - source_id: eu_celex_02019r0943_20240716
+      location: arts 19a-19h, 21-23, 28-30, 48, 58-61; list of amendments
+    - source_id: eu_celex_02019l0944_20251012
+      location: arts 6a, 31, 51, 57-59, 66a; list of amendments
+    - source_id: eu_oeil_2026_0203_page
+      location: key events
+    - source_id: eu_oeil_2025_0400_page
+      location: key events
+    effective_date: '2019-07-04'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: National transposition was not checked. Articles that are not cited were not reviewed. Delegated and implementing
+      acts are listed by number and subject; their content was not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_energy_efficiency_directive
+  title: Energy Efficiency Directive
+  authority_type: regulatory_authority
+  citation: Directive (EU) 2023/1791 arts 3-8, 12, 25, 30
+  enacting_law:
+    act: Energy Efficiency Directive
+    act_number: Directive (EU) 2023/1791
+    section: whole act
+    date: '2023-09-13'
+  amendments:
+  - act: Hydrogen and Gas Markets Directive
+    act_number: Directive (EU) 2024/1788
+    date: '2024-06-13'
+    summary: Consequential change.
+  statutory_purpose: To set Union energy efficiency targets and measures to reach them.
+  permitted_instruments:
+  - performance_standard
+  - demand_mandate
+  - government_procurement
+  - public_data_information
+  financial_forms:
+  - regulatory
+  - procurement
+  authorized_activities:
+  - 'Final energy use 11.7% lower by 2030 than projected in 2020: no more than 763 Mtoe of final energy; the 992.5 Mtoe figure
+    for primary energy is indicative (art 4).'
+  - Energy efficiency first principle (art 3).
+  - 'Public bodies: 1.9% less energy each year (art 5) and renovation of 3% of floor area each year (art 6); rules for public
+    purchasing (art 7).'
+  - Yearly new savings of 1.3% in 2024-2025, 1.5% in 2026-2027 and 1.9% in 2028-2030 (art 8).
+  - Reporting by data centres of 500 kW or more (art 12).
+  decision_maker: Member states choose national measures. The Commission assesses national contributions and may adopt delegated
+    acts.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: National financing measures are covered by art 30. The act sets rules and creates no spending line
+    of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Progress is followed through national energy and climate plans.
+  legal_status: in_force_amended
+  status_note: In force since 2023-10-10, with parts applied from 2025-10-12. The procurement reform, COM(2026)590, would
+    amend it and is not adopted.
+  interpretation_flags:
+  - The final energy target binds the Union as a whole.
+  provenance:
+    sources:
+    - source_id: eu_celex_02023l1791_20260805
+      location: arts 3-8, 12, 25, 30; list of amendments
+    - source_id: eu_oeil_2026_0265_page
+      location: key events
+    effective_date: '2023-10-10'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: National transposition was not checked. Articles that are not cited were not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_gas_security_regulation
+  title: Gas Security of Supply Regulation
+  authority_type: regulatory_authority
+  citation: Regulation (EU) 2017/1938 arts 6a-6d, 11-13
+  enacting_law:
+    act: Regulation concerning measures to safeguard the security of gas supply
+    act_number: Regulation (EU) 2017/1938
+    section: whole act
+    date: '2017-10-25'
+  amendments:
+  - act: Gas storage regulation
+    act_number: Regulation (EU) 2022/1032
+    date: '2022-06-29'
+    summary: Adds gas storage targets.
+  - act: Hydrogen and Gas Markets Regulation
+    act_number: Regulation (EU) 2024/1789
+    date: '2024-06-13'
+    summary: Changes solidarity and other rules.
+  - act: Gas storage extension
+    act_number: Regulation (EU) 2025/1733
+    date: '2025-07-18'
+    summary: Keeps the storage rules until 2027-12-31. The 90% target may be met at any time from 1 October to 1 December,
+      and deviations are allowed.
+  - act: Delegated Regulation on risk groups
+    act_number: Delegated Regulation (EU) 2022/517
+    date: '2021-11-18'
+    summary: Changes the risk groups.
+  - act: Delegated Regulation on risk groups
+    act_number: Delegated Regulation (EU) 2026/146
+    date: '2026-01-22'
+    summary: Changes the risk groups.
+  - act: Russian Gas Phase-out Regulation
+    act_number: Regulation (EU) 2026/261
+    date: '2026-01-26'
+    summary: Consequential change.
+  statutory_purpose: To protect gas supply in the Union through prevention, emergency plans, storage and solidarity.
+  permitted_instruments:
+  - strategic_stockpile
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  - coordination
+  authorized_activities:
+  - Gas storage filling targets and national filling paths (arts 6a-6d).
+  - Three crisis levels declared by member states (art 11), and a regional or Union emergency declared by the Commission (art
+    12).
+  - Solidarity between member states for protected customers (art 13).
+  decision_maker: National authorities prepare plans and declare national crisis levels. The Commission may declare a regional
+    or Union emergency (art 12).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  - eu_ms_regulators
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Member states may give financial incentives for filling storage (art 6b). The act sets rules and creates
+    no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Member states report storage levels to the Commission (art 6d).
+  legal_status: in_force_amended
+  status_note: In force since 2017-11-01. The storage rules end on 2027-12-31. COM(2026)1150 of 2026-12-02 would replace the
+    act; it is a proposal only.
+  interpretation_flags:
+  - Gas in commercial storage counts towards the target. It is not a public reserve.
+  provenance:
+    sources:
+    - source_id: eu_celex_02017r1938_20260622
+      location: arts 6a-6d, 11-13; list of amendments
+    - source_id: eu_celex_32025r1733
+      location: art 1
+    - source_id: eu_oeil_2026_0374_page
+      location: key events
+    effective_date: '2017-11-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Articles that are not cited were not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_ipcei_communication_2021
+  title: Communication on important projects of common European interest (2021)
+  authority_type: regulatory_authority
+  citation: Commission Communication on important projects of common European interest (OJ C 528, 30.12.2021) points 16-22,
+    33-37, 53-55; Treaty on the Functioning of the European Union art 107(3)(b)
+  enacting_law:
+    act: 'Communication from the Commission: Criteria for the analysis of the compatibility with the internal market of State
+      aid to promote the execution of important projects of common European interest'
+    act_number: OJ C 528, 30.12.2021
+    section: whole Communication
+    date: '2021-11-25'
+  amendments: []
+  statutory_purpose: Sets the criteria the Commission applies to State aid for important projects of common European interest.
+  permitted_instruments:
+  - foak_commercial_support
+  - rd_grant_mission
+  - capital_grant
+  - demonstration_funding
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Projects that make a concrete and important contribution to Union objectives and address serious market failures or challenges
+    (points 13-19).
+  - Research, development and innovation of a major innovative nature, and first industrial deployment (points 22-24).
+  - A project must ordinarily involve at least four member states, and all member states must have a real chance to take part
+    (points 16, 17).
+  authorization_limits: Aid may cover the funding gap in relation to eligible costs and can reach all eligible costs if the
+    analysis justifies it (point 33). The Commission may ask for a claw-back mechanism (point 36). Important co-financing
+    by the beneficiary is required (point 19).
+  decision_maker: The Commission decides whether notified aid is compatible. Member states choose, fund and notify the projects.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid is national money. EU funds may co-finance a project.
+  reauthorization_required: false
+  legal_status: in_force
+  status_note: Applied since 2022-01-01. No later amendment was found.
+  interpretation_flags:
+  - A Communication binds the Commission in its assessment. It is not legislation.
+  provenance:
+    sources:
+    - source_id: eu_celex_52021xc1230_02
+      location: points 13-24, 33-37, 53-55
+    - source_id: eu_celex_12016e107
+      location: art 107(3)
+    effective_date: '2022-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Points 13 to 15 and 23 to 24 were read in part. Approved projects and amounts are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_nuclear_safety_waste_directives
+  title: Nuclear Safety Directive and Radioactive Waste Directive
+  authority_type: regulatory_authority
+  citation: Council Directive 2009/71/Euratom arts 5, 8a, 8e; Council Directive 2011/70/Euratom arts 9, 11, 14
+  enacting_law:
+    act: Nuclear Safety Directive and Radioactive Waste Directive
+    act_number: Council Directive 2009/71/Euratom; Council Directive 2011/70/Euratom
+    section: whole acts
+    date: '2009-06-25'
+  amendments:
+  - act: Amendment of the Nuclear Safety Directive
+    act_number: Council Directive 2014/87/Euratom
+    date: '2014-07-08'
+    summary: Adds a Union-wide safety objective and peer reviews.
+  statutory_purpose: To set Euratom rules for nuclear safety and for the responsible management of spent fuel and radioactive
+    waste.
+  permitted_instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - An independent national regulator (Directive 2009/71/Euratom art 5) and a common safety objective (art 8a).
+  - National self-assessments at least every ten years, with peer reviews (art 8e).
+  - National waste programmes with adequate financial resources (Directive 2011/70/Euratom arts 9, 11).
+  decision_maker: Member states and their independent nuclear regulators license and supervise plants.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  - eu_ms_regulators
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Member states must make sure that money is available for waste management (Directive 2011/70/Euratom
+    art 9). The act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Member states report to the Commission on waste management every three years (Directive 2011/70/Euratom art 14).
+  legal_status: in_force_amended
+  status_note: The Nuclear Safety Directive is in force since 2009-07-22 and the Radioactive Waste Directive, dated 2011-07-19,
+    since 2011-08-22.
+  interpretation_flags:
+  - The record covers two linked acts. The enactment date shown is that of the older one.
+  provenance:
+    sources:
+    - source_id: eu_celex_02009l0071_20140814
+      location: arts 5, 8a, 8e; list of amendments
+    - source_id: eu_celex_32011l0070
+      location: arts 9, 11, 14
+    effective_date: '2009-07-22'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: National transposition was not checked. Articles that are not cited were not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_oil_stocks_directive
+  title: Oil Stocks Directive
+  authority_type: stockpile_authority
+  citation: Council Directive 2009/119/EC arts 3, 7, 9, 20
+  enacting_law:
+    act: Directive imposing an obligation on member states to maintain minimum stocks of crude oil and petroleum products
+    act_number: Council Directive 2009/119/EC
+    section: whole act
+    date: '2009-09-14'
+  amendments:
+  - act: Implementing Directive
+    act_number: Implementing Directive (EU) 2018/1581
+    date: '2018-10-19'
+    summary: Changes how the obligation is calculated.
+  - act: Energy Union Governance Regulation
+    act_number: Regulation (EU) 2018/1999
+    date: '2018-12-11'
+    summary: Consequential change.
+  statutory_purpose: To make member states hold emergency stocks of oil and oil products.
+  permitted_instruments:
+  - strategic_stockpile
+  financial_forms:
+  - stockpile_purchase
+  - regulatory
+  authorized_activities:
+  - Stocks equal to at least 90 days of net imports or 61 days of consumption, whichever is greater (art 3).
+  - Central stockholding entities (art 7) and specific stocks (art 9).
+  - Release of stocks in a supply disruption (art 20).
+  decision_maker: Member states hold and release stocks. Without an international decision, the Commission decides whether
+    there is a major disruption and authorises the release (art 20).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Stocks are held and paid for nationally. The act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Member states report their stocks to the Commission.
+  legal_status: in_force_amended
+  status_note: In force since 2009-10-29. COM(2026)1160 of 2026-12-02 would replace it; it is a proposal only.
+  interpretation_flags:
+  - The Union holds no oil stock of its own under this act.
+  provenance:
+    sources:
+    - source_id: eu_celex_02009l0119_20200101
+      location: arts 3, 7, 9, 20; list of amendments
+    - source_id: eu_oeil_2026_0373_page
+      location: key events
+    effective_date: '2009-10-29'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: National transposition was not checked. Articles that are not cited were not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_rrf_regulation
+  title: Recovery and Resilience Facility Regulation
+  authority_type: grant_authority
+  citation: Regulation (EU) 2021/241 arts 4, 6, 8, 11-14, 16, 18-20, 21a, 23, 24, 30-32
+  enacting_law:
+    act: Regulation establishing the Recovery and Resilience Facility
+    act_number: Regulation (EU) 2021/241
+    section: whole Regulation
+    date: '2021-02-12'
+  amendments:
+  - act: Amending act
+    act_number: Regulation (EU) 2023/435
+    date: '2023-02-27'
+    summary: Added REPowerEU chapters and their financing.
+  - act: Amending act
+    act_number: Regulation (EU) 2024/795
+    date: '2024-02-29'
+    summary: Aligned the act with the Strategic Technologies for Europe Platform.
+  statutory_purpose: To promote economic, social and territorial cohesion by improving resilience, crisis preparedness and
+    growth potential, and to support the green and digital transitions (art 4).
+  permitted_instruments:
+  - capital_grant
+  - concessional_loan
+  - enabling_infrastructure
+  - rd_grant_mission
+  - workforce_skills
+  financial_forms:
+  - grant
+  - direct_loan
+  authorized_activities:
+  - Grants and loans to member states for reforms and investments in national recovery and resilience plans.
+  - At least 37% of each plan must support the green transition (arts 18, 19).
+  - Payment once agreed milestones and targets are met (art 24).
+  - Extra grants for energy chapters under REPowerEU, financed from emission allowances (art 21a).
+  authorization_limits: 'In 2018 prices: up to EUR 312 500 000 000 in grants and up to EUR 360 000 000 000 in loans (art 6).
+    Plus EUR 20 000 000 000 in current prices in grants from emission allowances for REPowerEU chapters (art 21a). The Commission
+    reports a grant envelope of about EUR 360 billion after later changes. Loan decisions ended on 2023-12-31 (art 14).'
+  decision_maker: The Council approves the assessment of each plan by implementing decision on a proposal from the Commission
+    (art 20). The Commission manages the Facility directly and decides on payments (arts 8, 24).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_sg_reform
+  - eu_dg_ecfin
+  - eu_council
+  - eu_ms_managing_authorities
+  - eu_ms_governments
+  implementing_regulations:
+  - Delegated Regulation (EU) 2021/2106 (scoreboard and common indicators)
+  geographic_scope: domestic_only
+  funding_requirements: Borrowing under the European Union Recovery Instrument; allowances under the emissions trading system
+    for REPowerEU chapters.
+  expiration:
+    rule: Milestones and targets by 2026-08-31; payments by 2026-12-31 (arts 18, 20, 24). Amounts not paid by then are decommitted,
+      subject to open obligations.
+  reauthorization_required: false
+  reporting_oversight:
+  - Recovery and resilience scoreboard (art 30).
+  - Annual report to Parliament and Council (art 31).
+  - Independent ex post evaluation by 2028-12-31 (art 32).
+  legal_status: in_force_phasing_out
+  status_note: In force, in its closing phase. Milestones and targets had to be met by 2026-08-31 and the last payment requests
+    submitted by 2026-09-30. Payments must be made by 2026-12-31. By 2026-10-01 the Commission had paid EUR 450 billion in
+    grants and loans, 79% of the envelope.
+  interpretation_flags:
+  - Payments depend on milestones and targets, not on costs incurred.
+  - The envelope in the law is in 2018 prices. Commission reports use current prices.
+  provenance:
+    sources:
+    - source_id: eu_celex_02021r0241_20240301
+      location: arts 4, 6, 8, 11-14, 16, 18-20, 21a, 23, 24, 30-32
+    - source_id: eu_celex_52026xc02614
+      location: sections on the period after 31 August 2026 and on decommitment
+    - source_id: eu_celex_52026dc0546
+      location: state of play on 1 October 2026
+    effective_date: '2021-02-19'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts in the law are ceilings. Payments made after 2026-10-01 are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_russian_gas_phaseout_regulation
+  title: Russian Gas Phase-out Regulation
+  authority_type: trade_authority
+  citation: Regulation (EU) 2026/261 arts 3-5, 8-10
+  enacting_law:
+    act: Regulation on phasing out Russian natural gas imports
+    act_number: Regulation (EU) 2026/261
+    section: whole act
+    date: '2026-01-26'
+  amendments: []
+  statutory_purpose: To end imports of natural gas from Russia and prepare the end of Russian oil imports.
+  permitted_instruments:
+  - import_tariff_or_restriction
+  financial_forms:
+  - trade_measure
+  - regulatory
+  authorized_activities:
+  - Import ban on Russian gas from 2026-03-18 (art 3).
+  - 'Transition for contracts signed earlier (art 4): short-term contracts ended on 2026-04-25 for liquefied gas and 2026-06-17
+    for pipeline gas; long-term contracts end on 2027-01-01 for liquefied gas and 2027-09-30 for pipeline gas, or 2027-11-01
+    if storage filling is at risk.'
+  - Prior authorisation of imports that claim an exemption (art 5).
+  - National diversification plans for gas and for oil, with the aim of ending Russian oil imports by the end of 2027 (arts
+    9-10).
+  authorization_limits: Maximum fines for companies must be at least 3.5% of yearly turnover, EUR 40 million or 300% of the
+    transaction value; EUR 2.5 million for individuals (art 8).
+  decision_maker: National authorities decide on prior authorisation (art 5) and penalties (art 8). The Commission adopts
+    implementing decisions.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  - eu_ms_regulators
+  implementing_regulations:
+  - Implementing Decision (EU) 2026/335 (countries exempt from prior authorisation)
+  geographic_scope: domestic_and_foreign
+  funding_requirements: The act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - The Commission reports on the regulation by 2028-02-04.
+  legal_status: in_force
+  status_note: In force since 2026-02-03. Prior authorisation applies from 2026-02-18 and the import ban from 2026-03-18.
+  interpretation_flags:
+  - This is a trade and energy act, separate from the Russia sanctions, which also restrict liquefied gas.
+  provenance:
+    sources:
+    - source_id: eu_celex_32026r0261
+      location: arts 3-5, 8-10 and final provisions
+    effective_date: '2026-02-03'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Articles that are not cited were not reviewed. Delegated and implementing acts are listed by number and subject;
+      their content was not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_tctf_2023
+  title: Temporary Crisis and Transition Framework (TCTF)
+  authority_type: regulatory_authority
+  citation: Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European
+    Union art 107(3)(b), (c)
+  enacting_law:
+    act: 'Communication from the Commission: Temporary Crisis and Transition Framework for State Aid measures to support the
+      economy following the aggression against Ukraine by Russia'
+    act_number: 2023/C 101/03
+    section: whole Communication
+    date: '2023-03-09'
+  amendments:
+  - act: Amending act
+    act_number: C/2023/1188
+    date: '2023-11-21'
+    summary: First amendment. Among other things it delayed the end of sections 2.1 and 2.4 to 2024-06-30. The date is that
+      of publication.
+  - act: Amending act
+    act_number: C/2024/3113
+    date: '2024-05-02'
+    summary: Second amendment. The date is that of publication.
+  statutory_purpose: Set temporary conditions for State aid after Russia's attack on Ukraine and for investment in the transition
+    to a net-zero economy.
+  permitted_instruments:
+  - capital_grant
+  - investment_tax_credit
+  - concessional_loan
+  - loan_guarantee
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid schemes for renewable energy and storage (section 2.5) and industrial decarbonisation (section 2.6), with aid granted
+    by 2025-12-31 under the original text.
+  - Aid for making batteries, solar panels, wind turbines, heat pumps, electrolysers and carbon capture equipment, their key
+    components and related critical raw materials (section 2.8).
+  - Aid up to the level of a subsidy available outside the European Economic Area, under conditions (section 2.8).
+  authorization_limits: 'Manufacturing schemes under section 2.8 (point 85): 15% of eligible costs and EUR 150 million per
+    undertaking per member state; 20% and EUR 200 million in "c" areas; 35% and EUR 350 million in "a" areas; 5 percentage
+    points more for tax advantages, loans or guarantees; 20 points more for small and 10 for medium-sized enterprises.'
+  decision_maker: The Commission decided on notified aid. Member states designed and funded the measures.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid was national money.
+  expiration:
+    date: '2025-06-25'
+    rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.
+  reauthorization_required: false
+  legal_status: repealed
+  status_note: Withdrawn on 2025-06-25 and replaced by the Clean Industrial Deal State Aid Framework.
+  interpretation_flags:
+  - Schemes that the Commission approved under this framework before it was withdrawn are not cancelled by the withdrawal
+    as such; the terms of each decision apply.
+  provenance:
+    sources:
+    - source_id: eu_celex_52023xc0317_01
+      location: sections 2.5, 2.6, 2.8
+    - source_id: eu_celex_52024xc03113
+      location: section 1
+    - source_id: eu_celex_52025xc03602
+      location: final provisions and footnote 8
+    effective_date: '2023-03-09'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The list of goods in section 2.8 was not copied word for word. Payments under approved schemes are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_tfeu_state_aid
+  title: 'Treaty on the Functioning of the European Union: State aid'
+  authority_type: regulatory_authority
+  citation: Treaty on the Functioning of the European Union arts 107, 108, 109
+  enacting_law:
+    act: Treaty on the Functioning of the European Union
+    act_number: TFEU (as amended by the Treaty of Lisbon)
+    section: arts 107, 108, 109
+    date: '2007-12-13'
+  amendments: []
+  statutory_purpose: State aid that distorts or threatens to distort competition and affects trade between member states is
+    incompatible with the internal market unless the Treaties provide otherwise (art 107(1)).
+  permitted_instruments:
+  - strategy_or_announcement
+  - capital_grant
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid that is compatible by law, such as aid for damage from natural disasters (art 107(2)).
+  - 'Aid that may be found compatible: development of poorer regions (107(3)(a)); important projects of common European interest
+    and serious disturbances in an economy (107(3)(b)); development of certain economic activities or areas (107(3)(c)).'
+  - Member states must tell the Commission of plans to grant or alter aid and may not put them into effect before a final
+    decision (art 108(3)).
+  - The Commission may order aid to be abolished or altered (art 108(2)).
+  - The Council may set the categories of aid that are exempt from notification, and the Commission may adopt regulations
+    for them (arts 108(4), 109).
+  decision_maker: The Commission decides on compatibility (art 108). The Council may, acting unanimously and in exceptional
+    circumstances, declare aid compatible on request of a member state (art 108(2)).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_council
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. State aid is paid by member states from national resources.
+  reauthorization_required: false
+  legal_status: in_force
+  status_note: In force.
+  interpretation_flags:
+  - Approval of aid is a regulatory act. The money is national, not EU money.
+  provenance:
+    sources:
+    - source_id: eu_celex_12016e107
+      location: art 107
+    - source_id: eu_celex_12016e108
+      location: art 108
+    - source_id: eu_celex_12016e109
+      location: art 109
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown for the Treaty is the signature of the Treaty of Lisbon, which gave it its present name; that
+      date was not checked against the signed text. Only the cited articles were read. The Protocols and case law were not
+      reviewed.
+  as_of: '2026-12-23'
+- authority_id: fr_ademe_statute
+  title: ADEME statute
+  title_local: Statut de l'Agence de l'environnement et de la maîtrise de l'énergie
+  authority_type: organic_mandate
+  citation: Environment Code art L.131-3
+  enacting_law:
+    act: ADEME founding law
+    title_local: Loi portant création de l'Agence de l'environnement et de la maîtrise de l'énergie
+    act_number: Law 90-1130
+    section: now in Environment Code art L.131-3
+    date: '1990-12-19'
+  amendments: []
+  statutory_purpose: To support energy savings, clean energy, waste reduction and environmental research.
+  permitted_instruments:
+  - demonstration_funding
+  - capital_grant
+  - rd_grant_mission
+  - public_data_information
+  financial_forms:
+  - grant
+  - technical_assistance
+  authorized_activities:
+  - Grants for projects.
+  - Studies and advice.
+  - Binding opinion on whether an activity qualifies for the green industry tax credit.
+  decision_maker: The agency's board, under State supervision.
+  implementing_institution_ids:
+  - fr_ademe
+  - fr_min_ecology
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: State budget and France 2030 funds.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2026_text
+      location: art 39, role of the agency
+    - source_id: fr_pap2027_france_2030_text
+      location: list of operators
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The statute could not be consulted. The founding law is not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_aper_law_2023
+  title: Renewable Energy Acceleration Law
+  title_local: Loi relative à l'accélération de la production d'énergies renouvelables (APER)
+  authority_type: regulatory_authority
+  citation: Law 2023-175 of 10 March 2023
+  enacting_law:
+    act: Renewable Energy Acceleration Law
+    title_local: Loi relative à l'accélération de la production d'énergies renouvelables
+    act_number: Law 2023-175
+    section: whole act
+    date: '2023-03-10'
+  amendments:
+  - act: Urban Planning Simplification Law
+    act_number: Law 2025-1129
+    date: '2025-11-26'
+    summary: Lets car parks mix solar shades and planted shade. Solar shades must cover at least 35 percent of the half that
+      has to be shaded.
+  - act: Economic Life Simplification Law
+    act_number: Law 2026-403
+    date: '2026-05-26'
+    summary: Changes some connection rules.
+  statutory_purpose: To speed up renewable energy projects through zoning, simpler permits and duties to install solar.
+  permitted_instruments:
+  - permitting_reform
+  - demand_mandate
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Municipalities propose acceleration zones.
+  - Some projects are presumed to serve an overriding public interest.
+  - Large car parks and buildings must carry solar or green cover.
+  - Rules for solar power on farmland and mapping for offshore wind.
+  authorization_limits: 'Outdoor car parks over 1,500 square metres need solar canopies on at least half their area: from
+    1 July 2026 for 10,000 square metres or more and from 1 July 2028 for smaller ones. Roof share for covered buildings:
+    40% from 1 July 2026 and 50% from 1 July 2027.'
+  decision_maker: The State, through prefects, with municipalities proposing zones.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_sub_prefects
+  - fr_sub_municipalities
+  - fr_cndp
+  implementing_regulations:
+  - Decree 2023-1366 of 28 December 2023
+  - Decree 2024-318 of 8 April 2024 (solar on farmland)
+  - Decree 2024-1023 of 13 November 2024 (car parks)
+  - Decree 2025-802 of 11 August 2025
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Exemptions apply to some sites.
+  - A 2026 change to the car park rules was struck down by the Constitutional Council (decision 2026-903 DC, article 67).
+  provenance:
+    sources:
+    - source_id: fr_ta_aper_text
+      location: main provisions
+    - source_id: fr_cc_renewables_acceleration_page
+      location: decision
+    - source_id: fr_an_renewables_acceleration_file_page
+      location: implementing decrees
+    - source_id: fr_an_adopted_text_2025_1129_text
+      location: article on car parks
+    - source_id: fr_cc_2026_903_dc_page
+      location: operative part
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text, with later changes only partly traced.
+  as_of: '2026-12-24'
+- authority_id: fr_bpifrance_ordinance_2005
+  title: Bpifrance founding ordinance
+  title_local: Ordonnance relative à la Banque publique d'investissement
+  authority_type: credit_authority
+  citation: Ordinance 2005-722 of 29 June 2005
+  enacting_law:
+    act: Public Investment Bank Ordinance
+    title_local: Ordonnance relative à la Banque publique d'investissement
+    act_number: Ordinance 2005-722
+    section: whole act
+    date: '2005-06-29'
+  amendments:
+  - act: Law creating the Public Investment Bank
+    act_number: Law 2012-1559
+    date: '2012-12-31'
+    summary: Creates the bank and defines its missions.
+  - act: Finance Law for 2022
+    act_number: Law 2021-1900
+    date: '2021-12-30'
+    summary: Art 185 requires a yearly report to Parliament.
+  statutory_purpose: To fund and support companies, mainly small and medium-sized ones, in line with State and regional policy.
+  permitted_instruments:
+  - concessional_loan
+  - loan_guarantee
+  - public_equity
+  - rd_grant_mission
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - equity
+  - grant
+  authorized_activities:
+  - Loans alongside private banks.
+  - Guarantees on bank loans.
+  - Equity stakes.
+  - Innovation aid on behalf of the State.
+  decision_maker: The bank's board of directors.
+  implementing_institution_ids:
+  - fr_bpifrance
+  - fr_cdc
+  - fr_ape
+  - fr_dg_tresor
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Own resources and State funds. Guarantee funds had EUR 21.2 billion outstanding at the end of 2025.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report attached to the finance bill.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Outstanding guarantees are not payments.
+  provenance:
+    sources:
+    - source_id: fr_annex_bpifrance_2027_text
+      location: legal basis, missions and guarantee funds
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated ordinance could not be consulted. Facts come from a budget annex.
+  as_of: '2026-12-24'
+- authority_id: fr_cdc_statute
+  title: Caisse des Dépôts statute
+  title_local: Statut de la Caisse des dépôts et consignations
+  authority_type: credit_authority
+  citation: Monetary and Financial Code arts L.518-2 and following
+  enacting_law:
+    act: Finance Law of 28 April 1816
+    title_local: Loi de finances du 28 avril 1816
+    act_number: Law of 28 April 1816
+    section: founding provisions
+    date: '1816-04-28'
+  amendments: []
+  statutory_purpose: To run a public group that manages regulated savings and invests in the public interest.
+  permitted_instruments:
+  - concessional_loan
+  - public_equity
+  financial_forms:
+  - direct_loan
+  - equity
+  authorized_activities:
+  - Long-term loans from the savings fund.
+  - Equity investment.
+  - Acts as operator for State programmes.
+  decision_maker: The chief executive, under a supervisory board linked to Parliament.
+  implementing_institution_ids:
+  - fr_cdc
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Own resources and regulated savings.
+  reauthorization_required: false
+  reporting_oversight:
+  - A supervisory board reports to Parliament.
+  legal_status: in_force_amended
+  status_note: In force. The finance bill for 2027 would allow a State guarantee on savings fund loans for new reactors, up
+    to EUR 60 billion. A finance bill for 2027 was adopted on 18 December 2026 and is before the Constitutional Council. It
+    is not yet law.
+  interpretation_flags:
+  - The planned loan for new reactors is not an enacted commitment.
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_bill_2027_page
+      location: art 142
+    - source_id: fr_pap2027_france_2030_text
+      location: list of operators
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The statute could not be consulted. Its reference is not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_cea_statute
+  title: CEA statute
+  title_local: Statut du Commissariat à l'énergie atomique et aux énergies alternatives
+  authority_type: research_authority
+  citation: Research Code arts L.332-1 and following
+  enacting_law:
+    act: CEA founding ordinance
+    title_local: Ordonnance instituant un Commissariat à l'énergie atomique
+    act_number: Ordinance 45-2563
+    section: now in the Research Code
+    date: '1945-10-18'
+  amendments: []
+  statutory_purpose: To carry out nuclear, energy, technology and defence research.
+  permitted_instruments:
+  - rd_grant_mission
+  - demonstration_funding
+  financial_forms:
+  - grant
+  authorized_activities:
+  - Research in nuclear and other energy, technology and defence.
+  decision_maker: The CEA board and its chair, under State supervision.
+  implementing_institution_ids:
+  - fr_cea
+  - fr_min_research
+  - fr_dgec
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: State budget grants and own income.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_nuclear_safety_text
+      location: provisions on the High Commissioner for Atomic Energy
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The statute could not be consulted. Its references are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_cgi_c3iv
+  title: Green Industry Investment Tax Credit
+  title_local: Crédit d'impôt au titre des investissements dans l'industrie verte (C3IV)
+  authority_type: tax_provision
+  citation: General Tax Code art 244 quater I
+  enacting_law:
+    act: Finance Law for 2024
+    title_local: Loi de finances pour 2024
+    act_number: Law 2023-1322
+    section: art 35
+    date: '2023-12-29'
+  amendments:
+  - act: Finance Law for 2026
+    act_number: Law 2026-103
+    date: '2026-02-19'
+    summary: Art 39 cuts the base rate from 20% to 15%, sets the caps per project, limits total public support to 75% of eligible
+      costs and extends the credit to the end of 2028.
+  statutory_purpose: To support investment in France in making batteries, solar panels, wind turbines and heat pumps, their
+    main components and the critical raw materials they need.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  authorized_activities:
+  - Credit of 15% of eligible investment. The rate is 20% in 'c' regional aid zones and 35% in 'a' regional aid zones.
+  - Rates rise by 10 points for medium-sized firms and 20 points for small firms.
+  authorization_limits: 'Cap per project: EUR 150 million, EUR 200 million in ''c'' zones and EUR 350 million in ''a'' zones.
+    Total public support may not exceed 75% of eligible costs. In the original 2024 version the base rate was 20%, with 25%
+    and 40% in the aid zones, and the caps applied per company.'
+  decision_maker: The minister responsible for the budget gives prior approval. ADEME gives a binding opinion on whether the
+    activity qualifies and the economy minister on its economic interest.
+  implementing_institution_ids:
+  - fr_dgfip
+  - fr_ademe
+  - fr_dge
+  - fr_min_economy
+  implementing_regulations:
+  - Decree 2026-763 of 9 August 2026 (entry into force)
+  - Order of 10 August 2026 (list of eligible equipment, components and raw materials)
+  - Decree 2022-968 (regional aid zones)
+  eligibility: Industrial and commercial companies that apply before work starts and keep the investment running in France
+    for five years, or three years for small and medium-sized firms.
+  geographic_scope: domestic_only
+  funding_requirements: A tax expenditure. The Commission approved the scheme with an estimated budget of EUR 1.1 billion.
+  reauthorization_required: true
+  expiration: Aid may be granted until 31 December 2028.
+  reporting_oversight:
+  - State aid decision of the European Commission of 27 February 2026 under the Clean Industrial Deal State Aid Framework.
+  legal_status: in_force_amended
+  status_note: In force in its 2026 form since August 2026. The finance bill for 2027 (art 35) would add grid equipment and
+    permanent magnets for electric transport motors, subject to Commission approval. A finance bill for 2027 was adopted on
+    18 December 2026 and is before the Constitutional Council. It is not yet law.
+  interpretation_flags:
+  - The rates changed in 2026. Projects approved under the 2024 rules follow the earlier rates and caps.
+  - The approved budget is an estimate, not an appropriation.
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2026_text
+      location: art 39
+    - source_id: fr_ta_finance_2024_text
+      location: art 35
+    - source_id: fr_dge_c3iv_page
+      location: procedure, list of components and end date
+    - source_id: fr_ec_green_credit_2026_text
+      location: budget and end date
+    - source_id: fr_ta_finance_bill_2027_page
+      location: art 35
+    - source_id: fr_an_file_finance_law_2026_page
+      location: implementing decrees, art 39
+    effective_date: 2026-08
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Law text read in the version adopted by the National Assembly. The consolidated tax code was not consulted.
+  as_of: '2026-12-24'
+- authority_id: fr_cgi_research_credit
+  title: Research Tax Credit
+  title_local: Crédit d'impôt recherche (CIR)
+  authority_type: tax_provision
+  citation: General Tax Code art 244 quater B, with arts 244 quater B bis (collaborative research)
+  enacting_law:
+    act: Finance Law for 1983
+    title_local: Loi de finances pour 1983
+    act_number: Law 82-1126
+    section: research tax credit
+    date: '1982-12-29'
+  amendments:
+  - act: Finance Law for 2025
+    act_number: Law 2025-127
+    date: '2025-02-14'
+    summary: Cuts the flat rate for running costs from 43% to 40% of staff costs, removes some patent and technology watch
+      costs, and cuts the innovation credit rate from 30% to 20% from 1 January 2025.
+  - act: Finance Law for 2026
+    act_number: Law 2026-103
+    date: '2026-02-19'
+    summary: Art 37 extends the collaborative research credit to the end of 2028.
+  statutory_purpose: To reduce the cost of research and development carried out by companies.
+  permitted_instruments:
+  - rd_grant_mission
+  financial_forms:
+  - tax_credit
+  authorized_activities:
+  - Credit of 30% of eligible research costs up to EUR 100 million and 5% above that amount.
+  - Separate innovation credit for small and medium-sized firms.
+  decision_maker: The tax administration applies the credit. The research ministry may assess whether work is research.
+  implementing_institution_ids:
+  - fr_dgfip
+  - fr_min_research
+  implementing_regulations: []
+  eligibility: Companies taxed on their actual profits.
+  geographic_scope: domestic_only
+  funding_requirements: A tax expenditure with no fixed budget.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - It is not limited to energy or industry.
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2025_text
+      location: changes to art 244 quater B
+    - source_id: fr_ta_finance_2026_text
+      location: art 37
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The 30% and 5% rates and the original 1982 law are not confirmed in an official source and are not confirmed
+      in the tax code. The 2025 and 2026 changes were read in the adopted texts.
+  as_of: '2026-12-24'
+- authority_id: fr_cgi_vehicle_taxes
+  title: Vehicle taxes and incentive tax on company fleets
+  title_local: Taxes sur l'affectation et l'immatriculation des véhicules, taxe annuelle incitative
+  authority_type: tax_provision
+  citation: Goods and Services Tax Code arts L.421-62 (CO2), L.421-75 (weight), L.421-95 and following (company vehicles),
+    L.421-99-1 and L.421-132-1 and following (incentive tax)
+  enacting_law:
+    act: Goods and Services Tax Code
+    title_local: Code des impositions sur les biens et services
+    act_number: Ordinance 2021-1843
+    section: Book IV, Title II, Chapter I
+    date: '2021-12-22'
+  amendments:
+  - act: Finance Law for 2025
+    act_number: Law 2025-127
+    date: '2025-02-14'
+    summary: Sets the CO2 scale to 2027 and creates the annual incentive tax on large company fleets.
+  - act: Finance Law for 2026
+    act_number: Law 2026-103
+    date: '2026-02-19'
+    summary: Arts 58 and 59 change several vehicle tax rules.
+  statutory_purpose: To raise revenue and steer purchases towards vehicles with low emissions.
+  permitted_instruments:
+  - performance_standard
+  - demand_mandate
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Registration tax based on CO2 and on weight.
+  - Yearly taxes on vehicles used by companies.
+  - Yearly incentive tax on fleets that miss the share of low-emission vehicles.
+  authorization_limits: The CO2 tax starts at 103 g/km in 2027. The incentive tax is EUR 2,000 per missing vehicle in 2025,
+    EUR 4,000 in 2026 and EUR 5,000 from 2027. Target shares are 15% in 2025, 18% in 2026, 25% in 2027, 30% in 2028, 35% in
+    2029 and 48% in 2030.
+  decision_maker: Parliament, by vote on the law. The tax administration collects.
+  implementing_institution_ids:
+  - fr_dgfip
+  - fr_min_economy
+  implementing_regulations:
+  - Decree 2025-749 of 1 August 2025
+  - Decree 2025-574 of 24 June 2025
+  geographic_scope: domestic_only
+  funding_requirements: Raises revenue. It grants no funds.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Amounts are those of the Finance Law for 2025.
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2025_text
+      location: CO2 scale and arts L.421-132-1 and following
+    - source_id: fr_ta_finance_2026_text
+      location: arts 58 and 59
+    - source_id: fr_file_finance_2025_page
+      location: implementing decrees
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The ordinance that created the code is not confirmed in
+      an official source. Changes made in 2026 to these amounts were not checked in detail.
+  as_of: '2026-12-24'
+- authority_id: fr_climate_resilience_law_2021
+  title: Climate and Resilience Law
+  title_local: Loi portant lutte contre le dérèglement climatique (Climat et résilience)
+  authority_type: regulatory_authority
+  citation: Law 2021-1104 of 22 August 2021
+  enacting_law:
+    act: Climate and Resilience Law
+    title_local: Loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets
+    act_number: Law 2021-1104
+    section: whole act
+    date: '2021-08-22'
+  amendments: []
+  statutory_purpose: To put climate aims into rules on consumption, production, transport, housing and food.
+  permitted_instruments:
+  - performance_standard
+  - demand_mandate
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Public contracts must take the environment into account (art 35).
+  - Reform of the Mining Code, partly by ordinance.
+  - Regional renewable energy targets (art 83).
+  - Biogas production certificates (art 95).
+  - Quotas of low-emission vehicles in fleets.
+  decision_maker: The Government, by decree and ordinance.
+  implementing_institution_ids:
+  - fr_min_ecology
+  - fr_dgec
+  - fr_dgaln
+  implementing_regulations:
+  - Ordinances of 2022 on the Mining Code
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_climate_text
+      location: arts cited
+    - source_id: fr_cc_2021_825_dc_text
+      location: decision
+    - source_id: fr_file_climate_page
+      location: implementing texts
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text. Later changes to each article were not traced.
+  as_of: '2026-12-24'
+- authority_id: fr_cmf_fdi
+  title: Foreign investment screening
+  title_local: Contrôle des investissements étrangers en France (IEF)
+  authority_type: investment_screening_authority
+  citation: Monetary and Financial Code arts L.151-3, L.151-6 and R.151-1 to R.151-3
+  enacting_law:
+    act: Law on financial relations with other countries
+    title_local: Loi relative aux relations financières avec l'étranger
+    act_number: Law 66-1008
+    section: now in the Monetary and Financial Code
+    date: '1966-12-28'
+  amendments:
+  - act: Decree on foreign investment
+    act_number: Decree 2005-1739
+    date: '2005-12-30'
+    summary: Lists 11 sensitive sectors.
+  - act: Decree on foreign investment
+    act_number: Decree 2014-479
+    date: '2014-05-14'
+    summary: Adds sectors such as energy, water and transport.
+  - act: Decree on foreign investment
+    act_number: Decree 2018-1057
+    date: '2018-11-29'
+    summary: Adds sectors.
+  - act: Decree on foreign investment
+    act_number: Decree 2019-1590
+    date: '2019-12-31'
+    summary: Lowers the voting rights threshold from 33.33% to 25%.
+  - act: Decree on foreign investment
+    act_number: Decree 2023-1293
+    date: '2023-12-28'
+    summary: Makes the 10% threshold permanent and adds critical raw materials from 1 January 2024.
+  - act: Decree on foreign investment
+    act_number: Decree 2026-718
+    date: '2026-07-30'
+    summary: Applies the 10% threshold whatever the market of listing, from 17 August 2026.
+  statutory_purpose: To require approval before foreign investors take stakes in sensitive French activities.
+  permitted_instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  authorized_activities:
+  - Approve, approve with conditions or refuse an investment.
+  - Penalties when rules or conditions are not met.
+  authorization_limits: Approval is needed to acquire control, to acquire all or part of a branch of activity, to pass 25%
+    of voting rights, or to pass 10% of voting rights in a listed French company. The 10% test uses a prior notice to which
+    the ministry replies within 10 working days. Full review takes at most 75 days, starting with a first phase of up to 30
+    working days.
+  decision_maker: Minister responsible for the economy
+  implementing_institution_ids:
+  - fr_dg_tresor
+  - fr_min_economy
+  - fr_sisse
+  implementing_regulations:
+  - Decree 2023-1293 of 28 December 2023
+  - Decree 2026-718 of 30 July 2026
+  - Order listing critical technologies
+  eligibility: The 25% and 10% tests do not apply to qualifying investors from the EU and the European Economic Area. Covered
+    activities include energy supply, critical raw materials, critical technology research and dual-use goods.
+  geographic_scope: domestic_and_foreign
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight:
+  - The Government reports to Parliament each year.
+  legal_status: in_force_amended
+  status_note: In force. A bill for stricter control (no. 3177) was examined in October 2026. It is not law.
+  interpretation_flags:
+  - The EU regulation on screening adds cooperation between member states. The decision stays national.
+  provenance:
+    sources:
+    - source_id: fr_an_report_3389_text
+      location: legal framework, thresholds and procedure
+    effective_date: '2026-08-17'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Thresholds and decrees are taken from a parliamentary
+      report.
+  as_of: '2026-12-24'
+- authority_id: fr_code_commande_publique
+  title: Public Procurement Code
+  title_local: Code de la commande publique
+  authority_type: procurement_authority
+  citation: Public Procurement Code, including arts L.2112-2, L.2132-2, L.2141-7-2 and L.2152-7
+  enacting_law:
+    act: Public Procurement Code Ordinance
+    title_local: Ordonnance portant partie législative du code de la commande publique
+    act_number: Ordinance 2018-1074
+    section: legislative part
+    date: '2018-11-26'
+  amendments:
+  - act: Climate and Resilience Law
+    act_number: Law 2021-1104
+    date: '2021-08-22'
+    summary: Art 35 requires contract terms to take the environment into account.
+  - act: Green Industry Law
+    act_number: Law 2023-973
+    date: '2023-10-23'
+    summary: Allows exclusion of firms without a required carbon report.
+  - act: Economic Life Simplification Law
+    act_number: Law 2026-403
+    date: '2026-05-26'
+    summary: Art 12 plans a State electronic procurement platform.
+  statutory_purpose: To set the rules for public contracts and concessions.
+  permitted_instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  authorized_activities:
+  - Open competition above set thresholds.
+  - Environmental terms and award criteria.
+  decision_maker: Each public buyer.
+  implementing_institution_ids:
+  - fr_min_economy
+  - fr_dge
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Each buyer uses its own budget.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - EU procurement directives set the main rules.
+  provenance:
+    sources:
+    - source_id: fr_ta_climate_text
+      location: art 35
+    - source_id: fr_ta_green_industry_text
+      location: arts on procurement
+    - source_id: fr_ta_simplification_text
+      location: art 12
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The 2018 ordinance is not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_capacity
+  title: Capacity mechanism
+  title_local: Mécanisme de capacité
+  authority_type: procurement_authority
+  citation: Energy Code arts L.316-1 to L.316-13 and R.316-1 to R.316-42; Goods and Services Tax Code arts L.322-5 to L.322-21
+  enacting_law:
+    act: Finance Law for 2025
+    title_local: Loi de finances pour 2025
+    act_number: Law 2025-127
+    section: art 19
+    date: '2025-02-14'
+  amendments: []
+  statutory_purpose: To keep enough power capacity available in winter by paying for it through central auctions.
+  permitted_instruments:
+  - market_design_reform
+  financial_forms:
+  - capacity_contract
+  - tax_other
+  authorized_activities:
+  - The grid operator RTE buys capacity by competitive procedures and pays it.
+  - A tax shares the cost among suppliers.
+  - The minister may suspend the mechanism (art L.316-3).
+  authorization_limits: Plants above 550 g CO2 per kWh that started from 4 July 2019 are excluded. Older plants above that
+    level must also stay under a yearly average of 350 kg CO2 per kW (art L.316-9).
+  decision_maker: Minister responsible for energy. The energy regulator proposes or sets key parameters.
+  implementing_institution_ids:
+  - fr_rte
+  - fr_cre
+  - fr_dgec
+  implementing_regulations:
+  - Decree 2025-1441 of 31 December 2025
+  - Decree 2026-177 of 11 March 2026
+  geographic_scope: domestic_only
+  funding_requirements: Paid by a tax on electricity suppliers, not by the general budget. The Commission release estimates
+    EUR 2 billion a year and EUR 20 billion in total.
+  reauthorization_required: false
+  expiration: State aid approval covers 1 November 2026 to 31 March 2036.
+  reporting_oversight:
+  - State aid decision SA.117564 of 22 December 2025.
+  legal_status: in_force
+  status_note: In force. The first delivery period started on 1 November 2026. It replaces the earlier obligation on each
+    supplier to hold capacity guarantees.
+  interpretation_flags:
+  - The approved amounts are estimates. Auction results set the actual cost.
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2025_text
+      location: arts L.316-1 and following
+    - source_id: fr_ec_capacity_2025_text
+      location: decision and budget
+    - source_id: fr_cre_2026_43_text
+      location: parameters for 2026-2027
+    - source_id: fr_file_finance_2025_page
+      location: implementing decrees
+    effective_date: '2026-11-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Law text read in the version adopted by the National Assembly.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_cre
+  title: Energy Regulatory Commission mandate
+  title_local: Commission de régulation de l'énergie (CRE)
+  authority_type: regulatory_authority
+  citation: Energy Code arts L.131-1 and following, L.134-1 and following, L.134-25
+  enacting_law:
+    act: Electricity Public Service Law
+    title_local: Loi relative à la modernisation et au développement du service public de l'électricité
+    act_number: Law 2000-108
+    section: creation of the regulator, now in the Energy Code
+    date: '2000-02-10'
+  amendments:
+  - act: Finance Law for 2025
+    act_number: Law 2025-127
+    date: '2025-02-14'
+    summary: Adds duties on nuclear costs, the price cut on power bills and the capacity mechanism.
+  statutory_purpose: To regulate power and gas networks and markets independently.
+  permitted_instruments:
+  - market_design_reform
+  - interconnection_access_rules
+  - public_data_information
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Sets network tariffs.
+  - Runs renewable tenders and gives opinions on support.
+  - Watches wholesale and retail markets.
+  - Imposes penalties through a separate committee.
+  decision_maker: The board of the regulator. A separate committee decides penalties.
+  implementing_institution_ids:
+  - fr_cre
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight:
+  - Reports to Parliament each year.
+  legal_status: in_force_amended
+  status_note: In force. New inspection powers in the 2026 simplification law were struck down.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2025_text
+      location: new duties of the regulator
+    - source_id: fr_cc_2026_903_dc_page
+      location: art 50
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The founding law and main article numbers are not confirmed
+      in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_grids
+  title: Power and gas network rules
+  title_local: Réseaux d'électricité et de gaz
+  authority_type: regulatory_authority
+  citation: Energy Code arts L.321-6, L.322-8, L.341-2, L.342-1 and following
+  enacting_law:
+    act: Energy Code
+    title_local: Code de l'énergie
+    act_number: Ordinance 2011-504
+    section: Book III, Title II and Title IV
+    date: '2011-05-09'
+  amendments:
+  - act: Renewable Energy Acceleration Law
+    act_number: Law 2023-175
+    date: '2023-03-10'
+    summary: Changes connection rules for renewable projects.
+  - act: Economic Life Simplification Law
+    act_number: Law 2026-403
+    date: '2026-05-26'
+    summary: Art 40 changes connection times.
+  statutory_purpose: To define the duties of network operators, access and connection rules, and network tariffs.
+  permitted_instruments:
+  - interconnection_access_rules
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - The operator RTE plans and develops the transmission grid.
+  - The regulator sets network tariffs.
+  - Rules share connection costs.
+  authorization_limits: The network tariff rose by 3.04% on 1 August 2026.
+  decision_maker: The energy regulator sets tariffs. The energy minister approves some plans.
+  implementing_institution_ids:
+  - fr_rte
+  - fr_cre
+  - fr_dgec
+  - fr_edf
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Investment is paid from network tariffs.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_simplification_text
+      location: art 40
+    - source_id: fr_an_energy_report_2027_text
+      location: section on power bills
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Article numbers are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_hydrogen
+  title: Hydrogen support framework
+  title_local: Soutien à l'hydrogène renouvelable et bas-carbone
+  authority_type: grant_authority
+  citation: Energy Code Book VIII, arts L.811-1 and following, L.812-1 and following, and art L.100-4
+  enacting_law:
+    act: Hydrogen Ordinance
+    title_local: Ordonnance relative à l'hydrogène
+    act_number: Ordinance 2021-167
+    section: Book VIII of the Energy Code
+    date: '2021-02-17'
+  amendments:
+  - act: Nuclear Acceleration Law
+    act_number: Law 2023-491
+    date: '2023-06-22'
+    summary: Adds the aim of 6.5 GW of electrolysis capacity by 2030 to art L.100-4.
+  statutory_purpose: To define renewable and low-carbon hydrogen and allow the State to support its production.
+  permitted_instruments:
+  - production_incentive
+  - price_floor_cfd
+  financial_forms:
+  - grant
+  authorized_activities:
+  - Competitive tenders for electrolysis projects.
+  - Fixed premium paid for 15 years on hydrogen produced.
+  authorization_limits: The approved scheme covers 1 GW over three tenders.
+  decision_maker: Minister responsible for energy
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_ademe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Budget programme 345. The first tender round of 200 MW was estimated at EUR 797 million.
+  reauthorization_required: false
+  reporting_oversight:
+  - State aid approval by the European Commission of 23 March 2026.
+  legal_status: in_force_amended
+  status_note: In force. The first round was awarded in July 2026 for 161.4 MW.
+  interpretation_flags:
+  - 'The Energy Code aims for 6.5 GW by 2030. The Commission decision cites the revised 2025 strategy: 4.5 GW by 2030 and
+    8 GW by 2035.'
+  provenance:
+    sources:
+    - source_id: fr_ec_hydrogen_2026_text
+      location: scheme terms and targets
+    - source_id: fr_ta_nuclear_acceleration_text
+      location: change to art L.100-4
+    - source_id: fr_pap2027_ecology_text
+      location: hydrogen support
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The consolidated code text could not be consulted. The articles of Book VIII and the exact date of the ordinance
+      are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_nuclear_pricing
+  title: Universal nuclear payment and nuclear revenue sharing
+  title_local: Versement nucléaire universel (VNU) et partage des revenus du nucléaire
+  authority_type: regulatory_authority
+  citation: Energy Code arts L.336-1 to L.336-16 and L.337-3 to L.337-3-6; Goods and Services Tax Code arts L.322-66 to L.322-80
+  enacting_law:
+    act: Finance Law for 2025
+    title_local: Loi de finances pour 2025
+    act_number: Law 2025-127
+    section: art 17
+    date: '2025-02-14'
+  amendments:
+  - act: Finance Law for 2026
+    act_number: Law 2026-103
+    date: '2026-02-19'
+    summary: Art 140 has the grid operator pay compensation to suppliers and sets rules on the months of application.
+  statutory_purpose: To return part of high nuclear revenue to power users after the end of regulated access to existing nuclear
+    power on 31 December 2025.
+  permitted_instruments:
+  - market_design_reform
+  financial_forms:
+  - tax_other
+  - regulatory
+  authorized_activities:
+  - Tax on EDF's use of nuclear fuel for power when revenue passes set thresholds.
+  - Price cut on power bills, paid from that tax.
+  authorization_limits: 'Tax rate: 0% up to the first threshold, 50% between the thresholds and 90% above the second. Thresholds
+    for 2026: EUR 78 per MWh and EUR 110 per MWh. By law the first equals full cost plus EUR 5 to 25 per MWh and the second
+    full cost plus EUR 35 to 55. Full cost was assessed at EUR 60.3 per MWh for 2026 to 2028.'
+  decision_maker: The economy and energy ministers set the two thresholds by joint order. The energy regulator assesses costs
+    and proposes the price cut.
+  implementing_institution_ids:
+  - fr_cre
+  - fr_dgec
+  - fr_min_economy
+  - fr_dgfip
+  - fr_rte
+  - fr_edf
+  implementing_regulations:
+  - Decree 2025-909 of 5 September 2025
+  - Decree 2025-910 of 5 September 2025
+  - Decree 2025-1302 of 24 December 2025
+  - Decree 2026-55 of 4 February 2026
+  - Order of 11 February 2026 (thresholds)
+  eligibility: Covers reactors first authorised before 1 January 2026.
+  geographic_scope: domestic_only
+  funding_requirements: Paid by a tax on nuclear power revenue.
+  reauthorization_required: false
+  reporting_oversight:
+  - The energy regulator assesses full costs at least every three years.
+  legal_status: in_force_amended
+  status_note: In force since 1 January 2026. The regulator proposed a price cut of zero for 2027.
+  interpretation_flags:
+  - 'Estimates of 2027 nuclear revenue differ by date: EUR 65.63 per MWh from the regulator in November 2026 and EUR 63.82
+    in an earlier estimate cited by Parliament.'
+  - Support for new EPR2 reactors is separate. The finance bill for 2027 would allow a State guarantee on up to EUR 60 billion
+    of loans. It is not yet law.
+  provenance:
+    sources:
+    - source_id: fr_cre_2026_224_text
+      location: thresholds, revenue estimate and proposal
+    - source_id: fr_ta_finance_2025_text
+      location: arts L.336-1 and following
+    - source_id: fr_ta_finance_2026_text
+      location: art 140
+    - source_id: fr_an_energy_report_2027_text
+      location: section on nuclear power prices
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The consolidated code text could not be consulted. Law text read in the version adopted by the National Assembly.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_oil_stocks
+  title: Strategic oil stocks
+  title_local: Stocks stratégiques pétroliers
+  authority_type: stockpile_authority
+  citation: Energy Code arts L.642-1 to L.642-10; Defence Code
+  enacting_law:
+    act: Strategic Oil Stocks Law
+    title_local: Loi portant réforme du régime pétrolier
+    act_number: Law 92-1443
+    section: now in the Energy Code
+    date: '1992-12-31'
+  amendments: []
+  statutory_purpose: To make fuel distributors hold emergency oil stocks.
+  permitted_instruments:
+  - strategic_stockpile
+  financial_forms:
+  - stockpile_purchase
+  - regulatory
+  authorized_activities:
+  - Distributors must hold stocks.
+  - They hand over 56% or 90% of the duty, at their choice, to the Professional Committee for Strategic Oil Stocks.
+  - The company SAGESS holds stocks for that committee.
+  authorization_limits: The duty equals 29.5% of the previous year's releases for consumption.
+  decision_maker: The Government sets the duty and decides on releases.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_sagess
+  implementing_regulations: []
+  eligibility: Companies that release oil products for consumption.
+  geographic_scope: domestic_only
+  funding_requirements: Paid by distributors, not by the State budget.
+  reauthorization_required: false
+  reporting_oversight:
+  - EU rules require stocks equal to 90 days of net imports.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Stocks are held by a private company that the distributors own. They are not State property.
+  provenance:
+    sources:
+    - source_id: fr_an_oil_stocks_hearing_text
+      location: opening statement on the stock system
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The founding law and article numbers are not confirmed
+      in an official source. The rates come from a hearing in Parliament.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_planning
+  title: Energy objectives and multi-year energy plan
+  title_local: Objectifs de la politique énergétique et programmation pluriannuelle de l'énergie (PPE)
+  authority_type: coordination_authority
+  citation: Energy Code arts L.100-1 A, L.100-1, L.100-2, L.100-4 and L.141-1 to L.141-6
+  enacting_law:
+    act: Energy Transition for Green Growth Law
+    title_local: Loi relative à la transition énergétique pour la croissance verte
+    act_number: Law 2015-992
+    section: arts on objectives and planning
+    date: '2015-08-17'
+  amendments:
+  - act: Energy and Climate Law
+    act_number: Law 2019-1147
+    date: '2019-11-08'
+    summary: Requires a five-year law to set energy aims (art L.100-1 A).
+  - act: Nuclear Acceleration Law
+    act_number: Law 2023-491
+    date: '2023-06-22'
+    summary: Repeals the 50% limit on the nuclear share.
+  - act: Third multi-year energy plan
+    act_number: Decree 2026-76
+    date: '2026-02-12'
+    summary: Sets the plan and its targets.
+  statutory_purpose: To set national energy aims and a plan that guides support volumes for each energy source.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  authorized_activities:
+  - Targets by energy source for two periods of five years.
+  - The plan guides the size of renewable tenders.
+  authorization_limits: 'Targets: solar 48 GW in 2030 and 55 to 80 GW in 2035; onshore wind 31 GW and 35 to 40 GW; offshore
+    wind 3.6 GW and 15 GW; injected biomethane 44 TWh and 47 to 82 TWh; nuclear output 380 TWh and 420 TWh.'
+  decision_maker: The Government adopts the plan by decree.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_sgpe
+  - fr_min_ecology
+  - fr_min_economy
+  - fr_hcc
+  implementing_regulations:
+  - Decree 2026-76 of 12 February 2026
+  geographic_scope: domestic_only
+  funding_requirements: The plan commits no funds.
+  reauthorization_required: false
+  reporting_oversight:
+  - The High Council on Climate gives opinions on climate policy.
+  legal_status: in_force_amended
+  status_note: In force. The decree was adopted although the five-year energy law had not been passed.
+  interpretation_flags:
+  - Targets are aims. They are not capacity already authorised or funded.
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on the third plan
+    - source_id: fr_an_opinion_3337_energy_text
+      location: section on the plan
+    - source_id: fr_ta_nuclear_acceleration_text
+      location: changes to art L.100-4
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Targets are taken from parliamentary reports, not from
+      the decree itself.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_renewables
+  title: Renewable power and biomethane support
+  title_local: Soutien aux énergies renouvelables électriques et au biométhane
+  authority_type: grant_authority
+  citation: Energy Code arts L.121-7, L.311-10 and following, L.314-1 to L.314-13, L.314-18 to L.314-27, L.446-1 and following
+  enacting_law:
+    act: Energy Code
+    title_local: Code de l'énergie
+    act_number: Ordinance 2011-504
+    section: Books I, III and IV
+    date: '2011-05-09'
+  amendments:
+  - act: Climate and Resilience Law
+    act_number: Law 2021-1104
+    date: '2021-08-22'
+    summary: Art 95 creates biogas production certificates.
+  - act: Finance Law for 2025
+    act_number: Law 2025-127
+    date: '2025-02-14'
+    summary: Art 175 changes support rules when power prices are negative.
+  - act: Finance Law for 2026
+    act_number: Law 2026-103
+    date: '2026-02-19'
+    summary: Arts 73 and 184 change authorisation and support rules.
+  - act: Hydropower Law
+    act_number: Law 2026-554
+    date: '2026-06-29'
+    summary: Moves large hydropower from concessions to authorisations. EDF must offer 6 GW of virtual capacity for 20 years.
+  statutory_purpose: To pay producers of renewable power and biomethane through purchase contracts, premiums and tenders.
+  permitted_instruments:
+  - price_floor_cfd
+  - long_term_offtake
+  - production_incentive
+  - demand_mandate
+  financial_forms:
+  - grant
+  - procurement
+  - regulatory
+  authorized_activities:
+  - Purchase obligation at set prices.
+  - Two-way premium paid on top of market income.
+  - Competitive tenders run with the energy regulator.
+  - Biogas certificates that gas suppliers must hold, from 2026.
+  authorization_limits: The Commission approved EUR 63 billion for 11 offshore wind farms of 11.1 GW in total, with support
+    for 25 years. The amount is an estimate over the life of the contracts.
+  decision_maker: Minister responsible for energy. The energy regulator runs the tenders and gives opinions.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_cre
+  - fr_edf
+  implementing_regulations:
+  - Decree 2022-640 of 25 April 2022 (biogas certificates)
+  - Decree 2024-718 of 6 July 2024
+  - Decree 2026-933 of 30 September 2026
+  geographic_scope: domestic_only
+  funding_requirements: Public service energy charges paid from budget programme 345.
+  reauthorization_required: false
+  reporting_oversight:
+  - The energy regulator estimates the public service charges each year.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Approved State aid budgets are estimates, not appropriations or payments.
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: programme 345 and renewable energy sections
+    - source_id: fr_ta_climate_text
+      location: art 95
+    - source_id: fr_ta_hydropower_text
+      location: main provisions
+    - source_id: fr_ec_offshore_wind_2026_text
+      location: scheme terms
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Several article numbers and the 2011 ordinance are not
+      confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_savings_certificates
+  title: Energy savings certificates
+  title_local: Certificats d'économies d'énergie (CEE)
+  authority_type: regulatory_authority
+  citation: Energy Code arts L.221-1 and following, including L.221-3
+  enacting_law:
+    act: Energy Policy Programme Law
+    title_local: Loi de programme fixant les orientations de la politique énergétique
+    act_number: Law 2005-781
+    section: energy savings certificates
+    date: '2005-07-13'
+  amendments:
+  - act: Decree on the sixth period
+    act_number: Decree 2025-1048
+    date: '2025-10-30'
+    summary: Sets the duty for 2026 to 2030.
+  - act: Public Aid Fraud Law
+    act_number: Law 2025-594
+    date: '2025-06-30'
+    summary: Tightens checks and penalties.
+  statutory_purpose: To make energy suppliers bring about energy savings among users.
+  permitted_instruments:
+  - demand_mandate
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Suppliers must collect certificates for savings or pay a penalty.
+  - Approved programmes can also earn certificates.
+  - Certificates now pay for electric car aid and social leasing.
+  authorization_limits: The duty is about 1,050 TWh cumac a year. Programmes are capped at 500 TWh cumac. The penalty is EUR
+    0.015 for each missing kWh cumac.
+  decision_maker: Minister responsible for energy
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_ademe
+  implementing_regulations:
+  - Decree 2025-1048 of 30 October 2025
+  eligibility: Suppliers of energy above set sales thresholds.
+  geographic_scope: domestic_only
+  funding_requirements: Paid by energy suppliers and passed on in prices. No budget credits.
+  reauthorization_required: false
+  expiration: The current period ends on 31 December 2030.
+  reporting_oversight:
+  - A yearly report to Parliament.
+  legal_status: in_force_amended
+  status_note: In force. The sixth period runs from 2026 to 2030.
+  interpretation_flags:
+  - TWh cumac means savings added up over the life of the equipment, with discounting.
+  - The cost falls on suppliers and customers. It is not public spending.
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on energy savings certificates
+    - source_id: fr_eco_savings_certificates_page
+      location: how the scheme works
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Decrees were identified through a parliamentary report.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_supply_security
+  title: Gas storage and power supply security
+  title_local: Sécurité d'approvisionnement en gaz et en électricité
+  authority_type: regulatory_authority
+  citation: Energy Code arts L.421-3 to L.421-7, L.431-9, L.311-1-1, L.311-1-2 and L.311-6-1
+  enacting_law:
+    act: Hydrocarbons Law
+    title_local: Loi mettant fin à la recherche et à l'exploitation des hydrocarbures
+    act_number: Law 2017-1839
+    section: art 12
+    date: '2017-12-30'
+  amendments:
+  - act: Energy and Climate Law
+    act_number: Law 2019-1147
+    date: '2019-11-08'
+    summary: Art 12 covers support linked to coal plant closures.
+  - act: Coal Plant Conversion Law
+    act_number: Law 2025-336
+    date: '2025-04-14'
+    summary: Sets rules for converting coal plants to fuels with lower emissions.
+  statutory_purpose: To keep gas stores filled before winter and to manage the end of coal power.
+  permitted_instruments:
+  - strategic_stockpile
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Regulated income for gas storage sites that the energy plan lists as essential.
+  - The minister sets minimum gas stocks at 1 November by order each year (art L.421-4).
+  - Rules for coal plants that convert.
+  authorization_limits: Coal plants that existed on 1 January 2025 and convert to below 550 g CO2 per kWh count as new plants.
+  decision_maker: Minister responsible for energy. The energy regulator sets storage income.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_cre
+  implementing_regulations:
+  - Yearly order on minimum gas stocks
+  geographic_scope: domestic_only
+  funding_requirements: Storage costs are recovered through gas network tariffs.
+  reauthorization_required: false
+  reporting_oversight:
+  - Operators in which the State holds over 50% must present a conversion plan by 31 December 2026.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - EU gas security rules also apply.
+  provenance:
+    sources:
+    - source_id: fr_ta_hydrocarbons_text
+      location: art on gas storage
+    - source_id: fr_ecology_gas_security_page
+      location: storage and supply rules
+    - source_id: fr_ta_coal_text
+      location: conversion rules
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. How storage costs are recovered was not checked in detail.
+  as_of: '2026-12-24'
+- authority_id: fr_code_energie_vehicle_aid
+  title: Aid for buying clean vehicles
+  title_local: Aides à l'acquisition de véhicules peu polluants (bonus écologique)
+  authority_type: grant_authority
+  citation: Energy Code arts L.251-1, D.251-1 and following
+  enacting_law:
+    act: Energy Code
+    title_local: Code de l'énergie
+    act_number: Ordinance 2011-504
+    section: art L.251-1
+    date: '2011-05-09'
+  amendments:
+  - act: Decree on ending the budget-funded bonus
+    act_number: Decree 2025-606
+    date: '2025-06-30'
+    summary: Sets the end of the bonus for electric cars paid from the State budget.
+  statutory_purpose: To help households and firms buy vehicles with low emissions.
+  permitted_instruments:
+  - production_incentive
+  financial_forms:
+  - grant
+  authorized_activities:
+  - Purchase bonus paid by the State until mid-2025.
+  - Conversion premium, ended in December 2024.
+  decision_maker: The Government sets amounts by decree.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_asp
+  - fr_min_ecology
+  implementing_regulations:
+  - Decree 2025-606 of 30 June 2025
+  geographic_scope: domestic_only
+  funding_requirements: Formerly budget credits. The finance bill for 2027 has no credits for the bonus.
+  reauthorization_required: false
+  expiration: New budget-funded car bonuses ended on 1 July 2025. Bonuses for other vehicle types ended on 1 December 2024.
+  reporting_oversight:
+  - Annual performance report of the energy and climate budget mission.
+  legal_status: in_force_phasing_out
+  status_note: The budget-funded bonus ended on 1 July 2025. Aid for electric cars is now paid through energy savings certificates.
+  interpretation_flags:
+  - Aid paid by energy suppliers through certificates is not a budget payment.
+  - Payments made after mid-2025 concern files opened earlier.
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on aid for clean vehicles
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The article numbers are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_environnement_permitting
+  title: Environmental permits
+  title_local: Autorisation environnementale
+  authority_type: regulatory_authority
+  citation: Environment Code arts L.181-1 and following, L.181-10-1 and L.411-2-1
+  enacting_law:
+    act: Environmental Authorisation Ordinance
+    title_local: Ordonnance relative à l'autorisation environnementale
+    act_number: Ordinance 2017-80
+    section: arts L.181-1 and following
+    date: '2017-01-26'
+  amendments:
+  - act: Renewable Energy Acceleration Law
+    act_number: Law 2023-175
+    date: '2023-03-10'
+    summary: Presumes an overriding public interest for some energy projects.
+  - act: Green Industry Law
+    act_number: Law 2023-973
+    date: '2023-10-23'
+    summary: Creates a public consultation that runs alongside the review of the permit.
+  statutory_purpose: To grant one permit covering the main environmental rules for a project.
+  permitted_instruments:
+  - permitting_reform
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Single permit for industrial sites, water works and wind farms.
+  - Exemptions from species protection where a project serves an overriding public interest.
+  authorization_limits: Review takes three months, or up to four, for projects in renewable acceleration zones.
+  decision_maker: The prefect of the department.
+  implementing_institution_ids:
+  - fr_sub_prefects
+  - fr_min_ecology
+  - fr_cndp
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight:
+  - Administrative courts review permits.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_green_industry_text
+      location: art L.181-10-1
+    - source_id: fr_ta_aper_text
+      location: changes to review times and public interest
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The founding ordinance is not confirmed in an official
+      source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_environnement_radioactive_waste
+  title: Radioactive waste management
+  title_local: Gestion durable des matières et déchets radioactifs
+  authority_type: regulatory_authority
+  citation: Environment Code arts L.542-1 and following
+  enacting_law:
+    act: Radioactive Waste Management Law
+    title_local: Loi de programme relative à la gestion durable des matières et déchets radioactifs
+    act_number: Law 2006-739
+    section: whole act
+    date: '2006-06-28'
+  amendments:
+  - act: Law on the deep disposal site
+    act_number: Law 2016-1015
+    date: '2016-07-25'
+    summary: Sets steps for a reversible deep disposal site.
+  - act: Finance Law for 2025
+    act_number: Law 2025-127
+    date: '2025-02-14'
+    summary: Art 18 reworks taxes on nuclear sites, part of which pay for waste studies.
+  statutory_purpose: To manage radioactive waste safely and make producers pay for it.
+  permitted_instruments:
+  - performance_standard
+  - rd_grant_mission
+  financial_forms:
+  - regulatory
+  - tax_other
+  authorized_activities:
+  - The agency ANDRA studies and runs disposal sites.
+  - Operators must set aside funds for waste and decommissioning.
+  - Taxes on nuclear sites feed a fund for design studies (art L.542-12-3).
+  decision_maker: The Government and Parliament for the deep disposal site. The nuclear safety authority reviews safety.
+  implementing_institution_ids:
+  - fr_andra
+  - fr_asnr
+  - fr_dgec
+  - fr_opecst
+  implementing_regulations:
+  - Decree 2025-944 of 8 September 2025
+  - Decree 2025-1301 of 24 December 2025
+  - Decree 2026-888 of 24 September 2026
+  geographic_scope: domestic_only
+  funding_requirements: Paid by waste producers through taxes and fees.
+  reauthorization_required: false
+  reporting_oversight:
+  - A national review board and the parliamentary science office follow the work.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2025_text
+      location: art on nuclear site taxes
+    - source_id: fr_pap2027_ecology_text
+      location: design fund for the deep disposal site
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The 2006 and 2016 laws are not confirmed in an official
+      source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_environnement_vehicle_fleets
+  title: Clean vehicle quotas for fleets
+  title_local: Obligations de verdissement des flottes
+  authority_type: regulatory_authority
+  citation: Environment Code arts L.224-7 to L.224-12-1
+  enacting_law:
+    act: Energy Transition for Green Growth Law
+    title_local: Loi relative à la transition énergétique pour la croissance verte
+    act_number: Law 2015-992
+    section: fleet quotas
+    date: '2015-08-17'
+  amendments:
+  - act: Mobility Orientation Law
+    act_number: Law 2019-1428
+    date: '2019-12-24'
+    summary: Art 76 extends quotas to companies.
+  - act: Climate and Resilience Law
+    act_number: Law 2021-1104
+    date: '2021-08-22'
+    summary: Raises the quotas.
+  statutory_purpose: To make public bodies and large companies buy a minimum share of low-emission vehicles.
+  permitted_instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Minimum share of low-emission vehicles when fleets are renewed.
+  authorization_limits: 'State fleets: 50% until 31 December 2026 and 70% from 1 January 2027. Local authorities: 40% from
+    2025 to 2029 and 70% from 2030. Companies: 20% from 2024, 40% from 2027 and 70% from 2030.'
+  decision_maker: Set by law. The Government defines the vehicles by decree.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_min_ecology
+  implementing_regulations: []
+  eligibility: State and local fleets of more than 20 vehicles and company fleets of more than 100 vehicles.
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. An added incentive tax has applied to large company fleets since 2025.
+  interpretation_flags:
+  - The share applies to renewals, not to the whole fleet.
+  provenance:
+    sources:
+    - source_id: fr_ta_mobility_text
+      location: art 76
+    - source_id: fr_ta_climate_text
+      location: arts on fleet quotas
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Read in the adopted texts of the 2019 and 2021 laws.
+  as_of: '2026-12-24'
+- authority_id: fr_code_environnement_waste
+  title: Waste and producer responsibility
+  title_local: Déchets et responsabilité élargie du producteur
+  authority_type: regulatory_authority
+  citation: Environment Code arts L.541-1 and following, including L.541-4-5 and L.541-10 and following
+  enacting_law:
+    act: Environment Code
+    title_local: Code de l'environnement
+    act_number: Ordinance 2000-914
+    section: Book V, Title IV
+    date: '2000-09-18'
+  amendments:
+  - act: Anti-Waste and Circular Economy Law
+    act_number: Law 2020-105
+    date: '2020-02-10'
+    summary: Widens producer responsibility.
+  - act: Green Industry Law
+    act_number: Law 2023-973
+    date: '2023-10-23'
+    summary: Changes the status of some production residues.
+  statutory_purpose: To prevent waste and make producers pay for recovery and recycling of their products, including batteries
+    and solar panels.
+  permitted_instruments:
+  - circularity_mandate
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Producers fund collection and recycling, often through approved bodies.
+  - Some production residues used on industrial sites are not waste.
+  decision_maker: The environment minister approves producer bodies.
+  implementing_institution_ids:
+  - fr_min_ecology
+  - fr_ademe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by producers.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The EU Batteries Regulation applies directly to batteries.
+  provenance:
+    sources:
+    - source_id: fr_ta_green_industry_text
+      location: art L.541-4-5
+    - source_id: fr_pap2027_ecology_text
+      location: circular economy section
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The founding ordinance, the 2020 law and the product list
+      are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_juridictions_financieres
+  title: Financial Courts Code
+  title_local: Code des juridictions financières
+  authority_type: organic_mandate
+  citation: Financial Courts Code arts L.111-1 and following; Constitution art 47-2
+  enacting_law:
+    act: Financial Courts Code
+    title_local: Code des juridictions financières
+    act_number: Financial Courts Code
+    section: arts L.111-1 and following
+    date: null
+  amendments: []
+  statutory_purpose: To set the duties of the Court of Accounts.
+  permitted_instruments:
+  - public_data_information
+  financial_forms:
+  - none
+  authorized_activities:
+  - Audits the State and public bodies.
+  - Certifies State accounts.
+  - Assesses public policies.
+  decision_maker: The Court of Accounts, acting independently.
+  implementing_institution_ids:
+  - fr_cour_comptes
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight:
+  - Publishes its reports.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_constitution_page
+      location: art 47-2
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The code could not be consulted. Article numbers and duties are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_code_minier
+  title: Mining Code
+  title_local: Code minier
+  authority_type: regulatory_authority
+  citation: Mining Code, including arts L.100-3 and following, L.114-1, L.142-2-1 and L.155-3
+  enacting_law:
+    act: Mining Code Ordinance
+    title_local: Ordonnance portant codification de la partie législative du code minier
+    act_number: Ordinance 2011-91
+    section: legislative part
+    date: '2011-01-20'
+  amendments:
+  - act: Climate and Resilience Law
+    act_number: Law 2021-1104
+    date: '2021-08-22'
+    summary: Restates that mineral resources are administered by the State and authorises a wider reform.
+  - act: Mining Code Reform Ordinance
+    act_number: Ordinance 2022-1423
+    date: '2022-11-10'
+    summary: Reforms mining law.
+  - act: Economic Life Simplification Law
+    act_number: Law 2026-403
+    date: '2026-05-26'
+    summary: Art 43 changes exploration and concession procedures.
+  statutory_purpose: To govern exploration, production and closure of mines.
+  permitted_instruments:
+  - permitting_reform
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Exclusive exploration permits.
+  - Concessions for production.
+  - Rules on mine closure and damage. The State acts as guarantor for mining damage (art L.155-3).
+  decision_maker: The minister responsible for mines grants national titles.
+  implementing_institution_ids:
+  - fr_dgaln
+  - fr_dgec
+  - fr_brgm
+  - fr_sub_prefects
+  implementing_regulations:
+  - Ordinances of 2022 on the Mining Code
+  geographic_scope: domestic_only
+  geographic_restrictions: Overseas territories have separate powers over mining, including New Caledonia.
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Quarries follow separate rules.
+  provenance:
+    sources:
+    - source_id: fr_ta_climate_text
+      location: arts on the Mining Code
+    - source_id: fr_ta_simplification_text
+      location: art 43
+    - source_id: fr_file_climate_page
+      location: ordinances
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The 2011 ordinance is not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_constitution
+  title: Constitution of the Fifth Republic
+  title_local: Constitution du 4 octobre 1958
+  authority_type: organic_mandate
+  citation: Constitution of 4 October 1958, arts 34, 38, 43, 47, 49
+  enacting_law:
+    act: Constitution of 4 October 1958
+    act_number: Constitution
+    section: arts 34, 38, 43, 47, 49
+    date: '1958-10-04'
+  amendments: []
+  statutory_purpose: To divide powers between Parliament, the Government and the President, including the power to make law
+    and pass budgets.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  authorized_activities:
+  - Statute law sets the rules on taxes and the principles listed in art 34.
+  - Parliament may let the Government legislate by ordinance for a limited time (art 38).
+  - Parliament votes finance bills under time limits (art 47).
+  - The Prime Minister may stake the Government's responsibility on a finance bill (art 49, third paragraph).
+  authorization_limits: 'Finance bills: 40 days for a first reading in the National Assembly, 15 days in the Senate and 70
+    days in total, after which the Government may act by ordinance (art 47). Art 49 may be used for finance and social security
+    finance bills and one other bill per session.'
+  decision_maker: Parliament votes statutes. The Council of Ministers adopts ordinances after the opinion of the Council of
+    State.
+  implementing_institution_ids:
+  - fr_presidency
+  - fr_prime_minister
+  - fr_conseil_constitutionnel
+  - fr_conseil_etat
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Not applicable. The Constitution grants no funds.
+  reauthorization_required: false
+  reporting_oversight:
+  - The Constitutional Council reviews laws referred to it before promulgation.
+  legal_status: in_force
+  status_note: In force.
+  interpretation_flags:
+  - An ordinance lapses if the ratification bill is not tabled within the time set by the enabling law.
+  provenance:
+    sources:
+    - source_id: fr_constitution_page
+      location: arts 34, 38, 47, 49
+    effective_date: '1958-10-04'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Article 43, on sending bills to committees, was not reviewed.
+  as_of: '2026-12-24'
+- authority_id: fr_dual_use_decrees
+  title: Dual-use export licences
+  title_local: Contrôle des exportations de biens à double usage
+  authority_type: export_control_authority
+  citation: Decree 2001-1192 of 13 December 2001 and Decree 2010-292 of 18 March 2010
+  enacting_law:
+    act: Dual-Use Export Control Decree
+    title_local: Décret relatif au contrôle à l'exportation, à l'importation et au transfert de biens et technologies à double
+      usage
+    act_number: Decree 2001-1192
+    section: whole act
+    date: '2001-12-13'
+  amendments:
+  - act: Decree on licence procedures
+    act_number: Decree 2010-292
+    date: '2010-03-18'
+    summary: Sets licence procedures and the role of the dual-use goods service.
+  statutory_purpose: To apply EU rules on exports of goods with civil and military uses.
+  permitted_instruments:
+  - export_investment_controls
+  financial_forms:
+  - export_control
+  authorized_activities:
+  - Grant, refuse or withdraw export licences.
+  decision_maker: Minister responsible for the economy
+  implementing_institution_ids:
+  - fr_dge
+  - fr_dgddi
+  - fr_sgae
+  implementing_regulations: []
+  geographic_scope: domestic_and_foreign
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight:
+  - The Government reports to Parliament each year.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The EU Dual-Use Regulation sets the list of goods. France issues the licences.
+  provenance:
+    sources:
+    - source_id: fr_dge_dual_use_page
+      location: role of the dual-use goods service
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The two decrees could not be consulted. Their references are not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_edf_public_ownership_law
+  title: EDF Public Ownership Law
+  title_local: Loi visant à protéger le groupe Électricité de France d'un démembrement
+  authority_type: equity_authority
+  citation: Law 2024-330 of 11 April 2024; Energy Code art L.111-67
+  enacting_law:
+    act: EDF Public Ownership Law
+    title_local: Loi visant à protéger le groupe Électricité de France d'un démembrement
+    act_number: Law 2024-330
+    section: whole act
+    date: '2024-04-11'
+  amendments: []
+  statutory_purpose: To keep EDF in full public ownership.
+  permitted_instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  authorized_activities:
+  - EDF is a public limited company of national interest wholly owned by the State. The part held by employees can lower the
+    State share, within a limit set by decree.
+  - A long-term contract between the State and EDF.
+  decision_maker: Parliament, by vote on the law
+  implementing_institution_ids:
+  - fr_edf
+  - fr_ape
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force.
+  interpretation_flags:
+  - The rule on employee shares was read in the text of February 2024. The wording in force is not confirmed.
+  provenance:
+    sources:
+    - source_id: fr_file_edf_page
+      location: law reference
+    - source_id: fr_ta_edf_text
+      location: art L.111-67
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Details come from the text adopted by the National Assembly on 29 February 2024. The Senate voted last, on
+      3 April 2024, and the final law could not be consulted.
+  as_of: '2026-12-24'
+- authority_id: fr_energy_excise
+  title: Excise duties on energy
+  title_local: Accises sur les énergies
+  authority_type: tax_provision
+  citation: Goods and Services Tax Code arts L.312-1 and following, including L.312-37 (electricity)
+  enacting_law:
+    act: Goods and Services Tax Code
+    title_local: Code des impositions sur les biens et services
+    act_number: Ordinance 2021-1843
+    section: Book III, Title I, Chapter II
+    date: '2021-12-22'
+  amendments:
+  - act: Finance Law for 2025
+    act_number: Law 2025-127
+    date: '2025-02-14'
+    summary: 'Arts 20 and 21 reset electricity duty after the price crisis. Normal rates for 2025: EUR 25.09 per MWh for households
+      and EUR 20.90 for small firms and high power users.'
+  - act: Finance Law for 2026
+    act_number: Law 2026-103
+    date: '2026-02-19'
+    summary: Art 71 sets new electricity and heating gas rates for 2026 and 2027.
+  statutory_purpose: To tax fuels, natural gas, coal and electricity, with reduced rates for some uses.
+  permitted_instruments:
+  - carbon_pricing
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Normal and reduced rates by energy product and use.
+  - An uplift on electricity helps pay for areas not linked to the mainland grid.
+  authorization_limits: 'Normal electricity rates from 1 August 2026 to 31 January 2027: EUR 24.69 per MWh for households
+    and EUR 20.42 for businesses. For 2027: EUR 24.38 and EUR 20.04. Uplifts come on top: the full household rate was EUR
+    30.62 per MWh from 1 August 2026.'
+  decision_maker: Parliament, by vote on the law. The tax administration and customs apply the rates.
+  implementing_institution_ids:
+  - fr_dgfip
+  - fr_dgddi
+  - fr_dgec
+  implementing_regulations:
+  - Decree 2025-577 of 25 June 2025
+  geographic_scope: domestic_only
+  funding_requirements: Raises revenue. It grants no funds.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Rates with and without the uplift differ. EU law sets minimum rates.
+  provenance:
+    sources:
+    - source_id: fr_ta_finance_2026_text
+      location: art 71
+    - source_id: fr_ta_finance_2025_text
+      location: arts on electricity duty
+    - source_id: fr_an_energy_report_2027_text
+      location: section on electricity taxation
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The ordinance that created the code is not confirmed in
+      an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_ets_transposition
+  title: French rules applying the EU Emissions Trading System
+  title_local: Système d'échange de quotas d'émission
+  authority_type: regulatory_authority
+  citation: Environment Code arts L.229-5 to L.229-19
+  enacting_law:
+    act: Emissions Trading Ordinance
+    title_local: Ordonnance portant création d'un système d'échange de quotas d'émission de gaz à effet de serre
+    act_number: Ordinance 2004-330
+    section: now in the Environment Code
+    date: '2004-04-15'
+  amendments:
+  - act: EU Adaptation Law (2024)
+    act_number: Law 2024-364
+    date: '2024-04-22'
+    summary: Applies the 2023 reform of the trading system, including shipping and the phase-out of some free allowances.
+  statutory_purpose: To apply the EU Emissions Trading System in France.
+  permitted_instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Permits and yearly surrender of allowances.
+  - Penalties for missing allowances.
+  decision_maker: The Government sets rules. Prefects issue permits.
+  implementing_institution_ids:
+  - fr_dgec
+  - fr_sub_prefects
+  - fr_cdc
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Auction income goes to the State under budget rules.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly reporting under EU rules.
+  legal_status: in_force_amended
+  status_note: In force. A further bill adapting EU law is before Parliament.
+  interpretation_flags:
+  - The EU directive sets the cap and the main rules.
+  provenance:
+    sources:
+    - source_id: fr_an_report_2334_page
+      location: arts on emissions trading
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. The founding ordinance and the number of the 2024 law
+      are not confirmed in an official source. The report describes the bill, not the final law.
+  as_of: '2026-12-24'
+- authority_id: fr_export_guarantee_code_assurances
+  title: State export guarantees
+  title_local: Garanties publiques à l'exportation
+  authority_type: credit_authority
+  citation: Insurance Code arts L.432-1 to L.432-6; Law 97-1239 of 29 December 1997 art 41 (interest rate stabilisation)
+  enacting_law:
+    act: Insurance Code
+    title_local: Code des assurances
+    act_number: Insurance Code
+    section: arts L.432-1 to L.432-6
+    date: null
+  amendments:
+  - act: Amending Finance Law for 2015
+    act_number: Law 2015-1786
+    date: '2015-12-29'
+    summary: Art 103 moves management to Bpifrance Assurance Export.
+  - act: Finance Law for 2023
+    act_number: Law 2022-1726
+    date: '2022-12-30'
+    summary: Art 151 moves shipbuilding guarantees and rate stabilisation to Bpifrance Assurance Export.
+  - act: Finance Law for 2024
+    act_number: Law 2023-1322
+    date: '2023-12-29'
+    summary: Art 194 adds low-carbon energy and hydrogen equipment to one of the guarantees.
+  statutory_purpose: To insure and guarantee export deals and strategic projects in the name of the State.
+  permitted_instruments:
+  - export_finance_promotion
+  - loan_guarantee
+  financial_forms:
+  - insurance
+  - loan_guarantee
+  authorized_activities:
+  - Export credit insurance and guarantees.
+  - Guarantee for strategic projects.
+  - Prospecting insurance.
+  - Exchange rate guarantee.
+  - Interest rate stabilisation.
+  decision_maker: Minister responsible for the economy
+  implementing_institution_ids:
+  - fr_bpifrance_ae
+  - fr_dg_tresor
+  implementing_regulations: []
+  geographic_scope: domestic_and_foreign
+  funding_requirements: Recorded in a State commerce account. Claims are paid by the State.
+  reauthorization_required: false
+  reporting_oversight:
+  - Annual performance projects attached to the finance bill.
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Guarantees given are not payments. EU and OECD export credit rules also apply.
+  provenance:
+    sources:
+    - source_id: fr_pap_commitments_2027_text
+      location: action 4 on export support
+    - source_id: fr_pap_commerce_accounts_2027_text
+      location: account for State export guarantees
+    - source_id: fr_ta_finance_2024_text
+      location: art 194
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated Insurance Code could not be consulted. Ceilings for each guarantee were not confirmed.
+  as_of: '2026-12-24'
+- authority_id: fr_france2030_finance_law
+  title: France 2030 legal basis
+  title_local: Base légale de France 2030 (investissements d'avenir)
+  authority_type: appropriation_authority
+  citation: Law 2010-237 of 9 March 2010 art 8, as amended by Law 2021-1900 of 30 December 2021 art 187
+  enacting_law:
+    act: Amending Finance Law for 2010
+    title_local: Loi de finances rectificative pour 2010
+    act_number: Law 2010-237
+    section: art 8
+    date: '2010-03-09'
+  amendments:
+  - act: Finance Law for 2022
+    act_number: Law 2021-1900
+    date: '2021-12-30'
+    summary: Art 187 extends the framework to France 2030 and lets it finance the development of the industrial base.
+  statutory_purpose: To fund innovation and industrial investment through operators that act for the State under agreements.
+  permitted_instruments:
+  - rd_grant_mission
+  - demonstration_funding
+  - foak_commercial_support
+  - capital_grant
+  - public_equity
+  - concessional_loan
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  authorized_activities:
+  - Operators run calls for projects and hold funds under agreements with the State.
+  - Funds may take the form of grants, repayable advances and equity.
+  authorization_limits: The envelope is a planning total. It is not the amount committed or paid.
+  decision_maker: The Prime Minister, with the General Secretariat for Investment as lead. Operators act under agreements
+    with the State.
+  implementing_institution_ids:
+  - fr_prime_minister
+  - fr_sgpi
+  - fr_ademe
+  - fr_anr
+  - fr_bpifrance
+  - fr_cdc
+  implementing_regulations:
+  - Agreements between the State and each operator
+  geographic_scope: domestic_only
+  funding_requirements: Funded by budget programmes 421 to 425. The EUR 54 billion envelope combines EUR 34 billion voted
+    in the Finance Law for 2022 and EUR 20 billion of the fourth investments for the future programme.
+  reauthorization_required: false
+  reporting_oversight:
+  - An annual report on the investments is attached to the finance bill.
+  legal_status: in_force_amended
+  status_note: In force. The finance bill for 2027 asks for no new commitment credits. A finance bill for 2027 was adopted
+    on 18 December 2026 and is before the Constitutional Council. It is not yet law.
+  interpretation_flags:
+  - Envelope, commitments and payments must be read separately.
+  provenance:
+    sources:
+    - source_id: fr_pap2027_france_2030_text
+      location: presentation, principles and operators
+    - source_id: fr_jaune2027_investments_text
+      location: history of the envelopes and agreements
+    - source_id: fr_ta_finance_2022_text
+      location: art 187
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated text of article 8 could not be consulted.
+  as_of: '2026-12-24'
+- authority_id: fr_green_industry_law_2023
+  title: Green Industry Law
+  title_local: Loi relative à l'industrie verte
+  authority_type: regulatory_authority
+  citation: Law 2023-973 of 23 October 2023
+  enacting_law:
+    act: Green Industry Law
+    title_local: Loi relative à l'industrie verte
+    act_number: Law 2023-973
+    section: whole act
+    date: '2023-10-23'
+  amendments:
+  - act: Economic Life Simplification Law
+    act_number: Law 2026-403
+    date: '2026-05-26'
+    summary: Art 35 allows large data centres to be named projects of major national interest.
+  statutory_purpose: To speed up factory building and steer savings and public purchasing towards green industry.
+  permitted_instruments:
+  - permitting_reform
+  - circularity_mandate
+  - enabling_infrastructure
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  - coordination
+  authorized_activities:
+  - The Government may name industrial projects of major national interest by decree (Urban Planning Code art L.300-6-2).
+  - Public consultation runs alongside the review of permits (Environment Code art L.181-10-1).
+  - Buyers may exclude firms that fail to publish a required carbon report (Public Procurement Code art L.2141-7-2).
+  - A climate savings plan for people under 21.
+  decision_maker: The Government, by decree for major projects. Prefects decide permits.
+  implementing_institution_ids:
+  - fr_dge
+  - fr_dgaln
+  - fr_sub_prefects
+  - fr_min_economy
+  - fr_min_ecology
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act itself sets no budget amount. The green industry tax credit was created by the Finance Law
+    for 2024.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The green industry tax credit is not part of this law.
+  provenance:
+    sources:
+    - source_id: fr_ta_green_industry_text
+      location: arts on projects, permits and procurement
+    effective_date: 2023-10
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text. The promulgated text and the decrees were not consulted.
+  as_of: '2026-12-24'
+- authority_id: fr_hydrocarbons_law_2017
+  title: Hydrocarbons Law
+  title_local: Loi mettant fin à la recherche ainsi qu'à l'exploitation des hydrocarbures
+  authority_type: regulatory_authority
+  citation: Law 2017-1839 of 30 December 2017; Mining Code arts L.111-4 to L.111-12
+  enacting_law:
+    act: Hydrocarbons Law
+    title_local: Loi mettant fin à la recherche ainsi qu'à l'exploitation des hydrocarbures et portant diverses dispositions
+      relatives à l'énergie et à l'environnement
+    act_number: Law 2017-1839
+    section: whole act
+    date: '2017-12-30'
+  amendments: []
+  statutory_purpose: To end oil and gas exploration and production in France by 2040.
+  permitted_instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - No new exploration permits.
+  - No new production concessions, except where the holder of an exploration permit has a right to one (art L.132-6).
+  decision_maker: The Government
+  implementing_institution_ids:
+  - fr_dgec
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  expiration: Concessions may not run past 1 January 2040, with an exception to recover costs.
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - Hydraulic fracturing is banned by a separate law of 13 July 2011.
+  provenance:
+    sources:
+    - source_id: fr_ta_hydrocarbons_text
+      location: Mining Code arts L.111-4 and following
+    - source_id: fr_an_hydrocarbons_file_page
+      location: law reference
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text. The consolidated Mining Code could not be consulted.
+  as_of: '2026-12-24'
+- authority_id: fr_lolf
+  title: Organic Law on Finance Laws
+  title_local: Loi organique relative aux lois de finances (LOLF)
+  authority_type: appropriation_authority
+  citation: Organic Law 2001-692 of 1 August 2001
+  enacting_law:
+    act: Organic Law on Finance Laws
+    act_number: Organic Law 2001-692
+    section: whole act
+    date: '2001-08-01'
+  amendments: []
+  statutory_purpose: To set the content of finance laws and the way Parliament authorises State revenue and spending.
+  permitted_instruments:
+  - public_data_information
+  financial_forms:
+  - none
+  authorized_activities:
+  - Commitment authorisations cap what may be committed. Payment credits cap what may be paid (arts 8 and 9).
+  - Special law to keep collecting taxes when no finance law is ready (art 45).
+  authorization_limits: Credits are limits, except for estimated credits such as debt interest (arts 9 and 10).
+  decision_maker: Parliament, by vote on the law
+  implementing_institution_ids:
+  - fr_direction_budget
+  - fr_cour_comptes
+  - fr_conseil_constitutionnel
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Not applicable. It governs how funds are authorised.
+  reauthorization_required: false
+  reporting_oversight:
+  - Annual performance projects and reports are attached to finance bills.
+  legal_status: in_force_amended
+  status_note: In force. Used for the special law that bridged the start of 2026.
+  interpretation_flags:
+  - Commitment authorisations and payment credits are different amounts.
+  provenance:
+    sources:
+    - source_id: fr_cc_2001_448_page
+      location: paragraphs on arts 8 and 9
+    - source_id: fr_cc_2026_901_dc_text
+      location: reasons on the budget calendar
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated code text could not be consulted. Later amendments are not listed.
+  as_of: '2026-12-24'
+- authority_id: fr_mobility_law_2019
+  title: Mobility Orientation Law
+  title_local: Loi d'orientation des mobilités (LOM)
+  authority_type: regulatory_authority
+  citation: Law 2019-1428 of 24 December 2019
+  enacting_law:
+    act: Mobility Orientation Law
+    title_local: Loi d'orientation des mobilités
+    act_number: Law 2019-1428
+    section: whole act
+    date: '2019-12-24'
+  amendments:
+  - act: Climate and Resilience Law
+    act_number: Law 2021-1104
+    date: '2021-08-22'
+    summary: Raises fleet quotas and adds rules on vehicle emissions.
+  statutory_purpose: To organise transport and cut its emissions.
+  permitted_instruments:
+  - performance_standard
+  - demand_mandate
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aim to end sales of new cars and vans that use fossil fuels by 2040 (art 73).
+  - Quotas of low-emission vehicles when large fleets are renewed (art 76).
+  - Rules on connecting charging points.
+  decision_maker: The Government, by decree.
+  implementing_institution_ids:
+  - fr_dgitm
+  - fr_dgec
+  - fr_sub_regions
+  - fr_sub_municipalities
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - EU rules on car and van emissions set separate and binding targets.
+  provenance:
+    sources:
+    - source_id: fr_ta_mobility_text
+      location: arts 73 and 76
+    - source_id: fr_cc_2019_794_page
+      location: decision
+    - source_id: fr_an_mobility_law_dossier_page
+      location: implementing decrees
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text. Later changes were not fully traced.
+  as_of: '2026-12-24'
+- authority_id: fr_new_caledonia_organic_law
+  title: New Caledonia Organic Law
+  title_local: Loi organique relative à la Nouvelle-Calédonie
+  authority_type: organic_mandate
+  citation: Organic Law 99-209 of 19 March 1999, including arts 22 and 39 and following
+  enacting_law:
+    act: New Caledonia Organic Law
+    title_local: Loi organique relative à la Nouvelle-Calédonie
+    act_number: Organic Law 99-209
+    section: whole act
+    date: '1999-03-19'
+  amendments: []
+  statutory_purpose: To divide powers between the State, New Caledonia and its provinces, including over mining.
+  permitted_instruments:
+  - permitting_reform
+  - export_investment_controls
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - New Caledonia sets rules on nickel, chromium and cobalt.
+  - Provinces apply mining rules.
+  decision_maker: The Congress and government of New Caledonia, and the provinces.
+  implementing_institution_ids:
+  - fr_sub_new_caledonia
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  geographic_restrictions: New Caledonia only.
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Changes to the status of New Caledonia under discussion were not checked.
+  interpretation_flags:
+  - The Mining Code of mainland France does not govern nickel mining there.
+  provenance:
+    sources:
+    - source_id: fr_constitution_page
+      location: title on New Caledonia
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (regions and municipalities)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The organic law could not be consulted. Its content is not confirmed in an official source.
+  as_of: '2026-12-24'
+- authority_id: fr_nuclear_acceleration_law_2023
+  title: Nuclear Acceleration Law
+  title_local: Loi relative à l'accélération des procédures liées à la construction de nouvelles installations nucléaires
+  authority_type: regulatory_authority
+  citation: Law 2023-491 of 22 June 2023
+  enacting_law:
+    act: Nuclear Acceleration Law
+    title_local: Loi relative à l'accélération des procédures liées à la construction de nouvelles installations nucléaires
+    act_number: Law 2023-491
+    section: whole act
+    date: '2023-06-22'
+  amendments: []
+  statutory_purpose: To shorten procedures for building new reactors near existing nuclear sites.
+  permitted_instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Single State procedure for new reactors, including small modular reactors, at or next to existing sites.
+  - Repeals the 50% limit on the nuclear share and the cap on nuclear capacity.
+  authorization_limits: Applies to projects whose application is filed within 20 years of promulgation.
+  decision_maker: The Government, by decree, after review by the nuclear safety authority.
+  implementing_institution_ids:
+  - fr_dinn
+  - fr_asnr
+  - fr_dgec
+  - fr_sub_prefects
+  implementing_regulations:
+  - Decree 2023-1261 of 26 December 2023
+  - Decree 2023-1366 of 28 December 2023
+  - Decree 2024-61 of 31 January 2024
+  - Decree 2024-296 of 29 March 2024
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force. A bill filed in the Senate on 14 October 2026 would extend the procedure to fuel cycle plants. It
+    is not law.
+  interpretation_flags:
+  - The law speeds up procedures. It does not fund reactors.
+  provenance:
+    sources:
+    - source_id: fr_ta_nuclear_acceleration_text
+      location: main provisions
+    - source_id: fr_cc_2023_851_dc_text
+      location: decision
+    - source_id: fr_an_nuclear_acceleration_file_page
+      location: implementing decrees
+    effective_date: 2023-06
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text. News of the 2026 bill comes from search results.
+  as_of: '2026-12-24'
+- authority_id: fr_nuclear_safety_governance_law_2024
+  title: Nuclear Safety Governance Law
+  title_local: Loi relative à l'organisation de la gouvernance de la sûreté nucléaire et de la radioprotection
+  authority_type: organic_mandate
+  citation: Law 2024-450 of 21 May 2024; Environment Code arts L.592-1 and following
+  enacting_law:
+    act: Nuclear Safety Governance Law
+    title_local: Loi relative à l'organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre
+      au défi de la relance de la filière nucléaire
+    act_number: Law 2024-450
+    section: whole act
+    date: '2024-05-21'
+  amendments: []
+  statutory_purpose: To merge the nuclear safety regulator and its technical institute into one independent authority.
+  permitted_instruments:
+  - performance_standard
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - The authority regulates nuclear safety and does expert work and research.
+  - Creates the High Commissioner for Atomic Energy in the Energy Code (art L.141-13).
+  decision_maker: The board of the Nuclear Safety and Radiation Protection Authority.
+  implementing_institution_ids:
+  - fr_asnr
+  - fr_opecst
+  - fr_cea
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight:
+  - Reports to Parliament and its science and technology office.
+  legal_status: in_force
+  status_note: In force. The merged authority started work on 1 January 2025.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ta_nuclear_safety_text
+      location: changes to arts L.592-1 and following
+    - source_id: fr_file_nuclear_safety_page
+      location: law and decrees
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text. The promulgated text was not consulted.
+  as_of: '2026-12-24'
+- authority_id: fr_simplification_law
+  title: Economic Life Simplification Law
+  title_local: Loi de simplification de la vie économique
+  authority_type: regulatory_authority
+  citation: Law 2026-403 of 26 May 2026
+  enacting_law:
+    act: Economic Life Simplification Law
+    title_local: Loi de simplification de la vie économique
+    act_number: Law 2026-403
+    section: whole act
+    date: '2026-05-26'
+  amendments: []
+  statutory_purpose: To simplify rules for companies, including permits, procurement, energy and mining.
+  permitted_instruments:
+  - permitting_reform
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Data centres may be named projects of major national interest (art 35).
+  - Rules on early recognition of overriding public interest (art 36).
+  - Offshore wind and grid contracts (art 38).
+  - Connection times (art 40).
+  - Mining Code changes (art 43).
+  - Compensation linked to biogas certificates (art 51).
+  authorization_limits: A State electronic procurement platform must be in general use by 31 December 2030 (art 12).
+  decision_maker: The Government, by decree
+  implementing_institution_ids:
+  - fr_dge
+  - fr_dgec
+  - fr_dgaln
+  - fr_sub_prefects
+  implementing_regulations:
+  - Decree 2026-980 of 23 October 2026 (overriding public interest)
+  geographic_scope: domestic_only
+  funding_requirements: The act sets no budget amount.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force in part. Several decrees are still awaited.
+  interpretation_flags:
+  - The Constitutional Council struck down many articles on 21 May 2026, including article 50 on the energy regulator's powers.
+    The adopted text still shows them.
+  provenance:
+    sources:
+    - source_id: fr_ta_simplification_text
+      location: arts 12, 35, 36, 38, 40, 43, 44, 51
+    - source_id: fr_cc_2026_903_dc_page
+      location: decision
+    - source_id: fr_an_simplification_dossier_page
+      location: implementing decrees
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Read in the adopted text together with the Constitutional Council decision.
+  as_of: '2026-12-24'
+- authority_id: fr_state_shareholding_ordinance_2014
+  title: State Shareholding Ordinance
+  title_local: Ordonnance relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique
+  authority_type: equity_authority
+  citation: Ordinance 2014-948 of 20 August 2014
+  enacting_law:
+    act: State Shareholding Ordinance
+    title_local: Ordonnance relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique
+    act_number: Ordinance 2014-948
+    section: whole act
+    date: '2014-08-20'
+  amendments: []
+  statutory_purpose: To set governance and share sale rules for companies in which the State holds shares.
+  permitted_instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  authorized_activities:
+  - Appointment of State representatives and directors.
+  - Rules for buying and selling State shares.
+  decision_maker: Minister responsible for the economy
+  implementing_institution_ids:
+  - fr_ape
+  - fr_min_economy
+  implementing_regulations:
+  - Decree 2004-963 of 9 September 2004 (State Shareholding Agency)
+  geographic_scope: domestic_only
+  funding_requirements: Capital operations go through a special State account.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report on the State as shareholder.
+  legal_status: in_force_amended
+  status_note: In force. The State Shareholding Agency covered 87 entities at 30 June 2026.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: fr_ape_state_shareholder_2026_text
+      location: governance section and list of entities
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The ordinance itself could not be consulted. The report gives its date and effect. The act number is not
+      confirmed in an official source.
+  as_of: '2026-12-24'

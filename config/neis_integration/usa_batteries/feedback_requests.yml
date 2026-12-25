@@ -1,7 +1,7 @@
 # Changes this work asks the other modules to consider. status says which have been made (done) and which are still proposals.
 # evidence: where the finding is documented. status: proposed | accepted | done | declined
 requests:
-  - {id: RQ-01, to: aib, title: "Show a blank allied capacity as not measured", detail: "R/strategic_position/partner_recs.R labels a blank capacity as covered. 153 of 736 covered cells have no capacity figure. For the United States: battery mining and electric car mining.", evidence: docs/integration/audit/01_aib_explorer.md, status: proposed}
+  - {id: RQ-01, to: aib, title: "Show a blank allied capacity as not measured", detail: "Done on 23 December 2026. 153 of 736 covered cells had no capacity figure, and now read not measured. For the United States they are battery mining and electric car mining. No choice changed.", evidence: diagnostics/strategic_position/partner_aib_status.csv, status: done}
   - {id: RQ-02, to: aib, title: "Publish the allied capacity number beside its status", detail: "The brief shows covered or gap only. The number behind it is a share of world supply, not supply open to US buyers.", evidence: docs/integration/audit/01_aib_explorer.md, status: proposed}
   - {id: RQ-03, to: aib, title: "Split cathode and cells by chemistry", detail: "LFP and nickel share one choice. Their US base, cost gap and legal route differ.", evidence: outputs/neis_integration/usa_batteries/assessment/chain_assessment.csv, status: proposed}
   - {id: RQ-04, to: capability, title: "Correct the US trade codes for cathode and precursor", detail: "The K2 trade indicator reads the wrong US tariff lines for both.", evidence: docs/integration/audit/02_industrial_capability.md, status: proposed}

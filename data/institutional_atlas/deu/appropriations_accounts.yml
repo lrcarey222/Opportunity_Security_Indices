@@ -1,0 +1,1469 @@
+# German Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: DE-BUD-COAL-REGIONS
+  title: 'Federal budget: coal regions'
+  institution_id: de_bmf
+  agency_code: BMF
+  budget_function: Aid to the states and federal measures in coal regions.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 882 41 in chapter 6002 (2023 to 2027); title 882 42 in chapter 6002 (2023 to 2027); title 893 43
+    in chapter 6002 (2023 to 2027); title 893 45 in chapter 6002 (2023 to 2027); title 893 48 in chapter 6002 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-COAL-WORKERS
+  title: 'Federal budget: adjustment allowance for coal workers'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Allowance for older workers who lose their job in coal.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 698 01 in chapter 0902 (2027); title 698 01 in chapter 0903 (2023 to 2026).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-DEUTSCHLANDFONDS
+  title: 'Federal budget: KfW energy infrastructure in the Deutschlandfonds'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Costs of KfW measures for energy infrastructure in the Deutschlandfonds.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 671 05 in chapter 0903 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-EEG
+  title: 'Federal budget: renewable power support'
+  institution_id: de_bmf
+  agency_code: BMF
+  budget_function: Relief of power prices by financing the payments under the Renewable Energy Sources Act.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 07 in chapter 6002 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-ENERGY-RESEARCH
+  title: 'Federal budget: energy research'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Applied energy research until 2025.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 01 in chapter 0903 (2023 to 2025).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-GEOTHERMAL-RISK
+  title: 'Federal budget: geothermal drilling risk'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Cost of KfW loans that cover failed drilling.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 671 03 in chapter 0903 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-GRW
+  title: 'Federal budget: joint task for regional economic structure'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Grants to the states for business investment and local infrastructure.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 882 01 in chapter 0902 (2023 to 2027); title 882 05 in chapter 0902 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-LNG
+  title: 'Federal budget: liquefied natural gas terminals'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Funding of Deutsche Energy Terminal GmbH in 2024.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 682 01 in chapter 0903 (2024).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-LNG-STAKE
+  title: 'Federal budget: stake in German LNG GmbH'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Cost of holding the stake.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 671 23 in chapter 0903 (2025 to 2027); title 697 02 in chapter 0903 (2023 to 2024).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-MICROELECTRONICS
+  title: 'Federal budget: microelectronics'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Investment support for microelectronics, up to 2023.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 21 in chapter 0901 (2023).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-MICROELECTRONICS-RESERVE
+  title: 'Federal budget: extra money for microelectronics'
+  institution_id: de_bmf
+  agency_code: BMF
+  budget_function: Extra money for microelectronics projects in 2023.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 686 08 in chapter 6002 (2023).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-NORTHVOLT
+  title: 'Federal budget: Northvolt convertible bond'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Costs linked to the convertible bond of Northvolt that KfW bought.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 671 25 in chapter 0903 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-RAW-MATERIALS-FUND
+  title: 'Federal budget: Raw Materials Fund costs'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Costs of KfW stakes in raw material projects.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 671 01 in chapter 0904 (2024 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-REALLABORE
+  title: 'Federal budget: Living Labs of the Energy Transition'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Large test projects for the energy transition until 2025.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 686 08 in chapter 0903 (2023 to 2025).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-SEFE-STAKE
+  title: 'Federal budget: federal stake in SEFE'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Yearly budget line for the federal stake in SEFE.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 831 01 in chapter 0903 (2024); title 831 21 in chapter 0903 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line is small. The budget does not explain what it pays for. The recapitalisation of EUR 6.3 billion
+      is not in this line. The ministry is the one that manages the chapter.
+  as_of: '2026-12-24'
+- account_id: DE-BUD-TSO-STAKES
+  title: 'Federal budget: stakes in transmission system operators'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Cost of buying and holding stakes through KfW.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Budget Act of each year: the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 671 02 in chapter 0903 (2024); title 671 04 in chapter 0903 (2026 to 2027); title 671 21 in chapter
+    0903 (2025 to 2027); title 671 22 in chapter 0903 (2025 to 2027); title 697 01 in chapter 0903 (2023).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-GUA-EXPORTS
+  title: 'Federal guarantees: exports'
+  institution_id: de_bmf
+  agency_code: Budget Act, guarantee authorisation
+  budget_function: Ceiling for guarantees on German exports.
+  funding_type: none
+  appropriations_bill: Federal Budget Act, adopted each year by the Bundestag
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: Budget Act, section 3(1) no 1. A ceiling for exposure, not spending.
+  provenance:
+    sources:
+    - source_id: de_hg_2026_page
+      location: section 3(1) no 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The link to a ministry rests on the subject of the line.
+  as_of: '2026-12-24'
+- account_id: DE-GUA-UNTIED-AND-INVESTMENT
+  title: 'Federal guarantees: untied loans and investment abroad'
+  institution_id: de_bmf
+  agency_code: Budget Act, guarantee authorisation
+  budget_function: Ceiling for guarantees on loans to foreign debtors and on direct investment abroad.
+  funding_type: none
+  appropriations_bill: Federal Budget Act, adopted each year by the Bundestag
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: Budget Act, section 3(1) no 2. A ceiling for exposure, not spending.
+  provenance:
+    sources:
+    - source_id: de_hg_2026_page
+      location: section 3(1) no 2
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No account total is recorded here. The link to a ministry rests on the subject of the line.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-BATTERY-PRODUCTION
+  title: 'Climate and Transformation Fund: industrial battery production'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Industrial manufacturing of mobile and stationary energy storage.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 04 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-BATTERY-RESEARCH
+  title: 'Climate and Transformation Fund: battery research and battery technologies'
+  institution_id: de_bmftr
+  agency_code: BMFTR
+  budget_function: Battery research and battery technologies.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 12 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-BUILDINGS
+  title: 'Climate and Transformation Fund: efficient buildings'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Energy efficiency and renewable energy in buildings.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 10 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-CARBON-MANAGEMENT
+  title: 'Climate and Transformation Fund: carbon management strategy'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Carrying out the carbon management strategy.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 686 16 (2023 to 2026).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-CCFD
+  title: 'Climate and Transformation Fund: CO2 contracts for difference'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Payments under carbon contracts for difference. New title in 2027.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 14 (2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-CHARGING
+  title: 'Climate and Transformation Fund: charging and refuelling infrastructure'
+  institution_id: de_bmv
+  agency_code: BMV
+  budget_function: Building of refuelling and charging points.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 02 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-CLEAN-BUSES
+  title: 'Climate and Transformation Fund: buses with alternative drives'
+  institution_id: de_bmv
+  agency_code: BMV
+  budget_function: Grants for buses with alternative drives.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 09 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-CLEAN-TRUCKS
+  title: 'Climate and Transformation Fund: climate-friendly commercial vehicles'
+  institution_id: de_bmv
+  agency_code: BMV
+  budget_function: Grants for trucks with alternative drives.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 08 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-COAL-COMPENSATION
+  title: 'Climate and Transformation Fund: payments to coal plant operators'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Compensation under the Coal Phase-Out Act.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 697 01 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-EEG
+  title: 'Climate and Transformation Fund: renewable power support'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Subsidy that lowers power prices by financing renewable support. Moved to the general budget in 2025.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 07 (2024).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-ELECTROMOBILITY
+  title: 'Climate and Transformation Fund: further development of electric mobility'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Research and development for electric mobility. Two ministries manage the line.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 04 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-ENERGY-RESEARCH-BMFTR
+  title: 'Climate and Transformation Fund: energy research, research ministry'
+  institution_id: de_bmftr
+  agency_code: BMFTR
+  budget_function: Energy research, hydrogen and fusion.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 685 04 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-ENERGY-RESEARCH-BMWE
+  title: 'Climate and Transformation Fund: energy research, economics ministry'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Applied energy research.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 02 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-ETS-COMPENSATION
+  title: 'Climate and Transformation Fund: carbon price compensation'
+  institution_id: de_bmukn
+  agency_code: BMUKN
+  budget_function: Compensation under the Fuel Emissions Trading Act.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 697 02 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-EV-PURCHASE
+  title: 'Climate and Transformation Fund: electric car support for households'
+  institution_id: de_bmukn
+  agency_code: BMUKN
+  budget_function: Purchase support for electric vehicles that depends on income.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 18 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-EV-PURCHASE-BONUS
+  title: 'Climate and Transformation Fund: purchase of electric vehicles'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Purchase bonus for electric vehicles, which is running out.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 01 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-GAS-STORAGE
+  title: 'Climate and Transformation Fund: gas storage'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Repayment that replaces the gas storage levy.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 01 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-GRID-FEES
+  title: 'Climate and Transformation Fund: transmission grid costs'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Subsidy to transmission grid costs.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 09 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-H2-INTERNATIONAL
+  title: 'Climate and Transformation Fund: international hydrogen cooperation'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: H2Global, project grants abroad and studies.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 896 01 (2024 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-H2-RESEARCH
+  title: 'Climate and Transformation Fund: basic research on green hydrogen'
+  institution_id: de_bmftr
+  agency_code: BMFTR
+  budget_function: Applied basic research on green hydrogen.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 685 02 (2023 to 2025).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-HEAT-NETWORKS
+  title: 'Climate and Transformation Fund: heat networks'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Change of heat networks, until 2025.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 08 (2023 to 2025); title 893 03 (2023 to 2025).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-HYDROGEN-PROJECTS
+  title: 'Climate and Transformation Fund: hydrogen projects'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Hydrogen projects of common European interest and further hydrogen support.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 02 (2023 to 2027); title 892 03 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-INDUSTRIAL-POWER-PRICE
+  title: 'Climate and Transformation Fund: industrial electricity price'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Relief on power prices for energy-intensive firms.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 06 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-INDUSTRY-DECARBONISATION
+  title: 'Climate and Transformation Fund: decarbonisation of industry'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Support for lower emissions in industry, including carbon contracts for difference.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 01 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-INDUSTRY-EFFICIENCY
+  title: 'Climate and Transformation Fund: energy efficiency in industry and trade'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Energy efficiency in industry and commerce.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 686 08 (2023 to 2025); title 892 13 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-IPCEI-HYDROGEN
+  title: 'Climate and Transformation Fund: German-French hydrogen projects of common European interest'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Hydrogen projects of common European interest.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 07 (2023 to 2026).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-MICROELECTRONICS
+  title: 'Climate and Transformation Fund: microelectronics'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Support for semiconductor plants and projects in 2024 and 2025.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 10 (2024 to 2025).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-NEGATIVE-EMISSIONS
+  title: 'Climate and Transformation Fund: negative emissions'
+  institution_id: de_bmukn
+  agency_code: BMUKN
+  budget_function: Support for removing carbon dioxide from the air.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 11 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-NIP
+  title: 'Climate and Transformation Fund: hydrogen and fuel cells in transport'
+  institution_id: de_bmv
+  agency_code: BMV
+  budget_function: Hydrogen and fuel cell uses in transport.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 05 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-PLAN
+  title: 'Climate and Transformation Fund: economic plan'
+  institution_id: de_bmf
+  agency_code: BMF
+  budget_function: All programs paid from the Climate and Transformation Fund.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: The whole plan of the fund.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_343_text
+      location: section 1
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The total holds lines that belong to many programs.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-POWER-PLANTS
+  title: 'Climate and Transformation Fund: national power plant strategy'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Carrying out the power plant strategy.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 12 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-POWER-PRICE-COMPENSATION
+  title: 'Climate and Transformation Fund: electricity price compensation'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Payments to power-intensive firms for the carbon cost in power prices.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 683 03 (2023 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-KTF-REALLABORE
+  title: 'Climate and Transformation Fund: Living Labs of the Energy Transition'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Large demonstration projects.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Climate and Transformation Fund, an annex to chapter
+    6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 686 10 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-SVIK-GEOTHERMAL
+  title: 'Special Fund for Infrastructure and Climate Neutrality: energy innovation transfer and geothermal exploration'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Transfer of energy innovations and geothermal exploration.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Special Fund for Infrastructure and Climate Neutrality,
+    an annex to chapter 6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 51 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-SVIK-HEAT-NETWORKS
+  title: 'Special Fund for Infrastructure and Climate Neutrality: heat networks'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: New and converted climate neutral heat networks.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Special Fund for Infrastructure and Climate Neutrality,
+    an annex to chapter 6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 893 32 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-SVIK-LNG
+  title: 'Special Fund for Infrastructure and Climate Neutrality: liquefied natural gas terminals'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Funding of Deutsche Energy Terminal GmbH.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Special Fund for Infrastructure and Climate Neutrality,
+    an annex to chapter 6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 682 31 (2025 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    - source_id: de_bt_21_500_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-SVIK-MICROELECTRONICS
+  title: 'Special Fund for Infrastructure and Climate Neutrality: microelectronics'
+  institution_id: de_bmwe
+  agency_code: BMWE
+  budget_function: Support for semiconductor plants and projects from 2026.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Special Fund for Infrastructure and Climate Neutrality,
+    an annex to chapter 6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Lines used: title 892 62 (2026 to 2027).'
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: lines named in the note
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts per year are recorded for each program. The ministry is the one that manages the lines.
+  as_of: '2026-12-24'
+- account_id: DE-SVIK-PLAN
+  title: 'Special Fund for Infrastructure and Climate Neutrality: economic plan'
+  institution_id: de_bmf
+  agency_code: BMF
+  budget_function: All programs paid from the special fund, including money for the states and the transfer to the Climate
+    and Transformation Fund.
+  funding_type: multi_year_fund
+  appropriations_bill: 'Budget Act of each year: the yearly plan of the Special Fund for Infrastructure and Climate Neutrality,
+    an annex to chapter 6002 of the federal budget'
+  house_subcommittee_id: de_bt_haushalt
+  senate_subcommittee_id: de_br_finanzen
+  in_fedspend: false
+  credit_account_type: program
+  note: The whole plan of the fund.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_343_text
+      location: section 1
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The total holds lines that belong to many programs.
+  as_of: '2026-12-24'

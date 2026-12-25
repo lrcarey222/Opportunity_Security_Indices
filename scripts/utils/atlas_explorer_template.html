@@ -43,6 +43,7 @@ h3{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
   border-top-right-radius:9999px;border-bottom-right-radius:9999px}
 .card:hover{border-color:var(--signal)} .card:hover::before{opacity:1}
 .card .big{font-size:30px;font-weight:500;color:var(--dblue);line-height:1.1}
+.card .lbl::first-letter { text-transform: uppercase; }
 .card .lbl{font-size:14px;color:var(--ink2);margin:2px 0 10px}
 .bar{display:flex;height:6px;background:var(--faint2)} .bar span{display:block;height:6px}
 .tag{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;font-size:12px;font-weight:500;color:var(--ink2);background:var(--faint);
@@ -202,10 +203,11 @@ function nameOf(id) {
   const m = s.match(/^(.+?) \[(\w+)\]$/); if (m) return `${nameOf(m[1])} (${valLabel(m[2]).toLowerCase()})`;
   return valLabel(s);
 }
+const EU_RELATION = {implements: 'Implements EU rules', state_aid_approval: 'Needs State aid approval', co_financed_by_eu: 'Partly paid by the EU', participates_in: 'Takes part in', affected_by: 'Affected by'};
 function valLabel(v) {
   if (v === null || v === undefined) return '';
   const s = String(v);
-  if (CTRY.iso3 === 'EU' && CTRY.value_labels && CTRY.value_labels[s]) return CTRY.value_labels[s];
+  if (['EU', 'DEU', 'FRA'].includes(CTRY.iso3) && CTRY.value_labels && CTRY.value_labels[s]) return CTRY.value_labels[s];
   if (s === 'federal' && CTRY.iso3 !== 'USA' && CTRY.iso3 !== 'AUS') return 'National';
   if (s === 'federal_laboratory_system' && CTRY.iso3 !== 'USA') return 'National research institutes';
   if (VALUE[s]) return VALUE[s];
@@ -395,6 +397,7 @@ const PAGES = {
         const cells = arr(D.sector_cells).filter(x => x.program_id === r.program_id);
         const ins = arr(D.program_instrument).filter(x => x.program_id === r.program_id);
         const au = arr(D.program_authority).filter(x => x.program_id === r.program_id);
+        const euLinks = arr(D.eu_links).filter(x => x.program_id === r.program_id);
         return `<div class="eyebrow">Program</div><h2 class="rule-sm">${esc(r.name)}</h2>${statusTag(r.implementation_status)}${verifTag(r)}
           ${facts(r, ['status_note', 'objective', 'eligibility', 'financial_forms', 'funding_type', 'geographic_scope', 'jurisdiction_level', 'funding', 'financial_exposure',
             'award_information', 'effective_date', 'expiration_date', 'program_origin', 'history'])}
@@ -403,6 +406,9 @@ const PAGES = {
           <h3>Policy instruments</h3>${table(ins, [['instrument_id', 'Instrument'], ['financial_form', 'Form of support', x => esc(valLabel(x.financial_form))]], {h: 220})}
           <h3>Sectors and supply-chain stages</h3>${table(cells, [['tech', 'Technology', x => esc(x.tech || '')], ['stage', 'Stage', x => esc(x.stage || '')],
             ['sector_id', 'Sector', x => esc(nameOf(x.sector_id))], ['basis', 'Basis', x => esc(valLabel(x.basis))]], {h: 300})}
+          ${euLinks.length ? `<h3>Links to EU programs</h3>${table(euLinks, [['eu_program_name', 'Program in the EU Atlas', x => esc(x.eu_program_name || '')],
+            ['relation', 'Relation', x => esc(EU_RELATION[x.relation] || valLabel(x.relation))], ['note', 'Note', x => esc(clean(x.note || ''))]], {h: 280})}
+          <p class="note">EU and national amounts can describe the same money. Do not add them.</p>` : ''}
           ${sourcesBlock(r)}`;
       } });
   },

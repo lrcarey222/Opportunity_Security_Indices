@@ -1,0 +1,172 @@
+institution_id,authority_id,relation,delegation_citation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+de_federal_government,de_gg,decision_maker,art 65,de_gg_page,art 65,,2026-12-24,Germany (national),source_checked,
+de_bundeskanzleramt,de_gg,administrator,art 65,de_gg_page,art 65,,2026-12-24,Germany (national),source_checked,"The article names the Chancellor, not the Chancellery. The Chancellery supports the Chancellor."
+de_brh,de_gg,oversight_body,art 114,de_gg_page,art 114,,2026-12-24,Germany (national),source_checked,
+de_bverfg,de_gg,reviewer,art 94,de_gg_page,art 94,,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_gg,delegated_implementer,"arts 30, 83",de_gg_page,"arts 30, 83",,2026-12-24,Germany (national),source_checked,The Länder carry out federal acts as their own responsibility unless the Basic Law provides otherwise.
+de_bmf,de_bho_funding_guidelines,decision_maker,"§§ 38, 39, 65",de_bho_page,"§§ 38, 39, 65",1970-01-01,2026-12-24,Germany (national),source_checked,Its consent is needed for guarantees and company stakes.
+de_bmwe,de_bho_funding_guidelines,administrator,"§§ 23, 44",de_bho_page,"§§ 23, 44",1970-01-01,2026-12-24,Germany (national),ai_extracted,The Code speaks of the ministry in charge and does not name it.
+de_bmftr,de_bho_funding_guidelines,administrator,"§§ 23, 44",de_bho_page,"§§ 23, 44",1970-01-01,2026-12-24,Germany (national),ai_extracted,The Code speaks of the ministry in charge and does not name it.
+de_bmukn,de_bho_funding_guidelines,administrator,"§§ 23, 44",de_bho_page,"§§ 23, 44",1970-01-01,2026-12-24,Germany (national),ai_extracted,The Code speaks of the ministry in charge and does not name it.
+de_bmv,de_bho_funding_guidelines,administrator,"§§ 23, 44",de_bho_page,"§§ 23, 44",1970-01-01,2026-12-24,Germany (national),ai_extracted,The Code speaks of the ministry in charge and does not name it.
+de_project_agencies,de_bho_funding_guidelines,delegated_implementer,§ 44,de_bho_page,§ 44,1970-01-01,2026-12-24,Germany (national),source_checked,The Code allows a private body to be entrusted. Single mandates are not covered.
+de_brh,de_bho_funding_guidelines,oversight_body,§ 91,de_bho_page,§ 91,1970-01-01,2026-12-24,Germany (national),source_checked,
+de_bmf,de_ktfg,administrator,§ 3,de_ekfg_page,§ 3,,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_ktfg,administrator,§ 2,de_ekfg_page,§ 2,,2026-12-24,Germany (national),ai_extracted,The Act does not name the ministry. Its role comes from the economic plan of the fund.
+de_bmf,de_svikg,administrator,§ 5,de_svikg_page,§ 5,2025-01-01,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_svikg,delegated_implementer,§ 3,de_svikg_page,§ 3,2025-01-01,2026-12-24,Germany (national),source_checked,A separate Act of 20 October 2025 sets how the Länder and municipalities use their share.
+de_sub_municipalities,de_svikg,delegated_implementer,§ 3,de_svikg_page,§ 3,2025-01-01,2026-12-24,Germany (national),source_checked,Through the Länder share.
+de_bmf,de_budget_act_guarantees,decision_maker,§ 3,de_hg_2026_page,§ 3,2026-01-01,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_budget_act_guarantees,administrator,§ 3,de_hg_2026_page,§ 3,2026-01-01,2026-12-24,Germany (national),ai_extracted,The Act authorises only the Finance Ministry. It does not name the economics ministry.
+de_export_mandatary,de_budget_act_guarantees,delegated_implementer,§ 3,de_hg_2026_page,§ 3,2026-01-01,2026-12-24,Germany (national),ai_extracted,The Act does not name the company. Its annual report states the federal mandate.
+de_kfw,de_kfw_act,administrator,§§ 1-2,de_kredanstwiag_page,§§ 1-2,,2026-12-24,Germany (national),source_checked,
+de_federal_government,de_kfw_act,decision_maker,§ 2(4),de_kredanstwiag_page,§ 2(4),,2026-12-24,Germany (national),source_checked,Assigns business of state interest.
+de_bmf,de_kfw_act,regulator,§ 12,de_kredanstwiag_page,§ 12,,2026-12-24,Germany (national),source_checked,"Legal supervision, in consultation with the economics ministry."
+de_bmwe,de_kfw_act,consulted_party,§ 12,de_kredanstwiag_page,§ 12,,2026-12-24,Germany (national),source_checked,
+de_bmf,de_stabfondsg,decision_maker,§ 20,de_fmstfg_page,§ 20,,2026-12-24,Germany (national),source_checked,In agreement with the economics ministry.
+de_bmwe,de_stabfondsg,consulted_party,§ 20,de_fmstfg_page,§ 20,,2026-12-24,Germany (national),source_checked,Its agreement is needed.
+de_finanzagentur,de_stabfondsg,administrator,§ 3a,de_fmstfg_page,§ 3a,,2026-12-24,Germany (national),source_checked,
+de_kfw,de_stabfondsg,delegated_implementer,§ 23,de_fmstfg_page,§ 23,,2026-12-24,Germany (national),source_checked,Received loans to refinance assigned business.
+de_bnetza,de_eeg,administrator,§ 85,de_eeg_2014_page,§ 85,,2026-12-24,Germany (national),source_checked,Runs tenders and supervises.
+de_bmwe,de_eeg,administrator,§§ 88-99,de_eeg_2014_page,§§ 88-99,,2026-12-24,Germany (national),source_checked,Prepares ordinances and reports.
+de_federal_government,de_eeg,decision_maker,"§§ 88-88f, 99",de_eeg_2014_page,"§§ 88-88f, 99",,2026-12-24,Germany (national),source_checked,Issues ordinances; some need Bundestag approval.
+de_sub_laender,de_eeg,consulted_party,§ 98,de_eeg_2014_page,§ 98,,2026-12-24,Germany (national),source_checked,Report every year by 31 May.
+eu_commission,de_eeg,regulator,§ 101; Act of 21 December 2026,de_eeg_2014_page,§ 101; Act of 21 December 2026,,2026-12-24,Germany (national),source_checked,State aid approval.
+de_bsh,de_windseeg,regulator,"§§ 5, 66",de_windseeg_page,"§§ 5, 66",,2026-12-24,Germany (national),source_checked,
+de_bnetza,de_windseeg,administrator,§ 14,de_windseeg_page,§ 14,,2026-12-24,Germany (national),source_checked,Runs tenders.
+de_bmwe,de_windseeg,administrator,WindSeeG ordinances,de_windseeg_page,WindSeeG ordinances,,2026-12-24,Germany (national),source_checked,Issues ordinances under the Act.
+de_sub_laender,de_windbg,delegated_implementer,§ 3,de_windbg_page,§ 3,,2026-12-24,Germany (national),source_checked,
+de_sub_municipalities,de_windbg,delegated_implementer,§ 3,de_windbg_page,§ 3,,2026-12-24,Germany (national),source_checked,A Land can pass the duty to regional or municipal planners.
+de_bmwe,de_windbg,administrator,§ 7,de_windbg_page,§ 7,,2026-12-24,Germany (national),source_checked,
+de_bnetza,de_enwg,regulator,"§§ 12c, 54, 59",de_enwg_2005_page,"§§ 12c, 54, 59",,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_enwg,administrator,"§§ 35b, 54a",de_enwg_2005_page,"§§ 35b, 54a",,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_enwg,regulator,§ 54,de_enwg_2005_page,§ 54,,2026-12-24,Germany (national),source_checked,"For networks with fewer than 100,000 customers."
+de_federal_government,de_enwg,decision_maker,§ 12e,de_enwg_2005_page,§ 12e,,2026-12-24,Germany (national),source_checked,Submits the requirements plan bill at least every four years.
+de_bnetza,de_grid_expansion_acts,regulator,"NABEG §§ 5, 12, 31",de_bbplg_page,"NABEG §§ 5, 12, 31",,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_grid_expansion_acts,regulator,NABEG § 31,de_bbplg_page,NABEG § 31,,2026-12-24,Germany (national),source_checked,For lines not assigned to the federal agency.
+de_bafa,de_kwkg,administrator,§ 10,de_kwkg_2016_page,§ 10,,2026-12-24,Germany (national),source_checked,Admits plants.
+de_bnetza,de_kwkg,administrator,§§ 8a-8b,de_kwkg_2016_page,§§ 8a-8b,,2026-12-24,Germany (national),source_checked,Runs tenders.
+de_bmwe,de_kwkg,administrator,§ 34,de_kwkg_2016_page,§ 34,,2026-12-24,Germany (national),source_checked,Evaluates the Act.
+de_bnetza,de_kvbg,administrator,"§§ 10, 55",de_kvbg_page,"§§ 10, 55",,2026-12-24,Germany (national),source_checked,Runs closure tenders and reviews supply security.
+de_bmwe,de_kvbg,decision_maker,§ 49,de_kvbg_page,§ 49,,2026-12-24,Germany (national),source_checked,Public-law contract with lignite operators.
+de_federal_government,de_kvbg,reviewer,"§§ 54, 56",de_kvbg_page,"§§ 54, 56",,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_coal_regions_act,administrator,"§§ 6, 15",de_invkg_page,"§§ 6, 15",,2026-12-24,Germany (national),source_checked,
+de_bmf,de_coal_regions_act,consulted_party,§ 6,de_invkg_page,§ 6,,2026-12-24,Germany (national),source_checked,Its agreement is needed to move money between periods.
+de_sub_laender,de_coal_regions_act,delegated_implementer,"§§ 1, 7, 10",de_invkg_page,"§§ 1, 7, 10",,2026-12-24,Germany (national),source_checked,
+de_bnetza,de_power_plant_act,administrator,"§§ 3, 86",de_stromvkg_page,"§§ 3, 86",,2026-12-24,Germany (national),source_checked,Runs the tenders and supervises the transmission operators.
+de_bmwe,de_power_plant_act,administrator,§ 85,de_stromvkg_page,§ 85,,2026-12-24,Germany (national),source_checked,May issue ordinances. Some decisions of the Federal Network Agency need its agreement (§ 84).
+eu_commission,de_power_plant_act,regulator,§ 87,de_stromvkg_87satz2bek_page,whole notice,,2026-12-24,Germany (national),source_checked,"State aid approval of 2 September 2026, SA.106805."
+de_sub_laender,de_wasserstoffbg,regulator,§§ 2-5,de_wasserstoffbg_page,§§ 2-5,,2026-12-24,Germany (national),ai_extracted,The Länder issue most permits under general law.
+de_bmukn,de_wasserstoffbg,administrator,§ 4(4),de_wasserstoffbg_page,§ 4(4),,2026-12-24,Germany (national),source_checked,Reports on the Act together with the economics ministry.
+de_bmwe,de_wasserstoffbg,administrator,§ 4(4),de_wasserstoffbg_page,§ 4(4),,2026-12-24,Germany (national),source_checked,"Reports on the Act to the Bundestag by 31 October 2033, together with the environment ministry."
+de_sub_laender,de_lngg,regulator,§ 5,de_lngg_page,§ 5,,2026-12-24,Germany (national),ai_extracted,The Act names no Land authority. The Länder carry out permits under general law. Most of the Act expired on 30 June 2025.
+de_federal_government,de_ensig,decision_maker,§ 3,de_ensig_1975_page,§ 3,1975-01-01,2026-12-24,Germany (national),source_checked,Issues ordinances.
+de_bmwe,de_ensig,decision_maker,"§§ 17, 20, 29",de_ensig_1975_page,"§§ 17, 20, 29",1975-01-01,2026-12-24,Germany (national),source_checked,
+de_bmf,de_ensig,consulted_party,§ 20,de_ensig_1975_page,§ 20,1975-01-01,2026-12-24,Germany (national),source_checked,Acts together with the economics ministry on expropriation.
+de_bnetza,de_ensig,delegated_implementer,"§§ 3, 4",de_ensig_1975_page,"§§ 3, 4",1975-01-01,2026-12-24,Germany (national),source_checked,
+de_bafa,de_ensig,delegated_implementer,§ 4,de_ensig_1975_page,§ 4,1975-01-01,2026-12-24,Germany (national),source_checked,
+de_bmukn,de_atg,administrator,§ 9a,de_atg_page,§ 9a,,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_atg,delegated_implementer,§ 24,de_atg_page,§ 24,,2026-12-24,Germany (national),source_checked,
+de_base,de_atg,regulator,§ 23d,de_atg_page,§ 23d,,2026-12-24,Germany (national),source_checked,
+de_bafa,de_atg,regulator,§ 22,de_atg_page,§ 22,,2026-12-24,Germany (national),source_checked,Licences for cross-border shipments.
+de_bge,de_standag,administrator,§ 3,de_standag_2017_page,§ 3,,2026-12-24,Germany (national),source_checked,Project developer.
+de_base,de_standag,regulator,§ 4,de_standag_2017_page,§ 4,,2026-12-24,Germany (national),source_checked,Regulates the search and runs public participation.
+de_uba,de_tehg,regulator,§ 11,de_tehg_2025_page,§ 11,,2026-12-24,Germany (national),source_checked,Through the German Emissions Trading Authority.
+de_sub_laender,de_tehg,regulator,§ 11,de_tehg_2025_page,§ 11,,2026-12-24,Germany (national),source_checked,For permits of stationary plants.
+de_uba,de_behg,administrator,§ 13,de_behg_page,§ 13,,2026-12-24,Germany (national),source_checked,
+de_federal_government,de_behg,decision_maker,"§§ 10, 11",de_behg_page,"§§ 10, 11",,2026-12-24,Germany (national),source_checked,Issues ordinances.
+de_federal_government,de_ksg,decision_maker,"§§ 8, 9",de_ksg_page,"§§ 8, 9",,2026-12-24,Germany (national),source_checked,
+de_bmukn,de_ksg,administrator,"§§ 9, 10",de_ksg_page,"§§ 9, 10",,2026-12-24,Germany (national),ai_extracted,The ministry is not confirmed in the text of the law.
+de_uba,de_ksg,administrator,§ 5,de_ksg_page,§ 5,,2026-12-24,Germany (national),source_checked,
+de_expertenrat_klima,de_ksg,reviewer,§§ 11-12,de_ksg_page,§§ 11-12,,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_geg,administrator,§ 6a,de_geg_page,§ 6a,,2026-12-24,Germany (national),source_checked,May issue ordinances.
+de_sub_laender,de_geg,delegated_implementer,"§§ 92, 97",de_geg_page,"§§ 92, 97",,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_ksptg,regulator,"§§ 2(5), 39",de_kspg_page,"§§ 2(5), 39",,2026-12-24,Germany (national),source_checked,Länder may also allow storage onshore on their territory.
+de_bnetza,de_ksptg,regulator,"§§ 33, 35",de_kspg_page,"§§ 33, 35",,2026-12-24,Germany (national),source_checked,Third-party access.
+de_bgr,de_ksptg,consulted_party,§ 39,de_kspg_page,§ 39,,2026-12-24,Germany (national),source_checked,
+de_uba,de_ksptg,consulted_party,§ 39,de_kspg_page,§ 39,,2026-12-24,Germany (national),source_checked,
+de_bsh,de_ksptg,consulted_party,§ 39,de_kspg_page,§ 39,,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_bimschg,regulator,§§ 4-10,de_bimschg_page,§§ 4-10,,2026-12-24,Germany (national),source_checked,The Länder carry out the Act.
+de_federal_government,de_bimschg,decision_maker,"§§ 4, 37h, 48",de_bimschg_page,"§§ 4, 37h, 48",,2026-12-24,Germany (national),source_checked,Issues ordinances and administrative rules.
+de_sub_laender,de_geobg,regulator,§ 8,de_geobg_page,§ 8,,2026-12-24,Germany (national),source_checked,Authorities under Land law.
+de_sub_laender,de_bbergg,regulator,§ 142,de_bbergg_page,§ 142,1982-01-01,2026-12-24,Germany (national),source_checked,Mining authorities of the Länder.
+de_bkarta,de_procurement_acts,reviewer,§ 158,de_gwb_page,§ 158,,2026-12-24,Germany (national),source_checked,Hosts the federal procurement chambers.
+de_bmwe,de_procurement_acts,administrator,§ 113,de_gwb_page,§ 113,,2026-12-24,Germany (national),ai_extracted,The Federal Government issues the ordinances. The ministry's lead is not confirmed in the text of the law.
+de_federal_government,de_procurement_acts,decision_maker,§ 113,de_gwb_page,§ 113,,2026-12-24,Germany (national),source_checked,Issues procurement ordinances.
+de_sub_laender,de_procurement_acts,reviewer,§ 156,de_gwb_page,§ 156,,2026-12-24,Germany (national),source_checked,Have their own procurement chambers.
+de_bmv,de_saubfahrzeugbeschg,administrator,§ 9,de_saubfahrzeugbeschg_page,§ 9,,2026-12-24,Germany (national),source_checked,Reports on the shares.
+de_sub_laender,de_saubfahrzeugbeschg,oversight_body,§ 5(2),de_saubfahrzeugbeschg_page,§ 5(2),,2026-12-24,Germany (national),source_checked,
+de_sub_municipalities,de_saubfahrzeugbeschg,delegated_implementer,§ 5,de_saubfahrzeugbeschg_page,§ 5,,2026-12-24,Germany (national),source_checked,As contracting authorities.
+de_bmv,de_charging_rules,decision_maker,SchnellLG § 3,de_schnelllg_page,SchnellLG § 3,,2026-12-24,Germany (national),source_checked,
+de_zoll,de_ev_tax_provisions,administrator,Basic Law art. 108(1),de_gg_page,art. 108(1),,2026-12-24,Germany (national),source_checked,Federal finance authorities administer the motor vehicle tax.
+de_bmf,de_ev_tax_provisions,administrator,§ 15,de_kraftstg_page,§ 15,,2026-12-24,Germany (national),source_checked,May issue ordinances on motor vehicle tax.
+de_sub_laender,de_ev_tax_provisions,delegated_implementer,Basic Law art. 108(2),de_gg_page,art. 108(2),,2026-12-24,Germany (national),source_checked,Land finance authorities administer income tax.
+de_zoll,de_electricity_tax_act,administrator,"§§ 2a, 8",de_stromstg_page,"§§ 2a, 8",,2026-12-24,Germany (national),source_checked,Main customs offices.
+de_bmf,de_electricity_tax_act,administrator,§ 11,de_stromstg_page,§ 11,,2026-12-24,Germany (national),source_checked,May issue ordinances.
+de_zoll,de_energy_tax_act,administrator,§ 8,de_energiestg_page,§ 8,,2026-12-24,Germany (national),source_checked,Main customs offices.
+de_bmf,de_energy_tax_act,administrator,§ 66,de_energiestg_page,§ 66,,2026-12-24,Germany (national),source_checked,May issue ordinances.
+de_bmf,de_investment_booster_2025,administrator,arts 1-3,de_bgbl_2025_161_text,arts 1-3,,2026-12-24,Germany (national),ai_extracted,The ministry is not confirmed in the text of the law.
+de_sub_laender,de_investment_booster_2025,delegated_implementer,art. 108,de_gg_page,art. 108,,2026-12-24,Germany (national),source_checked,Land finance authorities administer income and corporate tax. The amending Act names no authority.
+de_bmftr,de_fzulg,administrator,§ 14,de_fzulg_page,§ 14,,2026-12-24,Germany (national),source_checked,Names the certification body by ordinance. The Act uses the ministry's former name.
+de_bmf,de_fzulg,administrator,§ 14(2),de_fzulg_page,§ 14(2),,2026-12-24,Germany (national),source_checked,May issue an ordinance on the application procedure.
+de_sub_laender,de_fzulg,delegated_implementer,§ 5,de_fzulg_page,§ 5,,2026-12-24,Germany (national),source_checked,The tax office sets the allowance.
+de_uba,de_batdg,regulator,§ 30,de_battdg_page,§ 30,,2026-12-24,Germany (national),source_checked,
+de_bafa,de_batdg,regulator,§§ 52-53,de_battdg_page,§§ 52-53,,2026-12-24,Germany (national),source_checked,Due diligence duties in the supply chain.
+de_uba,de_krwg_elektrog,regulator,ElektroG § 36,de_krwg_page,ElektroG § 36,,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_krwg_elektrog,regulator,Basic Law art. 83,de_gg_page,art. 83,,2026-12-24,Germany (national),source_checked,The Länder carry out waste law as their own matter.
+de_federal_government,de_krwg_elektrog,decision_maker,KrWG § 23,de_krwg_page,KrWG § 23,,2026-12-24,Germany (national),source_checked,Issues product ordinances.
+de_bmwe,de_awg_awv,decision_maker,"AWG §§ 13, 14a; AWV §§ 55-62",de_awg_2013_page,"AWG §§ 13, 14a; AWV §§ 55-62",,2026-12-24,Germany (national),source_checked,Investment screening.
+de_bafa,de_awg_awv,administrator,AWG § 13,de_awg_2013_page,AWG § 13,,2026-12-24,Germany (national),source_checked,Export licences.
+de_federal_government,de_awg_awv,decision_maker,AWG § 12,de_awg_2013_page,AWG § 12,,2026-12-24,Germany (national),source_checked,Issues ordinances.
+de_zoll,de_awg_awv,administrator,AWG § 21,de_awg_2013_page,AWG § 21,,2026-12-24,Germany (national),source_checked,Investigates breaches.
+de_ebv,de_erdoelbevg,administrator,"§§ 2, 3",de_erd_lbevg_2012_page,"§§ 2, 3",,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_erdoelbevg,decision_maker,§ 12,de_erd_lbevg_2012_page,§ 12,,2026-12-24,Germany (national),source_checked,Releases stocks by ordinance.
+de_bafa,de_erdoelbevg,administrator,§ 35,de_erd_lbevg_2012_page,§ 35,,2026-12-24,Germany (national),source_checked,Receives monthly reports and states the stock obligation.
+de_bnetza,de_bnetza_act,administrator,§§ 1-3,de_begtpg_page,§§ 1-3,,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_bnetza_act,oversight_body,§ 1,de_begtpg_page,§ 1,,2026-12-24,Germany (national),source_checked,The Agency belongs to the ministry's area.
+de_bafa,de_bafa_act,administrator,"§§ 1, 3",de_baw_bafag_page,"§§ 1, 3",,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_bafa_act,oversight_body,§ 1,de_baw_bafag_page,§ 1,,2026-12-24,Germany (national),source_checked,BAFA is in the ministry's area.
+de_brh,de_brh_act,administrator,§ 1,de_brhg_1985_page,§ 1,,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_grw_act,decision_maker,§ 5,de_wistruktg_page,§ 5,1970-01-01,2026-12-24,Germany (national),source_checked,Chairs the coordination committee.
+de_bmf,de_grw_act,decision_maker,§ 5,de_wistruktg_page,§ 5,1970-01-01,2026-12-24,Germany (national),source_checked,Member of the committee.
+de_sub_laender,de_grw_act,delegated_implementer,§ 6,de_wistruktg_page,§ 6,1970-01-01,2026-12-24,Germany (national),source_checked,Carry out the measures and sit on the committee.
+de_federal_government,de_ktfg,administrator,§ 8,de_ekfg_page,§ 8,,2026-12-24,Germany (national),source_checked,Reports every year on the use of the money.
+de_kfw,de_budget_act_guarantees,delegated_implementer,§ 3(1) no. 3,de_hg_2026_page,§ 3(1) no. 3,,2026-12-24,Germany (national),source_checked,Named for loans in bilateral financial cooperation.
+de_brh,de_kfw_act,oversight_body,§ 9,de_kredanstwiag_page,§ 9,,2026-12-24,Germany (national),source_checked,
+de_uba,de_eeg,administrator,§ 79,de_eeg_2014_page,§ 79,,2026-12-24,Germany (national),source_checked,Keeps the register of guarantees of origin.
+de_bmukn,de_windseeg,administrator,§ 72a,de_windseeg_page,§ 72a,,2026-12-24,Germany (national),source_checked,Manages money for marine conservation.
+de_bmf,de_enwg,consulted_party,§ 24a,de_enwg_2005_page,§ 24a,,2026-12-24,Germany (national),source_checked,Its agreement is needed for the federal grant to network charges.
+de_bkarta,de_enwg,consulted_party,§ 58,de_enwg_2005_page,§ 58,,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_grid_expansion_acts,administrator,Federal Requirements Plan Act § 5,de_bbplg_page,§ 5,,2026-12-24,Germany (national),source_checked,
+de_bafa,de_kvbg,administrator,§ 57,de_kvbg_page,§ 57,,2026-12-24,Germany (national),source_checked,Adjustment allowance for workers.
+de_expertenrat_klima,de_kvbg,reviewer,§ 54,de_kvbg_page,§ 54,,2026-12-24,Germany (national),source_checked,
+de_federal_government,de_coal_regions_act,decision_maker,§ 25,de_invkg_page,§ 25,,2026-12-24,Germany (national),source_checked,Forms the coordination body with four Länder.
+de_brh,de_coal_regions_act,oversight_body,§ 8,de_invkg_page,§ 8,,2026-12-24,Germany (national),source_checked,
+de_bundeskanzleramt,de_ensig,consulted_party,§ 29,de_ensig_1975_page,§ 29,,2026-12-24,Germany (national),source_checked,Its agreement is needed for stabilisation measures.
+de_kfw,de_ensig,delegated_implementer,§ 17a,de_ensig_1975_page,§ 17a,,2026-12-24,Germany (national),source_checked,One of the federal bodies that may take shares.
+de_bge,de_atg,delegated_implementer,§ 9a,de_atg_page,§ 9a,,2026-12-24,Germany (national),source_checked,The Act speaks of an entrusted third party.
+de_bmukn,de_standag,administrator,§ 38,de_standag_2017_page,§ 38,,2026-12-24,Germany (national),source_checked,May issue ordinances.
+de_bgr,de_standag,consulted_party,§ 8,de_standag_2017_page,§ 8,,2026-12-24,Germany (national),source_checked,
+de_federal_government,de_tehg,decision_maker,§ 10,de_tehg_2025_page,§ 10,,2026-12-24,Germany (national),source_checked,
+de_bmukn,de_behg,administrator,§ 12,de_behg_page,§ 12,,2026-12-24,Germany (national),source_checked,May issue an ordinance on the register.
+de_bmf,de_geg,consulted_party,§ 89,de_geg_page,§ 89,,2026-12-24,Germany (national),source_checked,
+de_bmwe,de_ksptg,administrator,"§§ 4c, 25",de_kspg_page,"§§ 4c, 25",,2026-12-24,Germany (national),source_checked,May issue ordinances with the environment ministry.
+de_bmukn,de_ksptg,consulted_party,"§§ 4c, 25",de_kspg_page,"§§ 4c, 25",,2026-12-24,Germany (national),source_checked,
+de_uba,de_bimschg,administrator,§ 37n,de_bimschg_page,§ 37n,,2026-12-24,Germany (national),source_checked,Greenhouse gas quota tasks.
+de_zoll,de_bimschg,administrator,§ 37c,de_bimschg_page,§ 37c,,2026-12-24,Germany (national),source_checked,A main customs office handles the greenhouse gas quota.
+de_bmwe,de_bbergg,administrator,§ 68,de_bbergg_page,§ 68,,2026-12-24,Germany (national),source_checked,May issue ordinances.
+de_bmwe,de_saubfahrzeugbeschg,consulted_party,§ 9,de_saubfahrzeugbeschg_page,§ 9,,2026-12-24,Germany (national),source_checked,
+de_bmf,de_charging_rules,consulted_party,§ 7,de_schnelllg_page,§ 7,,2026-12-24,Germany (national),source_checked,
+de_sub_laender,de_charging_rules,delegated_implementer,Buildings Electric Mobility Infrastructure Act § 13,de_geig_page,§ 13,,2026-12-24,Germany (national),source_checked,Enforce the charging point duties for buildings.
+de_bmwe,de_fzulg,consulted_party,§ 14,de_fzulg_page,§ 14,,2026-12-24,Germany (national),source_checked,
+de_aa,de_awg_awv,consulted_party,§ 13(3),de_awg_2013_page,§ 13(3),,2026-12-24,Germany (national),source_checked,Its agreement is needed for some orders.
+de_bmvg,de_awg_awv,consulted_party,§ 13(3),de_awg_2013_page,§ 13(3),,2026-12-24,Germany (national),source_checked,Its agreement is needed for some orders.
+de_bmf,de_awg_awv,consulted_party,§ 13(3),de_awg_2013_page,§ 13(3),,2026-12-24,Germany (national),source_checked,
+de_brh,de_erdoelbevg,oversight_body,§ 25,de_erd_lbevg_2012_page,§ 25,,2026-12-24,Germany (national),source_checked,Consulted on the financial rules.
+eu_commission,eu_ets_directive,regulator,"arts 10, 10a",eu_celex_02003l0087_20240301,"arts 10, 10a",2003-10-25,2026-12-23,European Union (EU level),source_checked,
+eu_commission,eu_cisaf_2025,decision_maker,"Treaty on the Functioning of the European Union arts 107(3)(c), 108",eu_celex_12016e108,"Treaty on the Functioning of the European Union arts 107(3)(c), 108",2025-06-25,2026-12-23,European Union (EU level),source_checked,
+eu_commission,eu_ipcei_communication_2021,decision_maker,"Treaty on the Functioning of the European Union arts 107(3)(b), 108",eu_celex_12016e108,"Treaty on the Functioning of the European Union arts 107(3)(b), 108",2022-01-01,2026-12-23,European Union (EU level),source_checked,
+eu_commission,eu_tctf_2023,decision_maker,"Treaty on the Functioning of the European Union arts 107(3), 108",eu_celex_12016e108,"Treaty on the Functioning of the European Union arts 107(3), 108",2023-03-09,2026-12-23,European Union (EU level),source_checked,
+eu_commission,eu_tfeu_state_aid,decision_maker,art 108(2)-(4),eu_celex_12016e108,art 108(2)-(4),2009-12-01,2026-12-23,European Union (EU level),source_checked,
+eu_eib,eu_ets_directive,administrator,"Directive 2003/87/EC arts 10d, 10e",eu_celex_02003l0087_20240301,"arts 10d, 10e",,2026-12-23,European Union (EU level),source_checked,The auctions for the Recovery and Resilience Facility under Article 10e were authorised until 31 August 2026.
+eu_commission,eu_ets_directive,decision_maker,"arts 10a, 10d: free allocation rules, Innovation Fund and Modernisation Fund",eu_celex_02003l0087_20240301,art. 10a,2024-03-01,2026-12-23,European Union (EU level),source_checked,

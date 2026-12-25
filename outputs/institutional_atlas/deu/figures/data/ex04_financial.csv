@@ -1,0 +1,6 @@
+"actor_id","inst","fiscal_measure","amount"
+"de_bmwe","BMWE","obligated",12300244276
+"de_kfw","KfW","loan_principal",738188204
+"de_kfw","KfW","equity_exposure",1.15e+09
+"de_bmf","BMF","equity_exposure",1.98e+10
+"de_export_mandatary","Federal export guarantee mandatary (Euler Hermes)","guarantee_exposure",457400000

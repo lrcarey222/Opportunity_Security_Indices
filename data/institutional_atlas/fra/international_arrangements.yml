@@ -1,0 +1,1119 @@
+# French Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-MI
+  name: Mission Innovation (MI 1.0 from 2015; MI 2.0 from 2021)
+  arrangement_type: multilateral
+  partners:
+  - Mission Innovation members
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - fr_min_ecology
+  - fr_dgec
+  - fr_ademe
+  foreign_counterparts:
+  - Mission Innovation Secretariat
+  - Member government energy and innovation ministries
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors:
+  - hydrogen
+  - research_testing
+  description: International initiative on public research and innovation in clean energy. France joined the launch of the
+    second phase on 2 June 2021 and supports the mission on zero-emission shipping.
+  status_note: The French agency ADEME funded nine off-grid projects with EUR 1.8 million in the first phase.
+  provenance:
+    sources:
+    - source_id: fr_mission_innovation_page
+      location: roles, news and participation in the first phase
+    effective_date: '2021-06-02'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The page is undated and names representatives who have since changed.
+  as_of: '2026-12-24'
+- arrangement_id: AUS-ARR-SCMA
+  name: Sustainable Critical Minerals Alliance
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - AUS
+  - DEU
+  - JPN
+  - GBR
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - fr_min_ecology
+  foreign_counterparts:
+  - Natural Resources Canada (lead proponent)
+  - Partner minerals and resources ministries
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2022-12-12'
+  sectors:
+  - critical_minerals
+  description: Voluntary alliance on responsible mining, processing and recycling of critical minerals. France and Canada
+    describe themselves as founding members.
+  provenance:
+    sources:
+    - source_id: fr_can_declaration_2024_text
+      location: paragraph on critical minerals
+    effective_date: '2022-12-12'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: French founding membership was checked in the declaration of 2024. The launch date and the other partners
+      come from the Australian Atlas.
+  as_of: '2026-12-24'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - KOR
+  - AUS
+  - CAN
+  - DEU
+  - GBR
+  - IND
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - fr_diamms
+  foreign_counterparts:
+  - US Department of State
+  - Partner governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2022-06
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: Grouping of governments that supports critical mineral projects along the supply chain. The United States announced
+    it in February 2026 as the successor to the Minerals Security Partnership.
+  status_note: The date is the start of the Minerals Security Partnership. France is listed as a member of its Forum.
+  provenance:
+    sources:
+    - source_id: fr_msp_forum_page
+      location: list of members and launch of the partnership
+    effective_date: 2022-06
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: French membership is confirmed for the Minerals Security Partnership Forum only. French participation in
+      the successor and the partner list come from secondary sources and the other Atlases.
+  as_of: '2026-12-24'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (and Critical Minerals Production Alliance)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  institution_ids:
+  - fr_presidency
+  - fr_min_economy
+  foreign_counterparts:
+  - G7 governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: Plan of the G7 leaders on standards-based markets, investment and innovation for critical minerals.
+  status_note: Under the French presidency, the G7 leaders set up a non-binding Critical Minerals Resilience and Production
+    Alliance in Evian on 17 June 2026. It builds on the Critical Minerals Production Alliance of 2025.
+  provenance:
+    sources:
+    - source_id: pm_ca_g7_cm_action_plan_2025
+      location: whole statement
+    - source_id: fr_g7_evian_minerals_2026_text
+      location: section on the alliance
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Non-binding statements. Projects under the alliance are not recorded.
+  as_of: '2026-12-24'
+- arrangement_id: EU-ARR-JETP
+  name: Just Energy Transition Partnerships with South Africa, Indonesia, Viet Nam and Senegal
+  arrangement_type: plurilateral
+  partners:
+  - ZAF
+  - IDN
+  - VNM
+  - SEN
+  international_functions:
+  - development_finance
+  - technology_partnership
+  institution_ids:
+  - fr_min_foreign
+  - fr_afd
+  foreign_counterparts:
+  - Governments of South Africa, Indonesia, Viet Nam and Senegal
+  - International Partners Group
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021-11-02'
+  sectors:
+  - grid_equipment
+  - solar
+  - wind
+  - fossil
+  description: Partnerships in which a group of donors supports the move away from fossil fuels. France is a member of the
+    International Partners Group.
+  status_note: The launch date is that of the partnership with South Africa.
+  provenance:
+    sources:
+    - source_id: eu_jetp_joint_article_2025_page
+      location: signatories and International Partners Group
+    effective_date: '2021-11-02'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The French share of the pledges is not recorded. The launch date comes from the EU Atlas. The role of the
+      French Development Agency is inferred.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-AUS-CRITMIN
+  name: Australia-France Bilateral Dialogue on Critical Minerals
+  name_local: Dialogue bilatéral France-Australie sur les minéraux critiques
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - fr_dgec
+  foreign_counterparts:
+  - Australian Minister for Resources
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2023-09-28'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Agreement signed in Paris on a joint study of supply chains, including the needs of both countries for battery
+    minerals and rare earth magnets.
+  status_note: The study was due by the end of 2023. Its completion was not confirmed.
+  provenance:
+    sources:
+    - source_id: fr_aus_critmin_2023_page
+      location: whole release
+    effective_date: '2023-09-28'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Australian release was not read. Date, signatories and content come from a secondary summary of it.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-AUS-WA
+  name: Western Australia-France Letter of Intent on critical minerals
+  name_local: Lettre d'intention France - Australie-Occidentale sur les minéraux critiques
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - fr_diamms
+  foreign_counterparts:
+  - Government of Western Australia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2026-10-28'
+  sectors:
+  - critical_minerals
+  description: Letter on supply chains, processing and recycling, research, skills, trade and investment in critical minerals.
+  status_note: The partner is the state government, not the Australian federal government.
+  provenance:
+    sources:
+    - source_id: fr_wa_loi_2026_page
+      location: whole release
+    effective_date: '2026-10-28'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-CAN-CRITMIN
+  name: Canada-France letter of intent on critical minerals supply chains
+  name_local: Lettre d'intention franco-canadienne sur les minéraux critiques
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - fr_diamms
+  - fr_min_economy
+  foreign_counterparts:
+  - Government of Canada
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2026-06
+  sectors:
+  - critical_minerals
+  description: The two governments intend to explore the supply of materials from the Canadian strategic stockpile to French
+    companies or other institutions, starting with graphite, and to look for joint investment in mineral projects in Canada,
+    France and third countries.
+  status_note: The letter foresees a possible formal agreement within six months. Whether it was concluded was not confirmed.
+    The joint declaration of September 2024 had already named joint investment in critical minerals and nuclear cooperation.
+  provenance:
+    sources:
+    - source_id: fr_can_loi_2026_page
+      location: letter of intent between Canada and France
+    - source_id: fr_can_declaration_2024_text
+      location: paragraphs on energy security and critical minerals
+    effective_date: 2026-06
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The letter itself was not read. The Canadian page announces it on 17 June 2026 and gives no separate signature
+      date.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-DEU-AACHEN
+  name: Franco-German Treaty on Cooperation and Integration (Treaty of Aachen)
+  name_local: Traité sur la coopération et l'intégration franco-allemandes (traité d'Aix-la-Chapelle)
+  arrangement_type: bilateral
+  partners:
+  - DEU
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_min_foreign
+  - fr_min_economy
+  foreign_counterparts:
+  - Government of the Federal Republic of Germany
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2019-01-22'
+  sectors:
+  - industrial_infrastructure
+  - research_testing
+  description: Treaty that supplements the Elysee Treaty of 1963. In article 19 the two states commit to advance the energy
+    transition in all suitable sectors and to strengthen the framework for financing and carrying out joint projects, in particular
+    on infrastructure, renewable energy and energy efficiency.
+  status_note: The Franco-German Council of Ministers sets the work programme. In July 2026 both governments restated their
+    commitment to implement the treaty.
+  provenance:
+    sources:
+    - source_id: fr_aachen_treaty_text
+      location: art. 19 and final provisions
+    - source_id: fr_dfmr_2026_text
+      location: opening paragraph
+    effective_date: '2019-01-22'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date of entry into force was not confirmed in an official source, so it is left out. The status rests
+      on the reference to implementation in July 2026.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-DEU-ECON-AGENDA
+  name: Franco-German Economic Agenda and Council of Ministers work on energy and raw materials
+  name_local: Agenda économique franco-allemand
+  arrangement_type: bilateral
+  partners:
+  - DEU
+  international_functions:
+  - technology_partnership
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_min_economy
+  - fr_rte
+  foreign_counterparts:
+  - Government of the Federal Republic of Germany
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-08-29'
+  sectors:
+  - hydrogen
+  - batteries
+  - critical_minerals
+  - grid_equipment
+  description: Joint agenda with projects on energy, industry and raw materials. It covers a possible new electricity interconnector
+    under study by the grid operators, the south-western hydrogen corridor (H2Med and HY-FEN), the EU rules on the carbon
+    footprint of batteries, the EU battery booster, and joint work on critical raw materials.
+  status_note: The Council of Ministers of 17 July 2026 added a company round table on rare earth permanent magnets and further
+    talks with Spain, Portugal and the Commission on reducing the risks of the hydrogen corridor.
+  provenance:
+    sources:
+    - source_id: fr_deu_economic_agenda_2025_text
+      location: Energy, projects 1 to 4; industry, projects 9 to 11
+    - source_id: fr_dfmr_2026_text
+      location: Energy; Critical Raw Materials
+    effective_date: '2025-08-29'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Political agenda without legal force. It sets no budget. Progress of the single projects was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-DEU-FUSION
+  name: Franco-German Joint Declaration of Intent on fusion energy
+  name_local: Déclaration d'intention franco-allemande sur l'énergie de fusion
+  arrangement_type: bilateral
+  partners:
+  - DEU
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  institution_ids:
+  - fr_min_research
+  - fr_cea
+  foreign_counterparts:
+  - Government of the Federal Republic of Germany
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-07-17'
+  sectors:
+  - nuclear
+  - research_testing
+  description: Declaration that sets up a framework for closer cooperation on fusion energy.
+  status_note: Signed at the 26th Franco-German Council of Ministers.
+  provenance:
+    sources:
+    - source_id: fr_dfmr_2026_text
+      location: paragraph on fusion energy
+    effective_date: '2026-07-17'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-DEU-ITA-CRM
+  name: Trilateral cooperation of Germany, France and Italy on critical raw materials
+  name_local: Coopération trilatérale sur les matières premières critiques
+  arrangement_type: plurilateral
+  partners:
+  - DEU
+  - ITA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - fr_min_economy
+  foreign_counterparts:
+  - German Federal Ministry for Economic Affairs
+  - Italian Ministry of Enterprises
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2023-06-26'
+  sectors:
+  - critical_minerals
+  description: The three economy ministers agreed to coordinate positions on the EU critical raw materials rules and in the
+    G7, to share data and support criteria for joint investment in strategic projects, and to set up a working group of experts.
+  status_note: Later work of the group was not checked.
+  provenance:
+    sources:
+    - source_id: fr_deu_ita_crm_2023_text
+      location: whole communique
+    effective_date: '2023-06-26'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Joint communique without legal force.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-ESP-BARCELONA
+  name: Franco-Spanish Treaty of Friendship and Cooperation (Treaty of Barcelona)
+  name_local: Traité d'amitié et de coopération (traité de Barcelone)
+  arrangement_type: bilateral
+  partners:
+  - ESP
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - fr_presidency
+  - fr_min_foreign
+  foreign_counterparts:
+  - Government of the Kingdom of Spain
+  authority_ids: []
+  legal_form: treaty
+  status: signed
+  signed_date: '2023-01-19'
+  sectors:
+  - industrial_infrastructure
+  description: General cooperation treaty of 36 articles. Title VI covers the economy and industry and title VII covers sustainable
+    development and energy.
+  status_note: The report of the National Assembly states that the treaty was not yet in force because Spain had not ratified
+    it. The present status was not confirmed.
+  provenance:
+    sources:
+    - source_id: fr_an_rapport_718_text
+      location: section on the summit of 19 January 2023
+    effective_date: '2023-01-19'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The treaty text was not read. The content comes from a parliamentary report on a separate defence treaty.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-GBR-ENERGY
+  name: UK-France energy partnership and civil nuclear cooperation
+  name_local: Partenariat énergétique franco-britannique
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_dgec
+  foreign_counterparts:
+  - Government of the United Kingdom
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-03-10'
+  sectors:
+  - nuclear
+  - wind
+  - hydrogen
+  - grid_equipment
+  description: The leaders agreed on a bilateral energy partnership that covers civil nuclear cooperation, offshore wind,
+    renewable and low-carbon hydrogen and electricity interconnection. They restated support for the Hinkley Point C and Sizewell
+    C projects.
+  provenance:
+    sources:
+    - source_id: fr_gbr_leaders_2023_text
+      location: section on energy
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Political declaration without legal force. The operating status is an assumption: no later review of the
+      energy partnership was read.'
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-IDN-CRITMIN
+  name: Indonesia-France Memorandum of Understanding on critical minerals
+  name_local: Mémorandum d'entente franco-indonésien sur les minerais critiques
+  arrangement_type: bilateral
+  partners:
+  - IDN
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - fr_presidency
+  - fr_diamms
+  foreign_counterparts:
+  - Government of the Republic of Indonesia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2025-05
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Memorandum on critical minerals for the energy transition. The leaders link it to processing in Indonesia,
+    sustainable mining and environmental and social standards.
+  provenance:
+    sources:
+    - source_id: fr_idn_statement_2025_text
+      location: para. 13
+    effective_date: 2025-05
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature. The month is that of the statement;
+      the source gives no signature date.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-IND-CRITMIN
+  name: France-India Joint Declaration of Intent on critical minerals
+  name_local: Déclaration d'intention conjointe franco-indienne sur les minerais critiques
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_diamms
+  foreign_counterparts:
+  - Government of India
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: 2026-02
+  sectors:
+  - critical_minerals
+  description: Declaration on cooperation in exploration, extraction, processing and recycling of critical minerals and rare
+    earths.
+  provenance:
+    sources:
+    - source_id: fr_ind_statement_2026_text
+      location: para. 19
+    effective_date: 2026-02
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature. The month is that of the statement;
+      the source gives no signature date.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-IND-SMR
+  name: France-India Declaration of Intent on advanced modular and small modular reactors
+  name_local: Déclaration d'intention franco-indienne sur les réacteurs modulaires avancés et les petits réacteurs modulaires
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_cea
+  foreign_counterparts:
+  - Department of Atomic Energy, Government of India
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: 2025-02
+  sectors:
+  - nuclear
+  description: Declaration that sets up a partnership on small and advanced modular reactors.
+  status_note: In February 2026 the leaders agreed to explore joint research on these reactors between the French Alternative
+    Energies and Atomic Energy Commission and the Indian Department of Atomic Energy.
+  provenance:
+    sources:
+    - source_id: fr_ind_outcomes_2025_page
+      location: list of outcomes, item 5
+    - source_id: fr_ind_statement_2026_text
+      location: para. 33
+    effective_date: 2025-02
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The declaration itself was not read. The first source lists it as an outcome of the visit of February 2025.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-ITA-QUIRINAL
+  name: Franco-Italian Treaty for Enhanced Bilateral Cooperation (Quirinal Treaty)
+  name_local: Traité pour une coopération bilatérale renforcée (traité du Quirinal)
+  arrangement_type: bilateral
+  partners:
+  - ITA
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_min_foreign
+  - fr_min_economy
+  foreign_counterparts:
+  - Government of the Italian Republic
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: '2021-11-26'
+  valid_from: '2023-02-01'
+  sectors:
+  - industrial_infrastructure
+  - research_testing
+  description: General cooperation treaty. The parties coordinate on European policy, including industry, energy and State
+    aid, and work towards decarbonisation in all suitable sectors, in particular through renewable energy and energy efficiency.
+  provenance:
+    sources:
+    - source_id: fr_quirinal_treaty_text
+      location: articles on European economic policy and on sustainable development
+    - source_id: fr_an_treaties_report_text
+      location: section on the Quirinal Treaty
+    - source_id: fr_an_rapport_718_text
+      location: background section (signature date)
+    effective_date: '2023-02-01'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The projects that follow from the treaty are not recorded.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-JPN-CRITMIN
+  name: France-Japan roadmap on critical minerals
+  name_local: Feuille de route franco-japonaise sur les minerais critiques
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  institution_ids:
+  - fr_min_economy
+  - fr_diamms
+  foreign_counterparts:
+  - Japanese Ministry of Economy, Trade and Industry
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2026-04-01'
+  sectors:
+  - critical_minerals
+  description: Roadmap between the French economy ministry and the Japanese Ministry of Economy, Trade and Industry. It is
+    the basis for joint projects of French and Japanese firms, on the model of the Caremag rare earth project.
+  status_note: The same declaration welcomes a joint declaration on nuclear energy cooperation and notes that France has joined
+    the RISE partnership on mineral supply chains.
+  provenance:
+    sources:
+    - source_id: fr_jpn_declaration_2026_text
+      location: paragraphs on critical minerals and nuclear energy
+    effective_date: '2026-04-01'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The roadmap itself was not read; the source only reports its signature.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-KAZ-CRITMIN
+  name: France-Kazakhstan Declaration of Intent on critical minerals and metals
+  name_local: Déclaration d'intention pour un partenariat dans le domaine des minéraux et métaux critiques
+  arrangement_type: bilateral
+  partners:
+  - KAZ
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - fr_presidency
+  - fr_diamms
+  foreign_counterparts:
+  - Government of the Republic of Kazakhstan
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-11-01'
+  sectors:
+  - critical_minerals
+  description: Declaration on a partnership in critical minerals and metals.
+  status_note: A joint declaration of November 2024 again names critical minerals and nuclear energy as fields of cooperation.
+  provenance:
+    sources:
+    - source_id: fr_kaz_visit_2023_page
+      location: statement of the President on the signature
+    - source_id: fr_kaz_declaration_2023_text
+      location: para. 9
+    effective_date: '2023-11-01'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-KOR-CRITMIN
+  name: France-Korea letter of intent on critical minerals and metals
+  name_local: Lettre d'intention franco-coréenne sur les minéraux et métaux critiques
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_diamms
+  foreign_counterparts:
+  - Government of the Republic of Korea
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2026-04
+  sectors:
+  - critical_minerals
+  description: Letter on joint projects across the value chain, exchange of knowledge on mining resources, sustainable mining,
+    research and training.
+  status_note: The joint statement also covers cooperation on civil nuclear power, renewable energy and hydrogen.
+  provenance:
+    sources:
+    - source_id: fr_kor_statement_2026_text
+      location: paragraphs on critical minerals and energy
+    effective_date: 2026-04
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature. The month is that of the statement;
+      the source gives no signature date.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-MYS-CRITMIN
+  name: France-Malaysia Memorandum of Understanding on critical minerals
+  name_local: Mémorandum d'entente franco-malaisien sur les minerais critiques
+  arrangement_type: bilateral
+  partners:
+  - MYS
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_diamms
+  foreign_counterparts:
+  - Government of Malaysia
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2026-11
+  sectors:
+  - critical_minerals
+  description: Memorandum on technology transfer, exchange of expertise and access to critical minerals for joint projects.
+  status_note: A second memorandum covers the energy transition, including renewable energy, energy efficiency and nuclear
+    energy.
+  provenance:
+    sources:
+    - source_id: fr_mys_declaration_2026_text
+      location: para. 5
+    effective_date: 2026-11
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature. The month is that of the declaration;
+      the source gives no signature date.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-NUCLEAR-ALLIANCE
+  name: European Nuclear Alliance
+  name_local: Alliance européenne du nucléaire
+  arrangement_type: plurilateral
+  partners:
+  - BEL
+  - BGR
+  - HRV
+  - CZE
+  - FIN
+  - HUN
+  - ITA
+  - NLD
+  - POL
+  - ROU
+  - SVK
+  - SVN
+  - SWE
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - fr_presidency
+  - fr_dgec
+  foreign_counterparts:
+  - Governments of the member states in the alliance
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  sectors:
+  - nuclear
+  description: Group of EU member states that support nuclear energy. In March 2026 they called for technology-neutral EU
+    rules, access of nuclear projects to EU funds and faster State aid procedures for nuclear projects.
+  status_note: The declaration read here dates from 11 March 2026. The alliance is older; its start date was not confirmed.
+  provenance:
+    sources:
+    - source_id: fr_nuclear_alliance_2026_text
+      location: whole declaration
+    effective_date: '2026-03-11'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Political grouping without legal form.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-NUCLEAR-FINANCING
+  name: Statement on nuclear financing (26 countries)
+  name_local: Déclaration sur le financement du nucléaire
+  arrangement_type: multilateral
+  partners:
+  - ARM
+  - ARG
+  - BEL
+  - BGR
+  - CAN
+  - EST
+  - FIN
+  - HUN
+  - ITA
+  - JPN
+  - JOR
+  - MAR
+  - MNG
+  - NLD
+  - POL
+  - CZE
+  - GRC
+  - ROU
+  - RWA
+  - SVK
+  - SVN
+  - TUR
+  - UKR
+  - GBR
+  - VNM
+  international_functions:
+  - export_finance
+  - development_finance
+  institution_ids:
+  - fr_presidency
+  foreign_counterparts:
+  - Governments of the signatory countries
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-03-10'
+  sectors:
+  - nuclear
+  - capital_mobilization
+  description: The signatories recognise the need for predictable and diverse financing for nuclear projects, including public
+    funds, international financial institutions, export credit agencies and private investors.
+  provenance:
+    sources:
+    - source_id: fr_nuclear_financing_2026_text
+      location: whole statement
+    effective_date: '2026-03-10'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The statement commits no money. The date is that of its publication.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-POL-NANCY
+  name: Franco-Polish Treaty for Enhanced Cooperation and Friendship (Treaty of Nancy)
+  name_local: Traité pour une coopération et une amitié renforcées (traité de Nancy)
+  arrangement_type: bilateral
+  partners:
+  - POL
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_min_foreign
+  - fr_dgec
+  foreign_counterparts:
+  - Government of the Republic of Poland
+  authority_ids: []
+  legal_form: treaty
+  status: signed
+  signed_date: '2025-05-09'
+  sectors:
+  - nuclear
+  - batteries
+  - hydrogen
+  - grid_equipment
+  description: General cooperation treaty with a chapter on energy. It provides for a yearly high-level energy dialogue, a
+    bilateral plan for nuclear cooperation across the sector, including large and small reactors and the fuel cycle, and encouragement
+    for firms to join important common projects, among them in batteries.
+  status_note: The first summit under the treaty took place in Gdansk on 20 April 2026. The date of entry into force was not
+    confirmed.
+  provenance:
+    sources:
+    - source_id: fr_nancy_treaty_text
+      location: chapters on industry and on energy; art. 19
+    - source_id: fr_pol_summit_2026_text
+      location: paragraphs on energy and nuclear energy
+    effective_date: '2025-05-09'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Polish text was read; it is equally authentic with the French one.
+  as_of: '2026-12-24'
+- arrangement_id: FRA-ARR-VNM-CRITMIN
+  name: France-Viet Nam letter of intent on critical minerals
+  name_local: Lettre d'intention franco-vietnamienne sur les minerais critiques
+  arrangement_type: bilateral
+  partners:
+  - VNM
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  - research_collaboration
+  institution_ids:
+  - fr_presidency
+  - fr_brgm
+  - fr_afd
+  foreign_counterparts:
+  - Government of Viet Nam
+  - Department of Geology and Minerals of Viet Nam
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2026-09
+  sectors:
+  - critical_minerals
+  description: Letter on critical minerals. It is carried out through a three-party agreement on mineral resources and geological
+    knowledge between the French geological survey, the French Development Agency and the Vietnamese geology department.
+  provenance:
+    sources:
+    - source_id: fr_vnm_declaration_2026_text
+      location: para. 7
+    effective_date: 2026-09
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The document itself was not read; the source only reports its signature. The month is that of the declaration;
+      the source gives no signature date.
+  as_of: '2026-12-24'
+- arrangement_id: JPN-ARR-G7-CM-FIVE-POINT
+  name: G7 Five-Point Plan for Critical Minerals Security (Sapporo, 2023)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  - research_collaboration
+  institution_ids:
+  - fr_min_ecology
+  foreign_counterparts:
+  - G7 climate, energy and environment ministers
+  - International Energy Agency
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2023-04-16'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Annex to the communique of the G7 climate, energy and environment ministers. Its five points are forecasts
+    of supply and demand, responsible development of supply chains, recycling, savings through innovation and preparation
+    for supply disruptions.
+  provenance:
+    sources:
+    - source_id: jp_env_g7_five_point_plan_2023
+      location: annex, points 1 to 5
+    effective_date: '2023-04-16'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: French funding under the plan is not stated. The role of the French ministry is inferred.
+  as_of: '2026-12-24'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - ARG
+  - AUS
+  - CAN
+  - EUU
+  - DEU
+  - IND
+  - ITA
+  - JPN
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  - USA
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - fr_min_economy
+  - fr_dg_tresor
+  foreign_counterparts:
+  - Trade ministers of the signatory economies
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: Trade ministers agree to work in sectoral platforms on structural excess capacity, starting with cars and electric
+    vehicles, batteries, chemicals, foundational semiconductors and solar panels.
+  status_note: France signs beside the EU. Trade measures themselves are an EU power.
+  provenance:
+    sources:
+    - source_id: agency_ustr_excess_capacity_jms_2026_text
+      location: whole statement
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The statement sets no tariff or other measure. The signature date and the list of platforms come from the
+      EU Atlas.
+  as_of: '2026-12-24'

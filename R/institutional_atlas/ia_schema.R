@@ -26,6 +26,13 @@ IA_XW_COLS <- list(
   ips_mapping_review = c("program_id", "ips_policy_id", "tech", "stage", "ips_reach", "verdict", "atlas_basis", "note")
 )
 
+# Crosswalks that only some countries have. They are compiled, validated and written only where the file exists.
+# eu_program_link: a member state program and the EU Atlas program it implements, is approved under, or is paid from.
+IA_XW_OPTIONAL <- list(
+  eu_program_link = c("program_id", "eu_program_id", "relation", "note", "eu_program_name")
+)
+IA_EU_LINK_RELATIONS <- c("implements", "state_aid_approval", "co_financed_by_eu", "participates_in", "affected_by")
+
 IA_REQUIRED <- list(
   institutions = c("institution_id", "name", "institution_type", "functional_group", "statutory_mandate",
                    "operational_status", "provenance"),

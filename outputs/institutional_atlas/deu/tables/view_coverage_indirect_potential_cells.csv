@@ -1,0 +1,8 @@
+"tech","stage","n_programs","program_ids","authority_ids","source_ids","bases","view"
+"Batteries","Assembly",1,"DEU-COAL-REGIONS",,"de_invkg_page","potential_applicability","coverage_indirect_potential_cells"
+"Electric Grid","Assembly",1,"DEU-SIEMENS-ENERGY-GUARANTEE",,"de_siemens_energy_guarantee_2025_page","indirect_enabling","coverage_indirect_potential_cells"
+"Gas","Assembly",1,"DEU-SIEMENS-ENERGY-GUARANTEE",,"de_siemens_energy_guarantee_2025_page","indirect_enabling","coverage_indirect_potential_cells"
+"Geothermal","Deployment",1,"DEU-VULCAN-LITHIUM",,"de_eib_vulcan_2025_page","indirect_enabling","coverage_indirect_potential_cells"
+"Green Hydrogen","Deployment",4,"DEU-CCFD; DEU-INDUSTRY-DECARBONISATION; DEU-POWER-PLANT-STRATEGY; DEU-REALLABORE",,"de_energy_research_page; de_ptj_ccfd_winners_2026_page; de_stromvkg_page; eu_ip_23_6647_text","indirect_enabling; potential_applicability","coverage_indirect_potential_cells"
+"Wind","Assembly",1,"DEU-SIEMENS-ENERGY-GUARANTEE",,"de_siemens_energy_guarantee_2025_page","indirect_enabling","coverage_indirect_potential_cells"
+"Wind","Deployment",1,"DEU-GRID-EXPANSION",,"de_bbplg_page","indirect_enabling","coverage_indirect_potential_cells"

@@ -1,0 +1,7 @@
+"institution_id","institution_name","roles","n_programs","programs","bases"
+"fr_dgfip","Directorate-General of Public Finances","administrator",3,"FRA-EV-CHARGING [active]; FRA-EV-TAX [active]; FRA-FLEET-MANDATE [active]","formal_eligibility; observed_use"
+"fr_min_ecology","Ministry for the Ecological Transition, Biodiversity and International Climate and Nature Negotiations","policymaker; regulator",3,"FRA-EV-BONUS-ECOSCORE [active]; FRA-EV-CHARGING [active]; FRA-FLEET-MANDATE [active]","explicit_targeting; formal_eligibility; observed_use"
+"fr_dgec","Directorate-General for Energy and Climate","policymaker",2,"FRA-EV-BONUS-ECOSCORE [active]; FRA-EV-CHARGING [active]","explicit_targeting; observed_use"
+"fr_ademe","Agency for Ecological Transition","administrator",1,"FRA-EV-BONUS-ECOSCORE [active]","explicit_targeting; observed_use"
+"fr_asp","Services and Payment Agency","administrator",1,"FRA-EV-BONUS-ECOSCORE [active]","explicit_targeting; observed_use"
+"fr_min_economy","Ministry for the Economy, Finance and Industrial, Energy and Digital Sovereignty","policymaker",1,"FRA-EV-TAX [active]","formal_eligibility"

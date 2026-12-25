@@ -1,0 +1,603 @@
+# German Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: de_br_eu
+  congress: 21
+  chamber: Bundesrat
+  name: Committee on European Union Questions (Bundesrat)
+  name_local: Ausschuss für Fragen der Europäischen Union
+  committee_kind: standing_committee
+  formal_jurisdiction: European Union proposals and policy, together with the committees for each subject.
+  rule_citation: Rules of Procedure of the Bundesrat §§ 11, 12, 36, 39
+  relevant_policy_functions:
+  - European Union proposals
+  chair: Manuel Hagel (Baden-Württemberg)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_br_eu_page
+      location: committee page
+    - source_id: de_brgo_2025_page
+      location: §§ 11, 12, 36, 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Each Land is represented by one or more members, so no member count is given. Chairs are elected for each
+      business year. The Bundesrat has no electoral terms; the number 21 is the Bundestag term used for grouping. The cited
+      page is in German. '
+- committee_id: de_br_finanzen
+  congress: 21
+  chamber: Bundesrat
+  name: Finance Committee (Bundesrat)
+  name_local: Finanzausschuss
+  committee_kind: appropriations
+  formal_jurisdiction: The page names the Finance Ministry. The committee works as both the budget and the finance committee.
+  rule_citation: Rules of Procedure of the Bundesrat §§ 11, 12, 36, 39
+  relevant_policy_functions:
+  - Taxes
+  - Federal budget and special funds
+  chair: Marcus Optendrenk (North Rhine-Westphalia)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_br_finanzen_page
+      location: committee page
+    - source_id: de_brgo_2025_page
+      location: §§ 11, 12, 36, 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Each Land is represented by one or more members, so no member count is given. Chairs are elected for each
+      business year. The Bundesrat has no electoral terms; the number 21 is the Bundestag term used for grouping. The cited
+      page is in German. '
+- committee_id: de_br_staedtebau
+  congress: 21
+  chamber: Bundesrat
+  name: Committee on Urban Development, Housing and Regional Planning (Bundesrat)
+  name_local: Ausschuss für Städtebau, Wohnungswesen und Raumordnung
+  committee_kind: standing_committee
+  formal_jurisdiction: The page lists rational energy use in buildings, public procurement and urban structural change, and
+    names the building ministry.
+  rule_citation: Rules of Procedure of the Bundesrat §§ 11, 12, 36, 39
+  relevant_policy_functions:
+  - Building energy law
+  - Public procurement
+  - Regional planning
+  chair: Robert Crumbach (Brandenburg)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_br_staedtebau_page
+      location: committee page
+    - source_id: de_brgo_2025_page
+      location: §§ 11, 12, 36, 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Each Land is represented by one or more members, so no member count is given. Chairs are elected for each
+      business year. The Bundesrat has no electoral terms; the number 21 is the Bundestag term used for grouping. The cited
+      page is in German. '
+- committee_id: de_br_umwelt
+  congress: 21
+  chamber: Bundesrat
+  name: Committee on the Environment, Nature Conservation and Nuclear Safety (Bundesrat)
+  name_local: Ausschuss für Umwelt, Naturschutz und nukleare Sicherheit
+  committee_kind: standing_committee
+  formal_jurisdiction: The page names the environment ministry and lists environment, climate and nuclear safety subjects.
+  rule_citation: Rules of Procedure of the Bundesrat §§ 11, 12, 36, 39
+  relevant_policy_functions:
+  - Immission control
+  - Climate action
+  - Nuclear safety
+  chair: Christian Meyer (Lower Saxony)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_br_umwelt_page
+      location: committee page
+    - source_id: de_brgo_2025_page
+      location: §§ 11, 12, 36, 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Each Land is represented by one or more members, so no member count is given. Chairs are elected for each
+      business year. The Bundesrat has no electoral terms; the number 21 is the Bundestag term used for grouping. The cited
+      page is in German. '
+- committee_id: de_br_verkehr
+  congress: 21
+  chamber: Bundesrat
+  name: Transport Committee (Bundesrat)
+  name_local: Verkehrsausschuss
+  committee_kind: standing_committee
+  formal_jurisdiction: The page names the transport ministry and lists transport subjects.
+  rule_citation: Rules of Procedure of the Bundesrat §§ 11, 12, 36, 39
+  relevant_policy_functions:
+  - Transport infrastructure
+  - Vehicles
+  chair: Özlem Ünsal (Bremen)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_br_verkehr_page
+      location: committee page
+    - source_id: de_brgo_2025_page
+      location: §§ 11, 12, 36, 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: 'Each Land is represented by one or more members, so no member count is given. Chairs are elected for each
+      business year. The Bundesrat has no electoral terms; the number 21 is the Bundestag term used for grouping. The cited
+      page is in German. '
+- committee_id: de_br_wirtschaft
+  congress: 21
+  chamber: Bundesrat
+  name: Economic Affairs Committee (Bundesrat)
+  name_local: Wirtschaftsausschuss
+  committee_kind: standing_committee
+  formal_jurisdiction: The page lists energy, industry and foreign trade, and names the economics and development ministries.
+  rule_citation: Rules of Procedure of the Bundesrat §§ 11, 12, 36, 39
+  relevant_policy_functions:
+  - Energy law
+  - Industry
+  - Foreign trade
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_br_wirtschaft_page
+      location: committee page
+    - source_id: de_brgo_2025_page
+      location: §§ 11, 12, 36, 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Each Land is represented by one or more members, so no member count is given. Chairs are elected for each
+      business year. The Bundesrat has no electoral terms; the number 21 is the Bundestag term used for grouping. The cited
+      page is in German. The source gives no chair; the vice chair is Mona Neubaur of North Rhine-Westphalia.
+- committee_id: de_bt_auswaertiges
+  congress: 21
+  chamber: Bundestag
+  name: Foreign Affairs Committee
+  name_local: Auswärtiger Ausschuss
+  committee_kind: standing_committee
+  formal_jurisdiction: Foreign policy. The Basic Law requires this committee (art. 45a).
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Foreign policy
+  - International agreements
+  members: 42
+  chair: Armin Laschet
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_auswaertiges_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    - source_id: de_gg_page
+      location: art. 45a
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_entwicklung
+  congress: 21
+  chamber: Bundestag
+  name: Committee on Economic Cooperation and Development
+  name_local: Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung
+  committee_kind: standing_committee
+  formal_jurisdiction: Development policy. The remit beyond the name is inferred from the development ministry.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Development cooperation
+  - Development finance
+  members: 18
+  chair: Wolfgang Stefinger
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_entwicklung_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_eu
+  congress: 21
+  chamber: Bundestag
+  name: Committee on European Union Affairs
+  name_local: Ausschuss für die Angelegenheiten der Europäischen Union
+  committee_kind: standing_committee
+  formal_jurisdiction: European Union matters. The Basic Law requires this committee; the Bundestag may let it use the rights
+    of the Bundestag towards the Federal Government (art. 45).
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - European Union policy
+  - European Union proposals across subjects
+  members: 34
+  chair: Anton Hofreiter
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_eu_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    - source_id: de_gg_page
+      location: art. 45
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_finanzen
+  congress: 21
+  chamber: Bundestag
+  name: Finance Committee
+  name_local: Finanzausschuss
+  committee_kind: tax
+  formal_jurisdiction: The page says that the remit matches the Finance Ministry except for budget policy. It leads on taxes,
+    customs and financial markets.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Tax law
+  - Customs
+  - Financial markets
+  members: 42
+  chair: Christian Görke (acting chair)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_finanzen_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_forschung
+  congress: 21
+  chamber: Bundestag
+  name: Committee on Research, Technology, Space and Technology Assessment
+  name_local: Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung
+  committee_kind: standing_committee
+  formal_jurisdiction: Research, technology and space policy, and technology assessment for the Bundestag. The remit beyond
+    the name is inferred from the research ministry.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Research funding
+  - Technology and space policy
+  - Technology assessment
+  members: 30
+  chair: Karl Lauterbach
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_forschung_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_haushalt
+  congress: 21
+  chamber: Bundestag
+  name: Budget Committee
+  name_local: Haushaltsausschuss
+  committee_kind: appropriations
+  formal_jurisdiction: Leads on the federal budget and controls how it is carried out. Budget bills go to it (Rules of Procedure
+    § 95), and it reports on the budget effects of finance bills (§ 96).
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 95, 96
+  relevant_policy_functions:
+  - Federal budget and special funds
+  - Consent to large guarantees under § 3 of the Budget Act
+  - Financial control of the ministries
+  members: 42
+  chair: Lisa Paus (acting chair)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_haushalt_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 95, 96
+    - source_id: de_hg_2026_page
+      location: § 3
+    - source_id: de_ekfg_page
+      location: § 8
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_rechnungspruefung
+  congress: 21
+  chamber: Bundestag
+  name: Public Accounts Committee
+  name_local: Rechnungsprüfungsausschuss
+  committee_kind: subcommittee
+  formal_jurisdiction: Subcommittee of the Budget Committee. It reviews how the budget was carried out, using the remarks
+    of the Federal Court of Audit, and prepares the yearly discharge of the Government.
+  rule_citation: Rules of Procedure of the Bundestag § 55
+  relevant_policy_functions:
+  - Review of audit findings
+  - Discharge of the Federal Government
+  members: 18
+  chair: Kerstin Radomski
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_rechnungspruefung_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: § 55
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_recht
+  congress: 21
+  chamber: Bundestag
+  name: Committee on Legal Affairs and Consumer Protection
+  name_local: Ausschuss für Recht und Verbraucherschutz
+  committee_kind: standing_committee
+  formal_jurisdiction: Legal policy and consumer protection. The remit beyond the name is inferred from the justice ministry.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Constitutional and civil law
+  - Consumer protection
+  members: 38
+  chair: Carsten Müller (acting chair)
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_recht_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_umwelt
+  congress: 21
+  chamber: Bundestag
+  name: Committee on the Environment, Climate Action, Nature Conservation and Nuclear Safety
+  name_local: Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit
+  committee_kind: standing_committee
+  formal_jurisdiction: The page names climate action, nuclear waste disposal and resource protection among its subjects.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Climate action
+  - Nuclear safety and waste
+  - Circular economy
+  members: 38
+  chair: Lorenz Gösta Beutin
+  chair_as_of: '2026-12-24'
+  effective_date: '2025-05-21'
+  valid_from: '2025-05-21'
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_umwelt_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: '2025-05-21'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The link to the environment
+      ministry is inferred from the shared name. The cited page is in German. Members and chair are those of December 2026.
+- committee_id: de_bt_verkehr
+  congress: 21
+  chamber: Bundestag
+  name: Transport Committee
+  name_local: Verkehrsausschuss
+  committee_kind: standing_committee
+  formal_jurisdiction: Transport policy. The full remit is inferred from the transport ministry.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Transport infrastructure
+  - Charging and clean vehicles
+  members: 30
+  chair: Tarek Al-Wazir
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_verkehr_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page does not
+      give a full list of subjects. The cited page is in German. Members and chair are those of December 2026.
+- committee_id: de_bt_verteidigung
+  congress: 21
+  chamber: Bundestag
+  name: Defence Committee
+  name_local: Verteidigungsausschuss
+  committee_kind: standing_committee
+  formal_jurisdiction: Oversight of the defence ministry and the armed forces. The Basic Law requires this committee and gives
+    it the rights of a committee of inquiry (art. 45a).
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Defence policy
+  - Defence procurement
+  members: 38
+  chair: Thomas Röwekamp
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_verteidigung_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    - source_id: de_gg_page
+      location: art. 45a
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.
+- committee_id: de_bt_wirtschaft_energie
+  congress: 21
+  chamber: Bundestag
+  name: Committee on Economic Affairs and Energy
+  name_local: Ausschuss für Wirtschaft und Energie
+  committee_kind: standing_committee
+  formal_jurisdiction: The page says that the remit matches the ministry of the same name. It lists the energy transition,
+    grid expansion, energy efficiency, supply security, technology, industrial and small business policy, the European single
+    market and foreign trade.
+  rule_citation: Rules of Procedure of the Bundestag §§ 54, 57, 62
+  relevant_policy_functions:
+  - Energy law and energy supply
+  - Industrial policy
+  - Foreign trade
+  members: 42
+  chair: Christian Freiherr von Stetten
+  chair_as_of: '2026-12-24'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: de_bt_wirtschaft_energie_page
+      location: committee page and member list
+    - source_id: de_btgo_2025_page
+      location: §§ 54, 57, 62
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bundestag committees follow the ministries and are set by decision of the House. The cited page is in German.
+      Members and chair are those of December 2026.

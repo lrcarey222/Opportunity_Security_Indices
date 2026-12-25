@@ -28,7 +28,7 @@ od <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "battery_chain")
 job <- function(case, regime) {
   for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.names = TRUE))) source(f)
   options(pm.solver = Sys.getenv("OPSI_PM_SOLVER", "auto"))
-  args <- c(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R"), paste0("--trade=", regime),
+  args <- c(shQuote(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R")), paste0("--trade=", regime),
             if (case != "central") paste0("--trade-case=", case))
   st <- system2(rscript, args, stdout = FALSE, stderr = FALSE)
   name <- paste0("pilot_battery_chain_trade-", regime, if (case != "central") paste0("_case-", case) else "")

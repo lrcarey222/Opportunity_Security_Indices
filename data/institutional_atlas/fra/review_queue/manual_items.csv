@@ -1,0 +1,11 @@
+item_id,priority,record_type,record_id,field,issue,question_for_reviewer,suggested_reviewer,status
+FRAM-001,1,legislation,fr-finance-law-2027,legislative_status,The finance law for 2027 was adopted on 18 December 2026 and is before the Constitutional Council. All 2027 amounts are recorded as estimates.,"Was it promulgated, and which articles were struck down?",legal,open
+FRAM-002,1,authorities,fr_code_energie_planning,citation,"No consolidated code or promulgated law was read on the official law portal, which refuses automated access. Laws were read as adopted by the National Assembly.",Check the code citations and the founding decrees by hand on the portal.,legal,open
+FRAM-003,1,programs,FRA-EPR2,status,"Commission approval, loan signature and State guarantee for the six reactors are not final.",What is the state of each?,fiscal,open
+FRAM-004,1,programs,FRA-SEMICONDUCTOR-AID,funding,Aid for the Crolles plant is recorded as committed. What has been paid is not known.,"Which share has been paid, and does GlobalFoundries still take part?",fiscal,open
+FRAM-005,1,programs,FRA-FRANCE-2030,award_information,Several ledger rows name the State and Bpifrance together. The body that signed each award is not known.,Which operator signed these awards?,fiscal,open
+FRAM-006,1,programs,FRA-INDUSTRY-DECARBONISATION,funding,The 2026 line (EUR 500 million) is a commitment authorisation. All other French budget rows are payment appropriations.,Find the payment appropriation for 2026.,fiscal,open
+FRAM-007,2,programs,FRA-RENOVATION-AID,funding,"The green budget shows more for 2024 than the law gives to the whole programme, so no 2024 amount is recorded.",What is the 2024 amount?,fiscal,open
+FRAM-008,2,institutions,fr_orano,staffing,"Two staff figures are in use: 19,897 and 18,500.",Which one covers the group?,fiscal,open
+FRAM-009,2,arrangements,CCRM-M1,status,"French membership of FORGE, the successor to the Minerals Security Partnership, is not confirmed.",Is France a formal member?,international,open
+FRAM-010,2,committees,fr_se_affaires_economiques,formal_jurisdiction,Senate remits come from open data and bill referrals. The Standing Orders of the Senate were not read.,Check the Senate committee remits.,legal,open

@@ -1,0 +1,3152 @@
+# German Industrial Policy Institutional Atlas: authorities. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+authorities:
+- authority_id: de_atg
+  title: Atomic Energy Act
+  title_local: Atomgesetz (AtG)
+  authority_type: regulatory_authority
+  citation: Atomic Energy Act (AtG) §§ 1, 7, 9a, 19, 22, 23d, 24
+  enacting_law:
+    act: Atomic Energy Act
+    title_local: Gesetz über die friedliche Verwendung der Kernenergie und den Schutz gegen ihre Gefahren (AtG)
+    act_number: Federal Law Gazette 1959 I p. 814; new version Federal Law Gazette 1985 I p. 1565
+    section: §§ 1-24
+    date: '1959-12-23'
+  amendments:
+  - act: Act of 22 July 2026, art 16
+    act_number: Federal Law Gazette 2026 I No. 224
+    date: '2026-07-22'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Ends commercial nuclear power in an orderly way and protects against nuclear hazards.
+  permitted_instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - No new licences for commercial nuclear power plants (§ 7(1)).
+  - Licensing and supervision, including dismantling (§§ 7, 19).
+  - Final disposal of radioactive waste is a federal task (§ 9a).
+  authorization_limits: The right to run the last three plants (Isar 2, Emsland and Neckarwestheim 2) ended on 15 April 2023
+    (§ 7(1e)).
+  decision_maker: Länder authorities on behalf of the Federation, and federal offices for set tasks.
+  implementing_institution_ids:
+  - de_bmukn
+  - de_sub_laender
+  - de_base
+  - de_bafa
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and creates no program.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. No nuclear power plant has had the right to generate since 15 April 2023.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_atg_page
+      location: §§ 1, 7, 9a, 19, 22, 23d, 24
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_awg_awv
+  title: Foreign Trade and Payments Act and Ordinance
+  title_local: Außenwirtschaftsgesetz (AWG) und Außenwirtschaftsverordnung (AWV)
+  authority_type: investment_screening_authority
+  citation: Foreign Trade and Payments Act (AWG) §§ 1, 4-6, 12-15; Foreign Trade and Payments Ordinance (AWV) §§ 8, 9, 55-62
+  enacting_law:
+    act: Foreign Trade and Payments Act
+    title_local: Außenwirtschaftsgesetz (AWG)
+    act_number: Federal Law Gazette 2013 I p. 1482; Ordinance Federal Law Gazette 2013 I p. 2865
+    section: AWG §§ 1-15; AWV §§ 8-9, 55-62
+    date: '2013-06-06'
+  amendments:
+  - act: Act of 3 February 2026, art 1
+    act_number: Federal Law Gazette 2026 I No. 27
+    date: '2026-02-03'
+    summary: Changed the rules on sanctions offences.
+  - act: Act of 11 March 2026
+    act_number: Federal Law Gazette 2026 I No. 66
+    date: '2026-03-11'
+    summary: Changed the Ordinance.
+  - act: Twenty-third Ordinance amending the Foreign Trade and Payments Ordinance
+    act_number: Federal Law Gazette 2026 I No. 300
+    date: '2026-10-14'
+    summary: Changed exemptions from embargo rules.
+  statutory_purpose: Keeps foreign trade free in principle and allows limits for security and public order.
+  permitted_instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  - export_control
+  authorized_activities:
+  - Export licences for listed goods (AWV §§ 8, 9).
+  - Cross-sector review of purchases by buyers from outside the EU (AWV §§ 55-59).
+  - Sector review for defence and some security goods for all foreign buyers (AWV §§ 60-62).
+  authorization_limits: 'Review threshold for voting rights: 10%, 20% or 25% depending on the sector (AWV § 56); 10% in the
+    sector review (§ 60a). Time limits: two months to open a review and four months to decide after the full file is received
+    (AWG § 14a).'
+  decision_maker: Federal Ministry for Economic Affairs and Energy (BMWE) for investment reviews. The Federal Office for Economic
+    Affairs and Export Control for export licences.
+  implementing_institution_ids:
+  - de_bmwe
+  - de_bafa
+  - de_federal_government
+  - de_zoll
+  implementing_regulations:
+  - Foreign Trade and Payments Ordinance (AWV) of 2 August 2013
+  geographic_scope: domestic_and_foreign
+  funding_requirements: The Act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: Both texts are in force.
+  interpretation_flags:
+  - Raw materials on the EU critical list are among the reviewed sectors (AWV § 55a).
+  - Tariffs and trade remedies are decided by the European Union.
+  - The texts still use a former name of the ministry in places.
+  provenance:
+    sources:
+    - source_id: de_awg_2013_page
+      location: §§ 1, 4-6, 12-15
+    - source_id: de_awv_2013_page
+      location: §§ 8, 9, 55-62
+    - source_id: de_bgbl_2026_27_text
+      location: art 1
+    - source_id: de_bgbl_2026_300_text
+      location: whole ordinance
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_bafa_act
+  title: BAFA Merger Act
+  title_local: Gesetz über die Zusammenlegung des Bundesamtes für Wirtschaft mit dem Bundesausfuhramt
+  authority_type: organic_mandate
+  citation: BAFA Merger Act §§ 1, 3
+  enacting_law:
+    act: Act merging the Federal Office of Economics with the Federal Export Office
+    title_local: Gesetz über die Zusammenlegung des Bundesamtes für Wirtschaft mit dem Bundesausfuhramt
+    act_number: Federal Law Gazette 2000 I pp. 1956, 1957
+    section: §§ 1-3
+    date: '2000-12-21'
+  amendments:
+  - act: Ordinance of 31 August 2015, art 251
+    act_number: Federal Law Gazette 2015 I p. 1474
+    date: '2015-08-31'
+    summary: Updated the name of the ministry.
+  statutory_purpose: Merges two federal offices into the Federal Office for Economic Affairs and Export Control (BAFA).
+  permitted_instruments:
+  - export_investment_controls
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - The Federal Office of Economics became part of the Federal Export Office (§ 1).
+  - The merged office carries the name BAFA (§ 3).
+  decision_maker: BAFA under the supervision of Federal Ministry for Economic Affairs and Energy (BMWE).
+  implementing_institution_ids:
+  - de_bafa
+  - de_bmwe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The Act sets up the office. It does not create programs.
+  provenance:
+    sources:
+    - source_id: de_baw_bafag_page
+      location: §§ 1, 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The earlier act that founded the Federal Export Office is not covered. BAFA's program tasks come from other
+      laws and mandates. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_batdg
+  title: Battery Law Implementation Act
+  title_local: Batterierecht-Durchführungsgesetz (BattDG)
+  authority_type: regulatory_authority
+  citation: Battery Law Implementation Act (BattDG) §§ 5, 7, 8, 13, 19, 30, 55
+  enacting_law:
+    act: Battery Law Implementation Act
+    title_local: Gesetz zur Durchführung der Verordnung (EU) 2023/1542 über Batterien und Altbatterien (BattDG)
+    act_number: Federal Law Gazette 2025 I No. 233
+    section: §§ 5-55
+    date: '2025-09-30'
+  amendments:
+  - act: Act of 25 November 2025, art 2
+    act_number: Federal Law Gazette 2025 I No. 286
+    date: '2025-11-25'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Applies the EU Battery Regulation in Germany.
+  permitted_instruments:
+  - circularity_mandate
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Registration of producers (§ 5).
+  - Producer responsibility organisations (§§ 7-8).
+  - Collection quota for portable batteries (§ 13) and deposit for starter batteries (§ 19).
+  authorization_limits: 'Collection quota for portable batteries: at least 50% (§ 13).'
+  decision_maker: German Environment Agency (UBA) (§ 30).
+  implementing_institution_ids:
+  - de_uba
+  - de_bafa
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Producers bear the costs of collection and recycling.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The main duties are set by Regulation (EU) 2023/1542.
+  provenance:
+    sources:
+    - source_id: de_battdg_page
+      location: §§ 5, 7, 8, 13, 19, 30, 55
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_bbergg
+  title: Federal Mining Act
+  title_local: Bundesberggesetz (BBergG)
+  authority_type: regulatory_authority
+  citation: Federal Mining Act (BBergG) §§ 6, 30, 31, 57e, 142
+  enacting_law:
+    act: Federal Mining Act
+    title_local: Bundesberggesetz (BBergG)
+    act_number: Federal Law Gazette 1980 I p. 1310
+    section: §§ 6-57e, 142
+    date: '1980-08-13'
+  amendments:
+  - act: Act of 10 December 2025, art 10
+    act_number: Federal Law Gazette 2025 I No. 320
+    date: '2025-12-10'
+    summary: Listed in the consolidated text.
+  - act: Act of 13 October 2026, art 4
+    act_number: Federal Law Gazette 2026 I No. 304
+    date: '2026-10-13'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Regulates the search for, extraction and processing of mineral resources.
+  permitted_instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Exploration permission, extraction licence and mining property (§ 6).
+  - Field levy (§ 30) and royalty (§ 31).
+  - Procedure for geothermal and other renewable projects (§ 57e).
+  authorization_limits: 'Field levy: EUR 5 per square kilometre, rising to at most EUR 25 (§ 30). Royalty: in principle 10%
+    of market value (§ 31).'
+  decision_maker: Mining authorities of the Länder (§ 142).
+  implementing_institution_ids:
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force since 1 January 1982.
+  interpretation_flags:
+  - The Länder can set other royalty rates.
+  provenance:
+    sources:
+    - source_id: de_bbergg_page
+      location: §§ 6, 30, 31, 57e, 142
+    effective_date: '1982-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Länder royalty rates are not covered.
+  as_of: '2026-12-24'
+- authority_id: de_behg
+  title: Fuel Emissions Trading Act
+  title_local: Brennstoffemissionshandelsgesetz (BEHG)
+  authority_type: regulatory_authority
+  citation: Fuel Emissions Trading Act (BEHG) §§ 8, 10, 11, 13, 24
+  enacting_law:
+    act: Fuel Emissions Trading Act
+    title_local: Gesetz über einen nationalen Zertifikatehandel für Brennstoffemissionen (BEHG)
+    act_number: Federal Law Gazette 2019 I p. 2728
+    section: §§ 1-24
+    date: '2019-12-12'
+  amendments:
+  - act: Act of 27 February 2025, art 2
+    act_number: Federal Law Gazette 2025 I No. 70
+    date: '2025-02-27'
+    summary: Aligns the Act with the new EU trading system for fuels.
+  - act: Third Act amending the Fuel Emissions Trading Act
+    act_number: Federal Law Gazette 2026 I No. 359
+    date: '2026-11-30'
+    summary: Keeps the price corridor of EUR 55 to EUR 65 for 2027. Promulgated on 2 December 2026.
+  statutory_purpose: Puts a price on carbon dioxide from heating and transport fuels.
+  permitted_instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Sale of certificates at a fixed price until 2025 and within a price corridor in 2026 and 2027 (§ 10).
+  - Surrender of certificates by fuel suppliers (§ 8).
+  - Relief for hardship and against carbon leakage (§ 11).
+  authorization_limits: 'Price per tonne: EUR 25 in 2021, EUR 30 in 2022 and 2023, EUR 45 in 2024 and EUR 55 in 2025; corridor
+    of EUR 55 to EUR 65 in 2026 and 2027 (§ 10).'
+  decision_maker: Prices are set by law. The German Environment Agency (UBA) runs the system.
+  implementing_institution_ids:
+  - de_uba
+  - de_federal_government
+  implementing_regulations:
+  - Fuel Emissions Trading Ordinance (BEHV)
+  - Emissions Reporting Ordinance 2030 (EBeV 2030)
+  - Carbon Leakage Ordinance (BECV)
+  geographic_scope: domestic_only
+  funding_requirements: Revenue goes to the Climate and Transformation Fund.
+  expiration:
+    date: '2027-12-31'
+    rule: Duties end for fuels placed on the market after this date if they fall under EU trading from 1 January 2028 (§ 24).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. EU trading for fuels is due to replace it from 1 January 2028.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_behg_page
+      location: §§ 8, 10, 11, 13, 24
+    - source_id: de_bgbl_2026_359_text
+      location: whole act
+    - source_id: de_behv_page
+      location: whole ordinance
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_bho_funding_guidelines
+  title: Federal Budget Code and funding guideline rules
+  title_local: Bundeshaushaltsordnung (BHO)
+  authority_type: grant_authority
+  citation: Federal Budget Code (BHO) §§ 7, 23, 38, 39, 44, 55, 65, 91
+  enacting_law:
+    act: Federal Budget Code
+    title_local: Bundeshaushaltsordnung (BHO)
+    act_number: Federal Law Gazette 1969 I p. 1284
+    section: §§ 7, 23, 38, 39, 44, 65, 91
+    date: '1969-08-19'
+  amendments:
+  - act: Procurement Acceleration Act, art 3
+    act_number: Federal Law Gazette 2026 I No. 137
+    date: '2026-05-12'
+    summary: Replaces § 55 on public contracts; direct orders are possible up to EUR 50,000 without VAT.
+  - act: Budget Accompanying Act 2027, art 5
+    act_number: Federal Law Gazette 2026 I No. 393
+    date: '2026-12-21'
+    summary: Changes several rules on budget management. In force from 1 January 2027.
+  statutory_purpose: Governs how the Federation plans, commits, grants and controls its money.
+  permitted_instruments:
+  - capital_grant
+  - rd_grant_mission
+  - demonstration_funding
+  - loan_guarantee
+  - public_equity
+  financial_forms:
+  - grant
+  - loan_guarantee
+  - equity
+  - procurement
+  authorized_activities:
+  - Grants to bodies outside the federal administration where the Federation has a substantial interest that could not be
+    met, or not to the needed extent, without them (§ 23).
+  - Conditions, proof of use and audit rights for grants (§ 44).
+  - A private body may be entrusted with grant tasks (§ 44).
+  - Commitments for future years through commitment authorisations (§ 38).
+  - Guarantees, which need a federal act and the consent of the Finance Ministry (§ 39).
+  - Federal stakes in companies where there is an important federal interest and liability is limited (§ 65).
+  decision_maker: The ministry in charge of the budget chapter. The Finance Ministry must consent in the cases set by the
+    Code.
+  implementing_institution_ids:
+  - de_bmf
+  - de_bmwe
+  - de_bmftr
+  - de_bmukn
+  - de_bmv
+  - de_project_agencies
+  - de_brh
+  implementing_regulations:
+  - General administrative rules on the Federal Budget Code
+  geographic_scope: domestic_only
+  funding_requirements: Each grant needs money or a commitment authorisation in the budget act.
+  reauthorization_required: false
+  reporting_oversight:
+  - Federal Court of Audit
+  legal_status: in_force_amended
+  status_note: In force since 1 January 1970. Further changes start on 1 January 2027.
+  interpretation_flags:
+  - The Code is the common legal basis for federal funding guidelines. Each guideline is a separate administrative rule.
+  provenance:
+    sources:
+    - source_id: de_bho_page
+      location: §§ 7, 23, 38, 39, 44, 55, 65, 91
+    - source_id: de_bgbl_2026_137_text
+      location: art 3
+    - source_id: de_bgbl_2026_393_text
+      location: art 5
+    effective_date: '1970-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The administrative rules on the Code and individual funding guidelines are not covered. The clause on ministries
+      is general and names no ministry.
+  as_of: '2026-12-24'
+- authority_id: de_bimschg
+  title: Federal Immission Control Act
+  title_local: Bundes-Immissionsschutzgesetz (BImSchG)
+  authority_type: regulatory_authority
+  citation: Federal Immission Control Act (BImSchG) §§ 4, 6, 10, 16b, 37a-37h, 48
+  enacting_law:
+    act: Federal Immission Control Act
+    title_local: Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen
+      und ähnliche Vorgänge (BImSchG)
+    act_number: Federal Law Gazette 1974 I pp. 721, 1193; new version Federal Law Gazette 2013 I p. 1274
+    section: §§ 4-10, 16b, 37a-37h
+    date: '1974-03-15'
+  amendments:
+  - act: Act of 12 August 2025, art 1
+    act_number: Federal Law Gazette 2025 I No. 189
+    date: '2025-08-12'
+    summary: Changes linked to faster permits for renewable energy.
+  - act: Act of 18 June 2026, art 3
+    act_number: Federal Law Gazette 2026 I No. 183
+    date: '2026-06-18'
+    summary: Listed in the consolidated text.
+  - act: Act of 13 October 2026, art 1
+    act_number: Federal Law Gazette 2026 I No. 304
+    date: '2026-10-13'
+    summary: Listed in the consolidated text.
+  statutory_purpose: Controls emissions through permits and sets a greenhouse gas quota for road fuels.
+  permitted_instruments:
+  - performance_standard
+  - demand_mandate
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Permits for industrial plants and wind turbines (§§ 4-10).
+  - Repowering of renewable plants (§ 16b).
+  - Greenhouse gas quota for petrol and diesel suppliers (§ 37a).
+  authorization_limits: 'Greenhouse gas quota for road fuels (§ 37a(4)): 12% in 2026, 17.5% in 2027, 19.5% in 2028, 22.5%
+    in 2029, 26.5% in 2030, 41% in 2035 and 65% in 2040.'
+  decision_maker: The permit authority of the Land. The Federal Government issues ordinances.
+  implementing_institution_ids:
+  - de_sub_laender
+  - de_federal_government
+  implementing_regulations:
+  - Ordinance on Installations Requiring a Permit (4th BImSchV)
+  - 37th BImSchV on renewable fuels of non-biological origin
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_bimschg_page
+      location: §§ 4, 6, 10, 16b, 37a-37h, 48
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_bnetza_act
+  title: Federal Network Agency Act
+  title_local: Gesetz über die Bundesnetzagentur (BEGTPG)
+  authority_type: organic_mandate
+  citation: Federal Network Agency Act (BEGTPG) §§ 1-5
+  enacting_law:
+    act: Federal Network Agency Act
+    title_local: Gesetz über die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (BEGTPG)
+    act_number: Federal Law Gazette 2005 I pp. 1970, 2009
+    section: §§ 1-5
+    date: '2005-07-07'
+  amendments:
+  - act: Act of 6 May 2024, art 6
+    act_number: Federal Law Gazette 2024 I No. 149
+    date: '2024-05-06'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Sets up the Federal Network Agency.
+  permitted_instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Tasks in electricity, gas, telecommunications, post and rail (§ 2).
+  - Leadership by a President (§ 3).
+  - Advisory council with 16 members each from the Bundestag and the Bundesrat (§ 5).
+  decision_maker: President of the Federal Network Agency (§ 3).
+  implementing_institution_ids:
+  - de_bnetza
+  - de_bmwe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  reauthorization_required: false
+  reporting_oversight:
+  - Advisory council (§ 5)
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_begtpg_page
+      location: §§ 1-5
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_brh_act
+  title: Federal Court of Audit Act
+  title_local: Bundesrechnungshofgesetz (BRHG)
+  authority_type: organic_mandate
+  citation: Federal Court of Audit Act (BRHG) § 1; Basic Law art 114; Federal Budget Code § 91
+  enacting_law:
+    act: Federal Court of Audit Act
+    title_local: Gesetz über den Bundesrechnungshof (BRHG)
+    act_number: Federal Law Gazette 1985 I p. 1445
+    section: § 1 and following
+    date: '1985-07-11'
+  amendments:
+  - act: Act of 5 February 2009, art 15(82)
+    act_number: Federal Law Gazette 2009 I p. 160
+    date: '2009-02-05'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Sets up the independent federal audit office.
+  permitted_instruments:
+  - public_data_information
+  financial_forms:
+  - none
+  authorized_activities:
+  - Audit of federal accounts and of the regularity and efficiency of spending (Basic Law art 114).
+  - Audit of bodies outside the federal administration that receive federal money (Federal Budget Code § 91).
+  decision_maker: The Federal Court of Audit, bound only by law (§ 1).
+  implementing_institution_ids:
+  - de_brh
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report to the Bundestag and Bundesrat (Basic Law art 114)
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_brhg_1985_page
+      location: § 1
+    - source_id: de_gg_page
+      location: art 114
+    - source_id: de_bho_page
+      location: § 91
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_budget_act_guarantees
+  title: Federal guarantee authorisation in the Budget Act
+  title_local: Gewährleistungsermächtigung, Haushaltsgesetz § 3
+  authority_type: credit_authority
+  citation: Budget Act 2026 § 3; Budget Act 2027 § 3; Federal Budget Code § 39; Basic Law art 115(1)
+  enacting_law:
+    act: Budget Act 2026
+    title_local: Haushaltsgesetz 2026 (HG 2026)
+    act_number: Federal Law Gazette 2025 I No. 343
+    section: § 3
+    date: '2025-12-22'
+  amendments:
+  - act: Budget Act 2027
+    act_number: Federal Law Gazette 2026 I No. 394
+    date: '2026-12-21'
+    summary: New yearly act, in force from 1 January 2027. Total ceiling EUR 1,014,710,000,000; financial cooperation rises
+      to EUR 48 billion.
+  statutory_purpose: Authorises the Finance Ministry to take on guarantees for the Federation up to set ceilings.
+  permitted_instruments:
+  - loan_guarantee
+  - export_finance_promotion
+  financial_forms:
+  - loan_guarantee
+  - insurance
+  authorized_activities:
+  - Export credit cover.
+  - Untied loans to foreign debtors and political risks of direct investment abroad.
+  - Loans for development cooperation.
+  - Guarantees for the domestic economy and for liability cases at home and abroad.
+  - Guarantees for European and international financial institutions.
+  - Interest risk in ship finance.
+  authorization_limits: '2026: up to EUR 1,012,710,000,000 in total, of which EUR 140 billion exports, EUR 70 billion untied
+    loans and political risk abroad, EUR 46 billion financial cooperation, EUR 700 million food stocks and market measures,
+    EUR 650 billion domestic economy and liability cases, EUR 90 billion European and international financial institutions,
+    EUR 1.01 billion Treuhand successor bodies and EUR 15 billion ship finance. 2027: up to EUR 1,014,710,000,000, with financial
+    cooperation at EUR 48 billion and the other ceilings unchanged.'
+  decision_maker: Federal Ministry of Finance (BMF).
+  implementing_institution_ids:
+  - de_bmf
+  - de_bmwe
+  - de_export_mandatary
+  implementing_regulations: []
+  geographic_scope: domestic_and_foreign
+  funding_requirements: Ceilings are for guarantees, not spending. Defaults are paid from the budget.
+  expiration:
+    date: '2026-12-31'
+    rule: The Budget Act covers the 2026 budget year. The Budget Act 2027 follows on 1 January 2027.
+  reauthorization_required: true
+  reporting_oversight:
+  - Budget Committee of the Bundestag
+  legal_status: in_force
+  status_note: The 2026 ceilings apply today. The 2027 ceilings apply from 1 January 2027.
+  interpretation_flags:
+  - Guarantees given under earlier acts count towards the ceilings.
+  - A ceiling shows what may be guaranteed, not what is outstanding.
+  provenance:
+    sources:
+    - source_id: de_hg_2026_page
+      location: § 3
+    - source_id: de_bgbl_2026_394_text
+      location: § 3
+    - source_id: de_bho_page
+      location: § 39
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts outstanding are not covered. The Act needs the consent of the Budget Committee only for some guarantees.
+  as_of: '2026-12-24'
+- authority_id: de_charging_rules
+  title: Charging infrastructure laws
+  title_local: Schnellladegesetz (SchnellLG) und Gebäude-Elektromobilitätsinfrastruktur-Gesetz (GEIG)
+  authority_type: regulatory_authority
+  citation: Fast Charging Act (SchnellLG) §§ 3, 6, 8, 9; Buildings Electric Mobility Infrastructure Act (GEIG) §§ 6, 8, 10,
+    14
+  enacting_law:
+    act: Fast Charging Act, with the Buildings Electric Mobility Infrastructure Act
+    title_local: Schnellladegesetz (SchnellLG)
+    act_number: Federal Law Gazette 2021 I p. 2141; Federal Law Gazette 2021 I p. 354
+    section: whole acts
+    date: '2021-06-25'
+  amendments:
+  - act: Act of 12 May 2026, art 8(2)
+    act_number: Federal Law Gazette 2026 I No. 137
+    date: '2026-05-12'
+    summary: Follow-on change to the Fast Charging Act.
+  - act: Act of 23 July 2026, art 7
+    act_number: Federal Law Gazette 2026 I No. 226
+    date: '2026-07-23'
+    summary: Changed the Buildings Electric Mobility Infrastructure Act.
+  statutory_purpose: Provide a national fast-charging network and charging points in buildings.
+  permitted_instruments:
+  - enabling_infrastructure
+  - government_procurement
+  - performance_standard
+  financial_forms:
+  - procurement
+  - regulatory
+  authorized_activities:
+  - The transport ministry ensures nationwide fast charging and may order it by contract (SchnellLG § 3).
+  - Private-law bodies may be entrusted with tasks (SchnellLG § 8).
+  - Cabling and charging points in buildings (GEIG §§ 6-10).
+  authorization_limits: 'Fast charging point: at least 150 kW. New homes with more than five parking spaces need cabling (GEIG
+    § 6). Non-residential buildings with more than 20 spaces need one charging point since 1 January 2025 (GEIG § 10). Exemption
+    for existing buildings if costs exceed 7% of a major renovation (GEIG § 14).'
+  decision_maker: Federal Ministry of Transport (BMV).
+  implementing_institution_ids:
+  - de_bmv
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Contracts are paid from the federal budget.
+  reauthorization_required: false
+  reporting_oversight:
+  - Report every two years since 1 July 2024 (SchnellLG § 9)
+  legal_status: in_force_amended
+  status_note: Both acts are in force.
+  interpretation_flags:
+  - No one has a legal claim to fast charging under the Act (SchnellLG § 3).
+  - Two separate acts are held in one record.
+  provenance:
+    sources:
+    - source_id: de_schnelllg_page
+      location: §§ 3, 6, 8, 9
+    - source_id: de_geig_page
+      location: §§ 6, 8, 10, 14
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Charging Station Ordinance is not covered. The enactment date is that of the Fast Charging Act. The start
+      date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_coal_regions_act
+  title: Coal Regions Investment Act
+  title_local: Investitionsgesetz Kohleregionen (InvKG)
+  authority_type: grant_authority
+  citation: Coal Regions Investment Act (InvKG) §§ 1, 3, 6, 7, 10, 15, 25-27
+  enacting_law:
+    act: Coal Regions Investment Act
+    title_local: Investitionsgesetz Kohleregionen (InvKG)
+    act_number: Federal Law Gazette 2020 I p. 1795
+    section: §§ 1-27
+    date: '2020-08-08'
+  amendments:
+  - act: Act of 20 July 2026, art 5
+    act_number: Federal Law Gazette 2026 I No. 215
+    date: '2026-07-20'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Supports structural change in lignite and coal regions.
+  permitted_instruments:
+  - capital_grant
+  - enabling_infrastructure
+  financial_forms:
+  - grant
+  authorized_activities:
+  - Financial aid to Brandenburg, North Rhine-Westphalia, Saxony and Saxony-Anhalt (§ 1).
+  - Federal measures in the regions (§§ 15 ff).
+  eligibility: Regions and Länder named in the Act.
+  authorization_limits: 'Financial aid: up to EUR 14 billion until 2038 (§ 1), in periods of EUR 5.5 billion (2020-2026),
+    EUR 4.5 billion (2027-2032) and EUR 4 billion (2033-2038) (§ 6). Regional shares: Lusatia 43%, Rhineland 37%, Central
+    Germany 20% (§ 3). Federal share of a project: up to 90% (§ 7). Federal measures: up to EUR 26 billion until 2038 (§ 27).'
+  decision_maker: The Länder choose projects for the financial aid. Federal Ministry for Economic Affairs and Energy (BMWE)
+    leads for the Federation.
+  implementing_institution_ids:
+  - de_bmwe
+  - de_bmf
+  - de_sub_laender
+  implementing_regulations:
+  - Administrative agreement between the Federation and the Länder (§ 10)
+  geographic_scope: domestic_only
+  funding_requirements: Yearly budget money is needed.
+  expiration:
+    date: '2038-12-31'
+    rule: Aid and federal measures run until 2038.
+  reauthorization_required: false
+  reporting_oversight:
+  - Evaluation in every odd year by 31 October (§ 26)
+  - Coordination body of the Federation and the Länder (§ 25)
+  legal_status: in_force_amended
+  status_note: In force. The first period ends in 2026.
+  interpretation_flags:
+  - The figures are ceilings, not payments.
+  provenance:
+    sources:
+    - source_id: de_invkg_page
+      location: §§ 1, 3, 6, 7, 10, 15, 25-27
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_eeg
+  title: Renewable Energy Sources Act
+  title_local: Erneuerbare-Energien-Gesetz (EEG 2023)
+  authority_type: regulatory_authority
+  citation: Renewable Energy Sources Act (EEG 2023) §§ 1, 2, 4, 28-28f, 85, 88-88f, 98, 99, 101
+  enacting_law:
+    act: Renewable Energy Sources Act
+    title_local: Gesetz für den Ausbau erneuerbarer Energien (EEG 2023)
+    act_number: Federal Law Gazette 2014 I p. 1066
+    section: §§ 1-104
+    date: '2014-07-21'
+  amendments:
+  - act: Act of 21 December 2026, art 2
+    act_number: Federal Law Gazette 2026 I No. 425
+    date: '2026-12-21'
+    summary: Changes grid connection rules. In force from 1 January 2027.
+  - act: Act of 21 December 2026, art 1
+    act_number: Federal Law Gazette 2026 I No. 426
+    date: '2026-12-21'
+    summary: 'From 1 January 2027: support with repayment in high-price periods, new tender volumes to 2032 and tenders for
+      resilience. New support needs State aid approval first.'
+  statutory_purpose: Raises the share of renewable electricity and sets support, priority access and tenders.
+  permitted_instruments:
+  - price_floor_cfd
+  - production_incentive
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  - grant
+  authorized_activities:
+  - Market premium and feed-in tariffs for renewable electricity.
+  - Tenders for onshore wind, solar, biomass and innovation run by the Federal Network Agency.
+  - Priority grid connection and purchase.
+  - Renewable plants are in the overriding public interest (§ 2).
+  authorization_limits: 'Target: at least 80% of gross electricity consumption from renewables in 2030 (§ 1). Installed capacity
+    path (§ 4): onshore wind 84 GW in 2026, 99 GW in 2028, 115 GW in 2030, 157 GW in 2035 and 160 GW in 2040; solar 128 GW
+    in 2026, 172 GW in 2028, 215 GW in 2030, 309 GW in 2035 and 400 GW in 2040. Tenders until 31 December 2026: onshore wind
+    10,000 MW a year; ground solar 9,900 MW a year; roof solar 2,300 MW in 2026; biomass 1,126 MW in 2026; innovation 950
+    MW in 2026. From 1 January 2027: onshore wind 15,000 MW in 2027 and 2028, 12,000 MW in 2029 and 10,000 MW a year in 2030-2032;
+    ground solar 14,000 MW a year and roof solar 1,500 MW a year in 2027-2032; resilience tenders 5,000 MW a year in 2027-2032.'
+  decision_maker: Bundestag sets targets and volumes by law. The Federal Network Agency awards tenders.
+  implementing_institution_ids:
+  - de_bnetza
+  - de_bmwe
+  - de_federal_government
+  - de_sub_laender
+  - eu_commission
+  implementing_regulations:
+  - Ordinances under §§ 88-88f
+  geographic_scope: domestic_only
+  funding_requirements: The Federation pays the support costs under the Energy Financing Act (EnFG) of 20 July 2022.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly Länder reports (§ 98)
+  - Federal Government report every four years (§ 99)
+  legal_status: in_force_amended
+  status_note: In force. The version of 21 December 2026 starts on 1 January 2027. Its new support rules apply only after
+    State aid approval by the European Commission.
+  interpretation_flags:
+  - Tender volumes are not awards.
+  - The new tender rules are law but not yet in force.
+  provenance:
+    sources:
+    - source_id: de_eeg_2014_page
+      location: §§ 1, 2, 4, 28-28f, 85, 88-88f, 98, 99, 101
+    - source_id: de_bgbl_2026_426_text
+      location: art 1
+    - source_id: de_bgbl_2026_425_text
+      location: art 2
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No Commission approval of the 2027 rules was found by 24 December 2026. The start date of the original act
+      is not given.
+  as_of: '2026-12-24'
+- authority_id: de_electricity_tax_act
+  title: Electricity Tax Act
+  title_local: Stromsteuergesetz (StromStG)
+  authority_type: tax_provision
+  citation: Electricity Tax Act (StromStG) §§ 3, 9, 9b, 9c, 16
+  enacting_law:
+    act: Electricity Tax Act
+    title_local: Stromsteuergesetz (StromStG)
+    act_number: Federal Law Gazette 1999 I p. 378
+    section: §§ 3-9c, 16
+    date: '1999-03-24'
+  amendments:
+  - act: Act of 22 December 2025
+    act_number: Federal Law Gazette 2025 I No. 340
+    date: '2025-12-22'
+    summary: Listed in the consolidated text.
+  - act: Budget Accompanying Act 2027, art 15
+    act_number: Federal Law Gazette 2026 I No. 393
+    date: '2026-12-21'
+    summary: Cuts the rate to EUR 1.00 per MWh for 2027 only. In force from 1 January 2027.
+  statutory_purpose: Taxes electricity use and grants relief to set users.
+  permitted_instruments:
+  - production_incentive
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Tax per MWh (§ 3).
+  - Relief for manufacturing and farming (§ 9b).
+  - Lower rates for rail and other uses (§ 9).
+  authorization_limits: 'Until 31 December 2026: EUR 20.50 per MWh (§ 3); relief of EUR 20 per MWh for manufacturing and farming
+    above EUR 250 a year (§ 9b); EUR 11.42 per MWh for rail (§ 9(2)). From 1 January to 31 December 2027: EUR 1.00 per MWh
+    for all users and relief of EUR 0.50 per MWh.'
+  decision_maker: Rates are set by law. Main customs offices apply them.
+  implementing_institution_ids:
+  - de_zoll
+  - de_bmf
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The cost is lower tax revenue, not budget spending.
+  expiration:
+    date: '2027-12-31'
+    rule: Applies to the EUR 1.00 rate only (§ 16).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The lower rate starts on 1 January 2027 and lasts one year.
+  interpretation_flags:
+  - The 2027 rate is law but not yet in force.
+  provenance:
+    sources:
+    - source_id: de_stromstg_page
+      location: §§ 3, 9, 9b, 9c, 16
+    - source_id: de_bgbl_2026_393_text
+      location: art 15
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_energy_tax_act
+  title: Energy Tax Act
+  title_local: Energiesteuergesetz (EnergieStG)
+  authority_type: tax_provision
+  citation: Energy Tax Act (EnergieStG) §§ 2, 51, 53a, 54, 57
+  enacting_law:
+    act: Energy Tax Act
+    title_local: Energiesteuergesetz (EnergieStG)
+    act_number: Federal Law Gazette 2006 I p. 1534
+    section: §§ 2, 51-57
+    date: '2006-07-15'
+  amendments:
+  - act: Act of 22 December 2025
+    act_number: Federal Law Gazette 2025 I No. 340
+    date: '2025-12-22'
+    summary: Listed in the consolidated text.
+  - act: Act of 25 September 2026, art 11
+    act_number: Federal Law Gazette 2026 I No. 275
+    date: '2026-09-25'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Taxes motor and heating fuels and grants relief to set users.
+  permitted_instruments:
+  - production_incentive
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Tax rates by fuel (§ 2).
+  - Relief for certain industrial processes (§ 51), combined heat and power (§ 53a), companies (§ 54) and farm diesel (§ 57).
+  authorization_limits: 'Low-sulphur petrol: EUR 654.50 per 1,000 litres (§ 2). Relief for combined heat and power needs an
+    efficiency of at least 70% (§ 53a).'
+  decision_maker: Rates are set by law. Main customs offices apply them.
+  implementing_institution_ids:
+  - de_zoll
+  - de_bmf
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Relief is lower tax revenue, not budget spending.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The former relief for large manufacturers in § 55 is repealed.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_energiestg_page
+      location: §§ 2, 51, 53a, 54, 57
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_ensig
+  title: Energy Security Act
+  title_local: Energiesicherungsgesetz (EnSiG)
+  authority_type: priorities_allocations
+  citation: Energy Security Act (EnSiG) §§ 1, 3, 4, 17-18, 20, 24, 26, 29, 30
+  enacting_law:
+    act: Energy Security Act
+    title_local: Gesetz zur Sicherung der Energieversorgung (EnSiG)
+    act_number: Federal Law Gazette 1974 I p. 3681
+    section: §§ 1-30
+    date: '1974-12-20'
+  amendments:
+  - act: Act of 11 March 2026, art 7
+    act_number: Federal Law Gazette 2026 I No. 66
+    date: '2026-03-11'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Secures vital energy supply in a crisis.
+  permitted_instruments:
+  - public_equity
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  - equity
+  authorized_activities:
+  - Ordinances on production, transport, distribution, use and prices of energy (§ 1).
+  - Trusteeship over critical energy companies (§ 17).
+  - Capital measures (§ 17a) and expropriation as a last resort (§§ 18-20).
+  - Price adjustment along the gas supply chain (§§ 24, 26).
+  - Stabilisation of energy companies (§ 29).
+  authorization_limits: 'Trusteeship: at most six months, and it can be extended (§ 17).'
+  decision_maker: Federal Government by ordinance (§ 3). Federal Ministry for Economic Affairs and Energy (BMWE) orders trusteeship
+    and leads expropriation.
+  implementing_institution_ids:
+  - de_federal_government
+  - de_bmwe
+  - de_bmf
+  - de_bnetza
+  - de_bafa
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Stabilisation needs separate budget or fund money.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The powers apply only when their crisis conditions are met.
+  interpretation_flags:
+  - A power in the Act does not show that it was used.
+  provenance:
+    sources:
+    - source_id: de_ensig_1975_page
+      location: §§ 1, 3, 4, 17-18, 20, 24, 26, 29, 30
+    effective_date: '1975-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-24'
+- authority_id: de_enwg
+  title: Energy Industry Act
+  title_local: Energiewirtschaftsgesetz (EnWG)
+  authority_type: regulatory_authority
+  citation: Energy Industry Act (EnWG) §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a
+  enacting_law:
+    act: Energy Industry Act
+    title_local: Gesetz über die Elektrizitäts- und Gasversorgung (EnWG)
+    act_number: Federal Law Gazette 2005 I pp. 1970, 3621
+    section: §§ 12a-13e, 21a, 24c, 28q-28s, 35a-35i, 54-59
+    date: '2005-07-07'
+  amendments:
+  - act: Act of 25 November 2025
+    act_number: Federal Law Gazette 2025 I No. 283
+    date: '2025-11-25'
+    summary: Changes to energy industry and coal phase-out law.
+  - act: Act of 18 December 2025
+    act_number: Federal Law Gazette 2025 I No. 347
+    date: '2025-12-18'
+    summary: Energy market changes.
+  - act: Act of 30 November 2026
+    act_number: Federal Law Gazette 2026 I No. 364
+    date: '2026-11-30'
+    summary: Listed in the consolidated text.
+  - act: Act of 21 December 2026, art 2
+    act_number: Federal Law Gazette 2026 I No. 399
+    date: '2026-12-21'
+    summary: Changes made with the requirements plan. In force since 22 December 2026.
+  - act: Acts of 21 December 2026
+    act_number: Federal Law Gazette 2026 I No. 393, 425 and 426
+    date: '2026-12-21'
+    summary: Electricity tax pass-through, grid connection and renewable energy changes. From 1 January 2027.
+  statutory_purpose: Regulates electricity, gas and hydrogen networks and supply security.
+  permitted_instruments:
+  - market_design_reform
+  - interconnection_access_rules
+  - enabling_infrastructure
+  - strategic_stockpile
+  financial_forms:
+  - regulatory
+  - grant
+  - capacity_contract
+  authorized_activities:
+  - Network development plans, confirmed by the Federal Network Agency (§§ 12a-12e).
+  - Capacity reserve (§ 13e).
+  - Federal grant towards transmission network costs for 2026 (§ 24c).
+  - Hydrogen core network with an amortisation account (§§ 28q-28s).
+  - Minimum gas storage levels (§§ 35a-35i).
+  authorization_limits: 'Federal grant towards transmission network costs: EUR 6.5 billion for 2026 (§ 24c). Gas storage levels
+    in the ordinance of 5 May 2025: 80% on 1 November (45% at six named sites) and 30% on 1 February (40% for a named group).
+    The Act itself still states 80% on 1 October, 90% on 1 November and 30% on 1 February.'
+  decision_maker: The Federal Network Agency for regulation. Federal Ministry for Economic Affairs and Energy (BMWE) for gas
+    supply security (§ 54a).
+  implementing_institution_ids:
+  - de_bnetza
+  - de_bmwe
+  - de_sub_laender
+  - de_federal_government
+  implementing_regulations:
+  - Gas Storage Level Ordinance of 5 May 2025 (Federal Law Gazette 2025 I No. 130)
+  - Capacity Reserve Ordinance of 28 January 2019
+  - Incentive regulation under § 21a
+  geographic_scope: domestic_only
+  funding_requirements: Networks are paid through fees. The Federation covers a shortfall on the hydrogen account, with a
+    share borne by operators (§ 28s), and has repaid gas storage costs since 1 January 2026 (§ 35f).
+  expiration:
+    date: '2027-03-31'
+    rule: 'Applies to the gas storage rules only: §§ 35a-35e, 35g and 35h and the ordinance end on 31 March 2027; § 35f ends
+      on 31 December 2027 (§ 35i).'
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The gas storage rules end on 31 March 2027. More changes start on 1 January 2027.
+  interpretation_flags:
+  - The storage levels in the Act are replaced by those in the ordinance.
+  - The gas storage levy ended on 31 December 2025.
+  provenance:
+    sources:
+    - source_id: de_enwg_2005_page
+      location: §§ 12a-12e, 13e, 21a, 24c, 28q-28s, 35a-35i, 54, 54a, 59, 118a
+    - source_id: de_gasspf_llstv_2025_page
+      location: whole ordinance
+    - source_id: de_kapresv_page
+      location: whole ordinance
+    - source_id: de_bgbl_2026_399_text
+      location: art 2
+    - source_id: de_bgbl_2026_425_text
+      location: art 1
+    - source_id: de_bgbl_2026_426_text
+      location: art 2
+    - source_id: de_bgbl_2026_393_text
+      location: art 17
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the sections cited are covered. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_erdoelbevg
+  title: Oil Stockholding Act
+  title_local: Erdölbevorratungsgesetz (ErdölBevG)
+  authority_type: stockpile_authority
+  citation: Oil Stockholding Act (ErdölBevG) §§ 2, 3, 12, 13, 23, 35
+  enacting_law:
+    act: Oil Stockholding Act
+    title_local: Gesetz über die Bevorratung mit Erdöl und Erdölerzeugnissen (ErdölBevG)
+    act_number: Federal Law Gazette 2012 I p. 74
+    section: §§ 2-35
+    date: '2012-01-16'
+  amendments:
+  - act: Act of 9 December 2019, art 1
+    act_number: Federal Law Gazette 2019 I p. 2101
+    date: '2019-12-09'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Keeps emergency stocks of oil and oil products.
+  permitted_instruments:
+  - strategic_stockpile
+  financial_forms:
+  - stockpile_purchase
+  authorized_activities:
+  - The Oil Stockholding Association holds the stocks (§§ 2, 3).
+  - Release of stocks in a supply crisis (§ 12).
+  - Compulsory membership and contributions of oil companies (§§ 13, 23).
+  authorization_limits: 'Stocks: at least 90 days of average daily net imports (§ 3).'
+  decision_maker: Federal Ministry for Economic Affairs and Energy (BMWE) releases stocks by ordinance (§ 12).
+  implementing_institution_ids:
+  - de_ebv
+  - de_bmwe
+  - de_bafa
+  implementing_regulations:
+  - Release ordinances under § 12
+  geographic_scope: domestic_only
+  funding_requirements: Paid by contributions of member companies (§ 23) and loans.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The Act covers oil, not gas or minerals.
+  provenance:
+    sources:
+    - source_id: de_erd_lbevg_2012_page
+      location: §§ 2, 3, 12, 13, 23, 35
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_ev_tax_provisions
+  title: Tax rules for electric vehicles
+  title_local: Kraftfahrzeugsteuergesetz (KraftStG) § 3d; Einkommensteuergesetz (EStG) §§ 3 Nr. 46, 6, 7
+  authority_type: tax_provision
+  citation: Motor Vehicle Tax Act (KraftStG) § 3d; Income Tax Act (EStG) §§ 3 no 46, 6(1) no 4, 7(2a)
+  enacting_law:
+    act: Motor Vehicle Tax Act and Income Tax Act
+    title_local: Kraftfahrzeugsteuergesetz (KraftStG); Einkommensteuergesetz (EStG)
+    act_number: Federal Law Gazette 2002 I p. 3818; Federal Law Gazette 2009 I p. 3366
+    section: KraftStG § 3d; EStG §§ 3 no 46, 6(1) no 4, 7(2a)
+    date: '2009-10-08'
+  amendments:
+  - act: Investment Booster Act
+    act_number: Federal Law Gazette 2025 I No. 161
+    date: '2025-07-14'
+    summary: Raised the list-price limit for company cars to EUR 100,000 and added faster depreciation for electric vehicles.
+  - act: Act of 22 December 2025, art 1
+    act_number: Federal Law Gazette 2025 I No. 342
+    date: '2025-12-22'
+    summary: Extended the vehicle tax exemption to first registrations up to 31 December 2030.
+  statutory_purpose: Lower the tax burden on battery-electric and other zero-emission vehicles.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Exemption from motor vehicle tax for ten years (KraftStG § 3d).
+  - Private use of a zero-emission company car taxed on a quarter of the list price (EStG § 6(1) no 4).
+  - Tax-free charging at the employer (EStG § 3 no 46).
+  - Faster depreciation for electric company vehicles (EStG § 7(2a)).
+  authorization_limits: 'Vehicle tax: first registration from 18 May 2011 to 31 December 2030, exempt for ten years and at
+    most until 31 December 2035. Company cars: list price up to EUR 100,000 for cars bought after 30 June 2025, bought before
+    1 January 2031. Depreciation: 75%, 10%, 5%, 5%, 3% and 2% over six years.'
+  decision_maker: Rules are set by law. Tax and customs offices apply them.
+  implementing_institution_ids:
+  - de_zoll
+  - de_bmf
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The cost is lower tax revenue, not budget spending.
+  expiration:
+    date: '2030-12-31'
+    rule: Last date for first registration (vehicle tax) and for company cars. Faster depreciation ends for vehicles bought
+      after 31 December 2027.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The faster depreciation is a tax deduction, not a credit.
+  provenance:
+    sources:
+    - source_id: de_kraftstg_page
+      location: § 3d
+    - source_id: de_estg_page
+      location: §§ 3 no 46, 6(1) no 4, 7(2a)
+    - source_id: de_bgbl_2025_161_text
+      location: art 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The enactment date is that of the current version of the Income Tax Act. The start date of the original act
+      is not given.
+  as_of: '2026-12-24'
+- authority_id: de_fzulg
+  title: Research Allowance Act
+  title_local: Forschungszulagengesetz (FZulG)
+  authority_type: tax_provision
+  citation: Research Allowance Act (FZulG) §§ 1-6, 10, 14, 17
+  enacting_law:
+    act: Research Allowance Act
+    title_local: Gesetz zur steuerlichen Förderung von Forschung und Entwicklung (FZulG)
+    act_number: Federal Law Gazette 2019 I p. 2763
+    section: §§ 1-17
+    date: '2019-12-14'
+  amendments:
+  - act: Investment Booster Act, art 3
+    act_number: Federal Law Gazette 2025 I No. 161
+    date: '2025-07-14'
+    summary: Raises the yearly cost base to EUR 12 million and adds a 20% overhead rate from 1 January 2026.
+  - act: Act of 22 December 2025, art 3
+    act_number: Federal Law Gazette 2025 I No. 363
+    date: '2025-12-22'
+    summary: Listed in the consolidated text.
+  - act: Act of 21 December 2026, arts 11-12
+    act_number: Federal Law Gazette 2026 I No. 408
+    date: '2026-12-21'
+    summary: Raises the aid cap for each project from EUR 15 million to EUR 25 million with effect from 1 January 2026.
+  - act: Act of 21 December 2026, art 12(5)
+    act_number: Federal Law Gazette 2026 I No. 412
+    date: '2026-12-21'
+    summary: Follow-on change from 1 January 2027.
+  statutory_purpose: Gives firms a tax-based allowance for research and development.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  authorized_activities:
+  - Allowance on wages, contract research, depreciation and overheads.
+  - Set off against tax; any surplus is paid out (§ 10).
+  eligibility: Taxable firms of any size with qualifying research and development certified under § 6.
+  authorization_limits: 'Rate: 25% of eligible costs, plus 10 percentage points for small and medium-sized firms (§ 4). Yearly
+    cost base: at most EUR 12 million for costs after 31 December 2025, and EUR 10 million from 28 March 2024 to the end of
+    2025 (§ 3(5)). State aid for each project: at most EUR 25 million.'
+  decision_maker: A certification body checks the project (§ 6). The tax office sets the allowance (§ 5).
+  implementing_institution_ids:
+  - de_bmftr
+  - de_bmf
+  - de_sub_laender
+  implementing_regulations:
+  - Certification ordinance under § 14
+  geographic_scope: domestic_only
+  funding_requirements: Paid from tax revenue. There is no yearly budget cap in the Act.
+  reauthorization_required: false
+  reporting_oversight:
+  - Evaluation (§ 17)
+  legal_status: in_force_amended
+  status_note: In force. The higher project cap became law in December 2026.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_fzulg_page
+      location: §§ 1-6, 10, 14, 17
+    - source_id: de_bgbl_2026_408_text
+      location: arts 11-12, 35
+    - source_id: de_bgbl_2025_161_text
+      location: art 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The consolidated text online still showed the former project cap of EUR 15 million. The new cap is taken
+      from the amending act. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_geg
+  title: Buildings Energy Act
+  title_local: Gebäudeenergiegesetz (GEG)
+  authority_type: regulatory_authority
+  citation: Buildings Energy Act (GEG) §§ 10, 42-43, 89-90
+  enacting_law:
+    act: Buildings Energy Act
+    title_local: Gesetz zur Einsparung von Energie und zur Modernisierung der Wärmeversorgung in Gebäuden (GEG)
+    act_number: Federal Law Gazette 2020 I p. 1728
+    section: §§ 10, 42-43, 89-90
+    date: '2020-08-08'
+  amendments:
+  - act: Act of 16 October 2023
+    act_number: Federal Law Gazette 2023 I No. 280
+    date: '2023-10-16'
+    summary: Brought in the rule that new heating systems use 65% renewable energy.
+  - act: Act of 23 July 2026
+    act_number: Federal Law Gazette 2026 I No. 226
+    date: '2026-07-23'
+    summary: Repealed the 65% rule (§§ 71, 72). New gas and oil boilers must use rising shares of climate-friendly fuel from
+      2029.
+  statutory_purpose: Saves energy in buildings and modernises their heat supply.
+  permitted_instruments:
+  - performance_standard
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - New buildings must meet the nearly zero-energy standard (§ 10).
+  - Choice of heating options (§ 42).
+  - Rising share of climate-friendly fuel in new gas, oil and liquefied gas boilers (§ 43).
+  - Basis for federal support for efficient heating and buildings (§§ 89-90).
+  authorization_limits: 'Boilers newly installed in existing buildings after 29 July 2026: at least 10% climate-friendly fuel
+    from 1 January 2029, 15% from 2030, 30% from 2035 and 60% from 2040 (§ 43).'
+  decision_maker: Requirements are set by law. Länder authorities enforce them.
+  implementing_institution_ids:
+  - de_bmwe
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Support under §§ 89-90 depends on budget money.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The rule that new heating uses 65% renewable energy no longer applies.
+  interpretation_flags:
+  - § 42a asked for a bill on a green gas and green oil quota by 1 December 2026. No such bill was found.
+  provenance:
+    sources:
+    - source_id: de_geg_page
+      location: §§ 10, 42-43, 89-90
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_geobg
+  title: Geothermal and Heat Acceleration Act
+  title_local: Geothermie-Beschleunigungsgesetz (GeoBG)
+  authority_type: regulatory_authority
+  citation: Geothermal and Heat Acceleration Act (GeoBG) §§ 1, 2, 4-10
+  enacting_law:
+    act: Geothermal and Heat Acceleration Act
+    title_local: Gesetz zur Beschleunigung des Ausbaus von Geothermieanlagen, Wärmepumpen, Wärmeleitungen und Wärmespeichern
+      (GeoBG)
+    act_number: Federal Law Gazette 2025 I No. 348
+    section: §§ 1-10
+    date: '2025-12-22'
+  amendments: []
+  statutory_purpose: Speeds up permits for geothermal plants, heat pumps, heat pipelines and heat storage.
+  permitted_instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Covered projects are in the overriding public interest until 2045 (§ 4).
+  - Easier procedures and faster courts (§§ 5-10).
+  decision_maker: The permit authority of the Land.
+  implementing_institution_ids:
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force. No amendment shown.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_geobg_page
+      location: §§ 1, 2, 4-10
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_gg
+  title: Basic Law (Constitution)
+  title_local: Grundgesetz (GG)
+  authority_type: organic_mandate
+  citation: Basic Law arts 20a, 30, 65, 70, 72-74, 83, 86-87, 91a, 91b, 94, 109, 110, 114, 115, 143h
+  enacting_law:
+    act: Basic Law for the Federal Republic of Germany
+    title_local: Grundgesetz für die Bundesrepublik Deutschland
+    act_number: Federal Law Gazette 1949 p. 1
+    section: arts 20a, 30, 65, 70-74, 83-87, 91a-91b, 109-115, 143h
+    date: '1949-05-23'
+  amendments:
+  - act: Act amending the Basic Law (arts 109, 115, 143h)
+    act_number: Federal Law Gazette 2025 I No. 94
+    date: '2025-03-22'
+    summary: Deducts defence and related security spending above 1% of GDP from the borrowing limit, lets the Länder together
+      borrow 0.35% of GDP, and allows a special fund of up to EUR 500 billion for infrastructure and climate neutrality.
+  statutory_purpose: Sets out who may legislate, administer, spend and borrow in the federal state.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  authorized_activities:
+  - 'Federal and Länder powers: the Länder act unless the Basic Law says otherwise (arts 30, 70, 83).'
+  - Concurrent federal power over economic law, including mining, industry and energy, and over research promotion (art 74(1)
+    nos 11 and 13).
+  - The Chancellor sets policy guidelines; each minister runs a portfolio independently within them (art 65).
+  - Joint task for improving regional economic structure; the Federation bears half of the spending in each Land (art 91a).
+  - Cooperation between the Federation and the Länder in research (art 91b).
+  - Budget by annual act (art 110); borrowing and guarantees need a federal act that sets the amount (art 115(1)).
+  - Special fund for infrastructure and climate neutrality (art 143h).
+  authorization_limits: 'Structural net borrowing of the Federation: at most 0.35% of nominal GDP (arts 109(3), 115(2)). Länder
+    together: 0.35% of nominal GDP. Special fund: up to EUR 500 billion, outside the borrowing limit, of which EUR 100 billion
+    for the Länder and EUR 100 billion for the Climate and Transformation Fund; approvals within 12 years (art 143h).'
+  decision_maker: Bundestag and Bundesrat for legislation. The Federal Government and each minister for administration within
+    the law.
+  implementing_institution_ids:
+  - de_federal_government
+  - de_bundeskanzleramt
+  - de_brh
+  - de_bverfg
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Spending needs the annual budget act (art 110).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force since 1949. The last change shown is of 22 March 2025.
+  interpretation_flags:
+  - The Basic Law gives powers and limits. It does not fund programs.
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: arts 20a, 30, 65, 70, 72-74, 83, 86-87, 91a, 91b, 94, 109, 110, 114, 115, 143h
+    - source_id: de_bgbl_2025_94_text
+      location: whole act
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the articles cited were reviewed. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_grid_expansion_acts
+  title: Grid Expansion Acts
+  title_local: Bundesbedarfsplangesetz (BBPlG), Netzausbaubeschleunigungsgesetz (NABEG), Energieleitungsausbaugesetz (EnLAG)
+  authority_type: regulatory_authority
+  citation: Federal Requirements Plan Act (BBPlG) § 1 and Annex; Grid Expansion Acceleration Act (NABEG) §§ 5, 12, 18, 24,
+    31; Power Grid Expansion Act (EnLAG)
+  enacting_law:
+    act: Federal Requirements Plan Act (BBPlG), with the Grid Expansion Acceleration Act (NABEG) and the Power Grid Expansion
+      Act (EnLAG)
+    title_local: Gesetz über den Bundesbedarfsplan (BBPlG)
+    act_number: Federal Law Gazette 2013 I p. 2543; Federal Law Gazette 2011 I p. 1690; Federal Law Gazette 2009 I p. 2870
+    section: whole acts
+    date: '2013-07-23'
+  amendments:
+  - act: Act of 22 December 2025, art 3
+    act_number: Federal Law Gazette 2025 I No. 351
+    date: '2025-12-22'
+    summary: Changed the Grid Expansion Acceleration Act.
+  - act: Act of 21 December 2026, arts 1, 3 and 4
+    act_number: Federal Law Gazette 2026 I No. 399
+    date: '2026-12-21'
+    summary: New requirements plan. Direct-current projects first listed from 22 December 2026 are not marked for underground
+      cable. In force since 22 December 2026.
+  statutory_purpose: List the transmission lines the country needs and speed up their approval.
+  permitted_instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Legal finding of need for listed lines (BBPlG § 1).
+  - Federal corridor planning by the Federal Network Agency (NABEG §§ 5, 12).
+  - Planning approval of listed lines (NABEG §§ 18, 24).
+  decision_maker: Bundestag decides the list of lines. The Federal Network Agency or the Länder approve each line.
+  implementing_institution_ids:
+  - de_bnetza
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Lines are paid through network fees, not from these acts.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The list was last changed with effect from 22 December 2026.
+  interpretation_flags:
+  - Three separate acts are held in one record.
+  provenance:
+    sources:
+    - source_id: de_bbplg_page
+      location: § 1 and Annex
+    - source_id: de_nabeg_page
+      location: §§ 5, 12, 18, 24, 31
+    - source_id: de_enlag_page
+      location: whole act
+    - source_id: de_bgbl_2026_399_text
+      location: arts 1, 3, 4
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Single lines are not covered. The enactment date is that of the Federal Requirements Plan Act. The start
+      date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_grw_act
+  title: Joint Task Act for Regional Economic Structure
+  title_local: Gesetz über die Gemeinschaftsaufgabe Verbesserung der regionalen Wirtschaftsstruktur (WiStruktG)
+  authority_type: grant_authority
+  citation: Joint Task Act (WiStruktG) §§ 1, 4-6; Basic Law art 91a
+  enacting_law:
+    act: Joint Task Act for Regional Economic Structure
+    title_local: Gesetz über die Gemeinschaftsaufgabe Verbesserung der regionalen Wirtschaftsstruktur (WiStruktG)
+    act_number: Federal Law Gazette 1969 I p. 1861
+    section: §§ 1-6
+    date: '1969-10-06'
+  amendments:
+  - act: Act of 13 April 2021, art 1
+    act_number: Federal Law Gazette 2021 I p. 770
+    date: '2021-04-13'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Lets the Federation and the Länder jointly support structurally weak regions.
+  permitted_instruments:
+  - capital_grant
+  - supplier_development_cluster
+  financial_forms:
+  - grant
+  authorized_activities:
+  - Investment support for businesses (§ 1).
+  - Support for business infrastructure (§ 1).
+  - Joint coordination framework (§ 4).
+  eligibility: Regions and rates are set in the coordination framework.
+  authorization_limits: The Federation bears half of the spending in each Land (Basic Law art 91a(3)).
+  decision_maker: Coordination committee of the Federal Government and the Länder governments (§ 5).
+  implementing_institution_ids:
+  - de_bmwe
+  - de_bmf
+  - de_sub_laender
+  implementing_regulations:
+  - Coordination framework of the Joint Task (§ 4)
+  geographic_scope: domestic_only
+  funding_requirements: Yearly money in the federal and Länder budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force since 1 January 1970.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_wistruktg_page
+      location: §§ 1, 4-6
+    - source_id: de_gg_page
+      location: art 91a
+    effective_date: '1970-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The current coordination framework is not covered.
+  as_of: '2026-12-24'
+- authority_id: de_investment_booster_2025
+  title: Investment Booster Act
+  title_local: Gesetz für ein steuerliches Investitionssofortprogramm zur Stärkung des Wirtschaftsstandorts Deutschland
+  authority_type: tax_provision
+  citation: Investment Booster Act arts 1-3; Income Tax Act (EStG) §§ 6, 7; Corporation Tax Act (KStG) § 23
+  enacting_law:
+    act: Investment Booster Act
+    title_local: Gesetz für ein steuerliches Investitionssofortprogramm zur Stärkung des Wirtschaftsstandorts Deutschland
+    act_number: Federal Law Gazette 2025 I No. 161
+    section: arts 1-3
+    date: '2025-07-14'
+  amendments: []
+  statutory_purpose: Encourages business investment through faster depreciation and lower corporate tax.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Declining-balance depreciation for movable assets.
+  - Faster depreciation for electric vehicles.
+  - Stepwise lower corporation tax.
+  - Wider research allowance.
+  authorization_limits: 'Depreciation: up to 30% a year and at most three times the straight-line rate, for assets bought
+    after 30 June 2025 and before 1 January 2028. Corporation tax: 15% until 2027, 14% in 2028, 13% in 2029, 12% in 2030,
+    11% in 2031 and 10% from 2032.'
+  decision_maker: Rules are set by law. Tax offices apply them.
+  implementing_institution_ids:
+  - de_bmf
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The cost is lower tax revenue, not budget spending.
+  expiration:
+    date: '2027-12-31'
+    rule: Last day for buying assets that qualify for the faster depreciation. The corporation tax steps have no end date.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force since July 2025. The corporation tax steps start in 2028.
+  interpretation_flags:
+  - The faster depreciation is a tax deduction, not a credit.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_161_text
+      location: arts 1-3
+    - source_id: de_estg_page
+      location: § 7(2), (2a)
+    - source_id: de_kstg_1977_page
+      location: § 23
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_kfw_act
+  title: KfW Act
+  title_local: Gesetz über die Kreditanstalt für Wiederaufbau (KfW-Gesetz)
+  authority_type: credit_authority
+  citation: KfW Act §§ 1-7a, 12, 12a, 13
+  enacting_law:
+    act: KfW Act
+    title_local: Gesetz über die Kreditanstalt für Wiederaufbau
+    act_number: WiGBl. 1948 p. 123; new version Federal Law Gazette 1969 I p. 573
+    section: §§ 1-13
+    date: '1948-11-05'
+  amendments:
+  - act: Act of 21 December 2026, art 9
+    act_number: Federal Law Gazette 2026 I No. 412
+    date: '2026-12-21'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Sets up KfW as a public-law promotional bank of the Federation and the Länder.
+  permitted_instruments:
+  - concessional_loan
+  - loan_guarantee
+  - public_equity
+  - export_finance_promotion
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - equity
+  - grant
+  authorized_activities:
+  - Promotion for small and medium-sized firms, venture capital, housing, environmental protection, infrastructure, innovation
+    and development cooperation (§ 2(1)).
+  - Loans to municipalities and similar bodies (§ 2).
+  - Business in which the Federation has a state interest, assigned case by case by the Federal Government (§ 2(4)).
+  - Lending through banks (§ 3).
+  - Funding through bonds and loans (§ 4).
+  authorization_limits: 'Capital: EUR 3.75 billion, of which the Federation holds EUR 3 billion and the Länder EUR 750 million
+    (§ 1). Short-term liabilities: at most 10% of medium and long-term liabilities (§ 4).'
+  decision_maker: KfW's Executive Board and Supervisory Board (§§ 5-7). The Finance and Economics Ministers take turns each
+    year as chair of the Supervisory Board.
+  implementing_institution_ids:
+  - de_kfw
+  - de_federal_government
+  - de_bmf
+  - de_bmwe
+  implementing_regulations:
+  - Ordinance applying banking supervision rules to KfW (§ 12a)
+  geographic_scope: domestic_and_foreign
+  funding_requirements: KfW raises money on capital markets. The Federation is liable for its debts (§ 1a). Support in loan
+    terms and grants needs budget money.
+  reauthorization_required: false
+  reporting_oversight:
+  - Legal supervision by the Finance Ministry (§ 12)
+  legal_status: in_force_amended
+  status_note: In force. KfW can be dissolved only by an act (§ 13).
+  interpretation_flags:
+  - Market funding by KfW is not federal budget spending.
+  provenance:
+    sources:
+    - source_id: de_kredanstwiag_page
+      location: §§ 1-7a, 12, 12a, 13
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The content of the December 2026 change is not covered. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_krwg_elektrog
+  title: Circular Economy Act and Electrical Equipment Act
+  title_local: Kreislaufwirtschaftsgesetz (KrWG) und Elektro- und Elektronikgerätegesetz (ElektroG)
+  authority_type: regulatory_authority
+  citation: Circular Economy Act (KrWG) §§ 6, 14, 23, 45; Electrical and Electronic Equipment Act (ElektroG) §§ 10, 36
+  enacting_law:
+    act: Circular Economy Act, with the Electrical and Electronic Equipment Act
+    title_local: Kreislaufwirtschaftsgesetz (KrWG)
+    act_number: Federal Law Gazette 2012 I p. 212; Federal Law Gazette 2015 I p. 1739
+    section: whole acts
+    date: '2012-02-24'
+  amendments:
+  - act: Act of 25 November 2025, art 1
+    act_number: Federal Law Gazette 2025 I No. 286
+    date: '2025-11-25'
+    summary: Changed the Electrical and Electronic Equipment Act.
+  - act: Act of 22 July 2026, art 17
+    act_number: Federal Law Gazette 2026 I No. 224
+    date: '2026-07-22'
+    summary: Changed the Circular Economy Act.
+  - act: Act of 13 October 2026, art 3
+    act_number: Federal Law Gazette 2026 I No. 304
+    date: '2026-10-13'
+    summary: Changed the Circular Economy Act.
+  statutory_purpose: Protect natural resources through waste prevention, recycling and producer responsibility.
+  permitted_instruments:
+  - circularity_mandate
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Waste hierarchy (KrWG § 6).
+  - Product responsibility and room for buying recycled goods (KrWG §§ 23, 45).
+  - Collection and recycling of old equipment (ElektroG § 10).
+  authorization_limits: 'Municipal waste prepared for reuse or recycled: at least 50% since 2020, 55% since 2025, 60% from
+    2030 and 65% from 2035 (KrWG § 14). Old equipment collected: at least 65% of the average weight sold in the three years
+    before (ElektroG § 10).'
+  decision_maker: Länder waste authorities. The German Environment Agency (UBA) for electrical equipment.
+  implementing_institution_ids:
+  - de_uba
+  - de_sub_laender
+  - de_federal_government
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Costs fall on producers and waste owners.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: Both acts are in force.
+  interpretation_flags:
+  - Two separate acts are held in one record.
+  provenance:
+    sources:
+    - source_id: de_krwg_page
+      location: §§ 6, 14, 23, 45
+    - source_id: de_elektrog_2015_page
+      location: §§ 10, 36
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The enactment date is that of the Circular Economy Act. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_ksg
+  title: Federal Climate Protection Act
+  title_local: Bundes-Klimaschutzgesetz (KSG)
+  authority_type: coordination_authority
+  citation: Federal Climate Protection Act (KSG) §§ 3, 3a, 4, 5, 8-13
+  enacting_law:
+    act: Federal Climate Protection Act
+    title_local: Bundes-Klimaschutzgesetz (KSG)
+    act_number: Federal Law Gazette 2019 I p. 2513
+    section: §§ 1-13
+    date: '2019-12-12'
+  amendments:
+  - act: Act of 15 July 2024, art 1
+    act_number: Federal Law Gazette 2024 I No. 235
+    date: '2024-07-15'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Sets national climate targets and the process to meet them.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  authorized_activities:
+  - Yearly emission amounts (§ 4) and data (§ 5).
+  - Added measures if projections show an overshoot in two years running (§ 8).
+  - Climate action programme after each election (§ 9).
+  - Duty to consider the targets in public decisions (§ 13).
+  authorization_limits: 'Greenhouse gas cuts against 1990: at least 65% by 2030 and at least 88% by 2040; net neutrality by
+    2045; negative emissions after 2050 (§ 3). Land use: -25 million tonnes by 2030, -35 million by 2040 and -40 million by
+    2045 (§ 3a).'
+  decision_maker: Federal Government.
+  implementing_institution_ids:
+  - de_federal_government
+  - de_bmukn
+  - de_uba
+  - de_expertenrat_klima
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly climate report (§ 10)
+  - Council of Experts on Climate Change (§§ 11-12)
+  legal_status: in_force_amended
+  status_note: In force. The last change is of 15 July 2024.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_ksg_page
+      location: §§ 3, 3a, 4, 5, 8-13
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_ksptg
+  title: Carbon Dioxide Storage and Transport Act
+  title_local: Kohlendioxid-Speicherung-und-Transport-Gesetz (KSpTG)
+  authority_type: regulatory_authority
+  citation: Carbon Dioxide Storage and Transport Act (KSpTG) §§ 2, 4, 11, 30, 33, 35, 39, 44
+  enacting_law:
+    act: Carbon Dioxide Storage and Transport Act (first enacted as the Carbon Dioxide Storage Act)
+    title_local: Gesetz zur dauerhaften Speicherung und zum Transport von Kohlendioxid (KSpTG)
+    act_number: Federal Law Gazette 2012 I p. 1726
+    section: §§ 2-44
+    date: '2012-08-17'
+  amendments:
+  - act: Act of 25 November 2025, art 1
+    act_number: Federal Law Gazette 2025 I No. 282
+    date: '2025-11-25'
+    summary: 'Renamed and widened the Act: commercial storage under the seabed and pipelines for carbon dioxide.'
+  statutory_purpose: Permits storage and pipeline transport of carbon dioxide.
+  permitted_instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Planning approval for pipelines (§ 4) and storage (§ 11).
+  - Storage in the exclusive economic zone and continental shelf (§ 2).
+  - Third-party access to pipelines and storage (§§ 33, 35).
+  authorization_limits: Injection in the coastal sea is excluded. Onshore storage is allowed only where a Land provides for
+    it by law (§ 2). Storage for research is also allowed (§ 2(4)).
+  decision_maker: The authority named by Land law (§ 39).
+  implementing_institution_ids:
+  - de_sub_laender
+  - de_bnetza
+  - de_bgr
+  - de_uba
+  - de_bsh
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and creates no spending line of its own.
+  reauthorization_required: false
+  reporting_oversight:
+  - Federal Government report by 31 December 2027, then every four years (§ 44)
+  legal_status: in_force_amended
+  status_note: In force in the wider version since late 2025.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_kspg_page
+      location: §§ 2, 4, 11, 30, 33, 35, 39, 44
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_ktfg
+  title: Climate and Transformation Fund Act
+  title_local: Klima- und Transformationsfondsgesetz (KTFG)
+  authority_type: appropriation_authority
+  citation: Climate and Transformation Fund Act (KTFG) §§ 2-4, 6, 8
+  enacting_law:
+    act: Climate and Transformation Fund Act (first enacted as the Energy and Climate Fund Act)
+    title_local: Klima- und Transformationsfondsgesetz (KTFG)
+    act_number: Federal Law Gazette 2010 I p. 1807
+    section: §§ 1-8
+    date: '2010-12-08'
+  amendments:
+  - act: Act of 30 September 2025, art 3
+    act_number: Federal Law Gazette 2025 I No. 231
+    date: '2025-09-30'
+    summary: Adapts the Act alongside the new special fund for infrastructure and climate neutrality.
+  - act: Budget Accompanying Act 2027, art 7
+    act_number: Federal Law Gazette 2026 I No. 393
+    date: '2026-12-21'
+    summary: From 1 January 2027 emissions auction revenue goes to the fund only above the share budgeted in the core budget.
+  statutory_purpose: Creates a federal special fund for energy, climate and transformation measures.
+  permitted_instruments:
+  - capital_grant
+  - production_incentive
+  - demonstration_funding
+  financial_forms:
+  - grant
+  authorized_activities:
+  - Measures that serve the climate targets, plus microelectronics, railways and international climate action (§ 2).
+  - Electricity price compensation, compensation for coal plant closures, and electricity and gas price relief (§ 2(2)).
+  - Revenue from emissions auctions, national fuel emissions trading, federal grants and transfers from the special fund for
+    infrastructure and climate neutrality (§ 4).
+  authorization_limits: 'No borrowing on the market. Liquidity loans from the federal budget: at most 10% of the plan volume
+    for one loan and 20% for all loans together (§ 4).'
+  decision_maker: Bundestag through the annual economic plan (§ 6). Federal Ministry of Finance (BMF) administers the fund
+    (§ 3).
+  implementing_institution_ids:
+  - de_bmf
+  - de_bmwe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: 'The yearly economic plan is adopted with the budget act. Plan volume: EUR 34,803,623,000 for 2026
+    and EUR 39,328,599,000 for 2027.'
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report to the Budget Committee of the Bundestag by 31 March (§ 8)
+  legal_status: in_force_amended
+  status_note: In force. The revenue rule changes on 1 January 2027.
+  interpretation_flags:
+  - The plan volume is a budget figure, not payments.
+  - § 2a still names EUR 60 billion from the second supplementary budget for 2021.
+  provenance:
+    sources:
+    - source_id: de_ekfg_page
+      location: §§ 2-4, 6, 8
+    - source_id: de_hg_2026_page
+      location: § 1
+    - source_id: de_bgbl_2026_394_text
+      location: § 1
+    - source_id: de_bgbl_2026_393_text
+      location: art 7
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Federal Constitutional Court's ruling on the 2021 supplementary budget is not covered. It bears on §
+      2a. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_kvbg
+  title: Coal Phase-Out Act
+  title_local: Kohleverstromungsbeendigungsgesetz (KVBG)
+  authority_type: regulatory_authority
+  citation: Coal Phase-Out Act (KVBG) §§ 2, 4, 10, 19, 27-40, 44, 49, 50, 53-57
+  enacting_law:
+    act: Coal Phase-Out Act
+    title_local: Gesetz zur Reduzierung und zur Beendigung der Kohleverstromung (KVBG)
+    act_number: Federal Law Gazette 2020 I p. 1818
+    section: §§ 2-57
+    date: '2020-08-08'
+  amendments:
+  - act: Act of 25 November 2025, art 2
+    act_number: Federal Law Gazette 2025 I No. 283
+    date: '2025-11-25'
+    summary: Changed the Act within an energy industry law package.
+  statutory_purpose: Ends electricity generation from coal in steps by 2038 at the latest.
+  permitted_instruments:
+  - performance_standard
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  - grant
+  authorized_activities:
+  - Capacity steps for hard coal and lignite (§ 4).
+  - Tenders for closing hard-coal plants (§ 10) and closure by order (§§ 27 ff).
+  - Lignite closure dates (§ 40) and compensation (§ 44).
+  - Ban on new coal plants (§ 53).
+  - Adjustment allowance for older workers (§ 57).
+  authorization_limits: 'Capacity left in the market: 30 GW by 31 December 2022, 17 GW by 1 April 2030 (8 GW hard coal, 9
+    GW lignite) and 0 GW by 31 December 2038 at the latest (§§ 2, 4). Compensation for lignite: EUR 2.6 billion for RWE Power
+    and up to EUR 1.75 billion for LEAG (§ 44). Highest hard-coal tender price: from EUR 165,000 per MW falling to EUR 89,000
+    per MW for 2026 (§ 19).'
+  decision_maker: Closure dates are set by law. The Federal Network Agency awards tenders and orders closures.
+  implementing_institution_ids:
+  - de_bnetza
+  - de_bmwe
+  - de_federal_government
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Compensation needs budget money.
+  expiration:
+    date: '2038-12-31'
+    rule: Coal power ends on this date at the latest. An end up to three years earlier is examined in the reviews (§ 56).
+  reauthorization_required: false
+  reporting_oversight:
+  - Reviews on 15 August 2022, 2026, 2029 and 2032 (§ 54)
+  legal_status: in_force_amended
+  status_note: In force. A review was due on 15 August 2026; the result is not known.
+  interpretation_flags:
+  - Compensation figures are legal amounts, not payments.
+  provenance:
+    sources:
+    - source_id: de_kvbg_page
+      location: §§ 2, 4, 10, 19, 27-40, 44, 49, 50, 53-57
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_kwkg
+  title: Combined Heat and Power Act
+  title_local: Kraft-Wärme-Kopplungsgesetz (KWKG)
+  authority_type: regulatory_authority
+  citation: Combined Heat and Power Act (KWKG) §§ 6-8b, 10, 18, 34
+  enacting_law:
+    act: Combined Heat and Power Act
+    title_local: Gesetz für die Erhaltung, die Modernisierung und den Ausbau der Kraft-Wärme-Kopplung (KWKG)
+    act_number: Federal Law Gazette 2015 I p. 2498
+    section: §§ 6-8b, 10, 18, 34
+    date: '2015-12-21'
+  amendments:
+  - act: Act of 18 December 2025, art 24
+    act_number: Federal Law Gazette 2025 I No. 347
+    date: '2025-12-18'
+    summary: Listed in the consolidated text.
+  - act: Act of 21 December 2026, art 4
+    act_number: Federal Law Gazette 2026 I No. 425
+    date: '2026-12-21'
+    summary: Changes the grid connection rule. From 1 January 2027.
+  statutory_purpose: Supports combined heat and power plants, heat networks and heat storage.
+  permitted_instruments:
+  - production_incentive
+  financial_forms:
+  - grant
+  - regulatory
+  authorized_activities:
+  - Premium for each kWh of combined heat and power electricity (§ 7).
+  - Tenders run by the Federal Network Agency (§§ 8a, 8b).
+  - Support for heat networks (§ 18).
+  authorization_limits: 'Premium for new plants, by share of capacity: 8 cents per kWh up to 50 kW, then 6, 5, 4.4 and 3.4
+    cents; 3.1 cents above 2 MW for retrofitted plants (§ 7).'
+  decision_maker: The Federal Office for Economic Affairs and Export Control admits plants. The Federal Network Agency awards
+    tenders.
+  implementing_institution_ids:
+  - de_bafa
+  - de_bnetza
+  - de_bmwe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by a levy on electricity users under the Energy Financing Act (EnFG).
+  expiration:
+    date: '2026-12-31'
+    rule: A plant must be running by 31 December 2026. It also qualifies if it has a permit or a binding order by that date
+      and starts within four years (§ 6).
+  reauthorization_required: false
+  reporting_oversight:
+  - Evaluation in 2017, 2022, 2025 and 2029 (§ 34)
+  legal_status: in_force_amended
+  status_note: In force. The cut-off for new entry is 31 December 2026, one week after the date of this record.
+  interpretation_flags:
+  - The cut-off limits new entry. Plants already admitted keep their support.
+  provenance:
+    sources:
+    - source_id: de_kwkg_2016_page
+      location: §§ 6-8b, 10, 18, 34
+    - source_id: de_bgbl_2026_425_text
+      location: art 4
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_lngg
+  title: LNG Acceleration Act
+  title_local: LNG-Beschleunigungsgesetz (LNGG)
+  authority_type: regulatory_authority
+  citation: LNG Acceleration Act (LNGG) §§ 5, 9, 11-14
+  enacting_law:
+    act: LNG Acceleration Act
+    title_local: Gesetz zur Beschleunigung des Einsatzes verflüssigten Erdgases (LNGG)
+    act_number: Federal Law Gazette 2022 I p. 802
+    section: §§ 1-14
+    date: '2022-05-24'
+  amendments:
+  - act: Act of 12 May 2026, art 5
+    act_number: Federal Law Gazette 2026 I No. 137
+    date: '2026-05-12'
+    summary: Adjusts the remaining rules on procurement reviews.
+  statutory_purpose: Speeds up approval of terminals for liquefied natural gas.
+  permitted_instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Rules for plants already covered, including the switch to climate-neutral hydrogen (§ 5).
+  - Faster procurement reviews for covered projects (§ 9).
+  - The Federal Administrative Court decides disputes (§ 12).
+  authorization_limits: Operation after 31 December 2043 only with climate-neutral hydrogen or its derivatives; application
+    by 1 January 2035 (§ 5(2)).
+  decision_maker: The permit authority of the Land.
+  implementing_institution_ids:
+  - de_sub_laender
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act changes procedures and creates no spending line.
+  expiration:
+    date: null
+    rule: Most sections ended on 30 June 2025. § 13 ends on 30 June 2027. § 5(2) and parts of § 9 stay in force (§ 14).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_phasing_out
+  status_note: Only the rules on later operation, procurement reviews and legal remedies remain.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_lngg_page
+      location: §§ 5, 9, 11-14
+    - source_id: de_bgbl_2026_137_text
+      location: art 5
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_power_plant_act
+  title: Electricity Supply Security and New Capacity Act
+  title_local: Gesetz zur Sicherung der Versorgungssicherheit Strom und zur Bereitstellung neuer Kapazitäten (StromVKG)
+  authority_type: regulatory_authority
+  citation: Electricity Supply Security and New Capacity Act (StromVKG) §§ 1, 3-6, 9, 14, 15, 17, 39, 73, 74, 85-87
+  enacting_law:
+    act: Electricity Supply Security and New Capacity Act
+    title_local: Gesetz zur Sicherung der Versorgungssicherheit Strom und zur Bereitstellung neuer Kapazitäten (StromVKG)
+    act_number: Federal Law Gazette 2026 I No. 210a
+    section: §§ 1-87
+    date: '2026-07-21'
+  amendments: []
+  statutory_purpose: Creates tenders and a capacity market for controllable electricity capacity from 2031.
+  permitted_instruments:
+  - market_design_reform
+  - domestic_content_rule
+  - long_term_offtake
+  financial_forms:
+  - capacity_contract
+  - domestic_preference
+  - regulatory
+  authorized_activities:
+  - Tenders for long-term capacity on 8 September 2026 and 29 December 2026 (§ 4).
+  - Tender for generation capacity on 18 May 2027 (§ 5).
+  - Capacity tenders on 1 December 2027 and 1 October 2029 (§ 6).
+  - Rule on the origin of key components (§ 15).
+  - Gas plants with 15-year commitments must be ready for hydrogen (§ 17). Climate-neutral operation is required from 2045
+    (§ 73).
+  eligibility: Plants with emissions of at most 550 g CO2 per kWh (§ 9) and with minimum investment of EUR 201,000 per MW
+    for 7-year or EUR 431,000 per MW for 15-year commitments (§ 14).
+  authorization_limits: 'Tenders: 4.5 GW on 8 September 2026, 4.5 GW on 29 December 2026 and 2 GW on 18 May 2027. Highest
+    price: EUR 244,000 per MW of derated capacity a year (§ 39). First delivery period: 1 November 2031 to 31 October 2032.'
+  decision_maker: The Federal Network Agency runs the tenders, with help from the transmission system operators for the capacity
+    tenders (§ 3). The operators carry out set tasks under its supervision (§ 86).
+  implementing_institution_ids:
+  - de_bnetza
+  - de_bmwe
+  - eu_commission
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The transmission system operators make the payments (§ 74).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force. The European Commission approved the aid on 2 September 2026 (SA.106805).
+  interpretation_flags:
+  - Key components must come from the European Union or from countries with a trade agreement or customs union (§ 15).
+  - Tender volumes are not awards.
+  provenance:
+    sources:
+    - source_id: de_stromvkg_page
+      location: §§ 1, 3-6, 9, 14, 15, 17, 39, 73, 74, 85-87
+    - source_id: de_stromvkg_87satz2bek_page
+      location: whole notice
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Results of the September 2026 tender are not covered. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_procurement_acts
+  title: Public procurement law
+  title_local: 'Vergaberecht: Gesetz gegen Wettbewerbsbeschränkungen Teil 4 (GWB), Vergabeverordnung (VgV), Sektorenverordnung
+    (SektVO)'
+  authority_type: procurement_authority
+  citation: Competition Act (GWB) §§ 97-184; Procurement Ordinance (VgV); Utilities Procurement Ordinance (SektVO)
+  enacting_law:
+    act: Competition Act, Part 4
+    title_local: Gesetz gegen Wettbewerbsbeschränkungen (GWB)
+    act_number: Federal Law Gazette 1998 I p. 2521; new version Federal Law Gazette 2013 I pp. 1750, 3245
+    section: Part 4
+    date: '1998-08-26'
+  amendments:
+  - act: Procurement Acceleration Act
+    act_number: Federal Law Gazette 2026 I No. 137
+    date: '2026-05-12'
+    summary: Simplifies awards. Lots may be combined for time reasons in larger infrastructure projects paid from the special
+      fund (§ 97a).
+  - act: Act of 20 July 2026, art 9
+    act_number: Federal Law Gazette 2026 I No. 215
+    date: '2026-07-20'
+    summary: Listed in the consolidated text.
+  - act: Act of 21 December 2026
+    act_number: Federal Law Gazette 2026 I No. 424
+    date: '2026-12-21'
+    summary: Twelfth change of the Competition Act. In force from 24 December 2026.
+  statutory_purpose: Sets the rules for public contracts above the EU thresholds.
+  permitted_instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  authorized_activities:
+  - Competition, transparency, equal treatment and value for money (§ 97).
+  - Quality, innovation, social and environmental aspects can be taken into account (§ 97).
+  - Contracts above EU thresholds (§ 106).
+  - Review by procurement chambers (§ 155).
+  decision_maker: Each contracting authority. The Federal Government issues ordinances (§ 113).
+  implementing_institution_ids:
+  - de_bkarta
+  - de_bmwe
+  - de_federal_government
+  - de_sub_laender
+  implementing_regulations:
+  - Procurement Ordinance (VgV) of 12 April 2016
+  - Utilities Procurement Ordinance (SektVO) of 12 April 2016
+  geographic_scope: domestic_only
+  funding_requirements: Purchases are paid from the buyer's budget.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Changed twice in 2026 by larger reforms.
+  interpretation_flags:
+  - Awards below the EU thresholds follow budget law.
+  provenance:
+    sources:
+    - source_id: de_gwb_page
+      location: §§ 97-184
+    - source_id: de_vgv_2016_page
+      location: whole ordinance
+    - source_id: de_sektvo_2016_page
+      location: whole ordinance
+    - source_id: de_bgbl_2026_137_text
+      location: whole act
+    - source_id: de_bgbl_2026_424_text
+      location: title and art. 5
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section list was reviewed, not every section. The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_saubfahrzeugbeschg
+  title: Clean Vehicles Procurement Act
+  title_local: Saubere-Fahrzeuge-Beschaffungs-Gesetz (SaubFahrzeugBeschG)
+  authority_type: procurement_authority
+  citation: Clean Vehicles Procurement Act (SaubFahrzeugBeschG) §§ 3, 5, 6, 9
+  enacting_law:
+    act: Clean Vehicles Procurement Act
+    title_local: Gesetz über die Beschaffung sauberer Straßenfahrzeuge (SaubFahrzeugBeschG)
+    act_number: Federal Law Gazette 2021 I p. 1691
+    section: §§ 3-9
+    date: '2021-06-09'
+  amendments:
+  - act: Act of 20 May 2024, art 1
+    act_number: Federal Law Gazette 2024 I No. 167
+    date: '2024-05-20'
+    summary: Changed the definition of clean heavy vehicles.
+  statutory_purpose: Sets minimum shares of clean vehicles in public purchases.
+  permitted_instruments:
+  - government_procurement
+  - demand_mandate
+  financial_forms:
+  - procurement
+  authorized_activities:
+  - Minimum shares for buying, leasing or renting vehicles and for some transport services (§§ 3, 5, 6).
+  authorization_limits: '2026 to 2030: 38.5% clean light vehicles, 15% clean trucks and 65% clean buses; half of the bus share
+    must be zero-emission (§ 6). Federal bodies: 42.5% light vehicles (§ 6(1a)). From 2 August 2021 to 31 December 2025: 38.5%,
+    10% and 45%.'
+  decision_maker: Each contracting authority. The Länder monitor the shares.
+  implementing_institution_ids:
+  - de_bmv
+  - de_sub_laender
+  - de_sub_municipalities
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Purchases are paid from the buyer's budget.
+  expiration:
+    date: '2030-12-31'
+    rule: The last period with minimum shares ends on this date.
+  reauthorization_required: false
+  reporting_oversight:
+  - Reports by the transport ministry (§ 9)
+  legal_status: in_force_amended
+  status_note: In force. The second period runs from 1 January 2026 to 31 December 2030.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_saubfahrzeugbeschg_page
+      location: §§ 3, 5, 6, 9
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_stabfondsg
+  title: Stabilisation Fund Act
+  title_local: Stabilisierungsfondsgesetz (StFG)
+  authority_type: equity_authority
+  citation: Stabilisation Fund Act §§ 3a, 16, 20-23, 26-26g
+  enacting_law:
+    act: Stabilisation Fund Act (first enacted as the Financial Market Stabilisation Fund Act)
+    title_local: Stabilisierungsfondsgesetz (StFG)
+    act_number: Federal Law Gazette 2008 I p. 1982
+    section: §§ 16-26g
+    date: '2008-10-17'
+  amendments:
+  - act: Act of 4 February 2026, art 31
+    act_number: Federal Law Gazette 2026 I No. 33
+    date: '2026-02-04'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Provided stabilisation funds for banks, for companies in the pandemic and for the 2022 energy crisis.
+  permitted_instruments:
+  - public_equity
+  - loan_guarantee
+  - concessional_loan
+  financial_forms:
+  - equity
+  - loan_guarantee
+  - direct_loan
+  - grant
+  authorized_activities:
+  - Guarantees for company debt (§ 21) and recapitalisation (§ 22) by the Economic Stabilisation Fund.
+  - Loans to KfW to refinance business assigned to it, including for energy companies (§ 23).
+  - 'Energy crisis measures: gas and electricity price brakes and support for gas importers (§ 26a).'
+  authorization_limits: 'Guarantees: up to EUR 100 billion for debt issued from 28 March 2020 to 30 June 2022 (§ 21). Borrowing
+    for energy crisis measures: EUR 200 billion in 2022 (§ 26b).'
+  decision_maker: Federal Ministry of Finance (BMF) in agreement with Federal Ministry for Economic Affairs and Energy (BMWE)
+    (§ 20).
+  implementing_institution_ids:
+  - de_bmf
+  - de_bmwe
+  - de_finanzagentur
+  - de_kfw
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Financed by borrowing under the Act. No new measures are possible.
+  expiration:
+    date: null
+    rule: New stabilisation measures ended on 30 June 2022 (§ 26). Energy crisis measures ended on 31 December 2023 (§ 26g).
+      Existing holdings are being wound up.
+  reauthorization_required: false
+  reporting_oversight:
+  - Half-yearly report to the Budget Committee of the Bundestag (§ 26e)
+  legal_status: in_force_phasing_out
+  status_note: Only existing holdings and obligations are still managed.
+  interpretation_flags:
+  - The ceilings are past authorisations, not amounts spent.
+  provenance:
+    sources:
+    - source_id: de_fmstfg_page
+      location: §§ 3a, 16, 20-23, 26-26g
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_standag
+  title: Repository Site Selection Act
+  title_local: Standortauswahlgesetz (StandAG)
+  authority_type: regulatory_authority
+  citation: Repository Site Selection Act (StandAG) §§ 1, 3, 4, 8, 20, 28
+  enacting_law:
+    act: Repository Site Selection Act
+    title_local: Gesetz zur Suche und Auswahl eines Standortes für ein Endlager für hochradioaktive Abfälle (StandAG)
+    act_number: Federal Law Gazette 2017 I p. 1074
+    section: §§ 1-28
+    date: '2017-05-05'
+  amendments:
+  - act: Act of 22 March 2023, art 8
+    act_number: Federal Law Gazette 2023 I No. 88
+    date: '2023-03-22'
+    summary: Last amendment shown in the consolidated text.
+  statutory_purpose: Finds the site with the best possible safety for high-level radioactive waste.
+  permitted_instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Stepwise search with public participation.
+  - Site decision by federal act (§ 20).
+  - Cost levy on those who must deliver waste (§ 28).
+  authorization_limits: The Act aims for a site decision in 2031 (§ 1).
+  decision_maker: Bundestag and Bundesrat by federal act (§ 20).
+  implementing_institution_ids:
+  - de_bge
+  - de_base
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Costs are recovered through a levy (§ 28).
+  reauthorization_required: false
+  reporting_oversight:
+  - National Civil Society Body (§ 8)
+  legal_status: in_force_amended
+  status_note: In force. The search is under way.
+  interpretation_flags:
+  - 2031 is an aim in the Act, not a forecast.
+  provenance:
+    sources:
+    - source_id: de_standag_2017_page
+      location: §§ 1, 3, 4, 8, 20, 28
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_svikg
+  title: Act on the Special Fund for Infrastructure and Climate Neutrality
+  title_local: Gesetz zur Errichtung eines Sondervermögens Infrastruktur und Klimaneutralität (SVIKG)
+  authority_type: appropriation_authority
+  citation: Act on the Special Fund for Infrastructure and Climate Neutrality (SVIKG) §§ 2-11; Basic Law art 143h
+  enacting_law:
+    act: Act on the Special Fund for Infrastructure and Climate Neutrality
+    title_local: Gesetz zur Errichtung eines Sondervermögens Infrastruktur und Klimaneutralität (SVIKG)
+    act_number: Federal Law Gazette 2025 I No. 230
+    section: §§ 1-11
+    date: '2025-09-30'
+  amendments: []
+  statutory_purpose: Creates a debt-financed special fund for additional infrastructure investment and for climate neutrality
+    by 2045.
+  permitted_instruments:
+  - enabling_infrastructure
+  - capital_grant
+  financial_forms:
+  - grant
+  - procurement
+  authorized_activities:
+  - Federal investment in civil protection, transport, hospitals, energy infrastructure, education, care and science, research
+    and development, digitalisation, housing and sport (§ 4(1)).
+  - Up to EUR 100 billion for Länder infrastructure (§ 3).
+  - EUR 100 billion for the Climate and Transformation Fund in ten equal yearly parts up to 2034 (§ 4(2)).
+  authorization_limits: Up to EUR 500 billion in total (§ 2). Up to EUR 100 billion for the Länder (§ 3). EUR 100 billion
+    for the Climate and Transformation Fund (§ 4(2)).
+  decision_maker: Bundestag through the yearly economic plan (§ 7). Federal Ministry of Finance (BMF) administers the fund
+    (§ 5).
+  implementing_institution_ids:
+  - de_bmf
+  - de_sub_laender
+  - de_sub_municipalities
+  implementing_regulations:
+  - Act on financing infrastructure investment by the Länder and municipalities (LuKIFG), Federal Law Gazette 2025 I No. 246
+  geographic_scope: domestic_only
+  funding_requirements: 'The fund may borrow up to EUR 500 billion (§ 6). Planned volume: EUR 58,067,704,000 for 2026 and
+    EUR 57,838,578,000 for 2027.'
+  expiration:
+    date: '2036-12-31'
+    rule: Investments can be approved until 31 December 2036. Repayment starts on 1 January 2044 at the latest (§ 11).
+  reauthorization_required: false
+  reporting_oversight:
+  - Evaluation after four and eight years (§ 10)
+  legal_status: in_force
+  status_note: Applies with effect from 1 January 2025. No amendment shown.
+  interpretation_flags:
+  - The EUR 500 billion is a borrowing ceiling over the life of the fund, not yearly spending.
+  provenance:
+    sources:
+    - source_id: de_svikg_page
+      location: §§ 2-11
+    - source_id: de_lukifg_page
+      location: whole act
+    - source_id: de_gg_page
+      location: art 143h
+    - source_id: de_hg_2026_page
+      location: § 1
+    - source_id: de_bgbl_2026_394_text
+      location: § 1
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-24'
+- authority_id: de_tehg
+  title: Greenhouse Gas Emissions Trading Act
+  title_local: Treibhausgas-Emissionshandelsgesetz (TEHG 2025)
+  authority_type: regulatory_authority
+  citation: Greenhouse Gas Emissions Trading Act (TEHG) §§ 2, 7, 10, 11
+  enacting_law:
+    act: Greenhouse Gas Emissions Trading Act
+    title_local: Gesetz über den Handel mit Berechtigungen zur Emission von Treibhausgasen (TEHG)
+    act_number: Federal Law Gazette 2025 I No. 70
+    section: §§ 1-11
+    date: '2025-02-27'
+  amendments: []
+  statutory_purpose: Applies the EU Emissions Trading System in Germany.
+  permitted_instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Yearly surrender of allowances by 30 September (§ 7).
+  - Auctioning of allowances (§ 10).
+  - Tasks under the EU carbon border mechanism (§ 2(3)).
+  decision_maker: German Environment Agency (UBA), except where the Länder issue permits (§ 11).
+  implementing_institution_ids:
+  - de_uba
+  - de_sub_laender
+  implementing_regulations:
+  - Emissions Trading Ordinance 2030 (EHV 2030/2) of 10 July 2026 (Federal Law Gazette 2026 I No. 201)
+  geographic_scope: domestic_only
+  funding_requirements: Auction revenue is used under the Climate and Transformation Fund Act.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force. It replaced the earlier act of the same name.
+  interpretation_flags:
+  - The cap and the main rules are set by the EU Emissions Trading System Directive.
+  - Fuel suppliers surrender allowances from 1 January 2028.
+  provenance:
+    sources:
+    - source_id: de_tehg_2025_page
+      location: §§ 2, 7, 10, 11
+    - source_id: de_ehv_2030_2_page
+      location: title and date
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_wasserstoffbg
+  title: Hydrogen Acceleration Act
+  title_local: Wasserstoffbeschleunigungsgesetz (WasserstoffBG)
+  authority_type: regulatory_authority
+  citation: Hydrogen Acceleration Act (WasserstoffBG) §§ 2, 4, 6-9
+  enacting_law:
+    act: Hydrogen Acceleration Act
+    title_local: Gesetz zur planungs- und genehmigungsrechtlichen Beschleunigung von Erzeugung, Speicherung, Import und Transport
+      von Wasserstoff (WasserstoffBG)
+    act_number: Federal Law Gazette 2026 I No. 84, art 1
+    section: §§ 1-10
+    date: '2026-03-29'
+  amendments:
+  - act: Act of 12 May 2026, art 8(6)
+    act_number: Federal Law Gazette 2026 I No. 137
+    date: '2026-05-12'
+    summary: Follow-on change from procurement law.
+  statutory_purpose: Speeds up planning and permits for hydrogen production, storage, import and transport.
+  permitted_instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Covers electrolysers, storage, import sites including ammonia, methanol and liquid carriers, and pipelines (§ 2).
+  - Projects are in the overriding public interest until 2045 (§ 4).
+  - Faster procurement for procedures begun before 1 January 2030 (§§ 6-7).
+  - Shorter court routes (§§ 8-9).
+  decision_maker: The permit authority in each case.
+  implementing_institution_ids:
+  - de_sub_laender
+  - de_bmukn
+  - de_bmwe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act changes procedures and creates no spending line.
+  reauthorization_required: false
+  reporting_oversight:
+  - Report to the Bundestag by 31 October 2033 (§ 4(4))
+  legal_status: in_force_amended
+  status_note: In force since spring 2026.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_wasserstoffbg_page
+      location: §§ 2, 4, 6-9
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_windbg
+  title: Wind Energy Land Requirements Act
+  title_local: Windenergieflächenbedarfsgesetz (WindBG)
+  authority_type: regulatory_authority
+  citation: Wind Energy Land Requirements Act (WindBG) §§ 3, 6-6b, 7 and Annex
+  enacting_law:
+    act: Wind Energy Land Requirements Act
+    title_local: Gesetz zur Festlegung von Flächenbedarfen für Windenergieanlagen an Land (WindBG)
+    act_number: Federal Law Gazette 2022 I p. 1353
+    section: §§ 1-7 and Annex
+    date: '2022-07-20'
+  amendments:
+  - act: Act of 12 August 2025, art 4
+    act_number: Federal Law Gazette 2025 I No. 189
+    date: '2025-08-12'
+    summary: Changes linked to acceleration areas for onshore wind.
+  statutory_purpose: Obliges the Länder to designate enough land for onshore wind.
+  permitted_instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Binding land shares for each Land by two dates (§ 3 and Annex).
+  - Easier permits in designated areas (§§ 6-6b).
+  authorization_limits: 'Land share for each Land: between 0.25% and 1.8% by 31 December 2027 and between 0.5% and 2.2% by
+    31 December 2032 (Annex).'
+  decision_maker: The Länder designate the land, themselves or through regional and municipal planners.
+  implementing_institution_ids:
+  - de_sub_laender
+  - de_sub_municipalities
+  - de_bmwe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets land targets and creates no spending line.
+  reauthorization_required: false
+  reporting_oversight:
+  - Reports by the Länder and the Federal Government (§ 7)
+  legal_status: in_force_amended
+  status_note: In force. The first target date is 31 December 2027.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: de_windbg_page
+      location: §§ 3, 6-6b, 7 and Annex
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: de_windseeg
+  title: Offshore Wind Energy Act
+  title_local: Windenergie-auf-See-Gesetz (WindSeeG)
+  authority_type: regulatory_authority
+  citation: Offshore Wind Energy Act (WindSeeG) §§ 1, 2a, 5, 14, 17, 66
+  enacting_law:
+    act: Offshore Wind Energy Act
+    title_local: Gesetz zur Entwicklung und Förderung der Windenergie auf See (WindSeeG)
+    act_number: Federal Law Gazette 2016 I pp. 2258, 2310
+    section: §§ 1-66
+    date: '2016-10-13'
+  amendments:
+  - act: Act of 29 March 2026, art 6
+    act_number: Federal Law Gazette 2026 I No. 84
+    date: '2026-03-29'
+    summary: Changes made with the Hydrogen Acceleration Act.
+  - act: Act of 21 December 2026, art 3
+    act_number: Federal Law Gazette 2026 I No. 425
+    date: '2026-12-21'
+    summary: Adjusts references to grid connection rules. From 1 January 2027.
+  - act: Act of 21 December 2026, art 7
+    act_number: Federal Law Gazette 2026 I No. 426
+    date: '2026-12-21'
+    summary: Sets 1 August 2027 as bid date for sites that were not centrally investigated. From 1 January 2027.
+  statutory_purpose: Plans, tenders and permits offshore wind farms and their grid links.
+  permitted_instruments:
+  - interconnection_access_rules
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Site development plan by the Federal Maritime and Hydrographic Agency (§ 5).
+  - Tenders by the Federal Network Agency (§ 14).
+  - Planning approval for offshore plants (§ 66).
+  authorization_limits: 'Installed capacity: at least 30 GW by 2030, 40 GW by 2035 and 70 GW by 2045 (§ 1). Tenders: 2,500
+    to 5,000 MW a year in 2025 and 2026, and in principle 4,000 MW a year from 2027 (§ 2a).'
+  decision_maker: Bundestag sets targets by law. The two agencies decide on sites, tenders and approvals.
+  implementing_institution_ids:
+  - de_bsh
+  - de_bnetza
+  - de_bmwe
+  implementing_regulations:
+  - Offshore Wind Energy Ordinances (WindSeeV)
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets targets and tenders. Award results are separate.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Further changes start on 1 January 2027.
+  interpretation_flags:
+  - Tender volumes are not awards.
+  provenance:
+    sources:
+    - source_id: de_windseeg_page
+      location: §§ 1, 2a, 5, 14, 17, 66
+    - source_id: de_bgbl_2026_426_text
+      location: art 7
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the original act is not given.
+  as_of: '2026-12-24'
+- authority_id: eu_cisaf_2025
+  title: Clean Industrial Deal State Aid Framework (CISAF)
+  authority_type: regulatory_authority
+  citation: Commission Communication C/2025/3602 sections 3-9, points 59, 77-78, 120, 126, 146-156, 160-185, 198, 201-216;
+    Annex II; Treaty on the Functioning of the European Union art 107(3)(c)
+  enacting_law:
+    act: 'Communication from the Commission: Framework for State Aid measures to support the Clean Industrial Deal'
+    act_number: C/2025/3602
+    section: whole Communication
+    date: '2025-06-25'
+  amendments:
+  - act: Commission Communication (temporary derogation)
+    act_number: Middle East Crisis Temporary State Aid Framework
+    date: '2026'
+    summary: 'Temporary derogation: price relief may reach 70% instead of 50% of the wholesale price, with wider cumulation
+      with compensation for indirect emission costs. Published on 2026-05-05.'
+  - act: Commission Communication (temporary derogation)
+    act_number: Amendment to the Middle East Crisis Temporary State Aid Framework
+    date: '2026'
+    summary: Extended the derogation from 2026-12-31 to 2027-06-30. Published on 2026-11-27.
+  statutory_purpose: Sets the conditions under which the Commission finds State aid for clean energy, industrial decarbonisation
+    and clean technology manufacturing compatible with the internal market.
+  permitted_instruments:
+  - capital_grant
+  - investment_tax_credit
+  - concessional_loan
+  - loan_guarantee
+  - public_equity
+  - price_floor_cfd
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid schemes for renewable energy and storage, low-carbon fuels, non-fossil flexibility and capacity mechanisms (sections
+    4.1-4.4).
+  - Temporary electricity price relief for energy-intensive users (section 4.5).
+  - Aid for decarbonisation of industry (section 5).
+  - Aid for new manufacturing capacity in clean technologies, their main components and related critical raw materials (section
+    6).
+  - Accelerated depreciation for buying or leasing clean technology equipment (section 6.3).
+  - Aid for projects with a Sovereignty Seal under the Innovation Fund (section 7) and aid that lowers the risk of private
+    investment (section 8).
+  eligibility: 'Goods in Annex II: final products, main specific components and related critical raw materials.'
+  authorization_limits: 'Manufacturing schemes (point 167): 15% of eligible costs and EUR 150 million per project outside
+    assisted areas; 20% and EUR 200 million in "c" areas; 35% and EUR 350 million in "a" areas; 20 percentage points more
+    for small and 10 for medium-sized enterprises. Ad hoc aid: at most the lower of the subsidy available outside the EEA
+    and the funding gap (point 174). Industrial decarbonisation up to EUR 200 million per project: 60% for hydrogen use, 45%
+    for renewables, storage, flexible electrification and carbon capture, 35% for use of low-carbon fuels, 20% for their production,
+    30% for other technologies. Renewable energy aid granted administratively: 45%; low-carbon fuels: 20%. Electricity price
+    relief: at most 50% of the yearly average wholesale price for at most 50% of consumption, and not below EUR 50 per MWh,
+    for at most three years.'
+  decision_maker: The Commission decides on notified schemes and individual aid. Member states design, notify and fund the
+    measures.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid is national money.
+  expiration:
+    date: '2030-12-31'
+    rule: The Commission applies the Communication until this date. Payments of electricity price relief must also end by
+      then.
+  reauthorization_required: false
+  reporting_oversight:
+  - Publication of individual aid above EUR 100 000 within six months of granting (section 9).
+  legal_status: in_force_amended
+  status_note: Applies from 2025-06-25 to 2030-12-31. A temporary derogation for electricity price relief, set in 2026, runs
+    until 2027-06-30.
+  interpretation_flags:
+  - A Communication binds the Commission in its assessment. It is not legislation.
+  - The aid may not be used to move production within the European Economic Area (point 172).
+  provenance:
+    sources:
+    - source_id: eu_celex_52025xc03602
+      location: sections 3-9, Annex II
+    - source_id: eu_celex_52026xc02593
+      location: section 3 and final provisions
+    - source_id: eu_celex_52026xc06284
+      location: amendments on points (120) and (125) of the framework
+    - source_id: eu_celex_12016e107
+      location: art 107(3)
+    effective_date: '2025-06-25'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bonuses and exceptions are given in part. The exact adoption dates of the two 2026 Communications are not
+      stated here; the dates given are those of publication. Schemes approved so far are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_ets_directive
+  title: EU ETS Directive
+  authority_type: regulatory_authority
+  citation: Directive 2003/87/EC arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa
+  enacting_law:
+    act: EU Emissions Trading System Directive (EU ETS Directive)
+    act_number: Directive 2003/87/EC
+    section: whole act
+    date: '2003-10-13'
+  amendments:
+  - act: Phase 3 revision
+    act_number: Directive 2009/29/EC
+    date: '2009-04-23'
+    summary: Union-wide cap and auctioning.
+  - act: Phase 4 revision
+    act_number: Directive (EU) 2018/410
+    date: '2018-03-14'
+    summary: Rules for 2021-2030, including the Innovation Fund and the Modernisation Fund.
+  - act: REPowerEU regulation
+    act_number: Regulation (EU) 2023/435
+    date: '2023-02-27'
+    summary: Allowances sold to raise money for REPowerEU.
+  - act: Aviation revision
+    act_number: Directive (EU) 2023/958
+    date: '2023-05-10'
+    summary: Aviation rules.
+  - act: Fit for 55 revision
+    act_number: Directive (EU) 2023/959
+    date: '2023-05-10'
+    summary: Tighter cap, shipping, phase-out of free allocation for goods under the border mechanism, and a separate system
+      for buildings and road transport.
+  - act: STEP Regulation
+    act_number: Regulation (EU) 2024/795
+    date: '2024-02-29'
+    summary: Changes linked to strategic technologies.
+  - act: Amendment of the European Climate Law
+    act_number: Regulation (EU) 2026/667
+    date: '2026-03-11'
+    summary: Art 2 postpones trading for buildings, road transport and additional sectors to 2028.
+  statutory_purpose: To cut greenhouse gas emissions through a cap and tradable allowances.
+  permitted_instruments:
+  - carbon_pricing
+  - capital_grant
+  financial_forms:
+  - regulatory
+  - grant
+  authorized_activities:
+  - A cap that falls by 4.3% a year in 2024-2027 and 4.4% a year from 2028 (art 9).
+  - Auctioning (art 10) and free allocation based on benchmarks (art 10a).
+  - The Innovation Fund (art 10a(8)) and the Modernisation Fund (art 10d), both financed by allowances.
+  - Surrender of allowances (art 12) with a penalty of EUR 100 per tonne for shortfalls (art 16).
+  - A separate system for buildings, road transport and additional sectors, due to start in 2028 (ch. IVa).
+  decision_maker: The Commission adopts delegated and implementing acts, including benchmarks and the Innovation Fund rules.
+    National authorities issue permits and enforce surrender. For the Modernisation Fund, beneficiary member states choose
+    investments, with the European Investment Bank and an investment committee (art 10d).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_ms_governments
+  - eu_ms_regulators
+  - eu_eib
+  implementing_regulations:
+  - Implementing Regulation (EU) 2026/1412 (benchmark values for free allocation, 2026-2030)
+  - Implementing Decision (EU) 2026/1862 (cross-sectoral correction factor, 2026-2030)
+  geographic_scope: domestic_only
+  funding_requirements: Auction revenue goes mainly to member states. The Innovation Fund and the Modernisation Fund are financed
+    by allowances, so their size in euros depends on the carbon price.
+  reauthorization_required: false
+  reporting_oversight:
+  - The Commission reports on the carbon market each year (art 10(5)).
+  legal_status: in_force_amended
+  status_note: In force since 2003-10-25. The start of trading for buildings and road transport moved to 2028. COM(2026)616
+    would amend the directive (committee vote on 2026-12-07) and COM(2026)619 would change benchmarks for 2026-2030 (provisional
+    agreement approved in committee on 2026-12-07). Neither is adopted.
+  interpretation_flags:
+  - The consolidated text of 2024 still shows 2027 for buildings and road transport. The later regulation of 2026 sets 2028.
+  provenance:
+    sources:
+    - source_id: eu_celex_02003l0087_20240301
+      location: arts 9-10, 10a-10d, 12, 16, 22a, 29a, ch. IVa; list of amendments
+    - source_id: eu_celex_32026r0667
+      location: art 2
+    - source_id: eu_oeil_2026_0212_page
+      location: key events
+    - source_id: eu_oeil_2026_0211_page
+      location: key events
+    - source_id: eu_celex_32026r1412
+      location: title and art. 1
+    - source_id: eu_celex_32026d1862
+      location: title and art. 1
+    effective_date: '2003-10-25'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Older amendments are listed in the consolidated text and were not compared one by one. National transposition
+      was not checked. Articles that are not cited were not reviewed.
+  as_of: '2026-12-23'
+- authority_id: eu_ipcei_communication_2021
+  title: Communication on important projects of common European interest (2021)
+  authority_type: regulatory_authority
+  citation: Commission Communication on important projects of common European interest (OJ C 528, 30.12.2021) points 16-22,
+    33-37, 53-55; Treaty on the Functioning of the European Union art 107(3)(b)
+  enacting_law:
+    act: 'Communication from the Commission: Criteria for the analysis of the compatibility with the internal market of State
+      aid to promote the execution of important projects of common European interest'
+    act_number: OJ C 528, 30.12.2021
+    section: whole Communication
+    date: '2021-11-25'
+  amendments: []
+  statutory_purpose: Sets the criteria the Commission applies to State aid for important projects of common European interest.
+  permitted_instruments:
+  - foak_commercial_support
+  - rd_grant_mission
+  - capital_grant
+  - demonstration_funding
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Projects that make a concrete and important contribution to Union objectives and address serious market failures or challenges
+    (points 13-19).
+  - Research, development and innovation of a major innovative nature, and first industrial deployment (points 22-24).
+  - A project must ordinarily involve at least four member states, and all member states must have a real chance to take part
+    (points 16, 17).
+  authorization_limits: Aid may cover the funding gap in relation to eligible costs and can reach all eligible costs if the
+    analysis justifies it (point 33). The Commission may ask for a claw-back mechanism (point 36). Important co-financing
+    by the beneficiary is required (point 19).
+  decision_maker: The Commission decides whether notified aid is compatible. Member states choose, fund and notify the projects.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid is national money. EU funds may co-finance a project.
+  reauthorization_required: false
+  legal_status: in_force
+  status_note: Applied since 2022-01-01. No later amendment was found.
+  interpretation_flags:
+  - A Communication binds the Commission in its assessment. It is not legislation.
+  provenance:
+    sources:
+    - source_id: eu_celex_52021xc1230_02
+      location: points 13-24, 33-37, 53-55
+    - source_id: eu_celex_12016e107
+      location: art 107(3)
+    effective_date: '2022-01-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Points 13 to 15 and 23 to 24 were read in part. Approved projects and amounts are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_tctf_2023
+  title: Temporary Crisis and Transition Framework (TCTF)
+  authority_type: regulatory_authority
+  citation: Commission Communication 2023/C 101/03 sections 2.1-2.8, points 77-86; Treaty on the Functioning of the European
+    Union art 107(3)(b), (c)
+  enacting_law:
+    act: 'Communication from the Commission: Temporary Crisis and Transition Framework for State Aid measures to support the
+      economy following the aggression against Ukraine by Russia'
+    act_number: 2023/C 101/03
+    section: whole Communication
+    date: '2023-03-09'
+  amendments:
+  - act: Amending act
+    act_number: C/2023/1188
+    date: '2023-11-21'
+    summary: First amendment. Among other things it delayed the end of sections 2.1 and 2.4 to 2024-06-30. The date is that
+      of publication.
+  - act: Amending act
+    act_number: C/2024/3113
+    date: '2024-05-02'
+    summary: Second amendment. The date is that of publication.
+  statutory_purpose: Set temporary conditions for State aid after Russia's attack on Ukraine and for investment in the transition
+    to a net-zero economy.
+  permitted_instruments:
+  - capital_grant
+  - investment_tax_credit
+  - concessional_loan
+  - loan_guarantee
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid schemes for renewable energy and storage (section 2.5) and industrial decarbonisation (section 2.6), with aid granted
+    by 2025-12-31 under the original text.
+  - Aid for making batteries, solar panels, wind turbines, heat pumps, electrolysers and carbon capture equipment, their key
+    components and related critical raw materials (section 2.8).
+  - Aid up to the level of a subsidy available outside the European Economic Area, under conditions (section 2.8).
+  authorization_limits: 'Manufacturing schemes under section 2.8 (point 85): 15% of eligible costs and EUR 150 million per
+    undertaking per member state; 20% and EUR 200 million in "c" areas; 35% and EUR 350 million in "a" areas; 5 percentage
+    points more for tax advantages, loans or guarantees; 20 points more for small and 10 for medium-sized enterprises.'
+  decision_maker: The Commission decided on notified aid. Member states designed and funded the measures.
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. The aid was national money.
+  expiration:
+    date: '2025-06-25'
+    rule: Withdrawn when the Clean Industrial Deal State Aid Framework was adopted.
+  reauthorization_required: false
+  legal_status: repealed
+  status_note: Withdrawn on 2025-06-25 and replaced by the Clean Industrial Deal State Aid Framework.
+  interpretation_flags:
+  - Schemes that the Commission approved under this framework before it was withdrawn are not cancelled by the withdrawal
+    as such; the terms of each decision apply.
+  provenance:
+    sources:
+    - source_id: eu_celex_52023xc0317_01
+      location: sections 2.5, 2.6, 2.8
+    - source_id: eu_celex_52024xc03113
+      location: section 1
+    - source_id: eu_celex_52025xc03602
+      location: final provisions and footnote 8
+    effective_date: '2023-03-09'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The list of goods in section 2.8 was not copied word for word. Payments under approved schemes are not covered.
+  as_of: '2026-12-23'
+- authority_id: eu_tfeu_state_aid
+  title: 'Treaty on the Functioning of the European Union: State aid'
+  authority_type: regulatory_authority
+  citation: Treaty on the Functioning of the European Union arts 107, 108, 109
+  enacting_law:
+    act: Treaty on the Functioning of the European Union
+    act_number: TFEU (as amended by the Treaty of Lisbon)
+    section: arts 107, 108, 109
+    date: '2007-12-13'
+  amendments: []
+  statutory_purpose: State aid that distorts or threatens to distort competition and affects trade between member states is
+    incompatible with the internal market unless the Treaties provide otherwise (art 107(1)).
+  permitted_instruments:
+  - strategy_or_announcement
+  - capital_grant
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Aid that is compatible by law, such as aid for damage from natural disasters (art 107(2)).
+  - 'Aid that may be found compatible: development of poorer regions (107(3)(a)); important projects of common European interest
+    and serious disturbances in an economy (107(3)(b)); development of certain economic activities or areas (107(3)(c)).'
+  - Member states must tell the Commission of plans to grant or alter aid and may not put them into effect before a final
+    decision (art 108(3)).
+  - The Commission may order aid to be abolished or altered (art 108(2)).
+  - The Council may set the categories of aid that are exempt from notification, and the Commission may adopt regulations
+    for them (arts 108(4), 109).
+  decision_maker: The Commission decides on compatibility (art 108). The Council may, acting unanimously and in exceptional
+    circumstances, declare aid compatible on request of a member state (art 108(2)).
+  implementing_institution_ids:
+  - eu_commission
+  - eu_dg_comp
+  - eu_council
+  - eu_ms_governments
+  geographic_scope: domestic_only
+  funding_requirements: None. State aid is paid by member states from national resources.
+  reauthorization_required: false
+  legal_status: in_force
+  status_note: In force.
+  interpretation_flags:
+  - Approval of aid is a regulatory act. The money is national, not EU money.
+  provenance:
+    sources:
+    - source_id: eu_celex_12016e107
+      location: art 107
+    - source_id: eu_celex_12016e108
+      location: art 108
+    - source_id: eu_celex_12016e109
+      location: art 109
+    effective_date: '2009-12-01'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown for the Treaty is the signature of the Treaty of Lisbon, which gave it its present name; that
+      date was not checked against the signed text. Only the cited articles were read. The Protocols and case law were not
+      reviewed.
+  as_of: '2026-12-23'

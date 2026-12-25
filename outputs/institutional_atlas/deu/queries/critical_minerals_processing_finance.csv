@@ -1,0 +1,7 @@
+"institution_id","institution_name","roles","n_programs","programs","bases"
+"de_kfw","KfW","financier",2,"DEU-RAW-MATERIALS-FUND [active]; DEU-VULCAN-LITHIUM [active]","explicit_targeting; observed_use"
+"de_project_agencies","Project management agencies","administrator",2,"DEU-IPCEI [active]; DEU-TCTF-NET-ZERO-SCHEME [active]","formal_eligibility; observed_use"
+"de_sub_laender","Länder governments","financier",2,"DEU-IPCEI [active]; DEU-VULCAN-LITHIUM [active]","observed_use"
+"de_bmf","Federal Ministry of Finance","financier",1,"DEU-UNTIED-LOAN-GUARANTEES [active]","explicit_targeting"
+"de_export_mandatary","Federal export guarantee mandatary (Euler Hermes)","administrator",1,"DEU-UNTIED-LOAN-GUARANTEES [active]","explicit_targeting"
+"eu_eib","European Investment Bank","financier",1,"DEU-VULCAN-LITHIUM [active]","observed_use"
