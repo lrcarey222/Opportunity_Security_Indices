@@ -1,0 +1,8 @@
+"committee_id","committee","chamber","bases","instruments","authorities","programs"
+"fr_an_affaires_culturelles","Cultural Affairs and Education Committee","National Assembly","formal_rule","rd_grant_mission","fr_cea_statute","FRA-CEA-ENERGY-RESEARCH"
+"fr_an_affaires_economiques","Economic Affairs Committee","National Assembly","formal_rule","export_investment_controls; rd_grant_mission","fr_cea_statute; fr_dual_use_decrees","FRA-CEA-ENERGY-RESEARCH; FRA-DUAL-USE-CONTROLS"
+"fr_an_defense","National Defence and Armed Forces Committee","National Assembly","inferred","export_investment_controls","fr_dual_use_decrees","FRA-DUAL-USE-CONTROLS"
+"fr_an_finances","Finance, General Economy and Budget Monitoring Committee","National Assembly","formal_rule","capital_grant; demonstration_funding; public_equity; rd_grant_mission","fr_france2030_finance_law; fr_lolf; fr_state_shareholding_ordinance_2014","FRA-FRANCE-2030; FRA-ORANO-STATE; FRA-SMR-SUPPORT"
+"fr_se_affaires_etrangeres_defense","Foreign Affairs and Defence Committee of the Senate","Senate","inferred","export_investment_controls","fr_dual_use_decrees","FRA-DUAL-USE-CONTROLS"
+"fr_se_culture_education","Culture and Education Committee of the Senate","Senate","inferred","rd_grant_mission","fr_cea_statute","FRA-CEA-ENERGY-RESEARCH"
+"fr_se_finances","Finance Committee of the Senate","Senate","inferred","capital_grant; demonstration_funding; public_equity; rd_grant_mission","fr_france2030_finance_law; fr_lolf; fr_state_shareholding_ordinance_2014","FRA-FRANCE-2030; FRA-ORANO-STATE; FRA-SMR-SUPPORT"

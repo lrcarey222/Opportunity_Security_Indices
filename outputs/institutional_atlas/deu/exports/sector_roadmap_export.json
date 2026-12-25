@@ -1,0 +1,967 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-24",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "All|All",
+      "tech": "All",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "DEU-KTF",
+          "name": "Climate and Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmwe"],
+      "authorities": ["de_ktfg"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant"]
+    },
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "DEU-COAL-REGIONS",
+          "name": "Structural support for coal regions",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmftr", "de_bmv", "de_bmwe", "de_project_agencies", "de_sub_laender", "de_sub_municipalities", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_coal_regions_act", "de_gg", "de_ktfg", "eu_cisaf_2025", "eu_tctf_2023"],
+      "committees": ["de_br_finanzen", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_recht", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "DEU-IPCEI",
+          "name": "German part of Important Projects of Common European Interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-NORTHVOLT-BOND",
+          "name": "KfW convertible bond for Northvolt",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-EMOBILITY-BATTERY-RD",
+          "name": "Research and development for electric mobility and batteries",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-UNTIED-LOAN-GUARANTEES",
+          "name": "Guarantees for untied loans",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmftr", "de_bmv", "de_bmwe", "de_brh", "de_bundeskanzleramt", "de_export_mandatary", "de_kfw", "de_project_agencies", "de_sub_laender", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_budget_act_guarantees", "de_kfw_act", "de_ktfg", "eu_cisaf_2025", "eu_ipcei_communication_2021", "eu_tctf_2023", "eu_tfeu_state_aid"],
+      "committees": ["de_br_finanzen", "de_bt_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-EEG",
+          "name": "Renewable Energy Sources Act support (market premium and auctions)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-POWER-PLANT-STRATEGY",
+          "name": "Tenders for new power plant and storage capacity",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "regulatory", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_bnetza", "de_tso_stakes", "eu_commission"],
+      "authorities": ["de_eeg", "de_enwg", "de_power_plant_act"],
+      "committees": ["de_br_umwelt", "de_br_wirtschaft", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["domestic_content_rule", "market_design_reform", "performance_standard", "price_floor_cfd"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-VULCAN-LITHIUM",
+          "name": "Public finance for the Lionheart lithium project",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-RAW-MATERIALS-FUND",
+          "name": "Raw Materials Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-UNTIED-LOAN-GUARANTEES",
+          "name": "Guarantees for untied loans",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmwe", "de_export_mandatary", "de_kfw", "de_project_agencies", "de_sub_laender", "eu_commission", "eu_eib"],
+      "authorities": ["de_bho_funding_guidelines", "de_budget_act_guarantees", "de_kfw_act", "de_ktfg", "eu_cisaf_2025", "eu_tctf_2023"],
+      "committees": ["de_br_finanzen", "de_bt_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "DEU-IPCEI",
+          "name": "German part of Important Projects of Common European Interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_project_agencies", "de_sub_laender", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_ktfg", "eu_cisaf_2025", "eu_ipcei_communication_2021", "eu_tctf_2023", "eu_tfeu_state_aid"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "loan_guarantee", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "DEU-IPCEI",
+          "name": "German part of Important Projects of Common European Interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-VULCAN-LITHIUM",
+          "name": "Public finance for the Lionheart lithium project",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-RAW-MATERIALS-FUND",
+          "name": "Raw Materials Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_kfw", "de_project_agencies", "de_sub_laender", "eu_commission", "eu_eib"],
+      "authorities": ["de_bho_funding_guidelines", "de_budget_act_guarantees", "de_kfw_act", "de_ktfg", "eu_cisaf_2025", "eu_ipcei_communication_2021", "eu_tctf_2023", "eu_tfeu_state_aid"],
+      "committees": ["de_br_finanzen", "de_bt_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-COAL-EXIT",
+          "name": "Coal power phase-out",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-NATIONAL-ETS",
+          "name": "National emissions trading for fuels",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bafa", "de_bmukn", "de_bmwe", "de_bnetza", "de_uba"],
+      "authorities": ["de_behg", "de_ktfg", "de_kvbg", "de_tehg"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["carbon_pricing", "performance_standard"]
+    },
+    {
+      "cell": "Coal|Recovery",
+      "tech": "Coal",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "DEU-COAL-REGIONS",
+          "name": "Structural support for coal regions",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bmftr", "de_bmv", "de_bmwe", "de_sub_laender", "de_sub_municipalities"],
+      "authorities": ["de_coal_regions_act", "de_gg"],
+      "committees": ["de_br_wirtschaft", "de_bt_haushalt", "de_bt_recht", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Electric Grid|Assembly",
+      "tech": "Electric Grid",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-SIEMENS-ENERGY-GUARANTEE",
+          "name": "Federal guarantee for Siemens Energy",
+          "status": "terminated",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmwe", "de_project_agencies", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_budget_act_guarantees", "de_ktfg", "eu_cisaf_2025", "eu_tctf_2023"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-WINDSEEG",
+          "name": "Offshore wind site planning and auctions",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-GRID-EXPANSION",
+          "name": "Expansion of the transmission grid",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-TSO-STAKES",
+          "name": "Federal stakes in transmission system operators",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-GRID-FEE-SUBSIDY",
+          "name": "Federal subsidy to transmission grid charges",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-REALLABORE",
+          "name": "Living Labs of the Energy Transition",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-ENERGY-RESEARCH",
+          "name": "Federal Energy Research Programme",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-DEUTSCHLANDFONDS",
+          "name": "Germany Fund",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-FDI-SCREENING",
+          "name": "Screening of foreign investment",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmftr", "de_bmwe", "de_bnetza", "de_bsh", "de_federal_government", "de_kfw", "de_project_agencies", "de_sub_laender", "de_tso_stakes"],
+      "authorities": ["de_awg_awv", "de_bho_funding_guidelines", "de_budget_act_guarantees", "de_coal_regions_act", "de_enwg", "de_grid_expansion_acts", "de_kfw_act", "de_ktfg", "de_windseeg"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_wirtschaft", "de_bt_auswaertiges", "de_bt_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["concessional_loan", "demonstration_funding", "enabling_infrastructure", "export_investment_controls", "loan_guarantee", "market_design_reform", "permitting_reform", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "DEU-EMOBILITY-BATTERY-RD",
+          "name": "Research and development for electric mobility and batteries",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bmftr", "de_bmv", "de_bmwe", "de_project_agencies"],
+      "authorities": ["de_bho_funding_guidelines", "de_ktfg"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-EMOBILITY-BATTERY-RD",
+          "name": "Research and development for electric mobility and batteries",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-EV-CHARGING",
+          "name": "Support for charging infrastructure",
+          "status": "active",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-EV-PROCUREMENT",
+          "name": "Purchase support for electric buses and trucks",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-EV-COMPANY-CAR-TAX",
+          "name": "Tax advantages for electric vehicles",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-EV-PURCHASE-2026",
+          "name": "Electric car support for households",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bafa", "de_bmf", "de_bmftr", "de_bmukn", "de_bmv", "de_bmwe", "de_now_gmbh", "de_project_agencies", "de_sub_laender", "de_sub_municipalities", "de_zoll"],
+      "authorities": ["de_bho_funding_guidelines", "de_charging_rules", "de_ev_tax_provisions", "de_investment_booster_2025", "de_ktfg", "de_saubfahrzeugbeschg"],
+      "committees": ["de_br_finanzen", "de_br_verkehr", "de_bt_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_verkehr", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "demand_mandate", "enabling_infrastructure", "government_procurement", "investment_tax_credit", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Extraction",
+      "tech": "Electric Vehicles",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "DEU-RAW-MATERIALS-FUND",
+          "name": "Raw Materials Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_kfw"],
+      "authorities": ["de_budget_act_guarantees", "de_kfw_act"],
+      "committees": ["de_br_finanzen", "de_bt_finanzen", "de_bt_haushalt"],
+      "instruments": ["public_equity"]
+    },
+    {
+      "cell": "Gas|Assembly",
+      "tech": "Gas",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "DEU-SIEMENS-ENERGY-GUARANTEE",
+          "name": "Federal guarantee for Siemens Energy",
+          "status": "terminated",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmwe"],
+      "authorities": ["de_budget_act_guarantees"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt"],
+      "instruments": ["loan_guarantee"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-SEFE-RECAPITALISATION",
+          "name": "Rescue and state ownership of SEFE",
+          "status": "active_legacy_only",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-POWER-PLANT-STRATEGY",
+          "name": "Tenders for new power plant and storage capacity",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "regulatory", "domestic_preference"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-H2-CORE-NETWORK",
+          "name": "Hydrogen core network",
+          "status": "active",
+          "financial_forms": ["regulatory", "direct_loan", "loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-GAS-STORAGE",
+          "name": "Gas storage filling rules and support",
+          "status": "active",
+          "financial_forms": ["regulatory", "procurement"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-LNG-TERMINALS",
+          "name": "Liquefied natural gas terminals",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-UNIPER-RESCUE",
+          "name": "Rescue and state ownership of Uniper",
+          "status": "active_legacy_only",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-NATIONAL-ETS",
+          "name": "National emissions trading for fuels",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-COMBINED-HEAT-POWER",
+          "name": "Combined heat and power support",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bafa", "de_bmf", "de_bmukn", "de_bmwe", "de_bnetza", "de_kfw", "de_sefe", "de_tso_stakes", "de_uba", "de_uniper", "eu_commission"],
+      "authorities": ["de_awg_awv", "de_behg", "de_ensig", "de_enwg", "de_ktfg", "de_kwkg", "de_lngg", "de_power_plant_act", "de_stabfondsg", "de_svikg", "de_tehg", "de_wasserstoffbg", "eu_tfeu_state_aid"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_verkehr", "de_br_wirtschaft", "de_bt_auswaertiges", "de_bt_haushalt", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["carbon_pricing", "concessional_loan", "domestic_content_rule", "enabling_infrastructure", "loan_guarantee", "market_design_reform", "performance_standard", "permitting_reform", "production_incentive", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-EEG",
+          "name": "Renewable Energy Sources Act support (market premium and auctions)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-ENERGY-RESEARCH",
+          "name": "Federal Energy Research Programme",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-GEOTHERMAL-ACCELERATION",
+          "name": "Faster permits and drilling risk cover for geothermal energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "direct_loan", "loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-BUILDING-EFFICIENCY-SUPPORT",
+          "name": "Federal Funding for Efficient Buildings",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-HEAT-NETWORKS",
+          "name": "Federal Funding for Efficient Heat Networks",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-DEUTSCHLANDFONDS",
+          "name": "Germany Fund",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "direct_loan", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-VULCAN-LITHIUM",
+          "name": "Public finance for the Lionheart lithium project",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["de_bafa", "de_bmf", "de_bmftr", "de_bmwe", "de_bnetza", "de_kfw", "de_project_agencies", "de_sub_laender", "de_sub_municipalities", "de_tso_stakes", "eu_commission", "eu_eib"],
+      "authorities": ["de_bbergg", "de_bho_funding_guidelines", "de_budget_act_guarantees", "de_eeg", "de_enwg", "de_geg", "de_geobg", "de_kfw_act", "de_ktfg", "de_svikg", "eu_tctf_2023"],
+      "committees": ["de_br_finanzen", "de_br_staedtebau", "de_br_umwelt", "de_br_verkehr", "de_br_wirtschaft", "de_bt_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Geothermal|Extraction",
+      "tech": "Geothermal",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "DEU-GEOTHERMAL-ACCELERATION",
+          "name": "Faster permits and drilling risk cover for geothermal energy",
+          "status": "active",
+          "financial_forms": ["regulatory", "direct_loan", "loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_kfw", "de_sub_laender"],
+      "authorities": ["de_bbergg", "de_geobg", "de_svikg"],
+      "committees": ["de_br_finanzen", "de_br_verkehr", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_wirtschaft_energie"],
+      "instruments": ["concessional_loan", "loan_guarantee", "permitting_reform"]
+    },
+    {
+      "cell": "Green Hydrogen|Assembly",
+      "tech": "Green Hydrogen",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "DEU-H2-FLAGSHIPS",
+          "name": "Hydrogen flagship research projects",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-IPCEI",
+          "name": "German part of Important Projects of Common European Interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bmftr", "de_bmwe", "de_project_agencies", "de_sub_laender", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_ktfg", "eu_cisaf_2025", "eu_ipcei_communication_2021", "eu_tctf_2023", "eu_tfeu_state_aid"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "loan_guarantee", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "DEU-H2-FLAGSHIPS",
+          "name": "Hydrogen flagship research projects",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bmftr", "de_project_agencies"],
+      "authorities": ["de_bho_funding_guidelines", "de_ktfg"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-INDUSTRY-DECARBONISATION",
+          "name": "Federal grants for decarbonising industry",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "DEU-POWER-PLANT-STRATEGY",
+          "name": "Tenders for new power plant and storage capacity",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "regulatory", "domestic_preference"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "DEU-H2-CORE-NETWORK",
+          "name": "Hydrogen core network",
+          "status": "active",
+          "financial_forms": ["regulatory", "direct_loan", "loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-H2GLOBAL",
+          "name": "H2Global double auctions and international hydrogen support",
+          "status": "active",
+          "financial_forms": ["procurement", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-H2-FLAGSHIPS",
+          "name": "Hydrogen flagship research projects",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-NIP-HYDROGEN",
+          "name": "National Innovation Programme Hydrogen and Fuel Cell Technology",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-REALLABORE",
+          "name": "Living Labs of the Energy Transition",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "DEU-ENERGY-RESEARCH",
+          "name": "Federal Energy Research Programme",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-IPCEI",
+          "name": "German part of Important Projects of Common European Interest",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-CCFD",
+          "name": "CO2 contracts for difference",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "DEU-UNTIED-LOAN-GUARANTEES",
+          "name": "Guarantees for untied loans",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmftr", "de_bmv", "de_bmwe", "de_bnetza", "de_export_mandatary", "de_hintco", "de_kfw", "de_now_gmbh", "de_project_agencies", "de_sub_laender", "de_tso_stakes", "de_uba", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_budget_act_guarantees", "de_coal_regions_act", "de_enwg", "de_ktfg", "de_power_plant_act", "de_wasserstoffbg", "eu_ipcei_communication_2021", "eu_tctf_2023", "eu_tfeu_state_aid"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "enabling_infrastructure", "foak_commercial_support", "loan_guarantee", "long_term_offtake", "market_design_reform", "performance_standard", "price_floor_cfd", "rd_grant_mission"]
+    },
+    {
+      "cell": "Nuclear|All",
+      "tech": "Nuclear",
+      "stage": "All",
+      "programs": [
+        {
+          "program_id": "DEU-FDI-SCREENING",
+          "name": "Screening of foreign investment",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_federal_government"],
+      "authorities": ["de_awg_awv"],
+      "committees": ["de_br_wirtschaft", "de_bt_auswaertiges", "de_bt_wirtschaft_energie"],
+      "instruments": ["export_investment_controls"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-ENERGY-RESEARCH",
+          "name": "Federal Energy Research Programme",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-NUCLEAR-PHASEOUT",
+          "name": "End of nuclear power",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_base", "de_bge", "de_bmftr", "de_bmukn", "de_bmwe", "de_project_agencies", "de_sub_laender"],
+      "authorities": ["de_atg", "de_bho_funding_guidelines", "de_ktfg", "de_standag"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["performance_standard", "rd_grant_mission"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-OIL-STOCKS",
+          "name": "Oil stockholding",
+          "status": "active",
+          "financial_forms": ["stockpile_purchase", "regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-NATIONAL-ETS",
+          "name": "National emissions trading for fuels",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bafa", "de_bmukn", "de_bmwe", "de_ebv", "de_uba"],
+      "authorities": ["de_behg", "de_erdoelbevg", "de_ktfg", "de_tehg"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["carbon_pricing", "strategic_stockpile"]
+    },
+    {
+      "cell": "Solar|Assembly",
+      "tech": "Solar",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "DEU-EEG",
+          "name": "Renewable Energy Sources Act support (market premium and auctions)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_bnetza", "de_tso_stakes", "eu_commission"],
+      "authorities": ["de_eeg", "de_enwg"],
+      "committees": ["de_br_umwelt", "de_br_wirtschaft", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["market_design_reform", "price_floor_cfd"]
+    },
+    {
+      "cell": "Solar|Components",
+      "tech": "Solar",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_project_agencies", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_ktfg", "eu_cisaf_2025", "eu_tctf_2023"],
+      "committees": ["de_br_finanzen", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "loan_guarantee"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-EEG",
+          "name": "Renewable Energy Sources Act support (market premium and auctions)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-HEAT-NETWORKS",
+          "name": "Federal Funding for Efficient Heat Networks",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["de_bafa", "de_bmwe", "de_bnetza", "de_sub_municipalities", "de_tso_stakes", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_eeg", "de_enwg", "de_svikg"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_verkehr", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "market_design_reform", "price_floor_cfd"]
+    },
+    {
+      "cell": "Wind|Assembly",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "DEU-EEG",
+          "name": "Renewable Energy Sources Act support (market premium and auctions)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-TCTF-NET-ZERO-SCHEME",
+          "name": "Grants for battery and net-zero technology factories",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan", "loan_guarantee", "tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "DEU-SIEMENS-ENERGY-GUARANTEE",
+          "name": "Federal guarantee for Siemens Energy",
+          "status": "terminated",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "DEU-EXPORT-CREDIT-ENERGY",
+          "name": "Export credit guarantees for energy equipment",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmf", "de_bmwe", "de_bnetza", "de_export_mandatary", "de_project_agencies", "de_tso_stakes", "eu_commission"],
+      "authorities": ["de_bho_funding_guidelines", "de_budget_act_guarantees", "de_eeg", "de_enwg", "de_ktfg", "eu_cisaf_2025", "eu_tctf_2023"],
+      "committees": ["de_br_finanzen", "de_br_umwelt", "de_br_wirtschaft", "de_bt_haushalt", "de_bt_rechnungspruefung", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["capital_grant", "concessional_loan", "export_finance_promotion", "loan_guarantee", "market_design_reform", "price_floor_cfd"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "DEU-EEG",
+          "name": "Renewable Energy Sources Act support (market premium and auctions)",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "DEU-WINDSEEG",
+          "name": "Offshore wind site planning and auctions",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-ONSHORE-WIND-LAND",
+          "name": "Land targets and faster permits for onshore wind",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "DEU-GRID-EXPANSION",
+          "name": "Expansion of the transmission grid",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_bnetza", "de_bsh", "de_sub_laender", "de_tso_stakes", "eu_commission"],
+      "authorities": ["de_bimschg", "de_eeg", "de_enwg", "de_grid_expansion_acts", "de_windbg", "de_windseeg"],
+      "committees": ["de_br_staedtebau", "de_br_umwelt", "de_br_wirtschaft", "de_bt_umwelt", "de_bt_wirtschaft_energie"],
+      "instruments": ["enabling_infrastructure", "market_design_reform", "permitting_reform", "price_floor_cfd"]
+    },
+    {
+      "cell": "Wind|Extraction",
+      "tech": "Wind",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "DEU-RAW-MATERIALS-FUND",
+          "name": "Raw Materials Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["de_bmwe", "de_kfw"],
+      "authorities": ["de_budget_act_guarantees", "de_kfw_act"],
+      "committees": ["de_br_finanzen", "de_bt_finanzen", "de_bt_haushalt"],
+      "instruments": ["public_equity"]
+    }
+  ]
+}

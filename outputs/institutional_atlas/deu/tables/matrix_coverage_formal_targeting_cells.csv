@@ -1,0 +1,12 @@
+"tech","All","Assembly","Components","Deployment","Extraction","Recovery"
+"Batteries",0,0,1,1,1,0
+"Coal",0,0,0,2,0,1
+"Electric Grid",0,1,0,7,0,0
+"Electric Vehicles",0,0,1,4,0,0
+"Gas",0,0,0,5,0,0
+"Geothermal",0,0,0,6,0,0
+"Green Hydrogen",0,2,1,5,0,0
+"Nuclear",1,0,0,2,0,0
+"Oil",0,0,0,1,0,0
+"Solar",0,1,1,2,0,0
+"Wind",0,2,0,2,0,0
