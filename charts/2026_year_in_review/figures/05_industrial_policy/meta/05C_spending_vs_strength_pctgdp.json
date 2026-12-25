@@ -2,7 +2,7 @@
   "id": "05C_spending_vs_strength_pctgdp",
   "family": "05_industrial_policy",
   "title": "Scaled to GDP, the relationship is no tighter",
-  "subtitle": "Strength vs spending as a share of GDP, 2021-25 (Spearman r = 0.49)",
+  "subtitle": "Strength vs spending as a share of GDP, 2021-25 (Spearman r = 0.50)",
   "notes": [
     "Note: Each point is a country-technology pair (18 countries x 7 technologies; EU-level and Russia excluded). Spending = central-government subsidy value, 2021-25 annual average; pairs with no measurable spending sit in the grey strip at 0. Strength excludes spending by construction. Neither axis measures outcomes, so the ratio is not cost-effectiveness.",
     "Colours: US blue, China orange, EU members green, Japan rose, Korea teal, India purple, Australia gold; other countries grey."
@@ -24,7 +24,7 @@
     "white": 7.5509,
     "blue": 7.5509
   },
-  "rendered": "2026-12-23 00:37",
+  "rendered": "2026-12-23 07:06",
   "coverage": "18 countries x 7 technologies (Batteries, Solar, Grid, Nuclear, Wind, EVs, Hydrogen); spending 2021-25",
   "vintage": "IPS 0.9.0 (2026-11-30); ledgers ausub 7f9aeca6; fedspend tracker",
   "caveats": [
@@ -38,7 +38,7 @@
   "data_quality": "medium",
   "originality": "high: design-quality vs money on a common CEEPR basis",
   "measures": "As 05C with spending over average GDP.",
-  "finding": "Spearman r = 0.49.",
+  "finding": "Spearman r = 0.50.",
   "publication": false,
   "variant_of": "05C_spending_vs_strength",
   "headline": "Scaled to GDP, the relationship is no tighter"

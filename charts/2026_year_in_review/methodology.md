@@ -553,6 +553,12 @@ From charts/2026_year_in_review:
   and grid, gas networks and CO2 pipelines out of grid, and some EU hydrogen-steel awards out of hydrogen. Country
   totals are unchanged except Germany batteries (-$0.05bn a year: the KfW Northvolt loss now counts only the federal
   half). China and the other ledgers keep the 2 December 2026 vintage.
+- **UK council grants corrected (2026-12-23):** a 5% ratio meant for National Wealth Fund lending to local
+  authorities also hit 21 grants paid to or through councils (home upgrades, heat networks, public chargers).
+  They now count in full, which adds $1.0bn a year to the UK in 2021-25: $0.9bn in buildings efficiency (outside the
+  chart) and $0.08bn in EVs ($0.27bn to $0.35bn). Multi-year grants count in full in the year of award.
+  A Northvolt Poland Innovation Fund grant, counted at the 25% ratio of the EIB's Northvolt loans, also counts in full
+  now (EU batteries $0.37bn to $0.38bn a year).
 - **Not measured:** sub-national support (including Chinese provinces), state-bank credit, below-market land and
   energy, equity stakes at fair value, and loan guarantees at face value. Russia has no ledger ("?").
 
@@ -589,7 +595,7 @@ The records dated between Dec 2025 and Dec 2026 are listed in
 | Need-weighted or max stage aggregation | country-mean rank r 0.99 / 0.91; top 3 US, France, India in all | no |
 | Money-free strength (gap_coverage and fiscal_intensity evidence removed) | rank r 0.998; mean cell change 0.05 | no |
 | Enacted-only records | rank r 0.99; mean country change -0.4 | no |
-| Spending as % of GDP | r 0.49 (vs 0.61) | weaker, same sign |
+| Spending as % of GDP | r 0.50 (vs 0.61) | weaker, same sign |
 | Manufacturing support per $100 trade | r 0.47 | weaker, same sign |
 | Deployment-only / producing-only / excl. RD&D spending | r 0.42 / 0.57 / 0.57 | same sign |
 | Need-weighted strength | r 0.56 | no |
