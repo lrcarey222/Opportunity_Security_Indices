@@ -708,6 +708,33 @@ sources:
       - data/raw/capability_space/frb_g17_via_fred
     status: integrated
 
+  - source_id: bls_ppi_via_fred
+    name: BLS Producer Price Indexes, industry (PCU) and commodity (WPU) series for grid
+      equipment and steel (FRED mirror)
+    publisher: US Bureau of Labor Statistics (Producer Price Index program); distributed
+      by Federal Reserve Bank of St. Louis (FRED)
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv
+    licence: Public domain (US Government work); FRED terms of use for the mirror
+    redistribution: open
+    retrieved: '2026-12-21'
+    coverage: 'USA national; monthly, not seasonally adjusted, to 2026-11 (start varies
+      1947-2010). Industry PPIs for NAICS 335311, 335313, 335314, 335921, 335929, 335931,
+      335999, 331110, 33531, 3353; primary products for five of them; product lines 3353111
+      (power and distribution transformers, ends 2023-02), 3311107, 3311103; commodity
+      PPIs 117, 1173, 1174, 117409, 11740999, 117411, 1175, 1026, 1017, 101707, 10170710.'
+    units: Index, base period per series (FRED units text kept in quality_note)
+    frequency: monthly
+    limitations: 'Grid pilot of the Industrial Capability Space. 35 candidate ids probed
+      one by one (record in raw probe_status.csv); 29 exist. BLS publishes no electrical
+      (silicon / grain-oriented) steel PPI; cold rolled sheet and strip (WPU101707) is used
+      as a labelled proxy. Base periods differ by series: compare changes, not levels.'
+    consumers:
+      - script:capability_space/fetch_productivity.R
+      - script:66_build_capability_space.R
+    location:
+      - data/raw/capability_space/bls_ppi_via_fred
+    status: integrated
+
   - source_id: nber_ces
     name: NBER-CES Manufacturing Industry Database (5818 v1, 1958-2018)
     publisher: National Bureau of Economic Research and US Census Bureau Center for
@@ -891,6 +918,7 @@ sources:
     consumers:
       - script:capability_space/fetch_capex.R
       - script:capability_space/diag_anchor_capex.R
+      - script:capability_space/diag_networks.R
       - script:66_build_capability_space.R
     location:
       - data/raw/capability_space/bea_fixed_assets_detail

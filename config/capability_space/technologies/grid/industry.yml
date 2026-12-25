@@ -1,0 +1,202 @@
+# Diagnostics A (industrial transformation) and G (competitive exposure) for the grid-equipment pilot
+# (mappings/grid_activities.yml). layout generic: sections A1-A7 and G1-G6 of scripts/capability_space/diag_industry.R
+# filled from this file. Outputs go to outputs/capability_space/diagnostics/grid/. Descriptive only: no scores.
+# Codes are strings; keep them quoted.
+technology: grid
+layout: generic
+output_subdir: grid
+label: "US grid equipment"
+coverage_caveat: >-
+  NAICS industries are broader than grid equipment. 3353 also holds motors and generators (335312) and industrial
+  controls (335314); 3359 also holds batteries, fibre-optic and building wire, wiring devices and carbon products;
+  335999 holds UPS, power supplies and EV chargers next to grid converters; 335 adds lighting and appliances.
+coverage_caveat_hs: >-
+  HS codes describe products, not end use: trade data do not show how much of a group goes to grid operators. Groups marked
+  as shared also serve buildings, vehicles, data centres or electronics.
+
+events:
+  ids: [EVT-USA-GRID-232STL-2018, EVT-USA-GRID-CHN301-2018, EVT-USA-GRID-232XFMR-2020, EVT-USA-GRID-IIJA-2021,
+        EVT-USA-GRID-DPA-2022, EVT-USA-GRID-DOEDT-2024, EVT-USA-GRID-232STL-2025]
+  label_strip: "^USA-GRID-"
+  label_key: >-
+    232STL = Section 232 steel duties; CHN301 = Section 301 duties on China; 232XFMR = Section 232 transformer investigation;
+    IIJA = infrastructure act; DPA = Defense Production Act determination; DOEDT = distribution-transformer efficiency rule.
+  trade_ids: [EVT-USA-GRID-232STL-2018, EVT-USA-GRID-CHN301-2018, EVT-USA-GRID-232STL-2025]
+  atlas_ids: [EVT-USA-GRID-232STL-2018, EVT-USA-GRID-CHN301-2018]
+
+industry_labels: {"335": "335 Electrical equipment & appliances", "3353": "3353 Electrical equipment",
+                  "33531": "33531 (= 3353)", "3359": "3359 Other electrical equipment",
+                  "31-33": "31-33 Manufacturing",
+                  "335311": "335311 Power, distribution & specialty transformers", "335312": "335312 Motors & generators (not grid)",
+                  "335313": "335313 Switchgear & switchboard apparatus", "335314": "335314 Relays & industrial controls",
+                  "335999": "335999 All other electrical equipment (incl. converters, inverters, UPS)",
+                  "33592": "33592 Communication & energy wire and cable", "335929": "335929 Other communication & energy wire (incl. power cable)",
+                  "33593": "33593 Wiring devices", "331110": "331110 Iron & steel mills (incl. electrical steel)"}
+industry_colours: {"3353 Electrical equipment": "#1b6ca8", "3359 Other electrical equipment": "#d95f02",
+                   "335 Electrical equipment & appliances": "#7570b3", "31-33 Manufacturing": "grey35"}
+
+inputs:
+  bls_codes: ["3353", "33531", "3359", "335"]
+  bls_indicators: [labor_productivity, tfp, real_output_index, sectoral_output, hours, hours_index, employment,
+                   employment_index, capital_productivity, capital_input_index, combined_inputs_index,
+                   intermediate_inputs_index]
+  ces_codes: ["31-33", "3353", "3359"]
+  ces_indicators: [bls_ces.all_employees_annual_avg, bls_ces.production_employees_annual_avg,
+                   bls_ces.avg_weekly_hours_production_annual_avg]
+  frb_codes: ["31-33", "335", "3353", "3359"]
+  frb_indicators: [frb_g17.ip_index_sa, frb_g17.capacity_utilization]
+  mfg_code: "31-33"
+
+A1:
+  codes: ["3353", "3359", "335"]
+  base_years: [1997, 2017]
+  identical_pairs: [["3353", "33531"]]
+  measures: {bls_ip.employment: "Employment", bls_ip.hours: "Hours worked", bls_ip.real_output_index: "Real output",
+             bls_ip.labor_productivity: "Labor productivity", bls_ip.tfp: "Total factor productivity"}
+  note: "BLS 33531 is identical to 3353 (one 5-digit child) and is not drawn; BLS publishes no 6-digit grid industry."
+  title: "Grid-related industries 3353 and 3359 vs 335 and manufacturing, index %d = 100"
+A2:
+  codes: ["3353", "3359", "335"]
+  series_labels: {"3353": "3353 Electrical equipment", "3359": "3359 Other electrical equip.", "335": "335 Electrical equip., appliances",
+                  "31-33": "31-33 Mfg (derived)"}
+  series_order: ["3353 Electrical equipment", "3359 Other electrical equip.", "335 Electrical equip., appliances", "31-33 Mfg (derived)"]
+  title: "Grid-related industries: output growth = labor productivity growth + hours growth"
+A3:
+  codes: ["3353", "3359"]
+  lp_tfp_period_codes: ["3353", "3359"]
+  title: "Labor and total factor productivity: electrical equipment (3353), other components (3359)"
+A3b:
+  fa_codes: [electrical_equipment_appliances_and_components, manufacturing]
+  fa_indicators: [bea_fa.net_stock_qi_all, bea_fa.net_stock_qi_equipment, bea_fa.investment_all, bea_fa.investment_qi_all,
+                  bea_fa.net_stock_all]
+  nipa_codes: [electrical_equipment_appliances_and_components, manufacturing]
+  nipa_indicators: [bea_nipa.fte_employees]
+  hours_sum_codes: ["335"]
+  specs:
+    - {ind: electrical_equipment_appliances_and_components, lab: "Electrical equipment, appliances & components (335)",
+       den: nipa_fte, den_code: electrical_equipment_appliances_and_components, den_lab: "per FTE employee",
+       den_id: "bea_nipa.fte_employees (NAICS, 1998+)"}
+    - {ind: electrical_equipment_appliances_and_components, lab: "Electrical equipment, appliances & components (335)",
+       den: bls_hours_sum, den_lab: "per hour worked", den_id: "bls_ip.hours for 335"}
+    - {ind: manufacturing, lab: "Manufacturing", den: nipa_fte, den_code: manufacturing, den_lab: "per FTE employee",
+       den_id: "bea_nipa.fte_employees (NAICS, 1998+)"}
+  title: "Capital intensity (derived), 335 level only: real net stock of fixed assets per FTE employee or per hour"
+  subtitle: "Index 2017 = 100. BEA Fixed Assets and NIPA employment stop at 335; no grid-equipment split exists."
+  caveat: "335 includes household appliances and lighting; the share of transformer and switchgear plants in its capital is not published."
+A4:
+  indicators: [frb_g17.ip_index_sa, frb_g17.capacity_utilization]
+  utilization_codes: ["335", "31-33"]
+  title: "Industrial production, electrical equipment (3353) and other components (3359), 1972-2026"
+  subtitle: "Annual means of the monthly seasonally adjusted index (FRB base year). Utilization published for 335 and manufacturing only. 2026 = January-October."
+A5:
+  nipa_codes: [electrical_equipment_appliances_and_components]
+  nipa_label: "335 Electrical equipment, appliances & components (1998-2025)"
+  ces_codes: ["3353", "3359"]
+  title: "Employment: 335 full-time equivalents (BEA) and 3353 / 3359 jobs (BLS CES)"
+  subtitle: "SIC-era editions are not drawn: SIC 36 'electronic and other electric equipment' includes electronics and cannot be compared with 335."
+  caveat: "FTE and jobs are different units; CES 3353 and 3359 from 1990."
+A6:
+  gdp_codes: ["335", "31G"]
+  detail_codes: ["335311", "335312", "335313", "335314", "335999"]
+  code_labels: {"335": "335 Electrical equip. & appliances", "31G": "31G Manufacturing",
+                "335311": "335311 Transformers", "335313": "335313 Switchgear", "335314": "335314 Relays & industrial controls",
+                "335999": "335999 All other electrical equipment", "335312": "335312 Motors & generators (not grid)"}
+  title: "BEA real value added vs real gross output (335) and real gross output of 6-digit detail lines, 1997-2025"
+  subtitle: "Chain-type quantity indexes, 2017 = 100. Value added exists only at 335; detail lines show gross output only."
+A7:
+  codes: ["335311", "335313", "335314", "335999", "335929", "33593", "331110"]
+  indicators: [shipments, value_added, employment]
+  title: "US grid-related industries at 6 digits: shipments, value added and employment, 2002-2022"
+  plot_exclude: ["331110"]
+  subtitle: "ASM lines (to 2021); triangles = Economic Census (2012, 2017, 2022). 331110 steel mills (all steel, not only electrical steel) is in the CSV, not drawn."
+
+G1:
+  title: "Import penetration = imports / (domestic output - exports + imports), grid-related industries, 2013-2025"
+  subtitle: "Trade codes are product-based (HS -> NAICS); output is establishment-based. ASM ends 2021; Economic Census 2017, 2022; BEA detail to 2025.\nAbove 100% = scope mismatch, not a market share. 335929 trade breaks around 2017 and 2022 (likely HS revisions; see CSV notes)."
+  plot_ids: ["335311", "335313", "335314", "335999", "3353", "3359", "335929", "331110"]
+  series:
+    - {id: "3353", lab: "3353 Electrical equipment", trade: "3353", years: [2013, 2025], asm: "3353", ecn: ["3353"], bea: ["335311", "335312", "335313", "335314"]}
+    - {id: "335311", lab: "335311 Transformers", trade: "335311", years: [2013, 2025], asm: "335311", ecn: ["335311"], bea: ["335311"]}
+    - {id: "335313", lab: "335313 Switchgear", trade: "335313", years: [2013, 2025], asm: "335313", ecn: ["335313"], bea: ["335313"]}
+    - {id: "335314", lab: "335314 Relays & industrial controls", trade: "335314", years: [2013, 2025], asm: "335314", ecn: ["335314"], bea: ["335314"]}
+    - {id: "3359", lab: "3359 Other electrical equipment & components", trade: "3359", years: [2013, 2025], asm: "3359", ecn: ["3359"],
+       bea: ["335911", "335912", "335920", "335930", "335991", "335999"]}
+    - {id: "335999", lab: "335999 All other electrical equipment (incl. converters)", trade: "335999", years: [2013, 2025], asm: "335999", ecn: ["335999"], bea: ["335999"],
+       note: "335999 mixes grid converters with UPS, power supplies and EV chargers"}
+    - {id: "33592", lab: "33592 Communication & energy wire", trade: "33592", years: [2013, 2025], asm: "33592", ecn: ["33592"], bea: ["335920"],
+       note: "imports roughly halve from 2021 to 2022 (12.1 to 5.7 bn USD) with the trade NAICS code unchanged; coincides with HS 2022, likely a concordance break (not verified): compare 2013-2021 and 2022-2025 separately"}
+    - {id: "335929", lab: "335929 Other comm. & energy wire (incl. power cable)", trade: "335929", years: [2013, 2025], asm: "335929", ecn: ["335929"],
+       note: "imports fall from 10.3 to 2.5 bn USD in 2022 and penetration also jumps between 2016 and 2017; both coincide with HS revisions (2017, 2022), likely concordance breaks (not verified)"}
+    - {id: "33593", lab: "33593 Wiring devices", trade: "33593", years: [2013, 2025], asm: "33593", ecn: ["33593"], bea: ["335930"]}
+    - {id: "331110", lab: "331110 Iron & steel mills (incl. electrical steel)", trade: "331110", years: [2013, 2025], asm: "331110", ecn: ["331110"], bea: ["331110"],
+       note: "331110 is all steel mill products; electrical steel is a small part"}
+G2:
+  basket_file: grid_trade_hs6.csv
+  exclude_groups: [ac_generators]      # generators are context only in the basket (generation, not grid)
+  partners: [CHN, MEX, CAN, KOR, JPN, TWN, VNM, DEU, EU27]
+  overlapping: [EU27]
+  group_labels: {electrical_steel: "Electrical steel (GOES and NOES)", transformers_liquid: "Liquid-dielectric transformers (8504.21-23)",
+                 transformers_dry: "Dry-type and small transformers (8504.31-34)", power_electronics: "Static converters and inductors (8504.40, .50)",
+                 transformer_parts: "Parts of transformers and converters (8504.90)", switchgear_hv: "Switchgear and protection >1 kV (8535)",
+                 switchgear_lv: "Fuses and breakers <=1 kV (8536.10-30)", relays: "Relays (8536.41, .49)",
+                 control_boards: "Control and distribution boards (8537)", switchgear_parts: "Parts of switchgear and boards (8538)",
+                 power_semiconductors: "Power semiconductors (8541.10, .29, .30)", winding_wire: "Winding wire (8544.11, .19)",
+                 power_cable_lv: "Insulated conductors <=1 kV (8544.49)", power_cable_mv_hv: "Insulated conductors >1 kV (8544.60)",
+                 insulators: "Insulators and insulating fittings (8546, 8547)", ac_generators: "AC generators (8501.61-64)"}
+  shared_use: {electrical_steel: "NOES lines also feed motors incl. EV motors", transformers_dry: "small transformers in electronics",
+               power_electronics: "EV chargers, UPS and data-centre power supplies, PV inverters",
+               transformer_parts: "converter parts", switchgear_lv: "buildings and data centres", relays: "vehicles and appliances",
+               control_boards: "industrial and data-centre panels", switchgear_parts: "industrial apparatus",
+               power_semiconductors: "EV inverters and consumer electronics", winding_wire: "motors incl. EV motors",
+               power_cable_lv: "building and appliance wire"}
+  partner_colours: {CHN: "#d7301f", MEX: "#1b9e77", CAN: "#e6ab02", KOR: "#7570b3", JPN: "#1b6ca8", TWN: "#e7298a",
+                    VNM: "#66a61e", DEU: "#666666", EU27: "#a6761d", "Other (rest of world)": "#bbbbbb"}
+  title: "Partner shares of US imports of grid-equipment product groups, 2013-2025"
+  subtitle: "Share of US general imports (customs value). EU27 (dashed) contains Germany; lines do not sum to 100%. * = codes shared with non-grid uses."
+G3:
+  countries: [USA, CHN, DEU, JPN, KOR, MEX]
+  basket_prefix: "basket:grid:"
+  basket_regex: "^basket:grid:"
+  country_colours: {USA: "#1b6ca8", CHN: "#d7301f", JPN: "#7570b3", KOR: "#1b9e77", DEU: "#666666", MEX: "#e6ab02"}
+  caveat: "In HS1992 grain-oriented and non-oriented electrical steel share codes (7225.10, 7226.10), so that group is all silicon-electrical steel; shared-use groups as in G2."
+  title_rca: "Revealed comparative advantage in grid-equipment product groups, 1995-2024"
+  title_share: "World export shares in grid-equipment product groups, 1995-2024"
+G4:
+  curated_file: grid_lead_times_prices.csv
+  ppi_base_year: 2019
+  ppi_plot_from: 2010
+  ppi_note: " WPU1174 and PCU335311 nearly coincide."
+  ppi_change_windows: [[2019, 2025], [2021, 2025]]
+  ppi_series:
+    - {id: WPU117409, label: "Power & distribution transformers ex parts (WPU117409)", panel: "a. Transformers"}
+    - {id: PCU335311335311, label: "Transformer manufacturing industry (PCU335311)", panel: "a. Transformers"}
+    - {id: WPU1174, label: "Transformers & power regulators (WPU1174)", panel: "a. Transformers"}
+    - {id: PCU335313335313, label: "Switchgear industry (PCU335313)", panel: "b. Switchgear, relays and cable"}
+    - {id: PCU335314335314, label: "Relay & industrial control industry (PCU335314)", panel: "b. Switchgear, relays and cable"}
+    - {id: PCU335929335929, label: "Other communication & energy wire (PCU335929)", panel: "b. Switchgear, relays and cable"}
+    - {id: WPU101707, label: "Cold-rolled steel sheet & strip (WPU101707; electrical-steel proxy)", panel: "c. Steel inputs"}
+    - {id: PCU331110331110, label: "Iron & steel mills (PCU331110)", panel: "c. Steel inputs"}
+    - {id: PCU335999335999, label: "All other electrical equipment (PCU335999)", panel: "d. Converters and other equipment"}
+  lead_time_panels:
+    - {regex: "steel", panel: "c. Input: grain-oriented electrical steel"}
+    - {regex: "^Distribution", panel: "a. Distribution transformers"}
+    - {regex: "[Ss]witchgear", panel: "d. Switchgear"}
+    - {regex: ".", panel: "b. Power, large power and GSU transformers (and all transformers)"}
+  title_ppi: "US producer prices for transformers, switchgear, cable and steel inputs, 2010-2026"
+  title_lead_times: "Reported lead times for grid equipment in public sources, 2014-2025 (weeks)"
+  subtitle_lead_times: "Each row is one statement from one public source. Not a time series: definitions and samples differ."
+  lead_time_caveat: "Survey averages and stakeholder statements, not official statistics; all refer to US buyers or US supply."
+  title_prices: "Reported price increases for grid equipment vs BLS producer price indexes"
+G5:
+  amne_codes: ["3353", "3359"]
+  amne_indicators: [amne_in.employment, amne_in.value_added, amne_in.sales, amne_in.imports_goods, amne_in.exports_goods]
+  title: "Majority-foreign-owned affiliates' share of industry employment, 3353 and 3359, 2007-2024"
+  subtitle: "As % of industry employment, two denominators. 3359 withheld 2008-2015. All owner countries combined (no country split published). Steps can reflect acquisitions or reclassification of whole affiliates."
+G6:
+  patent_domains: [grid_transformers, grid_switchgear_protection, grid_cables_insulation, grid_power_electronics, smart_grid, electrical_steel]
+  domain_labels: {grid_transformers: "Transformer patents", grid_switchgear_protection: "Switchgear & protection patents",
+                  grid_cables_insulation: "Cable & insulation patents", grid_power_electronics: "Grid power-electronics patents",
+                  smart_grid: "Smart-grid patents", electrical_steel: "Electrical-steel patents"}
+  lp_codes: ["3353", "3359"]
+  pen_codes: ["335311", "335313"]
+  title: "Context lines: productivity, US-located invention and import penetration (grid)"

@@ -1,0 +1,53 @@
+event_id: EVT-USA-GRID-CHN301-2018
+name: "US Section 301 tariffs on Chinese transformers, switchgear, controls, cable and insulators (Lists 1-3, 2018-2019)"
+geo_ids: [USA]
+counterpart_geo_ids: [CHN]
+event_types: [tariff_change, trade_restriction]
+policy_or_market_change: >-
+  The Section 301 actions on China put additional duties on most grid-equipment tariff lines in three lists.
+  List 1 (25 percent from 6 July 2018) covered liquid-dielectric transformers (8504.21.00, 8504.22.00,
+  8504.23.00), larger dry-type transformers (8504.32-8504.34), parts of transformers (several 8504.90 lines),
+  switchgear and protection apparatus over 1,000 V (8535.10-8535.30, 8535.90), most low-voltage switching and relay
+  lines in 8536, control boards (8537.10.60, 8537.10.80, 8537.20), most of their parts (8538), one static-converter line
+  (8504.40.40) and several insulated-conductor lines in 8544
+  including 8544.60 (over 1,000 V). List 2 (25 percent from 23 August 2018) added further 8536, 8537 and 8544
+  lines. List 3 (10 percent from 24 September 2018, raised to 25 percent from May 2019) added small
+  transformers (8504.31), other static converters (8504.40.60, .70, .85, .95), inductors (8504.50), lightning arresters
+  (8535.40.00) and electrical insulators (8546.10, 8546.20, 8546.90). Line lists were read from the Federal
+  Register annexes; exclusions granted later are not tracked here.
+start_date: "2018-07-06"
+end_date: ""
+key_dates:
+  - {date: "2018-07-06", what: "List 1 (Annex A, 83 FR 28710): 25 percent incl. 8504.21-8504.23, 8535, 8536, 8537 lines (Annex A pp. 28713-28718; grid lines on pp. 28716-28717)", source: "Federal Register 2018-13248"}
+  - {date: "2018-08-23", what: "List 2 (83 FR 40823): 25 percent incl. 8536.30.80, 8536.50.70, 8536.70.00, 8537.10.30, 8544.49.10, 8544.49.20, 8544.60.60", source: "Federal Register 2018-17709"}
+  - {date: "2018-09-24", what: "List 3 (83 FR 47974): 10 percent incl. 8504.31, 8504.40.95, 8535.40.00, 8546.10-8546.90 (annex p. 47999 and later)", source: "Federal Register 2018-20610"}
+  - {date: "2019-05-10", what: "List 3 rate raised from 10 to 25 percent (84 FR 20459, published 2019-05-09)", source: "Federal Register 2019-09681"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["335311", "335313", "335314", "335999", "335929", "327110"]}
+affected_products:
+  - {system: HS, version: "HTSUS 2018", description: "8504.21-8504.34 (8504.31 on List 3), 8504.40 (.40 on List 1, others List 3), 8504.90 parts; 8535; 8536; 8537; 8538; 8544.42-8544.60; 8546 (List 3)"}
+affected_firms: ["Chinese transformer, switchgear and inverter exporters", "US importers and utilities buying Chinese equipment"]
+competition_measures:
+  - "Additional duty 25 percent on Chinese liquid-dielectric transformers and switchgear from 6 July 2018; 10 then 25 percent on most static converters and insulators from 24 September 2018 and May 2019 [Federal Register annexes]."
+data_available:
+  - {dataset: "Census trade by HS (grid basket lines, imports by partner)", coverage: "2013-2025", pre_event: "2013-2017", post_event: "2018-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Section 301 product exclusions", coverage: "2018-", pre_event: "n/a", post_event: "yes", source_id_or_url: "USTR / Federal Register", in_module: "no"}
+treatment_groups: ["Grid HS lines on List 1 (July 2018) vs List 3 (September 2018 / May 2019)"]
+comparison_groups: ["The same lines imported from other partners", "Lines added later or excluded"]
+potential_identification:
+  - {strategy: "Product x origin difference-in-differences on Chinese import shares and unit values (as in Amiti-Redding-Weinstein; Fajgelbaum et al.)", why_might_fail: "China's share of US imports of large transformers was already small (check G2); trade diversion via third countries; 8504.40 mixes grid inverters with EV chargers, power supplies and UPS for data centres."}
+confounders: ["Section 232 steel duties on GOES (2018)", "COVID-19", "Transformer demand surge after 2021", "Data-centre and EV demand for 8504.40 and 8536"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Duties shift US sourcing of grid equipment from China to Mexico, Korea and other suppliers rather than to US plants; whether US capacity responded is open."}
+existing_studies:
+  - {citation: "Amiti, M., Redding, S. J. and Weinstein, D. E. (2019). The Impact of the 2018 Tariffs on Prices and Welfare. Journal of Economic Perspectives 33(4): 187-210.", study_id: amiti2019impact}
+  - {citation: "Fajgelbaum, P. D., Goldberg, P. K., Kennedy, P. J. and Khandelwal, A. K. (2020). The Return to Protectionism. Quarterly Journal of Economics 135(1): 1-55.", study_id: fajgelbaum2020return}
+suitability: causal_candidate
+suitability_reason: >-
+  List timing varies across grid HS lines, which suits product-level designs on trade flows; capability effects on
+  US production are not identified by this variation alone.
+sources:
+  - {citation: "USTR (2018). Notice of Action and Request for Public Comment Concerning Proposed Determination of Action Pursuant to Section 301. 83 FR 28710-28756, 20 June 2018 (Annex A).", url: "https://www.govinfo.gov/content/pkg/FR-2018-06-20/pdf/2018-13248.pdf", accessed: "2026-12-22"}
+  - {citation: "USTR (2018). Notice of Action Pursuant to Section 301. 83 FR 40823, 16 August 2018.", url: "https://www.govinfo.gov/content/pkg/FR-2018-08-16/pdf/2018-17709.pdf", accessed: "2026-12-22"}
+  - {citation: "USTR (2018). Notice of Modification of Section 301 Action. 83 FR 47974, 21 September 2018.", url: "https://www.govinfo.gov/content/pkg/FR-2018-09-21/pdf/2018-20610.pdf", accessed: "2026-12-22"}
+  - {citation: "USTR (2019). Notice of Modification of Section 301 Action. 84 FR 20459, 9 May 2019.", url: "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm", accessed: "2026-12-22"}

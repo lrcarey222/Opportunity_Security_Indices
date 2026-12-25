@@ -90,3 +90,21 @@ test_that("MNE values keep suppression distinct from zero and map UBO countries"
   expect_equal(p$unit[1], "thousand persons")
   expect_equal(cs_bea_io_mne_counterpart(c("000", "614", "399")), c(NA, "JPN", "BEA-CTY-399"))
 })
+
+test_that("technology I-O targets: code lists, regexes and unions keep the first technology's order", {
+  codes <- c("336111", "336112", "336211", "336310", "3361MV", "335311", "331110")
+  expect_equal(cs_bea_io_mne_target_codes(codes, pattern = "^336[123][0-9A-Z]{2}$|^3361MV$"), cs_bea_io_mne_mv_codes(codes))
+  expect_equal(cs_bea_io_mne_target_codes(codes, pattern = "^3361[0-9A-Z]{2}$"), cs_bea_io_mne_mv_codes(codes, TRUE))
+  expect_equal(cs_bea_io_mne_target_codes(codes, targets = list("335311", "335999")), c("335311", "335999"))
+  specs <- list(list(summary = "3361MV", detail = c("336111", "335911"),
+                     share_of_sales = list(list(indicator = "a", level = "summary", targets = "3361MV"))),
+                list(summary = "335", detail = c("335311", "335911"),
+                     share_of_sales = list(list(indicator = "b", level = "detail", targets = "335311"),
+                                           list(indicator = "a", level = "summary", targets = "335"))))
+  expect_equal(cs_bea_io_mne_io_targets(specs, "summary"), c("3361MV", "335"))
+  expect_equal(cs_bea_io_mne_io_targets(specs, "detail"), c("336111", "335911", "335311"))
+  sh <- cs_bea_io_mne_share_specs(specs)
+  expect_equal(vapply(sh, function(x) x$indicator, ""), c("a", "b"))
+  expect_equal(sh[[1]]$targets, "3361MV")
+  expect_equal(cs_bea_io_mne_share_specs(list(list(summary = "x"))), list())
+})

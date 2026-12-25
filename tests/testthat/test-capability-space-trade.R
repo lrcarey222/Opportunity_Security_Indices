@@ -126,6 +126,55 @@ test_that("NAICS versions and successor codes", {
   expect_true(all(nchar(s$continuous_parent) == 5))
 })
 
+test_that("each basket technology has rules; grid rules carry activity ids and keep auto unchanged", {
+  expect_setequal(cs_trade_basket_technologies(), c("auto", "grid"))
+  auto <- cs_trade_basket_rules()
+  expect_identical(auto, cs_trade_basket_rules("auto"))
+  expect_false("activity_ids" %in% names(auto))
+  grid <- cs_trade_basket_rules("grid")
+  expect_false(any(duplicated(grid$prefix)))
+  expect_true(all(grid$specificity %in% c("exact", "partial", "ambiguous")))
+  expect_true(all(c("8504", "8535", "8536", "8537", "8538", "8544", "8546", "8547", "7225", "7226", "8541", "8501") %in%
+                    cs_trade_basket_headings(grid)))
+  i <- cs_trade_match_rules(c("853641", "853529", "722511", "854430"), grid$prefix)
+  expect_equal(grid$product_group[i[1]], "relays")
+  expect_equal(grid$activity_ids[i[1]], "GRD-13")
+  expect_equal(grid$product_group[i[2]], "switchgear_hv")
+  expect_equal(grid$specificity[i[3]], "exact")
+  expect_true(is.na(i[4]))                                     # vehicle wiring harnesses stay auto-only
+  expect_error(cs_trade_basket_rules("nope"), "No trade basket rules")
+})
+
+test_that("mapping activities become activity_ids on a technology basket", {
+  acts <- list(list(id = "GRD-05", hs6 = list("850423")), list(id = "GRD-06", hs6 = c("850422", "850423")),
+               list(id = "GRD-02", hs6 = list()))
+  m <- cs_trade_mapping_hs6(acts)
+  expect_equal(nrow(m), 3)
+  expect_equal(nrow(cs_trade_mapping_hs6(list())), 0)
+  codes <- data.frame(hs6 = c("850423", "853641", "722519"), description = c("LPT", "relay", "NOES"),
+                      hs_versions = "HS2022", stringsAsFactors = FALSE)
+  osi <- data.frame(tech = "Electric Grid", sub_sector = "Transformers", hs6 = "850423", excluded = "FALSE", stringsAsFactors = FALSE)
+  eid <- data.frame(hs6 = "722519", sector = "Electrical steel", segment = "NGO", hs1992_join = "722510", hs1992_relationship = "n:1")
+  b <- cs_trade_build_basket(codes, cs_trade_basket_rules("grid"), osi, eid, hs92_codes = c("850423", "853641"), activities = m)
+  expect_equal(b$activity_ids[b$hs6 == "850423"], "GRD-05;GRD-06")
+  expect_equal(b$activity_ids[b$hs6 == "853641"], "GRD-13")    # from the rule
+  expect_true(is.na(b$activity_ids[b$hs6 == "722519"]))
+  expect_equal(b$hs92_code[b$hs6 == "722519"], "722510")
+  expect_equal(names(b)[5:6], c("mapping_quality", "activity_ids"))
+  ba <- cs_trade_build_basket(codes[1, ], cs_trade_basket_rules("auto"), osi, eid, hs92_codes = "850423")
+  expect_false("activity_ids" %in% names(ba))
+})
+
+test_that("basket codes round-trip by technology", {
+  expect_equal(cs_trade_basket_code("materials"), "basket:materials")
+  expect_equal(cs_trade_basket_code("relays", "grid"), "basket:grid:relays")
+  expect_equal(cs_trade_basket_tech(c("basket:materials", "basket:grid:relays", "850423", NA)), c("auto", "grid", NA, NA))
+  l <- data.frame(flow = "imports", variable = "GEN_VAL_YR", code = c("853641", "853649", "850423"), counterpart_geo_id = "WLD",
+                  partner_level = "world", year = "2024", value = c(1, 2, 5), stringsAsFactors = FALSE)
+  g <- cs_trade_group_sum(l, data.frame(hs6 = c("853641", "853649"), product_group = "relays"), "grid")
+  expect_equal(g$code, "basket:grid:relays"); expect_equal(g$value, 3)
+})
+
 test_that("battery-chain rules add separate groups and leave existing basket rows unchanged", {
   rules <- cs_trade_basket_rules()
   i <- cs_trade_match_rules(c("854913", "854912", "283329", "283324", "741011", "903033"), rules$prefix)
@@ -164,6 +213,12 @@ test_that("rows keep the vintage of the raw file they come from", {
   v <- cs_trade_hs_row_vintage(c("283329", "854913", "854913", "283329", "basket:g", "854913"),
                                c("imports", "imports", "exports", "both", "imports", "both"), hv, basket)
   expect_equal(v, c("2026-12-18", "2026-12-21", NA, "2026-12-18", "2026-12-21", "2026-12-21"))
+  # one basket per technology: group codes look up their own basket, single codes need none
+  grid <- data.frame(hs6 = "283329", product_group = "g", stringsAsFactors = FALSE)
+  bs <- list(auto = basket, grid = grid)
+  expect_equal(cs_trade_hs_row_vintage(c("basket:g", "basket:grid:g", "854913"), rep("imports", 3), hv, bs),
+               c("2026-12-21", "2026-12-18", "2026-12-21"))
+  expect_true(is.na(cs_trade_hs_row_vintage("basket:grid:none", "imports", hv, bs)))
   expect_true(is.na(cs_trade_latest_vintage(c(NA, ""))))
   expect_equal(cs_trade_latest_vintage(c("2026-12-18", "2026-12-21")), "2026-12-21")
 })

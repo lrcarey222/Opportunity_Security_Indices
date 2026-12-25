@@ -26,6 +26,8 @@ Spot checks of module observations against independently published figures, made
 | 20 | `iea_critical_minerals` | Lithium refining CHN and total; battery-grade graphite US and total; cobalt mining COD and total (kt, 2025) | 235 of 319; 13.1 of 2,266; 210 of 320 | Read from the workbook by an independent reviewer | pass |
 | 21 | `census_trade_hs` | US imports of HS 850760, 2013 and 2025; sum of partner rows vs the world row for every battery-chain code and year | $1.67bn, $19.73bn; difference 0 | Recomputed from observations; identity | pass |
 | 22 | Battery extension | Observation counts of every pre-existing Census indicator after the industry filter was widened | identical | `qa/coverage.csv` at the previous commit | pass: the extension only adds rows |
+| 23 | Merged build of the grid pilot with outputs J and K (2026-12-23) | Every observation in main's `census_trade_hs`, `census_trade_naics`, `atlas_hs92`, `census_cbp` and `census_ecn`, looked up by id in the rebuilt files | 6.8M observations: none missing; values, statuses and classification versions identical | Main's observation files | pass: the merge only adds rows |
+| 24 | Merged build | Auto CSVs of Outputs A, B, D, F, G, H, I, J (except J3) and K against the ones committed on main; grid CSVs against the pilot branch | identical at relative tolerance 1e-8, apart from the grid capability id CAP-PRO-012 | git history | pass; the changes in C, E and J3 are listed in `DIAGNOSTICS.md` |
 
 ## 2026-12-21: Census country concordance
 
@@ -37,7 +39,7 @@ The auto pilot's diagnostics are unaffected: G1 and G2 use Census world totals, 
 
 ## Structural validation (every build)
 
-`scripts/66_build_capability_space.R` validates each table against `config/capability_space/schema.yml` (types, required fields, vocabularies, foreign keys, primary keys) and checks every observation file for mixed units within an indicator, status/value agreement (a `reported` cell must have a value; a suppressed cell must not), period format, implausible negatives and unregistered indicators. Build of 2026-12-16: 0 errors, 5 warnings (see `COVERAGE_AND_QUALITY.md`).
+`scripts/66_build_capability_space.R` validates each table against `config/capability_space/schema.yml` (types, required fields, vocabularies, foreign keys, primary keys) and checks every observation file for mixed units within an indicator, status/value agreement (a `reported` cell must have a value; a suppressed cell must not), period format, implausible negatives and unregistered indicators. Build of 2026-12-23: 0 errors, 7 warnings (see `COVERAGE_AND_QUALITY.md`).
 
 ## Tests
 

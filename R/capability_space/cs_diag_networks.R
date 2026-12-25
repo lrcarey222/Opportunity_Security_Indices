@@ -153,3 +153,75 @@ cs_diag_networks_top_n <- function(df, by, value, n) {
   sp <- split(df, df[[by]])
   do.call(rbind, lapply(sp, function(d) utils::head(d[order(-d[[value]]), ], n)))
 }
+
+# --- technology specs (config/capability_space/technologies/<tech>/networks.yml) ---------------------------
+
+# "--technology=<id>" from command-line arguments; `default` when absent or empty.
+cs_diag_networks_parse_technology <- function(args, default = "auto") {
+  a <- grep("^--technology=", args, value = TRUE)
+  v <- if (length(a)) sub("^--technology=", "", a[length(a)]) else ""
+  if (nzchar(v)) v else default
+}
+
+# Append a coverage note to a chart caption, wrapped to `width` characters. NULL / empty coverage leaves the
+# caption unchanged.
+cs_diag_networks_caption <- function(caption, coverage = NULL, width = 150) {
+  if (is.null(coverage) || !nzchar(coverage)) return(caption)
+  paste(c(caption, strwrap(coverage, width = width)), collapse = "\n")
+}
+
+# Rename values with a named map (old -> new); unmapped values are kept.
+cs_diag_networks_rename <- function(x, map = NULL) {
+  if (is.null(map) || !length(map)) return(x)
+  map <- unlist(map)
+  hit <- x %in% names(map)
+  x[hit] <- unname(map[x[hit]])
+  x
+}
+
+# Does `code` match one entry of a code spec: a character vector of codes, or a list with `pattern` (regex)?
+cs_diag_networks_code_match <- function(codes, spec) {
+  if (is.list(spec) && !is.null(spec$pattern)) grepl(spec$pattern, codes) else codes %in% unlist(spec)
+}
+
+# Final-demand column labels. `labels`: named list/vector; names starting with "^" are regexes, others exact
+# codes; the first match wins; unmatched codes are returned unchanged.
+cs_diag_networks_fd_label <- function(codes, labels) {
+  out <- rep(NA_character_, length(codes))
+  for (k in names(labels)) {
+    hit <- is.na(out) & (if (startsWith(k, "^")) grepl(k, codes) else codes == k)
+    out[hit] <- labels[[k]]
+  }
+  ifelse(is.na(out), codes, out)
+}
+
+# User group of each I-O use column: the first group in `groups` (named list of code specs, in order) that
+# matches; then final-demand columns (`fd_codes`) get their final-demand label; anything else is `other`.
+cs_diag_networks_user_group <- function(codes, groups, fd_codes, fd_labels, other = "Other industries") {
+  out <- rep(NA_character_, length(codes))
+  for (g in names(groups)) {
+    hit <- is.na(out) & !codes %in% fd_codes & cs_diag_networks_code_match(codes, groups[[g]])
+    out[hit] <- g
+  }
+  fd <- is.na(out) & codes %in% fd_codes
+  out[fd] <- cs_diag_networks_fd_label(codes[fd], fd_labels)
+  ifelse(is.na(out), other, out)
+}
+
+# Sum use-table columns into named channels. `U`: commodity x column matrix; `channels`: named list of column
+# codes; `row`: commodity code(s) (summed). Returns channel, value, share of `total`.
+cs_diag_networks_channel_sums <- function(U, row, channels, total) {
+  row <- intersect(row, rownames(U))
+  v <- vapply(channels, function(cols) sum(U[row, intersect(unlist(cols), colnames(U)), drop = FALSE]), numeric(1))
+  data.frame(channel = names(channels), value = unname(v),
+             share = if (is.na(total) || total == 0) NA_real_ else unname(v) / total, stringsAsFactors = FALSE)
+}
+
+# Domains written to the D1/D2 CSVs: those of `layers` (scope layers; NULL = all layers), restricted to `domains`
+# when that list is given. `scope`: patents_cpc_scope.csv rows; `layer`: layer of each row.
+cs_diag_networks_csv_domains <- function(scope, domains = NULL, layers = NULL, layer = rep(NA_character_, nrow(scope))) {
+  d <- as.character(scope$domain)
+  if (!is.null(layers)) d <- d[layer %in% unlist(layers)]
+  d <- sort(unique(d))
+  if (is.null(domains)) d else intersect(d, unlist(domains))
+}

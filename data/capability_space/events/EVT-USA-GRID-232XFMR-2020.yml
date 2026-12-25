@@ -1,0 +1,47 @@
+event_id: EVT-USA-GRID-232XFMR-2020
+name: "US Section 232 investigation of transformers, cores and laminations (2020; report published 2021, no action under this investigation found)"
+geo_ids: [USA]
+counterpart_geo_ids: []
+event_types: [regulatory_change]
+policy_or_market_change: >-
+  Commerce initiated a Section 232 investigation on 11 May 2020 into laminations for stacked cores, stacked and
+  wound cores for transformers, electrical transformers and transformer regulators, after requests from Members of
+  Congress, a grain-oriented steel producer and transformer makers. The report, completed on 15 October 2020 and
+  published on 18 November 2021, found that laminations, stacked cores and wound cores, and large power
+  transformers, were being imported in such quantities and under such circumstances as to threaten to impair the
+  national security, and that imports of cores had substantially displaced domestic production, threatening the
+  only remaining US GOES producer. No proclamation adjusting imports of cores or transformers was found in the
+  Federal Register search made for this file (2026-12-22); the event is a documented finding, not a tariff. Cores,
+  laminations and some transformers were later covered under the separate steel action, as derivative articles, from 18
+  August 2025 (EVT-USA-GRID-232STL-2025).
+start_date: "2020-05-11"
+end_date: "2020-10-15"
+key_dates:
+  - {date: "2020-05-11", what: "Investigation initiated by Secretary Ross", source: "86 FR 64606 (report text)"}
+  - {date: "2020-05-19", what: "Notice requesting public comments (85 FR 29926)", source: "Federal Register 2020-10715"}
+  - {date: "2020-10-15", what: "Report completed (posted on the BIS website in July 2021)", source: "86 FR 64606 abstract"}
+  - {date: "2021-11-18", what: "Report published in the Federal Register (86 FR 64606-64685)", source: "Federal Register 2021-24958"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["335311", "331110"]}
+affected_products:
+  - {system: HS, version: "HTSUS 2020", description: "8504.90 (laminations and cores), 8504.21-8504.34 (transformers), 7225/7226 silicon-electrical steel (context)"}
+affected_firms: ["Cleveland-Cliffs (formerly AK Steel), the only US GOES producer", "US transformer makers importing cores"]
+competition_measures:
+  - "Finding of threat to national security for laminations, cores and large power transformers [86 FR 64606]; no tariff rate."
+data_available:
+  - {dataset: "Census trade by HS (850490, 850421-850423, 722511/722611 by partner)", coverage: "2013-2025", pre_event: "2013-2019", post_event: "2020-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+treatment_groups: []
+comparison_groups: []
+potential_identification:
+  - {strategy: "None: no policy change under this investigation was found", why_might_fail: "No treatment."}
+confounders: ["Section 232 steel duties (2018)", "COVID-19"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Documents the substitution of imported cores for US-made cores after the 2018 GOES tariff; useful as a source on US core-making capacity, not as an intervention."}
+existing_studies: []
+suitability: neither
+suitability_reason: >-
+  An investigation and finding with no trade action of its own found; kept as a dated marker and as a primary source on the
+  steel-core-transformer chain.
+sources:
+  - {citation: "BIS (2021). Publication of a Report on the Effect of Imports of Transformers and Transformer Components on the National Security. 86 FR 64606-64685, 18 November 2021.", url: "https://www.govinfo.gov/content/pkg/FR-2021-11-18/html/2021-24958.htm", accessed: "2026-12-22"}
+  - {citation: "BIS (2020). Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Laminations for Stacked Cores ... 85 FR 29926-29927, 19 May 2020.", url: "https://www.govinfo.gov/content/pkg/FR-2020-05-19/html/2020-10715.htm", accessed: "2026-12-22"}

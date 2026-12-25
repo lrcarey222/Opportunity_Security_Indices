@@ -3,8 +3,8 @@
 # Purpose: a third technology, heat pumps and HVAC equipment, mapped onto the EXISTING capability registry so the
 # module can measure "option value": how much of this technology's requirements US auto-anchored capabilities
 # already supply. No new capability is defined here. Activity ids use the HPC prefix so they never collide with the
-# auto pilot (ACT-) or the grid power electronics extension (GPE-).
-# Structure copies extension_grid_power_electronics.yml. Field values come from config/capability_space/vocab.yml
+# auto pilot (ACT-) or the grid equipment pilot (GRD-).
+# Structure copies pilot_activities.yml. Field values come from config/capability_space/vocab.yml
 # (requirement_nature, essentiality, ice_ev_relation, mapping_basis, confidence) and are already used in the other
 # mapping files. ice_ev is not_vehicle_specific throughout: none of these requirements is vehicle-specific.
 # Requirements with no adequate existing capability are NOT forced onto one; they are listed under
@@ -17,6 +17,7 @@
 # (air and gas compressors), so 333912 is deliberately absent. osi_technology is [] because the OSI energy
 # HS6 master has no heat-pump technology; the AIB nodes are those of SC-HEAT (config/aib_strategic_compacts.yml)
 # plus the motor, converter and controller nodes the activities draw on.
+technology: heat_pumps
 activities:
 
 - id: HPC-01

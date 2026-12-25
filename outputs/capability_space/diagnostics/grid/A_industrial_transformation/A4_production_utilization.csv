@@ -1,0 +1,331 @@
+indicator_id,label,classification_code,year,value,unit,n_months,complete_year,value_note,source_id,classification_system,classification_version
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1972,83.340075,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1972,89.794475,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1973,87.7864416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1973,97.6573,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1974,84.4055916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1974,91.4822666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1975,73.5116083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1975,70.6810416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1976,78.3677666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1976,78.6935333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1977,82.37505,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1977,85.4390166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1978,84.3839916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1978,87.7139,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1979,83.9311583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1979,88.785325,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1980,78.4431833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1980,81.734175,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1981,76.7182083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1981,78.8702416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1982,70.401,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1982,69.6520333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1983,73.003375,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1983,72.8304083333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1984,79.01695,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1984,82.3593166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1985,77.6817833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1985,79.0474,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1986,78.0061666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1986,80.1499083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1987,80.5179833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1987,82.3154916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1988,83.7392333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1988,87.1642333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1989,83.1210916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1989,86.089225,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1990,81.421675,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1990,83.7486166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1991,78.4694583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1991,78.9430416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1992,79.6681083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1992,82.1275583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1993,80.4901,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1993,86.4295666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1994,82.9047833333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1994,91.532275,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1995,83.21295,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1995,91.0801166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1996,82.1860833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1996,89.71175,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1997,83.0282166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1997,88.2767666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1998,81.487875,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1998,85.829075,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,1999,80.4205416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,1999,83.4596583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2000,79.5693583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2000,86.1622583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2001,73.5541666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2001,77.1813083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2002,72.7783583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2002,73.4364833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2003,73.9112416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2003,74.3929916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2004,76.3844416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2004,77.1938666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2005,78.4713333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2005,81.0289916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2006,78.692525,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2006,83.0878416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2007,79.0671416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2007,87.8093666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2008,74.6317416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2008,85.2052333333334,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2009,65.2480166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2009,68.3177333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2010,70.7535916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2010,73.3233083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2011,73.6468333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2011,78.2335916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2012,74.8877583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2012,79.6001416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2013,75.1409166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2013,79.062925,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2014,76.4399166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2014,80.6958583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2015,76.9048833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2015,78.52845,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2016,76.2082416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2016,77.4038083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2017,76.9835333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2017,77.9224583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2018,78.7003583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2018,77.879775,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2019,77.0873583333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2019,76.6733916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2020,72.74235,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2020,75.2656,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2021,77.3051916666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2021,80.5398666666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2022,77.4159083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2022,79.7613416666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2023,76.899275,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2023,81.2455166666667,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2024,76.67895,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2024,86.6147833333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2025,76.7537333333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2025,85.8810083333333,percent of capacity,12,TRUE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 31-33 Manufacturing,31-33,2026,76.92038,percent of capacity,10,FALSE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.capacity_utilization,Utilization: 335 Electrical equipment & appliances,335,2026,83.49256,percent of capacity,10,FALSE,annual mean of monthly utilization rate,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1972,38.0769833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1972,78.5133,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1972,111.420758333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1972,50.8908666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1973,41.58785,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1973,88.3444416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1973,128.636591666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1973,58.2793,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1974,41.515525,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1974,86.2570916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1974,128.780075,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1974,59.2021666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1975,37.0515583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1975,69.2997833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1975,101.838025,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1975,45.4027916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1976,40.47195,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1976,78.1253583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1976,109.133091666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1976,54.494725,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1977,43.940875,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1977,86.2119666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1977,121.86705,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1977,58.986025,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1978,46.644025,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1978,91.4570416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1978,132.994433333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1978,63.0317666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1979,48.086675,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1979,95.2154916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1979,135.235425,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1979,68.1966916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1980,46.2609833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1980,89.546075,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1980,127.079216666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1980,64.8539666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1981,46.6833916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1981,88.4327416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1981,124.982575,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1981,66.2382666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1982,44.0113666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1982,79.6424666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1982,111.183625,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1982,59.4534583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1983,46.1543583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1983,82.3290166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1983,105.961175,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1983,63.1846333333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1984,50.7739,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1984,92.6692166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1984,119.286241666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1984,72.7835666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1985,51.5480916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1985,91.20825,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1985,115.1449,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1985,72.6906833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1986,52.67315,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1986,92.8987166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1986,115.101116666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1986,74.3936833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1987,55.6628916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1987,94.1180166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1987,113.558908333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1987,77.4007666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1988,58.7817833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1988,98.7563916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1988,123.185175,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1988,80.0395416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1989,59.31355,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1989,97.0725583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1989,122.178841666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1989,76.9468666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1990,59.8364416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1990,94.597125,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1990,119.549075,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1990,75.854275,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1991,58.747875,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1991,89.68325,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1991,112.088641666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1991,72.3968583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1992,61.1103583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1992,95.084725,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1992,117.14085,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1992,77.4395333333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1993,63.3787416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1993,100.979275,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1993,124.356883333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1993,82.5661,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1994,67.3757,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1994,108.322675,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1994,132.4529,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1994,87.242725,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1995,71.0089916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1995,110.961125,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1995,144.122575,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1995,89.5683833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1996,74.76075,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1996,114.305716666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1996,146.79535,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1996,94.56015,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1997,81.0470083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1997,118.555,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1997,150.853708333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1997,100.228783333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1998,86.5087583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1998,122.985233333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1998,149.108625,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1998,106.810591666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,1999,90.9838083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,1999,124.99655,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,1999,145.160608333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,1999,114.670908333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2000,94.904575,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2000,131.224175,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2000,149.074441666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2000,124.418216666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2001,91.7327,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2001,118.264775,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2001,133.436458333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2001,107.812483333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2002,92.351025,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2002,108.922,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2002,122.596616666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2002,93.91275,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2003,93.7898,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2003,106.101216666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2003,117.679458333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2003,90.5571333333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2004,96.87405,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2004,107.99125,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2004,121.069358333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2004,89.178275,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2005,101.091141666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2005,109.8184,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2005,123.9086,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2005,91.84595,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2006,103.906216666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2006,110.526858333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2006,127.970208333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2006,91.8729166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2007,107.266325,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2007,115.182791666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2007,135.684291666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2007,96.8983916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2008,102.443616666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2008,110.585716666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2008,134.37265,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2008,93.8247166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2009,88.442075,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2009,87.0876583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2009,106.430941666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2009,72.2181333333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2010,94.2827333333334,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2010,90.5269583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2010,103.024308333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2010,82.1283666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2011,97.3322083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2011,94.7459166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2011,108.7963,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2011,87.558175,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2012,100.153791666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2012,97.0503083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2012,110.489958333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2012,90.7800583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2013,101.254116666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2013,96.870775,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2013,108.667825,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2013,91.753725,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2014,102.482466666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2014,98.6443666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2014,110.69175,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2014,92.5424416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2015,102.012583333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2015,98.1073083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2015,104.919891666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2015,93.2699166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2016,101.283308333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2016,97.7847083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2016,100.668675,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2016,92.423425,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2017,101.8389,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2017,97.0334166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2017,102.736433333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2017,86.5365083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2018,103.330833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2018,98.1757416666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2018,108.113591666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2018,85.91835,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2019,101.305083333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2019,98.212175,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2019,109.395358333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2019,87.07965,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2020,94.775,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2020,95.46295,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2020,103.570608333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2020,88.2840166666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2021,99.5310833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2021,101.726883333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2021,108.344116666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2021,93.9025666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2022,99.9999916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2022,100.000008333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2022,100,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2022,100,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2023,99.6079333333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2023,99.4262666666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2023,109.120975,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2023,96.9833833333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2024,99.54315,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2024,104.925916666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2024,110.282925,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2024,107.902808333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2025,100.030875,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2025,105.820066666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2025,111.486266666667,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2025,109.270908333333,index 2022=100,12,TRUE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 31-33 Manufacturing,31-33,2026,100.98461,index 2022=100,10,FALSE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 335 Electrical equipment & appliances,335,2026,105.47559,index 2022=100,10,FALSE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3353 Electrical equipment,3353,2026,111.49472,index 2022=100,10,FALSE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017
+frb_g17.ip_index_sa,IP: 3359 Other electrical equipment,3359,2026,111.71206,index 2022=100,10,FALSE,annual mean of monthly SA index,frb_g17_via_fred,NAICS,2017

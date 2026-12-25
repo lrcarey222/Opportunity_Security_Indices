@@ -5,11 +5,14 @@
 #                      and import matrices (1997-2023 xlsx), Supply-Use framework Use/Supply (API, 1997-latest).
 #   bea_io_detail      Detail-level (~400 industries) benchmark-based tables for 2007, 2012, 2017: Make, Use,
 #                      direct and total requirements, import matrix, Supply-Use (SUPPLY-USE.zip).
-#   cs_derived_bea_io  Derived: share of each commodity's output sold to motor-vehicle industries; Rasmussen
-#                      backward / forward linkages; recomputed requirements for QA.
+#   cs_derived_bea_io  Derived: share of each commodity's output sold to each technology's target industries
+#                      (motor vehicles; grid equipment); Rasmussen backward / forward linkages; recomputed
+#                      requirements for QA. Targets: io_targets in config/capability_space/technologies/*/networks.yml.
 #   bea_amne_inward    BEA MNE API, inward: activities of majority-owned U.S. affiliates of foreign MNEs by
 #                      industry and by country of ultimate beneficial owner (UBO), 2007-latest; FDI position.
-# Usage (from the repo root): Rscript scripts/capability_space/fetch_bea_io_mne.R
+# Usage (from the repo root): Rscript scripts/capability_space/fetch_bea_io_mne.R [--skip-mne]
+#   --skip-mne  rebuild the I-O tables and derived indicators only (no MNE requests; bea_amne_inward untouched).
+#   Rebuild from the raw cache: OPSI_CS_VINTAGE=<cached vintage>; OPSI_CS_EXTRACTION_DATE pins extraction_date.
 # Key: BEA_KEY. BEA echoes the UserID inside every JSON response: each raw response is scrubbed of the key
 # right after download (MANIFEST.csv status 'userid_redacted'). Raw responses are never printed.
 
@@ -26,9 +29,12 @@ cfg <- cs_config(cs_find_root(root))
 cs_source_engine(cfg$root)
 source(file.path(cfg$root, "R", "capability_space", "cs_bea_io_mne.R"))
 
+args <- commandArgs(trailingOnly = TRUE)
+skip_mne <- "--skip-mne" %in% args
 vintage <- cs_vintage()
-extraction_date <- format(Sys.Date(), "%Y-%m-%d")
-bea_key <- cs_key(cfg, "bea")
+extraction_date <- Sys.getenv("OPSI_CS_EXTRACTION_DATE", format(Sys.Date(), "%Y-%m-%d"))
+# With --skip-mne every request is normally served from the raw cache, so the key is optional there.
+bea_key <- cs_key(cfg, "bea", required = !skip_mne)
 BEA_API <- "https://apps.bea.gov/api/data"
 XLS <- "https://apps.bea.gov/industry/xls/io-annual/"
 SUM <- "bea_io_summary"; DET <- "bea_io_detail"; DRV <- "cs_derived_bea_io"; MNE <- "bea_amne_inward"
@@ -43,7 +49,7 @@ bea_get <- function(source_id, params, file) {
   p <- cs_download(cfg, source_id, url, file, vintage = vintage)
   if (is.na(p)) return(NULL)
   txt <- readChar(p, file.size(p), useBytes = TRUE)
-  if (grepl(bea_key, txt, fixed = TRUE)) {
+  if (nzchar(bea_key) && grepl(bea_key, txt, fixed = TRUE)) {
     writeChar(gsub(bea_key, "<redacted>", txt, fixed = TRUE), p, eos = NULL, useBytes = TRUE)
     cs_manifest_append(dirname(p), p, cs_redact(url), "userid_redacted")
   }
@@ -226,21 +232,30 @@ for (m in names(tot_rows_d)) {
                         paste0("IOUse_Before_Redefinitions_PRO_Detail row ", tot_rows_d[[m]]))
 }
 
-# --- observations: automotive linkage vectors -------------------------------------------------------------------
+# --- observations: linkage vectors of each technology's target industries ---------------------------------------
 
-S_TARGET <- "3361MV"
-D_TARGETS <- c("336111", "336112", "336120", "336211", "336212", "336213", "336214", "336310", "336320", "336350",
-               "336360", "336370", "336390", "3363A0", "335911")
+# Target industries per technology (auto first, so the auto observations keep their order).
+io_specs <- Filter(Negate(is.null), lapply(names(cfg$technologies %||% list(auto = NULL)),
+                                           function(t) cs_tech_spec(cfg, t, "networks")$io_targets))
+if (!length(io_specs)) stop("no io_targets in config/capability_space/technologies/*/networks.yml")
+S_TARGETS <- cs_bea_io_mne_io_targets(io_specs, "summary")
+D_TARGETS <- cs_bea_io_mne_io_targets(io_specs, "detail")
+SHARE_SPECS <- cs_bea_io_mne_share_specs(io_specs)
+say("I-O targets: summary ", paste(S_TARGETS, collapse = ","), "; detail ", paste(D_TARGETS, collapse = ","),
+    "; share-of-sales ", paste(vapply(SHARE_SPECS, function(x) x$indicator, ""), collapse = ","))
 col_vec <- function(m, target, src, ind, ver, ser) {
   d <- m %>% filter(col_code == target, cs_bea_io_mne_is_core_code(row_code)) %>%
     transmute(code = row_code, year, value, status = flag_status(value, flag))
   mk(d, src, ind, ver, "USD per USD", "ratio", ser,
      note = paste0("Coefficient of row commodity/industry ", "for target ", target))
 }
-obs[[SUM]]$dr  <- col_vec(mats$s_dr, S_TARGET, SUM, "io_sum.direct_req_cxi_3361mv", VER_S, "CxI_DR_1997-2023_Summary col 3361MV")
-obs[[SUM]]$trc <- col_vec(mats$s_tr_cxc, S_TARGET, SUM, "io_sum.total_req_cxc_3361mv", VER_S_API, "InputOutput TableID 59 col 3361MV")
-obs[[SUM]]$tri <- col_vec(mats$s_tr_ixi, S_TARGET, SUM, "io_sum.total_req_ixi_3361mv", VER_S_API, "InputOutput TableID 61 col 3361MV")
-obs[[SUM]]$tdr <- col_vec(mats$s_tdr_cxc, S_TARGET, SUM, "io_sum.total_dom_req_cxc_3361mv", VER_S, "CxC_Domestic_1997-2023_Summary col 3361MV")
+for (t in S_TARGETS) {
+  tl <- tolower(t)
+  obs[[SUM]][[paste0("dr_", t)]]  <- col_vec(mats$s_dr, t, SUM, paste0("io_sum.direct_req_cxi_", tl), VER_S, paste0("CxI_DR_1997-2023_Summary col ", t))
+  obs[[SUM]][[paste0("trc_", t)]] <- col_vec(mats$s_tr_cxc, t, SUM, paste0("io_sum.total_req_cxc_", tl), VER_S_API, paste0("InputOutput TableID 59 col ", t))
+  obs[[SUM]][[paste0("tri_", t)]] <- col_vec(mats$s_tr_ixi, t, SUM, paste0("io_sum.total_req_ixi_", tl), VER_S_API, paste0("InputOutput TableID 61 col ", t))
+  obs[[SUM]][[paste0("tdr_", t)]] <- col_vec(mats$s_tdr_cxc, t, SUM, paste0("io_sum.total_dom_req_cxc_", tl), VER_S, paste0("CxC_Domestic_1997-2023_Summary col ", t))
+}
 for (t in D_TARGETS) {
   tl <- tolower(t)
   obs[[DET]][[paste0("dr_", t)]]  <- col_vec(mats$d_dr, t, DET, paste0("io_det.direct_req_cxi_", tl), VER_D, paste0("CxI_DR_2017_Detail col ", t))
@@ -248,7 +263,8 @@ for (t in D_TARGETS) {
   obs[[DET]][[paste0("tri_", t)]] <- col_vec(mats$d_tr_ixi, t, DET, paste0("io_det.total_req_ixi_", tl), VER_D, paste0("IxI_TR_2017_PRO_DET col ", t))
 }
 
-# Derived: share of each commodity's domestic output sold as intermediate input to motor-vehicle industries.
+# Derived: share of each commodity's domestic output sold as intermediate input to a technology's target
+# industries (motor vehicles: io_drv.share_sales_to_mv_*; grid equipment: io_drv.share_sales_to_grid_detail ...).
 # Use before redefinitions (producers' prices) includes imported inputs, so BEA's import matrix (before
 # redefinitions, same year and level) is subtracted cell by cell to get domestically produced purchases;
 # denominator = total commodity output (column T007). Noncomparable imports ("Other") and scrap/used goods
@@ -267,12 +283,17 @@ share_obs <- function(m, imp, targets_fun, ind, ver, ser) {
   })
   mk(do.call(rbind, out), DRV, ind, ver, "share", "ratio", ser, ev = "derived")
 }
-obs[[DRV]]$sh_s  <- share_obs(mats$s_use_bef, mats$s_imp, function(c) "3361MV", "io_drv.share_sales_to_mv_summary", VER_S,
-                              "derived from IOUse_Before_Redefinitions_PRO_1997-2023_Summary less ImportMatrices_Before_Redefinitions_SUM")
-obs[[DRV]]$sh_d  <- share_obs(mats$d_use_bef, mats$d_imp, function(c) cs_bea_io_mne_mv_codes(c), "io_drv.share_sales_to_mv_detail", VER_D,
-                              "derived from IOUse_Before_Redefinitions_PRO_2017_Detail less ImportMatrices_Before_Redefinitions_DET_2017")
-obs[[DRV]]$sh_da <- share_obs(mats$d_use_bef, mats$d_imp, function(c) cs_bea_io_mne_mv_codes(c, TRUE), "io_drv.share_sales_to_mv_assembly_detail", VER_D,
-                              "derived from IOUse_Before_Redefinitions_PRO_2017_Detail less ImportMatrices_Before_Redefinitions_DET_2017")
+share_inputs <- list(
+  summary = list(m = mats$s_use_bef, imp = mats$s_imp, ver = VER_S,
+                 ser = "derived from IOUse_Before_Redefinitions_PRO_1997-2023_Summary less ImportMatrices_Before_Redefinitions_SUM"),
+  detail = list(m = mats$d_use_bef, imp = mats$d_imp, ver = VER_D,
+                ser = "derived from IOUse_Before_Redefinitions_PRO_2017_Detail less ImportMatrices_Before_Redefinitions_DET_2017"))
+for (sp in SHARE_SPECS) {
+  si <- share_inputs[[sp$level]]
+  if (is.null(si)) stop("io_targets share_of_sales level must be summary or detail: ", sp$indicator)
+  obs[[DRV]][[sp$indicator]] <- share_obs(si$m, si$imp, function(c) cs_bea_io_mne_target_codes(c, sp$targets, sp$target_pattern),
+                                          sp$indicator, si$ver, si$ser)
+}
 
 # Derived: Rasmussen backward / forward linkage indices from the published industry-by-industry total
 # requirements (Leontief inverse), all industries.
@@ -316,66 +337,68 @@ cs_write_table(cfg, qa, "qa", "bea_io_requirements_recompute.csv")
 print(qa, row.names = FALSE)
 
 # --- MNE: activities of U.S. affiliates of foreign MNEs + FDI position ---------------------------------------
+if (!skip_mne) {
 
-series <- c("8" = "employment", "7" = "compensation", "6" = "value_added",
-            "14" = "rd_expenditure", "4" = "sales", "10" = "exports_goods",
-            "12" = "imports_goods", "1" = "total_assets")
-ubo_series <- c("8", "7", "6", "14", "4")
-calls <- list()
-for (s in names(series)) calls[[length(calls) + 1]] <- list(s = s, cl = "Industry", rd = "industry", cd = "series")
-for (s in ubo_series) {
-  calls[[length(calls) + 1]] <- list(s = s, cl = "IndustrybyCountryofUBO", rd = "industry", cd = "country")
-  calls[[length(calls) + 1]] <- list(s = s, cl = "CountryofUBObyIndustry", rd = "country", cd = "industry")
-  calls[[length(calls) + 1]] <- list(s = s, cl = "CountryofUBO", rd = "country", cd = "series")
-}
-mne_long <- list()
-for (k in seq_along(calls)) {
-  cl <- calls[[k]]
-  params <- paste0("method=GetData&DataSetName=MNE&DirectionOfInvestment=inward&Classification=", cl$cl,
-                   "&SeriesID=", cl$s, "&OwnershipLevel=0&NonbankAffiliatesOnly=0&Year=all&Country=all&Industry=all&GetFootnotes=yes")
-  d <- bea_get(MNE, params, paste0("mne_inward_", cl$cl, "_s", cl$s, "_own0.json"))
-  if (is.null(d) || !nrow(d)) { say("MNE: no data for ", cl$cl, " series ", cl$s); next }
-  p <- cs_bea_io_mne_parse_mne(d, cl$rd, cl$cd)
-  p$classification <- cl$cl; p$priority <- k
-  p$source_series_id <- paste0("MNE inward ", cl$cl, " SeriesID=", cl$s, " OwnershipLevel=0 (majority-owned)")
-  mne_long[[length(mne_long) + 1]] <- p
-}
-# FDI position in the United States (historical cost): DI-side classifications, all affiliates.
-fdi <- NULL
-for (cl in list(list(cl = "CountryByIndustry", rd = "country", cd = "industry"), list(cl = "IndustryByCountry", rd = "industry", cd = "country"),
-                list(cl = "Country", rd = "country", cd = "series"), list(cl = "Industry", rd = "industry", cd = "series"))) {
-  d <- bea_get(MNE, paste0("method=GetData&DataSetName=MNE&DirectionOfInvestment=inward&Classification=", cl$cl,
-                           "&SeriesID=22&Year=all&Country=all&Industry=all&GetFootnotes=yes"),
-               paste0("mne_inward_", cl$cl, "_s22.json"))
-  if (is.null(d) || !nrow(d)) { say("FDI position: no data for ", cl$cl); next }
-  p <- cs_bea_io_mne_parse_mne(d, cl$rd, cl$cd)
-  p$classification <- cl$cl; p$priority <- 100 + length(mne_long)
-  p$source_series_id <- paste0("MNE inward ", cl$cl, " SeriesID=22 (direct investment position, historical cost)")
-  mne_long[[length(mne_long) + 1]] <- p
-}
-mne <- do.call(rbind, mne_long)
-cs_write_normalized(cfg, mne, MNE, "mne_inward_long")
-series_all <- c(series, "22" = "fdi_position")
-mne <- mne %>% filter(series_id %in% names(series_all), !is.na(year)) %>%
-  mutate(indicator_id = paste0("amne_in.", series_all[series_id]),
-         counterpart_geo_id = cs_bea_io_mne_counterpart(country_code)) %>%
-  arrange(priority) %>%
-  distinct(indicator_id, industry_code, counterpart_geo_id, year, .keep_all = TRUE)
-say("MNE series names: ", paste(unique(paste(mne$series_id, mne$series_name, sep = "=")), collapse = "; "))
-obs[[MNE]] <- list(cs_make_observations(data.frame(
-  indicator_id = mne$indicator_id, classification_system = "NAICS", classification_version = "BEA ISI codes (NAICS-based)",
-  classification_code = mne$industry_code, counterpart_geo_id = mne$counterpart_geo_id, period = mne$year,
-  value = mne$value, unit = mne$unit, price_basis = ifelse(grepl("persons", mne$unit), "quantity", "nominal"),
-  status = mne$status, source_id = MNE, source_series_id = mne$source_series_id, evidence_type = "observed",
-  quality_flag = mne$quality_flag,
-  quality_note = ifelse(is.na(mne$quality_note), paste0(mne$industry_label, " | UBO: ", mne$country_label),
-                        paste0(mne$quality_note, " | ", mne$industry_label, " | UBO: ", mne$country_label)),
-  stringsAsFactors = FALSE), defaults = list(geo_id = "USA", geo_level = "country", period_type = "annual",
-  vintage = vintage, extraction_date = extraction_date)))
+  series <- c("8" = "employment", "7" = "compensation", "6" = "value_added",
+              "14" = "rd_expenditure", "4" = "sales", "10" = "exports_goods",
+              "12" = "imports_goods", "1" = "total_assets")
+  ubo_series <- c("8", "7", "6", "14", "4")
+  calls <- list()
+  for (s in names(series)) calls[[length(calls) + 1]] <- list(s = s, cl = "Industry", rd = "industry", cd = "series")
+  for (s in ubo_series) {
+    calls[[length(calls) + 1]] <- list(s = s, cl = "IndustrybyCountryofUBO", rd = "industry", cd = "country")
+    calls[[length(calls) + 1]] <- list(s = s, cl = "CountryofUBObyIndustry", rd = "country", cd = "industry")
+    calls[[length(calls) + 1]] <- list(s = s, cl = "CountryofUBO", rd = "country", cd = "series")
+  }
+  mne_long <- list()
+  for (k in seq_along(calls)) {
+    cl <- calls[[k]]
+    params <- paste0("method=GetData&DataSetName=MNE&DirectionOfInvestment=inward&Classification=", cl$cl,
+                     "&SeriesID=", cl$s, "&OwnershipLevel=0&NonbankAffiliatesOnly=0&Year=all&Country=all&Industry=all&GetFootnotes=yes")
+    d <- bea_get(MNE, params, paste0("mne_inward_", cl$cl, "_s", cl$s, "_own0.json"))
+    if (is.null(d) || !nrow(d)) { say("MNE: no data for ", cl$cl, " series ", cl$s); next }
+    p <- cs_bea_io_mne_parse_mne(d, cl$rd, cl$cd)
+    p$classification <- cl$cl; p$priority <- k
+    p$source_series_id <- paste0("MNE inward ", cl$cl, " SeriesID=", cl$s, " OwnershipLevel=0 (majority-owned)")
+    mne_long[[length(mne_long) + 1]] <- p
+  }
+  # FDI position in the United States (historical cost): DI-side classifications, all affiliates.
+  fdi <- NULL
+  for (cl in list(list(cl = "CountryByIndustry", rd = "country", cd = "industry"), list(cl = "IndustryByCountry", rd = "industry", cd = "country"),
+                  list(cl = "Country", rd = "country", cd = "series"), list(cl = "Industry", rd = "industry", cd = "series"))) {
+    d <- bea_get(MNE, paste0("method=GetData&DataSetName=MNE&DirectionOfInvestment=inward&Classification=", cl$cl,
+                             "&SeriesID=22&Year=all&Country=all&Industry=all&GetFootnotes=yes"),
+                 paste0("mne_inward_", cl$cl, "_s22.json"))
+    if (is.null(d) || !nrow(d)) { say("FDI position: no data for ", cl$cl); next }
+    p <- cs_bea_io_mne_parse_mne(d, cl$rd, cl$cd)
+    p$classification <- cl$cl; p$priority <- 100 + length(mne_long)
+    p$source_series_id <- paste0("MNE inward ", cl$cl, " SeriesID=22 (direct investment position, historical cost)")
+    mne_long[[length(mne_long) + 1]] <- p
+  }
+  mne <- do.call(rbind, mne_long)
+  cs_write_normalized(cfg, mne, MNE, "mne_inward_long")
+  series_all <- c(series, "22" = "fdi_position")
+  mne <- mne %>% filter(series_id %in% names(series_all), !is.na(year)) %>%
+    mutate(indicator_id = paste0("amne_in.", series_all[series_id]),
+           counterpart_geo_id = cs_bea_io_mne_counterpart(country_code)) %>%
+    arrange(priority) %>%
+    distinct(indicator_id, industry_code, counterpart_geo_id, year, .keep_all = TRUE)
+  say("MNE series names: ", paste(unique(paste(mne$series_id, mne$series_name, sep = "=")), collapse = "; "))
+  obs[[MNE]] <- list(cs_make_observations(data.frame(
+    indicator_id = mne$indicator_id, classification_system = "NAICS", classification_version = "BEA ISI codes (NAICS-based)",
+    classification_code = mne$industry_code, counterpart_geo_id = mne$counterpart_geo_id, period = mne$year,
+    value = mne$value, unit = mne$unit, price_basis = ifelse(grepl("persons", mne$unit), "quantity", "nominal"),
+    status = mne$status, source_id = MNE, source_series_id = mne$source_series_id, evidence_type = "observed",
+    quality_flag = mne$quality_flag,
+    quality_note = ifelse(is.na(mne$quality_note), paste0(mne$industry_label, " | UBO: ", mne$country_label),
+                          paste0(mne$quality_note, " | ", mne$industry_label, " | UBO: ", mne$country_label)),
+    stringsAsFactors = FALSE), defaults = list(geo_id = "USA", geo_level = "country", period_type = "annual",
+    vintage = vintage, extraction_date = extraction_date)))
+} else say("--skip-mne: MNE requests and bea_amne_inward observations skipped")
 
 # --- write observations ---------------------------------------------------------------------------------------
 
-for (src in c(SUM, DET, DRV, MNE)) {
+for (src in c(SUM, DET, DRV, if (!skip_mne) MNE)) {
   o <- do.call(rbind, Filter(Negate(is.null), obs[[src]]))
   o <- o[!duplicated(o$observation_id), ]
   cs_write_observations(cfg, o, src)

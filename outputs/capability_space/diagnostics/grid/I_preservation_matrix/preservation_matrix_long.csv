@@ -1,0 +1,461 @@
+capability_id,level,dimension,evidence_status,basis,n_links,best_design,effect_signs,link_ids,study_ids,note,derived_status,curated,confidence,name
+CAP-SCI,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-SCI,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Scientific and technological knowledge
+CAP-DES,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Product design and engineering
+CAP-DES,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-DES,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product design and engineering
+CAP-PRO,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-PRO,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Process and production engineering
+CAP-MFG,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-MFG,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing execution
+CAP-EQP,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-EQP,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production technology and equipment
+CAP-SFT,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SFT,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Software and digital systems
+CAP-SYS,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-SYS,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Systems integration
+CAP-SYS,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-SYS,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Systems integration
+CAP-SYS,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-SYS,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Systems integration
+CAP-SYS,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-SYS,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-SYS,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-SYS,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Systems integration
+CAP-TST,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-TST,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Testing, qualification and metrology"
+CAP-SCL,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCL,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial scaling and delivery
+CAP-SCN,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-SCN,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supply-chain and ecosystem coordination
+CAP-ORG,family,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,cross_sector_transferability,unknown,ontology_transferability,0,,,,,,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,dependence_on_domestic_grid,unknown,none,0,,,,,No application domains mapped.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,obsolescence_exposure,unknown,none,0,,,,,Not required by any pilot activity.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-ORG,family,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Commercialization and organizational capability
+CAP-SCI-002,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Generic materials knowledge transfers widely; alloy/qualification specifics (aerospace, nuclear) do not transfer without requalification.",hypothesized,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, nuclear_components, defense, industrial_machinery).",hypothesized,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 5 pilot activities: modernization_increasing;shared).",hypothesized,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-002,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Materials science and engineering (metals, polymers, composites, magnetic materials)"
+CAP-SCI-003,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,"SiC MOSFETs serve EV inverters, PV/storage inverters and industrial drives; EV demand is a large share of SiC demand, so scale dependence on autos is a live hypothesis.",partially_evidenced,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, industrial_machinery, data_center_equipment, rail).",hypothesized,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_increasing).",hypothesized,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-SCI-003,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power semiconductor device physics
+CAP-DES-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Mechanical engineers work across all transport-equipment and machinery industries (occupational overlap observable in OEWS/ACS); domain codes and safety regimes differ.,partially_evidenced,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"7 of 7 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, industrial_machinery, robotics, rail, heavy_equipment, defense).",hypothesized,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 2 pilot activities: shared).,hypothesized,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Mechanical and structural design
+CAP-DES-003,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-003,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,"Inverter and converter design is shared across EV traction, PV/storage inverters and industrial drives; CPC H02M patents are filed by firms in all three.",partially_evidenced,FALSE,,Power electronics design
+CAP-DES-003,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-003,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 7 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, data_center_equipment, industrial_machinery, rail, stationary_storage).",hypothesized,FALSE,,Power electronics design
+CAP-DES-003,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-003,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,newly required by grid modernization (legacy/modernized-grid relations across 1 pilot activities: modernization_new).,hypothesized,FALSE,,Power electronics design
+CAP-DES-003,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-003,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-003,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-003,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power electronics design
+CAP-DES-006,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-DES-006,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,EV battery and power-electronics cooling and data-centre liquid cooling draw on the same thermal design knowledge; heat pumps link to HVAC industry.,hypothesized,FALSE,,Thermal systems design
+CAP-DES-006,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-DES-006,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, data_center_equipment, hvac_heat_pumps, stationary_storage, aerospace).",hypothesized,FALSE,,Thermal systems design
+CAP-DES-006,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-DES-006,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Thermal systems design
+CAP-DES-006,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-DES-006,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-DES-006,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-DES-006,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Thermal systems design
+CAP-PRO-006,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Not automotive-specific; automotive is a demand source for mature-node and power devices.,hypothesized,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 5 mapped application domains are outside grid equipment, power electronics and renewable inverters (semiconductors, automotive, data_center_equipment, defense).",hypothesized,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 1 pilot activities: modernization_increasing).",hypothesized,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-006,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor wafer and device process engineering
+CAP-PRO-007,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Motor and transformer lamination and winding processes are shared with industrial motors and grid magnetics.,partially_evidenced,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 5 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, industrial_machinery, wind, appliances).",hypothesized,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 5 pilot activities: modernization_increasing;shared).",hypothesized,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-007,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electric machine and magnetics manufacturing process engineering
+CAP-PRO-009,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Welding engineers and welders work across metal industries; battery tab/busbar laser welding is a newer manifestation.,partially_evidenced,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"6 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, shipbuilding, rail, energy_equipment, stationary_storage).",hypothesized,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 2 pilot activities: shared).,hypothesized,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-PRO-009,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Joining process engineering (welding, bonding, fastening)"
+CAP-MFG-002,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Assembly routines diffused across industries; transferable in principle but the scale and cadence of auto assembly is unusual.,partially_evidenced,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"6 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, appliances, consumer_electronics, stationary_storage, aerospace, heavy_equipment).",hypothesized,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 1 pilot activities: modernization_increasing).",hypothesized,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-002,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-volume assembly operations and production control
+CAP-MFG-003,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Electrical assembly workforce is shared with electrical-equipment and electronics industries (occupational overlap observable).,partially_evidenced,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, consumer_electronics, data_center_equipment, industrial_machinery).",hypothesized,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 5 pilot activities: shared).,hypothesized,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-003,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Electrical and electromechanical assembly
+CAP-MFG-004,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Auto quality systems (APQP/PPAP) were adopted by other industries; aerospace and medical have their own regimes.,partially_evidenced,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"1 of 1 mapped application domains are outside grid equipment, power electronics and renewable inverters (cross_cutting).",hypothesized,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 2 pilot activities: shared).,hypothesized,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-004,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Manufacturing quality management
+CAP-MFG-005,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Finishing capability is common across durable goods; vehicle paint shops are among the largest single capex items in an assembly plant.,hypothesized,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, appliances, heavy_equipment).",hypothesized,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-MFG-005,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Painting and surface finishing operations
+CAP-EQP-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,"Machine tools are capital goods for all metalworking (Rosenberg 1963); autos have historically been the largest buyer, so auto demand shapes the domestic machine-tool base (hypothesis to test with BEA IO sales shares).",partially_evidenced,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"6 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, industrial_machinery, defense, medical_devices, energy_equipment).",hypothesized,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 3 pilot activities: shared).,hypothesized,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Machine tool design and building
+CAP-EQP-003,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,"Automotive has been the largest industrial-robot user by installations (IFR statistics, to be collected); integrator firms serve many industries.",partially_evidenced,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"7 of 7 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, consumer_electronics, logistics, semiconductors, food_processing, stationary_storage, aerospace).",hypothesized,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-003,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial automation and robotics integration
+CAP-EQP-005,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,cross_sector_transferability,unknown,ontology_transferability,0,,,,,Weak link to automotive except through power-device and electronics supply.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"3 of 3 mapped application domains are outside grid equipment, power electronics and renewable inverters (semiconductors, consumer_electronics, solar).",hypothesized,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-EQP-005,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Semiconductor and electronics process equipment
+CAP-SFT-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Software developers are mobile across industries (occupation is general); safety-certification domains differ (ISO 26262 vs DO-178C).,partially_evidenced,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 6 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, industrial_machinery, robotics, medical_devices).",hypothesized,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 1 pilot activities: modernization_increasing).",hypothesized,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Embedded software and real-time controls
+CAP-SFT-004,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Tools and skills are general; validation data and correlation to physical tests are product-specific.,hypothesized,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 5 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, energy_equipment, industrial_machinery, semiconductors).",hypothesized,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SFT-004,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Engineering simulation and virtual development
+CAP-SYS-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-SYS-001,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Prime-contractor integration in aerospace/defense shares the discipline; volumes and cost pressures differ (Prencipe et al. 2003).,hypothesized,FALSE,,Complex product integration
+CAP-SYS-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-SYS-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"7 of 7 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, shipbuilding, rail, heavy_equipment, energy_equipment, defense).",hypothesized,FALSE,,Complex product integration
+CAP-SYS-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-SYS-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 1 pilot activities: modernization_increasing).",hypothesized,FALSE,,Complex product integration
+CAP-SYS-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-SYS-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-SYS-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-SYS-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Complex product integration
+CAP-TST-002,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Test regimes overlap between EV and grid/storage products.,hypothesized,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 5 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, stationary_storage, semiconductors, consumer_electronics).",hypothesized,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 6 pilot activities: shared).,hypothesized,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-002,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Electrical, electrochemical and power-device testing"
+CAP-TST-004,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Regime-specific (FMVSS vs FAA); proving-ground and lab assets are product-specific, engineering judgement partly transfers.",hypothesized,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, heavy_equipment, medical_devices).",hypothesized,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-TST-004,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,"Product validation, homologation and certification"
+CAP-SCL-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Industrial construction serves all sectors; the 2022-2025 US manufacturing construction boom (Census construction spending) is observable.,partially_evidenced,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"1 of 1 mapped application domains are outside grid equipment, power electronics and renewable inverters (cross_cutting).",hypothesized,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_increasing).",hypothesized,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial facility design and construction
+CAP-SCL-002,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,"Ramp speed is a documented differentiator in battery cells (yield ramp) and autos (launch curves; Levitt, List & Syverson 2013). Whether ramp skill transfers across products is untested here.",partially_evidenced,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"5 of 5 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, stationary_storage, semiconductors, solar, aerospace).",hypothesized,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_increasing;shared).",hypothesized,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-002,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Production launch and ramp-up management
+CAP-SCL-003,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Hypothesis: replication capability is firm-specific and mobile with the firm (relevant to FDI and licensing scenarios).,hypothesized,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (stationary_storage, automotive, semiconductors, solar).",hypothesized,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_increasing).",hypothesized,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCL-003,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Plant replication and capacity scaling
+CAP-SCN-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Supplier development by Japanese transplants raised US supplier performance (Dyer & Nobeoka 2000; Helper & Sako 1995): evidence that the capability diffuses through FDI.,partially_evidenced,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, aerospace, heavy_equipment, consumer_electronics).",hypothesized,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Supplier development and supplier quality engineering
+CAP-SCN-004,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Pisano & Shih's 'industrial commons' hypothesis; agglomeration evidence (Greenstone, Hornbeck & Moretti 2010) shows productivity spillovers to incumbents near large new plants.",hypothesized,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"1 of 1 mapped application domains are outside grid equipment, power electronics and renewable inverters (cross_cutting).",hypothesized,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-SCN-004,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Industrial ecosystem and cluster coordination
+CAP-ORG-001,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-001,capability,cross_sector_transferability,partially_evidenced,ontology_transferability,0,,,,,Development lead time and productivity differences among automakers were documented by Clark & Fujimoto (1991); recent EV entrants compressed development cycles (to be evidenced).,partially_evidenced,FALSE,,Product development programme management
+CAP-ORG-001,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-001,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"1 of 1 mapped application domains are outside grid equipment, power electronics and renewable inverters (cross_cutting).",hypothesized,FALSE,,Product development programme management
+CAP-ORG-001,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-001,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Product development programme management
+CAP-ORG-001,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-001,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-001,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-001,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Product development programme management
+CAP-ORG-002,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,Central to licensing and JV scenarios (e.g. LFP licensing); whether licensees accumulate capability is an open question (Bai et al.; Holmes et al.).,hypothesized,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"1 of 1 mapped application domains are outside grid equipment, power electronics and renewable inverters (cross_cutting).",hypothesized,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-ORG-002,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Technology commercialization and licensing
+CAP-PRO-012,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Used for GOES (transformers), non-oriented steel (motors, incl. EV traction motors) and advanced high-strength steel; whether capability transfers between grades is untested.",hypothesized,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"3 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, industrial_machinery, appliances).",hypothesized,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_increasing;shared).",hypothesized,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-012,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Flat-rolled specialty and electrical steel process engineering
+CAP-PRO-011,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Shared across power cable, building wire, magnet wire and automotive harness wire; HV and submarine cable add insulation know-how (CAP-DES-009).",hypothesized,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"3 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (automotive, energy_equipment, data_center_equipment).",hypothesized,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 3 pilot activities: modernization_increasing;shared).",hypothesized,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-PRO-011,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Wire and cable manufacturing process engineering
+CAP-DES-009,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Shared by transformers, cables, GIS, bushings and HV rotating machines; distinct from vehicle HV systems at 1 kV or below (CAP-SYS-003).",hypothesized,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"3 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (power_generation_engines, rail, energy_equipment).",hypothesized,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 8 pilot activities: modernization_increasing;modernization_new;shared).",hypothesized,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-009,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage insulation and dielectric systems engineering
+CAP-DES-010,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,A defensible alternative is a manifestation of CAP-DES-004 (rotating machines); kept separate because patent groups and design tools differ. Reviewer question.,hypothesized,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"1 of 3 mapped application domains are outside grid equipment, power electronics and renewable inverters (rail).",hypothesized,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,shared between legacy and modernized grid (legacy/modernized-grid relations across 1 pilot activities: shared).,hypothesized,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-010,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Static electromagnetic apparatus (transformer and reactor) design
+CAP-DES-011,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Shared by HV/MV and LV breakers, tap-changer diverters and DC contactors for EV and storage systems.",hypothesized,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"4 of 5 mapped application domains are outside grid equipment, power electronics and renewable inverters (stationary_storage, automotive, rail, industrial_machinery).",hypothesized,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_new;shared).",hypothesized,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-DES-011,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Current interruption and switching apparatus design
+CAP-SYS-004,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Practised by utilities, equipment makers, HVDC and storage integrators and large industrial power users; distinct from converter hardware design (CAP-DES-003).",hypothesized,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"2 of 4 mapped application domains are outside grid equipment, power electronics and renewable inverters (data_center_equipment, stationary_storage).",hypothesized,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 2 pilot activities: modernization_new;shared).",hypothesized,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SYS-004,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Power-system engineering and grid integration
+CAP-SFT-005,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,"Shared across grid, water, pipelines and manufacturing control systems; classification-based observability is weak.",hypothesized,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"2 of 3 mapped application domains are outside grid equipment, power electronics and renewable inverters (industrial_machinery, cross_cutting).",hypothesized,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,newly required by grid modernization (legacy/modernized-grid relations across 1 pilot activities: modernization_new).,hypothesized,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-SFT-005,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,Operational-technology (OT and ICS) cybersecurity
+CAP-TST-005,capability,direct_productivity,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,cross_sector_transferability,hypothesized,ontology_transferability,0,,,,,High-power laboratories are scarce shared assets (industrial commons); observing the capability needs a facility list rather than a classification code.,hypothesized,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,knowledge_spillovers,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,dependence_on_domestic_grid,hypothesized,ontology_applications,0,,,,,"2 of 3 mapped application domains are outside grid equipment, power electronics and renewable inverters (rail, energy_equipment).",hypothesized,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,dependence_on_scale,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,obsolescence_exposure,hypothesized,pilot_mapping_transition,0,,,,,"shared, increasingly important with grid modernization (legacy/modernized-grid relations across 7 pilot activities: modernization_increasing;modernization_new;shared).",hypothesized,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,recoverability,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,competition_benefits,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,competition_risks,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing
+CAP-TST-005,capability,international_partnership_access,unknown,none,0,,,,,No relationship link in the literature registry.,unknown,FALSE,,High-voltage and high-power testing

@@ -7,12 +7,13 @@
 # no new capability is defined. Requirements with no adequate existing capability are NOT forced onto one; they
 # are listed under `unmapped_requirements` with the nearest existing id and why it does not cover them.
 # Scope: cell manufacturing and upstream materials are out of scope here (they are pilot activities ACT-08/ACT-09);
-# this file starts at the purchased cell. Activity ids use the BES prefix so they never collide with ACT/GPE.
+# this file starts at the purchased cell. Activity ids use the BES prefix so they never collide with ACT/GRD.
 # ice_ev is not_vehicle_specific throughout: no requirement below is specific to vehicles.
 # Codes: naics = NAICS 2017 (checked against Census CBP 2022 US file); hs6 = HS 2017/2022 (checked against
 # data/reference/electro_industrial_hs6_dictionary.csv or repo trade outputs). Every code is broader than the
 # activity unless a comment says otherwise; no NAICS or HS6 code isolates stationary storage.
 # Confidence is deliberately conservative.
+technology: stationary_storage
 activities:
 
 - id: BES-01

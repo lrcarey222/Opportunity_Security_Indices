@@ -295,3 +295,109 @@ cs_productivity_naics_prefixes <- function(codes6, n) {
   codes6 <- codes6[grepl("^3[1-3][0-9]{4}$", codes6)]
   sort(unique(substr(codes6, 1, n)))
 }
+
+# --- BLS producer price indexes via FRED (grid pilot) ----------------------------------------------------
+# FRED ids: PCU<industry 6><product> (industry-based PPI; product = industry code again for the industry
+# net-output index, <industry>P for primary products, a 7-character BLS/Census product code for a product
+# line) and WPU<commodity code> (commodity-based PPI). Candidates were probed against fredgraph.csv on
+# 2026-12-21; ids that returned 404 are kept in the list so the probe record (probe_status.csv) shows them.
+# BLS publishes no electrical (grain-oriented / silicon) steel PPI; cold rolled sheet and strip (WPU101707,
+# the product family electrical steel belongs to) is the nearest proxy and is labelled as such.
+cs_productivity_ppi_candidates <- function() {
+  ind <- c("335311", "335313", "335314", "335921", "335929", "335931", "335999", "331110")
+  d <- rbind(
+    data.frame(series_id = paste0("PCU", ind, ind), family = "industry", classification_code = ind,
+               stringsAsFactors = FALSE),
+    data.frame(series_id = c("PCU3353133531", "PCU33533353"), family = "industry", classification_code = c("33531", "3353"),
+               stringsAsFactors = FALSE),
+    data.frame(series_id = paste0("PCU", c("335311", "335313", "335929", "335931", "331110"),
+                                  c("335311", "335313", "335929", "335931", "331110"), "P"),
+               family = "primary_products", classification_code = c("335311", "335313", "335929", "335931", "331110"),
+               stringsAsFactors = FALSE),
+    data.frame(series_id = c("PCU3353113353111", "PCU3353113353112", "PCU3311103311107", "PCU3311103311103"),
+               family = "product_line", classification_code = c("3353111", "3353112", "3311107", "3311103"),
+               stringsAsFactors = FALSE),
+    data.frame(series_id = paste0("WPU", c("117", "1173", "1174", "11740", "117401", "117403", "117409", "11740999",
+                                           "117411", "1175", "1026", "1017", "10170", "101707", "10170710", "1017061")),
+               family = "commodity",
+               classification_code = c("117", "1173", "1174", "11740", "117401", "117403", "117409", "11740999",
+                                       "117411", "1175", "1026", "1017", "10170", "101707", "10170710", "1017061"),
+               stringsAsFactors = FALSE))
+  d$grid_role <- cs_productivity_ppi_grid_role(d$series_id)
+  d
+}
+
+# What each series stands for in the grid pilot (NA for ids kept only as a probe record).
+cs_productivity_ppi_grid_role <- function(series_id) {
+  roles <- c(PCU335311335311 = "transformers (industry)", PCU335311335311P = "transformers (industry)",
+             PCU3353113353111 = "power and distribution transformers", WPU1174 = "transformers and power regulators",
+             WPU117409 = "power and distribution transformers", WPU11740999 = "power and distribution transformers",
+             WPU117411 = "other transformers and transformer parts",
+             PCU335313335313 = "switchgear (industry)", PCU335313335313P = "switchgear (industry)",
+             WPU1175 = "switchgear, switchboard and industrial controls",
+             PCU335314335314 = "relays and industrial controls (industry)",
+             PCU335921335921 = "fiber optic cable (industry)",
+             PCU335929335929 = "other communication and energy wire (industry)",
+             PCU335929335929P = "other communication and energy wire (industry)",
+             WPU1026 = "nonferrous wire and cable",
+             PCU335931335931 = "current-carrying wiring devices (industry)",
+             PCU335931335931P = "current-carrying wiring devices (industry)",
+             PCU335999335999 = "miscellaneous electrical equipment (industry)",
+             PCU3353133531 = "electrical equipment (aggregate)", PCU33533353 = "electrical equipment (aggregate)",
+             WPU117 = "electrical machinery and equipment (aggregate)", WPU1173 = "motors and generators",
+             PCU331110331110 = "steel mills (industry)", PCU331110331110P = "steel mills (industry)",
+             WPU1017 = "steel mill products", PCU3311103311107 = "hot rolled bars, plates and shapes",
+             PCU3311103311103 = "steel ingots and semifinished products",
+             WPU101707 = "electrical steel proxy: cold rolled sheet and strip",
+             WPU10170710 = "electrical steel proxy: cold rolled sheet and strip")
+  unname(roles[as.character(series_id)])
+}
+
+# Indicator id, classification and units for the PPI families.
+cs_productivity_ppi_meta <- function(cand) {
+  fam <- c(industry = "bls_ppi.industry_index", primary_products = "bls_ppi.industry_primary_products_index",
+           product_line = "bls_ppi.product_line_index", commodity = "bls_ppi.commodity_index")
+  sys <- c(industry = "NAICS", primary_products = "NAICS", product_line = "CEN_PROD", commodity = "NONE")
+  ver <- c(industry = "2017", primary_products = "2017", product_line = "BLS PPI product code (NAICS 2017 basis)",
+           commodity = "BLS PPI commodity code")
+  data.frame(series_id = cand$series_id, indicator_id = unname(fam[cand$family]),
+             classification_system = unname(sys[cand$family]), classification_version = unname(ver[cand$family]),
+             classification_code = cand$classification_code, unit = "index (base period per series; see quality_note)",
+             price_basis = "index", grid_role = cand$grid_role, stringsAsFactors = FALSE)
+}
+
+# PPI observations (monthly, not seasonally adjusted). `meta` = cs_productivity_ppi_meta() rows for the kept
+# series plus title / units from the FRED series page. FRED writes '.' (or an empty cell) for months BLS did
+# not publish; those rows are status 'missing' (NA value), never 0.
+cs_productivity_ppi_obs <- function(long, meta, vintage, extraction_date, source_id = "bls_ppi_via_fred") {
+  m <- meta
+  m$period_type <- "monthly"
+  m$quality_note <- paste0("FRED title: ", m$title, " | units: ", m$units,
+                           ifelse(is.na(m$grid_role), "", paste0(" | grid role: ", m$grid_role)))
+  x <- merge(long, m, by = "series_id", all.x = FALSE)
+  if (!nrow(x)) return(cs_make_observations(data.frame(indicator_id = character(), geo_id = character(),
+                                                       period = character(), value = numeric(), unit = character())))
+  cs_make_observations(data.frame(
+    indicator_id = x$indicator_id, geo_id = "USA", geo_level = "country",
+    classification_system = x$classification_system, classification_version = x$classification_version,
+    classification_code = x$classification_code, period = cs_productivity_period(x$date, x$period_type),
+    period_type = "monthly", value = x$value, unit = x$unit, price_basis = x$price_basis,
+    status = ifelse(is.na(x$value), "missing", NA_character_), source_series_id = x$series_id,
+    quality_flag = ifelse(is.na(x$value), "unknown", "good"),
+    quality_note = ifelse(is.na(x$value), paste0(x$quality_note, " | FRED value '", x$value_raw, "' (not published)"),
+                          x$quality_note), stringsAsFactors = FALSE),
+    defaults = list(source_id = source_id, vintage = vintage, extraction_date = extraction_date,
+                    evidence_type = "observed"))
+}
+
+# Annual mean of a monthly index (calendar years with all 12 months reported only).
+cs_productivity_ppi_annual_mean <- function(obs) {
+  r <- obs[obs$status == "reported" & obs$period_type == "monthly", , drop = FALSE]
+  if (!nrow(r)) return(data.frame(source_series_id = character(), year = character(), value = numeric(), n = integer()))
+  r$year <- substr(r$period, 1, 4)
+  a <- stats::aggregate(value ~ source_series_id + year, data = r, FUN = mean)
+  n <- stats::aggregate(value ~ source_series_id + year, data = r, FUN = length)
+  names(n)[3] <- "n"
+  a <- merge(a, n, by = c("source_series_id", "year"))
+  a[a$n == 12, , drop = FALSE]
+}

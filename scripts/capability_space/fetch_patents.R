@@ -124,10 +124,19 @@ stream_tsv <- function(zipfile, select, fun, chunk = 5e6) {
 }
 
 scope_all <- data.table::fread(file.path(conc_dir, "patents_cpc_scope.csv"), na.strings = "")
-# Core scopes: longest-prefix partition (one scope per CPC row). Battery supply-chain stage overlay
-# (scope_set battery_stage, BSC-S1..S8): matched separately, scopes may overlap, never alters core results.
-scope <- cs_patents_scope_set(scope_all, "core")
+# Core scopes: longest-prefix partition per layer. Battery supply-chain stage overlay (scope_set battery_stage,
+# BSC-S1..S8): matched separately, scopes may overlap, never alters core results and never enters a layer.
+scope <- data.table::copy(cs_patents_scope_set(scope_all, "core"))
 bsc <- cs_patents_scope_set(scope_all, "battery_stage")
+# Scope layers of the core set (auto rows; GRD- rows = grid pilot): longest-prefix matching runs within each layer, so a CPC
+# row can carry one scope id per layer and overlapping rows across layers never steal codes from each other.
+scope[, layer := cs_patents_scope_layer(scope_id)]
+scope_issues <- cs_patents_scope_check(scope, scope$layer)
+if (nrow(scope_issues)) stop("patents_cpc_scope.csv: ", paste(scope_issues$check, scope_issues$detail, collapse = "; "))
+# Scope sets for the patent-level tables, from the technology specs (networks.yml D$patent_scope). Tables without a
+# suffix hold the auto layer only; <table><suffix> holds a wider set (e.g. _auto_grid for the grid pilot).
+scope_sets <- cs_patents_scope_sets(lapply(names(cfg$technologies), function(t) cs_tech_spec(cfg, t, "networks")$D$patent_scope),
+                                    unique(scope$layer))
 iso <- data.table::fread(file.path(conc_dir, "patents_iso2_iso3.csv"), na.strings = "", keepLeadingZeros = TRUE)
 firms <- data.table::fread(file.path(conc_dir, "patents_firm_groups.csv"), na.strings = "")
 
@@ -170,12 +179,11 @@ stream_tsv(zip_path("g_cpc_current.tsv.zip"), c("patent_id", "cpc_sequence", "cp
     m <- cs_patents_scope_match_all(d$cpc_group[cb], bsc)
     if (nrow(m)) bsc_l[[length(bsc_l) + 1]] <<- unique(data.table::data.table(patent_id = pid[cb][m$row], scope_id = m$scope_id))
   }
-  cand <- substr(d$cpc_group, 1, 3) %in% scope_first3
-  sid <- rep(NA_character_, nrow(d))
-  sid[cand] <- cs_patents_scope_match(d$cpc_group[cand], scope)
-  hit <- !is.na(sid)
+  cand <- which(substr(d$cpc_group, 1, 3) %in% scope_first3)
+  m <- cs_patents_scope_match_layered(d$cpc_group[cand], scope, scope$layer)
+  hit <- cand[m$row]
   scope_l[[length(scope_l) + 1]] <<- data.table::data.table(patent_id = pid[hit], cpc_group = d$cpc_group[hit],
-    scope_id = sid[hit], cpc_type = d$cpc_type[hit], cpc_sequence = as.integer(d$cpc_sequence[hit]))
+    scope_id = m$scope_id, cpc_type = d$cpc_type[hit], cpc_sequence = as.integer(d$cpc_sequence[hit]))
 })
 if (!scopes_only) {
   sub_all <- unique(data.table::rbindlist(sub_l))
@@ -186,11 +194,14 @@ bsc_hits <- unique(data.table::rbindlist(bsc_l))
 if (nrow(bsc_hits)) bsc_hits <- bsc_hits[patent_id %in% pat$patent_id]
 rm(bsc_l)
 sc <- data.table::rbindlist(scope_l)[patent_id %in% pat$patent_id]; rm(scope_l); invisible(gc())
-sc <- merge(sc, scope[, .(scope_id, domain, innovation_type_hint, vehicle_specific)], by = "scope_id")
-in_scope <- sort(unique(sc$patent_id))
+sc <- merge(sc, scope[, .(scope_id, domain, innovation_type_hint, vehicle_specific, layer)], by = "scope_id")
+in_scope <- sort(unique(sc$patent_id))   # any layer
+set_rows <- function(st) sc[layer %in% st$layers]
+set_ids <- lapply(scope_sets, function(st) sort(unique(set_rows(st)$patent_id)))
 say(if (!scopes_only) paste0("CPC subclass pairs: ", nrow(sub_all), "; ") else "", "in-scope CPC rows ", nrow(sc), " on ",
-    length(in_scope), " patents; battery-stage overlay patent x scope pairs ", nrow(bsc_hits), " on ",
-    data.table::uniqueN(bsc_hits$patent_id), " patents")
+    length(in_scope), " patents; by scope set: ",
+    paste0(vapply(scope_sets, function(st) paste(st$layers, collapse = "+"), ""), " ", lengths(set_ids), collapse = ", "),
+    "; battery-stage overlay patent x scope pairs ", nrow(bsc_hits), " on ", data.table::uniqueN(bsc_hits$patent_id), " patents")
 
 # 3. Inventor countries ----------------------------------------------------------------------------------
 loc <- local({
@@ -277,12 +288,15 @@ cs_write_normalized(cfg, merge(cnt_scope_g, scope[, .(code = scope_id, cpc_prefi
 cs_write_normalized(cfg, cnt_dom_g, SOURCE_ID, "counts_domain_grant_year")
 cs_write_normalized(cfg, cnt_dom_f, SOURCE_ID, "counts_domain_filing_year")
 
-# 5. Co-classification over in-scope patents (all their subclasses), by 5-year grant period -----------
-sub_scope <- sub_all[patent_id %in% in_scope]
-per <- pat[patent_id %in% in_scope, .(patent_id, period = cs_patents_period5(grant_year))]
-cooc <- cs_patents_cooccurrence(sub_scope, per)
-cs_write_normalized(cfg, cooc, SOURCE_ID, "cooccurrence_subclass_period5_in_scope")
-say("co-classification pairs: ", nrow(cooc))
+# 5. Co-classification over the patents of each scope set (all their subclasses), by 5-year grant period -----
+for (i in seq_along(scope_sets)) {
+  ids <- set_ids[[i]]
+  cooc <- cs_patents_cooccurrence(sub_all[patent_id %in% ids],
+                                  pat[patent_id %in% ids, .(patent_id, period = cs_patents_period5(grant_year))])
+  cs_write_normalized(cfg, cooc, SOURCE_ID, paste0("cooccurrence_subclass_period5_in_scope", scope_sets[[i]]$suffix))
+  say("co-classification pairs", scope_sets[[i]]$suffix, ": ", nrow(cooc))
+  rm(cooc); invisible(gc())
+}
 
 # 6. Assignees of in-scope patents ------------------------------------------------------------------------
 asg <- list()
@@ -303,47 +317,63 @@ asg[, assignee_name := data.table::fifelse(!is.na(disambig_assignee_organization
       trimws(paste(disambig_assignee_individual_name_first, disambig_assignee_individual_name_last)))]
 asg[, firm_group := cs_patents_firm_group(disambig_assignee_organization, firms)]
 asg[, assignee_sequence := as.integer(assignee_sequence)]
-first_asg <- unique(asg[order(patent_id, assignee_sequence)], by = "patent_id")[,
-  .(patent_id, assignee_id, assignee_name, assignee_type_label, assignee_country, firm_group)]
+asg_all <- asg
 
-# Patent-level in-scope table
-pl <- sc[, .(scope_ids = paste(sort(unique(scope_id)), collapse = ";"),
-             domains = paste(sort(unique(domain)), collapse = ";"),
-             innovation_type_hints = paste(sort(unique(innovation_type_hint)), collapse = ";"),
-             scope_cpc_groups = paste(sort(unique(cpc_group)), collapse = ";"),
-             scope_inventional = any(cpc_type == "inventional"),
-             scope_first_listed = any(cpc_sequence == 0L)), by = patent_id]
-pl <- merge(pl, pat, by = "patent_id")
-pl <- merge(pl, sub_scope[, .(cpc_subclasses = paste(sort(unique(code)), collapse = ";")), by = patent_id], by = "patent_id", all.x = TRUE)
-pl <- merge(pl, inv_summary, by = "patent_id", all.x = TRUE)
-pl <- merge(pl, first_asg, by = "patent_id", all.x = TRUE)
-pl[, n_assignees := asg[, .N, by = patent_id][match(pl$patent_id, patent_id), N]]
-pl[, innovation_type_hint_basis := "inferred"]
-cs_write_normalized(cfg, pl, SOURCE_ID, "patents_in_scope")
-say("patent-level in-scope table: ", nrow(pl))
+# Tables per scope set. Only the set's own scope rows, patents and assignee rows are used, so a set's tables
+# (including modal assignee countries) do not move when another layer is added.
+for (i in seq_along(scope_sets)) {
+  sx <- scope_sets[[i]]$suffix; ids <- set_ids[[i]]
+  scs <- set_rows(scope_sets[[i]])
+  asg <- asg_all[patent_id %in% ids]
+  first_asg <- unique(asg[order(patent_id, assignee_sequence)], by = "patent_id")[,
+    .(patent_id, assignee_id, assignee_name, assignee_type_label, assignee_country, firm_group)]
 
-# Top assignees in vehicle CPCs (vehicle_specific == yes or battery domain), whole counts by grant year
-veh_pat <- unique(sc[vehicle_specific == "yes" | domain == "battery", .(patent_id, domain)])
-# Firm-level country = the assignee's modal location (per-patent locations carry geocoding errors).
-asg[, assignee_country_modal := cs_patents_modal_country(assignee_id, assignee_country)]
-va <- merge(unique(asg[, .(patent_id, assignee_id, assignee_name, assignee_type_label, assignee_country = assignee_country_modal, firm_group)]),
-            veh_pat, by = "patent_id", allow.cartesian = TRUE)
-va <- merge(va, pat[, .(patent_id, grant_year)], by = "patent_id")
-top <- unique(va[, .(patent_id, assignee_id)])[, .N, by = assignee_id][order(-N)][1:min(.N, 60)]
-top_by_year <- va[assignee_id %in% top$assignee_id, .(n_patents = data.table::uniqueN(patent_id)),
-                  by = .(assignee_id, assignee_name, assignee_type_label, assignee_country, firm_group, domain, grant_year)]
-top_by_year <- merge(top_by_year, top[, .(assignee_id, total_vehicle_battery_patents = N)], by = "assignee_id")
-cs_write_normalized(cfg, top_by_year[order(-total_vehicle_battery_patents, domain, grant_year)], SOURCE_ID,
-                    "top_assignees_vehicle_battery_by_year")
-fg_all <- merge(unique(asg[!is.na(firm_group), .(patent_id, firm_group)]), unique(sc[, .(patent_id, domain)]), by = "patent_id",
-                allow.cartesian = TRUE)
-fg_all <- merge(fg_all, pat[, .(patent_id, grant_year)], by = "patent_id")
-fg_year <- fg_all[, .(n_patents = data.table::uniqueN(patent_id)), by = .(firm_group, domain, grant_year)]
-fg_year <- rbind(fg_year, fg_all[, .(domain = "ALL_IN_SCOPE", n_patents = data.table::uniqueN(patent_id)), by = .(firm_group, grant_year)])
-cs_write_normalized(cfg, fg_year[order(firm_group, domain, grant_year)], SOURCE_ID, "firm_groups_by_domain_year")
-fg_names <- asg[!is.na(firm_group), .(n_patents = data.table::uniqueN(patent_id)), by = .(firm_group, assignee_name, assignee_country)]
-cs_write_normalized(cfg, fg_names[order(firm_group, -n_patents)], SOURCE_ID, "firm_groups_matched_names")
-rm(asg, va, fg_all); invisible(gc())
+  # Patent-level in-scope table
+  pl <- scs[, .(scope_ids = paste(sort(unique(scope_id)), collapse = ";"),
+                domains = paste(sort(unique(domain)), collapse = ";"),
+                scope_layers = paste(sort(unique(layer)), collapse = ";"),
+                innovation_type_hints = paste(sort(unique(innovation_type_hint)), collapse = ";"),
+                scope_cpc_groups = paste(sort(unique(cpc_group)), collapse = ";"),
+                scope_inventional = any(cpc_type == "inventional"),
+                scope_first_listed = any(cpc_sequence == 0L)), by = patent_id]
+  pl <- merge(pl, pat, by = "patent_id")
+  pl <- merge(pl, sub_all[patent_id %in% ids, .(cpc_subclasses = paste(sort(unique(code)), collapse = ";")), by = patent_id],
+              by = "patent_id", all.x = TRUE)
+  pl <- merge(pl, inv_summary, by = "patent_id", all.x = TRUE)
+  pl <- merge(pl, first_asg, by = "patent_id", all.x = TRUE)
+  pl[, n_assignees := asg[, .N, by = patent_id][match(pl$patent_id, patent_id), N]]
+  pl[, innovation_type_hint_basis := "inferred"]
+  cs_write_normalized(cfg, pl, SOURCE_ID, paste0("patents_in_scope", sx))
+  say("patent-level in-scope table", sx, ": ", nrow(pl))
+  rm(pl, first_asg); invisible(gc())
+
+  # Firm-level country = the assignee's modal location (per-patent locations carry geocoding errors).
+  asg[, assignee_country_modal := cs_patents_modal_country(assignee_id, assignee_country)]
+  if (!nzchar(sx)) {
+    # Top assignees in vehicle CPCs (vehicle_specific == yes or battery domain), whole counts by grant year
+    veh_pat <- unique(scs[vehicle_specific == "yes" | domain == "battery", .(patent_id, domain)])
+    va <- merge(unique(asg[, .(patent_id, assignee_id, assignee_name, assignee_type_label, assignee_country = assignee_country_modal, firm_group)]),
+                veh_pat, by = "patent_id", allow.cartesian = TRUE)
+    va <- merge(va, pat[, .(patent_id, grant_year)], by = "patent_id")
+    top <- unique(va[, .(patent_id, assignee_id)])[, .N, by = assignee_id][order(-N)][1:min(.N, 60)]
+    top_by_year <- va[assignee_id %in% top$assignee_id, .(n_patents = data.table::uniqueN(patent_id)),
+                      by = .(assignee_id, assignee_name, assignee_type_label, assignee_country, firm_group, domain, grant_year)]
+    top_by_year <- merge(top_by_year, top[, .(assignee_id, total_vehicle_battery_patents = N)], by = "assignee_id")
+    cs_write_normalized(cfg, top_by_year[order(-total_vehicle_battery_patents, domain, grant_year)], SOURCE_ID,
+                        "top_assignees_vehicle_battery_by_year")
+    rm(va)
+  }
+  fg_all <- merge(unique(asg[!is.na(firm_group), .(patent_id, firm_group)]), unique(scs[, .(patent_id, domain)]), by = "patent_id",
+                  allow.cartesian = TRUE)
+  fg_all <- merge(fg_all, pat[, .(patent_id, grant_year)], by = "patent_id")
+  fg_year <- fg_all[, .(n_patents = data.table::uniqueN(patent_id)), by = .(firm_group, domain, grant_year)]
+  fg_year <- rbind(fg_year, fg_all[, .(domain = "ALL_IN_SCOPE", n_patents = data.table::uniqueN(patent_id)), by = .(firm_group, grant_year)])
+  cs_write_normalized(cfg, fg_year[order(firm_group, domain, grant_year)], SOURCE_ID, paste0("firm_groups_by_domain_year", sx))
+  fg_names <- asg[!is.na(firm_group), .(n_patents = data.table::uniqueN(patent_id)), by = .(firm_group, assignee_name, assignee_country)]
+  cs_write_normalized(cfg, fg_names[order(firm_group, -n_patents)], SOURCE_ID, paste0("firm_groups_matched_names", sx))
+  rm(asg, scs, fg_all); invisible(gc())
+}
+rm(asg_all); invisible(gc())
 say("assignee tables written")
 
 # 7. Citations made by in-scope patents -> subclass x subclass flows --------------------------------------
@@ -358,21 +388,26 @@ if (!skip_citations) {
   cit <- data.table::rbindlist(cit)
   say("citations made by in-scope patents: ", nrow(cit), " (cited id non-utility: ", sum(!cit$cited_raw_numeric), ")")
   cit <- cit[!is.na(cited)]
-  citing_codes <- unique(sc[, .(patent_id, code = cs_patents_subclass(cpc_group))])
   cited_codes <- sub_all[patent_id %in% unique(cit$cited)]
   cit[, cited_raw_numeric := NULL]
   cit[, period := cs_patents_period5(pat$grant_year[match(citing, pat$patent_id)])]
-  # Process in blocks of citing patents to bound the size of the code x code expansion.
-  blocks <- split(unique(cit$citing), cut(seq_along(unique(cit$citing)), 25, labels = FALSE))
-  flows_p <- data.table::rbindlist(lapply(blocks, function(b) {
-    cs_patents_citation_flows(cit[citing %in% b], citing_codes[patent_id %in% b], cited_codes, by = "period")
-  }))
-  flows_p <- flows_p[, .(whole = sum(whole), frac = sum(frac)), by = .(period, code_citing, code_cited)]
-  flows_all <- flows_p[, .(period = "all", whole = sum(whole), frac = sum(frac)), by = .(code_citing, code_cited)]
-  flows <- rbind(flows_all, flows_p[!is.na(period)], use.names = TRUE)
-  flows[, cited_in_scope_subclass := code_cited %in% citing_codes$code]
-  cs_write_normalized(cfg, flows, SOURCE_ID, "citation_flows_subclass_in_scope")
-  say("citation flow rows: ", nrow(flows))
+  for (i in seq_along(scope_sets)) {
+    sx <- scope_sets[[i]]$suffix
+    citing_codes <- unique(set_rows(scope_sets[[i]])[, .(patent_id, code = cs_patents_subclass(cpc_group))])
+    citing_ids <- unique(cit$citing); citing_ids <- citing_ids[citing_ids %in% set_ids[[i]]]
+    # Process in blocks of citing patents to bound the size of the code x code expansion.
+    blocks <- split(citing_ids, cut(seq_along(citing_ids), 25, labels = FALSE))
+    flows_p <- data.table::rbindlist(lapply(blocks, function(b) {
+      cs_patents_citation_flows(cit[citing %in% b], citing_codes[patent_id %in% b], cited_codes, by = "period")
+    }))
+    flows_p <- flows_p[, .(whole = sum(whole), frac = sum(frac)), by = .(period, code_citing, code_cited)]
+    flows_all <- flows_p[, .(period = "all", whole = sum(whole), frac = sum(frac)), by = .(code_citing, code_cited)]
+    flows <- rbind(flows_all, flows_p[!is.na(period)], use.names = TRUE)
+    flows[, cited_in_scope_subclass := code_cited %in% citing_codes$code]
+    cs_write_normalized(cfg, flows, SOURCE_ID, paste0("citation_flows_subclass_in_scope", sx))
+    say("citation flow rows", sx, ": ", nrow(flows))
+    rm(flows, flows_p, flows_all, blocks, citing_codes); invisible(gc())
+  }
   rm(cit); invisible(gc())
 }
 
@@ -420,4 +455,8 @@ sc23 <- cnt_total_g[year == 2023, sum(frac)]
 h01m23 <- cnt_sub_g[year == 2023 & code == "H01M", sum(frac)]
 say("spot: utility grants 2023 = ", round(sc23), "; with CPC H01M 2023 = ", round(h01m23),
     "; US-inventor fractional 2023 = ", round(cnt_total_g[year == 2023 & country == "USA", frac]))
+h02b <- cnt_sub_g[code == "H02B" & year %between% c(2015L, 2024L)]
+grd_b <- cnt_scope_g[code == "GRD-H02B" & year %between% c(2015L, 2024L)]
+say("spot (grid): H02B 2015-2024 frac world/US = ", round(sum(h02b$frac)), "/", round(sum(h02b[country == "USA", frac])),
+    "; GRD-H02B = ", round(sum(grd_b$frac)), "/", round(sum(grd_b[country == "USA", frac])))
 say("done")

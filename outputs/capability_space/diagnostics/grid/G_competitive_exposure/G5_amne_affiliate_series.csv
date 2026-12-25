@@ -1,0 +1,181 @@
+indicator_id,classification_code,industry,year,value,unit,status,source_id
+amne_in.employment,3353,3353 Electrical equipment,2007,30.4,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2008,30.2,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2009,24.2,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2010,27.3,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2011,35.5,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2012,67,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2013,78.1,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2014,76.6,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2015,76.4,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2016,75.6,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2017,71.8,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2018,74.3,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2019,71.9,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2020,74.3,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2021,72.3,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2022,68.4,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2023,71.9,thousand persons,reported,bea_amne_inward
+amne_in.employment,3353,3353 Electrical equipment,2024,75.2,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2007,14.1,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2008,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2009,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2010,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2011,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2012,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2013,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2014,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2015,,thousand persons,withheld_disclosure,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2016,18.2,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2017,26,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2018,31.6,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2019,31.1,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2020,31.6,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2021,32.2,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2022,35.1,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2023,30.2,thousand persons,reported,bea_amne_inward
+amne_in.employment,3359,3359 Other electrical equipment,2024,32,thousand persons,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2007,1266,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2008,1841,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2009,1450,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2010,1447,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2011,3009,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2012,4215,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2013,4749,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2014,3735,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2015,3645,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2016,3130,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2017,3564,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2018,3541,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2019,3951,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2020,3747,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2021,4146,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2022,4032,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2023,4440,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3353,3353 Electrical equipment,2024,4894,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2007,700,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2008,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2009,799,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2010,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2011,1824,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2012,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2013,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2014,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2015,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2016,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2017,1599,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2018,2223,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2019,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2020,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2021,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2022,1891,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2023,1879,USD millions,reported,bea_amne_inward
+amne_in.exports_goods,3359,3359 Other electrical equipment,2024,1922,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2007,2411,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2008,2400,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2009,1939,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2010,1736,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2011,2488,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2012,3284,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2013,3685,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2014,4199,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2015,4106,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2016,1731,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2017,1829,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2018,2033,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2019,1829,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2020,2071,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2021,2587,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2022,3267,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2023,3418,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3353,3353 Electrical equipment,2024,3293,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2007,976,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2008,1162,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2009,814,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2010,733,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2011,1279,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2012,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2013,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2014,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2015,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2016,1487,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2017,2597,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2018,3047,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2019,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2020,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2021,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2022,2672,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2023,3542,USD millions,reported,bea_amne_inward
+amne_in.imports_goods,3359,3359 Other electrical equipment,2024,3386,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2007,13164,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2008,14408,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2009,10998,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2010,10887,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2011,12856,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2012,25034,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2013,30369,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2014,30579,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2015,30711,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2016,30363,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2017,30858,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2018,33070,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2019,32420,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2020,29351,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2021,31734,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2022,32444,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2023,36359,USD millions,reported,bea_amne_inward
+amne_in.sales,3353,3353 Electrical equipment,2024,38086,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2007,5243,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2008,6497,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2009,5879,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2010,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2011,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2012,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2013,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2014,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2015,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2016,8583,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2017,12318,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2018,15665,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2019,17060,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2020,16629,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2021,19470,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2022,20703,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2023,21775,USD millions,reported,bea_amne_inward
+amne_in.sales,3359,3359 Other electrical equipment,2024,23559,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2007,6699,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2008,4716,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2009,4419,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2010,3678,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2011,4091,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2012,8562,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2013,9748,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2014,9525,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2015,10386,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2016,10262,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2017,13312,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2018,13730,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2019,10461,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2020,9384,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2021,10761,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2022,9806,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2023,11683,USD millions,reported,bea_amne_inward
+amne_in.value_added,3353,3353 Electrical equipment,2024,12361,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2007,1580,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2008,1569,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2009,1625,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2010,1726,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2011,2013,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2012,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2013,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2014,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2015,,USD millions,withheld_disclosure,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2016,1727,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2017,2891,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2018,3486,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2019,3482,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2020,3273,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2021,2875,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2022,4760,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2023,4893,USD millions,reported,bea_amne_inward
+amne_in.value_added,3359,3359 Other electrical equipment,2024,5347,USD millions,reported,bea_amne_inward

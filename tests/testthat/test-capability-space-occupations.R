@@ -104,3 +104,10 @@ test_that("BLS response parses and builds observations with RSE and derived shar
   expect_equal(s$evidence_type, "derived")
   expect_equal(nrow(cs_check_observations(rbind(o, s))), 0)
 })
+
+test_that("SOC 2018 supplement adds the OEWS assembler codes O*NET does not carry", {
+  s <- cs_occupations_soc2018_supplement()
+  expect_true("51-2028" %in% s$soc[s$level == "detailed"])
+  expect_setequal(s$soc[s$level == "broad"], c("51-2020", "51-2090"))
+  expect_equal(cs_occupations_oews_series_id("335300", "51-2028", "01"), "OEUN000000033530051202801")
+})

@@ -45,10 +45,42 @@ pilot:
   label: "US automotive and EV pilot"
   start_year: 1980
 
+# Technology pilots. Each mappings/*.yml file declares `technology:` (vocab.yml technology; default auto). Only the
+# technologies listed here have specs and run through scripts/67; the extension_*.yml technologies are not listed. The transition spec drives the
+# per-technology capability summaries (scripts/66) and Outputs B and I; per-output code lists live here too.
+technologies:
+  auto:
+    label: "US automotive and EV"
+    transition_axis: "ICE to EV"
+    transition_values: {new: ev_new, increasing: ev_increasing, declining: ice_declining, not_specific: not_vehicle_specific}
+    class_labels:
+      new: "newly required by EVs"
+      declining: "potentially declining"
+      mixed: "mixed: declining in ICE uses, retained elsewhere"
+      increasing: "shared, increasingly important in EVs"
+      shared: "shared between ICE and EV"
+    focal_domains: [automotive]
+    # Capabilities added for another pilot that no auto activity requires. Left out of the auto Output I, the
+    # occupation validation and C8, where they would inherit family-level evidence from automotive studies.
+    exclude_capabilities: [CAP-PRO-007-transformer-core, CAP-PRO-012, CAP-PRO-012-goes, CAP-PRO-011, CAP-DES-009, CAP-DES-010,
+                           CAP-DES-011, CAP-DES-011-sf6-free, CAP-SYS-004, CAP-SFT-005, CAP-TST-005]
+  grid:
+    label: "US grid equipment"
+    transition_axis: "legacy to modernized grid (inverter-based, HVDC, SF6-free, digital)"
+    transition_values: {new: modernization_new, increasing: modernization_increasing, declining: legacy_declining, not_specific: not_grid_specific}
+    class_labels:
+      new: "newly required by grid modernization"
+      declining: "potentially declining"
+      mixed: "mixed: declining in legacy uses, retained elsewhere"
+      increasing: "shared, increasingly important with grid modernization"
+      shared: "shared between legacy and modernized grid"
+    focal_domains: [grid_equipment, power_electronics, renewable_inverters]
+
 # Industries collected at full detail for the pilot and its comparators. NAICS 2017/2022 codes (the
 # 2017-2022 revision did not change 3361-3363 or the comparators below). `role` drives the diagnostics:
 # focal = the automotive industry; ev_adjacent = industries carrying EV-specific content that the
 # statistics cannot separate from other uses; comparator = cross-sector relatedness comparisons;
+# extension = industries of the second technology pilot (grid equipment);
 # battery_chain = battery supply-chain industries (see the block at the end of the list).
 industries:
   - {naics: "3361",   label: "Motor vehicle manufacturing", role: focal, group: vehicles}
@@ -75,6 +107,21 @@ industries:
   - {naics: "3353",   label: "Electrical equipment manufacturing", role: comparator, group: grid_equipment}
   - {naics: "335311", label: "Power, distribution and specialty transformer manufacturing", role: comparator, group: grid_equipment}
   - {naics: "335313", label: "Switchgear and switchboard apparatus manufacturing", role: comparator, group: grid_equipment}
+  # Grid equipment pilot (mappings/grid_activities.yml, technology grid). role extension = the focal industries of
+  # the second technology; 3353, 335311 and 335313 above are also grid industries. 335999 (static converters, inverters,
+  # UPS) and 334515 (electrical test instruments) are grid industries too; they are listed once, in the battery_chain
+  # block below, because each NAICS code has one row and Output K reads that role. The grid diagnostics take their
+  # code lists from technologies/grid/*.yml, not from `role`.
+  - {naics: "3359",   label: "Other electrical equipment and component manufacturing", role: extension, group: grid_power_electronics}
+  - {naics: "335314", label: "Relay and industrial control manufacturing (incl. protection relays)", role: extension, group: grid_protection}
+  - {naics: "33592",  label: "Communication and energy wire and cable manufacturing", role: extension, group: grid_cable}
+  - {naics: "335921", label: "Fiber optic cable manufacturing", role: extension, group: grid_cable}
+  - {naics: "335929", label: "Other communication and energy wire manufacturing (incl. power cable)", role: extension, group: grid_cable}
+  - {naics: "33593",  label: "Wiring device manufacturing", role: extension, group: grid_cable}
+  - {naics: "335931", label: "Current-carrying wiring device manufacturing", role: extension, group: grid_cable}
+  - {naics: "335932", label: "Noncurrent-carrying wiring device manufacturing", role: extension, group: grid_cable}
+  - {naics: "331110", label: "Iron and steel mills and ferroalloy manufacturing (incl. electrical steel)", role: extension, group: grid_materials}
+  - {naics: "327110", label: "Pottery, ceramics and plumbing fixtures (incl. porcelain insulators)", role: extension, group: grid_materials}
   - {naics: "3344",   label: "Semiconductor and other electronic component manufacturing", role: comparator, group: semis}
   - {naics: "3335",   label: "Metalworking machinery manufacturing", role: comparator, group: machinery}
   - {naics: "333514", label: "Special die and tool, die set, jig and fixture manufacturing", role: comparator, group: tooling}
@@ -143,8 +190,8 @@ industries:
   - {naics: "423930", label: "Recyclable material merchant wholesalers (scrap collection and trading)", role: battery_chain, group: recycling_recovery, stages: [BSC-S7]}
   # BSC-S8 production_equipment (333249 is listed above as comparator)
   - {naics: "333994", label: "Industrial process furnace and oven manufacturing (cited for electrode dryers and kilns)", role: battery_chain, group: production_equipment, stages: [BSC-S8]}
-  - {naics: "334515", label: "Instrument manufacturing for measuring and testing electricity and electrical signals (cited for formation and test equipment)", role: battery_chain, group: production_equipment, stages: [BSC-S8]}
-  - {naics: "335999", label: "All other miscellaneous electrical equipment and component manufacturing", role: battery_chain, group: production_equipment, stages: [BSC-S8]}
+  - {naics: "334515", label: "Instrument manufacturing for measuring and testing electricity and electrical signals (cited for formation and test equipment)", role: battery_chain, group: production_equipment, stages: [BSC-S8]}   # also a grid pilot industry
+  - {naics: "335999", label: "All other miscellaneous electrical equipment and component manufacturing", role: battery_chain, group: production_equipment, stages: [BSC-S8]}   # also a grid pilot industry
 
 # Comparator sectors named in the brief, as NAICS groups for the relatedness diagnostics (Output E).
 comparator_sectors:

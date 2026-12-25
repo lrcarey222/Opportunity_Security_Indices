@@ -314,6 +314,21 @@ CAP-PRO-009,ONET_SOC,O*NET 31.1,17-2199.05,Mechatronics Engineers,inferred,onet_
 CAP-PRO-009,ONET_SOC,O*NET 31.1,53-6051.01,Aviation Inspectors,inferred,onet_profile_zscore,1.7058,rank 13 of 15; n_elements 6
 CAP-PRO-009,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,1.6937,rank 14 of 15; n_elements 6
 CAP-PRO-009,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,1.6691,rank 15 of 15; n_elements 6
+CAP-PRO-010,ONET_SOC,O*NET 31.1,51-8091.00,Chemical Plant and System Operators,inferred,onet_profile_zscore,1.7718,rank 1 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,1.6783,rank 2 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,1.6485,rank 3 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,1.6255,rank 4 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2131.00,Materials Engineers,inferred,onet_profile_zscore,1.6106,rank 5 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2112.03,Manufacturing Engineers,inferred,onet_profile_zscore,1.5882,rank 6 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2199.09,Nanosystems Engineers,inferred,onet_profile_zscore,1.5772,rank 7 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,19-2032.00,Materials Scientists,inferred,onet_profile_zscore,1.5403,rank 8 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2141.00,Mechanical Engineers,inferred,onet_profile_zscore,1.5245,rank 9 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,inferred,onet_profile_zscore,1.5215,rank 10 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,1.5001,rank 11 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,53-6051.01,Aviation Inspectors,inferred,onet_profile_zscore,1.4981,rank 12 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,29-1211.00,Anesthesiologists,inferred,onet_profile_zscore,1.4734,rank 13 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,1.4732,rank 14 of 15; n_elements 9
+CAP-PRO-010,ONET_SOC,O*NET 31.1,49-3011.00,Aircraft Mechanics and Service Technicians,inferred,onet_profile_zscore,1.4533,rank 15 of 15; n_elements 9
 CAP-MFG-001,ONET_SOC,O*NET 31.1,51-8091.00,Chemical Plant and System Operators,inferred,onet_profile_zscore,1.8261,rank 1 of 15; n_elements 6
 CAP-MFG-001,ONET_SOC,O*NET 31.1,49-3011.00,Aircraft Mechanics and Service Technicians,inferred,onet_profile_zscore,1.7325,rank 2 of 15; n_elements 6
 CAP-MFG-001,ONET_SOC,O*NET 31.1,17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,inferred,onet_profile_zscore,1.7267,rank 3 of 15; n_elements 6
@@ -824,3 +839,123 @@ CAP-ORG-003,ONET_SOC,O*NET 31.1,11-3071.04,Supply Chain Managers,inferred,onet_p
 CAP-ORG-003,ONET_SOC,O*NET 31.1,11-1021.00,General and Operations Managers,inferred,onet_profile_zscore,1.8406,rank 13 of 15; n_elements 6
 CAP-ORG-003,ONET_SOC,O*NET 31.1,11-3051.02,Geothermal Production Managers,inferred,onet_profile_zscore,1.839,rank 14 of 15; n_elements 6
 CAP-ORG-003,ONET_SOC,O*NET 31.1,11-3051.03,Biofuels Production Managers,inferred,onet_profile_zscore,1.8242,rank 15 of 15; n_elements 6
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,2.2835,rank 1 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2131.00,Materials Engineers,inferred,onet_profile_zscore,2.1597,rank 2 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,19-2032.00,Materials Scientists,inferred,onet_profile_zscore,2.1486,rank 3 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2199.09,Nanosystems Engineers,inferred,onet_profile_zscore,2.133,rank 4 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,2.091,rank 5 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2011.00,Aerospace Engineers,inferred,onet_profile_zscore,1.9299,rank 6 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,1.8575,rank 7 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,1.8311,rank 8 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2141.01,Fuel Cell Engineers,inferred,onet_profile_zscore,1.7914,rank 9 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2141.00,Mechanical Engineers,inferred,onet_profile_zscore,1.78,rank 10 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2031.00,Bioengineers and Biomedical Engineers,inferred,onet_profile_zscore,1.7751,rank 11 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,1.7624,rank 12 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,29-1211.00,Anesthesiologists,inferred,onet_profile_zscore,1.7338,rank 13 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,1.7235,rank 14 of 15; n_elements 7
+CAP-PRO-012,ONET_SOC,O*NET 31.1,19-1012.00,Food Scientists and Technologists,inferred,onet_profile_zscore,1.7091,rank 15 of 15; n_elements 7
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2011.00,Aerospace Engineers,inferred,onet_profile_zscore,2.0463,rank 1 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2141.00,Mechanical Engineers,inferred,onet_profile_zscore,1.961,rank 2 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,1.9425,rank 3 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2112.03,Manufacturing Engineers,inferred,onet_profile_zscore,1.9025,rank 4 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,inferred,onet_profile_zscore,1.793,rank 5 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,1.7907,rank 6 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2199.05,Mechatronics Engineers,inferred,onet_profile_zscore,1.7747,rank 7 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2131.00,Materials Engineers,inferred,onet_profile_zscore,1.7661,rank 8 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-3026.00,Industrial Engineering Technologists and Technicians,inferred,onet_profile_zscore,1.7523,rank 9 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,27-1021.00,Commercial and Industrial Designers,inferred,onet_profile_zscore,1.7097,rank 10 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,1.6988,rank 11 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,53-6051.01,Aviation Inspectors,inferred,onet_profile_zscore,1.6886,rank 12 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-3013.00,Mechanical Drafters,inferred,onet_profile_zscore,1.6511,rank 13 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,1.5639,rank 14 of 15; n_elements 5
+CAP-PRO-011,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,1.5511,rank 15 of 15; n_elements 5
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2199.09,Nanosystems Engineers,inferred,onet_profile_zscore,2.5381,rank 1 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,2.5154,rank 2 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,2.4554,rank 3 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2031.00,Bioengineers and Biomedical Engineers,inferred,onet_profile_zscore,2.3787,rank 4 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2011.00,Aerospace Engineers,inferred,onet_profile_zscore,2.3779,rank 5 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,19-2012.00,Physicists,inferred,onet_profile_zscore,2.3644,rank 6 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,2.2842,rank 7 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2199.07,Photonics Engineers,inferred,onet_profile_zscore,2.2793,rank 8 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2131.00,Materials Engineers,inferred,onet_profile_zscore,2.272,rank 9 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,2.2645,rank 10 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,2.2489,rank 11 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,2.2354,rank 12 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2051.02,Water/Wastewater Engineers,inferred,onet_profile_zscore,2.2204,rank 13 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2141.01,Fuel Cell Engineers,inferred,onet_profile_zscore,2.1709,rank 14 of 15; n_elements 7
+CAP-DES-009,ONET_SOC,O*NET 31.1,17-2112.03,Manufacturing Engineers,inferred,onet_profile_zscore,2.1556,rank 15 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,2.5002,rank 1 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2011.00,Aerospace Engineers,inferred,onet_profile_zscore,2.4036,rank 2 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2031.00,Bioengineers and Biomedical Engineers,inferred,onet_profile_zscore,2.3742,rank 3 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,2.3735,rank 4 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2199.07,Photonics Engineers,inferred,onet_profile_zscore,2.3228,rank 5 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,2.3163,rank 6 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2112.03,Manufacturing Engineers,inferred,onet_profile_zscore,2.3131,rank 7 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,19-2012.00,Physicists,inferred,onet_profile_zscore,2.2909,rank 8 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,2.2785,rank 9 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2051.01,Transportation Engineers,inferred,onet_profile_zscore,2.2682,rank 10 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2199.09,Nanosystems Engineers,inferred,onet_profile_zscore,2.256,rank 11 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2051.02,Water/Wastewater Engineers,inferred,onet_profile_zscore,2.2486,rank 12 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,2.2396,rank 13 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,2.1938,rank 14 of 15; n_elements 7
+CAP-DES-010,ONET_SOC,O*NET 31.1,17-2051.00,Civil Engineers,inferred,onet_profile_zscore,2.1134,rank 15 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,2.4371,rank 1 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2011.00,Aerospace Engineers,inferred,onet_profile_zscore,2.3115,rank 2 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2112.03,Manufacturing Engineers,inferred,onet_profile_zscore,2.2309,rank 3 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,2.1462,rank 4 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2199.07,Photonics Engineers,inferred,onet_profile_zscore,2.1419,rank 5 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2141.00,Mechanical Engineers,inferred,onet_profile_zscore,2.1406,rank 6 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,2.1125,rank 7 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2031.00,Bioengineers and Biomedical Engineers,inferred,onet_profile_zscore,2.0942,rank 8 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,2.0191,rank 9 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,1.9922,rank 10 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2199.09,Nanosystems Engineers,inferred,onet_profile_zscore,1.9638,rank 11 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,1.9536,rank 12 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2141.01,Fuel Cell Engineers,inferred,onet_profile_zscore,1.9385,rank 13 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2199.05,Mechatronics Engineers,inferred,onet_profile_zscore,1.874,rank 14 of 15; n_elements 7
+CAP-DES-011,ONET_SOC,O*NET 31.1,17-2072.00,"Electronics Engineers, Except Computer",inferred,onet_profile_zscore,1.835,rank 15 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,19-2012.00,Physicists,inferred,onet_profile_zscore,2.3302,rank 1 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,2.032,rank 2 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2141.02,Automotive Engineers,inferred,onet_profile_zscore,2.0196,rank 3 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,2.0097,rank 4 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,1.9782,rank 5 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2031.00,Bioengineers and Biomedical Engineers,inferred,onet_profile_zscore,1.9672,rank 6 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2199.09,Nanosystems Engineers,inferred,onet_profile_zscore,1.9049,rank 7 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2011.00,Aerospace Engineers,inferred,onet_profile_zscore,1.8694,rank 8 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2199.06,Microsystems Engineers,inferred,onet_profile_zscore,1.8391,rank 9 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,25-1032.00,"Engineering Teachers, Postsecondary",inferred,onet_profile_zscore,1.7967,rank 10 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2041.00,Chemical Engineers,inferred,onet_profile_zscore,1.7852,rank 11 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,19-2011.00,Astronomers,inferred,onet_profile_zscore,1.7788,rank 12 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2199.07,Photonics Engineers,inferred,onet_profile_zscore,1.7737,rank 13 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2072.00,"Electronics Engineers, Except Computer",inferred,onet_profile_zscore,1.763,rank 14 of 15; n_elements 7
+CAP-SYS-004,ONET_SOC,O*NET 31.1,17-2051.01,Transportation Engineers,inferred,onet_profile_zscore,1.7553,rank 15 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,15-1241.01,Telecommunications Engineering Specialists,inferred,onet_profile_zscore,1.8063,rank 1 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,15-1241.00,Computer Network Architects,inferred,onet_profile_zscore,1.7547,rank 2 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,27-4012.00,Broadcast Technicians,inferred,onet_profile_zscore,1.6409,rank 3 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,1.6137,rank 4 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,15-1299.04,Penetration Testers,inferred,onet_profile_zscore,1.611,rank 5 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,15-1244.00,Network and Computer Systems Administrators,inferred,onet_profile_zscore,1.5355,rank 6 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,15-1299.08,Computer Systems Engineers/Architects,inferred,onet_profile_zscore,1.4979,rank 7 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers",inferred,onet_profile_zscore,1.4295,rank 8 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,1.4257,rank 9 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-3024.01,Robotics Technicians,inferred,onet_profile_zscore,1.3821,rank 10 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,1.3498,rank 11 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,49-2091.00,Avionics Technicians,inferred,onet_profile_zscore,1.3493,rank 12 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-2072.00,"Electronics Engineers, Except Computer",inferred,onet_profile_zscore,1.3285,rank 13 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-2071.00,Electrical Engineers,inferred,onet_profile_zscore,1.3229,rank 14 of 15; n_elements 7
+CAP-SFT-005,ONET_SOC,O*NET 31.1,17-2021.00,Agricultural Engineers,inferred,onet_profile_zscore,1.3205,rank 15 of 15; n_elements 7
+CAP-TST-005,ONET_SOC,O*NET 31.1,49-3011.00,Aircraft Mechanics and Service Technicians,inferred,onet_profile_zscore,1.9906,rank 1 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,17-2161.00,Nuclear Engineers,inferred,onet_profile_zscore,1.8921,rank 2 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,19-4051.00,Nuclear Technicians,inferred,onet_profile_zscore,1.8242,rank 3 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,53-6051.01,Aviation Inspectors,inferred,onet_profile_zscore,1.8232,rank 4 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,51-8013.04,Hydroelectric Plant Technicians,inferred,onet_profile_zscore,1.795,rank 5 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,17-2199.08,Robotics Engineers,inferred,onet_profile_zscore,1.7697,rank 6 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,49-9081.00,Wind Turbine Service Technicians,inferred,onet_profile_zscore,1.6571,rank 7 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,17-3024.01,Robotics Technicians,inferred,onet_profile_zscore,1.6512,rank 8 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,17-2111.02,Fire-Prevention and Protection Engineers,inferred,onet_profile_zscore,1.6468,rank 9 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,51-8091.00,Chemical Plant and System Operators,inferred,onet_profile_zscore,1.6374,rank 10 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,51-8011.00,Nuclear Power Reactor Operators,inferred,onet_profile_zscore,1.6027,rank 11 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,49-9095.00,Manufactured Building and Mobile Home Installers,inferred,onet_profile_zscore,1.5453,rank 12 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,49-2095.00,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",inferred,onet_profile_zscore,1.5445,rank 13 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,17-3029.01,Non-Destructive Testing Specialists,inferred,onet_profile_zscore,1.5259,rank 14 of 15; n_elements 6
+CAP-TST-005,ONET_SOC,O*NET 31.1,17-2112.03,Manufacturing Engineers,inferred,onet_profile_zscore,1.5177,rank 15 of 15; n_elements 6
