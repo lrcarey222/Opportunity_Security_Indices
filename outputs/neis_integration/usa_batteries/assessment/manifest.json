@@ -5,7 +5,7 @@
     "outputs/neis_integration/usa_batteries/links/manifest.json": "md5:3cc215dd3b841caa32613db704ac0483",
     "outputs/neis_integration/usa_batteries/portfolios/run_manifest.json": "md5:df22843c35831d7fe42c315c42253eed",
     "outputs/neis_integration/usa_batteries/pam_faults/manifest.json": "md5:08555b61f31c74924c96f9e919b6ddb0",
-    "config/neis_integration/usa_batteries/evidence_gaps.yml": "md5:eb0c16f7e00c23830ca5235b47db7418",
+    "config/neis_integration/usa_batteries/evidence_gaps.yml": "md5:c596bac28154cffafdbb582dd46674a5",
     "config/portfolio/pilot_battery_chain/interventions.csv": "md5:2a47fcf1383d85bb8b29b62642a9186d",
     "config/portfolio/scenarios_pilot_battery_chain.yml": "md5:f496ec0c3fe71b95898a9ebe20f31856",
     "R/neis_integration/ni_capability.R": "md5:5d61958e486ae7d21ddc42f93dcc4331",
@@ -38,7 +38,7 @@
     },
     {
       "file": "evidence_gaps.csv",
-      "md5": "md5:f26505d2909fa7ea1effe4e5cdda2d89"
+      "md5": "md5:5de15112b5b7c4ed6b318dd345262873"
     },
     {
       "file": "facts.json",

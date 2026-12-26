@@ -1,7 +1,7 @@
 """NEIS integration, step 6: build docs/integration/us_battery_assessment/index.html from template.html and the assessment tables.
 Every {{key}} is a computed number and every [[key]] a computed exhibit; the build fails on an unknown key. Look and exhibit
 helpers come from the PAM battery memo (scripts/pam_memo).   Usage: python scripts/neis_integration/06_build_page.py"""
-import csv, hashlib, json, os, re, sys
+import csv, datetime, hashlib, json, os, re, sys
 from html import escape as E
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")); O = os.path.join(ROOT, "outputs", "neis_integration", "usa_batteries"); H = os.path.join(ROOT, "docs", "integration", "us_battery_assessment")
 def rd(*p): return list(csv.DictReader(open(os.path.join(O, *p), encoding="utf-8")))
@@ -52,7 +52,8 @@ F["k_label"] = pc(K("law_us_allied", "existing_law_label")); F["k_lapse"] = pc(K
 pj = rd("portfolios", "projects.csv"); e = next(r for r in pj if r["case"] == "law_us_allied" and r["portfolio"] == "existing_law_label" and r["intervention_id"] == "GRA_STOCKPILE"); assert e["start_year"] == F["mat_end"]; F["stock_early"] = f'${10*round(num(e["fiscal_pv"]) / num(e["capacity"]) * B("car_output", "US_GRAPHITE", "stockpile_bought") / 10):.0f}m'
 MT = {(r["plant"], r["tool"]): r for r in mt}; pr = lambda k: f'${num(MT[("LFP cathode","price_contract")][k]):,.0f}'; F["p15"], F["p10"], F["p10s"] = pr("setting"), pr("setting_recorded_terms"), pr("setting_clock_from_signing"); nl = MT[("NMC cells", "loan_only")]; F["nl70"], F["nl20"] = pc(num(nl["chance_with_tool"])), pc(num(nl["chance_recorded_terms"]))
 u = lambda s, k: bn(num(un[s][k])); F["u50"], F["u50lo"], F["u50hi"], F["u80"], F["u80lo"], F["u80hi"], F["u80no"] = u("CELLS50_2035", "p50"), u("CELLS50_2035", "p05"), u("CELLS50_2035", "p95"), u("CELLS80_2035", "p50"), u("CELLS80_2035", "p05"), u("CELLS80_2035", "p95"), un["CELLS80_2035"]["n_infeasible"]
-F["runs"], F["n_pf"], F["n_case"] = str(facts["runs"]), str(facts["portfolios"]), str(facts["cases"]); F["inputs_id"], F["fb_id"] = facts["inputs_id"], fb["release_id"]; F["n_gap"], F["n_req"], F["n_done"] = str(len(gaps)), str(len(fb["requests"])), WD[sum(r["status"] == "done" for r in fb["requests"])].capitalize(); assert F["n_done"] == "Two"   # the page names it
+F["runs"], F["n_pf"], F["n_case"] = str(facts["runs"]), str(facts["portfolios"]), str(facts["cases"]); F["inputs_id"], F["fb_id"] = facts["inputs_id"], fb["release_id"]; F["n_gap"], F["n_req"], F["n_done"] = str(len(gaps)), str(len(fb["requests"])), WD[sum(r["status"] == "done" for r in fb["requests"])].capitalize(); assert F["n_done"] == "Three"   # the page names them
+F["explorer_date"] = f"{(d := datetime.date.fromisoformat(facts['explorer_release'][:10])).day} {d:%B %Y}"
 L = {r["rung"]: num(r["value_2035"]) for r in sl if r["pam_capability"] == "US_GRAPHITE"}; F["gr_dem"] = f'{num(ca["US_GRAPHITE"]["demand_2035"]):.0f}'
 F["gr_us"], F["gr_pam"], F["gr_hi"], F["gr_lo"] = (f"{L[k]:.0f}" for k in ("Reaching the United States", "Counted by PAM as partner supply", "Priced like anode material", "From known anode makers"))
 fv = lambda f, m, k: num(next(r for r in fa if r["fault"].startswith(f) and r["metric"].startswith(m))[k]); F["mk_old"], F["mk_new"], F["tm_old"], F["tm_new"] = bn(fv("Plants", "direct", "as_at_11afa2d9")), bn(fv("Plants", "direct", "corrected")), m_(fv("Year", "federal", "as_at_11afa2d9")), m_(fv("Year", "federal", "corrected"))

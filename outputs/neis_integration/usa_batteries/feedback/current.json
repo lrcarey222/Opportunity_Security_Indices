@@ -1,6 +1,6 @@
 {
   "schema": "neis-pam-feedback/0.2.0",
-  "release_id": "fb-591642b06780",
+  "release_id": "fb-0633d333c080",
   "inputs_id": "ni-d7bf1067af4b",
   "status": "descriptive_unreviewed",
   "country": "USA",
@@ -2044,9 +2044,9 @@
       "id": "RQ-01",
       "to": "aib",
       "title": "Show a blank allied capacity as not measured",
-      "detail": "R/strategic_position/partner_recs.R labels a blank capacity as covered. 153 of 736 covered cells have no capacity figure. For the United States: battery mining and electric car mining.",
-      "evidence": "docs/integration/audit/01_aib_explorer.md",
-      "status": "proposed"
+      "detail": "Done on 23 December 2026. 153 of 736 covered cells had no capacity figure, and now read not measured. For the United States they are battery mining and electric car mining. No choice changed.",
+      "evidence": "diagnostics/strategic_position/partner_aib_status.csv",
+      "status": "done"
     },
     {
       "id": "RQ-02",
